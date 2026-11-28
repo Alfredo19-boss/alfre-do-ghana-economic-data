@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-28T20:06:30.416Z",
+  "updated": "2026-11-28T20:26:32.274Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "New Ghana cedi Heritage Series banknotes to enter circulation December 1 – BoG",
+      "link": "https://www.myjoyonline.com/new-ghana-cedi-heritage-series-banknotes-to-enter-circulation-december-1-bog/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-28T20:24:00.000Z",
+      "summary": "The Bank of Ghana (BoG) has reminded the public that the new Ghana cedi Heritage Series banknotes will enter circulation on Tuesday, December 1, 2026, following their official launch.",
+      "categories": [
+        "News",
+        "Bank of Ghana",
+        "new cedi notes"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Finance Ministry delay holding up $50m GRIDCo transmission funding – Energy analyst",
       "link": "https://www.myjoyonline.com/finance-ministry-delay-holding-up-50m-gridco-transmission-funding-energy-analyst/",
@@ -118,21 +131,6 @@ window.GDC_PAPERS = {
       "categories": [
         "Energy",
         "Energy Awards"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Mahama reaffirms Ghana’s support for Barbados, CARICOM on reparatory justice",
-      "link": "https://www.myjoyonline.com/mahama-reaffirms-ghanas-support-for-barbados-caricom-on-reparatory-justice/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-28T19:15:00.000Z",
-      "summary": "President John Dramani Mahama has reaffirmed Ghana's support for Barbados and the Caribbean Community (CARICOM) in their push for reparatory justice over the transatlantic slave trade and…",
-      "categories": [
-        "National",
-        "News",
-        "Barbados",
-        "Ghana",
-        "Reparatory justice"
       ],
       "site": "https://www.myjoyonline.com/"
     },
