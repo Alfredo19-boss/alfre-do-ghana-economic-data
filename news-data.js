@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-11-28T21:46:30.664Z",
+  "updated": "2026-11-28T23:22:12.828Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -14,10 +14,10 @@ window.GDC_NEWS = {
   ],
   "log": [
     "MyJoyOnline: 50/50 stories",
-    "Citi Newsroom: failed (HTTP 415)",
+    "Citi Newsroom: failed (not an RSS/Atom feed)",
     "The High Street Journal: 10/10 stories",
     "Ghana Business News: 3/10 stories",
-    "Ghana News Agency: failed (HTTP 415)",
+    "Ghana News Agency: 1/1 stories",
     "News Ghana: failed (HTTP 403)"
   ],
   "items": [
@@ -146,6 +146,13 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-11-28T08:55:53.000Z",
       "summary": "Falling gold prices threaten Ghana’s export revenue and cedi stability, making urgent economic diversification and value addition essential to protect recent macroeconomic gains."
+    },
+    {
+      "title": "Ecobank supports Ghana Bauxite Company with US$250m for bauxite refinery",
+      "link": "https://gna.org.gh/2026/11/ecobank-supports-ghana-bauxite-company-with-us250m-for-bauxite-refinery/",
+      "source": "Ghana News Agency",
+      "published": "2026-11-28T07:13:49.000Z",
+      "summary": "Stay up-to-date on the latest news from Ghana and the world. Visit the Ghana News Agency (GNA) website now. GNA provides comprehensive coverage of Ghanaian politics, economy, business and…"
     },
     {
       "title": "The Savannah Fruits Company, GIZ Ghana enter €1.3m PSInno partnership to strengthen women-led shea businesses in northern Ghana",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-11-25T18:37:28.000Z",
       "summary": "Bolt Ghana has called for greater collaboration among road safety stakeholders, urging regulators, ride-hailing companies, drivers and passengers to take collective responsibility for…"
-    },
-    {
-      "title": "MTN Ghana Turns Millions of Daily Phone Calls Into New Advertising Market With Audio Ads",
-      "link": "https://thehighstreetjournal.com/mtn-ghana-turns-millions-of-daily-phone-calls-into-new-advertising-market-with-audio-ads/",
-      "source": "The High Street Journal",
-      "published": "2026-11-25T18:27:00.000Z",
-      "summary": "MTN Ghana's Audio Ads platform creates a new advertising channel for businesses, monetising call connection time while rewarding subscribers and expanding opportunities in the country's…"
     }
   ]
 };
