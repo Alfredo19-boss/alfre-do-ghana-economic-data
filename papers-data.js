@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-28T19:46:30.474Z",
+  "updated": "2026-11-28T19:56:31.670Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Transmission gaps driving power outages despite improved generation – Energy analyst",
+      "link": "https://www.myjoyonline.com/transmission-gaps-driving-power-outages-despite-improved-generation-energy-analyst/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-28T19:51:52.000Z",
+      "summary": "The Executive Director of the Institute of Energy Policies and Research, Kwadwo Poku, has blamed persistent power outages in parts of the country on inadequate investment in electricity…",
+      "categories": [
+        "National",
+        "Kwadwo Poku",
+        "Power outages"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Korean volunteers equip Cape Coast teachers with digital skills",
       "link": "https://www.myjoyonline.com/korean-volunteers-equip-cape-coast-teachers-with-digital-skills/",
@@ -120,19 +133,6 @@ window.GDC_PAPERS = {
         "HP News 8",
         "Hohoe District Court",
         "Rape"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "NDC’s farmers’ service centres promise remains unfulfilled ahead of Mahama’s second Farmers’ Day celebration",
-      "link": "https://www.myjoyonline.com/ndcs-farmers-service-centres-promise-remains-unfulfilled-ahead-of-mahamas-second-farmers-day-celebration/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-28T18:31:12.000Z",
-      "summary": "One of the key manifesto promises on which the National Democratic Congress (NDC) campaigned in the 2024 general elections was the establishment of Farmers’ Service Centres in all the…",
-      "categories": [
-        "Opinion",
-        "Farmers day",
-        "Mahama"
       ],
       "site": "https://www.myjoyonline.com/"
     },
