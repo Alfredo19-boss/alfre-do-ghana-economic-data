@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-11-28T20:01:30.045Z",
+  "updated": "2026-11-28T20:06:29.311Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: failed (HTTP 403)"
   ],
   "items": [
+    {
+      "title": "Big deals, exciting offers draw crowds on Day 3 of Republic Bank Luv FM Habitat Fair",
+      "link": "https://www.myjoyonline.com/big-deals-exciting-offers-draw-crowds-on-day-3-of-republic-bank-luv-fm-habitat-fair/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-28T19:59:09.000Z",
+      "summary": "The third day of the Republic Bank Luv FM Habitat Fair ended exciting patrons with big deals at the forecourts of the Kumasi City Mall in the Ashanti region. Exhibitors offered products at…"
+    },
     {
       "title": "41 individuals and institutions honoured at 10th Ghana Energy Awards",
       "link": "https://www.myjoyonline.com/41-individuals-and-institutions-honoured-at-10th-ghana-energy-awards/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-11-25T18:27:00.000Z",
       "summary": "MTN Ghana's Audio Ads platform creates a new advertising channel for businesses, monetising call connection time while rewarding subscribers and expanding opportunities in the country's…"
-    },
-    {
-      "title": "GIHOC to regain market leadership in Ghana as it acquires new bus, West Africa – CEO",
-      "link": "https://www.myjoyonline.com/gihoc-to-regain-market-leadership-in-ghana-as-it-acquires-new-bus-west-africa-ceo/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-25T18:23:07.000Z",
-      "summary": "The Ghana Industrial Holding Company (GIHOC) Distilleries Company Limited says it is committed to restoring its position as a leading alcoholic beverage manufacturer in Ghana and expanding…"
     }
   ]
 };

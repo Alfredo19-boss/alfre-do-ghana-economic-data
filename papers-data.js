@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-28T20:01:31.401Z",
+  "updated": "2026-11-28T20:06:30.416Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,34 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Finance Ministry delay holding up $50m GRIDCo transmission funding – Energy analyst",
+      "link": "https://www.myjoyonline.com/finance-ministry-delay-holding-up-50m-gridco-transmission-funding-energy-analyst/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-28T20:00:00.000Z",
+      "summary": "The Executive Director of the Institute of Energy Policies and Research, Kwadwo Poku, has accused the Finance Minister, Dr Cassiel Ato Forson, of delaying the release of funds needed to…",
+      "categories": [
+        "National",
+        "ECG",
+        "Finance Minister",
+        "Kwadwo Poku"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Value for money behind delays in energy-sector funding approvals – Energy Ministry",
+      "link": "https://www.myjoyonline.com/value-for-money-behind-delays-in-energy-sector-funding-approvals-energy-ministry/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-28T20:00:00.000Z",
+      "summary": "The Ministry of Energy has defended delays in approving funding authorisations for some energy-sector programmes, saying government is reviewing the projects to ensure that public funds and…",
+      "categories": [
+        "National",
+        "Energy",
+        "Richmond Rockson",
+        "Value for money"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Big deals, exciting offers draw crowds on Day 3 of Republic Bank Luv FM Habitat Fair",
       "link": "https://www.myjoyonline.com/big-deals-exciting-offers-draw-crowds-on-day-3-of-republic-bank-luv-fm-habitat-fair/",
       "source": "MyJoyOnline",
@@ -29,6 +57,8 @@ window.GDC_PAPERS = {
       "categories": [
         "Business",
         "Events",
+        "HP News 1",
+        "Regional",
         "Big deals",
         "Habitat Fair",
         "Luv FM",
@@ -103,38 +133,6 @@ window.GDC_PAPERS = {
         "Barbados",
         "Ghana",
         "Reparatory justice"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Mahama urges stronger Africa-Caribbean ties, calls Atlantic a bridge rather than a barrier",
-      "link": "https://www.myjoyonline.com/mahama-urges-stronger-africa-caribbean-ties-calls-atlantic-a-bridge-rather-than-a-barrier/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-28T19:14:00.000Z",
-      "summary": "President John Dramani Mahama has called for stronger relations between Africa and the Caribbean, urging both regions to transform their shared historical experiences into a foundation for…",
-      "categories": [
-        "National",
-        "News",
-        "Africa",
-        "Atlantic",
-        "caribean",
-        "John Mahama"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Mahama announces plans to open new embassies in 2027, names Barbados as first",
-      "link": "https://www.myjoyonline.com/mahama-announces-plans-to-open-new-embassies-in-2027-names-barbados-as-first/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-28T19:00:00.000Z",
-      "summary": "President John Mahama has announced plans to open additional Ghanaian diplomatic missions in 2027, with Barbados set to become the first country to benefit from the move. He made the…",
-      "categories": [
-        "HP News 1",
-        "International",
-        "National",
-        "Barbados",
-        "Mahama",
-        "new embassies"
       ],
       "site": "https://www.myjoyonline.com/"
     },
