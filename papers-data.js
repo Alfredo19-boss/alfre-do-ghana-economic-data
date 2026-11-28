@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-28T21:21:29.733Z",
+  "updated": "2026-11-28T21:46:32.255Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,22 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "2026 Beach Soccer AFCON: Black Sharks lose 4-2 to host Senegal in opener",
+      "link": "https://www.myjoyonline.com/2026-beach-soccer-afcon-black-sharks-lose-4-2-to-host-senegal-in-opener/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-28T21:41:58.000Z",
+      "summary": "The Black Sharks were handed a 4-2 defeat in their group A opener against hosts Senegal.",
+      "categories": [
+        "Football",
+        "HP Sports 2",
+        "National",
+        "2026 Beach Soccer AFCON",
+        "Black Sharks",
+        "Senegal"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "2027 WWC Playoff Tournament: Black Queens come from behind to beat Ecuador in opener",
       "link": "https://www.myjoyonline.com/2027-wwc-playoff-tournament-black-queens-come-from-behind-to-beat-ecuador-in-opener/",
@@ -120,22 +136,6 @@ window.GDC_PAPERS = {
         "Cape Coast",
         "ICT",
         "Korean"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "GSA targets expired, substandard goods in warehouses in Ashanti Region ahead of Christmas",
-      "link": "https://www.myjoyonline.com/gsa-targets-expired-substandard-goods-in-warehouses-in-ashanti-region-ahead-of-christmas/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-28T19:38:15.000Z",
-      "summary": "The Ghana Standards Authority (GSA) will begin inspecting warehouses across the Ashanti Region on Monday, November 30, 2026, to ensure that goods stocked for the Christmas festivities meet…",
-      "categories": [
-        "HP News 2",
-        "National",
-        "Christmas",
-        "Expired goods",
-        "GSA",
-        "Warehouses"
       ],
       "site": "https://www.myjoyonline.com/"
     },
