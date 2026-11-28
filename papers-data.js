@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-28T20:26:32.274Z",
+  "updated": "2026-11-28T21:21:29.733Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,23 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "2027 WWC Playoff Tournament: Black Queens come from behind to beat Ecuador in opener",
+      "link": "https://www.myjoyonline.com/2027-wwc-playoff-tournament-black-queens-come-from-behind-to-beat-ecuador-in-opener/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-28T21:15:26.000Z",
+      "summary": "The Black Queens came from behind to beat the South Americans in their first game of the preliminary phase of the playoffs, claiming a 2-1 victory.",
+      "categories": [
+        "Football",
+        "HP News 7",
+        "HP Sports 1",
+        "National",
+        "2027 Women’s World Cup qualifiers",
+        "Black Queens",
+        "Ecuador"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "New Ghana cedi Heritage Series banknotes to enter circulation December 1 – BoG",
       "link": "https://www.myjoyonline.com/new-ghana-cedi-heritage-series-banknotes-to-enter-circulation-december-1-bog/",
@@ -119,18 +136,6 @@ window.GDC_PAPERS = {
         "Expired goods",
         "GSA",
         "Warehouses"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "41 individuals and institutions honoured at 10th Ghana Energy Awards",
-      "link": "https://www.myjoyonline.com/41-individuals-and-institutions-honoured-at-10th-ghana-energy-awards/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-28T19:35:38.000Z",
-      "summary": "The 10th Ghana Energy Awards have honoured 41 individuals and institutions across 32 competitive categories and nine non-competitive honours, marking a decade of recognising excellence and…",
-      "categories": [
-        "Energy",
-        "Energy Awards"
       ],
       "site": "https://www.myjoyonline.com/"
     },
