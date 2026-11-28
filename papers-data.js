@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-28T19:56:31.670Z",
+  "updated": "2026-11-28T20:01:31.401Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,22 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Big deals, exciting offers draw crowds on Day 3 of Republic Bank Luv FM Habitat Fair",
+      "link": "https://www.myjoyonline.com/big-deals-exciting-offers-draw-crowds-on-day-3-of-republic-bank-luv-fm-habitat-fair/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-28T19:59:09.000Z",
+      "summary": "The third day of the Republic Bank Luv FM Habitat Fair ended exciting patrons with big deals at the forecourts of the Kumasi City Mall in the Ashanti region. Exhibitors offered products at…",
+      "categories": [
+        "Business",
+        "Events",
+        "Big deals",
+        "Habitat Fair",
+        "Luv FM",
+        "Republic Bank"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Transmission gaps driving power outages despite improved generation – Energy analyst",
       "link": "https://www.myjoyonline.com/transmission-gaps-driving-power-outages-despite-improved-generation-energy-analyst/",
@@ -119,20 +135,6 @@ window.GDC_PAPERS = {
         "Barbados",
         "Mahama",
         "new embassies"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "24-year-old man jailed for attempted rape, indecent assault in Hohoe",
-      "link": "https://www.myjoyonline.com/24-year-old-man-jailed-for-attempted-rape-indecent-assault-in-hohoe/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-28T18:39:25.000Z",
-      "summary": "A 24-year-old man, Anthony Ekpe, has been sentenced to one year in prison for unlawful entry, indecent assault and attempted rape.",
-      "categories": [
-        "Crime",
-        "HP News 8",
-        "Hohoe District Court",
-        "Rape"
       ],
       "site": "https://www.myjoyonline.com/"
     },
