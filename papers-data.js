@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-29T23:18:08.710Z",
+  "updated": "2026-11-29T23:23:10.150Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,23 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ghana’s Orient Property Consulting wins top real estate advisory award, eyes West African expansion",
+      "link": "https://www.myjoyonline.com/ghanas-orient-property-consulting-wins-top-real-estate-advisory-award-eyes-west-african-expansion/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-29T23:19:37.000Z",
+      "summary": "Orient, founded in Accra in 2018, is regulated by the Royal Institution of Chartered Surveyors (RICS) and licensed by the Ghana Institution of Surveyors (GhIS). Its valuations are…",
+      "categories": [
+        "Features",
+        "Ghana Property Awards",
+        "GhIS",
+        "Isaac Dwimoh-Opoku",
+        "Orient Property",
+        "RICs",
+        "SSNIT"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Banks in Ghana, South Africa exposed to sovereign debt restructuring – World Bank",
       "link": "https://www.myjoyonline.com/banks-in-ghana-south-africa-exposed-to-sovereign-debt-restructuring-world-bank/",
@@ -124,19 +141,6 @@ window.GDC_PAPERS = {
         "Barcelona",
         "hat-trick",
         "Raphinha"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Preparing Career-ready youth in Ghana’s New Economy: New Career Awareness Programme (N-CAP) as a Panacea",
-      "link": "https://www.myjoyonline.com/preparing-career-ready-youth-in-ghanas-new-economy-new-career-awareness-programme-n-cap-as-a-panacea/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-29T22:12:42.000Z",
-      "summary": "For Ghana, that transformative power must include helping young people discover their potential, understand emerging opportunities and make informed decisions about their futures. Yet, an…",
-      "categories": [
-        "Opinion",
-        "new economy",
-        "Youth"
       ],
       "site": "https://www.myjoyonline.com/"
     },
