@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-11-29T22:48:08.148Z",
+  "updated": "2026-11-29T22:58:07.678Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -27,6 +27,13 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-11-29T22:42:52.000Z",
       "summary": "A little over GH¢2.99 billion of the bids came from the 91-day bill, representing 61.7% of the total bids. The uptake was about GH¢2.93 billion."
+    },
+    {
+      "title": "US Black Friday online spend rises 11% to a new high of $13.1 billion",
+      "link": "https://www.myjoyonline.com/us-black-friday-online-spend-rises-11-to-a-new-high-of-13-1-billion/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-29T21:59:00.000Z",
+      "summary": "While electronics and gaming were among the strongest-selling categories, ​shoppers also used discounts to stock up on everyday essentials such as cleaning supplies, pet care products and…"
     },
     {
       "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-11-26T09:11:51.000Z",
       "summary": "The Peasant Farmers Association of Ghana (PFAG) says the 2027 Budget has shortchanged the agriculture sector, allocating only 3.64% of total government expenditure to agric-related agencies…"
-    },
-    {
-      "title": "BoG Governor meets families of national heroes over new cedi portraits; circulation date remains Dec. 1",
-      "link": "https://www.myjoyonline.com/bog-governor-meets-families-of-national-heroes-over-new-cedi-portraits-circulation-date-remains-dec-1/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-26T09:05:09.000Z",
-      "summary": "The Governor of the Bank of Ghana (BoG), Dr Johnson Pandit Asiama, has met representatives of the families of distinguished Ghanaians whose portraits feature on the newly introduced Ghana…"
     }
   ]
 };

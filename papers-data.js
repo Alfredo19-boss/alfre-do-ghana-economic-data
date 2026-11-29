@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-29T22:48:09.473Z",
+  "updated": "2026-11-29T22:58:08.962Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Harry Styles fan injured after falling from balcony at concert",
+      "link": "https://www.myjoyonline.com/harry-styles-fan-injured-after-falling-from-balcony-at-concert/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-29T22:49:00.000Z",
+      "summary": "A Harry Styles fan is in hospital with multiple injuries after falling from a balcony after the singer's concert in Melbourne, Australia, on Saturday night.",
+      "categories": [
+        "Music",
+        "Fall at concert",
+        "Harry Styles"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "T-bills auction: Government fails to meet target again; yield on 91-day bill surges",
       "link": "https://www.myjoyonline.com/t-bills-auction-government-fails-to-meet-target-again-yield-on-91-day-bill-surges/",
@@ -116,23 +129,6 @@ window.GDC_PAPERS = {
         "Football",
         "Bournemouth",
         "Champions League"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "FA Cup r/64: Hearts, Medeama progress, Gold Stars suffer shock exit",
-      "link": "https://www.myjoyonline.com/fa-cup-r-64-hearts-medeama-progress-gold-stars-suffer-shock-exit/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-29T22:05:19.000Z",
-      "summary": "Sunday’s MTN FA Cup action produced more drama, with Premier League sides Hearts of Oak, Medeama SC and FC Samartex 1996 advancing, while Bibiani GoldStars were knocked out on penalties. At…",
-      "categories": [
-        "Comp. Sports",
-        "Football",
-        "HP Sports 1",
-        "FA Cup",
-        "Ghana",
-        "Hearts of Oak",
-        "Kotoko"
       ],
       "site": "https://www.myjoyonline.com/"
     },
