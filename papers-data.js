@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-29T22:28:09.622Z",
+  "updated": "2026-11-29T22:33:08.194Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -30,6 +30,19 @@ window.GDC_PAPERS = {
         "Opinion",
         "new economy",
         "Youth"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Impressive Bournemouth emerging as Champions League contenders",
+      "link": "https://www.myjoyonline.com/impressive-bournemouth-emerging-as-champions-league-contenders/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-29T22:11:00.000Z",
+      "summary": "Bournemouth supporters would be forgiven for pinching themselves to make sure what they are witnessing is actually happening.",
+      "categories": [
+        "Football",
+        "Bournemouth",
+        "Champions League"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -119,22 +132,6 @@ window.GDC_PAPERS = {
         "Apostle Dr Isaac Owusu-Bempah",
         "Ghana",
         "Mahama"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Cyber Security Authority investigates cyber incidents affecting Ghana’s financial sector",
-      "link": "https://www.myjoyonline.com/cyber-security-authority-investigates-cyber-incidents-affecting-ghanas-financial-sector/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-29T21:26:51.000Z",
-      "summary": "The Cyber Security Authority (CSA) is working with the Bank of Ghana (BoG), commercial banks and other financial service providers to investigate recent cybersecurity incidents affecting…",
-      "categories": [
-        "National",
-        "News",
-        "Attacks",
-        "Cyber security",
-        "Financial Sector",
-        "Ghana"
       ],
       "site": "https://www.myjoyonline.com/"
     },
