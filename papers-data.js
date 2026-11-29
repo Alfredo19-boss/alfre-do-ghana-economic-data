@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-29T09:43:14.502Z",
+  "updated": "2026-11-29T09:48:13.831Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,38 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Directives on mobile money limits is to check fraud and cyber attacks – BoG Governor",
+      "link": "https://www.myjoyonline.com/directives-on-mobile-money-limits-is-to-check-fraud-and-cyber-attacks-bog-governor/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-29T09:44:03.000Z",
+      "summary": "According to him, the new framework revises subscriber and merchant limits, sets agent limits for the first time, and adds monthly caps across all wallets.",
+      "categories": [
+        "Banking and Finance",
+        "Business",
+        "BoG",
+        "DEMIs",
+        "Dr. Johnson Asiama",
+        "KYC",
+        "Mobile Money",
+        "MoMo Limited"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ghana must attract more Japanese investment through transparency, local production – Dr Owans",
+      "link": "https://www.myjoyonline.com/ghana-must-attract-more-japanese-investment-through-transparency-local-production-dr-owans/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-29T09:43:57.000Z",
+      "summary": "Ghana must strengthen transparency, discipline and trust in its business environment to attract more Japanese investors and reduce its dependence on imported goods. Ghanaian-based business…",
+      "categories": [
+        "National",
+        "Dr Peter Alexander Owans",
+        "Ghana",
+        "Japanese"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "BoG, Cyber Security Authority assess cyber attacks amid banking service disruptions",
       "link": "https://www.myjoyonline.com/bog-cyber-security-authority-assess-cyber-attacks-amid-banking-service-disruptions/",
       "source": "MyJoyOnline",
@@ -28,6 +60,7 @@ window.GDC_PAPERS = {
       "summary": "The Bank of Ghana (BoG) says it is working with the Cyber Security Authority (CSA), banks and other financial sector stakeholders to assess recent cyber attacks targeting various sectors of…",
       "categories": [
         "Banking and Finance",
+        "HP News 1",
         "National",
         "attack",
         "Bank of Ghana",
@@ -121,34 +154,6 @@ window.GDC_PAPERS = {
         "2027 Women’s World Cup qualifiers",
         "Black Queens",
         "Ecuador"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "New Ghana cedi Heritage Series banknotes to enter circulation December 1 – BoG",
-      "link": "https://www.myjoyonline.com/new-ghana-cedi-heritage-series-banknotes-to-enter-circulation-december-1-bog/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-28T20:24:00.000Z",
-      "summary": "The Bank of Ghana (BoG) has reminded the public that the new Ghana cedi Heritage Series banknotes will enter circulation on Tuesday, December 1, 2026, following their official launch.",
-      "categories": [
-        "HP News 4",
-        "News",
-        "Bank of Ghana",
-        "new cedi notes"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Finance Ministry delay holding up $50m GRIDCo transmission funding – Energy analyst",
-      "link": "https://www.myjoyonline.com/finance-ministry-delay-holding-up-50m-gridco-transmission-funding-energy-analyst/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-28T20:00:00.000Z",
-      "summary": "The Executive Director of the Institute of Energy Policies and Research, Kwadwo Poku, has accused the Finance Minister, Dr Cassiel Ato Forson, of delaying the release of funds needed to…",
-      "categories": [
-        "National",
-        "ECG",
-        "Finance Minister",
-        "Kwadwo Poku"
       ],
       "site": "https://www.myjoyonline.com/"
     },

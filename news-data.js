@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-11-29T09:43:13.540Z",
+  "updated": "2026-11-29T09:48:12.924Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -22,7 +22,21 @@ window.GDC_NEWS = {
   ],
   "items": [
     {
-      "title": "BoG Cuts Mobile Money, Bank Transaction Limits Following Cyberattacks",
+      "title": "Directives on mobile money limits is to check fraud and cyber attacks – BoG Governor",
+      "link": "https://www.myjoyonline.com/directives-on-mobile-money-limits-is-to-check-fraud-and-cyber-attacks-bog-governor/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-29T09:44:03.000Z",
+      "summary": "According to him, the new framework revises subscriber and merchant limits, sets agent limits for the first time, and adds monthly caps across all wallets."
+    },
+    {
+      "title": "BoG, Cyber Security Authority assess cyber attacks amid banking service disruptions",
+      "link": "https://www.myjoyonline.com/bog-cyber-security-authority-assess-cyber-attacks-amid-banking-service-disruptions/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-29T09:41:44.000Z",
+      "summary": "The Bank of Ghana (BoG) says it is working with the Cyber Security Authority (CSA), banks and other financial sector stakeholders to assess recent cyber attacks targeting various sectors of…"
+    },
+    {
+      "title": "BoG Cuts Mobile Money, Bank Transaction Limits Following Fears of Cyberattacks",
       "link": "https://thehighstreetjournal.com/bog-cuts-mobile-money-bank-transaction-limits-following-cyberattacks/",
       "source": "The High Street Journal",
       "published": "2026-11-29T09:40:25.000Z",
@@ -1056,20 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-11-26T01:50:27.000Z",
       "summary": "Ghana’s 2027 Budget promises to assess every New Economy project for value for money and report spending commitments transparently. The first test of that promise comes when a payment is…"
-    },
-    {
-      "title": "87% of business & technology leaders expect cyber budgets to go up – PwC Digital Survey",
-      "link": "https://www.myjoyonline.com/87-of-business-technology-leaders-expect-cyber-budgets-to-go-up-pwc-digital-survey/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-26T01:42:08.000Z",
-      "summary": "Similarly, 55% ranked data protection/data trust among their top five cyber budget investment priorities."
-    },
-    {
-      "title": "Cost of Heritage Series will be revealed in BoG’s 2026 financial report – Atuahene",
-      "link": "https://www.myjoyonline.com/cost-of-heritage-series-will-be-revealed-in-bogs-2026-financial-report-atuahene/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-25T23:43:00.000Z",
-      "summary": "Banking consultant Dr Richmond Atuahene says the cost of printing the Bank of Ghana’s (BoG) new Heritage Series currency will be disclosed in the central bank’s 2026 financial report."
     }
   ]
 };
