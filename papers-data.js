@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-29T15:29:06.649Z",
+  "updated": "2026-11-29T15:39:06.861Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "2025 military recruitment stampede victim Sandra Baafi Boateng dies aged 27",
+      "link": "https://www.myjoyonline.com/2025-military-recruitment-stampede-victim-sandra-baafi-boateng-dies-aged-27/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-29T15:36:53.000Z",
+      "summary": "Sandra Baafi Boateng, who sustained critical injuries during the November 2025 Ghana Armed Forces recruitment stampede at the Baba Yara Sports Stadium in Kumasi, has died nearly a year…",
+      "categories": [
+        "National",
+        "Recruitment",
+        "Sandra Baafi Boateng"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Six schools book places in 2026 National Public Speaking grand finale",
       "link": "https://www.myjoyonline.com/six-schools-book-places-in-2026-national-public-speaking-grand-finale/",
@@ -115,23 +128,6 @@ window.GDC_PAPERS = {
         "Regional",
         "Deadly clash",
         "Twig Praso"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Waali joins Wikipedia as Ghanaian language gains a place in the digital world",
-      "link": "https://www.myjoyonline.com/waali-joins-wikipedia-as-ghanaian-language-gains-a-place-in-the-digital-world/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-29T13:32:01.000Z",
-      "summary": "After two years of training volunteers, documenting words and building a writing community, Waali speakers have secured a place for their language on Wikipedia.",
-      "categories": [
-        "National",
-        "News",
-        "digital world",
-        "Ghanaian language",
-        "Upper West Region",
-        "Waali",
-        "Wikipedia"
       ],
       "site": "https://www.myjoyonline.com/"
     },
