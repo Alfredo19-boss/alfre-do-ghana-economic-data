@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-29T09:48:13.831Z",
+  "updated": "2026-11-29T09:53:13.695Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,44 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "BoG intensifies moves to protect customers’ funds after cyber-attacks",
+      "link": "https://www.myjoyonline.com/bog-intensifies-moves-to-protect-customers-funds-after-cyber-attacks/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-29T09:50:16.000Z",
+      "summary": "The Bank of Ghana (BoG) has assured that customers’ deposits have not been compromised despite recent cyber-attacks targeting various sectors of the economy, including entities within the…",
+      "categories": [
+        "News"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Kennedy Agyapong urges Japanese investors to look beyond government-to-government partnerships",
+      "link": "https://www.myjoyonline.com/kennedy-agyapong-urges-japanese-investors-to-look-beyond-government-to-government-partnerships/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-29T09:48:47.000Z",
+      "summary": "Former Assin Central Member of Parliament, Kennedy Agyapong, has urged Japanese investors to look beyond government-to-government engagements and build direct partnerships with Ghanaian…",
+      "categories": [
+        "National",
+        "Japanese",
+        "Kennedy Agyapong",
+        "Partnerships"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "GIPC woos investors for Volta Economic Corridor under 24-hour economy",
+      "link": "https://www.myjoyonline.com/gipc-woos-investors-for-volta-economic-corridor-under-24-hour-economy/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-29T09:48:37.000Z",
+      "summary": "The Ghana Investment Promotion Centre (GIPC) is inviting local and foreign investors to take advantage of opportunities in the proposed Volta Economic Corridor under the government's…",
+      "categories": [
+        "National",
+        "GIPC",
+        "Volta Economic Corridor"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Directives on mobile money limits is to check fraud and cyber attacks – BoG Governor",
       "link": "https://www.myjoyonline.com/directives-on-mobile-money-limits-is-to-check-fraud-and-cyber-attacks-bog-governor/",
@@ -99,21 +137,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Felix Akonta Akakpo invests in sports development in Ketu South Municipality",
-      "link": "https://www.myjoyonline.com/felix-akonta-akakpo-invests-in-sports-development-in-ketu-south-municipality/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-29T08:05:19.000Z",
-      "summary": "Philanthropist Felix Akonta Akakpo has embarked on an initiative to promote sports development and unearth football talents in the Ketu South Municipality of the Volta Region. The…",
-      "categories": [
-        "Football",
-        "News",
-        "Regional",
-        "Sports",
-        "Felix Akonta Akakpo"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Half of Ghanaian households spend over 75 per cent of expenditure on food – GSS",
       "link": "https://www.graphic.com.gh/news/general-news/half-of-ghanaian-households-spend-over-75-per-cent-of-expenditure-on-food-gss.html",
       "source": "Daily Graphic",
@@ -123,39 +146,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "2026 Beach Soccer AFCON: Black Sharks lose 4-2 to host Senegal in opener",
-      "link": "https://www.myjoyonline.com/2026-beach-soccer-afcon-black-sharks-lose-4-2-to-host-senegal-in-opener/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-28T21:41:58.000Z",
-      "summary": "The Black Sharks were handed a 4-2 defeat in their group A opener against hosts Senegal.",
-      "categories": [
-        "Football",
-        "HP Sports 2",
-        "National",
-        "2026 Beach Soccer AFCON",
-        "Black Sharks",
-        "Senegal"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "2027 WWC Playoff Tournament: Black Queens come from behind to beat Ecuador in opener",
-      "link": "https://www.myjoyonline.com/2027-wwc-playoff-tournament-black-queens-come-from-behind-to-beat-ecuador-in-opener/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-28T21:15:26.000Z",
-      "summary": "The Black Queens came from behind to beat the South Americans in their first game of the preliminary phase of the playoffs, claiming a 2-1 victory.",
-      "categories": [
-        "Football",
-        "HP News 7",
-        "HP Sports 1",
-        "National",
-        "2027 Women’s World Cup qualifiers",
-        "Black Queens",
-        "Ecuador"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Ghana must deepen ties with China to access technology – Ambassador",
