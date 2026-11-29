@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-29T10:33:14.407Z",
+  "updated": "2026-11-29T10:38:13.399Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,32 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Polls open in Spanish general election",
+      "link": "https://www.myjoyonline.com/polls-open-in-spanish-general-election/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-29T10:32:50.000Z",
+      "summary": "Polls have opened in Spain and voting is under way in a snap general election.",
+      "categories": [
+        "International",
+        "General Election",
+        "Spanish"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Google halts ‘illegal construction’ of Belgian AI data centre",
+      "link": "https://www.myjoyonline.com/google-halts-illegal-construction-of-belgian-ai-data-centre/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-29T10:32:25.000Z",
+      "summary": "Google has halted what Belgian authorities called the “illegal construction” of an artificial intelligence (AI) data centre. The US technology company said it had paused the works in…",
+      "categories": [
+        "International",
+        "Belgian AI",
+        "Google"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "BoG temporarily cuts daily MoMo, bank limits after cyber attacks; above-limit customers to visit branches for verification",
       "link": "https://www.graphic.com.gh/news/general-news/bog-temporarily-cuts-daily-momo-bank-limits-after-cyber-attacks-above-limit-customers-to-visit-branches-for-verification.html",
@@ -129,38 +155,6 @@ window.GDC_PAPERS = {
         "Dr Peter Alexander Owans",
         "Ghana",
         "Japanese"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "BoG, Cyber Security Authority assess cyber attacks amid banking service disruptions",
-      "link": "https://www.myjoyonline.com/bog-cyber-security-authority-assess-cyber-attacks-amid-banking-service-disruptions/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-29T09:41:44.000Z",
-      "summary": "The Bank of Ghana (BoG) says it is working with the Cyber Security Authority (CSA), banks and other financial sector stakeholders to assess recent cyber attacks targeting various sectors of…",
-      "categories": [
-        "Banking and Finance",
-        "HP News 1",
-        "National",
-        "attack",
-        "Bank of Ghana",
-        "Banking",
-        "Cybersecurity"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "BoG cuts mobile money, bank transaction limits following cyber attacks",
-      "link": "https://www.myjoyonline.com/bog-cuts-mobile-money-bank-transaction-limits-following-cyber-attacks/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-29T09:34:03.000Z",
-      "summary": "The Bank of Ghana (BoG) has temporarily reduced daily transaction limits on mobile money wallets and bank accounts following recent cyber attacks targeting parts of the country’s financial…",
-      "categories": [
-        "Banking and Finance",
-        "National",
-        "Top Story",
-        "Bank of Ghana",
-        "Mobile Money"
       ],
       "site": "https://www.myjoyonline.com/"
     },
