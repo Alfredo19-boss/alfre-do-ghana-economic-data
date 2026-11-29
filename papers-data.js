@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-29T16:04:07.682Z",
+  "updated": "2026-11-29T16:09:06.812Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -27,6 +27,9 @@ window.GDC_PAPERS = {
       "published": "2026-11-29T16:01:56.000Z",
       "summary": "Three people have sustained injuries in a multiple-vehicle accident involving five vehicles at Konongo-Odumasi Three Lane, near Rider Iron and Steel Company Ltd.",
       "categories": [
+        "HP News 7",
+        "National",
+        "News",
         "Regional",
         "Crash",
         "Konongo-Odumasi Three Lane"
@@ -40,6 +43,8 @@ window.GDC_PAPERS = {
       "published": "2026-11-29T16:00:16.000Z",
       "summary": "A Toyota Corolla has been completely burnt in a vehicle fire on the Kasoa-Winneba Highway near Yoo Mart, with no casualties recorded.",
       "categories": [
+        "National",
+        "News",
         "Regional",
         "Kasoa-Winneba Highway",
         "Toyota Corolla"
@@ -65,6 +70,7 @@ window.GDC_PAPERS = {
       "published": "2026-11-29T15:36:53.000Z",
       "summary": "Sandra Baafi Boateng, who sustained critical injuries during the November 2025 Ghana Armed Forces recruitment stampede at the Baba Yara Sports Stadium in Kumasi, has died nearly a year…",
       "categories": [
+        "HP News 3",
         "National",
         "Recruitment",
         "Sandra Baafi Boateng"
