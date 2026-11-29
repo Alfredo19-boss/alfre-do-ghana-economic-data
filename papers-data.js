@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-29T19:24:08.300Z",
+  "updated": "2026-11-29T19:34:08.245Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Kojo Oppong Nkrumah demands evidence of Mahama gov’t flagship programmes, questions benefits reaching communities",
+      "link": "https://www.myjoyonline.com/kojo-oppong-nkrumah-demands-evidence-of-mahama-govt-flagship-programmes-questions-benefits-reaching-communities/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-29T19:28:05.000Z",
+      "summary": "The Ranking Member on Parliament’s Economy and Development Committee, Kojo Oppong Nkrumah, has challenged the Mahama administration to demonstrate how its flagship programmes are improving…",
+      "categories": [
+        "National",
+        "News",
+        "flagship programmes",
+        "Kojo Oppong Nkrumah"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Sefwi Adjoafua residents urge Mahama to fulfil borehole promise as cocoa farms suffer",
       "link": "https://www.myjoyonline.com/sefwi-adjoafua-residents-urge-mahama-to-fulfil-borehole-promise-as-cocoa-farms-suffer/",
@@ -149,21 +163,6 @@ window.GDC_PAPERS = {
         "International",
         "Switzerland",
         "Vote"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "NACOC, BNI intercept 2.75 tonnes of cocaine at Tema Port; five foreigners arrested",
-      "link": "https://www.myjoyonline.com/nacoc-bni-intercept-2-75-tonnes-of-cocaine-at-tema-port-five-foreigners-arrested/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-29T17:28:33.000Z",
-      "summary": "The Narcotics Control Commission (NACOC), in a joint intelligence-led operation with the Bureau of National Intelligence (BNI), has intercepted approximately 2.75 tonnes of cocaine at the…",
-      "categories": [
-        "National",
-        "Top Story",
-        "2.75 tonnes of cocaine",
-        "NACOC",
-        "Tema Port"
       ],
       "site": "https://www.myjoyonline.com/"
     },
