@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-11-29T20:13:37.911Z",
+  "updated": "2026-11-29T22:28:08.341Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -14,13 +14,27 @@ window.GDC_NEWS = {
   ],
   "log": [
     "MyJoyOnline: 50/50 stories",
-    "Citi Newsroom: failed (not an RSS/Atom feed)",
-    "The High Street Journal: 10/10 stories",
+    "Citi Newsroom: failed (HTTP 415)",
+    "The High Street Journal: failed (HTTP 403)",
     "Ghana Business News: 4/10 stories",
-    "Ghana News Agency: 1/1 stories",
+    "Ghana News Agency: failed (HTTP 415)",
     "News Ghana: failed (HTTP 403)"
   ],
   "items": [
+    {
+      "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+      "link": "https://www.myjoyonline.com/openai-counter-sues-apple-over-alleged-theft-of-trade-secrets/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-29T21:52:00.000Z",
+      "summary": "ChatGPT maker OpenAI has counter-sued Apple, alleging the iPhone maker stole trade secrets through a former employee."
+    },
+    {
+      "title": "Fidelity Bank opens IPO, invites public to own shares",
+      "link": "https://www.myjoyonline.com/fidelity-bank-opens-ipo-invites-public-to-own-shares/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-29T18:59:00.000Z",
+      "summary": "Fidelity Bank Ghana PLC has officially opened its Initial Public Offering (IPO), inviting members of the public, including individuals and institutions, to become shareholders in one of…"
+    },
     {
       "title": "NACOC Seizes 2.75 Tonnes of Cocaine Worth $412 Million at Tema Port",
       "link": "https://thehighstreetjournal.com/nacoc-seizes-2-75-tonnes-of-cocaine/",
@@ -1056,20 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-11-26T08:42:47.000Z",
       "summary": "The Chamber of Oil Marketing Companies (COMAC) is demanding strict enforcement of the petroleum price floor across all Oil and LPG Marketing Companies, without exception."
-    },
-    {
-      "title": "Prudential Bank urges Ghanaian SMEs to improve readiness for Chinese market",
-      "link": "https://www.myjoyonline.com/prudential-bank-urges-ghanaian-smes-to-improve-readiness-for-chinese-market/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-26T07:20:37.000Z",
-      "summary": "Prudential Bank Limited has urged Ghanaian businesses seeking to enter the Chinese market to strengthen their market research, business planning and trade relationships to improve their…"
-    },
-    {
-      "title": "How to Keep a House Cool in Ghana, Part 1",
-      "link": "https://thehighstreetjournal.com/how-to-keep-a-house-cool-in-ghana-part-1/",
-      "source": "The High Street Journal",
-      "published": "2026-11-26T06:32:07.000Z",
-      "summary": "A practical guide to designing cooler homes in Ghana, exploring how house orientation, roof insulation, shading and window placement help keep indoor temperatures down."
     }
   ]
 };

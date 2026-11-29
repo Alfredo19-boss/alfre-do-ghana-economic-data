@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-29T20:14:08.073Z",
+  "updated": "2026-11-29T22:28:09.622Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,83 +21,120 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
-      "title": "Livestream: The Probe discusses COP31 and climate justice for Ghana, Africa",
-      "link": "https://www.myjoyonline.com/livestream-the-probe-discusses-cop31-and-climate-justice-for-ghana-africa/",
+      "title": "Preparing Career-ready youth in Ghana’s New Economy: New Career Awareness Programme (N-CAP) as a Panacea",
+      "link": "https://www.myjoyonline.com/preparing-career-ready-youth-in-ghanas-new-economy-new-career-awareness-programme-n-cap-as-a-panacea/",
       "source": "MyJoyOnline",
-      "published": "2026-11-29T20:03:37.000Z",
-      "summary": "JoyNews' current affairs programme, The Probe, will tonight examine whether global climate commitments can deliver meaningful outcomes for Ghana and the African continent.",
+      "published": "2026-11-29T22:12:42.000Z",
+      "summary": "For Ghana, that transformative power must include helping young people discover their potential, understand emerging opportunities and make informed decisions about their futures. Yet, an…",
       "categories": [
-        "National",
-        "News",
-        "Africa",
-        "Climate Justice",
-        "COP31",
+        "Opinion",
+        "new economy",
+        "Youth"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "FA Cup r/64: Hearts, Medeama progress, Gold Stars suffer shock exit",
+      "link": "https://www.myjoyonline.com/fa-cup-r-64-hearts-medeama-progress-gold-stars-suffer-shock-exit/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-29T22:05:19.000Z",
+      "summary": "Sunday’s MTN FA Cup action produced more drama, with Premier League sides Hearts of Oak, Medeama SC and FC Samartex 1996 advancing, while Bibiani GoldStars were knocked out on penalties. At…",
+      "categories": [
+        "Comp. Sports",
+        "Football",
+        "HP Sports 1",
+        "FA Cup",
         "Ghana",
-        "The Probe"
+        "Hearts of Oak",
+        "Kotoko"
       ],
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Kojo Oppong Nkrumah demands evidence of Mahama gov’t flagship programmes, questions benefits reaching communities",
-      "link": "https://www.myjoyonline.com/kojo-oppong-nkrumah-demands-evidence-of-mahama-govt-flagship-programmes-questions-benefits-reaching-communities/",
+      "title": "Knee surgery rules Sinner out of Australian Open",
+      "link": "https://www.myjoyonline.com/knee-surgery-rules-sinner-out-of-australian-open/",
       "source": "MyJoyOnline",
-      "published": "2026-11-29T19:28:05.000Z",
-      "summary": "The Ranking Member on Parliament’s Economy and Development Committee, Kojo Oppong Nkrumah, has challenged the Mahama administration to demonstrate how its flagship programmes are improving…",
+      "published": "2026-11-29T22:00:00.000Z",
+      "summary": "Jannik Sinner has been ruled out of the Australian Open in January after knee surgery.",
+      "categories": [
+        "Tennis",
+        "Australian Open",
+        "Jannik Sinner"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ghana’s climate negotiator challenges rich nations over ‘hypocrisy’ on fossil fuels",
+      "link": "https://www.myjoyonline.com/ghanas-climate-negotiator-challenges-rich-nations-over-hypocrisy-on-fossil-fuels/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-29T21:58:27.000Z",
+      "summary": "Ghana’s lead climate negotiator, Dr Nana Antwi-Boasiako Amoah, has accused developed countries of double standards in the global campaign to move away from fossil fuels, saying some…",
       "categories": [
         "National",
         "News",
-        "flagship programmes",
-        "Kojo Oppong Nkrumah"
+        "Climate",
+        "Fossil",
+        "Fuel",
+        "Oil"
       ],
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Sefwi Adjoafua residents urge Mahama to fulfil borehole promise as cocoa farms suffer",
-      "link": "https://www.myjoyonline.com/sefwi-adjoafua-residents-urge-mahama-to-fulfil-borehole-promise-as-cocoa-farms-suffer/",
+      "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+      "link": "https://www.myjoyonline.com/openai-counter-sues-apple-over-alleged-theft-of-trade-secrets/",
       "source": "MyJoyOnline",
-      "published": "2026-11-29T19:15:37.000Z",
-      "summary": "Residents of Sefwi Adjoafua in the Western North Region have appealed to President John Mahama to fulfil his promises to cocoa farmers, accusing the government of failing to provide basic…",
+      "published": "2026-11-29T21:52:00.000Z",
+      "summary": "ChatGPT maker OpenAI has counter-sued Apple, alleging the iPhone maker stole trade secrets through a former employee.",
       "categories": [
-        "News",
-        "Regional",
-        "borehole promise",
-        "Cocoa",
-        "Mahama",
-        "Sefwi Adjoafua"
+        "Technology",
+        "Apple",
+        "OpenAI",
+        "Trade secrets"
       ],
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Dennis Miracles Aboagye accuses Mahama gov’t of worsening cocoa farmers’ hardship despite cedi stability",
-      "link": "https://www.myjoyonline.com/dennis-miracles-aboagye-accuses-mahama-govt-of-worsening-cocoa-farmers-hardship-despite-cedi-stability/",
+      "title": "Court slams 15-year jail term on motor mechanic apprentice in defilement case",
+      "link": "https://www.myjoyonline.com/court-slams-15-year-jail-term-on-motor-mechanic-apprentice-in-defilement-case/",
       "source": "MyJoyOnline",
-      "published": "2026-11-29T18:56:07.000Z",
-      "summary": "The NPP Director of Communications, Dennis Miracles Aboagye, has accused the Mahama administration of worsening the economic hardship facing cocoa farmers, insisting that the recent…",
+      "published": "2026-11-29T21:40:00.000Z",
+      "summary": "The Amasaman Circuit Court has sentenced Martin Yeboah, a 21-year-old motor mechanic apprentice, to a 15-year jail term in hard labour for defiling a 12-year-old girl.",
       "categories": [
-        "News",
-        "Politics",
-        "cedi stability",
-        "Cocoa farmers",
-        "Dennis Miracles Aboagye",
-        "Mahama gov't"
+        "Crime",
+        "Amasaman circuit court",
+        "Defilement",
+        "Mechanic"
       ],
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "KMA, PHC intensify campaign against excessive salt consumption to reduce non-communicable disease prevalence in Kumasi",
-      "link": "https://www.myjoyonline.com/kma-phc-intensify-campaign-against-excessive-salt-consumption-to-reduce-non-communicable-disease-prevalence-in-kumasi/",
+      "title": "God’s purpose for giving Ghana to Mahama not over – Apostle Owusu-Bempah",
+      "link": "https://www.myjoyonline.com/gods-purpose-for-giving-ghana-to-mahama-not-over-apostle-owusu-bempah/",
       "source": "MyJoyOnline",
-      "published": "2026-11-29T18:45:04.000Z",
-      "summary": "The Kumasi Metropolitan Assembly (KMA), in partnership with the Partnership for Healthy Cities (PHC), has intensified its salt-reduction campaign with a one-day stakeholder sensitisation…",
+      "published": "2026-11-29T21:34:00.000Z",
+      "summary": "The founder and leader of Glorious Word Power Ministry International, Apostle Dr Isaac Owusu-Bempah, has declared that President John Dramani Mahama’s assignment from God is not complete…",
       "categories": [
-        "Health",
         "National",
         "News",
-        "KMA",
-        "Kumasi",
-        "non-communicable disease",
-        "PHC",
-        "Salt"
+        "Apostle Dr Isaac Owusu-Bempah",
+        "Ghana",
+        "Mahama"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Cyber Security Authority investigates cyber incidents affecting Ghana’s financial sector",
+      "link": "https://www.myjoyonline.com/cyber-security-authority-investigates-cyber-incidents-affecting-ghanas-financial-sector/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-29T21:26:51.000Z",
+      "summary": "The Cyber Security Authority (CSA) is working with the Bank of Ghana (BoG), commercial banks and other financial service providers to investigate recent cybersecurity incidents affecting…",
+      "categories": [
+        "National",
+        "News",
+        "Attacks",
+        "Cyber security",
+        "Financial Sector",
+        "Ghana"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -113,20 +150,6 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "NHIA urges beneficiaries to embrace one-time attendance code to tackle illegal out-of-pocket payments",
-      "link": "https://www.myjoyonline.com/nhia-urges-beneficiaries-to-embrace-one-time-attendance-code-to-tackle-illegal-out-of-pocket-payments/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-29T18:22:42.000Z",
-      "summary": "The Ashanti Regional Office of the National Health Insurance Authority (NHIA) has urged accredited healthcare providers to refrain from imposing illegal charges on members of the National…",
-      "categories": [
-        "Health",
-        "News",
-        "NHIA",
-        "one-time attendance code"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "NACOC intercepts 2.75 tonnes of cocaine at Tema port; 5 people arrested",
       "link": "https://www.graphic.com.gh/news/general-news/nacoc-intercepts-cocaine-at-tema-port-5-people-arrested.html",
       "source": "Daily Graphic",
@@ -136,39 +159,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "12 language communities meet in Tamale to strengthen digital preservation efforts",
-      "link": "https://www.myjoyonline.com/12-language-communities-meet-in-tamale-to-strengthen-digital-preservation-efforts/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-29T18:01:35.000Z",
-      "summary": "Representatives of 12 Ghanaian language communities have gathered in Tamale to discuss how to strengthen efforts to preserve indigenous languages and expand their presence on digital…",
-      "categories": [
-        "Regional",
-        "Dagbani Wikimedians",
-        "Gurene",
-        "Kusaal Wikimedians",
-        "Waali"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "NFL expands flag football development in Ghana with championship in Accra",
-      "link": "https://www.myjoyonline.com/nfl-expands-flag-football-development-in-ghana-with-championship-in-accra/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-29T17:58:53.000Z",
-      "summary": "The National Football League (NFL) is stepping up efforts to develop flag football in Ghana, with a focus on grassroots participation and creating pathways for young athletes to compete…",
-      "categories": [
-        "HP Sports 6",
-        "Other Sports",
-        "Sports",
-        "2026 NFL Flag Championship Ghana",
-        "Afia Law",
-        "Flag football",
-        "Ghana",
-        "Osi Umenyiora"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Border gaps aiding child traffickers - Kumawu MP Anim at ECOWAS Parliament",
