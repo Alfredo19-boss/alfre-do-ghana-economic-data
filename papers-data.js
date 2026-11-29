@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-29T23:33:09.794Z",
+  "updated": "2026-11-29T23:38:09.784Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -38,6 +38,19 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "Switzerland votes to ease strict arms export rules",
+      "link": "https://www.myjoyonline.com/switzerland-votes-to-ease-strict-arms-export-rules-2/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-29T23:18:00.000Z",
+      "summary": "Voters in Switzerland have accepted a proposal to ease strict arms export rules in the traditionally neutral country.",
+      "categories": [
+        "International",
+        "arms export",
+        "Switzerland"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Banks in Ghana, South Africa exposed to sovereign debt restructuring – World Bank",
       "link": "https://www.myjoyonline.com/banks-in-ghana-south-africa-exposed-to-sovereign-debt-restructuring-world-bank/",
       "source": "MyJoyOnline",
@@ -55,6 +68,19 @@ window.GDC_PAPERS = {
         "sovereign debt",
         "SSA",
         "World Bank"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "North Korea expels Swiss diplomat in sanctions row",
+      "link": "https://www.myjoyonline.com/north-korea-expels-swiss-diplomat-in-sanctions-row/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-29T23:08:00.000Z",
+      "summary": "North Korea has ordered Switzerland's diplomatic representative to leave the country within 48 hours and called for the office to close, in a row over sanctions.",
+      "categories": [
+        "International",
+        "North Korea",
+        "Swiss Diplomat"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -113,34 +139,6 @@ window.GDC_PAPERS = {
       "categories": [
         "Opinion",
         "exercise books"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Police at Man Utd training ground over fan protest",
-      "link": "https://www.myjoyonline.com/police-at-man-utd-training-ground-over-fan-protest/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-29T22:37:00.000Z",
-      "summary": "Police officers were called to Manchester United's training ground after protesters turned up following the club's latest defeat.",
-      "categories": [
-        "Football",
-        "Carrington",
-        "Manchester United",
-        "Protesters"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "‘100% sure there was contact’ – Bellingham denies diving",
-      "link": "https://www.myjoyonline.com/100-sure-there-was-contact-bellingham-denies-diving/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-29T22:30:00.000Z",
-      "summary": "Jude Bellingham says he is \"100% sure there was contact\" and denies that he dived after being sent off during Real Madrid's 2-1 defeat by Alaves on Saturday.",
-      "categories": [
-        "Football",
-        "Jude Bellingham",
-        "Real Madrid",
-        "Red card"
       ],
       "site": "https://www.myjoyonline.com/"
     },
