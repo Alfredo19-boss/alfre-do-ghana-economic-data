@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-29T10:58:14.585Z",
+  "updated": "2026-11-29T11:08:14.121Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -158,7 +158,7 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Half of Ghanaian households spend over 75 per cent of expenditure on food – GSS",
+      "title": "Over half of Ghanaian households spend 75% of income on food – GSS",
       "link": "https://www.graphic.com.gh/news/general-news/half-of-ghanaian-households-spend-over-75-per-cent-of-expenditure-on-food-gss.html",
       "source": "Daily Graphic",
       "published": "2026-11-29T07:14:13.000Z",
