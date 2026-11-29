@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-29T18:54:07.734Z",
+  "updated": "2026-11-29T19:04:08.244Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,22 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Dennis Miracles Aboagye accuses Mahama gov’t of worsening cocoa farmers’ hardship despite cedi stability",
+      "link": "https://www.myjoyonline.com/dennis-miracles-aboagye-accuses-mahama-govt-of-worsening-cocoa-farmers-hardship-despite-cedi-stability/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-29T18:56:07.000Z",
+      "summary": "The NPP Director of Communications, Dennis Miracles Aboagye, has accused the Mahama administration of worsening the economic hardship facing cocoa farmers, insisting that the recent…",
+      "categories": [
+        "News",
+        "Politics",
+        "cedi stability",
+        "Cocoa farmers",
+        "Dennis Miracles Aboagye",
+        "Mahama gov't"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "KMA, PHC intensify campaign against excessive salt consumption to reduce non-communicable disease prevalence in Kumasi",
       "link": "https://www.myjoyonline.com/kma-phc-intensify-campaign-against-excessive-salt-consumption-to-reduce-non-communicable-disease-prevalence-in-kumasi/",
@@ -147,21 +163,6 @@ window.GDC_PAPERS = {
         "2.75 tonnes of cocaine",
         "NACOC",
         "Tema Port"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Kous Louanges Mang represents Ghana at 2026 Turkish Airlines World Golf Cup",
-      "link": "https://www.myjoyonline.com/kous-louanges-mang-represents-ghana-at-2026-turkish-airlines-world-golf-cup/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-29T17:12:59.000Z",
-      "summary": "Ghanaian golfer Kous Louanges Mang has represented the country at the 2026 Turkish Airlines World Golf Cup Grand Final in Belek, Antalya, Türkiye, marking her first appearance at an…",
-      "categories": [
-        "Golf",
-        "HP Sports 4",
-        "Sports",
-        "2026 Turkish Airlines World Golf Cup",
-        "Kous Louanges Mang"
       ],
       "site": "https://www.myjoyonline.com/"
     },
