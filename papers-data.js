@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-29T15:19:08.012Z",
+  "updated": "2026-11-29T15:29:06.649Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Six schools book places in 2026 National Public Speaking grand finale",
+      "link": "https://www.myjoyonline.com/six-schools-book-places-in-2026-national-public-speaking-grand-finale/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-29T15:27:07.000Z",
+      "summary": "The race for the 2026 National Public Speaking Championship has reached its climax, with four outstanding schools securing places in the grand finale scheduled for December 3, 2026, at GNAT…",
+      "categories": [
+        "Education",
+        "National",
+        "2026 National Public Speaking"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Fire destroys six bedrooms at Atomic",
       "link": "https://www.myjoyonline.com/fire-destroys-six-bedrooms-at-atomic/",
@@ -119,21 +132,6 @@ window.GDC_PAPERS = {
         "Upper West Region",
         "Waali",
         "Wikipedia"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "NaCCA reviewing 2024 gifted student policy – Technical Advisor",
-      "link": "https://www.myjoyonline.com/nacca-reviewing-2024-gifted-student-policy-technical-advisor/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-29T13:21:21.000Z",
-      "summary": "The National Council for Curriculum and Assessment (NaCCA) is reviewing the 2024 policy on gifted and talented students in educational facilities, a Technical Advisor to the Ministry of…",
-      "categories": [
-        "Education",
-        "National",
-        "News",
-        "2024 gifted student policy",
-        "NaCCA"
       ],
       "site": "https://www.myjoyonline.com/"
     },
