@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-29T16:09:06.812Z",
+  "updated": "2026-11-29T16:24:07.475Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Over half of Ghanaian households spend 75% of income on food – GSS",
+      "link": "https://www.myjoyonline.com/over-half-of-ghanaian-households-spend-75-of-income-on-food-gss/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-29T16:19:28.000Z",
+      "summary": "More than half of households in Ghana spend over three-quarters of their total expenditure on food, leaving limited resources for other essential needs, the Ghana Statistical Service (GSS)…",
+      "categories": [
+        "Economy",
+        "National",
+        "Ghana Statistical Service",
+        "Ghanaian households",
+        "Income"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Three injured in five-vehicle crash at Konongo-Odumasi Three Lane",
       "link": "https://www.myjoyonline.com/three-injured-in-five-vehicle-crash-at-konongo-odumasi-three-lane/",
@@ -114,23 +129,6 @@ window.GDC_PAPERS = {
         "International",
         "Earthquake",
         "Los Angeles"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "GRA invites Keda Ghana as a model of tax compliance and responsible corporate citizenship",
-      "link": "https://www.myjoyonline.com/gra-invites-keda-ghana-as-a-model-of-tax-compliance-and-responsible-corporate-citizenship/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-29T14:53:41.000Z",
-      "summary": "Speaking at the programme, the Managing Director of Keda Ghana, Li Wei, expressed his appreciation to the Ghana Revenue Authority for the invitation and the opportunity to share the…",
-      "categories": [
-        "Business",
-        "Economy",
-        "Anthony Sarpong",
-        "GRA",
-        "Keda Ceramics Ltd",
-        "Li Wei",
-        "President Mahama"
       ],
       "site": "https://www.myjoyonline.com/"
     },

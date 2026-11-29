@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-11-29T16:08:36.654Z",
+  "updated": "2026-11-29T16:23:36.812Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: failed (HTTP 403)"
   ],
   "items": [
+    {
+      "title": "Over half of Ghanaian households spend 75% of income on food – GSS",
+      "link": "https://www.myjoyonline.com/over-half-of-ghanaian-households-spend-75-of-income-on-food-gss/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-29T16:19:28.000Z",
+      "summary": "More than half of households in Ghana spend over three-quarters of their total expenditure on food, leaving limited resources for other essential needs, the Ghana Statistical Service (GSS)…"
+    },
     {
       "title": "Will Fidelity Bank Replicate Ghana’s Recent IPO Successes?",
       "link": "https://thehighstreetjournal.com/will-fidelity-bank-replicate-ghanas-recent-ipo-successes/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-11-26T06:00:17.000Z",
       "summary": "Workers of the Produce Buying Company (PBC) Limited may have to endure several more months without their outstanding salaries, with management targeting 2027 to begin paying the arrears in…"
-    },
-    {
-      "title": "MoMo customers face new monthly transaction caps under BoG rules",
-      "link": "https://www.myjoyonline.com/momo-customers-face-new-monthly-transaction-caps-under-bog-rules/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-26T05:53:21.000Z",
-      "summary": "Mobile money customers who move large sums through their wallets will now have to operate within monthly transaction ceilings following a revision of limits by the Bank of Ghana (BoG)."
     }
   ]
 };
