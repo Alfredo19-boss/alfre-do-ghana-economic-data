@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-11-29T15:38:36.167Z",
+  "updated": "2026-11-29T16:03:36.253Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: failed (HTTP 403)"
   ],
   "items": [
+    {
+      "title": "Will Fidelity Bank Replicate Ghana’s Recent IPO Successes?",
+      "link": "https://thehighstreetjournal.com/will-fidelity-bank-replicate-ghanas-recent-ipo-successes/",
+      "source": "The High Street Journal",
+      "published": "2026-11-29T16:00:18.000Z",
+      "summary": "Following a series of oversubscribed public offers on the Ghana Stock Exchange, Fidelity Bank's GH¢1.6 billion IPO will test investor confidence in locally owned companies."
+    },
     {
       "title": "Strategy Over Sentiment: Dr. Manteaw Urges Smart Renegotiation of Gold Fields Tarkwa Lease",
       "link": "https://thehighstreetjournal.com/strategy-over-sentiment-dr-manteaw-urges-smart-renegotiation-of-gold-fields-tarkwa-lease/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-11-26T05:53:21.000Z",
       "summary": "Mobile money customers who move large sums through their wallets will now have to operate within monthly transaction ceilings following a revision of limits by the Bank of Ghana (BoG)."
-    },
-    {
-      "title": "Petrol could drop to GH¢13 in December as fuel prices set for major decline – Energy expert",
-      "link": "https://www.myjoyonline.com/petrol-could-drop-to-gh%c2%a213-in-december-as-fuel-prices-set-for-major-decline-energy-expert/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-26T05:21:00.000Z",
-      "summary": "Energy expert Benjamin Nsiah projects that petroleum product prices could record one of their biggest declines in recent times, offering consumers some relief ahead of the Christmas…"
     }
   ]
 };

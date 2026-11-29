@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-29T15:39:06.861Z",
+  "updated": "2026-11-29T16:04:07.682Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,44 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Three injured in five-vehicle crash at Konongo-Odumasi Three Lane",
+      "link": "https://www.myjoyonline.com/three-injured-in-five-vehicle-crash-at-konongo-odumasi-three-lane/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-29T16:01:56.000Z",
+      "summary": "Three people have sustained injuries in a multiple-vehicle accident involving five vehicles at Konongo-Odumasi Three Lane, near Rider Iron and Steel Company Ltd.",
+      "categories": [
+        "Regional",
+        "Crash",
+        "Konongo-Odumasi Three Lane"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Toyota Corolla burnt in fire on Kasoa-Winneba Highway",
+      "link": "https://www.myjoyonline.com/toyota-corolla-burnt-in-fire-on-kasoa-winneba-highway/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-29T16:00:16.000Z",
+      "summary": "A Toyota Corolla has been completely burnt in a vehicle fire on the Kasoa-Winneba Highway near Yoo Mart, with no casualties recorded.",
+      "categories": [
+        "Regional",
+        "Kasoa-Winneba Highway",
+        "Toyota Corolla"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Musician Larry Prince celebrates birthday with star-studded concert ahead of new single",
+      "link": "https://www.myjoyonline.com/musician-larry-prince-celebrates-birthday-with-star-studded-concert-ahead-of-new-single/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-29T15:59:05.000Z",
+      "summary": "Ghanaian musician Larry Prince has celebrated his birthday with a concert at the MV Grand Hotel in Accra, attracting more than 10,000 people for an evening of live music and performances.",
+      "categories": [
+        "Music",
+        "Larry Prince"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "2025 military recruitment stampede victim Sandra Baafi Boateng dies aged 27",
       "link": "https://www.myjoyonline.com/2025-military-recruitment-stampede-victim-sandra-baafi-boateng-dies-aged-27/",
@@ -87,47 +125,6 @@ window.GDC_PAPERS = {
         "Keda Ceramics Ltd",
         "Li Wei",
         "President Mahama"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "14 organisations meet in Kumasi to strengthen climate education collaboration in Ghana",
-      "link": "https://www.myjoyonline.com/14-organisations-meet-in-kumasi-to-strengthen-climate-education-collaboration-in-ghana/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-29T14:03:44.000Z",
-      "summary": "Fourteen organisations working in climate and environmental education met in Kumasi on 26–27 November 2026 for the Climate Education Community of Practice (CECOP) Summit.",
-      "categories": [
-        "Regional",
-        "Climate Education",
-        "Climate Education Community of Practice"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Court slams 15-year jail term on motor mechanic apprentice for defilement case",
-      "link": "https://www.myjoyonline.com/court-slams-15-year-jail-term-on-motor-mechanic-apprentice-for-defilement-case/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-29T13:52:48.000Z",
-      "summary": "The Amasaman Circuit Court has sentenced Martin Yeboah, a 21-year-old motor mechanic apprentice to a 15-year jail term in hard labour, for defiling a 12-year-old girl.",
-      "categories": [
-        "Crime",
-        "HP News 5",
-        "Regional",
-        "Defilement",
-        "Mechanic"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Calm returns to Twifo Praso after deadly clash",
-      "link": "https://www.myjoyonline.com/calm-returns-to-twifo-praso-after-deadly-clash/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-29T13:51:09.000Z",
-      "summary": "Calm has returned to Twifo Praso in the Twifo-Atti-Morkwa District after violent clashes between the Police and some youth left several people injured.",
-      "categories": [
-        "Regional",
-        "Deadly clash",
-        "Twig Praso"
       ],
       "site": "https://www.myjoyonline.com/"
     },
