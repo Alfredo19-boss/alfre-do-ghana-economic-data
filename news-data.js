@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-11-29T23:38:08.450Z",
+  "updated": "2026-11-29T23:43:07.741Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: failed (HTTP 403)"
   ],
   "items": [
+    {
+      "title": "Finance Ministry, SIGA and AASup to host 2nd Executive ESG programme",
+      "link": "https://www.myjoyonline.com/finance-ministry-siga-and-aasup-to-host-2nd-executive-esg-programme/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-29T23:36:57.000Z",
+      "summary": "The initiative seeks to support Ghana's efforts to align public sector institutions with evolving global sustainability reporting standards while strengthening transparency, accountability…"
+    },
     {
       "title": "Banks in Ghana, South Africa exposed to sovereign debt restructuring – World Bank",
       "link": "https://www.myjoyonline.com/banks-in-ghana-south-africa-exposed-to-sovereign-debt-restructuring-world-bank/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-11-26T11:12:44.000Z",
       "summary": "FACE is mobilising African creative industries to overcome informality, skills gaps and financing constraints through professionalisation, entrepreneurship training, research and stronger…"
-    },
-    {
-      "title": "How to Keep a House Cool in Ghana, Part 2",
-      "link": "https://thehighstreetjournal.com/how-to-keep-a-house-cool-in-ghana-part-2/",
-      "source": "The High Street Journal",
-      "published": "2026-11-26T10:00:00.000Z",
-      "summary": "A practical guide to keeping Ghanaian homes cool through cross-ventilation, ceiling fans, effective shading and energy-efficient air conditioning, while understanding regional differences…"
     }
   ]
 };

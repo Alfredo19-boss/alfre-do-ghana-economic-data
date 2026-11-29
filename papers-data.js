@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-29T23:38:09.784Z",
+  "updated": "2026-11-29T23:43:08.981Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,36 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Finance Ministry, SIGA and AASup to host 2nd Executive ESG programme",
+      "link": "https://www.myjoyonline.com/finance-ministry-siga-and-aasup-to-host-2nd-executive-esg-programme/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-29T23:36:57.000Z",
+      "summary": "The initiative seeks to support Ghana's efforts to align public sector institutions with evolving global sustainability reporting standards while strengthening transparency, accountability…",
+      "categories": [
+        "Business",
+        "Economy",
+        "AASuP",
+        "ESG",
+        "Finance Ministry",
+        "SIGA",
+        "SOEs"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "No10 shelves immediate plans to strip Lord Mandelson of his peerage",
+      "link": "https://www.myjoyonline.com/no10-shelves-immediate-plans-to-strip-lord-mandelson-of-his-peerage/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-29T23:27:00.000Z",
+      "summary": "Downing Street has shelved immediate plans to strip Lord Mandelson of his peerage, despite a pledge from former prime minister Sir Keir Starmer to bring forward rapid legislation.",
+      "categories": [
+        "International",
+        "Lord Mandelson",
+        "No10"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Ghana’s Orient Property Consulting wins top real estate advisory award, eyes West African expansion",
       "link": "https://www.myjoyonline.com/ghanas-orient-property-consulting-wins-top-real-estate-advisory-award-eyes-west-african-expansion/",
@@ -108,37 +138,6 @@ window.GDC_PAPERS = {
         "Music",
         "Fall at concert",
         "Harry Styles"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "T-bills auction: Government fails to meet target again; yield on 91-day bill surges",
-      "link": "https://www.myjoyonline.com/t-bills-auction-government-fails-to-meet-target-again-yield-on-91-day-bill-surges/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-29T22:42:52.000Z",
-      "summary": "A little over GH¢2.99 billion of the bids came from the 91-day bill, representing 61.7% of the total bids. The uptake was about GH¢2.93 billion.",
-      "categories": [
-        "Business",
-        "Economy",
-        "182-day",
-        "364-day",
-        "91-day",
-        "BoG",
-        "DDEP",
-        "Interest rates",
-        "T-Bills"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Have our exercise books changed, or have our priorities changed?",
-      "link": "https://www.myjoyonline.com/have-our-exercise-books-changed-or-have-our-priorities-changed/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-29T22:38:44.000Z",
-      "summary": "I've been thinking lately about the exercise books we used growing up. I wonder how many people have noticed the change too. If you went to school in Ghana some years ago, you probably…",
-      "categories": [
-        "Opinion",
-        "exercise books"
       ],
       "site": "https://www.myjoyonline.com/"
     },
