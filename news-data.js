@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-11-29T00:02:12.877Z",
+  "updated": "2026-11-29T05:02:17.438Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,20 @@ window.GDC_NEWS = {
     "News Ghana: failed (HTTP 403)"
   ],
   "items": [
+    {
+      "title": "The Day ATM Became King Again",
+      "link": "https://thehighstreetjournal.com/the-day-atm-became-king-again/",
+      "source": "The High Street Journal",
+      "published": "2026-11-29T05:02:00.000Z",
+      "summary": "Ghana’s latest banking disruptions have pushed customers towards ATMs, exposing the economy’s growing dependence on digital payment infrastructure and raising questions about service…"
+    },
+    {
+      "title": "Ghana’s Interest Rate Revolution: Will Cheaper Credit Unlock New Economic Opportunities?",
+      "link": "https://thehighstreetjournal.com/ghanas-interest-rate-revolution-will-cheaper-credit-unlock-new-economic-opportunities/",
+      "source": "The High Street Journal",
+      "published": "2026-11-29T05:00:00.000Z",
+      "summary": "Ghana’s policy rate cut to 11 per cent could lower borrowing costs, stimulate private investment, expand businesses and create jobs, but effective transmission remains critical."
+    },
     {
       "title": "Big deals, exciting offers draw crowds on Day 3 of Republic Bank Luv FM Habitat Fair",
       "link": "https://www.myjoyonline.com/big-deals-exciting-offers-draw-crowds-on-day-3-of-republic-bank-luv-fm-habitat-fair/",
@@ -1056,20 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-11-25T19:23:06.000Z",
       "summary": "The President of the Ghana National Cocoa Farmers Association, Stephen Anane Boateng, says the association has received several complaints from cocoa farmers in different communities over…"
-    },
-    {
-      "title": "Ghana, UK Deepen Security Cooperation With New Cybercrime And Fraud Agreements",
-      "link": "https://thehighstreetjournal.com/ghana-uk-deepen-security-cooperation-with-new-cybercrime-and-fraud-agreements/",
-      "source": "The High Street Journal",
-      "published": "2026-11-25T19:00:00.000Z",
-      "summary": "Ghana and UK strengthen cross-border efforts as cybercrime losses rise and fraud networks expand."
-    },
-    {
-      "title": "Bolt urges shared responsibility for road safety, calls on drivers and passengers to use safety features",
-      "link": "https://www.myjoyonline.com/bolt-urges-shared-responsibility-for-road-safety-calls-on-drivers-and-passengers-to-use-safety-features/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-25T18:37:28.000Z",
-      "summary": "Bolt Ghana has called for greater collaboration among road safety stakeholders, urging regulators, ride-hailing companies, drivers and passengers to take collective responsibility for…"
     }
   ]
 };
