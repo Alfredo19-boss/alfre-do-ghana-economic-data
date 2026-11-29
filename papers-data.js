@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-29T19:04:08.244Z",
+  "updated": "2026-11-29T19:24:08.300Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,22 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Sefwi Adjoafua residents urge Mahama to fulfil borehole promise as cocoa farms suffer",
+      "link": "https://www.myjoyonline.com/sefwi-adjoafua-residents-urge-mahama-to-fulfil-borehole-promise-as-cocoa-farms-suffer/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-29T19:15:37.000Z",
+      "summary": "Residents of Sefwi Adjoafua in the Western North Region have appealed to President John Mahama to fulfil his promises to cocoa farmers, accusing the government of failing to provide basic…",
+      "categories": [
+        "News",
+        "Regional",
+        "borehole promise",
+        "Cocoa",
+        "Mahama",
+        "Sefwi Adjoafua"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Dennis Miracles Aboagye accuses Mahama gov’t of worsening cocoa farmers’ hardship despite cedi stability",
       "link": "https://www.myjoyonline.com/dennis-miracles-aboagye-accuses-mahama-govt-of-worsening-cocoa-farmers-hardship-despite-cedi-stability/",
@@ -139,21 +155,6 @@ window.GDC_PAPERS = {
     {
       "title": "NACOC, BNI intercept 2.75 tonnes of cocaine at Tema Port; five foreigners arrested",
       "link": "https://www.myjoyonline.com/nacoc-bni-intercept-2-75-tonnes-of-cocaine-at-tema-port-five-foreigners-arrested/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-29T17:28:33.000Z",
-      "summary": "The Narcotics Control Commission (NACOC), in a joint intelligence-led operation with the Bureau of National Intelligence (BNI), has intercepted approximately 2.75 tonnes of cocaine at the…",
-      "categories": [
-        "National",
-        "Top Story",
-        "2.75 tonnes of cocaine",
-        "NACOC",
-        "Tema Port"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "NACOC, BNI intercept 2.75 tonnes of cocaine at Tema Port; five foreigners arrested",
-      "link": "https://www.myjoyonline.com/nacoc-intercepts-2-75-tonnes-of-cocaine-at-tema-port-five-foreigners-arrested/",
       "source": "MyJoyOnline",
       "published": "2026-11-29T17:28:33.000Z",
       "summary": "The Narcotics Control Commission (NACOC), in a joint intelligence-led operation with the Bureau of National Intelligence (BNI), has intercepted approximately 2.75 tonnes of cocaine at the…",
