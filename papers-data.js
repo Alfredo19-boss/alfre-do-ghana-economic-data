@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-29T18:14:07.918Z",
+  "updated": "2026-11-29T18:24:08.188Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "NHIA urges beneficiaries to embrace one-time attendance code to tackle illegal out-of-pocket payments",
+      "link": "https://www.myjoyonline.com/nhia-urges-beneficiaries-to-embrace-one-time-attendance-code-to-tackle-illegal-out-of-pocket-payments/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-29T18:22:42.000Z",
+      "summary": "The Ashanti Regional Office of the National Health Insurance Authority (NHIA) has urged accredited healthcare providers to refrain from imposing illegal charges on members of the National…",
+      "categories": [
+        "News",
+        "NHIA",
+        "one-time attendance code"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "NACOC intercepts 2.75 tonnes of cocaine at Tema port; 5 people arrested",
       "link": "https://www.graphic.com.gh/news/general-news/nacoc-intercepts-cocaine-at-tema-port-5-people-arrested.html",
@@ -136,20 +149,6 @@ window.GDC_PAPERS = {
         "NAIMOS operation",
         "Pra River",
         "Twifo Praso"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Asenso-Boakye supports 100 Tertiary students under Annual Students Support Programme",
-      "link": "https://www.myjoyonline.com/asenso-boakye-supports-100-tertiary-students-under-annual-students-support-programme/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-29T17:06:12.000Z",
-      "summary": "The Member of Parliament for Bantama, Hon. Francis Asenso-Boakye, has presented cheques to 100 tertiary students under his annual Bantama Tertiary Education Support Programme, reinforcing…",
-      "categories": [
-        "Education",
-        "Asenso Boakye",
-        "Scholarship",
-        "tertiary student"
       ],
       "site": "https://www.myjoyonline.com/"
     },
