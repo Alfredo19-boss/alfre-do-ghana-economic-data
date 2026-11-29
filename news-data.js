@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-11-29T23:53:07.807Z",
+  "updated": "2026-11-29T23:58:10.204Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -22,7 +22,14 @@ window.GDC_NEWS = {
   ],
   "items": [
     {
-      "title": "Finance Ministry, SIGA and AASup to host 2nd Executive ESG programme",
+      "title": "Cybersecurity risks are relatively high in Emerging and Developing Economies including Europe, East Asia – World Bank",
+      "link": "https://www.myjoyonline.com/cybersecurity-risks-are-relatively-high-in-emerging-and-developing-economies-including-europe-east-asia-world-bank/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-29T23:52:35.000Z",
+      "summary": "According to the Bretton Woods institution, frontier AI models have obtained sophisticated capabilities to detect and exploit cyber vulnerabilities at speed and scale, amplifying the…"
+    },
+    {
+      "title": "Finance Ministry, SIGA and AASuP to host 2nd Executive ESG programme",
       "link": "https://www.myjoyonline.com/finance-ministry-siga-and-aasup-to-host-2nd-executive-esg-programme/",
       "source": "MyJoyOnline",
       "published": "2026-11-29T23:36:57.000Z",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-11-26T11:16:32.000Z",
       "summary": "COMAC wants the NPA to sanction OMCs selling below approved minimum prices, warning that non-compliance undermines fair competition and industry sustainability."
-    },
-    {
-      "title": "New African Creative Federation Formed to Strengthen Africa’s Creative Industries",
-      "link": "https://thehighstreetjournal.com/new-african-creative-federation-formed-to-strengthen-africas-creative-industries/",
-      "source": "The High Street Journal",
-      "published": "2026-11-26T11:12:44.000Z",
-      "summary": "FACE is mobilising African creative industries to overcome informality, skills gaps and financing constraints through professionalisation, entrepreneurship training, research and stronger…"
     }
   ]
 };

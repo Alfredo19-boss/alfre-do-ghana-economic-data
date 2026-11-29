@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-29T23:53:08.899Z",
+  "updated": "2026-11-29T23:58:11.399Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,26 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Cybersecurity risks are relatively high in Emerging and Developing Economies including Europe, East Asia – World Bank",
+      "link": "https://www.myjoyonline.com/cybersecurity-risks-are-relatively-high-in-emerging-and-developing-economies-including-europe-east-asia-world-bank/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-29T23:52:35.000Z",
+      "summary": "According to the Bretton Woods institution, frontier AI models have obtained sophisticated capabilities to detect and exploit cyber vulnerabilities at speed and scale, amplifying the…",
+      "categories": [
+        "Business",
+        "Economy",
+        "AI",
+        "BoG",
+        "Car",
+        "Cybersecurity b",
+        "EMDEs",
+        "NPLs",
+        "Stress Test",
+        "World Bank"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Finance Ministry, SIGA and AASuP to host 2nd Executive ESG programme",
       "link": "https://www.myjoyonline.com/finance-ministry-siga-and-aasup-to-host-2nd-executive-esg-programme/",
@@ -81,6 +101,27 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "Banks in Ghana, South Africa exposed to sovereign debt, impaired solvency – World Bank",
+      "link": "https://www.myjoyonline.com/banks-in-ghana-south-africa-exposed-to-sovereign-debt-impaired-solvency-world-bank/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-29T23:08:58.000Z",
+      "summary": "According to the Washington-based lender, this exposes the banks to losses and impaired solvency if sovereigns’ default or restructure their debt, as was recently the case in Ghana.",
+      "categories": [
+        "Business",
+        "Economy",
+        "BoG",
+        "EAP",
+        "ECA",
+        "Ghana",
+        "LAC",
+        "MENAAP",
+        "sovereign debt",
+        "SSA",
+        "World Bank"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Banks in Ghana, South Africa exposed to sovereign debt restructuring – World Bank",
       "link": "https://www.myjoyonline.com/banks-in-ghana-south-africa-exposed-to-sovereign-debt-restructuring-world-bank/",
       "source": "MyJoyOnline",
@@ -111,33 +152,6 @@ window.GDC_PAPERS = {
         "International",
         "North Korea",
         "Swiss Diplomat"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
-      "link": "https://www.myjoyonline.com/about-2000-migrants-arrive-in-crete-by-boat-since-friday-greek-officials-say/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-29T22:59:00.000Z",
-      "summary": "About 2,000 migrants arrived on Greece's largest island, Crete, over the weekend by small boat from North Africa, Greek officials said.",
-      "categories": [
-        "International",
-        "Crete",
-        "Greece",
-        "Migrants"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Harry Styles fan injured after falling from balcony at concert",
-      "link": "https://www.myjoyonline.com/harry-styles-fan-injured-after-falling-from-balcony-at-concert/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-29T22:49:00.000Z",
-      "summary": "A Harry Styles fan is in hospital with multiple injuries after falling from a balcony after the singer's concert in Melbourne, Australia, on Saturday night.",
-      "categories": [
-        "Music",
-        "Fall at concert",
-        "Harry Styles"
       ],
       "site": "https://www.myjoyonline.com/"
     },
