@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-29T09:58:14.037Z",
+  "updated": "2026-11-29T10:03:13.958Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,25 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "BoG directs banks, others to roll out smart fraud monitoring tools to address swarm of cyber attacks",
+      "link": "https://www.myjoyonline.com/bog-directs-banks-others-to-roll-out-smart-fraud-monitoring-tools-to-address-swarm-of-cyber-attacks/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-29T09:59:03.000Z",
+      "summary": "The Bank of Ghana Governor Dr. Johnson Asiama disclosed this at the Chartered institute of Bankers, Governor’s Day Dinner at Labadi Beach Hotel in Accra.",
+      "categories": [
+        "Banking and Finance",
+        "Business",
+        "HP Business 1",
+        "BoG",
+        "CIA",
+        "CIB",
+        "Dr. Asiama",
+        "KYC",
+        "PSS"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "President Mahama announces plan to open Ghanaian Embassy in Barbados",
       "link": "https://www.graphic.com.gh/news/general-news/president-mahama-announces-plan-to-open-ghanaian-embassy-in-barbados.html",
@@ -78,6 +97,7 @@ window.GDC_PAPERS = {
       "categories": [
         "Banking and Finance",
         "Business",
+        "HP Business 4",
         "BoG",
         "DEMIs",
         "Dr. Johnson Asiama",
@@ -130,20 +150,6 @@ window.GDC_PAPERS = {
         "Top Story",
         "Bank of Ghana",
         "Mobile Money"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Israeli leadership rivals to hold critical talks to break election deadlock",
-      "link": "https://www.myjoyonline.com/israeli-leadership-rivals-to-hold-critical-talks-to-break-election-deadlock/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-29T08:07:28.000Z",
-      "summary": "Israel's caretaker Prime Minister Benjamin Netanyahu is due to meet opposition leader Gadi Eisenkot on Sunday morning for talks to resolve the deadlock created by last month's election.",
-      "categories": [
-        "International",
-        "Deadlockk",
-        "Elections",
-        "Israeli"
       ],
       "site": "https://www.myjoyonline.com/"
     },

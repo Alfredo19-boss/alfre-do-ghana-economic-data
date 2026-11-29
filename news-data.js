@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-11-29T09:58:13.186Z",
+  "updated": "2026-11-29T10:03:13.141Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: failed (HTTP 403)"
   ],
   "items": [
+    {
+      "title": "BoG directs banks, others to roll out smart fraud monitoring tools to address swarm of cyber attacks",
+      "link": "https://www.myjoyonline.com/bog-directs-banks-others-to-roll-out-smart-fraud-monitoring-tools-to-address-swarm-of-cyber-attacks/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-29T09:59:03.000Z",
+      "summary": "The Bank of Ghana Governor Dr. Johnson Asiama disclosed this at the Chartered institute of Bankers, Governor’s Day Dinner at Labadi Beach Hotel in Accra."
+    },
     {
       "title": "Directives on mobile money limits is to check fraud and cyber attacks – BoG Governor",
       "link": "https://www.myjoyonline.com/directives-on-mobile-money-limits-is-to-check-fraud-and-cyber-attacks-bog-governor/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-11-26T02:22:00.000Z",
       "summary": "Banking consultant Dr Richmond Atuahene has dismissed suggestions that the Bank of Ghana (BoG) requires parliamentary approval to upgrade the country’s currency."
-    },
-    {
-      "title": "US$10bn and the audit trail: Ghana’s New Economy needs auditors from the start, not the end",
-      "link": "https://www.myjoyonline.com/us10bn-and-the-audit-trail-ghanas-new-economy-needs-auditors-from-the-start-not-the-end/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-26T01:50:27.000Z",
-      "summary": "Ghana’s 2027 Budget promises to assess every New Economy project for value for money and report spending commitments transparently. The first test of that promise comes when a payment is…"
     }
   ]
 };
