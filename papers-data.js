@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-29T10:53:14.466Z",
+  "updated": "2026-11-29T10:58:14.585Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -60,7 +60,7 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "BoG confirms cyber attacks on banks; temporarily limits daily digital withdrawals",
+      "title": "Bank of Ghana confirms cyberattack on banks; temporarily limits daily digital withdrawals",
       "link": "https://www.graphic.com.gh/news/general-news/bog-temporarily-cuts-daily-momo-bank-limits-after-cyber-attacks-above-limit-customers-to-visit-branches-for-verification.html",
       "source": "Daily Graphic",
       "published": "2026-11-29T10:11:28.000Z",
