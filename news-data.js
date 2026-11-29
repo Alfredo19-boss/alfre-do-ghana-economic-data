@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-11-29T08:48:12.719Z",
+  "updated": "2026-11-29T08:53:13.093Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -16,11 +16,18 @@ window.GDC_NEWS = {
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (HTTP 415)",
     "The High Street Journal: 10/10 stories",
-    "Ghana Business News: 3/10 stories",
+    "Ghana Business News: 4/10 stories",
     "Ghana News Agency: failed (HTTP 415)",
     "News Ghana: failed (HTTP 403)"
   ],
   "items": [
+    {
+      "title": "Agalga defends 2027 Budget, touts falling inflation, debt",
+      "link": "https://www.ghanabusinessnews.com/2026/11/29/agalga-defends-2027-budget-touts-falling-inflation-debt/",
+      "source": "Ghana Business News",
+      "published": "2026-11-29T08:48:14.000Z",
+      "summary": "Mr James Agalga, the Majority Leader, on Thursday defended the government’s economic management, describing the 2027 Budget Statement and Economic Policy as one that prioritises the welfare…"
+    },
     {
       "title": "Afenyo-Markin urges government to make cedi stability reflect in living conditions of Ghanaians",
       "link": "https://www.ghanabusinessnews.com/2026/11/29/afenyo-markin-urges-government-to-make-cedi-stability-reflect-in-living-conditions-of-ghanaians/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-11-25T20:46:25.000Z",
       "summary": "SanlamAllianz General Insurance Ghana has been ranked 40th among Ghana's top companies at the 22nd edition of the Ghana Club 100 Awards, organised by the Ghana Investment Promotion Centre…"
-    },
-    {
-      "title": "COCOBOD awaits committee report on expired fertiliser complaints before action",
-      "link": "https://www.myjoyonline.com/cocobod-awaits-committee-report-on-expired-fertiliser-complaints-before-action/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-25T20:27:35.000Z",
-      "summary": "the Ghana Cocoa Board (COCOBOD) says it will determine the next course of action over complaints of expired cocoa fertiliser in the Central Region after receiving a report from a committee…"
     }
   ]
 };
