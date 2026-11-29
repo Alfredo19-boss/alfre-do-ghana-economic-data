@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-29T08:03:13.635Z",
+  "updated": "2026-11-29T08:08:14.237Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Felix Akonta Akakpo invests in sports development in Ketu South Municipality",
+      "link": "https://www.myjoyonline.com/felix-akonta-akakpo-invests-in-sports-development-in-ketu-south-municipality/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-29T08:05:19.000Z",
+      "summary": "Philanthropist Felix Akonta Akakpo has embarked on an initiative to promote sports development and unearth football talents in the Ketu South Municipality of the Volta Region. The…",
+      "categories": [
+        "Football",
+        "News",
+        "Regional",
+        "Sports",
+        "Felix Akonta Akakpo"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Half of Ghanaian households spend over 75 per cent of expenditure on food – GSS",
       "link": "https://www.graphic.com.gh/news/general-news/half-of-ghanaian-households-spend-over-75-per-cent-of-expenditure-on-food-gss.html",
@@ -133,20 +148,6 @@ window.GDC_PAPERS = {
         "National",
         "Kwadwo Poku",
         "Power outages"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Korean volunteers equip Cape Coast teachers with digital skills",
-      "link": "https://www.myjoyonline.com/korean-volunteers-equip-cape-coast-teachers-with-digital-skills/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-28T19:44:11.000Z",
-      "summary": "Teachers in selected basic schools in the Cape Coast Metropolis are improving lesson delivery and school administration through enhanced digital skills following an ICT capacity-building…",
-      "categories": [
-        "National",
-        "Cape Coast",
-        "ICT",
-        "Korean"
       ],
       "site": "https://www.myjoyonline.com/"
     },
