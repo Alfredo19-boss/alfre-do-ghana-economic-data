@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-29T18:34:08.940Z",
+  "updated": "2026-11-29T18:44:08.294Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Illegal mining activities: Body of security guard retrieved from Pra River",
+      "link": "https://www.graphic.com.gh/news/general-news/illegal-mining-activities-body-of-security-guard-retrieved-from-pra-river.html",
+      "source": "Daily Graphic",
+      "published": "2026-11-29T18:31:59.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "NHIA urges beneficiaries to embrace one-time attendance code to tackle illegal out-of-pocket payments",
       "link": "https://www.myjoyonline.com/nhia-urges-beneficiaries-to-embrace-one-time-attendance-code-to-tackle-illegal-out-of-pocket-payments/",
@@ -216,17 +227,6 @@ window.GDC_PAPERS = {
       "summary": "",
       "categories": [
         "Education"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Ghana must deepen ties with China to access technology – Ambassador",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-must-deepen-ties-with-china-to-access-technology-ambassador.html",
-      "source": "Daily Graphic",
-      "published": "2026-11-28T17:26:35.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
       ],
       "site": "https://www.graphic.com.gh/"
     },
