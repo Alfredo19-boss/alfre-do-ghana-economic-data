@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-29T09:53:13.695Z",
+  "updated": "2026-11-29T09:58:14.037Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "President Mahama announces plan to open Ghanaian Embassy in Barbados",
+      "link": "https://www.graphic.com.gh/news/general-news/president-mahama-announces-plan-to-open-ghanaian-embassy-in-barbados.html",
+      "source": "Daily Graphic",
+      "published": "2026-11-29T09:53:51.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "BoG intensifies moves to protect customers’ funds after cyber-attacks",
       "link": "https://www.myjoyonline.com/bog-intensifies-moves-to-protect-customers-funds-after-cyber-attacks/",
@@ -210,17 +221,6 @@ window.GDC_PAPERS = {
       "summary": "",
       "categories": [
         "Education"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "NGOs urged to rethink funding models, account to communities",
-      "link": "https://www.graphic.com.gh/news/general-news/ngos-urged-to-rethink-funding-models-account-to-communities.html",
-      "source": "Daily Graphic",
-      "published": "2026-11-28T12:51:49.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
       ],
       "site": "https://www.graphic.com.gh/"
     },
