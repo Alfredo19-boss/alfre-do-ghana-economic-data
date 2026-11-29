@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-29T17:44:07.962Z",
+  "updated": "2026-11-29T17:54:08.401Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -30,6 +30,21 @@ window.GDC_PAPERS = {
         "International",
         "Switzerland",
         "Vote"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "NACOC, BNI intercept 2.75 tonnes of cocaine at Tema Port; five foreigners arrested",
+      "link": "https://www.myjoyonline.com/nacoc-bni-intercept-2-75-tonnes-of-cocaine-at-tema-port-five-foreigners-arrested/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-29T17:28:33.000Z",
+      "summary": "The Narcotics Control Commission (NACOC), in a joint intelligence-led operation with the Bureau of National Intelligence (BNI), has intercepted approximately 2.75 tonnes of cocaine at the…",
+      "categories": [
+        "National",
+        "Top Story",
+        "2.75 tonnes of cocaine",
+        "NACOC",
+        "Tema Port"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -120,22 +135,6 @@ window.GDC_PAPERS = {
         "Ghana Statistical Service",
         "Ghanaian households",
         "Income"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Three injured in five-vehicle crash at Konongo-Odumasi Three Lane",
-      "link": "https://www.myjoyonline.com/three-injured-in-five-vehicle-crash-at-konongo-odumasi-three-lane/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-29T16:01:56.000Z",
-      "summary": "Three people have sustained injuries in a multiple-vehicle accident involving five vehicles at Konongo-Odumasi Three Lane, near Rider Iron and Steel Company Ltd.",
-      "categories": [
-        "HP News 7",
-        "National",
-        "News",
-        "Regional",
-        "Crash",
-        "Konongo-Odumasi Three Lane"
       ],
       "site": "https://www.myjoyonline.com/"
     },
