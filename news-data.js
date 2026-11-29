@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-11-29T11:18:13.656Z",
+  "updated": "2026-11-29T11:23:12.612Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: failed (HTTP 403)"
   ],
   "items": [
+    {
+      "title": "All 23 banks have met regulatory capital requirements as we plan to make supervision more risk-based – BoG Governor",
+      "link": "https://www.myjoyonline.com/all-23-banks-have-met-regulatory-capital-requirements-as-we-plan-to-make-supervision-more-risk-based-bog-governor/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-29T11:22:12.000Z",
+      "summary": "Bank of Ghana Governor Dr. Johnson Asiama has revealed that all 23 commercial banks in the country have met the regulatory capital requirement for the sector."
+    },
     {
       "title": "Africa’s Film Heritage is Worth Millions- Yet Ghana and Nollywood Risk Losing Them",
       "link": "https://thehighstreetjournal.com/africas-film-heritage-is-worth-millions-yet-ghana-and-nollywood-risk-losing-them/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-11-26T05:00:00.000Z",
       "summary": "NRGI warns oil-dependent countries to plan for declining fossil fuel demand, protecting public finances, jobs and investment as the energy transition accelerates."
-    },
-    {
-      "title": "OPEC Chief Defends Oil Producers’ Role in COP31 Talks, Calls for ‘All Energies’ Approach",
-      "link": "https://thehighstreetjournal.com/opec-defends-oil-producers-role-in-cop31/",
-      "source": "The High Street Journal",
-      "published": "2026-11-26T05:00:00.000Z",
-      "summary": "He said the draft, prepared by the COP31 presidency, incorporated the full “UAE Consensus” agreed at COP28 in 2023, covering emissions reduction, climate adaptation and the financial and…"
     }
   ]
 };

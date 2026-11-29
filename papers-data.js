@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-29T11:18:14.382Z",
+  "updated": "2026-11-29T11:23:13.342Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "All 23 banks have met regulatory capital requirements as we plan to make supervision more risk-based – BoG Governor",
+      "link": "https://www.myjoyonline.com/all-23-banks-have-met-regulatory-capital-requirements-as-we-plan-to-make-supervision-more-risk-based-bog-governor/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-29T11:22:12.000Z",
+      "summary": "Bank of Ghana Governor Dr. Johnson Asiama has revealed that all 23 commercial banks in the country have met the regulatory capital requirement for the sector.",
+      "categories": [
+        "Banking and Finance",
+        "National",
+        "Bank of Ghana",
+        "capital requirement"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
       "link": "https://www.myjoyonline.com/dozens-killed-in-myanmar-military-strikes-on-wedding-venue-and-school/",
@@ -136,19 +150,6 @@ window.GDC_PAPERS = {
         "Japanese",
         "Kennedy Agyapong",
         "Partnerships"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "GIPC woos investors for Volta Economic Corridor under 24-hour economy",
-      "link": "https://www.myjoyonline.com/gipc-woos-investors-for-volta-economic-corridor-under-24-hour-economy/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-29T09:48:37.000Z",
-      "summary": "The Ghana Investment Promotion Centre (GIPC) is inviting local and foreign investors to take advantage of opportunities in the proposed Volta Economic Corridor under the government's…",
-      "categories": [
-        "National",
-        "GIPC",
-        "Volta Economic Corridor"
       ],
       "site": "https://www.myjoyonline.com/"
     },
