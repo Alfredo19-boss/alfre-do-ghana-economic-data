@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-28T23:22:42.848Z",
+  "updated": "2026-11-29T00:02:43.297Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -140,6 +140,17 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "Ghana must deepen ties with China to access technology – Ambassador",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-must-deepen-ties-with-china-to-access-technology-ambassador.html",
+      "source": "Daily Graphic",
+      "published": "2026-11-28T17:26:35.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
       "title": "Church of Jesus Christ of Latter-day Saints, Ga Mantse Foundation provide sanitation facilities to 7 schools",
       "link": "https://www.graphic.com.gh/news/general-news/church-of-jesus-christ-of-latter-day-saints-ga-mantse-foundation-provide-sanitation-facilities-to-7-schools.html",
       "source": "Daily Graphic",
@@ -213,17 +224,6 @@ window.GDC_PAPERS = {
       "summary": "",
       "categories": [
         "Politics"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "KOICA volunteers develop ICT textbooks for basic schools in Central Region",
-      "link": "https://www.graphic.com.gh/news/education/koica-volunteers-develop-ict-textbooks-for-basic-schools-in-central-region.html",
-      "source": "Daily Graphic",
-      "published": "2026-11-28T11:44:01.000Z",
-      "summary": "",
-      "categories": [
-        "Education"
       ],
       "site": "https://www.graphic.com.gh/"
     },
