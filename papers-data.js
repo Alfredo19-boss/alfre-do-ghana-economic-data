@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-29T15:09:06.939Z",
+  "updated": "2026-11-29T15:19:08.012Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Fire destroys six bedrooms at Atomic",
+      "link": "https://www.myjoyonline.com/fire-destroys-six-bedrooms-at-atomic/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-29T15:13:32.000Z",
+      "summary": "A fire outbreak at Atomic, behind The Maker's House Chapel, has destroyed six bedrooms and their contents, with no casualties recorded.",
+      "categories": [
+        "National",
+        "News",
+        "Atomic",
+        "Fire"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
       "link": "https://www.myjoyonline.com/los-angeles-hit-by-magnitude-5-0-earthquake-and-multiple-aftershocks/",
@@ -120,19 +134,6 @@ window.GDC_PAPERS = {
         "News",
         "2024 gifted student policy",
         "NaCCA"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Nominations open for 2027 Ghana Medical & Health Awards",
-      "link": "https://www.myjoyonline.com/nominations-open-for-2027-ghana-medical-health-awards/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-29T13:17:26.000Z",
-      "summary": "Nominations have opened for the fourth edition of the Ghana Medical & Health Awards, scheduled for 2027, to recognise outstanding contributions to the country's healthcare sector.",
-      "categories": [
-        "Health",
-        "News",
-        "2027 Ghana Medical & Health Awards"
       ],
       "site": "https://www.myjoyonline.com/"
     },
