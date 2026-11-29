@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-11-29T10:03:13.141Z",
+  "updated": "2026-11-29T10:33:13.748Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,20 @@ window.GDC_NEWS = {
     "News Ghana: failed (HTTP 403)"
   ],
   "items": [
+    {
+      "title": "Customer Deposits Safe Amid Cyber Attacks on Financial Sector — Bank of Ghana",
+      "link": "https://thehighstreetjournal.com/customer-deposits-safe-amid-cyber-attacks-on-financial-sector-bank-of-ghana/",
+      "source": "The High Street Journal",
+      "published": "2026-11-29T10:30:55.000Z",
+      "summary": "The Bank of Ghana confirms customer deposits are safe despite recent sector cyber attacks, introducing temporary transaction limits, extended banking hours, and alternative channels."
+    },
+    {
+      "title": "Government, Newmont Establish Six-Month Working Group to Address Mining Investment Concerns",
+      "link": "https://thehighstreetjournal.com/government-newmont-establish-six-month-working-group-to-address-mining-investment-concerns/",
+      "source": "The High Street Journal",
+      "published": "2026-11-29T10:30:37.000Z",
+      "summary": "Newmont commits US$4 million for 2027 projects as both sides seek solutions to fiscal and regulatory challenges affecting mining operations."
+    },
     {
       "title": "BoG directs banks, others to roll out smart fraud monitoring tools to address swarm of cyber attacks",
       "link": "https://www.myjoyonline.com/bog-directs-banks-others-to-roll-out-smart-fraud-monitoring-tools-to-address-swarm-of-cyber-attacks/",
@@ -1056,20 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-11-26T05:00:00.000Z",
       "summary": "Under the agreement, Afreximbank will provide financial advisory services to advance the project's financing arrangements and help establish a framework for securing funding"
-    },
-    {
-      "title": "Skytrain Trial: Supreme Court Dismisses Asamoah’s Bid to Challenge Order Requiring Him to Testify First",
-      "link": "https://thehighstreetjournal.com/skytrain-trial-supreme-court-dismisses-asamoahs-bid-to-challenge-order-requiring-him-to-testify-first/",
-      "source": "The High Street Journal",
-      "published": "2026-11-26T05:00:00.000Z",
-      "summary": "Ghana's Supreme Court unanimously dismissed former GIIF CEO Solomon Asamoah's bid, upholding the High Court order requiring him to testify first."
-    },
-    {
-      "title": "BoG needs no parliamentary approval to upgrade currency – Dr Atuahene",
-      "link": "https://www.myjoyonline.com/bog-needs-no-parliamentary-approval-to-upgrade-currency-dr-atuahene/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-26T02:22:00.000Z",
-      "summary": "Banking consultant Dr Richmond Atuahene has dismissed suggestions that the Bank of Ghana (BoG) requires parliamentary approval to upgrade the country’s currency."
     }
   ]
 };
