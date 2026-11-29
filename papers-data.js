@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-29T11:08:14.121Z",
+  "updated": "2026-11-29T11:18:14.382Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
+      "link": "https://www.myjoyonline.com/dozens-killed-in-myanmar-military-strikes-on-wedding-venue-and-school/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-29T11:15:09.000Z",
+      "summary": "Air strikes by Myanmar's military have killed dozens of people across the South East Asian nation, including at a wedding venue and a school.",
+      "categories": [
+        "International",
+        "Military",
+        "Myanmar",
+        "wedding"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Bondi Beach shooting hero awarded top bravery honour in Australia",
       "link": "https://www.myjoyonline.com/bondi-beach-shooting-hero-awarded-top-bravery-honour-in-australia/",
@@ -135,25 +149,6 @@ window.GDC_PAPERS = {
         "National",
         "GIPC",
         "Volta Economic Corridor"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Directives on mobile money limits is to check fraud and cyber attacks – BoG Governor",
-      "link": "https://www.myjoyonline.com/directives-on-mobile-money-limits-is-to-check-fraud-and-cyber-attacks-bog-governor/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-29T09:44:03.000Z",
-      "summary": "According to him, the new framework revises subscriber and merchant limits, sets agent limits for the first time, and adds monthly caps across all wallets.",
-      "categories": [
-        "Banking and Finance",
-        "Business",
-        "HP Business 4",
-        "BoG",
-        "DEMIs",
-        "Dr. Johnson Asiama",
-        "KYC",
-        "Mobile Money",
-        "MoMo Limited"
       ],
       "site": "https://www.myjoyonline.com/"
     },

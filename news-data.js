@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-11-29T11:08:13.282Z",
+  "updated": "2026-11-29T11:18:13.656Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: failed (HTTP 403)"
   ],
   "items": [
+    {
+      "title": "Africa’s Film Heritage is Worth Millions- Yet Ghana and Nollywood Risk Losing Them",
+      "link": "https://thehighstreetjournal.com/africas-film-heritage-is-worth-millions-yet-ghana-and-nollywood-risk-losing-them/",
+      "source": "The High Street Journal",
+      "published": "2026-11-29T11:15:05.000Z",
+      "summary": "Africa risks losing not only its legendary film personalities but also valuable intellectual property, cultural history and future revenue unless governments and industry players invest in…"
+    },
     {
       "title": "Customer Deposits Safe Amid Cyber Attacks on Financial Sector — Bank of Ghana",
       "link": "https://thehighstreetjournal.com/customer-deposits-safe-amid-cyber-attacks-on-financial-sector-bank-of-ghana/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-11-26T05:00:00.000Z",
       "summary": "He said the draft, prepared by the COP31 presidency, incorporated the full “UAE Consensus” agreed at COP28 in 2023, covering emissions reduction, climate adaptation and the financial and…"
-    },
-    {
-      "title": "Afreximbank Backs $1.5 Billion LNG Project in Nigeria’s Akwa Ibom",
-      "link": "https://thehighstreetjournal.com/afreximbank-backs-1-5b-lng-project/",
-      "source": "The High Street Journal",
-      "published": "2026-11-26T05:00:00.000Z",
-      "summary": "Under the agreement, Afreximbank will provide financial advisory services to advance the project's financing arrangements and help establish a framework for securing funding"
     }
   ]
 };
