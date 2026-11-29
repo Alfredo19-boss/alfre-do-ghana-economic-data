@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-11-29T23:13:07.793Z",
+  "updated": "2026-11-29T23:18:07.670Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: failed (HTTP 403)"
   ],
   "items": [
+    {
+      "title": "Banks in Ghana, South Africa exposed to sovereign debt restructuring – World Bank",
+      "link": "https://www.myjoyonline.com/banks-in-ghana-south-africa-exposed-to-sovereign-debt-restructuring-world-bank/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-29T23:08:58.000Z",
+      "summary": "According to the Washington-based lender, this exposes the banks to losses and impaired solvency if sovereigns’ default or restructure their debt, as was recently the case in Ghana."
+    },
     {
       "title": "T-bills auction: Government fails to meet target again; yield on 91-day bill surges",
       "link": "https://www.myjoyonline.com/t-bills-auction-government-fails-to-meet-target-again-yield-on-91-day-bill-surges/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-11-26T10:00:00.000Z",
       "summary": "A practical guide to keeping Ghanaian homes cool through cross-ventilation, ceiling fans, effective shading and energy-efficient air conditioning, while understanding regional differences…"
-    },
-    {
-      "title": "PFAG criticizes 2027 Budget, says only 3.64% expenditure allocated to agric-related agencies, programmes",
-      "link": "https://www.myjoyonline.com/pfag-criticizes-2027-budget-says-only-3-64-expenditure-allocated-to-agric-related-agencies-programmes/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-26T09:11:51.000Z",
-      "summary": "The Peasant Farmers Association of Ghana (PFAG) says the 2027 Budget has shortchanged the agriculture sector, allocating only 3.64% of total government expenditure to agric-related agencies…"
     }
   ]
 };
