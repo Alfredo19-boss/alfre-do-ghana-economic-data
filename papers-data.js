@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-29T17:14:08.380Z",
+  "updated": "2026-11-29T17:24:08.356Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -42,6 +42,7 @@ window.GDC_PAPERS = {
       "published": "2026-11-29T17:11:50.000Z",
       "summary": "The body of a security guard has been retrieved from the Pra River at Twifo Praso in the Twifo Atti-Morkwa District of the Central Region, following an alleged confrontation between…",
       "categories": [
+        "HP News 6",
         "News",
         "Regional",
         "Top Story",
@@ -117,6 +118,7 @@ window.GDC_PAPERS = {
       "published": "2026-11-29T16:00:16.000Z",
       "summary": "A Toyota Corolla has been completely burnt in a vehicle fire on the Kasoa-Winneba Highway near Yoo Mart, with no casualties recorded.",
       "categories": [
+        "HP News 9",
         "National",
         "News",
         "Regional",
