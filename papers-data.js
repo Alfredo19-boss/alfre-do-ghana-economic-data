@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-29T22:58:08.962Z",
+  "updated": "2026-11-29T23:13:09.247Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,27 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Banks in Ghana, South Africa exposed to sovereign debt restructuring – World Bank",
+      "link": "https://www.myjoyonline.com/banks-in-ghana-south-africa-exposed-to-sovereign-debt-restructuring-world-bank/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-29T23:08:58.000Z",
+      "summary": "According to the Washington-based lender, this exposes the banks to losses and impaired solvency if sovereigns’ default or restructure their debt, as was recently the case in Ghana.",
+      "categories": [
+        "Business",
+        "Economy",
+        "BoG",
+        "EAP",
+        "ECA",
+        "Ghana",
+        "LAC",
+        "MENAAP",
+        "sovereign debt",
+        "SSA",
+        "World Bank"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Harry Styles fan injured after falling from balcony at concert",
       "link": "https://www.myjoyonline.com/harry-styles-fan-injured-after-falling-from-balcony-at-concert/",
@@ -116,19 +137,6 @@ window.GDC_PAPERS = {
         "Opinion",
         "new economy",
         "Youth"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Impressive Bournemouth emerging as Champions League contenders",
-      "link": "https://www.myjoyonline.com/impressive-bournemouth-emerging-as-champions-league-contenders/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-29T22:11:00.000Z",
-      "summary": "Bournemouth supporters would be forgiven for pinching themselves to make sure what they are witnessing is actually happening.",
-      "categories": [
-        "Football",
-        "Bournemouth",
-        "Champions League"
       ],
       "site": "https://www.myjoyonline.com/"
     },
