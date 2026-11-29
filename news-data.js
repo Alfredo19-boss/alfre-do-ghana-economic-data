@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-11-29T08:13:12.929Z",
+  "updated": "2026-11-29T08:48:12.719Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -16,11 +16,18 @@ window.GDC_NEWS = {
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (HTTP 415)",
     "The High Street Journal: 10/10 stories",
-    "Ghana Business News: 2/10 stories",
+    "Ghana Business News: 3/10 stories",
     "Ghana News Agency: failed (HTTP 415)",
     "News Ghana: failed (HTTP 403)"
   ],
   "items": [
+    {
+      "title": "Afenyo-Markin urges government to make cedi stability reflect in living conditions of Ghanaians",
+      "link": "https://www.ghanabusinessnews.com/2026/11/29/afenyo-markin-urges-government-to-make-cedi-stability-reflect-in-living-conditions-of-ghanaians/",
+      "source": "Ghana Business News",
+      "published": "2026-11-29T08:46:00.000Z",
+      "summary": "Mr Alexander Afenyo-Markin, the Minority Leader, has called on the Government to ensure that the reported stabilisation of the Ghana cedi translates into tangible improvements in the lives…"
+    },
     {
       "title": "Christian Leaders Back Non-Interest Banking as Three Banks Seek Licences in Ghana",
       "link": "https://thehighstreetjournal.com/christian-leaders-back-non-interest-banking-as-three-banks-seek-licences-in-ghana/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-11-25T20:27:35.000Z",
       "summary": "the Ghana Cocoa Board (COCOBOD) says it will determine the next course of action over complaints of expired cocoa fertiliser in the Central Region after receiving a report from a committee…"
-    },
-    {
-      "title": "COCOBOD recalls potentially affected Natural Asontem fertiliser products in Central Region",
-      "link": "https://www.myjoyonline.com/cocobod-recalls-potentially-affected-natural-asontem-fertiliser-products-in-central-region/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-25T20:23:25.000Z",
-      "summary": "The Ghana Cocoa Board (COCOBOD) has initiated arrangements to recall potentially affected Natural Asontem liquid fertiliser products distributed to cocoa farmers in the Central Region…"
     }
   ]
 };
