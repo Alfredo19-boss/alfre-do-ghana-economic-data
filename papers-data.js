@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-29T07:18:12.915Z",
+  "updated": "2026-11-29T07:28:13.482Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Half of Ghanaian households spend over 75 per cent of expenditure on food – GSS",
+      "link": "https://www.graphic.com.gh/news/general-news/half-of-ghanaian-households-spend-over-75-per-cent-of-expenditure-on-food-gss.html",
+      "source": "Daily Graphic",
+      "published": "2026-11-29T07:14:13.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "2026 Beach Soccer AFCON: Black Sharks lose 4-2 to host Senegal in opener",
       "link": "https://www.myjoyonline.com/2026-beach-soccer-afcon-black-sharks-lose-4-2-to-host-senegal-in-opener/",
@@ -213,17 +224,6 @@ window.GDC_PAPERS = {
       "summary": "",
       "categories": [
         "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Non-enforcement of judgments denies citizens justice twice - President of ECOWAS Court",
-      "link": "https://www.graphic.com.gh/news/politics/non-enforcement-of-judgments-denies-citizens-justice-twice-president-of-ecowas-court.html",
-      "source": "Daily Graphic",
-      "published": "2026-11-28T12:08:37.000Z",
-      "summary": "",
-      "categories": [
-        "Politics"
       ],
       "site": "https://www.graphic.com.gh/"
     },
