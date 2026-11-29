@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-29T23:43:08.981Z",
+  "updated": "2026-11-29T23:53:08.899Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,7 +21,7 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
-      "title": "Finance Ministry, SIGA and AASup to host 2nd Executive ESG programme",
+      "title": "Finance Ministry, SIGA and AASuP to host 2nd Executive ESG programme",
       "link": "https://www.myjoyonline.com/finance-ministry-siga-and-aasup-to-host-2nd-executive-esg-programme/",
       "source": "MyJoyOnline",
       "published": "2026-11-29T23:36:57.000Z",
