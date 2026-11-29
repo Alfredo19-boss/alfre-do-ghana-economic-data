@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-29T19:34:08.245Z",
+  "updated": "2026-11-29T20:14:08.073Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,23 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Livestream: The Probe discusses COP31 and climate justice for Ghana, Africa",
+      "link": "https://www.myjoyonline.com/livestream-the-probe-discusses-cop31-and-climate-justice-for-ghana-africa/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-29T20:03:37.000Z",
+      "summary": "JoyNews' current affairs programme, The Probe, will tonight examine whether global climate commitments can deliver meaningful outcomes for Ghana and the African continent.",
+      "categories": [
+        "National",
+        "News",
+        "Africa",
+        "Climate Justice",
+        "COP31",
+        "Ghana",
+        "The Probe"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Kojo Oppong Nkrumah demands evidence of Mahama gov’t flagship programmes, questions benefits reaching communities",
       "link": "https://www.myjoyonline.com/kojo-oppong-nkrumah-demands-evidence-of-mahama-govt-flagship-programmes-questions-benefits-reaching-communities/",
@@ -150,19 +167,6 @@ window.GDC_PAPERS = {
         "Flag football",
         "Ghana",
         "Osi Umenyiora"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Switzerland votes to ease strict arms export rules",
-      "link": "https://www.myjoyonline.com/switzerland-votes-to-ease-strict-arms-export-rules/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-29T17:38:58.000Z",
-      "summary": "Voters in Switzerland have accepted a proposal to ease strict arms export rules in the traditionally neutral country.",
-      "categories": [
-        "International",
-        "Switzerland",
-        "Vote"
       ],
       "site": "https://www.myjoyonline.com/"
     },
