@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-11-29T09:38:13.439Z",
+  "updated": "2026-11-29T09:43:13.540Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: failed (HTTP 403)"
   ],
   "items": [
+    {
+      "title": "BoG Cuts Mobile Money, Bank Transaction Limits Following Cyberattacks",
+      "link": "https://thehighstreetjournal.com/bog-cuts-mobile-money-bank-transaction-limits-following-cyberattacks/",
+      "source": "The High Street Journal",
+      "published": "2026-11-29T09:40:25.000Z",
+      "summary": "The central bank introduces temporary transaction restrictions and extended banking hours as it works with financial institutions to contain cyber attacks and restore affected digital…"
+    },
     {
       "title": "BoG cuts mobile money, bank transaction limits following cyber attacks",
       "link": "https://www.myjoyonline.com/bog-cuts-mobile-money-bank-transaction-limits-following-cyber-attacks/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-11-25T23:43:00.000Z",
       "summary": "Banking consultant Dr Richmond Atuahene says the cost of printing the Bank of Ghana’s (BoG) new Heritage Series currency will be disclosed in the central bank’s 2026 financial report."
-    },
-    {
-      "title": "Heritage Series: Dr Atuahene challenges critics over confusion between redenomination and currency upgrade",
-      "link": "https://www.myjoyonline.com/heritage-series-dr-atuahene-challenges-critics-over-confusion-between-redenomination-and-currency-upgrade/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-25T23:25:00.000Z",
-      "summary": "Banking consultant Dr Richmond Atuahene has challenged critics of the Bank of Ghana (BoG) over its Heritage Series, arguing that the controversy surrounding the new banknotes has blurred…"
     }
   ]
 };

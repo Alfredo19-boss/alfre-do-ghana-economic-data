@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-29T09:38:14.131Z",
+  "updated": "2026-11-29T09:43:14.502Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,22 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "BoG, Cyber Security Authority assess cyber attacks amid banking service disruptions",
+      "link": "https://www.myjoyonline.com/bog-cyber-security-authority-assess-cyber-attacks-amid-banking-service-disruptions/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-29T09:41:44.000Z",
+      "summary": "The Bank of Ghana (BoG) says it is working with the Cyber Security Authority (CSA), banks and other financial sector stakeholders to assess recent cyber attacks targeting various sectors of…",
+      "categories": [
+        "Banking and Finance",
+        "National",
+        "attack",
+        "Bank of Ghana",
+        "Banking",
+        "Cybersecurity"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "BoG cuts mobile money, bank transaction limits following cyber attacks",
       "link": "https://www.myjoyonline.com/bog-cuts-mobile-money-bank-transaction-limits-following-cyber-attacks/",
@@ -133,20 +149,6 @@ window.GDC_PAPERS = {
         "ECG",
         "Finance Minister",
         "Kwadwo Poku"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Value for money behind delays in energy-sector funding approvals – Energy Ministry",
-      "link": "https://www.myjoyonline.com/value-for-money-behind-delays-in-energy-sector-funding-approvals-energy-ministry/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-28T20:00:00.000Z",
-      "summary": "The Ministry of Energy has defended delays in approving funding authorisations for some energy-sector programmes, saying government is reviewing the projects to ensure that public funds and…",
-      "categories": [
-        "National",
-        "Energy",
-        "Richmond Rockson",
-        "Value for money"
       ],
       "site": "https://www.myjoyonline.com/"
     },
