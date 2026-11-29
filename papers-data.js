@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-29T18:44:08.294Z",
+  "updated": "2026-11-29T18:54:07.734Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,24 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "KMA, PHC intensify campaign against excessive salt consumption to reduce non-communicable disease prevalence in Kumasi",
+      "link": "https://www.myjoyonline.com/kma-phc-intensify-campaign-against-excessive-salt-consumption-to-reduce-non-communicable-disease-prevalence-in-kumasi/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-29T18:45:04.000Z",
+      "summary": "The Kumasi Metropolitan Assembly (KMA), in partnership with the Partnership for Healthy Cities (PHC), has intensified its salt-reduction campaign with a one-day stakeholder sensitisation…",
+      "categories": [
+        "Health",
+        "National",
+        "News",
+        "KMA",
+        "Kumasi",
+        "non-communicable disease",
+        "PHC",
+        "Salt"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Illegal mining activities: Body of security guard retrieved from Pra River",
       "link": "https://www.graphic.com.gh/news/general-news/illegal-mining-activities-body-of-security-guard-retrieved-from-pra-river.html",
@@ -144,23 +162,6 @@ window.GDC_PAPERS = {
         "Sports",
         "2026 Turkish Airlines World Golf Cup",
         "Kous Louanges Mang"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Security guard’s body retrieved from Pra River at Twifo Praso after alleged NAIMOS operation",
-      "link": "https://www.myjoyonline.com/security-guards-body-retrieved-from-pra-river-at-twifo-praso-after-alleged-naimos-operation/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-29T17:11:50.000Z",
-      "summary": "The body of a security guard has been retrieved from the Pra River at Twifo Praso in the Twifo Atti-Morkwa District of the Central Region, following an alleged confrontation between…",
-      "categories": [
-        "HP News 6",
-        "News",
-        "Regional",
-        "Top Story",
-        "NAIMOS operation",
-        "Pra River",
-        "Twifo Praso"
       ],
       "site": "https://www.myjoyonline.com/"
     },
