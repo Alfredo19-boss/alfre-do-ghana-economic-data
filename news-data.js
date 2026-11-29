@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-11-29T11:23:12.612Z",
+  "updated": "2026-11-29T15:03:36.518Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -14,13 +14,62 @@ window.GDC_NEWS = {
   ],
   "log": [
     "MyJoyOnline: 50/50 stories",
-    "Citi Newsroom: failed (HTTP 415)",
+    "Citi Newsroom: failed (not an RSS/Atom feed)",
     "The High Street Journal: 10/10 stories",
     "Ghana Business News: 4/10 stories",
-    "Ghana News Agency: failed (HTTP 415)",
+    "Ghana News Agency: 1/1 stories",
     "News Ghana: failed (HTTP 403)"
   ],
   "items": [
+    {
+      "title": "Strategy Over Sentiment: Dr. Manteaw Urges Smart Renegotiation of Gold Fields Tarkwa Lease",
+      "link": "https://thehighstreetjournal.com/strategy-over-sentiment-dr-manteaw-urges-smart-renegotiation-of-gold-fields-tarkwa-lease/",
+      "source": "The High Street Journal",
+      "published": "2026-11-29T15:00:20.000Z",
+      "summary": "Policy analyst Dr. Steve Manteaw urges government to strategically renegotiate Gold Fields’ Tarkwa lease for higher national stakes rather than risking investor confidence through…"
+    },
+    {
+      "title": "GRA invites Keda Ghana as a model of tax compliance and responsible corporate citizenship",
+      "link": "https://www.myjoyonline.com/gra-invites-keda-ghana-as-a-model-of-tax-compliance-and-responsible-corporate-citizenship/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-29T14:53:41.000Z",
+      "summary": "Speaking at the programme, the Managing Director of Keda Ghana, Li Wei, expressed his appreciation to the Ghana Revenue Authority for the invitation and the opportunity to share the…"
+    },
+    {
+      "title": "MSME Finance Gap Widens to $4 Trillion as Small Businesses Struggle to Secure Credit",
+      "link": "https://thehighstreetjournal.com/msme-finance-gap-widens-to-4-trillion/",
+      "source": "The High Street Journal",
+      "published": "2026-11-29T14:00:03.000Z",
+      "summary": "The gap, measured in 2023, represents 38% of the estimated $10.4 trillion in potential financing demand from formal MSMEs"
+    },
+    {
+      "title": "Mining Reforms Must Balance Investor Confidence With Fair Returns, Deputy Minister Says",
+      "link": "https://thehighstreetjournal.com/mining-reforms-must-balance-investor-confidence-with-fair-returns-deputy-minister-says/",
+      "source": "The High Street Journal",
+      "published": "2026-11-29T13:00:18.000Z",
+      "summary": "Government pledges continued engagement with mining companies as it seeks to increase national benefits from mineral resources."
+    },
+    {
+      "title": "Deloitte Flags ‘Tight’ Deadline as Ghana Prepares to Ban Raw Gold Exports",
+      "link": "https://thehighstreetjournal.com/deloitte-flags-tight-deadline-as-ghana-prepares-to-ban-raw-gold-exports/",
+      "source": "The High Street Journal",
+      "published": "2026-11-29T12:00:56.000Z",
+      "summary": "Deloitte warns Ghana faces a tight deadline to achieve 70% domestic small-scale gold refining by 2027 and ban raw gold exports by 2028, citing infrastructure, accreditation and operational…"
+    },
+    {
+      "title": "Photos: 12th Ghana Mining Industry Awards celebrate excellence in mining sector",
+      "link": "https://www.myjoyonline.com/photos-12th-ghana-mining-industry-awards-celebrate-excellence-in-mining-sector/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-29T11:24:43.000Z",
+      "summary": "The 12th Ghana Mining Industry Awards have celebrated excellence and outstanding contributions to the country's mining sector, recognising companies and individuals for their achievements…"
+    },
+    {
+      "title": "Imported palm oil leaves local producers with unsold stocks",
+      "link": "https://www.myjoyonline.com/imported-palm-oil-leaves-local-producers-with-unsold-stocks/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-29T11:24:08.000Z",
+      "summary": "The growing influx of imported palm oil is compounding the difficulties facing local producers, with industry leaders warning that many farmers and processors are struggling to find buyers…"
+    },
     {
       "title": "All 23 banks have met regulatory capital requirements as we plan to make supervision more risk-based – BoG Governor",
       "link": "https://www.myjoyonline.com/all-23-banks-have-met-regulatory-capital-requirements-as-we-plan-to-make-supervision-more-risk-based-bog-governor/",
@@ -292,7 +341,7 @@ window.GDC_NEWS = {
       "link": "https://www.myjoyonline.com/the-savannah-fruits-company-giz-ghana-enter-e1-3m-psinno-partnership-to-strengthen-women-led-shea-businesses-in-northern-ghana/",
       "source": "MyJoyOnline",
       "published": "2026-11-28T06:28:00.000Z",
-      "summary": "The Head of Programme for the Private Sector and Innovation Promotion (PSInno) programme at GIZ Ghana, Arlett Stojanovic, says the German government has allocated funding to create jobs and…"
+      "summary": "Head of Programme for the Private Sector and Innovation Promotion (PSInno) programme at GIZ Ghana, Arlett Stojanovic, says the German government has allocated funding to create jobs and…"
     },
     {
       "title": "Gov’t plans Natural Resource Revenue Management Act to strengthen accountability – Deputy Minister",
@@ -1021,55 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-11-26T05:21:00.000Z",
       "summary": "Energy expert Benjamin Nsiah projects that petroleum product prices could record one of their biggest declines in recent times, offering consumers some relief ahead of the Christmas…"
-    },
-    {
-      "title": "2027 Budget borrowing will push up rates and starve businesses – Prof Isaac Boadi warns",
-      "link": "https://www.myjoyonline.com/2027-budget-borrowing-will-push-up-rates-and-starve-businesses-prof-isaac-boadi-warns/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-26T05:18:45.000Z",
-      "summary": "The 2027 budget will make government the biggest obstacle to cheaper credit for Ghanaian businesses, the President of Africa Policy Lens (APL), Prof. Isaac Boadi, has warned. In a critique…"
-    },
-    {
-      "title": "Road to Reforms: Key Recommendations from Agribusiness Chamber to Enhance Ghana’s 2027 Agric Budget",
-      "link": "https://thehighstreetjournal.com/road-to-reform-key-recommendations-from-agribusiness-chamber-to-enhance-ghanas-2027-agric-budget/",
-      "source": "The High Street Journal",
-      "published": "2026-11-26T05:05:00.000Z",
-      "summary": "The Chamber of Agribusiness Ghana outlined 13 strategic recommendations to fix the 2027 budget, calling for a consolidated agricultural programme, disaggregated funding, de-risking…"
-    },
-    {
-      "title": "Ghanaian Exporters To Gain Access To International Financing As GHIB, EXIM Bank Deepen Partnership",
-      "link": "https://thehighstreetjournal.com/ghanaian-exporters-to-gain-access-to-international-financing-as-ghib-exim-bank-deepen-partnership/",
-      "source": "The High Street Journal",
-      "published": "2026-11-26T05:03:00.000Z",
-      "summary": "GHIB and Ghana EXIM Bank are developing a joint financing framework to help Ghanaian exporters access international capital, expand production, enter new markets and increase export…"
-    },
-    {
-      "title": "How World Bank’s Food System Resilience Program is Transforming Farming Across West Africa",
-      "link": "https://thehighstreetjournal.com/how-world-banks-food-system-resilience-program-is-transforming-farming-across-west-africa/",
-      "source": "The High Street Journal",
-      "published": "2026-11-26T05:02:00.000Z",
-      "summary": "The Food System Resilience Program transforms West African agriculture across eight nations by connecting smallholder farmers with resilient seeds, technology parks, and digital training…"
-    },
-    {
-      "title": "For Second Consecutive Year, THSJ Individual Earns Recognition at PK Awards",
-      "link": "https://thehighstreetjournal.com/for-second-consecutive-year-thsj-individual-earns-recognition-at-pk-awards/",
-      "source": "The High Street Journal",
-      "published": "2026-11-26T05:01:00.000Z",
-      "summary": "THSJ records a second consecutive year of recognition at the PK Amoabeng Leadership Foundation Awards, as another team member earns honours for leadership development and excellence."
-    },
-    {
-      "title": "MoMo Assures Customers of Continued Service Under Revised Transaction Limits",
-      "link": "https://thehighstreetjournal.com/momo-assures-customers-of-continued-service-under-revised-transaction-limits/",
-      "source": "The High Street Journal",
-      "published": "2026-11-26T05:00:00.000Z",
-      "summary": "MoMo assures customers of uninterrupted mobile money services and protected wallet balances as revised transaction limits take effect under Bank of Ghana requirements."
-    },
-    {
-      "title": "COP31 Deadlock Exposes Risks for Oil-Dependent Economies, NRGI Warns",
-      "link": "https://thehighstreetjournal.com/cop31-deadlock-exposes-risks-for-oil-dependent-economies-nrgi-warns/",
-      "source": "The High Street Journal",
-      "published": "2026-11-26T05:00:00.000Z",
-      "summary": "NRGI warns oil-dependent countries to plan for declining fossil fuel demand, protecting public finances, jobs and investment as the energy transition accelerates."
     }
   ]
 };

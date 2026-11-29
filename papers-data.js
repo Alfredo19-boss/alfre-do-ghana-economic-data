@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-29T11:23:13.342Z",
+  "updated": "2026-11-29T15:04:06.911Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,71 +21,144 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
-      "title": "All 23 banks have met regulatory capital requirements as we plan to make supervision more risk-based – BoG Governor",
-      "link": "https://www.myjoyonline.com/all-23-banks-have-met-regulatory-capital-requirements-as-we-plan-to-make-supervision-more-risk-based-bog-governor/",
+      "title": "GRA invites Keda Ghana as a model of tax compliance and responsible corporate citizenship",
+      "link": "https://www.myjoyonline.com/gra-invites-keda-ghana-as-a-model-of-tax-compliance-and-responsible-corporate-citizenship/",
       "source": "MyJoyOnline",
-      "published": "2026-11-29T11:22:12.000Z",
-      "summary": "Bank of Ghana Governor Dr. Johnson Asiama has revealed that all 23 commercial banks in the country have met the regulatory capital requirement for the sector.",
+      "published": "2026-11-29T14:53:41.000Z",
+      "summary": "Speaking at the programme, the Managing Director of Keda Ghana, Li Wei, expressed his appreciation to the Ghana Revenue Authority for the invitation and the opportunity to share the…",
       "categories": [
-        "Banking and Finance",
+        "Business",
+        "Economy",
+        "Anthony Sarpong",
+        "GRA",
+        "Keda Ceramics Ltd",
+        "Li Wei",
+        "President Mahama"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "14 organisations meet in Kumasi to strengthen climate education collaboration in Ghana",
+      "link": "https://www.myjoyonline.com/14-organisations-meet-in-kumasi-to-strengthen-climate-education-collaboration-in-ghana/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-29T14:03:44.000Z",
+      "summary": "Fourteen organisations working in climate and environmental education met in Kumasi on 26–27 November 2026 for the Climate Education Community of Practice (CECOP) Summit.",
+      "categories": [
+        "Regional",
+        "Climate Education",
+        "Climate Education Community of Practice"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Court slams 15-year jail term on motor mechanic apprentice for defilement case",
+      "link": "https://www.myjoyonline.com/court-slams-15-year-jail-term-on-motor-mechanic-apprentice-for-defilement-case/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-29T13:52:48.000Z",
+      "summary": "The Amasaman Circuit Court has sentenced Martin Yeboah, a 21-year-old motor mechanic apprentice to a 15-year jail term in hard labour, for defiling a 12-year-old girl.",
+      "categories": [
+        "Crime",
+        "HP News 5",
+        "Regional",
+        "Defilement",
+        "Mechanic"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Calm returns to Twifo Praso after deadly clash",
+      "link": "https://www.myjoyonline.com/calm-returns-to-twifo-praso-after-deadly-clash/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-29T13:51:09.000Z",
+      "summary": "Calm has returned to Twifo Praso in the Twifo-Atti-Morkwa District after violent clashes between the Police and some youth left several people injured.",
+      "categories": [
+        "Regional",
+        "Deadly clash",
+        "Twig Praso"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Waali joins Wikipedia as Ghanaian language gains a place in the digital world",
+      "link": "https://www.myjoyonline.com/waali-joins-wikipedia-as-ghanaian-language-gains-a-place-in-the-digital-world/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-29T13:32:01.000Z",
+      "summary": "After two years of training volunteers, documenting words and building a writing community, Waali speakers have secured a place for their language on Wikipedia.",
+      "categories": [
         "National",
-        "Bank of Ghana",
-        "capital requirement"
+        "News",
+        "digital world",
+        "Ghanaian language",
+        "Upper West Region",
+        "Waali",
+        "Wikipedia"
       ],
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
-      "link": "https://www.myjoyonline.com/dozens-killed-in-myanmar-military-strikes-on-wedding-venue-and-school/",
+      "title": "NaCCA reviewing 2024 gifted student policy – Technical Advisor",
+      "link": "https://www.myjoyonline.com/nacca-reviewing-2024-gifted-student-policy-technical-advisor/",
       "source": "MyJoyOnline",
-      "published": "2026-11-29T11:15:09.000Z",
-      "summary": "Air strikes by Myanmar's military have killed dozens of people across the South East Asian nation, including at a wedding venue and a school.",
+      "published": "2026-11-29T13:21:21.000Z",
+      "summary": "The National Council for Curriculum and Assessment (NaCCA) is reviewing the 2024 policy on gifted and talented students in educational facilities, a Technical Advisor to the Ministry of…",
       "categories": [
-        "International",
-        "Military",
-        "Myanmar",
-        "wedding"
+        "Education",
+        "National",
+        "News",
+        "2024 gifted student policy",
+        "NaCCA"
       ],
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Bondi Beach shooting hero awarded top bravery honour in Australia",
-      "link": "https://www.myjoyonline.com/bondi-beach-shooting-hero-awarded-top-bravery-honour-in-australia/",
+      "title": "Nominations open for 2027 Ghana Medical & Health Awards",
+      "link": "https://www.myjoyonline.com/nominations-open-for-2027-ghana-medical-health-awards/",
       "source": "MyJoyOnline",
-      "published": "2026-11-29T10:49:20.000Z",
-      "summary": "A Sydney man who disarmed one of the gunmen during the Bondi Beach attack in December last year has been awarded Australia's highest civilian bravery honour.",
+      "published": "2026-11-29T13:17:26.000Z",
+      "summary": "Nominations have opened for the fourth edition of the Ghana Medical & Health Awards, scheduled for 2027, to recognise outstanding contributions to the country's healthcare sector.",
       "categories": [
-        "International",
-        "Bondi Beach",
-        "bravery honour"
+        "Health",
+        "News",
+        "2027 Ghana Medical & Health Awards"
       ],
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Polls open in Spanish general election",
-      "link": "https://www.myjoyonline.com/polls-open-in-spanish-general-election/",
+      "title": "Video: Rihanna shares warm moment with Mahama at Barbados memorial event",
+      "link": "https://www.myjoyonline.com/video-rihanna-shares-warm-moment-with-mahama-at-barbados-memorial-event/",
       "source": "MyJoyOnline",
-      "published": "2026-11-29T10:32:50.000Z",
-      "summary": "Polls have opened in Spain and voting is under way in a snap general election.",
+      "published": "2026-11-29T12:46:13.000Z",
+      "summary": "Global music superstar Rihanna has shared a warm moment with President John Dramani Mahama during the opening of Barbados’ Ancestral Memorial to the Enslaved at Newton Burial Ground.",
       "categories": [
-        "International",
-        "General Election",
-        "Spanish"
+        "Comp. Entertainment",
+        "News",
+        "Barbados",
+        "Mahama",
+        "Rihanna"
       ],
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Google halts ‘illegal construction’ of Belgian AI data centre",
-      "link": "https://www.myjoyonline.com/google-halts-illegal-construction-of-belgian-ai-data-centre/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-29T10:32:25.000Z",
-      "summary": "Google has halted what Belgian authorities called the “illegal construction” of an artificial intelligence (AI) data centre. The US technology company said it had paused the works in…",
+      "title": "Border gaps aiding child traffickers - Kumawu MP Anim at ECOWAS Parliament",
+      "link": "https://www.graphic.com.gh/news/politics/border-gaps-aiding-child-traffickers-kumawu-mp-anim-at-ecowas-parliament.html",
+      "source": "Daily Graphic",
+      "published": "2026-11-29T12:25:53.000Z",
+      "summary": "",
       "categories": [
-        "International",
-        "Belgian AI",
-        "Google"
+        "Politics"
       ],
-      "site": "https://www.myjoyonline.com/"
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Timothy Gobah assumes duty as Ghana’s Consul-General to Congo",
+      "link": "https://www.graphic.com.gh/news/general-news/timothy-gobah-assumes-duty-as-ghanas-consul-general-to-congo.html",
+      "source": "Daily Graphic",
+      "published": "2026-11-29T12:08:54.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "Bank of Ghana confirms cyberattack on banks; temporarily limits daily digital withdrawals",
@@ -99,25 +172,6 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "BoG directs banks, others to roll out smart fraud monitoring tools to address swarm of cyber attacks",
-      "link": "https://www.myjoyonline.com/bog-directs-banks-others-to-roll-out-smart-fraud-monitoring-tools-to-address-swarm-of-cyber-attacks/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-29T09:59:03.000Z",
-      "summary": "The Bank of Ghana Governor Dr. Johnson Asiama disclosed this at the Chartered institute of Bankers, Governor’s Day Dinner at Labadi Beach Hotel in Accra.",
-      "categories": [
-        "Banking and Finance",
-        "Business",
-        "HP Business 1",
-        "BoG",
-        "CIA",
-        "CIB",
-        "Dr. Asiama",
-        "KYC",
-        "PSS"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Ghana to open Embassy in Barbados - President Mahama",
       "link": "https://www.graphic.com.gh/news/general-news/president-mahama-announces-plan-to-open-ghanaian-embassy-in-barbados.html",
       "source": "Daily Graphic",
@@ -129,31 +183,6 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "BoG intensifies moves to protect customers’ funds after cyber-attacks",
-      "link": "https://www.myjoyonline.com/bog-intensifies-moves-to-protect-customers-funds-after-cyber-attacks/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-29T09:50:16.000Z",
-      "summary": "The Bank of Ghana (BoG) has assured that customers’ deposits have not been compromised despite recent cyber-attacks targeting various sectors of the economy, including entities within the…",
-      "categories": [
-        "News"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Kennedy Agyapong urges Japanese investors to look beyond government-to-government partnerships",
-      "link": "https://www.myjoyonline.com/kennedy-agyapong-urges-japanese-investors-to-look-beyond-government-to-government-partnerships/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-29T09:48:47.000Z",
-      "summary": "Former Assin Central Member of Parliament, Kennedy Agyapong, has urged Japanese investors to look beyond government-to-government engagements and build direct partnerships with Ghanaian…",
-      "categories": [
-        "National",
-        "Japanese",
-        "Kennedy Agyapong",
-        "Partnerships"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Over half of Ghanaian households spend 75% of income on food – GSS",
       "link": "https://www.graphic.com.gh/news/general-news/half-of-ghanaian-households-spend-over-75-per-cent-of-expenditure-on-food-gss.html",
       "source": "Daily Graphic",
@@ -161,6 +190,17 @@ window.GDC_PAPERS = {
       "summary": "",
       "categories": [
         "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "NaCCA reviewing 2024 gifted student policy - Technical Advisor",
+      "link": "https://www.graphic.com.gh/news/education/nacca-reviewing-gifted-student-policy.html",
+      "source": "Daily Graphic",
+      "published": "2026-11-28T20:39:57.000Z",
+      "summary": "",
+      "categories": [
+        "Education"
       ],
       "site": "https://www.graphic.com.gh/"
     },
@@ -180,39 +220,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/church-of-jesus-christ-of-latter-day-saints-ga-mantse-foundation-provide-sanitation-facilities-to-7-schools.html",
       "source": "Daily Graphic",
       "published": "2026-11-28T17:20:55.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "IPU challenges ECOWAS MPs to act on child labour issues",
-      "link": "https://www.graphic.com.gh/news/politics/ipu-challenges-ecowas-mps-to-act-on-child-labour-issues.html",
-      "source": "Daily Graphic",
-      "published": "2026-11-28T15:29:29.000Z",
-      "summary": "",
-      "categories": [
-        "Politics"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Kpandai drug addict turned advocate using experience on how Tramadol trapped him to influence others positively",
-      "link": "https://www.graphic.com.gh/news/general-news/kpandai-drug-addict-turned-advocate-using-experience-on-how-tramadol-trapped-him-to-influence-others-positively.html",
-      "source": "Daily Graphic",
-      "published": "2026-11-28T15:13:37.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Banks confirm service disruptions across several digital channels in Ghana",
-      "link": "https://www.graphic.com.gh/news/general-news/service-disruptions-reported-across-seceal-banking-apps-digital-payment-channels-in-ghana.html",
-      "source": "Daily Graphic",
-      "published": "2026-11-28T13:37:35.000Z",
       "summary": "",
       "categories": [
         "General News"
