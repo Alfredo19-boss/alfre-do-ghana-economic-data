@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-29T23:23:10.150Z",
+  "updated": "2026-11-29T23:33:09.794Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -55,6 +55,20 @@ window.GDC_PAPERS = {
         "sovereign debt",
         "SSA",
         "World Bank"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
+      "link": "https://www.myjoyonline.com/about-2000-migrants-arrive-in-crete-by-boat-since-friday-greek-officials-say/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-29T22:59:00.000Z",
+      "summary": "About 2,000 migrants arrived on Greece's largest island, Crete, over the weekend by small boat from North Africa, Greek officials said.",
+      "categories": [
+        "International",
+        "Crete",
+        "Greece",
+        "Migrants"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -127,20 +141,6 @@ window.GDC_PAPERS = {
         "Jude Bellingham",
         "Real Madrid",
         "Red card"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Raphinha hits hat-trick again as Barcelona extend La Liga lead",
-      "link": "https://www.myjoyonline.com/raphinha-hits-hat-trick-again-as-barcelona-extend-la-liga-lead/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-29T22:22:00.000Z",
-      "summary": "Raphinha scored his third La Liga hat-trick of the season as Barcelona thrashed Deportivo La Coruna to move five points clear at the top.",
-      "categories": [
-        "Football",
-        "Barcelona",
-        "hat-trick",
-        "Raphinha"
       ],
       "site": "https://www.myjoyonline.com/"
     },
