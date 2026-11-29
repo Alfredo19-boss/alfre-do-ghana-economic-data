@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-11-29T22:33:07.025Z",
+  "updated": "2026-11-29T22:43:07.496Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: failed (HTTP 403)"
   ],
   "items": [
+    {
+      "title": "T-bills auction: Government fails to meet target again; yield on 91-day bill surges",
+      "link": "https://www.myjoyonline.com/t-bills-auction-government-fails-to-meet-target-again-yield-on-91-day-bill-surges/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-29T22:42:52.000Z",
+      "summary": "A little over GH¢2.99 billion of the bids came from the 91-day bill, representing 61.7% of the total bids. The uptake was about GH¢2.93 billion."
+    },
     {
       "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
       "link": "https://www.myjoyonline.com/openai-counter-sues-apple-over-alleged-theft-of-trade-secrets/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-11-26T09:05:09.000Z",
       "summary": "The Governor of the Bank of Ghana (BoG), Dr Johnson Pandit Asiama, has met representatives of the families of distinguished Ghanaians whose portraits feature on the newly introduced Ghana…"
-    },
-    {
-      "title": "Enforce price floor across all oil and LPG marketing companies – COMAC charges NPA",
-      "link": "https://www.myjoyonline.com/enforce-price-floor-across-all-oil-and-lpg-marketing-companies-comac-charges-npa/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-26T08:42:47.000Z",
-      "summary": "The Chamber of Oil Marketing Companies (COMAC) is demanding strict enforcement of the petroleum price floor across all Oil and LPG Marketing Companies, without exception."
     }
   ]
 };

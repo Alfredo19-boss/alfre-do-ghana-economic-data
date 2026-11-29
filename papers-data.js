@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-29T22:33:08.194Z",
+  "updated": "2026-11-29T22:43:08.916Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,46 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Have our exercise books changed, or have our priorities changed?",
+      "link": "https://www.myjoyonline.com/have-our-exercise-books-changed-or-have-our-priorities-changed/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-29T22:38:44.000Z",
+      "summary": "I've been thinking lately about the exercise books we used growing up. I wonder how many people have noticed the change too. If you went to school in Ghana some years ago, you probably…",
+      "categories": [
+        "Opinion",
+        "exercise books"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "‘100% sure there was contact’ – Bellingham denies diving",
+      "link": "https://www.myjoyonline.com/100-sure-there-was-contact-bellingham-denies-diving/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-29T22:30:00.000Z",
+      "summary": "Jude Bellingham says he is \"100% sure there was contact\" and denies that he dived after being sent off during Real Madrid's 2-1 defeat by Alaves on Saturday.",
+      "categories": [
+        "Football",
+        "Jude Bellingham",
+        "Real Madrid",
+        "Red card"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Raphinha hits hat-trick again as Barcelona extend La Liga lead",
+      "link": "https://www.myjoyonline.com/raphinha-hits-hat-trick-again-as-barcelona-extend-la-liga-lead/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-29T22:22:00.000Z",
+      "summary": "Raphinha scored his third La Liga hat-trick of the season as Barcelona thrashed Deportivo La Coruna to move five points clear at the top.",
+      "categories": [
+        "Football",
+        "Barcelona",
+        "hat-trick",
+        "Raphinha"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Preparing Career-ready youth in Ghana’s New Economy: New Career Awareness Programme (N-CAP) as a Panacea",
       "link": "https://www.myjoyonline.com/preparing-career-ready-youth-in-ghanas-new-economy-new-career-awareness-programme-n-cap-as-a-panacea/",
@@ -89,49 +129,6 @@ window.GDC_PAPERS = {
         "Fossil",
         "Fuel",
         "Oil"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
-      "link": "https://www.myjoyonline.com/openai-counter-sues-apple-over-alleged-theft-of-trade-secrets/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-29T21:52:00.000Z",
-      "summary": "ChatGPT maker OpenAI has counter-sued Apple, alleging the iPhone maker stole trade secrets through a former employee.",
-      "categories": [
-        "Technology",
-        "Apple",
-        "OpenAI",
-        "Trade secrets"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Court slams 15-year jail term on motor mechanic apprentice in defilement case",
-      "link": "https://www.myjoyonline.com/court-slams-15-year-jail-term-on-motor-mechanic-apprentice-in-defilement-case/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-29T21:40:00.000Z",
-      "summary": "The Amasaman Circuit Court has sentenced Martin Yeboah, a 21-year-old motor mechanic apprentice, to a 15-year jail term in hard labour for defiling a 12-year-old girl.",
-      "categories": [
-        "Crime",
-        "Amasaman circuit court",
-        "Defilement",
-        "Mechanic"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "God’s purpose for giving Ghana to Mahama not over – Apostle Owusu-Bempah",
-      "link": "https://www.myjoyonline.com/gods-purpose-for-giving-ghana-to-mahama-not-over-apostle-owusu-bempah/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-29T21:34:00.000Z",
-      "summary": "The founder and leader of Glorious Word Power Ministry International, Apostle Dr Isaac Owusu-Bempah, has declared that President John Dramani Mahama’s assignment from God is not complete…",
-      "categories": [
-        "National",
-        "News",
-        "Apostle Dr Isaac Owusu-Bempah",
-        "Ghana",
-        "Mahama"
       ],
       "site": "https://www.myjoyonline.com/"
     },
