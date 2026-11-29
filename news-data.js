@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-11-29T07:28:12.528Z",
+  "updated": "2026-11-29T07:33:12.026Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -16,11 +16,18 @@ window.GDC_NEWS = {
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (HTTP 415)",
     "The High Street Journal: 10/10 stories",
-    "Ghana Business News: 1/10 stories",
+    "Ghana Business News: 2/10 stories",
     "Ghana News Agency: failed (HTTP 415)",
     "News Ghana: failed (HTTP 403)"
   ],
   "items": [
+    {
+      "title": "Ghana elected Chair of UN Tourism Executive Council for 2027",
+      "link": "https://www.ghanabusinessnews.com/2026/11/29/ghana-elected-chair-of-un-tourism-executive-council-for-2027/",
+      "source": "Ghana Business News",
+      "published": "2026-11-29T07:30:23.000Z",
+      "summary": "Ghana has been elected Chair of the United Nations (UN) Tourism Executive Council for 2027 after securing 19 votes to defeat Argentina, which obtained 14 votes."
+    },
     {
       "title": "German trade group sees one million new EV registrations in 2027",
       "link": "https://www.ghanabusinessnews.com/2026/11/29/german-trade-group-sees-one-million-new-ev-registrations-in-2027/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-11-25T20:00:10.000Z",
       "summary": "The Bank of Ghana is pushing for the integration of alternative data into the country's credit system to help underserved individuals and small businesses access loans."
-    },
-    {
-      "title": "UBA Ghana Appoints Christian Mottey to Lead Retail Banking",
-      "link": "https://thehighstreetjournal.com/uba-ghana-appoints-christian-mottey-to-lead-retail-banking/",
-      "source": "The High Street Journal",
-      "published": "2026-11-25T19:58:37.000Z",
-      "summary": "UBA Ghana appoints banking veteran Christian Mottey to lead retail operations, boost deposits, expand consumer lending and strengthen customer relationships."
     }
   ]
 };
