@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-29T17:54:08.401Z",
+  "updated": "2026-11-29T18:04:09.202Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,50 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "NACOC intercepts cocaine at Tema port; 5 people arrested",
+      "link": "https://www.graphic.com.gh/news/general-news/nacoc-intercepts-cocaine-at-tema-port-5-people-arrested.html",
+      "source": "Daily Graphic",
+      "published": "2026-11-29T18:01:54.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "12 language communities meet in Tamale to strengthen digital preservation efforts",
+      "link": "https://www.myjoyonline.com/12-language-communities-meet-in-tamale-to-strengthen-digital-preservation-efforts/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-29T18:01:35.000Z",
+      "summary": "Representatives of 12 Ghanaian language communities have gathered in Tamale to discuss how to strengthen efforts to preserve indigenous languages and expand their presence on digital…",
+      "categories": [
+        "Regional",
+        "Dagbani Wikimedians",
+        "Gurene",
+        "Kusaal Wikimedians",
+        "Waali"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "NFL expands flag football development in Ghana with championship in Accra",
+      "link": "https://www.myjoyonline.com/nfl-expands-flag-football-development-in-ghana-with-championship-in-accra/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-29T17:58:53.000Z",
+      "summary": "The National Football League (NFL) is stepping up efforts to develop flag football in Ghana, with a focus on grassroots participation and creating pathways for young athletes to compete…",
+      "categories": [
+        "HP Sports 6",
+        "Other Sports",
+        "Sports",
+        "2026 NFL Flag Championship Ghana",
+        "Afia Law",
+        "Flag football",
+        "Ghana",
+        "Osi Umenyiora"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Switzerland votes to ease strict arms export rules",
       "link": "https://www.myjoyonline.com/switzerland-votes-to-ease-strict-arms-export-rules/",
@@ -110,35 +154,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "NPA denies 199m litres of petroleum products missing, rejects GH¢600m revenue loss claims",
-      "link": "https://www.myjoyonline.com/npa-denies-199m-litres-of-petroleum-products-missing-rejects-gh%c2%a2600m-revenue-loss-claims/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-29T17:04:26.000Z",
-      "summary": "The National Petroleum Authority (NPA) has rejected claims that it cannot account for 199 million litres of petroleum products in 2025, resulting in an estimated GH¢600 million loss in…",
-      "categories": [
-        "HP News 1",
-        "National",
-        "NPA",
-        "Petroleum"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Over half of Ghanaian households spend 75% of income on food – GSS",
-      "link": "https://www.myjoyonline.com/over-half-of-ghanaian-households-spend-75-of-income-on-food-gss/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-29T16:19:28.000Z",
-      "summary": "More than half of households in Ghana spend over three-quarters of their total expenditure on food, leaving limited resources for other essential needs, the Ghana Statistical Service (GSS)…",
-      "categories": [
-        "Economy",
-        "National",
-        "Ghana Statistical Service",
-        "Ghanaian households",
-        "Income"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Border gaps aiding child traffickers - Kumawu MP Anim at ECOWAS Parliament",
       "link": "https://www.graphic.com.gh/news/politics/border-gaps-aiding-child-traffickers-kumawu-mp-anim-at-ecowas-parliament.html",
       "source": "Daily Graphic",
@@ -209,17 +224,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/ghana-must-deepen-ties-with-china-to-access-technology-ambassador.html",
       "source": "Daily Graphic",
       "published": "2026-11-28T17:26:35.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Church of Jesus Christ of Latter-day Saints, Ga Mantse Foundation provide sanitation facilities to 7 schools",
-      "link": "https://www.graphic.com.gh/news/general-news/church-of-jesus-christ-of-latter-day-saints-ga-mantse-foundation-provide-sanitation-facilities-to-7-schools.html",
-      "source": "Daily Graphic",
-      "published": "2026-11-28T17:20:55.000Z",
       "summary": "",
       "categories": [
         "General News"

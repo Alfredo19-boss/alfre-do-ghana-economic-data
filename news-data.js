@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-11-29T17:53:38.320Z",
+  "updated": "2026-11-29T18:03:38.155Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: failed (HTTP 403)"
   ],
   "items": [
+    {
+      "title": "NACOC Seizes 2.75 Tonnes of Cocaine Worth $412 Million at Tema Port",
+      "link": "https://thehighstreetjournal.com/nacoc-seizes-2-75-tonnes-of-cocaine/",
+      "source": "The High Street Journal",
+      "published": "2026-11-29T18:01:18.000Z",
+      "summary": "Authorities have seized approximately 2.75 tonnes of cocaine valued at an estimated $412.5 million at the Tema Port, arresting five foreign nationals in what the Narcotics Control…"
+    },
     {
       "title": "GEA CEO Challenges Businesses to Prioritise PPE over Compensation Costs",
       "link": "https://thehighstreetjournal.com/gea-ceo-challenges-businesses-to-prioritise-ppe-over-compensation-costs/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-11-26T06:32:07.000Z",
       "summary": "A practical guide to designing cooler homes in Ghana, exploring how house orientation, roof insulation, shading and window placement help keep indoor temperatures down."
-    },
-    {
-      "title": "Ghanaian SMEs to benefit from G20-Compact investment initiative",
-      "link": "https://www.ghanabusinessnews.com/2026/11/26/ghanaian-smes-to-benefit-from-g20-compact-investment-initiative/",
-      "source": "Ghana Business News",
-      "published": "2026-11-26T06:19:03.000Z",
-      "summary": "Micro, Small and Medium-sized Enterprises (SMEs) in Ghana are expected to benefit from a new investment and business reform initiative being implemented under the G20 Compact with Africa…"
     }
   ]
 };
