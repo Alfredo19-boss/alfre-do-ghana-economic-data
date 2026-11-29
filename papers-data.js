@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-29T10:43:14.484Z",
+  "updated": "2026-11-29T10:53:14.466Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Bondi Beach shooting hero awarded top bravery honour in Australia",
+      "link": "https://www.myjoyonline.com/bondi-beach-shooting-hero-awarded-top-bravery-honour-in-australia/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-29T10:49:20.000Z",
+      "summary": "A Sydney man who disarmed one of the gunmen during the Bondi Beach attack in December last year has been awarded Australia's highest civilian bravery honour.",
+      "categories": [
+        "International",
+        "Bondi Beach",
+        "bravery honour"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Polls open in Spanish general election",
       "link": "https://www.myjoyonline.com/polls-open-in-spanish-general-election/",
@@ -141,20 +154,6 @@ window.GDC_PAPERS = {
         "KYC",
         "Mobile Money",
         "MoMo Limited"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana must attract more Japanese investment through transparency, local production – Dr Owans",
-      "link": "https://www.myjoyonline.com/ghana-must-attract-more-japanese-investment-through-transparency-local-production-dr-owans/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-29T09:43:57.000Z",
-      "summary": "Ghana must strengthen transparency, discipline and trust in its business environment to attract more Japanese investors and reduce its dependence on imported goods. Ghanaian-based business…",
-      "categories": [
-        "National",
-        "Dr Peter Alexander Owans",
-        "Ghana",
-        "Japanese"
       ],
       "site": "https://www.myjoyonline.com/"
     },
