@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-29T17:24:08.356Z",
+  "updated": "2026-11-29T17:34:08.152Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "NACOC, BNI intercept 2.75 tonnes of cocaine at Tema Port; five foreigners arrested",
+      "link": "https://www.myjoyonline.com/nacoc-intercepts-2-75-tonnes-of-cocaine-at-tema-port-five-foreigners-arrested/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-29T17:28:33.000Z",
+      "summary": "The Narcotics Control Commission (NACOC), in a joint intelligence-led operation with the Bureau of National Intelligence (BNI), has intercepted approximately 2.75 tonnes of cocaine at the…",
+      "categories": [
+        "National",
+        "Top Story",
+        "2.75 tonnes of cocaine",
+        "NACOC",
+        "Tema Port"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Kous Louanges Mang represents Ghana at 2026 Turkish Airlines World Golf Cup",
       "link": "https://www.myjoyonline.com/kous-louanges-mang-represents-ghana-at-2026-turkish-airlines-world-golf-cup/",
@@ -124,18 +139,6 @@ window.GDC_PAPERS = {
         "Regional",
         "Kasoa-Winneba Highway",
         "Toyota Corolla"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Musician Larry Prince celebrates birthday with star-studded concert ahead of new single",
-      "link": "https://www.myjoyonline.com/musician-larry-prince-celebrates-birthday-with-star-studded-concert-ahead-of-new-single/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-29T15:59:05.000Z",
-      "summary": "Ghanaian musician Larry Prince has celebrated his birthday with a concert at the MV Grand Hotel in Accra, attracting more than 10,000 people for an evening of live music and performances.",
-      "categories": [
-        "Music",
-        "Larry Prince"
       ],
       "site": "https://www.myjoyonline.com/"
     },
