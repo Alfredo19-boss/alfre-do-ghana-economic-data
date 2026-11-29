@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-29T09:08:13.620Z",
+  "updated": "2026-11-29T09:38:14.131Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "BoG cuts mobile money, bank transaction limits following cyber attacks",
+      "link": "https://www.myjoyonline.com/bog-cuts-mobile-money-bank-transaction-limits-following-cyber-attacks/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-29T09:34:03.000Z",
+      "summary": "The Bank of Ghana (BoG) has temporarily reduced daily transaction limits on mobile money wallets and bank accounts following recent cyber attacks targeting parts of the country’s financial…",
+      "categories": [
+        "Banking and Finance",
+        "National",
+        "Top Story",
+        "Bank of Ghana",
+        "Mobile Money"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Israeli leadership rivals to hold critical talks to break election deadlock",
       "link": "https://www.myjoyonline.com/israeli-leadership-rivals-to-hold-critical-talks-to-break-election-deadlock/",
@@ -100,6 +115,7 @@ window.GDC_PAPERS = {
       "published": "2026-11-28T20:24:00.000Z",
       "summary": "The Bank of Ghana (BoG) has reminded the public that the new Ghana cedi Heritage Series banknotes will enter circulation on Tuesday, December 1, 2026, following their official launch.",
       "categories": [
+        "HP News 4",
         "News",
         "Bank of Ghana",
         "new cedi notes"
@@ -131,24 +147,6 @@ window.GDC_PAPERS = {
         "Energy",
         "Richmond Rockson",
         "Value for money"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Big deals, exciting offers draw crowds on Day 3 of Republic Bank Luv FM Habitat Fair",
-      "link": "https://www.myjoyonline.com/big-deals-exciting-offers-draw-crowds-on-day-3-of-republic-bank-luv-fm-habitat-fair/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-28T19:59:09.000Z",
-      "summary": "The third day of the Republic Bank Luv FM Habitat Fair ended exciting patrons with big deals at the forecourts of the Kumasi City Mall in the Ashanti region. Exhibitors offered products at…",
-      "categories": [
-        "Business",
-        "Events",
-        "HP News 1",
-        "Regional",
-        "Big deals",
-        "Habitat Fair",
-        "Luv FM",
-        "Republic Bank"
       ],
       "site": "https://www.myjoyonline.com/"
     },

@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-11-29T09:08:12.811Z",
+  "updated": "2026-11-29T09:38:13.439Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -16,11 +16,18 @@ window.GDC_NEWS = {
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (HTTP 415)",
     "The High Street Journal: 10/10 stories",
-    "Ghana Business News: 5/10 stories",
+    "Ghana Business News: 4/10 stories",
     "Ghana News Agency: failed (HTTP 415)",
     "News Ghana: failed (HTTP 403)"
   ],
   "items": [
+    {
+      "title": "BoG cuts mobile money, bank transaction limits following cyber attacks",
+      "link": "https://www.myjoyonline.com/bog-cuts-mobile-money-bank-transaction-limits-following-cyber-attacks/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-29T09:34:03.000Z",
+      "summary": "The Bank of Ghana (BoG) has temporarily reduced daily transaction limits on mobile money wallets and bank accounts following recent cyber attacks targeting parts of the country’s financial…"
+    },
     {
       "title": "No budget line for inclusive education for the last five years – GFD",
       "link": "https://www.ghanabusinessnews.com/2026/11/29/no-budget-line-for-inclusive-education-for-the-last-five-years-gfd/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-11-25T23:25:00.000Z",
       "summary": "Banking consultant Dr Richmond Atuahene has challenged critics of the Bank of Ghana (BoG) over its Heritage Series, arguing that the controversy surrounding the new banknotes has blurred…"
-    },
-    {
-      "title": "Shareholders back PBC’s GH¢300m debt restructuring plan",
-      "link": "https://www.myjoyonline.com/shareholders-back-pbcs-gh%c2%a2300m-debt-restructuring-plan/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-25T22:33:00.000Z",
-      "summary": "Shareholders of Produce Buying Company (PBC), Ghana’s largest licensed cocoa buying company, have approved a plan to raise GH¢300 million from the capital market to restructure the…"
     }
   ]
 };
