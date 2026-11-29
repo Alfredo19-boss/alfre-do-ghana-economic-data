@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-11-29T07:33:12.026Z",
+  "updated": "2026-11-29T08:03:12.783Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: failed (HTTP 403)"
   ],
   "items": [
+    {
+      "title": "Christian Leaders Back Non-Interest Banking as Three Banks Seek Licences in Ghana",
+      "link": "https://thehighstreetjournal.com/christian-leaders-back-non-interest-banking-as-three-banks-seek-licences-in-ghana/",
+      "source": "The High Street Journal",
+      "published": "2026-11-29T08:00:00.000Z",
+      "summary": "Christian institutions have endorsed Ghana's emerging non-interest banking industry as three commercial banks seek licences, potentially widening business financing options and competition…"
+    },
     {
       "title": "Ghana elected Chair of UN Tourism Executive Council for 2027",
       "link": "https://www.ghanabusinessnews.com/2026/11/29/ghana-elected-chair-of-un-tourism-executive-council-for-2027/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-11-25T20:23:25.000Z",
       "summary": "The Ghana Cocoa Board (COCOBOD) has initiated arrangements to recall potentially affected Natural Asontem liquid fertiliser products distributed to cocoa farmers in the Central Region…"
-    },
-    {
-      "title": "Bank of Ghana pushes alternative data lending to widen loan access",
-      "link": "https://www.myjoyonline.com/bank-of-ghana-pushes-alternative-data-lending-to-widen-loan-access/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-25T20:00:10.000Z",
-      "summary": "The Bank of Ghana is pushing for the integration of alternative data into the country's credit system to help underserved individuals and small businesses access loans."
     }
   ]
 };
