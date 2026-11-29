@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-11-29T05:38:12.467Z",
+  "updated": "2026-11-29T07:18:12.025Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: failed (HTTP 403)"
   ],
   "items": [
+    {
+      "title": "German trade group sees one million new EV registrations in 2027",
+      "link": "https://www.ghanabusinessnews.com/2026/11/29/german-trade-group-sees-one-million-new-ev-registrations-in-2027/",
+      "source": "Ghana Business News",
+      "published": "2026-11-29T07:17:01.000Z",
+      "summary": "The new year could see sales of more than one million new all-electric cars in Germany for the first time, according to a forecast from the German Motor Trade Association (ZDK)."
+    },
     {
       "title": "GHANA RISKS LOSING BILLIONS IN ECONOMIC VALUE AS AFRICA MOVES TO MONETISE ITS INTELLECTUAL PROPERTY",
       "link": "https://thehighstreetjournal.com/ghana-risks-losing-billions-in-economic-value-as-africa-moves-to-monetise-its-intellectual-property/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-11-25T19:58:37.000Z",
       "summary": "UBA Ghana appoints banking veteran Christian Mottey to lead retail operations, boost deposits, expand consumer lending and strengthen customer relationships."
-    },
-    {
-      "title": "Financial institutions urged to use alternative records, including Mobile Money, to boost financing for women farmers",
-      "link": "https://www.myjoyonline.com/financial-institutions-urged-to-use-alternative-records-including-mobile-money-to-boost-financing-for-women-farmers/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-25T19:35:26.000Z",
-      "summary": "Women farmers could secure bank loans using their mobile money transaction records instead of relying on physical assets as collateral, as the Ghana Venture Capital and Private Equity…"
     }
   ]
 };
