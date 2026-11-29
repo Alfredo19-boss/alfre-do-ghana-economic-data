@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-11-29T05:02:17.438Z",
+  "updated": "2026-11-29T05:38:12.467Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -14,13 +14,27 @@ window.GDC_NEWS = {
   ],
   "log": [
     "MyJoyOnline: 50/50 stories",
-    "Citi Newsroom: failed (not an RSS/Atom feed)",
+    "Citi Newsroom: failed (HTTP 415)",
     "The High Street Journal: 10/10 stories",
     "Ghana Business News: 3/10 stories",
-    "Ghana News Agency: 1/1 stories",
+    "Ghana News Agency: failed (HTTP 415)",
     "News Ghana: failed (HTTP 403)"
   ],
   "items": [
+    {
+      "title": "GHANA RISKS LOSING BILLIONS IN ECONOMIC VALUE AS AFRICA MOVES TO MONETISE ITS INTELLECTUAL PROPERTY",
+      "link": "https://thehighstreetjournal.com/ghana-risks-losing-billions-in-economic-value-as-africa-moves-to-monetise-its-intellectual-property/",
+      "source": "The High Street Journal",
+      "published": "2026-11-29T05:05:00.000Z",
+      "summary": "Africa's ability to turn its intellectual creations into protected, commercially viable assets could determine how much wealth, investment and economic opportunity the continent retains…"
+    },
+    {
+      "title": "More Relief as NPA Further Cuts Fuel Price Floor for Dec",
+      "link": "https://thehighstreetjournal.com/more-relief-as-npa-further-cuts-fuel-price-floor-for-dec/",
+      "source": "The High Street Journal",
+      "published": "2026-11-29T05:03:43.000Z",
+      "summary": "The National Petroleum Authority has reduced December fuel price floors dropping petrol to GH¢12.36 and LPG to GH¢12.98, offering consumers further pump relief."
+    },
     {
       "title": "The Day ATM Became King Again",
       "link": "https://thehighstreetjournal.com/the-day-atm-became-king-again/",
@@ -1056,20 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-11-25T19:35:26.000Z",
       "summary": "Women farmers could secure bank loans using their mobile money transaction records instead of relying on physical assets as collateral, as the Ghana Venture Capital and Private Equity…"
-    },
-    {
-      "title": "Maxbuy Goes Black with up to 60%",
-      "link": "https://www.myjoyonline.com/maxbuy-goes-black-with-up-to-60/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-25T19:27:09.000Z",
-      "summary": "Ghana’s leading electronics and home appliance retailer and the authorised dealer of Haier appliances, Maxbuy, is set to roll out the mega deals of its annual Black Friday campaign, “Maxbuy…"
-    },
-    {
-      "title": "Farmers report expired cocoa fertiliser complaints from various communities – Association president",
-      "link": "https://www.myjoyonline.com/farmers-report-expired-cocoa-fertiliser-complaints-from-various-communities-association-president/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-25T19:23:06.000Z",
-      "summary": "The President of the Ghana National Cocoa Farmers Association, Stephen Anane Boateng, says the association has received several complaints from cocoa farmers in different communities over…"
     }
   ]
 };
