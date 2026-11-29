@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-29T17:34:08.152Z",
+  "updated": "2026-11-29T17:44:07.962Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Switzerland votes to ease strict arms export rules",
+      "link": "https://www.myjoyonline.com/switzerland-votes-to-ease-strict-arms-export-rules/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-29T17:38:58.000Z",
+      "summary": "Voters in Switzerland have accepted a proposal to ease strict arms export rules in the traditionally neutral country.",
+      "categories": [
+        "International",
+        "Switzerland",
+        "Vote"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "NACOC, BNI intercept 2.75 tonnes of cocaine at Tema Port; five foreigners arrested",
       "link": "https://www.myjoyonline.com/nacoc-intercepts-2-75-tonnes-of-cocaine-at-tema-port-five-foreigners-arrested/",
@@ -123,22 +136,6 @@ window.GDC_PAPERS = {
         "Regional",
         "Crash",
         "Konongo-Odumasi Three Lane"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Toyota Corolla burnt in fire on Kasoa-Winneba Highway",
-      "link": "https://www.myjoyonline.com/toyota-corolla-burnt-in-fire-on-kasoa-winneba-highway/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-29T16:00:16.000Z",
-      "summary": "A Toyota Corolla has been completely burnt in a vehicle fire on the Kasoa-Winneba Highway near Yoo Mart, with no casualties recorded.",
-      "categories": [
-        "HP News 9",
-        "National",
-        "News",
-        "Regional",
-        "Kasoa-Winneba Highway",
-        "Toyota Corolla"
       ],
       "site": "https://www.myjoyonline.com/"
     },
