@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-29T15:04:06.911Z",
+  "updated": "2026-11-29T15:09:06.939Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
+      "link": "https://www.myjoyonline.com/los-angeles-hit-by-magnitude-5-0-earthquake-and-multiple-aftershocks/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-29T15:08:07.000Z",
+      "summary": "Households and businesses across Los Angeles have been left damaged after a magnitude 5.0 earthquake off the coast of California on Saturday morning.",
+      "categories": [
+        "International",
+        "Earthquake",
+        "Los Angeles"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "GRA invites Keda Ghana as a model of tax compliance and responsible corporate citizenship",
       "link": "https://www.myjoyonline.com/gra-invites-keda-ghana-as-a-model-of-tax-compliance-and-responsible-corporate-citizenship/",
@@ -120,21 +133,6 @@ window.GDC_PAPERS = {
         "Health",
         "News",
         "2027 Ghana Medical & Health Awards"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Video: Rihanna shares warm moment with Mahama at Barbados memorial event",
-      "link": "https://www.myjoyonline.com/video-rihanna-shares-warm-moment-with-mahama-at-barbados-memorial-event/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-29T12:46:13.000Z",
-      "summary": "Global music superstar Rihanna has shared a warm moment with President John Dramani Mahama during the opening of Barbados’ Ancestral Memorial to the Enslaved at Newton Burial Ground.",
-      "categories": [
-        "Comp. Entertainment",
-        "News",
-        "Barbados",
-        "Mahama",
-        "Rihanna"
       ],
       "site": "https://www.myjoyonline.com/"
     },
