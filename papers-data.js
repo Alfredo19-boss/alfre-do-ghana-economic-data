@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-29T22:43:08.916Z",
+  "updated": "2026-11-29T22:48:09.473Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,25 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "T-bills auction: Government fails to meet target again; yield on 91-day bill surges",
+      "link": "https://www.myjoyonline.com/t-bills-auction-government-fails-to-meet-target-again-yield-on-91-day-bill-surges/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-29T22:42:52.000Z",
+      "summary": "A little over GH¢2.99 billion of the bids came from the 91-day bill, representing 61.7% of the total bids. The uptake was about GH¢2.93 billion.",
+      "categories": [
+        "Business",
+        "Economy",
+        "182-day",
+        "364-day",
+        "91-day",
+        "BoG",
+        "DDEP",
+        "Interest rates",
+        "T-Bills"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Have our exercise books changed, or have our priorities changed?",
       "link": "https://www.myjoyonline.com/have-our-exercise-books-changed-or-have-our-priorities-changed/",
       "source": "MyJoyOnline",
@@ -29,6 +48,20 @@ window.GDC_PAPERS = {
       "categories": [
         "Opinion",
         "exercise books"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Police at Man Utd training ground over fan protest",
+      "link": "https://www.myjoyonline.com/police-at-man-utd-training-ground-over-fan-protest/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-29T22:37:00.000Z",
+      "summary": "Police officers were called to Manchester United's training ground after protesters turned up following the club's latest defeat.",
+      "categories": [
+        "Football",
+        "Carrington",
+        "Manchester United",
+        "Protesters"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -100,35 +133,6 @@ window.GDC_PAPERS = {
         "Ghana",
         "Hearts of Oak",
         "Kotoko"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Knee surgery rules Sinner out of Australian Open",
-      "link": "https://www.myjoyonline.com/knee-surgery-rules-sinner-out-of-australian-open/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-29T22:00:00.000Z",
-      "summary": "Jannik Sinner has been ruled out of the Australian Open in January after knee surgery.",
-      "categories": [
-        "Tennis",
-        "Australian Open",
-        "Jannik Sinner"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana’s climate negotiator challenges rich nations over ‘hypocrisy’ on fossil fuels",
-      "link": "https://www.myjoyonline.com/ghanas-climate-negotiator-challenges-rich-nations-over-hypocrisy-on-fossil-fuels/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-29T21:58:27.000Z",
-      "summary": "Ghana’s lead climate negotiator, Dr Nana Antwi-Boasiako Amoah, has accused developed countries of double standards in the global campaign to move away from fossil fuels, saying some…",
-      "categories": [
-        "National",
-        "News",
-        "Climate",
-        "Fossil",
-        "Fuel",
-        "Oil"
       ],
       "site": "https://www.myjoyonline.com/"
     },
