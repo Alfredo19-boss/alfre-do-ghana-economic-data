@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-11-29T08:53:13.093Z",
+  "updated": "2026-11-29T09:08:12.811Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -16,11 +16,18 @@ window.GDC_NEWS = {
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (HTTP 415)",
     "The High Street Journal: 10/10 stories",
-    "Ghana Business News: 4/10 stories",
+    "Ghana Business News: 5/10 stories",
     "Ghana News Agency: failed (HTTP 415)",
     "News Ghana: failed (HTTP 403)"
   ],
   "items": [
+    {
+      "title": "No budget line for inclusive education for the last five years – GFD",
+      "link": "https://www.ghanabusinessnews.com/2026/11/29/no-budget-line-for-inclusive-education-for-the-last-five-years-gfd/",
+      "source": "Ghana Business News",
+      "published": "2026-11-29T09:03:38.000Z",
+      "summary": "Mr Moses Fordjour, Deputy Executive Director of the Ghana Federation of Disability Organisations (GFD), has stated that none of Ghana's budgets from 2023 to 2027 contained a dedicated…"
+    },
     {
       "title": "Agalga defends 2027 Budget, touts falling inflation, debt",
       "link": "https://www.ghanabusinessnews.com/2026/11/29/agalga-defends-2027-budget-touts-falling-inflation-debt/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-11-25T22:33:00.000Z",
       "summary": "Shareholders of Produce Buying Company (PBC), Ghana’s largest licensed cocoa buying company, have approved a plan to raise GH¢300 million from the capital market to restructure the…"
-    },
-    {
-      "title": "SanlamAllianz ranked 40th in Ghana Club 100 – No. 1 General insurer in Ghana",
-      "link": "https://www.myjoyonline.com/sanlamallianz-ranked-40th-in-ghana-club-100-no-1-general-insurer-in-ghana/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-25T20:46:25.000Z",
-      "summary": "SanlamAllianz General Insurance Ghana has been ranked 40th among Ghana's top companies at the 22nd edition of the Ghana Club 100 Awards, organised by the Ghana Investment Promotion Centre…"
     }
   ]
 };
