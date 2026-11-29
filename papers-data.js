@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-29T08:08:14.237Z",
+  "updated": "2026-11-29T08:13:13.727Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Israeli leadership rivals to hold critical talks to break election deadlock",
+      "link": "https://www.myjoyonline.com/israeli-leadership-rivals-to-hold-critical-talks-to-break-election-deadlock/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-29T08:07:28.000Z",
+      "summary": "Israel's caretaker Prime Minister Benjamin Netanyahu is due to meet opposition leader Gadi Eisenkot on Sunday morning for talks to resolve the deadlock created by last month's election.",
+      "categories": [
+        "International",
+        "Deadlockk",
+        "Elections",
+        "Israeli"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Felix Akonta Akakpo invests in sports development in Ketu South Municipality",
       "link": "https://www.myjoyonline.com/felix-akonta-akakpo-invests-in-sports-development-in-ketu-south-municipality/",
@@ -135,19 +149,6 @@ window.GDC_PAPERS = {
         "Habitat Fair",
         "Luv FM",
         "Republic Bank"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Transmission gaps driving power outages despite improved generation – Energy analyst",
-      "link": "https://www.myjoyonline.com/transmission-gaps-driving-power-outages-despite-improved-generation-energy-analyst/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-28T19:51:52.000Z",
-      "summary": "The Executive Director of the Institute of Energy Policies and Research, Kwadwo Poku, has blamed persistent power outages in parts of the country on inadequate investment in electricity…",
-      "categories": [
-        "National",
-        "Kwadwo Poku",
-        "Power outages"
       ],
       "site": "https://www.myjoyonline.com/"
     },
