@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-29T17:04:07.968Z",
+  "updated": "2026-11-29T17:14:08.380Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,65 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Kous Louanges Mang represents Ghana at 2026 Turkish Airlines World Golf Cup",
+      "link": "https://www.myjoyonline.com/kous-louanges-mang-represents-ghana-at-2026-turkish-airlines-world-golf-cup/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-29T17:12:59.000Z",
+      "summary": "Ghanaian golfer Kous Louanges Mang has represented the country at the 2026 Turkish Airlines World Golf Cup Grand Final in Belek, Antalya, Türkiye, marking her first appearance at an…",
+      "categories": [
+        "Golf",
+        "HP Sports 4",
+        "Sports",
+        "2026 Turkish Airlines World Golf Cup",
+        "Kous Louanges Mang"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Security guard’s body retrieved from Pra River at Twifo Praso after alleged NAIMOS operation",
+      "link": "https://www.myjoyonline.com/security-guards-body-retrieved-from-pra-river-at-twifo-praso-after-alleged-naimos-operation/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-29T17:11:50.000Z",
+      "summary": "The body of a security guard has been retrieved from the Pra River at Twifo Praso in the Twifo Atti-Morkwa District of the Central Region, following an alleged confrontation between…",
+      "categories": [
+        "News",
+        "Regional",
+        "Top Story",
+        "NAIMOS operation",
+        "Pra River",
+        "Twifo Praso"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Asenso-Boakye supports 100 Tertiary students under Annual Students Support Programme",
+      "link": "https://www.myjoyonline.com/asenso-boakye-supports-100-tertiary-students-under-annual-students-support-programme/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-29T17:06:12.000Z",
+      "summary": "The Member of Parliament for Bantama, Hon. Francis Asenso-Boakye, has presented cheques to 100 tertiary students under his annual Bantama Tertiary Education Support Programme, reinforcing…",
+      "categories": [
+        "Education",
+        "Asenso Boakye",
+        "Scholarship",
+        "tertiary student"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "NPA denies 199m litres of petroleum products missing, rejects GH¢600m revenue loss claims",
+      "link": "https://www.myjoyonline.com/npa-denies-199m-litres-of-petroleum-products-missing-rejects-gh%c2%a2600m-revenue-loss-claims/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-29T17:04:26.000Z",
+      "summary": "The National Petroleum Authority (NPA) has rejected claims that it cannot account for 199 million litres of petroleum products in 2025, resulting in an estimated GH¢600 million loss in…",
+      "categories": [
+        "HP News 1",
+        "National",
+        "NPA",
+        "Petroleum"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Over half of Ghanaian households spend 75% of income on food – GSS",
       "link": "https://www.myjoyonline.com/over-half-of-ghanaian-households-spend-75-of-income-on-food-gss/",
@@ -75,60 +134,6 @@ window.GDC_PAPERS = {
       "categories": [
         "Music",
         "Larry Prince"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "2025 military recruitment stampede victim Sandra Baafi Boateng dies aged 27",
-      "link": "https://www.myjoyonline.com/2025-military-recruitment-stampede-victim-sandra-baafi-boateng-dies-aged-27/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-29T15:36:53.000Z",
-      "summary": "Sandra Baafi Boateng, who sustained critical injuries during the November 2025 Ghana Armed Forces recruitment stampede at the Baba Yara Sports Stadium in Kumasi, has died nearly a year…",
-      "categories": [
-        "HP News 3",
-        "National",
-        "Recruitment",
-        "Sandra Baafi Boateng"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Six schools book places in 2026 National Public Speaking grand finale",
-      "link": "https://www.myjoyonline.com/six-schools-book-places-in-2026-national-public-speaking-grand-finale/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-29T15:27:07.000Z",
-      "summary": "The race for the 2026 National Public Speaking Championship has reached its climax, with four outstanding schools securing places in the grand finale scheduled for December 3, 2026, at GNAT…",
-      "categories": [
-        "Education",
-        "National",
-        "2026 National Public Speaking"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Fire destroys six bedrooms at Atomic",
-      "link": "https://www.myjoyonline.com/fire-destroys-six-bedrooms-at-atomic/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-29T15:13:32.000Z",
-      "summary": "A fire outbreak at Atomic, behind The Maker's House Chapel, has destroyed six bedrooms and their contents, with no casualties recorded.",
-      "categories": [
-        "National",
-        "News",
-        "Atomic",
-        "Fire"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
-      "link": "https://www.myjoyonline.com/los-angeles-hit-by-magnitude-5-0-earthquake-and-multiple-aftershocks/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-29T15:08:07.000Z",
-      "summary": "Households and businesses across Los Angeles have been left damaged after a magnitude 5.0 earthquake off the coast of California on Saturday morning.",
-      "categories": [
-        "International",
-        "Earthquake",
-        "Los Angeles"
       ],
       "site": "https://www.myjoyonline.com/"
     },
