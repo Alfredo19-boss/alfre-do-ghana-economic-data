@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-29T18:04:09.202Z",
+  "updated": "2026-11-29T18:14:07.918Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,7 +21,7 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
-      "title": "NACOC intercepts cocaine at Tema port; 5 people arrested",
+      "title": "NACOC intercepts 2.75 tonnes of cocaine at Tema port; 5 people arrested",
       "link": "https://www.graphic.com.gh/news/general-news/nacoc-intercepts-cocaine-at-tema-port-5-people-arrested.html",
       "source": "Daily Graphic",
       "published": "2026-11-29T18:01:54.000Z",
