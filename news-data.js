@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-11-29T16:23:36.812Z",
+  "updated": "2026-11-29T17:03:37.880Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: failed (HTTP 403)"
   ],
   "items": [
+    {
+      "title": "GEA CEO Challenges Businesses to Prioritise PPE over Compensation Costs",
+      "link": "https://thehighstreetjournal.com/gea-ceo-challenges-businesses-to-prioritise-ppe-over-compensation-costs/",
+      "source": "The High Street Journal",
+      "published": "2026-11-29T17:00:00.000Z",
+      "summary": "GEA urges employers to prioritise workplace safety investments, warning that neglecting PPE, training and employee well-being could cost businesses more."
+    },
     {
       "title": "Over half of Ghanaian households spend 75% of income on food – GSS",
       "link": "https://www.myjoyonline.com/over-half-of-ghanaian-households-spend-75-of-income-on-food-gss/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "Ghana Business News",
       "published": "2026-11-26T06:19:03.000Z",
       "summary": "Micro, Small and Medium-sized Enterprises (SMEs) in Ghana are expected to benefit from a new investment and business reform initiative being implemented under the G20 Compact with Africa…"
-    },
-    {
-      "title": "PBC workers face 2027 wait for over 20 months’ salary arrears",
-      "link": "https://www.myjoyonline.com/pbc-workers-face-2027-wait-for-over-20-months-salary-arrears/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-26T06:00:17.000Z",
-      "summary": "Workers of the Produce Buying Company (PBC) Limited may have to endure several more months without their outstanding salaries, with management targeting 2027 to begin paying the arrears in…"
     }
   ]
 };
