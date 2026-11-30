@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-30T03:43:09.755Z",
+  "updated": "2026-11-30T03:48:08.605Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -39,6 +39,32 @@ window.GDC_PAPERS = {
         "JJ Rawlings",
         "John Mahama",
         "presidential term limit"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Social Enterprise Ghana demands dedicated fund to unlock jobs and investment",
+      "link": "https://www.myjoyonline.com/social-enterprise-ghana-demands-dedicated-fund-to-unlock-jobs-and-investment/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T03:15:00.000Z",
+      "summary": "Social Enterprise Ghana has called on the government to establish a dedicated Social Enterprise Fund to unlock investment, expand employment opportunities and accelerate the growth of…",
+      "categories": [
+        "Economy",
+        "National",
+        "Social Enterprise Ghana"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ghana’s social enterprises generate $2bn annually – Zu-Cudjoe",
+      "link": "https://www.myjoyonline.com/ghanas-social-enterprises-generate-2bn-annually-zu-cudjoe/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T03:01:00.000Z",
+      "summary": "Ghana’s social enterprises contribute $2 billion annually to the country’s Gross Domestic Product (GDP) and have created more than one million jobs for young people, Executive Director of…",
+      "categories": [
+        "Economy",
+        "National",
+        "Social Enterprise Ghana"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -105,35 +131,6 @@ window.GDC_PAPERS = {
         "Movies",
         "Nollywood",
         "Pete Edochie"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Musetti leads Italy to fourth straight Davis Cup",
-      "link": "https://www.myjoyonline.com/musetti-leads-italy-to-fourth-straight-davis-cup/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T00:07:00.000Z",
-      "summary": "An inspired Lorenzo Musetti said he \"gave it all for my nation and my friends\" as he helped Italy beat Spain and extend their extraordinary recent Davis Cup dominance with a fourth…",
-      "categories": [
-        "Tennis",
-        "Davis Cup",
-        "Italy",
-        "Lorenzo Musetti",
-        "Spain"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Food glut, plight of farmers and market women, and urgent need for a national food-security response",
-      "link": "https://www.myjoyonline.com/food-glut-plight-of-farmers-and-market-women-and-urgent-need-for-a-national-food-security-response/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-29T23:53:00.000Z",
-      "summary": "Mr Speaker, I rise to draw this House's urgent attention to the growing food glut confronting Ghana and the distress of farmers and market women unable to sell their produce.",
-      "categories": [
-        "Opinion",
-        "food glut",
-        "Food security",
-        "Frank Annoh-Dompreh"
       ],
       "site": "https://www.myjoyonline.com/"
     },

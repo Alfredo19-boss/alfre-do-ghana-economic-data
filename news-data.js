@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-11-30T03:43:08.416Z",
+  "updated": "2026-11-30T03:48:07.408Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: failed (HTTP 403)"
   ],
   "items": [
+    {
+      "title": "Ghana’s social enterprises generate $2bn annually – Zu-Cudjoe",
+      "link": "https://www.myjoyonline.com/ghanas-social-enterprises-generate-2bn-annually-zu-cudjoe/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T03:01:00.000Z",
+      "summary": "Ghana’s social enterprises contribute $2 billion annually to the country’s Gross Domestic Product (GDP) and have created more than one million jobs for young people, Executive Director of…"
+    },
     {
       "title": "Ghana’s social enterprise sector creates over 1 million jobs in a decade – Zu-Cudjoe",
       "link": "https://www.myjoyonline.com/ghanas-social-enterprise-sector-creates-over-1-million-jobs-in-a-decade-zu-cudjoe/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-11-26T11:36:19.000Z",
       "summary": "Ghana is seeking to increase women’s participation in its mining and transport industries through a new training initiative that will certify 80 women as heavy-duty truck drivers and equip…"
-    },
-    {
-      "title": "Mahama reassigns GNPC CEO Kwame Ntow Amoah to Energy Ministry",
-      "link": "https://www.myjoyonline.com/mahama-reassigns-gnpc-ceo-kwame-ntow-amoah-to-energy-ministry/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-26T11:32:39.000Z",
-      "summary": "President John Dramani Mahama has reassigned Kwame Ntow Amoah, Chief Executive Officer of the Ghana National Petroleum Corporation (GNPC), to the Ministry of Energy with immediate effect."
     }
   ]
 };
