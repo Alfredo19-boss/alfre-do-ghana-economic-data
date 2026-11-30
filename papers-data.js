@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-30T18:45:01.349Z",
+  "updated": "2026-11-30T18:55:01.113Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "The MAHAMA ACCOUNT: Can Ghana build generational wealth starting at birth?",
+      "link": "https://www.myjoyonline.com/the-mahama-account-can-ghana-build-generational-wealth-starting-at-birth/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T18:51:48.000Z",
+      "summary": "I have been following with considerable interest an initiative in the United States known as the Trump Account. As I read about the initiative, one thought immediately came to mind: Why…",
+      "categories": [
+        "Opinion",
+        "generational wealth",
+        "mahama account"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Upper East Police arrest 22 in anti-drug operations across five locations",
       "link": "https://www.myjoyonline.com/upper-east-police-arrest-22-in-anti-drug-operations-across-five-locations/",
@@ -223,20 +236,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Ghana rises to 39th in 2026 World Press Freedom Index",
-      "link": "https://www.myjoyonline.com/ghana-rises-to-39th-in-2026-world-press-freedom-index/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T17:25:52.000Z",
-      "summary": "Ghana has moved up 13 places to rank 39th out of 180 countries in the 2026 World Press Freedom Index published by Reporters Without Borders (RSF). The country's score also improved to 72.20…",
-      "categories": [
-        "HP News 1",
-        "National",
-        "Reporters Without Borders",
-        "World Press Freedom"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Constitutional amendment bills expected in Gazette by January 2027 – Barker-Vormawor",
