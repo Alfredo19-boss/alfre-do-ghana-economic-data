@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-30T09:37:30.511Z",
+  "updated": "2026-11-30T14:55:01.976Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,122 +21,205 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
-      "title": "Africa must rethink food policies to tackle hunger, obesity and unhealthy diets – Prof Amos Laar",
-      "link": "https://www.myjoyonline.com/africa-must-rethink-food-policies-to-tackle-hunger-obesity-and-unhealthy-diets-prof-amos-laar/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T09:33:37.000Z",
-      "summary": "Professor of Public Health Nutrition at the University of Ghana, Amos Laar, has called on African governments to adopt coherent, adequately financed and locally driven food policies to…",
+      "title": "ECOWAS struggling with $873million unpaid levies",
+      "link": "https://www.graphic.com.gh/news/politics/ecowas-strugglinf-with-873million-unpaid-levies.html",
+      "source": "Daily Graphic",
+      "published": "2026-11-30T14:32:31.000Z",
+      "summary": "",
       "categories": [
-        "Health",
+        "Politics"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Minority demands independent probe into alleged distribution of expired cocoa fertilisers",
+      "link": "https://www.myjoyonline.com/minority-demands-independent-probe-into-alleged-distribution-of-expired-cocoa-fertilisers/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T14:28:21.000Z",
+      "summary": "The Minority in Parliament is demanding an independent investigation into allegations that expired fertilisers were distributed to cocoa farmers across the country.",
+      "categories": [
+        "Agribusiness",
         "National",
-        "Africa",
-        "Food",
-        "Prof Amos Laar"
+        "News",
+        "Cocoa farmers",
+        "Dr Isaac Yaw Opoku",
+        "expired fertilisers",
+        "Minority"
       ],
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "The Quiet Gem: Samson Deen and the men who conquered Mexico",
-      "link": "https://www.myjoyonline.com/the-quiet-gem-samson-deen-and-the-men-who-conquered-mexico/",
+      "title": "13 organisations meet in Kumasi to advance climate education in Ghanaian schools",
+      "link": "https://www.myjoyonline.com/13-organisations-meet-in-kumasi-to-advance-climate-education-in-ghanaian-schools/",
       "source": "MyJoyOnline",
-      "published": "2026-11-30T09:31:18.000Z",
-      "summary": "He never took a penalty, never wore the armband and never picked a team sheet. Yet behind Ghana’s first world title in amputee football stands a man who simply refused to let the Black…",
-      "categories": [
-        "HP Opinion 1",
-        "Opinion",
-        "Dr Bismark Kofi Ameyaw",
-        "Samson Deen"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "KATON 360 commissions third smart classroom block at NAVASCO, eyes nationwide expansion",
-      "link": "https://www.myjoyonline.com/katon-360-commissions-third-smart-classroom-block-at-navasco-eyes-nationwide-expansion/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T09:22:10.000Z",
-      "summary": "Navrongo Senior High School (NAVASCO) has become the latest beneficiary of Ghana’s smart classroom initiative following the commissioning of a 13-classroom facility by KATON 360 Technology…",
+      "published": "2026-11-30T14:26:47.000Z",
+      "summary": "Thirteen organisations from across Ghana have met in Kumasi to strengthen collaboration and develop a common approach to integrating climate education and nature-based learning into schools…",
       "categories": [
         "Education",
-        "Regional",
-        "KATON 360",
-        "NAVASCO",
-        "smart classroom block"
+        "Climate Education",
+        "NaCCA"
       ],
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "2027 WWC Playoff Tournament: Winning against Ecuador ‘most important thing’ – Black Queens boss Bjorkegren",
-      "link": "https://www.myjoyonline.com/2027-wwc-playoff-tournament-winning-against-ecuador-most-important-thing-black-queens-boss-bjorkegren/",
+      "title": "Sinapi Aba’s Pearl Andrews Shines at Maiden GCB Opemsuo Invitational Golf Tournament",
+      "link": "https://www.myjoyonline.com/sinapi-abas-pearl-andrews-shines-at-maiden-gcb-opemsuo-invitational-golf-tournament/",
       "source": "MyJoyOnline",
-      "published": "2026-11-30T09:18:10.000Z",
-      "summary": "The Black Queens defeated the South Americans in their opening game of the 2027 Women's World Cup Playoff Tournament, coming from behind to claim a 2-1 victory.",
+      "published": "2026-11-30T14:14:24.000Z",
+      "summary": "Pearl Andrews of Sinapi Aba Savings and Loans has emerged first runner-up in the ladies’ category of the maiden GCB Opemsuo Royal Golf Invitational Tournament held at the Royal Golf Club in…",
+      "categories": [
+        "Events",
+        "Golf Tournament",
+        "Sinapi Aba"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "6 members of Parliament initiate private bill to tighten protection of Ghana’s health data",
+      "link": "https://www.graphic.com.gh/news/politics/6-members-of-parliament-initiate-private-bill-to-tighten-protection-of-ghanas-health-data.html",
+      "source": "Daily Graphic",
+      "published": "2026-11-30T13:59:18.000Z",
+      "summary": "",
+      "categories": [
+        "Politics"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Enyan Denkyira Community Bank wins three national banking awards",
+      "link": "https://www.myjoyonline.com/enyan-denkyira-community-bank-wins-three-national-banking-awards/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T13:59:15.000Z",
+      "summary": "The Enyan Denkyira Community Bank has strengthened its standing in the community banking sector, winning three awards at the 2026 Association of Community Banks of Ghana (ACB) awards…",
+      "categories": [
+        "Banking and Finance",
+        "community bank",
+        "Enyan Denkyira"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Court orders correction of records in Hanan Abdul-Wahab appeal",
+      "link": "https://www.myjoyonline.com/court-orders-correction-of-records-in-hanan-abdul-wahab-appeal/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T13:49:43.000Z",
+      "summary": "The Court of Appeal has directed the High Court Registry to include specific documents in the record of proceedings in the criminal trial involving former National Food and Buffer Stock…",
+      "categories": [
+        "HP News 6",
+        "National",
+        "court",
+        "Hanan Abdul-Wahab"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Gov’t must apologise to cocoa farmers over alleged expired fertiliser distribution – Minority",
+      "link": "https://www.myjoyonline.com/govt-must-apologise-to-cocoa-farmers-over-alleged-expired-fertiliser-distribution-minority/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T13:40:22.000Z",
+      "summary": "The Minority in Parliament has demanded an immediate and unqualified public apology from the government and the Ghana Cocoa Board (COCOBOD) to cocoa farmers over allegations that expired…",
+      "categories": [
+        "Agribusiness",
+        "National",
+        "News",
+        "Cocoa farmers",
+        "expired fertiliser",
+        "Minority"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Mahama, Asantehene to grace 10th HACSA Sankofa Summit in Accra",
+      "link": "https://www.myjoyonline.com/mahama-asantehene-to-grace-10th-hacsa-sankofa-summit-in-accra/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T13:38:46.000Z",
+      "summary": "Africa’s global diaspora is gathering in Accra, Ghana, this December to celebrate the HACSA Foundation’s 10th anniversary.",
+      "categories": [
+        "Art & Design",
+        "Arts and Culture",
+        "HACSA",
+        "Sankofa Summit"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "GFA/FIFA to construct five FIFA Arena mini pitches across Ghana",
+      "link": "https://www.myjoyonline.com/gfa-fifa-to-construct-five-fifa-arena-mini-pitches-across-ghana/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T13:34:18.000Z",
+      "summary": "The five pitches will be sited in the Greater Accra, Eastern, Oti, Volta and Central regions. The project is aimed at expanding access to quality football infrastructure at the grassroots…",
       "categories": [
         "Football",
-        "National",
-        "2027 WWC Playoff Tournament",
-        "Black Queens",
-        "Ecuador"
+        "FIFA",
+        "GFA"
       ],
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "NPA Doesn’t Store Fuel: The law exposes the NPP’s propaganda",
-      "link": "https://www.myjoyonline.com/npa-doesnt-store-fuel-the-law-exposes-the-npps-propaganda/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T09:09:24.000Z",
-      "summary": "The NPP Projects Bureau’s AI-generated cartoon shows 199 million litres of fuel “vanishing” from an NPA storage tank, and asks NPA’s CEO to answer for it. It makes good propaganda, but…",
+      "title": "School for Life calls for rural education framework to tackle inequalities",
+      "link": "https://www.graphic.com.gh/news/general-news/school-for-life-calls-for-rural-education-framework-to-tackle-inequalities.html",
+      "source": "Daily Graphic",
+      "published": "2026-11-30T13:24:51.000Z",
+      "summary": "",
       "categories": [
-        "HP Opinion 2",
-        "National",
-        "Opinion",
-        "Fuel",
-        "NPA",
-        "NPP"
+        "General News"
       ],
-      "site": "https://www.myjoyonline.com/"
+      "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Tunga flood basin under threat as land grabbers build on wetland; Regional Minister petitioned",
-      "link": "https://www.myjoyonline.com/tunga-flood-basin-under-threat-as-land-grabbers-build-on-wetland-regional-minister-petitioned/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T09:03:30.000Z",
-      "summary": "Unscrupulous individuals are filling a natural rainwater retention basin at Tunga in Dansoman and erecting permanent structures on the reclaimed land, raising fears of a major flooding…",
+      "title": "President Mahama sets up task force to probe cyber attacks on financial institutions",
+      "link": "https://www.graphic.com.gh/news/general-news/president-mahama-sets-up-task-force-to-probe-cyber-attacks-on-financial-institutions.html",
+      "source": "Daily Graphic",
+      "published": "2026-11-30T13:16:21.000Z",
+      "summary": "",
       "categories": [
-        "National",
-        "land grabbing",
-        "Tunga flood basin",
-        "wetland"
+        "General News"
       ],
-      "site": "https://www.myjoyonline.com/"
+      "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "African food experts call for urgent action to make healthy diets affordable and accessible",
-      "link": "https://www.myjoyonline.com/african-food-experts-call-for-urgent-action-to-make-healthy-diets-affordable-and-accessible/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T08:48:20.000Z",
-      "summary": "Researchers, policymakers, civil society organisations and development partners have called for urgent and coordinated action to make healthy, affordable and sustainable diets accessible to…",
+      "title": "Investigate cyber attacks on financial institutions and submit report in 7 days - President Mahama directs",
+      "link": "https://www.graphic.com.gh/news/general-news/investigate-cyber-attacks-on-financial-institutions-and-submit-report-in-7-days-president-mahama-directs.html",
+      "source": "Daily Graphic",
+      "published": "2026-11-30T13:15:23.000Z",
+      "summary": "",
       "categories": [
-        "National",
-        "african foods",
-        "Food"
+        "General News"
       ],
-      "site": "https://www.myjoyonline.com/"
+      "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "2027 WWC Playoff Tournament: Black Queens hold recovery session after victory over Ecuador",
-      "link": "https://www.myjoyonline.com/2027-wwc-playoff-tournament-black-queens-hold-recovery-session-after-victory-over-ecuador/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T08:42:58.000Z",
-      "summary": "The Black Queens defeated the South Americans in their opening game of the preliminary phase to enjoy a winning start to the tournament being played in Morocco.",
+      "title": "Local Gov't Minister Ayariga on how he'll fix waste management system by May 2027",
+      "link": "https://www.graphic.com.gh/news/general-news/local-govt-minister-ayariga-on-how-hell-fix-waste-management-system-by-may-2027.html",
+      "source": "Daily Graphic",
+      "published": "2026-11-30T13:13:32.000Z",
+      "summary": "",
       "categories": [
-        "Football",
-        "HP News 8",
-        "National",
-        "2027 WWC Playoff Tournament",
-        "Black Queens",
-        "Ecuador"
+        "General News"
       ],
-      "site": "https://www.myjoyonline.com/"
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "MTN Ghana donates computers to Adako Jachie M/A Basic School to boost digital learning",
+      "link": "https://www.graphic.com.gh/news/education/mtn-ghana-donates-computers-to-adako-jachie-m-a-basic-school-to-boost-digital-learning.html",
+      "source": "Daily Graphic",
+      "published": "2026-11-30T12:48:12.000Z",
+      "summary": "",
+      "categories": [
+        "Education"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Challenging Heights rescues 35 children from forced labour on Lake Volta",
+      "link": "https://www.graphic.com.gh/news/general-news/challenging-heights-rescues-35-children-from-forced-labour-on-lake-volta.html",
+      "source": "Daily Graphic",
+      "published": "2026-11-30T12:20:33.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "CHRAJ calls for stronger ADR standards, access to justice",
@@ -227,94 +310,6 @@ window.GDC_PAPERS = {
         "Foriegn"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "'Remain vigilant': Cyber Security Authority issues update on digital banking disruptions",
-      "link": "https://www.graphic.com.gh/news/general-news/remain-vigilant-cyber-security-authority-issues-update-on-digital-banking-disruptions.html",
-      "source": "Daily Graphic",
-      "published": "2026-11-30T07:01:55.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Illegal mining activities: Body of security guard retrieved from Pra River",
-      "link": "https://www.graphic.com.gh/news/general-news/illegal-mining-activities-body-of-security-guard-retrieved-from-pra-river.html",
-      "source": "Daily Graphic",
-      "published": "2026-11-29T18:31:59.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "NACOC intercepts 2.75 tonnes of cocaine at Tema port; 5 people arrested",
-      "link": "https://www.graphic.com.gh/news/general-news/nacoc-intercepts-cocaine-at-tema-port-5-people-arrested.html",
-      "source": "Daily Graphic",
-      "published": "2026-11-29T18:01:54.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Border gaps aiding child traffickers - Kumawu MP Anim at ECOWAS Parliament",
-      "link": "https://www.graphic.com.gh/news/politics/border-gaps-aiding-child-traffickers-kumawu-mp-anim-at-ecowas-parliament.html",
-      "source": "Daily Graphic",
-      "published": "2026-11-29T12:25:53.000Z",
-      "summary": "",
-      "categories": [
-        "Politics"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Timothy Gobah assumes duty as Ghana’s Consul-General to Congo",
-      "link": "https://www.graphic.com.gh/news/general-news/timothy-gobah-assumes-duty-as-ghanas-consul-general-to-congo.html",
-      "source": "Daily Graphic",
-      "published": "2026-11-29T12:08:54.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Bank of Ghana confirms cyberattack on banks; temporarily limits daily digital withdrawals",
-      "link": "https://www.graphic.com.gh/news/general-news/bog-temporarily-cuts-daily-momo-bank-limits-after-cyber-attacks-above-limit-customers-to-visit-branches-for-verification.html",
-      "source": "Daily Graphic",
-      "published": "2026-11-29T10:11:28.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Ghana to open Embassy in Barbados - President Mahama",
-      "link": "https://www.graphic.com.gh/news/general-news/president-mahama-announces-plan-to-open-ghanaian-embassy-in-barbados.html",
-      "source": "Daily Graphic",
-      "published": "2026-11-29T09:53:51.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Over half of Ghanaian households spend 75% of income on food – GSS",
-      "link": "https://www.graphic.com.gh/news/general-news/half-of-ghanaian-households-spend-over-75-per-cent-of-expenditure-on-food-gss.html",
-      "source": "Daily Graphic",
-      "published": "2026-11-29T07:14:13.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
     }
   ]
 };

@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-11-30T09:37:00.052Z",
+  "updated": "2026-11-30T14:54:31.286Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,139 @@ window.GDC_NEWS = {
     "News Ghana: failed (HTTP 403)"
   ],
   "items": [
+    {
+      "title": "West Africa’s Growth Masks Uneven Trade and Investment Performance",
+      "link": "https://thehighstreetjournal.com/west-africas-growth-masks-uneven-trade/",
+      "source": "The High Street Journal",
+      "published": "2026-11-30T14:30:00.000Z",
+      "summary": "Ghana's intra-African exports totalled $5.58 billion in 2025, compared with imports of $2.83 billion, placing it ninth in the report's ranking of intra-African trade"
+    },
+    {
+      "title": "Minority demands independent probe into alleged distribution of expired cocoa fertilisers",
+      "link": "https://www.myjoyonline.com/minority-demands-independent-probe-into-alleged-distribution-of-expired-cocoa-fertilisers/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T14:28:21.000Z",
+      "summary": "The Minority in Parliament is demanding an independent investigation into allegations that expired fertilisers were distributed to cocoa farmers across the country."
+    },
+    {
+      "title": "Enyan Denkyira Community Bank wins three national banking awards",
+      "link": "https://www.myjoyonline.com/enyan-denkyira-community-bank-wins-three-national-banking-awards/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T13:59:15.000Z",
+      "summary": "The Enyan Denkyira Community Bank has strengthened its standing in the community banking sector, winning three awards at the 2026 Association of Community Banks of Ghana (ACB) awards…"
+    },
+    {
+      "title": "INTERPOL Brings 160 Countries Together to Strengthen Fight Against Transnational Crime",
+      "link": "https://thehighstreetjournal.com/interpol-brings-160-countries-together/",
+      "source": "The High Street Journal",
+      "published": "2026-11-30T13:41:29.000Z",
+      "summary": "A key focus is INTERPOL's Silver Notice, its newest instrument designed to help member countries identify, trace and recover assets linked to criminal activity"
+    },
+    {
+      "title": "Gov’t must apologise to cocoa farmers over alleged expired fertiliser distribution – Minority",
+      "link": "https://www.myjoyonline.com/govt-must-apologise-to-cocoa-farmers-over-alleged-expired-fertiliser-distribution-minority/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T13:40:22.000Z",
+      "summary": "The Minority in Parliament has demanded an immediate and unqualified public apology from the government and the Ghana Cocoa Board (COCOBOD) to cocoa farmers over allegations that expired…"
+    },
+    {
+      "title": "Be careful of unscrupulous people during circulation of Heritage Series banknotes – BoG warns",
+      "link": "https://www.myjoyonline.com/be-careful-of-unscrupulous-people-during-circulation-of-heritage-series-banknotes-bog-warns/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T13:30:22.000Z",
+      "summary": "The Bank of Ghana (BoG) has cautioned the public against individuals seeking to exploit the introduction of the new Cedi Heritage Series banknotes by persuading holders of existing notes to…"
+    },
+    {
+      "title": "Real disposable income per household to contract by 1.4%, 3.1% in 2026, 2027 – Fitch Solutions",
+      "link": "https://www.myjoyonline.com/real-disposable-income-per-household-to-contract-by-1-4-3-1-in-2026-2027-fitch-solutions/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T13:28:11.000Z",
+      "summary": "“We therefore expect more households to become potential vehicle buyers, while weaker purchasing power shifts demand towards lower-priced models and used vehicles”, it said"
+    },
+    {
+      "title": "Theodosia Okoh family, BoG reach understanding over GH¢50 banknote portrait",
+      "link": "https://www.myjoyonline.com/theodosia-okoh-family-bog-reach-understanding-over-gh%c2%a250-banknote-portrait/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T13:19:04.000Z",
+      "summary": "The family of the late Madam Theodosia Okoh has endorsed the issuance of the GH¢50 Heritage Series banknote, following engagements with the Bank of Ghana (BoG) over concerns about the…"
+    },
+    {
+      "title": "Ghana’s vehicle sales growth to slow in 2027 amid less supportive macro environment",
+      "link": "https://www.myjoyonline.com/ghanas-vehicle-sales-growth-to-slow-in-2027-amid-less-supportive-macro-environment/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T13:12:49.000Z",
+      "summary": "According to Fitch Solutions, this is due to an expected moderation of real Gross Domestic Product (GDP) growth from 5.9% in 2026 to 5.0% in 2027, though above the Sub-Saharan Africa (SSA)…"
+    },
+    {
+      "title": "Financial sector cyberattacks likely to disrupt millions of daily transactions – Selorm Branttie",
+      "link": "https://www.myjoyonline.com/financial-sector-cyberattacks-likely-to-disrupt-millions-of-daily-transactions-selorm-branttie/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T13:00:00.000Z",
+      "summary": "Vice President of IMANI Africa in charge of Innovation and Technology, Selorm Branttie, says cyberattacks targeting Ghana’s financial sector could significantly disrupt daily digital…"
+    },
+    {
+      "title": "Zanetor questions double standards in global push to phase out fossil fuels",
+      "link": "https://www.myjoyonline.com/zanetor-questions-double-standards-in-global-push-to-phase-out-fossil-fuels/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T12:58:34.000Z",
+      "summary": "Minister for Environment, Science and Technology, Dr Zanetor Agyeman-Rawlings, has questioned what she describes as double standards in the global push to transition from fossil fuels to…"
+    },
+    {
+      "title": "Finance Minister targets business lending rates below 10% under New Economy",
+      "link": "https://www.myjoyonline.com/ato-forson-targets-business-lending-rates-below-10-under-new-economy/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T12:39:54.000Z",
+      "summary": "In a video outlining the pillar Stability and Affordable Finance, Dr. Forson said lower borrowing costs would help businesses grow and create lasting jobs."
+    },
+    {
+      "title": "BoG resolves concerns about GH¢50 portrait with Theodosia Okoh’s family",
+      "link": "https://www.myjoyonline.com/bog-resolves-concerns-about-gh%c2%a250-portrait-with-theodosia-okohs-family/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T12:09:41.000Z",
+      "summary": "The Bank of Ghana (BoG) says it has reached a mutually agreed resolution with the Okoh family following concerns over the portrait of Madam Theodosia Okoh used on the GH¢50 Heritage Series…"
+    },
+    {
+      "title": "Halving Power Cost: Deloitte Identifies the Planned Gas Facility Crucial to Ghana’s 24-Hour Economy",
+      "link": "https://thehighstreetjournal.com/halving-power-tariffs-deloitte-identifies-the-planned-gas-facility-crucial-to-ghanas-24-hour-economy/",
+      "source": "The High Street Journal",
+      "published": "2026-11-30T12:07:00.000Z",
+      "summary": "Deloitte says halving industrial electricity tariffs to 8 US cents per kWh is crucial to Ghana’s 24-Hour Economy, but depends on securing financial close for a 100 mmscfd gas-processing…"
+    },
+    {
+      "title": "ICU-Ghana calls for withdrawal of NPA Bill over inadequate stakeholder consultation",
+      "link": "https://www.myjoyonline.com/icu-ghana-calls-for-withdrawal-of-npa-bill-over-inadequate-stakeholder-consultation/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T12:01:54.000Z",
+      "summary": "The Industrial and Commercial Workers’ Union (ICU-Ghana) has called on President John Dramani Mahama to direct the withdrawal of the National Petroleum Authority (NPA) Bill, 2026, from…"
+    },
+    {
+      "title": "BoG Delays GH¢1 Heritage Series Banknote in Initial Rollout",
+      "link": "https://thehighstreetjournal.com/bog-delays-gh%c2%a21-heritage-series-banknote-in-initial-rollout/",
+      "source": "The High Street Journal",
+      "published": "2026-11-30T11:55:45.000Z",
+      "summary": "The central bank says all other denominations will enter circulation on December 1, with existing and new banknotes remaining legal tender during the transition."
+    },
+    {
+      "title": "Customers’ Funds Safe Despite Cyberattack Attempts on Banks – Source",
+      "link": "https://thehighstreetjournal.com/customers-funds-safe-despite-cyberattack-attempts-on-banks-source/",
+      "source": "The High Street Journal",
+      "published": "2026-11-30T11:33:50.000Z",
+      "summary": "Banks had received early warnings of suspicious activities and strengthened security measures to prevent fraudsters from moving funds out of the banking system."
+    },
+    {
+      "title": "BoG postpones introduction of redesigned GH¢1 note over delivery delay",
+      "link": "https://www.myjoyonline.com/bog-postpones-introduction-of-redesigned-gh%c2%a21-note-over-delivery-delay/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T11:26:40.000Z",
+      "summary": "The Bank of Ghana (BoG) will leave the redesigned GH¢1 note out of the first batch of its new Heritage Series banknotes scheduled to enter circulation on Tuesday, December 1, 2026, because…"
+    },
+    {
+      "title": "Sigma Appliances wins Product Brand Excellence as its Head of Marketing is named Young Brands and Marketing Personality of the Year",
+      "link": "https://www.myjoyonline.com/sigma-appliances-wins-product-brand-excellence-as-its-head-of-marketing-is-named-young-brands-and-marketing-personality-of-the-year/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T10:14:00.000Z",
+      "summary": "Sigma Appliances, the flagship consumer appliances brand of Platinum Impex Limited, has won the Product Brand Excellence Award at the fifth edition of the Ghana Corporate Brands Honours. On…"
+    },
     {
       "title": "Building Financial Sector Cyber Resilience: Dr. Atuahene Proposes a Medium to Long-Term Action Plan",
       "link": "https://thehighstreetjournal.com/building-financial-sector-cyber-resilience-dr-atuahene-proposes-a-medium-to-long-term-action-plan/",
@@ -304,6 +437,13 @@ window.GDC_NEWS = {
     {
       "title": "Directives on mobile money limits is to check fraud and cyber attacks – BoG Governor",
       "link": "https://www.myjoyonline.com/directives-on-mobile-money-limits-is-to-check-fraud-and-cyber-attacks-bog-governor/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-29T09:44:03.000Z",
+      "summary": "According to him, the new framework revises subscriber and merchant limits, sets agent limits for the first time, and adds monthly caps across all wallets."
+    },
+    {
+      "title": "Directives on mobile money limits are to check for fraud and cyber attacks – BoG Governor",
+      "link": "https://www.myjoyonline.com/directives-on-mobile-money-limits-are-to-check-for-fraud-and-cyber-attacks-bog-governor/",
       "source": "MyJoyOnline",
       "published": "2026-11-29T09:44:03.000Z",
       "summary": "According to him, the new framework revises subscriber and merchant limits, sets agent limits for the first time, and adds monthly caps across all wallets."
@@ -930,146 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-11-27T05:02:00.000Z",
       "summary": "Gold prices have plunged 17.42% year-to-date and 36.25% from January’s record peak, raising concerns over Ghana’s export earnings, foreign exchange inflows and government revenue, with ACEP…"
-    },
-    {
-      "title": "Cashew traders reject blanket export restriction but back reasonable export levy",
-      "link": "https://www.myjoyonline.com/cashew-traders-reject-blanket-export-restriction-but-back-reasonable-export-levy/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-27T05:02:00.000Z",
-      "summary": "The groups, however, support introducing a fair and reasonable export levy to promote price stability and ensure the long-term sustainability of Ghana’s cashew industry."
-    },
-    {
-      "title": "AgriFair 2026 Opens with Focus on Better Market Returns and Farm Productivity",
-      "link": "https://thehighstreetjournal.com/agrifair-2026-opens-with-focus-on-better-market-returns-and-farm-productivity/",
-      "source": "The High Street Journal",
-      "published": "2026-11-27T05:01:00.000Z",
-      "summary": "The 2026 AgriFair brings farmers, buyers and researchers together to improve market access, boost farmers’ earnings and promote practical technologies for more productive agriculture."
-    },
-    {
-      "title": "Kasapreko Cuts Debt as Nine-Month Profit Climbs 14.3% to GH¢296m",
-      "link": "https://thehighstreetjournal.com/kasapreko-cuts-debt-as-nine-month-profit-climbs-14-3-to-gh%c2%a2296m/",
-      "source": "The High Street Journal",
-      "published": "2026-11-27T05:00:00.000Z",
-      "summary": "Kasapreko cut its debt-to-equity ratio to 0.29 times as nine-month profit rose 14.3% to GH¢296 million, supported by revenue growth and lower finance costs."
-    },
-    {
-      "title": "Mahama Heads to Barbados as Ghana Seeks Deeper Caribbean Trade, Investment Ties",
-      "link": "https://thehighstreetjournal.com/mahama-heads-to-barbados/",
-      "source": "The High Street Journal",
-      "published": "2026-11-27T05:00:00.000Z",
-      "summary": "The visit comes as Mahama prepares to assume the chairmanship of the African Union, a position that could provide an opportunity to advance closer economic and diplomatic relations"
-    },
-    {
-      "title": "Afreximbank, Abuja Medical Centre to Convene Investors for Healthcare Funding Forum",
-      "link": "https://thehighstreetjournal.com/afreximbank-abuja-medical-centre-to-meet/",
-      "source": "The High Street Journal",
-      "published": "2026-11-27T05:00:00.000Z",
-      "summary": "The one-day AMCE–TRADAR Club Joint Health & Investment Forum, scheduled for Dec. 4 at Afreximbank’s Africa Trade Centre in Abuja, Nigeria, is expected to attract between 350 and 400…"
-    },
-    {
-      "title": "PBC Targets GH¢300m Capital Raise to Re-enter Cocoa Market as Debt Hits GH¢673m",
-      "link": "https://thehighstreetjournal.com/pbc-targets-gh%c2%a2300m-capital-raise-to-re-enter-cocoa-market-as-debt-hits-gh%c2%a2673m/",
-      "source": "The High Street Journal",
-      "published": "2026-11-27T05:00:00.000Z",
-      "summary": "PBC has secured shareholder approval to raise GH¢300 million to restart cocoa purchases, restructure GH¢673 million in debt, settle obligations and rebuild investor confidence in its…"
-    },
-    {
-      "title": "Opportunity International Savings and Loans pays courtesy call on Ga Mantse",
-      "link": "https://www.myjoyonline.com/opportunity-international-savings-and-loans-pays-courtesy-call-on-ga-mantse/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-27T03:33:00.000Z",
-      "summary": "Opportunity International Savings and Loans Ltd. (Opportunity) paid a courtesy call on King Tackie Teiko Tsuru II, the Ga Mantse, to deepen its partnership with the Ga Traditional Council…"
-    },
-    {
-      "title": "Past debt obligations complicate government’s spending decisions – Terkper",
-      "link": "https://www.myjoyonline.com/past-debt-obligations-complicate-governments-spending-decisions-terkper/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-27T03:15:00.000Z",
-      "summary": "Presidential Advisor on the Economy, Seth Terkper, says inherited debt obligations and economic uncertainties are complicating the government’s spending decisions amid concerns over…"
-    },
-    {
-      "title": "Government cannot escape financial obligations of previous administration – Terkper",
-      "link": "https://www.myjoyonline.com/government-cannot-escape-financial-obligations-of-previous-administration-terkper/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-27T02:54:00.000Z",
-      "summary": "Presidential Advisor on the Economy, Seth Terkper, says the government cannot escape financial obligations inherited from previous administrations, even as ministries and agencies mount…"
-    },
-    {
-      "title": "Terkper revisits cocoa price controversy as economic pressures mount",
-      "link": "https://www.myjoyonline.com/terkper-revisits-cocoa-price-controversy-as-economic-pressures-mount/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-27T02:35:00.000Z",
-      "summary": "Seth Terkper, Presidential Advisor on the Economy, has revisited the controversy over cocoa producer prices, questioning the sector's apparent silence as economic pressures mount."
-    },
-    {
-      "title": "Economic shocks leave government with tough spending choices – Seth Terkper",
-      "link": "https://www.myjoyonline.com/economic-shocks-leave-government-with-tough-spending-choices-seth-terkper/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-27T02:17:00.000Z",
-      "summary": "Presidential Advisor on the Economy, Seth Terkper, says economic shocks and inherited financial obligations leave governments with difficult spending choices, making it impossible to meet…"
-    },
-    {
-      "title": "Falling cocoa prices: Terkper questions silence after last year’s fierce debate",
-      "link": "https://www.myjoyonline.com/falling-cocoa-prices-terkper-questions-silence-after-last-years-fierce-debate/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-26T23:54:00.000Z",
-      "summary": "Presidential Advisor on the Economy, Seth Terkper, has questioned the apparent silence on falling cocoa prices after last year's intense public debate over payments to cocoa farmers during…"
-    },
-    {
-      "title": "MDPI urges public and private institutions to prioritise staff training ahead of 2027",
-      "link": "https://www.myjoyonline.com/mdpi-urges-public-private-institutions-to-prioritise-staff-training-ahead-of-2027/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-26T23:35:48.000Z",
-      "summary": "The Management Development and Productivity Institute (MDPI) is urging public and private sector institutions to prioritise staff training and capacity building as part of efforts to…"
-    },
-    {
-      "title": "Budget cuts: Terkper explains why government cannot meet every ministry’s demands",
-      "link": "https://www.myjoyonline.com/budget-cuts-terkper-explains-why-government-cannot-meet-every-ministrys-demands/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-26T23:33:00.000Z",
-      "summary": "Presidential Advisor on the Economy, Seth Terkper, has explained why government cannot meet the budgetary demands of every ministry and agency, pointing to unpredictable revenue flows and…"
-    },
-    {
-      "title": "Ghana Publishing Company forgoes 2025 dividend payment despite recording GH¢16.9m profit, opts to reinvest profits",
-      "link": "https://www.myjoyonline.com/ghana-publishing-company-forgoes-2025-dividend-payment-despite-recording-gh%c2%a216-9m-profit-opts-to-reinvest-profits/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-26T19:37:24.000Z",
-      "summary": "The Ghana Publishing Company Limited (GPCL) will not pay dividends to its sole shareholder for the 2025 financial year, opting instead to reinvest its profits in the modernisation of its…"
-    },
-    {
-      "title": "GRIDCo restores Aboadze-Anwomaso transmission line after damage by illegal chainsaw operators",
-      "link": "https://www.myjoyonline.com/gridco-restores-aboadze-anwomaso-transmission-line-after-damage-by-illegal-chainsaw-operators/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-26T19:06:01.000Z",
-      "summary": "The Ghana Grid Company Limited (GRIDCo) has restored the 330kV Aboadze-Anwomaso transmission line to operation after completing repairs to damage caused by a fallen tree. In a statement…"
-    },
-    {
-      "title": "40 Businesses Gain Training to Tap AfCFTA Markets",
-      "link": "https://thehighstreetjournal.com/40-businessesgaintrainingon-afcfta-market/",
-      "source": "The High Street Journal",
-      "published": "2026-11-26T18:44:24.000Z",
-      "summary": "Ghana is training a first cohort of 40 micro, small and medium-sized enterprises to navigate cross-border trade under the African Continental Free Trade Area (AfCFTA), as the country seeks…"
-    },
-    {
-      "title": "Nescafé Gives First EV Prize to Winner of GH¢1m Consumer Promo",
-      "link": "https://thehighstreetjournal.com/nescafe-gives-first-ev-prize-to-winner-of-gh%c2%a21m-consumer-promo/",
-      "source": "The High Street Journal",
-      "published": "2026-11-26T18:39:09.000Z",
-      "summary": "Five consumers win an electric vehicle, cash, phones and laptops in Nescafé's GH¢1 million promotion, as the brand prepares for its final draw in Accra."
-    },
-    {
-      "title": "Trade and Transport Ministers Launch Digital Platform to Tackle Non-Tariff Barriers",
-      "link": "https://thehighstreetjournal.com/trade-and-transport-ministers-launch-digital-platform-to-tackle-non-tariff-barriers/",
-      "source": "The High Street Journal",
-      "published": "2026-11-26T18:03:46.000Z",
-      "summary": "New reporting system seeks to reduce trade delays, improve logistics efficiency and strengthen Ghana’s competitiveness in regional markets."
-    },
-    {
-      "title": "‘We paid the debt the NPP could not pay’ – Ato Forson",
-      "link": "https://www.myjoyonline.com/we-paid-the-debt-the-npp-could-not-pay-ato-forson/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-26T18:01:25.000Z",
-      "summary": "Finance Minister Dr Cassiel Ato Forson has defended the government's debt management record, saying the National Democratic Congress (NDC) has paid billions of cedis in domestic debt and…"
     }
   ]
 };
