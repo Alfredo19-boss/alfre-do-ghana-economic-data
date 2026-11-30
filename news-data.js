@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-11-30T03:48:07.408Z",
+  "updated": "2026-11-30T03:53:08.205Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: failed (HTTP 403)"
   ],
   "items": [
+    {
+      "title": "Social Enterprise Ghana demands dedicated fund to unlock jobs and investment",
+      "link": "https://www.myjoyonline.com/social-enterprise-ghana-demands-dedicated-fund-to-unlock-jobs-and-investment/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T03:15:00.000Z",
+      "summary": "Social Enterprise Ghana has called on the government to establish a dedicated Social Enterprise Fund to unlock investment, expand employment opportunities and accelerate the growth of…"
+    },
     {
       "title": "Ghana’s social enterprises generate $2bn annually – Zu-Cudjoe",
       "link": "https://www.myjoyonline.com/ghanas-social-enterprises-generate-2bn-annually-zu-cudjoe/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-11-26T11:39:19.000Z",
       "summary": "African marketers have adopted the Livingstone Declaration, committing 24 countries to stronger continental cooperation, ethical AI-driven marketing, professional standards and leveraging…"
-    },
-    {
-      "title": "80 Women to Be Trained as Heavy-Duty Truck Drivers in Mining Jobs Push With 200 Trained in Digital Skills",
-      "link": "https://thehighstreetjournal.com/mining-value-chain-80-women-tobe-trained/",
-      "source": "The High Street Journal",
-      "published": "2026-11-26T11:36:19.000Z",
-      "summary": "Ghana is seeking to increase women’s participation in its mining and transport industries through a new training initiative that will certify 80 women as heavy-duty truck drivers and equip…"
     }
   ]
 };
