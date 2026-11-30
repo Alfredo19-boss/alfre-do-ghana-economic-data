@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-30T18:25:01.332Z",
+  "updated": "2026-11-30T18:35:02.056Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,34 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Mahama assures small-scale miners of probe into Manso Keniago shooting and alleged NAIMOS extortion – Association",
+      "link": "https://www.myjoyonline.com/mahama-assures-small-scale-miners-of-probe-into-manso-keniago-shooting-and-alleged-naimos-extortion-association/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T18:32:36.000Z",
+      "summary": "President John Dramani Mahama has assured mining communities of his preparedness to investigate the fatal shooting incident at Manso Keniago and allegations of NAIMOS extortion in mining…",
+      "categories": [
+        "National",
+        "Mahama",
+        "miners",
+        "NAIMOS"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Confusion forces suspension of Suame Magazine spare parts dealers’ meeting",
+      "link": "https://www.myjoyonline.com/confusion-forces-suspension-of-suame-magazine-spare-parts-dealers-meeting/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T18:26:05.000Z",
+      "summary": "A stakeholder meeting aimed at resolving the impasse between Ghanaian and Nigerian spare parts dealers at Suame Magazine in Kumasi has ended in a stalemate following disagreements between…",
+      "categories": [
+        "National",
+        "Top Story",
+        "Confusion",
+        "Suame Magazine"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Chief of Staff urges public institutions to put citizens at centre of service delivery",
       "link": "https://www.myjoyonline.com/chief-of-staff-urges-public-institutions-to-put-citizens-at-centre-of-service-delivery/",
@@ -188,8 +216,8 @@ window.GDC_PAPERS = {
       "published": "2026-11-30T17:25:52.000Z",
       "summary": "Ghana has moved up 13 places to rank 39th out of 180 countries in the 2026 World Press Freedom Index published by Reporters Without Borders (RSF). The country's score also improved to 72.20…",
       "categories": [
+        "HP News 1",
         "National",
-        "Top Story",
         "Reporters Without Borders",
         "World Press Freedom"
       ],
@@ -219,36 +247,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Kelvin Yeboah: After turning down Ghana for Italy, is the Black Stars now an option?",
-      "link": "https://www.myjoyonline.com/kelvin-yeboah-after-turning-down-ghana-for-italy-is-the-black-stars-now-an-option/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T17:15:09.000Z",
-      "summary": "Kelvin Yeboah: After turning down Ghana for Italy, is the Black Stars now an option?",
-      "categories": [
-        "Football",
-        "HP Sports 1",
-        "Sports",
-        "Black Stars",
-        "Ghana",
-        "Italy",
-        "Kelvin Yeboah"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "The architecture of control: How Ghana can secure its digital and financial future",
-      "link": "https://www.myjoyonline.com/the-architecture-of-control-how-ghana-can-secure-its-digital-and-financial-future/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T17:04:20.000Z",
-      "summary": "Late last week, banking apps and mobile money services across Ghana began to fail. One bank told customers its mobile money service was down for system maintenance. By Sunday 29 November…",
-      "categories": [
-        "Opinion",
-        "Architecture",
-        "Digital future"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Ghana Union Greater Birmingham plans grand celebration for 70th Independence Day",
