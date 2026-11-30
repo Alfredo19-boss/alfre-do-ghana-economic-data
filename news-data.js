@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-11-30T17:54:30.302Z",
+  "updated": "2026-11-30T18:04:33.544Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -17,10 +17,17 @@ window.GDC_NEWS = {
     "Citi Newsroom: failed (not an RSS/Atom feed)",
     "The High Street Journal: 10/10 stories",
     "Ghana Business News: 2/10 stories",
-    "Ghana News Agency: 1/1 stories",
+    "Ghana News Agency: failed (fetch failed)",
     "News Ghana: failed (HTTP 403)"
   ],
   "items": [
+    {
+      "title": "PETROSOL Excels, Links Growth Strategy to Local Enterprise Development",
+      "link": "https://thehighstreetjournal.com/petrosol-excels-links-growth-strategy-to-local-enterprise-development/",
+      "source": "The High Street Journal",
+      "published": "2026-11-30T18:00:00.000Z",
+      "summary": "PETROSOL links its AGI award recognition to a growth strategy centred on local enterprise development, stakeholder value and sustainable indigenous participation."
+    },
     {
       "title": "Transport Minister unveils five-point agenda to modernise Ghana’s logistics sector",
       "link": "https://www.myjoyonline.com/transport-minister-unveils-five-point-agenda-to-modernise-ghanas-logistics-sector/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-11-27T08:02:00.000Z",
       "summary": "Mobile Money Fintech Limited and Ecobank Ghana have launched a cross-border transfer service enabling customers in Côte d’Ivoire to send money directly to Ghanaian MTN MoMo wallets."
-    },
-    {
-      "title": "VALCO Steps In as Tema Water Disruption Puts Pressure on Local Businesses and Households",
-      "link": "https://thehighstreetjournal.com/valco-steps-in-as-tema-water-disruption-puts-pressure-on-local-businesses-and-households/",
-      "source": "The High Street Journal",
-      "published": "2026-11-27T07:23:55.000Z",
-      "summary": "A two-month interruption to pipeline supply highlights how vulnerable small businesses and households areto unreliable utility infrastructure in the industrial city."
     }
   ]
 };

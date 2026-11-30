@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-30T17:55:00.967Z",
+  "updated": "2026-11-30T18:05:05.350Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,30 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Majority leader in parliament calls for stronger cyber security measures following attacks on financial sector",
+      "link": "https://ghanaiantimes.com.gh/majority-leader-in-parliament-calls-for-stronger-cyber-security-measures-following-attacks-on-financial-sector/",
+      "source": "Ghanaian Times",
+      "published": "2026-11-30T18:00:47.000Z",
+      "summary": "Majority Leader in Parliament, James Agalga, has called for stronger cyber security measures and greater accountability from financial institutions following recent cyber attacks affecting…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "BoG agrees to revise Theodosia Okoh portrait on GH¢50 banknote",
+      "link": "https://ghanaiantimes.com.gh/bog-agrees-to-revise-theodosia-okoh-portrait-on-gh%c2%a250-banknote/",
+      "source": "Ghanaian Times",
+      "published": "2026-11-30T17:59:14.000Z",
+      "summary": "The Bank of Ghana has agreed to revise the portrait of Madam Theodosia Okoh on the new GH¢50 banknote. This was revealed by the Governor of the Bank of Ghana, Dr. Johnson Pandit Asiama…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
     {
       "title": "Ghana, Barbados deepen ties with new agreements on agriculture, health",
       "link": "https://ghanaiantimes.com.gh/ghana-barbados-deepen-ties-with-new-agreements-on-agriculture-health/",
@@ -100,18 +124,6 @@ window.GDC_PAPERS = {
       "source": "Ghanaian Times",
       "published": "2026-11-30T17:39:54.000Z",
       "summary": "The Ministry of Health has urged the public to disregard a statement circulating in the media by a group calling itself the Association of Unposted Medical Officers, describing its claims…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "President Mahama orders probe into Cyber Attacks on financial institutions",
-      "link": "https://ghanaiantimes.com.gh/president-mahama-orders-probe-into-cyber-attacks-on-financial-institutions/",
-      "source": "Ghanaian Times",
-      "published": "2026-11-30T17:38:41.000Z",
-      "summary": "President John Dramani Mahama has directed the Minister for Communications, Digital Technology and Innovations, Samuel Nartey George to immediately set up a Task Force to investigate recent…",
       "categories": [
         "Hot!",
         "News"
@@ -308,17 +320,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "CHRAJ calls for stronger ADR standards, access to justice",
-      "link": "https://ghanaiantimes.com.gh/chraj-calls-for-stronger-adr-standards-access-to-justice/",
-      "source": "Ghanaian Times",
-      "published": "2026-11-30T08:02:12.000Z",
-      "summary": "THE Commission on Human Rights and Administrative Justice (CHRAJ) has called for stronger professional standards, wider access to dispute resolution services and improved institutional…",
-      "categories": [
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
     }
   ]
 };
