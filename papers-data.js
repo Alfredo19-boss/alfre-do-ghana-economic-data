@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-30T08:47:31.198Z",
+  "updated": "2026-11-30T08:57:31.471Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,19 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "African food experts call for urgent action to make healthy diets affordable and accessible",
+      "link": "https://www.myjoyonline.com/african-food-experts-call-for-urgent-action-to-make-healthy-diets-affordable-and-accessible/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T08:48:20.000Z",
+      "summary": "Researchers, policymakers, civil society organisations and development partners have called for urgent and coordinated action to make healthy, affordable and sustainable diets accessible to…",
+      "categories": [
+        "National",
+        "african foods",
+        "Food"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "2027 WWC Playoff Tournament: Black Queens hold recovery session after victory over Ecuador",
       "link": "https://www.myjoyonline.com/2027-wwc-playoff-tournament-black-queens-hold-recovery-session-after-victory-over-ecuador/",
       "source": "MyJoyOnline",
@@ -28,6 +41,7 @@ window.GDC_PAPERS = {
       "summary": "The Black Queens defeated the South Americans in their opening game of the preliminary phase to enjoy a winning start to the tournament being played in Morocco.",
       "categories": [
         "Football",
+        "HP News 8",
         "National",
         "2027 WWC Playoff Tournament",
         "Black Queens",
@@ -73,6 +87,7 @@ window.GDC_PAPERS = {
       "summary": "Vice President of IMANI Africa, Kofi Bentil, has called for the dismissal of Lands and Natural Resources Minister, Armah Kofi Buah, and the Chief Executive Officer of the Minerals…",
       "categories": [
         "National",
+        "Top Story",
         "Armah Kofi Buah",
         "Galamsey",
         "Kofi Bentil"
@@ -215,20 +230,6 @@ window.GDC_PAPERS = {
     {
       "title": "Expired Cocoa Inputs: Annoh-Dompreh demands criminal probe, says COCOBOD CEO should resign",
       "link": "https://www.myjoyonline.com/expired-cocoa-inputs-annoh-dompreh-demands-criminal-probe-says-cocobod-ceo-should-resign/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T05:33:00.000Z",
-      "summary": "Minority Chief Whip Frank Annoh-Dompreh has called for a criminal investigation into the alleged mishandling of expired cocoa farm inputs, insisting that the matter goes beyond…",
-      "categories": [
-        "HP News 6",
-        "Politics",
-        "Cococbod",
-        "Frank Annoh-Dompreh"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Expired cocoa inputs scandal: Annoh-Dompreh demands criminal probe, says COCOBOD CEO should resign",
-      "link": "https://www.myjoyonline.com/expired-cocoa-inputs-scandal-annoh-dompreh-demands-criminal-probe-says-cocobod-ceo-should-resign/",
       "source": "MyJoyOnline",
       "published": "2026-11-30T05:33:00.000Z",
       "summary": "Minority Chief Whip Frank Annoh-Dompreh has called for a criminal investigation into the alleged mishandling of expired cocoa farm inputs, insisting that the matter goes beyond…",
