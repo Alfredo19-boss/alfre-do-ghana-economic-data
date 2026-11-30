@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-11-30T14:54:31.286Z",
+  "updated": "2026-11-30T15:04:31.436Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: failed (HTTP 403)"
   ],
   "items": [
+    {
+      "title": "Galamsey luring farm labourers away, threatening post-harvest season – Peasant Farmers Association",
+      "link": "https://www.myjoyonline.com/galamsey-luring-farm-labourers-away-threatening-post-harvest-season-peasant-farmers-association/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T14:58:46.000Z",
+      "summary": "The Association of Peasant Farmers is warning of a looming post-harvest crisis as farmers across the country struggle to secure labourers to harvest their produce."
+    },
     {
       "title": "West Africa’s Growth Masks Uneven Trade and Investment Performance",
       "link": "https://thehighstreetjournal.com/west-africas-growth-masks-uneven-trade/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-11-27T05:03:00.000Z",
       "summary": "President Mahama’s reassignment of GNPC’s CEO has raised questions about possible leadership changes at eight other state institutions whose governing boards were dissolved, with…"
-    },
-    {
-      "title": "Gold Prices Plunge 17.42% from Jan. to Nov. 2026, as Analysts Warn of Revenue Risks for Ghana",
-      "link": "https://thehighstreetjournal.com/gold-prices-plunge-17-42-from-jan-to-nov-2026-as-analysts-warn-of-revenue-risks-for-ghana/",
-      "source": "The High Street Journal",
-      "published": "2026-11-27T05:02:00.000Z",
-      "summary": "Gold prices have plunged 17.42% year-to-date and 36.25% from January’s record peak, raising concerns over Ghana’s export earnings, foreign exchange inflows and government revenue, with ACEP…"
     }
   ]
 };

@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-30T14:55:01.976Z",
+  "updated": "2026-11-30T15:05:02.337Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,50 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Gov’t awaiting findings of cyber attack probe before outlining response – Kwakye Ofosu",
+      "link": "https://www.myjoyonline.com/govt-awaiting-findings-of-cyber-attack-probe-before-outlining-response-kwakye-ofosu/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T15:00:09.000Z",
+      "summary": "The government says it is awaiting findings from investigations into the cyber attacks targeting Ghana’s financial sector before outlining further measures to address the breaches and…",
+      "categories": [
+        "National",
+        "News",
+        "Cyber Attack",
+        "Felix Kwakye Ofosu"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ghana and Barbados deepen cooperation in health, agriculture and trade",
+      "link": "https://www.myjoyonline.com/ghana-and-barbados-deepen-cooperation-in-health-agriculture-and-trade/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T14:59:40.000Z",
+      "summary": "Ghana and Barbados have signed fresh agreements to deepen cooperation in health, agriculture and pharmaceuticals, with both countries also taking steps to strengthen trade links and advance…",
+      "categories": [
+        "National",
+        "Barbados",
+        "Ghana"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Galamsey luring farm labourers away, threatening post-harvest season – Peasant Farmers Association",
+      "link": "https://www.myjoyonline.com/galamsey-luring-farm-labourers-away-threatening-post-harvest-season-peasant-farmers-association/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T14:58:46.000Z",
+      "summary": "The Association of Peasant Farmers is warning of a looming post-harvest crisis as farmers across the country struggle to secure labourers to harvest their produce.",
+      "categories": [
+        "Agribusiness",
+        "National",
+        "News",
+        "Bismark Tetteh Owusu Nortey",
+        "Galamsey",
+        "labourers",
+        "Peasant Farmers Association"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "ECOWAS struggling with $873million unpaid levies",
       "link": "https://www.graphic.com.gh/news/politics/ecowas-strugglinf-with-873million-unpaid-levies.html",
@@ -109,49 +153,6 @@ window.GDC_PAPERS = {
         "National",
         "court",
         "Hanan Abdul-Wahab"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Gov’t must apologise to cocoa farmers over alleged expired fertiliser distribution – Minority",
-      "link": "https://www.myjoyonline.com/govt-must-apologise-to-cocoa-farmers-over-alleged-expired-fertiliser-distribution-minority/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T13:40:22.000Z",
-      "summary": "The Minority in Parliament has demanded an immediate and unqualified public apology from the government and the Ghana Cocoa Board (COCOBOD) to cocoa farmers over allegations that expired…",
-      "categories": [
-        "Agribusiness",
-        "National",
-        "News",
-        "Cocoa farmers",
-        "expired fertiliser",
-        "Minority"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Mahama, Asantehene to grace 10th HACSA Sankofa Summit in Accra",
-      "link": "https://www.myjoyonline.com/mahama-asantehene-to-grace-10th-hacsa-sankofa-summit-in-accra/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T13:38:46.000Z",
-      "summary": "Africa’s global diaspora is gathering in Accra, Ghana, this December to celebrate the HACSA Foundation’s 10th anniversary.",
-      "categories": [
-        "Art & Design",
-        "Arts and Culture",
-        "HACSA",
-        "Sankofa Summit"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "GFA/FIFA to construct five FIFA Arena mini pitches across Ghana",
-      "link": "https://www.myjoyonline.com/gfa-fifa-to-construct-five-fifa-arena-mini-pitches-across-ghana/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T13:34:18.000Z",
-      "summary": "The five pitches will be sited in the Greater Accra, Eastern, Oti, Volta and Central regions. The project is aimed at expanding access to quality football infrastructure at the grassroots…",
-      "categories": [
-        "Football",
-        "FIFA",
-        "GFA"
       ],
       "site": "https://www.myjoyonline.com/"
     },
