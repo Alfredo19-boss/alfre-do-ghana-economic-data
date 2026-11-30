@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-30T03:13:08.571Z",
+  "updated": "2026-11-30T03:18:09.920Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,18 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Nkoranza North chiefs laud Assembly for backing development claims with pictorial evidence",
+      "link": "https://www.myjoyonline.com/nkoranza-north-chiefs-laud-assembly-for-backing-development-claims-with-pictorial-evidence/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T02:21:00.000Z",
+      "summary": "Traditional rulers and residents of Nkoranza North have commended the District Assembly for its commitment to transparency and accountability in managing public resources.",
+      "categories": [
+        "Regional",
+        "Nkoranza North"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "14 organisations join forces to advance climate education in Ghana",
       "link": "https://www.myjoyonline.com/14-organisations-join-forces-to-advance-climate-education-in-ghana/",
@@ -124,19 +136,6 @@ window.GDC_PAPERS = {
         "Finance Ministry",
         "SIGA",
         "SOEs"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "No10 shelves immediate plans to strip Lord Mandelson of his peerage",
-      "link": "https://www.myjoyonline.com/no10-shelves-immediate-plans-to-strip-lord-mandelson-of-his-peerage/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-29T23:27:00.000Z",
-      "summary": "Downing Street has shelved immediate plans to strip Lord Mandelson of his peerage, despite a pledge from former prime minister Sir Keir Starmer to bring forward rapid legislation.",
-      "categories": [
-        "International",
-        "Lord Mandelson",
-        "No10"
       ],
       "site": "https://www.myjoyonline.com/"
     },
