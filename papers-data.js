@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-30T07:07:30.293Z",
+  "updated": "2026-11-30T07:17:30.731Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,18 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "BoG restricts MoMo, bank transactions over cyber attacks",
+      "link": "https://ghanaiantimes.com.gh/bog-restricts-momo-bank-transactions-over-cyber-attacks/",
+      "source": "Ghanaian Times",
+      "published": "2026-11-30T07:13:01.000Z",
+      "summary": "THE Bank of Ghana (BoG) has introduced temporary restrictions on mobile money and bank transactions following cyber-attacks targeting several sectors of the economy, including the financial…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
     {
       "title": "Keda Ghana pays GH¢573.9m tax in 9 months",
       "link": "https://ghanaiantimes.com.gh/keda-ghana-pays-gh%c2%a2573-9m-tax-in-9-months/",
@@ -106,18 +118,6 @@ window.GDC_PAPERS = {
       "source": "Ghanaian Times",
       "published": "2026-11-30T06:35:44.000Z",
       "summary": "THREE persons have been arrested by the Ashanti Regional Police Command for allegedly possessing 79 parcels of suspected narcotic drugs at Krobo Odumasi in Kumasi. The suspects, Daniel…",
-      "categories": [
-        "Crime",
-        "Hot!"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Police accused of defying bail order, demanding GH¢10,000",
-      "link": "https://ghanaiantimes.com.gh/police-accused-of-defying-bail-order-demanding-gh%c2%a210000/",
-      "source": "Ghanaian Times",
-      "published": "2026-11-30T06:26:58.000Z",
-      "summary": "THE Ashanti Regional Police Command is investigating allegations that officers have refused to release a mobile phone dealer granted bail by the Tafo Circuit Court, despite claims that he…",
       "categories": [
         "Crime",
         "Hot!"
