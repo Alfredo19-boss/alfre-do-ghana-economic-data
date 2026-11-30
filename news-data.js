@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-11-30T16:44:30.729Z",
+  "updated": "2026-11-30T16:54:29.793Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -15,12 +15,26 @@ window.GDC_NEWS = {
   "log": [
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (not an RSS/Atom feed)",
-    "The High Street Journal: failed (HTTP 403)",
+    "The High Street Journal: 10/10 stories",
     "Ghana Business News: 2/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: failed (HTTP 403)"
   ],
   "items": [
+    {
+      "title": "Ghana, Barbados Pursue New Maritime Corridor to Boost Trade",
+      "link": "https://thehighstreetjournal.com/ghana-barbados-pursue-new-maritime-corridor-to-boost-trade/",
+      "source": "The High Street Journal",
+      "published": "2026-11-30T16:39:18.000Z",
+      "summary": "Ghana and Barbados have signed fresh agreements covering agriculture, health and pharmaceuticals, while commissioning a study into a proposed maritime trade corridor linking the two…"
+    },
+    {
+      "title": "GAB Moves to Ease Customer Pressure as Digital Banking Services Face Disruptions",
+      "link": "https://thehighstreetjournal.com/gab-moves-to-ease-customer-pressure-as-digital-banking-services-face-disruptions/",
+      "source": "The High Street Journal",
+      "published": "2026-11-30T16:31:36.000Z",
+      "summary": "The temporary limitations on banking applications and electronic payment services are highlighting the industry’s reliance on digital infrastructure, forcing banks to make use of physical…"
+    },
     {
       "title": "“Seven days is a long time to resolve banking outages” – Cybersecurity Experts Association",
       "link": "https://www.myjoyonline.com/seven-days-is-a-long-time-to-resolve-banking-outages-cybersecurity-experts-association/",
@@ -1056,20 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-11-27T07:01:38.000Z",
       "summary": "The way people spend their free time has undergone a fundamental transformation over the past decade. Where leisure once meant gathering around a family television set, attending live…"
-    },
-    {
-      "title": "Fix your networks before Christmas, Sam George tells telcos",
-      "link": "https://www.myjoyonline.com/fix-your-networks-before-christmas-sam-george-tells-telcos/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-27T05:42:00.000Z",
-      "summary": "Mobile network operators have been urged to brace their networks for the Christmas rush and ensure that customers do not endure dropped calls, slow internet speeds and unreliable…"
-    },
-    {
-      "title": "Powered by Africa launches in Accra with proposed $100m investment fund",
-      "link": "https://www.myjoyonline.com/powered-by-africa-launches-in-accra-with-proposed-100m-investment-fund/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-27T05:14:00.000Z",
-      "summary": "A new international platform aimed at unlocking global capital and diaspora investment for Africa’s infrastructure and economic development has been launched in Accra."
     }
   ]
 };

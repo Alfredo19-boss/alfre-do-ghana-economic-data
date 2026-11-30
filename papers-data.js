@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-30T16:45:01.866Z",
+  "updated": "2026-11-30T16:55:01.186Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,34 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Challenging Heights rescues 35 children from forced labour on Lake Volta",
+      "link": "https://www.myjoyonline.com/challenging-heights-rescues-35-children-from-forced-labour-on-lake-volta/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T16:47:16.000Z",
+      "summary": "Child protection organisation Challenging Heights says it has rescued 35 children from forced labour in fishing communities along Lake Volta in an operation conducted with the Ghana Police…",
+      "categories": [
+        "National",
+        "Challenging Heights",
+        "Forced Labour",
+        "Lake Volta",
+        "rescued children"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "‘That’s proper justice’ – Godfred Dame welcomes Appeals Court order in Hanan case",
+      "link": "https://www.myjoyonline.com/thats-proper-justice-godfred-dame-welcomes-appeals-court-order-in-hanan-case/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T16:46:42.000Z",
+      "summary": "Former Attorney-General Godfred Yeboah Dame has welcomed the Court of Appeal’s directive for the High Court Registry to include specific documents in the records of appeal in the case…",
+      "categories": [
+        "National",
+        "Appeals court",
+        "Justice"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "KAIPTC launches maritime security book to promote African-led solutions in Gulf of Guinea",
       "link": "https://www.myjoyonline.com/kaiptc-launches-maritime-security-book-to-promote-african-led-solutions-in-gulf-of-guinea/",
@@ -106,34 +134,6 @@ window.GDC_PAPERS = {
         "National",
         "Failure",
         "Galamsey",
-        "NAIMOS"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Banks to extend banking hours, open selected branches on Farmers’ Day and Saturday",
-      "link": "https://www.myjoyonline.com/banks-to-extend-banking-hours-open-selected-branches-on-farmers-day-and-saturday/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T15:51:14.000Z",
-      "summary": "The Ghana Association of Banks (GAB) has announced plans to extend banking hours at selected branches and open some branches on Farmers’ Day and Saturday to help customers complete urgent…",
-      "categories": [
-        "HP News 7",
-        "National",
-        "banking hours",
-        "Ghana Association of Banks (GAB)"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Government plans permanent military presence on major rivers to curb illegal mining from 2027",
-      "link": "https://www.myjoyonline.com/government-plans-permanent-military-presence-on-major-rivers-to-curb-illegal-mining-from-2027/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T15:50:10.000Z",
-      "summary": "The government is considering a permanent military presence on major water bodies affected by illegal mining from 2027 as part of efforts to prevent renewed destruction of the country’s…",
-      "categories": [
-        "National",
-        "Illegal mining",
-        "Military",
         "NAIMOS"
       ],
       "site": "https://www.myjoyonline.com/"
