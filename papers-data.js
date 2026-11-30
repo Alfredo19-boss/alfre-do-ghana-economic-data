@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-30T05:37:30.481Z",
+  "updated": "2026-11-30T05:47:30.612Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,19 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Expired cocoa inputs scandal: Annoh-Dompreh demands criminal probe, says COCOBOD CEO should resign",
+      "link": "https://www.myjoyonline.com/expired-cocoa-inputs-scandal-annoh-dompreh-demands-criminal-probe-says-cocobod-ceo-should-resign/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T05:33:00.000Z",
+      "summary": "Minority Chief Whip Frank Annoh-Dompreh has called for a criminal investigation into the alleged mishandling of expired cocoa farm inputs, insisting that the matter goes beyond…",
+      "categories": [
+        "Politics",
+        "Cococbod",
+        "Frank Annoh-Dompreh"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Jonathan Mensah named Black Stars team manager",
       "link": "https://www.myjoyonline.com/jonathan-mensah-named-black-stars-team-manager/",
       "source": "MyJoyOnline",
@@ -28,6 +41,7 @@ window.GDC_PAPERS = {
       "summary": "Former Ghana international Jonathan Mensah has been appointed Black Stars team manager, marking a new chapter in his nearly two-decade football career.",
       "categories": [
         "Football",
+        "HP News 9",
         "National",
         "Black Stars",
         "Jonathan Mensah",
@@ -111,23 +125,6 @@ window.GDC_PAPERS = {
         "Opinion",
         "road rage",
         "Safe Driving"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Non-interest banking is for everyone, not just Muslims – BoG First Deputy Governor",
-      "link": "https://www.myjoyonline.com/non-interest-banking-is-for-everyone-not-just-muslims-bog-first-deputy-governor/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T04:17:49.000Z",
-      "summary": "The Bank of Ghana (BoG) First Deputy Governor, Dr Zakari Mumuni, has dismissed claims that non-interest banking is exclusively for Muslims, insisting the model is open to everyone and will…",
-      "categories": [
-        "Banking and Finance",
-        "HP Business 1",
-        "HP News 4",
-        "National",
-        "BoG First Deputy Governor",
-        "Muslims",
-        "non-interest banking"
       ],
       "site": "https://www.myjoyonline.com/"
     },
