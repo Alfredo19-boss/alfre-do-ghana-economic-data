@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-11-30T07:57:00.628Z",
+  "updated": "2026-11-30T08:07:01.030Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -80,6 +80,13 @@ window.GDC_NEWS = {
     {
       "title": "Non-interest banking is for everyone, not just Muslims – BoG First Deputy Governor",
       "link": "https://www.myjoyonline.com/non-interest-banking-is-for-everyone-not-just-muslims-bog-first-deputy-governor/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T04:17:49.000Z",
+      "summary": "The Bank of Ghana (BoG) First Deputy Governor, Dr Zakari Mumuni, has dismissed claims that non-interest banking is exclusively for Muslims, insisting the model is open to everyone and will…"
+    },
+    {
+      "title": "Non-interest banking is for everyone – BoG First Deputy Governor",
+      "link": "https://www.myjoyonline.com/non-interest-banking-is-for-everyone-bog-first-deputy-governor/",
       "source": "MyJoyOnline",
       "published": "2026-11-30T04:17:49.000Z",
       "summary": "The Bank of Ghana (BoG) First Deputy Governor, Dr Zakari Mumuni, has dismissed claims that non-interest banking is exclusively for Muslims, insisting the model is open to everyone and will…"
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-11-26T15:58:13.000Z",
       "summary": "Senegal has taken a major step toward transforming its mining and steel industry by launching the US$933 million Falémé Iron Ore Project, led by UAE-headquartered Planet One Group."
-    },
-    {
-      "title": "African Youth Need Skills, Finance and Market Access to Become Drivers of Development – Matthias Naab",
-      "link": "https://thehighstreetjournal.com/african-youth-need-skills-finance-and-market-access-to-become-drivers-of-development-matthias-naab/",
-      "source": "The High Street Journal",
-      "published": "2026-11-26T15:49:16.000Z",
-      "summary": "Matthias Naab urges stronger investment in skills, finance and market access to empower African youth to drive economic transformation rather than remain development beneficiaries."
     }
   ]
 };

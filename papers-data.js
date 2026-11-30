@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-30T07:57:31.778Z",
+  "updated": "2026-11-30T08:07:30.899Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,29 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "CHRAJ calls for stronger ADR standards, access to justice",
+      "link": "https://ghanaiantimes.com.gh/chraj-calls-for-stronger-adr-standards-access-to-justice/",
+      "source": "Ghanaian Times",
+      "published": "2026-11-30T08:02:12.000Z",
+      "summary": "THE Commission on Human Rights and Administrative Justice (CHRAJ) has called for stronger professional standards, wider access to dispute resolution services and improved institutional…",
+      "categories": [
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Ghana, Côte d’Ivoire reaffirm 392km of common border",
+      "link": "https://ghanaiantimes.com.gh/ghana-cote-divoire-reaffirm-392km-of-common-border/",
+      "source": "Ghanaian Times",
+      "published": "2026-11-30T08:00:23.000Z",
+      "summary": "GHANA and Côte d’Ivoire have begun a second phase of a joint land boundary reaffirmation exercise covering 392 kilometres of their common border, aimed at preventing territorial disputes…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
     {
       "title": "Stakeholders call for ban of agrochemicals …Push for adoption of safe farming methods",
       "link": "https://ghanaiantimes.com.gh/stakeholders-call-for-ban-of-agrochemicals-push-for-adoption-of-safe-farming-methods/",
@@ -82,28 +105,6 @@ window.GDC_PAPERS = {
       "source": "Ghanaian Times",
       "published": "2026-11-30T07:47:06.000Z",
       "summary": "Agit Kabayel retained his WBC heavyweight world title with a second-round stoppage of Nelson Hysa in Dusseldorf. The 34-year-old was making his first title defence after Ukraine’s Oleksandr…",
-      "categories": [
-        "Foriegn"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Irish runner Beggs wins award for Boston fair play",
-      "link": "https://ghanaiantimes.com.gh/irish-runner-beggs-wins-award-for-boston-fair-play/",
-      "source": "Ghanaian Times",
-      "published": "2026-11-30T07:45:42.000Z",
-      "summary": "Northern Ireland’s Aaron Beggs is one of two runners who have been awarded the International Fair Play award after they stepped in to help a fellow competitor cross the finish line at the…",
-      "categories": [
-        "Foriegn"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Pochettino warns Man United • Badge, history won’t prevent relegation",
-      "link": "https://ghanaiantimes.com.gh/pochettino-warns-man-united-badge-history-wont-prevent-relegation/",
-      "source": "Ghanaian Times",
-      "published": "2026-11-30T07:44:03.000Z",
-      "summary": "Manchester United coach, Mauricio Pochettino, has warned the club that it is not too big to go down by insisting “you cannot win only with the badge and with the history.” United’s…",
       "categories": [
         "Foriegn"
       ],
