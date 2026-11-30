@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-30T18:35:02.056Z",
+  "updated": "2026-11-30T18:45:01.349Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Upper East Police arrest 22 in anti-drug operations across five locations",
+      "link": "https://www.myjoyonline.com/upper-east-police-arrest-22-in-anti-drug-operations-across-five-locations/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T18:33:54.000Z",
+      "summary": "The Upper East Regional Police Command has arrested 22 people in a series of operations targeting drug peddling and use in parts of the region.",
+      "categories": [
+        "National",
+        "22 suspects",
+        "drug crackdown",
+        "Police",
+        "Upper East Region"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Mahama assures small-scale miners of probe into Manso Keniago shooting and alleged NAIMOS extortion – Association",
       "link": "https://www.myjoyonline.com/mahama-assures-small-scale-miners-of-probe-into-manso-keniago-shooting-and-alleged-naimos-extortion-association/",
@@ -220,20 +235,6 @@ window.GDC_PAPERS = {
         "National",
         "Reporters Without Borders",
         "World Press Freedom"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Transport Minister unveils five-point agenda to modernise Ghana’s logistics sector",
-      "link": "https://www.myjoyonline.com/transport-minister-unveils-five-point-agenda-to-modernise-ghanas-logistics-sector/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T17:23:31.000Z",
-      "summary": "The Minister of Transport, Mr Joseph Bukari Nikpe, has outlined five strategic priorities aimed at transforming Ghana into a modern, technology-driven logistics hub capable of competing…",
-      "categories": [
-        "HP Business 4",
-        "Transport",
-        "Minister of Transport",
-        "Mr Joseph Bukari Nikpe"
       ],
       "site": "https://www.myjoyonline.com/"
     },
