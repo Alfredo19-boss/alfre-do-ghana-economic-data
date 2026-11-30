@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-30T15:15:01.050Z",
+  "updated": "2026-11-30T15:25:01.569Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,17 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Hanan case: Appeal Court orders inclusion of some trial documents",
+      "link": "https://www.graphic.com.gh/news/general-news/hanan-case-appeal-court-orders-inclusion-of-some-trial-documents.html",
+      "source": "Daily Graphic",
+      "published": "2026-11-30T15:15:41.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
       "title": "Five things you probably didn’t know about new Black Stars Team Manager Jonathan Mensah",
       "link": "https://www.myjoyonline.com/five-things-you-probably-didnt-know-about-new-black-stars-team-manager-jonathan-mensah/",
       "source": "MyJoyOnline",
@@ -32,6 +43,20 @@ window.GDC_PAPERS = {
         "Sports",
         "Black Stars",
         "Jonathan Mensah"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Delta to resume seasonal Accra-Atlanta service for 2026–27 festive season",
+      "link": "https://www.myjoyonline.com/delta-to-resume-seasonal-accra-atlanta-service-for-2026-27-festive-season/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T15:08:00.000Z",
+      "summary": "Delta Air Lines will resume its seasonal nonstop service between Accra and Atlanta from December 20, 2026, through January 17, 2027, offering customers additional travel options between…",
+      "categories": [
+        "Travel and Tourism",
+        "Accra",
+        "Atlanta",
+        "Delta"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -93,6 +118,28 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "Govt announces $800m investment in solar power, targets 1,450 MW state-owned gas plant",
+      "link": "https://www.graphic.com.gh/news/general-news/govt-announces-800m-investment-in-solar-power-targets-1-450-mw-state-owned-gas-plant.html",
+      "source": "Daily Graphic",
+      "published": "2026-11-30T14:58:01.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "GIS intercepts 24 Burkina Faso nationals at Paga for illegal entry",
+      "link": "https://www.graphic.com.gh/news/general-news/gis-intercepts-24-burkina-faso-nationals-at-paga-for-illegal-entry.html",
+      "source": "Daily Graphic",
+      "published": "2026-11-30T14:39:43.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
       "title": "ECOWAS struggling with $873million unpaid levies",
       "link": "https://www.graphic.com.gh/news/politics/ecowas-strugglinf-with-873million-unpaid-levies.html",
       "source": "Daily Graphic",
@@ -134,19 +181,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Sinapi Aba’s Pearl Andrews Shines at Maiden GCB Opemsuo Invitational Golf Tournament",
-      "link": "https://www.myjoyonline.com/sinapi-abas-pearl-andrews-shines-at-maiden-gcb-opemsuo-invitational-golf-tournament/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T14:14:24.000Z",
-      "summary": "Pearl Andrews of Sinapi Aba Savings and Loans has emerged first runner-up in the ladies’ category of the maiden GCB Opemsuo Royal Golf Invitational Tournament held at the Royal Golf Club in…",
-      "categories": [
-        "Events",
-        "Golf Tournament",
-        "Sinapi Aba"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "6 members of Parliament initiate private bill to tighten protection of Ghana’s health data",
       "link": "https://www.graphic.com.gh/news/politics/6-members-of-parliament-initiate-private-bill-to-tighten-protection-of-ghanas-health-data.html",
       "source": "Daily Graphic",
@@ -154,6 +188,17 @@ window.GDC_PAPERS = {
       "summary": "",
       "categories": [
         "Politics"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "GES begins nationwide distribution of 17 million sanitary pads to schoolgirls",
+      "link": "https://www.graphic.com.gh/news/education/ges-begins-nationwide-distribution-of-17-million-sanitary-pads-to-schoolgirls.html",
+      "source": "Daily Graphic",
+      "published": "2026-11-30T13:54:41.000Z",
+      "summary": "",
+      "categories": [
+        "Education"
       ],
       "site": "https://www.graphic.com.gh/"
     },
@@ -173,50 +218,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/president-mahama-sets-up-task-force-to-probe-cyber-attacks-on-financial-institutions.html",
       "source": "Daily Graphic",
       "published": "2026-11-30T13:16:21.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Investigate cyber attacks on financial institutions and submit report in 7 days - President Mahama directs",
-      "link": "https://www.graphic.com.gh/news/general-news/investigate-cyber-attacks-on-financial-institutions-and-submit-report-in-7-days-president-mahama-directs.html",
-      "source": "Daily Graphic",
-      "published": "2026-11-30T13:15:23.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Local Gov't Minister Ayariga on how he'll fix waste management system by May 2027",
-      "link": "https://www.graphic.com.gh/news/general-news/local-govt-minister-ayariga-on-how-hell-fix-waste-management-system-by-may-2027.html",
-      "source": "Daily Graphic",
-      "published": "2026-11-30T13:13:32.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "MTN Ghana donates computers to Adako Jachie M/A Basic School to boost digital learning",
-      "link": "https://www.graphic.com.gh/news/education/mtn-ghana-donates-computers-to-adako-jachie-m-a-basic-school-to-boost-digital-learning.html",
-      "source": "Daily Graphic",
-      "published": "2026-11-30T12:48:12.000Z",
-      "summary": "",
-      "categories": [
-        "Education"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Challenging Heights rescues 35 children from forced labour on Lake Volta",
-      "link": "https://www.graphic.com.gh/news/general-news/challenging-heights-rescues-35-children-from-forced-labour-on-lake-volta.html",
-      "source": "Daily Graphic",
-      "published": "2026-11-30T12:20:33.000Z",
       "summary": "",
       "categories": [
         "General News"
