@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-30T04:27:30.913Z",
+  "updated": "2026-11-30T04:37:30.921Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,34 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "James Owusu pledges to unite NPP-USA after election victory",
+      "link": "https://www.myjoyonline.com/james-owusu-pledges-to-unite-npp-usa-after-election-victory/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T04:33:47.000Z",
+      "summary": "James Owusu, the newly elected Branch Chairman of the New Patriotic Party (NPP)-USA, has pledged to unite members and strengthen the party's structures in the United States ahead of the…",
+      "categories": [
+        "National",
+        "Politics",
+        "Bawumia",
+        "James Owusu",
+        "NPP-USA"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Bullies on the Road: When driving safely becomes a recipe for abuse",
+      "link": "https://www.myjoyonline.com/bullies-on-the-road-when-driving-safely-becomes-a-recipe-for-abuse/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T04:27:15.000Z",
+      "summary": "I am a woman. I am a driver. I am a mother. I have been driving for over ten years. Every morning, I buckle my children into the car.",
+      "categories": [
+        "Opinion",
+        "road rage",
+        "Safe Driving"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Non-interest banking is for everyone, not just Muslims – BoG First Deputy Governor",
       "link": "https://www.myjoyonline.com/non-interest-banking-is-for-everyone-not-just-muslims-bog-first-deputy-governor/",
@@ -104,40 +132,6 @@ window.GDC_PAPERS = {
       "source": "MyJoyOnline",
       "published": "2026-11-30T03:31:00.000Z",
       "summary": "The Executive Director of Social Enterprise Ghana, Edwin Zu-Cudjoe, has urged the government to adopt the Ghana Social Enterprise Policy to strengthen the sector, accelerate job creation…",
-      "categories": [
-        "Economy",
-        "National",
-        "Social Enterprise Ghana"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "The consequences of interpreting the two-term presidential limitation under Article 66(2) of The 1992 Constitution to mean consecutive terms",
-      "link": "https://www.myjoyonline.com/the-consequences-of-interpreting-the-two-term-presidential-limitation-under-article-662-of-the-1992-constitution-to-mean-consecutive-terms/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T03:29:24.000Z",
-      "summary": "Should the constitutional two-term limitation be understood as a restriction against serving more than two consecutive terms, or should it be interpreted in a manner that prevents…",
-      "categories": [
-        "Features",
-        "National",
-        "Opinion",
-        "1992 Constitution",
-        "Akufo-Addo",
-        "Article 66(2)",
-        "Atta Mills",
-        "J.A. Kufuor",
-        "JJ Rawlings",
-        "John Mahama",
-        "presidential term limit"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Social Enterprise Ghana demands dedicated fund to unlock jobs and investment",
-      "link": "https://www.myjoyonline.com/social-enterprise-ghana-demands-dedicated-fund-to-unlock-jobs-and-investment/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T03:15:00.000Z",
-      "summary": "Social Enterprise Ghana has called on the government to establish a dedicated Social Enterprise Fund to unlock investment, expand employment opportunities and accelerate the growth of…",
       "categories": [
         "Economy",
         "National",
