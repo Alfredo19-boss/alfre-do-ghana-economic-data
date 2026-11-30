@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-30T07:47:31.421Z",
+  "updated": "2026-11-30T07:57:31.778Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,62 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Stakeholders call for ban of agrochemicals …Push for adoption of safe farming methods",
+      "link": "https://ghanaiantimes.com.gh/stakeholders-call-for-ban-of-agrochemicals-push-for-adoption-of-safe-farming-methods/",
+      "source": "Ghanaian Times",
+      "published": "2026-11-30T07:56:50.000Z",
+      "summary": "THE growing threat of contaminated food, polluted water bodies and unsafe agricultural practices has prompted stakeholders in Ghana’s food and agricultural sector to call for an end to the…",
+      "categories": [
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Ghana, Algeria seek stronger economic ties",
+      "link": "https://ghanaiantimes.com.gh/ghana-algeria-seek-stronger-economic-ties/",
+      "source": "Ghanaian Times",
+      "published": "2026-11-30T07:55:32.000Z",
+      "summary": "GHANA and Algeria are seeking to deepen trade, investment and diplomatic cooperation as the two countries prepare for major continental and national milestones in 2027. The Algerian…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Black Queens late goal sink Ecuador in World Cup Play-Off opener • Face Uzbekistan tomorrow",
+      "link": "https://ghanaiantimes.com.gh/black-queens-late-goal-sink-ecuador-in-world-cup-play-off-opener-face-uzbekistan-tomorrow/",
+      "source": "Ghanaian Times",
+      "published": "2026-11-30T07:52:22.000Z",
+      "summary": "GHANA’S senior female national football team, the Black Queens, gave their quest for World Cup qualification a boost after overcoming an Ecuador scare to win their first game of the FIFA…",
+      "categories": [
+        "Sports"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "2026 Beach Soccer AFCON: Ghana lose group opener to Senegal",
+      "link": "https://ghanaiantimes.com.gh/2026-beach-soccer-afcon-ghana-lose-group-opener-to-senegal/",
+      "source": "Ghanaian Times",
+      "published": "2026-11-30T07:51:07.000Z",
+      "summary": "HOSTS and five-time defending champions Senegal began their CAF Beach Soccer Africa Cup of Nations Senegal 2026 campaign with a hard-fought 4-2 victory over a determined Ghana side in their…",
+      "categories": [
+        "Sports"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "MTN FA Cup: Kotoko, 7th Wave, Droman United advance to Round of 32",
+      "link": "https://ghanaiantimes.com.gh/mtn-fa-cup-kotoko-7th-wave-droman-united-advance-to-round-of-32/",
+      "source": "Ghanaian Times",
+      "published": "2026-11-30T07:49:37.000Z",
+      "summary": "KUMASI ASANTE KOTOKO SC, Steadfast FC and Ebony FC all recorded victories in Friday’s MTN FA Cup Round of 64 fixtures. Seth Kwadwo and Dogo Yakubu netted the goals for Asante Kotoko in…",
+      "categories": [
+        "Sports"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
     {
       "title": "Kabayel targets Joshua-Fury winner after heavyweight title defence",
       "link": "https://ghanaiantimes.com.gh/kabayel-targets-joshua-fury-winner-after-heavyweight-title-defence/",
@@ -68,61 +124,6 @@ window.GDC_PAPERS = {
         "Tropical Disease"
       ],
       "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "SWAG congratulates Black Challenge",
-      "link": "https://ghanaiantimes.com.gh/swag-congratulates-black-challenge/",
-      "source": "Ghanaian Times",
-      "published": "2026-11-30T07:41:16.000Z",
-      "summary": "The Sports Writers Association of Ghana (SWAG) has congratulated Ghana’s national amputee football team, the Black Challenge, following their historic triumph at the 2026 Amputee Football…",
-      "categories": [
-        "Sports"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "28-man Black Satellites squad named for 2027 U-20 AFCON preparations",
-      "link": "https://ghanaiantimes.com.gh/28-man-black-satellites-squad-named-for-2027-u-20-afcon-preparations/",
-      "source": "Ghanaian Times",
-      "published": "2026-11-30T07:40:26.000Z",
-      "summary": "Black Satellites Head Coach, Maxwell Konadu, has named a 28-man team to commence preparation for the first phase of 2027 U-20 AFCON preparations. Ghana is expected to host the championship…",
-      "categories": [
-        "Sports"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Victorious Black Challenge present trophy, medals to Parliament • Majority pledges GH¢500,000 for team",
-      "link": "https://ghanaiantimes.com.gh/victorious-black-challenge-present-trophy-medals-to-parliament-majority-pledges-gh%c2%a2500000-for-team/",
-      "source": "Ghanaian Times",
-      "published": "2026-11-30T07:39:08.000Z",
-      "summary": "Ghana’s triumphant amputee football team, the Black Challenge, on Thursday, visited the Parliament to present its historic FIFA Amputee World Cup trophy and golden boot to the House of…",
-      "categories": [
-        "Sports"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Lead AI revolution … GIFF President urges freight forwarders",
-      "link": "https://ghanaiantimes.com.gh/lead-ai-revolution-giff-president-urges-freight-forwarders/",
-      "source": "Ghanaian Times",
-      "published": "2026-11-30T07:34:36.000Z",
-      "summary": "THE President of the Ghana Institute of Freight Forwarders (GIFF), Mr Stephen Adjokatcher, has challenged freight forwarders to move beyond being passive observers of technological change…",
-      "categories": [
-        "Business"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "GSE dips slightly after record run",
-      "link": "https://ghanaiantimes.com.gh/gse-dips-slightly-after-record-run/",
-      "source": "Ghanaian Times",
-      "published": "2026-11-30T07:32:23.000Z",
-      "summary": "THE Ghana Stock Exchange (GSE) closed the week ending Friday on a slightly bearish note, as investors took a breather after months of strong gains. The benchmark GSE Composite Index…",
-      "categories": [
-        "Business"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
     },
     {
       "title": "Gold Fields WPL 2026/27: Hasaacas Ladies, FC Savannah maintain top spot; Police Ladies fall to Army Ladies",
