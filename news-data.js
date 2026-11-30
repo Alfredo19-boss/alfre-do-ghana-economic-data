@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-11-30T04:07:00.202Z",
+  "updated": "2026-11-30T04:17:01.037Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: failed (HTTP 403)"
   ],
   "items": [
+    {
+      "title": "Diesel prices set to rise as government withdraws intervention; petrol, LPG to fall sharply",
+      "link": "https://www.myjoyonline.com/diesel-prices-set-to-rise-as-government-withdraws-intervention-petrol-lpg-to-fall-sharply/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T04:02:00.000Z",
+      "summary": "Diesel consumers are set to pay more at the pumps from December 1, 2026, following the government's withdrawal of its price intervention, despite a significant drop in international…"
+    },
     {
       "title": "We urge government to adopt the Ghana Social Enterprise Policy – Zu-Cudjoe",
       "link": "https://www.myjoyonline.com/we-urge-government-to-adopt-the-ghana-social-enterprise-policy-zu-cudjoe/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-11-26T12:06:02.000Z",
       "summary": "DHL says it used the three-day 6th German-African Business Summit (GABS) in Accra to connect German companies with Ghanaian businesses and strengthen trade relations between the two…"
-    },
-    {
-      "title": "Bond Buyback Initiative Likely to Enhance Ghana’s International Credibility & Confidence – Dr. Atuahene",
-      "link": "https://thehighstreetjournal.com/bond-buyback-initiative-likely-to-enhance-ghanas-international-credibility-confidence-dr-atuahene/",
-      "source": "The High Street Journal",
-      "published": "2026-11-26T12:05:00.000Z",
-      "summary": "Dr. Richmond Atuahene says Ghana’s voluntary bond buyback could reduce debt-servicing pressures while rebuilding domestic and international investor confidence, strengthening sovereign…"
     }
   ]
 };

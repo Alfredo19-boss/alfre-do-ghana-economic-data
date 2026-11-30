@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-30T04:07:30.378Z",
+  "updated": "2026-11-30T04:17:31.331Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -28,11 +28,27 @@ window.GDC_PAPERS = {
       "summary": "There are people who build businesses, and there are people who build institutions that fundamentally change the societies in which they operate. Kwasi Twum, affectionately known to us as…",
       "categories": [
         "Features",
+        "HP News 2",
         "National",
         "Kwasi Twum",
         "Multimedia Group",
         "University of Professional Studies",
         "UPSA"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Diesel prices set to rise as government withdraws intervention; petrol, LPG to fall sharply",
+      "link": "https://www.myjoyonline.com/diesel-prices-set-to-rise-as-government-withdraws-intervention-petrol-lpg-to-fall-sharply/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T04:02:00.000Z",
+      "summary": "Diesel consumers are set to pay more at the pumps from December 1, 2026, following the government's withdrawal of its price intervention, despite a significant drop in international…",
+      "categories": [
+        "Energy",
+        "National",
+        "Top Story",
+        "Diesel prices",
+        "LPG"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -121,20 +137,6 @@ window.GDC_PAPERS = {
       "categories": [
         "Economy",
         "National",
-        "Social Enterprise Ghana"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana’s social enterprise sector creates over 1 million jobs in a decade – Zu-Cudjoe",
-      "link": "https://www.myjoyonline.com/ghanas-social-enterprise-sector-creates-over-1-million-jobs-in-a-decade-zu-cudjoe/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T02:47:00.000Z",
-      "summary": "Ghana’s social enterprise sector has created more than one million jobs for young people nationwide over the past decade, contributing an estimated $2 billion annually to the national…",
-      "categories": [
-        "Economy",
-        "National",
-        "Job Creation",
         "Social Enterprise Ghana"
       ],
       "site": "https://www.myjoyonline.com/"
