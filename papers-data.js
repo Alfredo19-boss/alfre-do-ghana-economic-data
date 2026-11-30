@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-30T18:15:00.950Z",
+  "updated": "2026-11-30T18:25:01.332Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,34 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Chief of Staff urges public institutions to put citizens at centre of service delivery",
+      "link": "https://www.myjoyonline.com/chief-of-staff-urges-public-institutions-to-put-citizens-at-centre-of-service-delivery/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T18:19:50.000Z",
+      "summary": "Chief of Staff Dr Julius Debrah has called on public institutions to put citizens' needs at the heart of service delivery, urging reforms to cut bureaucratic delays, strengthen…",
+      "categories": [
+        "National",
+        "Chief of Staff",
+        "Service delivery"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ghana must strengthen cybersecurity across critical infrastructure – Expert",
+      "link": "https://www.myjoyonline.com/ghana-must-strengthen-cybersecurity-across-critical-infrastructure-expert/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T18:17:47.000Z",
+      "summary": "Cybersecurity lecturer at Eastern Michigan University in the United States, Yaw Gyeabour, has urged Ghana to strengthen security across its critical digital infrastructure to protect…",
+      "categories": [
+        "National",
+        "News",
+        "Cybersecurity",
+        "Ghana",
+        "Yaw Gyeabour"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "US experts advocate source control to tackle mercury pollution",
       "link": "https://ghanaiantimes.com.gh/us-experts-advocate-source-control-to-tackle-mercury-pollution-2/",
@@ -160,8 +188,8 @@ window.GDC_PAPERS = {
       "published": "2026-11-30T17:25:52.000Z",
       "summary": "Ghana has moved up 13 places to rank 39th out of 180 countries in the 2026 World Press Freedom Index published by Reporters Without Borders (RSF). The country's score also improved to 72.20…",
       "categories": [
-        "HP News 3",
         "National",
+        "Top Story",
         "Reporters Without Borders",
         "World Press Freedom"
       ],
@@ -232,36 +260,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "President Mahama to launch Sports Fund on December 10 at UPSA",
-      "link": "https://www.myjoyonline.com/president-mahama-to-launch-sports-fund-on-december-10-at-upsa/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T17:01:11.000Z",
-      "summary": "President John Dramani Mahama will launch the Ghana Sports Fund on December 10, 2026, at the University of Professional Studies, Accra (UPSA), marking a major step towards establishing a…",
-      "categories": [
-        "Athletics",
-        "Boxing",
-        "Football",
-        "HP Sports 1",
-        "John Mahama",
-        "Sports Fund",
-        "UPSA"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Grassroots empowerment: A cadre of change",
-      "link": "https://www.myjoyonline.com/grassroots-empowerment-a-cadre-of-change/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T17:00:22.000Z",
-      "summary": "“Cadre” is the oft-used term for the rank and file, including the grassroots, of the National Democratic Congress (NDC). Regardless of the dictionary or thesaurus you use, the most…",
-      "categories": [
-        "News",
-        "cadre of change",
-        "grassroots empowerment"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Ghana begins voluntary military orientation for 1,000 national service personnel (VIDEO)",
