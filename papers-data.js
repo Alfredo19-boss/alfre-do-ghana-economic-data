@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-30T06:27:31.029Z",
+  "updated": "2026-11-30T06:37:31.709Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,18 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "3 arrested with 79 parcels of suspected drugs in Kumasi",
+      "link": "https://ghanaiantimes.com.gh/3-arrested-with-79-parcels-of-suspected-drugs-in-kumasi/",
+      "source": "Ghanaian Times",
+      "published": "2026-11-30T06:35:44.000Z",
+      "summary": "THREE persons have been arrested by the Ashanti Regional Police Command for allegedly possessing 79 parcels of suspected narcotic drugs at Krobo Odumasi in Kumasi. The suspects, Daniel…",
+      "categories": [
+        "Crime",
+        "Hot!"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
     {
       "title": "Police accused of defying bail order, demanding GH¢10,000",
       "link": "https://ghanaiantimes.com.gh/police-accused-of-defying-bail-order-demanding-gh%c2%a210000/",
@@ -294,17 +306,6 @@ window.GDC_PAPERS = {
       "summary": "TWELVE-time MTN FA Cup champions, Accra Hearts of Oak, will begin their quest for another title this weekend when they welcome lower-tier side, Accra Elite Academy, to the Kpobiman Sports…",
       "categories": [
         "Sports"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Knee surgery rules Sinner out of Australian Open",
-      "link": "https://ghanaiantimes.com.gh/knee-surgery-rules-sinner-out-of-australian-open/",
-      "source": "Ghanaian Times",
-      "published": "2026-11-27T10:11:41.000Z",
-      "summary": "Jannik Sinner has been ruled out of the Australian Open in January following an operation on his knee. The 25-year-old Italian, who won the 2024 and 2025 titles at Melbourne Park, has not…",
-      "categories": [
-        "Foriegn"
       ],
       "site": "https://ghanaiantimes.com.gh/"
     }
