@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-30T17:45:01.935Z",
+  "updated": "2026-11-30T17:55:00.967Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,13 +21,64 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Ghana, Barbados deepen ties with new agreements on agriculture, health",
+      "link": "https://ghanaiantimes.com.gh/ghana-barbados-deepen-ties-with-new-agreements-on-agriculture-health/",
+      "source": "Ghanaian Times",
+      "published": "2026-11-30T17:53:49.000Z",
+      "summary": "Ghana and Barbados have signed fresh agreements to expand bilateral cooperation in Agriculture, Health and Pharmaceuticals. The agreements were reached following high-level bilateral talks…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Accra to host 36-Hour Bronya Night Market & Chill Park fom December 3",
+      "link": "https://ghanaiantimes.com.gh/accra-to-host-36-hour-bronya-night-market-chill-park-fom-december-3/",
+      "source": "Ghanaian Times",
+      "published": "2026-11-30T17:51:01.000Z",
+      "summary": "The Christmas season is set for an exciting new addition as The Market Ghanaba presents the Gha Na Ba Bronya Night Market & Chill Park in Accra. The 36-hour open-air shopping, lifestyle and…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Jonathan Mensah named Black Stars Team Manager",
+      "link": "https://ghanaiantimes.com.gh/jonathan-mensah-named-black-stars-team-manager/",
+      "source": "Ghanaian Times",
+      "published": "2026-11-30T17:46:50.000Z",
+      "summary": "Former Ghana international Jonathan Mensah has been named Team Manager of the Black Stars with immediate effect. The decision was taken by the Executive Council of the Ghana Football…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "NACOC, BNI seize 2.75 tonnes of cocaine at Tema Port; five foreign nationals arrested",
+      "link": "https://ghanaiantimes.com.gh/nacoc-bni-seize-2-75-tonnes-of-cocaine-at-tema-port-five-foreign-nationals-arrested/",
+      "source": "Ghanaian Times",
+      "published": "2026-11-30T17:45:28.000Z",
+      "summary": "The Narcotics Control Commission (NACOC), in a joint operation with the Bureau of National Intelligence (BNI), has seized approximately 2.75 tonnes of cocaine at the Tema Port, with an…",
+      "categories": [
+        "Crime",
+        "Hot!"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
       "title": "Victoria Effah receives 2026 Adinkra Heroes’ Global Humanitarian Icon Award",
       "link": "https://www.myjoyonline.com/victoria-effah-receives-2026-adinkra-heroes-global-humanitarian-icon-award/",
       "source": "MyJoyOnline",
       "published": "2026-11-30T17:43:02.000Z",
       "summary": "Founder and Chief Executive Officer of the Diaspora Queen Foundation and Royal Ladies Association, Mrs Victoria Effah, has received the 2026 Adinkra Heroes’ Global Humanitarian Icon Award…",
       "categories": [
-        "Events"
+        "Events",
+        "Adinkra heroes",
+        "Humanitarian icon award",
+        "Victoria effah"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -85,6 +136,7 @@ window.GDC_PAPERS = {
       "published": "2026-11-30T17:25:52.000Z",
       "summary": "Ghana has moved up 13 places to rank 39th out of 180 countries in the 2026 World Press Freedom Index published by Reporters Without Borders (RSF). The country's score also improved to 72.20…",
       "categories": [
+        "HP News 3",
         "National",
         "Reporters Without Borders",
         "World Press Freedom"
@@ -265,52 +317,6 @@ window.GDC_PAPERS = {
       "summary": "THE Commission on Human Rights and Administrative Justice (CHRAJ) has called for stronger professional standards, wider access to dispute resolution services and improved institutional…",
       "categories": [
         "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Ghana, Côte d’Ivoire reaffirm 392km of common border",
-      "link": "https://ghanaiantimes.com.gh/ghana-cote-divoire-reaffirm-392km-of-common-border/",
-      "source": "Ghanaian Times",
-      "published": "2026-11-30T08:00:23.000Z",
-      "summary": "GHANA and Côte d’Ivoire have begun a second phase of a joint land boundary reaffirmation exercise covering 392 kilometres of their common border, aimed at preventing territorial disputes…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Stakeholders call for ban of agrochemicals …Push for adoption of safe farming methods",
-      "link": "https://ghanaiantimes.com.gh/stakeholders-call-for-ban-of-agrochemicals-push-for-adoption-of-safe-farming-methods/",
-      "source": "Ghanaian Times",
-      "published": "2026-11-30T07:56:50.000Z",
-      "summary": "THE growing threat of contaminated food, polluted water bodies and unsafe agricultural practices has prompted stakeholders in Ghana’s food and agricultural sector to call for an end to the…",
-      "categories": [
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Ghana, Algeria seek stronger economic ties",
-      "link": "https://ghanaiantimes.com.gh/ghana-algeria-seek-stronger-economic-ties/",
-      "source": "Ghanaian Times",
-      "published": "2026-11-30T07:55:32.000Z",
-      "summary": "GHANA and Algeria are seeking to deepen trade, investment and diplomatic cooperation as the two countries prepare for major continental and national milestones in 2027. The Algerian…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Black Queens late goal sink Ecuador in World Cup Play-Off opener • Face Uzbekistan tomorrow",
-      "link": "https://ghanaiantimes.com.gh/black-queens-late-goal-sink-ecuador-in-world-cup-play-off-opener-face-uzbekistan-tomorrow/",
-      "source": "Ghanaian Times",
-      "published": "2026-11-30T07:52:22.000Z",
-      "summary": "GHANA’S senior female national football team, the Black Queens, gave their quest for World Cup qualification a boost after overcoming an Ecuador scare to win their first game of the FIFA…",
-      "categories": [
-        "Sports"
       ],
       "site": "https://ghanaiantimes.com.gh/"
     }
