@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-11-30T03:53:08.205Z",
+  "updated": "2026-11-30T03:57:00.338Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -14,13 +14,20 @@ window.GDC_NEWS = {
   ],
   "log": [
     "MyJoyOnline: 50/50 stories",
-    "Citi Newsroom: failed (HTTP 415)",
+    "Citi Newsroom: failed (not an RSS/Atom feed)",
     "The High Street Journal: 10/10 stories",
     "Ghana Business News: 4/10 stories",
-    "Ghana News Agency: failed (HTTP 415)",
+    "Ghana News Agency: 1/1 stories",
     "News Ghana: failed (HTTP 403)"
   ],
   "items": [
+    {
+      "title": "We urge government to adopt the Ghana Social Enterprise Policy – Zu-Cudjoe",
+      "link": "https://www.myjoyonline.com/we-urge-government-to-adopt-the-ghana-social-enterprise-policy-zu-cudjoe/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T03:31:00.000Z",
+      "summary": "The Executive Director of Social Enterprise Ghana, Edwin Zu-Cudjoe, has urged the government to adopt the Ghana Social Enterprise Policy to strengthen the sector, accelerate job creation…"
+    },
     {
       "title": "Social Enterprise Ghana demands dedicated fund to unlock jobs and investment",
       "link": "https://www.myjoyonline.com/social-enterprise-ghana-demands-dedicated-fund-to-unlock-jobs-and-investment/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-11-26T12:05:00.000Z",
       "summary": "Dr. Richmond Atuahene says Ghana’s voluntary bond buyback could reduce debt-servicing pressures while rebuilding domestic and international investor confidence, strengthening sovereign…"
-    },
-    {
-      "title": "African Marketers Turn the Smoke That Thunders into Brand Power",
-      "link": "https://thehighstreetjournal.com/african-marketers-turn-the-smoke-that-thunders-into-brand-power/",
-      "source": "The High Street Journal",
-      "published": "2026-11-26T11:39:19.000Z",
-      "summary": "African marketers have adopted the Livingstone Declaration, committing 24 countries to stronger continental cooperation, ethical AI-driven marketing, professional standards and leveraging…"
     }
   ]
 };

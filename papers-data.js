@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-30T03:53:10.061Z",
+  "updated": "2026-11-30T03:57:30.876Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "We urge government to adopt the Ghana Social Enterprise Policy – Zu-Cudjoe",
+      "link": "https://www.myjoyonline.com/we-urge-government-to-adopt-the-ghana-social-enterprise-policy-zu-cudjoe/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T03:31:00.000Z",
+      "summary": "The Executive Director of Social Enterprise Ghana, Edwin Zu-Cudjoe, has urged the government to adopt the Ghana Social Enterprise Policy to strengthen the sector, accelerate job creation…",
+      "categories": [
+        "Economy",
+        "National",
+        "Social Enterprise Ghana"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "The consequences of interpreting the two-term presidential limitation under Article 66(2) of The 1992 Constitution to mean consecutive terms",
       "link": "https://www.myjoyonline.com/the-consequences-of-interpreting-the-two-term-presidential-limitation-under-article-662-of-the-1992-constitution-to-mean-consecutive-terms/",
@@ -117,20 +130,6 @@ window.GDC_PAPERS = {
         "Regional",
         "CECOP Summit",
         "Climate"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Nigeria’s acting legend who was loved across Africa and beyond",
-      "link": "https://www.myjoyonline.com/nigerias-acting-legend-who-was-loved-across-africa-and-beyond/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T01:51:00.000Z",
-      "summary": "For generations of Nigerians, Pete Edochie was more than a celebrated actor.",
-      "categories": [
-        "Africa",
-        "Movies",
-        "Nollywood",
-        "Pete Edochie"
       ],
       "site": "https://www.myjoyonline.com/"
     },
