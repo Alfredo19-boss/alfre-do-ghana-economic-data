@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-30T08:07:30.899Z",
+  "updated": "2026-11-30T08:37:31.733Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Sack Lands Minister and Minerals Commission CEO over worsening galamsey – Kofi Bentil",
+      "link": "https://www.myjoyonline.com/sack-lands-minister-and-minerals-commission-ceo-over-worsening-galamsey-kofi-bentil/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T08:35:37.000Z",
+      "summary": "Vice President of IMANI Africa, Kofi Bentil, has called for the dismissal of Lands and Natural Resources Minister, Armah Kofi Buah, and the Chief Executive Officer of the Minerals…",
+      "categories": [
+        "National",
+        "Armah Kofi Buah",
+        "Galamsey",
+        "Kofi Bentil"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "CHRAJ calls for stronger ADR standards, access to justice",
       "link": "https://ghanaiantimes.com.gh/chraj-calls-for-stronger-adr-standards-access-to-justice/",
@@ -220,19 +234,6 @@ window.GDC_PAPERS = {
         "Middle East",
         "Oil prices",
         "US-Iran war"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ebola deaths in Congo exceed 6,000, government data show",
-      "link": "https://www.myjoyonline.com/ebola-deaths-in-congo-exceed-6000-government-data-show/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T04:50:00.000Z",
-      "summary": "The Ebola outbreak in the Democratic Republic of Congo has killed more than 6,000 people, government data ​showed on Saturday, as the deadly disease continues to ‌outpace containment…",
-      "categories": [
-        "Africa",
-        "DR Congo",
-        "Ebola"
       ],
       "site": "https://www.myjoyonline.com/"
     },
