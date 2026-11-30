@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-30T16:05:01.633Z",
+  "updated": "2026-11-30T16:15:01.780Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,39 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "PRESEC Class of 2001 stages creative three-era transport display at 88th Speech Day",
+      "link": "https://www.myjoyonline.com/presec-class-of-2001-stages-creative-three-era-transport-display-at-88th-speech-day/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T16:09:14.000Z",
+      "summary": "The 2001 Year Group of Presbyterian Boys’ Secondary School (PRESEC), Legon, marked its 25-year homecoming with a creative presentation tracing the evolution of transportation through the…",
+      "categories": [
+        "Arts and Culture",
+        "Education",
+        "Events",
+        "In Focus",
+        "88th speech day",
+        "class of 2001",
+        "Presec",
+        "trasnport display"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Denmark urges evidence-based approach to maritime security in Gulf of Guinea",
+      "link": "https://www.myjoyonline.com/denmark-urges-evidence-based-approach-to-maritime-security-in-gulf-of-guinea/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T16:06:02.000Z",
+      "summary": "Denmark has reaffirmed its commitment to strengthening maritime security in the Gulf of Guinea, stressing the need for evidence-based policies, stronger regional cooperation and African-led…",
+      "categories": [
+        "National",
+        "Denmark",
+        "Gulf of Guinea",
+        "KAIPTC",
+        "Ms Rilke Enggaard Olsen"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Ghana U-15 Boys and Girls arrive in Lomé for WAFU B Africa Schools Championship",
       "link": "https://www.myjoyonline.com/ghana-u-15-boys-and-girls-arrive-in-lome-for-wafu-b-africa-schools-championship/",
@@ -110,36 +143,6 @@ window.GDC_PAPERS = {
         "National",
         "Bank of Ghana",
         "Dr Asiama"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "All 23 banks meet BoG capital requirements as bad loans fall to 14%",
-      "link": "https://www.myjoyonline.com/all-23-banks-meet-bog-capital-requirements-as-bad-loans-fall-to-14/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T15:27:36.000Z",
-      "summary": "The Governor of the Bank of Ghana, Dr Johnson Pandit Asiama, announced that all 23 banks operating in the country have met the central bank’s regulatory capital requirements, marking…",
-      "categories": [
-        "National",
-        "Asiama",
-        "Banks",
-        "BoG"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "“Seven days is a long time to resolve banking outages” – Cybersecurity Experts Association",
-      "link": "https://www.myjoyonline.com/seven-days-is-a-long-time-to-resolve-banking-outages-cybersecurity-experts-association/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T15:25:22.000Z",
-      "summary": "The President of the Cybersecurity Experts Association, Abubakar Issaka, says the seven-day timeline for a committee investigating recent cyberattacks on Ghanaian financial institutions is…",
-      "categories": [
-        "National",
-        "Technology",
-        "2026",
-        "Abubakar Issaka",
-        "Cybersecurity experts association",
-        "November 30"
       ],
       "site": "https://www.myjoyonline.com/"
     },
