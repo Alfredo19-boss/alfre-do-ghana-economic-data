@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-30T09:17:30.947Z",
+  "updated": "2026-11-30T09:27:31.130Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,36 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "KATON 360 commissions third smart classroom block at NAVASCO, eyes nationwide expansion",
+      "link": "https://www.myjoyonline.com/katon-360-commissions-third-smart-classroom-block-at-navasco-eyes-nationwide-expansion/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T09:22:10.000Z",
+      "summary": "Navrongo Senior High School (NAVASCO) has become the latest beneficiary of Ghana’s smart classroom initiative following the commissioning of a 13-classroom facility by KATON 360 Technology…",
+      "categories": [
+        "Education",
+        "Regional",
+        "KATON 360",
+        "NAVASCO",
+        "smart classroom block"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "2027 WWC Playoff Tournament: Winning against Ecuador ‘most important thing’ – Black Queens boss Bjorkegren",
+      "link": "https://www.myjoyonline.com/2027-wwc-playoff-tournament-winning-against-ecuador-most-important-thing-black-queens-boss-bjorkegren/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T09:18:10.000Z",
+      "summary": "The Black Queens defeated the South Americans in their opening game of the 2027 Women's World Cup Playoff Tournament, coming from behind to claim a 2-1 victory.",
+      "categories": [
+        "Football",
+        "National",
+        "2027 WWC Playoff Tournament",
+        "Black Queens",
+        "Ecuador"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "NPA Doesn’t Store Fuel: The law exposes the NPP’s propaganda",
       "link": "https://www.myjoyonline.com/npa-doesnt-store-fuel-the-law-exposes-the-npps-propaganda/",
@@ -106,21 +136,6 @@ window.GDC_PAPERS = {
         "Africa",
         "FERN",
         "Food"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Sack Lands Minister and Minerals Commission CEO over worsening galamsey – Kofi Bentil",
-      "link": "https://www.myjoyonline.com/sack-lands-minister-and-minerals-commission-ceo-over-worsening-galamsey-kofi-bentil/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T08:35:37.000Z",
-      "summary": "Vice President of IMANI Africa, Kofi Bentil, has called for the dismissal of Lands and Natural Resources Minister, Armah Kofi Buah, and the Chief Executive Officer of the Minerals…",
-      "categories": [
-        "National",
-        "Top Story",
-        "Armah Kofi Buah",
-        "Galamsey",
-        "Kofi Bentil"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -213,22 +228,6 @@ window.GDC_PAPERS = {
         "Foriegn"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "The Inconvenient Truth: The cure costs less than a cup of tea, yet a billion people are still waiting for the will",
-      "link": "https://www.myjoyonline.com/the-inconvenient-truth-the-cure-costs-less-than-a-cup-of-tea-yet-a-billion-people-are-still-waiting-for-the-will/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T07:42:34.000Z",
-      "summary": "Most neglected tropical diseases can be prevented or treated cheaply. With barely three years left to keep the global promise to end them, the real question is whether leaders still have…",
-      "categories": [
-        "Features",
-        "National",
-        "Opinion",
-        "Inconvenient Truth",
-        "Prof. Douglas Boateng",
-        "Tropical Disease"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "'Remain vigilant': Cyber Security Authority issues update on digital banking disruptions",
