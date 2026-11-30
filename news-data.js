@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-11-30T16:54:29.793Z",
+  "updated": "2026-11-30T17:04:31.720Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,20 @@ window.GDC_NEWS = {
     "News Ghana: failed (HTTP 403)"
   ],
   "items": [
+    {
+      "title": "GSTS Model Challenges Ghana to Rethink Skills Development for Industry",
+      "link": "https://thehighstreetjournal.com/gsts-model-challenges-ghana-to-rethink-skills-development-for-industry/",
+      "source": "The High Street Journal",
+      "published": "2026-11-30T17:00:00.000Z",
+      "summary": "GSTS’s 117-year legacy has renewed debate over Ghana’s technical education priorities, with calls for sustainable funding, modern infrastructure and practical science-based learning to…"
+    },
+    {
+      "title": "CERPA’s Insight: Why Ghana’s Lending Rates Are Not Falling as Fast as the Monetary Policy Rate",
+      "link": "https://thehighstreetjournal.com/cerpas-insight-why-ghanas-lending-rates-are-not-falling-as-fast-as-the-monetary-policy-rate/",
+      "source": "The High Street Journal",
+      "published": "2026-11-30T16:56:51.000Z",
+      "summary": "CERPA says Ghana’s lending rates remain sticky despite significant monetary policy cuts, as widening bank margins, funding costs, operating expenses and borrower risks slow the transmission…"
+    },
     {
       "title": "Ghana, Barbados Pursue New Maritime Corridor to Boost Trade",
       "link": "https://thehighstreetjournal.com/ghana-barbados-pursue-new-maritime-corridor-to-boost-trade/",
@@ -1056,20 +1070,6 @@ window.GDC_NEWS = {
       "source": "Ghana Business News",
       "published": "2026-11-27T07:20:43.000Z",
       "summary": "The Trades Union Congress (TUC) has called for stronger links between the government’s 2027 National Budget and the creation of decent jobs, saying the economic recovery must translate into…"
-    },
-    {
-      "title": "SSNIT urges workers to update beneficiary records to prevent survivor benefit delays",
-      "link": "https://www.ghanabusinessnews.com/2026/11/27/ssnit-urges-workers-to-update-beneficiary-records-to-prevent-survivor-benefit-delays/",
-      "source": "Ghana Business News",
-      "published": "2026-11-27T07:06:20.000Z",
-      "summary": "Mr Frank Molbila, General Manager of Benefits at the Social Security and National Insurance Trust (SSNIT), has urged workers to regularly update their nominated beneficiaries to prevent…"
-    },
-    {
-      "title": "How digital entertainment is changing the way people spend their leisure time",
-      "link": "https://www.myjoyonline.com/how-digital-entertainment-is-changing-the-way-people-spend-their-leisure-time/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-27T07:01:38.000Z",
-      "summary": "The way people spend their free time has undergone a fundamental transformation over the past decade. Where leisure once meant gathering around a family television set, attending live…"
     }
   ]
 };

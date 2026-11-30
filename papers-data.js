@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-30T16:55:01.186Z",
+  "updated": "2026-11-30T17:05:02.119Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,86 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ghana Union Greater Birmingham plans grand celebration for 70th Independence Day",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-union-greater-birmingham-plans-grand-celebration-for-70th-independence-day.html",
+      "source": "Daily Graphic",
+      "published": "2026-11-30T17:02:19.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "President Mahama to launch Sports Fund on December 10 at UPSA",
+      "link": "https://www.myjoyonline.com/president-mahama-to-launch-sports-fund-on-december-10-at-upsa/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T17:01:11.000Z",
+      "summary": "President John Dramani Mahama will launch the Ghana Sports Fund on December 10, 2026, at the University of Professional Studies, Accra (UPSA), marking a major step towards establishing a…",
+      "categories": [
+        "Athletics",
+        "Boxing",
+        "Football",
+        "HP Sports 1",
+        "John Mahama",
+        "Sports Fund",
+        "UPSA"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Grassroots empowerment: A cadre of change",
+      "link": "https://www.myjoyonline.com/grassroots-empowerment-a-cadre-of-change/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T17:00:22.000Z",
+      "summary": "“Cadre” is the oft-used term for the rank and file, including the grassroots, of the National Democratic Congress (NDC). Regardless of the dictionary or thesaurus you use, the most…",
+      "categories": [
+        "News",
+        "cadre of change",
+        "grassroots empowerment"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ghana’s rapid financial digitisation outpacing cybersecurity preparedness – Banking consultant",
+      "link": "https://www.myjoyonline.com/ghanas-rapid-financial-digitisation-outpacing-cybersecurity-preparedness-banking-consultant/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T17:00:04.000Z",
+      "summary": "Banking consultant, Dr Richmond Atuahene, says Ghana’s rapid transition to digital financial services has exposed weaknesses in the country’s cybersecurity preparedness, leaving critical…",
+      "categories": [
+        "National",
+        "News",
+        "Cybersecurity",
+        "Dr Richmond Atuahene",
+        "Ghana"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ghana begins voluntary military orientation for 1,000 national service personnel (VIDEO)",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-begins-voluntary-military-orientation-for-1-000-national-service-personnel-video.html",
+      "source": "Daily Graphic",
+      "published": "2026-11-30T16:57:07.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "KAIPTC Deputy Commandant warns of wider maritime security threats in Gulf of Guinea",
+      "link": "https://www.myjoyonline.com/kaiptc-deputy-commandant-warns-of-wider-maritime-security-threats-in-gulf-of-guinea/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T16:54:31.000Z",
+      "summary": "The Deputy Commandant of the Kofi Annan International Peacekeeping Training Centre (KAIPTC), Brigadier General Lawrence Deku, has warned that maritime insecurity in the Gulf of Guinea goes…",
+      "categories": [
+        "National",
+        "Gulf of Guinea",
+        "KAIPTC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Challenging Heights rescues 35 children from forced labour on Lake Volta",
       "link": "https://www.myjoyonline.com/challenging-heights-rescues-35-children-from-forced-labour-on-lake-volta/",
@@ -42,7 +122,9 @@ window.GDC_PAPERS = {
       "published": "2026-11-30T16:46:42.000Z",
       "summary": "Former Attorney-General Godfred Yeboah Dame has welcomed the Court of Appeal’s directive for the High Court Registry to include specific documents in the records of appeal in the case…",
       "categories": [
+        "HP News 3",
         "National",
+        "Top Story",
         "Appeals court",
         "Justice"
       ],
@@ -74,67 +156,6 @@ window.GDC_PAPERS = {
         "Cyber Attack",
         "Felix Kwake Ofosu",
         "Financial Sector"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "PRESEC Class of 2001 stages creative three-era transport display at 88th Speech Day",
-      "link": "https://www.myjoyonline.com/presec-class-of-2001-stages-creative-three-era-transport-display-at-88th-speech-day/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T16:09:14.000Z",
-      "summary": "The 2001 Year Group of Presbyterian Boys’ Secondary School (PRESEC), Legon, marked its 25-year homecoming with a creative presentation tracing the evolution of transportation through the…",
-      "categories": [
-        "Arts and Culture",
-        "Education",
-        "Events",
-        "In Focus",
-        "88th speech day",
-        "class of 2001",
-        "Presec",
-        "trasnport display"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Denmark urges evidence-based approach to maritime security in Gulf of Guinea",
-      "link": "https://www.myjoyonline.com/denmark-urges-evidence-based-approach-to-maritime-security-in-gulf-of-guinea/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T16:06:02.000Z",
-      "summary": "Denmark has reaffirmed its commitment to strengthening maritime security in the Gulf of Guinea, stressing the need for evidence-based policies, stronger regional cooperation and African-led…",
-      "categories": [
-        "National",
-        "Denmark",
-        "Gulf of Guinea",
-        "KAIPTC",
-        "Ms Rilke Enggaard Olsen"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana U-15 Boys and Girls arrive in Lomé for WAFU B Africa Schools Championship",
-      "link": "https://www.myjoyonline.com/ghana-u-15-boys-and-girls-arrive-in-lome-for-wafu-b-africa-schools-championship/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T16:01:58.000Z",
-      "summary": "The two sides touched down in the Togolese capital on Sunday, with preparations now underway for a crucial zonal campaign that offers a pathway to the continental finals in both the boys’…",
-      "categories": [
-        "Football",
-        "Black Comets",
-        "Black Damsels",
-        "WAFU B Africa Schools Championship"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "‘Failure is not an option’ – Lands Minister charges NAIMOS during anti-galamsey working visit",
-      "link": "https://www.myjoyonline.com/failure-is-not-an-option-lands-minister-charges-naimos-during-anti-galamsey-working-visit/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T15:52:06.000Z",
-      "summary": "The Minister for Lands and Natural Resources, Emmanuel Armah-Kofi Buah, has urged the leadership and personnel of the National Anti-Illegal Mining Operations Secretariat (NAIMOS) to remain…",
-      "categories": [
-        "National",
-        "Failure",
-        "Galamsey",
-        "NAIMOS"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -201,28 +222,6 @@ window.GDC_PAPERS = {
       "summary": "",
       "categories": [
         "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "6 members of Parliament initiate private bill to tighten protection of Ghana’s health data",
-      "link": "https://www.graphic.com.gh/news/politics/6-members-of-parliament-initiate-private-bill-to-tighten-protection-of-ghanas-health-data.html",
-      "source": "Daily Graphic",
-      "published": "2026-11-30T13:59:18.000Z",
-      "summary": "",
-      "categories": [
-        "Politics"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "GES begins nationwide distribution of 17 million sanitary pads to schoolgirls",
-      "link": "https://www.graphic.com.gh/news/education/ges-begins-nationwide-distribution-of-17-million-sanitary-pads-to-schoolgirls.html",
-      "source": "Daily Graphic",
-      "published": "2026-11-30T13:54:41.000Z",
-      "summary": "",
-      "categories": [
-        "Education"
       ],
       "site": "https://www.graphic.com.gh/"
     },
