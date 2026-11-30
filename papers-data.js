@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-30T03:08:09.469Z",
+  "updated": "2026-11-30T03:13:08.571Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "14 organisations join forces to advance climate education in Ghana",
+      "link": "https://www.myjoyonline.com/14-organisations-join-forces-to-advance-climate-education-in-ghana/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T02:09:00.000Z",
+      "summary": "Fourteen organisations working in climate and environmental education have renewed their commitment to strengthening climate education and promoting environmental action in schools and…",
+      "categories": [
+        "Regional",
+        "CECOP Summit",
+        "Climate"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Nigeria’s acting legend who was loved across Africa and beyond",
       "link": "https://www.myjoyonline.com/nigerias-acting-legend-who-was-loved-across-africa-and-beyond/",
@@ -124,23 +137,6 @@ window.GDC_PAPERS = {
         "International",
         "Lord Mandelson",
         "No10"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana’s Orient Property Consulting wins top real estate advisory award, eyes West African expansion",
-      "link": "https://www.myjoyonline.com/ghanas-orient-property-consulting-wins-top-real-estate-advisory-award-eyes-west-african-expansion/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-29T23:19:37.000Z",
-      "summary": "Orient, founded in Accra in 2018, is regulated by the Royal Institution of Chartered Surveyors (RICS) and licensed by the Ghana Institution of Surveyors (GhIS). Its valuations are…",
-      "categories": [
-        "Features",
-        "Ghana Property Awards",
-        "GhIS",
-        "Isaac Dwimoh-Opoku",
-        "Orient Property",
-        "RICs",
-        "SSNIT"
       ],
       "site": "https://www.myjoyonline.com/"
     },
