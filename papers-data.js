@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-30T04:37:30.921Z",
+  "updated": "2026-11-30T04:47:31.545Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,18 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "When the climate changes, Agribusiness feels the heat",
+      "link": "https://www.myjoyonline.com/when-the-climate-changes-agribusiness-feels-the-heat/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T04:39:00.000Z",
+      "summary": "Climate variability is no longer simply an environmental concern. It is increasingly a production risk, an investment risk, a market risk and, ultimately, a livelihood risk.",
+      "categories": [
+        "Opinion",
+        "Climate change"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "James Owusu pledges to unite NPP-USA after election victory",
       "link": "https://www.myjoyonline.com/james-owusu-pledges-to-unite-npp-usa-after-election-victory/",
@@ -123,19 +135,6 @@ window.GDC_PAPERS = {
         "COP31",
         "Esther Cobbah",
         "IPRA"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "We urge government to adopt the Ghana Social Enterprise Policy – Zu-Cudjoe",
-      "link": "https://www.myjoyonline.com/we-urge-government-to-adopt-the-ghana-social-enterprise-policy-zu-cudjoe/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T03:31:00.000Z",
-      "summary": "The Executive Director of Social Enterprise Ghana, Edwin Zu-Cudjoe, has urged the government to adopt the Ghana Social Enterprise Policy to strengthen the sector, accelerate job creation…",
-      "categories": [
-        "Economy",
-        "National",
-        "Social Enterprise Ghana"
       ],
       "site": "https://www.myjoyonline.com/"
     },
