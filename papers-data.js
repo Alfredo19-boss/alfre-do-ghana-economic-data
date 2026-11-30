@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-30T09:27:31.130Z",
+  "updated": "2026-11-30T09:37:30.511Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,35 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Africa must rethink food policies to tackle hunger, obesity and unhealthy diets – Prof Amos Laar",
+      "link": "https://www.myjoyonline.com/africa-must-rethink-food-policies-to-tackle-hunger-obesity-and-unhealthy-diets-prof-amos-laar/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T09:33:37.000Z",
+      "summary": "Professor of Public Health Nutrition at the University of Ghana, Amos Laar, has called on African governments to adopt coherent, adequately financed and locally driven food policies to…",
+      "categories": [
+        "Health",
+        "National",
+        "Africa",
+        "Food",
+        "Prof Amos Laar"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "The Quiet Gem: Samson Deen and the men who conquered Mexico",
+      "link": "https://www.myjoyonline.com/the-quiet-gem-samson-deen-and-the-men-who-conquered-mexico/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T09:31:18.000Z",
+      "summary": "He never took a penalty, never wore the armband and never picked a team sheet. Yet behind Ghana’s first world title in amputee football stands a man who simply refused to let the Black…",
+      "categories": [
+        "HP Opinion 1",
+        "Opinion",
+        "Dr Bismark Kofi Ameyaw",
+        "Samson Deen"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "KATON 360 commissions third smart classroom block at NAVASCO, eyes nationwide expansion",
       "link": "https://www.myjoyonline.com/katon-360-commissions-third-smart-classroom-block-at-navasco-eyes-nationwide-expansion/",
@@ -106,36 +135,6 @@ window.GDC_PAPERS = {
         "2027 WWC Playoff Tournament",
         "Black Queens",
         "Ecuador"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "13 Ghanaian MPs launch bipartisan coalition to advance nutrition and public health",
-      "link": "https://www.myjoyonline.com/13-ghanaian-mps-launch-bipartisan-coalition-to-advance-nutrition-and-public-health/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T08:42:54.000Z",
-      "summary": "Thirteen Members of Parliament (MPs) have launched a bipartisan coalition to strengthen parliamentary action on nutrition, healthy diets and the prevention of diet-related noncommunicable…",
-      "categories": [
-        "Health",
-        "National",
-        "Food System",
-        "MPs",
-        "Nutrition",
-        "Public Health"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "From Evidence to Action is from Knowing to Doing: Why Africa needs FERN and its convenings",
-      "link": "https://www.myjoyonline.com/from-evidence-to-action-is-from-knowing-to-doing-why-africa-needs-fern-and-its-convenings/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T08:38:04.000Z",
-      "summary": "Africa has generated considerable evidence about the policies and interventions needed to improve diets and public health. The continent’s most urgent challenge now is to translate that…",
-      "categories": [
-        "Opinion",
-        "Africa",
-        "FERN",
-        "Food"
       ],
       "site": "https://www.myjoyonline.com/"
     },

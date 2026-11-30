@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-11-30T09:27:01.700Z",
+  "updated": "2026-11-30T09:37:00.052Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: failed (HTTP 403)"
   ],
   "items": [
+    {
+      "title": "Building Financial Sector Cyber Resilience: Dr. Atuahene Proposes a Medium to Long-Term Action Plan",
+      "link": "https://thehighstreetjournal.com/building-financial-sector-cyber-resilience-dr-atuahene-proposes-a-medium-to-long-term-action-plan/",
+      "source": "The High Street Journal",
+      "published": "2026-11-30T09:30:00.000Z",
+      "summary": "Dr. Atuahene proposes a strategic framework to build cyber resilience across Ghana's financial sector. His roadmap details medium-term operational upgrades like Zero Trust protocols…"
+    },
     {
       "title": "Westerwelle Foundation opens first West African startup hub in Ghana",
       "link": "https://www.ghanabusinessnews.com/2026/11/30/westerwelle-foundation-opens-first-west-african-startup-hub-in-ghana/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-11-26T18:01:25.000Z",
       "summary": "Finance Minister Dr Cassiel Ato Forson has defended the government's debt management record, saying the National Democratic Congress (NDC) has paid billions of cedis in domestic debt and…"
-    },
-    {
-      "title": "Planet One expands African mining footprint with $933m Senegal project",
-      "link": "https://www.myjoyonline.com/planet-one-expands-african-mining-footprint-with-933m-senegal-project/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-26T15:58:13.000Z",
-      "summary": "Senegal has taken a major step toward transforming its mining and steel industry by launching the US$933 million Falémé Iron Ore Project, led by UAE-headquartered Planet One Group."
     }
   ]
 };
