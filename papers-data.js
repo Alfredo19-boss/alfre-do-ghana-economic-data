@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-30T00:03:09.109Z",
+  "updated": "2026-11-30T02:53:09.103Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -37,6 +37,20 @@ window.GDC_PAPERS = {
         "NPLs",
         "Stress Test",
         "World Bank"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Kennedy Asante Osei wins landslide victory to lead Adisadel College’s Santa ’07",
+      "link": "https://www.myjoyonline.com/kennedy-asante-osei-wins-landslide-victory-to-lead-adisadel-colleges-santa-07/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-29T23:40:00.000Z",
+      "summary": "Kennedy Asante Osei has been elected President of the Adisadel College 2007 Year Group (Santa ’07), promising to strengthen brotherhood, improve members’ welfare and deliver a lasting…",
+      "categories": [
+        "Education",
+        "Adisadel College",
+        "Kennedy Asante Osei",
+        "Santa 2007"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -139,19 +153,6 @@ window.GDC_PAPERS = {
         "sovereign debt",
         "SSA",
         "World Bank"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "North Korea expels Swiss diplomat in sanctions row",
-      "link": "https://www.myjoyonline.com/north-korea-expels-swiss-diplomat-in-sanctions-row/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-29T23:08:00.000Z",
-      "summary": "North Korea has ordered Switzerland's diplomatic representative to leave the country within 48 hours and called for the office to close, in a row over sanctions.",
-      "categories": [
-        "International",
-        "North Korea",
-        "Swiss Diplomat"
       ],
       "site": "https://www.myjoyonline.com/"
     },
