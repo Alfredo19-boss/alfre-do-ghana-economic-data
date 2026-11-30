@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-30T15:05:02.337Z",
+  "updated": "2026-11-30T15:15:01.050Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,34 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Five things you probably didn’t know about new Black Stars Team Manager Jonathan Mensah",
+      "link": "https://www.myjoyonline.com/five-things-you-probably-didnt-know-about-new-black-stars-team-manager-jonathan-mensah/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T15:10:39.000Z",
+      "summary": "Former Ghana international Jonathan Mensah has taken up a new responsibility with the Black Stars following his appointment as Team Manager by the Ghana Football Association (GFA).",
+      "categories": [
+        "Football",
+        "HP Sports 1",
+        "Sports",
+        "Black Stars",
+        "Jonathan Mensah"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Financial sector cyberattack: A case of rapid digitisation outpacing resilience; The causes & severity",
+      "link": "https://www.myjoyonline.com/financial-sector-cyberattack-a-case-of-rapid-digitisation-outpacing-resilience-the-causes-severity/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T15:05:55.000Z",
+      "summary": "Ghana’s financial sector ecosystem has suffered an unprecedented disruption over the weekend when a wave of multi-sector cyberattacks targeted the nation’s core banking architecture. The…",
+      "categories": [
+        "Opinion",
+        "Cyber attacks",
+        "Financial Sector"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Gov’t awaiting findings of cyber attack probe before outlining response – Kwakye Ofosu",
       "link": "https://www.myjoyonline.com/govt-awaiting-findings-of-cyber-attack-probe-before-outlining-response-kwakye-ofosu/",
@@ -128,33 +156,6 @@ window.GDC_PAPERS = {
         "Politics"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Enyan Denkyira Community Bank wins three national banking awards",
-      "link": "https://www.myjoyonline.com/enyan-denkyira-community-bank-wins-three-national-banking-awards/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T13:59:15.000Z",
-      "summary": "The Enyan Denkyira Community Bank has strengthened its standing in the community banking sector, winning three awards at the 2026 Association of Community Banks of Ghana (ACB) awards…",
-      "categories": [
-        "Banking and Finance",
-        "community bank",
-        "Enyan Denkyira"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Court orders correction of records in Hanan Abdul-Wahab appeal",
-      "link": "https://www.myjoyonline.com/court-orders-correction-of-records-in-hanan-abdul-wahab-appeal/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T13:49:43.000Z",
-      "summary": "The Court of Appeal has directed the High Court Registry to include specific documents in the record of proceedings in the criminal trial involving former National Food and Buffer Stock…",
-      "categories": [
-        "HP News 6",
-        "National",
-        "court",
-        "Hanan Abdul-Wahab"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "School for Life calls for rural education framework to tackle inequalities",
