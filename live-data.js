@@ -3,7 +3,7 @@
  * .github/workflows/live-rates.yml every 20 minutes. Do not edit by hand.
  */
 window.GDC_LIVE = {
-  "updated": "2026-11-30T00:12:57.089Z",
+  "updated": "2026-11-30T00:17:57.197Z",
   "note": "Market quotes for the cedi, taken through the day. The Bank of Ghana's interbank rate, shown elsewhere on this page, is the official figure and is published once each morning.",
   "source": "Yahoo Finance",
   "quotes": {
@@ -32,10 +32,10 @@ window.GDC_LIVE = {
       "prev": 1.7645
     },
     "gold": {
-      "value": 3713.6,
-      "at": "2026-11-30T00:02:52.000Z",
+      "value": 3712,
+      "at": "2026-11-30T00:07:55.000Z",
       "name": "Gold, US$ an ounce",
-      "prev": 3717.6
+      "prev": 3713.6
     }
   }
 };
