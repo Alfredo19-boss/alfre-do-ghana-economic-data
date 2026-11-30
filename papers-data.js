@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-30T02:58:09.481Z",
+  "updated": "2026-11-30T03:03:08.834Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Musetti leads Italy to fourth straight Davis Cup",
+      "link": "https://www.myjoyonline.com/musetti-leads-italy-to-fourth-straight-davis-cup/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T00:07:00.000Z",
+      "summary": "An inspired Lorenzo Musetti said he \"gave it all for my nation and my friends\" as he helped Italy beat Spain and extend their extraordinary recent Davis Cup dominance with a fourth…",
+      "categories": [
+        "Tennis",
+        "Davis Cup",
+        "Italy",
+        "Lorenzo Musetti",
+        "Spain"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Food glut, plight of farmers and market women, and urgent need for a national food-security response",
       "link": "https://www.myjoyonline.com/food-glut-plight-of-farmers-and-market-women-and-urgent-need-for-a-national-food-security-response/",
@@ -125,27 +140,6 @@ window.GDC_PAPERS = {
         "International",
         "arms export",
         "Switzerland"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Banks in Ghana, South Africa exposed to sovereign debt, impaired solvency – World Bank",
-      "link": "https://www.myjoyonline.com/banks-in-ghana-south-africa-exposed-to-sovereign-debt-impaired-solvency-world-bank/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-29T23:08:58.000Z",
-      "summary": "According to the Washington-based lender, this exposes the banks to losses and impaired solvency if sovereigns’ default or restructure their debt, as was recently the case in Ghana.",
-      "categories": [
-        "Business",
-        "Economy",
-        "BoG",
-        "EAP",
-        "ECA",
-        "Ghana",
-        "LAC",
-        "MENAAP",
-        "sovereign debt",
-        "SSA",
-        "World Bank"
       ],
       "site": "https://www.myjoyonline.com/"
     },
