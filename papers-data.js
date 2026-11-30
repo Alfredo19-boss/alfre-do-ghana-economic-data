@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-30T03:33:09.914Z",
+  "updated": "2026-11-30T03:38:09.858Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -28,6 +28,7 @@ window.GDC_PAPERS = {
       "summary": "Should the constitutional two-term limitation be understood as a restriction against serving more than two consecutive terms, or should it be interpreted in a manner that prevents…",
       "categories": [
         "Features",
+        "HP News 4",
         "National",
         "Opinion",
         "1992 Constitution",
