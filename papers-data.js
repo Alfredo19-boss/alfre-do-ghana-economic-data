@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-30T17:05:02.119Z",
+  "updated": "2026-11-30T17:15:00.676Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "The architecture of control: How Ghana can secure its digital and financial future",
+      "link": "https://www.myjoyonline.com/the-architecture-of-control-how-ghana-can-secure-its-digital-and-financial-future/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T17:04:20.000Z",
+      "summary": "Late last week, banking apps and mobile money services across Ghana began to fail. One bank told customers its mobile money service was down for system maintenance. By Sunday 29 November…",
+      "categories": [
+        "Opinion",
+        "Architecture",
+        "Digital future"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Ghana Union Greater Birmingham plans grand celebration for 70th Independence Day",
       "link": "https://www.graphic.com.gh/news/general-news/ghana-union-greater-birmingham-plans-grand-celebration-for-70th-independence-day.html",
@@ -122,7 +135,6 @@ window.GDC_PAPERS = {
       "published": "2026-11-30T16:46:42.000Z",
       "summary": "Former Attorney-General Godfred Yeboah Dame has welcomed the Court of Appeal’s directive for the High Court Registry to include specific documents in the records of appeal in the case…",
       "categories": [
-        "HP News 3",
         "National",
         "Top Story",
         "Appeals court",
@@ -141,21 +153,6 @@ window.GDC_PAPERS = {
         "Africa",
         "Gulf of Guinea",
         "KAIPTC"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Magnitude of latest cyber attack on financial sector is significant – Kwakye Ofosu",
-      "link": "https://www.myjoyonline.com/magnitude-of-latest-cyber-attack-on-financial-sector-is-significant-kwakye-ofosu/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T16:22:53.000Z",
-      "summary": "Government Spokesperson Felix Kwakye Ofosu says the magnitude of the recent cyberattack targeting Ghana’s financial sector appears significant, given the disruption to digital financial…",
-      "categories": [
-        "National",
-        "News",
-        "Cyber Attack",
-        "Felix Kwake Ofosu",
-        "Financial Sector"
       ],
       "site": "https://www.myjoyonline.com/"
     },
