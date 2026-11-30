@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-11-30T19:24:30.394Z",
+  "updated": "2026-11-30T19:34:32.540Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -16,11 +16,18 @@ window.GDC_NEWS = {
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (not an RSS/Atom feed)",
     "The High Street Journal: 10/10 stories",
-    "Ghana Business News: 2/10 stories",
+    "Ghana Business News: 3/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: failed (HTTP 403)"
   ],
   "items": [
+    {
+      "title": "NACOC-BNI joint operation seizes 2.75 tonnes of cocaine at Tema Port",
+      "link": "https://www.ghanabusinessnews.com/2026/11/30/nacoc-bni-joint-operation-seizes-2-75-tonnes-of-cocaine-at-tema-port/",
+      "source": "Ghana Business News",
+      "published": "2026-11-30T19:26:58.000Z",
+      "summary": "In a major blow to transnational organised crime, the Narcotics Control Commission (NACOC), in a joint intelligence-led operation with the Bureau of National Intelligence (BNI), has…"
+    },
     {
       "title": "BoG directs banks to deploy smart fraud monitoring tools amid rising cyber-attacks",
       "link": "https://www.myjoyonline.com/bog-directs-banks-to-deploy-smart-fraud-monitoring-tools-amid-rising-cyber-attacks/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-11-27T10:00:25.000Z",
       "summary": "A Zonda Tec Ghana customer has questioned a two-week repair timeline for a vehicle under warranty, raising concerns about spare parts availability and after-sales service in local…"
-    },
-    {
-      "title": "Ghana’s Solar Tax Reform: Perhaps the Most Transformative Policy Decision in 20 Years",
-      "link": "https://thehighstreetjournal.com/ghanas-solar-tax-reform-perhaps-the-most-transformative-policy-decision-in-20-years/",
-      "source": "The High Street Journal",
-      "published": "2026-11-27T09:02:00.000Z",
-      "summary": "Ghana’s removal of taxes on solar panels and batteries could lower energy costs, boost business competitiveness, attract private investment and accelerate the country’s renewable energy…"
     }
   ]
 };

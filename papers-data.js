@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-30T19:25:01.521Z",
+  "updated": "2026-11-30T19:35:03.794Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,34 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "First batch of National Service personnel begin military training at Bundase",
+      "link": "https://www.myjoyonline.com/first-batch-of-national-service-personnel-begin-military-training-at-bundase/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T19:31:11.000Z",
+      "summary": "The first batch of 1,000 National Service personnel selected for a military training programme has begun the exercise at the Battle Training Camp in Bundase. The month-long programme…",
+      "categories": [
+        "National",
+        "Bundase",
+        "Military",
+        "National Service"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Gizella Tetteh-Agbotui rejects claims she gave pupils flour sacks as school bags",
+      "link": "https://www.myjoyonline.com/gizella-tetteh-agbotui-rejects-claims-she-gave-pupils-flour-sacks-as-school-bags/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T19:26:34.000Z",
+      "summary": "Awutu Senya West MP and Deputy Minister for Works, Housing and Water Resources, Gizella Tetteh-Agbotui, has rejected claims that she distributed flour or corn dough sacks as school bags to…",
+      "categories": [
+        "National",
+        "flour sacks",
+        "Gizella Tetteh Agbotui",
+        "school bags"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "The New Economy and revenue mobilisation: What should Ghanaian SMEs do?",
       "link": "https://www.myjoyonline.com/the-new-economy-and-revenue-mobilisation-what-should-ghanaian-smes-do/",
@@ -104,34 +132,6 @@ window.GDC_PAPERS = {
         "HP Business 7",
         "Bank of Ghana",
         "Dr Johnson Pandit Asiama"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "The MAHAMA ACCOUNT: Can Ghana build generational wealth starting at birth?",
-      "link": "https://www.myjoyonline.com/the-mahama-account-can-ghana-build-generational-wealth-starting-at-birth/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T18:51:48.000Z",
-      "summary": "I have been following with considerable interest an initiative in the United States known as the Trump Account. As I read about the initiative, one thought immediately came to mind: Why…",
-      "categories": [
-        "Opinion",
-        "generational wealth",
-        "mahama account"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Upper East Police arrest 22 in anti-drug operations across five locations",
-      "link": "https://www.myjoyonline.com/upper-east-police-arrest-22-in-anti-drug-operations-across-five-locations/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T18:33:54.000Z",
-      "summary": "The Upper East Regional Police Command has arrested 22 people in a series of operations targeting drug peddling and use in parts of the region.",
-      "categories": [
-        "National",
-        "22 suspects",
-        "drug crackdown",
-        "Police",
-        "Upper East Region"
       ],
       "site": "https://www.myjoyonline.com/"
     },
