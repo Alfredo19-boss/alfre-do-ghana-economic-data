@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-30T08:57:31.471Z",
+  "updated": "2026-11-30T09:07:31.150Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Tunga flood basin under threat as land grabbers build on wetland; Regional Minister petitioned",
+      "link": "https://www.myjoyonline.com/tunga-flood-basin-under-threat-as-land-grabbers-build-on-wetland-regional-minister-petitioned/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T09:03:30.000Z",
+      "summary": "Unscrupulous individuals are filling a natural rainwater retention basin at Tunga in Dansoman and erecting permanent structures on the reclaimed land, raising fears of a major flooding…",
+      "categories": [
+        "National",
+        "land grabbing",
+        "Tunga flood basin",
+        "wetland"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "African food experts call for urgent action to make healthy diets affordable and accessible",
       "link": "https://www.myjoyonline.com/african-food-experts-call-for-urgent-action-to-make-healthy-diets-affordable-and-accessible/",
@@ -226,20 +240,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Expired Cocoa Inputs: Annoh-Dompreh demands criminal probe, says COCOBOD CEO should resign",
-      "link": "https://www.myjoyonline.com/expired-cocoa-inputs-annoh-dompreh-demands-criminal-probe-says-cocobod-ceo-should-resign/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T05:33:00.000Z",
-      "summary": "Minority Chief Whip Frank Annoh-Dompreh has called for a criminal investigation into the alleged mishandling of expired cocoa farm inputs, insisting that the matter goes beyond…",
-      "categories": [
-        "HP News 6",
-        "Politics",
-        "Cococbod",
-        "Frank Annoh-Dompreh"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Illegal mining activities: Body of security guard retrieved from Pra River",
