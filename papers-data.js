@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-30T04:47:31.545Z",
+  "updated": "2026-11-30T04:57:30.658Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ebola deaths in Congo exceed 6,000, government data show",
+      "link": "https://www.myjoyonline.com/ebola-deaths-in-congo-exceed-6000-government-data-show/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T04:50:00.000Z",
+      "summary": "The Ebola outbreak in the Democratic Republic of Congo has killed more than 6,000 people, government data ​showed on Saturday, as the deadly disease continues to ‌outpace containment…",
+      "categories": [
+        "Africa",
+        "DR Congo",
+        "Ebola"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "When the climate changes, Agribusiness feels the heat",
       "link": "https://www.myjoyonline.com/when-the-climate-changes-agribusiness-feels-the-heat/",
@@ -120,21 +133,6 @@ window.GDC_PAPERS = {
         "International",
         "Alaska",
         "Aleutian Islands"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Africa must move from climate aid recipient to global green investment hub – IPRA",
-      "link": "https://www.myjoyonline.com/africa-must-move-from-climate-aid-recipient-to-global-green-investment-hub-ipra/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T03:43:00.000Z",
-      "summary": "Africa must reposition itself as a global climate investment hub rather than a vulnerable continent dependent on international aid, climate and communication experts have advocated.",
-      "categories": [
-        "National",
-        "Climate change",
-        "COP31",
-        "Esther Cobbah",
-        "IPRA"
       ],
       "site": "https://www.myjoyonline.com/"
     },
