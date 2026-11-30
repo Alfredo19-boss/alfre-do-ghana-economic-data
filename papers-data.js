@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-30T03:57:30.876Z",
+  "updated": "2026-11-30T04:07:30.378Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,50 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Kwasi Twum: The man who built more than a media empire",
+      "link": "https://www.myjoyonline.com/kwasi-twum-the-man-who-built-more-than-a-media-empire/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T04:03:19.000Z",
+      "summary": "There are people who build businesses, and there are people who build institutions that fundamentally change the societies in which they operate. Kwasi Twum, affectionately known to us as…",
+      "categories": [
+        "Features",
+        "National",
+        "Kwasi Twum",
+        "Multimedia Group",
+        "University of Professional Studies",
+        "UPSA"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Magnitude 7.5 quake near Alaska’s Aleutian Islands triggers tsunami warning",
+      "link": "https://www.myjoyonline.com/magnitude-7-5-quake-near-alaskas-aleutian-islands-triggers-tsunami-warning/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T03:51:00.000Z",
+      "summary": "A ​tsunami warning was issued after a ‌magnitude 7.5 earthquake struck near Alaska's Aleutian Islands on Sunday, the US Tsunami ​Warning System said.",
+      "categories": [
+        "International",
+        "Alaska",
+        "Aleutian Islands"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Africa must move from climate aid recipient to global green investment hub – IPRA",
+      "link": "https://www.myjoyonline.com/africa-must-move-from-climate-aid-recipient-to-global-green-investment-hub-ipra/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T03:43:00.000Z",
+      "summary": "Africa must reposition itself as a global climate investment hub rather than a vulnerable continent dependent on international aid, climate and communication experts have advocated.",
+      "categories": [
+        "National",
+        "Climate change",
+        "COP31",
+        "Esther Cobbah",
+        "IPRA"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "We urge government to adopt the Ghana Social Enterprise Policy – Zu-Cudjoe",
       "link": "https://www.myjoyonline.com/we-urge-government-to-adopt-the-ghana-social-enterprise-policy-zu-cudjoe/",
@@ -92,44 +136,6 @@ window.GDC_PAPERS = {
         "National",
         "Job Creation",
         "Social Enterprise Ghana"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Stop favouring big schools, invest in Category C schools – St. Francis Seminary SHS Rector",
-      "link": "https://www.myjoyonline.com/stop-favouring-big-schools-invest-in-category-c-schools-st-francis-seminary-shs-rector/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T02:32:00.000Z",
-      "summary": "The Rector of St. Francis Seminary Senior High School in Buoyem, Rev. Fr. Martin Oduro Bilson, has challenged the Ministry of Education to prioritise investment in Category C schools to…",
-      "categories": [
-        "Education",
-        "Category C schools",
-        "Rev. Fr. Martin Oduro Bilson"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Nkoranza North chiefs laud Assembly for backing development claims with pictorial evidence",
-      "link": "https://www.myjoyonline.com/nkoranza-north-chiefs-laud-assembly-for-backing-development-claims-with-pictorial-evidence/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T02:21:00.000Z",
-      "summary": "Traditional rulers and residents of Nkoranza North have commended the District Assembly for its commitment to transparency and accountability in managing public resources.",
-      "categories": [
-        "Regional",
-        "Nkoranza North"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "14 organisations join forces to advance climate education in Ghana",
-      "link": "https://www.myjoyonline.com/14-organisations-join-forces-to-advance-climate-education-in-ghana/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T02:09:00.000Z",
-      "summary": "Fourteen organisations working in climate and environmental education have renewed their commitment to strengthening climate education and promoting environmental action in schools and…",
-      "categories": [
-        "Regional",
-        "CECOP Summit",
-        "Climate"
       ],
       "site": "https://www.myjoyonline.com/"
     },
