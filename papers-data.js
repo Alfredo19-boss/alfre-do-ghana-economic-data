@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-30T07:17:30.731Z",
+  "updated": "2026-11-30T07:27:30.830Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,34 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "AU Chairmanship: I’ll integrate Africa, Caribbean – Pres Mahama hints",
+      "link": "https://ghanaiantimes.com.gh/au-chairmanship-ill-integrate-africa-caribbean-pres-mahama-hints/",
+      "source": "Ghanaian Times",
+      "published": "2026-11-30T07:23:17.000Z",
+      "summary": "PRESIDENT John Dramani Mahama has hinted that integrating Africa and the Caribbean as a cohesive economic and diplomatic bloc would be a priority when he assumes the chairmanship of the…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Gold Fields WPL 2026/27: Hasaacas Ladies, FC Savannah maintain top spot; Police Ladies fall to Army Ladies",
+      "link": "https://www.myjoyonline.com/gold-fields-wpl-2026-27-hasaacas-ladies-fc-savannah-maintain-top-spot-police-ladies-fall-to-army-ladies/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T07:20:09.000Z",
+      "summary": "Hasaacas Ladies and Oak Ladies remain unbeaten in the Southern Zone after five game weeks in the Ghanaian top flight. .",
+      "categories": [
+        "Football",
+        "HP Sports 2",
+        "National",
+        "FC Savannah",
+        "Hasaacas Ladies",
+        "WPL"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "BoG restricts MoMo, bank transactions over cyber attacks",
       "link": "https://ghanaiantimes.com.gh/bog-restricts-momo-bank-transactions-over-cyber-attacks/",
@@ -109,18 +137,6 @@ window.GDC_PAPERS = {
       "summary": "THE growing use of digital financial services has transformed banking and financial transactions in Ghana. From mobile money transfers to internet banking and instant payments, millions of…",
       "categories": [
         "Editorial"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "3 arrested with 79 parcels of suspected drugs in Kumasi",
-      "link": "https://ghanaiantimes.com.gh/3-arrested-with-79-parcels-of-suspected-drugs-in-kumasi/",
-      "source": "Ghanaian Times",
-      "published": "2026-11-30T06:35:44.000Z",
-      "summary": "THREE persons have been arrested by the Ashanti Regional Police Command for allegedly possessing 79 parcels of suspected narcotic drugs at Krobo Odumasi in Kumasi. The suspects, Daniel…",
-      "categories": [
-        "Crime",
-        "Hot!"
       ],
       "site": "https://ghanaiantimes.com.gh/"
     },
@@ -216,21 +232,6 @@ window.GDC_PAPERS = {
       "categories": [
         "Opinion",
         "Climate change"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "James Owusu pledges to unite NPP-USA after election victory",
-      "link": "https://www.myjoyonline.com/james-owusu-pledges-to-unite-npp-usa-after-election-victory/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T04:33:47.000Z",
-      "summary": "James Owusu, the newly elected Branch Chairman of the New Patriotic Party (NPP)-USA, has pledged to unite members and strengthen the party's structures in the United States ahead of the…",
-      "categories": [
-        "National",
-        "Politics",
-        "Bawumia",
-        "James Owusu",
-        "NPP-USA"
       ],
       "site": "https://www.myjoyonline.com/"
     },
