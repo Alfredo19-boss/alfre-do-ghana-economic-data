@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-11-30T04:57:00.401Z",
+  "updated": "2026-11-30T05:07:00.311Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,41 @@ window.GDC_NEWS = {
     "News Ghana: failed (HTTP 403)"
   ],
   "items": [
+    {
+      "title": "Digital Banking Disruptions Threaten to Raise Costs for Businesses as November Ends",
+      "link": "https://thehighstreetjournal.com/digital-banking-disruptions/",
+      "source": "The High Street Journal",
+      "published": "2026-11-30T05:05:00.000Z",
+      "summary": "For businesses, the interruptions could complicate payroll administration, delay payments to suppliers and make it harder for smaller firms to manage daily cash flow"
+    },
+    {
+      "title": "Oppong Nkrumah to Request Urgent Parliamentary Briefing on Financial Sector Cyberattack",
+      "link": "https://thehighstreetjournal.com/oppong-nkrumah-to-request-urgent-parliamentary-briefing-on-financial-sector-cyberattack/",
+      "source": "The High Street Journal",
+      "published": "2026-11-30T05:03:00.000Z",
+      "summary": "Kojo Oppong Nkrumah will request an urgent parliamentary briefing on financial sector cyberattacks to examine service disruptions, customer fund security, regulatory safeguards, possible…"
+    },
+    {
+      "title": "AgriFair 2026 Wraps Up in Style as Vendors Celebrate Strong Sales and Business Success",
+      "link": "https://thehighstreetjournal.com/agrifair-2026-wraps-up-in-style-as-vendors-celebrate-strong-sales-and-business-success/",
+      "source": "The High Street Journal",
+      "published": "2026-11-30T05:02:00.000Z",
+      "summary": "The three-day exhibition recorded strong patronage, with businesses selling thousands of agricultural products while farmers and agribusinesses explored new markets, partnerships and…"
+    },
+    {
+      "title": "Lessons from the Past: How Ghana’s Covid-19 Communication Playbook Should Guide Response to Cyberattack",
+      "link": "https://thehighstreetjournal.com/lessons-from-the-past-how-ghanas-covid-19-communication-playbook-should-guide-response-to-cyberattack/",
+      "source": "The High Street Journal",
+      "published": "2026-11-30T05:01:00.000Z",
+      "summary": "Kojo Oppong Nkrumah urges authorities to replicate Ghana’s COVID-19 communication strategy in managing financial sector cyberattacks, stressing frequent updates, local-language education…"
+    },
+    {
+      "title": "CSA Coordinates Banks, Payment Providers to Address Cybersecurity Incidents",
+      "link": "https://thehighstreetjournal.com/csa-coordinates-banks-payment-providers-to-address-cybersecurity-incidents/",
+      "source": "The High Street Journal",
+      "published": "2026-11-30T05:00:00.000Z",
+      "summary": "CSA urges customers to remain vigilant as investigations continue into disruptions affecting Ghana’s financial ecosystem"
+    },
     {
       "title": "Non-interest banking is for everyone, not just Muslims – BoG First Deputy Governor",
       "link": "https://www.myjoyonline.com/non-interest-banking-is-for-everyone-not-just-muslims-bog-first-deputy-governor/",
@@ -1035,41 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-11-26T14:22:43.000Z",
       "summary": "The National President of the Peasant Farmers Association of Ghana, Douglas Annoh, has urged the Ministry of Finance to release adequate funding for key agricultural interventions to ensure…"
-    },
-    {
-      "title": "GoldBod Targets European Capital to Build Ghana’s Gold Refining and Jewellery Industry",
-      "link": "https://thehighstreetjournal.com/goldbod-targets-european-capital-to-build-ghanas-gold-refining-and-jewellery-industry/",
-      "source": "The High Street Journal",
-      "published": "2026-11-26T14:00:00.000Z",
-      "summary": "Ghana is seeking European investment in gold refining, jewellery manufacturing and responsible mining as it pushes to retain more value from its mineral resources and build domestic…"
-    },
-    {
-      "title": "Cashew farmers appeal to government to suspend export ban over concerns about market capacity",
-      "link": "https://www.myjoyonline.com/cashew-farmers-appeal-to-government-to-suspend-export-ban-over-concerns-about-market-capacity/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-26T13:47:45.000Z",
-      "summary": "The Ghana Cooperative Cashew Farmers and Marketing Association (GCCFMA) has appealed to the government for the temporary suspension of the Raw Cashew Nut (RCN) export window ban, citing…"
-    },
-    {
-      "title": "BoG Targets GH¢4.99trn MoMo Transaction Data to Unlock Credit for Informal Businesses",
-      "link": "https://thehighstreetjournal.com/bog-targets-gh%c2%a24-99trn-momo-transaction-data-to-unlock-credit-for-informal-businesses/",
-      "source": "The High Street Journal",
-      "published": "2026-11-26T13:30:00.000Z",
-      "summary": "BoG wants lenders to use GH¢4.99 trillion in mobile money transaction data to assess informal businesses, expand affordable credit, improve financial inclusion and strengthen MSME financing."
-    },
-    {
-      "title": "3rd Ecobank-Joy Business Dialogue comes off today with a focus on empowering women-led businesses",
-      "link": "https://www.myjoyonline.com/3rd-ecobank-joy-business-dialogue-comes-off-friday-with-a-focus-on-empowering-women-led-businesses/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-26T12:44:06.000Z",
-      "summary": "The role of finance, business development support and access to markets in unlocking the growth potential of women-led businesses will take centre stage today, Friday, November 27, when…"
-    },
-    {
-      "title": "Government to scrap import duties, VAT on solar panels and batteries — Ato Forson",
-      "link": "https://www.myjoyonline.com/government-to-scrap-import-duties-vat-on-solar-panels-and-batteries-ato-forson/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-26T12:18:34.000Z",
-      "summary": "In a video message encouraging Ghanaians to embrace solar power, the minister said the planned tax relief would reduce the cost of going solar and help consumers spend less on electricity."
     }
   ]
 };

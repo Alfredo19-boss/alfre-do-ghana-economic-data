@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-30T04:57:30.658Z",
+  "updated": "2026-11-30T05:07:31.068Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Oil heads for first loss in five months on Middle East exports",
+      "link": "https://www.myjoyonline.com/oil-heads-for-first-loss-in-five-months-on-middle-east-exports/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T04:59:00.000Z",
+      "summary": "Oil prices rebounded on Monday in Asian trade but were headed for their first monthly loss in five, as Middle East producers pushed on with crude exports despite attacks on tankers in the…",
+      "categories": [
+        "International",
+        "Middle East",
+        "Oil prices",
+        "US-Iran war"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Ebola deaths in Congo exceed 6,000, government data show",
       "link": "https://www.myjoyonline.com/ebola-deaths-in-congo-exceed-6000-government-data-show/",
@@ -120,19 +134,6 @@ window.GDC_PAPERS = {
         "Top Story",
         "Diesel prices",
         "LPG"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Magnitude 7.5 quake near Alaska’s Aleutian Islands triggers tsunami warning",
-      "link": "https://www.myjoyonline.com/magnitude-7-5-quake-near-alaskas-aleutian-islands-triggers-tsunami-warning/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T03:51:00.000Z",
-      "summary": "A ​tsunami warning was issued after a ‌magnitude 7.5 earthquake struck near Alaska's Aleutian Islands on Sunday, the US Tsunami ​Warning System said.",
-      "categories": [
-        "International",
-        "Alaska",
-        "Aleutian Islands"
       ],
       "site": "https://www.myjoyonline.com/"
     },
