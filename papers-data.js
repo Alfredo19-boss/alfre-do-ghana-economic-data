@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-30T19:35:03.794Z",
+  "updated": "2026-11-30T19:45:01.200Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,46 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "TCDA clarifies raw cashew exports are not banned, urges compliance with local processing directives",
+      "link": "https://www.myjoyonline.com/tcda-clarifies-raw-cashew-exports-are-not-banned-urges-compliance-with-local-processing-directives/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T19:42:42.000Z",
+      "summary": "For weeks, cashew farmers and traders across Ghana had been gripped by fear and uncertainty. Word had spread that a government directive meant an outright ban on raw cashew nut exports, and…",
+      "categories": [
+        "Regional",
+        "Raw cashew",
+        "Tree Crops Development Authority (TCDA)"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Theresah Ankomah examines motherhood, women’s labour and collective care in Accra exhibition",
+      "link": "https://www.myjoyonline.com/theresah-ankomah-examines-motherhood-womens-labour-and-collective-care-in-accra-exhibition/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T19:42:17.000Z",
+      "summary": "At Gallery 1957, The Lore of Care: Maternal Acts of Devotion explores the intimate realities of motherhood, the histories embedded in everyday materials, and the collective knowledge women…",
+      "categories": [
+        "Art & Design",
+        "Theresah Ankomah"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "NDC announces Accra Sports Stadium as venue for December 19 national congress",
+      "link": "https://www.myjoyonline.com/ndc-announces-accra-sports-stadium-as-venue-for-december-19-national-congress/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T19:40:49.000Z",
+      "summary": "The National Democratic Congress (NDC) has announced the Accra Sports Stadium as the venue for its 2026 National Congress scheduled for Saturday, December 19.",
+      "categories": [
+        "News",
+        "Politics",
+        "Accra Sports Stadium",
+        "National Congress",
+        "NDC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "First batch of National Service personnel begin military training at Bundase",
       "link": "https://www.myjoyonline.com/first-batch-of-national-service-personnel-begin-military-training-at-bundase/",
@@ -87,51 +127,6 @@ window.GDC_PAPERS = {
         "hippo attack",
         "Russian",
         "South Africa"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ahafo Region launches second round of HPV vaccination campaign for girls aged 9 to 14",
-      "link": "https://www.myjoyonline.com/ahafo-region-launches-second-round-of-hpv-vaccination-campaign-for-girls-aged-9-to-14/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T19:09:45.000Z",
-      "summary": "The Ghana Health Service (GHS) in the Ahafo Region, in collaboration with the Ghana Education Service (GES) through the School Health Education Programme (SHEP) and partner organizations…",
-      "categories": [
-        "Health",
-        "Regional",
-        "Ahafo Region",
-        "Girls",
-        "HPV Vaccination"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "‘We have the situation under control’ – CSA assures public over financial sector cyberattacks",
-      "link": "https://www.myjoyonline.com/we-have-the-situation-under-control-csa-assures-public-over-financial-sector-cyberattacks/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T19:02:45.000Z",
-      "summary": "The Cyber Security Authority (CSA) has assured the public that the situation surrounding recent cyberattacks on Ghana’s financial sector is largely under control.",
-      "categories": [
-        "National",
-        "News",
-        "Benjamin Avornyotse",
-        "Cyber Security Authority",
-        "Financial Sector"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "BoG directs banks to deploy smart fraud monitoring tools amid rising cyber-attacks",
-      "link": "https://www.myjoyonline.com/bog-directs-banks-to-deploy-smart-fraud-monitoring-tools-amid-rising-cyber-attacks/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T19:02:27.000Z",
-      "summary": "The Bank of Ghana (BoG) has directed banks and Payment Service Providers (PSPs) to immediately deploy smart fraud monitoring tools to detect and block suspicious transactions amid a rise in…",
-      "categories": [
-        "Banking and Finance",
-        "Business",
-        "HP Business 7",
-        "Bank of Ghana",
-        "Dr Johnson Pandit Asiama"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -263,7 +258,7 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Ghana begins voluntary military orientation for 1,000 national service personnel (VIDEO)",
+      "title": "Voluntary military orientation for 1,000 national service personnel underway (VIDEO)",
       "link": "https://www.graphic.com.gh/news/general-news/ghana-begins-voluntary-military-orientation-for-1-000-national-service-personnel-video.html",
       "source": "Daily Graphic",
       "published": "2026-11-30T16:57:07.000Z",
