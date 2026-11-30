@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-30T07:27:30.830Z",
+  "updated": "2026-11-30T07:37:30.971Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,51 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Lead AI revolution … GIFF President urges freight forwarders",
+      "link": "https://ghanaiantimes.com.gh/lead-ai-revolution-giff-president-urges-freight-forwarders/",
+      "source": "Ghanaian Times",
+      "published": "2026-11-30T07:34:36.000Z",
+      "summary": "THE President of the Ghana Institute of Freight Forwarders (GIFF), Mr Stephen Adjokatcher, has challenged freight forwarders to move beyond being passive observers of technological change…",
+      "categories": [
+        "Business"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "GSE dips slightly after record run",
+      "link": "https://ghanaiantimes.com.gh/gse-dips-slightly-after-record-run/",
+      "source": "Ghanaian Times",
+      "published": "2026-11-30T07:32:23.000Z",
+      "summary": "THE Ghana Stock Exchange (GSE) closed the week ending Friday on a slightly bearish note, as investors took a breather after months of strong gains. The benchmark GSE Composite Index…",
+      "categories": [
+        "Business"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "51 graduate from HTU in digital skills",
+      "link": "https://ghanaiantimes.com.gh/51-graduate-from-htu-in-digital-skills/",
+      "source": "Ghanaian Times",
+      "published": "2026-11-30T07:30:32.000Z",
+      "summary": "FIFTY-ONE students of the Ho Technical University (HTU) have graduated from a digital skills training programme after 12 weeks of intensive training, which has equipped the beneficiaries…",
+      "categories": [
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "KMA hands over stalled Krofrom market redevelopment to NickSeth Construction",
+      "link": "https://ghanaiantimes.com.gh/kma-hands-over-stalled-krofrom-market-redevelopment-to-nickseth-construction/",
+      "source": "Ghanaian Times",
+      "published": "2026-11-30T07:28:00.000Z",
+      "summary": "THE Kumasi Metropolitan Assembly (KMA) has handed over a GH¢37 million major phase of the long-stalled Krofrom Market redevelopment project to NickSeth Construction Company Limited, with…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
     {
       "title": "AU Chairmanship: I’ll integrate Africa, Caribbean – Pres Mahama hints",
       "link": "https://ghanaiantimes.com.gh/au-chairmanship-ill-integrate-africa-caribbean-pres-mahama-hints/",
@@ -92,51 +137,6 @@ window.GDC_PAPERS = {
       "categories": [
         "Hot!",
         "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "A 20% raise is a start, not a solution: What it will take to keep doctors in rural Ghana",
-      "link": "https://ghanaiantimes.com.gh/a-20-raise-is-a-start-not-a-solution-what-it-will-take-to-keep-doctors-in-rural-ghana/",
-      "source": "Ghanaian Times",
-      "published": "2026-11-30T06:54:08.000Z",
-      "summary": "WHEN President John Dramani Mahama announced in Wa on September 11 that health workers who accept postings to deprived areas will receive an extra 20 per cent of their basic salary, he took…",
-      "categories": [
-        "Features"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Relief without illusions: The true cost of no new taxes",
-      "link": "https://ghanaiantimes.com.gh/relief-without-illusions-the-true-cost-of-no-new-taxes/",
-      "source": "Ghanaian Times",
-      "published": "2026-11-30T06:48:26.000Z",
-      "summary": "A BUDGET promise becomes meaningful when a business can invest, and a household can pay its bills. Ghana’s revenue strategy asks citizens to trust that stronger collection can finance…",
-      "categories": [
-        "Features"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Govt pays GH¢41bn to bondholders under DDEP",
-      "link": "https://ghanaiantimes.com.gh/govt-pays-gh%c2%a241bn-to-bondholders-under-ddep/",
-      "source": "Ghanaian Times",
-      "published": "2026-11-30T06:39:43.000Z",
-      "summary": "THE government has paid GH¢41.36 billion to bondholders under the Domestic Debt Exchange Programme (DDEP) since last year, the Minister of Finance, Dr Cassiel Ato Baah Forson, has…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Cyber security must not be taken for granted",
-      "link": "https://ghanaiantimes.com.gh/cyber-security-must-not-be-taken-for-granted/",
-      "source": "Ghanaian Times",
-      "published": "2026-11-30T06:37:52.000Z",
-      "summary": "THE growing use of digital financial services has transformed banking and financial transactions in Ghana. From mobile money transfers to internet banking and instant payments, millions of…",
-      "categories": [
-        "Editorial"
       ],
       "site": "https://ghanaiantimes.com.gh/"
     },
