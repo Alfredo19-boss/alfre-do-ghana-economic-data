@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-30T06:57:31.078Z",
+  "updated": "2026-11-30T07:07:30.293Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,41 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Keda Ghana pays GH¢573.9m tax in 9 months",
+      "link": "https://ghanaiantimes.com.gh/keda-ghana-pays-gh%c2%a2573-9m-tax-in-9-months/",
+      "source": "Ghanaian Times",
+      "published": "2026-11-30T07:05:41.000Z",
+      "summary": "KEDA (Ghana) Ceramics Company Limited has presented GH¢248.3 million in corporate income tax to the Ghana Revenue Authority (GRA), reaffirming its commitment to tax compliance and national…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "'Remain vigilant': Cyber Security Authority issues update on digital banking disruptions",
+      "link": "https://www.graphic.com.gh/news/general-news/remain-vigilant-cyber-security-authority-issues-update-on-digital-banking-disruptions.html",
+      "source": "Daily Graphic",
+      "published": "2026-11-30T07:01:55.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Ibrahim Mahama commits expertise to ECOWAS; inducted into Business Council",
+      "link": "https://ghanaiantimes.com.gh/ibrahim-mahama-commits-expertise-to-ecowas-inducted-into-business-council/",
+      "source": "Ghanaian Times",
+      "published": "2026-11-30T06:58:17.000Z",
+      "summary": "GHANAIAN businessman and Chief Executive Officer of Dzata Holdings Group, Ibrahim Mahama, has pledged to contribute his business experience to advance regional economic development…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
     {
       "title": "A 20% raise is a start, not a solution: What it will take to keep doctors in rural Ghana",
       "link": "https://ghanaiantimes.com.gh/a-20-raise-is-a-start-not-a-solution-what-it-will-take-to-keep-doctors-in-rural-ghana/",
@@ -90,16 +125,18 @@ window.GDC_PAPERS = {
       "site": "https://ghanaiantimes.com.gh/"
     },
     {
-      "title": "Police intercept truck carrying 2,349 rounds of ammunition at Akuse",
-      "link": "https://ghanaiantimes.com.gh/police-intercept-truck-carrying-2349-rounds-of-ammunition-at-akuse/",
-      "source": "Ghanaian Times",
-      "published": "2026-11-30T06:20:06.000Z",
-      "summary": "THE Eastern Regional Police Command has arrested three persons for allegedly transporting 2,349 rounds of assorted ammunition concealed in a Kia truck at Akuse Junction in the Eastern…",
+      "title": "Expired Cocoa Inputs: Annoh-Dompreh demands criminal probe, says COCOBOD CEO should resign",
+      "link": "https://www.myjoyonline.com/expired-cocoa-inputs-annoh-dompreh-demands-criminal-probe-says-cocobod-ceo-should-resign/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T05:33:00.000Z",
+      "summary": "Minority Chief Whip Frank Annoh-Dompreh has called for a criminal investigation into the alleged mishandling of expired cocoa farm inputs, insisting that the matter goes beyond…",
       "categories": [
-        "Crime",
-        "Hot!"
+        "HP News 6",
+        "Politics",
+        "Cococbod",
+        "Frank Annoh-Dompreh"
       ],
-      "site": "https://ghanaiantimes.com.gh/"
+      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Expired cocoa inputs scandal: Annoh-Dompreh demands criminal probe, says COCOBOD CEO should resign",
@@ -198,19 +235,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Bullies on the Road: When driving safely becomes a recipe for abuse",
-      "link": "https://www.myjoyonline.com/bullies-on-the-road-when-driving-safely-becomes-a-recipe-for-abuse/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T04:27:15.000Z",
-      "summary": "I am a woman. I am a driver. I am a mother. I have been driving for over ten years. Every morning, I buckle my children into the car.",
-      "categories": [
-        "Opinion",
-        "road rage",
-        "Safe Driving"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Illegal mining activities: Body of security guard retrieved from Pra River",
       "link": "https://www.graphic.com.gh/news/general-news/illegal-mining-activities-body-of-security-guard-retrieved-from-pra-river.html",
       "source": "Daily Graphic",
@@ -286,28 +310,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "NaCCA reviewing 2024 gifted student policy - Technical Advisor",
-      "link": "https://www.graphic.com.gh/news/education/nacca-reviewing-gifted-student-policy.html",
-      "source": "Daily Graphic",
-      "published": "2026-11-28T20:39:57.000Z",
-      "summary": "",
-      "categories": [
-        "Education"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Westerwelle Foundation opens 5th African start-up hub in Accra",
-      "link": "https://ghanaiantimes.com.gh/westerwelle-foundation-opens-5th-african-start-up-hub-in-accra/",
-      "source": "Ghanaian Times",
-      "published": "2026-11-27T10:24:36.000Z",
-      "summary": "THE Westerwelle Foundation, a German organisation supporting young entrepreneurs, plans to establish at least three more start-up hubs in Africa within the next five years following the…",
-      "categories": [
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
     }
   ]
 };
