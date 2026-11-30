@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-30T17:15:00.676Z",
+  "updated": "2026-11-30T17:25:01.172Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,23 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Kelvin Yeboah: After turning down Ghana for Italy, is the Black Stars now an option?",
+      "link": "https://www.myjoyonline.com/kelvin-yeboah-after-turning-down-ghana-for-italy-is-the-black-stars-now-an-option/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T17:15:09.000Z",
+      "summary": "Kelvin Yeboah: After turning down Ghana for Italy, is the Black Stars now an option?",
+      "categories": [
+        "Football",
+        "HP Sports 1",
+        "Sports",
+        "Black Stars",
+        "Ghana",
+        "Italy",
+        "Kelvin Yeboah"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "The architecture of control: How Ghana can secure its digital and financial future",
       "link": "https://www.myjoyonline.com/the-architecture-of-control-how-ghana-can-secure-its-digital-and-financial-future/",
@@ -139,20 +156,6 @@ window.GDC_PAPERS = {
         "Top Story",
         "Appeals court",
         "Justice"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "KAIPTC launches maritime security book to promote African-led solutions in Gulf of Guinea",
-      "link": "https://www.myjoyonline.com/kaiptc-launches-maritime-security-book-to-promote-african-led-solutions-in-gulf-of-guinea/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T16:23:07.000Z",
-      "summary": "The Kofi Annan International Peacekeeping Training Centre (KAIPTC) has launched a 12-chapter publication examining the complex security challenges confronting the Gulf of Guinea, with calls…",
-      "categories": [
-        "National",
-        "Africa",
-        "Gulf of Guinea",
-        "KAIPTC"
       ],
       "site": "https://www.myjoyonline.com/"
     },
