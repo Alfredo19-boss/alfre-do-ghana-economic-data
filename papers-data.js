@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-30T18:05:05.350Z",
+  "updated": "2026-11-30T18:15:00.950Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,42 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "US experts advocate source control to tackle mercury pollution",
+      "link": "https://ghanaiantimes.com.gh/us-experts-advocate-source-control-to-tackle-mercury-pollution-2/",
+      "source": "Ghanaian Times",
+      "published": "2026-11-30T18:12:17.000Z",
+      "summary": "US environmental experts have called for stronger measures to prevent mercury from entering water bodies through illegal small-scale mining, warning that efforts to clean up contaminated…",
+      "categories": [
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Government to leverage GBC properties to fund modernisation",
+      "link": "https://ghanaiantimes.com.gh/government-to-leverage-gbc-properties-to-fund-modernisation/",
+      "source": "Ghanaian Times",
+      "published": "2026-11-30T18:06:40.000Z",
+      "summary": "The government has announced plans to leverage some of the Ghana Broadcasting Corporation’s (GBC) prime properties across the country to private investors fund the corporation’s…",
+      "categories": [
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "GUTA warns cyber attacks could disrupt business activities",
+      "link": "https://www.myjoyonline.com/guta-warns-cyber-attacks-could-disrupt-business-activities/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T18:03:58.000Z",
+      "summary": "The Ghana Union of Traders’ Associations (GUTA) has expressed concern over the potential impact of cyberattacks targeting Ghana’s financial sector, warning that prolonged disruptions could…",
+      "categories": [
+        "National",
+        "News",
+        "Cyber attacks",
+        "GUTA"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Majority leader in parliament calls for stronger cyber security measures following attacks on financial sector",
       "link": "https://ghanaiantimes.com.gh/majority-leader-in-parliament-calls-for-stronger-cyber-security-measures-following-attacks-on-financial-sector/",
@@ -105,30 +141,6 @@ window.GDC_PAPERS = {
         "Victoria effah"
       ],
       "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Cyber Security Authority assures public of coordinated response to financial sector cyber attacks",
-      "link": "https://ghanaiantimes.com.gh/cyber-security-authority-assures-public-of-coordinated-response-to-financial-sector-cyber-attacks/",
-      "source": "Ghanaian Times",
-      "published": "2026-11-30T17:41:34.000Z",
-      "summary": "The Cyber Security Authority (CSA) has assured the public that it is working with key stakeholders to address recent cyber security incidents affecting Ghana’s financial ecosystem. The…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Health Ministry dismisses claims by unposted medical doctors’ group",
-      "link": "https://ghanaiantimes.com.gh/health-ministry-dismisses-claims-by-unposted-medical-doctors-group/",
-      "source": "Ghanaian Times",
-      "published": "2026-11-30T17:39:54.000Z",
-      "summary": "The Ministry of Health has urged the public to disregard a statement circulating in the media by a group calling itself the Association of Unposted Medical Officers, describing its claims…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
     },
     {
       "title": "Nana Kwame Bediako sues Cola Holdings over disputed $45m loan",
@@ -248,21 +260,6 @@ window.GDC_PAPERS = {
         "News",
         "cadre of change",
         "grassroots empowerment"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana’s rapid financial digitisation outpacing cybersecurity preparedness – Banking consultant",
-      "link": "https://www.myjoyonline.com/ghanas-rapid-financial-digitisation-outpacing-cybersecurity-preparedness-banking-consultant/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T17:00:04.000Z",
-      "summary": "Banking consultant, Dr Richmond Atuahene, says Ghana’s rapid transition to digital financial services has exposed weaknesses in the country’s cybersecurity preparedness, leaving critical…",
-      "categories": [
-        "National",
-        "News",
-        "Cybersecurity",
-        "Dr Richmond Atuahene",
-        "Ghana"
       ],
       "site": "https://www.myjoyonline.com/"
     },
