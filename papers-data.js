@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-30T08:37:31.733Z",
+  "updated": "2026-11-30T08:47:31.198Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,51 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "2027 WWC Playoff Tournament: Black Queens hold recovery session after victory over Ecuador",
+      "link": "https://www.myjoyonline.com/2027-wwc-playoff-tournament-black-queens-hold-recovery-session-after-victory-over-ecuador/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T08:42:58.000Z",
+      "summary": "The Black Queens defeated the South Americans in their opening game of the preliminary phase to enjoy a winning start to the tournament being played in Morocco.",
+      "categories": [
+        "Football",
+        "National",
+        "2027 WWC Playoff Tournament",
+        "Black Queens",
+        "Ecuador"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "13 Ghanaian MPs launch bipartisan coalition to advance nutrition and public health",
+      "link": "https://www.myjoyonline.com/13-ghanaian-mps-launch-bipartisan-coalition-to-advance-nutrition-and-public-health/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T08:42:54.000Z",
+      "summary": "Thirteen Members of Parliament (MPs) have launched a bipartisan coalition to strengthen parliamentary action on nutrition, healthy diets and the prevention of diet-related noncommunicable…",
+      "categories": [
+        "Health",
+        "National",
+        "Food System",
+        "MPs",
+        "Nutrition",
+        "Public Health"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "From Evidence to Action is from Knowing to Doing: Why Africa needs FERN and its convenings",
+      "link": "https://www.myjoyonline.com/from-evidence-to-action-is-from-knowing-to-doing-why-africa-needs-fern-and-its-convenings/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T08:38:04.000Z",
+      "summary": "Africa has generated considerable evidence about the policies and interventions needed to improve diets and public health. The continent’s most urgent challenge now is to translate that…",
+      "categories": [
+        "Opinion",
+        "Africa",
+        "FERN",
+        "Food"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Sack Lands Minister and Minerals Commission CEO over worsening galamsey – Kofi Bentil",
       "link": "https://www.myjoyonline.com/sack-lands-minister-and-minerals-commission-ceo-over-worsening-galamsey-kofi-bentil/",
@@ -192,48 +237,6 @@ window.GDC_PAPERS = {
         "Politics",
         "Cococbod",
         "Frank Annoh-Dompreh"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Jonathan Mensah named Black Stars team manager",
-      "link": "https://www.myjoyonline.com/jonathan-mensah-named-black-stars-team-manager/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T05:23:00.000Z",
-      "summary": "Former Ghana international Jonathan Mensah has been appointed Black Stars team manager, marking a new chapter in his nearly two-decade football career.",
-      "categories": [
-        "Football",
-        "HP News 9",
-        "National",
-        "Black Stars",
-        "Jonathan Mensah",
-        "Team Manager"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Mourning Philippa Acuah: prospective young life shortened by reckless Okada rider",
-      "link": "https://www.myjoyonline.com/mourning-philippa-acuah-prospective-young-life-shortened-by-reckless-okada-rider/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T05:12:00.000Z",
-      "summary": "I never knew her from Adam, but the sad news of her demise cut deep into my heart. It was as if I had lost my own, a brilliant young Level 100 student killed instantly by a motorcycle…",
-      "categories": [
-        "Opinion",
-        "Vicky Wireko Andoh"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Oil heads for first loss in five months on Middle East exports",
-      "link": "https://www.myjoyonline.com/oil-heads-for-first-loss-in-five-months-on-middle-east-exports/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T04:59:00.000Z",
-      "summary": "Oil prices rebounded on Monday in Asian trade but were headed for their first monthly loss in five, as Middle East producers pushed on with crude exports despite attacks on tankers in the…",
-      "categories": [
-        "International",
-        "Middle East",
-        "Oil prices",
-        "US-Iran war"
       ],
       "site": "https://www.myjoyonline.com/"
     },
