@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-11-30T17:24:30.624Z",
+  "updated": "2026-11-30T17:34:30.992Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -15,12 +15,19 @@ window.GDC_NEWS = {
   "log": [
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (not an RSS/Atom feed)",
-    "The High Street Journal: 10/10 stories",
+    "The High Street Journal: failed (HTTP 403)",
     "Ghana Business News: 2/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: failed (HTTP 403)"
   ],
   "items": [
+    {
+      "title": "Transport Minister unveils five-point agenda to modernise Ghana’s logistics sector",
+      "link": "https://www.myjoyonline.com/transport-minister-unveils-five-point-agenda-to-modernise-ghanas-logistics-sector/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T17:23:31.000Z",
+      "summary": "The Minister of Transport, Mr Joseph Bukari Nikpe, has outlined five strategic priorities aimed at transforming Ghana into a modern, technology-driven logistics hub capable of competing…"
+    },
     {
       "title": "GSTS Model Challenges Ghana to Rethink Skills Development for Industry",
       "link": "https://thehighstreetjournal.com/gsts-model-challenges-ghana-to-rethink-skills-development-for-industry/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-11-27T07:23:55.000Z",
       "summary": "A two-month interruption to pipeline supply highlights how vulnerable small businesses and households areto unreliable utility infrastructure in the industrial city."
-    },
-    {
-      "title": "TUC assesses 2027 budget, calls for jobs and decent work under new economy programme",
-      "link": "https://www.ghanabusinessnews.com/2026/11/27/tuc-assesses-2027-budget-calls-for-jobs-and-decent-work-under-new-economy-programme/",
-      "source": "Ghana Business News",
-      "published": "2026-11-27T07:20:43.000Z",
-      "summary": "The Trades Union Congress (TUC) has called for stronger links between the government’s 2027 National Budget and the creation of decent jobs, saying the economic recovery must translate into…"
     }
   ]
 };

@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-30T17:25:01.172Z",
+  "updated": "2026-11-30T17:35:02.074Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,55 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Nana Kwame Bediako sues Cola Holdings over disputed $45m loan",
+      "link": "https://www.graphic.com.gh/news/general-news/nana-kwame-bediako-sues-cola-holdings-over-disputed-45m-loan.html",
+      "source": "Daily Graphic",
+      "published": "2026-11-30T17:32:22.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Ghana rises to 39th in 2026 World Press Freedom Index",
+      "link": "https://www.myjoyonline.com/ghana-rises-to-39th-in-2026-world-press-freedom-index/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T17:25:52.000Z",
+      "summary": "Ghana has moved up 13 places to rank 39th out of 180 countries in the 2026 World Press Freedom Index published by Reporters Without Borders (RSF). The country's score also improved to 72.20…",
+      "categories": [
+        "National",
+        "Reporters Without Borders",
+        "World Press Freedom"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Transport Minister unveils five-point agenda to modernise Ghana’s logistics sector",
+      "link": "https://www.myjoyonline.com/transport-minister-unveils-five-point-agenda-to-modernise-ghanas-logistics-sector/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T17:23:31.000Z",
+      "summary": "The Minister of Transport, Mr Joseph Bukari Nikpe, has outlined five strategic priorities aimed at transforming Ghana into a modern, technology-driven logistics hub capable of competing…",
+      "categories": [
+        "HP Business 4",
+        "Transport",
+        "Minister of Transport",
+        "Mr Joseph Bukari Nikpe"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Constitutional amendment bills expected in Gazette by January 2027 – Barker-Vormawor",
+      "link": "https://www.graphic.com.gh/news/general-news/constitutional-amendment-bills-expected-in-gazette-by-january-2027-barker-vormawor.html",
+      "source": "Daily Graphic",
+      "published": "2026-11-30T17:19:46.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Kelvin Yeboah: After turning down Ghana for Italy, is the Black Stars now an option?",
       "link": "https://www.myjoyonline.com/kelvin-yeboah-after-turning-down-ghana-for-italy-is-the-black-stars-now-an-option/",
@@ -131,35 +180,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Challenging Heights rescues 35 children from forced labour on Lake Volta",
-      "link": "https://www.myjoyonline.com/challenging-heights-rescues-35-children-from-forced-labour-on-lake-volta/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T16:47:16.000Z",
-      "summary": "Child protection organisation Challenging Heights says it has rescued 35 children from forced labour in fishing communities along Lake Volta in an operation conducted with the Ghana Police…",
-      "categories": [
-        "National",
-        "Challenging Heights",
-        "Forced Labour",
-        "Lake Volta",
-        "rescued children"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "‘That’s proper justice’ – Godfred Dame welcomes Appeals Court order in Hanan case",
-      "link": "https://www.myjoyonline.com/thats-proper-justice-godfred-dame-welcomes-appeals-court-order-in-hanan-case/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T16:46:42.000Z",
-      "summary": "Former Attorney-General Godfred Yeboah Dame has welcomed the Court of Appeal’s directive for the High Court Registry to include specific documents in the records of appeal in the case…",
-      "categories": [
-        "National",
-        "Top Story",
-        "Appeals court",
-        "Justice"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Ashanti Regional Minister urges wider access to Ghana Medical Trust Fund support",
       "link": "https://www.graphic.com.gh/news/health/ashanti-regional-minister-urges-wider-access-to-ghana-medical-trust-fund-support.html",
       "source": "Daily Graphic",
@@ -197,28 +217,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/gis-intercepts-24-burkina-faso-nationals-at-paga-for-illegal-entry.html",
       "source": "Daily Graphic",
       "published": "2026-11-30T14:39:43.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "ECOWAS struggling with $873million unpaid levies",
-      "link": "https://www.graphic.com.gh/news/politics/ecowas-strugglinf-with-873million-unpaid-levies.html",
-      "source": "Daily Graphic",
-      "published": "2026-11-30T14:32:31.000Z",
-      "summary": "",
-      "categories": [
-        "Politics"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "President Mahama receives Honorary Order of the Freedom of Barbados",
-      "link": "https://www.graphic.com.gh/news/general-news/mahama-receives-honorary-order-of-the-freedom-of-barbados.html",
-      "source": "Daily Graphic",
-      "published": "2026-11-30T14:16:13.000Z",
       "summary": "",
       "categories": [
         "General News"
