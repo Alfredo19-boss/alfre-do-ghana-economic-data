@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-30T15:35:01.602Z",
+  "updated": "2026-11-30T15:55:03.245Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,72 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "‘Failure is not an option’ – Lands Minister charges NAIMOS during anti-galamsey working visit",
+      "link": "https://www.myjoyonline.com/failure-is-not-an-option-lands-minister-charges-naimos-during-anti-galamsey-working-visit/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T15:52:06.000Z",
+      "summary": "The Minister for Lands and Natural Resources, Emmanuel Armah-Kofi Buah, has urged the leadership and personnel of the National Anti-Illegal Mining Operations Secretariat (NAIMOS) to remain…",
+      "categories": [
+        "National",
+        "Failure",
+        "Galamsey",
+        "NAIMOS"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Banks to extend banking hours, open selected branches on Farmers’ Day and Saturday",
+      "link": "https://www.myjoyonline.com/banks-to-extend-banking-hours-open-selected-branches-on-farmers-day-and-saturday/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T15:51:14.000Z",
+      "summary": "The Ghana Association of Banks (GAB) has announced plans to extend banking hours at selected branches and open some branches on Farmers’ Day and Saturday to help customers complete urgent…",
+      "categories": [
+        "National",
+        "banking hours",
+        "Ghana Association of Banks (GAB)"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Government plans permanent military presence on major rivers to curb illegal mining from 2027",
+      "link": "https://www.myjoyonline.com/government-plans-permanent-military-presence-on-major-rivers-to-curb-illegal-mining-from-2027/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T15:50:10.000Z",
+      "summary": "The government is considering a permanent military presence on major water bodies affected by illegal mining from 2027 as part of efforts to prevent renewed destruction of the country’s…",
+      "categories": [
+        "National",
+        "Illegal mining",
+        "Military",
+        "NAIMOS"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Asantehene picks Supreme Court Justice Adjei-Frimpong for Achirensua Paramount Stool",
+      "link": "https://www.myjoyonline.com/asantehene-picks-supreme-court-justice-adjei-frimpong-for-achirensua-paramount-stool/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T15:48:53.000Z",
+      "summary": "The Asantehene, Otumfuo Osei Tutu II, has reportedly selected Supreme Court Justice Richard Adjei-Frimpong as the next Omanhene of the Achirensua Traditional Area. The announcement was made…",
+      "categories": [
+        "HP News 8",
+        "National",
+        "Achirensua Paramount Stool",
+        "Richard Adjei-Frimpong"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ashanti Regional Minister urges wider access to Ghana Medical Trust Fund support",
+      "link": "https://www.graphic.com.gh/news/health/ashanti-regional-minister-urges-wider-access-to-ghana-medical-trust-fund-support.html",
+      "source": "Daily Graphic",
+      "published": "2026-11-30T15:48:16.000Z",
+      "summary": "",
+      "categories": [
+        "Health"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "BoG prepares Open Banking framework to give customers control over financial data",
       "link": "https://www.myjoyonline.com/bog-prepares-open-banking-framework-to-give-customers-control-over-financial-data/",
@@ -75,74 +141,20 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Five things you probably didn’t know about new Black Stars Team Manager Jonathan Mensah",
-      "link": "https://www.myjoyonline.com/five-things-you-probably-didnt-know-about-new-black-stars-team-manager-jonathan-mensah/",
+      "title": "5 things you probably didn’t know about new Black Stars Team Manager Jonathan Mensah",
+      "link": "https://www.myjoyonline.com/5-things-you-probably-didnt-know-about-new-black-stars-team-manager-jonathan-mensah/",
       "source": "MyJoyOnline",
       "published": "2026-11-30T15:10:39.000Z",
       "summary": "Former Ghana international Jonathan Mensah has taken up a new responsibility with the Black Stars following his appointment as Team Manager by the Ghana Football Association (GFA).",
       "categories": [
+        "Features",
         "Football",
+        "HP News 5",
         "HP Sports 1",
+        "National",
         "Sports",
         "Black Stars",
         "Jonathan Mensah"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Delta to resume seasonal Accra-Atlanta service for 2026–27 festive season",
-      "link": "https://www.myjoyonline.com/delta-to-resume-seasonal-accra-atlanta-service-for-2026-27-festive-season/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T15:08:00.000Z",
-      "summary": "Delta Air Lines will resume its seasonal nonstop service between Accra and Atlanta from December 20, 2026, through January 17, 2027, offering customers additional travel options between…",
-      "categories": [
-        "Travel and Tourism",
-        "Accra",
-        "Atlanta",
-        "Delta"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Financial sector cyberattack: A case of rapid digitisation outpacing resilience; The causes & severity",
-      "link": "https://www.myjoyonline.com/financial-sector-cyberattack-a-case-of-rapid-digitisation-outpacing-resilience-the-causes-severity/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T15:05:55.000Z",
-      "summary": "Ghana’s financial sector ecosystem has suffered an unprecedented disruption over the weekend when a wave of multi-sector cyberattacks targeted the nation’s core banking architecture. The…",
-      "categories": [
-        "Banking and Finance",
-        "HP Opinion 2",
-        "National",
-        "Opinion",
-        "Cyber attacks",
-        "Financial Sector"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Gov’t awaiting findings of cyber attack probe before outlining response – Kwakye Ofosu",
-      "link": "https://www.myjoyonline.com/govt-awaiting-findings-of-cyber-attack-probe-before-outlining-response-kwakye-ofosu/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T15:00:09.000Z",
-      "summary": "The government says it is awaiting findings from investigations into the cyber attacks targeting Ghana’s financial sector before outlining further measures to address the breaches and…",
-      "categories": [
-        "National",
-        "News",
-        "Cyber Attack",
-        "Felix Kwakye Ofosu"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana and Barbados deepen cooperation in health, agriculture and trade",
-      "link": "https://www.myjoyonline.com/ghana-and-barbados-deepen-cooperation-in-health-agriculture-and-trade/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T14:59:40.000Z",
-      "summary": "Ghana and Barbados have signed fresh agreements to deepen cooperation in health, agriculture and pharmaceuticals, with both countries also taking steps to strengthen trade links and advance…",
-      "categories": [
-        "National",
-        "Barbados",
-        "Ghana"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -209,17 +221,6 @@ window.GDC_PAPERS = {
       "summary": "",
       "categories": [
         "Education"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "School for Life calls for rural education framework to tackle inequalities",
-      "link": "https://www.graphic.com.gh/news/general-news/school-for-life-calls-for-rural-education-framework-to-tackle-inequalities.html",
-      "source": "Daily Graphic",
-      "published": "2026-11-30T13:24:51.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
       ],
       "site": "https://www.graphic.com.gh/"
     },
