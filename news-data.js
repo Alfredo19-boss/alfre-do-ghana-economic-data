@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-11-30T04:17:01.037Z",
+  "updated": "2026-11-30T04:27:00.797Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: failed (HTTP 403)"
   ],
   "items": [
+    {
+      "title": "Non-interest banking is for everyone, not just Muslims – BoG First Deputy Governor",
+      "link": "https://www.myjoyonline.com/non-interest-banking-is-for-everyone-not-just-muslims-bog-first-deputy-governor/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T04:17:49.000Z",
+      "summary": "The Bank of Ghana (BoG) First Deputy Governor, Dr Zakari Mumuni, has dismissed claims that non-interest banking is exclusively for Muslims, insisting the model is open to everyone and will…"
+    },
     {
       "title": "Diesel prices set to rise as government withdraws intervention; petrol, LPG to fall sharply",
       "link": "https://www.myjoyonline.com/diesel-prices-set-to-rise-as-government-withdraws-intervention-petrol-lpg-to-fall-sharply/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-11-26T12:18:34.000Z",
       "summary": "In a video message encouraging Ghanaians to embrace solar power, the minister said the planned tax relief would reduce the cost of going solar and help consumers spend less on electricity."
-    },
-    {
-      "title": "GABS 2026: DHL connects Ghanaian and German businesses, explores AI-driven service delivery",
-      "link": "https://www.myjoyonline.com/gabs-2026-dhl-connects-ghanaian-and-german-businesses-explores-ai-driven-service-delivery/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-26T12:06:02.000Z",
-      "summary": "DHL says it used the three-day 6th German-African Business Summit (GABS) in Accra to connect German companies with Ghanaian businesses and strengthen trade relations between the two…"
     }
   ]
 };

@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-30T04:17:31.331Z",
+  "updated": "2026-11-30T04:27:30.913Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,23 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Non-interest banking is for everyone, not just Muslims – BoG First Deputy Governor",
+      "link": "https://www.myjoyonline.com/non-interest-banking-is-for-everyone-not-just-muslims-bog-first-deputy-governor/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T04:17:49.000Z",
+      "summary": "The Bank of Ghana (BoG) First Deputy Governor, Dr Zakari Mumuni, has dismissed claims that non-interest banking is exclusively for Muslims, insisting the model is open to everyone and will…",
+      "categories": [
+        "Banking and Finance",
+        "HP Business 1",
+        "HP News 4",
+        "National",
+        "BoG First Deputy Governor",
+        "Muslims",
+        "non-interest banking"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Kwasi Twum: The man who built more than a media empire",
       "link": "https://www.myjoyonline.com/kwasi-twum-the-man-who-built-more-than-a-media-empire/",
@@ -45,6 +62,7 @@ window.GDC_PAPERS = {
       "summary": "Diesel consumers are set to pay more at the pumps from December 1, 2026, following the government's withdrawal of its price intervention, despite a significant drop in international…",
       "categories": [
         "Energy",
+        "HP Business 2",
         "National",
         "Top Story",
         "Diesel prices",
@@ -101,7 +119,6 @@ window.GDC_PAPERS = {
       "summary": "Should the constitutional two-term limitation be understood as a restriction against serving more than two consecutive terms, or should it be interpreted in a manner that prevents…",
       "categories": [
         "Features",
-        "HP News 4",
         "National",
         "Opinion",
         "1992 Constitution",
@@ -121,19 +138,6 @@ window.GDC_PAPERS = {
       "source": "MyJoyOnline",
       "published": "2026-11-30T03:15:00.000Z",
       "summary": "Social Enterprise Ghana has called on the government to establish a dedicated Social Enterprise Fund to unlock investment, expand employment opportunities and accelerate the growth of…",
-      "categories": [
-        "Economy",
-        "National",
-        "Social Enterprise Ghana"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana’s social enterprises generate $2bn annually – Zu-Cudjoe",
-      "link": "https://www.myjoyonline.com/ghanas-social-enterprises-generate-2bn-annually-zu-cudjoe/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T03:01:00.000Z",
-      "summary": "Ghana’s social enterprises contribute $2 billion annually to the country’s Gross Domestic Product (GDP) and have created more than one million jobs for young people, Executive Director of…",
       "categories": [
         "Economy",
         "National",
