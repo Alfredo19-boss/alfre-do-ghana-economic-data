@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-30T17:35:02.074Z",
+  "updated": "2026-11-30T17:45:01.935Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,53 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Victoria Effah receives 2026 Adinkra Heroes’ Global Humanitarian Icon Award",
+      "link": "https://www.myjoyonline.com/victoria-effah-receives-2026-adinkra-heroes-global-humanitarian-icon-award/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T17:43:02.000Z",
+      "summary": "Founder and Chief Executive Officer of the Diaspora Queen Foundation and Royal Ladies Association, Mrs Victoria Effah, has received the 2026 Adinkra Heroes’ Global Humanitarian Icon Award…",
+      "categories": [
+        "Events"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Cyber Security Authority assures public of coordinated response to financial sector cyber attacks",
+      "link": "https://ghanaiantimes.com.gh/cyber-security-authority-assures-public-of-coordinated-response-to-financial-sector-cyber-attacks/",
+      "source": "Ghanaian Times",
+      "published": "2026-11-30T17:41:34.000Z",
+      "summary": "The Cyber Security Authority (CSA) has assured the public that it is working with key stakeholders to address recent cyber security incidents affecting Ghana’s financial ecosystem. The…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Health Ministry dismisses claims by unposted medical doctors’ group",
+      "link": "https://ghanaiantimes.com.gh/health-ministry-dismisses-claims-by-unposted-medical-doctors-group/",
+      "source": "Ghanaian Times",
+      "published": "2026-11-30T17:39:54.000Z",
+      "summary": "The Ministry of Health has urged the public to disregard a statement circulating in the media by a group calling itself the Association of Unposted Medical Officers, describing its claims…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "President Mahama orders probe into Cyber Attacks on financial institutions",
+      "link": "https://ghanaiantimes.com.gh/president-mahama-orders-probe-into-cyber-attacks-on-financial-institutions/",
+      "source": "Ghanaian Times",
+      "published": "2026-11-30T17:38:41.000Z",
+      "summary": "President John Dramani Mahama has directed the Minister for Communications, Digital Technology and Innovations, Samuel Nartey George to immediately set up a Task Force to investigate recent…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
     {
       "title": "Nana Kwame Bediako sues Cola Holdings over disputed $45m loan",
       "link": "https://www.graphic.com.gh/news/general-news/nana-kwame-bediako-sues-cola-holdings-over-disputed-45m-loan.html",
@@ -167,19 +214,6 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "KAIPTC Deputy Commandant warns of wider maritime security threats in Gulf of Guinea",
-      "link": "https://www.myjoyonline.com/kaiptc-deputy-commandant-warns-of-wider-maritime-security-threats-in-gulf-of-guinea/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T16:54:31.000Z",
-      "summary": "The Deputy Commandant of the Kofi Annan International Peacekeeping Training Centre (KAIPTC), Brigadier General Lawrence Deku, has warned that maritime insecurity in the Gulf of Guinea goes…",
-      "categories": [
-        "National",
-        "Gulf of Guinea",
-        "KAIPTC"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Ashanti Regional Minister urges wider access to Ghana Medical Trust Fund support",
       "link": "https://www.graphic.com.gh/news/health/ashanti-regional-minister-urges-wider-access-to-ghana-medical-trust-fund-support.html",
       "source": "Daily Graphic",
@@ -277,39 +311,6 @@ window.GDC_PAPERS = {
       "summary": "GHANA’S senior female national football team, the Black Queens, gave their quest for World Cup qualification a boost after overcoming an Ecuador scare to win their first game of the FIFA…",
       "categories": [
         "Sports"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "2026 Beach Soccer AFCON: Ghana lose group opener to Senegal",
-      "link": "https://ghanaiantimes.com.gh/2026-beach-soccer-afcon-ghana-lose-group-opener-to-senegal/",
-      "source": "Ghanaian Times",
-      "published": "2026-11-30T07:51:07.000Z",
-      "summary": "HOSTS and five-time defending champions Senegal began their CAF Beach Soccer Africa Cup of Nations Senegal 2026 campaign with a hard-fought 4-2 victory over a determined Ghana side in their…",
-      "categories": [
-        "Sports"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "MTN FA Cup: Kotoko, 7th Wave, Droman United advance to Round of 32",
-      "link": "https://ghanaiantimes.com.gh/mtn-fa-cup-kotoko-7th-wave-droman-united-advance-to-round-of-32/",
-      "source": "Ghanaian Times",
-      "published": "2026-11-30T07:49:37.000Z",
-      "summary": "KUMASI ASANTE KOTOKO SC, Steadfast FC and Ebony FC all recorded victories in Friday’s MTN FA Cup Round of 64 fixtures. Seth Kwadwo and Dogo Yakubu netted the goals for Asante Kotoko in…",
-      "categories": [
-        "Sports"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Kabayel targets Joshua-Fury winner after heavyweight title defence",
-      "link": "https://ghanaiantimes.com.gh/kabayel-targets-joshua-fury-winner-after-heavyweight-title-defence/",
-      "source": "Ghanaian Times",
-      "published": "2026-11-30T07:47:06.000Z",
-      "summary": "Agit Kabayel retained his WBC heavyweight world title with a second-round stoppage of Nelson Hysa in Dusseldorf. The 34-year-old was making his first title defence after Ukraine’s Oleksandr…",
-      "categories": [
-        "Foriegn"
       ],
       "site": "https://ghanaiantimes.com.gh/"
     }
