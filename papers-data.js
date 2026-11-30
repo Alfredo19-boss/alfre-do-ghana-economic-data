@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-30T07:37:30.971Z",
+  "updated": "2026-11-30T07:47:31.421Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,88 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Kabayel targets Joshua-Fury winner after heavyweight title defence",
+      "link": "https://ghanaiantimes.com.gh/kabayel-targets-joshua-fury-winner-after-heavyweight-title-defence/",
+      "source": "Ghanaian Times",
+      "published": "2026-11-30T07:47:06.000Z",
+      "summary": "Agit Kabayel retained his WBC heavyweight world title with a second-round stoppage of Nelson Hysa in Dusseldorf. The 34-year-old was making his first title defence after Ukraine’s Oleksandr…",
+      "categories": [
+        "Foriegn"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Irish runner Beggs wins award for Boston fair play",
+      "link": "https://ghanaiantimes.com.gh/irish-runner-beggs-wins-award-for-boston-fair-play/",
+      "source": "Ghanaian Times",
+      "published": "2026-11-30T07:45:42.000Z",
+      "summary": "Northern Ireland’s Aaron Beggs is one of two runners who have been awarded the International Fair Play award after they stepped in to help a fellow competitor cross the finish line at the…",
+      "categories": [
+        "Foriegn"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Pochettino warns Man United • Badge, history won’t prevent relegation",
+      "link": "https://ghanaiantimes.com.gh/pochettino-warns-man-united-badge-history-wont-prevent-relegation/",
+      "source": "Ghanaian Times",
+      "published": "2026-11-30T07:44:03.000Z",
+      "summary": "Manchester United coach, Mauricio Pochettino, has warned the club that it is not too big to go down by insisting “you cannot win only with the badge and with the history.” United’s…",
+      "categories": [
+        "Foriegn"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "The Inconvenient Truth: The cure costs less than a cup of tea, yet a billion people are still waiting for the will",
+      "link": "https://www.myjoyonline.com/the-inconvenient-truth-the-cure-costs-less-than-a-cup-of-tea-yet-a-billion-people-are-still-waiting-for-the-will/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T07:42:34.000Z",
+      "summary": "Most neglected tropical diseases can be prevented or treated cheaply. With barely three years left to keep the global promise to end them, the real question is whether leaders still have…",
+      "categories": [
+        "Features",
+        "National",
+        "Opinion",
+        "Inconvenient Truth",
+        "Prof. Douglas Boateng",
+        "Tropical Disease"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "SWAG congratulates Black Challenge",
+      "link": "https://ghanaiantimes.com.gh/swag-congratulates-black-challenge/",
+      "source": "Ghanaian Times",
+      "published": "2026-11-30T07:41:16.000Z",
+      "summary": "The Sports Writers Association of Ghana (SWAG) has congratulated Ghana’s national amputee football team, the Black Challenge, following their historic triumph at the 2026 Amputee Football…",
+      "categories": [
+        "Sports"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "28-man Black Satellites squad named for 2027 U-20 AFCON preparations",
+      "link": "https://ghanaiantimes.com.gh/28-man-black-satellites-squad-named-for-2027-u-20-afcon-preparations/",
+      "source": "Ghanaian Times",
+      "published": "2026-11-30T07:40:26.000Z",
+      "summary": "Black Satellites Head Coach, Maxwell Konadu, has named a 28-man team to commence preparation for the first phase of 2027 U-20 AFCON preparations. Ghana is expected to host the championship…",
+      "categories": [
+        "Sports"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Victorious Black Challenge present trophy, medals to Parliament • Majority pledges GH¢500,000 for team",
+      "link": "https://ghanaiantimes.com.gh/victorious-black-challenge-present-trophy-medals-to-parliament-majority-pledges-gh%c2%a2500000-for-team/",
+      "source": "Ghanaian Times",
+      "published": "2026-11-30T07:39:08.000Z",
+      "summary": "Ghana’s triumphant amputee football team, the Black Challenge, on Thursday, visited the Parliament to present its historic FIFA Amputee World Cup trophy and golden boot to the House of…",
+      "categories": [
+        "Sports"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
     {
       "title": "Lead AI revolution … GIFF President urges freight forwarders",
       "link": "https://ghanaiantimes.com.gh/lead-ai-revolution-giff-president-urges-freight-forwarders/",
@@ -43,41 +125,6 @@ window.GDC_PAPERS = {
       "site": "https://ghanaiantimes.com.gh/"
     },
     {
-      "title": "51 graduate from HTU in digital skills",
-      "link": "https://ghanaiantimes.com.gh/51-graduate-from-htu-in-digital-skills/",
-      "source": "Ghanaian Times",
-      "published": "2026-11-30T07:30:32.000Z",
-      "summary": "FIFTY-ONE students of the Ho Technical University (HTU) have graduated from a digital skills training programme after 12 weeks of intensive training, which has equipped the beneficiaries…",
-      "categories": [
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "KMA hands over stalled Krofrom market redevelopment to NickSeth Construction",
-      "link": "https://ghanaiantimes.com.gh/kma-hands-over-stalled-krofrom-market-redevelopment-to-nickseth-construction/",
-      "source": "Ghanaian Times",
-      "published": "2026-11-30T07:28:00.000Z",
-      "summary": "THE Kumasi Metropolitan Assembly (KMA) has handed over a GH¢37 million major phase of the long-stalled Krofrom Market redevelopment project to NickSeth Construction Company Limited, with…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "AU Chairmanship: I’ll integrate Africa, Caribbean – Pres Mahama hints",
-      "link": "https://ghanaiantimes.com.gh/au-chairmanship-ill-integrate-africa-caribbean-pres-mahama-hints/",
-      "source": "Ghanaian Times",
-      "published": "2026-11-30T07:23:17.000Z",
-      "summary": "PRESIDENT John Dramani Mahama has hinted that integrating Africa and the Caribbean as a cohesive economic and diplomatic bloc would be a priority when he assumes the chairmanship of the…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
       "title": "Gold Fields WPL 2026/27: Hasaacas Ladies, FC Savannah maintain top spot; Police Ladies fall to Army Ladies",
       "link": "https://www.myjoyonline.com/gold-fields-wpl-2026-27-hasaacas-ladies-fc-savannah-maintain-top-spot-police-ladies-fall-to-army-ladies/",
       "source": "MyJoyOnline",
@@ -94,30 +141,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "BoG restricts MoMo, bank transactions over cyber attacks",
-      "link": "https://ghanaiantimes.com.gh/bog-restricts-momo-bank-transactions-over-cyber-attacks/",
-      "source": "Ghanaian Times",
-      "published": "2026-11-30T07:13:01.000Z",
-      "summary": "THE Bank of Ghana (BoG) has introduced temporary restrictions on mobile money and bank transactions following cyber-attacks targeting several sectors of the economy, including the financial…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Keda Ghana pays GH¢573.9m tax in 9 months",
-      "link": "https://ghanaiantimes.com.gh/keda-ghana-pays-gh%c2%a2573-9m-tax-in-9-months/",
-      "source": "Ghanaian Times",
-      "published": "2026-11-30T07:05:41.000Z",
-      "summary": "KEDA (Ghana) Ceramics Company Limited has presented GH¢248.3 million in corporate income tax to the Ghana Revenue Authority (GRA), reaffirming its commitment to tax compliance and national…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
       "title": "'Remain vigilant': Cyber Security Authority issues update on digital banking disruptions",
       "link": "https://www.graphic.com.gh/news/general-news/remain-vigilant-cyber-security-authority-issues-update-on-digital-banking-disruptions.html",
       "source": "Daily Graphic",
@@ -127,18 +150,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Ibrahim Mahama commits expertise to ECOWAS; inducted into Business Council",
-      "link": "https://ghanaiantimes.com.gh/ibrahim-mahama-commits-expertise-to-ecowas-inducted-into-business-council/",
-      "source": "Ghanaian Times",
-      "published": "2026-11-30T06:58:17.000Z",
-      "summary": "GHANAIAN businessman and Chief Executive Officer of Dzata Holdings Group, Ibrahim Mahama, has pledged to contribute his business experience to advance regional economic development…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
     },
     {
       "title": "Expired Cocoa Inputs: Annoh-Dompreh demands criminal probe, says COCOBOD CEO should resign",
@@ -220,18 +231,6 @@ window.GDC_PAPERS = {
         "Africa",
         "DR Congo",
         "Ebola"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "When the climate changes, Agribusiness feels the heat",
-      "link": "https://www.myjoyonline.com/when-the-climate-changes-agribusiness-feels-the-heat/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T04:39:00.000Z",
-      "summary": "Climate variability is no longer simply an environmental concern. It is increasingly a production risk, an investment risk, a market risk and, ultimately, a livelihood risk.",
-      "categories": [
-        "Opinion",
-        "Climate change"
       ],
       "site": "https://www.myjoyonline.com/"
     },
