@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-30T09:07:31.150Z",
+  "updated": "2026-11-30T09:17:30.947Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,22 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "NPA Doesn’t Store Fuel: The law exposes the NPP’s propaganda",
+      "link": "https://www.myjoyonline.com/npa-doesnt-store-fuel-the-law-exposes-the-npps-propaganda/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T09:09:24.000Z",
+      "summary": "The NPP Projects Bureau’s AI-generated cartoon shows 199 million litres of fuel “vanishing” from an NPA storage tank, and asks NPA’s CEO to answer for it. It makes good propaganda, but…",
+      "categories": [
+        "HP Opinion 2",
+        "National",
+        "Opinion",
+        "Fuel",
+        "NPA",
+        "NPP"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Tunga flood basin under threat as land grabbers build on wetland; Regional Minister petitioned",
       "link": "https://www.myjoyonline.com/tunga-flood-basin-under-threat-as-land-grabbers-build-on-wetland-regional-minister-petitioned/",
@@ -211,22 +227,6 @@ window.GDC_PAPERS = {
         "Inconvenient Truth",
         "Prof. Douglas Boateng",
         "Tropical Disease"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Gold Fields WPL 2026/27: Hasaacas Ladies, FC Savannah maintain top spot; Police Ladies fall to Army Ladies",
-      "link": "https://www.myjoyonline.com/gold-fields-wpl-2026-27-hasaacas-ladies-fc-savannah-maintain-top-spot-police-ladies-fall-to-army-ladies/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T07:20:09.000Z",
-      "summary": "Hasaacas Ladies and Oak Ladies remain unbeaten in the Southern Zone after five game weeks in the Ghanaian top flight. .",
-      "categories": [
-        "Football",
-        "HP Sports 2",
-        "National",
-        "FC Savannah",
-        "Hasaacas Ladies",
-        "WPL"
       ],
       "site": "https://www.myjoyonline.com/"
     },
