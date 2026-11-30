@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-11-30T15:24:31.203Z",
+  "updated": "2026-11-30T15:34:30.789Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,20 @@ window.GDC_NEWS = {
     "News Ghana: failed (HTTP 403)"
   ],
   "items": [
+    {
+      "title": "“Seven days is a long time to resolve banking outages” – Cybersecurity Experts Association",
+      "link": "https://www.myjoyonline.com/seven-days-is-a-long-time-to-resolve-banking-outages-cybersecurity-experts-association/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T15:25:22.000Z",
+      "summary": "The President of the Cybersecurity Experts Association, Abubakar Issaka, says the seven-day timeline for a committee investigating recent cyberattacks on Ghanaian financial institutions is…"
+    },
+    {
+      "title": "Financial sector cyberattack: A case of rapid digitisation outpacing resilience; The causes & severity",
+      "link": "https://www.myjoyonline.com/financial-sector-cyberattack-a-case-of-rapid-digitisation-outpacing-resilience-the-causes-severity/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T15:05:55.000Z",
+      "summary": "Ghana’s financial sector ecosystem has suffered an unprecedented disruption over the weekend when a wave of multi-sector cyberattacks targeted the nation’s core banking architecture. The…"
+    },
     {
       "title": "Galamsey luring farm labourers away, threatening post-harvest season – Peasant Farmers Association",
       "link": "https://www.myjoyonline.com/galamsey-luring-farm-labourers-away-threatening-post-harvest-season-peasant-farmers-association/",
@@ -1056,20 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-11-27T05:05:00.000Z",
       "summary": "COMAC expects international market developments and exchange rate movements to drive significant reductions in petrol and diesel prices during December's first pricing window."
-    },
-    {
-      "title": "Ecobank Expands Banking Access in Awaso to Support Farmers and Small Businesses",
-      "link": "https://thehighstreetjournal.com/ecobank-expands-banking-access-in-awaso-to-support-farmers-and-small-businesses/",
-      "source": "The High Street Journal",
-      "published": "2026-11-27T05:03:21.000Z",
-      "summary": "Ecobank has opened a new agency in Awaso to improve banking access for farmers, traders and small businesses, supporting financial inclusion and local economic activity in Western North."
-    },
-    {
-      "title": "GNPC Leadership Shake-Up Raises Questions Over Fate of CEOs at Eight Other State Institutions",
-      "link": "https://thehighstreetjournal.com/gnpc-leadership-shake-up-raises-questions-over-fate-of-ceos-at-eight-other-state-institutions/",
-      "source": "The High Street Journal",
-      "published": "2026-11-27T05:03:00.000Z",
-      "summary": "President Mahama’s reassignment of GNPC’s CEO has raised questions about possible leadership changes at eight other state institutions whose governing boards were dissolved, with…"
     }
   ]
 };

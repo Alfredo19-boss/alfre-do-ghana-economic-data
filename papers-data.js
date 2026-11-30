@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-30T15:25:01.569Z",
+  "updated": "2026-11-30T15:35:01.602Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,49 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "BoG prepares Open Banking framework to give customers control over financial data",
+      "link": "https://www.myjoyonline.com/bog-prepares-open-banking-framework-to-give-customers-control-over-financial-data/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T15:32:36.000Z",
+      "summary": "The Bank of Ghana is preparing to introduce an Open Banking framework that lets customers securely share their financial information across authorised institutions, aiming to increase…",
+      "categories": [
+        "National",
+        "Bank of Ghana",
+        "Dr Asiama"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "All 23 banks meet BoG capital requirements as bad loans fall to 14%",
+      "link": "https://www.myjoyonline.com/all-23-banks-meet-bog-capital-requirements-as-bad-loans-fall-to-14/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T15:27:36.000Z",
+      "summary": "The Governor of the Bank of Ghana, Dr Johnson Pandit Asiama, announced that all 23 banks operating in the country have met the central bank’s regulatory capital requirements, marking…",
+      "categories": [
+        "National",
+        "Asiama",
+        "Banks",
+        "BoG"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "“Seven days is a long time to resolve banking outages” – Cybersecurity Experts Association",
+      "link": "https://www.myjoyonline.com/seven-days-is-a-long-time-to-resolve-banking-outages-cybersecurity-experts-association/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T15:25:22.000Z",
+      "summary": "The President of the Cybersecurity Experts Association, Abubakar Issaka, says the seven-day timeline for a committee investigating recent cyberattacks on Ghanaian financial institutions is…",
+      "categories": [
+        "National",
+        "Technology",
+        "2026",
+        "Abubakar Issaka",
+        "Cybersecurity experts association",
+        "November 30"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Hanan case: Appeal Court orders inclusion of some trial documents",
       "link": "https://www.graphic.com.gh/news/general-news/hanan-case-appeal-court-orders-inclusion-of-some-trial-documents.html",
@@ -67,6 +110,9 @@ window.GDC_PAPERS = {
       "published": "2026-11-30T15:05:55.000Z",
       "summary": "Ghana’s financial sector ecosystem has suffered an unprecedented disruption over the weekend when a wave of multi-sector cyberattacks targeted the nation’s core banking architecture. The…",
       "categories": [
+        "Banking and Finance",
+        "HP Opinion 2",
+        "National",
         "Opinion",
         "Cyber attacks",
         "Financial Sector"
@@ -101,23 +147,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Galamsey luring farm labourers away, threatening post-harvest season – Peasant Farmers Association",
-      "link": "https://www.myjoyonline.com/galamsey-luring-farm-labourers-away-threatening-post-harvest-season-peasant-farmers-association/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T14:58:46.000Z",
-      "summary": "The Association of Peasant Farmers is warning of a looming post-harvest crisis as farmers across the country struggle to secure labourers to harvest their produce.",
-      "categories": [
-        "Agribusiness",
-        "National",
-        "News",
-        "Bismark Tetteh Owusu Nortey",
-        "Galamsey",
-        "labourers",
-        "Peasant Farmers Association"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Govt announces $800m investment in solar power, targets 1,450 MW state-owned gas plant",
       "link": "https://www.graphic.com.gh/news/general-news/govt-announces-800m-investment-in-solar-power-targets-1-450-mw-state-owned-gas-plant.html",
       "source": "Daily Graphic",
@@ -129,7 +158,7 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "GIS intercepts 24 Burkina Faso nationals at Paga for illegal entry",
+      "title": "Ghana Immigration intercepts 24 Burkina Faso nationals at Paga for illegal entry",
       "link": "https://www.graphic.com.gh/news/general-news/gis-intercepts-24-burkina-faso-nationals-at-paga-for-illegal-entry.html",
       "source": "Daily Graphic",
       "published": "2026-11-30T14:39:43.000Z",
@@ -151,34 +180,15 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Minority demands independent probe into alleged distribution of expired cocoa fertilisers",
-      "link": "https://www.myjoyonline.com/minority-demands-independent-probe-into-alleged-distribution-of-expired-cocoa-fertilisers/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T14:28:21.000Z",
-      "summary": "The Minority in Parliament is demanding an independent investigation into allegations that expired fertilisers were distributed to cocoa farmers across the country.",
+      "title": "President Mahama receives Honorary Order of the Freedom of Barbados",
+      "link": "https://www.graphic.com.gh/news/general-news/mahama-receives-honorary-order-of-the-freedom-of-barbados.html",
+      "source": "Daily Graphic",
+      "published": "2026-11-30T14:16:13.000Z",
+      "summary": "",
       "categories": [
-        "Agribusiness",
-        "National",
-        "News",
-        "Cocoa farmers",
-        "Dr Isaac Yaw Opoku",
-        "expired fertilisers",
-        "Minority"
+        "General News"
       ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "13 organisations meet in Kumasi to advance climate education in Ghanaian schools",
-      "link": "https://www.myjoyonline.com/13-organisations-meet-in-kumasi-to-advance-climate-education-in-ghanaian-schools/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T14:26:47.000Z",
-      "summary": "Thirteen organisations from across Ghana have met in Kumasi to strengthen collaboration and develop a common approach to integrating climate education and nature-based learning into schools…",
-      "categories": [
-        "Education",
-        "Climate Education",
-        "NaCCA"
-      ],
-      "site": "https://www.myjoyonline.com/"
+      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "6 members of Parliament initiate private bill to tighten protection of Ghana’s health data",
@@ -207,17 +217,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/school-for-life-calls-for-rural-education-framework-to-tackle-inequalities.html",
       "source": "Daily Graphic",
       "published": "2026-11-30T13:24:51.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "President Mahama sets up task force to probe cyber attacks on financial institutions",
-      "link": "https://www.graphic.com.gh/news/general-news/president-mahama-sets-up-task-force-to-probe-cyber-attacks-on-financial-institutions.html",
-      "source": "Daily Graphic",
-      "published": "2026-11-30T13:16:21.000Z",
       "summary": "",
       "categories": [
         "General News"
