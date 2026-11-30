@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-30T18:55:01.113Z",
+  "updated": "2026-11-30T19:05:03.588Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,36 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "‘We have the situation under control’ – CSA assures public over financial sector cyberattacks",
+      "link": "https://www.myjoyonline.com/we-have-the-situation-under-control-csa-assures-public-over-financial-sector-cyberattacks/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T19:02:45.000Z",
+      "summary": "The Cyber Security Authority (CSA) has assured the public that the situation surrounding recent cyberattacks on Ghana’s financial sector is largely under control.",
+      "categories": [
+        "National",
+        "News",
+        "Benjamin Avornyotse",
+        "Cyber Security Authority",
+        "Financial Sector"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "BoG directs banks to deploy smart fraud monitoring tools amid rising cyber-attacks",
+      "link": "https://www.myjoyonline.com/bog-directs-banks-to-deploy-smart-fraud-monitoring-tools-amid-rising-cyber-attacks/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T19:02:27.000Z",
+      "summary": "The Bank of Ghana (BoG) has directed banks and Payment Service Providers (PSPs) to immediately deploy smart fraud monitoring tools to detect and block suspicious transactions amid a rise in…",
+      "categories": [
+        "Banking and Finance",
+        "Business",
+        "HP Business 7",
+        "Bank of Ghana",
+        "Dr Johnson Pandit Asiama"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "The MAHAMA ACCOUNT: Can Ghana build generational wealth starting at birth?",
       "link": "https://www.myjoyonline.com/the-mahama-account-can-ghana-build-generational-wealth-starting-at-birth/",
@@ -127,20 +157,6 @@ window.GDC_PAPERS = {
       "site": "https://ghanaiantimes.com.gh/"
     },
     {
-      "title": "GUTA warns cyber attacks could disrupt business activities",
-      "link": "https://www.myjoyonline.com/guta-warns-cyber-attacks-could-disrupt-business-activities/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T18:03:58.000Z",
-      "summary": "The Ghana Union of Traders’ Associations (GUTA) has expressed concern over the potential impact of cyberattacks targeting Ghana’s financial sector, warning that prolonged disruptions could…",
-      "categories": [
-        "National",
-        "News",
-        "Cyber attacks",
-        "GUTA"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Majority leader in parliament calls for stronger cyber security measures following attacks on financial sector",
       "link": "https://ghanaiantimes.com.gh/majority-leader-in-parliament-calls-for-stronger-cyber-security-measures-following-attacks-on-financial-sector/",
       "source": "Ghanaian Times",
@@ -211,20 +227,6 @@ window.GDC_PAPERS = {
         "Hot!"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Victoria Effah receives 2026 Adinkra Heroes’ Global Humanitarian Icon Award",
-      "link": "https://www.myjoyonline.com/victoria-effah-receives-2026-adinkra-heroes-global-humanitarian-icon-award/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T17:43:02.000Z",
-      "summary": "Founder and Chief Executive Officer of the Diaspora Queen Foundation and Royal Ladies Association, Mrs Victoria Effah, has received the 2026 Adinkra Heroes’ Global Humanitarian Icon Award…",
-      "categories": [
-        "Events",
-        "Adinkra heroes",
-        "Humanitarian icon award",
-        "Victoria effah"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Nana Kwame Bediako sues Cola Holdings over disputed $45m loan",

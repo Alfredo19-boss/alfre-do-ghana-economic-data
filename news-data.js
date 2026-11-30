@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-11-30T18:54:31.270Z",
+  "updated": "2026-11-30T19:04:32.899Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: failed (HTTP 403)"
   ],
   "items": [
+    {
+      "title": "BoG directs banks to deploy smart fraud monitoring tools amid rising cyber-attacks",
+      "link": "https://www.myjoyonline.com/bog-directs-banks-to-deploy-smart-fraud-monitoring-tools-amid-rising-cyber-attacks/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T19:02:27.000Z",
+      "summary": "The Bank of Ghana (BoG) has directed banks and Payment Service Providers (PSPs) to immediately deploy smart fraud monitoring tools to detect and block suspicious transactions amid a rise in…"
+    },
     {
       "title": "PETROSOL Excels, Links Growth Strategy to Local Enterprise Development",
       "link": "https://thehighstreetjournal.com/petrosol-excels-links-growth-strategy-to-local-enterprise-development/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-11-27T09:02:00.000Z",
       "summary": "Ghana’s removal of taxes on solar panels and batteries could lower energy costs, boost business competitiveness, attract private investment and accelerate the country’s renewable energy…"
-    },
-    {
-      "title": "MTN MoMo, Ecobank Launch Cross-Border Money Transfer Service Between Ghana And Côte d’Ivoire",
-      "link": "https://thehighstreetjournal.com/mtn-momo-ecobank-launch-cross-border-money-transfer-service-between-ghana-and-cote-divoire/",
-      "source": "The High Street Journal",
-      "published": "2026-11-27T08:02:00.000Z",
-      "summary": "Mobile Money Fintech Limited and Ecobank Ghana have launched a cross-border transfer service enabling customers in Côte d’Ivoire to send money directly to Ghanaian MTN MoMo wallets."
     }
   ]
 };
