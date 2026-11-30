@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-30T03:18:09.920Z",
+  "updated": "2026-11-30T03:28:09.381Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Stop favouring big schools, invest in Category C schools – St. Francis Seminary SHS Rector",
+      "link": "https://www.myjoyonline.com/stop-favouring-big-schools-invest-in-category-c-schools-st-francis-seminary-shs-rector/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T02:32:00.000Z",
+      "summary": "The Rector of St. Francis Seminary Senior High School in Buoyem, Rev. Fr. Martin Oduro Bilson, has challenged the Ministry of Education to prioritise investment in Category C schools to…",
+      "categories": [
+        "Education",
+        "Category C schools",
+        "Rev. Fr. Martin Oduro Bilson"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Nkoranza North chiefs laud Assembly for backing development claims with pictorial evidence",
       "link": "https://www.myjoyonline.com/nkoranza-north-chiefs-laud-assembly-for-backing-development-claims-with-pictorial-evidence/",
@@ -119,23 +132,6 @@ window.GDC_PAPERS = {
         "Adisadel College",
         "Kennedy Asante Osei",
         "Santa 2007"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Finance Ministry, SIGA and AASuP to host 2nd Executive ESG programme",
-      "link": "https://www.myjoyonline.com/finance-ministry-siga-and-aasup-to-host-2nd-executive-esg-programme/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-29T23:36:57.000Z",
-      "summary": "The initiative seeks to support Ghana's efforts to align public sector institutions with evolving global sustainability reporting standards while strengthening transparency, accountability…",
-      "categories": [
-        "Business",
-        "Economy",
-        "AASuP",
-        "ESG",
-        "Finance Ministry",
-        "SIGA",
-        "SOEs"
       ],
       "site": "https://www.myjoyonline.com/"
     },
