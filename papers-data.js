@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-30T16:15:01.780Z",
+  "updated": "2026-11-30T16:25:01.308Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -88,6 +88,7 @@ window.GDC_PAPERS = {
       "published": "2026-11-30T15:51:14.000Z",
       "summary": "The Ghana Association of Banks (GAB) has announced plans to extend banking hours at selected branches and open some branches on Farmers’ Day and Saturday to help customers complete urgent…",
       "categories": [
+        "HP News 7",
         "National",
         "banking hours",
         "Ghana Association of Banks (GAB)"
