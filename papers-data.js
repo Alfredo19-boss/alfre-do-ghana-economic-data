@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-30T06:47:31.226Z",
+  "updated": "2026-11-30T06:57:31.078Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,28 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "A 20% raise is a start, not a solution: What it will take to keep doctors in rural Ghana",
+      "link": "https://ghanaiantimes.com.gh/a-20-raise-is-a-start-not-a-solution-what-it-will-take-to-keep-doctors-in-rural-ghana/",
+      "source": "Ghanaian Times",
+      "published": "2026-11-30T06:54:08.000Z",
+      "summary": "WHEN President John Dramani Mahama announced in Wa on September 11 that health workers who accept postings to deprived areas will receive an extra 20 per cent of their basic salary, he took…",
+      "categories": [
+        "Features"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Relief without illusions: The true cost of no new taxes",
+      "link": "https://ghanaiantimes.com.gh/relief-without-illusions-the-true-cost-of-no-new-taxes/",
+      "source": "Ghanaian Times",
+      "published": "2026-11-30T06:48:26.000Z",
+      "summary": "A BUDGET promise becomes meaningful when a business can invest, and a household can pay its bills. Ghana’s revenue strategy asks citizens to trust that stronger collection can finance…",
+      "categories": [
+        "Features"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
     {
       "title": "Govt pays GH¢41bn to bondholders under DDEP",
       "link": "https://ghanaiantimes.com.gh/govt-pays-gh%c2%a241bn-to-bondholders-under-ddep/",
@@ -283,29 +305,6 @@ window.GDC_PAPERS = {
       "published": "2026-11-27T10:24:36.000Z",
       "summary": "THE Westerwelle Foundation, a German organisation supporting young entrepreneurs, plans to establish at least three more start-up hubs in Africa within the next five years following the…",
       "categories": [
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Feed Ghana Programme lacks climate resilience alignment — CSIR",
-      "link": "https://ghanaiantimes.com.gh/feed-ghana-programme-lacks-climate-resilience-alignment-csir/",
-      "source": "Ghanaian Times",
-      "published": "2026-11-27T10:22:58.000Z",
-      "summary": "THE country’s Feed Ghana Programme has recorded a major policy gap in climate resilience, raising concerns about its readiness to address the growing impact of climate change on…",
-      "categories": [
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "CSIR introduces soil treatment to boost crop yields",
-      "link": "https://ghanaiantimes.com.gh/csir-introduces-soil-treatment-to-boost-crop-yields/",
-      "source": "Ghanaian Times",
-      "published": "2026-11-27T10:19:30.000Z",
-      "summary": "SCIENTISTS at the CSIR-Crops Research Institute (CSIR-CRI) have introduced agricultural lime and plant biostimulants to restore soil health and increase crop yields. The integrated…",
-      "categories": [
-        "Hot!",
         "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"

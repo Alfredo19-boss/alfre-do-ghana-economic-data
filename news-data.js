@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-11-30T06:47:00.687Z",
+  "updated": "2026-11-30T06:57:01.392Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -16,11 +16,18 @@ window.GDC_NEWS = {
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (not an RSS/Atom feed)",
     "The High Street Journal: 10/10 stories",
-    "Ghana Business News: 4/10 stories",
+    "Ghana Business News: 5/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: failed (HTTP 403)"
   ],
   "items": [
+    {
+      "title": "Westerwelle Foundation opens first West African startup hub in Ghana",
+      "link": "https://www.ghanabusinessnews.com/2026/11/30/westerwelle-foundation-opens-first-west-african-startup-hub-in-ghana/",
+      "source": "Ghana Business News",
+      "published": "2026-11-30T06:50:49.000Z",
+      "summary": "The Westerwelle Foundation, a German-based non-profit organisation, has opened its first startup hub in West Africa in Accra to support Ghanaian entrepreneurs and strengthen the country’s…"
+    },
     {
       "title": "GRA impounds 50 trucks over VAT invoice, tax stamp infractions",
       "link": "https://www.ghanabusinessnews.com/2026/11/30/gra-impounds-50-trucks-over-vat-invoice-tax-stamp-infractions/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-11-26T15:49:16.000Z",
       "summary": "Matthias Naab urges stronger investment in skills, finance and market access to empower African youth to drive economic transformation rather than remain development beneficiaries."
-    },
-    {
-      "title": "Tullow targets 10 new wells from 2027 after posting strong operational and financial performance",
-      "link": "https://www.myjoyonline.com/tullow-targets-10-new-wells-from-2027-after-posting-strong-operational-and-financial-performance/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-26T15:18:35.000Z",
-      "summary": "According to the oil producing giant, it has already purchased an FPSO for the TEN oil drilling programme, which should be in place by the end of the first quarter of 2027 and will complete…"
     }
   ]
 };
