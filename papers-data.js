@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-30T03:03:08.834Z",
+  "updated": "2026-11-30T03:08:09.469Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Nigeria’s acting legend who was loved across Africa and beyond",
+      "link": "https://www.myjoyonline.com/nigerias-acting-legend-who-was-loved-across-africa-and-beyond/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T01:51:00.000Z",
+      "summary": "For generations of Nigerians, Pete Edochie was more than a celebrated actor.",
+      "categories": [
+        "Africa",
+        "Movies",
+        "Nollywood",
+        "Pete Edochie"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Musetti leads Italy to fourth straight Davis Cup",
       "link": "https://www.myjoyonline.com/musetti-leads-italy-to-fourth-straight-davis-cup/",
@@ -127,19 +141,6 @@ window.GDC_PAPERS = {
         "Orient Property",
         "RICs",
         "SSNIT"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Switzerland votes to ease strict arms export rules",
-      "link": "https://www.myjoyonline.com/switzerland-votes-to-ease-strict-arms-export-rules-2/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-29T23:18:00.000Z",
-      "summary": "Voters in Switzerland have accepted a proposal to ease strict arms export rules in the traditionally neutral country.",
-      "categories": [
-        "International",
-        "arms export",
-        "Switzerland"
       ],
       "site": "https://www.myjoyonline.com/"
     },
