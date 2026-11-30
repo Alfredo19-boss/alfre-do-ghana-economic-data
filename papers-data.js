@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-30T19:15:01.149Z",
+  "updated": "2026-11-30T19:25:01.521Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "The New Economy and revenue mobilisation: What should Ghanaian SMEs do?",
+      "link": "https://www.myjoyonline.com/the-new-economy-and-revenue-mobilisation-what-should-ghanaian-smes-do/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T19:21:03.000Z",
+      "summary": "SMEs that treat compliance as a survival issue will come through; those that treat it as paperwork may not.",
+      "categories": [
+        "Opinion",
+        "new economy",
+        "SMEs"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "NHIA threatens to cancel contracts of facilities charging illegal co-payments",
       "link": "https://www.myjoyonline.com/nhia-threatens-to-cancel-contracts-of-facilities-charging-illegal-co-payments/",
@@ -119,20 +132,6 @@ window.GDC_PAPERS = {
         "drug crackdown",
         "Police",
         "Upper East Region"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Mahama assures small-scale miners of probe into Manso Keniago shooting and alleged NAIMOS extortion – Association",
-      "link": "https://www.myjoyonline.com/mahama-assures-small-scale-miners-of-probe-into-manso-keniago-shooting-and-alleged-naimos-extortion-association/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T18:32:36.000Z",
-      "summary": "President John Dramani Mahama has assured mining communities of his preparedness to investigate the fatal shooting incident at Manso Keniago and allegations of NAIMOS extortion in mining…",
-      "categories": [
-        "National",
-        "Mahama",
-        "miners",
-        "NAIMOS"
       ],
       "site": "https://www.myjoyonline.com/"
     },
