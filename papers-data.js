@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-30T15:55:03.245Z",
+  "updated": "2026-11-30T16:05:01.633Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ghana U-15 Boys and Girls arrive in Lomé for WAFU B Africa Schools Championship",
+      "link": "https://www.myjoyonline.com/ghana-u-15-boys-and-girls-arrive-in-lome-for-wafu-b-africa-schools-championship/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T16:01:58.000Z",
+      "summary": "The two sides touched down in the Togolese capital on Sunday, with preparations now underway for a crucial zonal campaign that offers a pathway to the continental finals in both the boys’…",
+      "categories": [
+        "Football",
+        "Black Comets",
+        "Black Damsels",
+        "WAFU B Africa Schools Championship"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "‘Failure is not an option’ – Lands Minister charges NAIMOS during anti-galamsey working visit",
       "link": "https://www.myjoyonline.com/failure-is-not-an-option-lands-minister-charges-naimos-during-anti-galamsey-working-visit/",
@@ -68,7 +82,7 @@ window.GDC_PAPERS = {
       "published": "2026-11-30T15:48:53.000Z",
       "summary": "The Asantehene, Otumfuo Osei Tutu II, has reportedly selected Supreme Court Justice Richard Adjei-Frimpong as the next Omanhene of the Achirensua Traditional Area. The announcement was made…",
       "categories": [
-        "HP News 8",
+        "HP News 2",
         "National",
         "Achirensua Paramount Stool",
         "Richard Adjei-Frimpong"
@@ -139,24 +153,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "5 things you probably didn’t know about new Black Stars Team Manager Jonathan Mensah",
-      "link": "https://www.myjoyonline.com/5-things-you-probably-didnt-know-about-new-black-stars-team-manager-jonathan-mensah/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T15:10:39.000Z",
-      "summary": "Former Ghana international Jonathan Mensah has taken up a new responsibility with the Black Stars following his appointment as Team Manager by the Ghana Football Association (GFA).",
-      "categories": [
-        "Features",
-        "Football",
-        "HP News 5",
-        "HP Sports 1",
-        "National",
-        "Sports",
-        "Black Stars",
-        "Jonathan Mensah"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Govt announces $800m investment in solar power, targets 1,450 MW state-owned gas plant",
