@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-30T05:07:31.068Z",
+  "updated": "2026-11-30T05:27:31.218Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,18 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Mourning Philippa Acuah: prospective young life shortened by reckless Okada rider",
+      "link": "https://www.myjoyonline.com/mourning-philippa-acuah-prospective-young-life-shortened-by-reckless-okada-rider/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T05:12:00.000Z",
+      "summary": "I never knew her from Adam, but the sad news of her demise cut deep into my heart. It was as if I had lost my own, a brilliant young Level 100 student killed instantly by a motorcycle…",
+      "categories": [
+        "Opinion",
+        "Vicky Wireko Andoh"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Oil heads for first loss in five months on Middle East exports",
       "link": "https://www.myjoyonline.com/oil-heads-for-first-loss-in-five-months-on-middle-east-exports/",
@@ -118,22 +130,6 @@ window.GDC_PAPERS = {
         "Multimedia Group",
         "University of Professional Studies",
         "UPSA"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Diesel prices set to rise as government withdraws intervention; petrol, LPG to fall sharply",
-      "link": "https://www.myjoyonline.com/diesel-prices-set-to-rise-as-government-withdraws-intervention-petrol-lpg-to-fall-sharply/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T04:02:00.000Z",
-      "summary": "Diesel consumers are set to pay more at the pumps from December 1, 2026, following the government's withdrawal of its price intervention, despite a significant drop in international…",
-      "categories": [
-        "Energy",
-        "HP Business 2",
-        "National",
-        "Top Story",
-        "Diesel prices",
-        "LPG"
       ],
       "site": "https://www.myjoyonline.com/"
     },
