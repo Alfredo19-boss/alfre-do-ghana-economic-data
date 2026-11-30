@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-11-30T16:34:31.094Z",
+  "updated": "2026-11-30T16:44:30.729Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -118,6 +118,13 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-11-30T12:58:34.000Z",
       "summary": "Minister for Environment, Science and Technology, Dr Zanetor Agyeman-Rawlings, has questioned what she describes as double standards in the global push to transition from fossil fuels to…"
+    },
+    {
+      "title": "Initiative advances gender inclusion and cybersecurity talent development across Africa",
+      "link": "https://www.myjoyonline.com/initiative-advances-gender-inclusion-and-cybersecurity-talent-development-across-africa/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T12:53:00.000Z",
+      "summary": "Cyberteq has reaffirmed its commitment to developing Africa’s next generation of cybersecurity professionals through its CyberHER initiative, with over 90 young women successfully…"
     },
     {
       "title": "Finance Minister targets business lending rates below 10% under New Economy",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-11-27T05:14:00.000Z",
       "summary": "A new international platform aimed at unlocking global capital and diaspora investment for Africa’s infrastructure and economic development has been launched in Accra."
-    },
-    {
-      "title": "Fuel Prices Expected to Drop Significantly in December – COMAC",
-      "link": "https://thehighstreetjournal.com/fuel-prices-expected-to-drop-significantly-in-december-comac/",
-      "source": "The High Street Journal",
-      "published": "2026-11-27T05:05:00.000Z",
-      "summary": "COMAC expects international market developments and exchange rate movements to drive significant reductions in petrol and diesel prices during December's first pricing window."
     }
   ]
 };
