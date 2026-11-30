@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-30T16:25:01.308Z",
+  "updated": "2026-11-30T16:35:02.336Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,35 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "KAIPTC launches maritime security book to promote African-led solutions in Gulf of Guinea",
+      "link": "https://www.myjoyonline.com/kaiptc-launches-maritime-security-book-to-promote-african-led-solutions-in-gulf-of-guinea/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T16:23:07.000Z",
+      "summary": "The Kofi Annan International Peacekeeping Training Centre (KAIPTC) has launched a 12-chapter publication examining the complex security challenges confronting the Gulf of Guinea, with calls…",
+      "categories": [
+        "National",
+        "Africa",
+        "Gulf of Guinea",
+        "KAIPTC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Magnitude of latest cyber attack on financial sector is significant – Kwakye Ofosu",
+      "link": "https://www.myjoyonline.com/magnitude-of-latest-cyber-attack-on-financial-sector-is-significant-kwakye-ofosu/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T16:22:53.000Z",
+      "summary": "Government Spokesperson Felix Kwakye Ofosu says the magnitude of the recent cyberattack targeting Ghana’s financial sector appears significant, given the disruption to digital financial…",
+      "categories": [
+        "National",
+        "News",
+        "Cyber Attack",
+        "Felix Kwake Ofosu",
+        "Financial Sector"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "PRESEC Class of 2001 stages creative three-era transport display at 88th Speech Day",
       "link": "https://www.myjoyonline.com/presec-class-of-2001-stages-creative-three-era-transport-display-at-88th-speech-day/",
@@ -110,20 +139,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Asantehene picks Supreme Court Justice Adjei-Frimpong for Achirensua Paramount Stool",
-      "link": "https://www.myjoyonline.com/asantehene-picks-supreme-court-justice-adjei-frimpong-for-achirensua-paramount-stool/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T15:48:53.000Z",
-      "summary": "The Asantehene, Otumfuo Osei Tutu II, has reportedly selected Supreme Court Justice Richard Adjei-Frimpong as the next Omanhene of the Achirensua Traditional Area. The announcement was made…",
-      "categories": [
-        "HP News 2",
-        "National",
-        "Achirensua Paramount Stool",
-        "Richard Adjei-Frimpong"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Ashanti Regional Minister urges wider access to Ghana Medical Trust Fund support",
       "link": "https://www.graphic.com.gh/news/health/ashanti-regional-minister-urges-wider-access-to-ghana-medical-trust-fund-support.html",
       "source": "Daily Graphic",
@@ -133,19 +148,6 @@ window.GDC_PAPERS = {
         "Health"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "BoG prepares Open Banking framework to give customers control over financial data",
-      "link": "https://www.myjoyonline.com/bog-prepares-open-banking-framework-to-give-customers-control-over-financial-data/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T15:32:36.000Z",
-      "summary": "The Bank of Ghana is preparing to introduce an Open Banking framework that lets customers securely share their financial information across authorised institutions, aiming to increase…",
-      "categories": [
-        "National",
-        "Bank of Ghana",
-        "Dr Asiama"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Hanan case: Appeal Court orders inclusion of some trial documents",
