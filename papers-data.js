@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-30T20:05:05.245Z",
+  "updated": "2026-11-30T20:35:03.623Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,30 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Kumasi Military recruitment stampede victim dies after being bedridden for a year",
+      "link": "https://www.myjoyonline.com/kumasi-military-recruitment-stampede-victim-dies-after-being-bedridden-for-a-year/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T20:32:27.000Z",
+      "summary": "A 27-year-old woman who was injured in a stampede during the Ghana Armed Forces recruitment exercise at the Baba Yara Sports Stadium in Kumasi has died after spending more than a year…",
+      "categories": [
+        "National",
+        "Kumasi recruitment",
+        "Stampede"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Asantehene accepts Supreme Court Justice Adjei-Frimpong as Acherensua Omanhene",
+      "link": "https://www.graphic.com.gh/news/general-news/asantehene-accepts-supreme-court-justice-adjei-frimpong-as-acherensua-omanhene.html",
+      "source": "Daily Graphic",
+      "published": "2026-11-30T20:22:15.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "TCDA clarifies raw cashew exports are not banned, urges compliance with local processing directives",
       "link": "https://www.myjoyonline.com/tcda-clarifies-raw-cashew-exports-are-not-banned-urges-compliance-with-local-processing-directives/",
@@ -112,21 +136,6 @@ window.GDC_PAPERS = {
         "Facilities",
         "illegal co payments",
         "NHIA"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Russian tourist killed in South Africa hippo attack",
-      "link": "https://www.myjoyonline.com/russian-tourist-killed-in-south-africa-hippo-attack/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T19:10:28.000Z",
-      "summary": "A Russian tourist has died after she was attacked by a hippopotamus in South Africa's KwaZulu-Natal (KZN) province, officials said.",
-      "categories": [
-        "Africa",
-        "International",
-        "hippo attack",
-        "Russian",
-        "South Africa"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -295,17 +304,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/govt-announces-800m-investment-in-solar-power-targets-1-450-mw-state-owned-gas-plant.html",
       "source": "Daily Graphic",
       "published": "2026-11-30T14:58:01.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Ghana Immigration intercepts 24 Burkina Faso nationals at Paga for illegal entry",
-      "link": "https://www.graphic.com.gh/news/general-news/gis-intercepts-24-burkina-faso-nationals-at-paga-for-illegal-entry.html",
-      "source": "Daily Graphic",
-      "published": "2026-11-30T14:39:43.000Z",
       "summary": "",
       "categories": [
         "General News"
