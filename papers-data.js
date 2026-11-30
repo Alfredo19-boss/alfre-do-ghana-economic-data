@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-30T05:27:31.218Z",
+  "updated": "2026-11-30T05:37:30.481Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Jonathan Mensah named Black Stars team manager",
+      "link": "https://www.myjoyonline.com/jonathan-mensah-named-black-stars-team-manager/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T05:23:00.000Z",
+      "summary": "Former Ghana international Jonathan Mensah has been appointed Black Stars team manager, marking a new chapter in his nearly two-decade football career.",
+      "categories": [
+        "Football",
+        "National",
+        "Black Stars",
+        "Jonathan Mensah",
+        "Team Manager"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Mourning Philippa Acuah: prospective young life shortened by reckless Okada rider",
       "link": "https://www.myjoyonline.com/mourning-philippa-acuah-prospective-young-life-shortened-by-reckless-okada-rider/",
@@ -113,23 +128,6 @@ window.GDC_PAPERS = {
         "BoG First Deputy Governor",
         "Muslims",
         "non-interest banking"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Kwasi Twum: The man who built more than a media empire",
-      "link": "https://www.myjoyonline.com/kwasi-twum-the-man-who-built-more-than-a-media-empire/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T04:03:19.000Z",
-      "summary": "There are people who build businesses, and there are people who build institutions that fundamentally change the societies in which they operate. Kwasi Twum, affectionately known to us as…",
-      "categories": [
-        "Features",
-        "HP News 2",
-        "National",
-        "Kwasi Twum",
-        "Multimedia Group",
-        "University of Professional Studies",
-        "UPSA"
       ],
       "site": "https://www.myjoyonline.com/"
     },
