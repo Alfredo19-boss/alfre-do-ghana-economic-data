@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-30T06:37:31.709Z",
+  "updated": "2026-11-30T06:47:31.226Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,29 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Govt pays GH¢41bn to bondholders under DDEP",
+      "link": "https://ghanaiantimes.com.gh/govt-pays-gh%c2%a241bn-to-bondholders-under-ddep/",
+      "source": "Ghanaian Times",
+      "published": "2026-11-30T06:39:43.000Z",
+      "summary": "THE government has paid GH¢41.36 billion to bondholders under the Domestic Debt Exchange Programme (DDEP) since last year, the Minister of Finance, Dr Cassiel Ato Baah Forson, has…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Cyber security must not be taken for granted",
+      "link": "https://ghanaiantimes.com.gh/cyber-security-must-not-be-taken-for-granted/",
+      "source": "Ghanaian Times",
+      "published": "2026-11-30T06:37:52.000Z",
+      "summary": "THE growing use of digital financial services has transformed banking and financial transactions in Ghana. From mobile money transfers to internet banking and instant payments, millions of…",
+      "categories": [
+        "Editorial"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
     {
       "title": "3 arrested with 79 parcels of suspected drugs in Kumasi",
       "link": "https://ghanaiantimes.com.gh/3-arrested-with-79-parcels-of-suspected-drugs-in-kumasi/",
@@ -284,28 +307,6 @@ window.GDC_PAPERS = {
       "categories": [
         "Hot!",
         "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "600 students take part in GTF Taekwondo awareness programme in Eastern Region",
-      "link": "https://ghanaiantimes.com.gh/600-students-take-part-in-gtf-taekwondo-awareness-programme-in-eastern-region/",
-      "source": "Ghanaian Times",
-      "published": "2026-11-27T10:16:06.000Z",
-      "summary": "ABOUT 600 students from schools across the Eastern Region took part in the Eastern Regional Taekwondo Awareness Programme organised by the Ghana Taekwondo Federation (GTF) at St. Mary’s Day…",
-      "categories": [
-        "Sports"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "MTN FA Cup: Hearts, Kotoko begin title campaign as Round of 64 kicks off",
-      "link": "https://ghanaiantimes.com.gh/mtn-fa-cup-hearts-kotoko-begin-title-campaign-as-round-of-64-kicks-off/",
-      "source": "Ghanaian Times",
-      "published": "2026-11-27T10:14:30.000Z",
-      "summary": "TWELVE-time MTN FA Cup champions, Accra Hearts of Oak, will begin their quest for another title this weekend when they welcome lower-tier side, Accra Elite Academy, to the Kpobiman Sports…",
-      "categories": [
-        "Sports"
       ],
       "site": "https://ghanaiantimes.com.gh/"
     }

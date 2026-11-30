@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-11-30T06:37:00.904Z",
+  "updated": "2026-11-30T06:47:00.687Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: failed (HTTP 403)"
   ],
   "items": [
+    {
+      "title": "GRA impounds 50 trucks over VAT invoice, tax stamp infractions",
+      "link": "https://www.ghanabusinessnews.com/2026/11/30/gra-impounds-50-trucks-over-vat-invoice-tax-stamp-infractions/",
+      "source": "Ghana Business News",
+      "published": "2026-11-30T06:40:30.000Z",
+      "summary": "The Ghana Revenue Authority (GRA) has impounded 50 trucks transporting goods from Accra to various parts of the country for failing to comply with tax regulations, including the issuance of…"
+    },
     {
       "title": "Financial Sector Cyberattack: A Case of Rapid Digitization Outpacing Resilience; The Causes & Severity",
       "link": "https://thehighstreetjournal.com/financial-sector-cyberattack-a-case-of-rapid-digitization-outpacing-resilience-the-causes-severity/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-11-26T15:18:35.000Z",
       "summary": "According to the oil producing giant, it has already purchased an FPSO for the TEN oil drilling programme, which should be in place by the end of the first quarter of 2027 and will complete…"
-    },
-    {
-      "title": "Mahama Reassigns GNPC CEO Kwame Ntow Amoah to Energy Ministry",
-      "link": "https://thehighstreetjournal.com/mahama-reassigns-gnpc-ceo-kwame-ntow-amoah-to-energy-ministry/",
-      "source": "The High Street Journal",
-      "published": "2026-11-26T15:00:37.000Z",
-      "summary": "President Mahama has reassigned GNPC CEO Kwame Ntow Amoah to the Energy Ministry as Technical Advisor, appointing Deputy CEO Hamis Ussif as Acting Chief Executive pending a substantive…"
     }
   ]
 };
