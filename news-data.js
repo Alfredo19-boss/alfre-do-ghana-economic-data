@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-11-29T23:58:10.204Z",
+  "updated": "2026-11-30T00:03:07.965Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -38,6 +38,13 @@ window.GDC_NEWS = {
     {
       "title": "Banks in Ghana, South Africa exposed to sovereign debt restructuring – World Bank",
       "link": "https://www.myjoyonline.com/banks-in-ghana-south-africa-exposed-to-sovereign-debt-restructuring-world-bank/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-29T23:08:58.000Z",
+      "summary": "According to the Washington-based lender, this exposes the banks to losses and impaired solvency if sovereigns’ default or restructure their debt, as was recently the case in Ghana."
+    },
+    {
+      "title": "Banks in Ghana, South Africa exposed to sovereign debt, impaired solvency – World Bank",
+      "link": "https://www.myjoyonline.com/banks-in-ghana-south-africa-exposed-to-sovereign-debt-impaired-solvency-world-bank/",
       "source": "MyJoyOnline",
       "published": "2026-11-29T23:08:58.000Z",
       "summary": "According to the Washington-based lender, this exposes the banks to losses and impaired solvency if sovereigns’ default or restructure their debt, as was recently the case in Ghana."
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-11-26T11:21:22.000Z",
       "summary": "The World Bank targets US$245 million in private investment under a new Ghana programme aimed at reducing business costs, expanding trade and creating jobs."
-    },
-    {
-      "title": "COMAC Calls on NPA to Crack Down on OMCs Violating Fuel Pricing Rules",
-      "link": "https://thehighstreetjournal.com/comac-calls-on-npa-to-crack-down-on-omcs-violating-fuel-pricing-rules/",
-      "source": "The High Street Journal",
-      "published": "2026-11-26T11:16:32.000Z",
-      "summary": "COMAC wants the NPA to sanction OMCs selling below approved minimum prices, warning that non-compliance undermines fair competition and industry sustainability."
     }
   ]
 };
