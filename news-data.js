@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-11-30T19:44:30.482Z",
+  "updated": "2026-11-30T20:04:35.347Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -16,11 +16,18 @@ window.GDC_NEWS = {
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (not an RSS/Atom feed)",
     "The High Street Journal: 10/10 stories",
-    "Ghana Business News: 3/10 stories",
+    "Ghana Business News: 2/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: failed (HTTP 403)"
   ],
   "items": [
+    {
+      "title": "Buffer Stock Case: Court Demands Additional Trial Documents, Gives Republic 7 Days to Seek Supreme Court Leave",
+      "link": "https://thehighstreetjournal.com/buffer-stock-case-court-demands-additional-trial-documents-gives-republic-7-days-to-seek-supreme-court-leave/",
+      "source": "The High Street Journal",
+      "published": "2026-11-30T20:03:25.000Z",
+      "summary": "The Court of Appeal orders additional documents in the Buffer Stock case and gives the Republic seven days to seek Supreme Court special leave."
+    },
     {
       "title": "NACOC-BNI joint operation seizes 2.75 tonnes of cocaine at Tema Port",
       "link": "https://www.ghanabusinessnews.com/2026/11/30/nacoc-bni-joint-operation-seizes-2-75-tonnes-of-cocaine-at-tema-port/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-11-27T10:21:00.000Z",
       "summary": "The TUC has assessed the 2027 Budget and New Economy Programme, urging effective implementation, decent job creation and stronger support for local manufacturing to translate economic…"
-    },
-    {
-      "title": "Locally Assembled, But Two Weeks to Repair? Zonda Customer Raises Concern",
-      "link": "https://thehighstreetjournal.com/locally-assembled-but-two-weeks-to-repair-zonda-customer-raises-concern/",
-      "source": "The High Street Journal",
-      "published": "2026-11-27T10:00:25.000Z",
-      "summary": "A Zonda Tec Ghana customer has questioned a two-week repair timeline for a vehicle under warranty, raising concerns about spare parts availability and after-sales service in local…"
     }
   ]
 };
