@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-30T03:38:09.858Z",
+  "updated": "2026-11-30T03:43:09.755Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -39,6 +39,20 @@ window.GDC_PAPERS = {
         "JJ Rawlings",
         "John Mahama",
         "presidential term limit"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ghana’s social enterprise sector creates over 1 million jobs in a decade – Zu-Cudjoe",
+      "link": "https://www.myjoyonline.com/ghanas-social-enterprise-sector-creates-over-1-million-jobs-in-a-decade-zu-cudjoe/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T02:47:00.000Z",
+      "summary": "Ghana’s social enterprise sector has created more than one million jobs for young people nationwide over the past decade, contributing an estimated $2 billion annually to the national…",
+      "categories": [
+        "Economy",
+        "National",
+        "Job Creation",
+        "Social Enterprise Ghana"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -120,26 +134,6 @@ window.GDC_PAPERS = {
         "food glut",
         "Food security",
         "Frank Annoh-Dompreh"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Cybersecurity risks are relatively high in Emerging and Developing Economies including Europe, East Asia – World Bank",
-      "link": "https://www.myjoyonline.com/cybersecurity-risks-are-relatively-high-in-emerging-and-developing-economies-including-europe-east-asia-world-bank/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-29T23:52:35.000Z",
-      "summary": "According to the Bretton Woods institution, frontier AI models have obtained sophisticated capabilities to detect and exploit cyber vulnerabilities at speed and scale, amplifying the…",
-      "categories": [
-        "Business",
-        "Economy",
-        "AI",
-        "BoG",
-        "Car",
-        "Cybersecurity b",
-        "EMDEs",
-        "NPLs",
-        "Stress Test",
-        "World Bank"
       ],
       "site": "https://www.myjoyonline.com/"
     },

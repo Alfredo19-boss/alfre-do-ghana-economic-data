@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-11-30T03:38:07.885Z",
+  "updated": "2026-11-30T03:43:08.416Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: failed (HTTP 403)"
   ],
   "items": [
+    {
+      "title": "Ghana’s social enterprise sector creates over 1 million jobs in a decade – Zu-Cudjoe",
+      "link": "https://www.myjoyonline.com/ghanas-social-enterprise-sector-creates-over-1-million-jobs-in-a-decade-zu-cudjoe/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T02:47:00.000Z",
+      "summary": "Ghana’s social enterprise sector has created more than one million jobs for young people nationwide over the past decade, contributing an estimated $2 billion annually to the national…"
+    },
     {
       "title": "Cybersecurity risks are relatively high in Emerging and Developing Economies including Europe, East Asia – World Bank",
       "link": "https://www.myjoyonline.com/cybersecurity-risks-are-relatively-high-in-emerging-and-developing-economies-including-europe-east-asia-world-bank/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-11-26T11:32:39.000Z",
       "summary": "President John Dramani Mahama has reassigned Kwame Ntow Amoah, Chief Executive Officer of the Ghana National Petroleum Corporation (GNPC), to the Ministry of Energy with immediate effect."
-    },
-    {
-      "title": "World Bank Targets US$245M Private Investment Under New Ghana Compact",
-      "link": "https://thehighstreetjournal.com/world-bank-targets-us245m-private-investment-under-new-ghana-compact/",
-      "source": "The High Street Journal",
-      "published": "2026-11-26T11:21:22.000Z",
-      "summary": "The World Bank targets US$245 million in private investment under a new Ghana programme aimed at reducing business costs, expanding trade and creating jobs."
     }
   ]
 };
