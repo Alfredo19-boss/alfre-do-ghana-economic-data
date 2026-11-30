@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-11-30T05:57:00.266Z",
+  "updated": "2026-11-30T06:27:01.445Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: failed (HTTP 403)"
   ],
   "items": [
+    {
+      "title": "Financial Sector Cyberattack: A Case of Rapid Digitization Outpacing Resilience; The Causes & Severity",
+      "link": "https://thehighstreetjournal.com/financial-sector-cyberattack-a-case-of-rapid-digitization-outpacing-resilience-the-causes-severity/",
+      "source": "The High Street Journal",
+      "published": "2026-11-30T06:26:13.000Z",
+      "summary": "A major cyberattack shut down core digital operations across Ghanaian banks, revealing how rapid digital expansion outpaced security maturity. Vulnerabilities in shared infrastructure…"
+    },
     {
       "title": "Digital Banking Disruptions Threaten to Raise Costs for Businesses as November Ends",
       "link": "https://thehighstreetjournal.com/digital-banking-disruptions/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-11-26T15:00:37.000Z",
       "summary": "President Mahama has reassigned GNPC CEO Kwame Ntow Amoah to the Energy Ministry as Technical Advisor, appointing Deputy CEO Hamis Ussif as Acting Chief Executive pending a substantive…"
-    },
-    {
-      "title": "Peasant Farmers Association urges Finance Ministry to increase funding for agricultural programmes",
-      "link": "https://www.myjoyonline.com/peasant-farmers-association-urges-finance-ministry-to-increase-funding-for-agricultural-programmes/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-26T14:22:43.000Z",
-      "summary": "The National President of the Peasant Farmers Association of Ghana, Douglas Annoh, has urged the Ministry of Finance to release adequate funding for key agricultural interventions to ensure…"
     }
   ]
 };

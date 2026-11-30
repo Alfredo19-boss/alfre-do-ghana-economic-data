@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-30T05:57:30.663Z",
+  "updated": "2026-11-30T06:27:31.029Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,30 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Police accused of defying bail order, demanding GH¢10,000",
+      "link": "https://ghanaiantimes.com.gh/police-accused-of-defying-bail-order-demanding-gh%c2%a210000/",
+      "source": "Ghanaian Times",
+      "published": "2026-11-30T06:26:58.000Z",
+      "summary": "THE Ashanti Regional Police Command is investigating allegations that officers have refused to release a mobile phone dealer granted bail by the Tafo Circuit Court, despite claims that he…",
+      "categories": [
+        "Crime",
+        "Hot!"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Police intercept truck carrying 2,349 rounds of ammunition at Akuse",
+      "link": "https://ghanaiantimes.com.gh/police-intercept-truck-carrying-2349-rounds-of-ammunition-at-akuse/",
+      "source": "Ghanaian Times",
+      "published": "2026-11-30T06:20:06.000Z",
+      "summary": "THE Eastern Regional Police Command has arrested three persons for allegedly transporting 2,349 rounds of assorted ammunition concealed in a Kia truck at Akuse Junction in the Eastern…",
+      "categories": [
+        "Crime",
+        "Hot!"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
     {
       "title": "Expired cocoa inputs scandal: Annoh-Dompreh demands criminal probe, says COCOBOD CEO should resign",
       "link": "https://www.myjoyonline.com/expired-cocoa-inputs-scandal-annoh-dompreh-demands-criminal-probe-says-cocobod-ceo-should-resign/",
@@ -279,28 +303,6 @@ window.GDC_PAPERS = {
       "source": "Ghanaian Times",
       "published": "2026-11-27T10:11:41.000Z",
       "summary": "Jannik Sinner has been ruled out of the Australian Open in January following an operation on his knee. The 25-year-old Italian, who won the 2024 and 2025 titles at Melbourne Park, has not…",
-      "categories": [
-        "Foriegn"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Dubois to defend title against Parker in Manchester",
-      "link": "https://ghanaiantimes.com.gh/dubois-to-defend-title-against-parker-in-manchester/",
-      "source": "Ghanaian Times",
-      "published": "2026-11-27T10:10:09.000Z",
-      "summary": "WBO heavyweight world champion, Daniel Dubois, will make the second defence of his title against former WBO champion, Joseph Parker, next year at Co-op Live in Manchester on January 30. The…",
-      "categories": [
-        "Foriegn"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Sporting deny Pochettino first Man Utd win",
-      "link": "https://ghanaiantimes.com.gh/sporting-deny-pochettino-first-man-utd-win/",
-      "source": "Ghanaian Times",
-      "published": "2026-11-27T10:08:19.000Z",
-      "summary": "Mauricio Pochettino must wait for his first win as Manchester United coach after a wild 2-2 Champions League draw at Sporting Lisbon on Wednesday, with the hosts equalising thanks to a…",
       "categories": [
         "Foriegn"
       ],
