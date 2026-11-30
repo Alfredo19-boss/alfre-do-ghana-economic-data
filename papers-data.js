@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-30T19:05:03.588Z",
+  "updated": "2026-11-30T19:15:01.149Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,50 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "NHIA threatens to cancel contracts of facilities charging illegal co-payments",
+      "link": "https://www.myjoyonline.com/nhia-threatens-to-cancel-contracts-of-facilities-charging-illegal-co-payments/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T19:12:25.000Z",
+      "summary": "The National Health Insurance Authority (NHIA) has warned healthcare providers across the country against charging patients illegal out-of-pocket fees for services covered under the…",
+      "categories": [
+        "National",
+        "Facilities",
+        "illegal co payments",
+        "NHIA"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Russian tourist killed in South Africa hippo attack",
+      "link": "https://www.myjoyonline.com/russian-tourist-killed-in-south-africa-hippo-attack/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T19:10:28.000Z",
+      "summary": "A Russian tourist has died after she was attacked by a hippopotamus in South Africa's KwaZulu-Natal (KZN) province, officials said.",
+      "categories": [
+        "Africa",
+        "International",
+        "hippo attack",
+        "Russian",
+        "South Africa"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ahafo Region launches second round of HPV vaccination campaign for girls aged 9 to 14",
+      "link": "https://www.myjoyonline.com/ahafo-region-launches-second-round-of-hpv-vaccination-campaign-for-girls-aged-9-to-14/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T19:09:45.000Z",
+      "summary": "The Ghana Health Service (GHS) in the Ahafo Region, in collaboration with the Ghana Education Service (GES) through the School Health Education Programme (SHEP) and partner organizations…",
+      "categories": [
+        "Health",
+        "Regional",
+        "Ahafo Region",
+        "Girls",
+        "HPV Vaccination"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "‘We have the situation under control’ – CSA assures public over financial sector cyberattacks",
       "link": "https://www.myjoyonline.com/we-have-the-situation-under-control-csa-assures-public-over-financial-sector-cyberattacks/",
@@ -89,48 +133,6 @@ window.GDC_PAPERS = {
         "Mahama",
         "miners",
         "NAIMOS"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Confusion forces suspension of Suame Magazine spare parts dealers’ meeting",
-      "link": "https://www.myjoyonline.com/confusion-forces-suspension-of-suame-magazine-spare-parts-dealers-meeting/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T18:26:05.000Z",
-      "summary": "A stakeholder meeting aimed at resolving the impasse between Ghanaian and Nigerian spare parts dealers at Suame Magazine in Kumasi has ended in a stalemate following disagreements between…",
-      "categories": [
-        "National",
-        "Top Story",
-        "Confusion",
-        "Suame Magazine"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Chief of Staff urges public institutions to put citizens at centre of service delivery",
-      "link": "https://www.myjoyonline.com/chief-of-staff-urges-public-institutions-to-put-citizens-at-centre-of-service-delivery/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T18:19:50.000Z",
-      "summary": "Chief of Staff Dr Julius Debrah has called on public institutions to put citizens' needs at the heart of service delivery, urging reforms to cut bureaucratic delays, strengthen…",
-      "categories": [
-        "National",
-        "Chief of Staff",
-        "Service delivery"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana must strengthen cybersecurity across critical infrastructure – Expert",
-      "link": "https://www.myjoyonline.com/ghana-must-strengthen-cybersecurity-across-critical-infrastructure-expert/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T18:17:47.000Z",
-      "summary": "Cybersecurity lecturer at Eastern Michigan University in the United States, Yaw Gyeabour, has urged Ghana to strengthen security across its critical digital infrastructure to protect…",
-      "categories": [
-        "National",
-        "News",
-        "Cybersecurity",
-        "Ghana",
-        "Yaw Gyeabour"
       ],
       "site": "https://www.myjoyonline.com/"
     },
