@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-01T07:42:10.512Z",
+  "updated": "2026-12-01T07:52:10.838Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,30 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Dangme Community Bank profit rises to GH¢5.6m • Deposits hit GH¢134.5m as assets grow",
+      "link": "https://ghanaiantimes.com.gh/dangme-community-bank-profit-rises-to-gh%c2%a25-6m-deposits-hit-gh%c2%a2134-5m-as-assets-grow/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-01T07:50:32.000Z",
+      "summary": "The ARB Apex Bank PLC has commended Dangme Community Bank PLC for its impressive growth over the years, particularly the increase in its profit before tax from GH¢3,332,176 in 2024 to…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Govt committed to improving access to quality education — Veep",
+      "link": "https://ghanaiantimes.com.gh/govt-committed-to-improving-access-to-quality-education-veep/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-01T07:47:02.000Z",
+      "summary": "Vice President Professor Naana Jane Opoku-Agyemang says government is investing in school infrastructure and learning facilities to improve access to quality education and create better…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
     {
       "title": "Ghana needs $53.3bn for climate action — Dr Agyeman-Rawlings",
       "link": "https://ghanaiantimes.com.gh/ghana-needs-53-3bn-for-climate-action-dr-agyeman-rawlings/",
@@ -115,9 +139,21 @@ window.GDC_PAPERS = {
       "published": "2026-12-01T07:12:45.000Z",
       "summary": "Afia Kobi Ampem Girls’ Senior High School in the Ashanti Region has emerged winner of the maiden National Health Insurance Scheme (NHIS) Inter-School Quiz Competition. The school scored 48…",
       "categories": [
+        "Hot!",
         "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Withdraw NPA Bill for exhaustive consultations - ICU",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-withdraw-npa-bill-for-exhaustive-consultations-icu.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-01T07:09:35.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "Psychologists helping Congo’s Ebola patients survive isolation",
@@ -125,28 +161,6 @@ window.GDC_PAPERS = {
       "source": "Ghanaian Times",
       "published": "2026-12-01T07:07:57.000Z",
       "summary": "When family and friends come to visit Augustin Muhindo at the Ebola treatment centre in northeastern Congo, they wave to him through a thick sheet of transparent plastic. The 17-year-old…",
-      "categories": [
-        "World"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Russian doctor killed in hippo attack",
-      "link": "https://ghanaiantimes.com.gh/russian-doctor-killed-in-hippo-attack/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-01T07:05:34.000Z",
-      "summary": "A Russian tourist has died after she was attacked by a hippopotamus in South Africa’s KwaZulu-Natal (KZN) province, officials said. The doctor, 42, was walking back to her accommodation in…",
-      "categories": [
-        "World"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Switzerland votes to ease strict arms export rules",
-      "link": "https://ghanaiantimes.com.gh/switzerland-votes-to-ease-strict-arms-export-rules/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-01T07:04:09.000Z",
-      "summary": "VOTERS in Switzerland have accepted a proposal to ease strict arms export rules in the traditionally neutral country. Supporters of the reform, which would allow sales to 36 Western…",
       "categories": [
         "World"
       ],
@@ -296,17 +310,6 @@ window.GDC_PAPERS = {
       "summary": "",
       "categories": [
         "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Ashanti Regional Minister urges wider access to Ghana Medical Trust Fund support",
-      "link": "https://www.graphic.com.gh/news/health/ashanti-regional-minister-urges-wider-access-to-ghana-medical-trust-fund-support.html",
-      "source": "Daily Graphic",
-      "published": "2026-11-30T15:48:16.000Z",
-      "summary": "",
-      "categories": [
-        "Health"
       ],
       "site": "https://www.graphic.com.gh/"
     }
