@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-01T08:32:10.676Z",
+  "updated": "2026-12-01T08:37:10.319Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,28 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "When a marriage is not a marriage: Why Ghana must reform the 118-year-old Mohammedan Marriage Law",
+      "link": "https://ghanaiantimes.com.gh/when-a-marriage-is-not-a-marriage-why-ghana-must-reform-the-118-year-old-mohammedan-marriage-law/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-01T08:36:52.000Z",
+      "summary": "It seemed good to me also, as a retired Muslim public servant who is outside the law profession, to present the looming difficulties that still lie in wait for vulnerable Muslim families as…",
+      "categories": [
+        "Features"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "A woman’s dignity should not be a daily negotiation",
+      "link": "https://ghanaiantimes.com.gh/a-womans-dignity-should-not-be-a-daily-negotiation/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-01T08:35:35.000Z",
+      "summary": "World Toilet Day 2026: Rethinking sanitation through the gender lens Sometimes, the very issues we discuss in offices, conferences and policy meetings confront us in the most unexpected…",
+      "categories": [
+        "Features"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
     {
       "title": "Gridlock on Kaneshie-Kasoa highway …as rehabilitation works at Mallam Junction commence",
       "link": "https://ghanaiantimes.com.gh/gridlock-on-kaneshie-kasoa-highway-as-rehabilitation-works-at-mallam-junction-commence/",
@@ -109,28 +131,6 @@ window.GDC_PAPERS = {
       "source": "Ghanaian Times",
       "published": "2026-12-01T08:15:45.000Z",
       "summary": "Tyson Fury has promised to render Anthony Joshua unconscious with a devastating right hand when the heavyweight rivals finally meet in Cardiff next month. After almost a decade of failed…",
-      "categories": [
-        "Foriegn"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Bayern Munich’s Neuer hints at end of season retirement",
-      "link": "https://ghanaiantimes.com.gh/bayern-munichs-neuer-hints-at-end-of-season-retirement/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-01T08:14:06.000Z",
-      "summary": "Bayern Munich goalkeeper, Manuel Neuer, has indicated he will retire at the end of the season, bringing to an end a career which shaped how modern goalkeepers play. The 40-year-old Neuer…",
-      "categories": [
-        "Foriegn"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Iñaki, Nico Williams hit back at racist slurs",
-      "link": "https://ghanaiantimes.com.gh/inaki-nico-williams-hit-back-at-racist-slurs/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-01T08:12:25.000Z",
-      "summary": "Athletic Bilbao players, Iñaki and Nico Williams, used social media to respond with defiance and pride to racist slurs made during their team’s 4-3 win at Malaga in La Liga on Saturday. The…",
       "categories": [
         "Foriegn"
       ],
