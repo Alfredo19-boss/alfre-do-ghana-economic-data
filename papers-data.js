@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-01T08:02:10.194Z",
+  "updated": "2026-12-01T08:12:10.252Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,63 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Arsenal stay 6 pts clear despite Man City draw",
+      "link": "https://ghanaiantimes.com.gh/arsenal-stay-6-pts-clear-despite-man-city-draw/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-01T08:09:30.000Z",
+      "summary": "Manchester City were denied an injury-time penalty after Arsenal scored a late equaliser to maintain their six-point lead at the top of the Premier League. City led in the final stages of a…",
+      "categories": [
+        "Foriegn"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Sawe’s sub-2-hr marathon wins Moment of the Year",
+      "link": "https://ghanaiantimes.com.gh/sawes-sub-2-hr-marathon-wins-moment-of-the-year/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-01T08:07:41.000Z",
+      "summary": "Sebastian Sawe’s extraordinary sub-two-hour world record time at the London Marathon in April has been named World Athletics’ Moment of the Year. The 31-year-old Kenyan became the first…",
+      "categories": [
+        "Foriegn"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Raphinha hat-trick as Barca extend La Liga lead",
+      "link": "https://ghanaiantimes.com.gh/raphinha-hat-trick-as-barca-extend-la-liga-lead/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-01T08:05:16.000Z",
+      "summary": "Raphinha scored his third La Liga hat-trick of the season as Barcelona thrashed Deportivo La Coruna to move five points clear at the top. Lamine Yamal opened the scoring after just 85…",
+      "categories": [
+        "Foriegn"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Police at Man Utd training ground over fan protest",
+      "link": "https://ghanaiantimes.com.gh/police-at-man-utd-training-ground-over-fan-protest/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-01T08:04:08.000Z",
+      "summary": "Police officers were called to Manchester United’s training ground after protesters turned up following the club’s latest defeat. Greater Manchester Police (GMP) said officers attended “to…",
+      "categories": [
+        "Uncategorized"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "2026 Guinness Ghana DJ Awards: DJ FrenchKiss nominated for ‘Best House DJ’",
+      "link": "https://www.myjoyonline.com/2026-guinness-ghana-dj-awards-dj-frenchkiss-nominated-for-best-house-dj/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-01T08:03:24.000Z",
+      "summary": "From combining sharp music curation, understanding his crowd psychology and his technical execution each time he is on stage, Nana Kojo Adjei, popularly known as DJ FrenchKiss, is nominated…",
+      "categories": [
+        "Lifestyle",
+        "2026 Guiness Ghana DJ Awards",
+        "DJ FrenchKiss"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Kasapreko posts GH¢296m profit in 9 months, up 14.3%",
       "link": "https://ghanaiantimes.com.gh/kasapreko-posts-gh%c2%a2296m-profit-in-9-months-up-14-3/",
@@ -80,18 +137,6 @@ window.GDC_PAPERS = {
       "site": "https://ghanaiantimes.com.gh/"
     },
     {
-      "title": "Ghana needs $53.3bn for climate action — Dr Agyeman-Rawlings",
-      "link": "https://ghanaiantimes.com.gh/ghana-needs-53-3bn-for-climate-action-dr-agyeman-rawlings/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-01T07:39:35.000Z",
-      "summary": "Ghana will require an estimated US$53.3 billion to implement its national climate action plan over the next 10 years. According to the Minister of Environment, Science and Technology…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
       "title": "Boxing: GBA elections set for December 4",
       "link": "https://www.myjoyonline.com/boxing-gba-elections-set-for-december-4/",
       "source": "MyJoyOnline",
@@ -110,18 +155,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Fidelity Bank opens GH¢1.6bn IPO to public",
-      "link": "https://ghanaiantimes.com.gh/fidelity-bank-opens-gh%c2%a21-6bn-ipo-to-public/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-01T07:34:31.000Z",
-      "summary": "Fidelity Bank Ghana PLC has officially opened its Initial Public Offering (IPO), inviting individuals and institutional investors to acquire shares in the bank, 20 years after it began…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
       "title": "UTAS campus drug bust: Police arrest alleged suppliers to students",
       "link": "https://www.graphic.com.gh/news/general-news/utas-campus-drug-bust-police-arrest-alleged-suppliers-to-students.html",
       "source": "Daily Graphic",
@@ -133,18 +166,6 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Prez orders probe into cyber-attacks on banks • Task force to submit preliminary report in 7 days",
-      "link": "https://ghanaiantimes.com.gh/prez-orders-probe-into-cyber-attacks-on-banks-task-force-to-submit-preliminary-report-in-7-days/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-01T07:27:42.000Z",
-      "summary": "President John Dramani Mahama has directed the Minister for Communications, Digital Technology and Innovations to immediately establish a task force to investigate recent cyber-attacks on…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
       "title": "'Predates independence': GMet still using Soviet-era equipment, says MP",
       "link": "https://www.graphic.com.gh/news/general-news/predates-independence-gmet-still-using-soviet-era-equipment-says-mp.html",
       "source": "Daily Graphic",
@@ -154,18 +175,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Softcare FM Manufacturing pays GH¢380m in taxes for 2026",
-      "link": "https://ghanaiantimes.com.gh/softcare-fm-manufacturing-pays-gh%c2%a2380m-in-taxes-for-2026/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-01T07:17:38.000Z",
-      "summary": "The Ghana Revenue Authority (GRA) has received GH¢96 million in tax payments from Softcare FM Manufacturing Limited, following the company’s fulfilment of its tax obligations for the final…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
     },
     {
       "title": "Withdraw NPA Bill for exhaustive consultations - ICU",
@@ -241,19 +250,6 @@ window.GDC_PAPERS = {
       "categories": [
         "In Focus",
         "GRA"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Mahama congratulates Barbados on 60th Independence Anniversary",
-      "link": "https://www.myjoyonline.com/mahama-congratulates-barbados-on-60th-independence-anniversary/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-01T05:42:00.000Z",
-      "summary": "President John Dramani Mahama on Monday expressed gratitude to the People and Government of Barbados after being conferred with the Honorary Order of the Freedom of Barbados, during the…",
-      "categories": [
-        "National",
-        "Barbados",
-        "Mahama"
       ],
       "site": "https://www.myjoyonline.com/"
     },
