@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-01T10:02:12.681Z",
+  "updated": "2026-12-01T10:07:11.831Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -64,6 +64,17 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "Chief Justice advocates fair opportunities for former prisoners",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-chief-justice-advocates-fair-opportunities-for-former-prisoners.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-01T09:24:43.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
       "title": "Baffour Kwame Kusi wins GCB Opemsuo Invitational Open Golf tournament",
       "link": "https://www.myjoyonline.com/baffour-kwame-kusi-wins-gcb-opemsuo-invitational-open-golf-tournament/",
       "source": "MyJoyOnline",
@@ -81,6 +92,28 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/gja-launches-second-edition-of-its-awards-in-koforidua.html",
       "source": "Daily Graphic",
       "published": "2026-12-01T09:17:26.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "We’re working towards cheaper, reliable power supply - Vice-President",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-were-working-towards-cheaper-reliable-power-supply-vice-president.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-01T09:17:21.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "2027 declared year of pollution control - Dr Agyeman-Rawlings",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-2027-declared-year-of-pollution-control-dr-agyeman-rawlings.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-01T09:09:14.000Z",
       "summary": "",
       "categories": [
         "General News"
@@ -115,6 +148,17 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "IPRA discusses COP31 outcomes",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-ipra-discusses-cop31-outcomes.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-01T09:00:30.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
       "title": "Two suspected drug suppliers to UTAS students remanded for two weeks",
       "link": "https://www.myjoyonline.com/two-suspected-drug-suppliers-to-utas-students-remanded-for-two-weeks/",
       "source": "MyJoyOnline",
@@ -142,10 +186,32 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "ghana news Accra, unreasonably expensive!",
+      "title": "Accra, unreasonably expensive!",
       "link": "https://www.graphic.com.gh/news/general-news/ghana-news-accra-unreasonably-expensive.html",
       "source": "Daily Graphic",
       "published": "2026-12-01T08:54:34.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Agnes Oforiwa Tagoe-Quarcoopome - Makola market queen whose portrait anchors one-cedi note",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-agnes-oforiwa-tagoe-quarcoopome-makola-market-queen-whose-portrait-anchors-one-cedi-note.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-01T08:52:30.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "GIHOC strengthens production capacity ...To respond to market demands",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-gihoc-strengthens-production-capacity-to-respond-to-market-demands.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-01T08:49:21.000Z",
       "summary": "",
       "categories": [
         "General News"
@@ -240,72 +306,6 @@ window.GDC_PAPERS = {
         "Sports"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Ghana Institute of Architects calls for urgent safety upgrades at Mount Gemi",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-institute-of-architects-calls-for-urgent-safety-upgrades-at-mount-gemi.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-01T08:22:30.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "UTAS campus drug bust: Police arrest alleged suppliers to students",
-      "link": "https://www.graphic.com.gh/news/general-news/utas-campus-drug-bust-police-arrest-alleged-suppliers-to-students.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-01T07:27:45.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "'Predates independence': GMet still using Soviet-era equipment, says MP",
-      "link": "https://www.graphic.com.gh/news/general-news/predates-independence-gmet-still-using-soviet-era-equipment-says-mp.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-01T07:20:15.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Withdraw NPA Bill for exhaustive consultations - ICU",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-withdraw-npa-bill-for-exhaustive-consultations-icu.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-01T07:09:35.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Asantehene accepts Supreme Court Justice Adjei-Frimpong as Acherensua Omanhene",
-      "link": "https://www.graphic.com.gh/news/general-news/asantehene-accepts-supreme-court-justice-adjei-frimpong-as-acherensua-omanhene.html",
-      "source": "Daily Graphic",
-      "published": "2026-11-30T20:22:15.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Nana Kwame Bediako sues Cola Holdings over disputed $45m loan",
-      "link": "https://www.graphic.com.gh/news/general-news/nana-kwame-bediako-sues-cola-holdings-over-disputed-45m-loan.html",
-      "source": "Daily Graphic",
-      "published": "2026-11-30T17:32:22.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
     }
   ]
 };
