@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-01T05:32:11.104Z",
+  "updated": "2026-12-01T05:42:10.677Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "GRNMA says 10,000 health worker recruitment inadequate",
+      "link": "https://www.myjoyonline.com/grnma-says-10000-health-worker-recruitment-inadequate/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-01T05:34:00.000Z",
+      "summary": "The Ghana Registered Nurses and Midwives Association (GRNMA) says the planned recruitment of 10,000 health workers will not adequately address staffing shortages across the health sector.",
+      "categories": [
+        "National",
+        "GRNMA",
+        "Recruitment"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "NLC urges employers to formalise employment contracts",
       "link": "https://www.myjoyonline.com/nlc-urges-employers-to-formalise-employment-contracts/",
@@ -41,6 +54,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-01T05:27:00.000Z",
       "summary": "Richard Kumadoe, a Fraud Prevention Expert and Security Consultant, has called on the government to increase financial support to the Cyber Security Authority (CSA) to strengthen the…",
       "categories": [
+        "HP News 4",
         "National",
         "Cyber Security Authority",
         "Expert",
@@ -55,6 +69,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-01T05:20:00.000Z",
       "summary": "The Commission on Human Rights and Administrative Justice (CHRAJ) has called for stronger legal and policy measures to address pregnancy-driven cohabitation involving girls below 18 years.",
       "categories": [
+        "HP News 2",
         "National",
         "CHRAJ",
         "minors",
@@ -114,19 +129,6 @@ window.GDC_PAPERS = {
         "National",
         "Barker-Vormawor",
         "Bills"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "ADB MD eulogises banks’ customers in wake of sector cybersecurity disruptions",
-      "link": "https://www.myjoyonline.com/adb-md-eulogises-banks-customers-in-wake-of-sector-cybersecurity-disruptions/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-01T04:50:00.000Z",
-      "summary": "The Managing Director of Agricultural Development Bank (ADB) PLC has commended customers of banks across the country for their remarkable patience, resilience, understanding, and continued…",
-      "categories": [
-        "Banking and Finance",
-        "ADB",
-        "Banking cyber threat"
       ],
       "site": "https://www.myjoyonline.com/"
     },

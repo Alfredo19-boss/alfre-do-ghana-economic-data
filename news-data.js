@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-01T05:31:40.025Z",
+  "updated": "2026-12-01T05:41:40.011Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: failed (HTTP 403)"
   ],
   "items": [
+    {
+      "title": "Fidelity Bank opens IPO, invites public to acquire shares",
+      "link": "https://www.ghanabusinessnews.com/2026/12/01/fidelity-bank-opens-ipo-invites-public-to-acquire-shares/",
+      "source": "Ghana Business News",
+      "published": "2026-12-01T05:37:15.000Z",
+      "summary": "Fidelity Bank Ghana PLC has opened its Initial Public Offering (IPO), inviting the public to acquire shares in the bank as it marks 20 years of operations."
+    },
     {
       "title": "How Ghana’s Planned Rice & Sugar Import Bans May Risk Price Hikes & Violate WTO, ECOWAS Rules",
       "link": "https://thehighstreetjournal.com/how-ghanas-planned-rice-sugar-import-bans-may-risk-price-hikes-violate-wto-ecowas-rules/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "Ghana Business News",
       "published": "2026-11-27T14:53:15.000Z",
       "summary": "The Ghana Cooperative Cashew Farmers and Marketing Association has opposed the anticipated three-month ban on the export of raw cashew, as announced by President John Dramani Mahama."
-    },
-    {
-      "title": "Ecobank opens up initiatives including “Elevate programme” for women led Businesses",
-      "link": "https://www.myjoyonline.com/ecobank-opens-up-initiatives-including-elevate-programme-for-women-led-businesses/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-27T14:12:47.000Z",
-      "summary": "Head of Commercial Consumer Products at Ecobank Ghana, William Nana Danso Abiam, is advising Small and Medium Enterprises to approach the bank for support and take steps to develop their…"
     }
   ]
 };
