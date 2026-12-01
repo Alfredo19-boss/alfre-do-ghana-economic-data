@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-01T08:57:14.009Z",
+  "updated": "2026-12-01T09:02:10.931Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Two suspected drug suppliers to UTAS students remanded for two weeks",
+      "link": "https://www.myjoyonline.com/two-suspected-drug-suppliers-to-utas-students-remanded-for-two-weeks/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-01T08:55:59.000Z",
+      "summary": "Two men suspected of supplying narcotic and restricted drugs to students of the University of Technology and Applied Sciences (UTAS) in Navrongo have been arrested and remanded into custody…",
+      "categories": [
+        "Crime",
+        "Drugs",
+        "UTAS"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "‘November in Namibia’ deepens Ghana-Namibia relations",
       "link": "https://www.myjoyonline.com/november-in-namibia-deepens-ghana-namibia-relations/",
@@ -238,19 +251,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "2026 Guinness Ghana DJ Awards: DJ FrenchKiss nominated for ‘Best House DJ’",
-      "link": "https://www.myjoyonline.com/2026-guinness-ghana-dj-awards-dj-frenchkiss-nominated-for-best-house-dj/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-01T08:03:24.000Z",
-      "summary": "From combining sharp music curation, understanding his crowd psychology and his technical execution each time he is on stage, Nana Kojo Adjei, popularly known as DJ FrenchKiss, is nominated…",
-      "categories": [
-        "Lifestyle",
-        "2026 Guiness Ghana DJ Awards",
-        "DJ FrenchKiss"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "UTAS campus drug bust: Police arrest alleged suppliers to students",
