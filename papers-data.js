@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-01T10:07:11.831Z",
+  "updated": "2026-12-01T10:17:11.891Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,33 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "North Korea’s Kim Jong Un heads to China for state visit",
+      "link": "https://www.myjoyonline.com/north-koreas-kim-jong-un-heads-to-china-for-state-visit/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-01T10:15:28.000Z",
+      "summary": "North Korean leader Kim Jong Un is on his way to China at the invitation of Xi Jinping, according to state media from both sides, making his third trip to the country since October last…",
+      "categories": [
+        "International",
+        "China",
+        "Kim Jong Un",
+        "North Korea"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "US judge pauses planned firing squad execution of Fort Hood attacker",
+      "link": "https://www.myjoyonline.com/us-judge-pauses-planned-firing-squad-execution-of-fort-hood-attacker/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-01T10:15:09.000Z",
+      "summary": "A US federal judge has ordered a pause in the execution of Fort Hood attacker Nidal Hasan, just days before he was scheduled to be killed by a military firing squad.",
+      "categories": [
+        "International",
+        "Fort Hood",
+        "US"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Estonia’s border shutdown with Russia poses dilemma for families",
       "link": "https://www.myjoyonline.com/estonias-border-shutdown-with-russia-poses-dilemma-for-families/",
@@ -157,33 +184,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Two suspected drug suppliers to UTAS students remanded for two weeks",
-      "link": "https://www.myjoyonline.com/two-suspected-drug-suppliers-to-utas-students-remanded-for-two-weeks/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-01T08:55:59.000Z",
-      "summary": "Two men suspected of supplying narcotic and restricted drugs to students of the University of Technology and Applied Sciences (UTAS) in Navrongo have been arrested and remanded into custody…",
-      "categories": [
-        "Crime",
-        "HP News 1",
-        "Drugs",
-        "UTAS"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "‘November in Namibia’ deepens Ghana-Namibia relations",
-      "link": "https://www.myjoyonline.com/november-in-namibia-deepens-ghana-namibia-relations/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-01T08:55:15.000Z",
-      "summary": "November in Namibia has steadily evolved from a tourism-led expedition into a platform for business engagement, institutional cooperation and deeper people-to-people connections between…",
-      "categories": [
-        "National",
-        "December in Ghana",
-        "December in Namibia"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Accra, unreasonably expensive!",
