@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-01T05:51:40.206Z",
+  "updated": "2026-12-01T06:01:40.806Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -16,11 +16,18 @@ window.GDC_NEWS = {
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (not an RSS/Atom feed)",
     "The High Street Journal: 10/10 stories",
-    "Ghana Business News: 2/10 stories",
+    "Ghana Business News: 3/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: failed (HTTP 403)"
   ],
   "items": [
+    {
+      "title": "Ghana and eight African countries to benefit from $135m health investment",
+      "link": "https://www.ghanabusinessnews.com/2026/12/01/ghana-and-eight-african-countries-to-benefit-from-135m-health-investment/",
+      "source": "Ghana Business News",
+      "published": "2026-12-01T06:00:21.000Z",
+      "summary": "Ghana and eight other African countries are to benefit from a $135 million investment by the Mohamed bin Zayed Foundation for Humanity to improve maternal and newborn survival and…"
+    },
     {
       "title": "Fidelity Bank opens IPO, invites public to acquire shares",
       "link": "https://www.ghanabusinessnews.com/2026/12/01/fidelity-bank-opens-ipo-invites-public-to-acquire-shares/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "Ghana Business News",
       "published": "2026-11-27T14:56:08.000Z",
       "summary": "Mobile Money Fintech Limited (MMFL) and Ecobank Ghana PLC have launched a cross-border money transfer service to enable customers in Côte d’Ivoire to send money directly to mobile money…"
-    },
-    {
-      "title": "Cashew farmers oppose proposed ban on Export",
-      "link": "https://www.ghanabusinessnews.com/2026/11/27/cashew-farmers-oppose-proposed-ban-on-export/",
-      "source": "Ghana Business News",
-      "published": "2026-11-27T14:53:15.000Z",
-      "summary": "The Ghana Cooperative Cashew Farmers and Marketing Association has opposed the anticipated three-month ban on the export of raw cashew, as announced by President John Dramani Mahama."
     }
   ]
 };
