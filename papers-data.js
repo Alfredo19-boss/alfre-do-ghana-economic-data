@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-01T07:32:10.408Z",
+  "updated": "2026-12-01T07:42:10.512Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,48 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ghana needs $53.3bn for climate action — Dr Agyeman-Rawlings",
+      "link": "https://ghanaiantimes.com.gh/ghana-needs-53-3bn-for-climate-action-dr-agyeman-rawlings/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-01T07:39:35.000Z",
+      "summary": "Ghana will require an estimated US$53.3 billion to implement its national climate action plan over the next 10 years. According to the Minister of Environment, Science and Technology…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Boxing: GBA elections set for December 4",
+      "link": "https://www.myjoyonline.com/boxing-gba-elections-set-for-december-4/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-01T07:39:01.000Z",
+      "summary": "The Ghana Boxing Authority will hold its elective Congress on Friday, December 4, the Interim Management Committee in charge of boxing has confirmed. In a statement released on Monday…",
+      "categories": [
+        "Boxing",
+        "Comp. Sports",
+        "HP Sports 2",
+        "Sports",
+        "Azumah Nelson",
+        "GBA",
+        "GBIMC",
+        "Ghana"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Fidelity Bank opens GH¢1.6bn IPO to public",
+      "link": "https://ghanaiantimes.com.gh/fidelity-bank-opens-gh%c2%a21-6bn-ipo-to-public/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-01T07:34:31.000Z",
+      "summary": "Fidelity Bank Ghana PLC has officially opened its Initial Public Offering (IPO), inviting individuals and institutional investors to acquire shares in the bank, 20 years after it began…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
     {
       "title": "UTAS campus drug bust: Police arrest alleged suppliers to students",
       "link": "https://www.graphic.com.gh/news/general-news/utas-campus-drug-bust-police-arrest-alleged-suppliers-to-students.html",
@@ -125,29 +167,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Child labour declines by 2,020 in 777 communities",
-      "link": "https://ghanaiantimes.com.gh/child-labour-declines-by-2020-in-777-communities/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-01T06:57:46.000Z",
-      "summary": "THE number of children identified as being at risk of child labour in Ghana declined by 2,020 in 2024, from 16,225 in 2023 to 14,205, the 2024 Annual National Child Labour Report has…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Cyber-attacks: Time to secure our financial system",
-      "link": "https://ghanaiantimes.com.gh/cyber-attacks-time-to-secure-our-financial-system/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-01T06:56:04.000Z",
-      "summary": "THE recent cyber-attacks targeting financial institutions and digital payment platforms have exposed serious vulnerabilities in Ghana’s financial system that must not be treated as just…",
-      "categories": [
-        "Editorial"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
       "title": "Ghanaian and Nigerian journalists explore scientific innovation at Imperial College London",
       "link": "https://www.myjoyonline.com/ghanaian-and-nigerian-journalists-explore-scientific-innovation-at-imperial-college-london/",
       "source": "MyJoyOnline",
@@ -222,20 +241,6 @@ window.GDC_PAPERS = {
         "National",
         "GRNMA",
         "Recruitment"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "NLC urges employers to formalise employment contracts",
-      "link": "https://www.myjoyonline.com/nlc-urges-employers-to-formalise-employment-contracts/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-01T05:28:00.000Z",
-      "summary": "Employers have been urged to formalise employment relationships through written contracts to prevent workplace disputes and ensure compliance with Ghana’s labour laws.",
-      "categories": [
-        "National",
-        "Contracts",
-        "Employment",
-        "NLC"
       ],
       "site": "https://www.myjoyonline.com/"
     },
