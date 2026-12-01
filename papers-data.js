@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-01T10:32:11.758Z",
+  "updated": "2026-12-01T10:37:11.297Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,39 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "‘Give Ghana’s para athletes a home’ – Samson Deen seeks 20 acres at Borteyman for sports stadium",
+      "link": "https://www.myjoyonline.com/give-ghanas-para-athletes-a-home-samson-deen-seeks-20-acres-at-borteyman-for-sports-stadium/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-01T10:35:21.000Z",
+      "summary": "The proposed facility, which Deen wants named the John Mahama Disability Sports Stadium, is expected to provide specialised training, competition and rehabilitation facilities for athletes…",
+      "categories": [
+        "Football",
+        "Sports",
+        "Black Challenge",
+        "Borteyman",
+        "Ghana",
+        "Samson Deen",
+        "World Cup"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "2027 WWC Playoff Tournament: Black Queens up against Uzbekistan in must-win tie",
+      "link": "https://www.myjoyonline.com/2027-wwc-playoff-tournament-black-queens-up-against-uzbekistan-in-must-win-tie/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-01T10:35:10.000Z",
+      "summary": "The Black Queens will face Uzbekistan in a top-of-the-table clash, hoping to keep their winning momentum going.",
+      "categories": [
+        "Football",
+        "HP Sports 2",
+        "National",
+        "2027 Women's World Cup Interconfederation Playoff",
+        "Black Queens",
+        "Uzbekistan"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "NIA receives seven vehicles from Interior Ministry to boost operations",
       "link": "https://www.myjoyonline.com/nia-receives-seven-vehicles-from-interior-ministry-to-boost-operations/",
@@ -114,35 +147,6 @@ window.GDC_PAPERS = {
         "International",
         "Fort Hood",
         "US"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Fidelity has been looking forward to listing for several years – John Gadzi",
-      "link": "https://www.myjoyonline.com/fidelity-has-been-looking-forward-to-listing-for-several-years-john-gadzi/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-01T10:14:00.000Z",
-      "summary": "The Director of Sentinel Global Advisers Limited, John Gadzi, says Fidelity Bank’s decision to go public is the culmination of a long-held ambition that has faced several setbacks.",
-      "categories": [
-        "Banking and Finance",
-        "National",
-        "Fidelity Bank Ghana",
-        "IPO",
-        "John Gadzi"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Estonia’s border shutdown with Russia poses dilemma for families",
-      "link": "https://www.myjoyonline.com/estonias-border-shutdown-with-russia-poses-dilemma-for-families/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-01T09:42:45.000Z",
-      "summary": "Estonia has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns.",
-      "categories": [
-        "International",
-        "Estonia",
-        "Russia",
-        "shutdown"
       ],
       "site": "https://www.myjoyonline.com/"
     },

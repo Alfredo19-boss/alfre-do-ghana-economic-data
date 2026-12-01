@@ -3,25 +3,25 @@
  * Do not edit by hand; the next scheduled run overwrites this file.
  */
 window.GDC_AUTO = {
-  "updated": "2026-12-01T10:07:42.181Z",
+  "updated": "2026-12-01T10:37:31.964Z",
   "values": {
     "fx.usd": {
-      "value": 11.8361,
+      "value": 11.9,
       "date": "2026-11-30",
-      "source": "Market mid-rate (currency-api)",
-      "url": "https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@latest/v1/currencies/usd.json"
+      "source": "Bank of Ghana interbank mid-rate",
+      "url": "https://www.bog.gov.gh/treasury-and-the-markets/daily-interbank-fx-rates/"
     },
     "fx.gbp": {
-      "value": 15.4795,
+      "value": 15.5016,
       "date": "2026-11-30",
-      "source": "Market mid-rate (currency-api)",
-      "url": "https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@latest/v1/currencies/usd.json"
+      "source": "Bank of Ghana interbank mid-rate",
+      "url": "https://www.bog.gov.gh/treasury-and-the-markets/daily-interbank-fx-rates/"
     },
     "fx.eur": {
-      "value": 12.9207,
+      "value": 12.9514,
       "date": "2026-11-30",
-      "source": "Market mid-rate (currency-api)",
-      "url": "https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@latest/v1/currencies/usd.json"
+      "source": "Bank of Ghana interbank mid-rate",
+      "url": "https://www.bog.gov.gh/treasury-and-the-markets/daily-interbank-fx-rates/"
     },
     "gold.usdPerOz": {
       "value": 3662,
@@ -109,7 +109,7 @@ window.GDC_AUTO = {
     },
     {
       "date": "2026-11-30",
-      "rate": 11.8361
+      "rate": 11.9
     }
   ],
   "history": {
@@ -184,7 +184,7 @@ window.GDC_AUTO = {
       },
       {
         "date": "2026-11-30",
-        "value": 11.8361
+        "value": 11.9
       }
     ],
     "fx.gbp": [
@@ -258,7 +258,7 @@ window.GDC_AUTO = {
       },
       {
         "date": "2026-11-30",
-        "value": 15.4795
+        "value": 15.5016
       }
     ],
     "fx.eur": [
@@ -332,7 +332,7 @@ window.GDC_AUTO = {
       },
       {
         "date": "2026-11-30",
-        "value": 12.9207
+        "value": 12.9514
       }
     ],
     "gold.usdPerOz": [
@@ -492,32 +492,32 @@ window.GDC_AUTO = {
     "date": "2026-11-30",
     "rates": {
       "USD": {
-        "ghs": 11.8361,
-        "src": "market"
+        "ghs": 11.9,
+        "src": "BoG"
       },
       "GBP": {
-        "ghs": 15.4795,
-        "src": "market"
+        "ghs": 15.5016,
+        "src": "BoG"
       },
       "CHF": {
-        "ghs": 14.104,
-        "src": "market"
+        "ghs": 14.1302,
+        "src": "BoG"
       },
       "AUD": {
-        "ghs": 7.84898,
-        "src": "market"
+        "ghs": 7.8601,
+        "src": "BoG"
       },
       "CAD": {
-        "ghs": 8.29872,
-        "src": "market"
+        "ghs": 8.3351,
+        "src": "BoG"
       },
       "DKK": {
         "ghs": 1.733,
         "src": "BoG"
       },
       "JPY": {
-        "ghs": 0.0741277,
-        "src": "market"
+        "ghs": 0.0746,
+        "src": "BoG"
       },
       "NZD": {
         "ghs": 6.4541,
@@ -532,36 +532,36 @@ window.GDC_AUTO = {
         "src": "BoG"
       },
       "ZAR": {
-        "ghs": 0.681139,
-        "src": "market"
+        "ghs": 0.6819,
+        "src": "BoG"
       },
       "EUR": {
-        "ghs": 12.9207,
-        "src": "market"
+        "ghs": 12.9514,
+        "src": "BoG"
       },
       "CNY": {
-        "ghs": 1.77865,
-        "src": "market"
+        "ghs": 1.7888,
+        "src": "BoG"
       },
       "XOF": {
-        "ghs": 0.0196976,
-        "src": "market"
+        "ghs": 0.0197443,
+        "src": "BoG"
       },
       "GMD": {
-        "ghs": 0.159072,
-        "src": "market"
+        "ghs": 0.160896,
+        "src": "BoG"
       },
       "MRO": {
         "ghs": 0.0332867,
         "src": "BoG"
       },
       "NGN": {
-        "ghs": 0.0086655,
-        "src": "market"
+        "ghs": 0.00862007,
+        "src": "BoG"
       },
       "SLL": {
-        "ghs": 0.000514162,
-        "src": "market"
+        "ghs": 0.517277,
+        "src": "BoG"
       },
       "AED": {
         "ghs": 3.22289,
@@ -738,6 +738,15 @@ window.GDC_AUTO = {
   },
   "log": [
     {
+      "at": "2026-12-01T10:37:31.964Z",
+      "messages": [
+        "BoG FX: fx.usd, fx.gbp, fx.eur; table 18 currencies",
+        "currency-api: fx.usd, fx.gbp, fx.eur, gold.usdPerOz; table 25 currencies",
+        "cocoa: ok",
+        "kept newer cocoa.usdPerTonne from 2026-11-30"
+      ]
+    },
+    {
       "at": "2026-12-01T10:07:42.181Z",
       "messages": [
         "BoG FX failed: The operation was aborted due to timeout",
@@ -841,17 +850,6 @@ window.GDC_AUTO = {
     },
     {
       "at": "2026-11-30T16:01:56.658Z",
-      "messages": [
-        "BoG FX: fx.usd, fx.gbp, fx.eur; table 18 currencies",
-        "currency-api: fx.usd, fx.gbp, fx.eur, gold.usdPerOz; table 25 currencies",
-        "cocoa: ok",
-        "kept newer fx.usd from 2026-11-28",
-        "kept newer fx.gbp from 2026-11-28",
-        "kept newer fx.eur from 2026-11-28"
-      ]
-    },
-    {
-      "at": "2026-11-30T15:01:47.142Z",
       "messages": [
         "BoG FX: fx.usd, fx.gbp, fx.eur; table 18 currencies",
         "currency-api: fx.usd, fx.gbp, fx.eur, gold.usdPerOz; table 25 currencies",
