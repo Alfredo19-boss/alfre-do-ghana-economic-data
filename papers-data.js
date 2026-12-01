@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-01T10:17:11.891Z",
+  "updated": "2026-12-01T10:22:12.037Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,32 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "NDC cannot blame NPP for expired fertiliser scandal – Kwadwo Poku",
+      "link": "https://www.myjoyonline.com/ndc-cannot-blame-npp-for-expired-fertiliser-scandal-kwadwo-poku/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-01T10:20:38.000Z",
+      "summary": "The Executive Director of the Institute of Energy Policies and Research, Kwadwo Poku, has challenged the governing National Democratic Congress (NDC) to take responsibility for the…",
+      "categories": [
+        "National",
+        "News",
+        "expired fertiliser",
+        "NDC",
+        "NPP"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "'Slopaganda' named Oxford word of the year 2026",
+      "link": "https://www.graphic.com.gh/news/general-news/slopaganda-named-oxford-word-of-the-year-2026.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-01T10:19:32.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "North Korea’s Kim Jong Un heads to China for state visit",
       "link": "https://www.myjoyonline.com/north-koreas-kim-jong-un-heads-to-china-for-state-visit/",
@@ -162,19 +188,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Ghana gradually winning the fight against illegal mining",
-      "link": "https://www.myjoyonline.com/ghana-gradually-winning-the-fight-against-illegal-mining/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-01T09:05:36.000Z",
-      "summary": "The Centre for Social Impact Studies (CeSIS) has observed with satisfaction the gradual impact being made in the fight against illegal mining in the country. As an independent research and…",
-      "categories": [
-        "Opinion",
-        "Centre for social impact studies",
-        "Illegal mining"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "IPRA discusses COP31 outcomes",
       "link": "https://www.graphic.com.gh/news/general-news/ghana-news-ipra-discusses-cop31-outcomes.html",
       "source": "Daily Graphic",
@@ -201,17 +214,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/ghana-news-agnes-oforiwa-tagoe-quarcoopome-makola-market-queen-whose-portrait-anchors-one-cedi-note.html",
       "source": "Daily Graphic",
       "published": "2026-12-01T08:52:30.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "GIHOC strengthens production capacity ...To respond to market demands",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-gihoc-strengthens-production-capacity-to-respond-to-market-demands.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-01T08:49:21.000Z",
       "summary": "",
       "categories": [
         "General News"
