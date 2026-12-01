@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-01T10:41:41.142Z",
+  "updated": "2026-12-01T10:46:40.180Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,20 @@ window.GDC_NEWS = {
     "News Ghana: failed (HTTP 403)"
   ],
   "items": [
+    {
+      "title": "New Cedi Notes Put Public Education, Currency Security to the Test",
+      "link": "https://thehighstreetjournal.com/new-cedi-notes-put-public-education-currency-security-to-the-test/",
+      "source": "The High Street Journal",
+      "published": "2026-12-01T10:43:48.000Z",
+      "summary": "Ghana’s new Cedi Heritage Series puts the Bank of Ghana’s public education efforts under scrutiny as traders, retailers and small businesses prepare to identify genuine notes and prevent…"
+    },
+    {
+      "title": "Five African nations meet in Accra to strengthen safe labour migration",
+      "link": "https://www.myjoyonline.com/five-african-nations-meet-in-accra-to-strengthen-safe-labour-migration/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-01T10:40:52.000Z",
+      "summary": "Officials from Ghana, The Gambia, Kenya, Nigeria and Uganda have opened a five-day peer-to-peer knowledge exchange in Accra aimed at promoting safe, orderly labour migration and curbing…"
+    },
     {
       "title": "Fidelity has been looking forward to listing for several years – John Gadzi",
       "link": "https://www.myjoyonline.com/fidelity-has-been-looking-forward-to-listing-for-several-years-john-gadzi/",
@@ -1056,20 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-11-27T17:21:31.000Z",
       "summary": "The Director of the Research Department at the Bank of Ghana (BoG), Philip Abradu-Otoo, has called for a financial system that delivers meaningful benefits to women, particularly women-led…"
-    },
-    {
-      "title": "BoG new policy rate leaves policy floor unchanged – IC Insights",
-      "link": "https://www.myjoyonline.com/bog-new-policy-rate-leaves-policy-floor-unchanged-ic-insights/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-27T16:30:47.000Z",
-      "summary": "In its commentary on the recent Monetary Policy Committee decision, the leading investment research firm said the outcome of its analysis of the policy decision supports the MPC’s view that…"
-    },
-    {
-      "title": "Mastercard appoints Kari Tukur as Country Manager for West Africa",
-      "link": "https://www.myjoyonline.com/mastercard-appoints-kari-tukur-as-country-manager-for-west-africa/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-27T16:09:24.000Z",
-      "summary": "In her role as country manager for West Africa, Kari will lead Mastercard’s strategy, operations, customer engagement and business growth, across West Africa, working with governments…"
     }
   ]
 };
