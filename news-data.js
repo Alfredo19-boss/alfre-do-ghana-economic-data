@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-01T11:01:40.686Z",
+  "updated": "2026-12-01T11:06:40.495Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -15,12 +15,26 @@ window.GDC_NEWS = {
   "log": [
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (not an RSS/Atom feed)",
-    "The High Street Journal: failed (HTTP 403)",
+    "The High Street Journal: 10/10 stories",
     "Ghana Business News: 3/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: failed (HTTP 403)"
   ],
   "items": [
+    {
+      "title": "BoG Moves to Establish Credit Data Association to Unlock MSME Financing",
+      "link": "https://thehighstreetjournal.com/bog-moves-to-establish-credit-data-association-to-unlock-msme-financing/",
+      "source": "The High Street Journal",
+      "published": "2026-12-01T11:00:00.000Z",
+      "summary": "The Bank of Ghana is facilitating a Credit Data Providers Association to improve credit reporting, capture informal businesses and expand affordable financing for Ghana's underserved…"
+    },
+    {
+      "title": "BoG records 11 major cyber fraud incidents in financial sector, blames poor intelligence sharing",
+      "link": "https://www.myjoyonline.com/bog-records-11-major-cyber-fraud-incidents-in-financial-sector-blames-poor-intelligence-sharing/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-01T10:59:09.000Z",
+      "summary": "The Bank of Ghana (BoG) says Ghana’s financial sector has recorded 11 significant cyber-fraud incidents as of the end of November 2026, raising concerns about the growing threat to…"
+    },
     {
       "title": "New Cedi Notes Put Public Education, Currency Security to the Test",
       "link": "https://thehighstreetjournal.com/new-cedi-notes-put-public-education-currency-security-to-the-test/",
@@ -1056,20 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-11-27T18:50:00.000Z",
       "summary": "COMAC says below-floor fuel sales undermine fair competition and industry sustainability, urging the NPA to investigate reported violations and enforce its pricing rules."
-    },
-    {
-      "title": "Central bank cannot engage in private sector lending – BoG Research Director",
-      "link": "https://www.myjoyonline.com/central-bank-cannot-engage-in-private-sector-lending-bog-research-director/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-27T18:26:31.000Z",
-      "summary": "The Bank of Ghana (BoG) has underscored the responsibility of commercial banks to provide financing to private businesses, particularly women-led enterprises, saying its mandate is to…"
-    },
-    {
-      "title": "Financial system must work effectively and beneficially for women – BoG Director of Research",
-      "link": "https://www.myjoyonline.com/financial-system-must-work-effectively-and-beneficially-for-women-bog-director-of-research/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-27T17:21:31.000Z",
-      "summary": "The Director of the Research Department at the Bank of Ghana (BoG), Philip Abradu-Otoo, has called for a financial system that delivers meaningful benefits to women, particularly women-led…"
     }
   ]
 };

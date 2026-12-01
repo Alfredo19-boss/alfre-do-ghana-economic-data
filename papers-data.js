@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-01T11:02:11.903Z",
+  "updated": "2026-12-01T11:07:11.564Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Slow gold traceability efforts threatening responsible mining – Ken Ashigbey",
+      "link": "https://www.myjoyonline.com/slow-gold-traceability-efforts-threatening-responsible-mining-ken-ashigbey/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-01T11:02:49.000Z",
+      "summary": "Chief Executive of the Ghana Chamber of Mines, Ing. Ken Ashigbey, is calling for an accelerated implementation of gold traceability measures to strengthen the fight against illegal mining…",
+      "categories": [
+        "Business",
+        "HP Business 2",
+        "Mining",
+        "Ghana Chamber of Mines",
+        "Ing. Ken Ashigbey"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "BoG records 11 major cyber fraud incidents in financial sector, blames poor intelligence sharing",
       "link": "https://www.myjoyonline.com/bog-records-11-major-cyber-fraud-incidents-in-financial-sector-blames-poor-intelligence-sharing/",
@@ -122,22 +137,6 @@ window.GDC_PAPERS = {
         "National",
         "OPDAG",
         "palm oil"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "NDC cannot blame NPP for expired fertiliser scandal – Kwadwo Poku",
-      "link": "https://www.myjoyonline.com/ndc-cannot-blame-npp-for-expired-fertiliser-scandal-kwadwo-poku/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-01T10:20:38.000Z",
-      "summary": "The Executive Director of the Institute of Energy Policies and Research, Kwadwo Poku, has challenged the governing National Democratic Congress (NDC) to take responsibility for the…",
-      "categories": [
-        "HP News 3",
-        "National",
-        "News",
-        "expired fertiliser",
-        "NDC",
-        "NPP"
       ],
       "site": "https://www.myjoyonline.com/"
     },
