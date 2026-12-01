@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-01T10:47:10.822Z",
+  "updated": "2026-12-01T11:02:11.903Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "BoG records 11 major cyber fraud incidents in financial sector, blames poor intelligence sharing",
+      "link": "https://www.myjoyonline.com/bog-records-11-major-cyber-fraud-incidents-in-financial-sector-blames-poor-intelligence-sharing/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-01T10:59:09.000Z",
+      "summary": "The Bank of Ghana (BoG) says Ghana’s financial sector has recorded 11 significant cyber-fraud incidents as of the end of November 2026, raising concerns about the growing threat to…",
+      "categories": [
+        "Banking and Finance",
+        "Business",
+        "HP Business 1",
+        "Bank of Ghana",
+        "BoG"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Five African nations meet in Accra to strengthen safe labour migration",
       "link": "https://www.myjoyonline.com/five-african-nations-meet-in-accra-to-strengthen-safe-labour-migration/",
@@ -136,20 +151,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "North Korea’s Kim Jong Un heads to China for state visit",
-      "link": "https://www.myjoyonline.com/north-koreas-kim-jong-un-heads-to-china-for-state-visit/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-01T10:15:28.000Z",
-      "summary": "North Korean leader Kim Jong Un is on his way to China at the invitation of Xi Jinping, according to state media from both sides, making his third trip to the country since October last…",
-      "categories": [
-        "International",
-        "China",
-        "Kim Jong Un",
-        "North Korea"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Chief Justice advocates fair opportunities for former prisoners",
