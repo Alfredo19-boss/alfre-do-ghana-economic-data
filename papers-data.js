@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-01T08:22:11.215Z",
+  "updated": "2026-12-01T08:32:10.676Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,78 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Gridlock on Kaneshie-Kasoa highway …as rehabilitation works at Mallam Junction commence",
+      "link": "https://ghanaiantimes.com.gh/gridlock-on-kaneshie-kasoa-highway-as-rehabilitation-works-at-mallam-junction-commence/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-01T08:31:59.000Z",
+      "summary": "Motorists and commuters travelling along the Kasoa-Mallam-Old Barrier road spent hours in traffic yesterday morning, with some abandoning their vehicles and trekking to work as…",
+      "categories": [
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "GMA gets 6-storey office complex",
+      "link": "https://ghanaiantimes.com.gh/gma-gets-6-storey-office-complex/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-01T08:29:32.000Z",
+      "summary": "The Ghana Maritime Authority (GMA) has inaugurated its new six-storey office complex in Takoradi in the Western Region to strengthen its operational presence, effectively regulate Ghana’s…",
+      "categories": [
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "SWAG names Amateur Boxer of the Year Award after late patron Ambassador Ray Quarcoo",
+      "link": "https://ghanaiantimes.com.gh/swag-names-amateur-boxer-of-the-year-award-after-late-patron-ambassador-ray-quarcoo/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-01T08:26:48.000Z",
+      "summary": "The Executive Committee of the Sports Writers Association of Ghana (SWAG) has officially renamed the SWAG Amateur Boxer of the Year Award category after the late Ambassador Ray Quarcoo…",
+      "categories": [
+        "Sports"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "GFA introduces monthly special walk for recreation",
+      "link": "https://ghanaiantimes.com.gh/gfa-introduces-monthly-special-walk-for-recreation/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-01T08:24:52.000Z",
+      "summary": "In a bid to promote healthy living and togetherness within the football family, the Ghana Football Association (GFA) has introduced a monthly special walk for recreation. The decision was…",
+      "categories": [
+        "Sports"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Illegal miners escalate assault on Ghana’s large gold mines, now targeting tailing pipes",
+      "link": "https://www.myjoyonline.com/illegal-miners-escalate-assault-on-ghanas-large-gold-mines-now-targeting-tailing-pipes/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-01T08:23:35.000Z",
+      "summary": "For years, Ghana's large gold mines have complained that illegal miners sneak onto their land and dig up their ground. At one of the country's biggest operations, the problem has now moved…",
+      "categories": [
+        "Analysis",
+        "HP Research 3",
+        "Mining",
+        "News",
+        "gold mines",
+        "ILLEGAL MINERS",
+        "tailing pipes"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ghana Institute of Architects calls for urgent safety upgrades at Mount Gemi",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-institute-of-architects-calls-for-urgent-safety-upgrades-at-mount-gemi.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-01T08:22:30.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Jonathan Mensah named Black Stars Team Manager",
       "link": "https://ghanaiantimes.com.gh/jonathan-mensah-named-black-stars-team-manager-2/",
@@ -61,50 +133,6 @@ window.GDC_PAPERS = {
       "summary": "Athletic Bilbao players, Iñaki and Nico Williams, used social media to respond with defiance and pride to racist slurs made during their team’s 4-3 win at Malaga in La Liga on Saturday. The…",
       "categories": [
         "Foriegn"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Arsenal stay 6 pts clear despite Man City draw",
-      "link": "https://ghanaiantimes.com.gh/arsenal-stay-6-pts-clear-despite-man-city-draw/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-01T08:09:30.000Z",
-      "summary": "Manchester City were denied an injury-time penalty after Arsenal scored a late equaliser to maintain their six-point lead at the top of the Premier League. City led in the final stages of a…",
-      "categories": [
-        "Foriegn"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Sawe’s sub-2-hr marathon wins Moment of the Year",
-      "link": "https://ghanaiantimes.com.gh/sawes-sub-2-hr-marathon-wins-moment-of-the-year/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-01T08:07:41.000Z",
-      "summary": "Sebastian Sawe’s extraordinary sub-two-hour world record time at the London Marathon in April has been named World Athletics’ Moment of the Year. The 31-year-old Kenyan became the first…",
-      "categories": [
-        "Foriegn"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Raphinha hat-trick as Barca extend La Liga lead",
-      "link": "https://ghanaiantimes.com.gh/raphinha-hat-trick-as-barca-extend-la-liga-lead/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-01T08:05:16.000Z",
-      "summary": "Raphinha scored his third La Liga hat-trick of the season as Barcelona thrashed Deportivo La Coruna to move five points clear at the top. Lamine Yamal opened the scoring after just 85…",
-      "categories": [
-        "Foriegn"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Police at Man Utd training ground over fan protest",
-      "link": "https://ghanaiantimes.com.gh/police-at-man-utd-training-ground-over-fan-protest/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-01T08:04:08.000Z",
-      "summary": "Police officers were called to Manchester United’s training ground after protesters turned up following the club’s latest defeat. Greater Manchester Police (GMP) said officers attended “to…",
-      "categories": [
-        "Uncategorized"
       ],
       "site": "https://ghanaiantimes.com.gh/"
     },
@@ -240,18 +268,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "GRA impounds 50 trucks in tax compliance crackdown",
-      "link": "https://www.myjoyonline.com/gra-impounds-50-trucks-in-tax-compliance-crackdown/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-01T05:44:30.000Z",
-      "summary": "The Ghana Revenue Authority (GRA) has impounded 50 trucks at Pokuase in an enforcement operation targeting the movement of goods without the required tax documents.",
-      "categories": [
-        "In Focus",
-        "GRA"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Asantehene accepts Supreme Court Justice Adjei-Frimpong as Acherensua Omanhene",
       "link": "https://www.graphic.com.gh/news/general-news/asantehene-accepts-supreme-court-justice-adjei-frimpong-as-acherensua-omanhene.html",
       "source": "Daily Graphic",
@@ -289,17 +305,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/ghana-union-greater-birmingham-plans-grand-celebration-for-70th-independence-day.html",
       "source": "Daily Graphic",
       "published": "2026-11-30T17:02:19.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Voluntary military orientation for 1,000 national service personnel underway (VIDEO)",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-begins-voluntary-military-orientation-for-1-000-national-service-personnel-video.html",
-      "source": "Daily Graphic",
-      "published": "2026-11-30T16:57:07.000Z",
       "summary": "",
       "categories": [
         "General News"

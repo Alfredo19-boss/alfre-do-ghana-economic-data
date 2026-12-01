@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-01T08:21:40.186Z",
+  "updated": "2026-12-01T08:31:40.243Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: failed (HTTP 403)"
   ],
   "items": [
+    {
+      "title": "Illegal miners escalate assault on Ghana’s large gold mines, now targeting tailing pipes",
+      "link": "https://www.myjoyonline.com/illegal-miners-escalate-assault-on-ghanas-large-gold-mines-now-targeting-tailing-pipes/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-01T08:23:35.000Z",
+      "summary": "For years, Ghana's large gold mines have complained that illegal miners sneak onto their land and dig up their ground. At one of the country's biggest operations, the problem has now moved…"
+    },
     {
       "title": "Ghana and eight African countries to benefit from $135m health investment",
       "link": "https://www.ghanabusinessnews.com/2026/12/01/ghana-and-eight-african-countries-to-benefit-from-135m-health-investment/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-11-27T15:43:12.000Z",
       "summary": "Held at the Bank’s Achimota branch, the draw marks another milestone in the ongoing promotion, which gives customers opportunities to win cash prizes by growing and maintaining qualifying…"
-    },
-    {
-      "title": "Construction Inflation Edges Up in October Despite Annual Moderation",
-      "link": "https://thehighstreetjournal.com/construction-inflation-edges-up-in-october-despite-annual-moderation/",
-      "source": "The High Street Journal",
-      "published": "2026-11-27T15:00:00.000Z",
-      "summary": "The moderation in construction inflation offers some relief to developers, although the recent upward movement suggests that cost pressures have not completely subsided."
     }
   ]
 };
