@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-01T07:22:10.911Z",
+  "updated": "2026-12-01T07:32:10.408Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,40 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "UTAS campus drug bust: Police arrest alleged suppliers to students",
+      "link": "https://www.graphic.com.gh/news/general-news/utas-campus-drug-bust-police-arrest-alleged-suppliers-to-students.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-01T07:27:45.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Prez orders probe into cyber-attacks on banks • Task force to submit preliminary report in 7 days",
+      "link": "https://ghanaiantimes.com.gh/prez-orders-probe-into-cyber-attacks-on-banks-task-force-to-submit-preliminary-report-in-7-days/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-01T07:27:42.000Z",
+      "summary": "President John Dramani Mahama has directed the Minister for Communications, Digital Technology and Innovations to immediately establish a task force to investigate recent cyber-attacks on…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "'Predates independence': GMet still using Soviet-era equipment, says MP",
+      "link": "https://www.graphic.com.gh/news/general-news/predates-independence-gmet-still-using-soviet-era-equipment-says-mp.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-01T07:20:15.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Softcare FM Manufacturing pays GH¢380m in taxes for 2026",
       "link": "https://ghanaiantimes.com.gh/softcare-fm-manufacturing-pays-gh%c2%a2380m-in-taxes-for-2026/",
@@ -110,18 +144,6 @@ window.GDC_PAPERS = {
       "summary": "THE recent cyber-attacks targeting financial institutions and digital payment platforms have exposed serious vulnerabilities in Ghana’s financial system that must not be treated as just…",
       "categories": [
         "Editorial"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "24-year-old jailed one year for indecent assault",
-      "link": "https://ghanaiantimes.com.gh/24-year-old-jailed-one-year-for-indecent-assault/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-01T06:52:42.000Z",
-      "summary": "A 24-year-old man, Anthony Ekpe, has been convicted and fined 200 penalty units, with a default sentence of one year’s imprisonment, for unlawful entry, indecent assault and assault in…",
-      "categories": [
-        "Crime",
-        "Hot!"
       ],
       "site": "https://ghanaiantimes.com.gh/"
     },
@@ -280,28 +302,6 @@ window.GDC_PAPERS = {
       "summary": "",
       "categories": [
         "Health"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Hanan case: Appeal Court orders inclusion of some trial documents",
-      "link": "https://www.graphic.com.gh/news/general-news/hanan-case-appeal-court-orders-inclusion-of-some-trial-documents.html",
-      "source": "Daily Graphic",
-      "published": "2026-11-30T15:15:41.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Govt announces $800m investment in solar power, targets 1,450 MW state-owned gas plant",
-      "link": "https://www.graphic.com.gh/news/general-news/govt-announces-800m-investment-in-solar-power-targets-1-450-mw-state-owned-gas-plant.html",
-      "source": "Daily Graphic",
-      "published": "2026-11-30T14:58:01.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
       ],
       "site": "https://www.graphic.com.gh/"
     }
