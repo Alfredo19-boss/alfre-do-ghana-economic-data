@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-01T07:02:10.271Z",
+  "updated": "2026-12-01T07:12:10.221Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,39 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Psychologists helping Congo’s Ebola patients survive isolation",
+      "link": "https://ghanaiantimes.com.gh/psychologists-helping-congos-ebola-patients-survive-isolation/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-01T07:07:57.000Z",
+      "summary": "When family and friends come to visit Augustin Muhindo at the Ebola treatment centre in northeastern Congo, they wave to him through a thick sheet of transparent plastic. The 17-year-old…",
+      "categories": [
+        "World"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Russian doctor killed in hippo attack",
+      "link": "https://ghanaiantimes.com.gh/russian-doctor-killed-in-hippo-attack/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-01T07:05:34.000Z",
+      "summary": "A Russian tourist has died after she was attacked by a hippopotamus in South Africa’s KwaZulu-Natal (KZN) province, officials said. The doctor, 42, was walking back to her accommodation in…",
+      "categories": [
+        "World"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Switzerland votes to ease strict arms export rules",
+      "link": "https://ghanaiantimes.com.gh/switzerland-votes-to-ease-strict-arms-export-rules/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-01T07:04:09.000Z",
+      "summary": "VOTERS in Switzerland have accepted a proposal to ease strict arms export rules in the traditionally neutral country. Supporters of the reform, which would allow sales to 36 Western…",
+      "categories": [
+        "World"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
     {
       "title": "BLASPHEMY: Should it be a crime, and who has the right to punish?",
       "link": "https://www.myjoyonline.com/blasphemy-should-it-be-a-crime-and-who-has-the-right-to-punish/",
@@ -191,41 +224,6 @@ window.GDC_PAPERS = {
       "published": "2026-11-30T18:12:17.000Z",
       "summary": "US environmental experts have called for stronger measures to prevent mercury from entering water bodies through illegal small-scale mining, warning that efforts to clean up contaminated…",
       "categories": [
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Government to leverage GBC properties to fund modernisation",
-      "link": "https://ghanaiantimes.com.gh/government-to-leverage-gbc-properties-to-fund-modernisation/",
-      "source": "Ghanaian Times",
-      "published": "2026-11-30T18:06:40.000Z",
-      "summary": "The government has announced plans to leverage some of the Ghana Broadcasting Corporation’s (GBC) prime properties across the country to private investors fund the corporation’s…",
-      "categories": [
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Majority leader in parliament calls for stronger cyber security measures following attacks on financial sector",
-      "link": "https://ghanaiantimes.com.gh/majority-leader-in-parliament-calls-for-stronger-cyber-security-measures-following-attacks-on-financial-sector/",
-      "source": "Ghanaian Times",
-      "published": "2026-11-30T18:00:47.000Z",
-      "summary": "Majority Leader in Parliament, James Agalga, has called for stronger cyber security measures and greater accountability from financial institutions following recent cyber attacks affecting…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "BoG agrees to revise Theodosia Okoh portrait on GH¢50 banknote",
-      "link": "https://ghanaiantimes.com.gh/bog-agrees-to-revise-theodosia-okoh-portrait-on-gh%c2%a250-banknote/",
-      "source": "Ghanaian Times",
-      "published": "2026-11-30T17:59:14.000Z",
-      "summary": "The Bank of Ghana has agreed to revise the portrait of Madam Theodosia Okoh on the new GH¢50 banknote. This was revealed by the Governor of the Bank of Ghana, Dr. Johnson Pandit Asiama…",
-      "categories": [
-        "Hot!",
         "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
