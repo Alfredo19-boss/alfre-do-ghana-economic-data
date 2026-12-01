@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-01T10:27:11.322Z",
+  "updated": "2026-12-01T10:32:11.758Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,12 +21,28 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "NIA receives seven vehicles from Interior Ministry to boost operations",
+      "link": "https://www.myjoyonline.com/nia-receives-seven-vehicles-from-interior-ministry-to-boost-operations/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-01T10:30:00.000Z",
+      "summary": "The National Identification Authority (NIA) has received seven vehicles from the Ministry of the Interior to improve its operational efficiency and support the delivery of identification…",
+      "categories": [
+        "National",
+        "News",
+        "Interior Minister",
+        "NIA",
+        "Vehicles"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Banking cyberattack: Customers report continued mobile transaction failures three days on",
       "link": "https://www.myjoyonline.com/banking-cyberattack-customers-report-continued-mobile-transaction-failures-three-days-on/",
       "source": "MyJoyOnline",
       "published": "2026-12-01T10:23:34.000Z",
       "summary": "Ghanaians continue to grapple with disruptions to digital banking services three days after a cyberattack affected some local banks, leaving customers struggling to complete mobile…",
       "categories": [
+        "HP News 2",
         "National",
         "Banks",
         "digital transactions",
@@ -54,6 +70,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-01T10:20:38.000Z",
       "summary": "The Executive Director of the Institute of Energy Policies and Research, Kwadwo Poku, has challenged the governing National Democratic Congress (NDC) to take responsibility for the…",
       "categories": [
+        "HP News 3",
         "National",
         "News",
         "expired fertiliser",
@@ -126,22 +143,6 @@ window.GDC_PAPERS = {
         "Estonia",
         "Russia",
         "shutdown"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "No cause for alarm over cyberattacks on banks; Ghana must invest more in cybersecurity – Financial crime expert",
-      "link": "https://www.myjoyonline.com/no-cause-for-alarm-over-cyberattacks-on-banks-ghana-must-invest-more-in-cybersecurity-financial-crime-expert/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-01T09:36:47.000Z",
-      "summary": "A certified financial crime professional, Ransford Nana Addo Jnr, says there is no cause for alarm over the recent cyberattacks on local banks' digital banking sector, insisting that Ghana…",
-      "categories": [
-        "National",
-        "Cyberattack",
-        "Cybersecurity",
-        "financial crime",
-        "mobile banking",
-        "Ransford Nana Addo Jnr."
       ],
       "site": "https://www.myjoyonline.com/"
     },
