@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-01T11:07:11.564Z",
+  "updated": "2026-12-01T11:12:11.548Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ras Mubarak petitions Parliament to regulate opinion polling ahead of 2028 elections",
+      "link": "https://www.myjoyonline.com/ras-mubarak-petitions-parliament-to-regulate-opinion-polling-ahead-of-2028-elections/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-01T11:10:57.000Z",
+      "summary": "Former Kumbungu Member of Parliament Ras Mubarak has petitioned the Speaker of Parliament to introduce legislation regulating opinion polling in Ghana, arguing that the absence of clear…",
+      "categories": [
+        "National",
+        "2028 elections",
+        "Opinion polling",
+        "Ras Mubarak"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Slow gold traceability efforts threatening responsible mining – Ken Ashigbey",
       "link": "https://www.myjoyonline.com/slow-gold-traceability-efforts-threatening-responsible-mining-ken-ashigbey/",
@@ -124,19 +138,6 @@ window.GDC_PAPERS = {
         "Banks",
         "digital transactions",
         "mobile banking"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "OPDAG calls for tighter checks on palm oil imports over alleged permit breaches",
-      "link": "https://www.myjoyonline.com/opdag-calls-for-tighter-checks-on-palm-oil-imports-over-alleged-permit-breaches/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-01T10:22:28.000Z",
-      "summary": "The Oil Palm Development Association of Ghana (OPDAG) has raised concerns about the alleged unchecked entry of palm oil into the country, calling for stricter inspections to prevent illegal…",
-      "categories": [
-        "National",
-        "OPDAG",
-        "palm oil"
       ],
       "site": "https://www.myjoyonline.com/"
     },

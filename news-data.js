@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-01T11:06:40.495Z",
+  "updated": "2026-12-01T11:11:41.386Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -15,12 +15,19 @@ window.GDC_NEWS = {
   "log": [
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (not an RSS/Atom feed)",
-    "The High Street Journal: 10/10 stories",
+    "The High Street Journal: failed (HTTP 403)",
     "Ghana Business News: 3/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: failed (HTTP 403)"
   ],
   "items": [
+    {
+      "title": "Slow gold traceability efforts threatening responsible mining – Ken Ashigbey",
+      "link": "https://www.myjoyonline.com/slow-gold-traceability-efforts-threatening-responsible-mining-ken-ashigbey/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-01T11:02:49.000Z",
+      "summary": "Chief Executive of the Ghana Chamber of Mines, Ing. Ken Ashigbey, is calling for an accelerated implementation of gold traceability measures to strengthen the fight against illegal mining…"
+    },
     {
       "title": "BoG Moves to Establish Credit Data Association to Unlock MSME Financing",
       "link": "https://thehighstreetjournal.com/bog-moves-to-establish-credit-data-association-to-unlock-msme-financing/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-11-27T19:15:32.000Z",
       "summary": "The Chamber warns that below-floor fuel sales threaten fair competition and market stability, calling for sanctions against companies flouting the National Petroleum Authority’s pricing…"
-    },
-    {
-      "title": "Why Are Some OMCs Not Playing by the “Rules”?",
-      "link": "https://thehighstreetjournal.com/why-are-some-omcs-not-playing-by-the-rules/",
-      "source": "The High Street Journal",
-      "published": "2026-11-27T18:50:00.000Z",
-      "summary": "COMAC says below-floor fuel sales undermine fair competition and industry sustainability, urging the NPA to investigate reported violations and enforce its pricing rules."
     }
   ]
 };
