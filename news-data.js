@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-01T09:41:40.811Z",
+  "updated": "2026-12-01T09:46:41.747Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: failed (HTTP 403)"
   ],
   "items": [
+    {
+      "title": "UN Chief Warns Aid Cuts Could Reverse Global Gains in Fight Against HIV",
+      "link": "https://thehighstreetjournal.com/un-chief-warns-aid-cuts-could-reverse-global-gains-in-fight-against-hiv/",
+      "source": "The High Street Journal",
+      "published": "2026-12-01T09:43:32.000Z",
+      "summary": "UN Secretary-General António Guterres warns that international aid cuts threaten global HIV gains, calling for renewed investment in prevention, testing and treatment to achieve the 2030…"
+    },
     {
       "title": "Illegal miners escalate assault on Ghana’s large gold mines, now targeting tailing pipes",
       "link": "https://www.myjoyonline.com/illegal-miners-escalate-assault-on-ghanas-large-gold-mines-now-targeting-tailing-pipes/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-11-27T15:54:59.000Z",
       "summary": "According to the ratings agency, the balance of plus five is an all-time high, with no ratings on Negative Outlook for the first time since 2007."
-    },
-    {
-      "title": "Societe Generale Ghana rewards 4 more customers with GH¢10,000 each in 2nd Deposit & Win Mini draw",
-      "link": "https://www.myjoyonline.com/societe-generale-ghana-rewards-4-more-customers-with-gh%c2%a210000-each-in-2nd-deposit-win-mini-draw/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-27T15:43:12.000Z",
-      "summary": "Held at the Bank’s Achimota branch, the draw marks another milestone in the ongoing promotion, which gives customers opportunities to win cash prizes by growing and maintaining qualifying…"
     }
   ]
 };
