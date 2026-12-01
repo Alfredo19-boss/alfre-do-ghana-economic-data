@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-01T06:22:09.987Z",
+  "updated": "2026-12-01T06:42:10.329Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,18 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "24 Burkinabe nationals arrested at Paga for illegal entry",
+      "link": "https://ghanaiantimes.com.gh/24-burkinabe-nationals-arrested-at-paga-for-illegal-entry/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-01T06:33:39.000Z",
+      "summary": "THE Ghana Immigration Service (GIS) has arrested 24 Burkinabe nationals who allegedly entered the country illegally through an unapproved route at the Paga border in the Upper East Region…",
+      "categories": [
+        "Crime",
+        "Hot!"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
     {
       "title": "Ghanaian and Nigerian journalists explore scientific innovation at Imperial College London",
       "link": "https://www.myjoyonline.com/ghanaian-and-nigerian-journalists-explore-scientific-innovation-at-imperial-college-london/",
@@ -217,18 +229,6 @@ window.GDC_PAPERS = {
       "categories": [
         "Hot!",
         "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "NACOC, BNI seize 2.75 tonnes of cocaine at Tema Port; five foreign nationals arrested",
-      "link": "https://ghanaiantimes.com.gh/nacoc-bni-seize-2-75-tonnes-of-cocaine-at-tema-port-five-foreign-nationals-arrested/",
-      "source": "Ghanaian Times",
-      "published": "2026-11-30T17:45:28.000Z",
-      "summary": "The Narcotics Control Commission (NACOC), in a joint operation with the Bureau of National Intelligence (BNI), has seized approximately 2.75 tonnes of cocaine at the Tema Port, with an…",
-      "categories": [
-        "Crime",
-        "Hot!"
       ],
       "site": "https://ghanaiantimes.com.gh/"
     },
