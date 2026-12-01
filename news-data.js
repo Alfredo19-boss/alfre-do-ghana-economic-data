@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-01T10:21:40.570Z",
+  "updated": "2026-12-01T10:26:40.857Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: failed (HTTP 403)"
   ],
   "items": [
+    {
+      "title": "Fidelity has been looking forward to listing for several years – John Gadzi",
+      "link": "https://www.myjoyonline.com/fidelity-has-been-looking-forward-to-listing-for-several-years-john-gadzi/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-01T10:14:00.000Z",
+      "summary": "The Director of Sentinel Global Advisers Limited, John Gadzi, says Fidelity Bank’s decision to go public is the culmination of a long-held ambition that has faced several setbacks."
+    },
     {
       "title": "TUC Renews Call for National OSH Law to Extend Protection to Informal Workers",
       "link": "https://thehighstreetjournal.com/tuc-renews-call-for-national-occupational-safety-law-to-protect-informal-workers/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-11-27T16:09:24.000Z",
       "summary": "In her role as country manager for West Africa, Kari will lead Mastercard’s strategy, operations, customer engagement and business growth, across West Africa, working with governments…"
-    },
-    {
-      "title": "THE AI PARADOX: The West Gets a Vibrator, Africa Gets Screwed! How The West Automates and Africa Imitates",
-      "link": "https://thehighstreetjournal.com/the-ai-paradox-the-west-gets-a-vibrator-africa-gets-screwed-how-the-west-automates-and-africa-imitates/",
-      "source": "The High Street Journal",
-      "published": "2026-11-27T16:00:00.000Z",
-      "summary": "The Western world's reluctance to reproduce may be about to become Africa's unemployment crisis. Nobody asked us, obviously."
     }
   ]
 };

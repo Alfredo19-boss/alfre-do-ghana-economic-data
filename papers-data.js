@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-01T10:22:12.037Z",
+  "updated": "2026-12-01T10:27:11.322Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,33 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Banking cyberattack: Customers report continued mobile transaction failures three days on",
+      "link": "https://www.myjoyonline.com/banking-cyberattack-customers-report-continued-mobile-transaction-failures-three-days-on/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-01T10:23:34.000Z",
+      "summary": "Ghanaians continue to grapple with disruptions to digital banking services three days after a cyberattack affected some local banks, leaving customers struggling to complete mobile…",
+      "categories": [
+        "National",
+        "Banks",
+        "digital transactions",
+        "mobile banking"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "OPDAG calls for tighter checks on palm oil imports over alleged permit breaches",
+      "link": "https://www.myjoyonline.com/opdag-calls-for-tighter-checks-on-palm-oil-imports-over-alleged-permit-breaches/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-01T10:22:28.000Z",
+      "summary": "The Oil Palm Development Association of Ghana (OPDAG) has raised concerns about the alleged unchecked entry of palm oil into the country, calling for stricter inspections to prevent illegal…",
+      "categories": [
+        "National",
+        "OPDAG",
+        "palm oil"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "NDC cannot blame NPP for expired fertiliser scandal – Kwadwo Poku",
       "link": "https://www.myjoyonline.com/ndc-cannot-blame-npp-for-expired-fertiliser-scandal-kwadwo-poku/",
@@ -74,6 +101,21 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "Fidelity has been looking forward to listing for several years – John Gadzi",
+      "link": "https://www.myjoyonline.com/fidelity-has-been-looking-forward-to-listing-for-several-years-john-gadzi/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-01T10:14:00.000Z",
+      "summary": "The Director of Sentinel Global Advisers Limited, John Gadzi, says Fidelity Bank’s decision to go public is the culmination of a long-held ambition that has faced several setbacks.",
+      "categories": [
+        "Banking and Finance",
+        "National",
+        "Fidelity Bank Ghana",
+        "IPO",
+        "John Gadzi"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Estonia’s border shutdown with Russia poses dilemma for families",
       "link": "https://www.myjoyonline.com/estonias-border-shutdown-with-russia-poses-dilemma-for-families/",
       "source": "MyJoyOnline",
@@ -104,19 +146,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Eight people charged for allegedly assisting fugitive who gunned down police",
-      "link": "https://www.myjoyonline.com/eight-people-charged-for-allegedly-assisting-fugitive-who-gunned-down-police/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-01T09:34:49.000Z",
-      "summary": "Eight people have been arrested across three Australian states for allegedly assisting Dezi Freeman, who spent months on the run after killing two police officers.",
-      "categories": [
-        "International",
-        "fugitive",
-        "Police"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Chief Justice advocates fair opportunities for former prisoners",
       "link": "https://www.graphic.com.gh/news/general-news/ghana-news-chief-justice-advocates-fair-opportunities-for-former-prisoners.html",
       "source": "Daily Graphic",
@@ -126,19 +155,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Baffour Kwame Kusi wins GCB Opemsuo Invitational Open Golf tournament",
-      "link": "https://www.myjoyonline.com/baffour-kwame-kusi-wins-gcb-opemsuo-invitational-open-golf-tournament/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-01T09:21:14.000Z",
-      "summary": "From a field of over sixty participants, Baffour Kusi II, with a stableford score of 41 points, won the Men's Group B event, while Cristopher Mbii of Tafo Golf Club won the Men's Zone A…",
-      "categories": [
-        "Golf",
-        "Baffour Kwame Kusi II",
-        "GCB Opemsuo Invitational Open Golf tournament"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Eastern Region chapter launches 2025 awards",
@@ -172,20 +188,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Ghana must shift from food production to competitive agribusiness – Julius Debrah",
-      "link": "https://www.myjoyonline.com/ghana-must-shift-from-food-production-to-competitive-agribusiness-julius-debrah/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-01T09:08:33.000Z",
-      "summary": "Ghana must move beyond producing food mainly for domestic consumption and position itself as a competitive player in the regional and international agricultural market, Chief of Staff Dr…",
-      "categories": [
-        "National",
-        "Agric",
-        "agricusiness",
-        "Farming"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "IPRA discusses COP31 outcomes",
