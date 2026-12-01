@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-01T11:11:41.386Z",
+  "updated": "2026-12-01T11:16:40.326Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -15,12 +15,19 @@ window.GDC_NEWS = {
   "log": [
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (not an RSS/Atom feed)",
-    "The High Street Journal: failed (HTTP 403)",
+    "The High Street Journal: 10/10 stories",
     "Ghana Business News: 3/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: failed (HTTP 403)"
   ],
   "items": [
+    {
+      "title": "Fidelity Bank Targets GH¢1.6bn IPO to Finance Digital Expansion, Branch Network",
+      "link": "https://thehighstreetjournal.com/fidelity-bank-targets-gh%c2%a21-6bn-ipo-to-finance-digital-expansion-branch-network/",
+      "source": "The High Street Journal",
+      "published": "2026-12-01T11:11:51.000Z",
+      "summary": "Fidelity Bank Ghana has opened a GH¢1.6 billion IPO to broaden share ownership and finance digital infrastructure, a 20-branch expansion programme and growth in emerging economic sectors."
+    },
     {
       "title": "Slow gold traceability efforts threatening responsible mining – Ken Ashigbey",
       "link": "https://www.myjoyonline.com/slow-gold-traceability-efforts-threatening-responsible-mining-ken-ashigbey/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-11-27T23:32:00.000Z",
       "summary": "Engineers & Planners Founder and Chief Executive Officer, Ibrahim Mahama, has been inducted as Ghana’s representative on the ECOWAS Business Council at an event held in Lagos, Nigeria…"
-    },
-    {
-      "title": "COMAC Urges NPA to Enforce Petroleum Price Floor As December Price Cuts Loom",
-      "link": "https://thehighstreetjournal.com/comac-urges-npa-to-enforce-petroleum-price-floor-as-december-price-cuts-loom/",
-      "source": "The High Street Journal",
-      "published": "2026-11-27T19:15:32.000Z",
-      "summary": "The Chamber warns that below-floor fuel sales threaten fair competition and market stability, calling for sanctions against companies flouting the National Petroleum Authority’s pricing…"
     }
   ]
 };

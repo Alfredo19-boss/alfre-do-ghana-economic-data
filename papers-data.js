@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-01T11:12:11.548Z",
+  "updated": "2026-12-01T11:17:11.119Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -28,6 +28,7 @@ window.GDC_PAPERS = {
       "summary": "Former Kumbungu Member of Parliament Ras Mubarak has petitioned the Speaker of Parliament to introduce legislation regulating opinion polling in Ghana, arguing that the absence of clear…",
       "categories": [
         "National",
+        "Top Story",
         "2028 elections",
         "Opinion polling",
         "Ras Mubarak"
