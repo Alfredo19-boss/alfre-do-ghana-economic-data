@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-01T09:07:10.160Z",
+  "updated": "2026-12-01T09:12:11.219Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ghana must shift from food production to competitive agribusiness – Julius Debrah",
+      "link": "https://www.myjoyonline.com/ghana-must-shift-from-food-production-to-competitive-agribusiness-julius-debrah/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-01T09:08:33.000Z",
+      "summary": "Ghana must move beyond producing food mainly for domestic consumption and position itself as a competitive player in the regional and international agricultural market, Chief of Staff Dr…",
+      "categories": [
+        "National",
+        "Agric",
+        "agricusiness",
+        "Farming"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Ghana gradually winning the fight against illegal mining",
       "link": "https://www.myjoyonline.com/ghana-gradually-winning-the-fight-against-illegal-mining/",
@@ -41,6 +55,7 @@ window.GDC_PAPERS = {
       "summary": "Two men suspected of supplying narcotic and restricted drugs to students of the University of Technology and Applied Sciences (UTAS) in Navrongo have been arrested and remanded into custody…",
       "categories": [
         "Crime",
+        "HP News 1",
         "Drugs",
         "UTAS"
       ],
@@ -129,22 +144,6 @@ window.GDC_PAPERS = {
         "National",
         "Ghana Prisons Service",
         "Sierra Leone"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Mahama targets Ghana Airways revival within 24 months, schedules December 7 meeting with Boeing",
-      "link": "https://www.myjoyonline.com/mahama-targets-ghana-airways-revival-within-24-months-schedules-december-7-meeting-with-boeing/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-01T08:47:23.000Z",
-      "summary": "President John Mahama says Ghana is targeting the reintroduction of its national airline, Ghana Airways, within the next 24 months, with a meeting scheduled with aircraft manufacturer…",
-      "categories": [
-        "National",
-        "News",
-        "Top Story",
-        "boeing",
-        "Ghana Airways",
-        "President Mahama"
       ],
       "site": "https://www.myjoyonline.com/"
     },
