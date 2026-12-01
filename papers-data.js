@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-01T06:42:10.329Z",
+  "updated": "2026-12-01T07:02:10.271Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,55 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "BLASPHEMY: Should it be a crime, and who has the right to punish?",
+      "link": "https://www.myjoyonline.com/blasphemy-should-it-be-a-crime-and-who-has-the-right-to-punish/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-01T06:59:54.000Z",
+      "summary": "Elizabeth Essuman, a Ghanaian YouTuber, and her panellists delve into one of religion’s most sensitive and contentious subjects: blasphemy, its criminalisation and who, if anyone, has the…",
+      "categories": [
+        "Opinion",
+        "blasmphemy",
+        "Crime",
+        "Human rights"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Child labour declines by 2,020 in 777 communities",
+      "link": "https://ghanaiantimes.com.gh/child-labour-declines-by-2020-in-777-communities/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-01T06:57:46.000Z",
+      "summary": "THE number of children identified as being at risk of child labour in Ghana declined by 2,020 in 2024, from 16,225 in 2023 to 14,205, the 2024 Annual National Child Labour Report has…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Cyber-attacks: Time to secure our financial system",
+      "link": "https://ghanaiantimes.com.gh/cyber-attacks-time-to-secure-our-financial-system/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-01T06:56:04.000Z",
+      "summary": "THE recent cyber-attacks targeting financial institutions and digital payment platforms have exposed serious vulnerabilities in Ghana’s financial system that must not be treated as just…",
+      "categories": [
+        "Editorial"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "24-year-old jailed one year for indecent assault",
+      "link": "https://ghanaiantimes.com.gh/24-year-old-jailed-one-year-for-indecent-assault/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-01T06:52:42.000Z",
+      "summary": "A 24-year-old man, Anthony Ekpe, has been convicted and fined 200 penalty units, with a default sentence of one year’s imprisonment, for unlawful entry, indecent assault and assault in…",
+      "categories": [
+        "Crime",
+        "Hot!"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
     {
       "title": "24 Burkinabe nationals arrested at Paga for illegal entry",
       "link": "https://ghanaiantimes.com.gh/24-burkinabe-nationals-arrested-at-paga-for-illegal-entry/",
@@ -125,21 +174,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Cyber Security Authority needs increased funding – Expert",
-      "link": "https://www.myjoyonline.com/cyber-security-authority-needs-increased-funding-expert/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-01T05:27:00.000Z",
-      "summary": "Richard Kumadoe, a Fraud Prevention Expert and Security Consultant, has called on the government to increase financial support to the Cyber Security Authority (CSA) to strengthen the…",
-      "categories": [
-        "HP News 4",
-        "National",
-        "Cyber Security Authority",
-        "Expert",
-        "Funding"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Asantehene accepts Supreme Court Justice Adjei-Frimpong as Acherensua Omanhene",
       "link": "https://www.graphic.com.gh/news/general-news/asantehene-accepts-supreme-court-justice-adjei-frimpong-as-acherensua-omanhene.html",
       "source": "Daily Graphic",
@@ -190,42 +224,6 @@ window.GDC_PAPERS = {
       "source": "Ghanaian Times",
       "published": "2026-11-30T17:59:14.000Z",
       "summary": "The Bank of Ghana has agreed to revise the portrait of Madam Theodosia Okoh on the new GH¢50 banknote. This was revealed by the Governor of the Bank of Ghana, Dr. Johnson Pandit Asiama…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Ghana, Barbados deepen ties with new agreements on agriculture, health",
-      "link": "https://ghanaiantimes.com.gh/ghana-barbados-deepen-ties-with-new-agreements-on-agriculture-health/",
-      "source": "Ghanaian Times",
-      "published": "2026-11-30T17:53:49.000Z",
-      "summary": "Ghana and Barbados have signed fresh agreements to expand bilateral cooperation in Agriculture, Health and Pharmaceuticals. The agreements were reached following high-level bilateral talks…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Accra to host 36-Hour Bronya Night Market & Chill Park fom December 3",
-      "link": "https://ghanaiantimes.com.gh/accra-to-host-36-hour-bronya-night-market-chill-park-fom-december-3/",
-      "source": "Ghanaian Times",
-      "published": "2026-11-30T17:51:01.000Z",
-      "summary": "The Christmas season is set for an exciting new addition as The Market Ghanaba presents the Gha Na Ba Bronya Night Market & Chill Park in Accra. The 36-hour open-air shopping, lifestyle and…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Jonathan Mensah named Black Stars Team Manager",
-      "link": "https://ghanaiantimes.com.gh/jonathan-mensah-named-black-stars-team-manager/",
-      "source": "Ghanaian Times",
-      "published": "2026-11-30T17:46:50.000Z",
-      "summary": "Former Ghana international Jonathan Mensah has been named Team Manager of the Black Stars with immediate effect. The decision was taken by the Executive Council of the Ghana Football…",
       "categories": [
         "Hot!",
         "News"
