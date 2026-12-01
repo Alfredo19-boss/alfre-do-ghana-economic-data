@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-01T06:01:40.806Z",
+  "updated": "2026-12-01T06:11:39.972Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -76,6 +76,13 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-01T05:00:00.000Z",
       "summary": "Agbogbloshie's proposed industrial transformation offers Ghana an opportunity to combine green investment, modern recycling, job creation and inclusive economic development while addressing…"
+    },
+    {
+      "title": "Ghana targets 30% local poultry production by year-end – Opoku",
+      "link": "https://www.myjoyonline.com/ghana-targets-30-local-poultry-production-by-year-end-opoku/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-01T04:54:00.000Z",
+      "summary": "Ghana is projecting a stronger performance in domestic poultry production this year, with the government expecting local farmers to supply 30 per cent of the country’s poultry needs by…"
     },
     {
       "title": "ADB MD eulogises banks’ customers in wake of sector cybersecurity disruptions",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-11-27T15:00:00.000Z",
       "summary": "The moderation in construction inflation offers some relief to developers, although the recent upward movement suggests that cost pressures have not completely subsided."
-    },
-    {
-      "title": "MTN MoMo, Ecobank launch cross-border money transfer service between Ghana, Côte d’Ivoire",
-      "link": "https://www.ghanabusinessnews.com/2026/11/27/mtn-momo-ecobank-launch-cross-border-money-transfer-service-between-ghana-cote-divoire/",
-      "source": "Ghana Business News",
-      "published": "2026-11-27T14:56:08.000Z",
-      "summary": "Mobile Money Fintech Limited (MMFL) and Ecobank Ghana PLC have launched a cross-border money transfer service to enable customers in Côte d’Ivoire to send money directly to mobile money…"
     }
   ]
 };
