@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-01T09:02:10.931Z",
+  "updated": "2026-12-01T09:07:10.160Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ghana gradually winning the fight against illegal mining",
+      "link": "https://www.myjoyonline.com/ghana-gradually-winning-the-fight-against-illegal-mining/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-01T09:05:36.000Z",
+      "summary": "The Centre for Social Impact Studies (CeSIS) has observed with satisfaction the gradual impact being made in the fight against illegal mining in the country. As an independent research and…",
+      "categories": [
+        "Opinion",
+        "Centre for social impact studies",
+        "Illegal mining"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Two suspected drug suppliers to UTAS students remanded for two weeks",
       "link": "https://www.myjoyonline.com/two-suspected-drug-suppliers-to-utas-students-remanded-for-two-weeks/",
@@ -223,23 +236,6 @@ window.GDC_PAPERS = {
         "Sports"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Illegal miners escalate assault on Ghana’s large gold mines, now targeting tailing pipes",
-      "link": "https://www.myjoyonline.com/illegal-miners-escalate-assault-on-ghanas-large-gold-mines-now-targeting-tailing-pipes/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-01T08:23:35.000Z",
-      "summary": "For years, Ghana's large gold mines have complained that illegal miners sneak onto their land and dig up their ground. At one of the country's biggest operations, the problem has now moved…",
-      "categories": [
-        "Analysis",
-        "HP Research 3",
-        "Mining",
-        "News",
-        "gold mines",
-        "ILLEGAL MINERS",
-        "tailing pipes"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Ghana Institute of Architects calls for urgent safety upgrades at Mount Gemi",
