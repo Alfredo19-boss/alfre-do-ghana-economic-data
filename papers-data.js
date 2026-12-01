@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-01T09:12:11.219Z",
+  "updated": "2026-12-01T09:17:12.619Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -75,6 +75,21 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "Farmers must earn fair prices for their produce – Chief of Staff",
+      "link": "https://www.myjoyonline.com/farmers-must-earn-fair-prices-for-their-produce-chief-of-staff/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-01T08:54:50.000Z",
+      "summary": "Chief of Staff, Dr. Julius Debrah, has called for stronger measures to ensure Ghanaian farmers receive fair prices for their produce, insisting that increased agricultural production must…",
+      "categories": [
+        "National",
+        "Chief of Staff",
+        "farm produce",
+        "Farmers",
+        "Julius Debrah"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Farmers must learn fair prices for their produce – Chief of Staff",
       "link": "https://www.myjoyonline.com/farmers-must-learn-fair-prices-for-their-produce-chief-of-staff/",
       "source": "MyJoyOnline",
@@ -131,19 +146,6 @@ window.GDC_PAPERS = {
         "Ghana",
         "Hindsight",
         "Sports Ministry"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Sierra Leone Correctional Service deputy chief visits James Camp Prison",
-      "link": "https://www.myjoyonline.com/sierra-leone-correctional-service-deputy-chief-visits-james-camp-prison/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-01T08:51:01.000Z",
-      "summary": "The Deputy Director General of the Sierra Leone Correctional Service (SLCS), Madam Susan B. Koker (OOR), has paid a courtesy visit to James Camp Prison.",
-      "categories": [
-        "National",
-        "Ghana Prisons Service",
-        "Sierra Leone"
       ],
       "site": "https://www.myjoyonline.com/"
     },
