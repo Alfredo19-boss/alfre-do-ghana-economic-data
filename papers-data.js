@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-01T09:37:12.160Z",
+  "updated": "2026-12-01T09:42:11.330Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,22 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "No cause for alarm over cyberattacks on banks; Ghana must invest more in cybersecurity – Financial crime expert",
+      "link": "https://www.myjoyonline.com/no-cause-for-alarm-over-cyberattacks-on-banks-ghana-must-invest-more-in-cybersecurity-financial-crime-expert/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-01T09:36:47.000Z",
+      "summary": "A certified financial crime professional, Ransford Nana Addo Jnr, says there is no cause for alarm over the recent cyberattacks on local banks' digital banking sector, insisting that Ghana…",
+      "categories": [
+        "National",
+        "Cyberattack",
+        "Cybersecurity",
+        "financial crime",
+        "mobile banking",
+        "Ransford Nana Addo Jnr."
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Eight people charged for allegedly assisting fugitive who gunned down police",
       "link": "https://www.myjoyonline.com/eight-people-charged-for-allegedly-assisting-fugitive-who-gunned-down-police/",
@@ -114,21 +130,6 @@ window.GDC_PAPERS = {
     {
       "title": "Farmers must earn fair prices for their produce – Chief of Staff",
       "link": "https://www.myjoyonline.com/farmers-must-earn-fair-prices-for-their-produce-chief-of-staff/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-01T08:54:50.000Z",
-      "summary": "Chief of Staff, Dr. Julius Debrah, has called for stronger measures to ensure Ghanaian farmers receive fair prices for their produce, insisting that increased agricultural production must…",
-      "categories": [
-        "National",
-        "Chief of Staff",
-        "farm produce",
-        "Farmers",
-        "Julius Debrah"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Farmers must learn fair prices for their produce – Chief of Staff",
-      "link": "https://www.myjoyonline.com/farmers-must-learn-fair-prices-for-their-produce-chief-of-staff/",
       "source": "MyJoyOnline",
       "published": "2026-12-01T08:54:50.000Z",
       "summary": "Chief of Staff, Dr. Julius Debrah, has called for stronger measures to ensure Ghanaian farmers receive fair prices for their produce, insisting that increased agricultural production must…",
