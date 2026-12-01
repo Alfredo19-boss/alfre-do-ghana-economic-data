@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-01T09:47:11.661Z",
+  "updated": "2026-12-01T09:52:11.930Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -77,7 +77,7 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "GJA launches second regional journalism awards in Koforidua",
+      "title": "Eastern Region chapter launches 2025 awards",
       "link": "https://www.graphic.com.gh/news/general-news/gja-launches-second-edition-of-its-awards-in-koforidua.html",
       "source": "Daily Graphic",
       "published": "2026-12-01T09:17:26.000Z",
