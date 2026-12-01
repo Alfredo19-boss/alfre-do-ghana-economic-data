@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-01T09:17:12.619Z",
+  "updated": "2026-12-01T09:27:11.648Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,30 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Baffour Kwame Kusi wins GCB Opemsuo Invitational Open Golf tournament",
+      "link": "https://www.myjoyonline.com/baffour-kwame-kusi-wins-gcb-opemsuo-invitational-open-golf-tournament/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-01T09:21:14.000Z",
+      "summary": "From a field of over sixty participants, Baffour Kusi II, with a stableford score of 41 points, won the Men's Group B event, while Cristopher Mbii of Tafo Golf Club won the Men's Zone A…",
+      "categories": [
+        "Golf",
+        "Baffour Kwame Kusi II",
+        "GCB Opemsuo Invitational Open Golf tournament"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "GJA launches second regional journalism awards in Koforidua",
+      "link": "https://www.graphic.com.gh/news/general-news/gja-launches-second-edition-of-its-awards-in-koforidua.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-01T09:17:26.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Ghana must shift from food production to competitive agribusiness – Julius Debrah",
       "link": "https://www.myjoyonline.com/ghana-must-shift-from-food-production-to-competitive-agribusiness-julius-debrah/",
@@ -125,27 +149,6 @@ window.GDC_PAPERS = {
         "National",
         "Cyberattacks",
         "Kwakye Ofosu"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Hindsight: Where is the Black Stars coach?",
-      "link": "https://www.myjoyonline.com/hindsight-where-is-the-black-stars-coach/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-01T08:52:51.000Z",
-      "summary": "24 hours ago, the Ghana Football Association announced Jonathan Mensah as the new Black Stars Team Manager. Like a fart in the wind, it passed with little interest, and it is not hard to…",
-      "categories": [
-        "Comp. Opinion",
-        "Comp. Sports",
-        "Football",
-        "HP Opinion 1",
-        "HP Sports 3",
-        "Sports",
-        "Atsu Tamakloe",
-        "Black Stars",
-        "Ghana",
-        "Hindsight",
-        "Sports Ministry"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -298,17 +301,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/nana-kwame-bediako-sues-cola-holdings-over-disputed-45m-loan.html",
       "source": "Daily Graphic",
       "published": "2026-11-30T17:32:22.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Constitutional amendment bills expected in Gazette by January 2027 – Barker-Vormawor",
-      "link": "https://www.graphic.com.gh/news/general-news/constitutional-amendment-bills-expected-in-gazette-by-january-2027-barker-vormawor.html",
-      "source": "Daily Graphic",
-      "published": "2026-11-30T17:19:46.000Z",
       "summary": "",
       "categories": [
         "General News"
