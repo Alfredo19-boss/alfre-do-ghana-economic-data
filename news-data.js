@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-01T09:51:41.773Z",
+  "updated": "2026-12-01T10:01:41.906Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: failed (HTTP 403)"
   ],
   "items": [
+    {
+      "title": "TUC Renews Call for National OSH Law to Extend Protection to Informal Workers",
+      "link": "https://thehighstreetjournal.com/tuc-renews-call-for-national-occupational-safety-law-to-protect-informal-workers/",
+      "source": "The High Street Journal",
+      "published": "2026-12-01T10:00:00.000Z",
+      "summary": "The TUC is renewing calls for a national occupational safety law, warning that millions of informal workers remain exposed to workplace hazards and inadequate protection."
+    },
     {
       "title": "UN Chief Warns Aid Cuts Could Reverse Global Gains in Fight Against HIV",
       "link": "https://thehighstreetjournal.com/un-chief-warns-aid-cuts-could-reverse-global-gains-in-fight-against-hiv/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-11-27T16:00:00.000Z",
       "summary": "The Western world's reluctance to reproduce may be about to become Africa's unemployment crisis. Nobody asked us, obviously."
-    },
-    {
-      "title": "Fitch Ratings expects a positive rating outlook for Ghana, Africa sovereigns in 2027",
-      "link": "https://www.myjoyonline.com/fitch-ratings-expects-a-positive-rating-outlook-for-ghana-africa-sovereigns-in-2027/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-27T15:54:59.000Z",
-      "summary": "According to the ratings agency, the balance of plus five is an all-time high, with no ratings on Negative Outlook for the first time since 2007."
     }
   ]
 };
