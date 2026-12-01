@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-01T06:12:10.504Z",
+  "updated": "2026-12-01T06:22:09.987Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,33 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ghanaian and Nigerian journalists explore scientific innovation at Imperial College London",
+      "link": "https://www.myjoyonline.com/ghanaian-and-nigerian-journalists-explore-scientific-innovation-at-imperial-college-london/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-01T06:14:09.000Z",
+      "summary": "Twenty science journalists from Ghana and Nigeria are participating in a week-long exchange programme at Imperial College London under the 2026 UK Media Excellence in Emerging Technology…",
+      "categories": [
+        "National",
+        "Ghanaian journalists",
+        "Imperial College",
+        "Nigerian journalist"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Cheddar takes legal action over alleged forgery linked to $45m loan",
+      "link": "https://www.myjoyonline.com/cheddar-takes-legal-action-over-alleged-forgery-linked-to-45m-loan/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-01T06:12:49.000Z",
+      "summary": "Former presidential candidate and businessman Nana Kwame Bediako has initiated legal proceedings in Ghana against members of the Cola family and associated companies over an alleged…",
+      "categories": [
+        "National",
+        "Cheddar",
+        "Nana Kwame Bediako"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "GMet still uses pre-independence weather forecasting equipment – Bandim",
       "link": "https://www.myjoyonline.com/gmet-still-uses-pre-independence-weather-forecasting-equipment-bandim/",
@@ -97,35 +124,6 @@ window.GDC_PAPERS = {
         "Cyber Security Authority",
         "Expert",
         "Funding"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "CHRAJ calls for action on pregnancy-driven cohabitation involving minors",
-      "link": "https://www.myjoyonline.com/chraj-calls-for-action-on-pregnancy-driven-cohabitation-involving-minors/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-01T05:20:00.000Z",
-      "summary": "The Commission on Human Rights and Administrative Justice (CHRAJ) has called for stronger legal and policy measures to address pregnancy-driven cohabitation involving girls below 18 years.",
-      "categories": [
-        "National",
-        "CHRAJ",
-        "minors",
-        "Pregnancy"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "BoG rolls out new Heritage Series banknotes today",
-      "link": "https://www.myjoyonline.com/bog-rolls-out-new-heritage-series-banknotes-today/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-01T05:13:00.000Z",
-      "summary": "Ghanaians will begin using the Bank of Ghana’s new Heritage Series banknotes today, Tuesday, December 1, as the central bank introduces the redesigned currency alongside the existing Cedi…",
-      "categories": [
-        "National",
-        "News",
-        "Top Story",
-        "Banknotes",
-        "BoG"
       ],
       "site": "https://www.myjoyonline.com/"
     },
