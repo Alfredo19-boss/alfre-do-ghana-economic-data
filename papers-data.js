@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-01T05:42:10.677Z",
+  "updated": "2026-12-01T05:52:10.851Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,44 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "GMet still uses pre-independence weather forecasting equipment – Bandim",
+      "link": "https://www.myjoyonline.com/gmet-still-uses-pre-independence-weather-forecasting-equipment-bandim/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-01T05:49:55.000Z",
+      "summary": "Ghana’s ability to predict changing weather conditions and issue timely warnings is being undermined by obsolete equipment at the Ghana Meteorological Agency (GMet), with some instruments…",
+      "categories": [
+        "News",
+        "focused",
+        "GMet"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "GRA impounds 50 trucks in tax compliance crackdown",
+      "link": "https://www.myjoyonline.com/gra-impounds-50-trucks-in-tax-compliance-crackdown/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-01T05:44:30.000Z",
+      "summary": "The Ghana Revenue Authority (GRA) has impounded 50 trucks at Pokuase in an enforcement operation targeting the movement of goods without the required tax documents.",
+      "categories": [
+        "In Focus",
+        "GRA"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Mahama congratulates Barbados on 60th Independence Anniversary",
+      "link": "https://www.myjoyonline.com/mahama-congratulates-barbados-on-60th-independence-anniversary/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-01T05:42:00.000Z",
+      "summary": "President John Dramani Mahama on Monday expressed gratitude to the People and Government of Barbados after being conferred with the Honorary Order of the Freedom of Barbados, during the…",
+      "categories": [
+        "National",
+        "Barbados",
+        "Mahama"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "GRNMA says 10,000 health worker recruitment inadequate",
       "link": "https://www.myjoyonline.com/grnma-says-10000-health-worker-recruitment-inadequate/",
@@ -69,7 +107,6 @@ window.GDC_PAPERS = {
       "published": "2026-12-01T05:20:00.000Z",
       "summary": "The Commission on Human Rights and Administrative Justice (CHRAJ) has called for stronger legal and policy measures to address pregnancy-driven cohabitation involving girls below 18 years.",
       "categories": [
-        "HP News 2",
         "National",
         "CHRAJ",
         "minors",
@@ -89,46 +126,6 @@ window.GDC_PAPERS = {
         "Top Story",
         "Banknotes",
         "BoG"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "BoG assures public of smooth transition to new Cedi notes",
-      "link": "https://www.myjoyonline.com/bog-assures-public-of-smooth-transition-to-new-cedi-notes/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-01T05:06:00.000Z",
-      "summary": "The Bank of Ghana (BoG) has assured the public of a seamless transition to the Heritage Series Banknotes, which will begin circulating on Tuesday, December 1, alongside existing Cedi notes.",
-      "categories": [
-        "National",
-        "BoG",
-        "Cedi"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "CHRAJ ruling: Amekplenu eyes court action against Mahama decision",
-      "link": "https://www.myjoyonline.com/chraj-ruling-amekplenu-eyes-court-action-against-mahama-decision/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-01T05:04:23.000Z",
-      "summary": "A complainant whose petition against President John Dramani Mahama, Vice-President Prof. Jane Naana Opoku-Agyemang and businessman Ibrahim Mahama was rejected by the Commission on Human…",
-      "categories": [
-        "National",
-        "jet",
-        "Mahama",
-        "polics"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Constitutional amendment bills expected in January 2027 – Barker-Vormawor",
-      "link": "https://www.myjoyonline.com/constitutional-amendment-bills-expected-in-january-2027-barker-vormawor/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-01T04:57:00.000Z",
-      "summary": "Draft bills outlining proposed amendments to Ghana’s 1992 Constitution are expected to be published in January 2027 ahead of a planned national referendum in December.",
-      "categories": [
-        "National",
-        "Barker-Vormawor",
-        "Bills"
       ],
       "site": "https://www.myjoyonline.com/"
     },
