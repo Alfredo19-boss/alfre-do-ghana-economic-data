@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-01T07:52:10.838Z",
+  "updated": "2026-12-01T08:02:10.194Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,41 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Kasapreko posts GH¢296m profit in 9 months, up 14.3%",
+      "link": "https://ghanaiantimes.com.gh/kasapreko-posts-gh%c2%a2296m-profit-in-9-months-up-14-3/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-01T08:01:26.000Z",
+      "summary": "Kasapreko PLC has recorded a profit after tax of GH¢296 million for the nine months ended September 2026, representing a 14.3 per cent increase over the corresponding period, on the back of…",
+      "categories": [
+        "Business"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Today’s front pages: Tuesday, December 1, 2026",
+      "link": "https://www.myjoyonline.com/todays-front-pages-tuesday-december-1-2026/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-01T07:58:17.000Z",
+      "summary": "Myjoyonline.com brings you the front pages of the various newspapers across the country.",
+      "categories": [
+        "In Focus",
+        "National",
+        "Newspaper Front pages"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Initiate long-term policy, exploration incentives for mining industry …GCM urges govt",
+      "link": "https://ghanaiantimes.com.gh/initiate-long-term-policy-exploration-incentives-for-mining-industry-gcm-urges-govt/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-01T07:54:48.000Z",
+      "summary": "The Ghana Chamber of Mines (GCM) has called on the government to introduce a long-term mining policy and a national exploration incentives programme to sustain investment and secure the…",
+      "categories": [
+        "Business"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
     {
       "title": "Dangme Community Bank profit rises to GH¢5.6m • Deposits hit GH¢134.5m as assets grow",
       "link": "https://ghanaiantimes.com.gh/dangme-community-bank-profit-rises-to-gh%c2%a25-6m-deposits-hit-gh%c2%a2134-5m-as-assets-grow/",
@@ -133,18 +168,6 @@ window.GDC_PAPERS = {
       "site": "https://ghanaiantimes.com.gh/"
     },
     {
-      "title": "Afia Kobi Ampem Girls win maiden NHIS quiz",
-      "link": "https://ghanaiantimes.com.gh/afia-kobi-ampem-girls-win-maiden-nhis-quiz/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-01T07:12:45.000Z",
-      "summary": "Afia Kobi Ampem Girls’ Senior High School in the Ashanti Region has emerged winner of the maiden National Health Insurance Scheme (NHIS) Inter-School Quiz Competition. The school scored 48…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
       "title": "Withdraw NPA Bill for exhaustive consultations - ICU",
       "link": "https://www.graphic.com.gh/news/general-news/ghana-news-withdraw-npa-bill-for-exhaustive-consultations-icu.html",
       "source": "Daily Graphic",
@@ -154,17 +177,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Psychologists helping Congo’s Ebola patients survive isolation",
-      "link": "https://ghanaiantimes.com.gh/psychologists-helping-congos-ebola-patients-survive-isolation/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-01T07:07:57.000Z",
-      "summary": "When family and friends come to visit Augustin Muhindo at the Ebola treatment centre in northeastern Congo, they wave to him through a thick sheet of transparent plastic. The 17-year-old…",
-      "categories": [
-        "World"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
     },
     {
       "title": "BLASPHEMY: Should it be a crime, and who has the right to punish?",
@@ -242,19 +254,6 @@ window.GDC_PAPERS = {
         "National",
         "Barbados",
         "Mahama"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "GRNMA says 10,000 health worker recruitment inadequate",
-      "link": "https://www.myjoyonline.com/grnma-says-10000-health-worker-recruitment-inadequate/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-01T05:34:00.000Z",
-      "summary": "The Ghana Registered Nurses and Midwives Association (GRNMA) says the planned recruitment of 10,000 health workers will not adequately address staffing shortages across the health sector.",
-      "categories": [
-        "National",
-        "GRNMA",
-        "Recruitment"
       ],
       "site": "https://www.myjoyonline.com/"
     },
