@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-01T09:27:11.648Z",
+  "updated": "2026-12-01T09:37:12.160Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Eight people charged for allegedly assisting fugitive who gunned down police",
+      "link": "https://www.myjoyonline.com/eight-people-charged-for-allegedly-assisting-fugitive-who-gunned-down-police/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-01T09:34:49.000Z",
+      "summary": "Eight people have been arrested across three Australian states for allegedly assisting Dezi Freeman, who spent months on the run after killing two police officers.",
+      "categories": [
+        "International",
+        "fugitive",
+        "Police"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Baffour Kwame Kusi wins GCB Opemsuo Invitational Open Golf tournament",
       "link": "https://www.myjoyonline.com/baffour-kwame-kusi-wins-gcb-opemsuo-invitational-open-golf-tournament/",
@@ -138,19 +151,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Government has capacity to tackle financial sector cyberattacks – Kwakye Ofosu",
-      "link": "https://www.myjoyonline.com/government-has-capacity-to-tackle-financial-sector-cyberattacks-kwakye-ofosu/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-01T08:53:05.000Z",
-      "summary": "Government Communications Minister Felix Kwakye Ofosu has expressed confidence in the ability of Ghanaian authorities to address recent cyberattacks targeting the financial sector, assuring…",
-      "categories": [
-        "National",
-        "Cyberattacks",
-        "Kwakye Ofosu"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Avella Living introduces kitchen candle, diffuser collection",
