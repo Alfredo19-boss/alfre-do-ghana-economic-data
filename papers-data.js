@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-01T08:37:10.319Z",
+  "updated": "2026-12-01T08:42:11.875Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,40 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Avella Living introduces kitchen candle, diffuser collection",
+      "link": "https://ghanaiantimes.com.gh/avella-living-introduces-kitchen-candle-diffuser-collection/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-01T08:40:38.000Z",
+      "summary": "Avella Living, a home décor firm, has introduced Ghana’s first kitchen candle and diffuser collection, a new home fragrance range designed to bring freshness to kitchens and address…",
+      "categories": [
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Prez orders probe into cyber-attacks on banks • Task force to submit preliminary report in 7 days",
+      "link": "https://ghanaiantimes.com.gh/prez-orders-probe-into-cyber-attacks-on-banks-task-force-to-submit-preliminary-report-in-7-days/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-01T08:40:00.000Z",
+      "summary": "President John Dramani Mahama has directed the Minister for Communications, Digital Technology and Innovations to immediately establish a task force to investigate recent cyber-attacks on…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "KOSMOS Energy hands over 800-seater dining hall to Senya SHS",
+      "link": "https://ghanaiantimes.com.gh/kosmos-energy-hands-over-800-seater-dining-hall-to-senya-shs/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-01T08:38:44.000Z",
+      "summary": "Kosmos Energy Ghana (KEG) has inaugurated a renovated dining hall, fitted with modern cooking facilities and dining furniture, for students of the Senya Senior High School in the Awutu…",
+      "categories": [
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
     {
       "title": "When a marriage is not a marriage: Why Ghana must reform the 118-year-old Mohammedan Marriage Law",
       "link": "https://ghanaiantimes.com.gh/when-a-marriage-is-not-a-marriage-why-ghana-must-reform-the-118-year-old-mohammedan-marriage-law/",
@@ -76,17 +110,6 @@ window.GDC_PAPERS = {
       "site": "https://ghanaiantimes.com.gh/"
     },
     {
-      "title": "GFA introduces monthly special walk for recreation",
-      "link": "https://ghanaiantimes.com.gh/gfa-introduces-monthly-special-walk-for-recreation/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-01T08:24:52.000Z",
-      "summary": "In a bid to promote healthy living and togetherness within the football family, the Ghana Football Association (GFA) has introduced a monthly special walk for recreation. The decision was…",
-      "categories": [
-        "Sports"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
       "title": "Illegal miners escalate assault on Ghana’s large gold mines, now targeting tailing pipes",
       "link": "https://www.myjoyonline.com/illegal-miners-escalate-assault-on-ghanas-large-gold-mines-now-targeting-tailing-pipes/",
       "source": "MyJoyOnline",
@@ -113,28 +136,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Jonathan Mensah named Black Stars Team Manager",
-      "link": "https://ghanaiantimes.com.gh/jonathan-mensah-named-black-stars-team-manager-2/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-01T08:18:25.000Z",
-      "summary": "Former Ghana international, Jonathan Mensah, has been named Team Manager of the Black Stars with immediate effect. The decision was taken by the Executive Council at its meeting held on…",
-      "categories": [
-        "Sports"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Fury vows to make Joshua unconscious with ‘Knockout of the Year’",
-      "link": "https://ghanaiantimes.com.gh/fury-vows-to-make-joshua-unconscious-with-knockout-of-the-year/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-01T08:15:45.000Z",
-      "summary": "Tyson Fury has promised to render Anthony Joshua unconscious with a devastating right hand when the heavyweight rivals finally meet in Cardiff next month. After almost a decade of failed…",
-      "categories": [
-        "Foriegn"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
     },
     {
       "title": "2026 Guinness Ghana DJ Awards: DJ FrenchKiss nominated for ‘Best House DJ’",
