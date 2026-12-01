@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-01T10:37:11.297Z",
+  "updated": "2026-12-01T10:42:11.502Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Five African nations meet in Accra to strengthen safe labour migration",
+      "link": "https://www.myjoyonline.com/five-african-nations-meet-in-accra-to-strengthen-safe-labour-migration/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-01T10:40:52.000Z",
+      "summary": "Officials from Ghana, The Gambia, Kenya, Nigeria and Uganda have opened a five-day peer-to-peer knowledge exchange in Accra aimed at promoting safe, orderly labour migration and curbing…",
+      "categories": [
+        "Business",
+        "Ghana",
+        "Kenya",
+        "The Gambia"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "‘Give Ghana’s para athletes a home’ – Samson Deen seeks 20 acres at Borteyman for sports stadium",
       "link": "https://www.myjoyonline.com/give-ghanas-para-athletes-a-home-samson-deen-seeks-20-acres-at-borteyman-for-sports-stadium/",
@@ -134,19 +148,6 @@ window.GDC_PAPERS = {
         "China",
         "Kim Jong Un",
         "North Korea"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "US judge pauses planned firing squad execution of Fort Hood attacker",
-      "link": "https://www.myjoyonline.com/us-judge-pauses-planned-firing-squad-execution-of-fort-hood-attacker/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-01T10:15:09.000Z",
-      "summary": "A US federal judge has ordered a pause in the execution of Fort Hood attacker Nidal Hasan, just days before he was scheduled to be killed by a military firing squad.",
-      "categories": [
-        "International",
-        "Fort Hood",
-        "US"
       ],
       "site": "https://www.myjoyonline.com/"
     },
