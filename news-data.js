@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-11-30T20:34:32.225Z",
+  "updated": "2026-12-01T05:31:40.025Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,132 @@ window.GDC_NEWS = {
     "News Ghana: failed (HTTP 403)"
   ],
   "items": [
+    {
+      "title": "How Ghana’s Planned Rice & Sugar Import Bans May Risk Price Hikes & Violate WTO, ECOWAS Rules",
+      "link": "https://thehighstreetjournal.com/how-ghanas-planned-rice-sugar-import-bans-may-risk-price-hikes-violate-wto-ecowas-rules/",
+      "source": "The High Street Journal",
+      "published": "2026-12-01T05:05:00.000Z",
+      "summary": "The Chamber of Agribusiness Ghana warns that planned rice import bans and sugar quotas could trigger food price hikes and violate WTO, ECOWAS and AfCFTA rules, urging supply-linked…"
+    },
+    {
+      "title": "A 300-Basis-Point MPR Cut: What Does it Mean for the Economy & Households – CERPA’s Analysis",
+      "link": "https://thehighstreetjournal.com/a-300-basis-point-mpr-cut-what-does-it-mean-for-the-economy-households-cerpas-analysis/",
+      "source": "The High Street Journal",
+      "published": "2026-12-01T05:03:00.000Z",
+      "summary": "At its 133rd meeting in November 2026, the Bank of Ghana’s Monetary Policy Committee (MPC) announced a decisive 300-basis-point cut to the Monetary Policy Rate (MPR), lowering the benchmark…"
+    },
+    {
+      "title": "US$500m Road Project to Bridge Ghana’s Farm-to-Market Gaps",
+      "link": "https://thehighstreetjournal.com/us500m-road-project-to-bridge-ghanas-farm-to-market-gaps/",
+      "source": "The High Street Journal",
+      "published": "2026-12-01T05:02:00.000Z",
+      "summary": "Ghana is using data to prioritise feeder road rehabilitation under a US$500 million project aimed at connecting farmers to markets, reducing post-harvest losses and improving rural incomes."
+    },
+    {
+      "title": "Africa’s HIV Prevention Gains Hinge on Affordable Access and Stronger Health Systems",
+      "link": "https://thehighstreetjournal.com/africas-hiv-prevention-gains-hinge-on-affordable-access-and-stronger-health-systems/",
+      "source": "The High Street Journal",
+      "published": "2026-12-01T05:01:00.000Z",
+      "summary": "Africa’s progress in HIV prevention depends on affordable medicines, stronger local manufacturing, accessible community healthcare, supportive policies and sustained investment in frontline…"
+    },
+    {
+      "title": "Bee Arthur Returns to Runway as African Fashion Takes Centre Stage",
+      "link": "https://thehighstreetjournal.com/bee-arthur-returns-to-runway/",
+      "source": "The High Street Journal",
+      "published": "2026-12-01T05:00:00.000Z",
+      "summary": "The designer’s appearance at Rhythms on Da Runway highlighted the growing intersection of cultural heritage, sustainable fashion and opportunities for the creative economy"
+    },
+    {
+      "title": "Agbogbloshie’s Green Rebirth: From Waste Site to Industrial Hub",
+      "link": "https://thehighstreetjournal.com/agbogbloshies-green-rebirth-from-waste-site-to-industrial-hub/",
+      "source": "The High Street Journal",
+      "published": "2026-12-01T05:00:00.000Z",
+      "summary": "Agbogbloshie's proposed industrial transformation offers Ghana an opportunity to combine green investment, modern recycling, job creation and inclusive economic development while addressing…"
+    },
+    {
+      "title": "ADB MD eulogises banks’ customers in wake of sector cybersecurity disruptions",
+      "link": "https://www.myjoyonline.com/adb-md-eulogises-banks-customers-in-wake-of-sector-cybersecurity-disruptions/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-01T04:50:00.000Z",
+      "summary": "The Managing Director of Agricultural Development Bank (ADB) PLC has commended customers of banks across the country for their remarkable patience, resilience, understanding, and continued…"
+    },
+    {
+      "title": "Fidelity Bank urges public to buy shares, assures of dividend payments",
+      "link": "https://gna.org.gh/2026/12/fidelity-bank-urges-public-to-buy-shares-assures-of-dividendpayments/",
+      "source": "Ghana News Agency",
+      "published": "2026-12-01T04:41:12.000Z",
+      "summary": "Stay up-to-date on the latest news from Ghana and the world. Visit the Ghana News Agency (GNA) website now. GNA provides comprehensive coverage of Ghanaian politics, economy, business and…"
+    },
+    {
+      "title": "Customer experience must have a seat at the table – Marketing Expert",
+      "link": "https://www.myjoyonline.com/customer-experience-must-have-a-seat-at-the-table-marketing-expert-2/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-01T03:05:00.000Z",
+      "summary": "Head of Brand and Marketing at Stanbic Bank Ghana has urged businesses to give customers a stronger voice in corporate decision-making, stressing that customer insights should shape…"
+    },
+    {
+      "title": "Until you know the problem, any solution will amount to nothing – CUT’s Adomako on cyber attacks",
+      "link": "https://www.myjoyonline.com/until-you-know-the-problem-any-solution-will-amount-to-nothing-cuts-adomako-on-cyber-attacks/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-01T02:44:00.000Z",
+      "summary": "The Director of the West Africa Regional Centre of CUTS International, Appiah Kusi Adomako, has cautioned against rushing to restore disrupted financial services without establishing the…"
+    },
+    {
+      "title": "Cyber attacks: Don’t criminalise fintech operators – Oppong Nkrumah warns security agencies",
+      "link": "https://www.myjoyonline.com/cyber-attacks-dont-criminalise-fintech-operators-oppong-nkrumah-warns-security-agencies/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T23:55:00.000Z",
+      "summary": "The Member of Parliament for Ofoase-Ayirebi, Kojo Oppong Nkrumah, has warned state security agencies against criminalising financial technology (fintech) operators as Ghana battles…"
+    },
+    {
+      "title": "Banking cyber threat: CUTS urges BoG to prioritise security over customer convenience",
+      "link": "https://www.myjoyonline.com/banking-cyber-threat-cuts-urges-bog-to-prioritise-security-over-customer-convenience/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T23:42:00.000Z",
+      "summary": "The West Africa Regional Centre Director of CUTS International, Appiah Kusi Adomako, has urged the Bank of Ghana (BoG) to prioritise the security of the country's financial system over…"
+    },
+    {
+      "title": "Bank-to-MoMo crisis: CUTS warns premature restoration could invite fresh cyberattacks",
+      "link": "https://www.myjoyonline.com/bank-to-momo-crisis-cuts-warns-premature-restoration-could-invite-fresh-cyberattacks/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T23:21:00.000Z",
+      "summary": "The West Africa Regional Director of CUTS International, Appiah Kusi Adomako, has cautioned against prematurely restoring bank-to-mobile money transfer services despite growing customer…"
+    },
+    {
+      "title": "Banking cyber threat: CUTS calls for patience as regulators investigate",
+      "link": "https://www.myjoyonline.com/banking-cyber-threat-cuts-calls-for-patience-as-regulators-investigate/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T23:04:00.000Z",
+      "summary": "The Director of CUTS International's West Africa Regional Centre, Appiah Kusi Adomako, has urged bank customers to be patient as regulators investigate a cyber threat that has disrupted…"
+    },
+    {
+      "title": "Softcare reaffirms its commitment to tax compliance, applauds GRA",
+      "link": "https://www.myjoyonline.com/softcare-reaffirmed-its-commitment-to-tax-compliance-applauds-gra/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T22:03:24.000Z",
+      "summary": "The company contributed GH¢325 million in taxes in 2025 and GH¢284 million between January and September 2026."
+    },
+    {
+      "title": "When the banking app goes down, who looks out for grandma or the tomato seller?",
+      "link": "https://www.myjoyonline.com/when-the-banking-app-goes-down-who-looks-out-for-grandma-or-the-tomato-seller/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T21:52:06.000Z",
+      "summary": "Fraudsters can use a real disruption to make a false story sound credible. A message may claim that customers must click a link to reactivate their wallets. A caller posing as a mobile…"
+    },
+    {
+      "title": "Gold Fields Tarkwa deserves license renewal but on new terms",
+      "link": "https://www.myjoyonline.com/gold-fields-tarkwa-deserves-license-renewal-but-on-new-terms/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T21:35:40.000Z",
+      "summary": "An institution like the Institute of Economic Affairs has been one of the opponents of the extension of the mining leases of the company arguing based on development and underdevelopment…"
+    },
+    {
+      "title": "Christmas Scam Alert: The new ATM skimming trick that could empty your bank account without you knowing!",
+      "link": "https://www.myjoyonline.com/christmas-scam-alert-the-new-atm-skimming-trick-that-could-empty-your-bank-account-without-you-knowing/",
+      "source": "MyJoyOnline",
+      "published": "2026-11-30T21:29:38.000Z",
+      "summary": "Christmas is almost here, and millions of people are preparing to celebrate the festive season with their loved ones. From buying gift cards and shopping for children to purchasing…"
+    },
     {
       "title": "Buffer Stock Case: Court Demands Additional Trial Documents, Gives Republic 7 Days to Seek Supreme Court Leave",
       "link": "https://thehighstreetjournal.com/buffer-stock-case-court-demands-additional-trial-documents-gives-republic-7-days-to-seek-supreme-court-leave/",
@@ -944,132 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-11-27T14:12:47.000Z",
       "summary": "Head of Commercial Consumer Products at Ecobank Ghana, William Nana Danso Abiam, is advising Small and Medium Enterprises to approach the bank for support and take steps to develop their…"
-    },
-    {
-      "title": "Chinese CAITEC Group celebrates 30 years of business excellence, investment and job creation in Ghana",
-      "link": "https://www.myjoyonline.com/chinese-caitec-group-celebrates-30-years-of-business-excellence-investment-and-job-creation-in-ghana/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-27T14:03:46.000Z",
-      "summary": "From a modest trading operation in 1995 to a diversified business conglomerate employing more than 2,000 Ghanaians, CAITEC Group has marked three decades of remarkable growth and investment…"
-    },
-    {
-      "title": "Cedi Faces Further Pressure Against Dollar as Corporate FX Demand Grows",
-      "link": "https://thehighstreetjournal.com/cedi-faces-further-pressure-against-dollar-as-corporate-fx-demand-grows/",
-      "source": "The High Street Journal",
-      "published": "2026-11-27T14:02:00.000Z",
-      "summary": "Ghana's currency is expected to extend its gradual depreciation next week, with limited dollar supply and softer gold-related inflows adding to pressure on the exchange rate."
-    },
-    {
-      "title": "Kasapreko posts GH¢296m nine-month profit, up 14.3%",
-      "link": "https://www.myjoyonline.com/kasapreko-posts-gh%c2%a2296m-nine-month-profit-up-14-3/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-27T14:00:39.000Z",
-      "summary": "Kasapreko PLC has reported a profit after tax of GH¢296 million for the nine months ended September 2026, representing a 14.3% increase over the corresponding period last year. The Ghanaian…"
-    },
-    {
-      "title": "Africa’s $52 Billion Pharmaceutical Market Draws German Investors to Local Manufacturing",
-      "link": "https://thehighstreetjournal.com/africas-52bn-pharmaceutical-market/",
-      "source": "The High Street Journal",
-      "published": "2026-11-27T13:32:56.000Z",
-      "summary": "The market, valued at $40 billion in 2025, is attracting attention from European manufacturers seeking partnerships with African businesses"
-    },
-    {
-      "title": "Ghana’s Artisanal Palm Oil Industry Faces Collapse as Smuggling, Outdated Technology Erode Competitiveness",
-      "link": "https://thehighstreetjournal.com/ghanas-artisanal-palm-oil-industry-faces-collapse-as-smuggling-outdated-technology-erode-competitiveness/",
-      "source": "The High Street Journal",
-      "published": "2026-11-27T13:15:00.000Z",
-      "summary": "Ghana’s artisanal palm oil industry faces mounting pressure from smuggling, outdated machinery and weak market access, prompting calls for targeted investment to improve productivity…"
-    },
-    {
-      "title": "GET4LESS rolls out 40% Black Friday discounts across all outlets",
-      "link": "https://www.myjoyonline.com/get4less-rolls-out-40-black-friday-discounts-across-all-outlets/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-27T13:10:06.000Z",
-      "summary": "The promotion is aimed at giving shoppers greater value and affordability as consumers take advantage of Black Friday deals to purchase their preferred products at reduced prices."
-    },
-    {
-      "title": "TCL donates ultra-low-power display system to the Youth Olympic Village, bringing advanced display technology to everyday use",
-      "link": "https://www.myjoyonline.com/tcl-donates-ultra-low-power-display-system-to-the-youth-olympic-village-bringing-advanced-display-technology-to-everyday-use/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-27T13:02:09.000Z",
-      "summary": "TCL, a Worldwide Olympic and Paralympic Partner, donated an ultra-low-power display system powered by solar energy to Université Amadou Mahtar Mbow (UAM) in Senegal. Delivering outdoor…"
-    },
-    {
-      "title": "Treat women-led businesses as market opportunities, not CSR initiatives – BoG Research Director urges banks",
-      "link": "https://www.myjoyonline.com/treat-women-led-businesses-as-market-opportunities-not-csr-initiatives-bog-research-director-urges-banks/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-27T12:56:52.000Z",
-      "summary": "The Director of the Research Department at the Bank of Ghana (BoG), Philip Abradu-Otoo, has urged banks to treat women-led businesses as a viable market segment rather than a corporate…"
-    },
-    {
-      "title": "BoG working with partners to reduce lending risks for women-led businesses – Director of Research",
-      "link": "https://www.myjoyonline.com/bog-working-with-partners-to-reduce-lending-risks-for-women-led-businesses-director-of-research/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-27T12:55:13.000Z",
-      "summary": "The Bank of Ghana (BoG) is working with partners to reduce the risks associated with lending to women-led businesses as part of efforts to improve their access to credit and ensure that…"
-    },
-    {
-      "title": "GUTA backs local marine cargo insurance policy, urges smooth implementation",
-      "link": "https://www.myjoyonline.com/guta-backs-local-marine-cargo-insurance-policy-urges-smooth-implementation/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-27T12:54:38.000Z",
-      "summary": "The Ghana Union of Traders’ Associations (GUTA) has endorsed the government’s local marine cargo insurance policy, describing it as a timely intervention to protect importers and make…"
-    },
-    {
-      "title": "CAITEC Group to expand into mining sector, explore new business opportunities over the next 5 years – Chairman",
-      "link": "https://www.myjoyonline.com/caitec-group-to-expand-into-mining-sector-explore-new-business-opportunities-over-the-next-5-years-chairman/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-27T12:08:36.000Z",
-      "summary": "CAITEC Group Chairman, Mr Tang Hong, has announced plans to expand the company's operations into new business areas, with the mining sector identified as a key focus over the next five…"
-    },
-    {
-      "title": "Ecobank-JoyBusiness Financial Dialogue: Businesswomen advised to research market before exporting goods",
-      "link": "https://www.myjoyonline.com/ecobank-joybusiness-financial-dialogue-businesswomen-advised-to-research-market-before-exporting-goods/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-27T12:02:05.000Z",
-      "summary": "Deputy Director at the Ghana Export Promotion Authority (GEPA), Dr Martin Akogti, has urged Ghanaian Small and Medium Enterprises (SMEs) to research specific markets before deciding to…"
-    },
-    {
-      "title": "District-Level Aquaculture Plans Could Unlock New Investment Opportunities Across Ghana",
-      "link": "https://thehighstreetjournal.com/district-level-aquaculture-plans-could-unlock-new-investment-opportunities-across-ghana/",
-      "source": "The High Street Journal",
-      "published": "2026-11-27T12:01:00.000Z",
-      "summary": "Proposed framework seeks to help district assemblies identify viable fisheries enterprises, attract investment, and expand local economic activity."
-    },
-    {
-      "title": "UBA Ghana appoints Christian Mottey as Head of Retail Banking",
-      "link": "https://www.myjoyonline.com/uba-ghana-appoints-christian-mottey-as-head-of-retail-banking/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-27T11:30:46.000Z",
-      "summary": "UBA Ghana has announced the appointment of Christian Mottey as its new Head of Retail banking, bringing more than two decades of experience in the financial services."
-    },
-    {
-      "title": "Retired COP Frank Adu-Poku Takes Readers Through His Life Journey in New Book, “Frankly Speaking”",
-      "link": "https://thehighstreetjournal.com/retired-cop-frank-adu-poku-takes-readers-through-his-life-journey-in-new-book-frankly-speaking/",
-      "source": "The High Street Journal",
-      "published": "2026-11-27T11:30:07.000Z",
-      "summary": "Retired COP Frank Adu-Poku recounts his journey from Bekwai through years of police service in his new book, Frankly Speaking, launching November 28 in Accra."
-    },
-    {
-      "title": "MODEC, partners donate GH¢1.7m medical equipment to Tema General Hospital",
-      "link": "https://www.myjoyonline.com/modec-partners-donate-gh%c2%a21-7m-medical-equipment-to-tema-general-hospital/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-27T11:14:13.000Z",
-      "summary": "The Tema General Hospital has received medical equipment valued at GH¢1.7 million from MODEC Inc. and its partners — Mitsui & Co. Ltd, Marubeni Corporation and Mitsui O.S.K. Lines Ltd — to…"
-    },
-    {
-      "title": "Ecobank-JoyBusiness Financial Dialogue: Banks advised to design products to suit women’s businesses",
-      "link": "https://www.myjoyonline.com/ecobank-joybusiness-financial-dialogue-banks-advised-to-design-products-to-suit-women-businesses/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-27T10:57:28.000Z",
-      "summary": "Entrepreneur Patience Esirifi has made a passionate call on financial institutions to develop tailor-made products that will suit women-led businesses and help them grow. This follows a…"
-    },
-    {
-      "title": "TUC Calls for Jobs and Decent Work Under New Economy Programme",
-      "link": "https://thehighstreetjournal.com/tuc-calls-for-jobs-and-decent-work-under-new-economy-programme/",
-      "source": "The High Street Journal",
-      "published": "2026-11-27T10:21:00.000Z",
-      "summary": "The TUC has assessed the 2027 Budget and New Economy Programme, urging effective implementation, decent job creation and stronger support for local manufacturing to translate economic…"
     }
   ]
 };

@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-11-30T20:35:03.623Z",
+  "updated": "2026-12-01T05:32:11.104Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,15 +21,112 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
-      "title": "Kumasi Military recruitment stampede victim dies after being bedridden for a year",
-      "link": "https://www.myjoyonline.com/kumasi-military-recruitment-stampede-victim-dies-after-being-bedridden-for-a-year/",
+      "title": "NLC urges employers to formalise employment contracts",
+      "link": "https://www.myjoyonline.com/nlc-urges-employers-to-formalise-employment-contracts/",
       "source": "MyJoyOnline",
-      "published": "2026-11-30T20:32:27.000Z",
-      "summary": "A 27-year-old woman who was injured in a stampede during the Ghana Armed Forces recruitment exercise at the Baba Yara Sports Stadium in Kumasi has died after spending more than a year…",
+      "published": "2026-12-01T05:28:00.000Z",
+      "summary": "Employers have been urged to formalise employment relationships through written contracts to prevent workplace disputes and ensure compliance with Ghana’s labour laws.",
       "categories": [
         "National",
-        "Kumasi recruitment",
-        "Stampede"
+        "Contracts",
+        "Employment",
+        "NLC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Cyber Security Authority needs increased funding – Expert",
+      "link": "https://www.myjoyonline.com/cyber-security-authority-needs-increased-funding-expert/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-01T05:27:00.000Z",
+      "summary": "Richard Kumadoe, a Fraud Prevention Expert and Security Consultant, has called on the government to increase financial support to the Cyber Security Authority (CSA) to strengthen the…",
+      "categories": [
+        "National",
+        "Cyber Security Authority",
+        "Expert",
+        "Funding"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "CHRAJ calls for action on pregnancy-driven cohabitation involving minors",
+      "link": "https://www.myjoyonline.com/chraj-calls-for-action-on-pregnancy-driven-cohabitation-involving-minors/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-01T05:20:00.000Z",
+      "summary": "The Commission on Human Rights and Administrative Justice (CHRAJ) has called for stronger legal and policy measures to address pregnancy-driven cohabitation involving girls below 18 years.",
+      "categories": [
+        "National",
+        "CHRAJ",
+        "minors",
+        "Pregnancy"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "BoG rolls out new Heritage Series banknotes today",
+      "link": "https://www.myjoyonline.com/bog-rolls-out-new-heritage-series-banknotes-today/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-01T05:13:00.000Z",
+      "summary": "Ghanaians will begin using the Bank of Ghana’s new Heritage Series banknotes today, Tuesday, December 1, as the central bank introduces the redesigned currency alongside the existing Cedi…",
+      "categories": [
+        "National",
+        "News",
+        "Top Story",
+        "Banknotes",
+        "BoG"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "BoG assures public of smooth transition to new Cedi notes",
+      "link": "https://www.myjoyonline.com/bog-assures-public-of-smooth-transition-to-new-cedi-notes/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-01T05:06:00.000Z",
+      "summary": "The Bank of Ghana (BoG) has assured the public of a seamless transition to the Heritage Series Banknotes, which will begin circulating on Tuesday, December 1, alongside existing Cedi notes.",
+      "categories": [
+        "National",
+        "BoG",
+        "Cedi"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "CHRAJ ruling: Amekplenu eyes court action against Mahama decision",
+      "link": "https://www.myjoyonline.com/chraj-ruling-amekplenu-eyes-court-action-against-mahama-decision/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-01T05:04:23.000Z",
+      "summary": "A complainant whose petition against President John Dramani Mahama, Vice-President Prof. Jane Naana Opoku-Agyemang and businessman Ibrahim Mahama was rejected by the Commission on Human…",
+      "categories": [
+        "National",
+        "jet",
+        "Mahama",
+        "polics"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Constitutional amendment bills expected in January 2027 – Barker-Vormawor",
+      "link": "https://www.myjoyonline.com/constitutional-amendment-bills-expected-in-january-2027-barker-vormawor/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-01T04:57:00.000Z",
+      "summary": "Draft bills outlining proposed amendments to Ghana’s 1992 Constitution are expected to be published in January 2027 ahead of a planned national referendum in December.",
+      "categories": [
+        "National",
+        "Barker-Vormawor",
+        "Bills"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "ADB MD eulogises banks’ customers in wake of sector cybersecurity disruptions",
+      "link": "https://www.myjoyonline.com/adb-md-eulogises-banks-customers-in-wake-of-sector-cybersecurity-disruptions/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-01T04:50:00.000Z",
+      "summary": "The Managing Director of Agricultural Development Bank (ADB) PLC has commended customers of banks across the country for their remarkable patience, resilience, understanding, and continued…",
+      "categories": [
+        "Banking and Finance",
+        "ADB",
+        "Banking cyber threat"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -43,101 +140,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "TCDA clarifies raw cashew exports are not banned, urges compliance with local processing directives",
-      "link": "https://www.myjoyonline.com/tcda-clarifies-raw-cashew-exports-are-not-banned-urges-compliance-with-local-processing-directives/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T19:42:42.000Z",
-      "summary": "For weeks, cashew farmers and traders across Ghana had been gripped by fear and uncertainty. Word had spread that a government directive meant an outright ban on raw cashew nut exports, and…",
-      "categories": [
-        "Regional",
-        "Raw cashew",
-        "Tree Crops Development Authority (TCDA)"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Theresah Ankomah examines motherhood, women’s labour and collective care in Accra exhibition",
-      "link": "https://www.myjoyonline.com/theresah-ankomah-examines-motherhood-womens-labour-and-collective-care-in-accra-exhibition/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T19:42:17.000Z",
-      "summary": "At Gallery 1957, The Lore of Care: Maternal Acts of Devotion explores the intimate realities of motherhood, the histories embedded in everyday materials, and the collective knowledge women…",
-      "categories": [
-        "Art & Design",
-        "Theresah Ankomah"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "NDC announces Accra Sports Stadium as venue for December 19 national congress",
-      "link": "https://www.myjoyonline.com/ndc-announces-accra-sports-stadium-as-venue-for-december-19-national-congress/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T19:40:49.000Z",
-      "summary": "The National Democratic Congress (NDC) has announced the Accra Sports Stadium as the venue for its 2026 National Congress scheduled for Saturday, December 19.",
-      "categories": [
-        "News",
-        "Politics",
-        "Accra Sports Stadium",
-        "National Congress",
-        "NDC"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "First batch of National Service personnel begin military training at Bundase",
-      "link": "https://www.myjoyonline.com/first-batch-of-national-service-personnel-begin-military-training-at-bundase/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T19:31:11.000Z",
-      "summary": "The first batch of 1,000 National Service personnel selected for a military training programme has begun the exercise at the Battle Training Camp in Bundase. The month-long programme…",
-      "categories": [
-        "National",
-        "Bundase",
-        "Military",
-        "National Service"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Gizella Tetteh-Agbotui rejects claims she gave pupils flour sacks as school bags",
-      "link": "https://www.myjoyonline.com/gizella-tetteh-agbotui-rejects-claims-she-gave-pupils-flour-sacks-as-school-bags/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T19:26:34.000Z",
-      "summary": "Awutu Senya West MP and Deputy Minister for Works, Housing and Water Resources, Gizella Tetteh-Agbotui, has rejected claims that she distributed flour or corn dough sacks as school bags to…",
-      "categories": [
-        "National",
-        "flour sacks",
-        "Gizella Tetteh Agbotui",
-        "school bags"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "The New Economy and revenue mobilisation: What should Ghanaian SMEs do?",
-      "link": "https://www.myjoyonline.com/the-new-economy-and-revenue-mobilisation-what-should-ghanaian-smes-do/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T19:21:03.000Z",
-      "summary": "SMEs that treat compliance as a survival issue will come through; those that treat it as paperwork may not.",
-      "categories": [
-        "Opinion",
-        "new economy",
-        "SMEs"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "NHIA threatens to cancel contracts of facilities charging illegal co-payments",
-      "link": "https://www.myjoyonline.com/nhia-threatens-to-cancel-contracts-of-facilities-charging-illegal-co-payments/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T19:12:25.000Z",
-      "summary": "The National Health Insurance Authority (NHIA) has warned healthcare providers across the country against charging patients illegal out-of-pocket fees for services covered under the…",
-      "categories": [
-        "National",
-        "Facilities",
-        "illegal co payments",
-        "NHIA"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "US experts advocate source control to tackle mercury pollution",
