@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-01T08:12:10.252Z",
+  "updated": "2026-12-01T08:22:11.215Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,50 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Jonathan Mensah named Black Stars Team Manager",
+      "link": "https://ghanaiantimes.com.gh/jonathan-mensah-named-black-stars-team-manager-2/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-01T08:18:25.000Z",
+      "summary": "Former Ghana international, Jonathan Mensah, has been named Team Manager of the Black Stars with immediate effect. The decision was taken by the Executive Council at its meeting held on…",
+      "categories": [
+        "Sports"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Fury vows to make Joshua unconscious with ‘Knockout of the Year’",
+      "link": "https://ghanaiantimes.com.gh/fury-vows-to-make-joshua-unconscious-with-knockout-of-the-year/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-01T08:15:45.000Z",
+      "summary": "Tyson Fury has promised to render Anthony Joshua unconscious with a devastating right hand when the heavyweight rivals finally meet in Cardiff next month. After almost a decade of failed…",
+      "categories": [
+        "Foriegn"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Bayern Munich’s Neuer hints at end of season retirement",
+      "link": "https://ghanaiantimes.com.gh/bayern-munichs-neuer-hints-at-end-of-season-retirement/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-01T08:14:06.000Z",
+      "summary": "Bayern Munich goalkeeper, Manuel Neuer, has indicated he will retire at the end of the season, bringing to an end a career which shaped how modern goalkeepers play. The 40-year-old Neuer…",
+      "categories": [
+        "Foriegn"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Iñaki, Nico Williams hit back at racist slurs",
+      "link": "https://ghanaiantimes.com.gh/inaki-nico-williams-hit-back-at-racist-slurs/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-01T08:12:25.000Z",
+      "summary": "Athletic Bilbao players, Iñaki and Nico Williams, used social media to respond with defiance and pride to racist slurs made during their team’s 4-3 win at Malaga in La Liga on Saturday. The…",
+      "categories": [
+        "Foriegn"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
     {
       "title": "Arsenal stay 6 pts clear despite Man City draw",
       "link": "https://ghanaiantimes.com.gh/arsenal-stay-6-pts-clear-despite-man-city-draw/",
@@ -78,17 +122,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Kasapreko posts GH¢296m profit in 9 months, up 14.3%",
-      "link": "https://ghanaiantimes.com.gh/kasapreko-posts-gh%c2%a2296m-profit-in-9-months-up-14-3/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-01T08:01:26.000Z",
-      "summary": "Kasapreko PLC has recorded a profit after tax of GH¢296 million for the nine months ended September 2026, representing a 14.3 per cent increase over the corresponding period, on the back of…",
-      "categories": [
-        "Business"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
       "title": "Today’s front pages: Tuesday, December 1, 2026",
       "link": "https://www.myjoyonline.com/todays-front-pages-tuesday-december-1-2026/",
       "source": "MyJoyOnline",
@@ -100,41 +133,6 @@ window.GDC_PAPERS = {
         "Newspaper Front pages"
       ],
       "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Initiate long-term policy, exploration incentives for mining industry …GCM urges govt",
-      "link": "https://ghanaiantimes.com.gh/initiate-long-term-policy-exploration-incentives-for-mining-industry-gcm-urges-govt/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-01T07:54:48.000Z",
-      "summary": "The Ghana Chamber of Mines (GCM) has called on the government to introduce a long-term mining policy and a national exploration incentives programme to sustain investment and secure the…",
-      "categories": [
-        "Business"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Dangme Community Bank profit rises to GH¢5.6m • Deposits hit GH¢134.5m as assets grow",
-      "link": "https://ghanaiantimes.com.gh/dangme-community-bank-profit-rises-to-gh%c2%a25-6m-deposits-hit-gh%c2%a2134-5m-as-assets-grow/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-01T07:50:32.000Z",
-      "summary": "The ARB Apex Bank PLC has commended Dangme Community Bank PLC for its impressive growth over the years, particularly the increase in its profit before tax from GH¢3,332,176 in 2024 to…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Govt committed to improving access to quality education — Veep",
-      "link": "https://ghanaiantimes.com.gh/govt-committed-to-improving-access-to-quality-education-veep/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-01T07:47:02.000Z",
-      "summary": "Vice President Professor Naana Jane Opoku-Agyemang says government is investing in school infrastructure and learning facilities to improve access to quality education and create better…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
     },
     {
       "title": "Boxing: GBA elections set for December 4",
