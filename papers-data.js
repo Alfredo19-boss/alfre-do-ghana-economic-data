@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-01T07:12:10.221Z",
+  "updated": "2026-12-01T07:22:10.911Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,29 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Softcare FM Manufacturing pays GH¢380m in taxes for 2026",
+      "link": "https://ghanaiantimes.com.gh/softcare-fm-manufacturing-pays-gh%c2%a2380m-in-taxes-for-2026/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-01T07:17:38.000Z",
+      "summary": "The Ghana Revenue Authority (GRA) has received GH¢96 million in tax payments from Softcare FM Manufacturing Limited, following the company’s fulfilment of its tax obligations for the final…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Afia Kobi Ampem Girls win maiden NHIS quiz",
+      "link": "https://ghanaiantimes.com.gh/afia-kobi-ampem-girls-win-maiden-nhis-quiz/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-01T07:12:45.000Z",
+      "summary": "Afia Kobi Ampem Girls’ Senior High School in the Ashanti Region has emerged winner of the maiden National Health Insurance Scheme (NHIS) Inter-School Quiz Competition. The school scored 48…",
+      "categories": [
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
     {
       "title": "Psychologists helping Congo’s Ebola patients survive isolation",
       "link": "https://ghanaiantimes.com.gh/psychologists-helping-congos-ebola-patients-survive-isolation/",
@@ -96,18 +119,6 @@ window.GDC_PAPERS = {
       "source": "Ghanaian Times",
       "published": "2026-12-01T06:52:42.000Z",
       "summary": "A 24-year-old man, Anthony Ekpe, has been convicted and fined 200 penalty units, with a default sentence of one year’s imprisonment, for unlawful entry, indecent assault and assault in…",
-      "categories": [
-        "Crime",
-        "Hot!"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "24 Burkinabe nationals arrested at Paga for illegal entry",
-      "link": "https://ghanaiantimes.com.gh/24-burkinabe-nationals-arrested-at-paga-for-illegal-entry/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-01T06:33:39.000Z",
-      "summary": "THE Ghana Immigration Service (GIS) has arrested 24 Burkinabe nationals who allegedly entered the country illegally through an unapproved route at the Paga border in the Upper East Region…",
       "categories": [
         "Crime",
         "Hot!"
@@ -216,17 +227,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "US experts advocate source control to tackle mercury pollution",
-      "link": "https://ghanaiantimes.com.gh/us-experts-advocate-source-control-to-tackle-mercury-pollution-2/",
-      "source": "Ghanaian Times",
-      "published": "2026-11-30T18:12:17.000Z",
-      "summary": "US environmental experts have called for stronger measures to prevent mercury from entering water bodies through illegal small-scale mining, warning that efforts to clean up contaminated…",
-      "categories": [
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
     },
     {
       "title": "Nana Kwame Bediako sues Cola Holdings over disputed $45m loan",
