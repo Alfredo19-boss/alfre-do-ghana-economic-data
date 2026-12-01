@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-01T08:42:11.875Z",
+  "updated": "2026-12-01T08:57:14.009Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,108 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "‘November in Namibia’ deepens Ghana-Namibia relations",
+      "link": "https://www.myjoyonline.com/november-in-namibia-deepens-ghana-namibia-relations/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-01T08:55:15.000Z",
+      "summary": "November in Namibia has steadily evolved from a tourism-led expedition into a platform for business engagement, institutional cooperation and deeper people-to-people connections between…",
+      "categories": [
+        "National",
+        "December in Ghana",
+        "December in Namibia"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Farmers must learn fair prices for their produce – Chief of Staff",
+      "link": "https://www.myjoyonline.com/farmers-must-learn-fair-prices-for-their-produce-chief-of-staff/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-01T08:54:50.000Z",
+      "summary": "Chief of Staff, Dr. Julius Debrah, has called for stronger measures to ensure Ghanaian farmers receive fair prices for their produce, insisting that increased agricultural production must…",
+      "categories": [
+        "National",
+        "Chief of Staff",
+        "farm produce",
+        "Farmers",
+        "Julius Debrah"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "ghana news Accra, unreasonably expensive!",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-accra-unreasonably-expensive.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-01T08:54:34.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Government has capacity to tackle financial sector cyberattacks – Kwakye Ofosu",
+      "link": "https://www.myjoyonline.com/government-has-capacity-to-tackle-financial-sector-cyberattacks-kwakye-ofosu/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-01T08:53:05.000Z",
+      "summary": "Government Communications Minister Felix Kwakye Ofosu has expressed confidence in the ability of Ghanaian authorities to address recent cyberattacks targeting the financial sector, assuring…",
+      "categories": [
+        "National",
+        "Cyberattacks",
+        "Kwakye Ofosu"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Hindsight: Where is the Black Stars coach?",
+      "link": "https://www.myjoyonline.com/hindsight-where-is-the-black-stars-coach/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-01T08:52:51.000Z",
+      "summary": "24 hours ago, the Ghana Football Association announced Jonathan Mensah as the new Black Stars Team Manager. Like a fart in the wind, it passed with little interest, and it is not hard to…",
+      "categories": [
+        "Comp. Opinion",
+        "Comp. Sports",
+        "Football",
+        "HP Opinion 1",
+        "HP Sports 3",
+        "Sports",
+        "Atsu Tamakloe",
+        "Black Stars",
+        "Ghana",
+        "Hindsight",
+        "Sports Ministry"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Sierra Leone Correctional Service deputy chief visits James Camp Prison",
+      "link": "https://www.myjoyonline.com/sierra-leone-correctional-service-deputy-chief-visits-james-camp-prison/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-01T08:51:01.000Z",
+      "summary": "The Deputy Director General of the Sierra Leone Correctional Service (SLCS), Madam Susan B. Koker (OOR), has paid a courtesy visit to James Camp Prison.",
+      "categories": [
+        "National",
+        "Ghana Prisons Service",
+        "Sierra Leone"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Mahama targets Ghana Airways revival within 24 months, schedules December 7 meeting with Boeing",
+      "link": "https://www.myjoyonline.com/mahama-targets-ghana-airways-revival-within-24-months-schedules-december-7-meeting-with-boeing/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-01T08:47:23.000Z",
+      "summary": "President John Mahama says Ghana is targeting the reintroduction of its national airline, Ghana Airways, within the next 24 months, with a meeting scheduled with aircraft manufacturer…",
+      "categories": [
+        "National",
+        "News",
+        "Top Story",
+        "boeing",
+        "Ghana Airways",
+        "President Mahama"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Avella Living introduces kitchen candle, diffuser collection",
       "link": "https://ghanaiantimes.com.gh/avella-living-introduces-kitchen-candle-diffuser-collection/",
@@ -151,37 +253,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Today’s front pages: Tuesday, December 1, 2026",
-      "link": "https://www.myjoyonline.com/todays-front-pages-tuesday-december-1-2026/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-01T07:58:17.000Z",
-      "summary": "Myjoyonline.com brings you the front pages of the various newspapers across the country.",
-      "categories": [
-        "In Focus",
-        "National",
-        "Newspaper Front pages"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Boxing: GBA elections set for December 4",
-      "link": "https://www.myjoyonline.com/boxing-gba-elections-set-for-december-4/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-01T07:39:01.000Z",
-      "summary": "The Ghana Boxing Authority will hold its elective Congress on Friday, December 4, the Interim Management Committee in charge of boxing has confirmed. In a statement released on Monday…",
-      "categories": [
-        "Boxing",
-        "Comp. Sports",
-        "HP Sports 2",
-        "Sports",
-        "Azumah Nelson",
-        "GBA",
-        "GBIMC",
-        "Ghana"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "UTAS campus drug bust: Police arrest alleged suppliers to students",
       "link": "https://www.graphic.com.gh/news/general-news/utas-campus-drug-bust-police-arrest-alleged-suppliers-to-students.html",
       "source": "Daily Graphic",
@@ -215,60 +286,6 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "BLASPHEMY: Should it be a crime, and who has the right to punish?",
-      "link": "https://www.myjoyonline.com/blasphemy-should-it-be-a-crime-and-who-has-the-right-to-punish/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-01T06:59:54.000Z",
-      "summary": "Elizabeth Essuman, a Ghanaian YouTuber, and her panellists delve into one of religion’s most sensitive and contentious subjects: blasphemy, its criminalisation and who, if anyone, has the…",
-      "categories": [
-        "Opinion",
-        "blasmphemy",
-        "Crime",
-        "Human rights"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghanaian and Nigerian journalists explore scientific innovation at Imperial College London",
-      "link": "https://www.myjoyonline.com/ghanaian-and-nigerian-journalists-explore-scientific-innovation-at-imperial-college-london/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-01T06:14:09.000Z",
-      "summary": "Twenty science journalists from Ghana and Nigeria are participating in a week-long exchange programme at Imperial College London under the 2026 UK Media Excellence in Emerging Technology…",
-      "categories": [
-        "National",
-        "Ghanaian journalists",
-        "Imperial College",
-        "Nigerian journalist"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Cheddar takes legal action over alleged forgery linked to $45m loan",
-      "link": "https://www.myjoyonline.com/cheddar-takes-legal-action-over-alleged-forgery-linked-to-45m-loan/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-01T06:12:49.000Z",
-      "summary": "Former presidential candidate and businessman Nana Kwame Bediako has initiated legal proceedings in Ghana against members of the Cola family and associated companies over an alleged…",
-      "categories": [
-        "National",
-        "Cheddar",
-        "Nana Kwame Bediako"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "GMet still uses pre-independence weather forecasting equipment – Bandim",
-      "link": "https://www.myjoyonline.com/gmet-still-uses-pre-independence-weather-forecasting-equipment-bandim/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-01T05:49:55.000Z",
-      "summary": "Ghana’s ability to predict changing weather conditions and issue timely warnings is being undermined by obsolete equipment at the Ghana Meteorological Agency (GMet), with some instruments…",
-      "categories": [
-        "News",
-        "focused",
-        "GMet"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Asantehene accepts Supreme Court Justice Adjei-Frimpong as Acherensua Omanhene",
       "link": "https://www.graphic.com.gh/news/general-news/asantehene-accepts-supreme-court-justice-adjei-frimpong-as-acherensua-omanhene.html",
       "source": "Daily Graphic",
@@ -295,17 +312,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/constitutional-amendment-bills-expected-in-gazette-by-january-2027-barker-vormawor.html",
       "source": "Daily Graphic",
       "published": "2026-11-30T17:19:46.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Ghana Union Greater Birmingham plans grand celebration for 70th Independence Day",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-union-greater-birmingham-plans-grand-celebration-for-70th-independence-day.html",
-      "source": "Daily Graphic",
-      "published": "2026-11-30T17:02:19.000Z",
       "summary": "",
       "categories": [
         "General News"
