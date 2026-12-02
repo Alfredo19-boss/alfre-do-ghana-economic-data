@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-02T03:22:40.159Z",
+  "updated": "2026-12-02T03:27:39.838Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -16,11 +16,18 @@ window.GDC_NEWS = {
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (not an RSS/Atom feed)",
     "The High Street Journal: 10/10 stories",
-    "Ghana Business News: 2/10 stories",
+    "Ghana Business News: 3/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Energy Commission calls for competitive power procurement to reduce electricity costs",
+      "link": "https://www.ghanabusinessnews.com/2026/12/02/energy-commission-calls-for-competitive-power-procurement-to-reduce-electricity-costs/",
+      "source": "Ghana Business News",
+      "published": "2026-12-02T03:25:25.000Z",
+      "summary": "The Energy Commission has called for reforms in power procurement, improved efficiency, and stronger financial discipline to reduce electricity generation costs and ensure a financially…"
+    },
     {
       "title": "Creativity and critical thinking will keep workers relevant as AI transforms jobs – Imperial College professor",
       "link": "https://www.myjoyonline.com/creativity-and-critical-thinking-will-keep-workers-relevant-as-ai-transforms-jobs-imperial-college-professor/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-11-28T14:00:13.000Z",
       "summary": "GSS finds households maintaining meals through borrowing and reduced food quality and quantity, raising concerns about the hidden economic pressures undermining their long-term resilience."
-    },
-    {
-      "title": "Ghanaian farming households face higher risk of food insecurity – Ghana Statistical Service",
-      "link": "https://www.myjoyonline.com/ghanaian-farming-households-face-higher-risk-of-food-insecurity-ghana-statistical-service/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-28T13:43:32.000Z",
-      "summary": "Households engaged in agriculture are more than twice as likely to experience vulnerable food consumption as the national average, exposing a troubling contradiction in Ghana's efforts to…"
     }
   ]
 };
