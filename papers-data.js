@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-02T02:58:10.252Z",
+  "updated": "2026-12-02T03:03:11.214Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -126,14 +126,13 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Warren Buffett: ‘The world’s greatest investor’ who pledged to give his fortune away",
-      "link": "https://www.myjoyonline.com/warren-buffett-the-worlds-greatest-investor-who-pledged-to-give-his-fortune-away/",
+      "title": "UN tells BBC it’s ending support for third-country migrants deported from US to Cameroon",
+      "link": "https://www.myjoyonline.com/un-tells-bbc-its-ending-support-for-third-country-migrants-deported-from-us-to-cameroon/",
       "source": "MyJoyOnline",
-      "published": "2026-12-01T23:44:00.000Z",
-      "summary": "The US billionaire business magnate and philanthropist Warren Buffett, who has died at the age of 96, was often described as the world's greatest money-maker.",
+      "published": "2026-12-02T00:05:00.000Z",
+      "summary": "A UN agency has told the BBC it will no longer help to look after migrants deported from the US to Cameroon under the Trump administration's immigration crackdown.",
       "categories": [
-        "International",
-        "Warren Buffett"
+        "News"
       ],
       "site": "https://www.myjoyonline.com/"
     },
