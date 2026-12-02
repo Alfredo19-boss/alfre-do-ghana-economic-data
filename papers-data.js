@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-02T02:03:10.410Z",
+  "updated": "2026-12-02T02:08:12.076Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -27,6 +27,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-02T01:55:18.000Z",
       "summary": "Parliament has once again become the scene of a heated disagreement over the controversial Human Sexual Rights and Family Values Bill, with one of its principal sponsors, Samuel Nartey…",
       "categories": [
+        "HP News 1",
         "National",
         "News",
         "LGBTQ",
