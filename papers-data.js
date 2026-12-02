@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-02T03:53:14.641Z",
+  "updated": "2026-12-02T03:58:11.822Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,23 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Policy rate to surge to 16% in 2027; households, businesses financing cost to increase – Fitch Solutions",
+      "link": "https://www.myjoyonline.com/policy-rate-to-surge-to-16-in-2027-households-businesses-financing-cost-to-increase-fitch-solutions/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-02T03:49:13.000Z",
+      "summary": "“Together, higher purchase prices and borrowing costs are likely to reduce affordability and encourage more consumers to consider lower-priced vehicles, including used imports, which still…",
+      "categories": [
+        "Banking and Finance",
+        "Business",
+        "BoG",
+        "Chinese vehicles",
+        "Financing costs",
+        "Fitch Solutions",
+        "Policy rate"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Republic Bank, Star Oil, others among 35 nominees for 2026 Ghana Enterprise Brands Awards",
       "link": "https://www.myjoyonline.com/republic-bank-star-oil-others-among-35-nominees-for-2026-ghana-enterprise-brands-awards/",
@@ -64,6 +81,20 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "We do not publish private political polls, even at clients’ request – Mussa Dankwah",
+      "link": "https://www.myjoyonline.com/we-do-not-publish-private-political-polls-even-at-clients-request-mussa-dankwah/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-02T03:07:00.000Z",
+      "summary": "Executive Director of Global InfoAnalytics, Mussa Dankwah, has revealed that his organisation does not publish privately commissioned political polls, even when clients request that the…",
+      "categories": [
+        "HP News 8",
+        "National",
+        "Mussa Dankwah",
+        "Opinion polls"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Private political polls help fund public opinion surveys – Mussa Dankwah",
       "link": "https://www.myjoyonline.com/private-political-polls-help-fund-public-opinion-surveys-mussa-dankwah/",
       "source": "MyJoyOnline",
@@ -98,34 +129,6 @@ window.GDC_PAPERS = {
         "Music",
         "2Face",
         "Nigerian election"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Tiwa Savage accuses music industry of favouring male artistes over females",
-      "link": "https://www.myjoyonline.com/tiwa-savage-accuses-music-industry-of-favouring-male-artistes-over-females/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-02T02:14:00.000Z",
-      "summary": "Nigerian singer Tiwa Savage has accused the music industry of giving her collaborations with male artistes more attention and promotion than her songs with female musicians, questioning why…",
-      "categories": [
-        "Music",
-        "Tiwa Savage"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Banking cyberattacks: Bagbin summons BoG Governor, ministers to face Parliament",
-      "link": "https://www.myjoyonline.com/banking-cyberattacks-bagbin-summons-bog-governor-ministers-to-face-parliament/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-02T02:06:42.000Z",
-      "summary": "The Speaker of Parliament, Alban Bagbin, has directed the Governor of the Bank of Ghana (BoG) and relevant ministers to appear before the House for a closed-door briefing on the…",
-      "categories": [
-        "National",
-        "News",
-        "Bagbin",
-        "Banking",
-        "Cyber",
-        "Ghana"
       ],
       "site": "https://www.myjoyonline.com/"
     },
