@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-02T03:03:11.214Z",
+  "updated": "2026-12-02T03:08:10.736Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -48,6 +48,19 @@ window.GDC_PAPERS = {
         "News",
         "LGBTQ",
         "Sam George"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "From non-league to Premier League – Thomas-Asante relishes fairytale rise",
+      "link": "https://www.myjoyonline.com/from-non-league-to-premier-league-thomas-asante-relishes-fairytale-rise/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-02T01:44:00.000Z",
+      "summary": "Exactly eight years ago, Brandon Thomas-Asante was substituted without scoring for Sutton in the National League.",
+      "categories": [
+        "Football",
+        "Coventry",
+        "Thomas-Asante"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -122,17 +135,6 @@ window.GDC_PAPERS = {
         "Technology",
         "Africa-UK",
         "Imperial College"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "UN tells BBC it’s ending support for third-country migrants deported from US to Cameroon",
-      "link": "https://www.myjoyonline.com/un-tells-bbc-its-ending-support-for-third-country-migrants-deported-from-us-to-cameroon/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-02T00:05:00.000Z",
-      "summary": "A UN agency has told the BBC it will no longer help to look after migrants deported from the US to Cameroon under the Trump administration's immigration crackdown.",
-      "categories": [
-        "News"
       ],
       "site": "https://www.myjoyonline.com/"
     },
