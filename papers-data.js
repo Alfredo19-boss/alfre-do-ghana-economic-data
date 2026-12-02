@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-02T02:53:10.305Z",
+  "updated": "2026-12-02T02:58:10.252Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -126,16 +126,14 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Negative opinion polls could drive away campaign financiers – Ras Mubarak",
-      "link": "https://www.myjoyonline.com/negative-opinion-polls-could-drive-away-campaign-financiers-ras-mubarak/",
+      "title": "Warren Buffett: ‘The world’s greatest investor’ who pledged to give his fortune away",
+      "link": "https://www.myjoyonline.com/warren-buffett-the-worlds-greatest-investor-who-pledged-to-give-his-fortune-away/",
       "source": "MyJoyOnline",
-      "published": "2026-12-01T23:31:00.000Z",
-      "summary": "Former Kumbungu MP Ras Mubarak has warned that negative opinion polls could drive away potential campaign financiers and undermine candidates' electoral chances before voting begins.",
+      "published": "2026-12-01T23:44:00.000Z",
+      "summary": "The US billionaire business magnate and philanthropist Warren Buffett, who has died at the age of 96, was often described as the world's greatest money-maker.",
       "categories": [
-        "HP News 7",
-        "Politics",
-        "Opinion polls",
-        "Ras Mubarak"
+        "International",
+        "Warren Buffett"
       ],
       "site": "https://www.myjoyonline.com/"
     },
