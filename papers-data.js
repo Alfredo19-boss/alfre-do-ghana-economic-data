@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-02T06:18:11.083Z",
+  "updated": "2026-12-02T06:28:11.092Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,30 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "OSP splits SML case, re-arrests six accused",
+      "link": "https://ghanaiantimes.com.gh/osp-splits-sml-case-re-arrests-six-accused/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-02T06:23:41.000Z",
+      "summary": "THE Office of the Special Prosecutor (OSP) has dropped the alleged criminal charges against six persons in the Strategic Mobilisation Limited (SML) case to enable the Office to prosecute…",
+      "categories": [
+        "Crime",
+        "Hot!"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Driver remanded in custody for causing harm to police officers",
+      "link": "https://ghanaiantimes.com.gh/driver-remanded-in-custody-for-causing-harm-to-police-officers/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-02T06:19:42.000Z",
+      "summary": "A 32-year-old driver, whose carelessness caused harm to police officers and who failed to attend to them at Toase, in the Atwima Nwabiagya South Municipality of the Ashanti Region, has been…",
+      "categories": [
+        "Crime",
+        "Hot!"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
     {
       "title": "Police arrest 22 suspects in drug crackdown in Upper East",
       "link": "https://ghanaiantimes.com.gh/police-arrest-22-suspects-in-drug-crackdown-in-upper-east/",
@@ -286,30 +310,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Ras Mubarak petitions Speaker of Parliament for regulation of opinion polling in Ghana",
-      "link": "https://ghanaiantimes.com.gh/ras-mubarak-petitions-speaker-of-parliament-for-regulation-of-opinion-polling-in-ghana/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-01T15:54:58.000Z",
-      "summary": "Former Member of Parliament for Kumbungu, Ras Mubarak, says he has petitioned the Speaker of Parliament for the urgent regulation of opinion polling in Ghana. In a Facebook post on Tuesday…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Kpando SHS clinches national renewable energy crown",
-      "link": "https://ghanaiantimes.com.gh/kpando-shs-clinches-national-renewable-energy-crown/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-01T14:59:48.000Z",
-      "summary": "Kpando Senior High School in the Volta region has emerged winners of the seventh Energy Commission (EC) Senior High Schools Renewable Energy Challenge held in Accra yesterday. Scoring 79…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
     }
   ]
 };
