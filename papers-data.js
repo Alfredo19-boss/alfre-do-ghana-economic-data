@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-02T02:08:12.076Z",
+  "updated": "2026-12-02T02:13:10.829Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,22 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Banking cyberattacks: Bagbin summons BoG Governor, ministers to face Parliament",
+      "link": "https://www.myjoyonline.com/banking-cyberattacks-bagbin-summons-bog-governor-ministers-to-face-parliament/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-02T02:06:42.000Z",
+      "summary": "The Speaker of Parliament, Alban Bagbin, has directed the Governor of the Bank of Ghana (BoG) and relevant ministers to appear before the House for a closed-door briefing on the…",
+      "categories": [
+        "National",
+        "News",
+        "Bagbin",
+        "Banking",
+        "Cyber",
+        "Ghana"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Anti-LGBTQ Bill sparks fresh clash between Sam George and Afenyo-Markin in Parliament",
       "link": "https://www.myjoyonline.com/anti-lgbtq-bill-sparks-fresh-clash-between-sam-george-and-afenyo-markin-in-parliament/",
@@ -119,21 +135,6 @@ window.GDC_PAPERS = {
         "News",
         "Ottawa",
         "Tema"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Kenya raises the bar for private security; Ghana urged to follow",
-      "link": "https://www.myjoyonline.com/kenya-raises-the-bar-for-private-security-ghana-urged-to-follow/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-01T23:11:00.000Z",
-      "summary": "The Private Security Guard Association of Ghana (PSGAG) has called on the government to overhaul the country’s private security industry, citing recent reforms in Kenya as an example of how…",
-      "categories": [
-        "National",
-        "News",
-        "Ghana",
-        "Kemya",
-        "private security"
       ],
       "site": "https://www.myjoyonline.com/"
     },
