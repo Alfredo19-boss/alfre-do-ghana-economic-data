@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-02T03:13:10.915Z",
+  "updated": "2026-12-02T03:18:10.774Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,18 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Tiwa Savage accuses music industry of favouring male artistes over females",
+      "link": "https://www.myjoyonline.com/tiwa-savage-accuses-music-industry-of-favouring-male-artistes-over-females/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-02T02:14:00.000Z",
+      "summary": "Nigerian singer Tiwa Savage has accused the music industry of giving her collaborations with male artistes more attention and promotion than her songs with female musicians, questioning why…",
+      "categories": [
+        "Music",
+        "Tiwa Savage"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Banking cyberattacks: Bagbin summons BoG Governor, ministers to face Parliament",
       "link": "https://www.myjoyonline.com/banking-cyberattacks-bagbin-summons-bog-governor-ministers-to-face-parliament/",
@@ -108,32 +120,17 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Creativity and critical thinking will keep workers relevant as AI transforms jobs – Imperial College professor",
-      "link": "https://www.myjoyonline.com/creativity-and-critical-thinking-will-keep-workers-relevant-as-ai-transforms-jobs-imperial-college-professor/",
+      "title": "Obasanjo denied being Churchill’s father when we first met – Tonto Dikeh",
+      "link": "https://www.myjoyonline.com/obasanjo-denied-being-churchills-father-when-we-first-met-tonto-dikeh/",
       "source": "MyJoyOnline",
-      "published": "2026-12-02T00:12:12.000Z",
-      "summary": "Creativity, critical thinking and human judgement will be essential for workers seeking to remain relevant as artificial intelligence (AI) transforms the workplace, Professor Mark Kennedy…",
+      "published": "2026-12-02T00:13:00.000Z",
+      "summary": "Nollywood actress Tonto Dikeh has claimed that former President Olusegun Obasanjo denied being the father of her ex-husband, Olakunle Churchill, when she first met him.",
       "categories": [
-        "Economy",
-        "Education",
-        "Technology",
-        "AI",
-        "Creativity",
-        "Imperial College in London"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "PRESEC’s academic excellence takes centre stage at 88th Speech Day",
-      "link": "https://www.myjoyonline.com/presecs-academic-excellence-takes-centre-stage-at-88th-speech-day/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-02T00:12:03.000Z",
-      "summary": "Academic excellence, one of the defining pillars of the Presbyterian Boys’ Secondary School (PRESEC), Legon, was firmly in the spotlight at the school's 88th Speech and Prize-Giving Day as…",
-      "categories": [
-        "Education",
-        "News",
-        "Ghana",
-        "Presec"
+        "Movies",
+        "Churchill",
+        "Nollywood",
+        "Olusegun Obasanjo",
+        "Tonto Dikeh"
       ],
       "site": "https://www.myjoyonline.com/"
     },
