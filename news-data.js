@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-02T03:32:39.761Z",
+  "updated": "2026-12-02T03:37:41.423Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Republic Bank, Star Oil, others among 35 nominees for 2026 Ghana Enterprise Brands Awards",
+      "link": "https://www.myjoyonline.com/republic-bank-star-oil-others-among-35-nominees-for-2026-ghana-enterprise-brands-awards/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-02T03:33:25.000Z",
+      "summary": "The awards, organised by the Chartered Institute of Project Analysts and Consultants (CIPAC), are expected to bring together business leaders, corporate executives, industry professionals…"
+    },
     {
       "title": "Ghana targets universal electricity access by 2030",
       "link": "https://www.ghanabusinessnews.com/2026/12/02/ghana-targets-universal-electricity-access-by-2030/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-11-28T16:44:28.000Z",
       "summary": "According to data cited by JOYBUSINESS, the price floor for petrol has been reduced from GH¢13.69 to GH¢12.36 for the December 1-16 pricing window."
-    },
-    {
-      "title": "Cashew Farmers Oppose Three Month Export Ban, Warn of Income Losses and Post Harvest Waste",
-      "link": "https://thehighstreetjournal.com/cashew-farmers-oppose-three-month-export-ban-warn-of-income-losses-and-post-harvest-waste/",
-      "source": "The High Street Journal",
-      "published": "2026-11-28T15:05:25.000Z",
-      "summary": "Cashew farmers oppose Government's proposed three-month raw cashew export ban, warning that inadequate domestic processing capacity could leave produce unsold, increase post-harvest losses…"
     }
   ]
 };

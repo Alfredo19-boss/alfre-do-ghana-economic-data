@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-02T03:33:10.339Z",
+  "updated": "2026-12-02T03:38:10.793Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,49 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Republic Bank, Star Oil, others among 35 nominees for 2026 Ghana Enterprise Brands Awards",
+      "link": "https://www.myjoyonline.com/republic-bank-star-oil-others-among-35-nominees-for-2026-ghana-enterprise-brands-awards/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-02T03:33:25.000Z",
+      "summary": "The awards, organised by the Chartered Institute of Project Analysts and Consultants (CIPAC), are expected to bring together business leaders, corporate executives, industry professionals…",
+      "categories": [
+        "Business",
+        "CIPAC",
+        "Republic Bank",
+        "Star Oil"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ashanti Region records 235 beneficiaries under Ghana Medical Trust Fund",
+      "link": "https://www.myjoyonline.com/ashanti-region-records-235-beneficiaries-under-ghana-medical-trust-fund/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-02T03:32:00.000Z",
+      "summary": "The Ashanti Region has recorded 235 beneficiaries under the Ghana Medical Trust Fund, with the majority of cases being cancers.",
+      "categories": [
+        "Health",
+        "News",
+        "Ghana Medical Trust Fund"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Cybersecurity incident: GRA advises taxpayers and importers to pay taxes directly at premises of 23 banks",
+      "link": "https://www.myjoyonline.com/cybersecurity-incident-gra-advises-taxpayers-and-importers-to-pay-taxes-directly-at-premises-of-23-banks/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-02T03:30:17.000Z",
+      "summary": "This follows recent cybersecurity incidents and disruptions affecting Ghana's financial and digital payment ecosystem, including services linked to the Ghana Interbank Payment and…",
+      "categories": [
+        "Business",
+        "Economy",
+        "BoG",
+        "GhIPSS",
+        "GRA",
+        "Importers"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "My humility, simplicity and fans keeping me relevant – 2Face",
       "link": "https://www.myjoyonline.com/my-humility-simplicity-and-fans-keeping-me-relevant-2face/",
@@ -83,49 +126,6 @@ window.GDC_PAPERS = {
         "Politics",
         "Opinion polls",
         "Ras Mubarak"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Anti-LGBTQ Bill sparks fresh clash between Sam George and Afenyo-Markin in Parliament",
-      "link": "https://www.myjoyonline.com/anti-lgbtq-bill-sparks-fresh-clash-between-sam-george-and-afenyo-markin-in-parliament/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-02T01:55:18.000Z",
-      "summary": "Parliament has once again become the scene of a heated disagreement over the controversial Human Sexual Rights and Family Values Bill, with one of its principal sponsors, Samuel Nartey…",
-      "categories": [
-        "HP News 1",
-        "National",
-        "News",
-        "LGBTQ",
-        "Sam George"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "From non-league to Premier League – Thomas-Asante relishes fairytale rise",
-      "link": "https://www.myjoyonline.com/from-non-league-to-premier-league-thomas-asante-relishes-fairytale-rise/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-02T01:44:00.000Z",
-      "summary": "Exactly eight years ago, Brandon Thomas-Asante was substituted without scoring for Sutton in the National League.",
-      "categories": [
-        "Football",
-        "Coventry",
-        "Thomas-Asante"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "‘Many of you are Kasongos’ – Bagbin invokes viral ‘Kasongo’ meme in jab at MPs",
-      "link": "https://www.myjoyonline.com/many-of-you-are-kasongos-bagbin-invokes-viral-kasongo-meme-in-jab-at-mps/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-02T01:01:00.000Z",
-      "summary": "Speaker of Parliament Alban Sumana Kingsford Bagbin drew laughter from MPs after jokingly describing some of them as “Kasongos” and breaking into the popular “Kasongo yeah yeah” tune during…",
-      "categories": [
-        "HP News 2",
-        "News",
-        "Kasongo",
-        "Parliament",
-        "Speaker"
       ],
       "site": "https://www.myjoyonline.com/"
     },
