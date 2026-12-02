@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-02T04:09:40.819Z",
+  "updated": "2026-12-02T04:13:43.182Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,19 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Parents sue Google to bar Gemini AI tools from classrooms",
+      "link": "https://www.myjoyonline.com/parents-sue-google-to-bar-gemini-ai-tools-from-classrooms/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-02T03:51:00.000Z",
+      "summary": "A group of parents sued Alphabet’s Google on Tuesday, saying the company’s classroom product policies are designed to force students to use its AI chatbot, Gemini, and give Google a leg up…",
+      "categories": [
+        "Technology",
+        "Gemini AI",
+        "Google"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Policy rate to surge to 16% in 2027; households, businesses financing cost to increase – Fitch Solutions",
       "link": "https://www.myjoyonline.com/policy-rate-to-surge-to-16-in-2027-households-businesses-financing-cost-to-increase-fitch-solutions/",
       "source": "MyJoyOnline",
@@ -34,6 +47,19 @@ window.GDC_PAPERS = {
         "Financing costs",
         "Fitch Solutions",
         "Policy rate"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "US House of Representatives approves bill to force release of more Epstein files",
+      "link": "https://www.myjoyonline.com/us-house-of-representatives-approves-bill-to-force-release-of-more-epstein-files/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-02T03:43:00.000Z",
+      "summary": "The US House of Representatives passed legislation on Tuesday to ​compel the release of more files related to the late convicted sex offender Jeffrey Epstein, renewing a fight ‌that has…",
+      "categories": [
+        "International",
+        "Epstein files",
+        "US House of Representatives"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -101,33 +127,6 @@ window.GDC_PAPERS = {
       "summary": "Pollster and Executive Director of Global InfoAnalytics, Mussa Dankwah, revealed that the firm funds its published opinion polls from its own resources, drawing on revenue from private…",
       "categories": [
         "HP News 9",
-        "National",
-        "Mussa Dankwah",
-        "Opinion polls"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "We do not publish private political polls, even at clients’ request – Mussa Dankwah",
-      "link": "https://www.myjoyonline.com/we-do-not-publish-private-political-polls-even-at-clients-request-mussa-dankwah/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-02T03:07:00.000Z",
-      "summary": "Executive Director of Global InfoAnalytics, Mussa Dankwah, has revealed that his organisation does not publish privately commissioned political polls, even when clients request that the…",
-      "categories": [
-        "HP News 8",
-        "National",
-        "Mussa Dankwah",
-        "Opinion polls"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Private political polls help fund public opinion surveys – Mussa Dankwah",
-      "link": "https://www.myjoyonline.com/private-political-polls-help-fund-public-opinion-surveys-mussa-dankwah/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-02T02:48:00.000Z",
-      "summary": "Executive Director of Global Info Analytics, Mussa Dankwah, said revenue from private political polling helps fund the public opinion surveys his organisation conducts and publishes.",
-      "categories": [
         "National",
         "Mussa Dankwah",
         "Opinion polls"
