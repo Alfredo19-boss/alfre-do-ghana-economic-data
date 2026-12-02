@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-02T06:38:10.429Z",
+  "updated": "2026-12-02T06:48:11.173Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,39 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Why Ghana must choose rail over national airline",
+      "link": "https://ghanaiantimes.com.gh/why-ghana-must-choose-rail-over-national-airline/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-02T06:48:08.000Z",
+      "summary": "ACCRA is suffocating. Every morning and evening, thousands of Ghanaians lose hours of their lives sitting in traffic that crawls below 20 kilometres per hour on major corridors. The…",
+      "categories": [
+        "Features"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Beyond the bank: Ghana’s growing cybersecurity threat",
+      "link": "https://ghanaiantimes.com.gh/beyond-the-bank-ghanas-growing-cybersecurity-threat/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-02T06:45:05.000Z",
+      "summary": "AS Ghana’s banking sector accelerates its digital transformation, millions of customers now enjoy the convenience of transferring funds, paying bills, and accessing financial services from…",
+      "categories": [
+        "Features"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "US Supreme Court weighs seizure of plane over smuggled beers",
+      "link": "https://ghanaiantimes.com.gh/us-supreme-court-weighs-seizure-of-plane-over-smuggled-beers/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-02T06:38:46.000Z",
+      "summary": "THE US Supreme Court heard arguments yesterday over whether Alaska can seize a bush pilot’s seaplane after a passenger tried to smuggle beer into a remote village that bans alcohol, in a…",
+      "categories": [
+        "World"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
     {
       "title": "Pakistan asks Netflix to block Indian content",
       "link": "https://ghanaiantimes.com.gh/pakistan-asks-netflix-to-block-indian-content/",
@@ -74,29 +107,6 @@ window.GDC_PAPERS = {
       "categories": [
         "Crime",
         "Hot!"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Driver remanded in custody for causing harm to police officers",
-      "link": "https://ghanaiantimes.com.gh/driver-remanded-in-custody-for-causing-harm-to-police-officers/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-02T06:19:42.000Z",
-      "summary": "A 32-year-old driver, whose carelessness caused harm to police officers and who failed to attend to them at Toase, in the Atwima Nwabiagya South Municipality of the Ashanti Region, has been…",
-      "categories": [
-        "Crime",
-        "Hot!"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Police arrest 22 suspects in drug crackdown in Upper East",
-      "link": "https://ghanaiantimes.com.gh/police-arrest-22-suspects-in-drug-crackdown-in-upper-east/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-02T06:17:55.000Z",
-      "summary": "THE Upper East Regional Police Command has arrested 22 suspects in a series of operations targeting drug peddling and use in parts of the region. The operations, conducted between November…",
-      "categories": [
-        "Crime"
       ],
       "site": "https://ghanaiantimes.com.gh/"
     },
@@ -229,18 +239,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "EJF congratulates Fisheries Minister on progress in fisheries governance",
-      "link": "https://ghanaiantimes.com.gh/ejf-congratulates-fisheries-minister-on-progress-in-fisheries-governance/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-01T17:48:26.000Z",
-      "summary": "The Environmental Justice Foundation (EJF) has congratulated the Minister of Fisheries and Aquaculture, Emelia Arthur, on what it describes as significant progress in strengthening…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
     },
     {
       "title": "ICAG Kumasi Society provides sanitation facility for Edwenase Rehabilitation Centre",
