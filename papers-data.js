@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-02T03:58:11.822Z",
+  "updated": "2026-12-02T04:03:12.885Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -81,6 +81,20 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "Mussa Dankwah explains who pays for Global InfoAnalytics’ opinion polls",
+      "link": "https://www.myjoyonline.com/mussa-dankwah-explains-who-pays-for-global-infoanalytics-opinion-polls/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-02T03:28:00.000Z",
+      "summary": "Pollster and Executive Director of Global InfoAnalytics, Mussa Dankwah, revealed that the firm funds its published opinion polls from its own resources, drawing on revenue from private…",
+      "categories": [
+        "HP News 9",
+        "National",
+        "Mussa Dankwah",
+        "Opinion polls"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "We do not publish private political polls, even at clients’ request – Mussa Dankwah",
       "link": "https://www.myjoyonline.com/we-do-not-publish-private-political-polls-even-at-clients-request-mussa-dankwah/",
       "source": "MyJoyOnline",
@@ -116,19 +130,6 @@ window.GDC_PAPERS = {
       "categories": [
         "Music",
         "2Face Idibia"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Hardship makes people easy to manipulate during elections – 2Face",
-      "link": "https://www.myjoyonline.com/hardship-makes-people-easy-to-manipulate-during-elections-2face/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-02T02:22:00.000Z",
-      "summary": "Legendary Afrobeats singer Innocent Idibia, popularly known as 2Face, has hinted that the country's excruciating hardship could be a deliberate ploy by politicians to manipulate Nigerians'…",
-      "categories": [
-        "Music",
-        "2Face",
-        "Nigerian election"
       ],
       "site": "https://www.myjoyonline.com/"
     },
