@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-02T03:27:39.838Z",
+  "updated": "2026-12-02T03:32:39.761Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,20 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Ghana targets universal electricity access by 2030",
+      "link": "https://www.ghanabusinessnews.com/2026/12/02/ghana-targets-universal-electricity-access-by-2030/",
+      "source": "Ghana Business News",
+      "published": "2026-12-02T03:30:39.000Z",
+      "summary": "Ghana is targeting universal electricity access by 2030 while strengthening safety and quality standards across the power sector."
+    },
+    {
+      "title": "Cybersecurity incident: GRA advises taxpayers and importers to pay taxes directly at premises of 23 banks",
+      "link": "https://www.myjoyonline.com/cybersecurity-incident-gra-advises-taxpayers-and-importers-to-pay-taxes-directly-at-premises-of-23-banks/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-02T03:30:17.000Z",
+      "summary": "This follows recent cybersecurity incidents and disruptions affecting Ghana's financial and digital payment ecosystem, including services linked to the Ghana Interbank Payment and…"
+    },
     {
       "title": "Energy Commission calls for competitive power procurement to reduce electricity costs",
       "link": "https://www.ghanabusinessnews.com/2026/12/02/energy-commission-calls-for-competitive-power-procurement-to-reduce-electricity-costs/",
@@ -1056,20 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-11-28T15:05:25.000Z",
       "summary": "Cashew farmers oppose Government's proposed three-month raw cashew export ban, warning that inadequate domestic processing capacity could leave produce unsold, increase post-harvest losses…"
-    },
-    {
-      "title": "Petrosol named Brand of the Year at 2026 Ghana Energy Awards",
-      "link": "https://www.myjoyonline.com/petrosol-named-brand-of-the-year-at-2026-ghana-energy-awards/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-28T14:47:42.000Z",
-      "summary": "Petrosol Platinum Energy PLC has been named Brand of the Year at the 2026 Ghana Energy Awards held on Friday, November 27, at the Labadi Beach Hotel in Accra."
-    },
-    {
-      "title": "Ghanaian Households Borrow and Compromise Meal Quality to Keep Food on the Table – GSS",
-      "link": "https://thehighstreetjournal.com/ghanaian-households-borrow-and-compromise-meal-quality-to-keep-food-on-the-table-gss/",
-      "source": "The High Street Journal",
-      "published": "2026-11-28T14:00:13.000Z",
-      "summary": "GSS finds households maintaining meals through borrowing and reduced food quality and quantity, raising concerns about the hidden economic pressures undermining their long-term resilience."
     }
   ]
 };
