@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-02T03:18:10.774Z",
+  "updated": "2026-12-02T03:23:10.683Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,31 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "My humility, simplicity and fans keeping me relevant – 2Face",
+      "link": "https://www.myjoyonline.com/my-humility-simplicity-and-fans-keeping-me-relevant-2face/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-02T02:31:00.000Z",
+      "summary": "Legendary Nigerian musician Innocent Idibia, popularly known as 2Face, has said his humility, simplicity, and genuine fan love and respect keep him relevant.",
+      "categories": [
+        "Music",
+        "2Face Idibia"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Hardship makes people easy to manipulate during elections – 2Face",
+      "link": "https://www.myjoyonline.com/hardship-makes-people-easy-to-manipulate-during-elections-2face/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-02T02:22:00.000Z",
+      "summary": "Legendary Afrobeats singer Innocent Idibia, popularly known as 2Face, has hinted that the country's excruciating hardship could be a deliberate ploy by politicians to manipulate Nigerians'…",
+      "categories": [
+        "Music",
+        "2Face",
+        "Nigerian election"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Tiwa Savage accuses music industry of favouring male artistes over females",
       "link": "https://www.myjoyonline.com/tiwa-savage-accuses-music-industry-of-favouring-male-artistes-over-females/",
@@ -101,36 +126,6 @@ window.GDC_PAPERS = {
         "Kasongo",
         "Parliament",
         "Speaker"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Nutrifoods Ghana named fastest growing company of the year at 15th AGI Industry and Quality Awards",
-      "link": "https://www.myjoyonline.com/nutrifoods-ghana-named-fastest-growing-company-of-the-year-at-15th-agi-industry-and-quality-awards/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-02T00:38:50.000Z",
-      "summary": "Nutrifoods Ghana Limited, a joint venture between Olam International and Sanyo Foods and a leading manufacturer of snacks and culinary products in Ghana’s fast-moving consumer goods (FMCG)…",
-      "categories": [
-        "Food",
-        "National",
-        "AGI Industry and Quality Awards",
-        "Nutrifoods",
-        "Sanyo Foods"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Obasanjo denied being Churchill’s father when we first met – Tonto Dikeh",
-      "link": "https://www.myjoyonline.com/obasanjo-denied-being-churchills-father-when-we-first-met-tonto-dikeh/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-02T00:13:00.000Z",
-      "summary": "Nollywood actress Tonto Dikeh has claimed that former President Olusegun Obasanjo denied being the father of her ex-husband, Olakunle Churchill, when she first met him.",
-      "categories": [
-        "Movies",
-        "Churchill",
-        "Nollywood",
-        "Olusegun Obasanjo",
-        "Tonto Dikeh"
       ],
       "site": "https://www.myjoyonline.com/"
     },
