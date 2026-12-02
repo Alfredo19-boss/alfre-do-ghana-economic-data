@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-02T04:33:13.683Z",
+  "updated": "2026-12-02T04:43:10.813Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Former Gambian minister jailed for life by Swiss court for crimes against humanity",
+      "link": "https://www.myjoyonline.com/former-gambian-minister-jailed-for-life-by-swiss-court-for-crimes-against-humanity/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-02T04:34:00.000Z",
+      "summary": "A former Gambian minister convicted of crimes against humanity has had his sentence increased to life imprisonment, a Swiss court said on ​Tuesday.",
+      "categories": [
+        "Africa",
+        "Gambia",
+        "Ousman Sonko",
+        "Yahaya Jammeh"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Banking cyberattacks: Bagbin summons BoG Governor, ministers to face Parliament",
       "link": "https://www.myjoyonline.com/banking-cyberattacks-bagbin-summons-bog-governor-ministers-to-face-parliament/",
@@ -115,19 +129,6 @@ window.GDC_PAPERS = {
         "International",
         "Epstein files",
         "US House of Representatives"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Migrants at African facility housing US deportees injured in fire, say witness, lawyer",
-      "link": "https://www.myjoyonline.com/migrants-at-african-facility-housing-us-deportees-injured-in-fire-say-witness-lawyer/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-02T03:35:00.000Z",
-      "summary": "A fire broke out on Tuesday night at a facility in the Central African Republic housing migrants deported from the US, injuring several people who jumped out of windows to ​escape…",
-      "categories": [
-        "Africa",
-        "Migrants",
-        "US deportees"
       ],
       "site": "https://www.myjoyonline.com/"
     },
