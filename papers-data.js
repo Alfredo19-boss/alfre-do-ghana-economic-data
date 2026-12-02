@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-02T04:03:12.885Z",
+  "updated": "2026-12-02T04:09:40.819Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -34,6 +34,19 @@ window.GDC_PAPERS = {
         "Financing costs",
         "Fitch Solutions",
         "Policy rate"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Migrants at African facility housing US deportees injured in fire, say witness, lawyer",
+      "link": "https://www.myjoyonline.com/migrants-at-african-facility-housing-us-deportees-injured-in-fire-say-witness-lawyer/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-02T03:35:00.000Z",
+      "summary": "A fire broke out on Tuesday night at a facility in the Central African Republic housing migrants deported from the US, injuring several people who jumped out of windows to ​escape…",
+      "categories": [
+        "Africa",
+        "Migrants",
+        "US deportees"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -118,18 +131,6 @@ window.GDC_PAPERS = {
         "National",
         "Mussa Dankwah",
         "Opinion polls"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "My humility, simplicity and fans keeping me relevant – 2Face",
-      "link": "https://www.myjoyonline.com/my-humility-simplicity-and-fans-keeping-me-relevant-2face/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-02T02:31:00.000Z",
-      "summary": "Legendary Nigerian musician Innocent Idibia, popularly known as 2Face, has said his humility, simplicity, and genuine fan love and respect keep him relevant.",
-      "categories": [
-        "Music",
-        "2Face Idibia"
       ],
       "site": "https://www.myjoyonline.com/"
     },
