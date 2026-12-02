@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-02T06:28:11.092Z",
+  "updated": "2026-12-02T06:38:10.429Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,51 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Pakistan asks Netflix to block Indian content",
+      "link": "https://ghanaiantimes.com.gh/pakistan-asks-netflix-to-block-indian-content/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-02T06:37:00.000Z",
+      "summary": "PAKISTAN has asked Netflix to suspend access to Indian-origin content streaming in the country in what is being seen as a retaliatory move following restrictions in India. It comes days…",
+      "categories": [
+        "World"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "North Korea’s Kim arrives in Beijing by armoured train for state visit",
+      "link": "https://ghanaiantimes.com.gh/north-koreas-kim-arrives-in-beijing-by-armoured-train-for-state-visit/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-02T06:36:07.000Z",
+      "summary": "NORTH Korean leader Kim Jong Un arrived in Beijing yesterday for the first state visit to China by a leader of the reclusive nuclear-armed country in more than four decades, as Pyongyang…",
+      "categories": [
+        "World"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Reject NPA Bill — ICU urges Parliament’s Committee on Energy",
+      "link": "https://ghanaiantimes.com.gh/reject-npa-bill-icu-urges-parliaments-committee-on-energy/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-02T06:29:49.000Z",
+      "summary": "THE Industrial and Commercial Workers’ Union (ICU-Ghana) has urged Parliament’s Select Committee on Energy to reject the National Petroleum Authority (NPA) Bill, 2026, until relevant…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Substance abuse demands urgent national action",
+      "link": "https://ghanaiantimes.com.gh/substance-abuse-demands-urgent-national-action/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-02T06:28:15.000Z",
+      "summary": "THE growing use of alcohol, drugs and other substances among young Ghanaians is a national concern that demands urgent and sustained attention. The latest findings presented by the Ministry…",
+      "categories": [
+        "Editorial"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
     {
       "title": "OSP splits SML case, re-arrests six accused",
       "link": "https://ghanaiantimes.com.gh/osp-splits-sml-case-re-arrests-six-accused/",
@@ -198,30 +243,6 @@ window.GDC_PAPERS = {
       "site": "https://ghanaiantimes.com.gh/"
     },
     {
-      "title": "SOYA: Minister of youth and empowerment raises concern over drug use, depression and teenage pregnancy among Ghanaian youth",
-      "link": "https://ghanaiantimes.com.gh/soya-minister-of-youth-and-empowerment-raises-concern-over-drug-use-depression-and-teenage-pregnancy-among-ghanaian-youth/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-01T17:46:22.000Z",
-      "summary": "The Minister for Youth Development and Empowerment, George Opare Addo, has raised concerns over substance abuse, depression, gambling, HIV infections and teenage pregnancy among young…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Over 50 million tramadol tablets seized between March 2025, July 2026 – NACOC Boss reveals",
-      "link": "https://ghanaiantimes.com.gh/over-50-million-tramadol-tablets-seized-between-march-2025-july-2026-nacoc-boss-reveals/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-01T17:44:03.000Z",
-      "summary": "The Director-General of Ghana’s Narcotics Control Commission (NACOC), Major General Maxwell Obuba Mantey, has revealed that more than 50 million tablets of Tramadol have been seized under…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
       "title": "ICAG Kumasi Society provides sanitation facility for Edwenase Rehabilitation Centre",
       "link": "https://www.graphic.com.gh/news/general-news/icag-kumasi-society-provides-sanitation-facility-for-edwenase-rehabilitation-centre.html",
       "source": "Daily Graphic",
@@ -231,30 +252,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Mahama to hold second meeting with Boeing as plans for National Airline in 2027 advance",
-      "link": "https://ghanaiantimes.com.gh/mahama-to-hold-second-meeting-with-boeing-as-plans-for-national-airline-in-2027-advance/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-01T17:41:38.000Z",
-      "summary": "President John Dramani Mahama is expected to hold a second meeting with American aircraft manufacturer Boeing, as plans to establish a national airline in 2027 advance. Speaking to the…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "OSP Splits SML Case: Accused persons in Ghana re-arrested",
-      "link": "https://ghanaiantimes.com.gh/osp-splits-sml-case-accused-persons-in-ghana-re-arrested/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-01T17:39:19.000Z",
-      "summary": "The Office of the Special Prosecutor (OSP) has separated the SML case, with the accused persons in Ghana set to be tried separately from those abroad, including former Finance Minister Ken…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
     },
     {
       "title": "Police arrest three over car break-ins targeting bank customers",
