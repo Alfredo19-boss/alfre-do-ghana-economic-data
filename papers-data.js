@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-02T04:13:43.182Z",
+  "updated": "2026-12-02T04:18:10.285Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Fires damage two mosques in Texas, sparking calls for investigation",
+      "link": "https://www.myjoyonline.com/fires-damage-two-mosques-in-texas-sparking-calls-for-investigation/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-02T03:58:00.000Z",
+      "summary": "Fires tore through two mosques in ‌South Texas on Tuesday, officials said, prompting a Muslim civil rights organisation to offer a $10,000 reward for information leading to the arrest of…",
+      "categories": [
+        "International",
+        "Mosque fire",
+        "Texas"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Parents sue Google to bar Gemini AI tools from classrooms",
       "link": "https://www.myjoyonline.com/parents-sue-google-to-bar-gemini-ai-tools-from-classrooms/",
@@ -116,20 +129,6 @@ window.GDC_PAPERS = {
         "GhIPSS",
         "GRA",
         "Importers"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Mussa Dankwah explains who pays for Global InfoAnalytics’ opinion polls",
-      "link": "https://www.myjoyonline.com/mussa-dankwah-explains-who-pays-for-global-infoanalytics-opinion-polls/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-02T03:28:00.000Z",
-      "summary": "Pollster and Executive Director of Global InfoAnalytics, Mussa Dankwah, revealed that the firm funds its published opinion polls from its own resources, drawing on revenue from private…",
-      "categories": [
-        "HP News 9",
-        "National",
-        "Mussa Dankwah",
-        "Opinion polls"
       ],
       "site": "https://www.myjoyonline.com/"
     },
