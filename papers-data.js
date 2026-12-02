@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-02T05:48:12.205Z",
+  "updated": "2026-12-02T05:58:11.973Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,22 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "NPC Ghana seeks 20 acres for proposed ‘John Mahama Disability Sports Stadium’",
+      "link": "https://www.myjoyonline.com/npc-ghana-seeks-20-acres-for-proposed-john-mahama-disability-sports-stadium/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-02T05:51:29.000Z",
+      "summary": "Ghana's National Paralympic Committee (NPC) has proposed the construction of a dedicated disability sports stadium at the Borteyman Sports Complex in Accra, as the country looks to build on…",
+      "categories": [
+        "Athletics",
+        "Football",
+        "HP Sports 1",
+        "Amputee stadium",
+        "Black Challenge",
+        "Samson Deen"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Ghana Club 100 rankings: Foreign firms hold 9 top 10 companies… Expert urges tax relief for local business",
       "link": "https://www.myjoyonline.com/ghana-club-100-rankings-foreign-firms-hold-9-top-10-companies-expert-urges-tax-relief-for-local-business/",
       "source": "MyJoyOnline",
@@ -30,6 +46,20 @@ window.GDC_PAPERS = {
         "Business",
         "Club 100",
         "Ghana"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Stratcomm Africa makes Ghana Club 100 list for fourth time, ranks 38th",
+      "link": "https://www.myjoyonline.com/stratcomm-africa-makes-ghana-club-100-list-for-fourth-time-ranks-38th/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-02T05:26:00.000Z",
+      "summary": "Strategic Communications Africa Limited (Stratcomm Africa) has secured the 38th position among Ghana’s top 100 companies, marking its fourth appearance on the prestigious Ghana Club 100…",
+      "categories": [
+        "Economy",
+        "National",
+        "Ghana Club 100",
+        "Stratcomm Africa"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -96,37 +126,6 @@ window.GDC_PAPERS = {
         "National",
         "Mussa Dankwah",
         "pollster"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Former Gambian minister jailed for life by Swiss court for crimes against humanity",
-      "link": "https://www.myjoyonline.com/former-gambian-minister-jailed-for-life-by-swiss-court-for-crimes-against-humanity/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-02T04:34:00.000Z",
-      "summary": "A former Gambian minister convicted of crimes against humanity has had his sentence increased to life imprisonment, a Swiss court said on ​Tuesday.",
-      "categories": [
-        "Africa",
-        "Gambia",
-        "Ousman Sonko",
-        "Yahaya Jammeh"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Banking cyberattacks: Bagbin summons BoG Governor, ministers to face Parliament",
-      "link": "https://www.myjoyonline.com/banking-cyberattacks-bagbin-summons-bog-governor-ministers-to-face-parliament/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-02T04:27:42.000Z",
-      "summary": "The Speaker of Parliament, Alban Bagbin, has directed the Governor of the Bank of Ghana (BoG) and relevant ministers to appear before the House for a closed-door briefing on the…",
-      "categories": [
-        "National",
-        "News",
-        "Top Story",
-        "Bagbin",
-        "Banking",
-        "Cyber",
-        "Ghana"
       ],
       "site": "https://www.myjoyonline.com/"
     },

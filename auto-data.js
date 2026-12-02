@@ -3,7 +3,7 @@
  * Do not edit by hand; the next scheduled run overwrites this file.
  */
 window.GDC_AUTO = {
-  "updated": "2026-12-02T05:05:12.218Z",
+  "updated": "2026-12-02T06:04:55.980Z",
   "values": {
     "fx.usd": {
       "value": 11.91,
@@ -588,51 +588,51 @@ window.GDC_AUTO = {
         "src": "BoG"
       },
       "AED": {
-        "ghs": 3.22289,
+        "ghs": 3.24598,
         "src": "market"
       },
       "INR": {
-        "ghs": 0.127858,
+        "ghs": 0.128881,
         "src": "market"
       },
       "SAR": {
-        "ghs": 3.15629,
+        "ghs": 3.17889,
         "src": "market"
       },
       "KES": {
-        "ghs": 0.0909634,
+        "ghs": 0.0915817,
         "src": "market"
       },
       "EGP": {
-        "ghs": 0.2166,
+        "ghs": 0.220982,
         "src": "market"
       },
       "MAD": {
-        "ghs": 1.17925,
+        "ghs": 1.18117,
         "src": "market"
       },
       "XAF": {
-        "ghs": 0.0196976,
+        "ghs": 0.0197376,
         "src": "market"
       },
       "TZS": {
-        "ghs": 0.00441138,
+        "ghs": 0.00443338,
         "src": "market"
       },
       "UGX": {
-        "ghs": 0.00274332,
+        "ghs": 0.00276604,
         "src": "market"
       },
       "ETB": {
-        "ghs": 0.0721635,
+        "ghs": 0.0729128,
         "src": "market"
       },
       "RWF": {
-        "ghs": 0.00798669,
+        "ghs": 0.00805489,
         "src": "market"
       },
       "BWP": {
-        "ghs": 0.826699,
+        "ghs": 0.836767,
         "src": "market"
       }
     },
@@ -762,6 +762,14 @@ window.GDC_AUTO = {
   },
   "log": [
     {
+      "at": "2026-12-02T06:04:55.980Z",
+      "messages": [
+        "BoG FX: fx.usd, fx.gbp, fx.eur; table 18 currencies",
+        "currency-api: fx.usd, fx.gbp, fx.eur, gold.usdPerOz; table 25 currencies",
+        "cocoa: ok"
+      ]
+    },
+    {
       "at": "2026-12-02T05:05:12.218Z",
       "messages": [
         "BoG FX: fx.usd, fx.gbp, fx.eur; table 18 currencies",
@@ -864,15 +872,6 @@ window.GDC_AUTO = {
       "at": "2026-12-01T09:37:34.781Z",
       "messages": [
         "BoG FX: fx.usd, fx.gbp, fx.eur; table 18 currencies",
-        "currency-api: fx.usd, fx.gbp, fx.eur, gold.usdPerOz; table 25 currencies",
-        "cocoa: ok",
-        "kept newer cocoa.usdPerTonne from 2026-11-30"
-      ]
-    },
-    {
-      "at": "2026-12-01T09:07:41.122Z",
-      "messages": [
-        "BoG FX failed: The operation was aborted due to timeout",
         "currency-api: fx.usd, fx.gbp, fx.eur, gold.usdPerOz; table 25 currencies",
         "cocoa: ok",
         "kept newer cocoa.usdPerTonne from 2026-11-30"

@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-02T05:47:40.831Z",
+  "updated": "2026-12-02T05:57:39.962Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -27,6 +27,13 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-02T05:35:08.000Z",
       "summary": "The dominance of foreign-controlled companies in the upper echelons of Ghana’s corporate sector has renewed calls for deliberate policy interventions to support indigenous businesses to…"
+    },
+    {
+      "title": "Stratcomm Africa makes Ghana Club 100 list for fourth time, ranks 38th",
+      "link": "https://www.myjoyonline.com/stratcomm-africa-makes-ghana-club-100-list-for-fourth-time-ranks-38th/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-02T05:26:00.000Z",
+      "summary": "Strategic Communications Africa Limited (Stratcomm Africa) has secured the 38th position among Ghana’s top 100 companies, marking its fourth appearance on the prestigious Ghana Club 100…"
     },
     {
       "title": "Buffett’s Death Marks End of an Era in Global Business",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-11-29T09:34:03.000Z",
       "summary": "The Bank of Ghana (BoG) has temporarily reduced daily transaction limits on mobile money wallets and bank accounts following recent cyber attacks targeting parts of the country’s financial…"
-    },
-    {
-      "title": "No budget line for inclusive education for the last five years – GFD",
-      "link": "https://www.ghanabusinessnews.com/2026/11/29/no-budget-line-for-inclusive-education-for-the-last-five-years-gfd/",
-      "source": "Ghana Business News",
-      "published": "2026-11-29T09:03:38.000Z",
-      "summary": "Mr Moses Fordjour, Deputy Executive Director of the Ghana Federation of Disability Organisations (GFD), has stated that none of Ghana's budgets from 2023 to 2027 contained a dedicated…"
     }
   ]
 };
