@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-02T03:08:10.736Z",
+  "updated": "2026-12-02T03:13:10.915Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -33,6 +33,19 @@ window.GDC_PAPERS = {
         "Banking",
         "Cyber",
         "Ghana"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "‘We need to pull the brakes’ – Ras Mubarak on opinion polling in Ghana",
+      "link": "https://www.myjoyonline.com/we-need-to-pull-the-brakes-ras-mubarak-on-opinion-polling-in-ghana/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-02T02:06:00.000Z",
+      "summary": "Former Kumbungu MP Ras Mubarak has called for urgent reforms to how opinion polls are conducted in Ghana, warning that poorly conducted surveys could undermine the country’s democracy and…",
+      "categories": [
+        "Politics",
+        "Opinion polls",
+        "Ras Mubarak"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -121,20 +134,6 @@ window.GDC_PAPERS = {
         "News",
         "Ghana",
         "Presec"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Imperial College President calls for stronger Africa-UK scientific collaboration",
-      "link": "https://www.myjoyonline.com/imperial-college-president-calls-for-stronger-africa-uk-scientific-collaboration/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-02T00:08:56.000Z",
-      "summary": "President of Imperial College London, Professor Hugh Brady, has called for stronger international scientific partnerships, saying global challenges such as climate change, food and water…",
-      "categories": [
-        "Education",
-        "Technology",
-        "Africa-UK",
-        "Imperial College"
       ],
       "site": "https://www.myjoyonline.com/"
     },
