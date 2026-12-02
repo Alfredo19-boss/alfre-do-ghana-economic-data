@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-02T05:38:10.452Z",
+  "updated": "2026-12-02T05:48:12.205Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ghana Club 100 rankings: Foreign firms hold 9 top 10 companies… Expert urges tax relief for local business",
+      "link": "https://www.myjoyonline.com/ghana-club-100-rankings-foreign-firms-hold-9-top-10-companies-expert-urges-tax-relief-for-local-business/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-02T05:35:08.000Z",
+      "summary": "The dominance of foreign-controlled companies in the upper echelons of Ghana’s corporate sector has renewed calls for deliberate policy interventions to support indigenous businesses to…",
+      "categories": [
+        "Business",
+        "Club 100",
+        "Ghana"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "11th Ghana Beverage Awards launched with focus on strengthening beverage industry value chain",
       "link": "https://www.myjoyonline.com/11th-ghana-beverage-awards-launched-with-focus-on-strengthening-beverage-industry-value-chain/",
@@ -114,19 +127,6 @@ window.GDC_PAPERS = {
         "Banking",
         "Cyber",
         "Ghana"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Politicians commission secret polls to assess their electoral chances – Mussa Dankwah",
-      "link": "https://www.myjoyonline.com/politicians-commission-secret-polls-to-assess-their-electoral-chances-mussa-dankwah/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-02T04:26:00.000Z",
-      "summary": "Executive Director of Global InfoAnalytics, Mussa Dankwah, has revealed that politicians privately commission opinion polls to assess their electoral chances before deciding whether to…",
-      "categories": [
-        "Politics",
-        "Mussa Dankwah",
-        "Opinion polls"
       ],
       "site": "https://www.myjoyonline.com/"
     },
