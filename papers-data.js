@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-02T04:28:28.954Z",
+  "updated": "2026-12-02T04:33:13.683Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,35 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Banking cyberattacks: Bagbin summons BoG Governor, ministers to face Parliament",
+      "link": "https://www.myjoyonline.com/banking-cyberattacks-bagbin-summons-bog-governor-ministers-to-face-parliament/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-02T04:27:42.000Z",
+      "summary": "The Speaker of Parliament, Alban Bagbin, has directed the Governor of the Bank of Ghana (BoG) and relevant ministers to appear before the House for a closed-door briefing on the…",
+      "categories": [
+        "National",
+        "News",
+        "Bagbin",
+        "Banking",
+        "Cyber",
+        "Ghana"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Politicians commission secret polls to assess their electoral chances – Mussa Dankwah",
+      "link": "https://www.myjoyonline.com/politicians-commission-secret-polls-to-assess-their-electoral-chances-mussa-dankwah/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-02T04:26:00.000Z",
+      "summary": "Executive Director of Global InfoAnalytics, Mussa Dankwah, has revealed that politicians privately commission opinion polls to assess their electoral chances before deciding whether to…",
+      "categories": [
+        "Politics",
+        "Mussa Dankwah",
+        "Opinion polls"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Oil prices extend gains on shipping attacks in Strait of Hormuz",
       "link": "https://www.myjoyonline.com/oil-prices-extend-gains-on-shipping-attacks-in-strait-of-hormuz/",
@@ -99,33 +128,6 @@ window.GDC_PAPERS = {
         "Africa",
         "Migrants",
         "US deportees"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Republic Bank, Star Oil, others among 35 nominees for 2026 Ghana Enterprise Brands Awards",
-      "link": "https://www.myjoyonline.com/republic-bank-star-oil-others-among-35-nominees-for-2026-ghana-enterprise-brands-awards/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-02T03:33:25.000Z",
-      "summary": "The awards, organised by the Chartered Institute of Project Analysts and Consultants (CIPAC), are expected to bring together business leaders, corporate executives, industry professionals…",
-      "categories": [
-        "Business",
-        "CIPAC",
-        "Republic Bank",
-        "Star Oil"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ashanti Region records 235 beneficiaries under Ghana Medical Trust Fund",
-      "link": "https://www.myjoyonline.com/ashanti-region-records-235-beneficiaries-under-ghana-medical-trust-fund/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-02T03:32:00.000Z",
-      "summary": "The Ashanti Region has recorded 235 beneficiaries under the Ghana Medical Trust Fund, with the majority of cases being cancers.",
-      "categories": [
-        "Health",
-        "News",
-        "Ghana Medical Trust Fund"
       ],
       "site": "https://www.myjoyonline.com/"
     },
