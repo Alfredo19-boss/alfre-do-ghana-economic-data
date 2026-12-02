@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-02T03:42:43.733Z",
+  "updated": "2026-12-02T03:47:50.116Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -14,13 +14,20 @@ window.GDC_NEWS = {
   ],
   "log": [
     "MyJoyOnline: 50/50 stories",
-    "Citi Newsroom: failed (not an RSS/Atom feed)",
-    "The High Street Journal: failed (HTTP 403)",
+    "Citi Newsroom: failed (fetch failed)",
+    "The High Street Journal: 10/10 stories",
     "Ghana Business News: 4/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Bank of Ghana says it will revise Theodosia Okoh portrait on GH¢50 banknote",
+      "link": "https://www.ghanabusinessnews.com/2026/12/02/bank-of-ghana-says-it-will-revise-theodosia-okoh-portrait-on-gh%c2%a250-banknote/",
+      "source": "Ghana Business News",
+      "published": "2026-12-02T03:45:12.000Z",
+      "summary": "The Bank of Ghana (BoG) will revise the portrait of Ghana's national flag designer, Theodosia Salome Okoh, on the GH¢50 Heritage Series banknote in subsequent print runs."
+    },
     {
       "title": "Energy Minister outlines five priorities for sector reforms",
       "link": "https://www.ghanabusinessnews.com/2026/12/02/energy-minister-outlines-five-priorities-for-sector-reforms/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-11-28T19:35:38.000Z",
       "summary": "The 10th Ghana Energy Awards have honoured 41 individuals and institutions across 32 competitive categories and nine non-competitive honours, marking a decade of recognising excellence and…"
-    },
-    {
-      "title": "Prices of petrol and LPG to drop by a significant margin from December 1 – COMAC",
-      "link": "https://www.myjoyonline.com/prices-of-petrol-and-lpg-to-drop-by-a-significant-margin-from-december-1-comac/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-28T17:04:30.000Z",
-      "summary": "This was captured in the Chamber of Oil Marketing Companies (COMAC) pricing outlook for the various petrol products for the first pricing window of December 2026."
     }
   ]
 };
