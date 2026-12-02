@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-02T04:57:42.865Z",
+  "updated": "2026-12-02T05:07:40.672Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,62 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Buffett’s Death Marks End of an Era in Global Business",
+      "link": "https://thehighstreetjournal.com/buffetts-death-marks-end-of-an-era-in-global-business/",
+      "source": "The High Street Journal",
+      "published": "2026-12-02T05:05:00.000Z",
+      "summary": "Warren Buffett’s death at 96 has drawn tributes from global business leaders, as the legendary investor leaves behind a $1.2 trillion Berkshire Hathaway empire and a lasting legacy of…"
+    },
+    {
+      "title": "Why BoG’s MoMo Transaction Limit Is a Smart Move to Contain Cyberattack – An Expert’s View",
+      "link": "https://thehighstreetjournal.com/why-bogs-momo-transaction-limit-is-a-smart-move-to-contain-cyberattack-an-experts-view/",
+      "source": "The High Street Journal",
+      "published": "2026-12-02T05:03:00.000Z",
+      "summary": "Cybersecurity expert Desmond Israel defends BoG’s MoMo transaction limits, explaining that restrictions reduce potential customer losses by limiting how much attackers can steal from…"
+    },
+    {
+      "title": "Can a Tenant Take Away the Doors and Windows He Installed? The Law of Fixtures and Chattels",
+      "link": "https://thehighstreetjournal.com/can-a-tenant-take-away-the-doors-and-windows-he-installed-the-law-of-fixtures-and-chattels/",
+      "source": "The High Street Journal",
+      "published": "2026-12-02T05:02:00.000Z",
+      "summary": "A tenant may take away his chattels, such as a refrigerator, but not fixtures such as doors and windows built into the building, unless the tenancy agreement says otherwise"
+    },
+    {
+      "title": "The Ecological Invoice: Who Pays for the Costs Missing from Corporate Accounts?",
+      "link": "https://thehighstreetjournal.com/the-ecological-invoice-who-pays-for-the-costs-missing-from-corporate-accounts/",
+      "source": "The High Street Journal",
+      "published": "2026-12-02T05:01:00.000Z",
+      "summary": "Why do businesses record their profits but leave environmental costs out of their accounts? The Ecological Invoice examines who ultimately bears the cost of business activities."
+    },
+    {
+      "title": "Dangote’s Net Worth Soars to $68.3 Billion After Refinery IPO",
+      "link": "https://thehighstreetjournal.com/dangotes-net-worth-soars-to-68-3-billion-after-refinery-ipo/",
+      "source": "The High Street Journal",
+      "published": "2026-12-02T05:00:00.000Z",
+      "summary": "Dangote adds $29.4 billion to his fortune following the stock market debut of his $19 billion refinery, becoming the world’s 27th-richest person."
+    },
+    {
+      "title": "Ghana’s Digital Finance Sector Needs Real-Time Cyber Threat-Sharing Platform",
+      "link": "https://thehighstreetjournal.com/ghanas-digital-finance-sector-needs-real-time-cyber-threat-sharing-platform/",
+      "source": "The High Street Journal",
+      "published": "2026-12-02T05:00:00.000Z",
+      "summary": "Ghana’s Cyber Security Authority is calling for a real-time cyber threat-sharing platform to help banks, telcos and fintechs detect attacks faster, contain fraud and protect digital finance…"
+    },
+    {
+      "title": "Cameroon Cotton Tax Relief Raises Wider African Industrialisation Questions",
+      "link": "https://thehighstreetjournal.com/cameroon-cotton-tax-relief-raises-wider-african-industrialisation-questions/",
+      "source": "The High Street Journal",
+      "published": "2026-12-02T05:00:00.000Z",
+      "summary": "Cameroon's proposed cotton export tax exemption highlights Africa's industrialisation challenge, as governments weigh immediate tax revenue against financing domestic agricultural…"
+    },
+    {
+      "title": "A Bold Policy Rate Cut, But Not Without Risks: CERPA’s Prescription for an Effective Policy Rate",
+      "link": "https://thehighstreetjournal.com/a-bold-policy-rate-cut-but-not-without-risks-cerpas-prescription-for-an-effective-policy-rate/",
+      "source": "The High Street Journal",
+      "published": "2026-12-02T05:00:00.000Z",
+      "summary": "CERPA warns Ghana’s 300-basis-point policy rate cut could fail to deliver broad economic benefits without cheaper bank lending, improved MSME credit access, productive investment, fiscal…"
+    },
     {
       "title": "Policy rate to surge to 16% in 2027; households, businesses financing cost to increase – Fitch Solutions",
       "link": "https://www.myjoyonline.com/policy-rate-to-surge-to-16-in-2027-households-businesses-financing-cost-to-increase-fitch-solutions/",
@@ -1014,62 +1070,6 @@ window.GDC_NEWS = {
       "source": "Ghana Business News",
       "published": "2026-11-29T08:46:00.000Z",
       "summary": "Mr Alexander Afenyo-Markin, the Minority Leader, has called on the Government to ensure that the reported stabilisation of the Ghana cedi translates into tangible improvements in the lives…"
-    },
-    {
-      "title": "Christian Leaders Back Non-Interest Banking as Three Banks Seek Licences in Ghana",
-      "link": "https://thehighstreetjournal.com/christian-leaders-back-non-interest-banking-as-three-banks-seek-licences-in-ghana/",
-      "source": "The High Street Journal",
-      "published": "2026-11-29T08:00:00.000Z",
-      "summary": "Christian institutions have endorsed Ghana's emerging non-interest banking industry as three commercial banks seek licences, potentially widening business financing options and competition…"
-    },
-    {
-      "title": "Ghana elected Chair of UN Tourism Executive Council for 2027",
-      "link": "https://www.ghanabusinessnews.com/2026/11/29/ghana-elected-chair-of-un-tourism-executive-council-for-2027/",
-      "source": "Ghana Business News",
-      "published": "2026-11-29T07:30:23.000Z",
-      "summary": "Ghana has been elected Chair of the United Nations (UN) Tourism Executive Council for 2027 after securing 19 votes to defeat Argentina, which obtained 14 votes."
-    },
-    {
-      "title": "German trade group sees one million new EV registrations in 2027",
-      "link": "https://www.ghanabusinessnews.com/2026/11/29/german-trade-group-sees-one-million-new-ev-registrations-in-2027/",
-      "source": "Ghana Business News",
-      "published": "2026-11-29T07:17:01.000Z",
-      "summary": "The new year could see sales of more than one million new all-electric cars in Germany for the first time, according to a forecast from the German Motor Trade Association (ZDK)."
-    },
-    {
-      "title": "GHANA RISKS LOSING BILLIONS IN ECONOMIC VALUE AS AFRICA MOVES TO MONETISE ITS INTELLECTUAL PROPERTY",
-      "link": "https://thehighstreetjournal.com/ghana-risks-losing-billions-in-economic-value-as-africa-moves-to-monetise-its-intellectual-property/",
-      "source": "The High Street Journal",
-      "published": "2026-11-29T05:05:00.000Z",
-      "summary": "Africa's ability to turn its intellectual creations into protected, commercially viable assets could determine how much wealth, investment and economic opportunity the continent retains…"
-    },
-    {
-      "title": "More Relief as NPA Further Cuts Fuel Price Floor for Dec",
-      "link": "https://thehighstreetjournal.com/more-relief-as-npa-further-cuts-fuel-price-floor-for-dec/",
-      "source": "The High Street Journal",
-      "published": "2026-11-29T05:03:43.000Z",
-      "summary": "The National Petroleum Authority has reduced December fuel price floors dropping petrol to GH¢12.36 and LPG to GH¢12.98, offering consumers further pump relief."
-    },
-    {
-      "title": "The Day ATM Became King Again",
-      "link": "https://thehighstreetjournal.com/the-day-atm-became-king-again/",
-      "source": "The High Street Journal",
-      "published": "2026-11-29T05:02:00.000Z",
-      "summary": "Ghana’s latest banking disruptions have pushed customers towards ATMs, exposing the economy’s growing dependence on digital payment infrastructure and raising questions about service…"
-    },
-    {
-      "title": "Ghana’s Interest Rate Revolution: Will Cheaper Credit Unlock New Economic Opportunities?",
-      "link": "https://thehighstreetjournal.com/ghanas-interest-rate-revolution-will-cheaper-credit-unlock-new-economic-opportunities/",
-      "source": "The High Street Journal",
-      "published": "2026-11-29T05:00:00.000Z",
-      "summary": "Ghana’s policy rate cut to 11 per cent could lower borrowing costs, stimulate private investment, expand businesses and create jobs, but effective transmission remains critical."
-    },
-    {
-      "title": "Big deals, exciting offers draw crowds on Day 3 of Republic Bank Luv FM Habitat Fair",
-      "link": "https://www.myjoyonline.com/big-deals-exciting-offers-draw-crowds-on-day-3-of-republic-bank-luv-fm-habitat-fair/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-28T19:59:09.000Z",
-      "summary": "The third day of the Republic Bank Luv FM Habitat Fair ended exciting patrons with big deals at the forecourts of the Kumasi City Mall in the Ashanti region. Exhibitors offered products at…"
     }
   ]
 };
