@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-02T05:08:10.738Z",
+  "updated": "2026-12-02T05:18:11.780Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,46 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Kempinski lights the festive season in Ghana’s gold",
+      "link": "https://www.myjoyonline.com/kempinski-lights-the-festive-season-in-ghanas-gold/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-02T05:10:00.000Z",
+      "summary": "Kempinski Hotel Gold Coast City Accra has officially ushered in the 2026 holiday season with its annual Christmas Tree Lighting Ceremony, illuminating three Christmas trees in a celebration…",
+      "categories": [
+        "Regional",
+        "Kempinski Gold Coast Hotel"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "School feeding jobs not reserved for NDC members – Coordinator",
+      "link": "https://www.myjoyonline.com/school-feeding-jobs-not-reserved-for-ndc-members-coordinator/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-02T05:05:36.000Z",
+      "summary": "The National Coordinator of the Ghana School Feeding Programme, Hajia Fati Forgor, has rejected suggestions that catering opportunities under the initiative are restricted to supporters of…",
+      "categories": [
+        "News",
+        "NDC",
+        "School Feeding"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ghana Reference Rate plunges to 8.77%, boosting prospects for cheaper loans",
+      "link": "https://www.myjoyonline.com/ghana-reference-rate-plunges-to-8-77-boosting-prospects-for-cheaper-loans/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-02T05:01:00.000Z",
+      "summary": "The Ghana Reference Rate (GRR), a key benchmark commercial banks use to price loans, fell to a record single-digit 8.77% in December 2026, improving prospects for cheaper credit for…",
+      "categories": [
+        "Banking and Finance",
+        "HP Business 1",
+        "National",
+        "Ghana Reference Rate",
+        "Loans"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Mussa Dankwah explains why pollsters cannot survive on public surveys alone",
       "link": "https://www.myjoyonline.com/mussa-dankwah-explains-why-pollsters-cannot-survive-on-public-surveys-alone/",
@@ -56,6 +96,7 @@ window.GDC_PAPERS = {
       "categories": [
         "National",
         "News",
+        "Top Story",
         "Bagbin",
         "Banking",
         "Cyber",
@@ -86,49 +127,6 @@ window.GDC_PAPERS = {
         "International",
         "Oil prices",
         "Strait of Hormuz"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Fires damage two mosques in Texas, sparking calls for investigation",
-      "link": "https://www.myjoyonline.com/fires-damage-two-mosques-in-texas-sparking-calls-for-investigation/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-02T03:58:00.000Z",
-      "summary": "Fires tore through two mosques in ‌South Texas on Tuesday, officials said, prompting a Muslim civil rights organisation to offer a $10,000 reward for information leading to the arrest of…",
-      "categories": [
-        "International",
-        "Mosque fire",
-        "Texas"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Parents sue Google to bar Gemini AI tools from classrooms",
-      "link": "https://www.myjoyonline.com/parents-sue-google-to-bar-gemini-ai-tools-from-classrooms/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-02T03:51:00.000Z",
-      "summary": "A group of parents sued Alphabet’s Google on Tuesday, saying the company’s classroom product policies are designed to force students to use its AI chatbot, Gemini, and give Google a leg up…",
-      "categories": [
-        "Technology",
-        "Gemini AI",
-        "Google"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Policy rate to surge to 16% in 2027; households, businesses financing cost to increase – Fitch Solutions",
-      "link": "https://www.myjoyonline.com/policy-rate-to-surge-to-16-in-2027-households-businesses-financing-cost-to-increase-fitch-solutions/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-02T03:49:13.000Z",
-      "summary": "“Together, higher purchase prices and borrowing costs are likely to reduce affordability and encourage more consumers to consider lower-priced vehicles, including used imports, which still…",
-      "categories": [
-        "Banking and Finance",
-        "Business",
-        "BoG",
-        "Chinese vehicles",
-        "Financing costs",
-        "Fitch Solutions",
-        "Policy rate"
       ],
       "site": "https://www.myjoyonline.com/"
     },

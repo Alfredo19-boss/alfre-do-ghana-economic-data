@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-02T05:07:40.672Z",
+  "updated": "2026-12-02T05:17:55.617Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -48,6 +48,13 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-02T05:01:00.000Z",
       "summary": "Why do businesses record their profits but leave environmental costs out of their accounts? The Ecological Invoice examines who ultimately bears the cost of business activities."
+    },
+    {
+      "title": "Ghana Reference Rate plunges to 8.77%, boosting prospects for cheaper loans",
+      "link": "https://www.myjoyonline.com/ghana-reference-rate-plunges-to-8-77-boosting-prospects-for-cheaper-loans/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-02T05:01:00.000Z",
+      "summary": "The Ghana Reference Rate (GRR), a key benchmark commercial banks use to price loans, fell to a record single-digit 8.77% in December 2026, improving prospects for cheaper credit for…"
     },
     {
       "title": "Dangote’s Net Worth Soars to $68.3 Billion After Refinery IPO",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "Ghana Business News",
       "published": "2026-11-29T08:48:14.000Z",
       "summary": "Mr James Agalga, the Majority Leader, on Thursday defended the government’s economic management, describing the 2027 Budget Statement and Economic Policy as one that prioritises the welfare…"
-    },
-    {
-      "title": "Afenyo-Markin urges government to make cedi stability reflect in living conditions of Ghanaians",
-      "link": "https://www.ghanabusinessnews.com/2026/11/29/afenyo-markin-urges-government-to-make-cedi-stability-reflect-in-living-conditions-of-ghanaians/",
-      "source": "Ghana Business News",
-      "published": "2026-11-29T08:46:00.000Z",
-      "summary": "Mr Alexander Afenyo-Markin, the Minority Leader, has called on the Government to ensure that the reported stabilisation of the Ghana cedi translates into tangible improvements in the lives…"
     }
   ]
 };
