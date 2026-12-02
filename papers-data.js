@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-01T11:17:11.119Z",
+  "updated": "2026-12-02T01:13:09.995Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,132 +21,125 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
-      "title": "Ras Mubarak petitions Parliament to regulate opinion polling ahead of 2028 elections",
-      "link": "https://www.myjoyonline.com/ras-mubarak-petitions-parliament-to-regulate-opinion-polling-ahead-of-2028-elections/",
+      "title": "Nutrifoods Ghana named fastest growing company of the year at 15th AGI Industry and Quality Awards",
+      "link": "https://www.myjoyonline.com/nutrifoods-ghana-named-fastest-growing-company-of-the-year-at-15th-agi-industry-and-quality-awards/",
       "source": "MyJoyOnline",
-      "published": "2026-12-01T11:10:57.000Z",
-      "summary": "Former Kumbungu Member of Parliament Ras Mubarak has petitioned the Speaker of Parliament to introduce legislation regulating opinion polling in Ghana, arguing that the absence of clear…",
+      "published": "2026-12-02T00:38:50.000Z",
+      "summary": "Nutrifoods Ghana Limited, a joint venture between Olam International and Sanyo Foods and a leading manufacturer of snacks and culinary products in Ghana’s fast-moving consumer goods (FMCG)…",
       "categories": [
+        "Food",
         "National",
-        "Top Story",
-        "2028 elections",
-        "Opinion polling",
-        "Ras Mubarak"
+        "AGI Industry and Quality Awards",
+        "Nutrifoods",
+        "Sanyo Foods"
       ],
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Slow gold traceability efforts threatening responsible mining – Ken Ashigbey",
-      "link": "https://www.myjoyonline.com/slow-gold-traceability-efforts-threatening-responsible-mining-ken-ashigbey/",
+      "title": "Creativity and critical thinking will keep workers relevant as AI transforms jobs – Imperial College professor",
+      "link": "https://www.myjoyonline.com/creativity-and-critical-thinking-will-keep-workers-relevant-as-ai-transforms-jobs-imperial-college-professor/",
       "source": "MyJoyOnline",
-      "published": "2026-12-01T11:02:49.000Z",
-      "summary": "Chief Executive of the Ghana Chamber of Mines, Ing. Ken Ashigbey, is calling for an accelerated implementation of gold traceability measures to strengthen the fight against illegal mining…",
+      "published": "2026-12-02T00:12:12.000Z",
+      "summary": "Creativity, critical thinking and human judgement will be essential for workers seeking to remain relevant as artificial intelligence (AI) transforms the workplace, Professor Mark Kennedy…",
       "categories": [
-        "Business",
-        "HP Business 2",
-        "Mining",
-        "Ghana Chamber of Mines",
-        "Ing. Ken Ashigbey"
+        "Economy",
+        "Education",
+        "Technology",
+        "AI",
+        "Creativity",
+        "Imperial College in London"
       ],
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "BoG records 11 major cyber fraud incidents in financial sector, blames poor intelligence sharing",
-      "link": "https://www.myjoyonline.com/bog-records-11-major-cyber-fraud-incidents-in-financial-sector-blames-poor-intelligence-sharing/",
+      "title": "PRESEC’s academic excellence takes centre stage at 88th Speech Day",
+      "link": "https://www.myjoyonline.com/presecs-academic-excellence-takes-centre-stage-at-88th-speech-day/",
       "source": "MyJoyOnline",
-      "published": "2026-12-01T10:59:09.000Z",
-      "summary": "The Bank of Ghana (BoG) says Ghana’s financial sector has recorded 11 significant cyber-fraud incidents as of the end of November 2026, raising concerns about the growing threat to…",
+      "published": "2026-12-02T00:09:03.000Z",
+      "summary": "Academic excellence, one of the defining pillars of the Presbyterian Boys’ Secondary School (PRESEC), Legon, was firmly in the spotlight at the school's 88th Speech and Prize-Giving Day as…",
       "categories": [
-        "Banking and Finance",
-        "Business",
-        "HP Business 1",
-        "Bank of Ghana",
-        "BoG"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Five African nations meet in Accra to strengthen safe labour migration",
-      "link": "https://www.myjoyonline.com/five-african-nations-meet-in-accra-to-strengthen-safe-labour-migration/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-01T10:40:52.000Z",
-      "summary": "Officials from Ghana, The Gambia, Kenya, Nigeria and Uganda have opened a five-day peer-to-peer knowledge exchange in Accra aimed at promoting safe, orderly labour migration and curbing…",
-      "categories": [
-        "Business",
+        "Education",
+        "News",
         "Ghana",
-        "Kenya",
-        "The Gambia"
+        "Presec"
       ],
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "‘Give Ghana’s para athletes a home’ – Samson Deen seeks 20 acres at Borteyman for sports stadium",
-      "link": "https://www.myjoyonline.com/give-ghanas-para-athletes-a-home-samson-deen-seeks-20-acres-at-borteyman-for-sports-stadium/",
+      "title": "Imperial College President calls for stronger Africa-UK scientific collaboration",
+      "link": "https://www.myjoyonline.com/imperial-college-president-calls-for-stronger-africa-uk-scientific-collaboration/",
       "source": "MyJoyOnline",
-      "published": "2026-12-01T10:35:21.000Z",
-      "summary": "The proposed facility, which Deen wants named the John Mahama Disability Sports Stadium, is expected to provide specialised training, competition and rehabilitation facilities for athletes…",
+      "published": "2026-12-02T00:08:56.000Z",
+      "summary": "President of Imperial College London, Professor Hugh Brady, has called for stronger international scientific partnerships, saying global challenges such as climate change, food and water…",
       "categories": [
-        "Football",
-        "Sports",
-        "Black Challenge",
-        "Borteyman",
-        "Ghana",
-        "Samson Deen",
-        "World Cup"
+        "Education",
+        "Technology",
+        "Africa-UK",
+        "Imperial College"
       ],
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "2027 WWC Playoff Tournament: Black Queens up against Uzbekistan in must-win tie",
-      "link": "https://www.myjoyonline.com/2027-wwc-playoff-tournament-black-queens-up-against-uzbekistan-in-must-win-tie/",
+      "title": "When Ottawa speaks and Tema goes dark",
+      "link": "https://www.myjoyonline.com/when-ottawa-speaks-and-tema-goes-dark/",
       "source": "MyJoyOnline",
-      "published": "2026-12-01T10:35:10.000Z",
-      "summary": "The Black Queens will face Uzbekistan in a top-of-the-table clash, hoping to keep their winning momentum going.",
+      "published": "2026-12-01T23:22:35.000Z",
+      "summary": "Past 11:00 pm at Tema's Golden Jubilee Terminal, a phone screen glows brighter than the clearance desk.",
       "categories": [
-        "Football",
-        "HP Sports 2",
-        "National",
-        "2027 Women's World Cup Interconfederation Playoff",
-        "Black Queens",
-        "Uzbekistan"
+        "News",
+        "Ottawa",
+        "Tema"
       ],
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "NIA receives seven vehicles from Interior Ministry to boost operations",
-      "link": "https://www.myjoyonline.com/nia-receives-seven-vehicles-from-interior-ministry-to-boost-operations/",
+      "title": "Kenya raises the bar for private security; Ghana urged to follow",
+      "link": "https://www.myjoyonline.com/kenya-raises-the-bar-for-private-security-ghana-urged-to-follow/",
       "source": "MyJoyOnline",
-      "published": "2026-12-01T10:30:00.000Z",
-      "summary": "The National Identification Authority (NIA) has received seven vehicles from the Ministry of the Interior to improve its operational efficiency and support the delivery of identification…",
+      "published": "2026-12-01T23:11:00.000Z",
+      "summary": "The Private Security Guard Association of Ghana (PSGAG) has called on the government to overhaul the country’s private security industry, citing recent reforms in Kenya as an example of how…",
       "categories": [
         "National",
         "News",
-        "Interior Minister",
-        "NIA",
-        "Vehicles"
+        "Ghana",
+        "Kemya",
+        "private security"
       ],
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Banking cyberattack: Customers report continued mobile transaction failures three days on",
-      "link": "https://www.myjoyonline.com/banking-cyberattack-customers-report-continued-mobile-transaction-failures-three-days-on/",
+      "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
+      "link": "https://www.myjoyonline.com/warren-buffett-the-billionaire-sage-of-investing-dies-at-age-96/",
       "source": "MyJoyOnline",
-      "published": "2026-12-01T10:23:34.000Z",
-      "summary": "Ghanaians continue to grapple with disruptions to digital banking services three days after a cyberattack affected some local banks, leaving customers struggling to complete mobile…",
+      "published": "2026-12-01T23:01:00.000Z",
+      "summary": "Warren Buffett, the lovable tycoon and philanthropist who became one of the world’s richest and most respected investors, has died. He was 96. His death was announced by Berkshire Hathaway.",
       "categories": [
-        "HP News 2",
-        "National",
-        "Banks",
-        "digital transactions",
-        "mobile banking"
+        "HP News 10",
+        "International",
+        "News",
+        "Warren Buffet"
       ],
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "'Slopaganda' named Oxford word of the year 2026",
-      "link": "https://www.graphic.com.gh/news/general-news/slopaganda-named-oxford-word-of-the-year-2026.html",
+      "title": "Kumasi to host five-day global expo on culture, tourism and investment",
+      "link": "https://www.myjoyonline.com/kumasi-to-host-five-day-global-expo-on-culture-tourism-and-investment/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-01T22:51:02.000Z",
+      "summary": "The Ashanti Region is to host a major international exhibition at the height of Ghana’s festive season, as organisers of the Asanteman Global Expo seek to use the country’s cultural…",
+      "categories": [
+        "Arts and Culture",
+        "Investment",
+        "Kumasi",
+        "Tourism"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "President Mahama Receives Order of Freedom of Barbados… as Ghana, Barbados deepen historical, diplomatic ties",
+      "link": "https://www.graphic.com.gh/news/general-news/president-mahama-receives-order-of-freedom-of-barbados-as-ghana-barbados-deepen-historical-diplomatic-ties.html",
       "source": "Daily Graphic",
-      "published": "2026-12-01T10:19:32.000Z",
+      "published": "2026-12-01T19:42:24.000Z",
       "summary": "",
       "categories": [
         "General News"
@@ -154,10 +147,10 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Chief Justice advocates fair opportunities for former prisoners",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-chief-justice-advocates-fair-opportunities-for-former-prisoners.html",
+      "title": "BoG to upgrade cedi notes every eight years",
+      "link": "https://www.graphic.com.gh/news/general-news/bog-to-upgrade-cedi-notes-every-eight-years.html",
       "source": "Daily Graphic",
-      "published": "2026-12-01T09:24:43.000Z",
+      "published": "2026-12-01T19:30:17.000Z",
       "summary": "",
       "categories": [
         "General News"
@@ -165,10 +158,46 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Eastern Region chapter launches 2025 awards",
-      "link": "https://www.graphic.com.gh/news/general-news/gja-launches-second-edition-of-its-awards-in-koforidua.html",
+      "title": "EJF congratulates Fisheries Minister on progress in fisheries governance",
+      "link": "https://ghanaiantimes.com.gh/ejf-congratulates-fisheries-minister-on-progress-in-fisheries-governance/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-01T17:48:26.000Z",
+      "summary": "The Environmental Justice Foundation (EJF) has congratulated the Minister of Fisheries and Aquaculture, Emelia Arthur, on what it describes as significant progress in strengthening…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "SOYA: Minister of youth and empowerment raises concern over drug use, depression and teenage pregnancy among Ghanaian youth",
+      "link": "https://ghanaiantimes.com.gh/soya-minister-of-youth-and-empowerment-raises-concern-over-drug-use-depression-and-teenage-pregnancy-among-ghanaian-youth/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-01T17:46:22.000Z",
+      "summary": "The Minister for Youth Development and Empowerment, George Opare Addo, has raised concerns over substance abuse, depression, gambling, HIV infections and teenage pregnancy among young…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Over 50 million tramadol tablets seized between March 2025, July 2026 – NACOC Boss reveals",
+      "link": "https://ghanaiantimes.com.gh/over-50-million-tramadol-tablets-seized-between-march-2025-july-2026-nacoc-boss-reveals/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-01T17:44:03.000Z",
+      "summary": "The Director-General of Ghana’s Narcotics Control Commission (NACOC), Major General Maxwell Obuba Mantey, has revealed that more than 50 million tablets of Tramadol have been seized under…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "ICAG Kumasi Society provides sanitation facility for Edwenase Rehabilitation Centre",
+      "link": "https://www.graphic.com.gh/news/general-news/icag-kumasi-society-provides-sanitation-facility-for-edwenase-rehabilitation-centre.html",
       "source": "Daily Graphic",
-      "published": "2026-12-01T09:17:26.000Z",
+      "published": "2026-12-01T17:41:55.000Z",
       "summary": "",
       "categories": [
         "General News"
@@ -176,10 +205,34 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "We’re working towards cheaper, reliable power supply - Vice-President",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-were-working-towards-cheaper-reliable-power-supply-vice-president.html",
+      "title": "Mahama to hold second meeting with Boeing as plans for National Airline in 2027 advance",
+      "link": "https://ghanaiantimes.com.gh/mahama-to-hold-second-meeting-with-boeing-as-plans-for-national-airline-in-2027-advance/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-01T17:41:38.000Z",
+      "summary": "President John Dramani Mahama is expected to hold a second meeting with American aircraft manufacturer Boeing, as plans to establish a national airline in 2027 advance. Speaking to the…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "OSP Splits SML Case: Accused persons in Ghana re-arrested",
+      "link": "https://ghanaiantimes.com.gh/osp-splits-sml-case-accused-persons-in-ghana-re-arrested/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-01T17:39:19.000Z",
+      "summary": "The Office of the Special Prosecutor (OSP) has separated the SML case, with the accused persons in Ghana set to be tried separately from those abroad, including former Finance Minister Ken…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Police arrest three over car break-ins targeting bank customers",
+      "link": "https://www.graphic.com.gh/news/general-news/police-arrest-three-over-car-break-ins-targeting-bank-customers.html",
       "source": "Daily Graphic",
-      "published": "2026-12-01T09:17:21.000Z",
+      "published": "2026-12-01T17:31:08.000Z",
       "summary": "",
       "categories": [
         "General News"
@@ -187,10 +240,10 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "2027 declared year of pollution control - Dr Agyeman-Rawlings",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-2027-declared-year-of-pollution-control-dr-agyeman-rawlings.html",
+      "title": "Galamsey workers earn GH¢1,500 a day – KAIPTC Deputy Commandant",
+      "link": "https://www.graphic.com.gh/news/general-news/galamsey-workers-earn-ghc1-500-a-day-kaiptc-deputy-commandant.html",
       "source": "Daily Graphic",
-      "published": "2026-12-01T09:09:14.000Z",
+      "published": "2026-12-01T17:06:58.000Z",
       "summary": "",
       "categories": [
         "General News"
@@ -198,10 +251,10 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "IPRA discusses COP31 outcomes",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-ipra-discusses-cop31-outcomes.html",
+      "title": "Aka Nyamike’s new autobiography chronicles leadership, resilience in Ghana’s hotel industry",
+      "link": "https://www.graphic.com.gh/news/general-news/aka-nyamikes-new-autobiography-chronicles-leadership-resilience-in-ghanas-hotel-industry.html",
       "source": "Daily Graphic",
-      "published": "2026-12-01T09:00:30.000Z",
+      "published": "2026-12-01T16:50:57.000Z",
       "summary": "",
       "categories": [
         "General News"
@@ -209,10 +262,10 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Accra, unreasonably expensive!",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-accra-unreasonably-expensive.html",
+      "title": "Nestlé Ghana rewards first EV car winner under Nescafé Real Vibes Promo",
+      "link": "https://www.graphic.com.gh/news/general-news/nestle-ghana-rewards-first-ev-car-winner-under-nescafe-real-vibes-promo.html",
       "source": "Daily Graphic",
-      "published": "2026-12-01T08:54:34.000Z",
+      "published": "2026-12-01T16:41:55.000Z",
       "summary": "",
       "categories": [
         "General News"
@@ -220,15 +273,39 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Agnes Oforiwa Tagoe-Quarcoopome - Makola market queen whose portrait anchors one-cedi note",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-agnes-oforiwa-tagoe-quarcoopome-makola-market-queen-whose-portrait-anchors-one-cedi-note.html",
+      "title": "Operation Unified Shield: Ghana's response to banking cyber threats",
+      "link": "https://www.graphic.com.gh/news/general-news/operation-unified-shield-ghanas-response-to-banking-cyber-threats.html",
       "source": "Daily Graphic",
-      "published": "2026-12-01T08:52:30.000Z",
+      "published": "2026-12-01T16:07:37.000Z",
       "summary": "",
       "categories": [
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Ras Mubarak petitions Speaker of Parliament for regulation of opinion polling in Ghana",
+      "link": "https://ghanaiantimes.com.gh/ras-mubarak-petitions-speaker-of-parliament-for-regulation-of-opinion-polling-in-ghana/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-01T15:54:58.000Z",
+      "summary": "Former Member of Parliament for Kumbungu, Ras Mubarak, says he has petitioned the Speaker of Parliament for the urgent regulation of opinion polling in Ghana. In a Facebook post on Tuesday…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Kpando SHS clinches national renewable energy crown",
+      "link": "https://ghanaiantimes.com.gh/kpando-shs-clinches-national-renewable-energy-crown/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-01T14:59:48.000Z",
+      "summary": "Kpando Senior High School in the Volta region has emerged winners of the seventh Energy Commission (EC) Senior High Schools Renewable Energy Challenge held in Accra yesterday. Scoring 79…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
     },
     {
       "title": "Avella Living introduces kitchen candle, diffuser collection",
@@ -238,84 +315,6 @@ window.GDC_PAPERS = {
       "summary": "Avella Living, a home décor firm, has introduced Ghana’s first kitchen candle and diffuser collection, a new home fragrance range designed to bring freshness to kitchens and address…",
       "categories": [
         "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Prez orders probe into cyber-attacks on banks • Task force to submit preliminary report in 7 days",
-      "link": "https://ghanaiantimes.com.gh/prez-orders-probe-into-cyber-attacks-on-banks-task-force-to-submit-preliminary-report-in-7-days/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-01T08:40:00.000Z",
-      "summary": "President John Dramani Mahama has directed the Minister for Communications, Digital Technology and Innovations to immediately establish a task force to investigate recent cyber-attacks on…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "KOSMOS Energy hands over 800-seater dining hall to Senya SHS",
-      "link": "https://ghanaiantimes.com.gh/kosmos-energy-hands-over-800-seater-dining-hall-to-senya-shs/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-01T08:38:44.000Z",
-      "summary": "Kosmos Energy Ghana (KEG) has inaugurated a renovated dining hall, fitted with modern cooking facilities and dining furniture, for students of the Senya Senior High School in the Awutu…",
-      "categories": [
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "When a marriage is not a marriage: Why Ghana must reform the 118-year-old Mohammedan Marriage Law",
-      "link": "https://ghanaiantimes.com.gh/when-a-marriage-is-not-a-marriage-why-ghana-must-reform-the-118-year-old-mohammedan-marriage-law/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-01T08:36:52.000Z",
-      "summary": "It seemed good to me also, as a retired Muslim public servant who is outside the law profession, to present the looming difficulties that still lie in wait for vulnerable Muslim families as…",
-      "categories": [
-        "Features"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "A woman’s dignity should not be a daily negotiation",
-      "link": "https://ghanaiantimes.com.gh/a-womans-dignity-should-not-be-a-daily-negotiation/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-01T08:35:35.000Z",
-      "summary": "World Toilet Day 2026: Rethinking sanitation through the gender lens Sometimes, the very issues we discuss in offices, conferences and policy meetings confront us in the most unexpected…",
-      "categories": [
-        "Features"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Gridlock on Kaneshie-Kasoa highway …as rehabilitation works at Mallam Junction commence",
-      "link": "https://ghanaiantimes.com.gh/gridlock-on-kaneshie-kasoa-highway-as-rehabilitation-works-at-mallam-junction-commence/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-01T08:31:59.000Z",
-      "summary": "Motorists and commuters travelling along the Kasoa-Mallam-Old Barrier road spent hours in traffic yesterday morning, with some abandoning their vehicles and trekking to work as…",
-      "categories": [
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "GMA gets 6-storey office complex",
-      "link": "https://ghanaiantimes.com.gh/gma-gets-6-storey-office-complex/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-01T08:29:32.000Z",
-      "summary": "The Ghana Maritime Authority (GMA) has inaugurated its new six-storey office complex in Takoradi in the Western Region to strengthen its operational presence, effectively regulate Ghana’s…",
-      "categories": [
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "SWAG names Amateur Boxer of the Year Award after late patron Ambassador Ray Quarcoo",
-      "link": "https://ghanaiantimes.com.gh/swag-names-amateur-boxer-of-the-year-award-after-late-patron-ambassador-ray-quarcoo/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-01T08:26:48.000Z",
-      "summary": "The Executive Committee of the Sports Writers Association of Ghana (SWAG) has officially renamed the SWAG Amateur Boxer of the Year Award category after the late Ambassador Ray Quarcoo…",
-      "categories": [
-        "Sports"
       ],
       "site": "https://ghanaiantimes.com.gh/"
     }
