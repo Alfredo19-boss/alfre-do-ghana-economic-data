@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-02T06:07:40.608Z",
+  "updated": "2026-12-02T06:17:40.771Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "ADB Head of Marketing Mohammed Ali earns PhD in Marketing from UPSA",
+      "link": "https://www.myjoyonline.com/adb-head-of-marketing-mohammed-ali-earns-phd-in-marketing-from-upsa/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-02T06:11:58.000Z",
+      "summary": "Dr. Mohammed Ali (PhD), the Head of Strategic Marketing and Brand Management (also serving as Head of Marketing and Corporate Communications) at the Agricultural Development Bank (ADB PLC)…"
+    },
     {
       "title": "Ghana Club 100 rankings: Foreign firms hold 9 top 10 companies… Expert urges tax relief for local business",
       "link": "https://www.myjoyonline.com/ghana-club-100-rankings-foreign-firms-hold-9-top-10-companies-expert-urges-tax-relief-for-local-business/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-11-29T09:40:25.000Z",
       "summary": "The central bank introduces temporary transaction restrictions and extended banking hours as it works with financial institutions to contain cyber attacks and restore affected digital…"
-    },
-    {
-      "title": "BoG cuts mobile money, bank transaction limits following cyber attacks",
-      "link": "https://www.myjoyonline.com/bog-cuts-mobile-money-bank-transaction-limits-following-cyber-attacks/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-29T09:34:03.000Z",
-      "summary": "The Bank of Ghana (BoG) has temporarily reduced daily transaction limits on mobile money wallets and bank accounts following recent cyber attacks targeting parts of the country’s financial…"
     }
   ]
 };

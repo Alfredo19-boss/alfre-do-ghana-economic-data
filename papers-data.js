@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-02T06:08:12.214Z",
+  "updated": "2026-12-02T06:18:11.083Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,44 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Police arrest 22 suspects in drug crackdown in Upper East",
+      "link": "https://ghanaiantimes.com.gh/police-arrest-22-suspects-in-drug-crackdown-in-upper-east/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-02T06:17:55.000Z",
+      "summary": "THE Upper East Regional Police Command has arrested 22 suspects in a series of operations targeting drug peddling and use in parts of the region. The operations, conducted between November…",
+      "categories": [
+        "Crime"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "ADB Head of Marketing Mohammed Ali earns PhD in Marketing from UPSA",
+      "link": "https://www.myjoyonline.com/adb-head-of-marketing-mohammed-ali-earns-phd-in-marketing-from-upsa/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-02T06:11:58.000Z",
+      "summary": "Dr. Mohammed Ali (PhD), the Head of Strategic Marketing and Brand Management (also serving as Head of Marketing and Corporate Communications) at the Agricultural Development Bank (ADB PLC)…",
+      "categories": [
+        "Banking and Finance",
+        "ADB Head of Marketing",
+        "Mohammed Ali"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ofori-Atta’s lawyer demands OSP apology over SML case",
+      "link": "https://www.myjoyonline.com/ofori-attas-lawyer-demands-osp-apology-over-sml-case/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-02T06:08:56.000Z",
+      "summary": "A lawyer for former Finance Minister Ken Ofori-Atta, Frank Davies, has accused the Office of the Special Prosecutor (OSP) of damaging his client’s reputation through public comments on the…",
+      "categories": [
+        "National",
+        "News",
+        "Ofori-Atta",
+        "OSP"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Gunmen kill more than 40, hundreds missing in Nigeria attack, villagers say",
       "link": "https://www.myjoyonline.com/gunmen-kill-more-than-40-hundreds-missing-in-nigeria-attack-villagers-say/",
       "source": "MyJoyOnline",
@@ -31,6 +69,19 @@ window.GDC_PAPERS = {
         "International",
         "Gun",
         "Nigeria"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Gambia’s Barrow, security guard turned president, seeks third term",
+      "link": "https://www.myjoyonline.com/gambias-barrow-security-guard-turned-president-seeks-third-term/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-02T05:55:00.000Z",
+      "summary": "President Adama Barrow will ask Gambian voters for a third term on Saturday, a decade after he swept to power with ambitious promises to reset the nation and draw a line under the rule of…",
+      "categories": [
+        "Africa",
+        "Adama Barrow",
+        "Gambia"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -47,6 +98,18 @@ window.GDC_PAPERS = {
         "Amputee stadium",
         "Black Challenge",
         "Samson Deen"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "From schoolyard sweets trader to Africa’s richest man, Dangote seals biggest deal yet",
+      "link": "https://www.myjoyonline.com/from-schoolyard-sweets-trader-to-africas-richest-man-dangote-seals-biggest-deal-yet/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-02T05:47:00.000Z",
+      "summary": "More than half a century after launching his business career selling candy to classmates in ​northern Nigeria, serial entrepreneur Aliko Dangote will on Tuesday seal his biggest deal yet…",
+      "categories": [
+        "Africa",
+        "Dangote"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -73,58 +136,6 @@ window.GDC_PAPERS = {
         "National",
         "Absa Bank Ghana",
         "Absa Water for Life Project"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Stratcomm Africa makes Ghana Club 100 list for fourth time, ranks 38th",
-      "link": "https://www.myjoyonline.com/stratcomm-africa-makes-ghana-club-100-list-for-fourth-time-ranks-38th/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-02T05:26:00.000Z",
-      "summary": "Strategic Communications Africa Limited (Stratcomm Africa) has secured the 38th position among Ghana’s top 100 companies, marking its fourth appearance on the prestigious Ghana Club 100…",
-      "categories": [
-        "Economy",
-        "National",
-        "Ghana Club 100",
-        "Stratcomm Africa"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "11th Ghana Beverage Awards launched with focus on strengthening beverage industry value chain",
-      "link": "https://www.myjoyonline.com/11th-ghana-beverage-awards-launched-with-focus-on-strengthening-beverage-industry-value-chain/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-02T05:18:00.000Z",
-      "summary": "Global Media Alliance, organisers of the prestigious Ghana Beverage Awards (GBA), has officially announced the launch of the 11th edition",
-      "categories": [
-        "Events",
-        "National",
-        "Ghana Beverage Awards"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Kempinski lights the festive season in Ghana’s gold",
-      "link": "https://www.myjoyonline.com/kempinski-lights-the-festive-season-in-ghanas-gold/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-02T05:10:00.000Z",
-      "summary": "Kempinski Hotel Gold Coast City Accra has officially ushered in the 2026 holiday season with its annual Christmas Tree Lighting Ceremony, illuminating three Christmas trees in a celebration…",
-      "categories": [
-        "Regional",
-        "Kempinski Gold Coast Hotel"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "School feeding jobs not reserved for NDC members – Coordinator",
-      "link": "https://www.myjoyonline.com/school-feeding-jobs-not-reserved-for-ndc-members-coordinator/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-02T05:05:36.000Z",
-      "summary": "The National Coordinator of the Ghana School Feeding Programme, Hajia Fati Forgor, has rejected suggestions that catering opportunities under the initiative are restricted to supporters of…",
-      "categories": [
-        "News",
-        "NDC",
-        "School Feeding"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -296,17 +307,6 @@ window.GDC_PAPERS = {
       "summary": "Kpando Senior High School in the Volta region has emerged winners of the seventh Energy Commission (EC) Senior High Schools Renewable Energy Challenge held in Accra yesterday. Scoring 79…",
       "categories": [
         "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Avella Living introduces kitchen candle, diffuser collection",
-      "link": "https://ghanaiantimes.com.gh/avella-living-introduces-kitchen-candle-diffuser-collection/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-01T08:40:38.000Z",
-      "summary": "Avella Living, a home décor firm, has introduced Ghana’s first kitchen candle and diffuser collection, a new home fragrance range designed to bring freshness to kitchens and address…",
-      "categories": [
         "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
