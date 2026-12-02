@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-02T01:28:09.385Z",
+  "updated": "2026-12-02T02:03:10.410Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Anti-LGBTQ Bill sparks fresh clash between Sam George and Afenyo-Markin in Parliament",
+      "link": "https://www.myjoyonline.com/anti-lgbtq-bill-sparks-fresh-clash-between-sam-george-and-afenyo-markin-in-parliament/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-02T01:55:18.000Z",
+      "summary": "Parliament has once again become the scene of a heated disagreement over the controversial Human Sexual Rights and Family Values Bill, with one of its principal sponsors, Samuel Nartey…",
+      "categories": [
+        "National",
+        "News",
+        "LGBTQ",
+        "Sam George"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "‘Many of you are Kasongos’ – Bagbin invokes viral ‘Kasongo’ meme in jab at MPs",
       "link": "https://www.myjoyonline.com/many-of-you-are-kasongos-bagbin-invokes-viral-kasongo-meme-in-jab-at-mps/",
@@ -119,20 +133,6 @@ window.GDC_PAPERS = {
         "Ghana",
         "Kemya",
         "private security"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
-      "link": "https://www.myjoyonline.com/warren-buffett-the-billionaire-sage-of-investing-dies-at-age-96/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-01T23:01:00.000Z",
-      "summary": "Warren Buffett, the lovable tycoon and philanthropist who became one of the world’s richest and most respected investors, has died. He was 96. His death was announced by Berkshire Hathaway.",
-      "categories": [
-        "HP News 10",
-        "International",
-        "News",
-        "Warren Buffet"
       ],
       "site": "https://www.myjoyonline.com/"
     },
