@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-02T02:13:10.829Z",
+  "updated": "2026-12-02T02:53:10.305Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -126,15 +126,16 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "When Ottawa speaks and Tema goes dark",
-      "link": "https://www.myjoyonline.com/when-ottawa-speaks-and-tema-goes-dark/",
+      "title": "Negative opinion polls could drive away campaign financiers – Ras Mubarak",
+      "link": "https://www.myjoyonline.com/negative-opinion-polls-could-drive-away-campaign-financiers-ras-mubarak/",
       "source": "MyJoyOnline",
-      "published": "2026-12-01T23:22:35.000Z",
-      "summary": "Past 11:00 pm at Tema's Golden Jubilee Terminal, a phone screen glows brighter than the clearance desk.",
+      "published": "2026-12-01T23:31:00.000Z",
+      "summary": "Former Kumbungu MP Ras Mubarak has warned that negative opinion polls could drive away potential campaign financiers and undermine candidates' electoral chances before voting begins.",
       "categories": [
-        "News",
-        "Ottawa",
-        "Tema"
+        "HP News 7",
+        "Politics",
+        "Opinion polls",
+        "Ras Mubarak"
       ],
       "site": "https://www.myjoyonline.com/"
     },
