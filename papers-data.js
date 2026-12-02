@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-02T01:23:10.441Z",
+  "updated": "2026-12-02T01:28:09.385Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -24,10 +24,14 @@ window.GDC_PAPERS = {
       "title": "‘Many of you are Kasongos’ – Bagbin invokes viral ‘Kasongo’ meme in jab at MPs",
       "link": "https://www.myjoyonline.com/many-of-you-are-kasongos-bagbin-invokes-viral-kasongo-meme-in-jab-at-mps/",
       "source": "MyJoyOnline",
-      "published": "2026-12-02T01:18:00.000Z",
+      "published": "2026-12-02T01:01:00.000Z",
       "summary": "Speaker of Parliament Alban Sumana Kingsford Bagbin drew laughter from MPs after jokingly describing some of them as “Kasongos” and breaking into the popular “Kasongo yeah yeah” tune during…",
       "categories": [
-        "News"
+        "HP News 2",
+        "News",
+        "Kasongo",
+        "Parliament",
+        "Speaker"
       ],
       "site": "https://www.myjoyonline.com/"
     },
