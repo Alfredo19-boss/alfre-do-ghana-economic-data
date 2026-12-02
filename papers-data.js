@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-02T05:58:11.973Z",
+  "updated": "2026-12-02T06:08:12.214Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Gunmen kill more than 40, hundreds missing in Nigeria attack, villagers say",
+      "link": "https://www.myjoyonline.com/gunmen-kill-more-than-40-hundreds-missing-in-nigeria-attack-villagers-say/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-02T06:02:10.000Z",
+      "summary": "Suspected armed bandits have killed more than 40 people, some by beheading, and hundreds more are ​missing after an attack on villages in Nigeria's north-central Niger state, residents ‌and…",
+      "categories": [
+        "Africa",
+        "International",
+        "Gun",
+        "Nigeria"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "NPC Ghana seeks 20 acres for proposed ‘John Mahama Disability Sports Stadium’",
       "link": "https://www.myjoyonline.com/npc-ghana-seeks-20-acres-for-proposed-john-mahama-disability-sports-stadium/",
@@ -46,6 +60,19 @@ window.GDC_PAPERS = {
         "Business",
         "Club 100",
         "Ghana"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Absa’s Water for Life Project reaches 65,000 people across 15 communities",
+      "link": "https://www.myjoyonline.com/absas-water-for-life-project-reaches-65000-people-across-15-communities/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-02T05:35:00.000Z",
+      "summary": "Two years after its launch, Absa Bank Ghana's Water for Life Project continues to expand access to clean water for underserved communities nationwide.",
+      "categories": [
+        "National",
+        "Absa Bank Ghana",
+        "Absa Water for Life Project"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -98,34 +125,6 @@ window.GDC_PAPERS = {
         "News",
         "NDC",
         "School Feeding"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana Reference Rate plunges to 8.77%, boosting prospects for cheaper loans",
-      "link": "https://www.myjoyonline.com/ghana-reference-rate-plunges-to-8-77-boosting-prospects-for-cheaper-loans/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-02T05:01:00.000Z",
-      "summary": "The Ghana Reference Rate (GRR), a key benchmark commercial banks use to price loans, fell to a record single-digit 8.77% in December 2026, improving prospects for cheaper credit for…",
-      "categories": [
-        "Banking and Finance",
-        "HP Business 1",
-        "National",
-        "Ghana Reference Rate",
-        "Loans"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Mussa Dankwah explains why pollsters cannot survive on public surveys alone",
-      "link": "https://www.myjoyonline.com/mussa-dankwah-explains-why-pollsters-cannot-survive-on-public-surveys-alone/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-02T04:51:00.000Z",
-      "summary": "Executive Director of Global InfoAnalytics, Mussa Dankwah, has defended the practice of conducting private polls for paying clients, saying polling companies cannot survive financially on…",
-      "categories": [
-        "National",
-        "Mussa Dankwah",
-        "pollster"
       ],
       "site": "https://www.myjoyonline.com/"
     },
