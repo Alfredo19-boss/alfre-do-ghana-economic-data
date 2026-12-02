@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-02T05:17:55.617Z",
+  "updated": "2026-12-02T05:37:39.826Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Ghana Club 100 rankings: Foreign firms hold 9 top 10 companies… Expert urges tax relief for local business",
+      "link": "https://www.myjoyonline.com/ghana-club-100-rankings-foreign-firms-hold-9-top-10-companies-expert-urges-tax-relief-for-local-business/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-02T05:35:08.000Z",
+      "summary": "The dominance of foreign-controlled companies in the upper echelons of Ghana’s corporate sector has renewed calls for deliberate policy interventions to support indigenous businesses to…"
+    },
     {
       "title": "Buffett’s Death Marks End of an Era in Global Business",
       "link": "https://thehighstreetjournal.com/buffetts-death-marks-end-of-an-era-in-global-business/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "Ghana Business News",
       "published": "2026-11-29T09:03:38.000Z",
       "summary": "Mr Moses Fordjour, Deputy Executive Director of the Ghana Federation of Disability Organisations (GFD), has stated that none of Ghana's budgets from 2023 to 2027 contained a dedicated…"
-    },
-    {
-      "title": "Agalga defends 2027 Budget, touts falling inflation, debt",
-      "link": "https://www.ghanabusinessnews.com/2026/11/29/agalga-defends-2027-budget-touts-falling-inflation-debt/",
-      "source": "Ghana Business News",
-      "published": "2026-11-29T08:48:14.000Z",
-      "summary": "Mr James Agalga, the Majority Leader, on Thursday defended the government’s economic management, describing the 2027 Budget Statement and Economic Policy as one that prioritises the welfare…"
     }
   ]
 };

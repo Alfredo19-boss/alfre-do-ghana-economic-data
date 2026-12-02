@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-02T05:18:11.780Z",
+  "updated": "2026-12-02T05:38:10.452Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "11th Ghana Beverage Awards launched with focus on strengthening beverage industry value chain",
+      "link": "https://www.myjoyonline.com/11th-ghana-beverage-awards-launched-with-focus-on-strengthening-beverage-industry-value-chain/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-02T05:18:00.000Z",
+      "summary": "Global Media Alliance, organisers of the prestigious Ghana Beverage Awards (GBA), has officially announced the launch of the 11th edition",
+      "categories": [
+        "Events",
+        "National",
+        "Ghana Beverage Awards"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Kempinski lights the festive season in Ghana’s gold",
       "link": "https://www.myjoyonline.com/kempinski-lights-the-festive-season-in-ghanas-gold/",
@@ -114,19 +127,6 @@ window.GDC_PAPERS = {
         "Politics",
         "Mussa Dankwah",
         "Opinion polls"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Oil prices extend gains on shipping attacks in Strait of Hormuz",
-      "link": "https://www.myjoyonline.com/oil-prices-extend-gains-on-shipping-attacks-in-strait-of-hormuz/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-02T04:05:00.000Z",
-      "summary": "Oil prices extended gains on Wednesday after jumping more than $4 a barrel in the previous session as attacks on shipping in the Strait of Hormuz ​stoked supply concerns.",
-      "categories": [
-        "International",
-        "Oil prices",
-        "Strait of Hormuz"
       ],
       "site": "https://www.myjoyonline.com/"
     },
