@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-02T04:43:10.813Z",
+  "updated": "2026-12-02T04:58:27.930Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Mussa Dankwah explains why pollsters cannot survive on public surveys alone",
+      "link": "https://www.myjoyonline.com/mussa-dankwah-explains-why-pollsters-cannot-survive-on-public-surveys-alone/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-02T04:51:00.000Z",
+      "summary": "Executive Director of Global InfoAnalytics, Mussa Dankwah, has defended the practice of conducting private polls for paying clients, saying polling companies cannot survive financially on…",
+      "categories": [
+        "National",
+        "Mussa Dankwah",
+        "pollster"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Former Gambian minister jailed for life by Swiss court for crimes against humanity",
       "link": "https://www.myjoyonline.com/former-gambian-minister-jailed-for-life-by-swiss-court-for-crimes-against-humanity/",
@@ -116,19 +129,6 @@ window.GDC_PAPERS = {
         "Financing costs",
         "Fitch Solutions",
         "Policy rate"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "US House of Representatives approves bill to force release of more Epstein files",
-      "link": "https://www.myjoyonline.com/us-house-of-representatives-approves-bill-to-force-release-of-more-epstein-files/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-02T03:43:00.000Z",
-      "summary": "The US House of Representatives passed legislation on Tuesday to ​compel the release of more files related to the late convicted sex offender Jeffrey Epstein, renewing a fight ‌that has…",
-      "categories": [
-        "International",
-        "Epstein files",
-        "US House of Representatives"
       ],
       "site": "https://www.myjoyonline.com/"
     },
