@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-02T01:13:09.995Z",
+  "updated": "2026-12-02T01:23:10.441Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "‘Many of you are Kasongos’ – Bagbin invokes viral ‘Kasongo’ meme in jab at MPs",
+      "link": "https://www.myjoyonline.com/many-of-you-are-kasongos-bagbin-invokes-viral-kasongo-meme-in-jab-at-mps/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-02T01:18:00.000Z",
+      "summary": "Speaker of Parliament Alban Sumana Kingsford Bagbin drew laughter from MPs after jokingly describing some of them as “Kasongos” and breaking into the popular “Kasongo yeah yeah” tune during…",
+      "categories": [
+        "News"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Nutrifoods Ghana named fastest growing company of the year at 15th AGI Industry and Quality Awards",
       "link": "https://www.myjoyonline.com/nutrifoods-ghana-named-fastest-growing-company-of-the-year-at-15th-agi-industry-and-quality-awards/",
@@ -55,7 +66,7 @@ window.GDC_PAPERS = {
       "title": "PRESEC’s academic excellence takes centre stage at 88th Speech Day",
       "link": "https://www.myjoyonline.com/presecs-academic-excellence-takes-centre-stage-at-88th-speech-day/",
       "source": "MyJoyOnline",
-      "published": "2026-12-02T00:09:03.000Z",
+      "published": "2026-12-02T00:12:03.000Z",
       "summary": "Academic excellence, one of the defining pillars of the Presbyterian Boys’ Secondary School (PRESEC), Legon, was firmly in the spotlight at the school's 88th Speech and Prize-Giving Day as…",
       "categories": [
         "Education",
@@ -118,20 +129,6 @@ window.GDC_PAPERS = {
         "International",
         "News",
         "Warren Buffet"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Kumasi to host five-day global expo on culture, tourism and investment",
-      "link": "https://www.myjoyonline.com/kumasi-to-host-five-day-global-expo-on-culture-tourism-and-investment/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-01T22:51:02.000Z",
-      "summary": "The Ashanti Region is to host a major international exhibition at the height of Ghana’s festive season, as organisers of the Asanteman Global Expo seek to use the country’s cultural…",
-      "categories": [
-        "Arts and Culture",
-        "Investment",
-        "Kumasi",
-        "Tourism"
       ],
       "site": "https://www.myjoyonline.com/"
     },
