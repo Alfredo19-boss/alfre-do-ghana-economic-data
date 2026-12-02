@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-02T03:37:41.423Z",
+  "updated": "2026-12-02T03:42:43.733Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -15,12 +15,19 @@ window.GDC_NEWS = {
   "log": [
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (not an RSS/Atom feed)",
-    "The High Street Journal: 10/10 stories",
-    "Ghana Business News: 3/10 stories",
+    "The High Street Journal: failed (HTTP 403)",
+    "Ghana Business News: 4/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Energy Minister outlines five priorities for sector reforms",
+      "link": "https://www.ghanabusinessnews.com/2026/12/02/energy-minister-outlines-five-priorities-for-sector-reforms/",
+      "source": "Ghana Business News",
+      "published": "2026-12-02T03:39:32.000Z",
+      "summary": "Government has identified five strategic priorities to strengthen regulation, modernise infrastructure, attract investment and accelerate the transition to renewable energy."
+    },
     {
       "title": "Republic Bank, Star Oil, others among 35 nominees for 2026 Ghana Enterprise Brands Awards",
       "link": "https://www.myjoyonline.com/republic-bank-star-oil-others-among-35-nominees-for-2026-ghana-enterprise-brands-awards/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-11-28T17:04:30.000Z",
       "summary": "This was captured in the Chamber of Oil Marketing Companies (COMAC) pricing outlook for the various petrol products for the first pricing window of December 2026."
-    },
-    {
-      "title": "NPA cuts December fuel price floor; petrol drops to GH¢12.36, LPG to GH¢12.89",
-      "link": "https://www.myjoyonline.com/npa-cuts-december-fuel-price-floor-petrol-drops-to-gh%c2%a212-36-lpg-to-gh%c2%a212-89/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-28T16:44:28.000Z",
-      "summary": "According to data cited by JOYBUSINESS, the price floor for petrol has been reduced from GH¢13.69 to GH¢12.36 for the December 1-16 pricing window."
     }
   ]
 };
