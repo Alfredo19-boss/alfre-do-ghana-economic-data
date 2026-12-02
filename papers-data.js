@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-02T04:18:10.285Z",
+  "updated": "2026-12-02T04:28:28.954Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Oil prices extend gains on shipping attacks in Strait of Hormuz",
+      "link": "https://www.myjoyonline.com/oil-prices-extend-gains-on-shipping-attacks-in-strait-of-hormuz/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-02T04:05:00.000Z",
+      "summary": "Oil prices extended gains on Wednesday after jumping more than $4 a barrel in the previous session as attacks on shipping in the Strait of Hormuz ​stoked supply concerns.",
+      "categories": [
+        "International",
+        "Oil prices",
+        "Strait of Hormuz"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Fires damage two mosques in Texas, sparking calls for investigation",
       "link": "https://www.myjoyonline.com/fires-damage-two-mosques-in-texas-sparking-calls-for-investigation/",
@@ -113,22 +126,6 @@ window.GDC_PAPERS = {
         "Health",
         "News",
         "Ghana Medical Trust Fund"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Cybersecurity incident: GRA advises taxpayers and importers to pay taxes directly at premises of 23 banks",
-      "link": "https://www.myjoyonline.com/cybersecurity-incident-gra-advises-taxpayers-and-importers-to-pay-taxes-directly-at-premises-of-23-banks/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-02T03:30:17.000Z",
-      "summary": "This follows recent cybersecurity incidents and disruptions affecting Ghana's financial and digital payment ecosystem, including services linked to the Ghana Interbank Payment and…",
-      "categories": [
-        "Business",
-        "Economy",
-        "BoG",
-        "GhIPSS",
-        "GRA",
-        "Importers"
       ],
       "site": "https://www.myjoyonline.com/"
     },
