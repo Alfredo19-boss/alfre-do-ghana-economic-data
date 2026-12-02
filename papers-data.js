@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-02T03:47:52.043Z",
+  "updated": "2026-12-02T03:53:14.641Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -64,6 +64,19 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "Private political polls help fund public opinion surveys – Mussa Dankwah",
+      "link": "https://www.myjoyonline.com/private-political-polls-help-fund-public-opinion-surveys-mussa-dankwah/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-02T02:48:00.000Z",
+      "summary": "Executive Director of Global Info Analytics, Mussa Dankwah, said revenue from private political polling helps fund the public opinion surveys his organisation conducts and publishes.",
+      "categories": [
+        "National",
+        "Mussa Dankwah",
+        "Opinion polls"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "My humility, simplicity and fans keeping me relevant – 2Face",
       "link": "https://www.myjoyonline.com/my-humility-simplicity-and-fans-keeping-me-relevant-2face/",
       "source": "MyJoyOnline",
@@ -113,19 +126,6 @@ window.GDC_PAPERS = {
         "Banking",
         "Cyber",
         "Ghana"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "‘We need to pull the brakes’ – Ras Mubarak on opinion polling in Ghana",
-      "link": "https://www.myjoyonline.com/we-need-to-pull-the-brakes-ras-mubarak-on-opinion-polling-in-ghana/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-02T02:06:00.000Z",
-      "summary": "Former Kumbungu MP Ras Mubarak has called for urgent reforms to how opinion polls are conducted in Ghana, warning that poorly conducted surveys could undermine the country’s democracy and…",
-      "categories": [
-        "Politics",
-        "Opinion polls",
-        "Ras Mubarak"
       ],
       "site": "https://www.myjoyonline.com/"
     },

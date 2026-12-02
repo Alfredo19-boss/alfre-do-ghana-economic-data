@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-02T03:47:50.116Z",
+  "updated": "2026-12-02T03:52:40.232Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -14,13 +14,20 @@ window.GDC_NEWS = {
   ],
   "log": [
     "MyJoyOnline: 50/50 stories",
-    "Citi Newsroom: failed (fetch failed)",
+    "Citi Newsroom: failed (not an RSS/Atom feed)",
     "The High Street Journal: 10/10 stories",
     "Ghana Business News: 4/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Policy rate to surge to 16% in 2027; households, businesses financing cost to increase – Fitch Solutions",
+      "link": "https://www.myjoyonline.com/policy-rate-to-surge-to-16-in-2027-households-businesses-financing-cost-to-increase-fitch-solutions/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-02T03:49:13.000Z",
+      "summary": "“Together, higher purchase prices and borrowing costs are likely to reduce affordability and encourage more consumers to consider lower-priced vehicles, including used imports, which still…"
+    },
     {
       "title": "Bank of Ghana says it will revise Theodosia Okoh portrait on GH¢50 banknote",
       "link": "https://www.ghanabusinessnews.com/2026/12/02/bank-of-ghana-says-it-will-revise-theodosia-okoh-portrait-on-gh%c2%a250-banknote/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-11-28T19:59:09.000Z",
       "summary": "The third day of the Republic Bank Luv FM Habitat Fair ended exciting patrons with big deals at the forecourts of the Kumasi City Mall in the Ashanti region. Exhibitors offered products at…"
-    },
-    {
-      "title": "41 individuals and institutions honoured at 10th Ghana Energy Awards",
-      "link": "https://www.myjoyonline.com/41-individuals-and-institutions-honoured-at-10th-ghana-energy-awards/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-28T19:35:38.000Z",
-      "summary": "The 10th Ghana Energy Awards have honoured 41 individuals and institutions across 32 competitive categories and nine non-competitive honours, marking a decade of recognising excellence and…"
     }
   ]
 };
