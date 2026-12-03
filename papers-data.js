@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-03T00:03:40.851Z",
+  "updated": "2026-12-03T00:13:40.610Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Barcola scores stoppage-time winner as Liverpool beat Sunderland",
+      "link": "https://www.myjoyonline.com/barcola-scores-stoppage-time-winner-as-liverpool-beat-sunderland/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-03T00:05:00.000Z",
+      "summary": "Bradley Barcola scored his first Premier League goal to snatch a dramatic late win for Liverpool which heaped more woe on struggling Sunderland.",
+      "categories": [
+        "Football",
+        "Bradley Barcola",
+        "Liverpool",
+        "Sunderland"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Barcelona beat Atletico to restore six-point lead",
       "link": "https://www.myjoyonline.com/barcelona-beat-atletico-to-restore-six-point-lead/",
@@ -111,19 +125,6 @@ window.GDC_PAPERS = {
         "News",
         "Dubai police",
         "Ghana Police"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Mosthigh Studios celebrates 10 years of photography, creativity and captured memories",
-      "link": "https://www.myjoyonline.com/mosthigh-studios-celebrates-10-years-of-photography-creativity-and-captured-memories/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-02T22:40:00.000Z",
-      "summary": "What began in 2016 with a Canon camera, one lens and a small studio room in Accra has grown into an international creative brand, as Mosthigh Studios celebrates a decade of photography…",
-      "categories": [
-        "Art & Design",
-        "Camera",
-        "Mosthigh Studios"
       ],
       "site": "https://www.myjoyonline.com/"
     },
