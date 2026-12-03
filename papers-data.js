@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-03T04:18:40.841Z",
+  "updated": "2026-12-03T04:28:40.626Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,33 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Frequent power outages ‘not too good’ for industries – AGI CEO",
+      "link": "https://www.myjoyonline.com/frequent-power-outages-not-too-good-for-industries-agi-ceo/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-03T04:22:49.000Z",
+      "summary": "The increasing frequency of unplanned power interruptions is unsettling businesses across the country’s major industrial enclaves, with the Association of Ghana Industries (AGI) warning…",
+      "categories": [
+        "News",
+        "Electricity",
+        "Ghana",
+        "Industry",
+        "Power"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Nigerian lawmakers approve extra $110m for 2027 election, cut spending in revised budget",
+      "link": "https://www.myjoyonline.com/nigerian-lawmakers-approve-extra-110m-for-2027-election-cut-spending-in-revised-budget/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-03T03:30:00.000Z",
+      "summary": "Nigerian lawmakers approved an extra 150.9 billion naira ($110.82 million) for elections in January in a revised 2026 budget that cuts overall spending by 4.6%, a parliamentary…",
+      "categories": [
+        "Africa",
+        "Nigerian Elections"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Bisiw accuses deputy of sabotaging NDC women’s wing",
       "link": "https://www.myjoyonline.com/bisiw-accuses-deputy-of-sabotaging-ndc-womens-wing/",
@@ -95,36 +122,6 @@ window.GDC_PAPERS = {
         "Movies",
         "Nollywood",
         "Omotola Jalade Ekeinde"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Tsadidi Street Art Festival transforms Keta through Afro-futuristic art and storytelling",
-      "link": "https://www.myjoyonline.com/tsadidi-street-art-festival-transforms-keta-through-afro-futuristic-art-and-storytelling/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-03T02:42:50.000Z",
-      "summary": "The historic coastal town of Keta in the Volta Region became an open-air art gallery as the fifth edition of the Tsadidi Street Art Festival brought together visual artists, performers and…",
-      "categories": [
-        "Art & Design",
-        "Arts and Culture",
-        "Events",
-        "Travel and Tourism",
-        "Afro-futuristic art",
-        "GlennSamm",
-        "Keta",
-        "Tsadidi Street Art Festival"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Don Jazzy reveals why he is hesitant about marrying his new partner",
-      "link": "https://www.myjoyonline.com/don-jazzy-reveals-why-he-is-hesitant-about-marrying-his-new-partner/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-03T02:40:00.000Z",
-      "summary": "Nigerian music executive and Mavin Records boss Don Jazzy has revealed that although he has found a woman he would like to marry, concerns about their zodiac compatibility are making him…",
-      "categories": [
-        "Music",
-        "Don Jazzy"
       ],
       "site": "https://www.myjoyonline.com/"
     },
