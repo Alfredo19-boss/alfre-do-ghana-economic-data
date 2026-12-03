@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-03T00:13:40.610Z",
+  "updated": "2026-12-03T00:23:41.141Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ronaldo ‘nervous’ when son joined Al-Nassr training",
+      "link": "https://www.myjoyonline.com/ronaldo-nervous-when-son-joined-al-nassr-training/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-03T00:14:00.000Z",
+      "summary": "Al-Nassr coach Ange Postecoglou says Cristiano Ronaldo was \"a bit nervous\" as his eldest son trained with the club's first team this week.",
+      "categories": [
+        "Football",
+        "Al-Nassr",
+        "Ronaldo"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Barcola scores stoppage-time winner as Liverpool beat Sunderland",
       "link": "https://www.myjoyonline.com/barcola-scores-stoppage-time-winner-as-liverpool-beat-sunderland/",
@@ -109,22 +122,6 @@ window.GDC_PAPERS = {
         "HP News 1",
         "National",
         "Heritage Series"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana Police, Dubai Police forge alliance against transnational crime",
-      "link": "https://www.myjoyonline.com/ghana-police-dubai-police-forge-alliance-against-transnational-crime/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-02T22:50:34.000Z",
-      "summary": "The Inspector-General of Police (IGP), Mr Christian Tetteh Yohuno, has led a high-level delegation of senior officers of the Ghana Police Service (GPS) to engage the Dubai Police in…",
-      "categories": [
-        "HP News 7",
-        "International",
-        "National",
-        "News",
-        "Dubai police",
-        "Ghana Police"
       ],
       "site": "https://www.myjoyonline.com/"
     },
