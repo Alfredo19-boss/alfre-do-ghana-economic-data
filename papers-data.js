@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-03T00:23:41.141Z",
+  "updated": "2026-12-03T00:33:40.717Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,34 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Innocent Bellingham ‘in prison’ after losing appeal – Mourinho",
+      "link": "https://www.myjoyonline.com/innocent-bellingham-in-prison-after-losing-appeal-mourinho/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-03T00:31:00.000Z",
+      "summary": "Real Madrid boss Jose Mourinho said Jude Bellingham \"was in prison\" as he served a one-match ban for his side's 4-0 win at Real Sociedad on Wednesday.",
+      "categories": [
+        "Football",
+        "Jose Mourinho",
+        "Jude Bellingham",
+        "Real Madrid"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Estevao’s escape act drags Chelsea manager Alonso back from crisis point",
+      "link": "https://www.myjoyonline.com/estevaos-escape-act-drags-chelsea-manager-alonso-back-from-crisis-point/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-03T00:23:00.000Z",
+      "summary": "The sight of a rain-soaked and relieved Xabi Alonso sprinting on to the Stamford Bridge turf amid chaotic scenes as Chelsea secured the most unlikely of victories marked what he will hope…",
+      "categories": [
+        "Football",
+        "Chelsea",
+        "Estevao",
+        "Xabi Alonso"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Ronaldo ‘nervous’ when son joined Al-Nassr training",
       "link": "https://www.myjoyonline.com/ronaldo-nervous-when-son-joined-al-nassr-training/",
@@ -97,31 +125,6 @@ window.GDC_PAPERS = {
         "International",
         "Bank account",
         "Banking cyber attacks"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ford recalls more than 700,000 cars due to potential carbon monoxide leaks",
-      "link": "https://www.myjoyonline.com/ford-recalls-more-than-700000-cars-due-to-potential-carbon-monoxide-leaks/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-02T23:12:00.000Z",
-      "summary": "Ford has issued a recall for more than 700,000 vehicles at risk of a carbon monoxide leak, which the carmaker said was possibly linked to two deaths this year.",
-      "categories": [
-        "International",
-        "Ford"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Mahama spends old and new Heritage Series notes in viral video to demonstrate their validity",
-      "link": "https://www.myjoyonline.com/mahama-spends-old-and-new-heritage-series-notes-in-viral-video-to-demonstrate-their-validity/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-02T23:01:00.000Z",
-      "summary": "President John Mahama has been captured in a viral video using both the newly introduced Heritage Series banknotes and the existing cedi notes to make purchases.",
-      "categories": [
-        "HP News 1",
-        "National",
-        "Heritage Series"
       ],
       "site": "https://www.myjoyonline.com/"
     },
