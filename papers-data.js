@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-03T04:38:40.640Z",
+  "updated": "2026-12-03T04:48:40.671Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -32,6 +32,21 @@ window.GDC_PAPERS = {
         "Ghana",
         "Industry",
         "Power"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Energy Ministry blames recent power outages on extreme heat",
+      "link": "https://www.myjoyonline.com/energy-ministry-blames-recent-power-outages-on-extreme-heat/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-03T04:04:00.000Z",
+      "summary": "The Ministry of Energy has attributed recent power outages in parts of the country to extreme heat, which has driven up electricity demand and placed considerable pressure on the country’s…",
+      "categories": [
+        "HP News 3",
+        "National",
+        "Energy Ministry",
+        "Heatwave",
+        "Power outages"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -109,18 +124,6 @@ window.GDC_PAPERS = {
         "News",
         "Education",
         "Mustapha"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Teni’s mother threatens to fight producers as singer pranks her, Burna Boy, in hilarious video",
-      "link": "https://www.myjoyonline.com/tenis-mother-threatens-to-fight-producers-as-singer-pranks-her-burna-boy-in-hilarious-video/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-03T03:10:00.000Z",
-      "summary": "Nigerian singer Teni has sent social media users into fits of laughter after sharing hilarious prank videos involving her mother, sister Niniola and colleague Burna Boy.",
-      "categories": [
-        "Music",
-        "Teni"
       ],
       "site": "https://www.myjoyonline.com/"
     },
