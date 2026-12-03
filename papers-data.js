@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-03T01:48:40.430Z",
+  "updated": "2026-12-03T01:58:40.463Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Duke and Duchess of Sussex denied extra police protection",
+      "link": "https://www.myjoyonline.com/duke-and-duchess-of-sussex-denied-extra-police-protection/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-03T01:50:00.000Z",
+      "summary": "The Duke and Duchess of Sussex have been turned down for an increase in police protection, the BBC understands.",
+      "categories": [
+        "International",
+        "Meghan",
+        "Police protection",
+        "Prince Harry and Meghan"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Trump condemns decision to strip John Wayne’s name from California airport",
       "link": "https://www.myjoyonline.com/trump-condemns-decision-to-strip-john-waynes-name-from-california-airport/",
@@ -113,20 +127,6 @@ window.GDC_PAPERS = {
         "Atletico Madrid",
         "Barcelona",
         "Lamine Yamal"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Manchester United lose again as Barnes double gives Newcastle victory",
-      "link": "https://www.myjoyonline.com/manchester-united-lose-again-as-barnes-double-gives-newcastle-victory/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-02T23:42:00.000Z",
-      "summary": "Manchester United's dreadful start to the season continued as they lost at Newcastle to leave new boss Mauricio Pochettino winless and his side three points adrift of a position of safety.",
-      "categories": [
-        "Football",
-        "Harvey Barnes",
-        "Manchester United",
-        "Newcastle"
       ],
       "site": "https://www.myjoyonline.com/"
     },
