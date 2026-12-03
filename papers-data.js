@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-03T02:18:40.608Z",
+  "updated": "2026-12-03T02:28:40.084Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,20 +20,6 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
-    {
-      "title": "Ghana ends ECOWAS delegation impasse, reinstates Afenyo-Markin",
-      "link": "https://www.myjoyonline.com/ghana-ends-ecowas-delegation-impasse-reinstates-afenyo-markin/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-03T02:17:43.000Z",
-      "summary": "Ghana has resolved the dispute surrounding the composition of its delegation to the ECOWAS Parliament, with Minority Leader Alexander Afenyo-Markin reinstated as a member of Ghana's…",
-      "categories": [
-        "News",
-        "Afenyo-Markin",
-        "Ghana",
-        "Parliament"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
     {
       "title": "Energy Ministry admits years of inadequate investment in power transmission",
       "link": "https://www.myjoyonline.com/energy-ministry-admits-years-of-inadequate-investment-in-power-transmission/",
@@ -75,6 +61,20 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "‘He told me I would lose’ – Mahama recalls Duncan-Williams’ 2016 warning",
+      "link": "https://www.myjoyonline.com/he-told-me-i-would-lose-mahama-recalls-duncan-williams-2016-warning/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-03T01:21:00.000Z",
+      "summary": "President John Dramani Mahama has paid tribute to Archbishop Nicholas Duncan-Williams for remaining a steadfast presence in his life, particularly during the difficult period following his…",
+      "categories": [
+        "National",
+        "News",
+        "Duncan-Williams",
+        "Mahama"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Maresca finds solution to Fernandez problem as Man City’s £125m man shines",
       "link": "https://www.myjoyonline.com/maresca-finds-solution-to-fernandez-problem-as-man-citys-125m-man-shines/",
       "source": "MyJoyOnline",
@@ -85,6 +85,20 @@ window.GDC_PAPERS = {
         "Enzo Fernandez",
         "Enzo Maresca",
         "Man City"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ghana ends ECOWAS delegation impasse, reinstates Afenyo-Markin",
+      "link": "https://www.myjoyonline.com/ghana-ends-ecowas-delegation-impasse-reinstates-afenyo-markin/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-03T00:37:43.000Z",
+      "summary": "Ghana has resolved the dispute surrounding the composition of its delegation to the ECOWAS Parliament, with Minority Leader Alexander Afenyo-Markin reinstated as a member of Ghana's…",
+      "categories": [
+        "News",
+        "Afenyo-Markin",
+        "Ghana",
+        "Parliament"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -113,19 +127,6 @@ window.GDC_PAPERS = {
         "Chelsea",
         "Estevao",
         "Xabi Alonso"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ronaldo ‘nervous’ when son joined Al-Nassr training",
-      "link": "https://www.myjoyonline.com/ronaldo-nervous-when-son-joined-al-nassr-training/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-03T00:14:00.000Z",
-      "summary": "Al-Nassr coach Ange Postecoglou says Cristiano Ronaldo was \"a bit nervous\" as his eldest son trained with the club's first team this week.",
-      "categories": [
-        "Football",
-        "Al-Nassr",
-        "Ronaldo"
       ],
       "site": "https://www.myjoyonline.com/"
     },
