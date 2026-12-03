@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-03T05:08:10.260Z",
+  "updated": "2026-12-03T05:18:10.522Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -15,12 +15,68 @@ window.GDC_NEWS = {
   "log": [
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (not an RSS/Atom feed)",
-    "The High Street Journal: failed (HTTP 403)",
+    "The High Street Journal: 10/10 stories",
     "Ghana Business News: 4/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Mine Ownership Debate: Is It About Who Simply Owns the Mine or Who Delivers Greatest Benefits?",
+      "link": "https://thehighstreetjournal.com/mine-ownership-debate-is-it-about-who-simply-owns-the-mine-or-who-delivers-greatest-benefits/",
+      "source": "The High Street Journal",
+      "published": "2026-12-03T05:05:00.000Z",
+      "summary": "Alfred Appiah argues Ghana’s mining ownership debate should prioritise economic and community benefits over nationality, urging stronger local content, skills development, community…"
+    },
+    {
+      "title": "AI Governance Moves into Ghana’s Boardrooms as Samuel Boateng Presents New Book",
+      "link": "https://thehighstreetjournal.com/ai-governance-moves-into-ghanas-boardrooms-as-samuel-boateng-presents-new-book/",
+      "source": "The High Street Journal",
+      "published": "2026-12-03T05:04:56.000Z",
+      "summary": "Dr. Samuel Boateng has presented his AI governance book to Ghanaian leaders, regulators, business executives and academics, promoting responsible technology adoption and institutional…"
+    },
+    {
+      "title": "Cashew Stakeholders Demand Halt to Export Ban, Wider Consultation",
+      "link": "https://thehighstreetjournal.com/cashew-stakeholders-demand-halt-to-export-ban-wider-consultation/",
+      "source": "The High Street Journal",
+      "published": "2026-12-03T05:03:00.000Z",
+      "summary": "Bono cashew stakeholders warn that a proposed three-month export ban could weaken farmgate prices, disrupt trade contracts and threaten livelihoods unless domestic processing capacity and…"
+    },
+    {
+      "title": "Cyberattacks Expose Financial Inclusion Risks as Experts Urge Stronger Protection for Vulnerable Customers",
+      "link": "https://thehighstreetjournal.com/cyberattacks-expose-financial-inclusion-risks-as-experts-urge-stronger-protection-for-vulnerable-customers/",
+      "source": "The High Street Journal",
+      "published": "2026-12-03T05:02:00.000Z",
+      "summary": "Cybersecurity concerns are exposing risks to Ghana's digital finance expansion, with experts urging stronger consumer protection, accessible customer support and practical fraud prevention…"
+    },
+    {
+      "title": "Soybean Farmers Question GH¢500m Silo Investment, Push for Production and Processing Support",
+      "link": "https://thehighstreetjournal.com/soybean-farmers-question-gh%c2%a2500m-silo-investment-push-for-production-and-processing-support/",
+      "source": "The High Street Journal",
+      "published": "2026-12-03T05:01:00.000Z",
+      "summary": "Soybean farmers are questioning Ghana’s GH¢500 million silo investment, arguing that affordable fertilisers, production financing and working capital for local processors offer more…"
+    },
+    {
+      "title": "When Banks Go Dark: Ghana’s Cybersecurity Wake-Up Call",
+      "link": "https://thehighstreetjournal.com/when-banks-go-dark-ghanas-cybersecurity-wake-up-call/",
+      "source": "The High Street Journal",
+      "published": "2026-12-03T05:00:00.000Z",
+      "summary": "Ghana’s recent banking disruptions have exposed a critical weakness in the financial system: cybersecurity is not just about protecting deposits, but ensuring essential services remain…"
+    },
+    {
+      "title": "Africa Risks Losing Billions in Carbon Markets Without Stronger Negotiating Power, AGN Chair Warns",
+      "link": "https://thehighstreetjournal.com/africa-risks-losing-billions-in-carbon-markets-without-stronger-negotiating-power-agn-chair-warns/",
+      "source": "The High Street Journal",
+      "published": "2026-12-03T05:00:00.000Z",
+      "summary": "Africa could generate US$120 billion annually from carbon markets by 2050, but weak negotiating capacity risks limiting revenues, investment and employment benefits for governments and…"
+    },
+    {
+      "title": "BoG, UNDP Target MSME Credit Gap With Sustainable Finance Partnership",
+      "link": "https://thehighstreetjournal.com/bog-undp-target-msme-credit-gap-with-sustainable-finance-partnership/",
+      "source": "The High Street Journal",
+      "published": "2026-12-03T05:00:00.000Z",
+      "summary": "BoG and UNDP are targeting Ghana's MSME financing gap through sustainable finance reforms, improved investment readiness and regulatory support aimed at unlocking private-sector capital and…"
+    },
     {
       "title": "Ghana pays 99.71% of ECOWAS Community Levy—Commission President",
       "link": "https://www.ghanabusinessnews.com/2026/12/02/ghana-pays-99-71-of-ecowas-community-levy-commission-president/",
@@ -1014,62 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-11-30T05:05:00.000Z",
       "summary": "For businesses, the interruptions could complicate payroll administration, delay payments to suppliers and make it harder for smaller firms to manage daily cash flow"
-    },
-    {
-      "title": "Oppong Nkrumah to Request Urgent Parliamentary Briefing on Financial Sector Cyberattack",
-      "link": "https://thehighstreetjournal.com/oppong-nkrumah-to-request-urgent-parliamentary-briefing-on-financial-sector-cyberattack/",
-      "source": "The High Street Journal",
-      "published": "2026-11-30T05:03:00.000Z",
-      "summary": "Kojo Oppong Nkrumah will request an urgent parliamentary briefing on financial sector cyberattacks to examine service disruptions, customer fund security, regulatory safeguards, possible…"
-    },
-    {
-      "title": "AgriFair 2026 Wraps Up in Style as Vendors Celebrate Strong Sales and Business Success",
-      "link": "https://thehighstreetjournal.com/agrifair-2026-wraps-up-in-style-as-vendors-celebrate-strong-sales-and-business-success/",
-      "source": "The High Street Journal",
-      "published": "2026-11-30T05:02:00.000Z",
-      "summary": "The three-day exhibition recorded strong patronage, with businesses selling thousands of agricultural products while farmers and agribusinesses explored new markets, partnerships and…"
-    },
-    {
-      "title": "Lessons from the Past: How Ghana’s Covid-19 Communication Playbook Should Guide Response to Cyberattack",
-      "link": "https://thehighstreetjournal.com/lessons-from-the-past-how-ghanas-covid-19-communication-playbook-should-guide-response-to-cyberattack/",
-      "source": "The High Street Journal",
-      "published": "2026-11-30T05:01:00.000Z",
-      "summary": "Kojo Oppong Nkrumah urges authorities to replicate Ghana’s COVID-19 communication strategy in managing financial sector cyberattacks, stressing frequent updates, local-language education…"
-    },
-    {
-      "title": "CSA Coordinates Banks, Payment Providers to Address Cybersecurity Incidents",
-      "link": "https://thehighstreetjournal.com/csa-coordinates-banks-payment-providers-to-address-cybersecurity-incidents/",
-      "source": "The High Street Journal",
-      "published": "2026-11-30T05:00:00.000Z",
-      "summary": "CSA urges customers to remain vigilant as investigations continue into disruptions affecting Ghana’s financial ecosystem"
-    },
-    {
-      "title": "Non-interest banking is for everyone, not just Muslims – BoG First Deputy Governor",
-      "link": "https://www.myjoyonline.com/non-interest-banking-is-for-everyone-not-just-muslims-bog-first-deputy-governor/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T04:17:49.000Z",
-      "summary": "The Bank of Ghana (BoG) First Deputy Governor, Dr Zakari Mumuni, has dismissed claims that non-interest banking is exclusively for Muslims, insisting the model is open to everyone and will…"
-    },
-    {
-      "title": "Non-interest banking is for everyone – BoG First Deputy Governor",
-      "link": "https://www.myjoyonline.com/non-interest-banking-is-for-everyone-bog-first-deputy-governor/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T04:17:49.000Z",
-      "summary": "The Bank of Ghana (BoG) First Deputy Governor, Dr Zakari Mumuni, has dismissed claims that non-interest banking is exclusively for Muslims, insisting the model is open to everyone and will…"
-    },
-    {
-      "title": "Diesel prices set to rise as government withdraws intervention; petrol, LPG to fall sharply",
-      "link": "https://www.myjoyonline.com/diesel-prices-set-to-rise-as-government-withdraws-intervention-petrol-lpg-to-fall-sharply/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T04:02:00.000Z",
-      "summary": "Diesel consumers are set to pay more at the pumps from December 1, 2026, following the government's withdrawal of its price intervention, despite a significant drop in international…"
-    },
-    {
-      "title": "We urge government to adopt the Ghana Social Enterprise Policy – Zu-Cudjoe",
-      "link": "https://www.myjoyonline.com/we-urge-government-to-adopt-the-ghana-social-enterprise-policy-zu-cudjoe/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T03:31:00.000Z",
-      "summary": "The Executive Director of Social Enterprise Ghana, Edwin Zu-Cudjoe, has urged the government to adopt the Ghana Social Enterprise Policy to strengthen the sector, accelerate job creation…"
     }
   ]
 };

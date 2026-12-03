@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-03T05:08:40.908Z",
+  "updated": "2026-12-03T05:18:41.071Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -27,6 +27,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-03T04:22:49.000Z",
       "summary": "The increasing frequency of unplanned power interruptions is unsettling businesses across the country’s major industrial enclaves, with the Association of Ghana Industries (AGI) warning…",
       "categories": [
+        "HP News 1",
         "News",
         "Electricity",
         "Ghana",
@@ -56,7 +57,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-03T04:04:00.000Z",
       "summary": "The Ministry of Energy has attributed recent power outages in parts of the country to extreme heat, which has driven up electricity demand and placed considerable pressure on the country’s…",
       "categories": [
-        "HP News 3",
+        "HP News 2",
         "National",
         "Energy Ministry",
         "Heatwave",
