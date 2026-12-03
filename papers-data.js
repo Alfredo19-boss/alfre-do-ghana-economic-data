@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-03T04:48:40.671Z",
+  "updated": "2026-12-03T05:08:40.908Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -32,6 +32,20 @@ window.GDC_PAPERS = {
         "Ghana",
         "Industry",
         "Power"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "‘The silence has been loud long enough’: AU, partners push for disability inclusion across Africa",
+      "link": "https://www.myjoyonline.com/the-silence-has-been-loud-long-enough-au-partners-push-for-disability-inclusion-across-africa/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-03T04:22:00.000Z",
+      "summary": "The African Union Commission (AUC) and its development partners are launching the 2026 ‘We Can Do More Africa’ campaign to accelerate disability inclusion and promote equal opportunities…",
+      "categories": [
+        "Africa",
+        "National",
+        "African Union Commission",
+        "Disability inclusion"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -111,19 +125,6 @@ window.GDC_PAPERS = {
         "Migrants",
         "Senegal",
         "TikTok"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Education expands, but jobs fail to keep pace – Mustapha Ussif",
-      "link": "https://www.myjoyonline.com/education-expands-but-jobs-fail-to-keep-pace-mustapha-ussif/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-03T03:17:57.000Z",
-      "summary": "Ghana’s growing investment in education risks yielding diminishing returns unless job creation is accelerated to absorb the increasing number of graduates entering the labour market, the…",
-      "categories": [
-        "News",
-        "Education",
-        "Mustapha"
       ],
       "site": "https://www.myjoyonline.com/"
     },
