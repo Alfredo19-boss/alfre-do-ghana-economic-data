@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-03T03:38:40.273Z",
+  "updated": "2026-12-03T03:58:41.082Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -34,6 +34,19 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "‘I am Nollywood and Nollywood is me’ – Omotola declares, dares anyone to take it from her",
+      "link": "https://www.myjoyonline.com/i-am-nollywood-and-nollywood-is-me-omotola-declares-dares-anyone-to-take-it-from-her/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-03T02:50:00.000Z",
+      "summary": "Nollywood star Omotola Jalade-Ekeinde has spoken firmly about her place in the Nigerian film industry, insisting that her identity cannot be separated from Nollywood.",
+      "categories": [
+        "Movies",
+        "Nollywood",
+        "Omotola Jalade Ekeinde"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Tsadidi Street Art Festival transforms Keta through Afro-futuristic art and storytelling",
       "link": "https://www.myjoyonline.com/tsadidi-street-art-festival-transforms-keta-through-afro-futuristic-art-and-storytelling/",
       "source": "MyJoyOnline",
@@ -48,6 +61,18 @@ window.GDC_PAPERS = {
         "GlennSamm",
         "Keta",
         "Tsadidi Street Art Festival"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Don Jazzy reveals why he is hesitant about marrying his new partner",
+      "link": "https://www.myjoyonline.com/don-jazzy-reveals-why-he-is-hesitant-about-marrying-his-new-partner/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-03T02:40:00.000Z",
+      "summary": "Nigerian music executive and Mavin Records boss Don Jazzy has revealed that although he has found a woman he would like to marry, concerns about their zodiac compatibility are making him…",
+      "categories": [
+        "Music",
+        "Don Jazzy"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -103,33 +128,6 @@ window.GDC_PAPERS = {
         "Meghan",
         "Police protection",
         "Prince Harry and Meghan"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Trump condemns decision to strip John Wayne’s name from California airport",
-      "link": "https://www.myjoyonline.com/trump-condemns-decision-to-strip-john-waynes-name-from-california-airport/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-03T01:43:00.000Z",
-      "summary": "US President Donald Trump has criticised a decision by California officials to strip late Hollywood film star John Wayne's name from an airport, over racist comments the actor made.",
-      "categories": [
-        "International",
-        "Donald Trump",
-        "John Wayne"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "‘He told me I would lose’ – Mahama recalls Duncan-Williams’ 2016 warning",
-      "link": "https://www.myjoyonline.com/he-told-me-i-would-lose-mahama-recalls-duncan-williams-2016-warning/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-03T01:21:00.000Z",
-      "summary": "President John Dramani Mahama has paid tribute to Archbishop Nicholas Duncan-Williams for remaining a steadfast presence in his life, particularly during the difficult period following his…",
-      "categories": [
-        "National",
-        "News",
-        "Duncan-Williams",
-        "Mahama"
       ],
       "site": "https://www.myjoyonline.com/"
     },
