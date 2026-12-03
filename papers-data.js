@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-03T02:28:40.084Z",
+  "updated": "2026-12-03T02:38:40.395Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Energy Ministry links recent power disruptions to heatwave and soaring demand",
+      "link": "https://www.myjoyonline.com/energy-ministry-links-recent-power-disruptions-to-heatwave-and-soaring-demand/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-03T02:33:00.000Z",
+      "summary": "The Energy Ministry has attributed recent power disruptions in parts of the country to extreme heat, rising electricity demand, and mounting pressure on the country’s energy infrastructure.",
+      "categories": [
+        "National",
+        "Energy Ministry",
+        "Heatwave"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Energy Ministry admits years of inadequate investment in power transmission",
       "link": "https://www.myjoyonline.com/energy-ministry-admits-years-of-inadequate-investment-in-power-transmission/",
@@ -113,20 +126,6 @@ window.GDC_PAPERS = {
         "Jose Mourinho",
         "Jude Bellingham",
         "Real Madrid"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Estevao’s escape act drags Chelsea manager Alonso back from crisis point",
-      "link": "https://www.myjoyonline.com/estevaos-escape-act-drags-chelsea-manager-alonso-back-from-crisis-point/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-03T00:23:00.000Z",
-      "summary": "The sight of a rain-soaked and relieved Xabi Alonso sprinting on to the Stamford Bridge turf amid chaotic scenes as Chelsea secured the most unlikely of victories marked what he will hope…",
-      "categories": [
-        "Football",
-        "Chelsea",
-        "Estevao",
-        "Xabi Alonso"
       ],
       "site": "https://www.myjoyonline.com/"
     },
