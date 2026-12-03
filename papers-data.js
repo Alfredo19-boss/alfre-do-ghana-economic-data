@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-03T04:28:40.626Z",
+  "updated": "2026-12-03T04:38:40.640Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -32,6 +32,32 @@ window.GDC_PAPERS = {
         "Ghana",
         "Industry",
         "Power"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Oil rises for a third day as Gulf shipping attacks increase supply worries",
+      "link": "https://www.myjoyonline.com/oil-rises-for-a-third-day-as-gulf-shipping-attacks-increase-supply-worries/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-03T03:46:00.000Z",
+      "summary": "Oil prices inched up, rising for a third day on ‌Thursday, as Iranian attacks on tankers in the Gulf increased concerns about supply from the crucial Middle East producing region.",
+      "categories": [
+        "International",
+        "Oil",
+        "US-Iran war"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Nigeria MPs launch probe into Chinese retailers over threat to local trade, jobs",
+      "link": "https://www.myjoyonline.com/nigeria-mps-launch-probe-into-chinese-retailers-over-threat-to-local-trade-jobs/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-03T03:38:00.000Z",
+      "summary": "Nigerian lawmakers on Wednesday launched a probe into Chinese ​retailers in the country, citing concerns ‌that direct sales could dislodge local businesses and threaten local jobs.",
+      "categories": [
+        "Africa",
+        "Chinese retailers",
+        "Nigeria"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -95,33 +121,6 @@ window.GDC_PAPERS = {
       "categories": [
         "Music",
         "Teni"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "[Video] Don Jazzy calls on Wizkid, Davido and Burna Boy to put rivalry aside",
-      "link": "https://www.myjoyonline.com/video-don-jazzy-calls-on-wizkid-davido-and-burna-boy-to-put-rivalry-aside/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-03T02:59:00.000Z",
-      "summary": "Music producer Don Jazzy has urged Wizkid, Davido and Burna Boy to support one another’s music, arguing that their combined influence could push more Nigerian songs onto international music…",
-      "categories": [
-        "Music",
-        "Burna Boy",
-        "Davido",
-        "Don Jazzy"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "‘I am Nollywood and Nollywood is me’ – Omotola declares, dares anyone to take it from her",
-      "link": "https://www.myjoyonline.com/i-am-nollywood-and-nollywood-is-me-omotola-declares-dares-anyone-to-take-it-from-her/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-03T02:50:00.000Z",
-      "summary": "Nollywood star Omotola Jalade-Ekeinde has spoken firmly about her place in the Nigerian film industry, insisting that her identity cannot be separated from Nollywood.",
-      "categories": [
-        "Movies",
-        "Nollywood",
-        "Omotola Jalade Ekeinde"
       ],
       "site": "https://www.myjoyonline.com/"
     },
