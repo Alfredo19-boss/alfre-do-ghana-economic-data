@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-03T05:28:40.113Z",
+  "updated": "2026-12-03T05:38:41.785Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,29 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Over 100 dead in migrant boat capsize off Mauritania",
+      "link": "https://ghanaiantimes.com.gh/over-100-dead-in-migrant-boat-capsize-off-mauritania/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-03T05:37:45.000Z",
+      "summary": "More than 100 people have died after a boat carrying migrants capsized off the coast of Mauritania, marking the latest deadly incident in a series of attempted Atlantic crossings from West…",
+      "categories": [
+        "World"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Gov’t launches ‘Operation Unified Shield’ to combat cyberattacks",
+      "link": "https://ghanaiantimes.com.gh/govt-launches-operation-unified-shield-to-combat-cyberattacks/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-03T05:31:38.000Z",
+      "summary": "The government has launched ‘Operation Unified Shield’ to strengthen the country’s banking and financial infrastructure following recent cyberattacks, the Minister of Communications…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
     {
       "title": "Lower inflation must translate into real relief",
       "link": "https://ghanaiantimes.com.gh/lower-inflation-must-translate-into-real-relief/",
@@ -54,6 +77,19 @@ window.GDC_PAPERS = {
       "site": "https://ghanaiantimes.com.gh/"
     },
     {
+      "title": "Cyberattacks: Ghana’s financial sector remains robust despite threats – Sam George",
+      "link": "https://www.myjoyonline.com/cyberattacks-ghanas-financial-sector-remains-robust-despite-threats-sam-george/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-03T05:20:00.000Z",
+      "summary": "President John Dramani Mahama has taken the newly introduced Heritage Cedi notes to the streets, using them to make purchases from traders at the Tse Addo Roundabout in Accra.",
+      "categories": [
+        "National",
+        "Accra",
+        "Mahama"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Former GIIF boss to testify in $2m SkyTrain trial",
       "link": "https://ghanaiantimes.com.gh/former-giif-boss-to-testify-in-2m-skytrain-trial/",
       "source": "Ghanaian Times",
@@ -64,6 +100,46 @@ window.GDC_PAPERS = {
         "Hot!"
       ],
       "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Parliament concludes second consideration of Anti-LGBTQ+ Bill",
+      "link": "https://www.myjoyonline.com/parliament-concludes-second-consideration-of-anti-lgbtq-bill/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-03T05:13:00.000Z",
+      "summary": "Parliament has completed the second consideration stage of the Human Sexual Rights and Family Values Bill, 2025, popularly known as the Anti-LGBTQ+ Bill, clearing another major hurdle…",
+      "categories": [
+        "National",
+        "Anti-gay bill",
+        "Parliament"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "NCCE calls for stronger collaboration to prevent violent extremism",
+      "link": "https://www.myjoyonline.com/ncce-calls-for-stronger-collaboration-to-prevent-violent-extremism-2/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-03T05:05:00.000Z",
+      "summary": "The National Commission for Civic Education (NCCE) has called for stronger collaboration among security agencies, traditional authorities, religious leaders and community members to prevent…",
+      "categories": [
+        "National",
+        "extremism",
+        "NCCE"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Amin Adam accuses NDC government of abandoning two major projects in Karaga",
+      "link": "https://www.myjoyonline.com/amin-adam-accuses-ndc-government-of-abandoning-two-major-projects-in-karaga/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-03T04:58:00.000Z",
+      "summary": "Former Finance Minister and Karaga MP Dr Mohammed Amin Adam has accused the NDC government of abandoning two major educational infrastructure projects in his constituency.",
+      "categories": [
+        "National",
+        "Amin Adam",
+        "Government",
+        "NDC"
+      ],
+      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Frequent power outages ‘not too good’ for industries – AGI CEO",
@@ -120,57 +196,6 @@ window.GDC_PAPERS = {
         "International",
         "Oil",
         "US-Iran war"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Nigeria MPs launch probe into Chinese retailers over threat to local trade, jobs",
-      "link": "https://www.myjoyonline.com/nigeria-mps-launch-probe-into-chinese-retailers-over-threat-to-local-trade-jobs/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-03T03:38:00.000Z",
-      "summary": "Nigerian lawmakers on Wednesday launched a probe into Chinese ​retailers in the country, citing concerns ‌that direct sales could dislodge local businesses and threaten local jobs.",
-      "categories": [
-        "Africa",
-        "Chinese retailers",
-        "Nigeria"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Nigerian lawmakers approve extra $110m for 2027 election, cut spending in revised budget",
-      "link": "https://www.myjoyonline.com/nigerian-lawmakers-approve-extra-110m-for-2027-election-cut-spending-in-revised-budget/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-03T03:30:00.000Z",
-      "summary": "Nigerian lawmakers approved an extra 150.9 billion naira ($110.82 million) for elections in January in a revised 2026 budget that cuts overall spending by 4.6%, a parliamentary…",
-      "categories": [
-        "Africa",
-        "Nigerian Elections"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Bisiw accuses deputy of sabotaging NDC women’s wing",
-      "link": "https://www.myjoyonline.com/bisiw-accuses-deputy-of-sabotaging-ndc-womens-wing/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-03T03:22:48.000Z",
-      "summary": "Outgoing National Women’s Organiser of the National Democratic Congress (NDC), Dr Hanna Louisa Bisiw-Kotei, has accused her deputy, Abigail Elorm Mensah, of repeatedly challenging her…",
-      "categories": [
-        "News",
-        "Hanna Bisiw"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Amid surge in deaths at sea, Senegal asks TikTok to remove migrant boat content",
-      "link": "https://www.myjoyonline.com/amid-surge-in-deaths-at-sea-senegal-asks-tiktok-to-remove-migrant-boat-content/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-03T03:19:00.000Z",
-      "summary": "Police in Senegal have asked TikTok to remove content \"that promotes irregular migration by ​sea\", according to a letter seen by Reuters, after hundreds of migrants trying to reach the…",
-      "categories": [
-        "Africa",
-        "Migrants",
-        "Senegal",
-        "TikTok"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -236,30 +261,6 @@ window.GDC_PAPERS = {
       "source": "Ghanaian Times",
       "published": "2026-12-02T15:57:36.000Z",
       "summary": "Former Vice President and Flagbearer for the New Patriotic Party (NPP), Dr. Mahamudu Bawumia, has criticised the removal of five members of the Big Six from Ghana’s new Heritage Series cedi…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "9 Adu Gyamfi SHS students arrested, suspended over alleged assault on teacher",
-      "link": "https://ghanaiantimes.com.gh/9-adu-gyamfi-shs-students-arrested-suspended-over-alleged-assault-on-teacher/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-02T15:45:45.000Z",
-      "summary": "The Ghana Education Service (GES) has confirmed the arrest and suspension of nine students of Adu Gyamfi Senior High School in Jamasi, Ashanti Region, following the alleged assault on a…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Ghana to host high-level dialogue of former African leaders ahead of Mahama’s AU Chairmanship",
-      "link": "https://ghanaiantimes.com.gh/ghana-to-host-high-level-dialogue-of-former-african-leaders-ahead-of-mahamas-au-chairmanship/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-02T15:42:07.000Z",
-      "summary": "The Government of Ghana, under the distinguished patronage of President John Dramani Mahama, will host a high-level leaders’ dialogue of former African Heads of State and Government in…",
       "categories": [
         "Hot!",
         "News"
