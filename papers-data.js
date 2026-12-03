@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-03T02:48:39.719Z",
+  "updated": "2026-12-03T03:28:40.059Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Education expands, but jobs fail to keep pace – Mustapha Ussif",
+      "link": "https://www.myjoyonline.com/education-expands-but-jobs-fail-to-keep-pace-mustapha-ussif/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-03T03:27:57.000Z",
+      "summary": "Ghana’s growing investment in education risks yielding diminishing returns unless job creation is accelerated to absorb the increasing number of graduates entering the labour market, the…",
+      "categories": [
+        "News",
+        "Education",
+        "Mustapha"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Tsadidi Street Art Festival transforms Keta through Afro-futuristic art and storytelling",
       "link": "https://www.myjoyonline.com/tsadidi-street-art-festival-transforms-keta-through-afro-futuristic-art-and-storytelling/",
@@ -117,20 +130,6 @@ window.GDC_PAPERS = {
         "News",
         "Duncan-Williams",
         "Mahama"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Maresca finds solution to Fernandez problem as Man City’s £125m man shines",
-      "link": "https://www.myjoyonline.com/maresca-finds-solution-to-fernandez-problem-as-man-citys-125m-man-shines/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-03T00:42:00.000Z",
-      "summary": "Enzo Maresca's decision to drop mercurial midfielder Rayan Cherki from the starting line-up for Sunday's controversial Premier League draw at champions Arsenal felt like a seismic moment in…",
-      "categories": [
-        "Football",
-        "Enzo Fernandez",
-        "Enzo Maresca",
-        "Man City"
       ],
       "site": "https://www.myjoyonline.com/"
     },
