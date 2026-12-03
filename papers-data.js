@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-03T04:08:40.473Z",
+  "updated": "2026-12-03T04:18:40.841Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -29,6 +29,20 @@ window.GDC_PAPERS = {
       "categories": [
         "News",
         "Hanna Bisiw"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Amid surge in deaths at sea, Senegal asks TikTok to remove migrant boat content",
+      "link": "https://www.myjoyonline.com/amid-surge-in-deaths-at-sea-senegal-asks-tiktok-to-remove-migrant-boat-content/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-03T03:19:00.000Z",
+      "summary": "Police in Senegal have asked TikTok to remove content \"that promotes irregular migration by ​sea\", according to a letter seen by Reuters, after hundreds of migrants trying to reach the…",
+      "categories": [
+        "Africa",
+        "Migrants",
+        "Senegal",
+        "TikTok"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -111,19 +125,6 @@ window.GDC_PAPERS = {
       "categories": [
         "Music",
         "Don Jazzy"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Energy Ministry links recent power disruptions to heatwave and soaring demand",
-      "link": "https://www.myjoyonline.com/energy-ministry-links-recent-power-disruptions-to-heatwave-and-soaring-demand/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-03T02:33:00.000Z",
-      "summary": "The Energy Ministry has attributed recent power disruptions in parts of the country to extreme heat, rising electricity demand, and mounting pressure on the country’s energy infrastructure.",
-      "categories": [
-        "National",
-        "Energy Ministry",
-        "Heatwave"
       ],
       "site": "https://www.myjoyonline.com/"
     },
