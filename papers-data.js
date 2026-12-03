@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-02T23:53:40.658Z",
+  "updated": "2026-12-03T00:03:40.851Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,34 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Barcelona beat Atletico to restore six-point lead",
+      "link": "https://www.myjoyonline.com/barcelona-beat-atletico-to-restore-six-point-lead/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-02T23:51:00.000Z",
+      "summary": "Barcelona restored their six-point lead at the top of La Liga as another impressive display from Lamine Yamal helped them to victory over Atletico Madrid.",
+      "categories": [
+        "Football",
+        "Atletico Madrid",
+        "Barcelona",
+        "Lamine Yamal"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Manchester United lose again as Barnes double gives Newcastle victory",
+      "link": "https://www.myjoyonline.com/manchester-united-lose-again-as-barnes-double-gives-newcastle-victory/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-02T23:42:00.000Z",
+      "summary": "Manchester United's dreadful start to the season continued as they lost at Newcastle to leave new boss Mauricio Pochettino winless and his side three points adrift of a position of safety.",
+      "categories": [
+        "Football",
+        "Harvey Barnes",
+        "Manchester United",
+        "Newcastle"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Google defends plans for major data centre amid objections",
       "link": "https://www.myjoyonline.com/google-defends-plans-for-major-data-centre-amid-objections/",
@@ -96,32 +124,6 @@ window.GDC_PAPERS = {
         "Art & Design",
         "Camera",
         "Mosthigh Studios"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Godfred Dame headlines eminent list of speakers for African Court’s 20th anniversary in South Africa",
-      "link": "https://www.myjoyonline.com/godfred-dame-headlines-eminent-list-of-speakers-for-african-courts-20th-anniversary-in-south-africa/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-02T22:31:00.000Z",
-      "summary": "Former Attorney-General and Minister for Justice, Godfred Yeboah Dame, has been selected as a special guest speaker at an event marking the 20th anniversary of the African Court on Human…",
-      "categories": [
-        "In Focus",
-        "National",
-        "Godfred Dame"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Oyarifa, Adenta, Amasaman and Kumasi among power outage hotspots – Energy Ministry",
-      "link": "https://www.myjoyonline.com/oyarifa-adenta-amasaman-and-kumasi-among-power-outage-hotspots-energy-ministry/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-02T22:19:00.000Z",
-      "summary": "The Energy Ministry has identified parts of Oyarifa, Amrahia, Adenta, Amasaman and Kumasi as hotspots experiencing persistent power outages amid growing concerns over electricity supply…",
-      "categories": [
-        "National",
-        "Energy Ministry",
-        "power outage hotspots"
       ],
       "site": "https://www.myjoyonline.com/"
     },
