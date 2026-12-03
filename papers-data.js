@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-03T05:18:41.071Z",
+  "updated": "2026-12-03T05:28:40.113Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,51 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Lower inflation must translate into real relief",
+      "link": "https://ghanaiantimes.com.gh/lower-inflation-must-translate-into-real-relief/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-03T05:26:31.000Z",
+      "summary": "GHANA’S inflation rate has declined again, offering some encouragement to households and businesses struggling with the cost of living. The latest figures from the Ghana Statistical Service…",
+      "categories": [
+        "Editorial"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "UNFPA sensitises okada riders on gender-based violence, women and gender equality",
+      "link": "https://ghanaiantimes.com.gh/unfpa-sensitises-okada-riders-on-gender-based-violence-women-and-gender-equality/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-03T05:24:54.000Z",
+      "summary": "The United Nations Population Fund (UNFPA) has engaged about 85 commercial motorcycle riders, popularly known as okada riders, at Ofoase in the Akyemansa District and Nkawkaw in the Kwahu…",
+      "categories": [
+        "Crime"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "POLAS Headquarters Chapter marks first anniversary with health walk",
+      "link": "https://ghanaiantimes.com.gh/polas-headquarters-chapter-marks-first-anniversary-with-health-walk/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-03T05:20:47.000Z",
+      "summary": "The Police Ladies Association (POLAS), Headquarters Chapter, has commenced activities to mark its first anniversary with a health walk in Accra to celebrate the contributions of women to…",
+      "categories": [
+        "Crime"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Former GIIF boss to testify in $2m SkyTrain trial",
+      "link": "https://ghanaiantimes.com.gh/former-giif-boss-to-testify-in-2m-skytrain-trial/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-03T05:19:00.000Z",
+      "summary": "Mr Solomon R. Asamoah, the former Chief Executive Officer of the Ghana Infrastructure Investment Fund (GIIF), is expected to mount the witness box on Tuesday, December 8. He and Prof…",
+      "categories": [
+        "Crime",
+        "Hot!"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
     {
       "title": "Frequent power outages ‘not too good’ for industries – AGI CEO",
       "link": "https://www.myjoyonline.com/frequent-power-outages-not-too-good-for-industries-agi-ceo/",
@@ -222,41 +267,6 @@ window.GDC_PAPERS = {
       "site": "https://ghanaiantimes.com.gh/"
     },
     {
-      "title": "Police arrest Richmond Sarpong, suspect in viral TikTok video over killing and robbery",
-      "link": "https://ghanaiantimes.com.gh/police-arrest-richmond-sarpong-suspect-in-viral-tiktok-video-over-killing-and-robbery/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-02T15:39:52.000Z",
-      "summary": "The Western Central Regional Police Command has arrested Richmond Sarpong, aged 35, an alleged suspect in a viral TikTok video circulated on November 29, 2026. The video alleged that the…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Health ministry to recruit 10,000 health workers from December 15",
-      "link": "https://ghanaiantimes.com.gh/health-ministry-to-recruit-10000-health-workers-from-december-15/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-02T15:35:57.000Z",
-      "summary": "The Ministry of Health will begin the verification of professional identification numbers (PINs) of prospective health workers on December 15, 2026, ahead of the recruitment of 10,000…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Plan energy efficiency into buildings from start – Deputy Minister",
-      "link": "https://ghanaiantimes.com.gh/plan-energy-efficiency-into-buildings-from-start-deputy-minister/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-02T15:33:40.000Z",
-      "summary": "The Deputy Minister of Energy and Green Transition, Mr Richard Gyan-Mensah, has urged architects, engineers and property developers to make energy efficiency a key consideration in building…",
-      "categories": [
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
       "title": "Bawumia criticises Heritage Series Notes, calls for inclusion of Rawlings and Big Six",
       "link": "https://www.graphic.com.gh/news/politics/bawumia-criticises-heritage-series-notes-calls-for-inclusion-of-rawlings-and-big-six.html",
       "source": "Daily Graphic",
@@ -299,17 +309,6 @@ window.GDC_PAPERS = {
         "Education"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Gender Ministry demands speedy justice for GBV survivors",
-      "link": "https://ghanaiantimes.com.gh/gender-ministry-demands-speedy-justice-for-gbv-survivors/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-02T13:55:00.000Z",
-      "summary": "The Ministry of Gender, Children and Social Protection has called for speedy justice for survivors of gender-based violence (GBV), warning that delays in prosecuting perpetrators deepen…",
-      "categories": [
-        "Uncategorized"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
     }
   ]
 };
