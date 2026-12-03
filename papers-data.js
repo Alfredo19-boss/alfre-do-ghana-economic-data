@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-03T01:58:40.463Z",
+  "updated": "2026-12-03T02:18:40.608Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,33 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ghana ends ECOWAS delegation impasse, reinstates Afenyo-Markin",
+      "link": "https://www.myjoyonline.com/ghana-ends-ecowas-delegation-impasse-reinstates-afenyo-markin/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-03T02:17:43.000Z",
+      "summary": "Ghana has resolved the dispute surrounding the composition of its delegation to the ECOWAS Parliament, with Minority Leader Alexander Afenyo-Markin reinstated as a member of Ghana's…",
+      "categories": [
+        "News",
+        "Afenyo-Markin",
+        "Ghana",
+        "Parliament"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Energy Ministry admits years of inadequate investment in power transmission",
+      "link": "https://www.myjoyonline.com/energy-ministry-admits-years-of-inadequate-investment-in-power-transmission/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-03T02:12:00.000Z",
+      "summary": "The Energy Ministry has admitted that Ghana’s power transmission infrastructure has suffered years of inadequate investment, contributing to the recent electricity supply challenges in…",
+      "categories": [
+        "National",
+        "Energy Ministry",
+        "Power outages"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Duke and Duchess of Sussex denied extra police protection",
       "link": "https://www.myjoyonline.com/duke-and-duchess-of-sussex-denied-extra-police-protection/",
@@ -99,34 +126,6 @@ window.GDC_PAPERS = {
         "Football",
         "Al-Nassr",
         "Ronaldo"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Barcola scores stoppage-time winner as Liverpool beat Sunderland",
-      "link": "https://www.myjoyonline.com/barcola-scores-stoppage-time-winner-as-liverpool-beat-sunderland/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-03T00:05:00.000Z",
-      "summary": "Bradley Barcola scored his first Premier League goal to snatch a dramatic late win for Liverpool which heaped more woe on struggling Sunderland.",
-      "categories": [
-        "Football",
-        "Bradley Barcola",
-        "Liverpool",
-        "Sunderland"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Barcelona beat Atletico to restore six-point lead",
-      "link": "https://www.myjoyonline.com/barcelona-beat-atletico-to-restore-six-point-lead/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-02T23:51:00.000Z",
-      "summary": "Barcelona restored their six-point lead at the top of La Liga as another impressive display from Lamine Yamal helped them to victory over Atletico Madrid.",
-      "categories": [
-        "Football",
-        "Atletico Madrid",
-        "Barcelona",
-        "Lamine Yamal"
       ],
       "site": "https://www.myjoyonline.com/"
     },
