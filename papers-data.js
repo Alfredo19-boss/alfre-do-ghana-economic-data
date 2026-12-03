@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-03T00:48:40.722Z",
+  "updated": "2026-12-03T01:48:40.430Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Trump condemns decision to strip John Wayne’s name from California airport",
+      "link": "https://www.myjoyonline.com/trump-condemns-decision-to-strip-john-waynes-name-from-california-airport/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-03T01:43:00.000Z",
+      "summary": "US President Donald Trump has criticised a decision by California officials to strip late Hollywood film star John Wayne's name from an airport, over racist comments the actor made.",
+      "categories": [
+        "International",
+        "Donald Trump",
+        "John Wayne"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Maresca finds solution to Fernandez problem as Man City’s £125m man shines",
       "link": "https://www.myjoyonline.com/maresca-finds-solution-to-fernandez-problem-as-man-citys-125m-man-shines/",
@@ -114,18 +127,6 @@ window.GDC_PAPERS = {
         "Harvey Barnes",
         "Manchester United",
         "Newcastle"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Google defends plans for major data centre amid objections",
-      "link": "https://www.myjoyonline.com/google-defends-plans-for-major-data-centre-amid-objections/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-02T23:33:00.000Z",
-      "summary": "Google has defended plans for a major data centre that has attracted thousands of objections.",
-      "categories": [
-        "Technology",
-        "Google"
       ],
       "site": "https://www.myjoyonline.com/"
     },
