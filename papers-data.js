@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-03T03:28:40.059Z",
+  "updated": "2026-12-03T03:38:40.273Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -24,7 +24,7 @@ window.GDC_PAPERS = {
       "title": "Education expands, but jobs fail to keep pace – Mustapha Ussif",
       "link": "https://www.myjoyonline.com/education-expands-but-jobs-fail-to-keep-pace-mustapha-ussif/",
       "source": "MyJoyOnline",
-      "published": "2026-12-03T03:27:57.000Z",
+      "published": "2026-12-03T03:17:57.000Z",
       "summary": "Ghana’s growing investment in education risks yielding diminishing returns unless job creation is accelerated to absorb the increasing number of graduates entering the labour market, the…",
       "categories": [
         "News",
@@ -52,21 +52,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Minority threatens to abolish EOCO over proposed powers",
-      "link": "https://www.myjoyonline.com/minority-threatens-to-abolish-eoco-over-proposed-powers/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-03T02:38:53.000Z",
-      "summary": "The Minority in Parliament has put the future of the Economic and Organised Crime Office (EOCO) in doubt, warning that it could seek the institution’s abolition if the proposed legislation…",
-      "categories": [
-        "National",
-        "News",
-        "EOCO",
-        "Ghana",
-        "Minority"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Energy Ministry links recent power disruptions to heatwave and soaring demand",
       "link": "https://www.myjoyonline.com/energy-ministry-links-recent-power-disruptions-to-heatwave-and-soaring-demand/",
       "source": "MyJoyOnline",
@@ -76,6 +61,21 @@ window.GDC_PAPERS = {
         "National",
         "Energy Ministry",
         "Heatwave"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Minority threatens to abolish EOCO over proposed powers",
+      "link": "https://www.myjoyonline.com/minority-threatens-to-abolish-eoco-over-proposed-powers/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-03T02:19:53.000Z",
+      "summary": "The Minority in Parliament has put the future of the Economic and Organised Crime Office (EOCO) in doubt, warning that it could seek the institution’s abolition if the proposed legislation…",
+      "categories": [
+        "National",
+        "News",
+        "EOCO",
+        "Ghana",
+        "Minority"
       ],
       "site": "https://www.myjoyonline.com/"
     },
