@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-03T00:33:40.717Z",
+  "updated": "2026-12-03T00:48:40.722Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Maresca finds solution to Fernandez problem as Man City’s £125m man shines",
+      "link": "https://www.myjoyonline.com/maresca-finds-solution-to-fernandez-problem-as-man-citys-125m-man-shines/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-03T00:42:00.000Z",
+      "summary": "Enzo Maresca's decision to drop mercurial midfielder Rayan Cherki from the starting line-up for Sunday's controversial Premier League draw at champions Arsenal felt like a seismic moment in…",
+      "categories": [
+        "Football",
+        "Enzo Fernandez",
+        "Enzo Maresca",
+        "Man City"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Innocent Bellingham ‘in prison’ after losing appeal – Mourinho",
       "link": "https://www.myjoyonline.com/innocent-bellingham-in-prison-after-losing-appeal-mourinho/",
@@ -112,19 +126,6 @@ window.GDC_PAPERS = {
       "categories": [
         "Technology",
         "Google"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Open second bank account in case of cyber shutdown, Britons told",
-      "link": "https://www.myjoyonline.com/open-second-bank-account-in-case-of-cyber-shutdown-britons-told/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-02T23:23:00.000Z",
-      "summary": "Everyone in the UK should consider opening a second bank account to protect themselves against AI-related disruption, a government minister has said.",
-      "categories": [
-        "International",
-        "Bank account",
-        "Banking cyber attacks"
       ],
       "site": "https://www.myjoyonline.com/"
     },
