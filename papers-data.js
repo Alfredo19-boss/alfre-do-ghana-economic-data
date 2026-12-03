@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-03T03:58:41.082Z",
+  "updated": "2026-12-03T04:08:40.473Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,18 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Bisiw accuses deputy of sabotaging NDC women’s wing",
+      "link": "https://www.myjoyonline.com/bisiw-accuses-deputy-of-sabotaging-ndc-womens-wing/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-03T03:22:48.000Z",
+      "summary": "Outgoing National Women’s Organiser of the National Democratic Congress (NDC), Dr Hanna Louisa Bisiw-Kotei, has accused her deputy, Abigail Elorm Mensah, of repeatedly challenging her…",
+      "categories": [
+        "News",
+        "Hanna Bisiw"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Education expands, but jobs fail to keep pace – Mustapha Ussif",
       "link": "https://www.myjoyonline.com/education-expands-but-jobs-fail-to-keep-pace-mustapha-ussif/",
       "source": "MyJoyOnline",
@@ -30,6 +42,32 @@ window.GDC_PAPERS = {
         "News",
         "Education",
         "Mustapha"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Teni’s mother threatens to fight producers as singer pranks her, Burna Boy, in hilarious video",
+      "link": "https://www.myjoyonline.com/tenis-mother-threatens-to-fight-producers-as-singer-pranks-her-burna-boy-in-hilarious-video/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-03T03:10:00.000Z",
+      "summary": "Nigerian singer Teni has sent social media users into fits of laughter after sharing hilarious prank videos involving her mother, sister Niniola and colleague Burna Boy.",
+      "categories": [
+        "Music",
+        "Teni"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "[Video] Don Jazzy calls on Wizkid, Davido and Burna Boy to put rivalry aside",
+      "link": "https://www.myjoyonline.com/video-don-jazzy-calls-on-wizkid-davido-and-burna-boy-to-put-rivalry-aside/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-03T02:59:00.000Z",
+      "summary": "Music producer Don Jazzy has urged Wizkid, Davido and Burna Boy to support one another’s music, arguing that their combined influence could push more Nigerian songs onto international music…",
+      "categories": [
+        "Music",
+        "Burna Boy",
+        "Davido",
+        "Don Jazzy"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -86,48 +124,6 @@ window.GDC_PAPERS = {
         "National",
         "Energy Ministry",
         "Heatwave"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Minority threatens to abolish EOCO over proposed powers",
-      "link": "https://www.myjoyonline.com/minority-threatens-to-abolish-eoco-over-proposed-powers/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-03T02:19:53.000Z",
-      "summary": "The Minority in Parliament has put the future of the Economic and Organised Crime Office (EOCO) in doubt, warning that it could seek the institution’s abolition if the proposed legislation…",
-      "categories": [
-        "National",
-        "News",
-        "EOCO",
-        "Ghana",
-        "Minority"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Energy Ministry admits years of inadequate investment in power transmission",
-      "link": "https://www.myjoyonline.com/energy-ministry-admits-years-of-inadequate-investment-in-power-transmission/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-03T02:12:00.000Z",
-      "summary": "The Energy Ministry has admitted that Ghana’s power transmission infrastructure has suffered years of inadequate investment, contributing to the recent electricity supply challenges in…",
-      "categories": [
-        "National",
-        "Energy Ministry",
-        "Power outages"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Duke and Duchess of Sussex denied extra police protection",
-      "link": "https://www.myjoyonline.com/duke-and-duchess-of-sussex-denied-extra-police-protection/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-03T01:50:00.000Z",
-      "summary": "The Duke and Duchess of Sussex have been turned down for an increase in police protection, the BBC understands.",
-      "categories": [
-        "International",
-        "Meghan",
-        "Police protection",
-        "Prince Harry and Meghan"
       ],
       "site": "https://www.myjoyonline.com/"
     },
