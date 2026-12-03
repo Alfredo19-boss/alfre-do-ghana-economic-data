@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-02T06:48:11.173Z",
+  "updated": "2026-12-02T23:53:40.658Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,66 +21,127 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
-      "title": "Why Ghana must choose rail over national airline",
-      "link": "https://ghanaiantimes.com.gh/why-ghana-must-choose-rail-over-national-airline/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-02T06:48:08.000Z",
-      "summary": "ACCRA is suffocating. Every morning and evening, thousands of Ghanaians lose hours of their lives sitting in traffic that crawls below 20 kilometres per hour on major corridors. The…",
+      "title": "Google defends plans for major data centre amid objections",
+      "link": "https://www.myjoyonline.com/google-defends-plans-for-major-data-centre-amid-objections/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-02T23:33:00.000Z",
+      "summary": "Google has defended plans for a major data centre that has attracted thousands of objections.",
       "categories": [
-        "Features"
+        "Technology",
+        "Google"
       ],
-      "site": "https://ghanaiantimes.com.gh/"
+      "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Beyond the bank: Ghana’s growing cybersecurity threat",
-      "link": "https://ghanaiantimes.com.gh/beyond-the-bank-ghanas-growing-cybersecurity-threat/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-02T06:45:05.000Z",
-      "summary": "AS Ghana’s banking sector accelerates its digital transformation, millions of customers now enjoy the convenience of transferring funds, paying bills, and accessing financial services from…",
+      "title": "Open second bank account in case of cyber shutdown, Britons told",
+      "link": "https://www.myjoyonline.com/open-second-bank-account-in-case-of-cyber-shutdown-britons-told/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-02T23:23:00.000Z",
+      "summary": "Everyone in the UK should consider opening a second bank account to protect themselves against AI-related disruption, a government minister has said.",
       "categories": [
-        "Features"
+        "International",
+        "Bank account",
+        "Banking cyber attacks"
       ],
-      "site": "https://ghanaiantimes.com.gh/"
+      "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "US Supreme Court weighs seizure of plane over smuggled beers",
-      "link": "https://ghanaiantimes.com.gh/us-supreme-court-weighs-seizure-of-plane-over-smuggled-beers/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-02T06:38:46.000Z",
-      "summary": "THE US Supreme Court heard arguments yesterday over whether Alaska can seize a bush pilot’s seaplane after a passenger tried to smuggle beer into a remote village that bans alcohol, in a…",
+      "title": "Ford recalls more than 700,000 cars due to potential carbon monoxide leaks",
+      "link": "https://www.myjoyonline.com/ford-recalls-more-than-700000-cars-due-to-potential-carbon-monoxide-leaks/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-02T23:12:00.000Z",
+      "summary": "Ford has issued a recall for more than 700,000 vehicles at risk of a carbon monoxide leak, which the carmaker said was possibly linked to two deaths this year.",
       "categories": [
-        "World"
+        "International",
+        "Ford"
       ],
-      "site": "https://ghanaiantimes.com.gh/"
+      "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Pakistan asks Netflix to block Indian content",
-      "link": "https://ghanaiantimes.com.gh/pakistan-asks-netflix-to-block-indian-content/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-02T06:37:00.000Z",
-      "summary": "PAKISTAN has asked Netflix to suspend access to Indian-origin content streaming in the country in what is being seen as a retaliatory move following restrictions in India. It comes days…",
+      "title": "Mahama spends old and new Heritage Series notes in viral video to demonstrate their validity",
+      "link": "https://www.myjoyonline.com/mahama-spends-old-and-new-heritage-series-notes-in-viral-video-to-demonstrate-their-validity/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-02T23:01:00.000Z",
+      "summary": "President John Mahama has been captured in a viral video using both the newly introduced Heritage Series banknotes and the existing cedi notes to make purchases.",
       "categories": [
-        "World"
+        "HP News 1",
+        "National",
+        "Heritage Series"
       ],
-      "site": "https://ghanaiantimes.com.gh/"
+      "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "North Korea’s Kim arrives in Beijing by armoured train for state visit",
-      "link": "https://ghanaiantimes.com.gh/north-koreas-kim-arrives-in-beijing-by-armoured-train-for-state-visit/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-02T06:36:07.000Z",
-      "summary": "NORTH Korean leader Kim Jong Un arrived in Beijing yesterday for the first state visit to China by a leader of the reclusive nuclear-armed country in more than four decades, as Pyongyang…",
+      "title": "Ghana Police, Dubai Police forge alliance against transnational crime",
+      "link": "https://www.myjoyonline.com/ghana-police-dubai-police-forge-alliance-against-transnational-crime/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-02T22:50:34.000Z",
+      "summary": "The Inspector-General of Police (IGP), Mr Christian Tetteh Yohuno, has led a high-level delegation of senior officers of the Ghana Police Service (GPS) to engage the Dubai Police in…",
       "categories": [
-        "World"
+        "HP News 7",
+        "International",
+        "National",
+        "News",
+        "Dubai police",
+        "Ghana Police"
       ],
-      "site": "https://ghanaiantimes.com.gh/"
+      "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Reject NPA Bill — ICU urges Parliament’s Committee on Energy",
-      "link": "https://ghanaiantimes.com.gh/reject-npa-bill-icu-urges-parliaments-committee-on-energy/",
+      "title": "Mosthigh Studios celebrates 10 years of photography, creativity and captured memories",
+      "link": "https://www.myjoyonline.com/mosthigh-studios-celebrates-10-years-of-photography-creativity-and-captured-memories/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-02T22:40:00.000Z",
+      "summary": "What began in 2016 with a Canon camera, one lens and a small studio room in Accra has grown into an international creative brand, as Mosthigh Studios celebrates a decade of photography…",
+      "categories": [
+        "Art & Design",
+        "Camera",
+        "Mosthigh Studios"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Godfred Dame headlines eminent list of speakers for African Court’s 20th anniversary in South Africa",
+      "link": "https://www.myjoyonline.com/godfred-dame-headlines-eminent-list-of-speakers-for-african-courts-20th-anniversary-in-south-africa/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-02T22:31:00.000Z",
+      "summary": "Former Attorney-General and Minister for Justice, Godfred Yeboah Dame, has been selected as a special guest speaker at an event marking the 20th anniversary of the African Court on Human…",
+      "categories": [
+        "In Focus",
+        "National",
+        "Godfred Dame"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Oyarifa, Adenta, Amasaman and Kumasi among power outage hotspots – Energy Ministry",
+      "link": "https://www.myjoyonline.com/oyarifa-adenta-amasaman-and-kumasi-among-power-outage-hotspots-energy-ministry/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-02T22:19:00.000Z",
+      "summary": "The Energy Ministry has identified parts of Oyarifa, Amrahia, Adenta, Amasaman and Kumasi as hotspots experiencing persistent power outages amid growing concerns over electricity supply…",
+      "categories": [
+        "National",
+        "Energy Ministry",
+        "power outage hotspots"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Leytonstone EPCG holds harvest service to boost evangelism",
+      "link": "https://www.graphic.com.gh/news/leytonstone-epcg-holds-harvest-service-to-boost-evangelism.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-02T20:20:25.000Z",
+      "summary": "",
+      "categories": [
+        "News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Bank of Ghana to correct Kwegyir Aggrey’s name on GH₵5 note after public backlash",
+      "link": "https://ghanaiantimes.com.gh/bank-of-ghana-to-correct-kwegyir-aggreys-name-on-gh%e2%82%b55-note-after-public-backlash/",
       "source": "Ghanaian Times",
-      "published": "2026-12-02T06:29:49.000Z",
-      "summary": "THE Industrial and Commercial Workers’ Union (ICU-Ghana) has urged Parliament’s Select Committee on Energy to reject the National Petroleum Authority (NPA) Bill, 2026, until relevant…",
+      "published": "2026-12-02T18:09:44.000Z",
+      "summary": "The Bank of Ghana says wrong spelling of Dr James Emman Kwegyir Aggrey’s name on the GH₵5 Heritage Series banknote will be corrected. According to the bank, it has taken note of public…",
       "categories": [
         "Hot!",
         "News"
@@ -88,141 +149,136 @@ window.GDC_PAPERS = {
       "site": "https://ghanaiantimes.com.gh/"
     },
     {
-      "title": "Substance abuse demands urgent national action",
-      "link": "https://ghanaiantimes.com.gh/substance-abuse-demands-urgent-national-action/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-02T06:28:15.000Z",
-      "summary": "THE growing use of alcohol, drugs and other substances among young Ghanaians is a national concern that demands urgent and sustained attention. The latest findings presented by the Ministry…",
+      "title": "Shoe Fabriek donates 600 pairs of shoes to schools for the deaf and blind",
+      "link": "https://www.graphic.com.gh/news/general-news/shoe-fabriek-donates-600-pairs-of-shoes-to-schools-for-the-deaf-and-blind.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-02T18:03:27.000Z",
+      "summary": "",
       "categories": [
-        "Editorial"
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Tema Police Command cracks down on crime ahead of Christmas",
+      "link": "https://www.graphic.com.gh/news/general-news/tema-police-command-cracks-down-on-crime-ahead-of-christmas.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-02T16:56:41.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "World AIDS Day: Kumasi students urged to abstain from premarital sex",
+      "link": "https://www.graphic.com.gh/news/general-news/world-aids-day-kumasi-students-urged-to-abstain-from-premarital-sex.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-02T16:42:06.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Bawumia accuses Mahama government of rewriting history with new cedi notes",
+      "link": "https://ghanaiantimes.com.gh/bawumia-accuses-mahama-government-of-rewriting-history-with-new-cedi-notes/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-02T15:57:36.000Z",
+      "summary": "Former Vice President and Flagbearer for the New Patriotic Party (NPP), Dr. Mahamudu Bawumia, has criticised the removal of five members of the Big Six from Ghana’s new Heritage Series cedi…",
+      "categories": [
+        "Hot!",
+        "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
     },
     {
-      "title": "OSP splits SML case, re-arrests six accused",
-      "link": "https://ghanaiantimes.com.gh/osp-splits-sml-case-re-arrests-six-accused/",
+      "title": "9 Adu Gyamfi SHS students arrested, suspended over alleged assault on teacher",
+      "link": "https://ghanaiantimes.com.gh/9-adu-gyamfi-shs-students-arrested-suspended-over-alleged-assault-on-teacher/",
       "source": "Ghanaian Times",
-      "published": "2026-12-02T06:23:41.000Z",
-      "summary": "THE Office of the Special Prosecutor (OSP) has dropped the alleged criminal charges against six persons in the Strategic Mobilisation Limited (SML) case to enable the Office to prosecute…",
+      "published": "2026-12-02T15:45:45.000Z",
+      "summary": "The Ghana Education Service (GES) has confirmed the arrest and suspension of nine students of Adu Gyamfi Senior High School in Jamasi, Ashanti Region, following the alleged assault on a…",
       "categories": [
-        "Crime",
-        "Hot!"
+        "Hot!",
+        "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
     },
     {
-      "title": "ADB Head of Marketing Mohammed Ali earns PhD in Marketing from UPSA",
-      "link": "https://www.myjoyonline.com/adb-head-of-marketing-mohammed-ali-earns-phd-in-marketing-from-upsa/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-02T06:11:58.000Z",
-      "summary": "Dr. Mohammed Ali (PhD), the Head of Strategic Marketing and Brand Management (also serving as Head of Marketing and Corporate Communications) at the Agricultural Development Bank (ADB PLC)…",
+      "title": "Ghana to host high-level dialogue of former African leaders ahead of Mahama’s AU Chairmanship",
+      "link": "https://ghanaiantimes.com.gh/ghana-to-host-high-level-dialogue-of-former-african-leaders-ahead-of-mahamas-au-chairmanship/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-02T15:42:07.000Z",
+      "summary": "The Government of Ghana, under the distinguished patronage of President John Dramani Mahama, will host a high-level leaders’ dialogue of former African Heads of State and Government in…",
       "categories": [
-        "Banking and Finance",
-        "ADB Head of Marketing",
-        "Mohammed Ali"
+        "Hot!",
+        "News"
       ],
-      "site": "https://www.myjoyonline.com/"
+      "site": "https://ghanaiantimes.com.gh/"
     },
     {
-      "title": "Ofori-Atta’s lawyer demands OSP apology over SML case",
-      "link": "https://www.myjoyonline.com/ofori-attas-lawyer-demands-osp-apology-over-sml-case/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-02T06:08:56.000Z",
-      "summary": "A lawyer for former Finance Minister Ken Ofori-Atta, Frank Davies, has accused the Office of the Special Prosecutor (OSP) of damaging his client’s reputation through public comments on the…",
+      "title": "Police arrest Richmond Sarpong, suspect in viral TikTok video over killing and robbery",
+      "link": "https://ghanaiantimes.com.gh/police-arrest-richmond-sarpong-suspect-in-viral-tiktok-video-over-killing-and-robbery/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-02T15:39:52.000Z",
+      "summary": "The Western Central Regional Police Command has arrested Richmond Sarpong, aged 35, an alleged suspect in a viral TikTok video circulated on November 29, 2026. The video alleged that the…",
       "categories": [
-        "National",
-        "News",
-        "Ofori-Atta",
-        "OSP"
+        "Hot!",
+        "News"
       ],
-      "site": "https://www.myjoyonline.com/"
+      "site": "https://ghanaiantimes.com.gh/"
     },
     {
-      "title": "Gunmen kill more than 40, hundreds missing in Nigeria attack, villagers say",
-      "link": "https://www.myjoyonline.com/gunmen-kill-more-than-40-hundreds-missing-in-nigeria-attack-villagers-say/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-02T06:02:10.000Z",
-      "summary": "Suspected armed bandits have killed more than 40 people, some by beheading, and hundreds more are ​missing after an attack on villages in Nigeria's north-central Niger state, residents ‌and…",
+      "title": "Health ministry to recruit 10,000 health workers from December 15",
+      "link": "https://ghanaiantimes.com.gh/health-ministry-to-recruit-10000-health-workers-from-december-15/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-02T15:35:57.000Z",
+      "summary": "The Ministry of Health will begin the verification of professional identification numbers (PINs) of prospective health workers on December 15, 2026, ahead of the recruitment of 10,000…",
       "categories": [
-        "Africa",
-        "International",
-        "Gun",
-        "Nigeria"
+        "Hot!",
+        "News"
       ],
-      "site": "https://www.myjoyonline.com/"
+      "site": "https://ghanaiantimes.com.gh/"
     },
     {
-      "title": "Gambia’s Barrow, security guard turned president, seeks third term",
-      "link": "https://www.myjoyonline.com/gambias-barrow-security-guard-turned-president-seeks-third-term/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-02T05:55:00.000Z",
-      "summary": "President Adama Barrow will ask Gambian voters for a third term on Saturday, a decade after he swept to power with ambitious promises to reset the nation and draw a line under the rule of…",
+      "title": "Plan energy efficiency into buildings from start – Deputy Minister",
+      "link": "https://ghanaiantimes.com.gh/plan-energy-efficiency-into-buildings-from-start-deputy-minister/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-02T15:33:40.000Z",
+      "summary": "The Deputy Minister of Energy and Green Transition, Mr Richard Gyan-Mensah, has urged architects, engineers and property developers to make energy efficiency a key consideration in building…",
       "categories": [
-        "Africa",
-        "Adama Barrow",
-        "Gambia"
+        "News"
       ],
-      "site": "https://www.myjoyonline.com/"
+      "site": "https://ghanaiantimes.com.gh/"
     },
     {
-      "title": "NPC Ghana seeks 20 acres for proposed ‘John Mahama Disability Sports Stadium’",
-      "link": "https://www.myjoyonline.com/npc-ghana-seeks-20-acres-for-proposed-john-mahama-disability-sports-stadium/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-02T05:51:29.000Z",
-      "summary": "Ghana's National Paralympic Committee (NPC) has proposed the construction of a dedicated disability sports stadium at the Borteyman Sports Complex in Accra, as the country looks to build on…",
-      "categories": [
-        "Athletics",
-        "Football",
-        "HP Sports 1",
-        "Amputee stadium",
-        "Black Challenge",
-        "Samson Deen"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "From schoolyard sweets trader to Africa’s richest man, Dangote seals biggest deal yet",
-      "link": "https://www.myjoyonline.com/from-schoolyard-sweets-trader-to-africas-richest-man-dangote-seals-biggest-deal-yet/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-02T05:47:00.000Z",
-      "summary": "More than half a century after launching his business career selling candy to classmates in ​northern Nigeria, serial entrepreneur Aliko Dangote will on Tuesday seal his biggest deal yet…",
-      "categories": [
-        "Africa",
-        "Dangote"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana Club 100 rankings: Foreign firms hold 9 top 10 companies… Expert urges tax relief for local business",
-      "link": "https://www.myjoyonline.com/ghana-club-100-rankings-foreign-firms-hold-9-top-10-companies-expert-urges-tax-relief-for-local-business/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-02T05:35:08.000Z",
-      "summary": "The dominance of foreign-controlled companies in the upper echelons of Ghana’s corporate sector has renewed calls for deliberate policy interventions to support indigenous businesses to…",
-      "categories": [
-        "Business",
-        "Club 100",
-        "Ghana"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Absa’s Water for Life Project reaches 65,000 people across 15 communities",
-      "link": "https://www.myjoyonline.com/absas-water-for-life-project-reaches-65000-people-across-15-communities/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-02T05:35:00.000Z",
-      "summary": "Two years after its launch, Absa Bank Ghana's Water for Life Project continues to expand access to clean water for underserved communities nationwide.",
-      "categories": [
-        "National",
-        "Absa Bank Ghana",
-        "Absa Water for Life Project"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "President Mahama Receives Order of Freedom of Barbados… as Ghana, Barbados deepen historical, diplomatic ties",
-      "link": "https://www.graphic.com.gh/news/general-news/president-mahama-receives-order-of-freedom-of-barbados-as-ghana-barbados-deepen-historical-diplomatic-ties.html",
+      "title": "Bawumia criticises Heritage Series Notes, calls for inclusion of Rawlings and Big Six",
+      "link": "https://www.graphic.com.gh/news/politics/bawumia-criticises-heritage-series-notes-calls-for-inclusion-of-rawlings-and-big-six.html",
       "source": "Daily Graphic",
-      "published": "2026-12-01T19:42:24.000Z",
+      "published": "2026-12-02T15:10:12.000Z",
+      "summary": "",
+      "categories": [
+        "Politics"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "No amount of 'nonsensical prophetic declarations' can change constitutional mandate of President in terms of tenure - Methodist Presiding Bishop",
+      "link": "https://www.graphic.com.gh/news/politics/no-amount-of-nonsensical-prophetic-declarations-can-change-constitutional-mandate-of-president-in-terms-of-tenure-methodist-presiding-bishop.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-02T14:45:09.000Z",
+      "summary": "",
+      "categories": [
+        "Politics"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "BoG on why the GH¢1 note has delayed and why it has July 19, 2027 issue date which is not 'a mistake'",
+      "link": "https://www.graphic.com.gh/news/general-news/bog-on-why-the-ghc1-note-has-delayed.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-02T14:42:50.000Z",
       "summary": "",
       "categories": [
         "General News"
@@ -230,81 +286,26 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "BoG to upgrade cedi notes every eight years",
-      "link": "https://www.graphic.com.gh/news/general-news/bog-to-upgrade-cedi-notes-every-eight-years.html",
+      "title": "Education Minister inaugurates five faith-based representatives onto GES Governing Council",
+      "link": "https://www.graphic.com.gh/news/education/education-minister-inaugurates-five-faith-based-representatives-onto-ges-governing-council.html",
       "source": "Daily Graphic",
-      "published": "2026-12-01T19:30:17.000Z",
+      "published": "2026-12-02T14:14:55.000Z",
       "summary": "",
       "categories": [
-        "General News"
+        "Education"
       ],
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "ICAG Kumasi Society provides sanitation facility for Edwenase Rehabilitation Centre",
-      "link": "https://www.graphic.com.gh/news/general-news/icag-kumasi-society-provides-sanitation-facility-for-edwenase-rehabilitation-centre.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-01T17:41:55.000Z",
-      "summary": "",
+      "title": "Gender Ministry demands speedy justice for GBV survivors",
+      "link": "https://ghanaiantimes.com.gh/gender-ministry-demands-speedy-justice-for-gbv-survivors/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-02T13:55:00.000Z",
+      "summary": "The Ministry of Gender, Children and Social Protection has called for speedy justice for survivors of gender-based violence (GBV), warning that delays in prosecuting perpetrators deepen…",
       "categories": [
-        "General News"
+        "Uncategorized"
       ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Police arrest three over car break-ins targeting bank customers",
-      "link": "https://www.graphic.com.gh/news/general-news/police-arrest-three-over-car-break-ins-targeting-bank-customers.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-01T17:31:08.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Galamsey workers earn GH¢1,500 a day – KAIPTC Deputy Commandant",
-      "link": "https://www.graphic.com.gh/news/general-news/galamsey-workers-earn-ghc1-500-a-day-kaiptc-deputy-commandant.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-01T17:06:58.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Aka Nyamike’s new autobiography chronicles leadership, resilience in Ghana’s hotel industry",
-      "link": "https://www.graphic.com.gh/news/general-news/aka-nyamikes-new-autobiography-chronicles-leadership-resilience-in-ghanas-hotel-industry.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-01T16:50:57.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Nestlé Ghana rewards first EV car winner under Nescafé Real Vibes Promo",
-      "link": "https://www.graphic.com.gh/news/general-news/nestle-ghana-rewards-first-ev-car-winner-under-nescafe-real-vibes-promo.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-01T16:41:55.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Operation Unified Shield: Ghana's response to banking cyber threats",
-      "link": "https://www.graphic.com.gh/news/general-news/operation-unified-shield-ghanas-response-to-banking-cyber-threats.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-01T16:07:37.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
+      "site": "https://ghanaiantimes.com.gh/"
     }
   ]
 };

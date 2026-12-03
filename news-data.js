@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-02T06:47:44.139Z",
+  "updated": "2026-12-02T23:53:10.000Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,209 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Ghana pays 99.71% of ECOWAS Community Levy—Commission President",
+      "link": "https://www.ghanabusinessnews.com/2026/12/02/ghana-pays-99-71-of-ecowas-community-levy-commission-president/",
+      "source": "Ghana Business News",
+      "published": "2026-12-02T21:09:38.000Z",
+      "summary": "Ghana has paid 99.71 per cent of its assessed Community Levy to the Economic Community of West African States (ECOWAS), General Birame Diop, the President of the ECOWAS Commission, General…"
+    },
+    {
+      "title": "NPA draft bill remains open to revision – Energy Minister says",
+      "link": "https://www.myjoyonline.com/npa-draft-bill-remains-open-to-revision-energy-minister-says/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-02T19:16:20.000Z",
+      "summary": "Energy Minister John Abdulai Jinapor has sought to calm growing unease in the country’s downstream petroleum sector, assuring industry operators that negotiations remain open regarding…"
+    },
+    {
+      "title": "“We walked miles to find network” – Esiama students welcome MTN connectivity boost",
+      "link": "https://www.myjoyonline.com/we-walked-miles-to-find-network-esiama-students-welcome-mtn-connectivity-boost/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-02T19:01:48.000Z",
+      "summary": "Students of the Nursing and Midwifery College in Esiama in the Western Region say improved network connectivity following the commissioning of a new MTN cell site will ease access to online…"
+    },
+    {
+      "title": "Farmers Day: Bono Region Seeks Investment to Unlock Cashew and Livestock Potential",
+      "link": "https://thehighstreetjournal.com/farmers-day-bono-region-seeks-investment-to-unlock-cashew-and-livestock-potential/",
+      "source": "The High Street Journal",
+      "published": "2026-12-02T17:51:04.000Z",
+      "summary": "Ahead of December 4 Farmers’ Day, Bono Region is seeking greater investment in cashew, livestock, affordable farm inputs, agricultural credit and rural roads to strengthen production and…"
+    },
+    {
+      "title": "Ing. Professor Douglas Boateng to address African public procurement leaders in Freetown",
+      "link": "https://www.myjoyonline.com/ing-professor-douglas-boateng-to-address-african-public-procurement-leaders-in-freetown/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-02T16:45:21.000Z",
+      "summary": "Ing. Professor Douglas Boateng will deliver a keynote address at the Sixth General Assembly of the African Public Procurement Network (APPN) in Freetown, Sierra Leone, from December 8 to…"
+    },
+    {
+      "title": "About 3.7m Ghanaians do not have access to electricity, government to add 1400MW of power – Deputy Energy Minister",
+      "link": "https://www.myjoyonline.com/about-3-7m-ghanaians-do-not-have-access-to-electricity-government-to-add-1400mw-of-power-deputy-energy-minister/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-02T15:46:31.000Z",
+      "summary": "“The government is targeting universal electricity access by 2030, while prioritising reliable, sustainable and affordable power to support households, businesses and public institutions”…"
+    },
+    {
+      "title": "GoldBod silence on November FX figures raises concerns among banks, businesses",
+      "link": "https://www.myjoyonline.com/goldbod-silence-on-november-fx-figures-raises-concerns-among-banks-businesses/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-02T15:35:50.000Z",
+      "summary": "Concern is growing among commercial banks and businesses over the Ghana Gold Board's failure to publish its November foreign exchange performance and December projection, with senior…"
+    },
+    {
+      "title": "Ghana’s Inflation Eases to 5.4% in November as Services Drive Price Pressures",
+      "link": "https://thehighstreetjournal.com/ghanas-inflation-eases-to-5-4-in-november-as-services-drive-price-pressures/",
+      "source": "The High Street Journal",
+      "published": "2026-12-02T15:19:54.000Z",
+      "summary": "Annual inflation falls from 6.3% a year ago, but monthly prices rise by 0.8% as service costs remain elevated."
+    },
+    {
+      "title": "Precision Quality graduates 628 youth under second cohort of internship programme",
+      "link": "https://www.myjoyonline.com/precision-quality-graduates-628-youth-under-second-cohort-of-internship-programme/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-02T15:09:00.000Z",
+      "summary": "A total of 628 young people have graduated from the second cohort of the Precision Quality internship programme, as efforts intensify to equip unemployed youth with practical…"
+    },
+    {
+      "title": "Reduction in reference rate to 8.77% could make new loans cheaper – Ato Forson",
+      "link": "https://www.myjoyonline.com/reduction-in-reference-rate-to-8-77-could-make-new-loans-cheaper-ato-forson/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-02T15:08:40.000Z",
+      "summary": "The reference rate dropped from 10.01% in November 2026 to 8.77% in December 2026."
+    },
+    {
+      "title": "BoG intensifies Heritage Series education at Kaneshie Market",
+      "link": "https://www.myjoyonline.com/bog-intensifies-heritage-series-education-at-kaneshie-market/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-02T14:54:41.000Z",
+      "summary": "The Bank of Ghana (BoG) has continued its public education and sensitisation campaign on the Heritage Series banknotes, engaging market women, traders and other business operators at the…"
+    },
+    {
+      "title": "CompuGhana rewards customer with BYD Seal 5 car in first cashback raffle draw",
+      "link": "https://www.myjoyonline.com/compughana-rewards-customer-with-byd-seal-5-car-in-first-cashback-raffle-draw/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-02T14:04:00.000Z",
+      "summary": "Technology retailer CompuGhana has rewarded a lucky customer with a BYD Seal 5 car in the first draw of its annual cashback promotion, as the company steps up efforts to appreciate…"
+    },
+    {
+      "title": "Managing Migration Better: Ghana, Partners Move to Unlock Migrants’ Economic Potential",
+      "link": "https://thehighstreetjournal.com/managing-migration-better-ghana-partners-move-to-unlock-migrants-economic-potential/",
+      "source": "The High Street Journal",
+      "published": "2026-12-02T13:30:00.000Z",
+      "summary": "Ghana is seeking to turn migration into an economic opportunity through an €8 million EU-funded programme aimed at strengthening migration management, supporting returnees’ reintegration…"
+    },
+    {
+      "title": "Etornam Sey to launch ‘The Pharaoh Theory’ on modern workplace pressures",
+      "link": "https://www.myjoyonline.com/etornam-sey-to-launch-the-pharaoh-theory-on-modern-workplace-pressures/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-02T13:20:50.000Z",
+      "summary": "Author Etornam Sey is set to launch her new book, The Pharaoh Theory, on December 3 at the British Council in Accra, exploring what she describes as the modern enslavement of the mind…"
+    },
+    {
+      "title": "More OMCs cut fuel prices; Allied sells petrol at GH¢12.80",
+      "link": "https://www.myjoyonline.com/more-omcs-cut-fuel-prices-allied-sells-petrol-at-gh%c2%a212-80/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-02T12:48:48.000Z",
+      "summary": "Based on the price quotes that JOYBUSINESS has sighted, it appears Allied might have the lowest price quote for the price of petrol of GH¢12.80."
+    },
+    {
+      "title": "HIV Treatment Has Changed Lives, Ghana Must Change How We Talk About HIV",
+      "link": "https://thehighstreetjournal.com/hiv-treatment-has-changed-lives-ghana-must-change-how-we-talk-about-hiv/",
+      "source": "The High Street Journal",
+      "published": "2026-12-02T12:35:00.000Z",
+      "summary": "The Ghana AIDS Commission estimated that about 337,000 people were living with HIV in 2025 and that around 12,000 people died of AIDS-related causes that year"
+    },
+    {
+      "title": "Rubber traders protest 10-year ban on raw rubber export",
+      "link": "https://www.myjoyonline.com/rubber-traders-protest-10-year-ban-on-raw-rubber-export/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-02T12:33:41.000Z",
+      "summary": "The Coalition of Natural Rubber Actors of Ghana has taken to the streets to protest a 10-year ban on raw rubber exports, accusing the government of imposing the restriction without adequate…"
+    },
+    {
+      "title": "Cyberattacks keep Ghana’s over GH¢90bn-a-month payment channels partly offline",
+      "link": "https://www.myjoyonline.com/cyberattacks-keep-ghanas-over-gh%c2%a29bn-a-month-payment-channels-partly-offline/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-02T12:20:49.000Z",
+      "summary": "Significant parts of Ghana's digital payment system remained offline on Wednesday, nearly a week after cyberattacks began disrupting channels that normally handle about GH¢91 billion ($7.7…"
+    },
+    {
+      "title": "Ghana Reference Rate Drops to Historic 8.77%",
+      "link": "https://thehighstreetjournal.com/ghana-reference-rate-drops-to-historic-8-77/",
+      "source": "The High Street Journal",
+      "published": "2026-12-02T12:16:57.000Z",
+      "summary": "The benchmark lending rate declines further, reflecting easing monetary conditions and improving prospects for affordable credit."
+    },
+    {
+      "title": "Inflation for November 2026 reduces marginally to 5.4%",
+      "link": "https://www.myjoyonline.com/inflation-for-november-2026-reduces-marginally-to-5-4/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-02T11:25:38.000Z",
+      "summary": "Ghana’s inflation rate declined marginally to 5.4% in November 2026 from 5.5% recorded in October. Presenting the November 2026 Consumer Price Index and Inflation Report, Government…"
+    },
+    {
+      "title": "Rano Air eyes Ghana entry as Nigerian airlines deepen competition on Accra route",
+      "link": "https://www.myjoyonline.com/rano-air-eyes-ghana-entry-as-nigerian-airlines-deepen-competition-on-accra-route/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-02T10:41:28.000Z",
+      "summary": "Nigerian airline Rano Air is positioning itself to enter Ghana’s aviation market, with plans to introduce scheduled flights between Nigeria and Accra, potentially raising the number of…"
+    },
+    {
+      "title": "Springboard or Strain? Ghana’s 2027 Budget and the Fiscal Test of Investment-Led Growth",
+      "link": "https://www.myjoyonline.com/springboard-or-strain-ghanas-2027-budget-and-the-fiscal-test-of-investment-led-growth/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-02T10:19:19.000Z",
+      "summary": "In the ancient tales of Greek mythology, Daedalus, a craftsman celebrated for his ingenuity, devised a daring means of escaping captivity on the island of Crete. With wings fashioned from…"
+    },
+    {
+      "title": "Rural Shea Processing Initiative Targets 4,000 Women as 16 Rural Processing Centres Get Business Overhaul",
+      "link": "https://thehighstreetjournal.com/shea-initiative-targets-4000-women/",
+      "source": "The High Street Journal",
+      "published": "2026-12-02T10:03:00.000Z",
+      "summary": "The Shea R.I.S.E. (Resilient Infrastructure for Shea Ecosystems) Project will focus on formalising cooperatives, improving processing technology and connecting rural enterprises"
+    },
+    {
+      "title": "Ghana’s Cannabis Industry Awaits Clearer Economic Policy to Attract Investment",
+      "link": "https://thehighstreetjournal.com/cannabis-industry-awaits-clear-policy/",
+      "source": "The High Street Journal",
+      "published": "2026-12-02T09:15:00.000Z",
+      "summary": "Ghana’s emerging regulated cannabis industry risks remaining commercially underdeveloped without a dedicated government policy and investment framework, according to a legal practitioner…"
+    },
+    {
+      "title": "Ghana Property & Lifestyle Expo concludes 10th anniversary with landmark Accra Edition",
+      "link": "https://www.myjoyonline.com/ghana-property-lifestyle-expo-concludes-10th-anniversary-with-landmark-accra-edition/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-02T08:33:00.000Z",
+      "summary": "The Ghana Property & Lifestyle Expo (GPLE) will conclude its milestone 10th anniversary year with its highly anticipated Accra Edition, taking place on Friday 18th and Saturday 19th…"
+    },
+    {
+      "title": "2027 budget lacks metric to track job creation – CPS",
+      "link": "https://www.myjoyonline.com/2027-budget-lacks-metric-to-track-job-creation-cps/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-02T08:22:13.000Z",
+      "summary": "The Centre for Policy Scrutiny (CPS) has raised concerns about the government’s employment promises in the 2027 Budget, arguing that the New Economy programme lacks clear job-creation…"
+    },
+    {
+      "title": "Growth forecasts are not inline with programs and policies in the new economy – CPS on 2027 budget",
+      "link": "https://www.myjoyonline.com/growth-forecasts-are-not-inline-with-programs-and-policies-in-the-new-economy-cps-on-2027-budget/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-02T08:00:00.000Z",
+      "summary": "The Centre for Policy Scrutiny (CPS) has questioned the credibility of government's projected 8 per cent economic growth target by 2030, arguing that the growth forecasts outlined in the…"
+    },
+    {
+      "title": "CPS commends gov’t for enforcing commitment authorisation on SOEs",
+      "link": "https://www.myjoyonline.com/cps-commends-govt-for-enforcing-commitment-authorisation-on-soes/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-02T07:31:00.000Z",
+      "summary": "The Centre for Policy Studies (CPS) has commended the government for tightening public spending controls and taking steps to minimise State-Owned Enterprise (SOE) debt, describing the…"
+    },
+    {
+      "title": "The First Four Days: What Ghana’s Bank Outages Should Teach Us About Cyber Incidents",
+      "link": "https://thehighstreetjournal.com/the-first-four-days-what-ghanas-bank-outages-should-teach-us-about-cyber-incidents/",
+      "source": "The High Street Journal",
+      "published": "2026-12-02T07:14:30.000Z",
+      "summary": "Ghana’s recent banking disruptions exposed gaps in how financial institutions communicate cyber incidents, with four days of uncertainty allowing rumours to spread. The article calls for…"
+    },
     {
       "title": "ADB Head of Marketing Mohammed Ali earns PhD in Marketing from UPSA",
       "link": "https://www.myjoyonline.com/adb-head-of-marketing-mohammed-ali-earns-phd-in-marketing-from-upsa/",
@@ -160,6 +363,20 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-02T00:12:12.000Z",
       "summary": "Creativity, critical thinking and human judgement will be essential for workers seeking to remain relevant as artificial intelligence (AI) transforms the workplace, Professor Mark Kennedy…"
+    },
+    {
+      "title": "Ghana EXIM Bank moves to close Ghana’s 330,000-tonne poultry supply gap",
+      "link": "https://www.myjoyonline.com/ghana-exim-bank-moves-to-close-ghanas-330000-tonne-poultry-supply-gap/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-01T23:55:00.000Z",
+      "summary": "Ghana has intensified efforts to transform its poultry industry, with the Ghana Export-Import Bank (GEXIM) leading stakeholder consultations aimed at reducing the country's heavy reliance…"
+    },
+    {
+      "title": "Ghana EXIM Bank engages poultry industry stakeholders to advance the poultry self-sufficiency agenda",
+      "link": "https://www.myjoyonline.com/ghana-exim-bank-engages-poultry-industry-stakeholders-to-advance-poultry-self-sufficiency-agenda/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-01T23:28:00.000Z",
+      "summary": "The Chief Executive of Ghana Export-Import Bank (GEXIM), Hon. Sylvester Adinam Mensah, has reaffirmed the Bank's commitment to supporting the transformation of Ghana's poultry industry…"
     },
     {
       "title": "BoG to upgrade cedi notes every 8 years – Governor",
@@ -853,223 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-11-30T03:31:00.000Z",
       "summary": "The Executive Director of Social Enterprise Ghana, Edwin Zu-Cudjoe, has urged the government to adopt the Ghana Social Enterprise Policy to strengthen the sector, accelerate job creation…"
-    },
-    {
-      "title": "Social Enterprise Ghana demands dedicated fund to unlock jobs and investment",
-      "link": "https://www.myjoyonline.com/social-enterprise-ghana-demands-dedicated-fund-to-unlock-jobs-and-investment/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T03:15:00.000Z",
-      "summary": "Social Enterprise Ghana has called on the government to establish a dedicated Social Enterprise Fund to unlock investment, expand employment opportunities and accelerate the growth of…"
-    },
-    {
-      "title": "Ghana’s social enterprises generate $2bn annually – Zu-Cudjoe",
-      "link": "https://www.myjoyonline.com/ghanas-social-enterprises-generate-2bn-annually-zu-cudjoe/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T03:01:00.000Z",
-      "summary": "Ghana’s social enterprises contribute $2 billion annually to the country’s Gross Domestic Product (GDP) and have created more than one million jobs for young people, Executive Director of…"
-    },
-    {
-      "title": "Ghana’s social enterprise sector creates over 1 million jobs in a decade – Zu-Cudjoe",
-      "link": "https://www.myjoyonline.com/ghanas-social-enterprise-sector-creates-over-1-million-jobs-in-a-decade-zu-cudjoe/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T02:47:00.000Z",
-      "summary": "Ghana’s social enterprise sector has created more than one million jobs for young people nationwide over the past decade, contributing an estimated $2 billion annually to the national…"
-    },
-    {
-      "title": "Cybersecurity risks are relatively high in Emerging and Developing Economies including Europe, East Asia – World Bank",
-      "link": "https://www.myjoyonline.com/cybersecurity-risks-are-relatively-high-in-emerging-and-developing-economies-including-europe-east-asia-world-bank/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-29T23:52:35.000Z",
-      "summary": "According to the Bretton Woods institution, frontier AI models have obtained sophisticated capabilities to detect and exploit cyber vulnerabilities at speed and scale, amplifying the…"
-    },
-    {
-      "title": "Finance Ministry, SIGA and AASuP to host 2nd Executive ESG programme",
-      "link": "https://www.myjoyonline.com/finance-ministry-siga-and-aasup-to-host-2nd-executive-esg-programme/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-29T23:36:57.000Z",
-      "summary": "The initiative seeks to support Ghana's efforts to align public sector institutions with evolving global sustainability reporting standards while strengthening transparency, accountability…"
-    },
-    {
-      "title": "Banks in Ghana, South Africa exposed to sovereign debt restructuring – World Bank",
-      "link": "https://www.myjoyonline.com/banks-in-ghana-south-africa-exposed-to-sovereign-debt-restructuring-world-bank/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-29T23:08:58.000Z",
-      "summary": "According to the Washington-based lender, this exposes the banks to losses and impaired solvency if sovereigns’ default or restructure their debt, as was recently the case in Ghana."
-    },
-    {
-      "title": "Banks in Ghana, South Africa exposed to sovereign debt, impaired solvency – World Bank",
-      "link": "https://www.myjoyonline.com/banks-in-ghana-south-africa-exposed-to-sovereign-debt-impaired-solvency-world-bank/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-29T23:08:58.000Z",
-      "summary": "According to the Washington-based lender, this exposes the banks to losses and impaired solvency if sovereigns’ default or restructure their debt, as was recently the case in Ghana."
-    },
-    {
-      "title": "T-bills auction: Government fails to meet target again; yield on 91-day bill surges",
-      "link": "https://www.myjoyonline.com/t-bills-auction-government-fails-to-meet-target-again-yield-on-91-day-bill-surges/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-29T22:42:52.000Z",
-      "summary": "A little over GH¢2.99 billion of the bids came from the 91-day bill, representing 61.7% of the total bids. The uptake was about GH¢2.93 billion."
-    },
-    {
-      "title": "US Black Friday online spend rises 11% to a new high of $13.1 billion",
-      "link": "https://www.myjoyonline.com/us-black-friday-online-spend-rises-11-to-a-new-high-of-13-1-billion/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-29T21:59:00.000Z",
-      "summary": "While electronics and gaming were among the strongest-selling categories, ​shoppers also used discounts to stock up on everyday essentials such as cleaning supplies, pet care products and…"
-    },
-    {
-      "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
-      "link": "https://www.myjoyonline.com/openai-counter-sues-apple-over-alleged-theft-of-trade-secrets/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-29T21:52:00.000Z",
-      "summary": "ChatGPT maker OpenAI has counter-sued Apple, alleging the iPhone maker stole trade secrets through a former employee."
-    },
-    {
-      "title": "Fidelity Bank opens IPO, invites public to own shares",
-      "link": "https://www.myjoyonline.com/fidelity-bank-opens-ipo-invites-public-to-own-shares/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-29T18:59:00.000Z",
-      "summary": "Fidelity Bank Ghana PLC has officially opened its Initial Public Offering (IPO), inviting members of the public, including individuals and institutions, to become shareholders in one of…"
-    },
-    {
-      "title": "NACOC Seizes 2.75 Tonnes of Cocaine Worth $412 Million at Tema Port",
-      "link": "https://thehighstreetjournal.com/nacoc-seizes-2-75-tonnes-of-cocaine/",
-      "source": "The High Street Journal",
-      "published": "2026-11-29T18:01:18.000Z",
-      "summary": "Authorities have seized approximately 2.75 tonnes of cocaine valued at an estimated $412.5 million at the Tema Port, arresting five foreign nationals in what the Narcotics Control…"
-    },
-    {
-      "title": "GEA CEO Challenges Businesses to Prioritise PPE over Compensation Costs",
-      "link": "https://thehighstreetjournal.com/gea-ceo-challenges-businesses-to-prioritise-ppe-over-compensation-costs/",
-      "source": "The High Street Journal",
-      "published": "2026-11-29T17:00:00.000Z",
-      "summary": "GEA urges employers to prioritise workplace safety investments, warning that neglecting PPE, training and employee well-being could cost businesses more."
-    },
-    {
-      "title": "Over half of Ghanaian households spend 75% of income on food – GSS",
-      "link": "https://www.myjoyonline.com/over-half-of-ghanaian-households-spend-75-of-income-on-food-gss/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-29T16:19:28.000Z",
-      "summary": "More than half of households in Ghana spend over three-quarters of their total expenditure on food, leaving limited resources for other essential needs, the Ghana Statistical Service (GSS)…"
-    },
-    {
-      "title": "Will Fidelity Bank Replicate Ghana’s Recent IPO Successes?",
-      "link": "https://thehighstreetjournal.com/will-fidelity-bank-replicate-ghanas-recent-ipo-successes/",
-      "source": "The High Street Journal",
-      "published": "2026-11-29T16:00:18.000Z",
-      "summary": "Following a series of oversubscribed public offers on the Ghana Stock Exchange, Fidelity Bank's GH¢1.6 billion IPO will test investor confidence in locally owned companies."
-    },
-    {
-      "title": "Strategy Over Sentiment: Dr. Manteaw Urges Smart Renegotiation of Gold Fields Tarkwa Lease",
-      "link": "https://thehighstreetjournal.com/strategy-over-sentiment-dr-manteaw-urges-smart-renegotiation-of-gold-fields-tarkwa-lease/",
-      "source": "The High Street Journal",
-      "published": "2026-11-29T15:00:20.000Z",
-      "summary": "Policy analyst Dr. Steve Manteaw urges government to strategically renegotiate Gold Fields’ Tarkwa lease for higher national stakes rather than risking investor confidence through…"
-    },
-    {
-      "title": "GRA invites Keda Ghana as a model of tax compliance and responsible corporate citizenship",
-      "link": "https://www.myjoyonline.com/gra-invites-keda-ghana-as-a-model-of-tax-compliance-and-responsible-corporate-citizenship/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-29T14:53:41.000Z",
-      "summary": "Speaking at the programme, the Managing Director of Keda Ghana, Li Wei, expressed his appreciation to the Ghana Revenue Authority for the invitation and the opportunity to share the…"
-    },
-    {
-      "title": "MSME Finance Gap Widens to $4 Trillion as Small Businesses Struggle to Secure Credit",
-      "link": "https://thehighstreetjournal.com/msme-finance-gap-widens-to-4-trillion/",
-      "source": "The High Street Journal",
-      "published": "2026-11-29T14:00:03.000Z",
-      "summary": "The gap, measured in 2023, represents 38% of the estimated $10.4 trillion in potential financing demand from formal MSMEs"
-    },
-    {
-      "title": "Mining Reforms Must Balance Investor Confidence With Fair Returns, Deputy Minister Says",
-      "link": "https://thehighstreetjournal.com/mining-reforms-must-balance-investor-confidence-with-fair-returns-deputy-minister-says/",
-      "source": "The High Street Journal",
-      "published": "2026-11-29T13:00:18.000Z",
-      "summary": "Government pledges continued engagement with mining companies as it seeks to increase national benefits from mineral resources."
-    },
-    {
-      "title": "Deloitte Flags ‘Tight’ Deadline as Ghana Prepares to Ban Raw Gold Exports",
-      "link": "https://thehighstreetjournal.com/deloitte-flags-tight-deadline-as-ghana-prepares-to-ban-raw-gold-exports/",
-      "source": "The High Street Journal",
-      "published": "2026-11-29T12:00:56.000Z",
-      "summary": "Deloitte warns Ghana faces a tight deadline to achieve 70% domestic small-scale gold refining by 2027 and ban raw gold exports by 2028, citing infrastructure, accreditation and operational…"
-    },
-    {
-      "title": "Photos: 12th Ghana Mining Industry Awards celebrate excellence in mining sector",
-      "link": "https://www.myjoyonline.com/photos-12th-ghana-mining-industry-awards-celebrate-excellence-in-mining-sector/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-29T11:24:43.000Z",
-      "summary": "The 12th Ghana Mining Industry Awards have celebrated excellence and outstanding contributions to the country's mining sector, recognising companies and individuals for their achievements…"
-    },
-    {
-      "title": "Imported palm oil leaves local producers with unsold stocks",
-      "link": "https://www.myjoyonline.com/imported-palm-oil-leaves-local-producers-with-unsold-stocks/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-29T11:24:08.000Z",
-      "summary": "The growing influx of imported palm oil is compounding the difficulties facing local producers, with industry leaders warning that many farmers and processors are struggling to find buyers…"
-    },
-    {
-      "title": "All 23 banks have met regulatory capital requirements as we plan to make supervision more risk-based – BoG Governor",
-      "link": "https://www.myjoyonline.com/all-23-banks-have-met-regulatory-capital-requirements-as-we-plan-to-make-supervision-more-risk-based-bog-governor/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-29T11:22:12.000Z",
-      "summary": "Bank of Ghana Governor Dr. Johnson Asiama has revealed that all 23 commercial banks in the country have met the regulatory capital requirement for the sector."
-    },
-    {
-      "title": "Africa’s Film Heritage is Worth Millions- Yet Ghana and Nollywood Risk Losing Them",
-      "link": "https://thehighstreetjournal.com/africas-film-heritage-is-worth-millions-yet-ghana-and-nollywood-risk-losing-them/",
-      "source": "The High Street Journal",
-      "published": "2026-11-29T11:15:05.000Z",
-      "summary": "Africa risks losing not only its legendary film personalities but also valuable intellectual property, cultural history and future revenue unless governments and industry players invest in…"
-    },
-    {
-      "title": "Customer Deposits Safe Amid Cyber Attacks on Financial Sector — Bank of Ghana",
-      "link": "https://thehighstreetjournal.com/customer-deposits-safe-amid-cyber-attacks-on-financial-sector-bank-of-ghana/",
-      "source": "The High Street Journal",
-      "published": "2026-11-29T10:30:55.000Z",
-      "summary": "The Bank of Ghana confirms customer deposits are safe despite recent sector cyber attacks, introducing temporary transaction limits, extended banking hours, and alternative channels."
-    },
-    {
-      "title": "Government, Newmont Establish Six-Month Working Group to Address Mining Investment Concerns",
-      "link": "https://thehighstreetjournal.com/government-newmont-establish-six-month-working-group-to-address-mining-investment-concerns/",
-      "source": "The High Street Journal",
-      "published": "2026-11-29T10:30:37.000Z",
-      "summary": "Newmont commits US$4 million for 2027 projects as both sides seek solutions to fiscal and regulatory challenges affecting mining operations."
-    },
-    {
-      "title": "BoG directs banks, others to roll out smart fraud monitoring tools to address swarm of cyber attacks",
-      "link": "https://www.myjoyonline.com/bog-directs-banks-others-to-roll-out-smart-fraud-monitoring-tools-to-address-swarm-of-cyber-attacks/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-29T09:59:03.000Z",
-      "summary": "The Bank of Ghana Governor Dr. Johnson Asiama disclosed this at the Chartered institute of Bankers, Governor’s Day Dinner at Labadi Beach Hotel in Accra."
-    },
-    {
-      "title": "Directives on mobile money limits is to check fraud and cyber attacks – BoG Governor",
-      "link": "https://www.myjoyonline.com/directives-on-mobile-money-limits-is-to-check-fraud-and-cyber-attacks-bog-governor/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-29T09:44:03.000Z",
-      "summary": "According to him, the new framework revises subscriber and merchant limits, sets agent limits for the first time, and adds monthly caps across all wallets."
-    },
-    {
-      "title": "Directives on mobile money limits are to check for fraud and cyber attacks – BoG Governor",
-      "link": "https://www.myjoyonline.com/directives-on-mobile-money-limits-are-to-check-for-fraud-and-cyber-attacks-bog-governor/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-29T09:44:03.000Z",
-      "summary": "According to him, the new framework revises subscriber and merchant limits, sets agent limits for the first time, and adds monthly caps across all wallets."
-    },
-    {
-      "title": "BoG, Cyber Security Authority assess cyber attacks amid banking service disruptions",
-      "link": "https://www.myjoyonline.com/bog-cyber-security-authority-assess-cyber-attacks-amid-banking-service-disruptions/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-29T09:41:44.000Z",
-      "summary": "The Bank of Ghana (BoG) says it is working with the Cyber Security Authority (CSA), banks and other financial sector stakeholders to assess recent cyber attacks targeting various sectors of…"
-    },
-    {
-      "title": "BoG Cuts Mobile Money, Bank Transaction Limits Following Fears of Cyberattacks",
-      "link": "https://thehighstreetjournal.com/bog-cuts-mobile-money-bank-transaction-limits-following-cyberattacks/",
-      "source": "The High Street Journal",
-      "published": "2026-11-29T09:40:25.000Z",
-      "summary": "The central bank introduces temporary transaction restrictions and extended banking hours as it works with financial institutions to contain cyber attacks and restore affected digital…"
     }
   ]
 };
