@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-03T02:38:40.395Z",
+  "updated": "2026-12-03T02:48:39.719Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,39 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Tsadidi Street Art Festival transforms Keta through Afro-futuristic art and storytelling",
+      "link": "https://www.myjoyonline.com/tsadidi-street-art-festival-transforms-keta-through-afro-futuristic-art-and-storytelling/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-03T02:42:50.000Z",
+      "summary": "The historic coastal town of Keta in the Volta Region became an open-air art gallery as the fifth edition of the Tsadidi Street Art Festival brought together visual artists, performers and…",
+      "categories": [
+        "Art & Design",
+        "Arts and Culture",
+        "Events",
+        "Travel and Tourism",
+        "Afro-futuristic art",
+        "GlennSamm",
+        "Keta",
+        "Tsadidi Street Art Festival"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Minority threatens to abolish EOCO over proposed powers",
+      "link": "https://www.myjoyonline.com/minority-threatens-to-abolish-eoco-over-proposed-powers/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-03T02:38:53.000Z",
+      "summary": "The Minority in Parliament has put the future of the Economic and Organised Crime Office (EOCO) in doubt, warning that it could seek the institution’s abolition if the proposed legislation…",
+      "categories": [
+        "National",
+        "News",
+        "EOCO",
+        "Ghana",
+        "Minority"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Energy Ministry links recent power disruptions to heatwave and soaring demand",
       "link": "https://www.myjoyonline.com/energy-ministry-links-recent-power-disruptions-to-heatwave-and-soaring-demand/",
@@ -98,34 +131,6 @@ window.GDC_PAPERS = {
         "Enzo Fernandez",
         "Enzo Maresca",
         "Man City"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana ends ECOWAS delegation impasse, reinstates Afenyo-Markin",
-      "link": "https://www.myjoyonline.com/ghana-ends-ecowas-delegation-impasse-reinstates-afenyo-markin/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-03T00:37:43.000Z",
-      "summary": "Ghana has resolved the dispute surrounding the composition of its delegation to the ECOWAS Parliament, with Minority Leader Alexander Afenyo-Markin reinstated as a member of Ghana's…",
-      "categories": [
-        "News",
-        "Afenyo-Markin",
-        "Ghana",
-        "Parliament"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Innocent Bellingham ‘in prison’ after losing appeal – Mourinho",
-      "link": "https://www.myjoyonline.com/innocent-bellingham-in-prison-after-losing-appeal-mourinho/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-03T00:31:00.000Z",
-      "summary": "Real Madrid boss Jose Mourinho said Jude Bellingham \"was in prison\" as he served a one-match ban for his side's 4-0 win at Real Sociedad on Wednesday.",
-      "categories": [
-        "Football",
-        "Jose Mourinho",
-        "Jude Bellingham",
-        "Real Madrid"
       ],
       "site": "https://www.myjoyonline.com/"
     },
