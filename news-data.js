@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-04T04:35:56.412Z",
+  "updated": "2026-12-04T05:05:56.972Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,41 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Farmers’ Day: Honouring Ghana’s Food Heroes Beyond the Celebrations",
+      "link": "https://thehighstreetjournal.com/farmers-day-honouring-ghanas-food-heroes-beyond-the-celebrations/",
+      "source": "The High Street Journal",
+      "published": "2026-12-04T05:05:00.000Z",
+      "summary": "Rising food prices, inadequate agricultural infrastructure, and climate risks highlight the need to turn promises of agricultural transformation into tangible support for the people who…"
+    },
+    {
+      "title": "Cedi Note Errors: Excellence Movement Calls for Higher National Standards as Ghana Approaches 70",
+      "link": "https://thehighstreetjournal.com/cedi-note-errors-excellence-movement-calls-for-higher-national-standards-as-ghana-approaches-70/",
+      "source": "The High Street Journal",
+      "published": "2026-12-04T05:02:00.000Z",
+      "summary": "Ahead of Ghana’s 70th independence anniversary, the Excellence Movement urges public institutions to reject mediocrity and embrace exceptional standards. Demanding prompt banknote…"
+    },
+    {
+      "title": "Corruption Tops Threats to Africa’s Public Finances, ACCA Survey Finds",
+      "link": "https://thehighstreetjournal.com/corruption-tops-threats-to-africas-public-finances-acca-survey-finds/",
+      "source": "The High Street Journal",
+      "published": "2026-12-04T05:01:00.000Z",
+      "summary": "ACCA warns that corruption is Africa’s biggest public finance threat, as mounting debt costs, weak financial reporting and inflation deepen pressure on government budgets."
+    },
+    {
+      "title": "Mahama Challenges AU States to Unlock US$1.2bn in Annual Revenue to Fund Africa’s Development",
+      "link": "https://thehighstreetjournal.com/mahama-challenges-au-states-to-unlock-us1-2bn-in-annual-revenue-to-fund-africas-development/",
+      "source": "The High Street Journal",
+      "published": "2026-12-04T05:00:00.000Z",
+      "summary": "Mahama is pushing African countries to implement the 0.2% AU import levy, unlock US$1.2 billion annually and strengthen domestic financing to reduce dependence on external development…"
+    },
+    {
+      "title": "GRA Turns to Bank Payments as Digital Tax Collection Faces Disruptions",
+      "link": "https://thehighstreetjournal.com/gra-turns-to-bank-payments-as-digital-tax-collection-faces-disruptions/",
+      "source": "The High Street Journal",
+      "published": "2026-12-04T05:00:00.000Z",
+      "summary": "GRA has directed taxpayers and importers to pay through 23 designated banks following digital payment disruptions, highlighting the importance of resilient infrastructure for Ghana's…"
+    },
     {
       "title": "BoG says containing AI-powered cyberattacks remains the immediate priority",
       "link": "https://www.myjoyonline.com/bog-says-containing-ai-powered-cyberattacks-remains-the-immediate-priority/",
@@ -1035,41 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-01T03:05:00.000Z",
       "summary": "Head of Brand and Marketing at Stanbic Bank Ghana has urged businesses to give customers a stronger voice in corporate decision-making, stressing that customer insights should shape…"
-    },
-    {
-      "title": "Until you know the problem, any solution will amount to nothing – CUT’s Adomako on cyber attacks",
-      "link": "https://www.myjoyonline.com/until-you-know-the-problem-any-solution-will-amount-to-nothing-cuts-adomako-on-cyber-attacks/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-01T02:44:00.000Z",
-      "summary": "The Director of the West Africa Regional Centre of CUTS International, Appiah Kusi Adomako, has cautioned against rushing to restore disrupted financial services without establishing the…"
-    },
-    {
-      "title": "Cyber attacks: Don’t criminalise fintech operators – Oppong Nkrumah warns security agencies",
-      "link": "https://www.myjoyonline.com/cyber-attacks-dont-criminalise-fintech-operators-oppong-nkrumah-warns-security-agencies/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T23:55:00.000Z",
-      "summary": "The Member of Parliament for Ofoase-Ayirebi, Kojo Oppong Nkrumah, has warned state security agencies against criminalising financial technology (fintech) operators as Ghana battles…"
-    },
-    {
-      "title": "Banking cyber threat: CUTS urges BoG to prioritise security over customer convenience",
-      "link": "https://www.myjoyonline.com/banking-cyber-threat-cuts-urges-bog-to-prioritise-security-over-customer-convenience/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T23:42:00.000Z",
-      "summary": "The West Africa Regional Centre Director of CUTS International, Appiah Kusi Adomako, has urged the Bank of Ghana (BoG) to prioritise the security of the country's financial system over…"
-    },
-    {
-      "title": "Bank-to-MoMo crisis: CUTS warns premature restoration could invite fresh cyberattacks",
-      "link": "https://www.myjoyonline.com/bank-to-momo-crisis-cuts-warns-premature-restoration-could-invite-fresh-cyberattacks/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T23:21:00.000Z",
-      "summary": "The West Africa Regional Director of CUTS International, Appiah Kusi Adomako, has cautioned against prematurely restoring bank-to-mobile money transfer services despite growing customer…"
-    },
-    {
-      "title": "Banking cyber threat: CUTS calls for patience as regulators investigate",
-      "link": "https://www.myjoyonline.com/banking-cyber-threat-cuts-calls-for-patience-as-regulators-investigate/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T23:04:00.000Z",
-      "summary": "The Director of CUTS International's West Africa Regional Centre, Appiah Kusi Adomako, has urged bank customers to be patient as regulators investigate a cyber threat that has disrupted…"
     }
   ]
 };
