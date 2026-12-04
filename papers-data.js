@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-04T15:17:15.523Z",
+  "updated": "2026-12-04T15:27:15.727Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Dr David Mensah wins 2026 National Best Farmer Award",
+      "link": "https://www.graphic.com.gh/news/general-news/dr-david-mensah-wins-2026-national-best-farmer-award.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-04T15:17:34.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "President Mahama urges Ghanaians to slash $3billion food import bill",
       "link": "https://www.graphic.com.gh/news/general-news/president-mahama-urges-ghanaians-to-slash-3billion-food-import-bill.html",
@@ -204,17 +215,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/42nd-farmers-day-dormaahene-calls-for-investment-in-food-processing-to-protect-farmers-incomes.html",
       "source": "Daily Graphic",
       "published": "2026-12-04T11:58:29.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "LIVE VIDEO: 42nd National Farmers’ Day celebration in Sunyani",
-      "link": "https://www.graphic.com.gh/news/general-news/watch-live-42nd-national-farmers-day-celebration-in-sunyani.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-04T11:34:44.000Z",
       "summary": "",
       "categories": [
         "General News"

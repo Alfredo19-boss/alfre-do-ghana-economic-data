@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-04T15:17:13.420Z",
+  "updated": "2026-12-04T15:27:13.756Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "UESD Graduates Urged to Turn Styrofoam Ban Into Business Opportunities",
+      "link": "https://thehighstreetjournal.com/uesd-graduates-urged-to-turn-styrofoam-ban-into-business-opportunities/",
+      "source": "The High Street Journal",
+      "published": "2026-12-04T15:26:00.000Z",
+      "summary": "UESD graduates have been urged to turn Ghana’s impending Styrofoam ban into entrepreneurial opportunities through locally developed sustainable packaging, while the University seeks…"
+    },
     {
       "title": "Gov’t to end individual fertiliser distribution; farmers urged to register at service centres",
       "link": "https://www.myjoyonline.com/govt-to-end-individual-fertiliser-distribution-farmers-urged-to-register-at-service-centres/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-01T12:29:50.000Z",
       "summary": "Trading activity on the bond market was broadly split between the 2031-2034 and 2027-2030 maturity segments."
-    },
-    {
-      "title": "Diaspora Property Expo (DPE) Canada 2027 launched in Toronto",
-      "link": "https://www.myjoyonline.com/diaspora-property-expo-dpe-canada-2027-launched-in-toronto/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-01T12:20:45.000Z",
-      "summary": "Ghana’s High Commissioner to Canada, Prof. Dora Francisca Edu-Buandoh, has urged compatriots abroad to move beyond remittances and look to direct investment that generates wealth, creates…"
     }
   ]
 };
