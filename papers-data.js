@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-04T15:27:15.727Z",
+  "updated": "2026-12-04T15:37:16.175Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Feed Ghana programme to drive agricultural transformation – Minister",
+      "link": "https://www.graphic.com.gh/news/general-news/feed-ghana-programme-to-drive-agricultural-transformation-minister.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-04T15:28:49.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Dr David Mensah wins 2026 National Best Farmer Award",
       "link": "https://www.graphic.com.gh/news/general-news/dr-david-mensah-wins-2026-national-best-farmer-award.html",
@@ -72,6 +83,17 @@ window.GDC_PAPERS = {
         "Mahama"
       ],
       "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ghana's fish production hits 723,000 tonnes, but deficit remains at 500,000 tonnes",
+      "link": "https://www.graphic.com.gh/news/general-news/ghanas-fish-production-hits-723-000-tonnes-but-deficit-remains-at-500-000-tonnes.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-04T14:46:40.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "Ghana faces 500,000-tonne fish supply deficit – Fisheries Minister",
@@ -193,28 +215,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/42nd-farmers-day-gafafaw-calls-for-greater-opportunities-for-women-in-agriculture.html",
       "source": "Daily Graphic",
       "published": "2026-12-04T13:02:33.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Bono produces 68% of Ghana’s cashew, contributes 28% of egg output – Regional Minister",
-      "link": "https://www.graphic.com.gh/news/general-news/bono-produces-68-of-ghanas-cashew-contributes-28-of-egg-output-regional-minister.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-04T12:35:42.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "42nd Farmers’ Day: Dormaahene calls for investment in food processing to protect farmers’ incomes",
-      "link": "https://www.graphic.com.gh/news/general-news/42nd-farmers-day-dormaahene-calls-for-investment-in-food-processing-to-protect-farmers-incomes.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-04T11:58:29.000Z",
       "summary": "",
       "categories": [
         "General News"
