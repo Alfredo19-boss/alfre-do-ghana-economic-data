@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-04T14:27:14.801Z",
+  "updated": "2026-12-04T14:37:15.557Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Tech giants agree to 10 rules for AI development after meeting with the King",
+      "link": "https://www.myjoyonline.com/tech-giants-agree-to-10-rules-for-ai-development-after-meeting-with-the-king/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T14:27:39.000Z",
+      "summary": "Big tech firms such as Nvidia, Google and Microsoft have agreed to 10 principles for guiding AI development following a meeting with King Charles III.",
+      "categories": [
+        "International",
+        "AI",
+        "King Charles III"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Starlink says it has cleared security requirements for India launch",
       "link": "https://www.myjoyonline.com/starlink-says-it-has-cleared-security-requirements-for-india-launch/",
@@ -116,20 +129,6 @@ window.GDC_PAPERS = {
         "News",
         "Food Import Bill",
         "Mahama"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Gov’t allocates GH₵550m to build 10 modern storage centers to manage excess grain – Mahama",
-      "link": "https://www.myjoyonline.com/govt-allocates-gh%e2%82%b5550m-to-build-10-modern-storage-centers-to-manage-excess-grain-mahama/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T13:53:48.000Z",
-      "summary": "President John Mahama says the government has allocated GH¢550 million in the 2027 Budget to construct 10 modern agricultural storage centres to help manage excess grain production and…",
-      "categories": [
-        "Agribusiness",
-        "National",
-        "agricultural storage centres",
-        "President John Mahama"
       ],
       "site": "https://www.myjoyonline.com/"
     },
