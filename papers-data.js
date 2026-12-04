@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-04T04:06:27.347Z",
+  "updated": "2026-12-04T04:16:27.994Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,22 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Over 200,000 attempts to breach financial systems in a day – BoG reveals",
+      "link": "https://www.myjoyonline.com/over-200000-attempts-to-breach-financial-systems-in-a-day-bog-reveals/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T03:41:00.000Z",
+      "summary": "The Bank of Ghana (BoG) has revealed that some regulated financial institutions have reported more than 200,000 attempts to breach their systems in a single day, exposing the scale of the…",
+      "categories": [
+        "Banking and Finance",
+        "HP Business 1",
+        "National",
+        "Top Story",
+        "Bank of Ghana",
+        "Banking cyber attack"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Ivory Coast cocoa smuggling to Ghana is lower than expected, sources say",
       "link": "https://www.myjoyonline.com/ivory-coast-cocoa-smuggling-to-ghana-is-lower-than-expected-sources-say/",
       "source": "MyJoyOnline",
@@ -28,6 +44,7 @@ window.GDC_PAPERS = {
       "summary": "The flow of smuggled cocoa from Ivory Coast into neighbouring countries has been far lower than traders expected, despite a wide price gap with Ghana and others, and ahead of the European…",
       "categories": [
         "Economy",
+        "HP News 10",
         "National",
         "Cocoa Smuggling",
         "Ivory Coast"
@@ -70,6 +87,7 @@ window.GDC_PAPERS = {
       "summary": "Chief Executive Officer of CIS Ghana/MOJO Payments, Saqib Nasir, has warned that the growing sophistication of artificial intelligence (AI) is exposing Ghana’s financial ecosystem to…",
       "categories": [
         "Banking and Finance",
+        "HP News 9",
         "National",
         "Banking cyber attack",
         "Saqib Nasir"
@@ -131,20 +149,6 @@ window.GDC_PAPERS = {
         "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Taylor Swift addresses why she has not released photos of her wedding dress",
-      "link": "https://www.myjoyonline.com/taylor-swift-addresses-why-she-has-not-released-photos-of-her-wedding-dress/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T02:13:00.000Z",
-      "summary": "Taylor Swift has addressed fans and critics who have for months been waiting to see photos of the pop star's wedding dress.",
-      "categories": [
-        "International",
-        "Music",
-        "Taylor Swift",
-        "Wedding dress"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Ghana begins talks to secure release of 73 Ghanaians detained In Libya",

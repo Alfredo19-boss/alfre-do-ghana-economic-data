@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-04T04:05:57.262Z",
+  "updated": "2026-12-04T04:15:57.560Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Over 200,000 attempts to breach financial systems in a day – BoG reveals",
+      "link": "https://www.myjoyonline.com/over-200000-attempts-to-breach-financial-systems-in-a-day-bog-reveals/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T03:41:00.000Z",
+      "summary": "The Bank of Ghana (BoG) has revealed that some regulated financial institutions have reported more than 200,000 attempts to breach their systems in a single day, exposing the scale of the…"
+    },
     {
       "title": "Ivory Coast cocoa smuggling to Ghana is lower than expected, sources say",
       "link": "https://www.myjoyonline.com/ivory-coast-cocoa-smuggling-to-ghana-is-lower-than-expected-sources-say/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-11-30T22:03:24.000Z",
       "summary": "The company contributed GH¢325 million in taxes in 2025 and GH¢284 million between January and September 2026."
-    },
-    {
-      "title": "When the banking app goes down, who looks out for grandma or the tomato seller?",
-      "link": "https://www.myjoyonline.com/when-the-banking-app-goes-down-who-looks-out-for-grandma-or-the-tomato-seller/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T21:52:06.000Z",
-      "summary": "Fraudsters can use a real disruption to make a false story sound credible. A message may claim that customers must click a link to reactivate their wallets. A caller posing as a mobile…"
     }
   ]
 };
