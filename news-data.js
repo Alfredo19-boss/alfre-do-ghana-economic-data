@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-04T21:22:27.558Z",
+  "updated": "2026-12-04T21:32:26.727Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -15,7 +15,7 @@ window.GDC_NEWS = {
   "log": [
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (not an RSS/Atom feed)",
-    "The High Street Journal: failed (HTTP 403)",
+    "The High Street Journal: 10/10 stories",
     "Ghana Business News: 4/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: 0/0 stories"
@@ -69,6 +69,20 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-04T18:01:26.000Z",
       "summary": "President John Dramani Mahama says the government will amend the country’s procurement law to compel public institutions to prioritise locally produced food in their purchases."
+    },
+    {
+      "title": "Saint Lucia Targets Ghanaian Capital to Unlock Caribbean Market Opportunities",
+      "link": "https://thehighstreetjournal.com/saint-lucia-targets-ghanaian-capital-to-unlock-caribbean-market-opportunities/",
+      "source": "The High Street Journal",
+      "published": "2026-12-04T17:43:07.000Z",
+      "summary": "Saint Lucia is courting Ghanaian investors across tourism, manufacturing, infrastructure and the blue economy, seeking to establish commercial links that could open Caribbean markets to…"
+    },
+    {
+      "title": "MTN Ghana Bets on Fibre Broadband as Rising Data Demand Exposes Limits of Mobile Connectivity",
+      "link": "https://thehighstreetjournal.com/mtn-ghana-bets-on-fibre-broadband-as-rising-data-demand-exposes-limits-of-mobile-connectivity/",
+      "source": "The High Street Journal",
+      "published": "2026-12-04T17:33:08.000Z",
+      "summary": "MTN Ghana is expanding fibre broadband as household data demand grows, positioning fixed connectivity as critical infrastructure for digital businesses, productivity, household consumption…"
     },
     {
       "title": "Ghana produced 723,000 metric tonnes of fish in 2025 – Fisheries Minister",
@@ -1056,20 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-01T16:59:06.000Z",
       "summary": "By Appiah Kusi Adomako, Esq In about nine weeks, Ghana is expected to take the chair of the African Union. The last time the country held the chair was in 2007, under President John Agyekum…"
-    },
-    {
-      "title": "BoG Governor, deputies engage bank customers as Heritage Series notes enter circulation",
-      "link": "https://www.myjoyonline.com/bog-governor-deputies-engage-bank-customers-as-heritage-series-notes-enter-circulation/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-01T16:55:38.000Z",
-      "summary": "The Governor of the Bank of Ghana (BoG), Dr Johnson Asiama, and his two deputies have engaged customers at selected commercial banks as the new Cedi Heritage Series banknotes officially…"
-    },
-    {
-      "title": "UPSA’s Prof Philomena Dadzie wins African award for women’s leadership in credit unions",
-      "link": "https://www.myjoyonline.com/upsas-prof-philomena-dadzie-wins-african-award-for-womens-leadership-in-credit-unions/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-01T16:54:00.000Z",
-      "summary": "Ghanaian academic and co-operative finance leader, Prof Philomena Dadzie, has earned continental recognition after being named Influential Credit Union Woman of the Year at the 2026 Pan…"
     }
   ]
 };
