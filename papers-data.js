@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-04T05:16:26.546Z",
+  "updated": "2026-12-04T05:26:28.122Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -32,6 +32,32 @@ window.GDC_PAPERS = {
         "Government",
         "Mahama",
         "poverty"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Oil inches up after more than 2% drop, investors eye Middle East disruptions",
+      "link": "https://www.myjoyonline.com/oil-inches-up-after-more-than-2-drop-investors-eye-middle-east-disruptions/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T04:27:00.000Z",
+      "summary": "Oil prices were little changed on Friday as rising crude and fuel ​supplies in the US, the world's biggest crude producer, ‌eased fears about Middle East supply disruptions from the…",
+      "categories": [
+        "International",
+        "Oil prices"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "‘We are fighting with that enemy that we don’t know’ – BoG on AI threats",
+      "link": "https://www.myjoyonline.com/we-are-fighting-with-that-enemy-that-we-dont-know-bog-on-ai-threats/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T04:19:00.000Z",
+      "summary": "The Bank of Ghana (BoG) has described the growing wave of artificial intelligence (AI)-driven cyberattacks as a global technology pandemic, warning that financial institutions are…",
+      "categories": [
+        "Banking and Finance",
+        "National",
+        "Bank of Ghana",
+        "Banking cyber attacks"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -102,35 +128,6 @@ window.GDC_PAPERS = {
       "summary": "CEO of CIS Ghana/MOJO Payments, Saqib Nasir, has warned of a growing cybersecurity threat to financial institutions as thousands of artificial intelligence (AI) agents are deployed to…",
       "categories": [
         "Banking and Finance",
-        "National",
-        "Banking cyber attack",
-        "Saqib Nasir"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana’s digital financial success faces growing AI-powered cyber threats, says MOJO Payments CEO",
-      "link": "https://www.myjoyonline.com/ghanas-digital-financial-success-faces-growing-ai-powered-cyber-threats-says-mojo-payments-ceo/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T02:59:00.000Z",
-      "summary": "Ghana’s remarkable progress in digital finance faces a growing threat from AI-powered cyberattacks, CEO of CIS Ghana/MOJO Payments Saqib Nasir has warned.",
-      "categories": [
-        "Banking and Finance",
-        "National",
-        "Banking cyber attack",
-        "Saqib Nasir"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "‘The next cyberattack is smarter than the last one’ – MOJO Payments CEO warns",
-      "link": "https://www.myjoyonline.com/the-next-cyberattack-is-smarter-than-the-last-one-mojo-payments-ceo-warns/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T02:39:00.000Z",
-      "summary": "Chief Executive Officer of CIS Ghana/MOJO Payments, Saqib Nasir, has warned that the growing sophistication of artificial intelligence (AI) is exposing Ghana’s financial ecosystem to…",
-      "categories": [
-        "Banking and Finance",
-        "HP News 9",
         "National",
         "Banking cyber attack",
         "Saqib Nasir"
