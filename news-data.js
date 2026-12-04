@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-04T22:32:26.929Z",
+  "updated": "2026-12-04T22:42:27.699Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -15,12 +15,19 @@ window.GDC_NEWS = {
   "log": [
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (not an RSS/Atom feed)",
-    "The High Street Journal: 10/10 stories",
+    "The High Street Journal: failed (HTTP 403)",
     "Ghana Business News: 4/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "No cashew export ban, only 90-day delay – Mahama clarifies",
+      "link": "https://www.myjoyonline.com/no-cashew-export-ban-only-90-day-delay-mahama-clarifies/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T22:32:04.000Z",
+      "summary": "President John Dramani Mahama has dismissed reports that his government intends to ban cashew exports, explaining that the proposed policy will only delay shipments for three months at the…"
+    },
     {
       "title": "Over 6,500 eggs, 500 chickens sold on first day of Joy FM Christmas sale",
       "link": "https://www.myjoyonline.com/over-6500-eggs-500-chickens-sold-on-first-day-of-joy-fm-christmas-sale/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-01T17:16:20.000Z",
       "summary": "By: Rebecca Yakubu Akatue (PhD)(gbekay@yahoo.com) 1. Introduction The rapid advancement of Artificial Intelligence (AI) is transforming the cybersecurity landscape. AI is increasingly used…"
-    },
-    {
-      "title": "Mining Industry Urged to Turn GH¢7.1bn Local Procurement into Sustainable Community Benefits",
-      "link": "https://thehighstreetjournal.com/mining-industry-urged-to-turn-gh%c2%a27-1bn-local-procurement-into-sustainable-community-benefits/",
-      "source": "The High Street Journal",
-      "published": "2026-12-01T17:07:00.000Z",
-      "summary": "The Ghana Chamber of Mines has urged mining companies to translate economic contributions into sustainable jobs and community development, following GH¢7.1 billion in local procurement and…"
     }
   ]
 };

@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-04T22:32:30.073Z",
+  "updated": "2026-12-04T22:42:31.175Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,34 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "MobileMoney Fintech LTD educates the public on digital fraud",
+      "link": "https://www.myjoyonline.com/mobilemoney-fintech-ltd-educates-the-public-on-digital-fraud/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T22:36:37.000Z",
+      "summary": "MobileMoney Fintech LTD, a pioneer in online transaction platforms in Ghana, on Thursday organised a forum in Accra to heighten awareness of digital fraud in Ghana.",
+      "categories": [
+        "Photo Story",
+        "Digital fraud",
+        "MobileMoney Fintech LTD"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "No cashew export ban, only 90-day delay – Mahama clarifies",
+      "link": "https://www.myjoyonline.com/no-cashew-export-ban-only-90-day-delay-mahama-clarifies/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T22:32:04.000Z",
+      "summary": "President John Dramani Mahama has dismissed reports that his government intends to ban cashew exports, explaining that the proposed policy will only delay shipments for three months at the…",
+      "categories": [
+        "Agribusiness",
+        "Business",
+        "News",
+        "Cashew",
+        "cashew export ban"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "South Africa in talks with Ghana to return two Asante stools – Ramaphosa",
       "link": "https://www.myjoyonline.com/south-africa-in-talks-with-ghana-to-return-two-asante-stools-ramaphosa/",
@@ -112,35 +140,6 @@ window.GDC_PAPERS = {
         "Ashanti Region",
         "Effiduase SHTS",
         "GES"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "32-year-old Nurse Mercy Achiaa Gyamfi emerges Best Female Farmer in Kintampo South District",
-      "link": "https://www.myjoyonline.com/32-year-old-nurse-mercy-achiaa-gyamfi-emerges-best-female-farmer-in-kintampo-south-district/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T20:05:10.000Z",
-      "summary": "A 32-year-old nurse at Kintampo Municipal Hospital, Gyamfi Achiaa Mercy, has been adjudged the Best Female Farmer of the Kintampo South District at the 42nd District Farmers' Day…",
-      "categories": [
-        "HP News 10",
-        "Regional",
-        "Best Female Farmer",
-        "Kintampo South District",
-        "Mercy Achiaa Gyamfi"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "‘Galamsey is not the only way to make money’ – 2026 National Best Farmer",
-      "link": "https://www.myjoyonline.com/galamsey-is-not-the-only-way-to-make-money-2026-national-best-farmer/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T20:00:59.000Z",
-      "summary": "The 2026 Overall National Best Farmer, Dr David Kwabena Mensah, has urged the youth to explore opportunities in agriculture rather than engage in illegal small-scale mining, popularly known…",
-      "categories": [
-        "National",
-        "News",
-        "2026 National Best Farmer",
-        "Galamsey"
       ],
       "site": "https://www.myjoyonline.com/"
     },
