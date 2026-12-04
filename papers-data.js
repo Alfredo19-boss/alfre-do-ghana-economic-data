@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-04T00:46:27.057Z",
+  "updated": "2026-12-04T00:56:27.996Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Chamber of Mines developing framework to support responsible small-scale mining",
+      "link": "https://www.myjoyonline.com/chamber-of-mines-developing-framework-to-support-responsible-small-scale-mining/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T00:43:33.000Z",
+      "summary": "The Ghana Chamber of Mines is developing a framework to support the harmonious growth of artisanal and small-scale mining (ASM) and large-scale mining as part of efforts to promote a more…",
+      "categories": [
+        "News",
+        "Mining",
+        "Support"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Sustaining large-scale mining is a national imperative — Attakumah",
       "link": "https://www.myjoyonline.com/sustaining-large-scale-mining-is-a-national-imperative-attakumah/",
@@ -116,18 +129,6 @@ window.GDC_PAPERS = {
         "Amin Adam",
         "BoG",
         "Heritage Cedi"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Amin Adam demands heads roll over Heritage Cedi errors, questions BoG competence",
-      "link": "https://www.myjoyonline.com/amin-adam-demands-heads-roll-over-heritage-cedi-errors-questions-bog-competence/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-03T23:17:48.000Z",
-      "summary": "Former Finance Minister and Ranking Member on Parliament’s Finance Committee, Dr Mohammed Amin Adam, has called for the dismissal of Bank of Ghana officials found responsible for errors in…",
-      "categories": [
-        "National",
-        "Amin Adam"
       ],
       "site": "https://www.myjoyonline.com/"
     },
