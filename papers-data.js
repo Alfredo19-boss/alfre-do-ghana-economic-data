@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-04T15:07:15.596Z",
+  "updated": "2026-12-04T15:17:15.523Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -96,6 +96,17 @@ window.GDC_PAPERS = {
         "King Charles III"
       ],
       "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Government to build 10 modern storage silos – President Mahama",
+      "link": "https://www.graphic.com.gh/news/general-news/government-to-build-10-modern-storage-silos---president-mahama.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-04T14:23:33.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "Starlink says it has cleared security requirements for India launch",
@@ -207,17 +218,6 @@ window.GDC_PAPERS = {
       "summary": "",
       "categories": [
         "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Democracy must deliver freedom and economic growth – Bawumia",
-      "link": "https://www.graphic.com.gh/news/politics/democracy-must-deliver-freedom-and-economic-growth-bawumia.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-04T10:47:02.000Z",
-      "summary": "",
-      "categories": [
-        "Politics"
       ],
       "site": "https://www.graphic.com.gh/"
     },
