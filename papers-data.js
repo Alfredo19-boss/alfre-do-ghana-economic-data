@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-04T14:07:14.338Z",
+  "updated": "2026-12-04T14:17:14.646Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,34 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Five killed in explosives accident at Russian nuclear centre, officials say",
+      "link": "https://www.myjoyonline.com/five-killed-in-explosives-accident-at-russian-nuclear-centre-officials-say/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T14:09:20.000Z",
+      "summary": "Five people have been killed in an accident at a nuclear research facility in the central Russian town of Sarov, local emergency officials have said.",
+      "categories": [
+        "International",
+        "Explosives",
+        "Russia"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ghana faces 500,000-tonne annual fish supply deficit – Fisheries Minister",
+      "link": "https://www.myjoyonline.com/ghana-faces-500000-tonne-annual-fish-supply-deficit-fisheries-minister/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T14:09:05.000Z",
+      "summary": "The Minister for Fisheries and Aquaculture, Emelia Arthur, says Ghana continues to face an annual fish supply deficit of approximately 500,000 metric tonnes despite producing about 723,000…",
+      "categories": [
+        "National",
+        "News",
+        "fish supply deficit",
+        "Fisheries Minister",
+        "Ghana"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Ghana must embrace research and technology to transform agriculture – Eric Opoku",
       "link": "https://www.myjoyonline.com/ghana-must-embrace-research-and-technology-to-transform-agriculture-eric-opoku/",
@@ -107,40 +135,6 @@ window.GDC_PAPERS = {
         "Antoine Semenyo",
         "Enzo Maresca",
         "Manchester City"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Gov’t is stepping up enforcement to combat illegal fishing, overfishing – Emelia Arthur",
-      "link": "https://www.myjoyonline.com/govt-is-stepping-up-enforcement-to-combat-illegal-fishing-overfishing-emelia-arthur/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T13:31:02.000Z",
-      "summary": "The Minister for Fisheries and Aquaculture, Emelia Arthur, says the government is strengthening fisheries governance, monitoring and enforcement to combat illegal fishing, overfishing and…",
-      "categories": [
-        "Agribusiness",
-        "National",
-        "News",
-        "Emelia Arthur",
-        "Illegal Fishing",
-        "overfishing"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Research, innovation key to modernising Ghana’s agriculture – Eric Opoku",
-      "link": "https://www.myjoyonline.com/research-innovation-key-to-modernising-ghanas-agriculture-eric-opoku/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T13:28:58.000Z",
-      "summary": "The Minister for Food and Agriculture, Eric Opoku, has stressed the importance of science, research, innovation and technology in transforming Ghana’s agricultural sector.",
-      "categories": [
-        "Agribusiness",
-        "HP News 5",
-        "National",
-        "Regional",
-        "Agriculture",
-        "Eric Opoku",
-        "Ghana",
-        "Research"
       ],
       "site": "https://www.myjoyonline.com/"
     },
