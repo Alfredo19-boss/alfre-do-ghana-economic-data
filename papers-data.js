@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-04T13:27:43.434Z",
+  "updated": "2026-12-04T13:37:15.347Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,114 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Gov’t is stepping up enforcement to combat illegal fishing, overfishing – Emelia Arthur",
+      "link": "https://www.myjoyonline.com/govt-is-stepping-up-enforcement-to-combat-illegal-fishing-overfishing-emelia-arthur/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T13:31:02.000Z",
+      "summary": "The Minister for Fisheries and Aquaculture, Emelia Arthur, says the government is strengthening fisheries governance, monitoring and enforcement to combat illegal fishing, overfishing and…",
+      "categories": [
+        "Agribusiness",
+        "National",
+        "News",
+        "Emelia Arthur",
+        "Illegal Fishing",
+        "overfishing"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Research, innovation key to modernising Ghana’s agriculture – Eric Opoku",
+      "link": "https://www.myjoyonline.com/research-innovation-key-to-modernising-ghanas-agriculture-eric-opoku/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T13:28:58.000Z",
+      "summary": "The Minister for Food and Agriculture, Eric Opoku, has stressed the importance of science, research, innovation and technology in transforming Ghana’s agricultural sector.",
+      "categories": [
+        "Agribusiness",
+        "HP News 1",
+        "National",
+        "Regional",
+        "Agriculture",
+        "Eric Opoku",
+        "Ghana",
+        "Research"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Farmers’ Day awards recognise excellence across agricultural value chain – Eric Opoku",
+      "link": "https://www.myjoyonline.com/farmers-day-awards-recognise-excellence-across-agricultural-value-chain-eric-opoku/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T13:28:32.000Z",
+      "summary": "The Minister for Food and Agriculture, Eric Opoku, says the National Farmers’ Day awards are designed to recognise excellence across the agricultural value chain and encourage broader…",
+      "categories": [
+        "Agribusiness",
+        "National",
+        "Regional",
+        "Eric Opoku",
+        "Farmers’ Day"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Full Text: Minister for Food and Agriculture at the Grand Durbar and National Awards Ceremony of the 42nd National Farmers’ Day Celebration",
+      "link": "https://www.myjoyonline.com/full-text-minister-for-food-and-agriculture-at-the-grand-durbar-and-national-awards-ceremony-of-the-42nd-national-farmers-day-celebration/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T13:27:49.000Z",
+      "summary": "Your Excellency John Dramani Mahama, President of the Republic of Ghana and Special Guest of Honour;",
+      "categories": [
+        "National",
+        "Farmers’ Day Celebration"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Fisheries sector to honour National Best Fisher with GH¢200,000 and truck – Minister",
+      "link": "https://www.myjoyonline.com/fisheries-sector-to-honour-national-best-fisher-with-gh%c2%a2200000-and-truck-minister/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T13:27:18.000Z",
+      "summary": "The fisheries and aquaculture sector is set to reward the overall National Best Fisher for 2026 with GH¢200,000 and a truck in recognition of outstanding contributions to the industry.",
+      "categories": [
+        "Agribusiness",
+        "HP News 3",
+        "National",
+        "News",
+        "Emelia Arthur",
+        "Fisheries sector",
+        "National Best Fisher"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Eric Opoku acknowledges development partners, chiefs for supporting agricultural transformation",
+      "link": "https://www.myjoyonline.com/eric-opoku-acknowledges-development-partners-chiefs-for-supporting-agricultural-transformation/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T13:26:58.000Z",
+      "summary": "The Minister for Food and Agriculture, Eric Opoku, has commended Ghana’s bilateral and multilateral development partners and traditional authorities for their contributions to the…",
+      "categories": [
+        "National",
+        "Regional",
+        "Chiefs",
+        "Eric Opoku"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Feed Ghana Programme to transform farming into a wealth-generating business – Eric Opoku",
+      "link": "https://www.myjoyonline.com/feed-ghana-programme-to-transform-farming-into-a-wealth-generating-business-eric-opoku/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T13:26:54.000Z",
+      "summary": "The Minister for Food and Agriculture, Eric Opoku, says the government is working to transform Ghana’s agricultural sector from predominantly subsistence farming into a modern, commercially…",
+      "categories": [
+        "Agribusiness",
+        "HP News 6",
+        "National",
+        "Eric Opoku",
+        "Farming",
+        "Feed Ghana Programme"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "42nd Farmers' Day: GAFAFAW calls for greater opportunities for women in agriculture",
       "link": "https://www.graphic.com.gh/news/general-news/42nd-farmers-day-gafafaw-calls-for-greater-opportunities-for-women-in-agriculture.html",
@@ -45,47 +153,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Heritage Cedi errors: Amin Adam demands dismissal of BoG officials",
-      "link": "https://www.myjoyonline.com/heritage-cedi-errors-amin-adam-demands-dismissal-of-bog-officials/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T12:47:54.000Z",
-      "summary": "Former Finance Minister Dr Mohammed Amin Adam has called for the dismissal of Bank of Ghana (BoG) officials who approved the new Heritage Series banknotes, following the central bank's…",
-      "categories": [
-        "Politics",
-        "Amin Adam",
-        "Bank of Ghana",
-        "Cedi"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Two arrested for looting students’ belongings as fire guts Evandy Hostel near KNUST",
-      "link": "https://www.myjoyonline.com/two-arrested-for-looting-students-belongings-as-fire-guts-evandy-hostel-near-knust/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T12:45:36.000Z",
-      "summary": "Two persons have been arrested for allegedly attempting to steal items belonging to students affected by the fire that gutted Evandy Hostel at Ayeduase near the Kwame Nkrumah University of…",
-      "categories": [
-        "National",
-        "News",
-        "Evandy Hostel",
-        "Fire"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Fire guts classroom block at Nsawam vocational institute",
-      "link": "https://www.myjoyonline.com/fire-guts-classroom-block-at-nsawam-vocational-institute/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T12:45:30.000Z",
-      "summary": "A fire outbreak has destroyed parts of a storey classroom block at the Doctor Paula Marshall Vocational Institute in Ayi-Bonte, Nsawam, in the Eastern Region.",
-      "categories": [
-        "Regional",
-        "Nsawam",
-        "Nsawam vocational institute"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Bono produces 68% of Ghana’s cashew, contributes 28% of egg output – Regional Minister",
       "link": "https://www.graphic.com.gh/news/general-news/bono-produces-68-of-ghanas-cashew-contributes-28-of-egg-output-regional-minister.html",
       "source": "Daily Graphic",
@@ -97,32 +164,6 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Ghana needs more Julius Debrahs to grow local businesses – Kwame Pianim",
-      "link": "https://www.myjoyonline.com/ghana-needs-more-julius-debrahs-to-grow-local-businesses-kwame-pianim/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T12:33:59.000Z",
-      "summary": "Senior economist and statesman Kwame Pianim has lavished praise on the Chief of Staff, Julius Debrah, describing him as a “uniquely gifted man” whose support for and commitment to…",
-      "categories": [
-        "National",
-        "Ghana",
-        "Kwame Pianim"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Sankofa must guide Africa’s development and future – Theologian Gilbert Bouhairie",
-      "link": "https://www.myjoyonline.com/sankofa-must-guide-africas-development-and-future-theologian-gilbert-bouhairie/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T12:29:30.000Z",
-      "summary": "Ghanaian-American Pan-African theologian Dr Gilbert Kobina Bouhairie has called on Africans to draw on ancestral wisdom and cultural knowledge to shape the continent’s development, arguing…",
-      "categories": [
-        "National",
-        "Africa",
-        "Sankofa"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "42nd Farmers’ Day: Dormaahene calls for investment in food processing to protect farmers’ incomes",
       "link": "https://www.graphic.com.gh/news/general-news/42nd-farmers-day-dormaahene-calls-for-investment-in-food-processing-to-protect-farmers-incomes.html",
       "source": "Daily Graphic",
@@ -132,34 +173,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "24H+ Secretariat outlines plans to boost farmers’ incomes through GROW24 programme",
-      "link": "https://www.myjoyonline.com/24h-secretariat-outlines-plans-to-boost-farmers-incomes-through-grow24-programme/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T11:51:58.000Z",
-      "summary": "The 24-Hour Economy and Accelerated Export Development (24H+) Secretariat has reaffirmed its commitment to improving farmers’ incomes, expanding agricultural production and creating jobs…",
-      "categories": [
-        "HP News 8",
-        "National",
-        "24H+ Secretariat",
-        "Grow24"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Fast-track Nyinahin bauxite project to curb galamsey – Atwima Mponua NDC executives",
-      "link": "https://www.myjoyonline.com/fast-track-nyinahin-bauxite-project-to-curb-galamsey-atwima-mponua-ndc-executives-2/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T11:48:14.000Z",
-      "summary": "The Constituency Executives of the National Democratic Congress (NDC) in Atwima Mponua in the Ashanti region are demanding that government expedite the Nyinahin Bauxite Mining Project.",
-      "categories": [
-        "HP News 6",
-        "National",
-        "Bauxite",
-        "Nyinahin"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "LIVE VIDEO: 42nd National Farmers’ Day celebration in Sunyani",

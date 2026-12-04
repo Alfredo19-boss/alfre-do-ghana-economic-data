@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-04T13:27:12.803Z",
+  "updated": "2026-12-04T13:37:13.339Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,41 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Gov’t is stepping up enforcement to combat illegal fishing, overfishing – Emelia Arthur",
+      "link": "https://www.myjoyonline.com/govt-is-stepping-up-enforcement-to-combat-illegal-fishing-overfishing-emelia-arthur/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T13:31:02.000Z",
+      "summary": "The Minister for Fisheries and Aquaculture, Emelia Arthur, says the government is strengthening fisheries governance, monitoring and enforcement to combat illegal fishing, overfishing and…"
+    },
+    {
+      "title": "Research, innovation key to modernising Ghana’s agriculture – Eric Opoku",
+      "link": "https://www.myjoyonline.com/research-innovation-key-to-modernising-ghanas-agriculture-eric-opoku/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T13:28:58.000Z",
+      "summary": "The Minister for Food and Agriculture, Eric Opoku, has stressed the importance of science, research, innovation and technology in transforming Ghana’s agricultural sector."
+    },
+    {
+      "title": "Farmers’ Day awards recognise excellence across agricultural value chain – Eric Opoku",
+      "link": "https://www.myjoyonline.com/farmers-day-awards-recognise-excellence-across-agricultural-value-chain-eric-opoku/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T13:28:32.000Z",
+      "summary": "The Minister for Food and Agriculture, Eric Opoku, says the National Farmers’ Day awards are designed to recognise excellence across the agricultural value chain and encourage broader…"
+    },
+    {
+      "title": "Fisheries sector to honour National Best Fisher with GH¢200,000 and truck – Minister",
+      "link": "https://www.myjoyonline.com/fisheries-sector-to-honour-national-best-fisher-with-gh%c2%a2200000-and-truck-minister/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T13:27:18.000Z",
+      "summary": "The fisheries and aquaculture sector is set to reward the overall National Best Fisher for 2026 with GH¢200,000 and a truck in recognition of outstanding contributions to the industry."
+    },
+    {
+      "title": "Feed Ghana Programme to transform farming into a wealth-generating business – Eric Opoku",
+      "link": "https://www.myjoyonline.com/feed-ghana-programme-to-transform-farming-into-a-wealth-generating-business-eric-opoku/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T13:26:54.000Z",
+      "summary": "The Minister for Food and Agriculture, Eric Opoku, says the government is working to transform Ghana’s agricultural sector from predominantly subsistence farming into a modern, commercially…"
+    },
     {
       "title": "Ambassador Smith Calls for U.S. Investment in Ghana’s Agriculture",
       "link": "https://thehighstreetjournal.com/ambassador-smith-calls-for-u-s-investment-in-ghanas-agriculture/",
@@ -1035,41 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-01T11:00:00.000Z",
       "summary": "The Bank of Ghana is facilitating a Credit Data Providers Association to improve credit reporting, capture informal businesses and expand affordable financing for Ghana's underserved…"
-    },
-    {
-      "title": "BoG records 11 major cyber fraud incidents in financial sector, blames poor intelligence sharing",
-      "link": "https://www.myjoyonline.com/bog-records-11-major-cyber-fraud-incidents-in-financial-sector-blames-poor-intelligence-sharing/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-01T10:59:09.000Z",
-      "summary": "The Bank of Ghana (BoG) says Ghana’s financial sector has recorded 11 significant cyber-fraud incidents as of the end of November 2026, raising concerns about the growing threat to…"
-    },
-    {
-      "title": "New Cedi Notes Put Public Education, Currency Security to the Test",
-      "link": "https://thehighstreetjournal.com/new-cedi-notes-put-public-education-currency-security-to-the-test/",
-      "source": "The High Street Journal",
-      "published": "2026-12-01T10:43:48.000Z",
-      "summary": "Ghana’s new Cedi Heritage Series puts the Bank of Ghana’s public education efforts under scrutiny as traders, retailers and small businesses prepare to identify genuine notes and prevent…"
-    },
-    {
-      "title": "Five African nations meet in Accra to strengthen safe labour migration",
-      "link": "https://www.myjoyonline.com/five-african-nations-meet-in-accra-to-strengthen-safe-labour-migration/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-01T10:40:52.000Z",
-      "summary": "Officials from Ghana, The Gambia, Kenya, Nigeria and Uganda have opened a five-day peer-to-peer knowledge exchange in Accra aimed at promoting safe, orderly labour migration and curbing…"
-    },
-    {
-      "title": "Fidelity has been looking forward to listing for several years – John Gadzi",
-      "link": "https://www.myjoyonline.com/fidelity-has-been-looking-forward-to-listing-for-several-years-john-gadzi/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-01T10:14:00.000Z",
-      "summary": "The Director of Sentinel Global Advisers Limited, John Gadzi, says Fidelity Bank’s decision to go public is the culmination of a long-held ambition that has faced several setbacks."
-    },
-    {
-      "title": "TUC Renews Call for National OSH Law to Extend Protection to Informal Workers",
-      "link": "https://thehighstreetjournal.com/tuc-renews-call-for-national-occupational-safety-law-to-protect-informal-workers/",
-      "source": "The High Street Journal",
-      "published": "2026-12-01T10:00:00.000Z",
-      "summary": "The TUC is renewing calls for a national occupational safety law, warning that millions of informal workers remain exposed to workplace hazards and inadequate protection."
     }
   ]
 };
