@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-04T03:16:27.986Z",
+  "updated": "2026-12-04T03:26:27.355Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -165,6 +165,31 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "Moody’s downgrades Nike to A3 on prolonged turnaround, keeps negative outlook",
+      "link": "https://www.myjoyonline.com/moodys-downgrades-nike-to-a3-on-prolonged-turnaround-keeps-negative-outlook/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T00:33:00.000Z",
+      "summary": "Ratings firm Moody's downgraded Nike's senior unsecured debt rating ​to A3 from A2 and maintained ‌a negative outlook, citing expectations that the sportswear maker's turnaround will take…",
+      "categories": [
+        "International",
+        "Moody's",
+        "Nike"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Players call for voting rights on FIFA Council",
+      "link": "https://www.myjoyonline.com/players-call-for-voting-rights-on-fifa-council/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T00:26:00.000Z",
+      "summary": "More than 40 current and former footballers have called for players to have a say in decision-making at the world governing body FIFA.",
+      "categories": [
+        "Football",
+        "FIFA Council"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Policy certainty critical to attracting mining investment — Chamber of Mines",
       "link": "https://www.myjoyonline.com/policy-certainty-critical-to-attracting-mining-investment-chamber-of-mines/",
       "source": "MyJoyOnline",
@@ -174,36 +199,6 @@ window.GDC_PAPERS = {
         "Business",
         "Mining",
         "Ghana Chamber of Mines"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Chamber of Mines calls for National Exploration Incentives Programme",
-      "link": "https://www.myjoyonline.com/chamber-of-mines-calls-for-national-exploration-incentives-programme/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T00:14:39.000Z",
-      "summary": "The Ghana Chamber of Mines has called for the introduction of a National Exploration Incentives Programme to attract investment in mineral exploration and secure the long-term…",
-      "categories": [
-        "Business",
-        "Mining",
-        "National",
-        "News",
-        "Chamber of Mines"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Pro Ref admits VAR error over Gyokeres handball",
-      "link": "https://www.myjoyonline.com/pro-ref-admits-var-error-over-gyokeres-handball/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T00:09:00.000Z",
-      "summary": "Pro Ref has written to Manchester City acknowledging there should have been a video assistant referee review for a penalty for handball by Arsenal's Viktor Gyokeres.",
-      "categories": [
-        "Football",
-        "Arsenal",
-        "Gyokeres handball",
-        "Handball",
-        "Man City"
       ],
       "site": "https://www.myjoyonline.com/"
     },
