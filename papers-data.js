@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-04T03:06:27.024Z",
+  "updated": "2026-12-04T03:16:27.986Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -193,17 +193,17 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Suspected National Security operatives assault motorist after Spintex Road crash",
-      "link": "https://www.myjoyonline.com/suspected-national-security-operatives-assault-motorist-after-spintex-road-crash/",
+      "title": "Pro Ref admits VAR error over Gyokeres handball",
+      "link": "https://www.myjoyonline.com/pro-ref-admits-var-error-over-gyokeres-handball/",
       "source": "MyJoyOnline",
-      "published": "2026-12-03T23:49:42.000Z",
-      "summary": "A motorist has allegedly been assaulted by occupants of a Toyota Land Cruiser V8 after the vehicle reportedly crashed into his car in heavy traffic on the Spintex Road in Accra.",
+      "published": "2026-12-04T00:09:00.000Z",
+      "summary": "Pro Ref has written to Manchester City acknowledging there should have been a video assistant referee review for a penalty for handball by Arsenal's Viktor Gyokeres.",
       "categories": [
-        "National",
-        "News",
-        "Assault",
-        "Motorist",
-        "National Security"
+        "Football",
+        "Arsenal",
+        "Gyokeres handball",
+        "Handball",
+        "Man City"
       ],
       "site": "https://www.myjoyonline.com/"
     },
