@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-03T23:45:58.843Z",
+  "updated": "2026-12-04T00:15:57.399Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -15,12 +15,19 @@ window.GDC_NEWS = {
   "log": [
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (not an RSS/Atom feed)",
-    "The High Street Journal: 10/10 stories",
+    "The High Street Journal: failed (HTTP 403)",
     "Ghana Business News: 3/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Chamber of Mines calls for National Exploration Incentives Programme",
+      "link": "https://www.myjoyonline.com/chamber-of-mines-calls-for-national-exploration-incentives-programme/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T00:14:39.000Z",
+      "summary": "The Ghana Chamber of Mines has called for the introduction of a National Exploration Incentives Programme to attract investment in mineral exploration and secure the long-term…"
+    },
     {
       "title": "IAA Ghana seeks to expand membership beyond advertising agencies",
       "link": "https://www.myjoyonline.com/iaa-ghana-seeks-to-expand-membership-beyond-advertising-agencies/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-11-30T15:25:22.000Z",
       "summary": "The President of the Cybersecurity Experts Association, Abubakar Issaka, says the seven-day timeline for a committee investigating recent cyberattacks on Ghanaian financial institutions is…"
-    },
-    {
-      "title": "Financial sector cyberattack: A case of rapid digitisation outpacing resilience; The causes & severity",
-      "link": "https://www.myjoyonline.com/financial-sector-cyberattack-a-case-of-rapid-digitisation-outpacing-resilience-the-causes-severity/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T15:05:55.000Z",
-      "summary": "Ghana’s financial sector ecosystem has suffered an unprecedented disruption over the weekend when a wave of multi-sector cyberattacks targeted the nation’s core banking architecture. The…"
     }
   ]
 };

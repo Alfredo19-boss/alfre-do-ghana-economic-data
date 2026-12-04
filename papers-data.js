@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-03T23:46:29.029Z",
+  "updated": "2026-12-04T00:16:27.151Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,21 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Suspected National Security operatives assault motorist after Spintex Road crash",
+      "link": "https://www.myjoyonline.com/suspected-national-security-operatives-assault-motorist-after-spintex-road-crash/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-03T23:49:42.000Z",
+      "summary": "A motorist has allegedly been assaulted by occupants of a Toyota Land Cruiser V8 after the vehicle reportedly crashed into his car in heavy traffic on the Spintex Road in Accra.",
+      "categories": [
+        "National",
+        "News",
+        "Assault",
+        "Motorist",
+        "National Security"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Copa del Rey: Yussif Saidu fires Real Zaragoza into next round with brace against Burgos",
       "link": "https://www.myjoyonline.com/copa-del-rey-yussif-saidu-fires-real-zaragoza-into-next-round-with-brace-against-burgos/",
       "source": "MyJoyOnline",
@@ -32,20 +47,6 @@ window.GDC_PAPERS = {
         "Adamu Benin Abdul Karim",
         "Real Zaragoza",
         "Yussif Saidu"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ethiopia backs plans for Prime Minister Abiy to become president",
-      "link": "https://www.myjoyonline.com/ethiopia-backs-plans-for-prime-minister-abiy-to-become-president/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-03T23:21:50.000Z",
-      "summary": "Ethiopian lawmakers have backed plans that pave the way for current Prime Minister Abiy Ahmed to become president.",
-      "categories": [
-        "Africa",
-        "International",
-        "Ethiopia",
-        "Prime Minister Abiy Ahmed"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -90,6 +91,20 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "Ethiopia backs plans for Prime Minister Abiy to become president",
+      "link": "https://www.myjoyonline.com/ethiopia-backs-plans-for-prime-minister-abiy-to-become-president/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-03T23:14:50.000Z",
+      "summary": "Ethiopian lawmakers have backed plans that pave the way for current Prime Minister Abiy Ahmed to become president.",
+      "categories": [
+        "Africa",
+        "International",
+        "Ethiopia",
+        "Prime Minister Abiy Ahmed"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Communication Minister being a ‘busybody’ with cyberattack updates – Tiah Mahama criticises ‘piecemeal’ information",
       "link": "https://www.myjoyonline.com/communication-minister-being-a-busybody-with-cyberattack-updates-tiah-mahama-criticises-piecemeal-information/",
       "source": "MyJoyOnline",
@@ -101,19 +116,6 @@ window.GDC_PAPERS = {
         "Abdul Kabiru Tiah Mahama",
         "Communication Minister",
         "Cyberattack"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-      "link": "https://www.myjoyonline.com/jensen-huang-says-ai-chips-were-smuggled-into-china-in-bruising-senate-hearing/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-03T23:07:59.000Z",
-      "summary": "Nvidia boss Jensen Huang has told US senators he believes the firm's AI chips were smuggled into China, during a fierce three-hour grilling on Capitol Hill.",
-      "categories": [
-        "International",
-        "Jensen Huang",
-        "Nvidia"
       ],
       "site": "https://www.myjoyonline.com/"
     },
