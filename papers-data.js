@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-04T00:26:28.178Z",
+  "updated": "2026-12-04T00:36:27.521Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Policy certainty critical to attracting mining investment — Chamber of Mines",
+      "link": "https://www.myjoyonline.com/policy-certainty-critical-to-attracting-mining-investment-chamber-of-mines/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T00:25:20.000Z",
+      "summary": "The Ghana Chamber of Mines has called for greater policy consistency and regulatory certainty to safeguard investor confidence and sustain Ghana’s competitiveness as a mining investment…",
+      "categories": [
+        "Business",
+        "Mining",
+        "Ghana Chamber of Mines"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Chamber of Mines calls for National Exploration Incentives Programme",
       "link": "https://www.myjoyonline.com/chamber-of-mines-calls-for-national-exploration-incentives-programme/",
@@ -116,21 +129,6 @@ window.GDC_PAPERS = {
         "International",
         "Ethiopia",
         "Prime Minister Abiy Ahmed"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Communication Minister being a ‘busybody’ with cyberattack updates – Tiah Mahama criticises ‘piecemeal’ information",
-      "link": "https://www.myjoyonline.com/communication-minister-being-a-busybody-with-cyberattack-updates-tiah-mahama-criticises-piecemeal-information/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-03T23:11:51.000Z",
-      "summary": "The Member of Parliament for Walewale, Abdul Kabiru Tiah Mahama, has criticised the Minister for Communication, Digital Technology and Innovations, Samuel Nartey George, for what he…",
-      "categories": [
-        "National",
-        "News",
-        "Abdul Kabiru Tiah Mahama",
-        "Communication Minister",
-        "Cyberattack"
       ],
       "site": "https://www.myjoyonline.com/"
     },
