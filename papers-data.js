@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-04T03:26:27.355Z",
+  "updated": "2026-12-04T03:36:27.058Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -49,6 +49,20 @@ window.GDC_PAPERS = {
       "site": "https://ghanaiantimes.com.gh/"
     },
     {
+      "title": "Taylor Swift addresses why she has not released photos of her wedding dress",
+      "link": "https://www.myjoyonline.com/taylor-swift-addresses-why-she-has-not-released-photos-of-her-wedding-dress/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T02:13:00.000Z",
+      "summary": "Taylor Swift has addressed fans and critics who have for months been waiting to see photos of the pop star's wedding dress.",
+      "categories": [
+        "International",
+        "Music",
+        "Taylor Swift",
+        "Wedding dress"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Ghana begins talks to secure release of 73 Ghanaians detained In Libya",
       "link": "https://ghanaiantimes.com.gh/ghana-begins-talks-to-secure-release-of-73-ghanaians-detained-in-libya/",
       "source": "Ghanaian Times",
@@ -70,6 +84,18 @@ window.GDC_PAPERS = {
         "Uncategorized"
       ],
       "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Ex-NASA contractor stole moon rover wheel to sell on Facebook",
+      "link": "https://www.myjoyonline.com/ex-nasa-contractor-stole-moon-rover-wheel-to-sell-on-facebook/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T02:04:00.000Z",
+      "summary": "A former NASA contractor has pleaded guilty to stealing a wheel from a lunar rover and attempting to sell it online.",
+      "categories": [
+        "International",
+        "NASA"
+      ],
+      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Ghana’s banks digitised faster than they’re secured, a warning the country must heed",
@@ -113,6 +139,21 @@ window.GDC_PAPERS = {
       "site": "https://ghanaiantimes.com.gh/"
     },
     {
+      "title": "Russell Brand lodges appeal after rape and sexual assault convictions",
+      "link": "https://www.myjoyonline.com/russell-brand-lodges-appeal-after-rape-and-sexual-assault-convictions/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T01:53:00.000Z",
+      "summary": "Disgraced entertainer Russell Brand has lodged an appeal following his recent rape and sexual assault convictions.",
+      "categories": [
+        "International",
+        "Movies",
+        "Music",
+        "rape and sexual assault",
+        "Russell Brand"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "GES celebrates International Day Of Persons With Disabilities, increases Feeding Grant To GH₵15",
       "link": "https://ghanaiantimes.com.gh/ges-celebrates-international-day-of-persons-with-disabilities-increases-feeding-grant-to-gh%e2%82%b515/",
       "source": "Ghanaian Times",
@@ -123,6 +164,19 @@ window.GDC_PAPERS = {
         "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Number of billionaires hits record high, banking giant says",
+      "link": "https://www.myjoyonline.com/number-of-billionaires-hits-record-high-banking-giant-says/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T01:44:00.000Z",
+      "summary": "The number of billionaires worldwide has hit a record high, helped by the surging value of artificial intelligence (AI) companies and major stock market sales, a new report shows.",
+      "categories": [
+        "International",
+        "Technology",
+        "billionaires"
+      ],
+      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Chamber of Mines developing framework to support responsible small-scale mining",
@@ -146,59 +200,6 @@ window.GDC_PAPERS = {
       "categories": [
         "Business",
         "Mining"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "No prophecy can amend Article 66",
-      "link": "https://www.myjoyonline.com/no-prophecy-can-amend-article-66/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T00:34:06.000Z",
-      "summary": "Why Ghana’s third-term debate must be settled by the Constitution, not the pulpit",
-      "categories": [
-        "Opinion",
-        "Politics",
-        "amend",
-        "Article 66",
-        "Prophecy"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Moody’s downgrades Nike to A3 on prolonged turnaround, keeps negative outlook",
-      "link": "https://www.myjoyonline.com/moodys-downgrades-nike-to-a3-on-prolonged-turnaround-keeps-negative-outlook/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T00:33:00.000Z",
-      "summary": "Ratings firm Moody's downgraded Nike's senior unsecured debt rating ​to A3 from A2 and maintained ‌a negative outlook, citing expectations that the sportswear maker's turnaround will take…",
-      "categories": [
-        "International",
-        "Moody's",
-        "Nike"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Players call for voting rights on FIFA Council",
-      "link": "https://www.myjoyonline.com/players-call-for-voting-rights-on-fifa-council/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T00:26:00.000Z",
-      "summary": "More than 40 current and former footballers have called for players to have a say in decision-making at the world governing body FIFA.",
-      "categories": [
-        "Football",
-        "FIFA Council"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Policy certainty critical to attracting mining investment — Chamber of Mines",
-      "link": "https://www.myjoyonline.com/policy-certainty-critical-to-attracting-mining-investment-chamber-of-mines/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T00:25:20.000Z",
-      "summary": "The Ghana Chamber of Mines has called for greater policy consistency and regulatory certainty to safeguard investor confidence and sustain Ghana’s competitiveness as a mining investment…",
-      "categories": [
-        "Business",
-        "Mining",
-        "Ghana Chamber of Mines"
       ],
       "site": "https://www.myjoyonline.com/"
     },

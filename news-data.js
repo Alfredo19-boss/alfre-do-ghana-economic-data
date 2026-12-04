@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-04T03:25:57.619Z",
+  "updated": "2026-12-04T03:35:56.692Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -34,6 +34,13 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-04T02:03:47.000Z",
       "summary": "Last weekend, Ghana’s digital money stopped working for thousands of people. From late in the week through Sunday 29 November, coordinated cyberattacks disrupted mobile banking apps, online…"
+    },
+    {
+      "title": "Number of billionaires hits record high, banking giant says",
+      "link": "https://www.myjoyonline.com/number-of-billionaires-hits-record-high-banking-giant-says/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T01:44:00.000Z",
+      "summary": "The number of billionaires worldwide has hit a record high, helped by the surging value of artificial intelligence (AI) companies and major stock market sales, a new report shows."
     },
     {
       "title": "Sustaining large-scale mining is a national imperative — Attakumah",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "Ghana Business News",
       "published": "2026-11-30T19:26:58.000Z",
       "summary": "In a major blow to transnational organised crime, the Narcotics Control Commission (NACOC), in a joint intelligence-led operation with the Bureau of National Intelligence (BNI), has…"
-    },
-    {
-      "title": "BoG directs banks to deploy smart fraud monitoring tools amid rising cyber-attacks",
-      "link": "https://www.myjoyonline.com/bog-directs-banks-to-deploy-smart-fraud-monitoring-tools-amid-rising-cyber-attacks/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T19:02:27.000Z",
-      "summary": "The Bank of Ghana (BoG) has directed banks and Payment Service Providers (PSPs) to immediately deploy smart fraud monitoring tools to detect and block suspicious transactions amid a rise in…"
     }
   ]
 };
