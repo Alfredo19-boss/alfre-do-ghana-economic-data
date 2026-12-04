@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-04T00:16:27.151Z",
+  "updated": "2026-12-04T00:26:28.178Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Chamber of Mines calls for National Exploration Incentives Programme",
+      "link": "https://www.myjoyonline.com/chamber-of-mines-calls-for-national-exploration-incentives-programme/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T00:14:39.000Z",
+      "summary": "The Ghana Chamber of Mines has called for the introduction of a National Exploration Incentives Programme to attract investment in mineral exploration and secure the long-term…",
+      "categories": [
+        "Business",
+        "Mining",
+        "National",
+        "News",
+        "Chamber of Mines"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Suspected National Security operatives assault motorist after Spintex Road crash",
       "link": "https://www.myjoyonline.com/suspected-national-security-operatives-assault-motorist-after-spintex-road-crash/",
@@ -116,18 +131,6 @@ window.GDC_PAPERS = {
         "Abdul Kabiru Tiah Mahama",
         "Communication Minister",
         "Cyberattack"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "‘This is not a minor slip’ – Amin Adam says Heritage Cedi errors dent Ghana’s reputation",
-      "link": "https://www.myjoyonline.com/this-is-not-a-minor-slip-amin-adam-says-heritage-cedi-errors-dent-ghanas-reputation/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-03T22:43:37.000Z",
-      "summary": "Former Finance Minister and Ranking Member on Parliament’s Finance Committee, Dr Mohammed Amin Adam, says the errors on the newly introduced Heritage Cedi banknotes have embarrassed Ghana…",
-      "categories": [
-        "National",
-        "Amin Adam"
       ],
       "site": "https://www.myjoyonline.com/"
     },

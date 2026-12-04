@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-04T00:15:57.399Z",
+  "updated": "2026-12-04T00:25:57.659Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -15,12 +15,19 @@ window.GDC_NEWS = {
   "log": [
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (not an RSS/Atom feed)",
-    "The High Street Journal: failed (HTTP 403)",
+    "The High Street Journal: 10/10 stories",
     "Ghana Business News: 3/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Policy certainty critical to attracting mining investment — Chamber of Mines",
+      "link": "https://www.myjoyonline.com/policy-certainty-critical-to-attracting-mining-investment-chamber-of-mines/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T00:25:20.000Z",
+      "summary": "The Ghana Chamber of Mines has called for greater policy consistency and regulatory certainty to safeguard investor confidence and sustain Ghana’s competitiveness as a mining investment…"
+    },
     {
       "title": "Chamber of Mines calls for National Exploration Incentives Programme",
       "link": "https://www.myjoyonline.com/chamber-of-mines-calls-for-national-exploration-incentives-programme/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-11-30T16:31:36.000Z",
       "summary": "The temporary limitations on banking applications and electronic payment services are highlighting the industry’s reliance on digital infrastructure, forcing banks to make use of physical…"
-    },
-    {
-      "title": "“Seven days is a long time to resolve banking outages” – Cybersecurity Experts Association",
-      "link": "https://www.myjoyonline.com/seven-days-is-a-long-time-to-resolve-banking-outages-cybersecurity-experts-association/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T15:25:22.000Z",
-      "summary": "The President of the Cybersecurity Experts Association, Abubakar Issaka, says the seven-day timeline for a committee investigating recent cyberattacks on Ghanaian financial institutions is…"
     }
   ]
 };
