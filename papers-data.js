@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-04T13:17:42.946Z",
+  "updated": "2026-12-04T13:27:43.434Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "42nd Farmers' Day: GAFAFAW calls for greater opportunities for women in agriculture",
+      "link": "https://www.graphic.com.gh/news/general-news/42nd-farmers-day-gafafaw-calls-for-greater-opportunities-for-women-in-agriculture.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-04T13:02:33.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Top-Up Pharmacy CEO thanks President Mahama for visit to Airport Hills branch",
       "link": "https://www.myjoyonline.com/top-up-pharmacy-ceo-thanks-president-mahama-for-visit-to-airport-hills-branch/",
@@ -199,17 +210,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/we-must-wean-the-au-off-donor-dependence-president-mahama-urges-implementation-of-0-2-import-levy.html",
       "source": "Daily Graphic",
       "published": "2026-12-04T09:37:35.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "'The youth are losing patience': Ablakwa tells African leaders the time for action is now",
-      "link": "https://www.graphic.com.gh/news/general-news/the-youth-are-losing-patience-ablakwa-tells-african-leaders-the-time-for-action-is-now.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-04T09:24:42.000Z",
       "summary": "",
       "categories": [
         "General News"
