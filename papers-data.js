@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-04T21:32:29.771Z",
+  "updated": "2026-12-04T22:22:29.383Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -31,6 +31,23 @@ window.GDC_PAPERS = {
         "News",
         "Asante stools",
         "South Africa"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Over 6,500 crates of eggs, 500 chickens sold on first day of Joy FM Christmas sale",
+      "link": "https://www.myjoyonline.com/over-6500-crates-of-eggs-500-chickens-sold-on-first-day-of-joy-fm-christmas-sale/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T20:45:17.000Z",
+      "summary": "More than 6,500 eggs and 500 chickens were sold on the first day of the Christmas Egg Sale at the Joy FM car park in Accra, as shoppers turned out in strong numbers to buy poultry products…",
+      "categories": [
+        "Agribusiness",
+        "Business",
+        "Events",
+        "Top Story",
+        "christmas sale",
+        "Eggs",
+        "Joy FM"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -124,21 +141,6 @@ window.GDC_PAPERS = {
         "News",
         "2026 National Best Farmer",
         "Galamsey"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "‘My sweat on the farm brought me to shake hands with the President’ – 2026 National Best Farmer",
-      "link": "https://www.myjoyonline.com/my-sweat-on-the-farm-brought-me-to-shake-hands-with-the-president-2026-national-best-farmer/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T19:29:35.000Z",
-      "summary": "The 2026 Overall National Best Farmer, Dr David Kwabena Mensah, says his hard work in agriculture has earned him national recognition and an opportunity to shake hands with the President.",
-      "categories": [
-        "Agribusiness",
-        "HP News 3",
-        "National",
-        "2026 National Best Farmer",
-        "Dr David Kwabena Mensah"
       ],
       "site": "https://www.myjoyonline.com/"
     },
