@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-04T13:57:12.854Z",
+  "updated": "2026-12-04T14:07:12.475Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,27 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Ghana must embrace research and technology to transform agriculture – Eric Opoku",
+      "link": "https://www.myjoyonline.com/ghana-must-embrace-research-and-technology-to-transform-agriculture-eric-opoku/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T13:54:19.000Z",
+      "summary": "The Minister for Food and Agriculture, Eric Opoku, says Ghana must take ownership of its agricultural transformation agenda by moving beyond conventional farming methods to embrace…"
+    },
+    {
+      "title": "Mahama calls for urgent measures to reduce Ghana’s food import bill",
+      "link": "https://www.myjoyonline.com/mahama-calls-for-urgent-measures-to-reduce-ghanas-food-import-bill/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T13:54:14.000Z",
+      "summary": "President John Dramani Mahama has called for concerted efforts to reduce Ghana's food import bill, insisting that the country must prioritise domestic production to strengthen food security…"
+    },
+    {
+      "title": "Gov’t allocates GH₵550m to build 10 modern storage centers to manage excess grain – Mahama",
+      "link": "https://www.myjoyonline.com/govt-allocates-gh%e2%82%b5550m-to-build-10-modern-storage-centers-to-manage-excess-grain-mahama/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T13:53:48.000Z",
+      "summary": "President John Mahama says the government has allocated GH¢550 million in the 2027 Budget to construct 10 modern agricultural storage centres to help manage excess grain production and…"
+    },
     {
       "title": "I never said I was banning cashew exports – Mahama clarifies 90-day restriction",
       "link": "https://www.myjoyonline.com/i-never-said-i-was-banning-cashew-exports-mahama-clarifies-90-day-restriction/",
@@ -1049,27 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-01T12:04:47.000Z",
       "summary": "However, there are clear indications that competition will influence the expected price adjustments at the fuel stations."
-    },
-    {
-      "title": "BoG moves to establish centralised blacklist to block cyber fraudsters across financial sector",
-      "link": "https://www.myjoyonline.com/bog-moves-to-establish-centralised-blacklist-to-block-cyber-fraudsters-across-financial-sector/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-01T11:23:13.000Z",
-      "summary": "The Bank of Ghana (BoG) is working with financial sector regulators to establish a centralised blacklist of fraudulent bank accounts and mobile money numbers as part of efforts to combat…"
-    },
-    {
-      "title": "Fidelity Bank Targets GH¢1.6bn IPO to Finance Digital Expansion, Branch Network",
-      "link": "https://thehighstreetjournal.com/fidelity-bank-targets-gh%c2%a21-6bn-ipo-to-finance-digital-expansion-branch-network/",
-      "source": "The High Street Journal",
-      "published": "2026-12-01T11:11:51.000Z",
-      "summary": "Fidelity Bank Ghana has opened a GH¢1.6 billion IPO to broaden share ownership and finance digital infrastructure, a 20-branch expansion programme and growth in emerging economic sectors."
-    },
-    {
-      "title": "Slow gold traceability efforts threatening responsible mining – Ken Ashigbey",
-      "link": "https://www.myjoyonline.com/slow-gold-traceability-efforts-threatening-responsible-mining-ken-ashigbey/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-01T11:02:49.000Z",
-      "summary": "Chief Executive of the Ghana Chamber of Mines, Ing. Ken Ashigbey, is calling for an accelerated implementation of gold traceability measures to strengthen the fight against illegal mining…"
     }
   ]
 };
