@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-04T14:57:15.798Z",
+  "updated": "2026-12-04T15:07:15.596Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -67,6 +67,17 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/ghana-faces-500-000-tonne-fish-supply-deficit-fisheries-minister.html",
       "source": "Daily Graphic",
       "published": "2026-12-04T14:46:40.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Gov't rehabilitating all existing irrigation projects – President Mahama",
+      "link": "https://www.graphic.com.gh/news/general-news/govt-rehabilitating-all-existing-irrigation-projects-mahama.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-04T14:43:41.000Z",
       "summary": "",
       "categories": [
         "General News"
@@ -207,17 +218,6 @@ window.GDC_PAPERS = {
       "summary": "",
       "categories": [
         "Politics"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "'No payment required': MoH to open recruitment portal for medical officers and dentists from Dec 8",
-      "link": "https://www.graphic.com.gh/news/general-news/no-payment-required-moh-to-open-recruitment-portal-for-medical-officers-and-dentists-from-dec-8.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-04T09:43:32.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
       ],
       "site": "https://www.graphic.com.gh/"
     },
