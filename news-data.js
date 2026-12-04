@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-04T00:35:56.861Z",
+  "updated": "2026-12-04T00:45:56.890Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Sustaining large-scale mining is a national imperative — Attakumah",
+      "link": "https://www.myjoyonline.com/sustaining-large-scale-mining-is-a-national-imperative-attakumah/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T00:38:47.000Z",
+      "summary": "The President of the Ghana Chamber of Mines, Ing. Frederick Attakumah, has cautioned that a decline in large-scale mining could have far-reaching consequences for Ghana’s economy…"
+    },
     {
       "title": "Policy certainty critical to attracting mining investment — Chamber of Mines",
       "link": "https://www.myjoyonline.com/policy-certainty-critical-to-attracting-mining-investment-chamber-of-mines/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-11-30T16:39:18.000Z",
       "summary": "Ghana and Barbados have signed fresh agreements covering agriculture, health and pharmaceuticals, while commissioning a study into a proposed maritime trade corridor linking the two…"
-    },
-    {
-      "title": "GAB Moves to Ease Customer Pressure as Digital Banking Services Face Disruptions",
-      "link": "https://thehighstreetjournal.com/gab-moves-to-ease-customer-pressure-as-digital-banking-services-face-disruptions/",
-      "source": "The High Street Journal",
-      "published": "2026-11-30T16:31:36.000Z",
-      "summary": "The temporary limitations on banking applications and electronic payment services are highlighting the industry’s reliance on digital infrastructure, forcing banks to make use of physical…"
     }
   ]
 };

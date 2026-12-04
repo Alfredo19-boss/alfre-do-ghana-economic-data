@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-04T00:36:27.521Z",
+  "updated": "2026-12-04T00:46:27.057Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,33 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Sustaining large-scale mining is a national imperative — Attakumah",
+      "link": "https://www.myjoyonline.com/sustaining-large-scale-mining-is-a-national-imperative-attakumah/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T00:38:47.000Z",
+      "summary": "The President of the Ghana Chamber of Mines, Ing. Frederick Attakumah, has cautioned that a decline in large-scale mining could have far-reaching consequences for Ghana’s economy…",
+      "categories": [
+        "Business",
+        "Mining"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "No prophecy can amend Article 66",
+      "link": "https://www.myjoyonline.com/no-prophecy-can-amend-article-66/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T00:34:06.000Z",
+      "summary": "Why Ghana’s third-term debate must be settled by the Constitution, not the pulpit",
+      "categories": [
+        "Opinion",
+        "Politics",
+        "amend",
+        "Article 66",
+        "Prophecy"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Policy certainty critical to attracting mining investment — Chamber of Mines",
       "link": "https://www.myjoyonline.com/policy-certainty-critical-to-attracting-mining-investment-chamber-of-mines/",
@@ -101,34 +128,6 @@ window.GDC_PAPERS = {
       "categories": [
         "National",
         "Amin Adam"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "‘The GBA constitution must be respected’ – Roger Banor on election injunction",
-      "link": "https://www.myjoyonline.com/the-gba-constitution-must-be-respected-roger-banor-on-election-injunction/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-03T23:14:56.000Z",
-      "summary": "An Accra High Court on Thursday, December 3, ordered the GBA’s Interim Management Committee (IMC) to suspend its elective congress scheduled for Friday, December 4.",
-      "categories": [
-        "Boxing",
-        "National",
-        "GBA",
-        "Roger Banor"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ethiopia backs plans for Prime Minister Abiy to become president",
-      "link": "https://www.myjoyonline.com/ethiopia-backs-plans-for-prime-minister-abiy-to-become-president/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-03T23:14:50.000Z",
-      "summary": "Ethiopian lawmakers have backed plans that pave the way for current Prime Minister Abiy Ahmed to become president.",
-      "categories": [
-        "Africa",
-        "International",
-        "Ethiopia",
-        "Prime Minister Abiy Ahmed"
       ],
       "site": "https://www.myjoyonline.com/"
     },
