@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-04T02:15:55.980Z",
+  "updated": "2026-12-04T02:25:57.971Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Getting the Ghana sovereign wealth fund right: lessons for the MIIF-GIIF merger",
+      "link": "https://www.myjoyonline.com/getting-the-ghana-sovereign-wealth-fund-right-lessons-for-the-miif-giif-merger/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T02:17:50.000Z",
+      "summary": "Government has also positioned the fund as an equity partner for investments under the 24-Hour Economy and Accelerated Export Development Programme. In that role, it would help originate…"
+    },
     {
       "title": "Ghana’s banks digitised faster than they’re secured, a warning the country must heed",
       "link": "https://www.myjoyonline.com/ghanas-banks-digitised-faster-than-theyre-secured-a-warning-the-country-must-heed/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-11-30T17:00:00.000Z",
       "summary": "GSTS’s 117-year legacy has renewed debate over Ghana’s technical education priorities, with calls for sustainable funding, modern infrastructure and practical science-based learning to…"
-    },
-    {
-      "title": "CERPA’s Insight: Why Ghana’s Lending Rates Are Not Falling as Fast as the Monetary Policy Rate",
-      "link": "https://thehighstreetjournal.com/cerpas-insight-why-ghanas-lending-rates-are-not-falling-as-fast-as-the-monetary-policy-rate/",
-      "source": "The High Street Journal",
-      "published": "2026-11-30T16:56:51.000Z",
-      "summary": "CERPA says Ghana’s lending rates remain sticky despite significant monetary policy cuts, as widening bank margins, funding costs, operating expenses and borrower risks slow the transmission…"
     }
   ]
 };

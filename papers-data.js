@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-04T02:16:26.624Z",
+  "updated": "2026-12-04T02:26:28.207Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,22 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Getting the Ghana sovereign wealth fund right: lessons for the MIIF-GIIF merger",
+      "link": "https://www.myjoyonline.com/getting-the-ghana-sovereign-wealth-fund-right-lessons-for-the-miif-giif-merger/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T02:17:50.000Z",
+      "summary": "Government has also positioned the fund as an equity partner for investments under the 24-Hour Economy and Accelerated Export Development Programme. In that role, it would help originate…",
+      "categories": [
+        "Business",
+        "Features",
+        "GIIF",
+        "GSWF",
+        "KPMG",
+        "MIIF"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Baba Sadiq presents letters of credence to Tinubu as Ghana’s High Commissioner to Nigeria",
       "link": "https://ghanaiantimes.com.gh/baba-sadiq-presents-letters-of-credence-to-tinubu-as-ghanas-high-commissioner-to-nigeria/",
@@ -188,21 +204,6 @@ window.GDC_PAPERS = {
         "Assault",
         "Motorist",
         "National Security"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Copa del Rey: Yussif Saidu fires Real Zaragoza into next round with brace against Burgos",
-      "link": "https://www.myjoyonline.com/copa-del-rey-yussif-saidu-fires-real-zaragoza-into-next-round-with-brace-against-burgos/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-03T23:37:09.000Z",
-      "summary": "Ghana defender Yussif Saidu scored twice to inspire Real Zaragoza to a commanding 5-0 victory over Burgos CF in the second round of the Copa del Rey on Thursday night. The 21-year-old…",
-      "categories": [
-        "Football",
-        "Sports",
-        "Adamu Benin Abdul Karim",
-        "Real Zaragoza",
-        "Yussif Saidu"
       ],
       "site": "https://www.myjoyonline.com/"
     },
