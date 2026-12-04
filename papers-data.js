@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-04T14:17:14.646Z",
+  "updated": "2026-12-04T14:27:14.801Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,47 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Starlink says it has cleared security requirements for India launch",
+      "link": "https://www.myjoyonline.com/starlink-says-it-has-cleared-security-requirements-for-india-launch/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T14:23:09.000Z",
+      "summary": "Billionaire Elon Musk's satellite internet company Starlink says it has met all of India's security requirements and is ready to launch its satellite internet service in the country.",
+      "categories": [
+        "International",
+        "India",
+        "Starlink"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Kofi Adams backs call for disability sports stadium at Borteyman",
+      "link": "https://www.myjoyonline.com/kofi-adams-backs-call-for-disability-sports-stadium-at-borteyman/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T14:20:41.000Z",
+      "summary": "The proposal, championed by National Paralympic Committee of Ghana (NPC Ghana) President Samson Deen, seeks 20 acres of land at the Borteyman Sports Complex for the development of a…",
+      "categories": [
+        "Football",
+        "National",
+        "Borteyman",
+        "Kofi Adams",
+        "Samson Deen"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "New York City to ban fast e-bikes after fatal crashes",
+      "link": "https://www.myjoyonline.com/new-york-city-to-ban-fast-e-bikes-after-fatal-crashes/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T14:19:41.000Z",
+      "summary": "The New York City Council has voted to restrict high-speed e-bikes following a series of fatal crashes this summer.",
+      "categories": [
+        "International",
+        "e-bikes",
+        "New York City"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Five killed in explosives accident at Russian nuclear centre, officials say",
       "link": "https://www.myjoyonline.com/five-killed-in-explosives-accident-at-russian-nuclear-centre-officials-say/",
@@ -89,52 +130,6 @@ window.GDC_PAPERS = {
         "National",
         "agricultural storage centres",
         "President John Mahama"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "One God Family donates GHC 20k to Konadu and Tony Loco",
-      "link": "https://www.myjoyonline.com/one-god-family-donates-ghc-20k-to-konadu-and-tony-loco/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T13:51:31.000Z",
-      "summary": "A charity organisation, One God Family, has donated GHC 20,000 and food items to former world boxing champion Nana Yaw Konadu and veteran boxing coach Tony Loco to support their welfare.",
-      "categories": [
-        "Boxing",
-        "HP Sports 2",
-        "Mohammed Sarki",
-        "Nana Yaw Konadu",
-        "Tony Loco"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "I never said I was banning cashew exports – Mahama clarifies 90-day restriction",
-      "link": "https://www.myjoyonline.com/i-never-said-i-was-banning-cashew-exports-mahama-clarifies-90-day-restriction/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T13:48:46.000Z",
-      "summary": "President John Dramani Mahama has clarified that government is not planning to impose a blanket ban on cashew exports, but rather a 90-day delay at the beginning of the harvesting season to…",
-      "categories": [
-        "Agribusiness",
-        "National",
-        "Top Story",
-        "ban",
-        "Cashew",
-        "Mahama"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "‘Semenyo can help us’ – Man City boss Enzo Maresca",
-      "link": "https://www.myjoyonline.com/semenyo-can-help-us-man-city-boss-enzo-maresca/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T13:43:09.000Z",
-      "summary": "The Ghanaian forward returned from an injury layoff in midweek as Man City defeated Leeds United in the Premier League to close the gap between themselves and Arsenal.",
-      "categories": [
-        "Football",
-        "National",
-        "Antoine Semenyo",
-        "Enzo Maresca",
-        "Manchester City"
       ],
       "site": "https://www.myjoyonline.com/"
     },
