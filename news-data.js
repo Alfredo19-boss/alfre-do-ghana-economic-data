@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-04T03:35:56.692Z",
+  "updated": "2026-12-04T03:45:55.994Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "‘The next cyberattack is smarter than the last one’ – MOJO Payments CEO warns",
+      "link": "https://www.myjoyonline.com/the-next-cyberattack-is-smarter-than-the-last-one-mojo-payments-ceo-warns/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T02:39:00.000Z",
+      "summary": "Chief Executive Officer of CIS Ghana/MOJO Payments, Saqib Nasir, has warned that the growing sophistication of artificial intelligence (AI) is exposing Ghana’s financial ecosystem to…"
+    },
     {
       "title": "Getting the Ghana sovereign wealth fund right: lessons for the MIIF-GIIF merger",
       "link": "https://www.myjoyonline.com/getting-the-ghana-sovereign-wealth-fund-right-lessons-for-the-miif-giif-merger/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-11-30T20:03:25.000Z",
       "summary": "The Court of Appeal orders additional documents in the Buffer Stock case and gives the Republic seven days to seek Supreme Court special leave."
-    },
-    {
-      "title": "NACOC-BNI joint operation seizes 2.75 tonnes of cocaine at Tema Port",
-      "link": "https://www.ghanabusinessnews.com/2026/11/30/nacoc-bni-joint-operation-seizes-2-75-tonnes-of-cocaine-at-tema-port/",
-      "source": "Ghana Business News",
-      "published": "2026-11-30T19:26:58.000Z",
-      "summary": "In a major blow to transnational organised crime, the Narcotics Control Commission (NACOC), in a joint intelligence-led operation with the Bureau of National Intelligence (BNI), has…"
     }
   ]
 };

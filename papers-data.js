@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-04T03:36:27.058Z",
+  "updated": "2026-12-04T03:46:26.922Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,34 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "‘The next cyberattack is smarter than the last one’ – MOJO Payments CEO warns",
+      "link": "https://www.myjoyonline.com/the-next-cyberattack-is-smarter-than-the-last-one-mojo-payments-ceo-warns/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T02:39:00.000Z",
+      "summary": "Chief Executive Officer of CIS Ghana/MOJO Payments, Saqib Nasir, has warned that the growing sophistication of artificial intelligence (AI) is exposing Ghana’s financial ecosystem to…",
+      "categories": [
+        "Banking and Finance",
+        "National",
+        "Banking cyber attack",
+        "Saqib Nasir"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "King Charles and Idris Elba to appear as double act for charity film",
+      "link": "https://www.myjoyonline.com/king-charles-and-idris-elba-to-appear-as-double-act-for-charity-film-2/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T02:21:00.000Z",
+      "summary": "King Charles III and Sir Idris Elba are to appear as a double act in a special Netflix film for Christmas focusing on efforts to help disadvantaged young people.",
+      "categories": [
+        "International",
+        "Movies",
+        "Idris Elba",
+        "King Charles III"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Getting the Ghana sovereign wealth fund right: lessons for the MIIF-GIIF merger",
       "link": "https://www.myjoyonline.com/getting-the-ghana-sovereign-wealth-fund-right-lessons-for-the-miif-giif-merger/",
@@ -175,31 +203,6 @@ window.GDC_PAPERS = {
         "International",
         "Technology",
         "billionaires"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Chamber of Mines developing framework to support responsible small-scale mining",
-      "link": "https://www.myjoyonline.com/chamber-of-mines-developing-framework-to-support-responsible-small-scale-mining/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T00:43:33.000Z",
-      "summary": "The Ghana Chamber of Mines is developing a framework to support the harmonious growth of artisanal and small-scale mining (ASM) and large-scale mining as part of efforts to promote a more…",
-      "categories": [
-        "News",
-        "Mining",
-        "Support"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Sustaining large-scale mining is a national imperative — Attakumah",
-      "link": "https://www.myjoyonline.com/sustaining-large-scale-mining-is-a-national-imperative-attakumah/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T00:38:47.000Z",
-      "summary": "The President of the Ghana Chamber of Mines, Ing. Frederick Attakumah, has cautioned that a decline in large-scale mining could have far-reaching consequences for Ghana’s economy…",
-      "categories": [
-        "Business",
-        "Mining"
       ],
       "site": "https://www.myjoyonline.com/"
     },
