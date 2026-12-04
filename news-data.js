@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-04T15:47:13.433Z",
+  "updated": "2026-12-04T21:22:27.558Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -15,12 +15,82 @@ window.GDC_NEWS = {
   "log": [
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (not an RSS/Atom feed)",
-    "The High Street Journal: 10/10 stories",
-    "Ghana Business News: 6/10 stories",
+    "The High Street Journal: failed (HTTP 403)",
+    "Ghana Business News: 4/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Over 6,500 eggs, 500 chickens sold on first day of Joy FM Christmas sale",
+      "link": "https://www.myjoyonline.com/over-6500-eggs-500-chickens-sold-on-first-day-of-joy-fm-christmas-sale/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T20:45:17.000Z",
+      "summary": "More than 6,500 eggs and 500 chickens were sold on the first day of the Christmas Egg Sale at the Joy FM car park in Accra, as shoppers turned out in strong numbers to buy poultry products…"
+    },
+    {
+      "title": "NPP celebrates farmers, urges government to prioritise agriculture",
+      "link": "https://www.myjoyonline.com/npp-celebrates-farmers-urges-government-to-prioritise-agriculture/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T20:44:04.000Z",
+      "summary": "The New Patriotic Party (NPP) has congratulated farmers and fisherfolk across the country on the occasion of the 42nd National Farmers’ Day, urging the government to prioritise agriculture…"
+    },
+    {
+      "title": "KNUST Agric Science student wins National Best Youth in Poultry Farming",
+      "link": "https://www.myjoyonline.com/knust-agric-science-student-wins-national-best-youth-in-poultry-farming/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T20:21:44.000Z",
+      "summary": "A third-year student of the Kwame Nkrumah University of Science and Technology (KNUST) has won the National Best Youth in Poultry Farming award at the 42nd National Farmers' Day celebration…"
+    },
+    {
+      "title": "Bank cyber attacks: Six arrested in 48 hours",
+      "link": "https://www.ghanabusinessnews.com/2026/12/04/bank-cyber-attacks-six-arrested-in-48-hours/",
+      "source": "Ghana Business News",
+      "published": "2026-12-04T19:30:28.000Z",
+      "summary": "Sam George returns to Parliament with arrests after Tuesday’s assurances; eight banks await full online restoration as tighter payment-sector safeguards loom"
+    },
+    {
+      "title": "‘My sweat on the farm brought me to shake hands with the President’ – 2026 National Best Farmer",
+      "link": "https://www.myjoyonline.com/my-sweat-on-the-farm-brought-me-to-shake-hands-with-the-president-2026-national-best-farmer/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T19:29:35.000Z",
+      "summary": "The 2026 Overall National Best Farmer, Dr David Kwabena Mensah, says his hard work in agriculture has earned him national recognition and an opportunity to shake hands with the President."
+    },
+    {
+      "title": "COCOBOD commends WACLI for boosting cocoa production in Wassa Amenfi Districts",
+      "link": "https://www.myjoyonline.com/cocobod-commends-wacli-for-boosting-cocoa-production-in-wassa-amenfi-districts/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T18:20:38.000Z",
+      "summary": "The Ghana Cocoa Board (COCOBOD) has commended Preferred by Nature and its consortium partners for supporting cocoa farmers in the Wassa Amenfi West Municipality of the Western Region…"
+    },
+    {
+      "title": "Gov’t to amend procurement law to promote made-in-Ghana food – Mahama",
+      "link": "https://www.myjoyonline.com/govt-to-amend-procurement-law-to-promote-made-in-ghana-food-mahama/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T18:01:26.000Z",
+      "summary": "President John Dramani Mahama says the government will amend the country’s procurement law to compel public institutions to prioritise locally produced food in their purchases."
+    },
+    {
+      "title": "Ghana produced 723,000 metric tonnes of fish in 2025 – Fisheries Minister",
+      "link": "https://www.myjoyonline.com/ghana-produced-723000-metric-tonnes-of-fish-in-2025-fisheries-minister/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T17:25:53.000Z",
+      "summary": "Ghana produced approximately 723,000 metric tonnes of fish in 2025, with inland capture fisheries and aquaculture accounting for nearly 39 per cent of total production, the Minister for…"
+    },
+    {
+      "title": "AngloGold Ashanti Obuasi Mine donates GH¢600,000 worth of items to support Farmers’ Day celebrations in Ashanti Region",
+      "link": "https://www.myjoyonline.com/anglogold-ashanti-obuasi-mine-donates-gh%c2%a2600000-worth-of-items-to-support-farmers-day-celebrations-in-ashanti-region/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T17:23:05.000Z",
+      "summary": "AngloGold Ashanti Obuasi Mine has donated agricultural inputs, equipment, machinery and other assorted items valued at GH¢600,000 to support the 42nd National Farmers’ Day celebration…"
+    },
+    {
+      "title": "Ghana must strengthen cyber defences, not retreat from digital banking – Expert",
+      "link": "https://www.myjoyonline.com/ghana-must-strengthen-cyber-defences-not-retreat-from-digital-banking-expert/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T16:33:52.000Z",
+      "summary": "Financial management and digital finance expert Patrick Botchwey has urged Ghana to strengthen its cybersecurity systems rather than retreat from digital banking following the recent…"
+    },
     {
       "title": "Dr David Kwabena Mensah crowned overall National Best Farmer for 2026",
       "link": "https://www.myjoyonline.com/dr-david-kwabena-mensah-crowned-overall-national-best-farmer-for-2026/",
@@ -1000,76 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-01T16:54:00.000Z",
       "summary": "Ghanaian academic and co-operative finance leader, Prof Philomena Dadzie, has earned continental recognition after being named Influential Credit Union Woman of the Year at the 2026 Pan…"
-    },
-    {
-      "title": "GH¢400 Mn Before Incorporating a Bank: Lessons from Republic v. ORC, Ex-parte GTI Holding Ltd",
-      "link": "https://thehighstreetjournal.com/gh%c2%a2400-mn-before-incorporating-a-bank-lessons-from-republic-v-orc-ex-parte-gti-holding-ltd/",
-      "source": "The High Street Journal",
-      "published": "2026-12-01T16:02:00.000Z",
-      "summary": "The lesson from the case is that prospective bank promoters must consider the capital requirements and regulatory framework governing the banking industry from the outset"
-    },
-    {
-      "title": "PBC Targets 2027 Salary Arrears Payments as GH¢300m Restructuring Deal Advances",
-      "link": "https://thehighstreetjournal.com/pbc-targets-2027-salary-arrears-payments-as-gh%c2%a2300m-restructuring-deal-advances/",
-      "source": "The High Street Journal",
-      "published": "2026-12-01T15:49:54.000Z",
-      "summary": "PBC expects to begin paying workers' outstanding salaries in 2027 following shareholder approval of a GH¢300 million financing package to restructure debts and revive cocoa purchasing…"
-    },
-    {
-      "title": "Ghana Targets US$300m Investment to Unlock Economic Value of Data",
-      "link": "https://thehighstreetjournal.com/ghana-targets-us300m-investment-to-unlock-economic-value-of-data/",
-      "source": "The High Street Journal",
-      "published": "2026-12-01T15:07:54.000Z",
-      "summary": "Ghana is pursuing investments estimated at US$300 million in computing infrastructure as the government seeks to strengthen local ownership of digital technology and ensure more economic…"
-    },
-    {
-      "title": "Ghana Scouts Challenge Youth Leaders to Turn Volunteerism into Community Impact",
-      "link": "https://thehighstreetjournal.com/ghana-scouts-challenge-youth-leaders-to-turn-volunteerism-into-community-impact/",
-      "source": "The High Street Journal",
-      "published": "2026-12-01T15:06:17.000Z",
-      "summary": "Ghana Scout Association has challenged its national youth advisors to strengthen volunteerism, develop practical leadership skills and drive community change through sustained service and…"
-    },
-    {
-      "title": "Government Pushes Industrial Investment as Ghana Targets Higher Production, Jobs",
-      "link": "https://thehighstreetjournal.com/government-pushes-industrial-investment-as-ghana-targets-higher-production-jobs/",
-      "source": "The High Street Journal",
-      "published": "2026-12-01T14:35:13.000Z",
-      "summary": "Vice President Naana Jane Opoku-Agyemang has urged businesses to increase productive investment and improve quality standards, citing financing, energy and infrastructure constraints as key…"
-    },
-    {
-      "title": "From Mere Compliance to Resilience: Why Ghana’s Cybersecurity Policy Must Move Beyond Rhetoric",
-      "link": "https://thehighstreetjournal.com/from-mere-compliance-to-resilience-why-ghanas-cybersecurity-policy-must-move-beyond-rhetoric/",
-      "source": "The High Street Journal",
-      "published": "2026-12-01T13:45:54.000Z",
-      "summary": "Desmond Israel urges Ghana to move beyond cybersecurity compliance towards operational resilience, emphasising stronger technical investments, skilled professionals, effective security…"
-    },
-    {
-      "title": "GCB Bank mobilises 95 staff groups for community support projects",
-      "link": "https://www.myjoyonline.com/gcb-bank-mobilises-95-staff-groups-for-community-support-projects/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-01T13:38:29.000Z",
-      "summary": "GCB Bank PLC has reaffirmed its commitment to supporting communities and improving lives, describing it as a key part of its responsibility as a financial institution."
-    },
-    {
-      "title": "GSA Caps Container Administrative Charges at GH¢720 to Curb Shipping Costs",
-      "link": "https://thehighstreetjournal.com/gsa-caps-container-administrative-charges-at-gh%c2%a2720-to-curb-shipping-costs/",
-      "source": "The High Street Journal",
-      "published": "2026-12-01T13:33:00.000Z",
-      "summary": "The Ghana Shippers’ Authority has capped container administrative charges at GH¢720 per TEU to address excessive shipping costs and improve Ghanaian businesses' competitiveness in…"
-    },
-    {
-      "title": "BoG engages Makola Market women on new Cedi Heritage Series notes",
-      "link": "https://www.myjoyonline.com/bog-engages-makola-market-women-on-new-cedi-heritage-series-notes/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-01T13:13:09.000Z",
-      "summary": "The Bank of Ghana (BoG) has stepped up its public education campaign on the new Heritage Series banknotes, engaging women traders at the Makola Market in Accra to familiarise them with the…"
-    },
-    {
-      "title": "Ecobank opens new agency in Awaso, expanding access to banking in the Western North region",
-      "link": "https://www.myjoyonline.com/ecobank-opens-new-agency-in-awaso-expanding-access-to-banking-in-the-western-north-region/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-01T13:02:18.000Z",
-      "summary": "Ecobank Ghana PLC has officially opened a new agency in Awaso, bringing banking services closer to individuals, businesses and communities in the Western North Region. The new agency…"
     }
   ]
 };

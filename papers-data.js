@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-04T15:47:15.955Z",
+  "updated": "2026-12-04T21:22:30.208Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,205 +21,214 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
-      "title": "Dr David Kwabena Mensah crowned overall National Best Farmer for 2026",
-      "link": "https://www.myjoyonline.com/dr-david-kwabena-mensah-crowned-overall-national-best-farmer-for-2026/",
+      "title": "South Africa in talks with Ghana to return two Asante stools – Ramaphosa",
+      "link": "https://www.myjoyonline.com/south-africa-in-talks-with-ghana-to-return-two-asante-stools-ramaphosa/",
       "source": "MyJoyOnline",
-      "published": "2026-12-04T15:40:21.000Z",
-      "summary": "Dr David Kwabena Mensah from the Bole District in the Savannah Region has been named the Overall National Best Farmer for 2026 at the 42nd National Farmers’ Day celebration in Sunyani.",
+      "published": "2026-12-04T21:09:16.000Z",
+      "summary": "South Africa is in discussions with Ghana to return two Asante stools held at the KwaZulu-Natal Museum, President Cyril Ramaphosa has announced.",
       "categories": [
-        "Agribusiness",
-        "National",
+        "International",
         "News",
-        "Dr David Kwabena Mensah",
-        "National Best Farmer"
+        "Asante stools",
+        "South Africa"
       ],
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Traditional leaders urged to release land for agricultural development",
-      "link": "https://www.graphic.com.gh/news/general-news/traditional-leaders-urged-to-release-land-for-agricultural-development.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-04T15:40:06.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Research, innovation key to agricultural transformation – Minister",
-      "link": "https://www.graphic.com.gh/news/general-news/research-innovation-key-to-agricultural-transformation-minister.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-04T15:30:14.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Feed Ghana programme to drive agricultural transformation – Minister",
-      "link": "https://www.graphic.com.gh/news/general-news/feed-ghana-programme-to-drive-agricultural-transformation-minister.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-04T15:28:49.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Dr David Mensah wins 2026 National Best Farmer Award",
-      "link": "https://www.graphic.com.gh/news/general-news/dr-david-mensah-wins-2026-national-best-farmer-award.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-04T15:17:34.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "President Mahama urges Ghanaians to slash $3billion food import bill",
-      "link": "https://www.graphic.com.gh/news/general-news/president-mahama-urges-ghanaians-to-slash-3billion-food-import-bill.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-04T14:49:44.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "From two cutlasses to GH¢1.2m: Mahama highlights evolution of Farmers’ Day awards",
-      "link": "https://www.myjoyonline.com/from-two-cutlasses-to-gh%c2%a21-2m-mahama-highlights-evolution-of-farmers-day-awards/",
+      "title": "Over 6,500 eggs, 500 chickens sold on first day of Joy FM Christmas sale",
+      "link": "https://www.myjoyonline.com/over-6500-eggs-500-chickens-sold-on-first-day-of-joy-fm-christmas-sale/",
       "source": "MyJoyOnline",
-      "published": "2026-12-04T14:49:16.000Z",
-      "summary": "President John Dramani Mahama has highlighted the transformation of the National Farmers’ Day awards over the past 42 years, recalling how the first overall best farmer received two…",
+      "published": "2026-12-04T20:45:17.000Z",
+      "summary": "More than 6,500 eggs and 500 chickens were sold on the first day of the Christmas Egg Sale at the Joy FM car park in Accra, as shoppers turned out in strong numbers to buy poultry products…",
       "categories": [
-        "National",
-        "News",
-        "Farmers’ Day",
-        "Mahama"
+        "Agribusiness",
+        "Business",
+        "Events",
+        "Top Story",
+        "christmas sale",
+        "Eggs",
+        "Joy FM"
       ],
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Gov’t to end individual fertiliser distribution; farmers urged to register at service centres",
-      "link": "https://www.myjoyonline.com/govt-to-end-individual-fertiliser-distribution-farmers-urged-to-register-at-service-centres/",
+      "title": "NPP celebrates farmers, urges government to prioritise agriculture",
+      "link": "https://www.myjoyonline.com/npp-celebrates-farmers-urges-government-to-prioritise-agriculture/",
       "source": "MyJoyOnline",
-      "published": "2026-12-04T14:48:27.000Z",
-      "summary": "President John Dramani Mahama has announced plans to end the individual distribution of subsidised fertiliser to farmers, with supplies to be channelled through designated Farmer Service…",
+      "published": "2026-12-04T20:44:04.000Z",
+      "summary": "The New Patriotic Party (NPP) has congratulated farmers and fisherfolk across the country on the occasion of the 42nd National Farmers’ Day, urging the government to prioritise agriculture…",
       "categories": [
         "Agribusiness",
         "National",
         "News",
-        "Farmer Service Centres.",
+        "Agriculture",
         "Farmers",
-        "individual fertiliser distribution",
-        "Mahama"
+        "Government",
+        "NPP"
       ],
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Ghana's fish production hits 723,000 tonnes, but deficit remains at 500,000 tonnes",
-      "link": "https://www.graphic.com.gh/news/general-news/ghanas-fish-production-hits-723-000-tonnes-but-deficit-remains-at-500-000-tonnes.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-04T14:46:40.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Ghana faces 500,000-tonne fish supply deficit – Fisheries Minister",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-faces-500-000-tonne-fish-supply-deficit-fisheries-minister.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-04T14:46:40.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Gov't rehabilitating all existing irrigation projects – President Mahama",
-      "link": "https://www.graphic.com.gh/news/general-news/govt-rehabilitating-all-existing-irrigation-projects-mahama.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-04T14:43:41.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Tech giants agree to 10 rules for AI development after meeting with the King",
-      "link": "https://www.myjoyonline.com/tech-giants-agree-to-10-rules-for-ai-development-after-meeting-with-the-king/",
+      "title": "KNUST Agric Science student wins National Best Youth in Poultry Farming",
+      "link": "https://www.myjoyonline.com/knust-agric-science-student-wins-national-best-youth-in-poultry-farming/",
       "source": "MyJoyOnline",
-      "published": "2026-12-04T14:27:39.000Z",
-      "summary": "Big tech firms such as Nvidia, Google and Microsoft have agreed to 10 principles for guiding AI development following a meeting with King Charles III.",
+      "published": "2026-12-04T20:21:44.000Z",
+      "summary": "A third-year student of the Kwame Nkrumah University of Science and Technology (KNUST) has won the National Best Youth in Poultry Farming award at the 42nd National Farmers' Day celebration…",
       "categories": [
-        "International",
-        "AI",
-        "King Charles III"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Starlink says it has cleared security requirements for India launch",
-      "link": "https://www.myjoyonline.com/starlink-says-it-has-cleared-security-requirements-for-india-launch/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T14:23:09.000Z",
-      "summary": "Billionaire Elon Musk's satellite internet company Starlink says it has met all of India's security requirements and is ready to launch its satellite internet service in the country.",
-      "categories": [
-        "International",
-        "India",
-        "Starlink"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Kofi Adams backs call for disability sports stadium at Borteyman",
-      "link": "https://www.myjoyonline.com/kofi-adams-backs-call-for-disability-sports-stadium-at-borteyman/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T14:20:41.000Z",
-      "summary": "The proposal, championed by National Paralympic Committee of Ghana (NPC Ghana) President Samson Deen, seeks 20 acres of land at the Borteyman Sports Complex for the development of a…",
-      "categories": [
-        "Football",
+        "Agribusiness",
         "National",
-        "Borteyman",
-        "Kofi Adams",
-        "Samson Deen"
+        "Jackson Kojo Asabil",
+        "National Best Youth in Poultry Farming"
       ],
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "New York City to ban fast e-bikes after fatal crashes",
-      "link": "https://www.myjoyonline.com/new-york-city-to-ban-fast-e-bikes-after-fatal-crashes/",
+      "title": "An SHS with students and teachers, but not the facilities to teach them",
+      "link": "https://www.myjoyonline.com/a-shs-with-students-and-teachers-but-not-the-facilities-to-teach-them/",
       "source": "MyJoyOnline",
-      "published": "2026-12-04T14:19:41.000Z",
-      "summary": "The New York City Council has voted to restrict high-speed e-bikes following a series of fatal crashes this summer.",
+      "published": "2026-12-04T20:11:22.000Z",
+      "summary": "At Effiduase Senior High Technical School in the Ashanti region, teachers struggle to find classrooms, students sometimes stand through lessons, and practical subjects lack the facilities…",
       "categories": [
-        "International",
-        "e-bikes",
-        "New York City"
+        "Education",
+        "Features",
+        "News",
+        "Ashanti Region",
+        "Effiduase SHTS",
+        "GES"
       ],
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Five killed in explosives accident at Russian nuclear centre, officials say",
-      "link": "https://www.myjoyonline.com/five-killed-in-explosives-accident-at-russian-nuclear-centre-officials-say/",
+      "title": "32-year-old Nurse Mercy Achiaa Gyamfi emerges Best Female Farmer in Kintampo South District",
+      "link": "https://www.myjoyonline.com/32-year-old-nurse-mercy-achiaa-gyamfi-emerges-best-female-farmer-in-kintampo-south-district/",
       "source": "MyJoyOnline",
-      "published": "2026-12-04T14:09:20.000Z",
-      "summary": "Five people have been killed in an accident at a nuclear research facility in the central Russian town of Sarov, local emergency officials have said.",
+      "published": "2026-12-04T20:05:10.000Z",
+      "summary": "A 32-year-old nurse at Kintampo Municipal Hospital, Gyamfi Achiaa Mercy, has been adjudged the Best Female Farmer of the Kintampo South District at the 42nd District Farmers' Day…",
       "categories": [
-        "International",
-        "Explosives",
-        "Russia"
+        "HP News 10",
+        "Regional",
+        "Best Female Farmer",
+        "Kintampo South District",
+        "Mercy Achiaa Gyamfi"
       ],
       "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "‘Galamsey is not the only way to make money’ – 2026 National Best Farmer",
+      "link": "https://www.myjoyonline.com/galamsey-is-not-the-only-way-to-make-money-2026-national-best-farmer/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T20:00:59.000Z",
+      "summary": "The 2026 Overall National Best Farmer, Dr David Kwabena Mensah, has urged the youth to explore opportunities in agriculture rather than engage in illegal small-scale mining, popularly known…",
+      "categories": [
+        "National",
+        "News",
+        "2026 National Best Farmer",
+        "Galamsey"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "‘My sweat on the farm brought me to shake hands with the President’ – 2026 National Best Farmer",
+      "link": "https://www.myjoyonline.com/my-sweat-on-the-farm-brought-me-to-shake-hands-with-the-president-2026-national-best-farmer/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T19:29:35.000Z",
+      "summary": "The 2026 Overall National Best Farmer, Dr David Kwabena Mensah, says his hard work in agriculture has earned him national recognition and an opportunity to shake hands with the President.",
+      "categories": [
+        "Agribusiness",
+        "HP News 3",
+        "National",
+        "2026 National Best Farmer",
+        "Dr David Kwabena Mensah"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Explainer: How Order 12(4) allowed Collins Dauda to chair Parliament",
+      "link": "https://www.graphic.com.gh/news/politics/explainer-how-order-12-4-allowed-collins-dauda-to-chair-parliament.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-04T18:15:18.000Z",
+      "summary": "",
+      "categories": [
+        "Politics"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Ghana, Nigeria prosecutors train to tackle AI-generated digital evidence",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-nigeria-prosecutors-train-to-tackle-ai-generated-digital-evidence.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-04T18:00:13.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "83-year-old Memunatu Bekoe named Best Woman Farmer at Ayawaso Central Farmers’ Day celebration",
+      "link": "https://www.graphic.com.gh/news/general-news/83-year-old-memunatu-bekoe-named-best-woman-farmer-at-ayawaso-central-farmers-day-celebration.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-04T17:06:58.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Wangara chiefs urge government to accelerate development in Kintampo",
+      "link": "https://www.graphic.com.gh/news/general-news/wangara-chiefs-urge-government-to-accelerate-development-in-kintampo.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-04T16:50:21.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "UP pledges support for farmers, promises agricultural transformation",
+      "link": "https://www.graphic.com.gh/news/politics/up-pledges-support-for-farmers-promises-agricultural-transformation.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-04T16:42:50.000Z",
+      "summary": "",
+      "categories": [
+        "Politics"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Why NDC named its new leadership fellowship after Atta Mills",
+      "link": "https://www.graphic.com.gh/news/politics/why-ndc-named-its-new-leadership-fellowship-after-atta-mills.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-04T16:37:43.000Z",
+      "summary": "",
+      "categories": [
+        "Politics"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "AMOSA '96 returns to Aggrey Memorial for 30th anniversary reunion",
+      "link": "https://www.graphic.com.gh/news/general-news/amosa-96-returns-to-aggrey-memorial-for-30th-anniversary-reunion.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-04T16:30:48.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "MSPORT liable after company’s mobile money number was used for betting, High Court rules",
+      "link": "https://www.graphic.com.gh/news/general-news/msport-liable-after-companys-mobile-money-number-was-used-for-betting-high-court-rules.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-04T16:03:41.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "Baba Sadiq presents letters of credence to Tinubu as Ghana’s High Commissioner to Nigeria",
