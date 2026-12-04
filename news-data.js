@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-04T14:37:13.478Z",
+  "updated": "2026-12-04T14:57:13.564Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Gov’t to end individual fertiliser distribution; farmers urged to register at service centres",
+      "link": "https://www.myjoyonline.com/govt-to-end-individual-fertiliser-distribution-farmers-urged-to-register-at-service-centres/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T14:48:27.000Z",
+      "summary": "President John Dramani Mahama has announced plans to end the individual distribution of subsidised fertiliser to farmers, with supplies to be channelled through designated Farmer Service…"
+    },
     {
       "title": "Ghana must embrace research and technology to transform agriculture – Eric Opoku",
       "link": "https://www.myjoyonline.com/ghana-must-embrace-research-and-technology-to-transform-agriculture-eric-opoku/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-01T12:20:45.000Z",
       "summary": "Ghana’s High Commissioner to Canada, Prof. Dora Francisca Edu-Buandoh, has urged compatriots abroad to move beyond remittances and look to direct investment that generates wealth, creates…"
-    },
-    {
-      "title": "OMCs begin mixed fuel price reviews at pumps; Star Oil sells petrol at GH¢12.99 and diesel at GH¢17.95",
-      "link": "https://www.myjoyonline.com/omcs-begin-mixed-fuel-price-reviews-at-pumps-star-oil-sells-petrol-at-gh12-99-and-diesel-at-gh17-95/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-01T12:04:47.000Z",
-      "summary": "However, there are clear indications that competition will influence the expected price adjustments at the fuel stations."
     }
   ]
 };

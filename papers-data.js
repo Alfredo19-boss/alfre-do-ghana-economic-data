@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-04T14:37:15.557Z",
+  "updated": "2026-12-04T14:57:15.798Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,59 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "President Mahama urges Ghanaians to slash $3billion food import bill",
+      "link": "https://www.graphic.com.gh/news/general-news/president-mahama-urges-ghanaians-to-slash-3billion-food-import-bill.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-04T14:49:44.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "From two cutlasses to GH¢1.2m: Mahama highlights evolution of Farmers’ Day awards",
+      "link": "https://www.myjoyonline.com/from-two-cutlasses-to-gh%c2%a21-2m-mahama-highlights-evolution-of-farmers-day-awards/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T14:49:16.000Z",
+      "summary": "President John Dramani Mahama has highlighted the transformation of the National Farmers’ Day awards over the past 42 years, recalling how the first overall best farmer received two…",
+      "categories": [
+        "National",
+        "News",
+        "Farmers’ Day",
+        "Mahama"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Gov’t to end individual fertiliser distribution; farmers urged to register at service centres",
+      "link": "https://www.myjoyonline.com/govt-to-end-individual-fertiliser-distribution-farmers-urged-to-register-at-service-centres/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T14:48:27.000Z",
+      "summary": "President John Dramani Mahama has announced plans to end the individual distribution of subsidised fertiliser to farmers, with supplies to be channelled through designated Farmer Service…",
+      "categories": [
+        "Agribusiness",
+        "National",
+        "News",
+        "Farmer Service Centres.",
+        "Farmers",
+        "individual fertiliser distribution",
+        "Mahama"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ghana faces 500,000-tonne fish supply deficit – Fisheries Minister",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-faces-500-000-tonne-fish-supply-deficit-fisheries-minister.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-04T14:46:40.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Tech giants agree to 10 rules for AI development after meeting with the King",
       "link": "https://www.myjoyonline.com/tech-giants-agree-to-10-rules-for-ai-development-after-meeting-with-the-king/",
@@ -103,36 +156,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Ghana must embrace research and technology to transform agriculture – Eric Opoku",
-      "link": "https://www.myjoyonline.com/ghana-must-embrace-research-and-technology-to-transform-agriculture-eric-opoku/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T13:54:19.000Z",
-      "summary": "The Minister for Food and Agriculture, Eric Opoku, says Ghana must take ownership of its agricultural transformation agenda by moving beyond conventional farming methods to embrace…",
-      "categories": [
-        "Agribusiness",
-        "National",
-        "Agriculture",
-        "Eric Opoku",
-        "Ghana"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Mahama calls for urgent measures to reduce Ghana’s food import bill",
-      "link": "https://www.myjoyonline.com/mahama-calls-for-urgent-measures-to-reduce-ghanas-food-import-bill/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T13:54:14.000Z",
-      "summary": "President John Dramani Mahama has called for concerted efforts to reduce Ghana's food import bill, insisting that the country must prioritise domestic production to strengthen food security…",
-      "categories": [
-        "Agribusiness",
-        "National",
-        "News",
-        "Food Import Bill",
-        "Mahama"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "42nd Farmers' Day: GAFAFAW calls for greater opportunities for women in agriculture",
       "link": "https://www.graphic.com.gh/news/general-news/42nd-farmers-day-gafafaw-calls-for-greater-opportunities-for-women-in-agriculture.html",
       "source": "Daily Graphic",
@@ -192,28 +215,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/no-payment-required-moh-to-open-recruitment-portal-for-medical-officers-and-dentists-from-dec-8.html",
       "source": "Daily Graphic",
       "published": "2026-12-04T09:43:32.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Why Economist and Statesman Kwame Pianim says 'we need more Julius Debrahs in this country' [VIDEO]",
-      "link": "https://www.graphic.com.gh/news/politics/why-economist-and-statesman-kwame-pianim-said-about-julius-debrah-video.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-04T09:41:54.000Z",
-      "summary": "",
-      "categories": [
-        "Politics"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "'We must wean the AU off donor dependence ': President Mahama urges implementation of 0.2% import levy",
-      "link": "https://www.graphic.com.gh/news/general-news/we-must-wean-the-au-off-donor-dependence-president-mahama-urges-implementation-of-0-2-import-levy.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-04T09:37:35.000Z",
       "summary": "",
       "categories": [
         "General News"
