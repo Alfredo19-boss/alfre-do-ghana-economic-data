@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-04T03:56:28.763Z",
+  "updated": "2026-12-04T04:06:27.347Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ivory Coast cocoa smuggling to Ghana is lower than expected, sources say",
+      "link": "https://www.myjoyonline.com/ivory-coast-cocoa-smuggling-to-ghana-is-lower-than-expected-sources-say/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T03:25:00.000Z",
+      "summary": "The flow of smuggled cocoa from Ivory Coast into neighbouring countries has been far lower than traders expected, despite a wide price gap with Ghana and others, and ahead of the European…",
+      "categories": [
+        "Economy",
+        "National",
+        "Cocoa Smuggling",
+        "Ivory Coast"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Thousands of AI agents are constantly trying to breach financial systems – Saqib Nasir",
       "link": "https://www.myjoyonline.com/thousands-of-ai-agents-are-constantly-trying-to-breach-financial-systems-saqib-nasir/",
@@ -59,6 +73,20 @@ window.GDC_PAPERS = {
         "National",
         "Banking cyber attack",
         "Saqib Nasir"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "‘If we had won in 2020, things would have been different’ – Mahama",
+      "link": "https://www.myjoyonline.com/if-we-had-won-in-2020-things-would-have-been-different-mahama/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T02:34:00.000Z",
+      "summary": "President John Dramani Mahama has said he now understands why the National Democratic Congress (NDC) lost the 2020 general election, recalling a message from the founder of Action Chapel…",
+      "categories": [
+        "News",
+        "Action Chapel International",
+        "John Mahama",
+        "Politics"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -140,35 +168,6 @@ window.GDC_PAPERS = {
         "Uncategorized"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Ex-NASA contractor stole moon rover wheel to sell on Facebook",
-      "link": "https://www.myjoyonline.com/ex-nasa-contractor-stole-moon-rover-wheel-to-sell-on-facebook/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T02:04:00.000Z",
-      "summary": "A former NASA contractor has pleaded guilty to stealing a wheel from a lunar rover and attempting to sell it online.",
-      "categories": [
-        "International",
-        "NASA"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana’s banks digitised faster than they’re secured, a warning the country must heed",
-      "link": "https://www.myjoyonline.com/ghanas-banks-digitised-faster-than-theyre-secured-a-warning-the-country-must-heed/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T02:03:47.000Z",
-      "summary": "Last weekend, Ghana’s digital money stopped working for thousands of people. From late in the week through Sunday 29 November, coordinated cyberattacks disrupted mobile banking apps, online…",
-      "categories": [
-        "Business",
-        "Comp. Opinion",
-        "HP Opinion 1",
-        "BoG",
-        "CSA",
-        "Ghana",
-        "GhIPSS"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Afenyo-Markin bids farewell to Samuel Arthur Odoi-Sykes",
