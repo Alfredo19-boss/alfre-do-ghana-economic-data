@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-04T04:26:26.088Z",
+  "updated": "2026-12-04T04:36:27.449Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "‘Poverty does not know party colours’ – Mahama warns political opponents wishing government failure",
+      "link": "https://www.myjoyonline.com/poverty-does-not-know-party-colours-mahama-warns-political-opponents-wishing-government-failure/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T04:31:13.000Z",
+      "summary": "President John Dramani Mahama has cautioned Ghanaians against wishing for the failure of a government simply because they belong to an opposition political party, saying the consequences of…",
+      "categories": [
+        "National",
+        "News",
+        "Government",
+        "Mahama",
+        "poverty"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "BoG says containing AI-powered cyberattacks remains the immediate priority",
       "link": "https://www.myjoyonline.com/bog-says-containing-ai-powered-cyberattacks-remains-the-immediate-priority/",
@@ -54,7 +69,7 @@ window.GDC_PAPERS = {
       "title": "‘I cannot reset Ghana alone’ – Mahama calls for collective effort",
       "link": "https://www.myjoyonline.com/i-cannot-reset-ghana-alone-mahama-calls-for-collective-effort/",
       "source": "MyJoyOnline",
-      "published": "2026-12-04T03:39:00.000Z",
+      "published": "2026-12-04T03:29:00.000Z",
       "summary": "President John Dramani Mahama has called on Ghanaians, including political opponents, to support efforts to rebuild the country, warning that partisan divisions and the desire to see…",
       "categories": [
         "National",
@@ -119,20 +134,6 @@ window.GDC_PAPERS = {
         "National",
         "Banking cyber attack",
         "Saqib Nasir"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "‘If we had won in 2020, things would have been different’ – Mahama",
-      "link": "https://www.myjoyonline.com/if-we-had-won-in-2020-things-would-have-been-different-mahama/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T02:34:00.000Z",
-      "summary": "President John Dramani Mahama has said he now understands why the National Democratic Congress (NDC) lost the 2020 general election, recalling a message from the founder of Action Chapel…",
-      "categories": [
-        "News",
-        "Action Chapel International",
-        "John Mahama",
-        "Politics"
       ],
       "site": "https://www.myjoyonline.com/"
     },
