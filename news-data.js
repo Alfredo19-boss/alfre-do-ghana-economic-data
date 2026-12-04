@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-04T05:25:58.158Z",
+  "updated": "2026-12-04T12:57:12.790Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -16,11 +16,102 @@ window.GDC_NEWS = {
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (not an RSS/Atom feed)",
     "The High Street Journal: 10/10 stories",
-    "Ghana Business News: 3/10 stories",
+    "Ghana Business News: 6/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Ambassador Smith Calls for U.S. Investment in Ghana’s Agriculture",
+      "link": "https://thehighstreetjournal.com/ambassador-smith-calls-for-u-s-investment-in-ghanas-agriculture/",
+      "source": "The High Street Journal",
+      "published": "2026-12-04T12:02:19.000Z",
+      "summary": "Ambassador Victor Smith calls for commercial partnerships to modernise farming, expand food processing and strengthen Ghana’s agricultural value chain."
+    },
+    {
+      "title": "MMFL Warns Customers Against Festive Season Mobile Money Fraud",
+      "link": "https://thehighstreetjournal.com/mmfl-warns-customers-against-festive-season-mobile-money-fraud/",
+      "source": "The High Street Journal",
+      "published": "2026-12-04T11:30:00.000Z",
+      "summary": "MMFL has cautioned mobile money customers against festive season fraud, urging them to verify contacts, protect confidential information and avoid approving unsolicited transactions."
+    },
+    {
+      "title": "Commercial agriculture to get major share of US$10bn New Economy investment",
+      "link": "https://www.myjoyonline.com/commercial-agriculture-to-get-major-share-of-us10bn-new-economy-investment/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T10:44:53.000Z",
+      "summary": "In his Farmers’ Day message on Friday, 4 December, Dr Forson paid tribute to the men and women who feed the nation. “You deserve better incomes and a better life for your families!” he…"
+    },
+    {
+      "title": "Ghana’s Farm Labour Crisis, Market Failures Threaten Agricultural Investment and Food Security",
+      "link": "https://thehighstreetjournal.com/ghanas-farm-labour-crisis-market-failures-threaten-agricultural-investment-and-food-security/",
+      "source": "The High Street Journal",
+      "published": "2026-12-04T10:30:00.000Z",
+      "summary": "Rising labour costs, weak markets, land degradation and climate risks are undermining Ghanaian farmers' profitability, threatening agricultural investment, domestic food production, rural…"
+    },
+    {
+      "title": "Mood in German car industry worsens significantly – Ifo Institute",
+      "link": "https://www.ghanabusinessnews.com/2026/12/04/mood-in-german-car-industry-worsens-significantly-ifo-ifo-institute/",
+      "source": "Ghana Business News",
+      "published": "2026-12-04T10:00:20.000Z",
+      "summary": "The mood in the German car industry deteriorated in November, with the ifo Institute's business climate index falling from minus 4.1 points in October to minus 12 points."
+    },
+    {
+      "title": "GSTS @117: Alumni Equip Students with 3D Printing, Robotics Skills",
+      "link": "https://thehighstreetjournal.com/gsts-117-alumni-equip-students-with-3d-printing-robotics-skills/",
+      "source": "The High Street Journal",
+      "published": "2026-12-04T09:43:06.000Z",
+      "summary": "GSTS alumni are supporting practical technical education through a STEM programme introducing students to 3D printing, robotics, artificial intelligence and aviation, with the aim of…"
+    },
+    {
+      "title": "Saint Lucia invites Ghanaian businesses to explore investment opportunities",
+      "link": "https://www.ghanabusinessnews.com/2026/12/04/saint-lucia-invites-ghanaian-businesses-to-explore-investment-opportunities/",
+      "source": "Ghana Business News",
+      "published": "2026-12-04T09:27:11.000Z",
+      "summary": "Saint Lucia has invited Ghanaian businesses and investors to explore opportunities in its tourism, manufacturing, infrastructure, real estate and blue economy sectors to deepen economic…"
+    },
+    {
+      "title": "AU levy could generate $1.2b annually – says Mahama",
+      "link": "https://www.ghanabusinessnews.com/2026/12/04/au-levy-could-generate-1-2b-annually-says-mahama/",
+      "source": "Ghana Business News",
+      "published": "2026-12-04T08:33:29.000Z",
+      "summary": "President John Dramani Mahama has urged African Union (AU) member states to fully implement a 0.2 per cent import levy to generate an estimated $1.2 billion annually and reduce the Union's…"
+    },
+    {
+      "title": "Court remands uncle, niece over suspected cannabis trade",
+      "link": "https://www.ghanabusinessnews.com/2026/12/04/court-remands-uncle-niece-over-suspected-cannabis-trade/",
+      "source": "Ghana Business News",
+      "published": "2026-12-04T08:04:33.000Z",
+      "summary": "The Odumase-Krobo Circuit Court has remanded an uncle and his niece over the alleged possession and distribution of suspected cannabis at Sra, a suburb of Somanya in the Eastern Region."
+    },
+    {
+      "title": "COP31 Advanced Clean Energy Transition But Fell Short on Climate Finance, Stiell Says",
+      "link": "https://thehighstreetjournal.com/cop31-advanced-clean-energy-transition-but-fell-short-on-climate-finance-stiell-says/",
+      "source": "The High Street Journal",
+      "published": "2026-12-04T08:00:00.000Z",
+      "summary": "COP31 advanced clean energy and climate resilience efforts but failed to resolve disputes over fossil fuels and climate finance, prompting calls for stronger international cooperation and…"
+    },
+    {
+      "title": "Telecel Ghana drives inclusive digital future for young women through CyberHER Initiative",
+      "link": "https://www.myjoyonline.com/telecel-ghana-drives-inclusive-digital-future-for-young-women-through-cyberher-initiative/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T06:12:00.000Z",
+      "summary": "Telecel Ghana has reaffirmed its commitment to digital inclusion by supporting CyberHER, a cybersecurity training initiative designed to equip young women with industry-relevant skills to…"
+    },
+    {
+      "title": "Telecel Ghana to unveil third M’ahitti promo millionaire",
+      "link": "https://www.myjoyonline.com/telecel-ghana-to-unveil-third-mahitti-promo-millionaire/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T06:03:00.000Z",
+      "summary": "Telecel Ghana is set to unveil the third and final millionaire of its flagship M'ahitti Promo, bringing to a close one of the country's biggest customer reward campaigns in the…"
+    },
+    {
+      "title": "‘If there’s a loss, it’s not the customer’s loss’ – BoG on cyberattacks",
+      "link": "https://www.myjoyonline.com/if-theres-a-loss-its-not-the-customers-loss-bog-on-cyberattacks/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T05:54:00.000Z",
+      "summary": "The Bank of Ghana (BoG) has assured customers of financial institutions that they will not bear losses arising from cyberattacks on regulated financial institutions."
+    },
     {
       "title": "Farmers’ Day: Honouring Ghana’s Food Heroes Beyond the Celebrations",
       "link": "https://thehighstreetjournal.com/farmers-day-honouring-ghanas-food-heroes-beyond-the-celebrations/",
@@ -62,6 +153,13 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-04T05:00:00.000Z",
       "summary": "GRA has directed taxpayers and importers to pay through 23 designated banks following digital payment disruptions, highlighting the importance of resilient infrastructure for Ghana's…"
+    },
+    {
+      "title": "‘We are fighting with that enemy that we don’t know’ – BoG on AI threats",
+      "link": "https://www.myjoyonline.com/we-are-fighting-with-that-enemy-that-we-dont-know-bog-on-ai-threats/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T04:19:00.000Z",
+      "summary": "The Bank of Ghana (BoG) has described the growing wave of artificial intelligence (AI)-driven cyberattacks as a global technology pandemic, warning that financial institutions are…"
     },
     {
       "title": "BoG says containing AI-powered cyberattacks remains the immediate priority",
@@ -972,104 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-01T10:00:00.000Z",
       "summary": "The TUC is renewing calls for a national occupational safety law, warning that millions of informal workers remain exposed to workplace hazards and inadequate protection."
-    },
-    {
-      "title": "UN Chief Warns Aid Cuts Could Reverse Global Gains in Fight Against HIV",
-      "link": "https://thehighstreetjournal.com/un-chief-warns-aid-cuts-could-reverse-global-gains-in-fight-against-hiv/",
-      "source": "The High Street Journal",
-      "published": "2026-12-01T09:43:32.000Z",
-      "summary": "UN Secretary-General António Guterres warns that international aid cuts threaten global HIV gains, calling for renewed investment in prevention, testing and treatment to achieve the 2030…"
-    },
-    {
-      "title": "Illegal miners escalate assault on Ghana’s large gold mines, now targeting tailing pipes",
-      "link": "https://www.myjoyonline.com/illegal-miners-escalate-assault-on-ghanas-large-gold-mines-now-targeting-tailing-pipes/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-01T08:23:35.000Z",
-      "summary": "For years, Ghana's large gold mines have complained that illegal miners sneak onto their land and dig up their ground. At one of the country's biggest operations, the problem has now moved…"
-    },
-    {
-      "title": "Ghana and eight African countries to benefit from $135m health investment",
-      "link": "https://www.ghanabusinessnews.com/2026/12/01/ghana-and-eight-african-countries-to-benefit-from-135m-health-investment/",
-      "source": "Ghana Business News",
-      "published": "2026-12-01T06:00:21.000Z",
-      "summary": "Ghana and eight other African countries are to benefit from a $135 million investment by the Mohamed bin Zayed Foundation for Humanity to improve maternal and newborn survival and…"
-    },
-    {
-      "title": "Fidelity Bank opens IPO, invites public to acquire shares",
-      "link": "https://www.ghanabusinessnews.com/2026/12/01/fidelity-bank-opens-ipo-invites-public-to-acquire-shares/",
-      "source": "Ghana Business News",
-      "published": "2026-12-01T05:37:15.000Z",
-      "summary": "Fidelity Bank Ghana PLC has opened its Initial Public Offering (IPO), inviting the public to acquire shares in the bank as it marks 20 years of operations."
-    },
-    {
-      "title": "How Ghana’s Planned Rice & Sugar Import Bans May Risk Price Hikes & Violate WTO, ECOWAS Rules",
-      "link": "https://thehighstreetjournal.com/how-ghanas-planned-rice-sugar-import-bans-may-risk-price-hikes-violate-wto-ecowas-rules/",
-      "source": "The High Street Journal",
-      "published": "2026-12-01T05:05:00.000Z",
-      "summary": "The Chamber of Agribusiness Ghana warns that planned rice import bans and sugar quotas could trigger food price hikes and violate WTO, ECOWAS and AfCFTA rules, urging supply-linked…"
-    },
-    {
-      "title": "A 300-Basis-Point MPR Cut: What Does it Mean for the Economy & Households – CERPA’s Analysis",
-      "link": "https://thehighstreetjournal.com/a-300-basis-point-mpr-cut-what-does-it-mean-for-the-economy-households-cerpas-analysis/",
-      "source": "The High Street Journal",
-      "published": "2026-12-01T05:03:00.000Z",
-      "summary": "At its 133rd meeting in November 2026, the Bank of Ghana’s Monetary Policy Committee (MPC) announced a decisive 300-basis-point cut to the Monetary Policy Rate (MPR), lowering the benchmark…"
-    },
-    {
-      "title": "US$500m Road Project to Bridge Ghana’s Farm-to-Market Gaps",
-      "link": "https://thehighstreetjournal.com/us500m-road-project-to-bridge-ghanas-farm-to-market-gaps/",
-      "source": "The High Street Journal",
-      "published": "2026-12-01T05:02:00.000Z",
-      "summary": "Ghana is using data to prioritise feeder road rehabilitation under a US$500 million project aimed at connecting farmers to markets, reducing post-harvest losses and improving rural incomes."
-    },
-    {
-      "title": "Africa’s HIV Prevention Gains Hinge on Affordable Access and Stronger Health Systems",
-      "link": "https://thehighstreetjournal.com/africas-hiv-prevention-gains-hinge-on-affordable-access-and-stronger-health-systems/",
-      "source": "The High Street Journal",
-      "published": "2026-12-01T05:01:00.000Z",
-      "summary": "Africa’s progress in HIV prevention depends on affordable medicines, stronger local manufacturing, accessible community healthcare, supportive policies and sustained investment in frontline…"
-    },
-    {
-      "title": "Bee Arthur Returns to Runway as African Fashion Takes Centre Stage",
-      "link": "https://thehighstreetjournal.com/bee-arthur-returns-to-runway/",
-      "source": "The High Street Journal",
-      "published": "2026-12-01T05:00:00.000Z",
-      "summary": "The designer’s appearance at Rhythms on Da Runway highlighted the growing intersection of cultural heritage, sustainable fashion and opportunities for the creative economy"
-    },
-    {
-      "title": "Agbogbloshie’s Green Rebirth: From Waste Site to Industrial Hub",
-      "link": "https://thehighstreetjournal.com/agbogbloshies-green-rebirth-from-waste-site-to-industrial-hub/",
-      "source": "The High Street Journal",
-      "published": "2026-12-01T05:00:00.000Z",
-      "summary": "Agbogbloshie's proposed industrial transformation offers Ghana an opportunity to combine green investment, modern recycling, job creation and inclusive economic development while addressing…"
-    },
-    {
-      "title": "Ghana targets 30% local poultry production by year-end – Opoku",
-      "link": "https://www.myjoyonline.com/ghana-targets-30-local-poultry-production-by-year-end-opoku/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-01T04:54:00.000Z",
-      "summary": "Ghana is projecting a stronger performance in domestic poultry production this year, with the government expecting local farmers to supply 30 per cent of the country’s poultry needs by…"
-    },
-    {
-      "title": "ADB MD eulogises banks’ customers in wake of sector cybersecurity disruptions",
-      "link": "https://www.myjoyonline.com/adb-md-eulogises-banks-customers-in-wake-of-sector-cybersecurity-disruptions/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-01T04:50:00.000Z",
-      "summary": "The Managing Director of Agricultural Development Bank (ADB) PLC has commended customers of banks across the country for their remarkable patience, resilience, understanding, and continued…"
-    },
-    {
-      "title": "Fidelity Bank urges public to buy shares, assures of dividend payments",
-      "link": "https://gna.org.gh/2026/12/fidelity-bank-urges-public-to-buy-shares-assures-of-dividendpayments/",
-      "source": "Ghana News Agency",
-      "published": "2026-12-01T04:41:12.000Z",
-      "summary": "Stay up-to-date on the latest news from Ghana and the world. Visit the Ghana News Agency (GNA) website now. GNA provides comprehensive coverage of Ghanaian politics, economy, business and…"
-    },
-    {
-      "title": "Ghana banks left ‘back doors’ open to cyberattacks – Atuahene",
-      "link": "https://www.myjoyonline.com/ghana-banks-left-back-doors-open-to-cyberattacks-atuahene/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-01T04:09:23.000Z",
-      "summary": "Banking consultant Dr Richmond Atuahene has criticised Ghana’s financial sector for placing greater emphasis on digital expansion than on protecting its systems against cyberattacks, saying…"
     }
   ]
 };

@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-04T05:26:28.122Z",
+  "updated": "2026-12-04T12:57:42.743Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,118 +21,189 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
-      "title": "‘Poverty does not know party colours’ – Mahama warns political opponents wishing government failure",
-      "link": "https://www.myjoyonline.com/poverty-does-not-know-party-colours-mahama-warns-political-opponents-wishing-government-failure/",
+      "title": "Top-Up Pharmacy CEO thanks President Mahama for visit to Airport Hills branch",
+      "link": "https://www.myjoyonline.com/top-up-pharmacy-ceo-thanks-president-mahama-for-visit-to-airport-hills-branch/",
       "source": "MyJoyOnline",
-      "published": "2026-12-04T04:31:13.000Z",
-      "summary": "President John Dramani Mahama has cautioned Ghanaians against wishing for the failure of a government simply because they belong to an opposition political party, saying the consequences of…",
+      "published": "2026-12-04T12:50:37.000Z",
+      "summary": "The Chief Executive Officer of Top-Up Pharmacy, Dr. Richard Kwadwo Odor, has expressed appreciation to President John Dramani Mahama following his recent visit to the pharmacy’s Airport…",
       "categories": [
         "National",
-        "News",
-        "Government",
         "Mahama",
-        "poverty"
+        "Top-Up Pharmacy"
       ],
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Oil inches up after more than 2% drop, investors eye Middle East disruptions",
-      "link": "https://www.myjoyonline.com/oil-inches-up-after-more-than-2-drop-investors-eye-middle-east-disruptions/",
+      "title": "Heritage Cedi errors: Amin Adam demands dismissal of BoG officials",
+      "link": "https://www.myjoyonline.com/heritage-cedi-errors-amin-adam-demands-dismissal-of-bog-officials/",
       "source": "MyJoyOnline",
-      "published": "2026-12-04T04:27:00.000Z",
-      "summary": "Oil prices were little changed on Friday as rising crude and fuel ​supplies in the US, the world's biggest crude producer, ‌eased fears about Middle East supply disruptions from the…",
+      "published": "2026-12-04T12:47:54.000Z",
+      "summary": "Former Finance Minister Dr Mohammed Amin Adam has called for the dismissal of Bank of Ghana (BoG) officials who approved the new Heritage Series banknotes, following the central bank's…",
       "categories": [
-        "International",
-        "Oil prices"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "‘We are fighting with that enemy that we don’t know’ – BoG on AI threats",
-      "link": "https://www.myjoyonline.com/we-are-fighting-with-that-enemy-that-we-dont-know-bog-on-ai-threats/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T04:19:00.000Z",
-      "summary": "The Bank of Ghana (BoG) has described the growing wave of artificial intelligence (AI)-driven cyberattacks as a global technology pandemic, warning that financial institutions are…",
-      "categories": [
-        "Banking and Finance",
-        "National",
+        "Politics",
+        "Amin Adam",
         "Bank of Ghana",
-        "Banking cyber attacks"
+        "Cedi"
       ],
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "BoG says containing AI-powered cyberattacks remains the immediate priority",
-      "link": "https://www.myjoyonline.com/bog-says-containing-ai-powered-cyberattacks-remains-the-immediate-priority/",
+      "title": "Two arrested for looting students’ belongings as fire guts Evandy Hostel near KNUST",
+      "link": "https://www.myjoyonline.com/two-arrested-for-looting-students-belongings-as-fire-guts-evandy-hostel-near-knust/",
       "source": "MyJoyOnline",
-      "published": "2026-12-04T03:58:00.000Z",
-      "summary": "The Bank of Ghana (BoG) says containing artificial intelligence-powered cyberattacks and minimising their impact on financial institutions remain its immediate priority as the global…",
-      "categories": [
-        "Banking and Finance",
-        "National",
-        "Bank of Ghana (BoG)",
-        "Banking cyber attack"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Over 200,000 attempts to breach financial systems in a day – BoG reveals",
-      "link": "https://www.myjoyonline.com/over-200000-attempts-to-breach-financial-systems-in-a-day-bog-reveals/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T03:41:00.000Z",
-      "summary": "The Bank of Ghana (BoG) has revealed that some regulated financial institutions have reported more than 200,000 attempts to breach their systems in a single day, exposing the scale of the…",
-      "categories": [
-        "Banking and Finance",
-        "HP Business 1",
-        "National",
-        "Top Story",
-        "Bank of Ghana",
-        "Banking cyber attack"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "‘I cannot reset Ghana alone’ – Mahama calls for collective effort",
-      "link": "https://www.myjoyonline.com/i-cannot-reset-ghana-alone-mahama-calls-for-collective-effort/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T03:29:00.000Z",
-      "summary": "President John Dramani Mahama has called on Ghanaians, including political opponents, to support efforts to rebuild the country, warning that partisan divisions and the desire to see…",
+      "published": "2026-12-04T12:45:36.000Z",
+      "summary": "Two persons have been arrested for allegedly attempting to steal items belonging to students affected by the fire that gutted Evandy Hostel at Ayeduase near the Kwame Nkrumah University of…",
       "categories": [
         "National",
         "News",
+        "Evandy Hostel",
+        "Fire"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Fire guts classroom block at Nsawam vocational institute",
+      "link": "https://www.myjoyonline.com/fire-guts-classroom-block-at-nsawam-vocational-institute/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T12:45:30.000Z",
+      "summary": "A fire outbreak has destroyed parts of a storey classroom block at the Doctor Paula Marshall Vocational Institute in Ayi-Bonte, Nsawam, in the Eastern Region.",
+      "categories": [
+        "Regional",
+        "Nsawam",
+        "Nsawam vocational institute"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ghana needs more Julius Debrahs to grow local businesses – Kwame Pianim",
+      "link": "https://www.myjoyonline.com/ghana-needs-more-julius-debrahs-to-grow-local-businesses-kwame-pianim/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T12:33:59.000Z",
+      "summary": "Senior economist and statesman Kwame Pianim has lavished praise on the Chief of Staff, Julius Debrah, describing him as a “uniquely gifted man” whose support for and commitment to…",
+      "categories": [
+        "National",
         "Ghana",
-        "Mahama"
+        "Kwame Pianim"
       ],
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Ivory Coast cocoa smuggling to Ghana is lower than expected, sources say",
-      "link": "https://www.myjoyonline.com/ivory-coast-cocoa-smuggling-to-ghana-is-lower-than-expected-sources-say/",
+      "title": "Sankofa must guide Africa’s development and future – Theologian Gilbert Bouhairie",
+      "link": "https://www.myjoyonline.com/sankofa-must-guide-africas-development-and-future-theologian-gilbert-bouhairie/",
       "source": "MyJoyOnline",
-      "published": "2026-12-04T03:25:00.000Z",
-      "summary": "The flow of smuggled cocoa from Ivory Coast into neighbouring countries has been far lower than traders expected, despite a wide price gap with Ghana and others, and ahead of the European…",
+      "published": "2026-12-04T12:29:30.000Z",
+      "summary": "Ghanaian-American Pan-African theologian Dr Gilbert Kobina Bouhairie has called on Africans to draw on ancestral wisdom and cultural knowledge to shape the continent’s development, arguing…",
       "categories": [
-        "Economy",
-        "HP News 10",
         "National",
-        "Cocoa Smuggling",
-        "Ivory Coast"
+        "Africa",
+        "Sankofa"
       ],
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Thousands of AI agents are constantly trying to breach financial systems – Saqib Nasir",
-      "link": "https://www.myjoyonline.com/thousands-of-ai-agents-are-constantly-trying-to-breach-financial-systems-saqib-nasir/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T03:17:00.000Z",
-      "summary": "CEO of CIS Ghana/MOJO Payments, Saqib Nasir, has warned of a growing cybersecurity threat to financial institutions as thousands of artificial intelligence (AI) agents are deployed to…",
+      "title": "42nd Farmers’ Day: Dormaahene calls for investment in food processing to protect farmers’ incomes",
+      "link": "https://www.graphic.com.gh/news/general-news/42nd-farmers-day-dormaahene-calls-for-investment-in-food-processing-to-protect-farmers-incomes.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-04T11:58:29.000Z",
+      "summary": "",
       "categories": [
-        "Banking and Finance",
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "24H+ Secretariat outlines plans to boost farmers’ incomes through GROW24 programme",
+      "link": "https://www.myjoyonline.com/24h-secretariat-outlines-plans-to-boost-farmers-incomes-through-grow24-programme/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T11:51:58.000Z",
+      "summary": "The 24-Hour Economy and Accelerated Export Development (24H+) Secretariat has reaffirmed its commitment to improving farmers’ incomes, expanding agricultural production and creating jobs…",
+      "categories": [
+        "HP News 8",
         "National",
-        "Banking cyber attack",
-        "Saqib Nasir"
+        "24H+ Secretariat",
+        "Grow24"
       ],
       "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Fast-track Nyinahin bauxite project to curb galamsey – Atwima Mponua NDC executives",
+      "link": "https://www.myjoyonline.com/fast-track-nyinahin-bauxite-project-to-curb-galamsey-atwima-mponua-ndc-executives-2/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T11:48:14.000Z",
+      "summary": "The Constituency Executives of the National Democratic Congress (NDC) in Atwima Mponua in the Ashanti region are demanding that government expedite the Nyinahin Bauxite Mining Project.",
+      "categories": [
+        "HP News 6",
+        "National",
+        "Bauxite",
+        "Nyinahin"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "LIVE VIDEO: 42nd National Farmers’ Day celebration in Sunyani",
+      "link": "https://www.graphic.com.gh/news/general-news/watch-live-42nd-national-farmers-day-celebration-in-sunyani.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-04T11:34:44.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Democracy must deliver freedom and economic growth – Bawumia",
+      "link": "https://www.graphic.com.gh/news/politics/democracy-must-deliver-freedom-and-economic-growth-bawumia.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-04T10:47:02.000Z",
+      "summary": "",
+      "categories": [
+        "Politics"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "'No payment required': MoH to open recruitment portal for medical officers and dentists from Dec 8",
+      "link": "https://www.graphic.com.gh/news/general-news/no-payment-required-moh-to-open-recruitment-portal-for-medical-officers-and-dentists-from-dec-8.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-04T09:43:32.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Why Economist and Statesman Kwame Pianim says 'we need more Julius Debrahs in this country' [VIDEO]",
+      "link": "https://www.graphic.com.gh/news/politics/why-economist-and-statesman-kwame-pianim-said-about-julius-debrah-video.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-04T09:41:54.000Z",
+      "summary": "",
+      "categories": [
+        "Politics"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "'We must wean the AU off donor dependence ': President Mahama urges implementation of 0.2% import levy",
+      "link": "https://www.graphic.com.gh/news/general-news/we-must-wean-the-au-off-donor-dependence-president-mahama-urges-implementation-of-0-2-import-levy.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-04T09:37:35.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "'The youth are losing patience': Ablakwa tells African leaders the time for action is now",
+      "link": "https://www.graphic.com.gh/news/general-news/the-youth-are-losing-patience-ablakwa-tells-african-leaders-the-time-for-action-is-now.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-04T09:24:42.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "Baba Sadiq presents letters of credence to Tinubu as Ghana’s High Commissioner to Nigeria",
@@ -217,28 +288,6 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "ECOWAS commends Ghana for 99.71 per cent payment of Community Levy",
-      "link": "https://www.graphic.com.gh/news/politics/ecowas-commends-ghana-for-99-71-payment-of-community-levy.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-03T17:59:46.000Z",
-      "summary": "",
-      "categories": [
-        "Politics"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Cyberattacks: 6 arrested; 8 banks yet to restore online services - Sam George tells Parliament",
-      "link": "https://www.graphic.com.gh/news/general-news/cyberattacks-6-arrested-8-banks-yet-to-restore-online-services-sam-george-tells-parliament.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-03T17:40:38.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
       "title": "Army wins 2026 tri-service shooting competition",
       "link": "https://ghanaiantimes.com.gh/army-wins-2026-tri-service-shooting-competition/",
       "source": "Ghanaian Times",
@@ -259,61 +308,6 @@ window.GDC_PAPERS = {
         "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Dr Clement Apaak appointed to Global Disability-Inclusive Education Council",
-      "link": "https://www.graphic.com.gh/news/education/dr-clement-apaak-appointed-to-global-disability-inclusive-education-council.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-03T16:20:58.000Z",
-      "summary": "",
-      "categories": [
-        "Education"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "ECG unveils plan to end Accra East power outages",
-      "link": "https://www.graphic.com.gh/news/general-news/ecg-unveils-plan-to-end-accra-east-power-outages.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-03T16:15:27.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "GREDA President reveals $1.3million land fraud loss",
-      "link": "https://www.graphic.com.gh/news/general-news/greda-president-reveals-1-3million-land-fraud-loss.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-03T16:04:33.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Tamale Girls SHS honours founder",
-      "link": "https://www.graphic.com.gh/news/education/tamale-girls-shs-honours-founder.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-03T14:11:09.000Z",
-      "summary": "",
-      "categories": [
-        "Education"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "NMC appoints Mieza-Mea Alleah as new Managing Director for Graphic Communications Group Ltd",
-      "link": "https://www.graphic.com.gh/news/general-news/nmc-appoints-mieza-mea-alleah-as-new-managing-director-for-graphic-communications-group-ltd.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-03T12:53:13.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
     }
   ]
 };
