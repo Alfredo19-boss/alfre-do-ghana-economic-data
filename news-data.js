@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-04T04:15:57.560Z",
+  "updated": "2026-12-04T04:25:55.828Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "BoG says containing AI-powered cyberattacks remains the immediate priority",
+      "link": "https://www.myjoyonline.com/bog-says-containing-ai-powered-cyberattacks-remains-the-immediate-priority/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T03:58:00.000Z",
+      "summary": "The Bank of Ghana (BoG) says containing artificial intelligence-powered cyberattacks and minimising their impact on financial institutions remain its immediate priority as the global…"
+    },
     {
       "title": "Over 200,000 attempts to breach financial systems in a day – BoG reveals",
       "link": "https://www.myjoyonline.com/over-200000-attempts-to-breach-financial-systems-in-a-day-bog-reveals/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-11-30T23:04:00.000Z",
       "summary": "The Director of CUTS International's West Africa Regional Centre, Appiah Kusi Adomako, has urged bank customers to be patient as regulators investigate a cyber threat that has disrupted…"
-    },
-    {
-      "title": "Softcare reaffirms its commitment to tax compliance, applauds GRA",
-      "link": "https://www.myjoyonline.com/softcare-reaffirmed-its-commitment-to-tax-compliance-applauds-gra/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T22:03:24.000Z",
-      "summary": "The company contributed GH¢325 million in taxes in 2025 and GH¢284 million between January and September 2026."
     }
   ]
 };

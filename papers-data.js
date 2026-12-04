@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-04T04:16:27.994Z",
+  "updated": "2026-12-04T04:26:26.088Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,20 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "BoG says containing AI-powered cyberattacks remains the immediate priority",
+      "link": "https://www.myjoyonline.com/bog-says-containing-ai-powered-cyberattacks-remains-the-immediate-priority/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T03:58:00.000Z",
+      "summary": "The Bank of Ghana (BoG) says containing artificial intelligence-powered cyberattacks and minimising their impact on financial institutions remain its immediate priority as the global…",
+      "categories": [
+        "Banking and Finance",
+        "National",
+        "Bank of Ghana (BoG)",
+        "Banking cyber attack"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Over 200,000 attempts to breach financial systems in a day – BoG reveals",
       "link": "https://www.myjoyonline.com/over-200000-attempts-to-breach-financial-systems-in-a-day-bog-reveals/",
       "source": "MyJoyOnline",
@@ -33,6 +47,20 @@ window.GDC_PAPERS = {
         "Top Story",
         "Bank of Ghana",
         "Banking cyber attack"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "‘I cannot reset Ghana alone’ – Mahama calls for collective effort",
+      "link": "https://www.myjoyonline.com/i-cannot-reset-ghana-alone-mahama-calls-for-collective-effort/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T03:39:00.000Z",
+      "summary": "President John Dramani Mahama has called on Ghanaians, including political opponents, to support efforts to rebuild the country, warning that partisan divisions and the desire to see…",
+      "categories": [
+        "National",
+        "News",
+        "Ghana",
+        "Mahama"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -105,36 +133,6 @@ window.GDC_PAPERS = {
         "Action Chapel International",
         "John Mahama",
         "Politics"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "King Charles and Idris Elba to appear as double act for charity film",
-      "link": "https://www.myjoyonline.com/king-charles-and-idris-elba-to-appear-as-double-act-for-charity-film-2/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T02:21:00.000Z",
-      "summary": "King Charles III and Sir Idris Elba are to appear as a double act in a special Netflix film for Christmas focusing on efforts to help disadvantaged young people.",
-      "categories": [
-        "International",
-        "Movies",
-        "Idris Elba",
-        "King Charles III"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Getting the Ghana sovereign wealth fund right: lessons for the MIIF-GIIF merger",
-      "link": "https://www.myjoyonline.com/getting-the-ghana-sovereign-wealth-fund-right-lessons-for-the-miif-giif-merger/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T02:17:50.000Z",
-      "summary": "Government has also positioned the fund as an equity partner for investments under the 24-Hour Economy and Accelerated Export Development Programme. In that role, it would help originate…",
-      "categories": [
-        "Business",
-        "Features",
-        "GIIF",
-        "GSWF",
-        "KPMG",
-        "MIIF"
       ],
       "site": "https://www.myjoyonline.com/"
     },
