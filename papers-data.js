@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-04T22:42:31.175Z",
+  "updated": "2026-12-04T23:52:28.647Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -114,6 +114,21 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "Ghanaian institutions sweep top honours at Pan-African financial inclusion awards in Kigali",
+      "link": "https://www.myjoyonline.com/ghanaian-institutions-sweep-top-honours-at-pan-african-financial-inclusion-awards-in-kigali/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T20:29:00.000Z",
+      "summary": "Ghanaian community banks, credit unions and financial sector leaders have secured several top honours at the 2026 Pan-African Financial Inclusion Awards in Kigali, Rwanda, in a strong…",
+      "categories": [
+        "Business",
+        "News",
+        "Award",
+        "Ghana",
+        "Kigali"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "KNUST Agric Science student wins National Best Youth in Poultry Farming",
       "link": "https://www.myjoyonline.com/knust-agric-science-student-wins-national-best-youth-in-poultry-farming/",
       "source": "MyJoyOnline",
@@ -124,22 +139,6 @@ window.GDC_PAPERS = {
         "National",
         "Jackson Kojo Asabil",
         "National Best Youth in Poultry Farming"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "An SHS with students and teachers, but not the facilities to teach them",
-      "link": "https://www.myjoyonline.com/a-shs-with-students-and-teachers-but-not-the-facilities-to-teach-them/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T20:11:22.000Z",
-      "summary": "At Effiduase Senior High Technical School in the Ashanti region, teachers struggle to find classrooms, students sometimes stand through lessons, and practical subjects lack the facilities…",
-      "categories": [
-        "Education",
-        "Features",
-        "News",
-        "Ashanti Region",
-        "Effiduase SHTS",
-        "GES"
       ],
       "site": "https://www.myjoyonline.com/"
     },

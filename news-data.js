@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-04T22:42:27.699Z",
+  "updated": "2026-12-04T23:52:26.339Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -15,7 +15,7 @@ window.GDC_NEWS = {
   "log": [
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (not an RSS/Atom feed)",
-    "The High Street Journal: failed (HTTP 403)",
+    "The High Street Journal: 10/10 stories",
     "Ghana Business News: 4/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: 0/0 stories"
@@ -48,6 +48,13 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-04T20:44:04.000Z",
       "summary": "The New Patriotic Party (NPP) has congratulated farmers and fisherfolk across the country on the occasion of the 42nd National Farmers’ Day, urging the government to prioritise agriculture…"
+    },
+    {
+      "title": "Ghanaian institutions sweep top honours at Pan-African financial inclusion awards in Kigali",
+      "link": "https://www.myjoyonline.com/ghanaian-institutions-sweep-top-honours-at-pan-african-financial-inclusion-awards-in-kigali/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T20:29:00.000Z",
+      "summary": "Ghanaian community banks, credit unions and financial sector leaders have secured several top honours at the 2026 Pan-African Financial Inclusion Awards in Kigali, Rwanda, in a strong…"
     },
     {
       "title": "KNUST Agric Science student wins National Best Youth in Poultry Farming",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-01T17:21:33.000Z",
       "summary": "Two words from the Governor of the Bank of Ghana have brought artificial intelligence (AI) into the discussion about recent cyber attacks: “agent swarm.” On 27 November 2026, customers of…"
-    },
-    {
-      "title": "Emerging AI-Driven Cyberattacks and the Future of Cybersecurity in Ghana",
-      "link": "https://thehighstreetjournal.com/emerging-ai-driven-cyberattacks-and-the-future-of-cybersecurity-in-ghana/",
-      "source": "The High Street Journal",
-      "published": "2026-12-01T17:16:20.000Z",
-      "summary": "By: Rebecca Yakubu Akatue (PhD)(gbekay@yahoo.com) 1. Introduction The rapid advancement of Artificial Intelligence (AI) is transforming the cybersecurity landscape. AI is increasingly used…"
     }
   ]
 };
