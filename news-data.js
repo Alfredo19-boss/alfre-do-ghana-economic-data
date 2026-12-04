@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-04T05:05:56.972Z",
+  "updated": "2026-12-04T05:15:56.575Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -27,6 +27,13 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-04T05:05:00.000Z",
       "summary": "Rising food prices, inadequate agricultural infrastructure, and climate risks highlight the need to turn promises of agricultural transformation into tangible support for the people who…"
+    },
+    {
+      "title": "Tomatoes Record 95% Inflation as Households Spend GH¢1.60 on Veggie for Every GH¢100",
+      "link": "https://thehighstreetjournal.com/tomatoes-record-95-inflation-as-households-spend-gh%c2%a21-60-on-veggie-for-every-gh%c2%a2100/",
+      "source": "The High Street Journal",
+      "published": "2026-12-04T05:03:00.000Z",
+      "summary": "Tomatoes account for GH¢1.60 of every GH¢100 households spend, compared with just one pesewa for shrimps. Their 95% price surge exposes Ghana’s seasonal supply challenges and strengthens…"
     },
     {
       "title": "Cedi Note Errors: Excellence Movement Calls for Higher National Standards as Ghana Approaches 70",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-01T04:09:23.000Z",
       "summary": "Banking consultant Dr Richmond Atuahene has criticised Ghana’s financial sector for placing greater emphasis on digital expansion than on protecting its systems against cyberattacks, saying…"
-    },
-    {
-      "title": "Customer experience must have a seat at the table – Marketing Expert",
-      "link": "https://www.myjoyonline.com/customer-experience-must-have-a-seat-at-the-table-marketing-expert-2/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-01T03:05:00.000Z",
-      "summary": "Head of Brand and Marketing at Stanbic Bank Ghana has urged businesses to give customers a stronger voice in corporate decision-making, stressing that customer insights should shape…"
     }
   ]
 };
