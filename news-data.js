@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-04T02:25:57.971Z",
+  "updated": "2026-12-04T03:05:56.778Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -55,6 +55,27 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-04T00:14:39.000Z",
       "summary": "The Ghana Chamber of Mines has called for the introduction of a National Exploration Incentives Programme to attract investment in mineral exploration and secure the long-term…"
+    },
+    {
+      "title": "AI-driven cyber threats are evolving rapidly – MOJO Payments CEO",
+      "link": "https://www.myjoyonline.com/ai-driven-cyber-threats-are-evolving-rapidly-mojo-payments-ceo/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-03T23:38:00.000Z",
+      "summary": "Chief Executive Officer of CIS Ghana/MOJO Payments, Saqib Nasir, warned that artificial intelligence (AI) is rapidly transforming cyber threats, making attacks increasingly sophisticated…"
+    },
+    {
+      "title": "Cyberattacks are getting smarter as AI agents learn and share information – Saqib Nasir",
+      "link": "https://www.myjoyonline.com/cyberattacks-are-getting-smarter-as-ai-agents-learn-and-share-information-saqib-nasir/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-03T23:19:00.000Z",
+      "summary": "The CEO of CIS Ghana/MOJO Payments, Saqib Nasir, has warned that cyberattacks are becoming increasingly sophisticated as artificial intelligence (AI) agents continuously learn, upgrade…"
+    },
+    {
+      "title": "AI-powered cyberattacks pose growing threat to Ghana’s financial sector – MOJO Payments CEO",
+      "link": "https://www.myjoyonline.com/ai-powered-cyberattacks-pose-growing-threat-to-ghanas-financial-sector-mojo-payments-ceo/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-03T22:58:00.000Z",
+      "summary": "The CEO of CIS Ghana/MOJO Payments, Saqib Nasir, has warned of a growing cybersecurity threat to Ghana’s financial sector as criminals increasingly deploy artificial intelligence (AI) to…"
     },
     {
       "title": "IAA Ghana seeks to expand membership beyond advertising agencies",
@@ -1049,27 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-11-30T19:02:27.000Z",
       "summary": "The Bank of Ghana (BoG) has directed banks and Payment Service Providers (PSPs) to immediately deploy smart fraud monitoring tools to detect and block suspicious transactions amid a rise in…"
-    },
-    {
-      "title": "PETROSOL Excels, Links Growth Strategy to Local Enterprise Development",
-      "link": "https://thehighstreetjournal.com/petrosol-excels-links-growth-strategy-to-local-enterprise-development/",
-      "source": "The High Street Journal",
-      "published": "2026-11-30T18:00:00.000Z",
-      "summary": "PETROSOL links its AGI award recognition to a growth strategy centred on local enterprise development, stakeholder value and sustainable indigenous participation."
-    },
-    {
-      "title": "Transport Minister unveils five-point agenda to modernise Ghana’s logistics sector",
-      "link": "https://www.myjoyonline.com/transport-minister-unveils-five-point-agenda-to-modernise-ghanas-logistics-sector/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T17:23:31.000Z",
-      "summary": "The Minister of Transport, Mr Joseph Bukari Nikpe, has outlined five strategic priorities aimed at transforming Ghana into a modern, technology-driven logistics hub capable of competing…"
-    },
-    {
-      "title": "GSTS Model Challenges Ghana to Rethink Skills Development for Industry",
-      "link": "https://thehighstreetjournal.com/gsts-model-challenges-ghana-to-rethink-skills-development-for-industry/",
-      "source": "The High Street Journal",
-      "published": "2026-11-30T17:00:00.000Z",
-      "summary": "GSTS’s 117-year legacy has renewed debate over Ghana’s technical education priorities, with calls for sustainable funding, modern infrastructure and practical science-based learning to…"
     }
   ]
 };
