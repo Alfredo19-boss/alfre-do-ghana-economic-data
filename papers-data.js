@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-04T01:56:28.043Z",
+  "updated": "2026-12-04T02:06:27.930Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,30 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Afenyo-Markin bids farewell to Samuel Arthur Odoi-Sykes",
+      "link": "https://ghanaiantimes.com.gh/afenyo-markin-bids-farewell-to-samuel-arthur-odoi-sykes/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-04T02:02:49.000Z",
+      "summary": "Minority Leader, Alexander Afenyo-Markin, has joined family, friends and political associates at the Wesley Methodist Cathedral in Accra to bid a final farewell to Samuel Arthur Odoi-Sykes…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "GNFS conducts fire and rescue drill at NCA in Upper East",
+      "link": "https://ghanaiantimes.com.gh/gnfs-conducts-fire-and-rescue-drill-at-nca-in-upper-east/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-04T01:57:06.000Z",
+      "summary": "The Ghana National Fire Service (GNFS), Upper East Regional Command, has conducted a fire and rescue simulation exercise at the National Communications Authority (NCA) in collaboration with…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
     {
       "title": "GES celebrates International Day Of Persons With Disabilities, increases Feeding Grant To GH₵15",
       "link": "https://ghanaiantimes.com.gh/ges-celebrates-international-day-of-persons-with-disabilities-increases-feeding-grant-to-gh%e2%82%b515/",
@@ -284,29 +308,6 @@ window.GDC_PAPERS = {
       "summary": "Ghanaian footwear manufacturer, Shoe Fabriek, has donated 600 pairs of shoes and sandals valued at more than GH¢100,000 to the Mampong Demonstration School for the Deaf and the Akropong…",
       "categories": [
         "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Ghana secures €8m for Managing Migration Better Project",
-      "link": "https://ghanaiantimes.com.gh/ghana-secures-e8m-for-managing-migration-better-project/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-03T07:14:49.000Z",
-      "summary": "The Minister for the Interior, Mr Muntaka Mohammed-Mubarak, has reaffirmed the government’s commitment to promoting internal security, strengthening migration governance and protecting the…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Tennis: Interplast Open Championship goes international",
-      "link": "https://ghanaiantimes.com.gh/tennis-interplast-open-championship-goes-international/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-03T07:07:22.000Z",
-      "summary": "The seventh edition of the Interplast Open Tennis Championship has been slated for the Accra Lawn Tennis Club (ALTC) from December 7 to 12. It is expected to assemble top-ranked players…",
-      "categories": [
-        "Sports"
       ],
       "site": "https://ghanaiantimes.com.gh/"
     }
