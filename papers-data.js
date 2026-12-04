@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-04T13:47:15.243Z",
+  "updated": "2026-12-04T13:57:14.763Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,81 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ghana must embrace research and technology to transform agriculture – Eric Opoku",
+      "link": "https://www.myjoyonline.com/ghana-must-embrace-research-and-technology-to-transform-agriculture-eric-opoku/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T13:54:19.000Z",
+      "summary": "The Minister for Food and Agriculture, Eric Opoku, says Ghana must take ownership of its agricultural transformation agenda by moving beyond conventional farming methods to embrace…",
+      "categories": [
+        "Agribusiness",
+        "National",
+        "Agriculture",
+        "Eric Opoku",
+        "Ghana"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Mahama calls for urgent measures to reduce Ghana’s food import bill",
+      "link": "https://www.myjoyonline.com/mahama-calls-for-urgent-measures-to-reduce-ghanas-food-import-bill/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T13:54:14.000Z",
+      "summary": "President John Dramani Mahama has called for concerted efforts to reduce Ghana's food import bill, insisting that the country must prioritise domestic production to strengthen food security…",
+      "categories": [
+        "Agribusiness",
+        "National",
+        "News",
+        "Food Import Bill",
+        "Mahama"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Gov’t allocates GH₵550m to build 10 modern storage centers to manage excess grain – Mahama",
+      "link": "https://www.myjoyonline.com/govt-allocates-gh%e2%82%b5550m-to-build-10-modern-storage-centers-to-manage-excess-grain-mahama/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T13:53:48.000Z",
+      "summary": "President John Mahama says the government has allocated GH¢550 million in the 2027 Budget to construct 10 modern agricultural storage centres to help manage excess grain production and…",
+      "categories": [
+        "Agribusiness",
+        "National",
+        "agricultural storage centres",
+        "President John Mahama"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "One God Family donates GHC 20k to Konadu and Tony Loco",
+      "link": "https://www.myjoyonline.com/one-god-family-donates-ghc-20k-to-konadu-and-tony-loco/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T13:51:31.000Z",
+      "summary": "A charity organisation, One God Family, has donated GHC 20,000 and food items to former world boxing champion Nana Yaw Konadu and veteran boxing coach Tony Loco to support their welfare.",
+      "categories": [
+        "Boxing",
+        "HP Sports 2",
+        "Mohammed Sarki",
+        "Nana Yaw Konadu",
+        "Tony Loco"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "I never said I was banning cashew exports – Mahama clarifies 90-day restriction",
+      "link": "https://www.myjoyonline.com/i-never-said-i-was-banning-cashew-exports-mahama-clarifies-90-day-restriction/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T13:48:46.000Z",
+      "summary": "President John Dramani Mahama has clarified that government is not planning to impose a blanket ban on cashew exports, but rather a 90-day delay at the beginning of the harvesting season to…",
+      "categories": [
+        "Agribusiness",
+        "National",
+        "Top Story",
+        "ban",
+        "Cashew",
+        "Mahama"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "‘Semenyo can help us’ – Man City boss Enzo Maresca",
       "link": "https://www.myjoyonline.com/semenyo-can-help-us-man-city-boss-enzo-maresca/",
@@ -59,87 +134,13 @@ window.GDC_PAPERS = {
       "summary": "The Minister for Food and Agriculture, Eric Opoku, has stressed the importance of science, research, innovation and technology in transforming Ghana’s agricultural sector.",
       "categories": [
         "Agribusiness",
-        "HP News 1",
+        "HP News 5",
         "National",
         "Regional",
         "Agriculture",
         "Eric Opoku",
         "Ghana",
         "Research"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Farmers’ Day awards recognise excellence across agricultural value chain – Eric Opoku",
-      "link": "https://www.myjoyonline.com/farmers-day-awards-recognise-excellence-across-agricultural-value-chain-eric-opoku/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T13:28:32.000Z",
-      "summary": "The Minister for Food and Agriculture, Eric Opoku, says the National Farmers’ Day awards are designed to recognise excellence across the agricultural value chain and encourage broader…",
-      "categories": [
-        "Agribusiness",
-        "National",
-        "Regional",
-        "Eric Opoku",
-        "Farmers’ Day"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Full Text: Minister for Food and Agriculture at the Grand Durbar and National Awards Ceremony of the 42nd National Farmers’ Day Celebration",
-      "link": "https://www.myjoyonline.com/full-text-minister-for-food-and-agriculture-at-the-grand-durbar-and-national-awards-ceremony-of-the-42nd-national-farmers-day-celebration/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T13:27:49.000Z",
-      "summary": "Your Excellency John Dramani Mahama, President of the Republic of Ghana and Special Guest of Honour;",
-      "categories": [
-        "National",
-        "Farmers’ Day Celebration"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Fisheries sector to honour National Best Fisher with GH¢200,000 and truck – Minister",
-      "link": "https://www.myjoyonline.com/fisheries-sector-to-honour-national-best-fisher-with-gh%c2%a2200000-and-truck-minister/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T13:27:18.000Z",
-      "summary": "The fisheries and aquaculture sector is set to reward the overall National Best Fisher for 2026 with GH¢200,000 and a truck in recognition of outstanding contributions to the industry.",
-      "categories": [
-        "Agribusiness",
-        "HP News 3",
-        "National",
-        "News",
-        "Emelia Arthur",
-        "Fisheries sector",
-        "National Best Fisher"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Eric Opoku acknowledges development partners, chiefs for supporting agricultural transformation",
-      "link": "https://www.myjoyonline.com/eric-opoku-acknowledges-development-partners-chiefs-for-supporting-agricultural-transformation/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T13:26:58.000Z",
-      "summary": "The Minister for Food and Agriculture, Eric Opoku, has commended Ghana’s bilateral and multilateral development partners and traditional authorities for their contributions to the…",
-      "categories": [
-        "National",
-        "Regional",
-        "Chiefs",
-        "Eric Opoku"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Feed Ghana Programme to transform farming into a wealth-generating business – Eric Opoku",
-      "link": "https://www.myjoyonline.com/feed-ghana-programme-to-transform-farming-into-a-wealth-generating-business-eric-opoku/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T13:26:54.000Z",
-      "summary": "The Minister for Food and Agriculture, Eric Opoku, says the government is working to transform Ghana’s agricultural sector from predominantly subsistence farming into a modern, commercially…",
-      "categories": [
-        "Agribusiness",
-        "HP News 6",
-        "National",
-        "Eric Opoku",
-        "Farming",
-        "Feed Ghana Programme"
       ],
       "site": "https://www.myjoyonline.com/"
     },

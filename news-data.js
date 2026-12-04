@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-04T13:47:13.214Z",
+  "updated": "2026-12-04T13:57:12.854Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "I never said I was banning cashew exports – Mahama clarifies 90-day restriction",
+      "link": "https://www.myjoyonline.com/i-never-said-i-was-banning-cashew-exports-mahama-clarifies-90-day-restriction/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T13:48:46.000Z",
+      "summary": "President John Dramani Mahama has clarified that government is not planning to impose a blanket ban on cashew exports, but rather a 90-day delay at the beginning of the harvesting season to…"
+    },
     {
       "title": "Gov’t is stepping up enforcement to combat illegal fishing, overfishing – Emelia Arthur",
       "link": "https://www.myjoyonline.com/govt-is-stepping-up-enforcement-to-combat-illegal-fishing-overfishing-emelia-arthur/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-01T11:02:49.000Z",
       "summary": "Chief Executive of the Ghana Chamber of Mines, Ing. Ken Ashigbey, is calling for an accelerated implementation of gold traceability measures to strengthen the fight against illegal mining…"
-    },
-    {
-      "title": "BoG Moves to Establish Credit Data Association to Unlock MSME Financing",
-      "link": "https://thehighstreetjournal.com/bog-moves-to-establish-credit-data-association-to-unlock-msme-financing/",
-      "source": "The High Street Journal",
-      "published": "2026-12-01T11:00:00.000Z",
-      "summary": "The Bank of Ghana is facilitating a Credit Data Providers Association to improve credit reporting, capture informal businesses and expand affordable financing for Ghana's underserved…"
     }
   ]
 };
