@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-04T22:22:27.676Z",
+  "updated": "2026-12-04T22:32:26.929Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -24,6 +24,13 @@ window.GDC_NEWS = {
     {
       "title": "Over 6,500 eggs, 500 chickens sold on first day of Joy FM Christmas sale",
       "link": "https://www.myjoyonline.com/over-6500-eggs-500-chickens-sold-on-first-day-of-joy-fm-christmas-sale/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T20:45:17.000Z",
+      "summary": "More than 6,500 eggs and 500 chickens were sold on the first day of the Christmas Egg Sale at the Joy FM car park in Accra, as shoppers turned out in strong numbers to buy poultry products…"
+    },
+    {
+      "title": "Over 6,500 crates of eggs, 500 chickens sold on first day of Joy FM Christmas sale",
+      "link": "https://www.myjoyonline.com/over-6500-crates-of-eggs-500-chickens-sold-on-first-day-of-joy-fm-christmas-sale/",
       "source": "MyJoyOnline",
       "published": "2026-12-04T20:45:17.000Z",
       "summary": "More than 6,500 eggs and 500 chickens were sold on the first day of the Christmas Egg Sale at the Joy FM car park in Accra, as shoppers turned out in strong numbers to buy poultry products…"
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-01T17:07:00.000Z",
       "summary": "The Ghana Chamber of Mines has urged mining companies to translate economic contributions into sustainable jobs and community development, following GH¢7.1 billion in local procurement and…"
-    },
-    {
-      "title": "Lead by Example: What Ghana Can Do at Home Before It Chairs the African Union",
-      "link": "https://thehighstreetjournal.com/lead-by-example-what-ghana-can-do-at-home-before-it-chairs-the-african-union/",
-      "source": "The High Street Journal",
-      "published": "2026-12-01T16:59:06.000Z",
-      "summary": "By Appiah Kusi Adomako, Esq In about nine weeks, Ghana is expected to take the chair of the African Union. The last time the country held the chair was in 2007, under President John Agyekum…"
     }
   ]
 };
