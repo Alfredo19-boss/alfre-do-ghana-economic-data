@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-04T00:56:27.996Z",
+  "updated": "2026-12-04T01:56:28.043Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,18 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "GES celebrates International Day Of Persons With Disabilities, increases Feeding Grant To GH₵15",
+      "link": "https://ghanaiantimes.com.gh/ges-celebrates-international-day-of-persons-with-disabilities-increases-feeding-grant-to-gh%e2%82%b515/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-04T01:52:37.000Z",
+      "summary": "The Ghana Education Service (GES) has joined the world to celebrate the strength, talent, resilience and limitless potential of Persons With Disabilities as the world marks International…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
     {
       "title": "Chamber of Mines developing framework to support responsible small-scale mining",
       "link": "https://www.myjoyonline.com/chamber-of-mines-developing-framework-to-support-responsible-small-scale-mining/",
@@ -295,17 +307,6 @@ window.GDC_PAPERS = {
       "summary": "The seventh edition of the Interplast Open Tennis Championship has been slated for the Accra Lawn Tennis Club (ALTC) from December 7 to 12. It is expected to assemble top-ranked players…",
       "categories": [
         "Sports"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Jamaica stun US women in CONCACAF championship",
-      "link": "https://ghanaiantimes.com.gh/jamaica-stun-us-women-in-concacaf-championship/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-03T07:04:09.000Z",
-      "summary": "Jamaica sent defending champions the United States crashing out of the CONCACAF W Championship on Tuesday with a shock 1-0 semifinal victory in Texas. A second-half strike from midfielder…",
-      "categories": [
-        "Foriegn"
       ],
       "site": "https://ghanaiantimes.com.gh/"
     }
