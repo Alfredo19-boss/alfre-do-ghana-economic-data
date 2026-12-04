@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-04T03:45:55.994Z",
+  "updated": "2026-12-04T03:55:58.360Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,27 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Ivory Coast cocoa smuggling to Ghana is lower than expected, sources say",
+      "link": "https://www.myjoyonline.com/ivory-coast-cocoa-smuggling-to-ghana-is-lower-than-expected-sources-say/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T03:25:00.000Z",
+      "summary": "The flow of smuggled cocoa from Ivory Coast into neighbouring countries has been far lower than traders expected, despite a wide price gap with Ghana and others, and ahead of the European…"
+    },
+    {
+      "title": "Thousands of AI agents are constantly trying to breach financial systems – Saqib Nasir",
+      "link": "https://www.myjoyonline.com/thousands-of-ai-agents-are-constantly-trying-to-breach-financial-systems-saqib-nasir/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T03:17:00.000Z",
+      "summary": "CEO of CIS Ghana/MOJO Payments, Saqib Nasir, has warned of a growing cybersecurity threat to financial institutions as thousands of artificial intelligence (AI) agents are deployed to…"
+    },
+    {
+      "title": "Ghana’s digital financial success faces growing AI-powered cyber threats, says MOJO Payments CEO",
+      "link": "https://www.myjoyonline.com/ghanas-digital-financial-success-faces-growing-ai-powered-cyber-threats-says-mojo-payments-ceo/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T02:59:00.000Z",
+      "summary": "Ghana’s remarkable progress in digital finance faces a growing threat from AI-powered cyberattacks, CEO of CIS Ghana/MOJO Payments Saqib Nasir has warned."
+    },
     {
       "title": "‘The next cyberattack is smarter than the last one’ – MOJO Payments CEO warns",
       "link": "https://www.myjoyonline.com/the-next-cyberattack-is-smarter-than-the-last-one-mojo-payments-ceo-warns/",
@@ -1049,27 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-11-30T21:52:06.000Z",
       "summary": "Fraudsters can use a real disruption to make a false story sound credible. A message may claim that customers must click a link to reactivate their wallets. A caller posing as a mobile…"
-    },
-    {
-      "title": "Gold Fields Tarkwa deserves license renewal but on new terms",
-      "link": "https://www.myjoyonline.com/gold-fields-tarkwa-deserves-license-renewal-but-on-new-terms/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T21:35:40.000Z",
-      "summary": "An institution like the Institute of Economic Affairs has been one of the opponents of the extension of the mining leases of the company arguing based on development and underdevelopment…"
-    },
-    {
-      "title": "Christmas Scam Alert: The new ATM skimming trick that could empty your bank account without you knowing!",
-      "link": "https://www.myjoyonline.com/christmas-scam-alert-the-new-atm-skimming-trick-that-could-empty-your-bank-account-without-you-knowing/",
-      "source": "MyJoyOnline",
-      "published": "2026-11-30T21:29:38.000Z",
-      "summary": "Christmas is almost here, and millions of people are preparing to celebrate the festive season with their loved ones. From buying gift cards and shopping for children to purchasing…"
-    },
-    {
-      "title": "Buffer Stock Case: Court Demands Additional Trial Documents, Gives Republic 7 Days to Seek Supreme Court Leave",
-      "link": "https://thehighstreetjournal.com/buffer-stock-case-court-demands-additional-trial-documents-gives-republic-7-days-to-seek-supreme-court-leave/",
-      "source": "The High Street Journal",
-      "published": "2026-11-30T20:03:25.000Z",
-      "summary": "The Court of Appeal orders additional documents in the Buffer Stock case and gives the Republic seven days to seek Supreme Court special leave."
     }
   ]
 };

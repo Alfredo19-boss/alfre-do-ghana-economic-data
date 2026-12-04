@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-04T03:46:26.922Z",
+  "updated": "2026-12-04T03:56:28.763Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,34 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Thousands of AI agents are constantly trying to breach financial systems – Saqib Nasir",
+      "link": "https://www.myjoyonline.com/thousands-of-ai-agents-are-constantly-trying-to-breach-financial-systems-saqib-nasir/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T03:17:00.000Z",
+      "summary": "CEO of CIS Ghana/MOJO Payments, Saqib Nasir, has warned of a growing cybersecurity threat to financial institutions as thousands of artificial intelligence (AI) agents are deployed to…",
+      "categories": [
+        "Banking and Finance",
+        "National",
+        "Banking cyber attack",
+        "Saqib Nasir"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ghana’s digital financial success faces growing AI-powered cyber threats, says MOJO Payments CEO",
+      "link": "https://www.myjoyonline.com/ghanas-digital-financial-success-faces-growing-ai-powered-cyber-threats-says-mojo-payments-ceo/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T02:59:00.000Z",
+      "summary": "Ghana’s remarkable progress in digital finance faces a growing threat from AI-powered cyberattacks, CEO of CIS Ghana/MOJO Payments Saqib Nasir has warned.",
+      "categories": [
+        "Banking and Finance",
+        "National",
+        "Banking cyber attack",
+        "Saqib Nasir"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "‘The next cyberattack is smarter than the last one’ – MOJO Payments CEO warns",
       "link": "https://www.myjoyonline.com/the-next-cyberattack-is-smarter-than-the-last-one-mojo-payments-ceo-warns/",
@@ -167,21 +195,6 @@ window.GDC_PAPERS = {
       "site": "https://ghanaiantimes.com.gh/"
     },
     {
-      "title": "Russell Brand lodges appeal after rape and sexual assault convictions",
-      "link": "https://www.myjoyonline.com/russell-brand-lodges-appeal-after-rape-and-sexual-assault-convictions/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T01:53:00.000Z",
-      "summary": "Disgraced entertainer Russell Brand has lodged an appeal following his recent rape and sexual assault convictions.",
-      "categories": [
-        "International",
-        "Movies",
-        "Music",
-        "rape and sexual assault",
-        "Russell Brand"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "GES celebrates International Day Of Persons With Disabilities, increases Feeding Grant To GH₵15",
       "link": "https://ghanaiantimes.com.gh/ges-celebrates-international-day-of-persons-with-disabilities-increases-feeding-grant-to-gh%e2%82%b515/",
       "source": "Ghanaian Times",
@@ -192,19 +205,6 @@ window.GDC_PAPERS = {
         "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Number of billionaires hits record high, banking giant says",
-      "link": "https://www.myjoyonline.com/number-of-billionaires-hits-record-high-banking-giant-says/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T01:44:00.000Z",
-      "summary": "The number of billionaires worldwide has hit a record high, helped by the surging value of artificial intelligence (AI) companies and major stock market sales, a new report shows.",
-      "categories": [
-        "International",
-        "Technology",
-        "billionaires"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "ECOWAS sets 2027 deadline for regional counter-terrorism brigade",
