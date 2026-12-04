@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-04T12:57:42.743Z",
+  "updated": "2026-12-04T13:17:42.946Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -73,6 +73,17 @@ window.GDC_PAPERS = {
         "Nsawam vocational institute"
       ],
       "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Bono produces 68% of Ghana’s cashew, contributes 28% of egg output – Regional Minister",
+      "link": "https://www.graphic.com.gh/news/general-news/bono-produces-68-of-ghanas-cashew-contributes-28-of-egg-output-regional-minister.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-04T12:35:42.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "Ghana needs more Julius Debrahs to grow local businesses – Kwame Pianim",
@@ -275,17 +286,6 @@ window.GDC_PAPERS = {
         "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "ECOWAS sets 2027 deadline for regional counter-terrorism brigade",
-      "link": "https://www.graphic.com.gh/news/politics/ecowas-sets-2027-deadline-for-regional-counter-terrorism-brigade.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-03T18:12:31.000Z",
-      "summary": "",
-      "categories": [
-        "Politics"
-      ],
-      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "Army wins 2026 tri-service shooting competition",
