@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-04T15:37:16.175Z",
+  "updated": "2026-12-04T15:47:15.955Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,43 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Dr David Kwabena Mensah crowned overall National Best Farmer for 2026",
+      "link": "https://www.myjoyonline.com/dr-david-kwabena-mensah-crowned-overall-national-best-farmer-for-2026/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T15:40:21.000Z",
+      "summary": "Dr David Kwabena Mensah from the Bole District in the Savannah Region has been named the Overall National Best Farmer for 2026 at the 42nd National Farmers’ Day celebration in Sunyani.",
+      "categories": [
+        "Agribusiness",
+        "National",
+        "News",
+        "Dr David Kwabena Mensah",
+        "National Best Farmer"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Traditional leaders urged to release land for agricultural development",
+      "link": "https://www.graphic.com.gh/news/general-news/traditional-leaders-urged-to-release-land-for-agricultural-development.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-04T15:40:06.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Research, innovation key to agricultural transformation – Minister",
+      "link": "https://www.graphic.com.gh/news/general-news/research-innovation-key-to-agricultural-transformation-minister.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-04T15:30:14.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Feed Ghana programme to drive agricultural transformation – Minister",
       "link": "https://www.graphic.com.gh/news/general-news/feed-ghana-programme-to-drive-agricultural-transformation-minister.html",
@@ -131,17 +168,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Government to build 10 modern storage silos – President Mahama",
-      "link": "https://www.graphic.com.gh/news/general-news/government-to-build-10-modern-storage-silos---president-mahama.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-04T14:23:33.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
       "title": "Starlink says it has cleared security requirements for India launch",
       "link": "https://www.myjoyonline.com/starlink-says-it-has-cleared-security-requirements-for-india-launch/",
       "source": "MyJoyOnline",
@@ -194,32 +220,6 @@ window.GDC_PAPERS = {
         "Russia"
       ],
       "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana faces 500,000-tonne annual fish supply deficit – Fisheries Minister",
-      "link": "https://www.myjoyonline.com/ghana-faces-500000-tonne-annual-fish-supply-deficit-fisheries-minister/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T14:09:05.000Z",
-      "summary": "The Minister for Fisheries and Aquaculture, Emelia Arthur, says Ghana continues to face an annual fish supply deficit of approximately 500,000 metric tonnes despite producing about 723,000…",
-      "categories": [
-        "National",
-        "News",
-        "fish supply deficit",
-        "Fisheries Minister",
-        "Ghana"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "42nd Farmers' Day: GAFAFAW calls for greater opportunities for women in agriculture",
-      "link": "https://www.graphic.com.gh/news/general-news/42nd-farmers-day-gafafaw-calls-for-greater-opportunities-for-women-in-agriculture.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-04T13:02:33.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "Baba Sadiq presents letters of credence to Tinubu as Ghana’s High Commissioner to Nigeria",

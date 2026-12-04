@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-04T15:37:13.376Z",
+  "updated": "2026-12-04T15:47:13.433Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Dr David Kwabena Mensah crowned overall National Best Farmer for 2026",
+      "link": "https://www.myjoyonline.com/dr-david-kwabena-mensah-crowned-overall-national-best-farmer-for-2026/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T15:40:21.000Z",
+      "summary": "Dr David Kwabena Mensah from the Bole District in the Savannah Region has been named the Overall National Best Farmer for 2026 at the 42nd National Farmers’ Day celebration in Sunyani."
+    },
     {
       "title": "UESD Graduates Urged to Turn Styrofoam Ban Into Business Opportunities",
       "link": "https://thehighstreetjournal.com/uesd-graduates-urged-to-turn-styrofoam-ban-into-business-opportunities/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-01T13:02:18.000Z",
       "summary": "Ecobank Ghana PLC has officially opened a new agency in Awaso, bringing banking services closer to individuals, businesses and communities in the Western North Region. The new agency…"
-    },
-    {
-      "title": "Bond market: Turnover declined by 27.15% to GH¢4.17bn; government repurchased GH¢12.6bn of voluntary buyback programme",
-      "link": "https://www.myjoyonline.com/bond-market-turnover-declined-by-27-15-to-gh%c2%a24-17bn-government-repurchased-gh%c2%a212-6bn-of-voluntary-buyback-programme/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-01T12:29:50.000Z",
-      "summary": "Trading activity on the bond market was broadly split between the 2031-2034 and 2027-2030 maturity segments."
     }
   ]
 };
