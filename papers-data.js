@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-04T02:06:27.930Z",
+  "updated": "2026-12-04T02:16:26.624Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,58 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Baba Sadiq presents letters of credence to Tinubu as Ghana’s High Commissioner to Nigeria",
+      "link": "https://ghanaiantimes.com.gh/baba-sadiq-presents-letters-of-credence-to-tinubu-as-ghanas-high-commissioner-to-nigeria/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-04T02:13:53.000Z",
+      "summary": "Ghana’s High Commissioner to Nigeria, Baba Sadiq, has formally assumed duty after presenting his Letters of Credence to President Bola Ahmed Tinubu of Nigeria. Mr Sadiq presented the…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Ghana begins talks to secure release of 73 Ghanaians detained In Libya",
+      "link": "https://ghanaiantimes.com.gh/ghana-begins-talks-to-secure-release-of-73-ghanaians-detained-in-libya/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-04T02:12:11.000Z",
+      "summary": "Minister for Foreign Affairs, Samuel Okudzeto Ablakwa, says he has commenced negotiations for the release of 73 Ghanaians held in various detention centres in Libya. Mr Ablakwa made the…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Six arrested, Bank of Ghana not compromised — Sam George assures Parliament",
+      "link": "https://ghanaiantimes.com.gh/six-arrested-bank-of-ghana-not-compromised-sam-george-assures-parliament/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-04T02:08:36.000Z",
+      "summary": "The Minister for Communications, Digital Technology and Innovations, Samuel Nartey George, has reassured Ghanaians that the Bank of Ghana has not been compromised, and that the country’s…",
+      "categories": [
+        "Uncategorized"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Ghana’s banks digitised faster than they’re secured, a warning the country must heed",
+      "link": "https://www.myjoyonline.com/ghanas-banks-digitised-faster-than-theyre-secured-a-warning-the-country-must-heed/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T02:03:47.000Z",
+      "summary": "Last weekend, Ghana’s digital money stopped working for thousands of people. From late in the week through Sunday 29 November, coordinated cyberattacks disrupted mobile banking apps, online…",
+      "categories": [
+        "Business",
+        "Comp. Opinion",
+        "HP Opinion 1",
+        "BoG",
+        "CSA",
+        "Ghana",
+        "GhIPSS"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Afenyo-Markin bids farewell to Samuel Arthur Odoi-Sykes",
       "link": "https://ghanaiantimes.com.gh/afenyo-markin-bids-farewell-to-samuel-arthur-odoi-sykes/",
@@ -155,20 +207,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "‘A central bank that cannot proofread its own currency’ – Amin Adam criticises BoG over Heritage Cedi errors",
-      "link": "https://www.myjoyonline.com/a-central-bank-that-cannot-proofread-its-own-currency-amin-adam-criticises-bog-over-heritage-cedi-errors/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-03T23:17:56.000Z",
-      "summary": "Former Finance Minister Dr Mohammed Amin Adam has criticised the Bank of Ghana over errors in the newly introduced Heritage Series banknotes, warning that the mistakes have damaged the…",
-      "categories": [
-        "National",
-        "Amin Adam",
-        "BoG",
-        "Heritage Cedi"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "ECOWAS sets 2027 deadline for regional counter-terrorism brigade",
       "link": "https://www.graphic.com.gh/news/politics/ecowas-sets-2027-deadline-for-regional-counter-terrorism-brigade.html",
       "source": "Daily Graphic",
@@ -220,17 +258,6 @@ window.GDC_PAPERS = {
       "summary": "Ghanaian banks and other financial institutions have been urged to assess the environmental impact of businesses before granting loans, as biodiversity loss threatens the country’s natural…",
       "categories": [
         "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Germany, EU support GSA with €170,000 lab equipment",
-      "link": "https://ghanaiantimes.com.gh/germany-eu-support-gsa-with-e170000-lab-equipment/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-03T17:18:28.000Z",
-      "summary": "The Ghana Standards Authority (GSA) has received laboratory equipment worth more than €170,000 from Germany, the European Union (EU) and the German Development Cooperation (GIZ) to…",
-      "categories": [
-        "Business"
       ],
       "site": "https://ghanaiantimes.com.gh/"
     },
@@ -288,28 +315,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Beyond Mineral Wealth; Farmers Are the Backbone of Our Economy",
-      "link": "https://ghanaiantimes.com.gh/beyond-mineral-wealth-farmers-are-the-backbone-of-our-economy/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-03T07:20:15.000Z",
-      "summary": "Agriculture remains one of the most important pillars of Ghana’s economy, sustaining livelihoods, supporting industries and contributing significantly to food security and national…",
-      "categories": [
-        "Features"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Shoe Fabriek donates to two institutions to mark International Day of Persons with Disabilities",
-      "link": "https://ghanaiantimes.com.gh/shoe-fabriek-donates-to-two-institutions-to-mark-international-day-of-persons-with-disabilities/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-03T07:17:31.000Z",
-      "summary": "Ghanaian footwear manufacturer, Shoe Fabriek, has donated 600 pairs of shoes and sandals valued at more than GH¢100,000 to the Mampong Demonstration School for the Deaf and the Akropong…",
-      "categories": [
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
     }
   ]
 };

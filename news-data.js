@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-04T02:05:57.780Z",
+  "updated": "2026-12-04T02:15:55.980Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Ghana’s banks digitised faster than they’re secured, a warning the country must heed",
+      "link": "https://www.myjoyonline.com/ghanas-banks-digitised-faster-than-theyre-secured-a-warning-the-country-must-heed/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T02:03:47.000Z",
+      "summary": "Last weekend, Ghana’s digital money stopped working for thousands of people. From late in the week through Sunday 29 November, coordinated cyberattacks disrupted mobile banking apps, online…"
+    },
     {
       "title": "Sustaining large-scale mining is a national imperative — Attakumah",
       "link": "https://www.myjoyonline.com/sustaining-large-scale-mining-is-a-national-imperative-attakumah/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-11-30T16:56:51.000Z",
       "summary": "CERPA says Ghana’s lending rates remain sticky despite significant monetary policy cuts, as widening bank margins, funding costs, operating expenses and borrower risks slow the transmission…"
-    },
-    {
-      "title": "Ghana, Barbados Pursue New Maritime Corridor to Boost Trade",
-      "link": "https://thehighstreetjournal.com/ghana-barbados-pursue-new-maritime-corridor-to-boost-trade/",
-      "source": "The High Street Journal",
-      "published": "2026-11-30T16:39:18.000Z",
-      "summary": "Ghana and Barbados have signed fresh agreements covering agriculture, health and pharmaceuticals, while commissioning a study into a proposed maritime trade corridor linking the two…"
     }
   ]
 };
