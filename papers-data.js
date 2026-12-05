@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-05T14:35:42.072Z",
+  "updated": "2026-12-05T14:45:41.939Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "President Mahama gifts Black Challenge GHC2m for winning Amputee Football World Cup",
+      "link": "https://www.myjoyonline.com/president-mahama-gifts-black-challenge-ghc2m-for-winning-amputee-football-world-cup/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-05T14:41:37.000Z",
+      "summary": "President John Dramani Mahama has rewarded Ghana’s Black Challenge with GHC2 million following their triumph at the 2026 Amputee Football World Cup in Mexico. The President announced the…",
+      "categories": [
+        "Comp. Sports",
+        "Football",
+        "Amputee World Cup",
+        "Black Challenge",
+        "President Mahama"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Heritage notes: Currency errors amount to national embarrassment – Senyo Hosi",
       "link": "https://www.myjoyonline.com/heritage-notes-currency-errors-amount-to-national-embarrassment-senyo-hosi/",
@@ -126,23 +141,6 @@ window.GDC_PAPERS = {
         "International",
         "Militant",
         "Pakistan"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Black Stars keep breaking our hearts – President Mahama",
-      "link": "https://www.myjoyonline.com/black-stars-keep-breaking-our-hearts-president-mahama/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-05T12:56:23.000Z",
-      "summary": "Both the Black Stars and the Black Challenge represented Ghana at the global stage this year, and while the former suffered a round of 32 exit with just one win during the tournament, the…",
-      "categories": [
-        "Football",
-        "HP News 2",
-        "HP Sports 1",
-        "National",
-        "Black Challenge",
-        "Black Stars",
-        "John Dramani Mahama"
       ],
       "site": "https://www.myjoyonline.com/"
     },
