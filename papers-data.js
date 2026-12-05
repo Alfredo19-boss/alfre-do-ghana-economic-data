@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-05T14:45:41.939Z",
+  "updated": "2026-12-05T14:50:42.416Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -25,7 +25,7 @@ window.GDC_PAPERS = {
       "link": "https://www.myjoyonline.com/president-mahama-gifts-black-challenge-ghc2m-for-winning-amputee-football-world-cup/",
       "source": "MyJoyOnline",
       "published": "2026-12-05T14:41:37.000Z",
-      "summary": "President John Dramani Mahama has rewarded Ghana’s Black Challenge with GHC2 million following their triumph at the 2026 Amputee Football World Cup in Mexico. The President announced the…",
+      "summary": "President John Dramani Mahama has rewarded Ghana’s Black Challenge with GHC2 million following their triumph at the 2026 Amputee Football World Cup in Mexico. The President announced a…",
       "categories": [
         "Comp. Sports",
         "Football",
