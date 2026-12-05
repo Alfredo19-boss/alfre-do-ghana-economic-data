@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-05T18:15:39.151Z",
+  "updated": "2026-12-05T18:30:39.671Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -15,12 +15,19 @@ window.GDC_NEWS = {
   "log": [
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (not an RSS/Atom feed)",
-    "The High Street Journal: failed (HTTP 403)",
+    "The High Street Journal: 10/10 stories",
     "Ghana Business News: 3/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Vendors record massive sales, sell out as Joy FM’s Eggs and More Market ends",
+      "link": "https://www.myjoyonline.com/vendors-record-massive-sales-sell-out-as-joy-fms-eggs-and-more-market-ends/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-05T18:27:22.000Z",
+      "summary": "Vendors at The Multimedia Group Limited's two-day Eggs and More Market recorded massive sales, with their products selling out completely as the event ended on Saturday, December 5, 2026."
+    },
     {
       "title": "18 years of truth-telling: The story of Ghana Business News",
       "link": "https://www.ghanabusinessnews.com/2026/12/05/18-years-of-truth-telling-the-story-of-ghana-business-news/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-02T10:19:19.000Z",
       "summary": "In the ancient tales of Greek mythology, Daedalus, a craftsman celebrated for his ingenuity, devised a daring means of escaping captivity on the island of Crete. With wings fashioned from…"
-    },
-    {
-      "title": "Rural Shea Processing Initiative Targets 4,000 Women as 16 Rural Processing Centres Get Business Overhaul",
-      "link": "https://thehighstreetjournal.com/shea-initiative-targets-4000-women/",
-      "source": "The High Street Journal",
-      "published": "2026-12-02T10:03:00.000Z",
-      "summary": "The Shea R.I.S.E. (Resilient Infrastructure for Shea Ecosystems) Project will focus on formalising cooperatives, improving processing technology and connecting rural enterprises"
     }
   ]
 };
