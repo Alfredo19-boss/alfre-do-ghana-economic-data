@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-05T09:00:43.952Z",
+  "updated": "2026-12-05T12:55:43.480Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,128 +21,172 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
-      "title": "‘Wanted by the FBI’: Nigerian Esther Ajbonna sought over kidnapping and fraud in Accra",
-      "link": "https://www.myjoyonline.com/wanted-by-the-fbi-nigerian-esther-ajbonna-sought-over-kidnapping-and-fraud-in-accra/",
+      "title": "Heritage notes: BoG must hold someone accountable for errors – Senyo Hosi",
+      "link": "https://www.myjoyonline.com/heritage-notes-bog-must-hold-someone-accountable-for-errors-senyo-hosi/",
       "source": "MyJoyOnline",
-      "published": "2026-12-05T08:39:49.000Z",
-      "summary": "The United States Federal Bureau of Investigation (FBI) has named a woman, Esther Ajbonna, as a fugitive wanted for her alleged involvement in a kidnapping group that operated in Accra…",
+      "published": "2026-12-05T12:34:26.000Z",
+      "summary": "Convener of the OneGhana Movement, Senyo Hosi, says the Bank of Ghana must take responsibility for errors identified on its new Heritage Series banknotes and ensure that those responsible…",
       "categories": [
-        "Africa",
-        "Accra",
-        "Esther Ajbonna"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "One arrested as police probe Maamobi murder",
-      "link": "https://www.myjoyonline.com/one-arrested-as-police-probe-maamobi-murder/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-05T08:26:02.000Z",
-      "summary": "Police have arrested a Ghanaian suspect after an elderly man, identified as Baba Iddrisu Salifu, was found dead at Maamobi in Accra, according to reports.",
-      "categories": [
-        "Crime",
         "National",
         "News",
-        "Maamobi murder",
-        "Police"
+        "BoG",
+        "Heritage notes",
+        "Senyo Hosi"
       ],
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Livestream: Newsfile discusses cyberattacks, heritage notes, 3rd term prophecies",
-      "link": "https://www.myjoyonline.com/livestream-newsfile-discusses-cyberattacks-heritage-notes-3rd-term-prophecies/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-05T08:21:36.000Z",
-      "summary": "Livestream: Newsfile discusses cyberattacks on finance institutions, heritage bank notes series mistakes and presidential 3rd term prophecies",
+      "title": "Upper West Best Farmer Dimah Gbene Iddrisu John wins double-cabin pickup",
+      "link": "https://www.graphic.com.gh/news/general-news/upper-west-best-farmer-dimah-gbene-iddrisu-john-wins-double-cabin-pickup.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-05T12:33:38.000Z",
+      "summary": "",
       "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Chartered Accountant crowned Central Regional Best Farmer",
+      "link": "https://www.graphic.com.gh/news/general-news/chartered-accountant-crowned-central-regional-best-farmer.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-05T12:20:27.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Felix Kwakye Ofosu builds 60-capacity kindergarten for three remote communities",
+      "link": "https://www.myjoyonline.com/felix-kwakye-ofosu-builds-60-capacity-kindergarten-for-three-remote-communities/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-05T12:17:14.000Z",
+      "summary": "Government Spokesperson and Member of Parliament (MP) for Abura Asebu Kwamankese, Felix Kwakye Ofosu, is constructing a 60-child-capacity kindergarten to improve access to early childhood…",
+      "categories": [
+        "Education",
+        "Regional",
+        "Felix Kwakye Ofosu",
+        "Kindergarten",
+        "remote communities"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Vendors, shoppers urged to take advantage of final day of Eggs and More Market at Joy FM",
+      "link": "https://www.myjoyonline.com/vendors-shoppers-urged-to-take-advantage-of-final-day-of-eggs-and-more-market-at-joy-fm/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-05T12:16:07.000Z",
+      "summary": "The Multimedia Group Limited, in partnership with the Greater Accra Poultry Farmers Association (GAPFA) and Ireco Royal Farms, is urging poultry farmers, vendors and members of the public…",
+      "categories": [
+        "HP News 1",
+        "National",
+        "Eggs",
+        "Joy FM"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "From barracks to barnyard: Military officer adjudged Kwadaso Municipal’s best farmer",
+      "link": "https://www.myjoyonline.com/from-barracks-to-barnyard-military-officer-adjudged-kwadaso-municipals-best-farmer/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-05T12:15:26.000Z",
+      "summary": "Discipline, integrity and hard work are the bedrock of the Ghana Armed Forces (GAF), and those exact values were celebrated at Kwadaso municipality as Warrant Officer Class One (W.O.I)…",
+      "categories": [
+        "National",
+        "News",
+        "Kwadaso Municipal's best farmer",
+        "military officer"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Tema MCE urges youth to embrace agribusiness",
+      "link": "https://www.graphic.com.gh/news/general-news/tema-mce-urges-youth-to-embrace-agribusiness.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-05T12:12:37.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Lightning strike kills player, injures referee and others during Eastern Cup match",
+      "link": "https://www.myjoyonline.com/lightning-strike-kills-player-injures-referee-and-others-during-eastern-cup-match/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-05T12:07:26.000Z",
+      "summary": "A young footballer has died after being struck by lightning during an Eastern Cup Competition match between Kade United FC and Kaistorm FC of Asamankese.",
+      "categories": [
+        "Football",
+        "HP Sports 1",
+        "Eastern cup",
+        "Kade hospital",
+        "Michael Amoako"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "West Africa targets competitive regional electricity market by 2027",
+      "link": "https://www.graphic.com.gh/news/general-news/west-africa-targets-competitive-regional-electricity-market-by-2027.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-05T12:04:36.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Court dismisses suit over management of La Pleasure Beach",
+      "link": "https://www.myjoyonline.com/court-dismisses-suit-over-management-of-la-pleasure-beach/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-05T11:53:15.000Z",
+      "summary": "The High Court in Accra has dismissed a suit brought by Stanley Anyetei Nunoo, who sued as chairman of the La Pleasure Beach Management Committee, over the management and control of the…",
+      "categories": [
+        "HP News 5",
         "National",
         "Top Story",
-        "JoyNews",
-        "Livestream",
-        "Newsfile"
+        "Coirt",
+        "La Pleasure Beach"
       ],
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "79-year-old Kwasi Sakpaku crowned 2026 Volta Regional Best Farmer",
-      "link": "https://www.myjoyonline.com/79-year-old-kwasi-sakpaku-crowned-2026-volta-regional-best-farmer/",
+      "title": "BoG started Heritage currency process on wrong note, must correct errors – Fiifi Boafo",
+      "link": "https://www.myjoyonline.com/bog-started-heritage-currency-process-on-wrong-note-must-correct-errors-fiifi-boafo/",
       "source": "MyJoyOnline",
-      "published": "2026-12-05T08:15:46.000Z",
-      "summary": "A 79-year-old farmer, Kwasi Sakpaku, from Wlite in the Akatsi South District, has been crowned the 2026 Volta Regional Best Farmer. Mr Sakpaku, who has been engaged in farming for about…",
-      "categories": [
-        "Regional",
-        "2026 Volta Regional Best Farmer",
-        "Kwasi Sakpaku"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Dunkwa Area Teachers Co-operative Credit Union earns continental recognition in Kigali",
-      "link": "https://www.myjoyonline.com/dunkwa-area-teachers-co-operative-credit-union-earns-continental-recognition-in-kigali/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-05T07:42:11.000Z",
-      "summary": "The Dunkwa Area Teachers Co-operative Credit Union has received continental recognition, winning the Outstanding Credit Union in Financial Education of the Year award for its work in…",
-      "categories": [
-        "Business",
-        "Dunkwa",
-        "Dunkwa Area Teachers Co-operative Credit Union"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana Shippers’ Authority crowned Africa’s best in shipping and trade facilitation",
-      "link": "https://www.myjoyonline.com/ghana-shippers-authority-crowned-africas-best-in-shipping-and-trade-facilitation/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-05T07:22:47.000Z",
-      "summary": "The Ghana Shippers’ Authority (GSA) has been named Africa’s Most Outstanding Institution in Shipping and Trade Facilitation at the 2026 Africa Development Conference and Awards in Mauritius.",
+      "published": "2026-12-05T11:47:46.000Z",
+      "summary": "Former Head of Public Affairs at the Ghana Cocoa Board (COCOBOD), Fiifi Boafo, says the Bank of Ghana (BoG) mishandled aspects of the process leading to the introduction of the new Heritage…",
       "categories": [
         "National",
-        "Transport",
-        "Ghana Shippers’ Authority"
+        "BoG",
+        "Fiifi Boafo"
       ],
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Celebrating our farmers, the backbone of Ghana’s food security and agricultural transformation",
-      "link": "https://www.myjoyonline.com/celebrating-our-farmers-the-backbone-of-ghanas-food-security-and-agricultural-transformation/",
+      "title": "Food is now a weapon; Ghana must take control – CIKOD Executive Director",
+      "link": "https://www.myjoyonline.com/food-is-now-a-weapon-ghana-must-take-control-cikod-executive-director/",
       "source": "MyJoyOnline",
-      "published": "2026-12-05T07:14:42.000Z",
-      "summary": "On this special occasion of National Farmers’ Day, AGRA extends its warmest congratulations and heartfelt appreciation to all hardworking Ghanaian farmers for their resilience, dedication…",
-      "categories": [
-        "News"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "AGRA supports 2026 Farmers’ Day award winners with cash prizes",
-      "link": "https://www.myjoyonline.com/agra-supports-2026-farmers-day-award-winners-with-cash-prizes/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-05T07:00:00.000Z",
-      "summary": "AGRA has supported outstanding farmers across Ghana with cash prizes as part of the 2026 National, Regional and District Farmers’ Day celebrations, reinforcing its commitment to recognising…",
+      "published": "2026-12-05T11:47:33.000Z",
+      "summary": "As Ghana marked the 42nd National Farmers' Day under the theme, “Our Farmers, Our Food, Our Future,” the Executive Director of the Centre for Indigenous Knowledge and Organisational…",
       "categories": [
         "Agribusiness",
         "National",
-        "AGRA",
-        "National Farmers' Day"
+        "News",
+        "CIKOD Executive Director",
+        "Daniel Banuoko",
+        "Food",
+        "weapon"
       ],
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Explainer: How Order 12(4) allowed Collins Dauda to chair Parliament",
-      "link": "https://www.graphic.com.gh/news/politics/explainer-how-order-12-4-allowed-collins-dauda-to-chair-parliament.html",
+      "title": "Exhibitors anticipate sales as Graphic-GREDA Housing Fair closes today",
+      "link": "https://www.graphic.com.gh/news/general-news/exhibitors-anticipate-sales-as-graphic-greda-housing-fair-closes-today.html",
       "source": "Daily Graphic",
-      "published": "2026-12-04T18:15:18.000Z",
-      "summary": "",
-      "categories": [
-        "Politics"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Ghana, Nigeria prosecutors train to tackle AI-generated digital evidence",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-nigeria-prosecutors-train-to-tackle-ai-generated-digital-evidence.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-04T18:00:13.000Z",
+      "published": "2026-12-05T11:14:23.000Z",
       "summary": "",
       "categories": [
         "General News"
@@ -150,10 +194,10 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "83-year-old Memunatu Bekoe named Best Woman Farmer at Ayawaso Central Farmers’ Day celebration",
-      "link": "https://www.graphic.com.gh/news/general-news/83-year-old-memunatu-bekoe-named-best-woman-farmer-at-ayawaso-central-farmers-day-celebration.html",
+      "title": "La Pleasure Beach: High Court dismisses management committee's suit against Labadi Beach Hotel, SSNIT",
+      "link": "https://www.graphic.com.gh/news/general-news/la-pleasure-beach-high-court-dismisses-management-committees-suit-against-labadi-beach-hotel-ssnit.html",
       "source": "Daily Graphic",
-      "published": "2026-12-04T17:06:58.000Z",
+      "published": "2026-12-05T10:54:48.000Z",
       "summary": "",
       "categories": [
         "General News"
@@ -161,10 +205,10 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Wangara chiefs urge government to accelerate development in Kintampo",
-      "link": "https://www.graphic.com.gh/news/general-news/wangara-chiefs-urge-government-to-accelerate-development-in-kintampo.html",
+      "title": "GNFS investigates viral video alleging theft by firefighters",
+      "link": "https://www.graphic.com.gh/news/general-news/gnfs-investigates-viral-video-alleging-theft-by-firefighters.html",
       "source": "Daily Graphic",
-      "published": "2026-12-04T16:50:21.000Z",
+      "published": "2026-12-05T10:39:09.000Z",
       "summary": "",
       "categories": [
         "General News"
@@ -172,43 +216,10 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "UP pledges support for farmers, promises agricultural transformation",
-      "link": "https://www.graphic.com.gh/news/politics/up-pledges-support-for-farmers-promises-agricultural-transformation.html",
+      "title": "'I do not feel safe': Sarkodie alleges unauthorised intrusion on his property",
+      "link": "https://www.graphic.com.gh/news/general-news/i-do-not-feel-safe-sarkodie-alleges-unauthorised-intrusion-on-his-property.html",
       "source": "Daily Graphic",
-      "published": "2026-12-04T16:42:50.000Z",
-      "summary": "",
-      "categories": [
-        "Politics"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Why NDC named its new leadership fellowship after Atta Mills",
-      "link": "https://www.graphic.com.gh/news/politics/why-ndc-named-its-new-leadership-fellowship-after-atta-mills.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-04T16:37:43.000Z",
-      "summary": "",
-      "categories": [
-        "Politics"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "AMOSA '96 returns to Aggrey Memorial for 30th anniversary reunion",
-      "link": "https://www.graphic.com.gh/news/general-news/amosa-96-returns-to-aggrey-memorial-for-30th-anniversary-reunion.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-04T16:30:48.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "MSPORT liable after company’s mobile money number was used for betting, High Court rules",
-      "link": "https://www.graphic.com.gh/news/general-news/msport-liable-after-companys-mobile-money-number-was-used-for-betting-high-court-rules.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-04T16:03:41.000Z",
+      "published": "2026-12-05T10:35:14.000Z",
       "summary": "",
       "categories": [
         "General News"

@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-05T09:00:41.628Z",
+  "updated": "2026-12-05T12:55:40.155Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,41 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Analysts Urge Stronger Cyber Defences as Banks Open Saturday After Attack",
+      "link": "https://thehighstreetjournal.com/analysts-urge-stronger-cyber-defences-as-banks-open-saturday-after-attack/",
+      "source": "The High Street Journal",
+      "published": "2026-12-05T12:00:07.000Z",
+      "summary": "Analysts urge stronger financial sector cybersecurity after a cyberattack disrupted online banking, forcing affected banks to open Saturday to serve customers in person."
+    },
+    {
+      "title": "Food is now a weapon; Ghana must take control – CIKOD Executive Director",
+      "link": "https://www.myjoyonline.com/food-is-now-a-weapon-ghana-must-take-control-cikod-executive-director/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-05T11:47:33.000Z",
+      "summary": "As Ghana marked the 42nd National Farmers' Day under the theme, “Our Farmers, Our Food, Our Future,” the Executive Director of the Centre for Indigenous Knowledge and Organisational…"
+    },
+    {
+      "title": "Ghana must invest in cybersecurity capacity to withstand future attacks – Senyo Hosi",
+      "link": "https://www.myjoyonline.com/ghana-must-invest-in-cybersecurity-capacity-to-withstand-future-attacks-senyo-hosi/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-05T10:48:17.000Z",
+      "summary": "Convener of the OneGhana Movement and Trustee of the Ghana Coalition Against Galamsey, Senyo Hosi, has called for increased investment in Ghana's cybersecurity infrastructure and…"
+    },
+    {
+      "title": "Gold Prices Climb Steadily but Remain Shy of the USD 4,000 Mark",
+      "link": "https://thehighstreetjournal.com/gold-prices-climb-steadily-but-remain-shy-of-the-usd-4000-mark/",
+      "source": "The High Street Journal",
+      "published": "2026-12-05T10:15:23.000Z",
+      "summary": "Gold prices are rebounding toward USD 3,800 per ounce on safe-haven demand, staying below USD 4,000 amid rate headwinds while supporting Ghana’s export earnings."
+    },
+    {
+      "title": "Ghana lagging in cybersecurity preparedness, API security must be strengthened – Cybersecurity consultant",
+      "link": "https://www.myjoyonline.com/ghana-lagging-in-cybersecurity-preparedness-api-security-must-be-strengthened-cybersecurity-consultant/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-05T10:00:18.000Z",
+      "summary": "Cybersecurity consultant Martin Ofori-Atta Williams says Ghana is lagging in its preparedness to deal with cyberattacks, warning that the absence of adequate intelligence and technical…"
+    },
     {
       "title": "Mahama Unveils Next Phase of Nkoko Nkitinkiti, Highlights Processing of Poultry Products",
       "link": "https://thehighstreetjournal.com/mahama-unveils-next-phase-of-nkoko-nkitinkiti-highlights-processing-of-poultry-products/",
@@ -1035,41 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-02T06:11:58.000Z",
       "summary": "Dr. Mohammed Ali (PhD), the Head of Strategic Marketing and Brand Management (also serving as Head of Marketing and Corporate Communications) at the Agricultural Development Bank (ADB PLC)…"
-    },
-    {
-      "title": "Ghana Club 100 rankings: Foreign firms hold 9 top 10 companies… Expert urges tax relief for local business",
-      "link": "https://www.myjoyonline.com/ghana-club-100-rankings-foreign-firms-hold-9-top-10-companies-expert-urges-tax-relief-for-local-business/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-02T05:35:08.000Z",
-      "summary": "The dominance of foreign-controlled companies in the upper echelons of Ghana’s corporate sector has renewed calls for deliberate policy interventions to support indigenous businesses to…"
-    },
-    {
-      "title": "Stratcomm Africa makes Ghana Club 100 list for fourth time, ranks 38th",
-      "link": "https://www.myjoyonline.com/stratcomm-africa-makes-ghana-club-100-list-for-fourth-time-ranks-38th/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-02T05:26:00.000Z",
-      "summary": "Strategic Communications Africa Limited (Stratcomm Africa) has secured the 38th position among Ghana’s top 100 companies, marking its fourth appearance on the prestigious Ghana Club 100…"
-    },
-    {
-      "title": "Buffett’s Death Marks End of an Era in Global Business",
-      "link": "https://thehighstreetjournal.com/buffetts-death-marks-end-of-an-era-in-global-business/",
-      "source": "The High Street Journal",
-      "published": "2026-12-02T05:05:00.000Z",
-      "summary": "Warren Buffett’s death at 96 has drawn tributes from global business leaders, as the legendary investor leaves behind a $1.2 trillion Berkshire Hathaway empire and a lasting legacy of…"
-    },
-    {
-      "title": "Why BoG’s MoMo Transaction Limit Is a Smart Move to Contain Cyberattack – An Expert’s View",
-      "link": "https://thehighstreetjournal.com/why-bogs-momo-transaction-limit-is-a-smart-move-to-contain-cyberattack-an-experts-view/",
-      "source": "The High Street Journal",
-      "published": "2026-12-02T05:03:00.000Z",
-      "summary": "Cybersecurity expert Desmond Israel defends BoG’s MoMo transaction limits, explaining that restrictions reduce potential customer losses by limiting how much attackers can steal from…"
-    },
-    {
-      "title": "Can a Tenant Take Away the Doors and Windows He Installed? The Law of Fixtures and Chattels",
-      "link": "https://thehighstreetjournal.com/can-a-tenant-take-away-the-doors-and-windows-he-installed-the-law-of-fixtures-and-chattels/",
-      "source": "The High Street Journal",
-      "published": "2026-12-02T05:02:00.000Z",
-      "summary": "A tenant may take away his chattels, such as a refrigerator, but not fixtures such as doors and windows built into the building, unless the tenancy agreement says otherwise"
     }
   ]
 };
