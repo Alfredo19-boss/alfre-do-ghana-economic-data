@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-05T16:05:39.682Z",
+  "updated": "2026-12-05T16:15:39.841Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "18 years of truth-telling: The story of Ghana Business News",
+      "link": "https://www.ghanabusinessnews.com/2026/12/05/18-years-of-truth-telling-the-story-of-ghana-business-news/",
+      "source": "Ghana Business News",
+      "published": "2026-12-05T16:12:54.000Z",
+      "summary": "“It was a cool December 6 evening in 2008. It was a Saturday. Not your usual weekend of rest. It was a full day for me. I have been going back and forth with Chris Bennet on going live,”…"
+    },
     {
       "title": "Afreximbank-backed CANEX Creations invests in BBC drama series ‘Wahala’",
       "link": "https://thehighstreetjournal.com/afreximbank-backed-canex-creations/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-02T10:03:00.000Z",
       "summary": "The Shea R.I.S.E. (Resilient Infrastructure for Shea Ecosystems) Project will focus on formalising cooperatives, improving processing technology and connecting rural enterprises"
-    },
-    {
-      "title": "Ghana’s Cannabis Industry Awaits Clearer Economic Policy to Attract Investment",
-      "link": "https://thehighstreetjournal.com/cannabis-industry-awaits-clear-policy/",
-      "source": "The High Street Journal",
-      "published": "2026-12-02T09:15:00.000Z",
-      "summary": "Ghana’s emerging regulated cannabis industry risks remaining commercially underdeveloped without a dedicated government policy and investment framework, according to a legal practitioner…"
     }
   ]
 };
