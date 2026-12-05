@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-05T12:55:40.155Z",
+  "updated": "2026-12-05T13:05:42.989Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Manufacturing attracts 65% of new investment in COMESA as regional FDI reaches $36 billion",
+      "link": "https://thehighstreetjournal.com/manufacturing-gets65investment-in-comesa/",
+      "source": "The High Street Journal",
+      "published": "2026-12-05T13:00:11.000Z",
+      "summary": "The sector accounted for 65% of announced greenfield investment value, compared with 16% a year earlier"
+    },
     {
       "title": "Analysts Urge Stronger Cyber Defences as Banks Open Saturday After Attack",
       "link": "https://thehighstreetjournal.com/analysts-urge-stronger-cyber-defences-as-banks-open-saturday-after-attack/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-02T07:14:30.000Z",
       "summary": "Ghana’s recent banking disruptions exposed gaps in how financial institutions communicate cyber incidents, with four days of uncertainty allowing rumours to spread. The article calls for…"
-    },
-    {
-      "title": "ADB Head of Marketing Mohammed Ali earns PhD in Marketing from UPSA",
-      "link": "https://www.myjoyonline.com/adb-head-of-marketing-mohammed-ali-earns-phd-in-marketing-from-upsa/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-02T06:11:58.000Z",
-      "summary": "Dr. Mohammed Ali (PhD), the Head of Strategic Marketing and Brand Management (also serving as Head of Marketing and Corporate Communications) at the Agricultural Development Bank (ADB PLC)…"
     }
   ]
 };

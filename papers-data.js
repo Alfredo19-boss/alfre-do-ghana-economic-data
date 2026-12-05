@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-05T12:55:43.480Z",
+  "updated": "2026-12-05T13:05:45.072Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,22 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Black Stars keep breaking our hearts – President Mahama",
+      "link": "https://www.myjoyonline.com/black-stars-keep-breaking-our-hearts-president-mahama/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-05T12:56:23.000Z",
+      "summary": "Both the Black Stars and the Black Challenge represented Ghana at the global stage this year, and while the former suffered a round of 32 exit with just one win during the tournament, the…",
+      "categories": [
+        "Football",
+        "HP Sports 1",
+        "National",
+        "Black Challenge",
+        "Black Stars",
+        "John Dramani Mahama"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Heritage notes: BoG must hold someone accountable for errors – Senyo Hosi",
       "link": "https://www.myjoyonline.com/heritage-notes-bog-must-hold-someone-accountable-for-errors-senyo-hosi/",
@@ -119,7 +135,7 @@ window.GDC_PAPERS = {
       "summary": "A young footballer has died after being struck by lightning during an Eastern Cup Competition match between Kade United FC and Kaistorm FC of Asamankese.",
       "categories": [
         "Football",
-        "HP Sports 1",
+        "HP Sports 2",
         "Eastern cup",
         "Kade hospital",
         "Michael Amoako"
@@ -162,23 +178,6 @@ window.GDC_PAPERS = {
         "National",
         "BoG",
         "Fiifi Boafo"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Food is now a weapon; Ghana must take control – CIKOD Executive Director",
-      "link": "https://www.myjoyonline.com/food-is-now-a-weapon-ghana-must-take-control-cikod-executive-director/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-05T11:47:33.000Z",
-      "summary": "As Ghana marked the 42nd National Farmers' Day under the theme, “Our Farmers, Our Food, Our Future,” the Executive Director of the Centre for Indigenous Knowledge and Organisational…",
-      "categories": [
-        "Agribusiness",
-        "National",
-        "News",
-        "CIKOD Executive Director",
-        "Daniel Banuoko",
-        "Food",
-        "weapon"
       ],
       "site": "https://www.myjoyonline.com/"
     },
