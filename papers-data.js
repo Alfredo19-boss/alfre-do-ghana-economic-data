@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-05T13:45:42.054Z",
+  "updated": "2026-12-05T13:55:43.737Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,34 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Mahama directs $13m Black Stars bonus to be paid into Sports Fund to support national teams",
+      "link": "https://www.myjoyonline.com/mahama-directs-13m-black-stars-bonus-to-be-paid-into-sports-fund-to-support-national-teams/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-05T13:47:18.000Z",
+      "summary": "President John Dramani Mahama has directed that the anticipated US$13 million payment due to the Black Stars be channelled into Ghana’s newly established Sports Fund to support the…",
+      "categories": [
+        "Football",
+        "HP Sports 3",
+        "Sports",
+        "Amputee football",
+        "President John Mahama"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "She spent millions on her ex-husband and his family – then they brutally killed her",
+      "link": "https://www.myjoyonline.com/she-spent-millions-on-her-ex-husband-and-his-family-then-they-brutally-killed-her/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-05T13:46:55.000Z",
+      "summary": "Abby Choi seemed to have it all.",
+      "categories": [
+        "International",
+        "Family",
+        "Kill"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Ghana Meteo forecasts sunny afternoon with isolated thunderstorms",
       "link": "https://www.graphic.com.gh/news/general-news/ghana-meteo-forecasts-sunny-afternoon-with-isolated-thunderstorms.html",
@@ -136,34 +164,6 @@ window.GDC_PAPERS = {
         "Felix Kwakye Ofosu",
         "Kindergarten",
         "remote communities"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Vendors, shoppers urged to take advantage of final day of Eggs and More Market at Joy FM",
-      "link": "https://www.myjoyonline.com/vendors-shoppers-urged-to-take-advantage-of-final-day-of-eggs-and-more-market-at-joy-fm/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-05T12:16:07.000Z",
-      "summary": "The Multimedia Group Limited, in partnership with the Greater Accra Poultry Farmers Association (GAPFA) and Ireco Royal Farms, is urging poultry farmers, vendors and members of the public…",
-      "categories": [
-        "HP News 1",
-        "National",
-        "Eggs",
-        "Joy FM"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "From barracks to barnyard: Military officer adjudged Kwadaso Municipal’s best farmer",
-      "link": "https://www.myjoyonline.com/from-barracks-to-barnyard-military-officer-adjudged-kwadaso-municipals-best-farmer/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-05T12:15:26.000Z",
-      "summary": "Discipline, integrity and hard work are the bedrock of the Ghana Armed Forces (GAF), and those exact values were celebrated at Kwadaso municipality as Warrant Officer Class One (W.O.I)…",
-      "categories": [
-        "National",
-        "News",
-        "Kwadaso Municipal's best farmer",
-        "military officer"
       ],
       "site": "https://www.myjoyonline.com/"
     },
