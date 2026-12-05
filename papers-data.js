@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-05T01:12:28.362Z",
+  "updated": "2026-12-05T01:52:28.124Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -45,6 +45,20 @@ window.GDC_PAPERS = {
         "News",
         "Cashew",
         "cashew export ban"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Five killed in explosion at Russian nuclear centre, officials say",
+      "link": "https://www.myjoyonline.com/five-killed-in-explosion-at-russian-nuclear-centre-officials-say/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T21:11:00.000Z",
+      "summary": "Five people have been killed in an explosion at a nuclear research centre in the central Russian town of Sarov, local officials have said.",
+      "categories": [
+        "International",
+        "Explosion",
+        "nuclear",
+        "Russia"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -124,21 +138,6 @@ window.GDC_PAPERS = {
         "Farmers",
         "Government",
         "NPP"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghanaian institutions sweep top honours at Pan-African financial inclusion awards in Kigali",
-      "link": "https://www.myjoyonline.com/ghanaian-institutions-sweep-top-honours-at-pan-african-financial-inclusion-awards-in-kigali/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T20:29:00.000Z",
-      "summary": "Ghanaian community banks, credit unions and financial sector leaders have secured several top honours at the 2026 Pan-African Financial Inclusion Awards in Kigali, Rwanda, in a strong…",
-      "categories": [
-        "Business",
-        "News",
-        "Award",
-        "Ghana",
-        "Kigali"
       ],
       "site": "https://www.myjoyonline.com/"
     },
