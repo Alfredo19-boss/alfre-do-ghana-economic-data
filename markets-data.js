@@ -1,5 +1,5 @@
 window.GDC_MARKETS = {
-  "updated": "2026-12-05T03:40:39.113Z",
+  "updated": "2026-12-05T03:50:39.277Z",
   "note": "Market prices as last traded, from Yahoo Finance, with the cedi pairs on a daily mid-market rate. Exchanges close overnight and at weekends, so a price carries the moment it was quoted.",
   "source": "Yahoo Finance, with daily mid-market rates for the cedi",
   "log": [
@@ -4900,11 +4900,11 @@ window.GDC_MARKETS = {
         "name": "Bitcoin",
         "unit": "US$",
         "dec": 0,
-        "value": 44131.09,
+        "value": 44219.06,
         "prev": 59621.582,
-        "change": -15490.5,
-        "pct": -25.98,
-        "at": "2026-12-05T03:40:31.000Z",
+        "change": -15402.5,
+        "pct": -25.83,
+        "at": "2026-12-05T03:50:34.000Z",
         "history": [
           {
             "date": "2026-09-16",
@@ -5228,7 +5228,7 @@ window.GDC_MARKETS = {
           },
           {
             "date": "2026-12-05",
-            "value": 44131.09
+            "value": 44219.06
           }
         ]
       },
@@ -5237,11 +5237,11 @@ window.GDC_MARKETS = {
         "name": "Ethereum",
         "unit": "US$",
         "dec": 0,
-        "value": 1390.48,
+        "value": 1393.86,
         "prev": 1661.6531,
-        "change": -271.173,
-        "pct": -16.32,
-        "at": "2026-12-05T03:40:33.000Z",
+        "change": -267.793,
+        "pct": -16.12,
+        "at": "2026-12-05T03:50:35.000Z",
         "history": [
           {
             "date": "2026-09-16",
@@ -5565,7 +5565,7 @@ window.GDC_MARKETS = {
           },
           {
             "date": "2026-12-05",
-            "value": 1390.48
+            "value": 1393.86
           }
         ]
       }
