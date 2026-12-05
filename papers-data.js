@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-05T16:15:42.102Z",
+  "updated": "2026-12-05T17:00:41.944Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,32 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "West Africa targets competitive regional electricity market by 2027",
+      "link": "https://www.myjoyonline.com/west-africa-targets-competitive-regional-electricity-market-by-2027/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-05T16:59:35.000Z",
+      "summary": "West African countries are targeting the establishment of a competitive regional electricity market by 2027 to enable member states to purchase power from countries where it is cheaper, in…",
+      "categories": [
+        "National",
+        "Electricity",
+        "West Africa"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ghana Meteo forecasts sunny afternoon with isolated thunderstorms",
+      "link": "https://www.myjoyonline.com/ghana-meteo-forecasts-sunny-afternoon-with-isolated-thunderstorms/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-05T16:59:05.000Z",
+      "summary": "The Ghana Meteorological Agency (GMet) has forecast mostly sunny conditions across southern Ghana this afternoon, though residents along the coastline and forest belt should prepare for…",
+      "categories": [
+        "National",
+        "Ghana Meteo",
+        "Thunderstorms"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Christians urged to build integrity through inner spiritual growth",
       "link": "https://www.myjoyonline.com/christians-urged-to-build-integrity-through-inner-spiritual-growth/",
@@ -102,36 +128,6 @@ window.GDC_PAPERS = {
         "Amputee World Cup",
         "Black Challenge",
         "President Mahama"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "President Mahama gifts Black Challenge GHC2m for winning Amputee Football World Cup",
-      "link": "https://www.myjoyonline.com/president-mahama-gifts-black-challenge-ghc2m-for-winning-amputee-football-world-cup/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-05T14:41:37.000Z",
-      "summary": "President John Dramani Mahama has rewarded Ghana’s Black Challenge with GHC2 million following their triumph at the 2026 Amputee Football World Cup in Mexico. The President announced a…",
-      "categories": [
-        "Comp. Sports",
-        "Football",
-        "Amputee World Cup",
-        "Black Challenge",
-        "President Mahama"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Heritage notes: Currency errors amount to national embarrassment – Senyo Hosi",
-      "link": "https://www.myjoyonline.com/heritage-notes-currency-errors-amount-to-national-embarrassment-senyo-hosi/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-05T13:57:48.000Z",
-      "summary": "Convener of the OneGhana Movement, Senyo Hosi has described the errors identified on the Bank of Ghana’s new Heritage Series banknotes as a national embarrassment, insisting that the…",
-      "categories": [
-        "National",
-        "News",
-        "Currency",
-        "Heritage notes",
-        "Senyo Hosi"
       ],
       "site": "https://www.myjoyonline.com/"
     },
