@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-05T23:43:05.192Z",
+  "updated": "2026-12-05T23:58:06.642Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ghana ranks among the most expensive Christmas destinations to visit",
+      "link": "https://www.myjoyonline.com/ghana-ranks-among-the-most-expensive-christmas-destinations-to-visit/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-05T23:51:21.000Z",
+      "summary": "Ghana is one of the countries many people want to visit. The Year of Return, Christmas in Ghana, and Detty December have consistently driven volumes of passengers to Ghana. Next year, Ghana…",
+      "categories": [
+        "Comp. Opinion",
+        "HP Obituary 3",
+        "HP Opinion 1",
+        "Christmas",
+        "Ghana"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Ghana’s Go Networking Organization LBG wins social impact award at Global Entrepreneurs Festival in Cairo",
       "link": "https://www.myjoyonline.com/ghanas-go-networking-organization-lbg-wins-social-impact-award-at-global-entrepreneurs-festival-in-cairo/",
@@ -118,23 +133,6 @@ window.GDC_PAPERS = {
         "Kanea kese3",
         "Okeyman",
         "Sam Jonah"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Over GH¢1bn needed to upgrade 2,016 rural telephony sites to 4G – GIFEC",
-      "link": "https://www.myjoyonline.com/over-gh%c2%a21bn-needed-to-upgrade-2016-rural-telephony-sites-to-4g-gifec/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-05T20:41:54.000Z",
-      "summary": "The Ghana Investment Fund for Electronic Communications (GIFEC) says it requires more than GH¢1 billion to upgrade about 2,016 rural telephony sites across the country, warning that the…",
-      "categories": [
-        "National",
-        "News",
-        "Telecom",
-        "4G",
-        "GIFEC",
-        "Rashid Tanko Computer",
-        "rural telephony sites"
       ],
       "site": "https://www.myjoyonline.com/"
     },
