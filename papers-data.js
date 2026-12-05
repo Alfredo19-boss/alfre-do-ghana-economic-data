@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-05T06:10:44.075Z",
+  "updated": "2026-12-05T06:20:43.713Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -111,6 +111,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-05T02:09:03.000Z",
       "summary": "The Ghana National Fire Service (GNFS) has opened an investigation into claims that some firefighters removed goods from a burning warehouse at Circle in Accra after bringing the blaze…",
       "categories": [
+        "HP News 5",
         "News"
       ],
       "site": "https://www.myjoyonline.com/"
