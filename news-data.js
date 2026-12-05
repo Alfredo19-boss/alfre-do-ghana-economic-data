@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-05T15:35:39.423Z",
+  "updated": "2026-12-05T16:00:43.724Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Afreximbank-backed CANEX Creations invests in BBC drama series ‘Wahala’",
+      "link": "https://thehighstreetjournal.com/afreximbank-backed-canex-creations/",
+      "source": "The High Street Journal",
+      "published": "2026-12-05T16:00:20.000Z",
+      "summary": "The investment brings together African-backed financing and British production capabilities around a story centred on the Nigerian diaspora"
+    },
     {
       "title": "FMI celebrates Ghanaian farmers and fishers on 42nd National Farmers’ Day",
       "link": "https://www.myjoyonline.com/fmi-celebrates-ghanaian-farmers-and-fishers-on-42nd-national-farmers-day/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-02T09:15:00.000Z",
       "summary": "Ghana’s emerging regulated cannabis industry risks remaining commercially underdeveloped without a dedicated government policy and investment framework, according to a legal practitioner…"
-    },
-    {
-      "title": "Ghana Property & Lifestyle Expo concludes 10th anniversary with landmark Accra Edition",
-      "link": "https://www.myjoyonline.com/ghana-property-lifestyle-expo-concludes-10th-anniversary-with-landmark-accra-edition/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-02T08:33:00.000Z",
-      "summary": "The Ghana Property & Lifestyle Expo (GPLE) will conclude its milestone 10th anniversary year with its highly anticipated Accra Edition, taking place on Friday 18th and Saturday 19th…"
     }
   ]
 };
