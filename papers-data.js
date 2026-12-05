@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-04T23:52:28.647Z",
+  "updated": "2026-12-05T01:12:28.362Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -59,6 +59,20 @@ window.GDC_PAPERS = {
         "News",
         "Asante stools",
         "South Africa"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Bitcoin hits two-year low over AI encryption fears",
+      "link": "https://www.myjoyonline.com/bitcoin-hits-two-year-low-over-ai-encryption-fears-3/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T21:04:00.000Z",
+      "summary": "Bitcoin has hit a two-year low due to concerns about the potential impact of artificial intelligence (AI) on online security systems.",
+      "categories": [
+        "International",
+        "AI",
+        "Bitcoin",
+        "Tech"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -125,20 +139,6 @@ window.GDC_PAPERS = {
         "Award",
         "Ghana",
         "Kigali"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "KNUST Agric Science student wins National Best Youth in Poultry Farming",
-      "link": "https://www.myjoyonline.com/knust-agric-science-student-wins-national-best-youth-in-poultry-farming/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T20:21:44.000Z",
-      "summary": "A third-year student of the Kwame Nkrumah University of Science and Technology (KNUST) has won the National Best Youth in Poultry Farming award at the 42nd National Farmers' Day celebration…",
-      "categories": [
-        "Agribusiness",
-        "National",
-        "Jackson Kojo Asabil",
-        "National Best Youth in Poultry Farming"
       ],
       "site": "https://www.myjoyonline.com/"
     },
