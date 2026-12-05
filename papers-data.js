@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-05T13:05:45.072Z",
+  "updated": "2026-12-05T13:15:41.000Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -28,6 +28,7 @@ window.GDC_PAPERS = {
       "summary": "Both the Black Stars and the Black Challenge represented Ghana at the global stage this year, and while the former suffered a round of 32 exit with just one win during the tournament, the…",
       "categories": [
         "Football",
+        "HP News 2",
         "HP Sports 1",
         "National",
         "Black Challenge",
@@ -160,7 +161,6 @@ window.GDC_PAPERS = {
       "published": "2026-12-05T11:53:15.000Z",
       "summary": "The High Court in Accra has dismissed a suit brought by Stanley Anyetei Nunoo, who sued as chairman of the La Pleasure Beach Management Committee, over the management and control of the…",
       "categories": [
-        "HP News 5",
         "National",
         "Top Story",
         "Coirt",
