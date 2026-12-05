@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-05T13:55:43.737Z",
+  "updated": "2026-12-05T14:00:41.832Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Mahama must publicly shut down third-term campaign to protect legacy – Kofi Bentil",
+      "link": "https://www.myjoyonline.com/mahama-must-publicly-shut-down-third-term-campaign-to-protect-legacy-kofi-bentil/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-05T13:54:10.000Z",
+      "summary": "Private legal practitioner and Vice-President of IMANI Africa, Kofi Bentil, has urged President John Mahama to publicly reject calls for a third term, warning that the campaign could…",
+      "categories": [
+        "National",
+        "News",
+        "Kofi Bentil"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Mahama directs $13m Black Stars bonus to be paid into Sports Fund to support national teams",
       "link": "https://www.myjoyonline.com/mahama-directs-13m-black-stars-bonus-to-be-paid-into-sports-fund-to-support-national-teams/",
@@ -151,21 +164,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Felix Kwakye Ofosu builds 60-capacity kindergarten for three remote communities",
-      "link": "https://www.myjoyonline.com/felix-kwakye-ofosu-builds-60-capacity-kindergarten-for-three-remote-communities/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-05T12:17:14.000Z",
-      "summary": "Government Spokesperson and Member of Parliament (MP) for Abura Asebu Kwamankese, Felix Kwakye Ofosu, is constructing a 60-child-capacity kindergarten to improve access to early childhood…",
-      "categories": [
-        "Education",
-        "Regional",
-        "Felix Kwakye Ofosu",
-        "Kindergarten",
-        "remote communities"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Tema MCE urges youth to embrace agribusiness",
