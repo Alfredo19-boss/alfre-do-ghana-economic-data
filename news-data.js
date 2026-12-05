@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-05T02:02:26.658Z",
+  "updated": "2026-12-05T02:22:26.165Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -15,12 +15,19 @@ window.GDC_NEWS = {
   "log": [
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (not an RSS/Atom feed)",
-    "The High Street Journal: failed (HTTP 403)",
+    "The High Street Journal: 10/10 stories",
     "Ghana Business News: 4/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Ghana overtakes Nigeria as Africa’s best-performing stock market",
+      "link": "https://www.myjoyonline.com/ghana-overtakes-nigeria-as-africas-best-performing-stock-market/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T23:47:00.000Z",
+      "summary": "Ghana’s stock market has overtaken Nigeria’s as Africa’s best-performing equities market this year in local-currency terms, as a sharp retreat in Dangote Petroleum Refinery and…"
+    },
     {
       "title": "No cashew export ban, only 90-day delay – Mahama clarifies",
       "link": "https://www.myjoyonline.com/no-cashew-export-ban-only-90-day-delay-mahama-clarifies/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-01T19:44:00.000Z",
       "summary": "Ghana’s co-operative finance sector has secured two major recognitions at the 2026 Pan African Financial Inclusion Awards in Kigali, Rwanda, with St Thomas Co-operative Credit Union Ltd and…"
-    },
-    {
-      "title": "Ghana’s Banking Cyber Attacks: What they reveal about AI and cyber resilience",
-      "link": "https://www.myjoyonline.com/ghanas-banking-cyber-attacks-what-they-reveal-about-ai-and-cyber-resilience/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-01T17:21:33.000Z",
-      "summary": "Two words from the Governor of the Bank of Ghana have brought artificial intelligence (AI) into the discussion about recent cyber attacks: “agent swarm.” On 27 November 2026, customers of…"
     }
   ]
 };

@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-05T02:02:29.623Z",
+  "updated": "2026-12-05T02:22:30.864Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,32 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "link": "https://www.myjoyonline.com/pilot-rescued-after-us-fighter-jet-downed-in-strait-of-hormuz/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-05T01:14:26.000Z",
+      "summary": "An American F-16 fighter jet went down in the Strait of Hormuz on Friday and its pilot was rescued by a US drone boat.",
+      "categories": [
+        "International",
+        "fighrt jet",
+        "Pilot"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+      "link": "https://www.myjoyonline.com/ex-trump-adviser-john-bolton-jailed-for-mishandling-classified-material/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T23:12:22.000Z",
+      "summary": "Former Trump-ally-turned-critic John Bolton has been sentenced to six months in prison for unlawfully retaining classified information.",
+      "categories": [
+        "International",
+        "Bolton",
+        "Trump"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "MobileMoney Fintech LTD educates the public on digital fraud",
       "link": "https://www.myjoyonline.com/mobilemoney-fintech-ltd-educates-the-public-on-digital-fraud/",
@@ -99,34 +125,6 @@ window.GDC_PAPERS = {
         "Explosion",
         "nuclear",
         "Russia"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "South Africa in talks with Ghana to return two Asante stools – Ramaphosa",
-      "link": "https://www.myjoyonline.com/south-africa-in-talks-with-ghana-to-return-two-asante-stools-ramaphosa/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T21:09:16.000Z",
-      "summary": "South Africa is in discussions with Ghana to return two Asante stools held at the KwaZulu-Natal Museum, President Cyril Ramaphosa has announced.",
-      "categories": [
-        "International",
-        "News",
-        "Asante stools",
-        "South Africa"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Bitcoin hits two-year low over AI encryption fears",
-      "link": "https://www.myjoyonline.com/bitcoin-hits-two-year-low-over-ai-encryption-fears-3/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T21:04:00.000Z",
-      "summary": "Bitcoin has hit a two-year low due to concerns about the potential impact of artificial intelligence (AI) on online security systems.",
-      "categories": [
-        "International",
-        "AI",
-        "Bitcoin",
-        "Tech"
       ],
       "site": "https://www.myjoyonline.com/"
     },
