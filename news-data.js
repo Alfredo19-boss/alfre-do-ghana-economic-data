@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-05T07:00:41.885Z",
+  "updated": "2026-12-05T07:10:43.222Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -16,11 +16,18 @@ window.GDC_NEWS = {
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (not an RSS/Atom feed)",
     "The High Street Journal: 10/10 stories",
-    "Ghana Business News: 5/10 stories",
+    "Ghana Business News: 3/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "AGRA supports 2026 Farmers’ Day award winners with cash prizes",
+      "link": "https://www.myjoyonline.com/agra-supports-2026-farmers-day-award-winners-with-cash-prizes/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-05T07:00:00.000Z",
+      "summary": "AGRA has supported outstanding farmers across Ghana with cash prizes as part of the 2026 National, Regional and District Farmers’ Day celebrations, reinforcing its commitment to recognising…"
+    },
     {
       "title": "Civil society coalition for AfCFTA calls for disability inclusion in 24-Hour Economy",
       "link": "https://www.ghanabusinessnews.com/2026/12/05/civil-society-coalition-for-afcfta-calls-for-disability-inclusion-in-24-hour-economy/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "Ghana Business News",
       "published": "2026-12-02T03:39:32.000Z",
       "summary": "Government has identified five strategic priorities to strengthen regulation, modernise infrastructure, attract investment and accelerate the transition to renewable energy."
-    },
-    {
-      "title": "Republic Bank, Star Oil, others among 35 nominees for 2026 Ghana Enterprise Brands Awards",
-      "link": "https://www.myjoyonline.com/republic-bank-star-oil-others-among-35-nominees-for-2026-ghana-enterprise-brands-awards/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-02T03:33:25.000Z",
-      "summary": "The awards, organised by the Chartered Institute of Project Analysts and Consultants (CIPAC), are expected to bring together business leaders, corporate executives, industry professionals…"
     }
   ]
 };

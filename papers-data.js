@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-05T07:00:44.006Z",
+  "updated": "2026-12-05T07:10:45.093Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "AGRA supports 2026 Farmers’ Day award winners with cash prizes",
+      "link": "https://www.myjoyonline.com/agra-supports-2026-farmers-day-award-winners-with-cash-prizes/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-05T07:00:00.000Z",
+      "summary": "AGRA has supported outstanding farmers across Ghana with cash prizes as part of the 2026 National, Regional and District Farmers’ Day celebrations, reinforcing its commitment to recognising…",
+      "categories": [
+        "Agribusiness",
+        "National",
+        "AGRA",
+        "National Farmers' Day"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "BlackBerry Lounge unveils highlife line-up for Christmas 2026",
       "link": "https://www.myjoyonline.com/blackberry-lounge-unveils-highlife-line-up-for-christmas-2026/",
@@ -115,18 +129,6 @@ window.GDC_PAPERS = {
         "International",
         "Bolton",
         "Trump"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Fire Service probes alleged looting by firefighters after Circle warehouse blaze",
-      "link": "https://www.myjoyonline.com/fire-service-probes-alleged-looting-by-firefighters-after-circle-warehouse-blaze/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-05T02:09:03.000Z",
-      "summary": "The Ghana National Fire Service (GNFS) has opened an investigation into claims that some firefighters removed goods from a burning warehouse at Circle in Accra after bringing the blaze…",
-      "categories": [
-        "HP News 5",
-        "News"
       ],
       "site": "https://www.myjoyonline.com/"
     },
