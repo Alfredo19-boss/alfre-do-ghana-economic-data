@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-05T16:00:45.724Z",
+  "updated": "2026-12-05T16:05:41.890Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,22 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Christians urged to build integrity through inner spiritual growth",
+      "link": "https://www.myjoyonline.com/christians-urged-to-build-integrity-through-inner-spiritual-growth/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-05T16:02:53.000Z",
+      "summary": "Christians have been urged to pay greater attention to their personal character and integrity, with a call to ensure their private lives reflect the values they profess in public.",
+      "categories": [
+        "Books",
+        "National",
+        "News",
+        "Christians",
+        "Integrity",
+        "spiritual growth"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "FMI celebrates Ghanaian farmers and fishers on 42nd National Farmers’ Day",
       "link": "https://www.myjoyonline.com/fmi-celebrates-ghanaian-farmers-and-fishers-on-42nd-national-farmers-day/",
@@ -116,20 +132,6 @@ window.GDC_PAPERS = {
         "Currency",
         "Heritage notes",
         "Senyo Hosi"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Mahama must publicly shut down third-term campaign to protect legacy – Kofi Bentil",
-      "link": "https://www.myjoyonline.com/mahama-must-publicly-shut-down-third-term-campaign-to-protect-legacy-kofi-bentil/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-05T13:54:10.000Z",
-      "summary": "Private legal practitioner and Vice-President of IMANI Africa, Kofi Bentil, has urged President John Mahama to publicly reject calls for a third term, warning that the campaign could…",
-      "categories": [
-        "HP News 10",
-        "National",
-        "News",
-        "Kofi Bentil"
       ],
       "site": "https://www.myjoyonline.com/"
     },
