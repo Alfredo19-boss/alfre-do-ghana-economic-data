@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-05T14:50:39.479Z",
+  "updated": "2026-12-05T15:00:38.819Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Mahama Orders Paralympic Standards for All Future Stadia, Including Borteyman Sports City",
+      "link": "https://thehighstreetjournal.com/mahamaorders-paralympic-standards/",
+      "source": "The High Street Journal",
+      "published": "2026-12-05T15:00:13.000Z",
+      "summary": "President John Dramani Mahama has directed that all future sports infrastructure projects in Ghana, including the proposed Sports City at Borteyman, meet Paralympic standards, signalling a…"
+    },
     {
       "title": "New GH¢2 Note Brings Relief to Churchgoers and Tippers—Though Ushers and Waiters May Have Mixed Feelings",
       "link": "https://thehighstreetjournal.com/new-gh%c2%a22-note-brings-relief-to-churchgoers-and-tippers-though-ushers-and-waiters-may-have-mixed-feelings/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-02T08:00:00.000Z",
       "summary": "The Centre for Policy Scrutiny (CPS) has questioned the credibility of government's projected 8 per cent economic growth target by 2030, arguing that the growth forecasts outlined in the…"
-    },
-    {
-      "title": "CPS commends gov’t for enforcing commitment authorisation on SOEs",
-      "link": "https://www.myjoyonline.com/cps-commends-govt-for-enforcing-commitment-authorisation-on-soes/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-02T07:31:00.000Z",
-      "summary": "The Centre for Policy Studies (CPS) has commended the government for tightening public spending controls and taking steps to minimise State-Owned Enterprise (SOE) debt, describing the…"
     }
   ]
 };

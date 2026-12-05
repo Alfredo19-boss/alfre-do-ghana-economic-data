@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-05T14:50:42.416Z",
+  "updated": "2026-12-05T15:00:40.868Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,47 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Adom TV/FM Reporter Prince Owusu Asiedu Wins Engineering Excellence Award",
+      "link": "https://www.myjoyonline.com/adom-tv-fm-reporter-prince-owusu-asiedu-wins-engineering-excellence-award/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-05T14:57:04.000Z",
+      "summary": "Adom TV/FM reporter Prince Owusu Asiedu has won the Engineering Advocacy and Public Impact Award at the Engineering Excellence Awards organised by the Ghana Institution of Engineers (GhIE).",
+      "categories": [
+        "News",
+        "Adom TV/FM",
+        "Engineering Excellence Award",
+        "Prince Owusu Asiedu"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ghana has only one architect for every 44,000 people as ARC inducts record 83 professionals",
+      "link": "https://www.myjoyonline.com/ghana-has-only-one-architect-for-every-44000-people-as-arc-inducts-record-83-professionals/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-05T14:53:24.000Z",
+      "summary": "The Architects Registration Council (ARC) has admitted a record 83 newly qualified architects into the profession, calling on them to develop innovative, cost-effective solutions to Ghana’s…",
+      "categories": [
+        "National",
+        "Architects Registration Council (ARC)"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Mahama gifts Black Challenge GHC2m for winning Amputee Football World Cup",
+      "link": "https://www.myjoyonline.com/mahama-gifts-black-challenge-ghc2m-for-winning-amputee-football-world-cup/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-05T14:41:37.000Z",
+      "summary": "President John Dramani Mahama has rewarded Ghana’s Black Challenge with GHC2 million following their triumph at the 2026 Amputee Football World Cup in Mexico. The President announced a…",
+      "categories": [
+        "Comp. Sports",
+        "Football",
+        "Amputee World Cup",
+        "Black Challenge",
+        "President Mahama"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "President Mahama gifts Black Challenge GHC2m for winning Amputee Football World Cup",
       "link": "https://www.myjoyonline.com/president-mahama-gifts-black-challenge-ghc2m-for-winning-amputee-football-world-cup/",
@@ -104,45 +145,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-      "link": "https://www.myjoyonline.com/pilot-rescued-after-us-fighter-jet-downed-in-strait-of-hormuz-2/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-05T13:38:27.000Z",
-      "summary": "An American F-16 fighter jet went down in the Strait of Hormuz on Friday and its pilot was rescued by a US drone boat.",
-      "categories": [
-        "International",
-        "Pilot",
-        "Strait of Hormuz"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
-      "link": "https://www.myjoyonline.com/mi6-chief-accuses-russia-of-sabotage-assassinations-and-cyber-attacks/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-05T13:35:16.000Z",
-      "summary": "The chief of Britain's overseas spy agency, MI6, has warned of the growing risks of \"misunderstanding, miscalculation and escalation\".",
-      "categories": [
-        "International",
-        "M16",
-        "MI6"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
-      "link": "https://www.myjoyonline.com/five-killed-and-foreign-hostages-seized-in-militant-attack-on-pakistan-mine/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-05T13:31:57.000Z",
-      "summary": "Five people have been killed and 14 wounded in a militant attack on a mining project in Balochistan, Pakistan, according to a senior official in the region.",
-      "categories": [
-        "International",
-        "Militant",
-        "Pakistan"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Upper West Best Farmer Dimah Gbene Iddrisu John wins double-cabin pickup",
