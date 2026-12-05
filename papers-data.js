@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-05T13:15:41.000Z",
+  "updated": "2026-12-05T13:45:42.054Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,56 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ghana Meteo forecasts sunny afternoon with isolated thunderstorms",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-meteo-forecasts-sunny-afternoon-with-isolated-thunderstorms.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-05T13:39:45.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "link": "https://www.myjoyonline.com/pilot-rescued-after-us-fighter-jet-downed-in-strait-of-hormuz-2/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-05T13:38:27.000Z",
+      "summary": "An American F-16 fighter jet went down in the Strait of Hormuz on Friday and its pilot was rescued by a US drone boat.",
+      "categories": [
+        "International",
+        "Pilot",
+        "Strait of Hormuz"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
+      "link": "https://www.myjoyonline.com/mi6-chief-accuses-russia-of-sabotage-assassinations-and-cyber-attacks/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-05T13:35:16.000Z",
+      "summary": "The chief of Britain's overseas spy agency, MI6, has warned of the growing risks of \"misunderstanding, miscalculation and escalation\".",
+      "categories": [
+        "International",
+        "M16",
+        "MI6"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+      "link": "https://www.myjoyonline.com/five-killed-and-foreign-hostages-seized-in-militant-attack-on-pakistan-mine/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-05T13:31:57.000Z",
+      "summary": "Five people have been killed and 14 wounded in a militant attack on a mining project in Balochistan, Pakistan, according to a senior official in the region.",
+      "categories": [
+        "International",
+        "Militant",
+        "Pakistan"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Black Stars keep breaking our hearts – President Mahama",
       "link": "https://www.myjoyonline.com/black-stars-keep-breaking-our-hearts-president-mahama/",
@@ -129,21 +179,6 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Lightning strike kills player, injures referee and others during Eastern Cup match",
-      "link": "https://www.myjoyonline.com/lightning-strike-kills-player-injures-referee-and-others-during-eastern-cup-match/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-05T12:07:26.000Z",
-      "summary": "A young footballer has died after being struck by lightning during an Eastern Cup Competition match between Kade United FC and Kaistorm FC of Asamankese.",
-      "categories": [
-        "Football",
-        "HP Sports 2",
-        "Eastern cup",
-        "Kade hospital",
-        "Michael Amoako"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "West Africa targets competitive regional electricity market by 2027",
       "link": "https://www.graphic.com.gh/news/general-news/west-africa-targets-competitive-regional-electricity-market-by-2027.html",
       "source": "Daily Graphic",
@@ -153,33 +188,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Court dismisses suit over management of La Pleasure Beach",
-      "link": "https://www.myjoyonline.com/court-dismisses-suit-over-management-of-la-pleasure-beach/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-05T11:53:15.000Z",
-      "summary": "The High Court in Accra has dismissed a suit brought by Stanley Anyetei Nunoo, who sued as chairman of the La Pleasure Beach Management Committee, over the management and control of the…",
-      "categories": [
-        "National",
-        "Top Story",
-        "Coirt",
-        "La Pleasure Beach"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "BoG started Heritage currency process on wrong note, must correct errors – Fiifi Boafo",
-      "link": "https://www.myjoyonline.com/bog-started-heritage-currency-process-on-wrong-note-must-correct-errors-fiifi-boafo/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-05T11:47:46.000Z",
-      "summary": "Former Head of Public Affairs at the Ghana Cocoa Board (COCOBOD), Fiifi Boafo, says the Bank of Ghana (BoG) mishandled aspects of the process leading to the introduction of the new Heritage…",
-      "categories": [
-        "National",
-        "BoG",
-        "Fiifi Boafo"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Exhibitors anticipate sales as Graphic-GREDA Housing Fair closes today",
@@ -208,17 +216,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/gnfs-investigates-viral-video-alleging-theft-by-firefighters.html",
       "source": "Daily Graphic",
       "published": "2026-12-05T10:39:09.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "'I do not feel safe': Sarkodie alleges unauthorised intrusion on his property",
-      "link": "https://www.graphic.com.gh/news/general-news/i-do-not-feel-safe-sarkodie-alleges-unauthorised-intrusion-on-his-property.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-05T10:35:14.000Z",
       "summary": "",
       "categories": [
         "General News"
