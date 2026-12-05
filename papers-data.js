@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-05T08:30:43.604Z",
+  "updated": "2026-12-05T08:40:43.432Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -42,7 +42,6 @@ window.GDC_PAPERS = {
       "published": "2026-12-05T08:21:36.000Z",
       "summary": "Livestream: Newsfile discusses cyberattacks on finance institutions, heritage bank notes series mistakes and presidential 3rd term prophecies",
       "categories": [
-        "HP News 1",
         "National",
         "Top Story",
         "JoyNews",
