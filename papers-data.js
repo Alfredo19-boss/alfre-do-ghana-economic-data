@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-05T23:38:06.196Z",
+  "updated": "2026-12-05T23:43:05.192Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ghana’s Go Networking Organization LBG wins social impact award at Global Entrepreneurs Festival in Cairo",
+      "link": "https://www.myjoyonline.com/ghanas-go-networking-organization-lbg-wins-social-impact-award-at-global-entrepreneurs-festival-in-cairo/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-05T23:34:46.000Z",
+      "summary": "The award recognises the organisation’s outstanding contribution to social change, particularly through its healthcare support, skills development, and job creation initiatives in…",
+      "categories": [
+        "Business",
+        "Global Entrepreneurs Festival",
+        "Go Networking Organization LBG",
+        "Social Impact Award"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Awuah-Darko appointed new CEO of Cocoa Processing Company",
       "link": "https://www.myjoyonline.com/awuah-darko-appointed-new-ceo-of-cocoa-processing-company/",
@@ -121,19 +135,6 @@ window.GDC_PAPERS = {
         "GIFEC",
         "Rashid Tanko Computer",
         "rural telephony sites"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Stonebwoy calls for intentionality and patriotism to grow Ghana’s creative industry",
-      "link": "https://www.myjoyonline.com/stonebwoy-calls-for-intentionality-and-patriotism-to-grow-ghanas-creative-industry/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-05T20:36:18.000Z",
-      "summary": "Ghanaian musician Stonebwoy has called on artistes and other stakeholders in the creative industry to demonstrate greater intentionality and patriotism to help Ghanaian music and the wider…",
-      "categories": [
-        "Music",
-        "Intentionality",
-        "Stonebwoy"
       ],
       "site": "https://www.myjoyonline.com/"
     },
