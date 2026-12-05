@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-05T07:10:43.222Z",
+  "updated": "2026-12-05T07:20:41.293Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Centre engages stakeholders in workshop to start snake farm",
+      "link": "https://www.ghanabusinessnews.com/2026/12/05/centre-engages-stakeholders-in-workshop-to-start-snake-farm/",
+      "source": "Ghana Business News",
+      "published": "2026-12-05T07:14:37.000Z",
+      "summary": "The Centre for Plant Medicine Research (CPMR) at Mampong-Akuapem, has engaged both local and international researchers on plans for establishing a snake farm."
+    },
     {
       "title": "AGRA supports 2026 Farmers’ Day award winners with cash prizes",
       "link": "https://www.myjoyonline.com/agra-supports-2026-farmers-day-award-winners-with-cash-prizes/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "Ghana Business News",
       "published": "2026-12-02T03:45:12.000Z",
       "summary": "The Bank of Ghana (BoG) will revise the portrait of Ghana's national flag designer, Theodosia Salome Okoh, on the GH¢50 Heritage Series banknote in subsequent print runs."
-    },
-    {
-      "title": "Energy Minister outlines five priorities for sector reforms",
-      "link": "https://www.ghanabusinessnews.com/2026/12/02/energy-minister-outlines-five-priorities-for-sector-reforms/",
-      "source": "Ghana Business News",
-      "published": "2026-12-02T03:39:32.000Z",
-      "summary": "Government has identified five strategic priorities to strengthen regulation, modernise infrastructure, attract investment and accelerate the transition to renewable energy."
     }
   ]
 };

@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-05T07:10:45.093Z",
+  "updated": "2026-12-05T07:20:43.061Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Celebrating our farmers, the backbone of Ghana’s food security and agricultural transformation",
+      "link": "https://www.myjoyonline.com/celebrating-our-farmers-the-backbone-of-ghanas-food-security-and-agricultural-transformation/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-05T07:14:42.000Z",
+      "summary": "On this special occasion of National Farmers’ Day, AGRA extends its warmest congratulations and heartfelt appreciation to all hardworking Ghanaian farmers for their resilience, dedication…",
+      "categories": [
+        "News"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "AGRA supports 2026 Farmers’ Day award winners with cash prizes",
       "link": "https://www.myjoyonline.com/agra-supports-2026-farmers-day-award-winners-with-cash-prizes/",
@@ -116,19 +127,6 @@ window.GDC_PAPERS = {
         "News",
         "Top Story",
         "Poultry"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-      "link": "https://www.myjoyonline.com/ex-trump-adviser-john-bolton-jailed-for-mishandling-classified-material/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-05T02:51:22.000Z",
-      "summary": "Former Trump-ally-turned-critic John Bolton has been sentenced to six months in prison for unlawfully retaining classified information.",
-      "categories": [
-        "International",
-        "Bolton",
-        "Trump"
       ],
       "site": "https://www.myjoyonline.com/"
     },
