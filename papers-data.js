@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-05T21:08:04.770Z",
+  "updated": "2026-12-05T21:13:03.635Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,33 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "UPSA honours former lecturer for his role in composing the university anthem",
+      "link": "https://www.myjoyonline.com/upsa-honours-former-lecturer-for-his-role-in-composing-the-university-anthem/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-05T21:06:54.000Z",
+      "summary": "The University of Professional Studies, Accra (UPSA), one of Ghana's top academic institutions, has honoured the committee that composed the University's anthem, as part of its commitment…",
+      "categories": [
+        "News",
+        "Dr. Brian Senyo Akrong",
+        "UPSA"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Sir Sam Jonah pledges to serve as bridge between Okyeman and Owirenkyi traditional areas",
+      "link": "https://www.myjoyonline.com/sir-sam-jonah-pledges-to-serve-as-bridge-between-okyeman-and-owirenkyi-traditional-areas/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-05T21:06:48.000Z",
+      "summary": "Ghanaian business leader Sir Sam Jonah has pledged to serve as a bridge between Okyeman and the Owirenkyi Traditional Area, drawing on the historic ties between the two traditional…",
+      "categories": [
+        "National",
+        "Okyeman",
+        "Sam Jonah",
+        "traditional areas"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Sam Jonah becomes first recipient of elevated ‘Okyeman Kanea Keseε’ honour",
       "link": "https://www.myjoyonline.com/sam-jonah-becomes-first-recipient-of-elevated-okyeman-kanea-kese%ce%b5-honour/",
@@ -112,36 +139,6 @@ window.GDC_PAPERS = {
         "Gramy",
         "King Ayisoba",
         "Stonebwoy"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Wontumi urges NPP executives to unite behind Bawumia, intensify grassroots mobilisation",
-      "link": "https://www.myjoyonline.com/wontumi-urges-npp-executives-to-unite-behind-bawumia-intensify-grassroots-mobilisation/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-05T20:16:11.000Z",
-      "summary": "Former Ashanti Regional Chairman of the New Patriotic Party (NPP), Bernard Antwi-Boasiako, popularly known as Chairman Wontumi, has urged party executives to put aside their differences and…",
-      "categories": [
-        "News",
-        "Politics",
-        "Bawumia",
-        "NPP Executives",
-        "Wontumi"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "18-year-old arrested in Takoradi over alleged theft of two-month-old baby at Kasoa Opeikuma",
-      "link": "https://www.myjoyonline.com/18-year-old-arrested-in-takoradi-over-alleged-theft-of-two-month-old-baby-at-kasoa-opeikuma/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-05T20:00:42.000Z",
-      "summary": "An 18-year-old girl has been arrested in Takoradi for allegedly stealing a two-month-old baby at Opeikuma in the Awutu Senya East Municipality of the Central Region.",
-      "categories": [
-        "HP News 4",
-        "News",
-        "Regional",
-        "Kasoa Opeikuma",
-        "Takoradi"
       ],
       "site": "https://www.myjoyonline.com/"
     },
