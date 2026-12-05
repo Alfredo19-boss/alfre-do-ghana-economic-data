@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-05T08:40:43.432Z",
+  "updated": "2026-12-05T08:50:43.479Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "‘Wanted by the FBI’: Nigerian Esther Ajbonna sought over kidnapping and fraud in Accra",
+      "link": "https://www.myjoyonline.com/wanted-by-the-fbi-nigerian-esther-ajbonna-sought-over-kidnapping-and-fraud-in-accra/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-05T08:39:49.000Z",
+      "summary": "The United States Federal Bureau of Investigation (FBI) has named a woman, Esther Ajbonna, as a fugitive wanted for her alleged involvement in a kidnapping group that operated in Accra…",
+      "categories": [
+        "Africa",
+        "Accra",
+        "Esther Ajbonna"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "One arrested as police probe Maamobi murder",
       "link": "https://www.myjoyonline.com/one-arrested-as-police-probe-maamobi-murder/",
@@ -111,20 +124,6 @@ window.GDC_PAPERS = {
         "National",
         "AGRA",
         "National Farmers' Day"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "BlackBerry Lounge unveils highlife line-up for Christmas 2026",
-      "link": "https://www.myjoyonline.com/blackberry-lounge-unveils-highlife-line-up-for-christmas-2026/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-05T06:39:58.000Z",
-      "summary": "BlackBerry Lounge, East Legon, will host four nights of live highlife performances featuring some of Ghana’s celebrated musicians this festive season",
-      "categories": [
-        "Events",
-        "HP Entertainment 2",
-        "Blackberry Lounge",
-        "East Legon"
       ],
       "site": "https://www.myjoyonline.com/"
     },
