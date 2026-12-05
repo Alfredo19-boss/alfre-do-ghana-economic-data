@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-05T21:33:01.200Z",
+  "updated": "2026-12-05T23:33:03.183Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -15,12 +15,19 @@ window.GDC_NEWS = {
   "log": [
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (not an RSS/Atom feed)",
-    "The High Street Journal: failed (HTTP 403)",
+    "The High Street Journal: 10/10 stories",
     "Ghana Business News: 3/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Awuah-Darko appointed new CEO of Cocoa Processing Company",
+      "link": "https://www.myjoyonline.com/awuah-darko-appointed-new-ceo-of-cocoa-processing-company/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-05T23:27:16.000Z",
+      "summary": "Mr Awuah-Darko received his appointment letter on Monday, November 30, 2026, signed by the Secretary to the President, Callistus Mahama. He is expected to assume office on Monday, December…"
+    },
     {
       "title": "ICU-Ghana, GAWU demand better wages and working conditions for banana workers",
       "link": "https://www.myjoyonline.com/icu-ghana-gawu-demand-better-wages-and-working-conditions-for-banana-workers/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-02T12:33:41.000Z",
       "summary": "The Coalition of Natural Rubber Actors of Ghana has taken to the streets to protest a 10-year ban on raw rubber exports, accusing the government of imposing the restriction without adequate…"
-    },
-    {
-      "title": "Cyberattacks keep Ghana’s over GH¢90bn-a-month payment channels partly offline",
-      "link": "https://www.myjoyonline.com/cyberattacks-keep-ghanas-over-gh%c2%a29bn-a-month-payment-channels-partly-offline/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-02T12:20:49.000Z",
-      "summary": "Significant parts of Ghana's digital payment system remained offline on Wednesday, nearly a week after cyberattacks began disrupting channels that normally handle about GH¢91 billion ($7.7…"
     }
   ]
 };

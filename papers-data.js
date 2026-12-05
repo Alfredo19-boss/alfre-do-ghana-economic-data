@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-05T21:33:03.171Z",
+  "updated": "2026-12-05T23:33:05.256Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Awuah-Darko appointed new CEO of Cocoa Processing Company",
+      "link": "https://www.myjoyonline.com/awuah-darko-appointed-new-ceo-of-cocoa-processing-company/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-05T23:27:16.000Z",
+      "summary": "Mr Awuah-Darko received his appointment letter on Monday, November 30, 2026, signed by the Secretary to the President, Callistus Mahama. He is expected to assume office on Monday, December…",
+      "categories": [
+        "Agribusiness",
+        "Business",
+        "CPC",
+        "GSE",
+        "Kwame Awuah Darko"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "ICU-Ghana, GAWU demand better wages and working conditions for banana workers",
       "link": "https://www.myjoyonline.com/icu-ghana-gawu-demand-better-wages-and-working-conditions-for-banana-workers/",
@@ -119,20 +134,6 @@ window.GDC_PAPERS = {
         "Music",
         "Intentionality",
         "Stonebwoy"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "John Abdulai Jinapor donates GH¢100,000 to Yapei United, pledges support for stadium renovation",
-      "link": "https://www.myjoyonline.com/john-abdulai-jinapor-donates-gh%c2%a2100000-to-yapei-united-pledges-support-for-stadium-renovation/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-05T20:34:11.000Z",
-      "summary": "The Member of Parliament for Yapei-Kusawgu and Minister for Energy and Green Transition, Dr John Abdulai Jinapor, has donated GH¢100,000 to Yapei United Football Club to support its…",
-      "categories": [
-        "Regional",
-        "Sports",
-        "John Jinapor",
-        "Yapei United"
       ],
       "site": "https://www.myjoyonline.com/"
     },
