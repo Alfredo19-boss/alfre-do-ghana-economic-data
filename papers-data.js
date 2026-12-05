@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-05T21:13:03.635Z",
+  "updated": "2026-12-05T21:18:05.298Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Sir Sam Jonah praises Okyenhene’s courage and foresight as reign marks 27 years",
+      "link": "https://www.myjoyonline.com/sir-sam-jonah-praises-okyenhenes-courage-and-foresight-as-reign-marks-27-years/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-05T21:11:55.000Z",
+      "summary": "The 27th anniversary of Osagyefuo Amoatia Ofori Panin's accession to the Ofori Panin Stool was marked on Saturday, with Sir Sam Jonah leading tributes to the Okyenhene's legacy of courage…",
+      "categories": [
+        "National",
+        "Ofori Panin",
+        "Okyenhene",
+        "Sir Sam Jonah"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "UPSA honours former lecturer for his role in composing the university anthem",
       "link": "https://www.myjoyonline.com/upsa-honours-former-lecturer-for-his-role-in-composing-the-university-anthem/",
@@ -120,24 +134,6 @@ window.GDC_PAPERS = {
         "Music",
         "National",
         "Black Challenge",
-        "Stonebwoy"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "‘We have so much enmity’ – Stonebwoy criticises apathy among Ghanaian artistes over King Ayisoba Grammy feat",
-      "link": "https://www.myjoyonline.com/we-have-so-much-enmity-stonebwoy-criticises-apathy-among-ghanaian-artistes-over-king-ayisoba-grammy-feat/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-05T20:24:03.000Z",
-      "summary": "Ghanaian musician Stonebwoy has criticised what he describes as a lack of support and unity among local artistes following the latest Grammy nomination feat involving Rocky Dawuni and King…",
-      "categories": [
-        "HP Entertainment 1",
-        "HP News 8",
-        "Music",
-        "National",
-        "Apathy",
-        "Gramy",
-        "King Ayisoba",
         "Stonebwoy"
       ],
       "site": "https://www.myjoyonline.com/"
