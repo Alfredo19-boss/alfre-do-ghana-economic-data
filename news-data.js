@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-05T05:10:42.008Z",
+  "updated": "2026-12-05T05:20:41.995Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -15,12 +15,40 @@ window.GDC_NEWS = {
   "log": [
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (not an RSS/Atom feed)",
-    "The High Street Journal: failed (HTTP 403)",
+    "The High Street Journal: 10/10 stories",
     "Ghana Business News: 4/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "From Speeches to Action: Farmers Seek Solutions to Persistent Production Challenges",
+      "link": "https://thehighstreetjournal.com/from-speeches-to-action-farmers-seek-solutions-to-persistent-production-challenges/",
+      "source": "The High Street Journal",
+      "published": "2026-12-05T05:05:00.000Z",
+      "summary": "Farmers look to government to turn Farmers’ Day commitments into tangible improvements in production, financing, irrigation and market access before next year’s celebration."
+    },
+    {
+      "title": "Ghana’s Fish Consumption Hits 25kg Per Person, Exceeding Global Average",
+      "link": "https://thehighstreetjournal.com/ghanas-fish-consumption-hits-25kg-per-person-exceeding-global-average/",
+      "source": "The High Street Journal",
+      "published": "2026-12-05T05:03:00.000Z",
+      "summary": "Ghana consumes 20 to 25 kilogrammes of fish per person annually but faces a 500,000-metric-tonne production gap, prompting calls for greater private investment in fisheries and aquaculture."
+    },
+    {
+      "title": "Government Earmarks $500m for 1,050km of Agricultural Roads",
+      "link": "https://thehighstreetjournal.com/government-earmarks-500m-for-1050km-of-agriculture-roads/",
+      "source": "The High Street Journal",
+      "published": "2026-12-05T05:02:00.000Z",
+      "summary": "Government has earmarked US$500 million for 1,050 kilometres of agricultural roads to improve market access and reduce post-harvest losses, as ADB raises concerns over falling maize prices."
+    },
+    {
+      "title": "Ghana’s Transport Reset Hinges on Integrated Infrastructure, Automotive Industry Growth",
+      "link": "https://thehighstreetjournal.com/ghanas-transport-reset-hinges-on-integrated-infrastructure-automotive-industry-growth/",
+      "source": "The High Street Journal",
+      "published": "2026-12-05T05:01:00.000Z",
+      "summary": "Ghana’s transport competitiveness requires integrated infrastructure, automotive industry development, technical skills and private investment, CADEG President Nana Adu Bonsu Prempeh says…"
+    },
     {
       "title": "Beyond the Bank Hall: Where is Ghana’s Biggest Cybersecurity Risk?",
       "link": "https://thehighstreetjournal.com/beyond-the-bank-hall-where-is-ghanas-biggest-cybersecurity-risk/",
@@ -1042,34 +1070,6 @@ window.GDC_NEWS = {
       "source": "Ghana Business News",
       "published": "2026-12-02T03:30:39.000Z",
       "summary": "Ghana is targeting universal electricity access by 2030 while strengthening safety and quality standards across the power sector."
-    },
-    {
-      "title": "Cybersecurity incident: GRA advises taxpayers and importers to pay taxes directly at premises of 23 banks",
-      "link": "https://www.myjoyonline.com/cybersecurity-incident-gra-advises-taxpayers-and-importers-to-pay-taxes-directly-at-premises-of-23-banks/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-02T03:30:17.000Z",
-      "summary": "This follows recent cybersecurity incidents and disruptions affecting Ghana's financial and digital payment ecosystem, including services linked to the Ghana Interbank Payment and…"
-    },
-    {
-      "title": "Energy Commission calls for competitive power procurement to reduce electricity costs",
-      "link": "https://www.ghanabusinessnews.com/2026/12/02/energy-commission-calls-for-competitive-power-procurement-to-reduce-electricity-costs/",
-      "source": "Ghana Business News",
-      "published": "2026-12-02T03:25:25.000Z",
-      "summary": "The Energy Commission has called for reforms in power procurement, improved efficiency, and stronger financial discipline to reduce electricity generation costs and ensure a financially…"
-    },
-    {
-      "title": "Creativity and critical thinking will keep workers relevant as AI transforms jobs – Imperial College professor",
-      "link": "https://www.myjoyonline.com/creativity-and-critical-thinking-will-keep-workers-relevant-as-ai-transforms-jobs-imperial-college-professor/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-02T00:12:12.000Z",
-      "summary": "Creativity, critical thinking and human judgement will be essential for workers seeking to remain relevant as artificial intelligence (AI) transforms the workplace, Professor Mark Kennedy…"
-    },
-    {
-      "title": "Ghana EXIM Bank moves to close Ghana’s 330,000-tonne poultry supply gap",
-      "link": "https://www.myjoyonline.com/ghana-exim-bank-moves-to-close-ghanas-330000-tonne-poultry-supply-gap/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-01T23:55:00.000Z",
-      "summary": "Ghana has intensified efforts to transform its poultry industry, with the Ghana Export-Import Bank (GEXIM) leading stakeholder consultations aimed at reducing the country's heavy reliance…"
     }
   ]
 };
