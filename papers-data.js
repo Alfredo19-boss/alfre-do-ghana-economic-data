@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-05T17:30:41.914Z",
+  "updated": "2026-12-05T18:15:41.426Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,34 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Fire destroys part of Mamprobi Police Quarters; firefighters contain blaze",
+      "link": "https://www.myjoyonline.com/fire-destroys-part-of-mamprobi-police-quarters-firefighters-contain-blaze/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-05T18:10:00.000Z",
+      "summary": "A fire outbreak has destroyed property at the Mamprobi Police Quarters in Accra, with firefighters preventing the blaze from spreading to adjoining buildings.",
+      "categories": [
+        "National",
+        "News",
+        "Fire",
+        "Mamprobi Police Quarters"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "GNFS intensifies fire safety education in Eastern Region",
+      "link": "https://www.myjoyonline.com/gnfs-intensifies-fire-safety-education-in-eastern-region/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-05T18:09:23.000Z",
+      "summary": "The Ghana National Fire Service (GNFS) has intensified fire safety education across the Eastern Region, targeting students, businesses and community members to promote fire prevention and…",
+      "categories": [
+        "National",
+        "News",
+        "Eastern Region",
+        "GNFS"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "COCOBOD calls for collective effort to implement new Cocoa Law at Sefwi Wiawso symposium",
       "link": "https://www.myjoyonline.com/cocobod-calls-for-collective-effort-to-implement-new-cocoa-law-at-sefwi-wiawso-symposium/",
@@ -101,34 +129,6 @@ window.GDC_PAPERS = {
         "National",
         "Farmers' Day",
         "Frimpong-Manso Institute (FMI)"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "President of the Ghana Rugby Football Union, Ms Rafatu Inusah, Appointed Chef de Mission for Commonwealth Youth Games, Malta 2027",
-      "link": "https://www.myjoyonline.com/president-of-the-ghana-rugby-football-union-ms-rafatu-inusah-appointed-chef-de-mission-for-commonwealth-youth-games-malta-2027/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-05T15:25:04.000Z",
-      "summary": "President of the Ghana Rugby Football Union, Ms Rafatu Inusah, has been appointed Chef de Mission for Ghana in the Commonwealth Youth Games, Malta 2027.",
-      "categories": [
-        "National",
-        "Sports",
-        "Commonwealth Youth Games",
-        "Ghana Rugby Football Union"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Adom TV/FM Reporter Prince Owusu Asiedu Wins Engineering Excellence Award",
-      "link": "https://www.myjoyonline.com/adom-tv-fm-reporter-prince-owusu-asiedu-wins-engineering-excellence-award/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-05T14:57:04.000Z",
-      "summary": "Adom TV/FM reporter Prince Owusu Asiedu has won the Engineering Advocacy and Public Impact Award at the Engineering Excellence Awards organised by the Ghana Institution of Engineers (GhIE).",
-      "categories": [
-        "News",
-        "Adom TV/FM",
-        "Engineering Excellence Award",
-        "Prince Owusu Asiedu"
       ],
       "site": "https://www.myjoyonline.com/"
     },
