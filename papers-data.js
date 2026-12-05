@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-05T18:35:40.920Z",
+  "updated": "2026-12-05T18:40:42.230Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,32 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Highway tunnel fire in China kills 26, state media reports",
+      "link": "https://www.myjoyonline.com/highway-tunnel-fire-in-china-kills-26-state-media-reports/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-05T18:32:35.000Z",
+      "summary": "At least 26 ​people have died after a lorry caught fire inside a highway tunnel in a southern province of China, according to state media.",
+      "categories": [
+        "International",
+        "China",
+        "Fire"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "2026/27 GPL: Swedru All Blacks end winless run with 2–0 victory Bechem United",
+      "link": "https://www.myjoyonline.com/2026-27-gpl-swedru-all-blacks-end-winless-run-with-2-0-victory-bechem-united/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-05T18:31:09.000Z",
+      "summary": "Swedru All Blacks F.C. ended their recent winless run with a 2–0 victory over Bechem United F.C. in their 2026–27 Ghana Premier League Matchday 13 clash at the Swedru Stadium on December 5…",
+      "categories": [
+        "Football",
+        "HP Sports 4",
+        "Ghana Premier League"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Vendors record massive sales, sell out as Joy FM’s Eggs and More Market ends",
       "link": "https://www.myjoyonline.com/vendors-record-massive-sales-sell-out-as-joy-fms-eggs-and-more-market-ends/",
@@ -103,32 +129,6 @@ window.GDC_PAPERS = {
         "Basake Holy Stars",
         "Debibi United",
         "Ghana Premier League"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "West Africa targets competitive regional electricity market by 2027",
-      "link": "https://www.myjoyonline.com/west-africa-targets-competitive-regional-electricity-market-by-2027/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-05T16:59:35.000Z",
-      "summary": "West African countries are targeting the establishment of a competitive regional electricity market by 2027 to enable member states to purchase power from countries where it is cheaper, in…",
-      "categories": [
-        "National",
-        "Electricity",
-        "West Africa"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana Meteo forecasts sunny afternoon with isolated thunderstorms",
-      "link": "https://www.myjoyonline.com/ghana-meteo-forecasts-sunny-afternoon-with-isolated-thunderstorms/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-05T16:59:05.000Z",
-      "summary": "The Ghana Meteorological Agency (GMet) has forecast mostly sunny conditions across southern Ghana this afternoon, though residents along the coastline and forest belt should prepare for…",
-      "categories": [
-        "National",
-        "Ghana Meteo",
-        "Thunderstorms"
       ],
       "site": "https://www.myjoyonline.com/"
     },
