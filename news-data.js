@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-05T04:40:41.849Z",
+  "updated": "2026-12-05T05:00:41.895Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,20 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Beyond the Bank Hall: Where is Ghana’s Biggest Cybersecurity Risk?",
+      "link": "https://thehighstreetjournal.com/beyond-the-bank-hall-where-is-ghanas-biggest-cybersecurity-risk/",
+      "source": "The High Street Journal",
+      "published": "2026-12-05T05:00:00.000Z",
+      "summary": "Ghana's banks must strengthen cybersecurity beyond internal systems, addressing customer vulnerabilities and third-party risks through stronger governance, public education and shared…"
+    },
+    {
+      "title": "Armah-Kofi Buah launches GH¢200,000 fund to draw youth into farming",
+      "link": "https://www.myjoyonline.com/armah-kofi-buah-launches-gh%c2%a2200000-fund-to-draw-youth-into-farming/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-05T04:04:01.000Z",
+      "summary": "The initiative, which will be administered through the Ellembelle District Assembly, is expected to support agricultural ventures and create livelihood opportunities for young people who…"
+    },
     {
       "title": "Ajumako teachers’ credit union wins Best Product Innovation Credit Union of the Year at 2026 Pan-African Financial Inclusion Awards",
       "link": "https://www.myjoyonline.com/ajumako-teachers-credit-union-wins-best-product-innovation-credit-union-of-the-year-at-2026-pan-african-financial-inclusion-awards/",
@@ -1056,20 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-01T23:55:00.000Z",
       "summary": "Ghana has intensified efforts to transform its poultry industry, with the Ghana Export-Import Bank (GEXIM) leading stakeholder consultations aimed at reducing the country's heavy reliance…"
-    },
-    {
-      "title": "Ghana EXIM Bank engages poultry industry stakeholders to advance the poultry self-sufficiency agenda",
-      "link": "https://www.myjoyonline.com/ghana-exim-bank-engages-poultry-industry-stakeholders-to-advance-poultry-self-sufficiency-agenda/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-01T23:28:00.000Z",
-      "summary": "The Chief Executive of Ghana Export-Import Bank (GEXIM), Hon. Sylvester Adinam Mensah, has reaffirmed the Bank's commitment to supporting the transformation of Ghana's poultry industry…"
-    },
-    {
-      "title": "BoG to upgrade cedi notes every 8 years – Governor",
-      "link": "https://www.myjoyonline.com/bog-to-upgrade-cedi-notes-every-8-years-governor/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-01T21:46:31.000Z",
-      "summary": "The Bank of Ghana (BoG) will adopt an eight-year cycle for upgrading the country's banknotes to strengthen currency security, improve durability and keep pace with evolving currency…"
     }
   ]
 };

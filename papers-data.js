@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-05T04:40:43.737Z",
+  "updated": "2026-12-05T05:00:44.102Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Armah-Kofi Buah launches GH¢200,000 fund to draw youth into farming",
+      "link": "https://www.myjoyonline.com/armah-kofi-buah-launches-gh%c2%a2200000-fund-to-draw-youth-into-farming/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-05T04:04:01.000Z",
+      "summary": "The initiative, which will be administered through the Ellembelle District Assembly, is expected to support agricultural ventures and create livelihood opportunities for young people who…",
+      "categories": [
+        "Agribusiness",
+        "Agriculture",
+        "Farming"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
       "link": "https://www.myjoyonline.com/pilot-rescued-after-us-fighter-jet-downed-in-strait-of-hormuz/",
@@ -108,19 +121,6 @@ window.GDC_PAPERS = {
         "Africa",
         "Ghana",
         "Nigeria"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Mahama demands end to AU’s donor dependence, pushes 0.2% import levy",
-      "link": "https://www.myjoyonline.com/mahama-demands-end-to-aus-donor-dependence-pushes-0-2-import-levy/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T23:11:21.000Z",
-      "summary": "President John Dramani Mahama has challenged African leaders to end years of delay in implementing a continental import levy, warning that the African Union (AU) cannot claim genuine…",
-      "categories": [
-        "News",
-        "AU",
-        "Mahama"
       ],
       "site": "https://www.myjoyonline.com/"
     },
