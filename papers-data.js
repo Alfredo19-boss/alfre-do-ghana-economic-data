@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-05T02:52:28.848Z",
+  "updated": "2026-12-05T03:02:28.249Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,19 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+      "link": "https://www.myjoyonline.com/ex-trump-adviser-john-bolton-jailed-for-mishandling-classified-material/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-05T02:51:22.000Z",
+      "summary": "Former Trump-ally-turned-critic John Bolton has been sentenced to six months in prison for unlawfully retaining classified information.",
+      "categories": [
+        "International",
+        "Bolton",
+        "Trump"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
       "link": "https://www.myjoyonline.com/pilot-rescued-after-us-fighter-jet-downed-in-strait-of-hormuz/",
       "source": "MyJoyOnline",
@@ -34,15 +47,13 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-      "link": "https://www.myjoyonline.com/ex-trump-adviser-john-bolton-jailed-for-mishandling-classified-material/",
+      "title": "Fire Service probes alleged looting by firefighters after Circle warehouse blaze",
+      "link": "https://www.myjoyonline.com/fire-service-probes-alleged-looting-by-firefighters-after-circle-warehouse-blaze/",
       "source": "MyJoyOnline",
-      "published": "2026-12-05T02:12:22.000Z",
-      "summary": "Former Trump-ally-turned-critic John Bolton has been sentenced to six months in prison for unlawfully retaining classified information.",
+      "published": "2026-12-05T02:09:03.000Z",
+      "summary": "The Ghana National Fire Service (GNFS) has opened an investigation into claims that some firefighters removed goods from a burning warehouse at Circle in Accra after bringing the blaze…",
       "categories": [
-        "International",
-        "Bolton",
-        "Trump"
+        "News"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -111,21 +122,6 @@ window.GDC_PAPERS = {
         "Photo Story",
         "Digital fraud",
         "MobileMoney Fintech LTD"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "No cashew export ban, only 90-day delay – Mahama clarifies",
-      "link": "https://www.myjoyonline.com/no-cashew-export-ban-only-90-day-delay-mahama-clarifies/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T22:32:04.000Z",
-      "summary": "President John Dramani Mahama has dismissed reports that his government intends to ban cashew exports, explaining that the proposed policy will only delay shipments for three months at the…",
-      "categories": [
-        "Agribusiness",
-        "Business",
-        "News",
-        "Cashew",
-        "cashew export ban"
       ],
       "site": "https://www.myjoyonline.com/"
     },
