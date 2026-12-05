@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-05T05:00:44.102Z",
+  "updated": "2026-12-05T05:10:44.011Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Mahama launches school farming drive to groom next generation of farmers",
+      "link": "https://www.myjoyonline.com/mahama-launches-school-farming-drive-to-groom-next-generation-of-farmers/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-05T04:58:56.000Z",
+      "summary": "President John Dramani Mahama has announced plans to expand agricultural education and production in schools with the introduction of a National School Farm Initiative, which will cover…",
+      "categories": [
+        "News",
+        "Farmers",
+        "Farming",
+        "Mahama"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Armah-Kofi Buah launches GH¢200,000 fund to draw youth into farming",
       "link": "https://www.myjoyonline.com/armah-kofi-buah-launches-gh%c2%a2200000-fund-to-draw-youth-into-farming/",
@@ -106,21 +120,6 @@ window.GDC_PAPERS = {
         "News",
         "African leaders",
         "Youth"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana overtakes Nigeria as Africa’s best-performing stock market",
-      "link": "https://www.myjoyonline.com/ghana-overtakes-nigeria-as-africas-best-performing-stock-market/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T23:47:00.000Z",
-      "summary": "Ghana’s stock market has overtaken Nigeria’s as Africa’s best-performing equities market this year in local-currency terms, as a sharp retreat in Dangote Petroleum Refinery and…",
-      "categories": [
-        "Business",
-        "Stocks",
-        "Africa",
-        "Ghana",
-        "Nigeria"
       ],
       "site": "https://www.myjoyonline.com/"
     },
