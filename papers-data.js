@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-05T14:00:41.832Z",
+  "updated": "2026-12-05T14:05:40.970Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Heritage notes: Currency errors amount to national embarrassment – Senyo Hosi",
+      "link": "https://www.myjoyonline.com/heritage-notes-currency-errors-amount-to-national-embarrassment-senyo-hosi/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-05T13:57:48.000Z",
+      "summary": "Convener of the OneGhana Movement, Senyo Hosi has described the errors identified on the Bank of Ghana’s new Heritage Series banknotes as a national embarrassment, insisting that the…",
+      "categories": [
+        "National",
+        "News",
+        "Currency",
+        "Heritage notes",
+        "Senyo Hosi"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Mahama must publicly shut down third-term campaign to protect legacy – Kofi Bentil",
       "link": "https://www.myjoyonline.com/mahama-must-publicly-shut-down-third-term-campaign-to-protect-legacy-kofi-bentil/",
@@ -125,21 +140,6 @@ window.GDC_PAPERS = {
         "Black Challenge",
         "Black Stars",
         "John Dramani Mahama"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Heritage notes: BoG must hold someone accountable for errors – Senyo Hosi",
-      "link": "https://www.myjoyonline.com/heritage-notes-bog-must-hold-someone-accountable-for-errors-senyo-hosi/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-05T12:34:26.000Z",
-      "summary": "Convener of the OneGhana Movement, Senyo Hosi, says the Bank of Ghana must take responsibility for errors identified on its new Heritage Series banknotes and ensure that those responsible…",
-      "categories": [
-        "National",
-        "News",
-        "BoG",
-        "Heritage notes",
-        "Senyo Hosi"
       ],
       "site": "https://www.myjoyonline.com/"
     },

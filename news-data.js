@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-05T14:00:39.969Z",
+  "updated": "2026-12-05T14:05:39.200Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "New GH¢2 Note Brings Relief to Churchgoers and Tippers—Though Ushers and Waiters May Have Mixed Feelings",
+      "link": "https://thehighstreetjournal.com/new-gh%c2%a22-note-brings-relief-to-churchgoers-and-tippers-though-ushers-and-waiters-may-have-mixed-feelings/",
+      "source": "The High Street Journal",
+      "published": "2026-12-05T14:00:43.000Z",
+      "summary": "The new GH¢2 note eases awkward coin clatter for churchgoers and tippers, though recipients may see smaller offerings and tips than before."
+    },
     {
       "title": "Manufacturing attracts 65% of new investment in COMESA as regional FDI reaches $36 billion",
       "link": "https://thehighstreetjournal.com/manufacturing-gets65investment-in-comesa/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-02T07:31:00.000Z",
       "summary": "The Centre for Policy Studies (CPS) has commended the government for tightening public spending controls and taking steps to minimise State-Owned Enterprise (SOE) debt, describing the…"
-    },
-    {
-      "title": "The First Four Days: What Ghana’s Bank Outages Should Teach Us About Cyber Incidents",
-      "link": "https://thehighstreetjournal.com/the-first-four-days-what-ghanas-bank-outages-should-teach-us-about-cyber-incidents/",
-      "source": "The High Street Journal",
-      "published": "2026-12-02T07:14:30.000Z",
-      "summary": "Ghana’s recent banking disruptions exposed gaps in how financial institutions communicate cyber incidents, with four days of uncertainty allowing rumours to spread. The article calls for…"
     }
   ]
 };
