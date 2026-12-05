@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-05T07:30:42.417Z",
+  "updated": "2026-12-05T07:40:42.695Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -16,7 +16,7 @@ window.GDC_NEWS = {
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (not an RSS/Atom feed)",
     "The High Street Journal: 10/10 stories",
-    "Ghana Business News: 3/10 stories",
+    "Ghana Business News: 2/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: 0/0 stories"
   ],
@@ -104,6 +104,13 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-04T23:47:00.000Z",
       "summary": "Ghana’s stock market has overtaken Nigeria’s as Africa’s best-performing equities market this year in local-currency terms, as a sharp retreat in Dangote Petroleum Refinery and…"
+    },
+    {
+      "title": "Wa Community Cooperative Credit Union wins Digital Transformation Award at Pan-African Awards in Kigali",
+      "link": "https://www.myjoyonline.com/wa-community-cooperative-credit-union-wins-digital-transformation-award-at-pan-african-awards-in-kigali/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T22:36:00.000Z",
+      "summary": "The Wa Community Co-operative Credit Union (WACCU) has won continental recognition for its investment in digital banking, following a major upgrade of its technology infrastructure to make…"
     },
     {
       "title": "No cashew export ban, only 90-day delay – Mahama clarifies",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-02T05:00:00.000Z",
       "summary": "CERPA warns Ghana’s 300-basis-point policy rate cut could fail to deliver broad economic benefits without cheaper bank lending, improved MSME credit access, productive investment, fiscal…"
-    },
-    {
-      "title": "Policy rate to surge to 16% in 2027; households, businesses financing cost to increase – Fitch Solutions",
-      "link": "https://www.myjoyonline.com/policy-rate-to-surge-to-16-in-2027-households-businesses-financing-cost-to-increase-fitch-solutions/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-02T03:49:13.000Z",
-      "summary": "“Together, higher purchase prices and borrowing costs are likely to reduce affordability and encourage more consumers to consider lower-priced vehicles, including used imports, which still…"
     }
   ]
 };
