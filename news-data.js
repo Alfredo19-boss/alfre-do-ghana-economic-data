@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-05T15:00:38.819Z",
+  "updated": "2026-12-05T15:05:39.073Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Easing Inflation at 5.4% and Falling Reference Rate Set Stage for Longer-Term Business Loans",
+      "link": "https://thehighstreetjournal.com/easing-inflation-at-5-4-and-falling-reference-rate-set-stage-for-longer-term-business-loans/",
+      "source": "The High Street Journal",
+      "published": "2026-12-05T15:00:52.000Z",
+      "summary": "Easing inflation at 5.4% and a falling reference rate encourage longer-term bank loans for business growth and jobs, making macroeconomic stability vital to protect."
+    },
     {
       "title": "Mahama Orders Paralympic Standards for All Future Stadia, Including Borteyman Sports City",
       "link": "https://thehighstreetjournal.com/mahamaorders-paralympic-standards/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-02T08:22:13.000Z",
       "summary": "The Centre for Policy Scrutiny (CPS) has raised concerns about the government’s employment promises in the 2027 Budget, arguing that the New Economy programme lacks clear job-creation…"
-    },
-    {
-      "title": "Growth forecasts are not inline with programs and policies in the new economy – CPS on 2027 budget",
-      "link": "https://www.myjoyonline.com/growth-forecasts-are-not-inline-with-programs-and-policies-in-the-new-economy-cps-on-2027-budget/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-02T08:00:00.000Z",
-      "summary": "The Centre for Policy Scrutiny (CPS) has questioned the credibility of government's projected 8 per cent economic growth target by 2030, arguing that the growth forecasts outlined in the…"
     }
   ]
 };
