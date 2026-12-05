@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-05T08:50:41.462Z",
+  "updated": "2026-12-05T09:00:41.628Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Mahama Unveils Next Phase of Nkoko Nkitinkiti, Highlights Processing of Poultry Products",
+      "link": "https://thehighstreetjournal.com/mahama-unveils-next-phase-of-nkoko-nkitinkiti-highlights-processing-of-poultry-products/",
+      "source": "The High Street Journal",
+      "published": "2026-12-05T09:00:01.000Z",
+      "summary": "President Mahama is launching Nkoko Nkitinkiti phase two alongside new processing hubs and GEXIM outgrower schemes to boost domestic poultry and cut food imports."
+    },
     {
       "title": "Beyond Bumper Harvests: Why Deliberate Market Creation Must Anchor Ghana’s Agric Push",
       "link": "https://thehighstreetjournal.com/beyond-bumper-harvests-why-deliberate-market-creation-must-anchor-ghanas-agric-push/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-02T05:02:00.000Z",
       "summary": "A tenant may take away his chattels, such as a refrigerator, but not fixtures such as doors and windows built into the building, unless the tenancy agreement says otherwise"
-    },
-    {
-      "title": "The Ecological Invoice: Who Pays for the Costs Missing from Corporate Accounts?",
-      "link": "https://thehighstreetjournal.com/the-ecological-invoice-who-pays-for-the-costs-missing-from-corporate-accounts/",
-      "source": "The High Street Journal",
-      "published": "2026-12-02T05:01:00.000Z",
-      "summary": "Why do businesses record their profits but leave environmental costs out of their accounts? The Ecological Invoice examines who ultimately bears the cost of business activities."
     }
   ]
 };
