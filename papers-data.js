@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-05T18:30:42.182Z",
+  "updated": "2026-12-05T18:35:40.920Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,12 +21,42 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Vendors record massive sales, sell out as Joy FM’s Eggs and More Market ends",
+      "link": "https://www.myjoyonline.com/vendors-record-massive-sales-sell-out-as-joy-fms-eggs-and-more-market-ends/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-05T18:27:22.000Z",
+      "summary": "Vendors at The Multimedia Group Limited's two-day Eggs and More Market recorded massive sales, with their products selling out completely as the event ended on Saturday, December 5, 2026.",
+      "categories": [
+        "Agribusiness",
+        "National",
+        "Top Story",
+        "Eggs",
+        "Joy FM",
+        "Vendors"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Council concerned over Russian ‘shadow fleet’ tanker",
+      "link": "https://www.myjoyonline.com/council-concerned-over-russian-shadow-fleet-tanker/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-05T18:26:42.000Z",
+      "summary": "The continued mooring of a Russian \"shadow fleet\" oil tanker off the Dorset coast for nearly six months, is a \"risk to our environment and our economy\", a council leader has warned.",
+      "categories": [
+        "International",
+        "Russia",
+        "tanker"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Fire destroys part of Mamprobi Police Quarters; firefighters contain blaze",
       "link": "https://www.myjoyonline.com/fire-destroys-part-of-mamprobi-police-quarters-firefighters-contain-blaze/",
       "source": "MyJoyOnline",
       "published": "2026-12-05T18:10:00.000Z",
       "summary": "A fire outbreak has destroyed property at the Mamprobi Police Quarters in Accra, with firefighters preventing the blaze from spreading to adjoining buildings.",
       "categories": [
+        "HP News 3",
         "National",
         "News",
         "Fire",
@@ -99,36 +129,6 @@ window.GDC_PAPERS = {
         "National",
         "Ghana Meteo",
         "Thunderstorms"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Christians urged to build integrity through inner spiritual growth",
-      "link": "https://www.myjoyonline.com/christians-urged-to-build-integrity-through-inner-spiritual-growth/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-05T16:02:53.000Z",
-      "summary": "Christians have been urged to pay greater attention to their personal character and integrity, with a call to ensure their private lives reflect the values they profess in public.",
-      "categories": [
-        "Books",
-        "National",
-        "News",
-        "Christians",
-        "Integrity",
-        "spiritual growth"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "FMI celebrates Ghanaian farmers and fishers on 42nd National Farmers’ Day",
-      "link": "https://www.myjoyonline.com/fmi-celebrates-ghanaian-farmers-and-fishers-on-42nd-national-farmers-day/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-05T15:31:20.000Z",
-      "summary": "The Frimpong-Manso Institute (FMI) has joined the nation in celebrating hardworking farmers and fishers as Ghana marks the 42nd edition of National Farmers’ Day on Friday, December 4, 2026.",
-      "categories": [
-        "Agribusiness",
-        "National",
-        "Farmers' Day",
-        "Frimpong-Manso Institute (FMI)"
       ],
       "site": "https://www.myjoyonline.com/"
     },
