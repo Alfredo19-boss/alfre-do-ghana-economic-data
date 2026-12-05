@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-05T05:40:44.298Z",
+  "updated": "2026-12-05T06:10:44.075Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -27,6 +27,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-05T05:34:41.000Z",
       "summary": "National Democratic Congress (NDC) national chairmanship aspirant Nii Lamptey Vanderpuye says the party must always be boiling and never behave like a church, vowing to take the party back…",
       "categories": [
+        "HP News 3",
         "News",
         "Chicken",
         "Eggs",
@@ -41,6 +42,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-05T04:58:56.000Z",
       "summary": "President John Dramani Mahama has announced plans to expand agricultural education and production in schools with the introduction of a National School Farm Initiative, which will cover…",
       "categories": [
+        "HP News 1",
         "News",
         "Farmers",
         "Farming",
@@ -56,6 +58,7 @@ window.GDC_PAPERS = {
       "summary": "The initiative, which will be administered through the Ellembelle District Assembly, is expected to support agricultural ventures and create livelihood opportunities for young people who…",
       "categories": [
         "Agribusiness",
+        "HP Business 1",
         "Agriculture",
         "Farming"
       ],
@@ -71,6 +74,20 @@ window.GDC_PAPERS = {
         "International",
         "fighrt jet",
         "Pilot"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Last chance! Joy FM Christmas Egg Sale enters final stretch today",
+      "link": "https://www.myjoyonline.com/last-chance-joy-fm-christmas-egg-sale-enters-final-stretch-today/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-05T03:13:00.000Z",
+      "summary": "Consumers seeking affordable poultry products for the Christmas festivities have another opportunity to buy directly from local farmers today, Saturday, December 5, as the Joy FM Christmas…",
+      "categories": [
+        "National",
+        "News",
+        "Top Story",
+        "Poultry"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -107,20 +124,6 @@ window.GDC_PAPERS = {
       "categories": [
         "Business",
         "Award"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Pwalugu Dam to add 25,000 tonnes of fish annually – Ato Forson",
-      "link": "https://www.myjoyonline.com/pwalugu-dam-to-add-25000-tonnes-of-fish-annually-ato-forson/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-05T01:10:00.000Z",
-      "summary": "The government is banking on the proposed Pwalugu Multipurpose Dam to increase Ghana’s fish production by 25,000 metric tonnes annually, as it steps up efforts to close a widening gap…",
-      "categories": [
-        "National",
-        "News",
-        "Dam",
-        "Fish"
       ],
       "site": "https://www.myjoyonline.com/"
     },
