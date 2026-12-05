@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-05T18:40:42.230Z",
+  "updated": "2026-12-05T21:08:04.770Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,114 +21,127 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
-      "title": "Highway tunnel fire in China kills 26, state media reports",
-      "link": "https://www.myjoyonline.com/highway-tunnel-fire-in-china-kills-26-state-media-reports/",
+      "title": "Sam Jonah becomes first recipient of elevated ‘Okyeman Kanea Keseε’ honour",
+      "link": "https://www.myjoyonline.com/sam-jonah-becomes-first-recipient-of-elevated-okyeman-kanea-kese%ce%b5-honour/",
       "source": "MyJoyOnline",
-      "published": "2026-12-05T18:32:35.000Z",
-      "summary": "At least 26 ​people have died after a lorry caught fire inside a highway tunnel in a southern province of China, according to state media.",
+      "published": "2026-12-05T20:58:18.000Z",
+      "summary": "Ghanaian business leader and philanthropist Sir Sam Jonah has become the first recipient of the elevated Okyeman Kanea Keseε honour, which the Okyenhene, Osagyefuo Amoatia Ofori Panin…",
       "categories": [
-        "International",
-        "China",
-        "Fire"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "2026/27 GPL: Swedru All Blacks end winless run with 2–0 victory Bechem United",
-      "link": "https://www.myjoyonline.com/2026-27-gpl-swedru-all-blacks-end-winless-run-with-2-0-victory-bechem-united/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-05T18:31:09.000Z",
-      "summary": "Swedru All Blacks F.C. ended their recent winless run with a 2–0 victory over Bechem United F.C. in their 2026–27 Ghana Premier League Matchday 13 clash at the Swedru Stadium on December 5…",
-      "categories": [
-        "Football",
-        "HP Sports 4",
-        "Ghana Premier League"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Vendors record massive sales, sell out as Joy FM’s Eggs and More Market ends",
-      "link": "https://www.myjoyonline.com/vendors-record-massive-sales-sell-out-as-joy-fms-eggs-and-more-market-ends/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-05T18:27:22.000Z",
-      "summary": "Vendors at The Multimedia Group Limited's two-day Eggs and More Market recorded massive sales, with their products selling out completely as the event ended on Saturday, December 5, 2026.",
-      "categories": [
-        "Agribusiness",
-        "National",
-        "Top Story",
-        "Eggs",
-        "Joy FM",
-        "Vendors"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Council concerned over Russian ‘shadow fleet’ tanker",
-      "link": "https://www.myjoyonline.com/council-concerned-over-russian-shadow-fleet-tanker/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-05T18:26:42.000Z",
-      "summary": "The continued mooring of a Russian \"shadow fleet\" oil tanker off the Dorset coast for nearly six months, is a \"risk to our environment and our economy\", a council leader has warned.",
-      "categories": [
-        "International",
-        "Russia",
-        "tanker"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Fire destroys part of Mamprobi Police Quarters; firefighters contain blaze",
-      "link": "https://www.myjoyonline.com/fire-destroys-part-of-mamprobi-police-quarters-firefighters-contain-blaze/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-05T18:10:00.000Z",
-      "summary": "A fire outbreak has destroyed property at the Mamprobi Police Quarters in Accra, with firefighters preventing the blaze from spreading to adjoining buildings.",
-      "categories": [
-        "HP News 3",
+        "Business",
         "National",
         "News",
-        "Fire",
-        "Mamprobi Police Quarters"
+        "Regional",
+        "Kanea kese3",
+        "Okeyman",
+        "Sam Jonah"
       ],
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "GNFS intensifies fire safety education in Eastern Region",
-      "link": "https://www.myjoyonline.com/gnfs-intensifies-fire-safety-education-in-eastern-region/",
+      "title": "Over GH¢1bn needed to upgrade 2,016 rural telephony sites to 4G – GIFEC",
+      "link": "https://www.myjoyonline.com/over-gh%c2%a21bn-needed-to-upgrade-2016-rural-telephony-sites-to-4g-gifec/",
       "source": "MyJoyOnline",
-      "published": "2026-12-05T18:09:23.000Z",
-      "summary": "The Ghana National Fire Service (GNFS) has intensified fire safety education across the Eastern Region, targeting students, businesses and community members to promote fire prevention and…",
+      "published": "2026-12-05T20:41:54.000Z",
+      "summary": "The Ghana Investment Fund for Electronic Communications (GIFEC) says it requires more than GH¢1 billion to upgrade about 2,016 rural telephony sites across the country, warning that the…",
       "categories": [
         "National",
         "News",
-        "Eastern Region",
-        "GNFS"
+        "Telecom",
+        "4G",
+        "GIFEC",
+        "Rashid Tanko Computer",
+        "rural telephony sites"
       ],
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "COCOBOD calls for collective effort to implement new Cocoa Law at Sefwi Wiawso symposium",
-      "link": "https://www.myjoyonline.com/cocobod-calls-for-collective-effort-to-implement-new-cocoa-law-at-sefwi-wiawso-symposium/",
+      "title": "Stonebwoy calls for intentionality and patriotism to grow Ghana’s creative industry",
+      "link": "https://www.myjoyonline.com/stonebwoy-calls-for-intentionality-and-patriotism-to-grow-ghanas-creative-industry/",
       "source": "MyJoyOnline",
-      "published": "2026-12-05T17:27:51.000Z",
-      "summary": "The Ghana Cocoa Board (COCOBOD) has called on cocoa farmers, Licensed Buying Companies (LBCs), processors, financial institutions, traditional authorities and other industry stakeholders to…",
+      "published": "2026-12-05T20:36:18.000Z",
+      "summary": "Ghanaian musician Stonebwoy has called on artistes and other stakeholders in the creative industry to demonstrate greater intentionality and patriotism to help Ghanaian music and the wider…",
+      "categories": [
+        "Music",
+        "Intentionality",
+        "Stonebwoy"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "John Abdulai Jinapor donates GH¢100,000 to Yapei United, pledges support for stadium renovation",
+      "link": "https://www.myjoyonline.com/john-abdulai-jinapor-donates-gh%c2%a2100000-to-yapei-united-pledges-support-for-stadium-renovation/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-05T20:34:11.000Z",
+      "summary": "The Member of Parliament for Yapei-Kusawgu and Minister for Energy and Green Transition, Dr John Abdulai Jinapor, has donated GH¢100,000 to Yapei United Football Club to support its…",
       "categories": [
         "Regional",
-        "COCOBOD",
-        "Sefwi Wiawso"
+        "Sports",
+        "John Jinapor",
+        "Yapei United"
       ],
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "2026/2027 GPL: Debibi United beat Basake Holy Stars 3-1 to boost survival hopes",
-      "link": "https://www.myjoyonline.com/2026-2027-gpl-debibi-united-beat-basake-holy-stars-3-1-to-boost-survival-hopes/",
+      "title": "I single-handedly empowered Ghana’s Black Challenge to win World Cup – Stonebwoy",
+      "link": "https://www.myjoyonline.com/i-single-handedly-empowered-ghanas-black-challenge-to-win-world-cup-stonebwoy/",
       "source": "MyJoyOnline",
-      "published": "2026-12-05T17:26:38.000Z",
-      "summary": "Debibi United secured a convincing 3-1 victory over Basake Holy Stars in their first-ever top-flight meeting, boosting their hopes of moving away from the relegation zone.",
+      "published": "2026-12-05T20:31:39.000Z",
+      "summary": "Ghanaian musician Stonebwoy says he single-handedly empowered members of the amputee football team as part of efforts to support their success and promote Ghana. He said his involvement was…",
       "categories": [
         "Football",
-        "Sports",
-        "Basake Holy Stars",
-        "Debibi United",
-        "Ghana Premier League"
+        "HP Entertainment 2",
+        "Music",
+        "National",
+        "Black Challenge",
+        "Stonebwoy"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "‘We have so much enmity’ – Stonebwoy criticises apathy among Ghanaian artistes over King Ayisoba Grammy feat",
+      "link": "https://www.myjoyonline.com/we-have-so-much-enmity-stonebwoy-criticises-apathy-among-ghanaian-artistes-over-king-ayisoba-grammy-feat/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-05T20:24:03.000Z",
+      "summary": "Ghanaian musician Stonebwoy has criticised what he describes as a lack of support and unity among local artistes following the latest Grammy nomination feat involving Rocky Dawuni and King…",
+      "categories": [
+        "HP Entertainment 1",
+        "HP News 8",
+        "Music",
+        "National",
+        "Apathy",
+        "Gramy",
+        "King Ayisoba",
+        "Stonebwoy"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Wontumi urges NPP executives to unite behind Bawumia, intensify grassroots mobilisation",
+      "link": "https://www.myjoyonline.com/wontumi-urges-npp-executives-to-unite-behind-bawumia-intensify-grassroots-mobilisation/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-05T20:16:11.000Z",
+      "summary": "Former Ashanti Regional Chairman of the New Patriotic Party (NPP), Bernard Antwi-Boasiako, popularly known as Chairman Wontumi, has urged party executives to put aside their differences and…",
+      "categories": [
+        "News",
+        "Politics",
+        "Bawumia",
+        "NPP Executives",
+        "Wontumi"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "18-year-old arrested in Takoradi over alleged theft of two-month-old baby at Kasoa Opeikuma",
+      "link": "https://www.myjoyonline.com/18-year-old-arrested-in-takoradi-over-alleged-theft-of-two-month-old-baby-at-kasoa-opeikuma/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-05T20:00:42.000Z",
+      "summary": "An 18-year-old girl has been arrested in Takoradi for allegedly stealing a two-month-old baby at Opeikuma in the Awutu Senya East Municipality of the Central Region.",
+      "categories": [
+        "HP News 4",
+        "News",
+        "Regional",
+        "Kasoa Opeikuma",
+        "Takoradi"
       ],
       "site": "https://www.myjoyonline.com/"
     },

@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-05T18:40:39.983Z",
+  "updated": "2026-12-05T21:08:02.611Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,27 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Sam Jonah becomes first recipient of elevated ‘Okyeman Kanea Keseε’ honour",
+      "link": "https://www.myjoyonline.com/sam-jonah-becomes-first-recipient-of-elevated-okyeman-kanea-kese%ce%b5-honour/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-05T20:58:18.000Z",
+      "summary": "Ghanaian business leader and philanthropist Sir Sam Jonah has become the first recipient of the elevated Okyeman Kanea Keseε honour, which the Okyenhene, Osagyefuo Amoatia Ofori Panin…"
+    },
+    {
+      "title": "Over GH¢1bn needed to upgrade 2,016 rural telephony sites to 4G – GIFEC",
+      "link": "https://www.myjoyonline.com/over-gh%c2%a21bn-needed-to-upgrade-2016-rural-telephony-sites-to-4g-gifec/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-05T20:41:54.000Z",
+      "summary": "The Ghana Investment Fund for Electronic Communications (GIFEC) says it requires more than GH¢1 billion to upgrade about 2,016 rural telephony sites across the country, warning that the…"
+    },
+    {
+      "title": "Second Russian Film Festival Closes with Fresh Prospects for Ghana-Russia Creative Collaboration",
+      "link": "https://thehighstreetjournal.com/second-russian-film-festival-closes-with-fresh-prospects-for-ghana-russia-creative-collaboration/",
+      "source": "The High Street Journal",
+      "published": "2026-12-05T19:00:00.000Z",
+      "summary": "The festival's second edition has renewed conversations about international film partnerships, skills development and opportunities to strengthen Ghana's creative economy through…"
+    },
     {
       "title": "Vendors record massive sales, sell out as Joy FM’s Eggs and More Market ends",
       "link": "https://www.myjoyonline.com/vendors-record-massive-sales-sell-out-as-joy-fms-eggs-and-more-market-ends/",
@@ -1049,27 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-02T12:16:57.000Z",
       "summary": "The benchmark lending rate declines further, reflecting easing monetary conditions and improving prospects for affordable credit."
-    },
-    {
-      "title": "Inflation for November 2026 reduces marginally to 5.4%",
-      "link": "https://www.myjoyonline.com/inflation-for-november-2026-reduces-marginally-to-5-4/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-02T11:25:38.000Z",
-      "summary": "Ghana’s inflation rate declined marginally to 5.4% in November 2026 from 5.5% recorded in October. Presenting the November 2026 Consumer Price Index and Inflation Report, Government…"
-    },
-    {
-      "title": "Rano Air eyes Ghana entry as Nigerian airlines deepen competition on Accra route",
-      "link": "https://www.myjoyonline.com/rano-air-eyes-ghana-entry-as-nigerian-airlines-deepen-competition-on-accra-route/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-02T10:41:28.000Z",
-      "summary": "Nigerian airline Rano Air is positioning itself to enter Ghana’s aviation market, with plans to introduce scheduled flights between Nigeria and Accra, potentially raising the number of…"
-    },
-    {
-      "title": "Springboard or Strain? Ghana’s 2027 Budget and the Fiscal Test of Investment-Led Growth",
-      "link": "https://www.myjoyonline.com/springboard-or-strain-ghanas-2027-budget-and-the-fiscal-test-of-investment-led-growth/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-02T10:19:19.000Z",
-      "summary": "In the ancient tales of Greek mythology, Daedalus, a craftsman celebrated for his ingenuity, devised a daring means of escaping captivity on the island of Crete. With wings fashioned from…"
     }
   ]
 };

@@ -1,5 +1,5 @@
 window.GDC_MARKETS = {
-  "updated": "2026-12-05T18:40:37.281Z",
+  "updated": "2026-12-05T21:07:59.915Z",
   "note": "Market prices as last traded, from Yahoo Finance, with the cedi pairs on a daily mid-market rate. Exchanges close overnight and at weekends, so a price carries the moment it was quoted.",
   "source": "Yahoo Finance, with daily mid-market rates for the cedi",
   "log": [
@@ -4900,11 +4900,11 @@ window.GDC_MARKETS = {
         "name": "Bitcoin",
         "unit": "US$",
         "dec": 0,
-        "value": 43495.57,
+        "value": 43122.99,
         "prev": 59621.582,
-        "change": -16126,
-        "pct": -27.05,
-        "at": "2026-12-05T18:40:31.000Z",
+        "change": -16498.6,
+        "pct": -27.67,
+        "at": "2026-12-05T21:07:51.000Z",
         "history": [
           {
             "date": "2026-09-16",
@@ -5228,7 +5228,7 @@ window.GDC_MARKETS = {
           },
           {
             "date": "2026-12-05",
-            "value": 43495.57
+            "value": 43122.99
           }
         ]
       },
@@ -5237,11 +5237,11 @@ window.GDC_MARKETS = {
         "name": "Ethereum",
         "unit": "US$",
         "dec": 0,
-        "value": 1326.35,
+        "value": 1320.98,
         "prev": 1661.6531,
-        "change": -335.303,
-        "pct": -20.18,
-        "at": "2026-12-05T18:40:33.000Z",
+        "change": -340.673,
+        "pct": -20.5,
+        "at": "2026-12-05T21:07:56.000Z",
         "history": [
           {
             "date": "2026-09-16",
@@ -5565,7 +5565,7 @@ window.GDC_MARKETS = {
           },
           {
             "date": "2026-12-05",
-            "value": 1326.35
+            "value": 1320.98
           }
         ]
       }
@@ -8079,7 +8079,7 @@ window.GDC_MARKETS = {
         "prev": 1.3096,
         "change": -0.0108,
         "pct": -0.82,
-        "at": "2026-12-04T22:29:10.000Z",
+        "at": "2026-12-05T21:07:12.000Z",
         "history": [
           {
             "date": "2026-09-16",
@@ -8379,6 +8379,10 @@ window.GDC_MARKETS = {
           },
           {
             "date": "2026-12-04",
+            "value": 1.2988
+          },
+          {
+            "date": "2026-12-05",
             "value": 1.2988
           }
         ]
