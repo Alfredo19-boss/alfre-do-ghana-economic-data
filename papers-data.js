@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-05T17:00:41.944Z",
+  "updated": "2026-12-05T17:30:41.914Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,34 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "COCOBOD calls for collective effort to implement new Cocoa Law at Sefwi Wiawso symposium",
+      "link": "https://www.myjoyonline.com/cocobod-calls-for-collective-effort-to-implement-new-cocoa-law-at-sefwi-wiawso-symposium/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-05T17:27:51.000Z",
+      "summary": "The Ghana Cocoa Board (COCOBOD) has called on cocoa farmers, Licensed Buying Companies (LBCs), processors, financial institutions, traditional authorities and other industry stakeholders to…",
+      "categories": [
+        "Regional",
+        "COCOBOD",
+        "Sefwi Wiawso"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "2026/2027 GPL: Debibi United beat Basake Holy Stars 3-1 to boost survival hopes",
+      "link": "https://www.myjoyonline.com/2026-2027-gpl-debibi-united-beat-basake-holy-stars-3-1-to-boost-survival-hopes/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-05T17:26:38.000Z",
+      "summary": "Debibi United secured a convincing 3-1 victory over Basake Holy Stars in their first-ever top-flight meeting, boosting their hopes of moving away from the relegation zone.",
+      "categories": [
+        "Football",
+        "Sports",
+        "Basake Holy Stars",
+        "Debibi United",
+        "Ghana Premier League"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "West Africa targets competitive regional electricity market by 2027",
       "link": "https://www.myjoyonline.com/west-africa-targets-competitive-regional-electricity-market-by-2027/",
@@ -101,33 +129,6 @@ window.GDC_PAPERS = {
         "Adom TV/FM",
         "Engineering Excellence Award",
         "Prince Owusu Asiedu"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana has only one architect for every 44,000 people as ARC inducts record 83 professionals",
-      "link": "https://www.myjoyonline.com/ghana-has-only-one-architect-for-every-44000-people-as-arc-inducts-record-83-professionals/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-05T14:53:24.000Z",
-      "summary": "The Architects Registration Council (ARC) has admitted a record 83 newly qualified architects into the profession, calling on them to develop innovative, cost-effective solutions to Ghana’s…",
-      "categories": [
-        "National",
-        "Architects Registration Council (ARC)"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Mahama gifts Black Challenge GHC2m for winning Amputee Football World Cup",
-      "link": "https://www.myjoyonline.com/mahama-gifts-black-challenge-ghc2m-for-winning-amputee-football-world-cup/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-05T14:41:37.000Z",
-      "summary": "President John Dramani Mahama has rewarded Ghana’s Black Challenge with GHC2 million following their triumph at the 2026 Amputee Football World Cup in Mexico. The President announced a…",
-      "categories": [
-        "Comp. Sports",
-        "Football",
-        "Amputee World Cup",
-        "Black Challenge",
-        "President Mahama"
       ],
       "site": "https://www.myjoyonline.com/"
     },
