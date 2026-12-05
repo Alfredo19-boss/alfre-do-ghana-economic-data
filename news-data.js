@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-05T07:50:42.665Z",
+  "updated": "2026-12-05T08:00:42.227Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,20 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Beyond Bumper Harvests: Why Deliberate Market Creation Must Anchor Ghana’s Agric Push",
+      "link": "https://thehighstreetjournal.com/beyond-bumper-harvests-why-deliberate-market-creation-must-anchor-ghanas-agric-push/",
+      "source": "The High Street Journal",
+      "published": "2026-12-05T08:00:11.000Z",
+      "summary": "Ghana must pair rising farm output with coordinated off-take markets, storage, processing, and lower production costs to keep farmers profitable and food affordable."
+    },
+    {
+      "title": "ALX Africa Spotlights 30 Young Builders; Says Investing in Talent Critical to Africa’s Economic Transformation",
+      "link": "https://thehighstreetjournal.com/alx-africa-spotlights-30-young-builders-says-investing-in-talent-critical-to-africas-economic-transformation/",
+      "source": "The High Street Journal",
+      "published": "2026-12-05T08:00:00.000Z",
+      "summary": "ALX Africa's ALX 30 initiative celebrates 30 African innovators and entrepreneurs, demonstrating how investment in skills, mentorship and professional networks can drive job creation…"
+    },
     {
       "title": "Your Parents Aren’t Psychic. They’ve Just Been Young, Dumb and Dangerously Confident Before! That’s Precisely Why They’re Worth Listening To",
       "link": "https://thehighstreetjournal.com/your-parents-arent-psychic-theyve-just-been-young-dumb-and-dangerously-confident-before-thats-precisely-why-theyre-worth-listening-to/",
@@ -1056,20 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-02T05:01:00.000Z",
       "summary": "Why do businesses record their profits but leave environmental costs out of their accounts? The Ecological Invoice examines who ultimately bears the cost of business activities."
-    },
-    {
-      "title": "Ghana Reference Rate plunges to 8.77%, boosting prospects for cheaper loans",
-      "link": "https://www.myjoyonline.com/ghana-reference-rate-plunges-to-8-77-boosting-prospects-for-cheaper-loans/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-02T05:01:00.000Z",
-      "summary": "The Ghana Reference Rate (GRR), a key benchmark commercial banks use to price loans, fell to a record single-digit 8.77% in December 2026, improving prospects for cheaper credit for…"
-    },
-    {
-      "title": "Dangote’s Net Worth Soars to $68.3 Billion After Refinery IPO",
-      "link": "https://thehighstreetjournal.com/dangotes-net-worth-soars-to-68-3-billion-after-refinery-ipo/",
-      "source": "The High Street Journal",
-      "published": "2026-12-02T05:00:00.000Z",
-      "summary": "Dangote adds $29.4 billion to his fortune following the stock market debut of his $19 billion refinery, becoming the world’s 27th-richest person."
     }
   ]
 };
