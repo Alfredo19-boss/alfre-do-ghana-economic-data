@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-05T07:20:43.061Z",
+  "updated": "2026-12-05T07:30:44.444Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ghana Shippers’ Authority crowned Africa’s best in shipping and trade facilitation",
+      "link": "https://www.myjoyonline.com/ghana-shippers-authority-crowned-africas-best-in-shipping-and-trade-facilitation/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-05T07:22:47.000Z",
+      "summary": "The Ghana Shippers’ Authority (GSA) has been named Africa’s Most Outstanding Institution in Shipping and Trade Facilitation at the 2026 Africa Development Conference and Awards in Mauritius.",
+      "categories": [
+        "National",
+        "Transport",
+        "Ghana Shippers’ Authority"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Celebrating our farmers, the backbone of Ghana’s food security and agricultural transformation",
       "link": "https://www.myjoyonline.com/celebrating-our-farmers-the-backbone-of-ghanas-food-security-and-agricultural-transformation/",
@@ -113,20 +126,6 @@ window.GDC_PAPERS = {
         "International",
         "fighrt jet",
         "Pilot"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Last chance! Joy FM Christmas Egg Sale enters final stretch today",
-      "link": "https://www.myjoyonline.com/last-chance-joy-fm-christmas-egg-sale-enters-final-stretch-today/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-05T03:13:00.000Z",
-      "summary": "Consumers seeking affordable poultry products for the Christmas festivities have another opportunity to buy directly from local farmers today, Saturday, December 5, as the Joy FM Christmas…",
-      "categories": [
-        "National",
-        "News",
-        "Top Story",
-        "Poultry"
       ],
       "site": "https://www.myjoyonline.com/"
     },

@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-05T07:20:41.293Z",
+  "updated": "2026-12-05T07:30:42.417Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Ghana Shippers’ Authority crowned Africa’s best in shipping and trade facilitation",
+      "link": "https://www.myjoyonline.com/ghana-shippers-authority-crowned-africas-best-in-shipping-and-trade-facilitation/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-05T07:22:47.000Z",
+      "summary": "The Ghana Shippers’ Authority (GSA) has been named Africa’s Most Outstanding Institution in Shipping and Trade Facilitation at the 2026 Africa Development Conference and Awards in Mauritius."
+    },
     {
       "title": "Centre engages stakeholders in workshop to start snake farm",
       "link": "https://www.ghanabusinessnews.com/2026/12/05/centre-engages-stakeholders-in-workshop-to-start-snake-farm/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-02T03:49:13.000Z",
       "summary": "“Together, higher purchase prices and borrowing costs are likely to reduce affordability and encourage more consumers to consider lower-priced vehicles, including used imports, which still…"
-    },
-    {
-      "title": "Bank of Ghana says it will revise Theodosia Okoh portrait on GH¢50 banknote",
-      "link": "https://www.ghanabusinessnews.com/2026/12/02/bank-of-ghana-says-it-will-revise-theodosia-okoh-portrait-on-gh%c2%a250-banknote/",
-      "source": "Ghana Business News",
-      "published": "2026-12-02T03:45:12.000Z",
-      "summary": "The Bank of Ghana (BoG) will revise the portrait of Ghana's national flag designer, Theodosia Salome Okoh, on the GH¢50 Heritage Series banknote in subsequent print runs."
     }
   ]
 };
