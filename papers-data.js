@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-05T05:20:44.176Z",
+  "updated": "2026-12-05T05:40:44.298Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "I will not sit in Accra — Nii Lamptey Vanderpuye vows to energise NDC till 2040",
+      "link": "https://www.myjoyonline.com/i-will-not-sit-in-accra-nii-lamptey-vanderpuye-vows-to-energise-ndc-till-2040/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-05T05:34:41.000Z",
+      "summary": "National Democratic Congress (NDC) national chairmanship aspirant Nii Lamptey Vanderpuye says the party must always be boiling and never behave like a church, vowing to take the party back…",
+      "categories": [
+        "News",
+        "Chicken",
+        "Eggs",
+        "Poultry"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Mahama launches school farming drive to groom next generation of farmers",
       "link": "https://www.myjoyonline.com/mahama-launches-school-farming-drive-to-groom-next-generation-of-farmers/",
@@ -107,19 +121,6 @@ window.GDC_PAPERS = {
         "News",
         "Dam",
         "Fish"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "‘The youth are losing patience’: Ablakwa tells African leaders the time for action is now",
-      "link": "https://www.myjoyonline.com/the-youth-are-losing-patience-ablakwa-tells-african-leaders-the-time-for-action-is-now/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-05T00:12:31.000Z",
-      "summary": "With a median age of just 19, Africa is sitting on a demographic powder keg that will not tolerate endless talk shops and unfulfilled pledges, the Minister of Foreign Affairs, Samuel…",
-      "categories": [
-        "News",
-        "African leaders",
-        "Youth"
       ],
       "site": "https://www.myjoyonline.com/"
     },
