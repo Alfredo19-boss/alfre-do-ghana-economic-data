@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-05T06:50:42.042Z",
+  "updated": "2026-12-05T07:00:41.885Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -16,11 +16,18 @@ window.GDC_NEWS = {
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (not an RSS/Atom feed)",
     "The High Street Journal: 10/10 stories",
-    "Ghana Business News: 4/10 stories",
+    "Ghana Business News: 5/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Civil society coalition for AfCFTA calls for disability inclusion in 24-Hour Economy",
+      "link": "https://www.ghanabusinessnews.com/2026/12/05/civil-society-coalition-for-afcfta-calls-for-disability-inclusion-in-24-hour-economy/",
+      "source": "Ghana Business News",
+      "published": "2026-12-05T06:52:00.000Z",
+      "summary": "The Civil Society Coalition for African Continental Free Trade Area (CSCAfCFTA) has called for greater disability inclusion, decent work and access to justice in Ghana’s 24-Hour Economy and…"
+    },
     {
       "title": "From Speeches to Action: Farmers Seek Solutions to Persistent Production Challenges",
       "link": "https://thehighstreetjournal.com/from-speeches-to-action-farmers-seek-solutions-to-persistent-production-challenges/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-02T03:33:25.000Z",
       "summary": "The awards, organised by the Chartered Institute of Project Analysts and Consultants (CIPAC), are expected to bring together business leaders, corporate executives, industry professionals…"
-    },
-    {
-      "title": "Ghana targets universal electricity access by 2030",
-      "link": "https://www.ghanabusinessnews.com/2026/12/02/ghana-targets-universal-electricity-access-by-2030/",
-      "source": "Ghana Business News",
-      "published": "2026-12-02T03:30:39.000Z",
-      "summary": "Ghana is targeting universal electricity access by 2030 while strengthening safety and quality standards across the power sector."
     }
   ]
 };
