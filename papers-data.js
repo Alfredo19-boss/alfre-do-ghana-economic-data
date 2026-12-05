@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-05T06:20:43.713Z",
+  "updated": "2026-12-05T06:50:44.610Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "BlackBerry Lounge unveils highlife line-up for Christmas 2026",
+      "link": "https://www.myjoyonline.com/blackberry-lounge-unveils-highlife-line-up-for-christmas-2026/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-05T06:39:58.000Z",
+      "summary": "BlackBerry Lounge, East Legon, will host four nights of live highlife performances featuring some of Ghana’s celebrated musicians this festive season",
+      "categories": [
+        "Events",
+        "HP Entertainment 2",
+        "Blackberry Lounge",
+        "East Legon"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "I will not sit in Accra — Nii Lamptey Vanderpuye vows to energise NDC till 2040",
       "link": "https://www.myjoyonline.com/i-will-not-sit-in-accra-nii-lamptey-vanderpuye-vows-to-energise-ndc-till-2040/",
@@ -113,18 +127,6 @@ window.GDC_PAPERS = {
       "categories": [
         "HP News 5",
         "News"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ajumako teachers’ credit union wins Best Product Innovation Credit Union of the Year at 2026 Pan-African Financial Inclusion Awards",
-      "link": "https://www.myjoyonline.com/ajumako-teachers-credit-union-wins-best-product-innovation-credit-union-of-the-year-at-2026-pan-african-financial-inclusion-awards/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-05T01:28:00.000Z",
-      "summary": "A loan product designed to help cocoa farmers and buyers overcome seasonal cash-flow difficulties has earned the Ajumako Enyan Essiam District Teachers’ Co-operative Credit Union…",
-      "categories": [
-        "Business",
-        "Award"
       ],
       "site": "https://www.myjoyonline.com/"
     },
