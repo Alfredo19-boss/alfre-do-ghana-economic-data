@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-05T08:00:44.173Z",
+  "updated": "2026-12-05T08:20:43.435Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "79-year-old Kwasi Sakpaku crowned 2026 Volta Regional Best Farmer",
+      "link": "https://www.myjoyonline.com/79-year-old-kwasi-sakpaku-crowned-2026-volta-regional-best-farmer/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-05T08:15:46.000Z",
+      "summary": "A 79-year-old farmer, Kwasi Sakpaku, from Wlite in the Akatsi South District, has been crowned the 2026 Volta Regional Best Farmer. Mr Sakpaku, who has been engaged in farming for about…",
+      "categories": [
+        "Regional",
+        "2026 Volta Regional Best Farmer",
+        "Kwasi Sakpaku"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Dunkwa Area Teachers Co-operative Credit Union earns continental recognition in Kigali",
       "link": "https://www.myjoyonline.com/dunkwa-area-teachers-co-operative-credit-union-earns-continental-recognition-in-kigali/",
@@ -112,20 +125,6 @@ window.GDC_PAPERS = {
         "Farmers",
         "Farming",
         "Mahama"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Armah-Kofi Buah launches GH¢200,000 fund to draw youth into farming",
-      "link": "https://www.myjoyonline.com/armah-kofi-buah-launches-gh%c2%a2200000-fund-to-draw-youth-into-farming/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-05T04:04:01.000Z",
-      "summary": "The initiative, which will be administered through the Ellembelle District Assembly, is expected to support agricultural ventures and create livelihood opportunities for young people who…",
-      "categories": [
-        "Agribusiness",
-        "HP Business 1",
-        "Agriculture",
-        "Farming"
       ],
       "site": "https://www.myjoyonline.com/"
     },
