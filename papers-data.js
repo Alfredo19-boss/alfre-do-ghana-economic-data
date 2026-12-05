@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-05T03:02:28.249Z",
+  "updated": "2026-12-05T04:10:44.696Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,19 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "link": "https://www.myjoyonline.com/pilot-rescued-after-us-fighter-jet-downed-in-strait-of-hormuz/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-05T03:29:26.000Z",
+      "summary": "An American F-16 fighter jet went down in the Strait of Hormuz on Friday and its pilot was rescued by a US drone boat.",
+      "categories": [
+        "International",
+        "fighrt jet",
+        "Pilot"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
       "link": "https://www.myjoyonline.com/ex-trump-adviser-john-bolton-jailed-for-mishandling-classified-material/",
       "source": "MyJoyOnline",
@@ -30,19 +43,6 @@ window.GDC_PAPERS = {
         "International",
         "Bolton",
         "Trump"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-      "link": "https://www.myjoyonline.com/pilot-rescued-after-us-fighter-jet-downed-in-strait-of-hormuz/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-05T02:32:26.000Z",
-      "summary": "An American F-16 fighter jet went down in the Strait of Hormuz on Friday and its pilot was rescued by a US drone boat.",
-      "categories": [
-        "International",
-        "fighrt jet",
-        "Pilot"
       ],
       "site": "https://www.myjoyonline.com/"
     },
