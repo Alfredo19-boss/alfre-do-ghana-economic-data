@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-05T15:30:40.985Z",
+  "updated": "2026-12-05T15:35:41.549Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "FMI celebrates Ghanaian farmers and fishers on 42nd National Farmers’ Day",
+      "link": "https://www.myjoyonline.com/fmi-celebrates-ghanaian-farmers-and-fishers-on-42nd-national-farmers-day/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-05T15:31:20.000Z",
+      "summary": "The Frimpong-Manso Institute (FMI) has joined the nation in celebrating hardworking farmers and fishers as Ghana marks the 42nd edition of National Farmers’ Day on Friday, December 4, 2026.",
+      "categories": [
+        "Agribusiness",
+        "National",
+        "Farmers' Day",
+        "Frimpong-Manso Institute (FMI)"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "President of the Ghana Rugby Football Union, Ms Rafatu Inusah, Appointed Chef de Mission for Commonwealth Youth Games, Malta 2027",
       "link": "https://www.myjoyonline.com/president-of-the-ghana-rugby-football-union-ms-rafatu-inusah-appointed-chef-de-mission-for-commonwealth-youth-games-malta-2027/",
@@ -116,23 +130,6 @@ window.GDC_PAPERS = {
         "National",
         "News",
         "Kofi Bentil"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Mahama directs $13m Black Stars bonus to be paid into Sports Fund to support national teams",
-      "link": "https://www.myjoyonline.com/mahama-directs-13m-black-stars-bonus-to-be-paid-into-sports-fund-to-support-national-teams/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-05T13:47:18.000Z",
-      "summary": "President John Dramani Mahama has directed that the anticipated US$13 million payment due to the Black Stars be channelled into Ghana’s newly established Sports Fund to support the…",
-      "categories": [
-        "Football",
-        "HP Sports 3",
-        "National",
-        "Sports",
-        "Top Story",
-        "Amputee football",
-        "President John Mahama"
       ],
       "site": "https://www.myjoyonline.com/"
     },

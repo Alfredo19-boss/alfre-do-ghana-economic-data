@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-05T15:30:38.989Z",
+  "updated": "2026-12-05T15:35:39.423Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "FMI celebrates Ghanaian farmers and fishers on 42nd National Farmers’ Day",
+      "link": "https://www.myjoyonline.com/fmi-celebrates-ghanaian-farmers-and-fishers-on-42nd-national-farmers-day/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-05T15:31:20.000Z",
+      "summary": "The Frimpong-Manso Institute (FMI) has joined the nation in celebrating hardworking farmers and fishers as Ghana marks the 42nd edition of National Farmers’ Day on Friday, December 4, 2026."
+    },
     {
       "title": "Easing Inflation at 5.4% and Falling Reference Rate Set Stage for Longer-Term Business Loans",
       "link": "https://thehighstreetjournal.com/easing-inflation-at-5-4-and-falling-reference-rate-set-stage-for-longer-term-business-loans/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-02T08:33:00.000Z",
       "summary": "The Ghana Property & Lifestyle Expo (GPLE) will conclude its milestone 10th anniversary year with its highly anticipated Accra Edition, taking place on Friday 18th and Saturday 19th…"
-    },
-    {
-      "title": "2027 budget lacks metric to track job creation – CPS",
-      "link": "https://www.myjoyonline.com/2027-budget-lacks-metric-to-track-job-creation-cps/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-02T08:22:13.000Z",
-      "summary": "The Centre for Policy Scrutiny (CPS) has raised concerns about the government’s employment promises in the 2027 Budget, arguing that the New Economy programme lacks clear job-creation…"
     }
   ]
 };
