@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-05T04:10:42.455Z",
+  "updated": "2026-12-05T04:40:41.849Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Ajumako teachers’ credit union wins Best Product Innovation Credit Union of the Year at 2026 Pan-African Financial Inclusion Awards",
+      "link": "https://www.myjoyonline.com/ajumako-teachers-credit-union-wins-best-product-innovation-credit-union-of-the-year-at-2026-pan-african-financial-inclusion-awards/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-05T01:28:00.000Z",
+      "summary": "A loan product designed to help cocoa farmers and buyers overcome seasonal cash-flow difficulties has earned the Ajumako Enyan Essiam District Teachers’ Co-operative Credit Union…"
+    },
     {
       "title": "Ghana overtakes Nigeria as Africa’s best-performing stock market",
       "link": "https://www.myjoyonline.com/ghana-overtakes-nigeria-as-africas-best-performing-stock-market/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-01T21:46:31.000Z",
       "summary": "The Bank of Ghana (BoG) will adopt an eight-year cycle for upgrading the country's banknotes to strengthen currency security, improve durability and keep pace with evolving currency…"
-    },
-    {
-      "title": "St Thomas Co-operative Credit Union and CEO Michael Danso sweep top honours at African awards",
-      "link": "https://www.myjoyonline.com/st-thomas-co-operative-credit-union-and-ceo-michael-danso-sweep-top-honours-at-african-awards/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-01T19:44:00.000Z",
-      "summary": "Ghana’s co-operative finance sector has secured two major recognitions at the 2026 Pan African Financial Inclusion Awards in Kigali, Rwanda, with St Thomas Co-operative Credit Union Ltd and…"
     }
   ]
 };

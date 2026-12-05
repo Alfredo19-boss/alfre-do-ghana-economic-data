@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-05T04:10:44.696Z",
+  "updated": "2026-12-05T04:40:43.737Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -54,6 +54,18 @@ window.GDC_PAPERS = {
       "summary": "The Ghana National Fire Service (GNFS) has opened an investigation into claims that some firefighters removed goods from a burning warehouse at Circle in Accra after bringing the blaze…",
       "categories": [
         "News"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ajumako teachers’ credit union wins Best Product Innovation Credit Union of the Year at 2026 Pan-African Financial Inclusion Awards",
+      "link": "https://www.myjoyonline.com/ajumako-teachers-credit-union-wins-best-product-innovation-credit-union-of-the-year-at-2026-pan-african-financial-inclusion-awards/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-05T01:28:00.000Z",
+      "summary": "A loan product designed to help cocoa farmers and buyers overcome seasonal cash-flow difficulties has earned the Ajumako Enyan Essiam District Teachers’ Co-operative Credit Union…",
+      "categories": [
+        "Business",
+        "Award"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -109,19 +121,6 @@ window.GDC_PAPERS = {
         "News",
         "AU",
         "Mahama"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "MobileMoney Fintech LTD educates the public on digital fraud",
-      "link": "https://www.myjoyonline.com/mobilemoney-fintech-ltd-educates-the-public-on-digital-fraud/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T22:36:37.000Z",
-      "summary": "MobileMoney Fintech LTD, a pioneer in online transaction platforms in Ghana, on Thursday organised a forum in Accra to heighten awareness of digital fraud in Ghana.",
-      "categories": [
-        "Photo Story",
-        "Digital fraud",
-        "MobileMoney Fintech LTD"
       ],
       "site": "https://www.myjoyonline.com/"
     },
