@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-05T02:32:26.889Z",
+  "updated": "2026-12-05T02:42:29.780Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,28 +21,39 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
-      "title": "Mahama demands end to AU’s donor dependence, pushes 0.2% import levy",
-      "link": "https://www.myjoyonline.com/mahama-demands-end-to-aus-donor-dependence-pushes-0-2-import-levy/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-05T02:26:21.000Z",
-      "summary": "President John Dramani Mahama has challenged African leaders to end years of delay in implementing a continental import levy, warning that the African Union (AU) cannot claim genuine…",
-      "categories": [
-        "News",
-        "AU",
-        "Mahama"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
       "link": "https://www.myjoyonline.com/pilot-rescued-after-us-fighter-jet-downed-in-strait-of-hormuz/",
       "source": "MyJoyOnline",
-      "published": "2026-12-05T01:14:26.000Z",
+      "published": "2026-12-05T02:32:26.000Z",
       "summary": "An American F-16 fighter jet went down in the Strait of Hormuz on Friday and its pilot was rescued by a US drone boat.",
       "categories": [
         "International",
         "fighrt jet",
         "Pilot"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+      "link": "https://www.myjoyonline.com/ex-trump-adviser-john-bolton-jailed-for-mishandling-classified-material/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-05T02:12:22.000Z",
+      "summary": "Former Trump-ally-turned-critic John Bolton has been sentenced to six months in prison for unlawfully retaining classified information.",
+      "categories": [
+        "International",
+        "Bolton",
+        "Trump"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "‘The youth are losing patience’: Ablakwa tells African leaders the time for action is now",
+      "link": "https://www.myjoyonline.com/the-youth-are-losing-patience-ablakwa-tells-african-leaders-the-time-for-action-is-now/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-05T00:12:31.000Z",
+      "summary": "With a median age of just 19, Africa is sitting on a demographic powder keg that will not tolerate endless talk shops and unfulfilled pledges, the Minister of Foreign Affairs, Samuel…",
+      "categories": [
+        "News"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -62,15 +73,15 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-      "link": "https://www.myjoyonline.com/ex-trump-adviser-john-bolton-jailed-for-mishandling-classified-material/",
+      "title": "Mahama demands end to AU’s donor dependence, pushes 0.2% import levy",
+      "link": "https://www.myjoyonline.com/mahama-demands-end-to-aus-donor-dependence-pushes-0-2-import-levy/",
       "source": "MyJoyOnline",
-      "published": "2026-12-04T23:12:22.000Z",
-      "summary": "Former Trump-ally-turned-critic John Bolton has been sentenced to six months in prison for unlawfully retaining classified information.",
+      "published": "2026-12-04T23:11:21.000Z",
+      "summary": "President John Dramani Mahama has challenged African leaders to end years of delay in implementing a continental import levy, warning that the African Union (AU) cannot claim genuine…",
       "categories": [
-        "International",
-        "Bolton",
-        "Trump"
+        "News",
+        "AU",
+        "Mahama"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -112,19 +123,6 @@ window.GDC_PAPERS = {
         "International",
         "Hospital",
         "Police"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Trump posthumously pardons jazz legend Billie Holiday",
-      "link": "https://www.myjoyonline.com/trump-posthumously-pardons-jazz-legend-billie-holiday/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T21:44:20.000Z",
-      "summary": "US President Donald Trump has granted a posthumous pardon to jazz singer Billie Holiday, nearly 70 years after her death in 1959 at the age of 44.",
-      "categories": [
-        "Music",
-        "Billie holiday",
-        "Trump"
       ],
       "site": "https://www.myjoyonline.com/"
     },
