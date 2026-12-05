@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-05T01:52:28.124Z",
+  "updated": "2026-12-05T02:02:29.623Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -49,6 +49,46 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "Police investigate after urban explorers enter hospital sites and share patient records",
+      "link": "https://www.myjoyonline.com/police-investigate-after-urban-explorers-enter-hospital-sites-and-share-patient-records/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T22:10:25.000Z",
+      "summary": "Police are investigating after urban explorers entered hospital sites, found old patient records and posted some on social media.",
+      "categories": [
+        "International",
+        "Hospital",
+        "Police"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Trump posthumously pardons jazz legend Billie Holiday",
+      "link": "https://www.myjoyonline.com/trump-posthumously-pardons-jazz-legend-billie-holiday/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T21:44:20.000Z",
+      "summary": "US President Donald Trump has granted a posthumous pardon to jazz singer Billie Holiday, nearly 70 years after her death in 1959 at the age of 44.",
+      "categories": [
+        "Music",
+        "Billie holiday",
+        "Trump"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+      "link": "https://www.myjoyonline.com/nvidia-shares-tumble-and-us-markets-slide-on-ongoing-ai-concerns/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T21:33:36.000Z",
+      "summary": "Nvidia shares have tumbled and the broader US market lost ground as fears intensify around the sustainability of the artificial intelligence (AI) boom.",
+      "categories": [
+        "News",
+        "AI",
+        "Nvidia",
+        "US"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Five killed in explosion at Russian nuclear centre, officials say",
       "link": "https://www.myjoyonline.com/five-killed-in-explosion-at-russian-nuclear-centre-officials-say/",
       "source": "MyJoyOnline",
@@ -87,57 +127,6 @@ window.GDC_PAPERS = {
         "AI",
         "Bitcoin",
         "Tech"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Over 6,500 crates of eggs, 500 chickens sold on first day of Joy FM Christmas sale",
-      "link": "https://www.myjoyonline.com/over-6500-crates-of-eggs-500-chickens-sold-on-first-day-of-joy-fm-christmas-sale/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T20:45:17.000Z",
-      "summary": "More than 6,500 eggs and 500 chickens were sold on the first day of the Christmas Egg Sale at the Joy FM car park in Accra, as shoppers turned out in strong numbers to buy poultry products…",
-      "categories": [
-        "Agribusiness",
-        "Business",
-        "Events",
-        "Top Story",
-        "christmas sale",
-        "Eggs",
-        "Joy FM"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Over 6,500 eggs, 500 chickens sold on first day of Joy FM Christmas sale",
-      "link": "https://www.myjoyonline.com/over-6500-eggs-500-chickens-sold-on-first-day-of-joy-fm-christmas-sale/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T20:45:17.000Z",
-      "summary": "More than 6,500 eggs and 500 chickens were sold on the first day of the Christmas Egg Sale at the Joy FM car park in Accra, as shoppers turned out in strong numbers to buy poultry products…",
-      "categories": [
-        "Agribusiness",
-        "Business",
-        "Events",
-        "Top Story",
-        "christmas sale",
-        "Eggs",
-        "Joy FM"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "NPP celebrates farmers, urges government to prioritise agriculture",
-      "link": "https://www.myjoyonline.com/npp-celebrates-farmers-urges-government-to-prioritise-agriculture/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T20:44:04.000Z",
-      "summary": "The New Patriotic Party (NPP) has congratulated farmers and fisherfolk across the country on the occasion of the 42nd National Farmers’ Day, urging the government to prioritise agriculture…",
-      "categories": [
-        "Agribusiness",
-        "National",
-        "News",
-        "Agriculture",
-        "Farmers",
-        "Government",
-        "NPP"
       ],
       "site": "https://www.myjoyonline.com/"
     },
