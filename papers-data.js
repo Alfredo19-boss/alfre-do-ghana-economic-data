@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-05T14:30:41.306Z",
+  "updated": "2026-12-05T14:35:42.072Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -42,6 +42,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-05T13:54:10.000Z",
       "summary": "Private legal practitioner and Vice-President of IMANI Africa, Kofi Bentil, has urged President John Mahama to publicly reject calls for a third term, warning that the campaign could…",
       "categories": [
+        "HP News 10",
         "National",
         "News",
         "Kofi Bentil"
@@ -59,6 +60,7 @@ window.GDC_PAPERS = {
         "HP Sports 3",
         "National",
         "Sports",
+        "Top Story",
         "Amputee football",
         "President John Mahama"
       ],
