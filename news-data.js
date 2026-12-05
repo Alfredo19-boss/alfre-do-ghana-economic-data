@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-05T21:18:02.055Z",
+  "updated": "2026-12-05T21:33:01.200Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -15,12 +15,19 @@ window.GDC_NEWS = {
   "log": [
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (not an RSS/Atom feed)",
-    "The High Street Journal: 10/10 stories",
+    "The High Street Journal: failed (HTTP 403)",
     "Ghana Business News: 3/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "ICU-Ghana, GAWU demand better wages and working conditions for banana workers",
+      "link": "https://www.myjoyonline.com/icu-ghana-gawu-demand-better-wages-and-working-conditions-for-banana-workers/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-05T21:24:19.000Z",
+      "summary": "The Industrial and Commercial Workers' Union (ICU-Ghana) and the General Agricultural Workers' Union (GAWU) have called for improved wages and working conditions for workers in Ghana's…"
+    },
     {
       "title": "Sam Jonah becomes first recipient of elevated ‘Okyeman Kanea Keseε’ honour",
       "link": "https://www.myjoyonline.com/sam-jonah-becomes-first-recipient-of-elevated-okyeman-kanea-kese%ce%b5-honour/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-02T12:20:49.000Z",
       "summary": "Significant parts of Ghana's digital payment system remained offline on Wednesday, nearly a week after cyberattacks began disrupting channels that normally handle about GH¢91 billion ($7.7…"
-    },
-    {
-      "title": "Ghana Reference Rate Drops to Historic 8.77%",
-      "link": "https://thehighstreetjournal.com/ghana-reference-rate-drops-to-historic-8-77/",
-      "source": "The High Street Journal",
-      "published": "2026-12-02T12:16:57.000Z",
-      "summary": "The benchmark lending rate declines further, reflecting easing monetary conditions and improving prospects for affordable credit."
     }
   ]
 };

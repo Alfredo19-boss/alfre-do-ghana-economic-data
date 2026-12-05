@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-05T21:18:05.298Z",
+  "updated": "2026-12-05T21:33:03.171Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "ICU-Ghana, GAWU demand better wages and working conditions for banana workers",
+      "link": "https://www.myjoyonline.com/icu-ghana-gawu-demand-better-wages-and-working-conditions-for-banana-workers/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-05T21:24:19.000Z",
+      "summary": "The Industrial and Commercial Workers' Union (ICU-Ghana) and the General Agricultural Workers' Union (GAWU) have called for improved wages and working conditions for workers in Ghana's…",
+      "categories": [
+        "Agribusiness",
+        "banana workers",
+        "GAWU",
+        "ICU"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Sir Sam Jonah praises Okyenhene’s courage and foresight as reign marks 27 years",
       "link": "https://www.myjoyonline.com/sir-sam-jonah-praises-okyenhenes-courage-and-foresight-as-reign-marks-27-years/",
@@ -119,22 +133,6 @@ window.GDC_PAPERS = {
         "Sports",
         "John Jinapor",
         "Yapei United"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "I single-handedly empowered Ghana’s Black Challenge to win World Cup – Stonebwoy",
-      "link": "https://www.myjoyonline.com/i-single-handedly-empowered-ghanas-black-challenge-to-win-world-cup-stonebwoy/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-05T20:31:39.000Z",
-      "summary": "Ghanaian musician Stonebwoy says he single-handedly empowered members of the amputee football team as part of efforts to support their success and promote Ghana. He said his involvement was…",
-      "categories": [
-        "Football",
-        "HP Entertainment 2",
-        "Music",
-        "National",
-        "Black Challenge",
-        "Stonebwoy"
       ],
       "site": "https://www.myjoyonline.com/"
     },
