@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-05T15:05:41.635Z",
+  "updated": "2026-12-05T15:30:40.985Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "President of the Ghana Rugby Football Union, Ms Rafatu Inusah, Appointed Chef de Mission for Commonwealth Youth Games, Malta 2027",
+      "link": "https://www.myjoyonline.com/president-of-the-ghana-rugby-football-union-ms-rafatu-inusah-appointed-chef-de-mission-for-commonwealth-youth-games-malta-2027/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-05T15:25:04.000Z",
+      "summary": "President of the Ghana Rugby Football Union, Ms Rafatu Inusah, has been appointed Chef de Mission for Ghana in the Commonwealth Youth Games, Malta 2027.",
+      "categories": [
+        "National",
+        "Sports",
+        "Commonwealth Youth Games",
+        "Ghana Rugby Football Union"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Adom TV/FM Reporter Prince Owusu Asiedu Wins Engineering Excellence Award",
       "link": "https://www.myjoyonline.com/adom-tv-fm-reporter-prince-owusu-asiedu-wins-engineering-excellence-award/",
@@ -119,19 +133,6 @@ window.GDC_PAPERS = {
         "Top Story",
         "Amputee football",
         "President John Mahama"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "She spent millions on her ex-husband and his family – then they brutally killed her",
-      "link": "https://www.myjoyonline.com/she-spent-millions-on-her-ex-husband-and-his-family-then-they-brutally-killed-her/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-05T13:46:55.000Z",
-      "summary": "Abby Choi seemed to have it all.",
-      "categories": [
-        "International",
-        "Family",
-        "Kill"
       ],
       "site": "https://www.myjoyonline.com/"
     },
