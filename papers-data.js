@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-05T02:22:30.864Z",
+  "updated": "2026-12-05T02:32:26.889Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,19 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Mahama demands end to AU’s donor dependence, pushes 0.2% import levy",
+      "link": "https://www.myjoyonline.com/mahama-demands-end-to-aus-donor-dependence-pushes-0-2-import-levy/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-05T02:26:21.000Z",
+      "summary": "President John Dramani Mahama has challenged African leaders to end years of delay in implementing a continental import levy, warning that the African Union (AU) cannot claim genuine…",
+      "categories": [
+        "News",
+        "AU",
+        "Mahama"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
       "link": "https://www.myjoyonline.com/pilot-rescued-after-us-fighter-jet-downed-in-strait-of-hormuz/",
       "source": "MyJoyOnline",
@@ -30,6 +43,21 @@ window.GDC_PAPERS = {
         "International",
         "fighrt jet",
         "Pilot"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ghana overtakes Nigeria as Africa’s best-performing stock market",
+      "link": "https://www.myjoyonline.com/ghana-overtakes-nigeria-as-africas-best-performing-stock-market/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-04T23:47:00.000Z",
+      "summary": "Ghana’s stock market has overtaken Nigeria’s as Africa’s best-performing equities market this year in local-currency terms, as a sharp retreat in Dangote Petroleum Refinery and…",
+      "categories": [
+        "Business",
+        "Stocks",
+        "Africa",
+        "Ghana",
+        "Nigeria"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -97,34 +125,6 @@ window.GDC_PAPERS = {
         "Music",
         "Billie holiday",
         "Trump"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-      "link": "https://www.myjoyonline.com/nvidia-shares-tumble-and-us-markets-slide-on-ongoing-ai-concerns/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T21:33:36.000Z",
-      "summary": "Nvidia shares have tumbled and the broader US market lost ground as fears intensify around the sustainability of the artificial intelligence (AI) boom.",
-      "categories": [
-        "News",
-        "AI",
-        "Nvidia",
-        "US"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Five killed in explosion at Russian nuclear centre, officials say",
-      "link": "https://www.myjoyonline.com/five-killed-in-explosion-at-russian-nuclear-centre-officials-say/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T21:11:00.000Z",
-      "summary": "Five people have been killed in an explosion at a nuclear research centre in the central Russian town of Sarov, local officials have said.",
-      "categories": [
-        "International",
-        "Explosion",
-        "nuclear",
-        "Russia"
       ],
       "site": "https://www.myjoyonline.com/"
     },
