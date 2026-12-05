@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-05T08:20:43.435Z",
+  "updated": "2026-12-05T08:30:43.604Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,37 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "One arrested as police probe Maamobi murder",
+      "link": "https://www.myjoyonline.com/one-arrested-as-police-probe-maamobi-murder/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-05T08:26:02.000Z",
+      "summary": "Police have arrested a Ghanaian suspect after an elderly man, identified as Baba Iddrisu Salifu, was found dead at Maamobi in Accra, according to reports.",
+      "categories": [
+        "Crime",
+        "National",
+        "News",
+        "Maamobi murder",
+        "Police"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Livestream: Newsfile discusses cyberattacks, heritage notes, 3rd term prophecies",
+      "link": "https://www.myjoyonline.com/livestream-newsfile-discusses-cyberattacks-heritage-notes-3rd-term-prophecies/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-05T08:21:36.000Z",
+      "summary": "Livestream: Newsfile discusses cyberattacks on finance institutions, heritage bank notes series mistakes and presidential 3rd term prophecies",
+      "categories": [
+        "HP News 1",
+        "National",
+        "Top Story",
+        "JoyNews",
+        "Livestream",
+        "Newsfile"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "79-year-old Kwasi Sakpaku crowned 2026 Volta Regional Best Farmer",
       "link": "https://www.myjoyonline.com/79-year-old-kwasi-sakpaku-crowned-2026-volta-regional-best-farmer/",
@@ -95,36 +126,6 @@ window.GDC_PAPERS = {
         "HP Entertainment 2",
         "Blackberry Lounge",
         "East Legon"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "I will not sit in Accra — Nii Lamptey Vanderpuye vows to energise NDC till 2040",
-      "link": "https://www.myjoyonline.com/i-will-not-sit-in-accra-nii-lamptey-vanderpuye-vows-to-energise-ndc-till-2040/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-05T05:34:41.000Z",
-      "summary": "National Democratic Congress (NDC) national chairmanship aspirant Nii Lamptey Vanderpuye says the party must always be boiling and never behave like a church, vowing to take the party back…",
-      "categories": [
-        "HP News 3",
-        "News",
-        "Chicken",
-        "Eggs",
-        "Poultry"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Mahama launches school farming drive to groom next generation of farmers",
-      "link": "https://www.myjoyonline.com/mahama-launches-school-farming-drive-to-groom-next-generation-of-farmers/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-05T04:58:56.000Z",
-      "summary": "President John Dramani Mahama has announced plans to expand agricultural education and production in schools with the introduction of a National School Farm Initiative, which will cover…",
-      "categories": [
-        "HP News 1",
-        "News",
-        "Farmers",
-        "Farming",
-        "Mahama"
       ],
       "site": "https://www.myjoyonline.com/"
     },
