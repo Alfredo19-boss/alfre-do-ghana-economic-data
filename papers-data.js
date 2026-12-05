@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-05T07:40:45.007Z",
+  "updated": "2026-12-05T07:50:44.879Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Dunkwa Area Teachers Co-operative Credit Union earns continental recognition in Kigali",
+      "link": "https://www.myjoyonline.com/dunkwa-area-teachers-co-operative-credit-union-earns-continental-recognition-in-kigali/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-05T07:42:11.000Z",
+      "summary": "The Dunkwa Area Teachers Co-operative Credit Union has received continental recognition, winning the Outstanding Credit Union in Financial Education of the Year award for its work in…",
+      "categories": [
+        "Business",
+        "Dunkwa",
+        "Dunkwa Area Teachers Co-operative Credit Union"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Ghana Shippers’ Authority crowned Africa’s best in shipping and trade facilitation",
       "link": "https://www.myjoyonline.com/ghana-shippers-authority-crowned-africas-best-in-shipping-and-trade-facilitation/",
@@ -113,19 +126,6 @@ window.GDC_PAPERS = {
         "HP Business 1",
         "Agriculture",
         "Farming"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-      "link": "https://www.myjoyonline.com/pilot-rescued-after-us-fighter-jet-downed-in-strait-of-hormuz/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-05T03:29:26.000Z",
-      "summary": "An American F-16 fighter jet went down in the Strait of Hormuz on Friday and its pilot was rescued by a US drone boat.",
-      "categories": [
-        "International",
-        "fighrt jet",
-        "Pilot"
       ],
       "site": "https://www.myjoyonline.com/"
     },

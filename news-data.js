@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-05T07:40:42.695Z",
+  "updated": "2026-12-05T07:50:42.665Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -16,11 +16,32 @@ window.GDC_NEWS = {
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (not an RSS/Atom feed)",
     "The High Street Journal: 10/10 stories",
-    "Ghana Business News: 2/10 stories",
+    "Ghana Business News: 3/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Your Parents Aren’t Psychic. They’ve Just Been Young, Dumb and Dangerously Confident Before! That’s Precisely Why They’re Worth Listening To",
+      "link": "https://thehighstreetjournal.com/your-parents-arent-psychic-theyve-just-been-young-dumb-and-dangerously-confident-before-thats-precisely-why-theyre-worth-listening-to/",
+      "source": "The High Street Journal",
+      "published": "2026-12-05T07:49:40.000Z",
+      "summary": "Parents may not always be right, but listening to their experiences can help young people avoid costly mistakes, build trust and make better decisions."
+    },
+    {
+      "title": "Dunkwa Area Teachers Co-operative Credit Union earns continental recognition in Kigali",
+      "link": "https://www.myjoyonline.com/dunkwa-area-teachers-co-operative-credit-union-earns-continental-recognition-in-kigali/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-05T07:42:11.000Z",
+      "summary": "The Dunkwa Area Teachers Co-operative Credit Union has received continental recognition, winning the Outstanding Credit Union in Financial Education of the Year award for its work in…"
+    },
+    {
+      "title": "Almost two thirds of German electricity comes from renewables",
+      "link": "https://www.ghanabusinessnews.com/2026/12/05/almost-two-thirds-of-german-electricity-comes-from-renewables/",
+      "source": "Ghana Business News",
+      "published": "2026-12-05T07:41:23.000Z",
+      "summary": "The share of renewable energy in German electricity production rose to almost two-thirds over the summer months, the Federal Statistics Office reported on Friday, based on preliminary data."
+    },
     {
       "title": "Ghana Shippers’ Authority crowned Africa’s best in shipping and trade facilitation",
       "link": "https://www.myjoyonline.com/ghana-shippers-authority-crowned-africas-best-in-shipping-and-trade-facilitation/",
@@ -1049,27 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-02T05:00:00.000Z",
       "summary": "Dangote adds $29.4 billion to his fortune following the stock market debut of his $19 billion refinery, becoming the world’s 27th-richest person."
-    },
-    {
-      "title": "Ghana’s Digital Finance Sector Needs Real-Time Cyber Threat-Sharing Platform",
-      "link": "https://thehighstreetjournal.com/ghanas-digital-finance-sector-needs-real-time-cyber-threat-sharing-platform/",
-      "source": "The High Street Journal",
-      "published": "2026-12-02T05:00:00.000Z",
-      "summary": "Ghana’s Cyber Security Authority is calling for a real-time cyber threat-sharing platform to help banks, telcos and fintechs detect attacks faster, contain fraud and protect digital finance…"
-    },
-    {
-      "title": "Cameroon Cotton Tax Relief Raises Wider African Industrialisation Questions",
-      "link": "https://thehighstreetjournal.com/cameroon-cotton-tax-relief-raises-wider-african-industrialisation-questions/",
-      "source": "The High Street Journal",
-      "published": "2026-12-02T05:00:00.000Z",
-      "summary": "Cameroon's proposed cotton export tax exemption highlights Africa's industrialisation challenge, as governments weigh immediate tax revenue against financing domestic agricultural…"
-    },
-    {
-      "title": "A Bold Policy Rate Cut, But Not Without Risks: CERPA’s Prescription for an Effective Policy Rate",
-      "link": "https://thehighstreetjournal.com/a-bold-policy-rate-cut-but-not-without-risks-cerpas-prescription-for-an-effective-policy-rate/",
-      "source": "The High Street Journal",
-      "published": "2026-12-02T05:00:00.000Z",
-      "summary": "CERPA warns Ghana’s 300-basis-point policy rate cut could fail to deliver broad economic benefits without cheaper bank lending, improved MSME credit access, productive investment, fiscal…"
     }
   ]
 };
