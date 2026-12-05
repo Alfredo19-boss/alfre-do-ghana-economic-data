@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-05T02:42:29.780Z",
+  "updated": "2026-12-05T02:52:28.848Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -47,13 +47,29 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "Pwalugu Dam to add 25,000 tonnes of fish annually – Ato Forson",
+      "link": "https://www.myjoyonline.com/pwalugu-dam-to-add-25000-tonnes-of-fish-annually-ato-forson/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-05T01:10:00.000Z",
+      "summary": "The government is banking on the proposed Pwalugu Multipurpose Dam to increase Ghana’s fish production by 25,000 metric tonnes annually, as it steps up efforts to close a widening gap…",
+      "categories": [
+        "National",
+        "News",
+        "Dam",
+        "Fish"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "‘The youth are losing patience’: Ablakwa tells African leaders the time for action is now",
       "link": "https://www.myjoyonline.com/the-youth-are-losing-patience-ablakwa-tells-african-leaders-the-time-for-action-is-now/",
       "source": "MyJoyOnline",
       "published": "2026-12-05T00:12:31.000Z",
       "summary": "With a median age of just 19, Africa is sitting on a demographic powder keg that will not tolerate endless talk shops and unfulfilled pledges, the Minister of Foreign Affairs, Samuel…",
       "categories": [
-        "News"
+        "News",
+        "African leaders",
+        "Youth"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -110,19 +126,6 @@ window.GDC_PAPERS = {
         "News",
         "Cashew",
         "cashew export ban"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Police investigate after urban explorers enter hospital sites and share patient records",
-      "link": "https://www.myjoyonline.com/police-investigate-after-urban-explorers-enter-hospital-sites-and-share-patient-records/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T22:10:25.000Z",
-      "summary": "Police are investigating after urban explorers entered hospital sites, found old patient records and posted some on social media.",
-      "categories": [
-        "International",
-        "Hospital",
-        "Police"
       ],
       "site": "https://www.myjoyonline.com/"
     },
