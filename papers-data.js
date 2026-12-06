@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-06T20:22:23.958Z",
+  "updated": "2026-12-06T20:32:24.005Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,18 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Techiman Youth urged to shun social vices and embrace agriculture",
+      "link": "https://www.myjoyonline.com/techiman-youth-urged-to-shun-social-vices-and-embrace-agriculture/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-06T20:28:18.000Z",
+      "summary": "The Techiman Municipality of the Bono East Region has issued a clarion call to the youth to stay away from negative social vices and instead channel their energy into agriculture…",
+      "categories": [
+        "News",
+        "Techiman Municipality"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Mel Blakk, DJ Sonatty win DJ/Artiste Collaboration of the Year at 2026 Guinness Ghana DJ Awards",
       "link": "https://www.myjoyonline.com/mel-blakk-dj-sonatty-win-dj-artiste-collaboration-of-the-year-at-2026-guinness-ghana-dj-awards/",
@@ -116,22 +128,6 @@ window.GDC_PAPERS = {
         "Cocoa",
         "Gold",
         "Labour Minister"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Some Supreme Court cases should end at Court of Appeal – Justice Ackaah-Boafo",
-      "link": "https://www.myjoyonline.com/some-supreme-court-cases-should-end-at-court-of-appeal-justice-ackaah-boafo/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-06T18:11:56.000Z",
-      "summary": "Supreme Court Justice Kweku Ackaah-Boafo has called for a review of the court's jurisdiction, proposing that some cases should end at the Court of Appeal to reduce the workload of the…",
-      "categories": [
-        "HP News 6",
-        "National",
-        "News",
-        "Court of Appeal",
-        "Justice Ackaah-Boafo",
-        "Supreme Court"
       ],
       "site": "https://www.myjoyonline.com/"
     },
