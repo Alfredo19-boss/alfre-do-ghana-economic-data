@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-06T20:42:23.942Z",
+  "updated": "2026-12-06T20:52:23.355Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,18 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "T-bills auction: Government records 35% decline in target, interest rates surge as investor interest wanes",
+      "link": "https://www.myjoyonline.com/t-bills-auction-government-records-35-decline-in-target-interest-rates-surge-as-investor-interest-wanes/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-06T20:43:39.000Z",
+      "summary": "The auction target was about GH¢9.6 billion, but investors submitted bids worth GH¢6.18 billion.",
+      "categories": [
+        "Business",
+        "Economy"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Kintampo Farmer Service Centre will significantly impact the lives of farmers – MCE",
       "link": "https://www.myjoyonline.com/kintampo-farmer-service-centre-will-significantly-impact-the-lives-of-farmers-mce/",
@@ -115,20 +127,6 @@ window.GDC_PAPERS = {
         "National",
         "Ambassador Smith",
         "harvard scholars"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "CPP Council of Elders rejects purported Interim Management Committee, threatens legal action",
-      "link": "https://www.myjoyonline.com/cpp-council-of-elders-rejects-purported-interim-management-committee-threatens-legal-action/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-06T19:25:03.000Z",
-      "summary": "The Convention People’s Party (CPP) Council of Elders has rejected the formation of a purported Interim Management Committee, describing it as unconstitutional and threatening to challenge…",
-      "categories": [
-        "National",
-        "Politics",
-        "court",
-        "CPP Council of Elders"
       ],
       "site": "https://www.myjoyonline.com/"
     },

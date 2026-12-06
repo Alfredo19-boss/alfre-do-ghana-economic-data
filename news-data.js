@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-06T20:42:21.715Z",
+  "updated": "2026-12-06T20:52:21.122Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "T-bills auction: Government records 35% decline in target, interest rates surge as investor interest wanes",
+      "link": "https://www.myjoyonline.com/t-bills-auction-government-records-35-decline-in-target-interest-rates-surge-as-investor-interest-wanes/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-06T20:43:39.000Z",
+      "summary": "The auction target was about GH¢9.6 billion, but investors submitted bids worth GH¢6.18 billion."
+    },
     {
       "title": "Ambassador Smith engages Harvard scholars to channel academic expertise into National development",
       "link": "https://www.myjoyonline.com/ambassador-smith-engages-harvard-scholars-to-channel-academic-expertise-into-national-development/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-03T07:50:27.000Z",
       "summary": "Betterland Ghana Limited has rejected allegations linking it to illegal mining activities at and around its concession at Gwira Banso in the Nzema East Municipality of the Western Region…"
-    },
-    {
-      "title": "Ghanaian entrepreneur Bright Obeng brings together 160 finance leaders and guests at Brussels CFO Gala",
-      "link": "https://www.myjoyonline.com/ghanaian-entrepreneur-bright-obeng-brings-together-160-finance-leaders-and-guests-at-brussels-cfo-gala/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-03T06:38:00.000Z",
-      "summary": "Ghanaian-born entrepreneur Bright Obeng has brought together 160 chief financial officers (CFOs) and invited guests at the inaugural CFO Gala in Brussels, Belgium, in a move to strengthen…"
     }
   ]
 };
