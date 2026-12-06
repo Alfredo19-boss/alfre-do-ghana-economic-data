@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-06T12:54:11.534Z",
+  "updated": "2026-12-06T13:04:11.753Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -140,6 +140,20 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
+      "title": "Galamsey threatens farm labour supply, food production – former PFAG President",
+      "link": "https://www.myjoyonline.com/galamsey-threatens-farm-labour-supply-food-production-former-pfag-president/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-06T08:29:00.000Z",
+      "summary": "Former President of the Peasant Farmers Association of Ghana (PFAG), Wepia Addo Awal Adugwala, has warned that the growing movement of farm workers into illegal small-scale mining…",
+      "categories": [
+        "National",
+        "Food",
+        "former PFAG President",
+        "Galamsey"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Bole-Bamboi MP credits Mahama relationship for easier access to development projects",
       "link": "https://www.myjoyonline.com/bole-bamboi-mp-credits-mahama-relationship-for-easier-access-to-development-projects/",
       "source": "MyJoyOnline",
@@ -171,20 +185,6 @@ window.GDC_PAPERS = {
       "summary": "The Church of Jesus Christ of Latter-day Saints has renovated the Chronic Care Unit of Kumasi South Hospital and donated medical equipment in an intervention aimed at improving healthcare…",
       "categories": [
         "News"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Democracy must deliver freedom and economic growth – Bawumia",
-      "link": "https://www.myjoyonline.com/democracy-must-deliver-freedom-and-economic-growth-bawumia/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-06T07:26:00.000Z",
-      "summary": "The Leader of the opposition New Patriotic Party, Dr. Mahamudu Bawumia, has called for a broader approach to defending democracy in Africa, arguing that political freedoms must be matched…",
-      "categories": [
-        "National",
-        "Bawumia",
-        "Democracy",
-        "Economic Growth"
       ],
       "site": "https://www.myjoyonline.com/"
     },

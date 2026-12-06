@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-06T12:54:09.407Z",
+  "updated": "2026-12-06T13:04:09.109Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -16,11 +16,25 @@ window.GDC_NEWS = {
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (not an RSS/Atom feed)",
     "The High Street Journal: 10/10 stories",
-    "Ghana Business News: 2/10 stories",
+    "Ghana Business News: 3/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "NHIA licenses 27 private health insurance entities to boost UHC",
+      "link": "https://www.ghanabusinessnews.com/2026/12/06/nhia-licenses-27-private-health-insurance-entities-to-boost-uhc/",
+      "source": "Ghana Business News",
+      "published": "2026-12-06T13:03:24.000Z",
+      "summary": "The National Health Insurance Authority (NHIA) has licensed 27 private health insurance entities to strengthen regulation, promote consumer confidence and expand access to healthcare as…"
+    },
+    {
+      "title": "AGI Seeks Stronger Engineering Partnerships to Boost Local Manufacturing and Industrial Growth",
+      "link": "https://thehighstreetjournal.com/agi-seeks-stronger-engineering-partnerships-to-boost-local-manufacturing-and-industrial-growth/",
+      "source": "The High Street Journal",
+      "published": "2026-12-06T13:00:41.000Z",
+      "summary": "AGI is seeking stronger partnerships with engineering professionals to improve manufacturing efficiency, develop local technologies, strengthen industrial competitiveness and accelerate…"
+    },
     {
       "title": "Why Your Wallet Still Feels Squeezed at 5.4% Inflation: 10 Items Driving Up Household Costs",
       "link": "https://thehighstreetjournal.com/why-your-wallet-still-feels-squeezed-at-5-4-inflation-10-items-driving-up-household-costs/",
@@ -1056,20 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-03T05:00:00.000Z",
       "summary": "BoG and UNDP are targeting Ghana's MSME financing gap through sustainable finance reforms, improved investment readiness and regulatory support aimed at unlocking private-sector capital and…"
-    },
-    {
-      "title": "Sandvik Ghana clinches top spot for Mine Supplies and Support Services at 12th GMIA",
-      "link": "https://www.myjoyonline.com/sandvik-ghana-clinches-top-spot-for-mine-supplies-and-support-services-at-12th-gmia/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-03T04:11:00.000Z",
-      "summary": "Sandvik Mining and Construction Ghana Ltd has cemented its position as a force to reckon with in Ghana’s mining sector by securing a top award."
-    },
-    {
-      "title": "Ghana pays 99.71% of ECOWAS Community Levy—Commission President",
-      "link": "https://www.ghanabusinessnews.com/2026/12/02/ghana-pays-99-71-of-ecowas-community-levy-commission-president/",
-      "source": "Ghana Business News",
-      "published": "2026-12-02T21:09:38.000Z",
-      "summary": "Ghana has paid 99.71 per cent of its assessed Community Levy to the Economic Community of West African States (ECOWAS), General Birame Diop, the President of the ECOWAS Commission, General…"
     }
   ]
 };
