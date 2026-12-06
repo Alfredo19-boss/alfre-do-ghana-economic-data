@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-06T21:42:22.956Z",
+  "updated": "2026-12-06T21:52:23.493Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "NSA Director calls for national team opportunities for standout talents from inter-school football competition",
+      "link": "https://www.myjoyonline.com/nsa-director-calls-for-national-team-opportunities-for-standout-talents-from-inter-school-football-competition/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-06T21:47:20.000Z",
+      "summary": "The remarks come just days after Prempeh College ended a 13-year wait by winning the 2026/27 Ashanti Region Schools and Colleges Boys’ Football Championship.",
+      "categories": [
+        "Football",
+        "2026 Ashanti Region inter-school football competition",
+        "NSA",
+        "Professor Emmanuel Osei Sarpong"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "GPL 2026/27: AshantiGold edge Berekum Chelsea to return to winning ways",
       "link": "https://www.myjoyonline.com/gpl-2026-27-ashantigold-edge-berekum-chelsea-to-return-to-winning-ways/",
@@ -68,6 +82,19 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "New foundation targets support gaps facing families affected by Down Syndrome, heart defects",
+      "link": "https://www.myjoyonline.com/new-foundation-targets-support-gaps-facing-families-affected-by-down-syndrome-heart-defects/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-06T21:21:00.000Z",
+      "summary": "For parents whose children are diagnosed with congenital heart defects or other developmental conditions, the search for answers can be as overwhelming as the diagnosis itself.",
+      "categories": [
+        "Health",
+        "Down syndrome",
+        "Heart defects"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Tema ECG bemoans encroachment and infrastructure defacement",
       "link": "https://www.myjoyonline.com/tema-ecg-bemoans-encroachment-and-infrastructure-defacement/",
       "source": "MyJoyOnline",
@@ -107,36 +134,6 @@ window.GDC_PAPERS = {
         "2026 Amputee World Cup",
         "Black Challenge",
         "Kofi Adams"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "T-bills auction: Government records 35% decline in target, interest rates surge as investor interest wanes",
-      "link": "https://www.myjoyonline.com/t-bills-auction-government-records-35-decline-in-target-interest-rates-surge-as-investor-interest-wanes/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-06T20:43:39.000Z",
-      "summary": "The auction target was about GH¢9.6 billion, but investors submitted bids worth GH¢6.18 billion.",
-      "categories": [
-        "Business",
-        "Economy",
-        "HP Business 2",
-        "182-day",
-        "364-day",
-        "91-day",
-        "Interest rates",
-        "T-Bills"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Kintampo Farmer Service Centre will significantly impact the lives of farmers – MCE",
-      "link": "https://www.myjoyonline.com/kintampo-farmer-service-centre-will-significantly-impact-the-lives-of-farmers-mce/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-06T20:35:31.000Z",
-      "summary": "Construction work on the Farmer Service Centre (FSC) in Kintampo is progressing steadily, nearly three months after the Bono East Regional Minister, Francis Owusu Antwi, led a team to…",
-      "categories": [
-        "News",
-        "Kintampo"
       ],
       "site": "https://www.myjoyonline.com/"
     },
