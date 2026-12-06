@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-06T14:14:12.358Z",
+  "updated": "2026-12-06T14:24:12.639Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Join political parties, stop just praying and criticising – Archbishop Duncan-Williams tells Christians",
+      "link": "https://www.graphic.com.gh/news/general-news/join-political-parties-stop-just-praying-and-criticising-archbishop-duncan-williams-tells-christians.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-06T14:15:16.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "ROAACCU wins African award for youth financial literacy",
       "link": "https://www.myjoyonline.com/roaaccu-wins-african-award-for-youth-financial-literacy/",
@@ -74,7 +85,7 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Mahama announces local food procurement law and minimum guaranteed prices",
+      "title": "President Mahama announces local food procurement law and minimum guaranteed prices",
       "link": "https://www.graphic.com.gh/news/general-news/mahama-announces-local-food-procurement-law-and-minimum-guaranteed-prices.html",
       "source": "Daily Graphic",
       "published": "2026-12-06T13:27:06.000Z",
@@ -208,17 +219,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/2026-greda-graphic-housing-fair-land-grabbing-threatens-ghanas-housing-deficit-fight-lawyer-warns.html",
       "source": "Daily Graphic",
       "published": "2026-12-06T08:42:02.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Sir Sam Jonah becomes first recipient of elevated Okyeman Kanea Kɛseɛ honour",
-      "link": "https://www.graphic.com.gh/news/general-news/sir-sam-jonah-becomes-first-recipient-of-elevated-okyeman-kanea-kesee-honour.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-06T07:41:12.000Z",
       "summary": "",
       "categories": [
         "General News"
