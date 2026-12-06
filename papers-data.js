@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-06T15:04:11.995Z",
+  "updated": "2026-12-06T15:14:11.874Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "One dead, five injured in land-guard clash over sand-winning",
+      "link": "https://www.myjoyonline.com/one-dead-five-injured-in-land-guard-clash-over-sand-winning/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-06T15:07:59.000Z",
+      "summary": "One person has been killed and five others injured in a violent confrontation between residents of Kwaboanta in the Ayensuano District of the Eastern Region and suspected land guards over…",
+      "categories": [
+        "HP News 2",
+        "National",
+        "News",
+        "land-guard",
+        "sand-winning"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Join political parties, stop just praying and criticising – Archbishop Duncan-Williams tells Christians",
       "link": "https://www.graphic.com.gh/news/general-news/join-political-parties-stop-just-praying-and-criticising-archbishop-duncan-williams-tells-christians.html",
@@ -175,22 +190,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "CPC outlines 15-month turnaround after inheriting $39m loan and GH¢245m tax debt",
-      "link": "https://www.myjoyonline.com/cpc-outlines-15-month-turnaround-after-inheriting-39m-loan-and-gh%c2%a2245m-tax-debt/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-06T11:52:45.000Z",
-      "summary": "Cocoa Processing Company says it has cleared some outstanding debts, secured funding for factory upgrades and begun preparations to increase processing capacity as it works towards…",
-      "categories": [
-        "Business",
-        "HP Business 3",
-        "In Focus",
-        "National",
-        "Cocoa processing company",
-        "CPC"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Sarkodie's property search: What the Narcotics Control Commission Act says about warrantless searches",
