@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-06T21:12:22.695Z",
+  "updated": "2026-12-06T21:32:23.825Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,38 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Kudus scores season opener with brilliant strike against Arsenal",
+      "link": "https://www.myjoyonline.com/kudus-scores-season-opener-with-brilliant-strike-against-arsenal/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-06T21:27:54.000Z",
+      "summary": "Kudus scored an acrobatic goal in the 1-1 stalemate at the Emirates as Roberto De Zerbi's side walked away with a point in the fixture.",
+      "categories": [
+        "Football",
+        "National",
+        "Arsenal",
+        "Mohammed Kudus",
+        "Tottenham Hotspur"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "9 out of 21 banks within BoG’s 10% NPL threshold – PwC Quarterly Banking Report",
+      "link": "https://www.myjoyonline.com/9-out-of-21-banks-within-bogs-10-npl-threshold-pwc-quarterly-banking-report/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-06T21:26:57.000Z",
+      "summary": "The average gross Non-Performing Loans (NPL) ratio of banks improved to 15.4% in quarter 3 2026, as nine of 21 banks are now within the Bank of Ghana’s 10% threshold. This is up from six…",
+      "categories": [
+        "Banking and Finance",
+        "Business",
+        "HP Business 1",
+        "BoG",
+        "Car",
+        "NPL",
+        "PwC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Tech, investment leaders from over 120 countries converge in Dubai to drive clarity on AI’s shifting priorities",
       "link": "https://www.myjoyonline.com/tech-investment-leaders-from-over-120-countries-converge-in-dubai-to-drive-clarity-on-ais-shifting-priorities/",
@@ -58,6 +90,7 @@ window.GDC_PAPERS = {
       "categories": [
         "Business",
         "Economy",
+        "HP Business 2",
         "182-day",
         "364-day",
         "91-day",
@@ -104,35 +137,6 @@ window.GDC_PAPERS = {
       "categories": [
         "News",
         "Techiman Municipality"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Mel Blakk, DJ Sonatty win DJ/Artiste Collaboration of the Year at 2026 Guinness Ghana DJ Awards",
-      "link": "https://www.myjoyonline.com/mel-blakk-dj-sonatty-win-dj-artiste-collaboration-of-the-year-at-2026-guinness-ghana-dj-awards/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-06T20:17:32.000Z",
-      "summary": "Ghanaian musician Mel Blakk and DJ Sonatty have won the DJ/Artiste Collaboration of the Year award at the 2026 Guinness Ghana DJ Awards with their song Joy Overflow.",
-      "categories": [
-        "Events",
-        "Music",
-        "National",
-        "2026 Guinness Ghana DJ Awards",
-        "DJ Sonatty",
-        "Mel Blakk"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "GPL 2026/27: Medeama drop points at home against Karela United",
-      "link": "https://www.myjoyonline.com/gpl-2026-27-medeama-drop-points-at-home-against-karela-united/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-06T20:05:30.000Z",
-      "summary": "The Mauve and Yellow side missed the opportunity to extend their lead at the top of the table after being held to a 2-2 draw by relegation-threatened Karela United at the TnA Stadium.",
-      "categories": [
-        "Football",
-        "Ghana Premier League",
-        "Medeama"
       ],
       "site": "https://www.myjoyonline.com/"
     },

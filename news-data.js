@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-06T21:12:20.387Z",
+  "updated": "2026-12-06T21:32:21.208Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "9 out of 21 banks within BoG’s 10% NPL threshold – PwC Quarterly Banking Report",
+      "link": "https://www.myjoyonline.com/9-out-of-21-banks-within-bogs-10-npl-threshold-pwc-quarterly-banking-report/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-06T21:26:57.000Z",
+      "summary": "The average gross Non-Performing Loans (NPL) ratio of banks improved to 15.4% in quarter 3 2026, as nine of 21 banks are now within the Bank of Ghana’s 10% threshold. This is up from six…"
+    },
     {
       "title": "Tech, investment leaders from over 120 countries converge in Dubai to drive clarity on AI’s shifting priorities",
       "link": "https://www.myjoyonline.com/tech-investment-leaders-from-over-120-countries-converge-in-dubai-to-drive-clarity-on-ais-shifting-priorities/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "Ghana Business News",
       "published": "2026-12-03T10:04:51.000Z",
       "summary": "Stakeholders in the cashew sector value chain in the Bono Region have called on the government to suspend the proposed three-month ban on exports of cashew, calling for broader and…"
-    },
-    {
-      "title": "Don’t just celebrate farmers, fix their problems – PFAG to Government",
-      "link": "https://www.myjoyonline.com/dont-just-celebrate-farmers-fix-their-problems-pfag-to-government/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-03T08:18:50.000Z",
-      "summary": "As Ghana marks the 42nd National Farmers’ Day, the Peasant Farmers Association of Ghana (PFAG) says the celebration alone is not enough. In a press release issued in Accra on Thursday, the…"
     }
   ]
 };
