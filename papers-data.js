@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-06T15:44:12.545Z",
+  "updated": "2026-12-06T16:04:12.866Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Church of Jesus Christ of Latter-day Saints renovates Kumasi South Hospital's Chronic Care Unit",
+      "link": "https://www.graphic.com.gh/news/general-news/church-of-jesus-christ-of-latter-day-saints-renovates-kumasi-south-hospitals-chronic-care-unit.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-06T15:52:08.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Three suspects arrested over killing of Ghanaian teenager in New York – Ablakwa",
       "link": "https://www.myjoyonline.com/three-suspects-arrested-over-killing-of-ghanaian-teenager-in-new-york-ablakwa/",
@@ -209,17 +220,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/kumasi-girls-shs-wins-overall-best-farmer-award-in-kumasi-metropolis.html",
       "source": "Daily Graphic",
       "published": "2026-12-06T08:53:56.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "2026 GREDA Graphic Housing Fair: Land grabbing threatens Ghana's housing deficit fight – Lawyer warns",
-      "link": "https://www.graphic.com.gh/news/general-news/2026-greda-graphic-housing-fair-land-grabbing-threatens-ghanas-housing-deficit-fight-lawyer-warns.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-06T08:42:02.000Z",
       "summary": "",
       "categories": [
         "General News"
