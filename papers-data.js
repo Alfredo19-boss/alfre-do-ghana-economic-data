@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-06T13:14:11.177Z",
+  "updated": "2026-12-06T13:34:12.140Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Mahama announces local food procurement law and minimum guaranteed prices",
+      "link": "https://www.graphic.com.gh/news/general-news/mahama-announces-local-food-procurement-law-and-minimum-guaranteed-prices.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-06T13:27:06.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Talk about money before marriage",
       "link": "https://www.myjoyonline.com/talk-about-money-before-marriage/",
@@ -212,17 +223,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/upper-west-best-farmer-dimah-gbene-iddrisu-john-wins-double-cabin-pickup.html",
       "source": "Daily Graphic",
       "published": "2026-12-05T12:33:38.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Chartered Accountant crowned Central Regional Best Farmer",
-      "link": "https://www.graphic.com.gh/news/general-news/chartered-accountant-crowned-central-regional-best-farmer.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-05T12:20:27.000Z",
       "summary": "",
       "categories": [
         "General News"
