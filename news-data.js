@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-06T05:03:18.667Z",
+  "updated": "2026-12-06T05:08:14.958Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Less Than Half of Public Institutions Financially Resilient —ACCA",
+      "link": "https://thehighstreetjournal.com/less-than-half-of-public-institutions-financially-resilient-acca/",
+      "source": "The High Street Journal",
+      "published": "2026-12-06T05:05:00.000Z",
+      "summary": "ACCA warns mounting debt, inflation and climate pressures are weakening government finances, with only 44% of surveyed finance professionals considering public institutions financially…"
+    },
     {
       "title": "Cyber Threats Put Construction Projects, Investments at Risk",
       "link": "https://thehighstreetjournal.com/cyber-threats-put-construction-projects-investments-at-risk/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-02T14:54:41.000Z",
       "summary": "The Bank of Ghana (BoG) has continued its public education and sensitisation campaign on the Heritage Series banknotes, engaging market women, traders and other business operators at the…"
-    },
-    {
-      "title": "CompuGhana rewards customer with BYD Seal 5 car in first cashback raffle draw",
-      "link": "https://www.myjoyonline.com/compughana-rewards-customer-with-byd-seal-5-car-in-first-cashback-raffle-draw/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-02T14:04:00.000Z",
-      "summary": "Technology retailer CompuGhana has rewarded a lucky customer with a BYD Seal 5 car in the first draw of its annual cashback promotion, as the company steps up efforts to appreciate…"
     }
   ]
 };
