@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-06T21:32:23.825Z",
+  "updated": "2026-12-06T21:42:22.956Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,20 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "GPL 2026/27: AshantiGold edge Berekum Chelsea to return to winning ways",
+      "link": "https://www.myjoyonline.com/gpl-2026-27-ashantigold-edge-berekum-chelsea-to-return-to-winning-ways/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-06T21:36:01.000Z",
+      "summary": "The Miners took the lead in the 12th minute through Evans Antwi before Chelsea fought back to equalise through Diawisie Taylor in the 53rd minute.",
+      "categories": [
+        "Football",
+        "AshantiGold",
+        "Berekum Chelsea",
+        "Ghana Premier League"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Kudus scores season opener with brilliant strike against Arsenal",
       "link": "https://www.myjoyonline.com/kudus-scores-season-opener-with-brilliant-strike-against-arsenal/",
       "source": "MyJoyOnline",
@@ -28,6 +42,7 @@ window.GDC_PAPERS = {
       "summary": "Kudus scored an acrobatic goal in the 1-1 stalemate at the Emirates as Roberto De Zerbi's side walked away with a point in the fixture.",
       "categories": [
         "Football",
+        "HP Sports 2",
         "National",
         "Arsenal",
         "Mohammed Kudus",
@@ -53,6 +68,19 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "Tema ECG bemoans encroachment and infrastructure defacement",
+      "link": "https://www.myjoyonline.com/tema-ecg-bemoans-encroachment-and-infrastructure-defacement/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-06T21:11:00.000Z",
+      "summary": "The Tema Region of the Electricity Company of Ghana (ECG) has bemoaned the sad trend of equipment defacement and encroachment on its infrastructure by some members of the public.",
+      "categories": [
+        "Regional",
+        "Encroachment",
+        "Tema ECG"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Tech, investment leaders from over 120 countries converge in Dubai to drive clarity on AI’s shifting priorities",
       "link": "https://www.myjoyonline.com/tech-investment-leaders-from-over-120-countries-converge-in-dubai-to-drive-clarity-on-ais-shifting-priorities/",
       "source": "MyJoyOnline",
@@ -74,6 +102,7 @@ window.GDC_PAPERS = {
       "summary": "The players and officials received their cheques from the Minister on Saturday after meeting President John Dramani Mahama at the Jubilee House.",
       "categories": [
         "Football",
+        "HP Sports 6",
         "National",
         "2026 Amputee World Cup",
         "Black Challenge",
@@ -108,35 +137,6 @@ window.GDC_PAPERS = {
       "categories": [
         "News",
         "Kintampo"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "SuperClash: Kotoko pip Hearts 1-0 to end winless streak",
-      "link": "https://www.myjoyonline.com/superclash-kotoko-pip-hearts-1-0-to-end-winless-streak/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-06T20:30:46.000Z",
-      "summary": "Asante Kotoko handed their passionate supporters an early Christmas present after securing a 2-0 victory over archrivals Hearts of Oak in Sunday’s Super Clash at the Baba Yara Stadium. The…",
-      "categories": [
-        "Comp. Sports",
-        "Football",
-        "HP Sports 1",
-        "Sports",
-        "Asante Kotoko",
-        "Ghana Premier League",
-        "Hubert Gyau"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Techiman Youth urged to shun social vices and embrace agriculture",
-      "link": "https://www.myjoyonline.com/techiman-youth-urged-to-shun-social-vices-and-embrace-agriculture/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-06T20:28:18.000Z",
-      "summary": "The Techiman Municipality of the Bono East Region has issued a clarion call to the youth to stay away from negative social vices and instead channel their energy into agriculture…",
-      "categories": [
-        "News",
-        "Techiman Municipality"
       ],
       "site": "https://www.myjoyonline.com/"
     },
