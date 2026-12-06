@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-06T14:04:10.582Z",
+  "updated": "2026-12-06T14:14:09.810Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "ROAACCU wins African award for youth financial literacy",
+      "link": "https://www.myjoyonline.com/roaaccu-wins-african-award-for-youth-financial-literacy/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-06T14:01:52.000Z",
+      "summary": "The Rubber Outgrowers and Agents Association Co-operative Credit Union Ltd. (ROAACCU) has won a continental award for its efforts to promote financial literacy among children and young…"
+    },
     {
       "title": "Food Gluts Push Ajumako Farmers to Sell Cassava at Half Previous Prices",
       "link": "https://thehighstreetjournal.com/food-gluts-push-ajumako-farmers-to-sell-cassava-at-half-previous-prices/",
@@ -104,6 +111,13 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-06T06:35:19.000Z",
       "summary": "The Benso Oil Palm Plantation Co-operative Credit Union Limited has won continental recognition for its support for farmers and agribusinesses, taking the Best Credit Union in Agricultural…"
+    },
+    {
+      "title": "Mponua Community Bank named Best Community Bank in Agriculture Finance at 2026 FIAC Awards in Kigali",
+      "link": "https://www.myjoyonline.com/mponua-community-bank-named-best-community-bank-in-agriculture-finance-at-2026-fiac-awards-in-kigali/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-06T06:04:00.000Z",
+      "summary": "Mponua Community Bank has won a continental award for its contribution to agricultural financing, in recognition of its support for smallholder farmers, agribusinesses and rural…"
     },
     {
       "title": "Cerelac Promo Draws 140,000 Entries in Nationwide Campaign",
@@ -1056,20 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-03T05:01:00.000Z",
       "summary": "Soybean farmers are questioning Ghana’s GH¢500 million silo investment, arguing that affordable fertilisers, production financing and working capital for local processors offer more…"
-    },
-    {
-      "title": "When Banks Go Dark: Ghana’s Cybersecurity Wake-Up Call",
-      "link": "https://thehighstreetjournal.com/when-banks-go-dark-ghanas-cybersecurity-wake-up-call/",
-      "source": "The High Street Journal",
-      "published": "2026-12-03T05:00:00.000Z",
-      "summary": "Ghana’s recent banking disruptions have exposed a critical weakness in the financial system: cybersecurity is not just about protecting deposits, but ensuring essential services remain…"
-    },
-    {
-      "title": "Africa Risks Losing Billions in Carbon Markets Without Stronger Negotiating Power, AGN Chair Warns",
-      "link": "https://thehighstreetjournal.com/africa-risks-losing-billions-in-carbon-markets-without-stronger-negotiating-power-agn-chair-warns/",
-      "source": "The High Street Journal",
-      "published": "2026-12-03T05:00:00.000Z",
-      "summary": "Africa could generate US$120 billion annually from carbon markets by 2050, but weak negotiating capacity risks limiting revenues, investment and employment benefits for governments and…"
     }
   ]
 };

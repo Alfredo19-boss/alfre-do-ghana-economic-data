@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-06T14:04:13.124Z",
+  "updated": "2026-12-06T14:14:12.358Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "ROAACCU wins African award for youth financial literacy",
+      "link": "https://www.myjoyonline.com/roaaccu-wins-african-award-for-youth-financial-literacy/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-06T14:01:52.000Z",
+      "summary": "The Rubber Outgrowers and Agents Association Co-operative Credit Union Ltd. (ROAACCU) has won a continental award for its efforts to promote financial literacy among children and young…",
+      "categories": [
+        "Agribusiness",
+        "Business",
+        "News",
+        "Africa",
+        "Rubber"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Ashaiman Assembly outlines interventions to boost agriculture",
       "link": "https://www.graphic.com.gh/news/general-news/ashaiman-assembly-outlines-interventions-to-boost-agriculture.html",
@@ -114,6 +129,17 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "All 3 suspects in killing of Ghanaian teenager Javits Badu arrested in New York",
+      "link": "https://www.graphic.com.gh/news/general-news/all-three-suspects-in-javits-badu-killing-in-us-arrested-foreign-affairs-ministry-confirms.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-06T12:48:43.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
       "title": "How Martin Luther Health Training School is creating a second chance for students shut out by the quota system",
       "link": "https://www.myjoyonline.com/how-martin-luther-health-training-school-is-creating-a-second-chance-for-students-shut-out-by-the-quota-system/",
       "source": "MyJoyOnline",
@@ -156,20 +182,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "ActionAid Ghana leads stakeholders in Jirapa to sign commitment to end child marriage",
-      "link": "https://www.myjoyonline.com/actionaid-ghana-leads-stakeholders-in-jirapa-to-sign-commitment-to-end-child-marriage/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-06T09:50:06.000Z",
-      "summary": "Stakeholders in Jirapa have renewed calls to end child marriage, describing the practice as a violation of girls’ rights, a threat to their health and education, and a major obstacle to…",
-      "categories": [
-        "News",
-        "Action Aid",
-        "Child marriage",
-        "Girl child"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Sarkodie's property search: What the Narcotics Control Commission Act says about warrantless searches",
       "link": "https://www.graphic.com.gh/news/general-news/sarkodies-property-search-what-the-narcotics-control-commission-act-says-about-warrantless-searches.html",
       "source": "Daily Graphic",
@@ -207,17 +219,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/sir-sam-jonah-becomes-first-recipient-of-elevated-okyeman-kanea-kesee-honour.html",
       "source": "Daily Graphic",
       "published": "2026-12-06T07:41:12.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Ghana Meteo forecasts sunny afternoon with isolated thunderstorms",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-meteo-forecasts-sunny-afternoon-with-isolated-thunderstorms.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-05T13:39:45.000Z",
       "summary": "",
       "categories": [
         "General News"
