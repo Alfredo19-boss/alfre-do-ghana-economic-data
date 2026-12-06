@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-06T20:02:24.082Z",
+  "updated": "2026-12-06T20:12:51.363Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "GPL 2026/27: Medeama drop points at home against Karela United",
+      "link": "https://www.myjoyonline.com/gpl-2026-27-medeama-drop-points-at-home-against-karela-united/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-06T20:05:30.000Z",
+      "summary": "The Mauve and Yellow side missed the opportunity to extend their lead at the top of the table after being held to a 2-2 draw by relegation-threatened Karela United at the TnA Stadium.",
+      "categories": [
+        "Football",
+        "Ghana Premier League",
+        "Medeama"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Heart of Lions snatch last-minute win against Vision FC",
       "link": "https://www.myjoyonline.com/heart-of-lions-snatch-last-minute-win-against-vision-fc/",
@@ -116,23 +129,6 @@ window.GDC_PAPERS = {
         "News",
         "Justice Kweku Ackaah-Boafo",
         "Supreme Court"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Wealth must benefit society, not just business owners – Chief of Staff",
-      "link": "https://www.myjoyonline.com/wealth-must-benefit-society-not-just-business-owners-chief-of-staff/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-06T17:58:46.000Z",
-      "summary": "Chief of Staff, Julius Debrah, has urged Ghanaian businesses to look beyond profit-making and ensure that the wealth they create also improves the lives of people and communities.",
-      "categories": [
-        "Economy",
-        "National",
-        "News",
-        "Chief of Staff",
-        "Julius Debrah",
-        "KGL Foundation",
-        "KGL Group"
       ],
       "site": "https://www.myjoyonline.com/"
     },
