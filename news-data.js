@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-06T04:48:14.855Z",
+  "updated": "2026-12-06T05:03:18.667Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,34 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Cyber Threats Put Construction Projects, Investments at Risk",
+      "link": "https://thehighstreetjournal.com/cyber-threats-put-construction-projects-investments-at-risk/",
+      "source": "The High Street Journal",
+      "published": "2026-12-06T05:03:00.000Z",
+      "summary": "Ghana’s construction boom faces growing cyber threats, exposing contractors, investors and infrastructure projects to payment fraud, data breaches, operational disruptions and costly delays."
+    },
+    {
+      "title": "Ghana AI Innovation Challenge Opens 2027 Applications, Offers GH₵50,000 in Prizes",
+      "link": "https://thehighstreetjournal.com/ghana-ai-innovation-challenge-opens/",
+      "source": "The High Street Journal",
+      "published": "2026-12-06T05:02:00.000Z",
+      "summary": "Applications close on March 29, 2027, with individuals and teams of up to five members eligible to participate"
+    },
+    {
+      "title": "Food and Agriculture Attract Largest Share of Sustainable Greenfield Investment in Eastern, Southern Africa",
+      "link": "https://thehighstreetjournal.com/food-and-agriculture-attract-investment/",
+      "source": "The High Street Journal",
+      "published": "2026-12-06T05:01:00.000Z",
+      "summary": "The shift towards food and agriculture comes as governments and investors face growing pressure to strengthen food systems, agricultural productivity and supply chains"
+    },
+    {
+      "title": "Only Two COMESA Countries Offer Electronic Licence Issuance, UNCTAD Finds",
+      "link": "https://thehighstreetjournal.com/comesa-countries-electronic-licence/",
+      "source": "The High Street Journal",
+      "published": "2026-12-06T05:00:00.000Z",
+      "summary": "The report found that 17 of the 21 member states, representing 81% of the bloc, provide online information on licensing requirements"
+    },
     {
       "title": "Ghana’s Go Networking Organization LBG wins social impact award at Global Entrepreneurs Festival in Cairo",
       "link": "https://www.myjoyonline.com/ghanas-go-networking-organization-lbg-wins-social-impact-award-at-global-entrepreneurs-festival-in-cairo/",
@@ -1042,34 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-02T14:04:00.000Z",
       "summary": "Technology retailer CompuGhana has rewarded a lucky customer with a BYD Seal 5 car in the first draw of its annual cashback promotion, as the company steps up efforts to appreciate…"
-    },
-    {
-      "title": "Managing Migration Better: Ghana, Partners Move to Unlock Migrants’ Economic Potential",
-      "link": "https://thehighstreetjournal.com/managing-migration-better-ghana-partners-move-to-unlock-migrants-economic-potential/",
-      "source": "The High Street Journal",
-      "published": "2026-12-02T13:30:00.000Z",
-      "summary": "Ghana is seeking to turn migration into an economic opportunity through an €8 million EU-funded programme aimed at strengthening migration management, supporting returnees’ reintegration…"
-    },
-    {
-      "title": "Etornam Sey to launch ‘The Pharaoh Theory’ on modern workplace pressures",
-      "link": "https://www.myjoyonline.com/etornam-sey-to-launch-the-pharaoh-theory-on-modern-workplace-pressures/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-02T13:20:50.000Z",
-      "summary": "Author Etornam Sey is set to launch her new book, The Pharaoh Theory, on December 3 at the British Council in Accra, exploring what she describes as the modern enslavement of the mind…"
-    },
-    {
-      "title": "More OMCs cut fuel prices; Allied sells petrol at GH¢12.80",
-      "link": "https://www.myjoyonline.com/more-omcs-cut-fuel-prices-allied-sells-petrol-at-gh%c2%a212-80/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-02T12:48:48.000Z",
-      "summary": "Based on the price quotes that JOYBUSINESS has sighted, it appears Allied might have the lowest price quote for the price of petrol of GH¢12.80."
-    },
-    {
-      "title": "HIV Treatment Has Changed Lives, Ghana Must Change How We Talk About HIV",
-      "link": "https://thehighstreetjournal.com/hiv-treatment-has-changed-lives-ghana-must-change-how-we-talk-about-hiv/",
-      "source": "The High Street Journal",
-      "published": "2026-12-02T12:35:00.000Z",
-      "summary": "The Ghana AIDS Commission estimated that about 337,000 people were living with HIV in 2025 and that around 12,000 people died of AIDS-related causes that year"
     }
   ]
 };
