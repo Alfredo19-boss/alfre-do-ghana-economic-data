@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-06T11:34:11.368Z",
+  "updated": "2026-12-06T12:04:11.079Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,22 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "CPC outlines 15-month turnaround after inheriting $39m loan and GH¢245m tax debt",
+      "link": "https://www.myjoyonline.com/cpc-outlines-15-month-turnaround-after-inheriting-39m-loan-and-gh%c2%a2245m-tax-debt/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-06T11:52:45.000Z",
+      "summary": "Cocoa Processing Company says it has cleared some outstanding debts, secured funding for factory upgrades and begun preparations to increase processing capacity as it works towards…",
+      "categories": [
+        "Business",
+        "HP Business 3",
+        "In Focus",
+        "National",
+        "Cocoa processing company",
+        "CPC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "ActionAid Ghana leads stakeholders in Jirapa to sign commitment to end child marriage",
       "link": "https://www.myjoyonline.com/actionaid-ghana-leads-stakeholders-in-jirapa-to-sign-commitment-to-end-child-marriage/",
@@ -166,20 +182,6 @@ window.GDC_PAPERS = {
       "categories": [
         "News",
         "Agriculture"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "BOPP Credit Union named Best Credit Union in Agricultural Financing at Pan-African FIAC Awards in Kigali",
-      "link": "https://www.myjoyonline.com/bopp-credit-union-named-best-credit-union-in-agricultural-financing-at-pan-african-fiac-awards-in-kigali/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-06T06:35:19.000Z",
-      "summary": "The Benso Oil Palm Plantation Co-operative Credit Union Limited has won continental recognition for its support for farmers and agribusinesses, taking the Best Credit Union in Agricultural…",
-      "categories": [
-        "Banking and Finance",
-        "Business",
-        "Benso Oil Palm Plantation",
-        "BOPP"
       ],
       "site": "https://www.myjoyonline.com/"
     },

@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-06T11:34:09.033Z",
+  "updated": "2026-12-06T12:04:08.838Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,20 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Why Your Wallet Still Feels Squeezed at 5.4% Inflation: 10 Items Driving Up Household Costs",
+      "link": "https://thehighstreetjournal.com/why-your-wallet-still-feels-squeezed-at-5-4-inflation-10-items-driving-up-household-costs/",
+      "source": "The High Street Journal",
+      "published": "2026-12-06T12:00:32.000Z",
+      "summary": "Ten items, led by shrimps, fresh tomatoes, and ginger, surged over 30% in November, making cutting back essential to avoid personal inflation spikes."
+    },
+    {
+      "title": "CPC outlines 15-month turnaround after inheriting $39m loan and GH¢245m tax debt",
+      "link": "https://www.myjoyonline.com/cpc-outlines-15-month-turnaround-after-inheriting-39m-loan-and-gh%c2%a2245m-tax-debt/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-06T11:52:45.000Z",
+      "summary": "Cocoa Processing Company says it has cleared some outstanding debts, secured funding for factory upgrades and begun preparations to increase processing capacity as it works towards…"
+    },
     {
       "title": "From Job Seekers to Job Creators: 6 Ghanaians Showcase the Economic Power of Skills & Opportunity",
       "link": "https://thehighstreetjournal.com/from-job-seekers-to-job-creators-6-ghanaians-showcase-the-economic-power-of-skills-opportunity/",
@@ -1056,20 +1070,6 @@ window.GDC_NEWS = {
       "source": "Ghana Business News",
       "published": "2026-12-02T21:09:38.000Z",
       "summary": "Ghana has paid 99.71 per cent of its assessed Community Levy to the Economic Community of West African States (ECOWAS), General Birame Diop, the President of the ECOWAS Commission, General…"
-    },
-    {
-      "title": "NPA draft bill remains open to revision – Energy Minister says",
-      "link": "https://www.myjoyonline.com/npa-draft-bill-remains-open-to-revision-energy-minister-says/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-02T19:16:20.000Z",
-      "summary": "Energy Minister John Abdulai Jinapor has sought to calm growing unease in the country’s downstream petroleum sector, assuring industry operators that negotiations remain open regarding…"
-    },
-    {
-      "title": "“We walked miles to find network” – Esiama students welcome MTN connectivity boost",
-      "link": "https://www.myjoyonline.com/we-walked-miles-to-find-network-esiama-students-welcome-mtn-connectivity-boost/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-02T19:01:48.000Z",
-      "summary": "Students of the Nursing and Midwifery College in Esiama in the Western Region say improved network connectivity following the commissioning of a new MTN cell site will ease access to online…"
     }
   ]
 };
