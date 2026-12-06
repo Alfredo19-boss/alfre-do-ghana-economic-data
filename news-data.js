@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-06T21:02:21.011Z",
+  "updated": "2026-12-06T21:12:20.387Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Tech, investment leaders from over 120 countries converge in Dubai to drive clarity on AI’s shifting priorities",
+      "link": "https://www.myjoyonline.com/tech-investment-leaders-from-over-120-countries-converge-in-dubai-to-drive-clarity-on-ais-shifting-priorities/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-06T21:05:38.000Z",
+      "summary": "With more than 6,000 exhibitors and 10,000-plus tech brands on show, GITEX GLOBAL 2026 is moving ahead at full scale, arriving at a pivotal moment for the tech industry. AI is advancing at…"
+    },
     {
       "title": "T-bills auction: Government records 35% decline in target, interest rates surge as investor interest wanes",
       "link": "https://www.myjoyonline.com/t-bills-auction-government-records-35-decline-in-target-interest-rates-surge-as-investor-interest-wanes/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-03T08:18:50.000Z",
       "summary": "As Ghana marks the 42nd National Farmers’ Day, the Peasant Farmers Association of Ghana (PFAG) says the celebration alone is not enough. In a press release issued in Accra on Thursday, the…"
-    },
-    {
-      "title": "Betterland rejects galamsey allegations, pledges responsible mining",
-      "link": "https://www.myjoyonline.com/betterland-rejects-galamsey-allegations-pledges-responsible-mining/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-03T07:50:27.000Z",
-      "summary": "Betterland Ghana Limited has rejected allegations linking it to illegal mining activities at and around its concession at Gwira Banso in the Nzema East Municipality of the Western Region…"
     }
   ]
 };

@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-06T21:02:23.362Z",
+  "updated": "2026-12-06T21:12:22.695Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,35 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Tech, investment leaders from over 120 countries converge in Dubai to drive clarity on AI’s shifting priorities",
+      "link": "https://www.myjoyonline.com/tech-investment-leaders-from-over-120-countries-converge-in-dubai-to-drive-clarity-on-ais-shifting-priorities/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-06T21:05:38.000Z",
+      "summary": "With more than 6,000 exhibitors and 10,000-plus tech brands on show, GITEX GLOBAL 2026 is moving ahead at full scale, arriving at a pivotal moment for the tech industry. AI is advancing at…",
+      "categories": [
+        "Business",
+        "Technology",
+        "AI",
+        "GITEX GLOBAL 2026"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Kofi Adams fulfils $10,000 promise to each Black Challenge player",
+      "link": "https://www.myjoyonline.com/kofi-adams-fulfils-10000-promise-to-each-black-challenge-player/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-06T21:03:25.000Z",
+      "summary": "The players and officials received their cheques from the Minister on Saturday after meeting President John Dramani Mahama at the Jubilee House.",
+      "categories": [
+        "Football",
+        "National",
+        "2026 Amputee World Cup",
+        "Black Challenge",
+        "Kofi Adams"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "T-bills auction: Government records 35% decline in target, interest rates surge as investor interest wanes",
       "link": "https://www.myjoyonline.com/t-bills-auction-government-records-35-decline-in-target-interest-rates-surge-as-investor-interest-wanes/",
@@ -104,34 +133,6 @@ window.GDC_PAPERS = {
         "Football",
         "Ghana Premier League",
         "Medeama"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Heart of Lions snatch last-minute win against Vision FC",
-      "link": "https://www.myjoyonline.com/heart-of-lions-snatch-last-minute-win-against-vision-fc/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-06T19:56:18.000Z",
-      "summary": "Kpando Heart of Lions left it late in Kpando as they scored a last-minute goal in the 95th minute to secure all three points against Vision FC in their Matchday 13 game of the 2026/27 Ghana…",
-      "categories": [
-        "Football",
-        "HP Sports 3",
-        "Ghana Premier League",
-        "Heart of Lions"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ambassador Smith engages Harvard scholars to channel academic expertise into National development",
-      "link": "https://www.myjoyonline.com/ambassador-smith-engages-harvard-scholars-to-channel-academic-expertise-into-national-development/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-06T19:37:39.000Z",
-      "summary": "Ghana’s Ambassador to the United States, Victor Emmanuel Smith, has proposed a partnership to connect Ghanaian academics, researchers and business professionals in the US with institutions…",
-      "categories": [
-        "Business",
-        "National",
-        "Ambassador Smith",
-        "harvard scholars"
       ],
       "site": "https://www.myjoyonline.com/"
     },
