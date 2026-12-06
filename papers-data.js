@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-06T20:12:51.363Z",
+  "updated": "2026-12-06T20:22:23.958Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,22 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Mel Blakk, DJ Sonatty win DJ/Artiste Collaboration of the Year at 2026 Guinness Ghana DJ Awards",
+      "link": "https://www.myjoyonline.com/mel-blakk-dj-sonatty-win-dj-artiste-collaboration-of-the-year-at-2026-guinness-ghana-dj-awards/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-06T20:17:32.000Z",
+      "summary": "Ghanaian musician Mel Blakk and DJ Sonatty have won the DJ/Artiste Collaboration of the Year award at the 2026 Guinness Ghana DJ Awards with their song Joy Overflow.",
+      "categories": [
+        "Events",
+        "Music",
+        "National",
+        "2026 Guinness Ghana DJ Awards",
+        "DJ Sonatty",
+        "Mel Blakk"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "GPL 2026/27: Medeama drop points at home against Karela United",
       "link": "https://www.myjoyonline.com/gpl-2026-27-medeama-drop-points-at-home-against-karela-united/",
@@ -115,19 +131,6 @@ window.GDC_PAPERS = {
         "News",
         "Court of Appeal",
         "Justice Ackaah-Boafo",
-        "Supreme Court"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Justice Ackaah-Boafo calls for constitutional reforms to reduce Supreme Court workload",
-      "link": "https://www.myjoyonline.com/justice-ackaah-boafo-calls-for-constitutional-reforms-to-reduce-supreme-court-workload/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-06T18:09:28.000Z",
-      "summary": "Supreme Court Justice Kweku Ackaah-Boafo has called for constitutional reforms to reduce the workload of Ghana's apex court, arguing that its current jurisdiction allows too many cases to…",
-      "categories": [
-        "News",
-        "Justice Kweku Ackaah-Boafo",
         "Supreme Court"
       ],
       "site": "https://www.myjoyonline.com/"
