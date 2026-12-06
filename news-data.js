@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-06T13:44:10.436Z",
+  "updated": "2026-12-06T14:04:10.582Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Food Gluts Push Ajumako Farmers to Sell Cassava at Half Previous Prices",
+      "link": "https://thehighstreetjournal.com/food-gluts-push-ajumako-farmers-to-sell-cassava-at-half-previous-prices/",
+      "source": "The High Street Journal",
+      "published": "2026-12-06T14:00:17.000Z",
+      "summary": "Ajumako farmers are demanding agro-processing factories, storage facilities and reliable market arrangements as food gluts slash cassava prices, worsen post-harvest losses and threaten…"
+    },
     {
       "title": "NHIA licenses 27 private health insurance entities to boost UHC",
       "link": "https://www.ghanabusinessnews.com/2026/12/06/nhia-licenses-27-private-health-insurance-entities-to-boost-uhc/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-03T05:00:00.000Z",
       "summary": "Africa could generate US$120 billion annually from carbon markets by 2050, but weak negotiating capacity risks limiting revenues, investment and employment benefits for governments and…"
-    },
-    {
-      "title": "BoG, UNDP Target MSME Credit Gap With Sustainable Finance Partnership",
-      "link": "https://thehighstreetjournal.com/bog-undp-target-msme-credit-gap-with-sustainable-finance-partnership/",
-      "source": "The High Street Journal",
-      "published": "2026-12-03T05:00:00.000Z",
-      "summary": "BoG and UNDP are targeting Ghana's MSME financing gap through sustainable finance reforms, improved investment readiness and regulatory support aimed at unlocking private-sector capital and…"
     }
   ]
 };
