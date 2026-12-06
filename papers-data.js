@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-06T22:02:23.810Z",
+  "updated": "2026-12-06T22:52:23.371Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,33 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "GoldBod’s November FX update overdue as banks ration dollars – Amin Adam",
+      "link": "https://www.myjoyonline.com/goldbods-november-fx-update-overdue-as-banks-ration-dollars-amin-adam/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-06T22:46:40.000Z",
+      "summary": "Former Finance Minister and Ranking Member on Parliament’s Finance Committee, Dr Mohammed Amin Adam, has raised concerns over the delay in the Ghana Gold Board’s (GoldBod) November foreign…",
+      "categories": [
+        "National",
+        "Amin Adam",
+        "Banks"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Amin Adam demands full disclosure of GoldBod’s gold hedges, derivative deals",
+      "link": "https://www.myjoyonline.com/amin-adam-demands-full-disclosure-of-goldbods-gold-hedges-derivative-deals/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-06T22:42:21.000Z",
+      "summary": "Former Finance Minister and Ranking Member on Parliament’s Finance Committee, Dr Mohammed Amin Adam, has demanded full disclosure of the Ghana Gold Board’s (GoldBod) gold hedging…",
+      "categories": [
+        "National",
+        "Amin Adam",
+        "Goldbod",
+        "Losses"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "NSA Director calls for national team opportunities for standout talents from inter-school football competition",
       "link": "https://www.myjoyonline.com/nsa-director-calls-for-national-team-opportunities-for-standout-talents-from-inter-school-football-competition/",
@@ -102,32 +129,6 @@ window.GDC_PAPERS = {
         "Car",
         "NPL",
         "PwC"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "New foundation targets support gaps facing families affected by Down Syndrome, heart defects",
-      "link": "https://www.myjoyonline.com/new-foundation-targets-support-gaps-facing-families-affected-by-down-syndrome-heart-defects/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-06T21:21:00.000Z",
-      "summary": "For parents whose children are diagnosed with congenital heart defects or other developmental conditions, the search for answers can be as overwhelming as the diagnosis itself.",
-      "categories": [
-        "Health",
-        "Down syndrome",
-        "Heart defects"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Tema ECG bemoans encroachment and infrastructure defacement",
-      "link": "https://www.myjoyonline.com/tema-ecg-bemoans-encroachment-and-infrastructure-defacement/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-06T21:11:00.000Z",
-      "summary": "The Tema Region of the Electricity Company of Ghana (ECG) has bemoaned the sad trend of equipment defacement and encroachment on its infrastructure by some members of the public.",
-      "categories": [
-        "Regional",
-        "Encroachment",
-        "Tema ECG"
       ],
       "site": "https://www.myjoyonline.com/"
     },
