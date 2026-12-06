@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-06T15:24:12.538Z",
+  "updated": "2026-12-06T15:34:12.114Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,49 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Three suspects arrested over killing of Ghanaian teenager in New York – Ablakwa",
+      "link": "https://www.myjoyonline.com/three-suspects-arrested-over-killing-of-ghanaian-teenager-in-new-york-ablakwa/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-06T15:30:10.000Z",
+      "summary": "Ghana's Foreign Affairs Minister, Samuel Okudzeto Ablakwa, says US authorities have arrested all three suspects in connection with the fatal shooting of 15-year-old Ghanaian national Javits…",
+      "categories": [
+        "News"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ghana commends US authorities as all three suspects in killing of 15-year-old Javits Frimpong arrested",
+      "link": "https://www.myjoyonline.com/ghana-commends-us-authorities-as-all-three-suspects-in-killing-of-15-year-old-javits-frimpong-arrested/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-06T15:25:07.000Z",
+      "summary": "The Government of Ghana has commended US law enforcement authorities following the arrest of three suspects in connection with the fatal shooting of 15-year-old Ghanaian national Javits…",
+      "categories": [
+        "HP News 7",
+        "National",
+        "News",
+        "Javits Frimpong",
+        "three suspects",
+        "US authorities"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "One Million Coders. One Million Promises. Where are the results? – Musah Superior asks",
+      "link": "https://www.myjoyonline.com/one-million-coders-one-million-promises-where-are-the-results-musah-superior-asks/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-06T15:22:15.000Z",
+      "summary": "In the 2024 electioneering campaign, the National Democratic Congress (NDC) made a go-getting promise to Ghana’s young people: the One Million Coders Programme, an ambitious initiative…",
+      "categories": [
+        "HP Opinion 1",
+        "National",
+        "Opinion",
+        "Musah Superior",
+        "One Million Coders",
+        "Promises"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "NPP and NDC: ‘Don’t just pray for them, join them’ – Duncan-Williams tells Christians",
       "link": "https://www.myjoyonline.com/npp-and-ndc-dont-just-pray-for-them-join-them-duncan-williams-tells-christians/",
@@ -116,33 +159,6 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "KGL Foundation says five-year interventions have reached over 500,000 Ghanaians",
-      "link": "https://www.myjoyonline.com/kgl-foundation-says-five-year-interventions-have-reached-over-500000-ghanaians/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-06T13:39:24.000Z",
-      "summary": "The KGL Foundation says its interventions in education, healthcare, sports and youth development have reached more than 500,000 Ghanaians in its first five years. The Foundation also…",
-      "categories": [
-        "National",
-        "Interventions",
-        "KGL Foundation"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Bawumia criticises third-term presidential talks, calls for respect for Ghana’s constitution",
-      "link": "https://www.myjoyonline.com/bawumia-criticises-third-term-presidential-talks-calls-for-respect-for-ghanas-constitution/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-06T13:31:03.000Z",
-      "summary": "NPP flagbearer Dr Mahamudu Bawumia has criticised calls and discussions about a possible third presidential term for President John Dramani Mahama, calling the debate strange and…",
-      "categories": [
-        "National",
-        "Politics",
-        "Top Story",
-        "Bawumia"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "President Mahama announces local food procurement law and minimum guaranteed prices",
       "link": "https://www.graphic.com.gh/news/general-news/mahama-announces-local-food-procurement-law-and-minimum-guaranteed-prices.html",
       "source": "Daily Graphic",
@@ -152,20 +168,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Talk about money before marriage",
-      "link": "https://www.myjoyonline.com/talk-about-money-before-marriage/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-06T13:13:12.000Z",
-      "summary": "The Akans say sika ye mogya or money is the blood of life. This is because money gives power, stability, and necessities of life.",
-      "categories": [
-        "Lifestyle",
-        "Relationships",
-        "Marriage",
-        "Money"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "All 3 suspects in killing of Ghanaian teenager Javits Badu arrested in New York",
