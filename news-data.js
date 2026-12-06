@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-06T05:08:14.958Z",
+  "updated": "2026-12-06T05:23:15.892Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Cerelac Promo Draws 140,000 Entries in Nationwide Campaign",
+      "link": "https://thehighstreetjournal.com/cerelac-promo-draws-140000-entries-in-nationwide-campaign/",
+      "source": "The High Street Journal",
+      "published": "2026-12-06T05:19:34.000Z",
+      "summary": "Nestlé Ghana's first nationwide Cerelac promotion attracted 140,000 entries, rewarding consumers with cash prizes, scholarships and an overseas trip."
+    },
     {
       "title": "Less Than Half of Public Institutions Financially Resilient —ACCA",
       "link": "https://thehighstreetjournal.com/less-than-half-of-public-institutions-financially-resilient-acca/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-02T15:08:40.000Z",
       "summary": "The reference rate dropped from 10.01% in November 2026 to 8.77% in December 2026."
-    },
-    {
-      "title": "BoG intensifies Heritage Series education at Kaneshie Market",
-      "link": "https://www.myjoyonline.com/bog-intensifies-heritage-series-education-at-kaneshie-market/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-02T14:54:41.000Z",
-      "summary": "The Bank of Ghana (BoG) has continued its public education and sensitisation campaign on the Heritage Series banknotes, engaging market women, traders and other business operators at the…"
     }
   ]
 };
