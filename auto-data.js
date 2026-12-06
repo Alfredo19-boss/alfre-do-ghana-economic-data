@@ -3,7 +3,7 @@
  * Do not edit by hand; the next scheduled run overwrites this file.
  */
 window.GDC_AUTO = {
-  "updated": "2026-12-06T00:38:10.361Z",
+  "updated": "2026-12-06T01:08:11.265Z",
   "values": {
     "fx.usd": {
       "value": 11.8182,
@@ -834,6 +834,17 @@ window.GDC_AUTO = {
   },
   "log": [
     {
+      "at": "2026-12-06T01:08:11.265Z",
+      "messages": [
+        "BoG FX: fx.usd, fx.gbp, fx.eur; table 18 currencies",
+        "currency-api: fx.usd, fx.gbp, fx.eur, gold.usdPerOz; table 25 currencies",
+        "cocoa: ok",
+        "kept newer fx.usd from 2026-12-04",
+        "kept newer fx.gbp from 2026-12-04",
+        "kept newer fx.eur from 2026-12-04"
+      ]
+    },
+    {
       "at": "2026-12-06T00:38:10.361Z",
       "messages": [
         "BoG FX: fx.usd, fx.gbp, fx.eur; table 18 currencies",
@@ -970,15 +981,6 @@ window.GDC_AUTO = {
         "currency-api: fx.usd, fx.gbp, fx.eur, gold.usdPerOz; table 25 currencies",
         "cocoa: ok",
         "kept newer gold.usdPerOz from 2026-12-05"
-      ]
-    },
-    {
-      "at": "2026-12-05T15:55:46.490Z",
-      "messages": [
-        "BoG FX: fx.usd, fx.gbp, fx.eur; table 18 currencies",
-        "currency-api failed (https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@latest/v1/currencies/usd.json): https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@latest/v1/currencies/usd.json returned 403",
-        "currency-api: fx.usd, fx.gbp, fx.eur, gold.usdPerOz; table 25 currencies",
-        "cocoa: ok"
       ]
     }
   ]
