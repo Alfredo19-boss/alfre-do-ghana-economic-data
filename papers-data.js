@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-06T12:04:11.079Z",
+  "updated": "2026-12-06T12:44:12.094Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,31 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "How Martin Luther Health Training School is creating a second chance for students shut out by the quota system",
+      "link": "https://www.myjoyonline.com/how-martin-luther-health-training-school-is-creating-a-second-chance-for-students-shut-out-by-the-quota-system/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-06T12:39:53.000Z",
+      "summary": "For many aspiring healthcare professionals in Ghana, the dream of a career in health comes to an abrupt halt at the gates of government training institutions, where the quota system leaves…",
+      "categories": [
+        "Education",
+        "National",
+        "Martin Luther Health Training School",
+        "Students"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Woman steals five-week-old baby to replace lost pregnancy; Facebook video leads to two arrests",
+      "link": "https://www.graphic.com.gh/news/general-news/woman-steals-five-week-old-baby-to-replace-lost-pregnancy-facebook-video-leads-to-two-arrests.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-06T12:37:58.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "CPC outlines 15-month turnaround after inheriting $39m loan and GH¢245m tax debt",
       "link": "https://www.myjoyonline.com/cpc-outlines-15-month-turnaround-after-inheriting-39m-loan-and-gh%c2%a2245m-tax-debt/",
@@ -125,6 +150,17 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
+      "title": "Kumasi South Hospital: Church intervention transforms Chronic Care Unit, improves access to essential equipment",
+      "link": "https://www.myjoyonline.com/kumasi-south-hospital-church-intervention-transforms-chronic-care-unit-improves-access-to-essential-equipment/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-06T07:36:00.000Z",
+      "summary": "The Church of Jesus Christ of Latter-day Saints has renovated the Chronic Care Unit of Kumasi South Hospital and donated medical equipment in an intervention aimed at improving healthcare…",
+      "categories": [
+        "News"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Democracy must deliver freedom and economic growth – Bawumia",
       "link": "https://www.myjoyonline.com/democracy-must-deliver-freedom-and-economic-growth-bawumia/",
       "source": "MyJoyOnline",
@@ -155,37 +191,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Africa’s anti-doping problem may be a communication problem, study finds",
-      "link": "https://www.myjoyonline.com/africas-anti-doping-problem-may-be-a-communication-problem-study-finds/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-06T06:56:36.000Z",
-      "summary": "African athletes may be affected more by communication failures than by individual choices, according to a new study by Erasmus Kwaw of Texas Tech University and Prof. Dominic Sagoe of the…",
-      "categories": [
-        "International",
-        "National",
-        "Other Sports",
-        "Sports",
-        "Africa",
-        "Athletes",
-        "Doping",
-        "Erasmus Kwao",
-        "Prof Dominic Sagoe"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "He ditched office job for the soil—now John Gbene Iddrisu Dimah employs 400 people",
-      "link": "https://www.myjoyonline.com/he-ditched-office-job-for-the-soil-now-john-gbene-iddrisu-dimah-employs-400-people/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-06T06:50:55.000Z",
-      "summary": "While his mates were chasing office jobs, John Gbene Iddrisu Dimah went home to ask his father for land.",
-      "categories": [
-        "News",
-        "Agriculture"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Ghana Meteo forecasts sunny afternoon with isolated thunderstorms",
       "link": "https://www.graphic.com.gh/news/general-news/ghana-meteo-forecasts-sunny-afternoon-with-isolated-thunderstorms.html",
       "source": "Daily Graphic",
@@ -212,17 +217,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/chartered-accountant-crowned-central-regional-best-farmer.html",
       "source": "Daily Graphic",
       "published": "2026-12-05T12:20:27.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Tema MCE urges youth to embrace agribusiness",
-      "link": "https://www.graphic.com.gh/news/general-news/tema-mce-urges-youth-to-embrace-agribusiness.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-05T12:12:37.000Z",
       "summary": "",
       "categories": [
         "General News"
