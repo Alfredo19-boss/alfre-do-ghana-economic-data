@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-06T11:24:08.548Z",
+  "updated": "2026-12-06T11:34:09.033Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "From Job Seekers to Job Creators: 6 Ghanaians Showcase the Economic Power of Skills & Opportunity",
+      "link": "https://thehighstreetjournal.com/from-job-seekers-to-job-creators-6-ghanaians-showcase-the-economic-power-of-skills-opportunity/",
+      "source": "The High Street Journal",
+      "published": "2026-12-06T11:30:34.000Z",
+      "summary": "Six Ghanaians featured in ALX 30 demonstrate how skills development and opportunity can transform careers into entrepreneurship, innovation and job creation, spanning agricultural…"
+    },
     {
       "title": "Keta Agriculture Faces Financing, Mechanisation Gaps Despite New Government Support",
       "link": "https://thehighstreetjournal.com/keta-agriculture-faces-financing-mechanisation-gaps-despite-new-government-support/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-02T19:01:48.000Z",
       "summary": "Students of the Nursing and Midwifery College in Esiama in the Western Region say improved network connectivity following the commissioning of a new MTN cell site will ease access to online…"
-    },
-    {
-      "title": "Farmers Day: Bono Region Seeks Investment to Unlock Cashew and Livestock Potential",
-      "link": "https://thehighstreetjournal.com/farmers-day-bono-region-seeks-investment-to-unlock-cashew-and-livestock-potential/",
-      "source": "The High Street Journal",
-      "published": "2026-12-02T17:51:04.000Z",
-      "summary": "Ahead of December 4 Farmers’ Day, Bono Region is seeking greater investment in cashew, livestock, affordable farm inputs, agricultural credit and rural roads to strengthen production and…"
     }
   ]
 };
