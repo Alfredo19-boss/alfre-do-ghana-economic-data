@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-06T20:52:23.355Z",
+  "updated": "2026-12-06T21:02:23.362Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -28,7 +28,12 @@ window.GDC_PAPERS = {
       "summary": "The auction target was about GH¢9.6 billion, but investors submitted bids worth GH¢6.18 billion.",
       "categories": [
         "Business",
-        "Economy"
+        "Economy",
+        "182-day",
+        "364-day",
+        "91-day",
+        "Interest rates",
+        "T-Bills"
       ],
       "site": "https://www.myjoyonline.com/"
     },
