@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-06T16:04:12.866Z",
+  "updated": "2026-12-06T16:14:12.277Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,34 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "‘It is not of God’ – Presby Moderator tells Mahama to ignore ‘wrong’ third-term prophecies",
+      "link": "https://www.myjoyonline.com/it-is-not-of-god-presby-moderator-tells-mahama-to-ignore-wrong-third-term-prophecies/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-06T16:06:23.000Z",
+      "summary": "The Moderator of the General Assembly of the Presbyterian Church of Ghana, Rt. Rev. Dr Abraham Nana Opare Kwakye, has urged President John Dramani Mahama to disregard calls by some pastors…",
+      "categories": [
+        "News",
+        "Top Story",
+        "Ghana",
+        "John Mahama",
+        "Presby",
+        "Presby Moderator",
+        "Third term"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "OmniBSIC Bank renovates Radiology Reporting Room at Korle Bu",
+      "link": "https://www.graphic.com.gh/news/health/omnibsic-bank-renovates-radiology-reporting-room-at-korle-bu.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-06T16:05:10.000Z",
+      "summary": "",
+      "categories": [
+        "Health"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Church of Jesus Christ of Latter-day Saints renovates Kumasi South Hospital's Chronic Care Unit",
       "link": "https://www.graphic.com.gh/news/general-news/church-of-jesus-christ-of-latter-day-saints-renovates-kumasi-south-hospitals-chronic-care-unit.html",
@@ -38,7 +66,9 @@ window.GDC_PAPERS = {
       "published": "2026-12-06T15:30:10.000Z",
       "summary": "Ghana's Foreign Affairs Minister, Samuel Okudzeto Ablakwa, says US authorities have arrested all three suspects in connection with the fatal shooting of 15-year-old Ghanaian national Javits…",
       "categories": [
-        "News"
+        "News",
+        "Ghana",
+        "Javits"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -126,7 +156,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-06T15:07:59.000Z",
       "summary": "One person has been killed and five others injured in a violent confrontation between residents of Kwaboanta in the Ayensuano District of the Eastern Region and suspected land guards over…",
       "categories": [
-        "HP News 2",
+        "HP News 10",
         "National",
         "News",
         "land-guard",
@@ -144,21 +174,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "ROAACCU wins African award for youth financial literacy",
-      "link": "https://www.myjoyonline.com/roaaccu-wins-african-award-for-youth-financial-literacy/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-06T14:01:52.000Z",
-      "summary": "The Rubber Outgrowers and Agents Association Co-operative Credit Union Ltd. (ROAACCU) has won a continental award for its efforts to promote financial literacy among children and young…",
-      "categories": [
-        "Agribusiness",
-        "Business",
-        "News",
-        "Africa",
-        "Rubber"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Ashaiman Assembly outlines interventions to boost agriculture",
@@ -209,17 +224,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/sarkodies-property-search-what-the-narcotics-control-commission-act-says-about-warrantless-searches.html",
       "source": "Daily Graphic",
       "published": "2026-12-06T09:12:35.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Kumasi Girls' SHS wins Overall Best Farmer Award in Kumasi Metropolis",
-      "link": "https://www.graphic.com.gh/news/general-news/kumasi-girls-shs-wins-overall-best-farmer-award-in-kumasi-metropolis.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-06T08:53:56.000Z",
       "summary": "",
       "categories": [
         "General News"
