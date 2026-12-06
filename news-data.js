@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-06T14:24:10.441Z",
+  "updated": "2026-12-06T15:04:09.825Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Unlocking Ghana’s Tourism Potential: 4 Strategic Policy Reforms to Lower Costs & Boost Visitor Arrivals",
+      "link": "https://thehighstreetjournal.com/unlocking-ghanas-tourism-potential-4-strategic-policy-reforms-to-lower-costs-boost-visitor-arrivals/",
+      "source": "The High Street Journal",
+      "published": "2026-12-06T15:00:02.000Z",
+      "summary": "Appiah Kusi Adomako, Esq. outlines a strategic four point policy roadmap lowering hospitality taxes, removing airport infrastructure charges, cutting visa fees, and adopting dynamic hotel…"
+    },
     {
       "title": "ROAACCU wins African award for youth financial literacy",
       "link": "https://www.myjoyonline.com/roaaccu-wins-african-award-for-youth-financial-literacy/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-03T05:02:00.000Z",
       "summary": "Cybersecurity concerns are exposing risks to Ghana's digital finance expansion, with experts urging stronger consumer protection, accessible customer support and practical fraud prevention…"
-    },
-    {
-      "title": "Soybean Farmers Question GH¢500m Silo Investment, Push for Production and Processing Support",
-      "link": "https://thehighstreetjournal.com/soybean-farmers-question-gh%c2%a2500m-silo-investment-push-for-production-and-processing-support/",
-      "source": "The High Street Journal",
-      "published": "2026-12-03T05:01:00.000Z",
-      "summary": "Soybean farmers are questioning Ghana’s GH¢500 million silo investment, arguing that affordable fertilisers, production financing and working capital for local processors offer more…"
     }
   ]
 };

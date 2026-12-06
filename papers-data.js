@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-06T14:24:12.639Z",
+  "updated": "2026-12-06T15:04:11.995Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -77,9 +77,9 @@ window.GDC_PAPERS = {
       "published": "2026-12-06T13:31:03.000Z",
       "summary": "NPP flagbearer Dr Mahamudu Bawumia has criticised calls and discussions about a possible third presidential term for President John Dramani Mahama, calling the debate strange and…",
       "categories": [
-        "HP News 1",
         "National",
         "Politics",
+        "Top Story",
         "Bawumia"
       ],
       "site": "https://www.myjoyonline.com/"
@@ -116,9 +116,9 @@ window.GDC_PAPERS = {
       "published": "2026-12-06T13:07:14.000Z",
       "summary": "A five-week-old baby girl who went missing from her mother’s home at Opeikuma in the Central Region has been rescued, with two women arrested in connection with the alleged abduction.",
       "categories": [
+        "HP News 1",
         "National",
         "News",
-        "Top Story",
         "Baby",
         "Police",
         "Stolen"
