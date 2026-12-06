@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-06T05:23:19.121Z",
+  "updated": "2026-12-06T05:58:17.513Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "La Pleasure Beach chairman challenges High Court dismissal of management suit",
+      "link": "https://www.myjoyonline.com/la-pleasure-beach-chairman-challenges-high-court-dismissal-of-management-suit/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-06T05:53:22.000Z",
+      "summary": "Stanley Anyetei Nunoo, Chairman of the La Pleasure Beach Management Committee, has appealed a High Court decision dismissing his legal action over the control and management of the beach.",
+      "categories": [
+        "National",
+        "High Court",
+        "La Pleasure Beach"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "My Ewe kinsmen have finally found scientific vindication!",
       "link": "https://www.myjoyonline.com/my-ewe-kinsmen-have-finally-found-scientific-vindication/",
@@ -120,20 +133,6 @@ window.GDC_PAPERS = {
         "News",
         "Dr. Brian Senyo Akrong",
         "UPSA"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Sir Sam Jonah pledges to serve as bridge between Okyeman and Owirenkyi traditional areas",
-      "link": "https://www.myjoyonline.com/sir-sam-jonah-pledges-to-serve-as-bridge-between-okyeman-and-owirenkyi-traditional-areas/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-05T21:06:48.000Z",
-      "summary": "Ghanaian business leader Sir Sam Jonah has pledged to serve as a bridge between Okyeman and the Owirenkyi Traditional Area, drawing on the historic ties between the two traditional…",
-      "categories": [
-        "National",
-        "Okyeman",
-        "Sam Jonah",
-        "traditional areas"
       ],
       "site": "https://www.myjoyonline.com/"
     },
