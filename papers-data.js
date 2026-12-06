@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-06T07:23:18.233Z",
+  "updated": "2026-12-06T07:53:18.987Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Sir Sam Jonah becomes first recipient of elevated Okyeman Kanea Kɛseɛ honour",
+      "link": "https://www.graphic.com.gh/news/general-news/sir-sam-jonah-becomes-first-recipient-of-elevated-okyeman-kanea-kesee-honour.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-06T07:41:12.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Ghanaian creative Nana Antwi Bosiako explores identity and human stories through photography exhibition",
       "link": "https://www.myjoyonline.com/ghanaian-creative-nana-antwi-bosiako-explores-identity-and-human-stories-through-photography-exhibition/",
@@ -82,6 +93,20 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "From Aburi Girls to the global stage: Dr Sylvia Anie honoured for distinguished service",
+      "link": "https://www.myjoyonline.com/from-aburi-girls-to-the-global-stage-dr-sylvia-anie-honoured-for-distinguished-service/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-06T06:29:00.000Z",
+      "summary": "From pioneering scientific research in the United Kingdom to helping shape international health policy, Ghanaian scientist and global development expert Dr Sylvia Anie has built a…",
+      "categories": [
+        "News",
+        "Aburi Girls",
+        "AOGA",
+        "Sylvia Anie"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Sam Jonah says Okyeman honour surpasses all recognitions received at home and abroad",
       "link": "https://www.myjoyonline.com/sam-jonah-says-okyeman-honour-surpasses-all-recognitions-received-at-home-and-abroad/",
       "source": "MyJoyOnline",
@@ -119,24 +144,6 @@ window.GDC_PAPERS = {
         "National",
         "High Court",
         "La Pleasure Beach"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "My Ewe kinsmen have finally found scientific vindication!",
-      "link": "https://www.myjoyonline.com/my-ewe-kinsmen-have-finally-found-scientific-vindication/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-06T04:45:37.000Z",
-      "summary": "Once upon a time in the Republic of Uncommon Sense, a group of Swedish scientists conducted a study on alcohol and longevity without realising that their findings would occasion…",
-      "categories": [
-        "Features",
-        "National",
-        "Opinion",
-        "Akpeteshie",
-        "Daavi's Corner",
-        "Jimmy Aglah",
-        "Republic of Uncommon Sense",
-        "Uncommon Sense"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -211,17 +218,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/la-pleasure-beach-high-court-dismisses-management-committees-suit-against-labadi-beach-hotel-ssnit.html",
       "source": "Daily Graphic",
       "published": "2026-12-05T10:54:48.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "GNFS investigates viral video alleging theft by firefighters",
-      "link": "https://www.graphic.com.gh/news/general-news/gnfs-investigates-viral-video-alleging-theft-by-firefighters.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-05T10:39:09.000Z",
       "summary": "",
       "categories": [
         "General News"
