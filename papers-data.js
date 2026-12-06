@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-06T13:04:11.753Z",
+  "updated": "2026-12-06T13:14:11.177Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,36 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Talk about money before marriage",
+      "link": "https://www.myjoyonline.com/talk-about-money-before-marriage/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-06T13:13:12.000Z",
+      "summary": "The Akans say sika ye mogya or money is the blood of life. This is because money gives power, stability, and necessities of life.",
+      "categories": [
+        "Lifestyle",
+        "Relationships",
+        "Marriage",
+        "Money"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Two sisters arrested over alleged theft of a five-week-old baby",
+      "link": "https://www.myjoyonline.com/two-sisters-arrested-over-alleged-theft-of-a-five-week-old-baby/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-06T13:07:14.000Z",
+      "summary": "A five-week-old baby girl who went missing from her mother’s home at Opeikuma in the Central Region has been rescued, with two women arrested in connection with the alleged abduction.",
+      "categories": [
+        "National",
+        "News",
+        "Top Story",
+        "Baby",
+        "Police",
+        "Stolen"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Sissala East MP awards farmers with 8 motorcycles and 1 tricycle at 42nd National Farmers’ Day celebration",
       "link": "https://www.myjoyonline.com/sissala-east-mp-awards-farmers-with-8-motorcycles-and-1-tricycle-at-42nd-national-farmers-day-celebration/",
@@ -42,6 +72,7 @@ window.GDC_PAPERS = {
       "summary": "For many aspiring healthcare professionals in Ghana, the dream of a career in health comes to an abrupt halt at the gates of government training institutions, where the quota system leaves…",
       "categories": [
         "Education",
+        "HP News 10",
         "National",
         "Martin Luther Health Training School",
         "Students"
@@ -146,23 +177,11 @@ window.GDC_PAPERS = {
       "published": "2026-12-06T08:29:00.000Z",
       "summary": "Former President of the Peasant Farmers Association of Ghana (PFAG), Wepia Addo Awal Adugwala, has warned that the growing movement of farm workers into illegal small-scale mining…",
       "categories": [
+        "HP News 9",
         "National",
         "Food",
         "former PFAG President",
         "Galamsey"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Bole-Bamboi MP credits Mahama relationship for easier access to development projects",
-      "link": "https://www.myjoyonline.com/bole-bamboi-mp-credits-mahama-relationship-for-easier-access-to-development-projects/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-06T07:51:53.000Z",
-      "summary": "The Member of Parliament for Bole-Bamboi, Dr Alhaji Yusif Sulemana, says his relationship with President John Dramani Mahama has helped him secure government attention and support for…",
-      "categories": [
-        "National",
-        "Mahama",
-        "Yusif Sulemana"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -176,17 +195,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Kumasi South Hospital: Church intervention transforms Chronic Care Unit, improves access to essential equipment",
-      "link": "https://www.myjoyonline.com/kumasi-south-hospital-church-intervention-transforms-chronic-care-unit-improves-access-to-essential-equipment/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-06T07:36:00.000Z",
-      "summary": "The Church of Jesus Christ of Latter-day Saints has renovated the Chronic Care Unit of Kumasi South Hospital and donated medical equipment in an intervention aimed at improving healthcare…",
-      "categories": [
-        "News"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Ghana Meteo forecasts sunny afternoon with isolated thunderstorms",
