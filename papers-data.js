@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-06T12:44:12.094Z",
+  "updated": "2026-12-06T12:54:11.534Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Sissala East MP awards farmers with 8 motorcycles and 1 tricycle at 42nd National Farmers’ Day celebration",
+      "link": "https://www.myjoyonline.com/sissala-east-mp-awards-farmers-with-8-motorcycles-and-1-tricycle-at-42nd-national-farmers-day-celebration/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-06T12:49:06.000Z",
+      "summary": "The Member of Parliament for Sissala East, Mohammed Issah Bataglia, has rewarded farmers in the constituency with eight motorbikes and one Motor King as part of his special awards scheme…",
+      "categories": [
+        "Regional",
+        "42nd National Farmers’ Day",
+        "Farmers",
+        "Sissala East"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "How Martin Luther Health Training School is creating a second chance for students shut out by the quota system",
       "link": "https://www.myjoyonline.com/how-martin-luther-health-training-school-is-creating-a-second-chance-for-students-shut-out-by-the-quota-system/",
@@ -171,22 +185,6 @@ window.GDC_PAPERS = {
         "Bawumia",
         "Democracy",
         "Economic Growth"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghanaian creative Nana Antwi Bosiako explores identity and human stories through photography exhibition",
-      "link": "https://www.myjoyonline.com/ghanaian-creative-nana-antwi-bosiako-explores-identity-and-human-stories-through-photography-exhibition/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-06T07:22:43.000Z",
-      "summary": "A photography exhibition in Accra is using wooden frames and black-and-white portraits to explore identity, personal aspirations and the stories behind everyday lives. Ghanaian writer…",
-      "categories": [
-        "Art & Design",
-        "Events",
-        "National",
-        "Nana Antwi Boasiako",
-        "Photography",
-        "The Frame Within the Frame"
       ],
       "site": "https://www.myjoyonline.com/"
     },
