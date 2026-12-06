@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-06T06:28:18.329Z",
+  "updated": "2026-12-06T06:33:17.884Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,31 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ghana faces annual fish supply deficit of 500,000 tonnes – Fisheries Minister",
+      "link": "https://www.myjoyonline.com/ghana-faces-annual-fish-supply-deficit-of-500000-tonnes-fisheries-minister/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-06T06:30:34.000Z",
+      "summary": "Ghana needs to bridge an annual fish supply gap of about 500,000 metric tonnes through increased domestic production and investment in the fisheries and aquaculture sector, Minister for…",
+      "categories": [
+        "National",
+        "Fisheries Minister"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Sam Jonah says Okyeman honour surpasses all recognitions received at home and abroad",
+      "link": "https://www.myjoyonline.com/sam-jonah-says-okyeman-honour-surpasses-all-recognitions-received-at-home-and-abroad/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-06T06:28:01.000Z",
+      "summary": "Sir Sam Jonah has described his elevation to Okyeman Kanea Kɛseɛ (Light of Okyeman) as an exceptionally personal honour, saying no previous recognition has moved him as deeply.",
+      "categories": [
+        "National",
+        "Okyeman",
+        "Sir Sam Jonah"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "GH¢45m budget allocation inadequate for GIFEC’s rural 4G upgrade plan – Rashid Tanko Computer",
       "link": "https://www.myjoyonline.com/gh%c2%a245m-budget-allocation-inadequate-for-gifecs-rural-4g-upgrade-plan-rashid-tanko-computer/",
@@ -107,34 +132,6 @@ window.GDC_PAPERS = {
         "CPC",
         "GSE",
         "Kwame Awuah Darko"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "ICU-Ghana, GAWU demand better wages and working conditions for banana workers",
-      "link": "https://www.myjoyonline.com/icu-ghana-gawu-demand-better-wages-and-working-conditions-for-banana-workers/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-05T21:24:19.000Z",
-      "summary": "The Industrial and Commercial Workers' Union (ICU-Ghana) and the General Agricultural Workers' Union (GAWU) have called for improved wages and working conditions for workers in Ghana's…",
-      "categories": [
-        "Agribusiness",
-        "banana workers",
-        "GAWU",
-        "ICU"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Sir Sam Jonah praises Okyenhene’s courage and foresight as reign marks 27 years",
-      "link": "https://www.myjoyonline.com/sir-sam-jonah-praises-okyenhenes-courage-and-foresight-as-reign-marks-27-years/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-05T21:11:55.000Z",
-      "summary": "The 27th anniversary of Osagyefuo Amoatia Ofori Panin's accession to the Ofori Panin Stool was marked on Saturday, with Sir Sam Jonah leading tributes to the Okyenhene's legacy of courage…",
-      "categories": [
-        "National",
-        "Ofori Panin",
-        "Okyenhene",
-        "Sir Sam Jonah"
       ],
       "site": "https://www.myjoyonline.com/"
     },
