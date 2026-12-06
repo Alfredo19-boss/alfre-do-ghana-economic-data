@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-06T07:58:17.446Z",
+  "updated": "2026-12-06T08:03:16.498Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "How Meal Planning Around 10 Cheaper Staples Can Stretch Your Cedi as Inflation Drops to 5.4%",
+      "link": "https://thehighstreetjournal.com/how-meal-planning-around-10-cheaper-staples-can-stretch-your-cedi-as-inflation-drops-to-5-4/",
+      "source": "The High Street Journal",
+      "published": "2026-12-06T08:00:55.000Z",
+      "summary": "Ten staple foods, led by maize, apples, and Bambara beans, saw sharp price drops in November, helping households who plan meals around them stretch their cedi."
+    },
     {
       "title": "BOPP Credit Union named Best Credit Union in Agricultural Financing at Pan-African FIAC Awards in Kigali",
       "link": "https://www.myjoyonline.com/bopp-credit-union-named-best-credit-union-in-agricultural-financing-at-pan-african-fiac-awards-in-kigali/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-02T15:19:54.000Z",
       "summary": "Annual inflation falls from 6.3% a year ago, but monthly prices rise by 0.8% as service costs remain elevated."
-    },
-    {
-      "title": "Precision Quality graduates 628 youth under second cohort of internship programme",
-      "link": "https://www.myjoyonline.com/precision-quality-graduates-628-youth-under-second-cohort-of-internship-programme/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-02T15:09:00.000Z",
-      "summary": "A total of 628 young people have graduated from the second cohort of the Precision Quality internship programme, as efforts intensify to equip unemployed youth with practical…"
     }
   ]
 };
