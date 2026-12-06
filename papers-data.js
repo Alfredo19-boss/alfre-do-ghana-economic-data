@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-06T07:53:18.987Z",
+  "updated": "2026-12-06T07:58:19.814Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Bole-Bamboi MP credits Mahama relationship for easier access to development projects",
+      "link": "https://www.myjoyonline.com/bole-bamboi-mp-credits-mahama-relationship-for-easier-access-to-development-projects/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-06T07:51:53.000Z",
+      "summary": "The Member of Parliament for Bole-Bamboi, Dr Alhaji Yusif Sulemana, says his relationship with President John Dramani Mahama has helped him secure government attention and support for…",
+      "categories": [
+        "National",
+        "Mahama",
+        "Yusif Sulemana"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Sir Sam Jonah becomes first recipient of elevated Okyeman Kanea Kɛseɛ honour",
       "link": "https://www.graphic.com.gh/news/general-news/sir-sam-jonah-becomes-first-recipient-of-elevated-okyeman-kanea-kesee-honour.html",
@@ -131,19 +144,6 @@ window.GDC_PAPERS = {
         "Budget",
         "GIFEC",
         "Rashid Tanko Computer"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "La Pleasure Beach chairman challenges High Court dismissal of management suit",
-      "link": "https://www.myjoyonline.com/la-pleasure-beach-chairman-challenges-high-court-dismissal-of-management-suit/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-06T05:53:22.000Z",
-      "summary": "Stanley Anyetei Nunoo, Chairman of the La Pleasure Beach Management Committee, has appealed a High Court decision dismissing his legal action over the control and management of the beach.",
-      "categories": [
-        "National",
-        "High Court",
-        "La Pleasure Beach"
       ],
       "site": "https://www.myjoyonline.com/"
     },
