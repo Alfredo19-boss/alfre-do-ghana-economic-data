@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-06T20:32:24.005Z",
+  "updated": "2026-12-06T20:42:23.942Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,35 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Kintampo Farmer Service Centre will significantly impact the lives of farmers – MCE",
+      "link": "https://www.myjoyonline.com/kintampo-farmer-service-centre-will-significantly-impact-the-lives-of-farmers-mce/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-06T20:35:31.000Z",
+      "summary": "Construction work on the Farmer Service Centre (FSC) in Kintampo is progressing steadily, nearly three months after the Bono East Regional Minister, Francis Owusu Antwi, led a team to…",
+      "categories": [
+        "News",
+        "Kintampo"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "SuperClash: Kotoko pip Hearts 1-0 to end winless streak",
+      "link": "https://www.myjoyonline.com/superclash-kotoko-pip-hearts-1-0-to-end-winless-streak/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-06T20:30:46.000Z",
+      "summary": "Asante Kotoko handed their passionate supporters an early Christmas present after securing a 2-0 victory over archrivals Hearts of Oak in Sunday’s Super Clash at the Baba Yara Stadium. The…",
+      "categories": [
+        "Comp. Sports",
+        "Football",
+        "HP Sports 1",
+        "Sports",
+        "Asante Kotoko",
+        "Ghana Premier League",
+        "Hubert Gyau"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Techiman Youth urged to shun social vices and embrace agriculture",
       "link": "https://www.myjoyonline.com/techiman-youth-urged-to-shun-social-vices-and-embrace-agriculture/",
@@ -100,34 +129,6 @@ window.GDC_PAPERS = {
         "Politics",
         "court",
         "CPP Council of Elders"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Standard Chartered restores digital banking services in some countries after outage",
-      "link": "https://www.myjoyonline.com/standard-chartered-restores-digital-banking-services-in-some-countries-after-outage/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-06T19:21:59.000Z",
-      "summary": "Standard Chartered (STAN.L), opens new tab said on Sunday it had ​restored mobile banking in markets including Singapore ‌and Hong Kong after temporarily suspending internet and mobile…",
-      "categories": [
-        "Banking and Finance",
-        "Business"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Labour Minister urges Russia to invest in local processing of gold, cocoa and bauxite",
-      "link": "https://www.myjoyonline.com/labour-minister-urges-russia-to-invest-in-local-processing-of-gold-cocoa-and-bauxite/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-06T19:18:44.000Z",
-      "summary": "Labour, Employment and Relations Minister Emmanuel Kwadwo Agyekum has urged Russia to invest in local processing of gold, cocoa and bauxite, saying the country must move beyond exporting…",
-      "categories": [
-        "Business",
-        "National",
-        "Bauxite",
-        "Cocoa",
-        "Gold",
-        "Labour Minister"
       ],
       "site": "https://www.myjoyonline.com/"
     },
