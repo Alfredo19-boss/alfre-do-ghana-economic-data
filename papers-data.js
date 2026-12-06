@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-06T05:58:17.513Z",
+  "updated": "2026-12-06T06:28:18.329Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "GH¢45m budget allocation inadequate for GIFEC’s rural 4G upgrade plan – Rashid Tanko Computer",
+      "link": "https://www.myjoyonline.com/gh%c2%a245m-budget-allocation-inadequate-for-gifecs-rural-4g-upgrade-plan-rashid-tanko-computer/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-06T06:26:30.000Z",
+      "summary": "The GH¢45 million earmarked in the 2027 Budget for upgrading rural telephony sites to 4G will fall significantly short of the funding required, according to the Ghana Investment Fund for…",
+      "categories": [
+        "National",
+        "4G",
+        "Budget",
+        "GIFEC",
+        "Rashid Tanko Computer"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "La Pleasure Beach chairman challenges High Court dismissal of management suit",
       "link": "https://www.myjoyonline.com/la-pleasure-beach-chairman-challenges-high-court-dismissal-of-management-suit/",
@@ -120,19 +135,6 @@ window.GDC_PAPERS = {
         "Ofori Panin",
         "Okyenhene",
         "Sir Sam Jonah"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "UPSA honours former lecturer for his role in composing the university anthem",
-      "link": "https://www.myjoyonline.com/upsa-honours-former-lecturer-for-his-role-in-composing-the-university-anthem/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-05T21:06:54.000Z",
-      "summary": "The University of Professional Studies, Accra (UPSA), one of Ghana's top academic institutions, has honoured the committee that composed the University's anthem, as part of its commitment…",
-      "categories": [
-        "News",
-        "Dr. Brian Senyo Akrong",
-        "UPSA"
       ],
       "site": "https://www.myjoyonline.com/"
     },
