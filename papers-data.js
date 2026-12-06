@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-06T13:34:12.140Z",
+  "updated": "2026-12-06T13:44:12.918Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,44 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ashaiman Assembly outlines interventions to boost agriculture",
+      "link": "https://www.graphic.com.gh/news/general-news/ashaiman-assembly-outlines-interventions-to-boost-agriculture.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-06T13:43:32.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "KGL Foundation says five-year interventions have reached over 500,000 Ghanaians",
+      "link": "https://www.myjoyonline.com/kgl-foundation-says-five-year-interventions-have-reached-over-500000-ghanaians/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-06T13:39:24.000Z",
+      "summary": "The KGL Foundation says its interventions in education, healthcare, sports and youth development have reached more than 500,000 Ghanaians in its first five years. The Foundation also…",
+      "categories": [
+        "National",
+        "Interventions",
+        "KGL Foundation"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Bawumia criticises third-term presidential talks, calls for respect for Ghana’s constitution",
+      "link": "https://www.myjoyonline.com/bawumia-criticises-third-term-presidential-talks-calls-for-respect-for-ghanas-constitution/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-06T13:31:03.000Z",
+      "summary": "NPP flagbearer Dr Mahamudu Bawumia has criticised calls and discussions about a possible third presidential term for President John Dramani Mahama, calling the debate strange and…",
+      "categories": [
+        "HP News 1",
+        "National",
+        "Politics",
+        "Bawumia"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Mahama announces local food procurement law and minimum guaranteed prices",
       "link": "https://www.graphic.com.gh/news/general-news/mahama-announces-local-food-procurement-law-and-minimum-guaranteed-prices.html",
@@ -132,23 +170,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "KGL Foundation marks 5 years, announces multi-million dollar fund to sustain its projects",
-      "link": "https://www.myjoyonline.com/kgl-foundation-marks-5-years-announces-multi-million-dollar-fund-to-sustain-its-projects/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-06T09:38:52.000Z",
-      "summary": "The KGL Foundation is planning to set up a multi-million-dollar endowment fund to ensure its development projects continue to benefit Ghanaians long after its founders are gone. The fund…",
-      "categories": [
-        "Economy",
-        "HP Business 1",
-        "HP News 1",
-        "National",
-        "Alex Apau Dadey. Julius Debrah at KGL",
-        "KGL Foundations",
-        "KGL Group"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Sarkodie's property search: What the Narcotics Control Commission Act says about warrantless searches",
       "link": "https://www.graphic.com.gh/news/general-news/sarkodies-property-search-what-the-narcotics-control-commission-act-says-about-warrantless-searches.html",
       "source": "Daily Graphic",
@@ -182,21 +203,6 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Galamsey threatens farm labour supply, food production – former PFAG President",
-      "link": "https://www.myjoyonline.com/galamsey-threatens-farm-labour-supply-food-production-former-pfag-president/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-06T08:29:00.000Z",
-      "summary": "Former President of the Peasant Farmers Association of Ghana (PFAG), Wepia Addo Awal Adugwala, has warned that the growing movement of farm workers into illegal small-scale mining…",
-      "categories": [
-        "HP News 9",
-        "National",
-        "Food",
-        "former PFAG President",
-        "Galamsey"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Sir Sam Jonah becomes first recipient of elevated Okyeman Kanea Kɛseɛ honour",
       "link": "https://www.graphic.com.gh/news/general-news/sir-sam-jonah-becomes-first-recipient-of-elevated-okyeman-kanea-kesee-honour.html",
       "source": "Daily Graphic",
@@ -212,17 +218,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/ghana-meteo-forecasts-sunny-afternoon-with-isolated-thunderstorms.html",
       "source": "Daily Graphic",
       "published": "2026-12-05T13:39:45.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Upper West Best Farmer Dimah Gbene Iddrisu John wins double-cabin pickup",
-      "link": "https://www.graphic.com.gh/news/general-news/upper-west-best-farmer-dimah-gbene-iddrisu-john-wins-double-cabin-pickup.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-05T12:33:38.000Z",
       "summary": "",
       "categories": [
         "General News"
