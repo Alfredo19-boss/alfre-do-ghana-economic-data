@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-06T06:38:18.670Z",
+  "updated": "2026-12-06T06:58:18.869Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,25 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Africa’s anti-doping problem may be a communication problem, study finds",
+      "link": "https://www.myjoyonline.com/africas-anti-doping-problem-may-be-a-communication-problem-study-finds/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-06T06:56:36.000Z",
+      "summary": "African athletes may be affected more by communication failures than by individual choices, according to a new study by Erasmus Kwaw of Texas Tech University and Prof. Dominic Sagoe of the…",
+      "categories": [
+        "International",
+        "National",
+        "Other Sports",
+        "Sports",
+        "Africa",
+        "Athletes",
+        "Doping",
+        "Erasmus Kwao",
+        "Prof Dominic Sagoe"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "BOPP Credit Union named Best Credit Union in Agricultural Financing at Pan-African FIAC Awards in Kigali",
       "link": "https://www.myjoyonline.com/bopp-credit-union-named-best-credit-union-in-agricultural-financing-at-pan-african-fiac-awards-in-kigali/",
@@ -117,20 +136,6 @@ window.GDC_PAPERS = {
         "HP Opinion 1",
         "Christmas",
         "Ghana"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana’s Go Networking Organization LBG wins social impact award at Global Entrepreneurs Festival in Cairo",
-      "link": "https://www.myjoyonline.com/ghanas-go-networking-organization-lbg-wins-social-impact-award-at-global-entrepreneurs-festival-in-cairo/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-05T23:34:46.000Z",
-      "summary": "The award recognises the organisation’s outstanding contribution to social change, particularly through its healthcare support, skills development, and job creation initiatives in…",
-      "categories": [
-        "Business",
-        "Global Entrepreneurs Festival",
-        "Go Networking Organization LBG",
-        "Social Impact Award"
       ],
       "site": "https://www.myjoyonline.com/"
     },
