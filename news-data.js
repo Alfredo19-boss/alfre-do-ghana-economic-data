@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-06T16:14:09.935Z",
+  "updated": "2026-12-06T19:52:21.077Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,34 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Ambassador Smith engages Harvard scholars to channel academic expertise into National development",
+      "link": "https://www.myjoyonline.com/ambassador-smith-engages-harvard-scholars-to-channel-academic-expertise-into-national-development/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-06T19:37:39.000Z",
+      "summary": "Ghana’s Ambassador to the United States, Victor Emmanuel Smith, has proposed a partnership to connect Ghanaian academics, researchers and business professionals in the US with institutions…"
+    },
+    {
+      "title": "Standard Chartered restores digital banking services in some countries after outage",
+      "link": "https://www.myjoyonline.com/standard-chartered-restores-digital-banking-services-in-some-countries-after-outage/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-06T19:21:59.000Z",
+      "summary": "Standard Chartered (STAN.L), opens new tab said on Sunday it had ​restored mobile banking in markets including Singapore ‌and Hong Kong after temporarily suspending internet and mobile…"
+    },
+    {
+      "title": "Labour Minister urges Russia to invest in local processing of gold, cocoa and bauxite",
+      "link": "https://www.myjoyonline.com/labour-minister-urges-russia-to-invest-in-local-processing-of-gold-cocoa-and-bauxite/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-06T19:18:44.000Z",
+      "summary": "Labour, Employment and Relations Minister Emmanuel Kwadwo Agyekum has urged Russia to invest in local processing of gold, cocoa and bauxite, saying the country must move beyond exporting…"
+    },
+    {
+      "title": "Wealth must benefit society, not just business owners – Chief of Staff",
+      "link": "https://www.myjoyonline.com/wealth-must-benefit-society-not-just-business-owners-chief-of-staff/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-06T17:58:46.000Z",
+      "summary": "Chief of Staff, Julius Debrah, has urged Ghanaian businesses to look beyond profit-making and ensure that the wealth they create also improves the lives of people and communities."
+    },
     {
       "title": "Unlocking Ghana’s Tourism Potential: 4 Strategic Policy Reforms to Lower Costs & Boost Visitor Arrivals",
       "link": "https://thehighstreetjournal.com/unlocking-ghanas-tourism-potential-4-strategic-policy-reforms-to-lower-costs-boost-visitor-arrivals/",
@@ -1042,34 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-03T06:38:00.000Z",
       "summary": "Ghanaian-born entrepreneur Bright Obeng has brought together 160 chief financial officers (CFOs) and invited guests at the inaugural CFO Gala in Brussels, Belgium, in a move to strengthen…"
-    },
-    {
-      "title": "Mine Ownership Debate: Is It About Who Simply Owns the Mine or Who Delivers Greatest Benefits?",
-      "link": "https://thehighstreetjournal.com/mine-ownership-debate-is-it-about-who-simply-owns-the-mine-or-who-delivers-greatest-benefits/",
-      "source": "The High Street Journal",
-      "published": "2026-12-03T05:05:00.000Z",
-      "summary": "Alfred Appiah argues Ghana’s mining ownership debate should prioritise economic and community benefits over nationality, urging stronger local content, skills development, community…"
-    },
-    {
-      "title": "AI Governance Moves into Ghana’s Boardrooms as Samuel Boateng Presents New Book",
-      "link": "https://thehighstreetjournal.com/ai-governance-moves-into-ghanas-boardrooms-as-samuel-boateng-presents-new-book/",
-      "source": "The High Street Journal",
-      "published": "2026-12-03T05:04:56.000Z",
-      "summary": "Dr. Samuel Boateng has presented his AI governance book to Ghanaian leaders, regulators, business executives and academics, promoting responsible technology adoption and institutional…"
-    },
-    {
-      "title": "Cashew Stakeholders Demand Halt to Export Ban, Wider Consultation",
-      "link": "https://thehighstreetjournal.com/cashew-stakeholders-demand-halt-to-export-ban-wider-consultation/",
-      "source": "The High Street Journal",
-      "published": "2026-12-03T05:03:00.000Z",
-      "summary": "Bono cashew stakeholders warn that a proposed three-month export ban could weaken farmgate prices, disrupt trade contracts and threaten livelihoods unless domestic processing capacity and…"
-    },
-    {
-      "title": "Cyberattacks Expose Financial Inclusion Risks as Experts Urge Stronger Protection for Vulnerable Customers",
-      "link": "https://thehighstreetjournal.com/cyberattacks-expose-financial-inclusion-risks-as-experts-urge-stronger-protection-for-vulnerable-customers/",
-      "source": "The High Street Journal",
-      "published": "2026-12-03T05:02:00.000Z",
-      "summary": "Cybersecurity concerns are exposing risks to Ghana's digital finance expansion, with experts urging stronger consumer protection, accessible customer support and practical fraud prevention…"
     }
   ]
 };

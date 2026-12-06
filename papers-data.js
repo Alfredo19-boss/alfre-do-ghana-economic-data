@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-06T16:14:12.277Z",
+  "updated": "2026-12-06T19:52:23.395Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,21 +21,140 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
-      "title": "‘It is not of God’ – Presby Moderator tells Mahama to ignore ‘wrong’ third-term prophecies",
-      "link": "https://www.myjoyonline.com/it-is-not-of-god-presby-moderator-tells-mahama-to-ignore-wrong-third-term-prophecies/",
+      "title": "Ambassador Smith engages Harvard scholars to channel academic expertise into National development",
+      "link": "https://www.myjoyonline.com/ambassador-smith-engages-harvard-scholars-to-channel-academic-expertise-into-national-development/",
       "source": "MyJoyOnline",
-      "published": "2026-12-06T16:06:23.000Z",
-      "summary": "The Moderator of the General Assembly of the Presbyterian Church of Ghana, Rt. Rev. Dr Abraham Nana Opare Kwakye, has urged President John Dramani Mahama to disregard calls by some pastors…",
+      "published": "2026-12-06T19:37:39.000Z",
+      "summary": "Ghana’s Ambassador to the United States, Victor Emmanuel Smith, has proposed a partnership to connect Ghanaian academics, researchers and business professionals in the US with institutions…",
       "categories": [
-        "News",
-        "Top Story",
-        "Ghana",
-        "John Mahama",
-        "Presby",
-        "Presby Moderator",
-        "Third term"
+        "Business",
+        "National",
+        "Ambassador Smith",
+        "harvard scholars"
       ],
       "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "CPP Council of Elders rejects purported Interim Management Committee, threatens legal action",
+      "link": "https://www.myjoyonline.com/cpp-council-of-elders-rejects-purported-interim-management-committee-threatens-legal-action/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-06T19:25:03.000Z",
+      "summary": "The Convention People’s Party (CPP) Council of Elders has rejected the formation of a purported Interim Management Committee, describing it as unconstitutional and threatening to challenge…",
+      "categories": [
+        "National",
+        "Politics",
+        "court",
+        "CPP Council of Elders"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Standard Chartered restores digital banking services in some countries after outage",
+      "link": "https://www.myjoyonline.com/standard-chartered-restores-digital-banking-services-in-some-countries-after-outage/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-06T19:21:59.000Z",
+      "summary": "Standard Chartered (STAN.L), opens new tab said on Sunday it had ​restored mobile banking in markets including Singapore ‌and Hong Kong after temporarily suspending internet and mobile…",
+      "categories": [
+        "Banking and Finance",
+        "Business"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Labour Minister urges Russia to invest in local processing of gold, cocoa and bauxite",
+      "link": "https://www.myjoyonline.com/labour-minister-urges-russia-to-invest-in-local-processing-of-gold-cocoa-and-bauxite/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-06T19:18:44.000Z",
+      "summary": "Labour, Employment and Relations Minister Emmanuel Kwadwo Agyekum has urged Russia to invest in local processing of gold, cocoa and bauxite, saying the country must move beyond exporting…",
+      "categories": [
+        "Business",
+        "National",
+        "Bauxite",
+        "Cocoa",
+        "Gold",
+        "Labour Minister"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Some Supreme Court cases should end at Court of Appeal – Justice Ackaah-Boafo",
+      "link": "https://www.myjoyonline.com/some-supreme-court-cases-should-end-at-court-of-appeal-justice-ackaah-boafo/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-06T18:11:56.000Z",
+      "summary": "Supreme Court Justice Kweku Ackaah-Boafo has called for a review of the court's jurisdiction, proposing that some cases should end at the Court of Appeal to reduce the workload of the…",
+      "categories": [
+        "HP News 6",
+        "National",
+        "News",
+        "Court of Appeal",
+        "Justice Ackaah-Boafo",
+        "Supreme Court"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Justice Ackaah-Boafo calls for constitutional reforms to reduce Supreme Court workload",
+      "link": "https://www.myjoyonline.com/justice-ackaah-boafo-calls-for-constitutional-reforms-to-reduce-supreme-court-workload/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-06T18:09:28.000Z",
+      "summary": "Supreme Court Justice Kweku Ackaah-Boafo has called for constitutional reforms to reduce the workload of Ghana's apex court, arguing that its current jurisdiction allows too many cases to…",
+      "categories": [
+        "News",
+        "Justice Kweku Ackaah-Boafo",
+        "Supreme Court"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Wealth must benefit society, not just business owners – Chief of Staff",
+      "link": "https://www.myjoyonline.com/wealth-must-benefit-society-not-just-business-owners-chief-of-staff/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-06T17:58:46.000Z",
+      "summary": "Chief of Staff, Julius Debrah, has urged Ghanaian businesses to look beyond profit-making and ensure that the wealth they create also improves the lives of people and communities.",
+      "categories": [
+        "Economy",
+        "National",
+        "News",
+        "Chief of Staff",
+        "Julius Debrah",
+        "KGL Foundation",
+        "KGL Group"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Libya releases four Ghanaians after Ablakwa’s intervention",
+      "link": "https://www.myjoyonline.com/libya-releases-four-ghanaians-after-ablakwas-intervention/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-06T17:09:50.000Z",
+      "summary": "Foreign Affairs Minister Samuel Okudzeto Ablakwa has secured the release of four Ghanaians detained in Libya following a diplomatic appeal to the North African country’s government.",
+      "categories": [
+        "HP News 5",
+        "Libya"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Four Ghanaians released from Libyan detention centres",
+      "link": "https://www.graphic.com.gh/news/general-news/four-ghanaians-released-from-libyan-detention-centres.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-06T16:34:21.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Dr Samuel Boateng presents AI governance book to former President Kufuor",
+      "link": "https://www.graphic.com.gh/news/general-news/dr-samuel-boateng-presents-ai-governance-book-to-former-president-kufuor.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-06T16:26:17.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "OmniBSIC Bank renovates Radiology Reporting Room at Korle Bu",
@@ -58,111 +177,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Three suspects arrested over killing of Ghanaian teenager in New York – Ablakwa",
-      "link": "https://www.myjoyonline.com/three-suspects-arrested-over-killing-of-ghanaian-teenager-in-new-york-ablakwa/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-06T15:30:10.000Z",
-      "summary": "Ghana's Foreign Affairs Minister, Samuel Okudzeto Ablakwa, says US authorities have arrested all three suspects in connection with the fatal shooting of 15-year-old Ghanaian national Javits…",
-      "categories": [
-        "News",
-        "Ghana",
-        "Javits"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana commends US authorities as all three suspects in killing of 15-year-old Javits Frimpong arrested",
-      "link": "https://www.myjoyonline.com/ghana-commends-us-authorities-as-all-three-suspects-in-killing-of-15-year-old-javits-frimpong-arrested/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-06T15:25:07.000Z",
-      "summary": "The Government of Ghana has commended US law enforcement authorities following the arrest of three suspects in connection with the fatal shooting of 15-year-old Ghanaian national Javits…",
-      "categories": [
-        "HP News 7",
-        "National",
-        "News",
-        "Javits Frimpong",
-        "three suspects",
-        "US authorities"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "One Million Coders. One Million Promises. Where are the results? – Musah Superior asks",
-      "link": "https://www.myjoyonline.com/one-million-coders-one-million-promises-where-are-the-results-musah-superior-asks/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-06T15:22:15.000Z",
-      "summary": "n the 2024 electioneering campaign, the National Democratic Congress (NDC) made a go-getting promise to Ghana's young people: the One Million Coders Programme, an ambitious initiative under…",
-      "categories": [
-        "HP Opinion 1",
-        "In Focus",
-        "National",
-        "Opinion",
-        "Musah Superior",
-        "One Million Coders",
-        "Promises"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "NPP and NDC: ‘Don’t just pray for them, join them’ – Duncan-Williams tells Christians",
-      "link": "https://www.myjoyonline.com/npp-and-ndc-dont-just-pray-for-them-join-them-duncan-williams-tells-christians/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-06T15:14:45.000Z",
-      "summary": "Archbishop Nicholas Duncan-Williams has challenged Christians who are dissatisfied with the country’s political leadership to move beyond prayers and criticism and become actively involved…",
-      "categories": [
-        "HP News 1",
-        "News",
-        "NDC",
-        "NPP"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Osagyefo Nkrumah Foundation supports widows and orphans in Upper West Akim",
-      "link": "https://www.myjoyonline.com/osagyefo-nkrumah-foundation-supports-widows-and-orphans-in-upper-west-akim/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-06T15:14:19.000Z",
-      "summary": "More than 250 widows, widowers and orphans in the Upper West Akim Constituency of the Eastern Region have received material and livelihood support from the Osagyefo Nkrumah Foundation, a…",
-      "categories": [
-        "Regional",
-        "Osagyefo Nkrumah Foundation",
-        "Upper West Akim",
-        "Widows"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "NYPD investigates robbery, mistaken identity theories in killing of Javits Frimpong",
-      "link": "https://www.myjoyonline.com/nypd-investigates-robbery-mistaken-identity-theories-in-killing-of-javits-frimpong/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-06T15:13:12.000Z",
-      "summary": "The New York Police Department (NYPD) is investigating attempted robbery and mistaken identity as possible motives behind the killing of 15-year-old Ghanaian teenager, Javits Frimpong. NYPD…",
-      "categories": [
-        "Crime",
-        "HP News 8",
-        "International",
-        "National",
-        "Javits Frimpong",
-        "NYPD"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "One dead, five injured in land-guard clash over sand-winning",
-      "link": "https://www.myjoyonline.com/one-dead-five-injured-in-land-guard-clash-over-sand-winning/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-06T15:07:59.000Z",
-      "summary": "One person has been killed and five others injured in a violent confrontation between residents of Kwaboanta in the Ayensuano District of the Eastern Region and suspected land guards over…",
-      "categories": [
-        "HP News 10",
-        "National",
-        "News",
-        "land-guard",
-        "sand-winning"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Join political parties, stop just praying and criticising – Archbishop Duncan-Williams tells Christians",
@@ -202,28 +216,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/all-three-suspects-in-javits-badu-killing-in-us-arrested-foreign-affairs-ministry-confirms.html",
       "source": "Daily Graphic",
       "published": "2026-12-06T12:48:43.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Woman steals five-week-old baby to replace lost pregnancy; Facebook video leads to two arrests",
-      "link": "https://www.graphic.com.gh/news/general-news/woman-steals-five-week-old-baby-to-replace-lost-pregnancy-facebook-video-leads-to-two-arrests.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-06T12:37:58.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Sarkodie's property search: What the Narcotics Control Commission Act says about warrantless searches",
-      "link": "https://www.graphic.com.gh/news/general-news/sarkodies-property-search-what-the-narcotics-control-commission-act-says-about-warrantless-searches.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-06T09:12:35.000Z",
       "summary": "",
       "categories": [
         "General News"
@@ -297,28 +289,6 @@ window.GDC_PAPERS = {
       "summary": "The Ghana Education Service (GES) has joined the world to celebrate the strength, talent, resilience and limitless potential of Persons With Disabilities as the world marks International…",
       "categories": [
         "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Army wins 2026 tri-service shooting competition",
-      "link": "https://ghanaiantimes.com.gh/army-wins-2026-tri-service-shooting-competition/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-03T17:22:10.000Z",
-      "summary": "FROM NELLY QUARCOOPOME, BUNDASE The Ghana Army has clinched the overall title at the 2026 Biennial Tri-Service Shooting Competition, codenamed EXERCISE FIREBLAST, with an impressive 2,662…",
-      "categories": [
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Banks urged to assess environmental risks before lending",
-      "link": "https://ghanaiantimes.com.gh/banks-urged-to-assess-environmental-risks-before-lending/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-03T17:20:22.000Z",
-      "summary": "Ghanaian banks and other financial institutions have been urged to assess the environmental impact of businesses before granting loans, as biodiversity loss threatens the country’s natural…",
-      "categories": [
         "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
