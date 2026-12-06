@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-06T22:52:23.371Z",
+  "updated": "2026-12-06T23:02:23.084Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Amin Adam writes: Is GoldBod recording further losses?",
+      "link": "https://www.myjoyonline.com/amin-adam-writes-is-goldbod-recording-further-losses/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-06T22:53:56.000Z",
+      "summary": "Ten questions on GoldBod’s hedging operations and the delay in its November FX update I have been following GoldBod’s foreign exchange intermediation since it assumed responsibility for…",
+      "categories": [
+        "Opinion",
+        "Amin Adam",
+        "Goldbod"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "GoldBod’s November FX update overdue as banks ration dollars – Amin Adam",
       "link": "https://www.myjoyonline.com/goldbods-november-fx-update-overdue-as-banks-ration-dollars-amin-adam/",
@@ -112,23 +125,6 @@ window.GDC_PAPERS = {
         "Arsenal",
         "Mohammed Kudus",
         "Tottenham Hotspur"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "9 out of 21 banks within BoG’s 10% NPL threshold – PwC Quarterly Banking Report",
-      "link": "https://www.myjoyonline.com/9-out-of-21-banks-within-bogs-10-npl-threshold-pwc-quarterly-banking-report/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-06T21:26:57.000Z",
-      "summary": "The average gross Non-Performing Loans (NPL) ratio of banks improved to 15.4% in quarter 3 2026, as nine of 21 banks are now within the Bank of Ghana’s 10% threshold. This is up from six…",
-      "categories": [
-        "Banking and Finance",
-        "Business",
-        "HP Business 1",
-        "BoG",
-        "Car",
-        "NPL",
-        "PwC"
       ],
       "site": "https://www.myjoyonline.com/"
     },
