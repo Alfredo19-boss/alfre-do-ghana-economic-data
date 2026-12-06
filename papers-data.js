@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-06T15:14:11.874Z",
+  "updated": "2026-12-06T15:24:12.538Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,49 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "NPP and NDC: ‘Don’t just pray for them, join them’ – Duncan-Williams tells Christians",
+      "link": "https://www.myjoyonline.com/npp-and-ndc-dont-just-pray-for-them-join-them-duncan-williams-tells-christians/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-06T15:14:45.000Z",
+      "summary": "Archbishop Nicholas Duncan-Williams has challenged Christians who are dissatisfied with the country’s political leadership to move beyond prayers and criticism and become actively involved…",
+      "categories": [
+        "HP News 1",
+        "News",
+        "NDC",
+        "NPP"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Osagyefo Nkrumah Foundation supports widows and orphans in Upper West Akim",
+      "link": "https://www.myjoyonline.com/osagyefo-nkrumah-foundation-supports-widows-and-orphans-in-upper-west-akim/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-06T15:14:19.000Z",
+      "summary": "More than 250 widows, widowers and orphans in the Upper West Akim Constituency of the Eastern Region have received material and livelihood support from the Osagyefo Nkrumah Foundation, a…",
+      "categories": [
+        "Regional",
+        "Osagyefo Nkrumah Foundation",
+        "Upper West Akim",
+        "Widows"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "NYPD investigates robbery, mistaken identity theories in killing of Javits Frimpong",
+      "link": "https://www.myjoyonline.com/nypd-investigates-robbery-mistaken-identity-theories-in-killing-of-javits-frimpong/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-06T15:13:12.000Z",
+      "summary": "The New York Police Department (NYPD) is investigating attempted robbery and mistaken identity as possible motives behind the killing of 15-year-old Ghanaian teenager, Javits Frimpong. NYPD…",
+      "categories": [
+        "Crime",
+        "International",
+        "National",
+        "Javits Frimpong",
+        "NYPD"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "One dead, five injured in land-guard clash over sand-winning",
       "link": "https://www.myjoyonline.com/one-dead-five-injured-in-land-guard-clash-over-sand-winning/",
@@ -125,36 +168,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Two sisters arrested over alleged theft of a five-week-old baby",
-      "link": "https://www.myjoyonline.com/two-sisters-arrested-over-alleged-theft-of-a-five-week-old-baby/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-06T13:07:14.000Z",
-      "summary": "A five-week-old baby girl who went missing from her mother’s home at Opeikuma in the Central Region has been rescued, with two women arrested in connection with the alleged abduction.",
-      "categories": [
-        "HP News 1",
-        "National",
-        "News",
-        "Baby",
-        "Police",
-        "Stolen"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Sissala East MP awards farmers with 8 motorcycles and 1 tricycle at 42nd National Farmers’ Day celebration",
-      "link": "https://www.myjoyonline.com/sissala-east-mp-awards-farmers-with-8-motorcycles-and-1-tricycle-at-42nd-national-farmers-day-celebration/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-06T12:49:06.000Z",
-      "summary": "The Member of Parliament for Sissala East, Mohammed Issah Bataglia, has rewarded farmers in the constituency with eight motorbikes and one Motor King as part of his special awards scheme…",
-      "categories": [
-        "Regional",
-        "42nd National Farmers’ Day",
-        "Farmers",
-        "Sissala East"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "All 3 suspects in killing of Ghanaian teenager Javits Badu arrested in New York",
       "link": "https://www.graphic.com.gh/news/general-news/all-three-suspects-in-javits-badu-killing-in-us-arrested-foreign-affairs-ministry-confirms.html",
       "source": "Daily Graphic",
@@ -164,21 +177,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "How Martin Luther Health Training School is creating a second chance for students shut out by the quota system",
-      "link": "https://www.myjoyonline.com/how-martin-luther-health-training-school-is-creating-a-second-chance-for-students-shut-out-by-the-quota-system/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-06T12:39:53.000Z",
-      "summary": "For many aspiring healthcare professionals in Ghana, the dream of a career in health comes to an abrupt halt at the gates of government training institutions, where the quota system leaves…",
-      "categories": [
-        "Education",
-        "HP News 10",
-        "National",
-        "Martin Luther Health Training School",
-        "Students"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Woman steals five-week-old baby to replace lost pregnancy; Facebook video leads to two arrests",
