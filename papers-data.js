@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-06T06:58:18.869Z",
+  "updated": "2026-12-06T07:23:18.233Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,22 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ghanaian creative Nana Antwi Bosiako explores identity and human stories through photography exhibition",
+      "link": "https://www.myjoyonline.com/ghanaian-creative-nana-antwi-bosiako-explores-identity-and-human-stories-through-photography-exhibition/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-06T07:22:43.000Z",
+      "summary": "A photography exhibition in Accra is using wooden frames and black-and-white portraits to explore identity, personal aspirations and the stories behind everyday lives. Ghanaian writer…",
+      "categories": [
+        "Art & Design",
+        "Events",
+        "National",
+        "Nana Antwi Boasiako",
+        "Photography",
+        "The Frame Within the Frame"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Africa’s anti-doping problem may be a communication problem, study finds",
       "link": "https://www.myjoyonline.com/africas-anti-doping-problem-may-be-a-communication-problem-study-finds/",
@@ -121,21 +137,6 @@ window.GDC_PAPERS = {
         "Jimmy Aglah",
         "Republic of Uncommon Sense",
         "Uncommon Sense"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana ranks among the most expensive Christmas destinations to visit",
-      "link": "https://www.myjoyonline.com/ghana-ranks-among-the-most-expensive-christmas-destinations-to-visit/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-05T23:51:21.000Z",
-      "summary": "Ghana is one of the countries many people want to visit. The Year of Return, Christmas in Ghana, and Detty December have consistently driven volumes of passengers to Ghana. Next year, Ghana…",
-      "categories": [
-        "Comp. Opinion",
-        "HP Obituary 3",
-        "HP Opinion 1",
-        "Christmas",
-        "Ghana"
       ],
       "site": "https://www.myjoyonline.com/"
     },
