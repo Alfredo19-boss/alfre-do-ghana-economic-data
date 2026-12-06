@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-06T19:52:23.395Z",
+  "updated": "2026-12-06T20:02:24.082Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Heart of Lions snatch last-minute win against Vision FC",
+      "link": "https://www.myjoyonline.com/heart-of-lions-snatch-last-minute-win-against-vision-fc/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-06T19:56:18.000Z",
+      "summary": "Kpando Heart of Lions left it late in Kpando as they scored a last-minute goal in the 95th minute to secure all three points against Vision FC in their Matchday 13 game of the 2026/27 Ghana…",
+      "categories": [
+        "Football",
+        "HP Sports 3",
+        "Ghana Premier League",
+        "Heart of Lions"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Ambassador Smith engages Harvard scholars to channel academic expertise into National development",
       "link": "https://www.myjoyonline.com/ambassador-smith-engages-harvard-scholars-to-channel-academic-expertise-into-national-development/",
@@ -119,18 +133,6 @@ window.GDC_PAPERS = {
         "Julius Debrah",
         "KGL Foundation",
         "KGL Group"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Libya releases four Ghanaians after Ablakwa’s intervention",
-      "link": "https://www.myjoyonline.com/libya-releases-four-ghanaians-after-ablakwas-intervention/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-06T17:09:50.000Z",
-      "summary": "Foreign Affairs Minister Samuel Okudzeto Ablakwa has secured the release of four Ghanaians detained in Libya following a diplomatic appeal to the North African country’s government.",
-      "categories": [
-        "HP News 5",
-        "Libya"
       ],
       "site": "https://www.myjoyonline.com/"
     },
