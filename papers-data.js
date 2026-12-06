@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-06T15:34:12.114Z",
+  "updated": "2026-12-06T15:44:12.545Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -52,9 +52,10 @@ window.GDC_PAPERS = {
       "link": "https://www.myjoyonline.com/one-million-coders-one-million-promises-where-are-the-results-musah-superior-asks/",
       "source": "MyJoyOnline",
       "published": "2026-12-06T15:22:15.000Z",
-      "summary": "In the 2024 electioneering campaign, the National Democratic Congress (NDC) made a go-getting promise to Ghana’s young people: the One Million Coders Programme, an ambitious initiative…",
+      "summary": "n the 2024 electioneering campaign, the National Democratic Congress (NDC) made a go-getting promise to Ghana's young people: the One Million Coders Programme, an ambitious initiative under…",
       "categories": [
         "HP Opinion 1",
+        "In Focus",
         "National",
         "Opinion",
         "Musah Superior",
@@ -99,6 +100,7 @@ window.GDC_PAPERS = {
       "summary": "The New York Police Department (NYPD) is investigating attempted robbery and mistaken identity as possible motives behind the killing of 15-year-old Ghanaian teenager, Javits Frimpong. NYPD…",
       "categories": [
         "Crime",
+        "HP News 8",
         "International",
         "National",
         "Javits Frimpong",
