@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-06T08:03:16.498Z",
+  "updated": "2026-12-06T11:24:08.548Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,34 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Keta Agriculture Faces Financing, Mechanisation Gaps Despite New Government Support",
+      "link": "https://thehighstreetjournal.com/keta-agriculture-faces-financing-mechanisation-gaps-despite-new-government-support/",
+      "source": "The High Street Journal",
+      "published": "2026-12-06T10:30:39.000Z",
+      "summary": "Keta’s agricultural growth faces financing, mechanisation and input challenges despite government interventions, prompting calls for private investment, affordable credit and youth…"
+    },
+    {
+      "title": "KGL Foundation marks 5 years, announces multi-million dollar fund to sustain its projects",
+      "link": "https://www.myjoyonline.com/kgl-foundation-marks-5-years-announces-multi-million-dollar-fund-to-sustain-its-projects/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-06T09:38:52.000Z",
+      "summary": "The KGL Foundation is planning to set up a multi-million-dollar endowment fund to ensure its development projects continue to benefit Ghanaians long after its founders are gone. The fund…"
+    },
+    {
+      "title": "Stone-Covered Medians: The Economic Cost of Losing Urban Greenery",
+      "link": "https://thehighstreetjournal.com/stone-covered-medians-the-economic-cost-of-losing-urban-greenery/",
+      "source": "The High Street Journal",
+      "published": "2026-12-06T09:30:53.000Z",
+      "summary": "Architect Tony Yaw Asare questions the long-term cost implications of replacing roadside greenery with stones, citing drainage, sanitation, and environmental concerns."
+    },
+    {
+      "title": "Ghana Ranks Among the Most Expensive Christmas Destinations to Visit",
+      "link": "https://thehighstreetjournal.com/ghana-ranks-among-the-most-expensive-christmas-destinations-to-visit/",
+      "source": "The High Street Journal",
+      "published": "2026-12-06T08:56:04.000Z",
+      "summary": "By Appiah Kusi Adomako, Esq Ghana is one of the countries many people want to visit. The Year of Return, Christmas in Ghana, and Detty December have consistently driven volumes of…"
+    },
     {
       "title": "How Meal Planning Around 10 Cheaper Staples Can Stretch Your Cedi as Inflation Drops to 5.4%",
       "link": "https://thehighstreetjournal.com/how-meal-planning-around-10-cheaper-staples-can-stretch-your-cedi-as-inflation-drops-to-5-4/",
@@ -1042,34 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-02T17:51:04.000Z",
       "summary": "Ahead of December 4 Farmers’ Day, Bono Region is seeking greater investment in cashew, livestock, affordable farm inputs, agricultural credit and rural roads to strengthen production and…"
-    },
-    {
-      "title": "Ing. Professor Douglas Boateng to address African public procurement leaders in Freetown",
-      "link": "https://www.myjoyonline.com/ing-professor-douglas-boateng-to-address-african-public-procurement-leaders-in-freetown/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-02T16:45:21.000Z",
-      "summary": "Ing. Professor Douglas Boateng will deliver a keynote address at the Sixth General Assembly of the African Public Procurement Network (APPN) in Freetown, Sierra Leone, from December 8 to…"
-    },
-    {
-      "title": "About 3.7m Ghanaians do not have access to electricity, government to add 1400MW of power – Deputy Energy Minister",
-      "link": "https://www.myjoyonline.com/about-3-7m-ghanaians-do-not-have-access-to-electricity-government-to-add-1400mw-of-power-deputy-energy-minister/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-02T15:46:31.000Z",
-      "summary": "“The government is targeting universal electricity access by 2030, while prioritising reliable, sustainable and affordable power to support households, businesses and public institutions”…"
-    },
-    {
-      "title": "GoldBod silence on November FX figures raises concerns among banks, businesses",
-      "link": "https://www.myjoyonline.com/goldbod-silence-on-november-fx-figures-raises-concerns-among-banks-businesses/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-02T15:35:50.000Z",
-      "summary": "Concern is growing among commercial banks and businesses over the Ghana Gold Board's failure to publish its November foreign exchange performance and December projection, with senior…"
-    },
-    {
-      "title": "Ghana’s Inflation Eases to 5.4% in November as Services Drive Price Pressures",
-      "link": "https://thehighstreetjournal.com/ghanas-inflation-eases-to-5-4-in-november-as-services-drive-price-pressures/",
-      "source": "The High Street Journal",
-      "published": "2026-12-02T15:19:54.000Z",
-      "summary": "Annual inflation falls from 6.3% a year ago, but monthly prices rise by 0.8% as service costs remain elevated."
     }
   ]
 };

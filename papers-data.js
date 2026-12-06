@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-06T08:03:19.132Z",
+  "updated": "2026-12-06T11:24:10.346Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,70 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "ActionAid Ghana leads stakeholders in Jirapa to sign commitment to end child marriage",
+      "link": "https://www.myjoyonline.com/actionaid-ghana-leads-stakeholders-in-jirapa-to-sign-commitment-to-end-child-marriage/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-06T09:50:06.000Z",
+      "summary": "Stakeholders in Jirapa have renewed calls to end child marriage, describing the practice as a violation of girls’ rights, a threat to their health and education, and a major obstacle to…",
+      "categories": [
+        "News",
+        "Action Aid",
+        "Child marriage",
+        "Girl child"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "KGL Foundation marks 5 years, announces multi-million dollar fund to sustain its projects",
+      "link": "https://www.myjoyonline.com/kgl-foundation-marks-5-years-announces-multi-million-dollar-fund-to-sustain-its-projects/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-06T09:38:52.000Z",
+      "summary": "The KGL Foundation is planning to set up a multi-million-dollar endowment fund to ensure its development projects continue to benefit Ghanaians long after its founders are gone. The fund…",
+      "categories": [
+        "Economy",
+        "HP Business 1",
+        "HP News 1",
+        "National",
+        "Alex Apau Dadey. Julius Debrah at KGL",
+        "KGL Foundations",
+        "KGL Group"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Sarkodie's property search: What the Narcotics Control Commission Act says about warrantless searches",
+      "link": "https://www.graphic.com.gh/news/general-news/sarkodies-property-search-what-the-narcotics-control-commission-act-says-about-warrantless-searches.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-06T09:12:35.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Kumasi Girls' SHS wins Overall Best Farmer Award in Kumasi Metropolis",
+      "link": "https://www.graphic.com.gh/news/general-news/kumasi-girls-shs-wins-overall-best-farmer-award-in-kumasi-metropolis.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-06T08:53:56.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "2026 GREDA Graphic Housing Fair: Land grabbing threatens Ghana's housing deficit fight – Lawyer warns",
+      "link": "https://www.graphic.com.gh/news/general-news/2026-greda-graphic-housing-fair-land-grabbing-threatens-ghanas-housing-deficit-fight-lawyer-warns.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-06T08:42:02.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Bole-Bamboi MP credits Mahama relationship for easier access to development projects",
       "link": "https://www.myjoyonline.com/bole-bamboi-mp-credits-mahama-relationship-for-easier-access-to-development-projects/",
@@ -43,6 +107,20 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Democracy must deliver freedom and economic growth – Bawumia",
+      "link": "https://www.myjoyonline.com/democracy-must-deliver-freedom-and-economic-growth-bawumia/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-06T07:26:00.000Z",
+      "summary": "The Leader of the opposition New Patriotic Party, Dr. Mahamudu Bawumia, has called for a broader approach to defending democracy in Africa, arguing that political freedoms must be matched…",
+      "categories": [
+        "National",
+        "Bawumia",
+        "Democracy",
+        "Economic Growth"
+      ],
+      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Ghanaian creative Nana Antwi Bosiako explores identity and human stories through photography exhibition",
@@ -80,6 +158,18 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "He ditched office job for the soil—now John Gbene Iddrisu Dimah employs 400 people",
+      "link": "https://www.myjoyonline.com/he-ditched-office-job-for-the-soil-now-john-gbene-iddrisu-dimah-employs-400-people/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-06T06:50:55.000Z",
+      "summary": "While his mates were chasing office jobs, John Gbene Iddrisu Dimah went home to ask his father for land.",
+      "categories": [
+        "News",
+        "Agriculture"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "BOPP Credit Union named Best Credit Union in Agricultural Financing at Pan-African FIAC Awards in Kigali",
       "link": "https://www.myjoyonline.com/bopp-credit-union-named-best-credit-union-in-agricultural-financing-at-pan-african-fiac-awards-in-kigali/",
       "source": "MyJoyOnline",
@@ -90,60 +180,6 @@ window.GDC_PAPERS = {
         "Business",
         "Benso Oil Palm Plantation",
         "BOPP"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana faces annual fish supply deficit of 500,000 tonnes – Fisheries Minister",
-      "link": "https://www.myjoyonline.com/ghana-faces-annual-fish-supply-deficit-of-500000-tonnes-fisheries-minister/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-06T06:30:34.000Z",
-      "summary": "Ghana needs to bridge an annual fish supply gap of about 500,000 metric tonnes through increased domestic production and investment in the fisheries and aquaculture sector, Minister for…",
-      "categories": [
-        "National",
-        "Fisheries Minister"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "From Aburi Girls to the global stage: Dr Sylvia Anie honoured for distinguished service",
-      "link": "https://www.myjoyonline.com/from-aburi-girls-to-the-global-stage-dr-sylvia-anie-honoured-for-distinguished-service/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-06T06:29:00.000Z",
-      "summary": "From pioneering scientific research in the United Kingdom to helping shape international health policy, Ghanaian scientist and global development expert Dr Sylvia Anie has built a…",
-      "categories": [
-        "News",
-        "Aburi Girls",
-        "AOGA",
-        "Sylvia Anie"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Sam Jonah says Okyeman honour surpasses all recognitions received at home and abroad",
-      "link": "https://www.myjoyonline.com/sam-jonah-says-okyeman-honour-surpasses-all-recognitions-received-at-home-and-abroad/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-06T06:28:01.000Z",
-      "summary": "Sir Sam Jonah has described his elevation to Okyeman Kanea Kɛseɛ (Light of Okyeman) as an exceptionally personal honour, saying no previous recognition has moved him as deeply.",
-      "categories": [
-        "National",
-        "Okyeman",
-        "Sir Sam Jonah"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "GH¢45m budget allocation inadequate for GIFEC’s rural 4G upgrade plan – Rashid Tanko Computer",
-      "link": "https://www.myjoyonline.com/gh%c2%a245m-budget-allocation-inadequate-for-gifecs-rural-4g-upgrade-plan-rashid-tanko-computer/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-06T06:26:30.000Z",
-      "summary": "The GH¢45 million earmarked in the 2027 Budget for upgrading rural telephony sites to 4G will fall significantly short of the funding required, according to the Ghana Investment Fund for…",
-      "categories": [
-        "National",
-        "4G",
-        "Budget",
-        "GIFEC",
-        "Rashid Tanko Computer"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -185,39 +221,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/tema-mce-urges-youth-to-embrace-agribusiness.html",
       "source": "Daily Graphic",
       "published": "2026-12-05T12:12:37.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "West Africa targets competitive regional electricity market by 2027",
-      "link": "https://www.graphic.com.gh/news/general-news/west-africa-targets-competitive-regional-electricity-market-by-2027.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-05T12:04:36.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Exhibitors anticipate sales as Graphic-GREDA Housing Fair closes today",
-      "link": "https://www.graphic.com.gh/news/general-news/exhibitors-anticipate-sales-as-graphic-greda-housing-fair-closes-today.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-05T11:14:23.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "La Pleasure Beach: High Court dismisses management committee's suit against Labadi Beach Hotel, SSNIT",
-      "link": "https://www.graphic.com.gh/news/general-news/la-pleasure-beach-high-court-dismisses-management-committees-suit-against-labadi-beach-hotel-ssnit.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-05T10:54:48.000Z",
       "summary": "",
       "categories": [
         "General News"
