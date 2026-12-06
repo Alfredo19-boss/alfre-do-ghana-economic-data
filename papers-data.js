@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-05T23:58:06.642Z",
+  "updated": "2026-12-06T04:48:17.979Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,24 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "My Ewe kinsmen have finally found scientific vindication!",
+      "link": "https://www.myjoyonline.com/my-ewe-kinsmen-have-finally-found-scientific-vindication/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-06T04:45:37.000Z",
+      "summary": "Once upon a time in the Republic of Uncommon Sense, a group of Swedish scientists conducted a study on alcohol and longevity without realising that their findings would occasion…",
+      "categories": [
+        "Features",
+        "National",
+        "Opinion",
+        "Akpeteshie",
+        "Daavi's Corner",
+        "Jimmy Aglah",
+        "Republic of Uncommon Sense",
+        "Uncommon Sense"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Ghana ranks among the most expensive Christmas destinations to visit",
       "link": "https://www.myjoyonline.com/ghana-ranks-among-the-most-expensive-christmas-destinations-to-visit/",
@@ -116,23 +134,6 @@ window.GDC_PAPERS = {
         "Okyeman",
         "Sam Jonah",
         "traditional areas"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Sam Jonah becomes first recipient of elevated ‘Okyeman Kanea Keseε’ honour",
-      "link": "https://www.myjoyonline.com/sam-jonah-becomes-first-recipient-of-elevated-okyeman-kanea-kese%ce%b5-honour/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-05T20:58:18.000Z",
-      "summary": "Ghanaian business leader and philanthropist Sir Sam Jonah has become the first recipient of the elevated Okyeman Kanea Keseε honour, which the Okyenhene, Osagyefuo Amoatia Ofori Panin…",
-      "categories": [
-        "Business",
-        "National",
-        "News",
-        "Regional",
-        "Kanea kese3",
-        "Okeyman",
-        "Sam Jonah"
       ],
       "site": "https://www.myjoyonline.com/"
     },
