@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-06T06:33:15.119Z",
+  "updated": "2026-12-06T06:38:15.927Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "BOPP Credit Union named Best Credit Union in Agricultural Financing at Pan-African FIAC Awards in Kigali",
+      "link": "https://www.myjoyonline.com/bopp-credit-union-named-best-credit-union-in-agricultural-financing-at-pan-african-fiac-awards-in-kigali/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-06T06:35:19.000Z",
+      "summary": "The Benso Oil Palm Plantation Co-operative Credit Union Limited has won continental recognition for its support for farmers and agribusinesses, taking the Best Credit Union in Agricultural…"
+    },
     {
       "title": "Cerelac Promo Draws 140,000 Entries in Nationwide Campaign",
       "link": "https://thehighstreetjournal.com/cerelac-promo-draws-140000-entries-in-nationwide-campaign/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-02T15:09:00.000Z",
       "summary": "A total of 628 young people have graduated from the second cohort of the Precision Quality internship programme, as efforts intensify to equip unemployed youth with practical…"
-    },
-    {
-      "title": "Reduction in reference rate to 8.77% could make new loans cheaper – Ato Forson",
-      "link": "https://www.myjoyonline.com/reduction-in-reference-rate-to-8-77-could-make-new-loans-cheaper-ato-forson/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-02T15:08:40.000Z",
-      "summary": "The reference rate dropped from 10.01% in November 2026 to 8.77% in December 2026."
     }
   ]
 };

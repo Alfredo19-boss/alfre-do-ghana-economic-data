@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-06T06:33:17.884Z",
+  "updated": "2026-12-06T06:38:18.670Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "BOPP Credit Union named Best Credit Union in Agricultural Financing at Pan-African FIAC Awards in Kigali",
+      "link": "https://www.myjoyonline.com/bopp-credit-union-named-best-credit-union-in-agricultural-financing-at-pan-african-fiac-awards-in-kigali/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-06T06:35:19.000Z",
+      "summary": "The Benso Oil Palm Plantation Co-operative Credit Union Limited has won continental recognition for its support for farmers and agribusinesses, taking the Best Credit Union in Agricultural…",
+      "categories": [
+        "Banking and Finance",
+        "Business",
+        "Benso Oil Palm Plantation",
+        "BOPP"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Ghana faces annual fish supply deficit of 500,000 tonnes – Fisheries Minister",
       "link": "https://www.myjoyonline.com/ghana-faces-annual-fish-supply-deficit-of-500000-tonnes-fisheries-minister/",
@@ -117,21 +131,6 @@ window.GDC_PAPERS = {
         "Global Entrepreneurs Festival",
         "Go Networking Organization LBG",
         "Social Impact Award"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Awuah-Darko appointed new CEO of Cocoa Processing Company",
-      "link": "https://www.myjoyonline.com/awuah-darko-appointed-new-ceo-of-cocoa-processing-company/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-05T23:27:16.000Z",
-      "summary": "Mr Awuah-Darko received his appointment letter on Monday, November 30, 2026, signed by the Secretary to the President, Callistus Mahama. He is expected to assume office on Monday, December…",
-      "categories": [
-        "Agribusiness",
-        "Business",
-        "CPC",
-        "GSE",
-        "Kwame Awuah Darko"
       ],
       "site": "https://www.myjoyonline.com/"
     },
