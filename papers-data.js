@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-06T21:52:23.493Z",
+  "updated": "2026-12-06T22:02:23.810Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -35,6 +35,19 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "Huang said ‘I do not recall’ and ‘I don’t know’ more than 250 times in closed-door testimony",
+      "link": "https://www.myjoyonline.com/huang-said-i-do-not-recall-and-i-dont-know-more-than-250-times-in-closed-door-testimony/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-06T21:41:00.000Z",
+      "summary": "Nvidia boss Jensen Huang said \"I do not recall\" 138 times and \"I do not know\" 122 times in a closed-door hearing with two congressional committees on Tuesday.",
+      "categories": [
+        "International",
+        "Jensen Huang",
+        "Nvidia"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "GPL 2026/27: AshantiGold edge Berekum Chelsea to return to winning ways",
       "link": "https://www.myjoyonline.com/gpl-2026-27-ashantigold-edge-berekum-chelsea-to-return-to-winning-ways/",
       "source": "MyJoyOnline",
@@ -45,6 +58,17 @@ window.GDC_PAPERS = {
         "AshantiGold",
         "Berekum Chelsea",
         "Ghana Premier League"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Doctor highlights workplace stress as a risk to safety & productivity",
+      "link": "https://www.myjoyonline.com/doctor-highlights-workplace-stress-as-a-risk-to-safety-productivity/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-06T21:32:00.000Z",
+      "summary": "An emergency medicine physician has warned that excessive workplace pressure, long shifts, and inadequate rest could impair concentration, increase errors, and compromise safety…",
+      "categories": [
+        "News"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -104,36 +128,6 @@ window.GDC_PAPERS = {
         "Regional",
         "Encroachment",
         "Tema ECG"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Tech, investment leaders from over 120 countries converge in Dubai to drive clarity on AI’s shifting priorities",
-      "link": "https://www.myjoyonline.com/tech-investment-leaders-from-over-120-countries-converge-in-dubai-to-drive-clarity-on-ais-shifting-priorities/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-06T21:05:38.000Z",
-      "summary": "With more than 6,000 exhibitors and 10,000-plus tech brands on show, GITEX GLOBAL 2026 is moving ahead at full scale, arriving at a pivotal moment for the tech industry. AI is advancing at…",
-      "categories": [
-        "Business",
-        "Technology",
-        "AI",
-        "GITEX GLOBAL 2026"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Kofi Adams fulfils $10,000 promise to each Black Challenge player",
-      "link": "https://www.myjoyonline.com/kofi-adams-fulfils-10000-promise-to-each-black-challenge-player/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-06T21:03:25.000Z",
-      "summary": "The players and officials received their cheques from the Minister on Saturday after meeting President John Dramani Mahama at the Jubilee House.",
-      "categories": [
-        "Football",
-        "HP Sports 6",
-        "National",
-        "2026 Amputee World Cup",
-        "Black Challenge",
-        "Kofi Adams"
       ],
       "site": "https://www.myjoyonline.com/"
     },
