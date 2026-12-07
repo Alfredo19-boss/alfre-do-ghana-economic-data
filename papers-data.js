@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-07T14:39:09.650Z",
+  "updated": "2026-12-07T14:49:09.898Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,48 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Young farmers must invest in irrigation to withstand climate change – Ghanaian Farmer CEO",
+      "link": "https://www.myjoyonline.com/young-farmers-must-invest-in-irrigation-to-withstand-climate-change-ghanaian-farmer-ceo/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T14:47:28.000Z",
+      "summary": "Chief Executive Officer of the Ghanaian Farmer, Enyonam Manye, is urging young Ghanaian farmers to invest in irrigation, improved seeds and professional agricultural expertise to build…",
+      "categories": [
+        "National",
+        "Irrigation",
+        "withstand climate change",
+        "Young farmers"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Enyonam Manye calls for subsidised soil testing to cut farmers’ production costs",
+      "link": "https://www.myjoyonline.com/enyonam-manye-calls-for-subsidised-soil-testing-to-cut-farmers-production-costs/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T14:44:53.000Z",
+      "summary": "Chief Executive Officer of the Ghanaian Farmer, Enyonam Manye, is urging government to subsidise soil testing services to help farmers make informed planting decisions and reduce the cost…",
+      "categories": [
+        "National",
+        "cut farmers’ production costs",
+        "Enyonam Manye",
+        "subsidised soil"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Kojo Shoes donates 550 pairs of footwear worth GH¢126,600 to GETFUND to support schools",
+      "link": "https://www.myjoyonline.com/kojo-shoes-donates-550-pairs-of-footwear-worth-gh%c2%a2126600-to-getfund-to-support-schools/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T14:39:54.000Z",
+      "summary": "Kojo Shoes Company has donated 550 pairs of footwear valued at GH¢126,600 to the Ghana Education Trust Fund (GETFund) to support students’ welfare and improve the learning environment…",
+      "categories": [
+        "Education",
+        "Footwear",
+        "GETFund",
+        "Kojo Shoes"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "‘It is a step in a good direction’ – Kudus on Tottenham draw against Arsenal",
       "link": "https://www.myjoyonline.com/it-is-a-step-in-a-good-direction-kudus-on-tottenham-draw-against-arsenal/",
@@ -139,37 +181,6 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "NDPC engages NETCODA-GH, Kwaebibirem Assembly on local development planning",
-      "link": "https://www.myjoyonline.com/ndpc-engages-netcoda-gh-kwaebibirem-assembly-on-local-development-planning/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T14:11:00.000Z",
-      "summary": "The National Development Planning Commission (NDPC) has engaged the Network for Community Development and Advocacy-Ghana (NETCODA-GH) and members of the Kwaebibirem Municipal Assembly on…",
-      "categories": [
-        "National",
-        "Kwaebibirem Assembly",
-        "NDPC",
-        "NETCODA-GH"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Toronto: One firearm linked to 13 shooting incidents as Peel police arrest 10 in GTA crime probe",
-      "link": "https://www.myjoyonline.com/toronto-one-firearm-linked-to-13-shooting-incidents-as-peel-police-arrest-10-in-gta-crime-probe/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T14:09:42.000Z",
-      "summary": "A single firearm allegedly linked to a series of shootings across the Greater Toronto Area (GTA) has become central to a major police investigation that has resulted in 10 arrests and 68…",
-      "categories": [
-        "International",
-        "News",
-        "Canada",
-        "GTA",
-        "Peel Police",
-        "Shooting",
-        "Toronto"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "President Mahama appoints Sir Sam Jonah to lead national airline task force",
       "link": "https://www.graphic.com.gh/news/general-news/president-mahama-appoints-sir-sam-jonah-to-lead-national-airline-task-force.html",
       "source": "Daily Graphic",
@@ -179,20 +190,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "‘Mentor the next generation’ – Dagaaba leaders in Techiman charged to guide the youth",
-      "link": "https://www.myjoyonline.com/mentor-the-next-generation-dagaaba-leaders-in-techiman-charged-to-guide-the-youth/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T14:08:08.000Z",
-      "summary": "Leaders of the Dagaaba community in Techiman have been charged to take active roles in mentoring the youth. The call was made over the weekend during the Techiman Dagaaba Youth…",
-      "categories": [
-        "Regional",
-        "Dagaaba leaders",
-        "Techiman",
-        "Youth"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Tragedy hits Agape Gospel Band: 8 members die in Mwanga road accident",
