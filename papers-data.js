@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-07T12:09:08.471Z",
+  "updated": "2026-12-07T12:19:07.767Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -30,6 +30,21 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Ghana’s coastal erosion crisis: Can better wave testing help sea defences last?",
+      "link": "https://www.myjoyonline.com/ghanas-coastal-erosion-crisis-can-better-wave-testing-help-sea-defences-last/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T12:12:02.000Z",
+      "summary": "In mid-April 2026, tidal waves washed through Fuveme in the Volta Region's Anloga District, displacing hundreds of people. Residents said several neighbouring communities were washed away…",
+      "categories": [
+        "News",
+        "Research",
+        "Coastal erosion",
+        "sea defences",
+        "wave testing"
+      ],
+      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Ras Kuuku, other artistes headline TTI’s 40th anniversary celebration",
@@ -162,20 +177,6 @@ window.GDC_PAPERS = {
         "Ghana",
         "John Aggrey",
         "Russia"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Tano South ambulance fleet triples as MP hands over two new vehicles",
-      "link": "https://www.myjoyonline.com/tano-south-ambulance-fleet-triples-as-mp-hands-over-two-new-vehicles/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T11:20:50.000Z",
-      "summary": "Emergency healthcare delivery in the Tano South Municipality of the Ahafo Region has received a significant boost following the handover of two brand-new ambulances to the National…",
-      "categories": [
-        "Regional",
-        "Ambulances",
-        "Emergency healthcare",
-        "Tano South"
       ],
       "site": "https://www.myjoyonline.com/"
     },
