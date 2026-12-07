@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-07T12:29:08.732Z",
+  "updated": "2026-12-07T12:39:08.118Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Malaysia renews search for missing MH370 aircraft 12 years after disappearance",
+      "link": "https://www.myjoyonline.com/malaysia-renews-search-for-missing-mh370-aircraft-12-years-after-disappearance/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T12:33:34.000Z",
+      "summary": "Malaysia has resumed the search for Malaysia Airlines Flight MH370, more than 12 years after the Boeing 777-200ER aircraft disappeared with 239 people on board, renewing hopes of finally…",
+      "categories": [
+        "HP News 9",
+        "International",
+        "Aircraft",
+        "Malaysia",
+        "MH370"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Rare diseases in Ghana: Can AI help close the diagnostic gap?",
       "link": "https://www.myjoyonline.com/rare-diseases-in-ghana-can-ai-help-close-the-diagnostic-gap/",
@@ -140,23 +155,6 @@ window.GDC_PAPERS = {
         "Ghana Football Association",
         "National Sports Authority",
         "Professor Emmanuel Osei Sarpong"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "#EchoAt18: Before Tidal Rave Festival, there was a campus magazine and a community of creatives",
-      "link": "https://www.myjoyonline.com/echoat18-before-tidal-rave-festival-there-was-a-campus-magazine-and-a-community-of-creatives/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T11:47:01.000Z",
-      "summary": "EchoHouse turns 18 this year. Its story begins at Kwame Nkrumah University of Science and Technology (KNUST), where a group of students started a magazine and found an audience that would…",
-      "categories": [
-        "Art & Design",
-        "Arts and Culture",
-        "Events",
-        "In Focus",
-        "campus magazine",
-        "creatives",
-        "Tidal Rave"
       ],
       "site": "https://www.myjoyonline.com/"
     },

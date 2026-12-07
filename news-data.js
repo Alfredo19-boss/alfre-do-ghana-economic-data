@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-07T12:28:37.981Z",
+  "updated": "2026-12-07T12:38:45.141Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "AI Adoption Among Ghanaian SMEs: Opportunities Grow as Inequality Concerns Persist",
+      "link": "https://thehighstreetjournal.com/ai-adoption-among-ghanaian-smes-opportunities-grow-as-inequality-concerns-persist/",
+      "source": "The High Street Journal",
+      "published": "2026-12-07T12:37:18.000Z",
+      "summary": "Artificial intelligence is creating new opportunities for Ghanaian businesses, but financial constraints, limited digital skills, and infrastructure gaps could leave smaller enterprises…"
+    },
     {
       "title": "Mahama appoints Sir Sam Jonah to lead national airline implementation task force",
       "link": "https://www.myjoyonline.com/mahama-appoints-sir-sam-jonah-to-lead-national-airline-implementation-task-force/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-04T02:39:00.000Z",
       "summary": "Chief Executive Officer of CIS Ghana/MOJO Payments, Saqib Nasir, has warned that the growing sophistication of artificial intelligence (AI) is exposing Ghana’s financial ecosystem to…"
-    },
-    {
-      "title": "Getting the Ghana sovereign wealth fund right: lessons for the MIIF-GIIF merger",
-      "link": "https://www.myjoyonline.com/getting-the-ghana-sovereign-wealth-fund-right-lessons-for-the-miif-giif-merger/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T02:17:50.000Z",
-      "summary": "Government has also positioned the fund as an equity partner for investments under the 24-Hour Economy and Accelerated Export Development Programme. In that role, it would help originate…"
     }
   ]
 };
