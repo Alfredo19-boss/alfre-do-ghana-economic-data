@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-07T06:44:44.721Z",
+  "updated": "2026-12-07T06:54:45.527Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -16,11 +16,18 @@ window.GDC_NEWS = {
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (not an RSS/Atom feed)",
     "The High Street Journal: 10/10 stories",
-    "Ghana Business News: 1/10 stories",
+    "Ghana Business News: 2/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Banking on weak controls: Deutsche Bank report flagged gaps in Ecobank Nigeria’s anti-money laundering programme",
+      "link": "https://www.ghanabusinessnews.com/2026/12/07/banking-on-weak-controls-deutsche-bank-report-flagged-gaps-in-ecobank-nigerias-anti-money-laundering-programme/",
+      "source": "Ghana Business News",
+      "published": "2026-12-07T06:45:58.000Z",
+      "summary": "A confidential Deutsche Bank due diligence report raised concerns about Ecobank Nigeria Limited's role as a financial gatekeeper, identifying potential deficiencies and weaknesses in…"
+    },
     {
       "title": "Ghana: An Appealing Destination for December Holidays, But Costly Living Dwarfing this Potential",
       "link": "https://thehighstreetjournal.com/ghana-an-appealing-destination-for-december-holidays-but-costly-living-dwarfing-this-potential/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-03T15:26:24.000Z",
       "summary": "The Authority says it is working with the Ghana Armed Forces to assess the extent of the damage and clear the railway right-of-way ahead of the proposed redevelopment of the Western Railway…"
-    },
-    {
-      "title": "PFAG calls for emergency grain-buying programme to clear farmers’ surplus produce",
-      "link": "https://www.myjoyonline.com/pfag-calls-for-emergency-grain-buying-programme-to-clear-farmers-surplus-produce/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-03T14:23:49.000Z",
-      "summary": "The Peasant Farmers Association of Ghana is calling on the government to introduce an emergency rice-buying programme to clear surplus produce accumulating in farming communities across the…"
     }
   ]
 };
