@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-07T02:14:47.341Z",
+  "updated": "2026-12-07T03:34:47.220Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -16,6 +16,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "The powerful figures and detail behind Man City deception – over 958 pages",
+      "link": "https://www.myjoyonline.com/the-powerful-figures-and-detail-behind-man-city-deception-over-958-pages/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-06T23:33:00.000Z",
+      "summary": "Some of the most powerful figures at Manchester City have been identified as having the \"knowledge and approval\" of 'sham' contracts that inflated the club's finances by £920m.",
+      "categories": [
+        "Football",
+        "Man City",
+        "Yaya Toure"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Manchester City spent £420m on players after learning of charges verdict",
       "link": "https://www.myjoyonline.com/manchester-city-spent-420m-on-players-after-learning-of-charges-verdict/",
@@ -104,19 +117,6 @@ window.GDC_PAPERS = {
         "Amin Adam",
         "Goldbod",
         "Losses"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Raphinha goal landmark as Barca extend La Liga lead",
-      "link": "https://www.myjoyonline.com/raphinha-goal-landmark-as-barca-extend-la-liga-lead/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-06T22:39:00.000Z",
-      "summary": "Raphinha's sensational start to the season continued with two goals as Barcelona comfortably beat Celta Vigo to move nine points clear of Real Madrid at the top of La Liga.",
-      "categories": [
-        "Football",
-        "Barceloma",
-        "Raphinha"
       ],
       "site": "https://www.myjoyonline.com/"
     },
