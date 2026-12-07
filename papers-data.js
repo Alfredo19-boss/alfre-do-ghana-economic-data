@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-07T00:12:23.176Z",
+  "updated": "2026-12-07T00:22:23.763Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -61,6 +61,32 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "Raphinha goal landmark as Barca extend La Liga lead",
+      "link": "https://www.myjoyonline.com/raphinha-goal-landmark-as-barca-extend-la-liga-lead/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-06T22:39:00.000Z",
+      "summary": "Raphinha's sensational start to the season continued with two goals as Barcelona comfortably beat Celta Vigo to move nine points clear of Real Madrid at the top of La Liga.",
+      "categories": [
+        "Football",
+        "Barceloma",
+        "Raphinha"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Greece tax site temporarily taken offline over cyber-attack",
+      "link": "https://www.myjoyonline.com/greece-tax-site-temporarily-taken-offline-over-cyber-attack/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-06T22:31:00.000Z",
+      "summary": "Greece temporarily took its tax portal down as it responds to a cyber-attack targeting the government's core digital system.",
+      "categories": [
+        "International",
+        "cyber-attack",
+        "Greece"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
       "link": "https://www.myjoyonline.com/openai-and-anthropic-say-their-discovery-prompted-us-encryption-warning/",
       "source": "MyJoyOnline",
@@ -97,34 +123,6 @@ window.GDC_PAPERS = {
         "Movies",
         "India",
         "Pakistani drama"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Chicago Med star Marlyne Barrett dies aged 48",
-      "link": "https://www.myjoyonline.com/chicago-med-star-marlyne-barrett-dies-aged-48/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-06T21:53:00.000Z",
-      "summary": "Actress Marlyne Barrett, best known for playing Maggie Lockwood in the US TV series Chicago Med, has died at the age of 48.",
-      "categories": [
-        "International",
-        "Movies",
-        "Chicago Med",
-        "Marlyne Barrett"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "NSA Director calls for national team opportunities for standout talents from inter-school football competition",
-      "link": "https://www.myjoyonline.com/nsa-director-calls-for-national-team-opportunities-for-standout-talents-from-inter-school-football-competition/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-06T21:47:20.000Z",
-      "summary": "The remarks come just days after Prempeh College ended a 13-year wait by winning the 2026/27 Ashanti Region Schools and Colleges Boys’ Football Championship.",
-      "categories": [
-        "Football",
-        "2026 Ashanti Region inter-school football competition",
-        "NSA",
-        "Professor Emmanuel Osei Sarpong"
       ],
       "site": "https://www.myjoyonline.com/"
     },
