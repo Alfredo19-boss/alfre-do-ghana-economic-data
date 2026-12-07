@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-07T07:24:48.126Z",
+  "updated": "2026-12-07T10:58:39.440Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,104 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Government to invest US$2.2 billion in energy infrastructure under New Economy programme",
+      "link": "https://www.myjoyonline.com/government-to-invest-us2-2-billion-in-energy-infrastructure-under-new-economy-programme/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T10:45:54.000Z",
+      "summary": "The investment represents 22% of the US$10 billion earmarked for Ghana’s New Economy programme from 2027 to 2030. It will fund new power plants, an upgrade to the national grid and the…"
+    },
+    {
+      "title": "Daily Insight for CEOs: Translating Strategic Ambition into 2027 Priorities",
+      "link": "https://www.myjoyonline.com/daily-insight-for-ceos-translating-strategic-ambition-into-2027-priorities/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T10:34:00.000Z",
+      "summary": "Every organisation enters a new year with ambitions. Some seek market expansion; others pursue digital transformation, operational improvement, stronger profitability or increased market…"
+    },
+    {
+      "title": "COMESA Cross-Border M&A Sales Fall 41% as Acquisition Activity Remains Concentrated",
+      "link": "https://thehighstreetjournal.com/comesa-cross-border-ma-sales-fall-41/",
+      "source": "The High Street Journal",
+      "published": "2026-12-07T10:26:00.000Z",
+      "summary": "Despite the drop in transaction value, the number of cross-border M&A sales increased, indicating that the decline was driven more by the size of deals"
+    },
+    {
+      "title": "Telecel Ghana promotes digital innovation and growth at Tech in Ghana Conference",
+      "link": "https://www.myjoyonline.com/telecel-ghana-promotes-digital-innovation-and-growth-at-tech-in-ghana-conference/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T10:08:41.000Z",
+      "summary": "Telecel Ghana has called for stronger collaboration among government, industry and technology experts to build the infrastructure, skills and talent needed to accelerate Artificial…"
+    },
+    {
+      "title": "Creation of security interest over property as collateral does not confer ownership of property – BoG to regulated financial institutions",
+      "link": "https://www.myjoyonline.com/creation-of-security-interest-over-property-as-collateral-does-not-confer-ownership-of-property-bog-to-regulated-financial-institutions/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T10:08:01.000Z",
+      "summary": "Consequently, the existence of a mortgage, charge, or other form of security interest over a building does not discharge any existing liabilities associated with the property, including…"
+    },
+    {
+      "title": "Telecel Ghana dominates National Technology and Communications Awards 2026",
+      "link": "https://www.myjoyonline.com/telecel-ghana-dominates-national-technology-and-communications-awards-2026/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T10:01:46.000Z",
+      "summary": "Telecel Ghana has received multiple awards at the 8th National Technology and Communications Awards (NTCA), demonstrating its leadership in Ghana’s telecommunications industry."
+    },
+    {
+      "title": "Shipowners call for transparent, cost-based regulation of shipping charges",
+      "link": "https://www.myjoyonline.com/shipowners-call-for-transparent-cost-based-regulation-of-shipping-charges/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T09:59:53.000Z",
+      "summary": "An Executive Member of the Shipowners and Agents Association of Ghana (SOAAG), Mr. Adam Imoru Ayarna has called for a transparent and commercially informed framework for regulating shipping…"
+    },
+    {
+      "title": "Port congestion is a shared industry challenge – shipping lines say",
+      "link": "https://www.myjoyonline.com/port-congestion-is-a-shared-industry-challenge-shipping-lines-say/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T09:53:32.000Z",
+      "summary": "The Shipowners and Agents Association of Ghana (SOAAG) has rejected suggestions that shipping lines are solely responsible for congestion and the accumulation of empty containers at the…"
+    },
+    {
+      "title": "Elliot Dadey traces KGL Foundation’s origins to grandfather’s philosophy of service",
+      "link": "https://www.myjoyonline.com/elliot-dadey-traces-kgl-foundations-origins-to-grandfathers-philosophy-of-service/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T09:53:25.000Z",
+      "summary": "The Chief Executive Officer of the KGL Foundation, Elliot Dadey, has traced the organisation’s founding philosophy to the values of service instilled in him by his grandfather. Speaking at…"
+    },
+    {
+      "title": "GRA postpones New Income Tax Bill to allow further consultations with businesses",
+      "link": "https://www.myjoyonline.com/gra-postpones-new-income-tax-bill-to-allow-further-consultations-with-businesses/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T09:38:23.000Z",
+      "summary": "The Ghana Revenue Authority (GRA) has postponed plans to submit the proposed New Income Tax Bill to Parliament until March 2027 to allow further consultations with businesses…"
+    },
+    {
+      "title": "Dodo Summit 2026 to Explore the Future of the Messenger Economy in Ghana",
+      "link": "https://thehighstreetjournal.com/dodo-summit-2026-to-explore-the-future-of-the-messenger-economy-in-ghana/",
+      "source": "The High Street Journal",
+      "published": "2026-12-07T09:35:00.000Z",
+      "summary": "The technology conference will bring together business leaders, innovators, entrepreneurs and technology enthusiasts to examine how messaging is transforming communication, commerce and…"
+    },
+    {
+      "title": "Nine banks meet BoG’s 10% bad loan target as industry NPL ratio falls to 15.4%",
+      "link": "https://www.myjoyonline.com/nine-banks-meet-bogs-10-bad-loan-target-as-industry-npl-ratio-falls-to-15-4/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T08:50:48.000Z",
+      "summary": "Nine banks in Ghana have met or exceeded the Bank of Ghana’s (BoG) target of reducing non-performing loans (NPLs) to 10% or below, as the banking sector records a decline in bad loans ahead…"
+    },
+    {
+      "title": "Multimedia Group to serve as media partner for this year’s National Chicken Festival",
+      "link": "https://www.myjoyonline.com/multimedia-group-to-serve-as-media-partner-for-this-years-national-chicken-festival/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T07:33:28.000Z",
+      "summary": "Multimedia Group Limited will serve as the official media partner for the second edition of the National Chicken Festival, scheduled for Thursday, December 24, 2026, at Independence Square…"
+    },
+    {
+      "title": "FACT-CHECK: Energy Minister Jinapor’s claim that Ghana has Africa’s highest number of electric vehicles FALSE",
+      "link": "https://www.myjoyonline.com/fact-check-energy-minister-jinapors-claim-that-ghana-has-africas-highest-number-of-electric-vehicles-false/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T07:28:02.000Z",
+      "summary": "JoyNews Research has fact-checked a claim by the Minister for Energy and Green Transition, Dr John Abdulai Jinapor, that Ghana has the highest number of electric vehicles (EVs) in Africa…"
+    },
     {
       "title": "Banking on weak controls: Deutsche Bank report flagged gaps in Ecobank Nigeria’s anti-money laundering programme",
       "link": "https://www.ghanabusinessnews.com/2026/12/07/banking-on-weak-controls-deutsche-bank-report-flagged-gaps-in-ecobank-nigerias-anti-money-laundering-programme/",
@@ -111,6 +209,13 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-06T21:26:57.000Z",
       "summary": "The average gross Non-Performing Loans (NPL) ratio of banks improved to 15.4% in quarter 3 2026, as nine of 21 banks are now within the Bank of Ghana’s 10% threshold. This is up from six…"
+    },
+    {
+      "title": "9 banks within BoG’s 10% NPL threshold – PwC Quarterly Banking Report",
+      "link": "https://www.myjoyonline.com/9-banks-within-bogs-10-npl-threshold-pwc-quarterly-banking-report/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-06T21:26:57.000Z",
+      "summary": "The average gross Non-Performing Loans (NPL) ratio of banks improved to 15.4% in quarter 3 2026, as nine banks are now within the Bank of Ghana’s 10% threshold. This is up from six…"
     },
     {
       "title": "Tech, investment leaders from over 120 countries converge in Dubai to drive clarity on AI’s shifting priorities",
@@ -965,111 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-04T00:38:47.000Z",
       "summary": "The President of the Ghana Chamber of Mines, Ing. Frederick Attakumah, has cautioned that a decline in large-scale mining could have far-reaching consequences for Ghana’s economy…"
-    },
-    {
-      "title": "Policy certainty critical to attracting mining investment — Chamber of Mines",
-      "link": "https://www.myjoyonline.com/policy-certainty-critical-to-attracting-mining-investment-chamber-of-mines/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T00:25:20.000Z",
-      "summary": "The Ghana Chamber of Mines has called for greater policy consistency and regulatory certainty to safeguard investor confidence and sustain Ghana’s competitiveness as a mining investment…"
-    },
-    {
-      "title": "Chamber of Mines calls for National Exploration Incentives Programme",
-      "link": "https://www.myjoyonline.com/chamber-of-mines-calls-for-national-exploration-incentives-programme/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T00:14:39.000Z",
-      "summary": "The Ghana Chamber of Mines has called for the introduction of a National Exploration Incentives Programme to attract investment in mineral exploration and secure the long-term…"
-    },
-    {
-      "title": "AI-driven cyber threats are evolving rapidly – MOJO Payments CEO",
-      "link": "https://www.myjoyonline.com/ai-driven-cyber-threats-are-evolving-rapidly-mojo-payments-ceo/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-03T23:38:00.000Z",
-      "summary": "Chief Executive Officer of CIS Ghana/MOJO Payments, Saqib Nasir, warned that artificial intelligence (AI) is rapidly transforming cyber threats, making attacks increasingly sophisticated…"
-    },
-    {
-      "title": "Cyberattacks are getting smarter as AI agents learn and share information – Saqib Nasir",
-      "link": "https://www.myjoyonline.com/cyberattacks-are-getting-smarter-as-ai-agents-learn-and-share-information-saqib-nasir/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-03T23:19:00.000Z",
-      "summary": "The CEO of CIS Ghana/MOJO Payments, Saqib Nasir, has warned that cyberattacks are becoming increasingly sophisticated as artificial intelligence (AI) agents continuously learn, upgrade…"
-    },
-    {
-      "title": "AI-powered cyberattacks pose growing threat to Ghana’s financial sector – MOJO Payments CEO",
-      "link": "https://www.myjoyonline.com/ai-powered-cyberattacks-pose-growing-threat-to-ghanas-financial-sector-mojo-payments-ceo/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-03T22:58:00.000Z",
-      "summary": "The CEO of CIS Ghana/MOJO Payments, Saqib Nasir, has warned of a growing cybersecurity threat to Ghana’s financial sector as criminals increasingly deploy artificial intelligence (AI) to…"
-    },
-    {
-      "title": "IAA Ghana seeks to expand membership beyond advertising agencies",
-      "link": "https://www.myjoyonline.com/iaa-ghana-seeks-to-expand-membership-beyond-advertising-agencies/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-03T20:34:34.000Z",
-      "summary": "The International Advertising Association (IAA) Ghana Chapter is seeking to broaden its membership beyond advertising agencies to include brands, media owners, technology companies and…"
-    },
-    {
-      "title": "Fragmented advertising industry risks losing influence over AI regulation – Joel Nettey",
-      "link": "https://www.myjoyonline.com/fragmented-advertising-industry-risks-losing-influence-over-ai-regulation-joel-nettey/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-03T20:31:15.000Z",
-      "summary": "Former International Advertising Association (IAA) Global President Joel Nettey has warned that divisions within Ghana's advertising industry could weaken its influence over regulations on…"
-    },
-    {
-      "title": "BoG educates Madina traders on identifying and handling Heritage Series notes",
-      "link": "https://www.myjoyonline.com/bog-educates-madina-traders-on-identifying-and-handling-heritage-series-notes/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-03T18:24:18.000Z",
-      "summary": "The Bank of Ghana (BoG) has taken its public education campaign on the Heritage Series banknotes to Madina Market in Accra, engaging traders on how to identify genuine notes and handle them…"
-    },
-    {
-      "title": "The Land We Till: How access to land shapes farmers’ livelihoods across Ghana",
-      "link": "https://www.myjoyonline.com/the-land-we-till-how-access-to-land-shapes-farmers-livelihoods-across-ghana/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-03T17:59:20.000Z",
-      "summary": "Access to land is one of the biggest barriers facing farmers across Ghana, and for many, it determines whether a farming season ends in a harvest or in loss."
-    },
-    {
-      "title": "No collateral, no problem: How Ecobank’s Ellevate Programme is opening doors for women entrepreneurs",
-      "link": "https://www.myjoyonline.com/no-collateral-no-problem-how-ecobanks-ellevate-programme-is-opening-doors-for-women-entrepreneurs/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-03T17:47:05.000Z",
-      "summary": "Women entrepreneurs in Ghana are being encouraged to take advantage of a specialised banking initiative offering collateral-free loans, business training and expanded market access…"
-    },
-    {
-      "title": "Movement Kicks Against Circulation of Defective New Cedi Notes; Demands Immediate Replacement",
-      "link": "https://thehighstreetjournal.com/movement-kicks-against-circulation-of-defective-new-cedi-notes-demands-immediate-replacement/",
-      "source": "The High Street Journal",
-      "published": "2026-12-03T17:11:24.000Z",
-      "summary": "The Excellence Movement deems the Bank of Ghana’s decision to keep defective Heritage banknotes in circulation untenable. Citing compromised national identity and accountability failures…"
-    },
-    {
-      "title": "Aspassion seeks GH¢1.5m investment for mechanical rice dryer and silo",
-      "link": "https://www.myjoyonline.com/aspassion-seeks-gh%c2%a21-5m-investment-for-mechanical-rice-dryer-and-silo/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-03T17:00:33.000Z",
-      "summary": "Aspassion Company Limited, an agricultural enterprise in the Chiranda community of the Kintampo North Municipality in the Bono East Region, is seeking GH¢1.5 million in investment and…"
-    },
-    {
-      "title": "Sub-Saharan Growth Upgraded to 4.3% in 2026, Yet Debt & Population Growth Keep Poverty Reduction Stagnant",
-      "link": "https://thehighstreetjournal.com/sub-saharan-growth-upgraded-to-4-3-in-2026-yet-debt-population-growth-keep-poverty-reduction-stagnant/",
-      "source": "The High Street Journal",
-      "published": "2026-12-03T16:02:42.000Z",
-      "summary": "Africa's economic growth forecast is upgraded to 4.3% in 2026, led by diversified economies. However, low per capita gains, rapid population growth, weak job creation, and heavy debt…"
-    },
-    {
-      "title": "2027 Budget provisions address key agricultural challenges – Food and Agric Committee Chairman",
-      "link": "https://www.myjoyonline.com/2027-budget-provisions-address-key-agricultural-challenges-food-and-agric-committee-chairman/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-03T15:40:22.000Z",
-      "summary": "The Chairman of Parliament’s Select Committee on Food, Agriculture and Cocoa Affairs, Godfred Seidu Jasaw, has described the Peasant Farmers Association of Ghana’s press statement on…"
-    },
-    {
-      "title": "Illegal mining destroys sections of western railway corridor – GEDA",
-      "link": "https://www.myjoyonline.com/illegal-mining-destroys-sections-of-western-railway-corridor-geda/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-03T15:26:24.000Z",
-      "summary": "The Authority says it is working with the Ghana Armed Forces to assess the extent of the damage and clear the railway right-of-way ahead of the proposed redevelopment of the Western Railway…"
     }
   ]
 };

@@ -3,7 +3,7 @@
  * Do not edit by hand; the next scheduled run overwrites this file.
  */
 window.GDC_AUTO = {
-  "updated": "2026-12-07T06:51:58.807Z",
+  "updated": "2026-12-07T11:05:52.178Z",
   "values": {
     "fx.usd": {
       "value": 11.8026,
@@ -31,8 +31,8 @@ window.GDC_AUTO = {
       "note": "Per ounce"
     },
     "cocoa.usdPerTonne": {
-      "value": 5305,
-      "date": "2026-12-04",
+      "value": 5408,
+      "date": "2026-12-07",
       "source": "ICE New York cocoa futures",
       "url": "https://finance.yahoo.com/quote/CC=F",
       "note": "Per tonne"
@@ -601,6 +601,10 @@ window.GDC_AUTO = {
       {
         "date": "2026-12-04",
         "value": 5305
+      },
+      {
+        "date": "2026-12-07",
+        "value": 5408
       }
     ]
   },
@@ -854,6 +858,17 @@ window.GDC_AUTO = {
   },
   "log": [
     {
+      "at": "2026-12-07T11:05:52.178Z",
+      "messages": [
+        "BoG FX: fx.usd, fx.gbp, fx.eur; table 18 currencies",
+        "currency-api: fx.usd, fx.gbp, fx.eur, gold.usdPerOz; table 25 currencies",
+        "cocoa: ok",
+        "kept newer fx.usd from 2026-12-06",
+        "kept newer fx.gbp from 2026-12-06",
+        "kept newer fx.eur from 2026-12-06"
+      ]
+    },
+    {
       "at": "2026-12-07T06:51:58.807Z",
       "messages": [
         "BoG FX: fx.usd, fx.gbp, fx.eur; table 18 currencies",
@@ -988,18 +1003,6 @@ window.GDC_AUTO = {
     },
     {
       "at": "2026-12-06T16:24:30.210Z",
-      "messages": [
-        "BoG FX: fx.usd, fx.gbp, fx.eur; table 18 currencies",
-        "currency-api: fx.usd, fx.gbp, fx.eur, gold.usdPerOz; table 25 currencies",
-        "cocoa: ok",
-        "kept newer fx.usd from 2026-12-06",
-        "kept newer fx.gbp from 2026-12-06",
-        "kept newer fx.eur from 2026-12-06",
-        "kept newer gold.usdPerOz from 2026-12-06"
-      ]
-    },
-    {
-      "at": "2026-12-06T15:30:55.508Z",
       "messages": [
         "BoG FX: fx.usd, fx.gbp, fx.eur; table 18 currencies",
         "currency-api: fx.usd, fx.gbp, fx.eur, gold.usdPerOz; table 25 currencies",
