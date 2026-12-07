@@ -3,7 +3,7 @@
  * Do not edit by hand; the next scheduled run overwrites this file.
  */
 window.GDC_AUTO = {
-  "updated": "2026-12-07T03:51:32.664Z",
+  "updated": "2026-12-07T04:51:30.753Z",
   "values": {
     "fx.usd": {
       "value": 11.8026,
@@ -854,6 +854,18 @@ window.GDC_AUTO = {
   },
   "log": [
     {
+      "at": "2026-12-07T04:51:30.753Z",
+      "messages": [
+        "BoG FX: fx.usd, fx.gbp, fx.eur; table 18 currencies",
+        "currency-api failed (https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@latest/v1/currencies/usd.json): https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@latest/v1/currencies/usd.json returned 403",
+        "currency-api: fx.usd, fx.gbp, fx.eur, gold.usdPerOz; table 25 currencies",
+        "cocoa: ok",
+        "kept newer fx.usd from 2026-12-06",
+        "kept newer fx.gbp from 2026-12-06",
+        "kept newer fx.eur from 2026-12-06"
+      ]
+    },
+    {
       "at": "2026-12-07T03:51:32.664Z",
       "messages": [
         "BoG FX: fx.usd, fx.gbp, fx.eur; table 18 currencies",
@@ -997,14 +1009,6 @@ window.GDC_AUTO = {
         "kept newer fx.usd from 2026-12-06",
         "kept newer fx.gbp from 2026-12-06",
         "kept newer fx.eur from 2026-12-06"
-      ]
-    },
-    {
-      "at": "2026-12-06T12:31:20.098Z",
-      "messages": [
-        "BoG FX failed: The operation was aborted due to timeout",
-        "currency-api: fx.usd, fx.gbp, fx.eur, gold.usdPerOz; table 25 currencies",
-        "cocoa: ok"
       ]
     }
   ]
