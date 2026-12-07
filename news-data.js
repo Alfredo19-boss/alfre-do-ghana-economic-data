@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-07T13:18:37.421Z",
+  "updated": "2026-12-07T13:28:37.413Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -384,6 +384,13 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-06T08:00:55.000Z",
       "summary": "Ten staple foods, led by maize, apples, and Bambara beans, saw sharp price drops in November, helping households who plan meals around them stretch their cedi."
+    },
+    {
+      "title": "Falling harvests push Ghanaian farmer to rethink how food is grown",
+      "link": "https://www.myjoyonline.com/falling-harvests-push-ghanaian-farmer-to-rethink-how-food-is-grown/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-06T07:15:00.000Z",
+      "summary": "A decade ago, Gellin Magnanbi Joseph harvested up to 10,000 yam tubers from 10 acres of land in Ghana's Oti Region. Today, he gets between 3,000 and 4,000. As unpredictable rainfall and…"
     },
     {
       "title": "BOPP Credit Union named Best Credit Union in Agricultural Financing at Pan-African FIAC Awards in Kigali",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-04T03:17:00.000Z",
       "summary": "CEO of CIS Ghana/MOJO Payments, Saqib Nasir, has warned of a growing cybersecurity threat to financial institutions as thousands of artificial intelligence (AI) agents are deployed to…"
-    },
-    {
-      "title": "Ghana’s digital financial success faces growing AI-powered cyber threats, says MOJO Payments CEO",
-      "link": "https://www.myjoyonline.com/ghanas-digital-financial-success-faces-growing-ai-powered-cyber-threats-says-mojo-payments-ceo/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T02:59:00.000Z",
-      "summary": "Ghana’s remarkable progress in digital finance faces a growing threat from AI-powered cyberattacks, CEO of CIS Ghana/MOJO Payments Saqib Nasir has warned."
     }
   ]
 };

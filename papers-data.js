@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-07T13:19:08.285Z",
+  "updated": "2026-12-07T13:29:07.841Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,65 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "AI transforming cross-border mobility for accountants – Maame Yaa Tiwaa",
+      "link": "https://www.myjoyonline.com/ai-transforming-cross-border-mobility-for-accountants-maame-yaa-tiwaa/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T13:25:16.000Z",
+      "summary": "West Africa’s accountancy profession must move beyond viewing regional mobility as simply the movement of professionals across borders and recognise it as the transfer of expertise…",
+      "categories": [
+        "News",
+        "Accountants",
+        "AI",
+        "cross-border mobility",
+        "Maame Yaa Tiwaa"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ghanaian coffee producers battle foreign competition, financing and labour constraints",
+      "link": "https://www.myjoyonline.com/ghanaian-coffee-producers-battle-foreign-competition-financing-and-labour-constraints/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T13:25:13.000Z",
+      "summary": "Local coffee producersare calling for increased financial support, skills development and investment in the sector to help them compete with established foreign brands and expand their…",
+      "categories": [
+        "Agribusiness",
+        "Business",
+        "HP Business 4",
+        "Coffee",
+        "Ghana Coffee Week e"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Supreme Court’s supervisory jurisdiction is being abused – Justice Ackaah-Boafo",
+      "link": "https://www.myjoyonline.com/supreme-courts-supervisory-jurisdiction-is-being-abused-justice-ackaah-boafo/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T13:24:05.000Z",
+      "summary": "A Supreme Court Justice, Kweku Ackaah-Boafo, says the court's supervisory jurisdiction is being abused, with an increasing number of judicial review applications adding to its workload.",
+      "categories": [
+        "National",
+        "Supreme Court",
+        "The Law 101"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Mahama must forcefully reject third-term calls – Catholic Bishops’ President",
+      "link": "https://www.myjoyonline.com/mahama-must-forcefully-reject-third-term-calls-catholic-bishops-president/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T13:20:26.000Z",
+      "summary": "The President of the Ghana Catholic Bishops Conference, Most Rev. Matthew Kwasi Gyamfi, has urged President John Dramani Mahama to once again publicly and forcefully reject growing calls…",
+      "categories": [
+        "National",
+        "News",
+        "Catholic Bishops' President",
+        "Mahama",
+        "Most Rev. Matthew Kwasi Gyamfi",
+        "third-term calls"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Mahama cuts sod for Sunyani Airport as Wa, Bolgatanga projects await launch before year-end",
       "link": "https://www.myjoyonline.com/mahama-cuts-sod-for-sunyani-airport-as-wa-bolgatanga-projects-await-launch-before-year-end/",
@@ -79,34 +138,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Three Ashanti Region basic schools win 2026 Jan Binder Awards for Environmental Stewardship",
-      "link": "https://www.myjoyonline.com/three-ashanti-region-basic-schools-win-2026-jan-binder-awards-for-environmental-stewardship/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T13:06:27.000Z",
-      "summary": "Three basic schools in the Ashanti Region have received cash awards for their efforts to maintain clean and healthy learning environments under the 2026 Jan Binder Awards. Kadus STEM…",
-      "categories": [
-        "Education",
-        "Ashanti Region",
-        "Environmental stewardship",
-        "Jan Binder"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "CDD-Ghana uncovers inconsistencies in political parties’ financial records, calls for new law",
-      "link": "https://www.myjoyonline.com/cdd-ghana-uncovers-inconsistencies-in-political-parties-financial-records-calls-for-new-law/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T13:01:17.000Z",
-      "summary": "The Centre for Democratic Development Ghana (CDD-Ghana) has uncovered significant inconsistencies between the Electoral Commission's (EC) financial records and audited accounts submitted by…",
-      "categories": [
-        "National",
-        "CDD-Ghana",
-        "EC",
-        "Political parties"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "400 farmers get 4,000 layer birds under Nkoko nkitinkiti",
       "link": "https://ghanaiantimes.com.gh/400-farmers-get-4000-layer-birds-under-nkoko-nkitinkiti/",
       "source": "Ghanaian Times",
@@ -116,39 +147,6 @@ window.GDC_PAPERS = {
         "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Mahama third-term agitation threatens constitutional democracy – Catholic Bishops Conference",
-      "link": "https://www.myjoyonline.com/mahama-third-term-agitation-threatens-constitutional-democracy-catholic-bishops-conference/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T12:57:50.000Z",
-      "summary": "The Ghana Catholic Bishops’ Conference has opposed growing calls for President John Dramani Mahama to remain in office beyond 2028, warning that attempts to secure a third term would…",
-      "categories": [
-        "HP News 2",
-        "National",
-        "News",
-        "Top Story",
-        "Catholic Bishops Conference",
-        "constitutional democracy",
-        "Mahama",
-        "third-term"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Amma Prempeh to raise GH₵50,000 for Bonwire Weaving Centre renovation",
-      "link": "https://www.myjoyonline.com/amma-prempeh-to-raise-gh%e2%82%b550000-for-bonwire-weaving-centre-renovation/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T12:52:03.000Z",
-      "summary": "Ghanaian cultural advocate, Amma Prempeh, has launched a campaign to raise GH₵50,000 to renovate the Bonwire Weaving Centre and help preserve Ghana’s Kente weaving heritage.",
-      "categories": [
-        "Fashion",
-        "HP Entertainment 3",
-        "Ammah Prempeh",
-        "Bonwire Kente",
-        "Renovation"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "See new drop-off, pick-up rules at Accra International Airport",
