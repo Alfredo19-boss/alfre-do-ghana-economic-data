@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-07T01:54:47.569Z",
+  "updated": "2026-12-07T02:04:47.965Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -244,30 +244,6 @@ window.GDC_PAPERS = {
       "summary": "The Minister for Communications, Digital Technology and Innovations, Samuel Nartey George, has reassured Ghanaians that the Bank of Ghana has not been compromised, and that the country’s…",
       "categories": [
         "Uncategorized"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Afenyo-Markin bids farewell to Samuel Arthur Odoi-Sykes",
-      "link": "https://ghanaiantimes.com.gh/afenyo-markin-bids-farewell-to-samuel-arthur-odoi-sykes/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-04T02:02:49.000Z",
-      "summary": "Minority Leader, Alexander Afenyo-Markin, has joined family, friends and political associates at the Wesley Methodist Cathedral in Accra to bid a final farewell to Samuel Arthur Odoi-Sykes…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "GNFS conducts fire and rescue drill at NCA in Upper East",
-      "link": "https://ghanaiantimes.com.gh/gnfs-conducts-fire-and-rescue-drill-at-nca-in-upper-east/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-04T01:57:06.000Z",
-      "summary": "The Ghana National Fire Service (GNFS), Upper East Regional Command, has conducted a fire and rescue simulation exercise at the National Communications Authority (NCA) in collaboration with…",
-      "categories": [
-        "Hot!",
-        "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
     }
