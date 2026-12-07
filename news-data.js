@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-07T16:08:40.450Z",
+  "updated": "2026-12-07T16:18:40.072Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,20 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Farmers must insure businesses, keep proper records to attract investment – Consultant",
+      "link": "https://www.myjoyonline.com/farmers-must-insure-businesses-keep-proper-records-to-attract-investment-consultant/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T16:16:17.000Z",
+      "summary": "Senior Consultant at Deloitte, farmer and agriculture enthusiast, Charles Antwi, is urging farmers to prioritise insurance and proper record-keeping to protect their investments and improve…"
+    },
+    {
+      "title": "Can Some Children Sell Their Deceased Father’s House Without the Consent of the Others?",
+      "link": "https://thehighstreetjournal.com/can-some-children-sell-their-deceased-fathers-house-without-the-consent-of-the-others/",
+      "source": "The High Street Journal",
+      "published": "2026-12-07T16:08:46.000Z",
+      "summary": "It is not uncommon for disagreements to arise among family members over the disposal of property left behind by a deceased relative. In some instances, a group of beneficiaries, perhaps…"
+    },
     {
       "title": "AmCham Ghana holds 37th Thanksgiving Dinner and Awards Night to strengthen US-Ghana business ties",
       "link": "https://www.myjoyonline.com/amcham-ghana-holds-37th-thanksgiving-dinner-and-awards-night-to-strengthen-us-ghana-business-ties/",
@@ -1056,20 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-04T05:54:00.000Z",
       "summary": "The Bank of Ghana (BoG) has assured customers of financial institutions that they will not bear losses arising from cyberattacks on regulated financial institutions."
-    },
-    {
-      "title": "Farmers’ Day: Honouring Ghana’s Food Heroes Beyond the Celebrations",
-      "link": "https://thehighstreetjournal.com/farmers-day-honouring-ghanas-food-heroes-beyond-the-celebrations/",
-      "source": "The High Street Journal",
-      "published": "2026-12-04T05:05:00.000Z",
-      "summary": "Rising food prices, inadequate agricultural infrastructure, and climate risks highlight the need to turn promises of agricultural transformation into tangible support for the people who…"
-    },
-    {
-      "title": "Tomatoes Record 95% Inflation as Households Spend GH¢1.60 on Veggie for Every GH¢100",
-      "link": "https://thehighstreetjournal.com/tomatoes-record-95-inflation-as-households-spend-gh%c2%a21-60-on-veggie-for-every-gh%c2%a2100/",
-      "source": "The High Street Journal",
-      "published": "2026-12-04T05:03:00.000Z",
-      "summary": "Tomatoes account for GH¢1.60 of every GH¢100 households spend, compared with just one pesewa for shrimps. Their 95% price surge exposes Ghana’s seasonal supply challenges and strengthens…"
     }
   ]
 };
