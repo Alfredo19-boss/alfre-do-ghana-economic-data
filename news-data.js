@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-07T11:58:39.878Z",
+  "updated": "2026-12-07T12:08:41.381Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Mahama appoints Sir Sam Jonah to lead national airline implementation task force",
+      "link": "https://www.myjoyonline.com/mahama-appoints-sir-sam-jonah-to-lead-national-airline-implementation-task-force/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T12:02:58.000Z",
+      "summary": "President John Dramani Mahama has appointed business leader Sir Samuel Esson Jonah to chair a four-member Presidential Task Force tasked with developing an implementation plan for the…"
+    },
     {
       "title": "Maxwell Klu Highlights Ghana’s Mining Opportunities at Dubai",
       "link": "https://www.myjoyonline.com/maxwell-klu-highlights-ghanas-mining-opportunities-at-dubai/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-04T02:17:50.000Z",
       "summary": "Government has also positioned the fund as an equity partner for investments under the 24-Hour Economy and Accelerated Export Development Programme. In that role, it would help originate…"
-    },
-    {
-      "title": "Ghana’s banks digitised faster than they’re secured, a warning the country must heed",
-      "link": "https://www.myjoyonline.com/ghanas-banks-digitised-faster-than-theyre-secured-a-warning-the-country-must-heed/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T02:03:47.000Z",
-      "summary": "Last weekend, Ghana’s digital money stopped working for thousands of people. From late in the week through Sunday 29 November, coordinated cyberattacks disrupted mobile banking apps, online…"
     }
   ]
 };

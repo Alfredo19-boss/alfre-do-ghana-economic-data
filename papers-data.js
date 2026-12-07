@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-07T11:59:08.675Z",
+  "updated": "2026-12-07T12:09:08.471Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,46 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ghana’s BRICS partner status strategic, not ideological — Prof. Kipo-Sunyehzi",
+      "link": "https://www.graphic.com.gh/news/general-news/ghanas-brics-partner-status-strategic-not-ideological-prof-kipo-sunyehzi.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-07T12:13:27.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Ras Kuuku, other artistes headline TTI’s 40th anniversary celebration",
+      "link": "https://www.myjoyonline.com/ras-kuuku-other-artistes-headline-ttis-40th-anniversary-celebration/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T12:05:47.000Z",
+      "summary": "Multiple award-winning musician Ras Kuuku will headline a night of performances to mark the 40th anniversary of the Twelve Tribes of Israel (T.T.I), a Rastafari organisation in Ghana.",
+      "categories": [
+        "Events",
+        "Ras Kuuku",
+        "Twelve Tr"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Mahama appoints Sir Sam Jonah to lead national airline implementation task force",
+      "link": "https://www.myjoyonline.com/mahama-appoints-sir-sam-jonah-to-lead-national-airline-implementation-task-force/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T12:02:58.000Z",
+      "summary": "President John Dramani Mahama has appointed business leader Sir Samuel Esson Jonah to chair a four-member Presidential Task Force tasked with developing an implementation plan for the…",
+      "categories": [
+        "Business",
+        "National",
+        "Top Story",
+        "Mahama",
+        "National airline",
+        "Sir Sam Jonah"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Inspire Cape Coast 2026 draws full house, highlights opportunities in media, events and tourism",
       "link": "https://www.myjoyonline.com/inspire-cape-coast-2026-draws-full-house-highlights-opportunities-in-media-events-and-tourism/",
@@ -67,6 +107,7 @@ window.GDC_PAPERS = {
         "Art & Design",
         "Arts and Culture",
         "Events",
+        "In Focus",
         "campus magazine",
         "creatives",
         "Tidal Rave"
@@ -135,37 +176,6 @@ window.GDC_PAPERS = {
         "Ambulances",
         "Emergency healthcare",
         "Tano South"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Michael Essien handed 5-game coaching suspension over gambling company ambassadorial role",
-      "link": "https://www.myjoyonline.com/michael-essien-handed-5-game-coaching-suspension-over-gambling-company-ambassadorial-role/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T11:11:50.000Z",
-      "summary": "Essien, who serves as the assistant coach of FC Nordsjaelland, has been given a five-game ban for joining the unlicensed gambling operator.",
-      "categories": [
-        "Football",
-        "HP Sports 3",
-        "National",
-        "Danish Football Disciplinary Body",
-        "Michael essien",
-        "Nordsjaelland"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Maxwell Klu Highlights Ghana’s Mining Opportunities at Dubai",
-      "link": "https://www.myjoyonline.com/maxwell-klu-highlights-ghanas-mining-opportunities-at-dubai/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T11:00:33.000Z",
-      "summary": "The Deputy Chief Executive Officer of the Minerals Commission in charge of Small-Scale Mining and Industrial Minerals, Maxwell Yao Akpene Klu, has called for increased investment in the…",
-      "categories": [
-        "Business",
-        "Mining",
-        "Dubai",
-        "Ghana",
-        "Minerals Commission"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -258,6 +268,17 @@ window.GDC_PAPERS = {
       "site": "https://ghanaiantimes.com.gh/"
     },
     {
+      "title": "Govt eyes $3bn food import cut: Commits GH¢550m to grain storage",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-govt-eyes-3bn-food-import-cut-commits-ghc550m-to-grain-storage-74-year-old-wins-national-best-farmer.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-07T08:04:36.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
       "title": "Okyenhene honours Sir Sam Jonah with top Okyeman award",
       "link": "https://ghanaiantimes.com.gh/okyenhene-honours-sir-sam-jonah-with-top-okyeman-award/",
       "source": "Ghanaian Times",
@@ -299,28 +320,6 @@ window.GDC_PAPERS = {
       "summary": "",
       "categories": [
         "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "New ICAG council charged to restore trust in accountancy profession",
-      "link": "https://www.graphic.com.gh/news/education/ghana-news-new-icag-council-charged-to-restore-trust-in-accountancy-profession.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-07T07:41:30.000Z",
-      "summary": "",
-      "categories": [
-        "Education"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Prioritise moral character formation with academic excellence - Rev. Dr Opuni-Frimpong urges students",
-      "link": "https://www.graphic.com.gh/news/education/ghana-news-prioritise-moral-character-formation-with-academic-excellence-rev-dr-opuni-frimpong-urges-students.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-07T07:38:27.000Z",
-      "summary": "",
-      "categories": [
-        "Education"
       ],
       "site": "https://www.graphic.com.gh/"
     }
