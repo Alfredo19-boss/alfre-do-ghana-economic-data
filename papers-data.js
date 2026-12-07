@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-07T10:59:08.514Z",
+  "updated": "2026-12-07T11:09:08.366Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Maxwell Klu Highlights Ghana’s Mining Opportunities at Dubai",
+      "link": "https://www.myjoyonline.com/maxwell-klu-highlights-ghanas-mining-opportunities-at-dubai/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T11:00:33.000Z",
+      "summary": "The Deputy Chief Executive Officer of the Minerals Commission in charge of Small-Scale Mining and Industrial Minerals, Maxwell Yao Akpene Klu, has called for increased investment in the…",
+      "categories": [
+        "Business",
+        "Mining",
+        "Dubai",
+        "Ghana",
+        "Minerals Commission"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Government to invest US$2.2 billion in energy infrastructure under New Economy programme",
       "link": "https://www.myjoyonline.com/government-to-invest-us2-2-billion-in-energy-infrastructure-under-new-economy-programme/",
@@ -122,20 +137,6 @@ window.GDC_PAPERS = {
         "Ejisu",
         "Pupils",
         "toilet shortage"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "The Inconvenient Truth: Britain Has Decided to Make Things Again, and Africa Should Be Paying Very Close Attention",
-      "link": "https://www.myjoyonline.com/the-inconvenient-truth-britain-has-decided-to-make-things-again-and-africa-should-be-paying-very-close-attention/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T10:21:43.000Z",
-      "summary": "Speaking at the West Midlands Growth Summit in Coventry on 8 October 2026, Britain’s Business Secretary Jonathan Reynolds declared that reindustrialisation is “not nostalgia.” When one of…",
-      "categories": [
-        "Africa",
-        "Opinion",
-        "Britain",
-        "The Inconvenient Truth"
       ],
       "site": "https://www.myjoyonline.com/"
     },

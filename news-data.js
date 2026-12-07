@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-07T10:58:39.440Z",
+  "updated": "2026-12-07T11:08:41.836Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,20 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Maxwell Klu Highlights Ghana’s Mining Opportunities at Dubai",
+      "link": "https://www.myjoyonline.com/maxwell-klu-highlights-ghanas-mining-opportunities-at-dubai/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T11:00:33.000Z",
+      "summary": "The Deputy Chief Executive Officer of the Minerals Commission in charge of Small-Scale Mining and Industrial Minerals, Maxwell Yao Akpene Klu, has called for increased investment in the…"
+    },
+    {
+      "title": "GSTS @117: Students Explore Cactus-Based Solution to Water Pollution",
+      "link": "https://thehighstreetjournal.com/gsts-117-students-explore-cactus-based-solution-to-water-pollution/",
+      "source": "The High Street Journal",
+      "published": "2026-12-07T11:00:00.000Z",
+      "summary": "GSTS students are testing cactus mucilage to remove suspended particles from polluted water, exploring affordable treatment methods while identifying further research needed to tackle…"
+    },
     {
       "title": "Government to invest US$2.2 billion in energy infrastructure under New Economy programme",
       "link": "https://www.myjoyonline.com/government-to-invest-us2-2-billion-in-energy-infrastructure-under-new-economy-programme/",
@@ -1056,20 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-04T02:03:47.000Z",
       "summary": "Last weekend, Ghana’s digital money stopped working for thousands of people. From late in the week through Sunday 29 November, coordinated cyberattacks disrupted mobile banking apps, online…"
-    },
-    {
-      "title": "Number of billionaires hits record high, banking giant says",
-      "link": "https://www.myjoyonline.com/number-of-billionaires-hits-record-high-banking-giant-says/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T01:44:00.000Z",
-      "summary": "The number of billionaires worldwide has hit a record high, helped by the surging value of artificial intelligence (AI) companies and major stock market sales, a new report shows."
-    },
-    {
-      "title": "Sustaining large-scale mining is a national imperative — Attakumah",
-      "link": "https://www.myjoyonline.com/sustaining-large-scale-mining-is-a-national-imperative-attakumah/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T00:38:47.000Z",
-      "summary": "The President of the Ghana Chamber of Mines, Ing. Frederick Attakumah, has cautioned that a decline in large-scale mining could have far-reaching consequences for Ghana’s economy…"
     }
   ]
 };
