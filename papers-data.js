@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-07T11:29:23.916Z",
+  "updated": "2026-12-07T11:39:08.328Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,32 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "NPP demands police probe into removal of Zebilla farmer’s award tricycle",
+      "link": "https://www.myjoyonline.com/npp-demands-police-probe-into-removal-of-zebilla-farmers-award-tricycle/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T11:34:33.000Z",
+      "summary": "The New Patriotic Party (NPP) in the Zebilla Constituency has accused persons it describes as supporters of the governing National Democratic Congress (NDC) of taking away a tricycle…",
+      "categories": [
+        "Regional",
+        "Best Female Farmer",
+        "NPP",
+        "Tricycle",
+        "Zebilla"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ghana TVET Service condemns cutlass attack at St John Technical Institute",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-tvet-service-condemns-cutlass-attack-at-st-john-technical-institute.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-07T11:34:17.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Ghana Russia Centre becomes first Ghanaian organisation inducted into the International DOBRO Association",
       "link": "https://www.myjoyonline.com/ghana-russia-centre-becomes-first-ghanaian-organisation-inducted-into-the-international-dobro-association/",
@@ -120,20 +146,6 @@ window.GDC_PAPERS = {
         "CEOs",
         "Daily Insight",
         "Strategic Ambition"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Anlo elder calls for greater constitutional powers for traditional leaders",
-      "link": "https://www.myjoyonline.com/anlo-elder-calls-for-greater-constitutional-powers-for-traditional-leaders/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T10:33:58.000Z",
-      "summary": "An Elder of the Anlo Community, Dumega Divine Kordzo Dzokoto, has called for traditional leaders to be given greater powers under Ghana’s Constitution, arguing that peace cannot be achieved…",
-      "categories": [
-        "National",
-        "Chiefs",
-        "Constitution",
-        "powers"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -300,17 +312,6 @@ window.GDC_PAPERS = {
       "summary": "",
       "categories": [
         "Education"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Germany urges West African countries to take ownership of health data",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-germany-urges-west-african-countries-to-take-ownership-of-health-data.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-07T07:32:28.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
       ],
       "site": "https://www.graphic.com.gh/"
     }
