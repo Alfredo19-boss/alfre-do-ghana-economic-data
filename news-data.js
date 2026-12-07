@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-07T03:54:45.191Z",
+  "updated": "2026-12-07T04:04:45.037Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Cyberattacks: Customers will not bear financial institutions’ losses – BoG",
+      "link": "https://www.myjoyonline.com/cyberattacks-customers-will-not-bear-financial-institutions-losses-bog/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T02:55:00.000Z",
+      "summary": "The Bank of Ghana (BoG) has assured customers of financial institutions that they will not bear losses incurred by regulated entities due to cyberattacks."
+    },
     {
       "title": "Report stolen funds to us – BoG urges bank customers",
       "link": "https://www.myjoyonline.com/report-stolen-funds-to-us-bog-urges-bank-customers/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "Ghana Business News",
       "published": "2026-12-03T11:36:19.000Z",
       "summary": "Bunso Cocoa College in the Eastern Region has graduated 80 students in Diploma in Agronomy and Extension (Cocoa and Coffee), urging the government and relevant state authorities to…"
-    },
-    {
-      "title": "Chai Energy PLC offers investors a stable 7% US dollar linked return paid biannually in cedis",
-      "link": "https://www.myjoyonline.com/chai-energy-plc-offers-investors-a-stable-7-us-dollar-linked-return-paid-biannually-in-cedis/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-03T10:53:39.000Z",
-      "summary": "Chai Energy PLC has launched a GH¢3.57 billion initial public offering (IPO), seeking to raise capital to acquire strategic interests in Ghana’s power generation sector and expand…"
     }
   ]
 };

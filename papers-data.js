@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-07T03:54:47.258Z",
+  "updated": "2026-12-07T04:04:47.254Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -16,6 +16,60 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Botswana Star diamond set for world tour before it is cut up and auctioned",
+      "link": "https://www.myjoyonline.com/botswana-star-diamond-set-for-world-tour-before-it-is-cut-up-and-auctioned/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T03:15:00.000Z",
+      "summary": "One of the world's largest rough diamonds is to be cut up to create some of the biggest polished gemstones ever offered for sale.",
+      "categories": [
+        "Africa",
+        "Botswana",
+        "Star diamond"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Eisenkot says he’s ready to form Israeli government",
+      "link": "https://www.myjoyonline.com/eisenkot-says-hes-ready-to-form-israeli-government/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T03:07:00.000Z",
+      "summary": "Gadi Eisenkot has told Israel's president he is ready to form a government, putting him a step closer to replacing Benjamin Netanyahu as prime minister.",
+      "categories": [
+        "International",
+        "Gadi Eisenkot",
+        "Israel"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Cyberattacks: Customers will not bear financial institutions’ losses – BoG",
+      "link": "https://www.myjoyonline.com/cyberattacks-customers-will-not-bear-financial-institutions-losses-bog/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T02:55:00.000Z",
+      "summary": "The Bank of Ghana (BoG) has assured customers of financial institutions that they will not bear losses incurred by regulated entities due to cyberattacks.",
+      "categories": [
+        "Banking and Finance",
+        "National",
+        "Bank of Ghana (BoG)",
+        "Banking cyber attack"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Report stolen funds to us – BoG urges bank customers",
+      "link": "https://www.myjoyonline.com/report-stolen-funds-to-us-bog-urges-bank-customers/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T02:36:00.000Z",
+      "summary": "The Bank of Ghana (BoG) has urged customers of financial institutions who have lost money through suspected cyberattacks to report such incidents directly to the central bank.",
+      "categories": [
+        "Banking and Finance",
+        "National",
+        "Bank of Ghana",
+        "Banking cyber attack"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Search for missing MH370 plane resumes, families say, as they ‘remain hopeful’",
       "link": "https://www.myjoyonline.com/search-for-missing-mh370-plane-resumes-families-say-as-they-remain-hopeful/",
@@ -65,57 +119,6 @@ window.GDC_PAPERS = {
         "International",
         "Movies",
         "Harry Potter"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Dozens killed in attacks in Nigerian plateau, local group says",
-      "link": "https://www.myjoyonline.com/dozens-killed-in-attacks-in-nigerian-plateau-local-group-says/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-06T23:44:00.000Z",
-      "summary": "Dozens of people are thought to have been killed in a wave of attacks on villages in Nigeria's central Plateau State.",
-      "categories": [
-        "Africa",
-        "Nigeria"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "The powerful figures and detail behind Man City deception – over 958 pages",
-      "link": "https://www.myjoyonline.com/the-powerful-figures-and-detail-behind-man-city-deception-over-958-pages/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-06T23:33:00.000Z",
-      "summary": "Some of the most powerful figures at Manchester City have been identified as having the \"knowledge and approval\" of 'sham' contracts that inflated the club's finances by £920m.",
-      "categories": [
-        "Football",
-        "Man City",
-        "Yaya Toure"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Manchester City spent £420m on players after learning of charges verdict",
-      "link": "https://www.myjoyonline.com/manchester-city-spent-420m-on-players-after-learning-of-charges-verdict/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-06T23:22:00.000Z",
-      "summary": "Manchester City completed the signing of five players worth £420.8m after being sent a draft verdict of the Premier League charges against them - but before the decision was made public.",
-      "categories": [
-        "Football",
-        "Man City"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Palmer criticism ‘ridiculous’ says team-mate Rogers",
-      "link": "https://www.myjoyonline.com/palmer-criticism-ridiculous-says-team-mate-rogers/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-06T23:12:00.000Z",
-      "summary": "Chelsea attacking midfielder Morgan Rogers says critics of team-mate Cole Palmer \"don't know what they're talking about\".",
-      "categories": [
-        "Football",
-        "Chelsea",
-        "Cole Palmer",
-        "Morgan Rogers"
       ],
       "site": "https://www.myjoyonline.com/"
     },
