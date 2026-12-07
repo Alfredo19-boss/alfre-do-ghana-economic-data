@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-07T13:09:08.359Z",
+  "updated": "2026-12-07T13:19:08.285Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,64 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Mahama cuts sod for Sunyani Airport as Wa, Bolgatanga projects await launch before year-end",
+      "link": "https://www.myjoyonline.com/mahama-cuts-sod-for-sunyani-airport-as-wa-bolgatanga-projects-await-launch-before-year-end/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T13:16:54.000Z",
+      "summary": "President John Dramani Mahama is overseeing the construction of three regional airports in the Bono, Upper East and Upper West Regions, with each facility expected to be completed within 24…",
+      "categories": [
+        "National",
+        "News",
+        "airports",
+        "Mahama",
+        "runways"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Abuakwa South MP rewards 17 teachers at memorial awards, pushes for education equity",
+      "link": "https://www.myjoyonline.com/abuakwa-south-mp-rewards-17-teachers-at-memorial-awards-pushes-for-education-equity/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T13:16:42.000Z",
+      "summary": "Seventeen teachers in the Abuakwa South Municipality have received awards for their outstanding contribution to education at the second edition of the Akosua Agyeiwaa Memorial Municipal…",
+      "categories": [
+        "Education",
+        "News",
+        "Abuakwa South"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Third-term prophecies driven by selfish interests, not God – Catholic Bishops’ President",
+      "link": "https://www.myjoyonline.com/third-term-prophecies-driven-by-selfish-interests-not-god-catholic-bishops-president/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T13:11:37.000Z",
+      "summary": "The President of the Ghana Catholic Bishops Conference, Most Rev. Matthew Kwasi Gyamfi, has described prophecies predicting that President John Dramani Mahama will remain in office beyond…",
+      "categories": [
+        "HP News 2",
+        "National",
+        "News",
+        "Catholic Bishops' President",
+        "God",
+        "Most Rev. Matthew Kwasi Gyamfi",
+        "Third-term prophecies"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Tokor Atolia: Anlo Warlord calls for African history and traditions in school curriculum",
+      "link": "https://www.myjoyonline.com/tokor-atolia-anlo-warlord-calls-for-african-history-and-traditions-in-school-curriculum/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T13:10:45.000Z",
+      "summary": "The Warlord of the Anlo State, Awadada Torgbui Agbesi Awusu II, has called for African history, traditions and indigenous knowledge to be incorporated into Ghana's education system from an…",
+      "categories": [
+        "National",
+        "African culture",
+        "Tokor Atolia"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Three Ashanti Region basic schools win 2026 Jan Binder Awards for Environmental Stewardship",
       "link": "https://www.myjoyonline.com/three-ashanti-region-basic-schools-win-2026-jan-binder-awards-for-environmental-stewardship/",
@@ -66,8 +124,10 @@ window.GDC_PAPERS = {
       "published": "2026-12-07T12:57:50.000Z",
       "summary": "The Ghana Catholic Bishops’ Conference has opposed growing calls for President John Dramani Mahama to remain in office beyond 2028, warning that attempts to secure a third term would…",
       "categories": [
+        "HP News 2",
         "National",
         "News",
+        "Top Story",
         "Catholic Bishops Conference",
         "constitutional democracy",
         "Mahama",
@@ -91,63 +151,15 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Road Safety Campaign: Motorists warned against speeding",
-      "link": "https://www.myjoyonline.com/road-safety-campaign-motorists-warned-against-speeding/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T12:50:31.000Z",
-      "summary": "Motorists have been urged to observe prescribed speed limits and avoid speeding to reduce road accidents and save lives The call forms part of the Multimedia Group’s 2026/2027 Road Safety…",
+      "title": "See new drop-off, pick-up rules at Accra International Airport",
+      "link": "https://www.graphic.com.gh/news/general-news/see-new-drop-off-pick-up-rules-at-accra-international-airport-as-travel-season-begins.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-07T12:20:45.000Z",
+      "summary": "",
       "categories": [
-        "National",
-        "Motorists",
-        "Road Safety Campaign"
+        "General News"
       ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Malaysia renews search for missing MH370 aircraft 12 years after disappearance",
-      "link": "https://www.myjoyonline.com/malaysia-renews-search-for-missing-mh370-aircraft-12-years-after-disappearance/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T12:33:34.000Z",
-      "summary": "Malaysia has resumed the search for Malaysia Airlines Flight MH370, more than 12 years after the Boeing 777-200ER aircraft disappeared with 239 people on board, renewing hopes of finally…",
-      "categories": [
-        "HP News 9",
-        "International",
-        "Aircraft",
-        "Malaysia",
-        "MH370"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Rare diseases in Ghana: Can AI help close the diagnostic gap?",
-      "link": "https://www.myjoyonline.com/rare-diseases-in-ghana-can-ai-help-close-the-diagnostic-gap/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T12:24:31.000Z",
-      "summary": "In May 2025, the World Health Assembly voted unanimously for the first resolution declaring rare diseases a global health priority. The World Health Organisation (WHO) says rare diseases…",
-      "categories": [
-        "Health",
-        "Research",
-        "AI",
-        "diagnostic gap",
-        "Rare diseases",
-        "WHO"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Rev. Michael Yaw Obeng launches 10 books to promote youth leadership, personal development",
-      "link": "https://www.myjoyonline.com/rev-michael-yaw-obeng-launches-10-books-to-promote-youth-leadership-personal-development/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T12:24:22.000Z",
-      "summary": "Founder of the African Youth Development Programme, Rev. Michael Yaw Obeng, has launched 10 books focusing on entrepreneurship, leadership, personal development, spirituality and career…",
-      "categories": [
-        "Education",
-        "National",
-        "Books",
-        "Rev. Michael Yaw Obeng",
-        "Youth"
-      ],
-      "site": "https://www.myjoyonline.com/"
+      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "Ghana’s BRICS partner status strategic, not ideological — Prof. Kipo-Sunyehzi",
@@ -161,13 +173,24 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Ghana is a constitutional democracy, not a theocracy - Catholic Bishops to third term 'prophets'",
+      "title": "'Ghana is a constitutional democracy, not a theocracy' - Catholic Bishops to third term 'prophets'",
       "link": "https://www.graphic.com.gh/news/politics/ghana-is-a-constitutional-democracy-not-a-theocracy-catholic-bishops-to-third-term-prophets.html",
       "source": "Daily Graphic",
       "published": "2026-12-07T12:12:21.000Z",
       "summary": "",
       "categories": [
         "Politics"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Students, teachers hail decision to ban unqualified BECE candidates",
+      "link": "https://www.graphic.com.gh/news/education/ghana-news-students-teachers-hail-decision-to-ban-unqualified-bece-candidates.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-07T11:44:42.000Z",
+      "summary": "",
+      "categories": [
+        "Education"
       ],
       "site": "https://www.graphic.com.gh/"
     },
@@ -282,17 +305,6 @@ window.GDC_PAPERS = {
       "site": "https://ghanaiantimes.com.gh/"
     },
     {
-      "title": "Exhibitors, patrons commend organisers of Graphic-GREDA Housing Fair",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-exhibitors-patrons-commend-organisers-of-graphic-greda-housing-fair.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-07T08:09:09.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
       "title": "GSE-CI dips 14.52 points as market records GH¢15.9m in trades",
       "link": "https://ghanaiantimes.com.gh/gse-ci-dips-14-52-points-as-market-records-gh%c2%a215-9m-in-trades/",
       "source": "Ghanaian Times",
@@ -302,17 +314,6 @@ window.GDC_PAPERS = {
         "Business"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Govt eyes $3bn food import cut: Commits GH¢550m to grain storage",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-govt-eyes-3bn-food-import-cut-commits-ghc550m-to-grain-storage-74-year-old-wins-national-best-farmer.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-07T08:04:36.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
     }
   ]
 };

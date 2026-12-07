@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-07T13:08:38.055Z",
+  "updated": "2026-12-07T13:18:37.421Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "How Free Are You to Distribute Your Property in a Will? The Law of Testamentary Freedom",
+      "link": "https://thehighstreetjournal.com/how-free-are-you-to-distribute-your-property-in-a-will-the-law-of-testamentary-freedom/",
+      "source": "The High Street Journal",
+      "published": "2026-12-07T13:10:00.000Z",
+      "summary": "Making a will allows a person to determine who should receive their property, what each beneficiary should receive and, sometimes, the conditions upon which such property should be enjoyed…"
+    },
     {
       "title": "AI Adoption Among Ghanaian SMEs: Opportunities Grow as Inequality Concerns Persist",
       "link": "https://thehighstreetjournal.com/ai-adoption-among-ghanaian-smes-opportunities-grow-as-inequality-concerns-persist/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-04T02:59:00.000Z",
       "summary": "Ghana’s remarkable progress in digital finance faces a growing threat from AI-powered cyberattacks, CEO of CIS Ghana/MOJO Payments Saqib Nasir has warned."
-    },
-    {
-      "title": "‘The next cyberattack is smarter than the last one’ – MOJO Payments CEO warns",
-      "link": "https://www.myjoyonline.com/the-next-cyberattack-is-smarter-than-the-last-one-mojo-payments-ceo-warns/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T02:39:00.000Z",
-      "summary": "Chief Executive Officer of CIS Ghana/MOJO Payments, Saqib Nasir, has warned that the growing sophistication of artificial intelligence (AI) is exposing Ghana’s financial ecosystem to…"
     }
   ]
 };
