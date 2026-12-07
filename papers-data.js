@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-07T05:54:47.600Z",
+  "updated": "2026-12-07T06:05:14.505Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -24,7 +24,10 @@ window.GDC_PAPERS = {
       "summary": "Former Finance Minister Dr Mohammed Amin Adam says he will demand answers from the Minister for Finance in Parliament if the Ghana Gold Board (GoldBod) fails to publish its November foreign…",
       "categories": [
         "National",
-        "Politics"
+        "Politics",
+        "Amin Adam",
+        "Finance Minister",
+        "Goldbod"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -41,6 +44,19 @@ window.GDC_PAPERS = {
         "Ghana Gold Board",
         "Goldbod",
         "Hedging risks"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Book review: The Pharaoh Theory by Etornam Sey",
+      "link": "https://www.myjoyonline.com/book-review-the-pharaoh-theory-by-etornam-sey/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T05:16:00.000Z",
+      "summary": "The Pharaoh Theory is a work of contemporary Ghanaian fiction that examines modern economic servitude, specifically how the conventional \"8-to-5\" corporate cycle conditions bright, capable…",
+      "categories": [
+        "Books",
+        "National",
+        "The Pharaoh Theory"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -109,19 +125,6 @@ window.GDC_PAPERS = {
         "Africa",
         "UN Migration Agency",
         "US deportees"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Oil slips for third session on concerns about rising supplies, US economy",
-      "link": "https://www.myjoyonline.com/oil-slips-for-third-session-on-concerns-about-rising-supplies-us-economy/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T04:18:00.000Z",
-      "summary": "Oil prices slipped for a third straight session on Monday as investors focused on improved supplies and concerns about US economic growth, despite the ongoing conflict in the Middle East.",
-      "categories": [
-        "News",
-        "Oil prices",
-        "US-Iran war"
       ],
       "site": "https://www.myjoyonline.com/"
     },

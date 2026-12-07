@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-07T05:54:45.784Z",
+  "updated": "2026-12-07T06:04:46.750Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -31,6 +31,13 @@ window.GDC_NEWS = {
     {
       "title": "Update payroll systems to conform to new tax law – Elsie Appau-Klu",
       "link": "https://www.myjoyonline.com/update-payroll-systems-to-conform-to-new-tax-law-elsie-appau-klu/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T05:04:00.000Z",
+      "summary": "Employers and human resource (HR) professionals have been urged to urgently review their payroll systems, compensation structures, and employee tax arrangements."
+    },
+    {
+      "title": "Update payroll systems to conform with existing tax law – Elsie Appau-Klu",
+      "link": "https://www.myjoyonline.com/update-payroll-systems-to-conform-with-existing-tax-law-elsie-appau-klu/",
       "source": "MyJoyOnline",
       "published": "2026-12-07T05:04:00.000Z",
       "summary": "Employers and human resource (HR) professionals have been urged to urgently review their payroll systems, compensation structures, and employee tax arrangements."
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-03T14:23:49.000Z",
       "summary": "The Peasant Farmers Association of Ghana is calling on the government to introduce an emergency rice-buying programme to clear surplus produce accumulating in farming communities across the…"
-    },
-    {
-      "title": "Ghanaian SMEs Must Embrace AI and Cybersecurity as Digital Threats Intensify",
-      "link": "https://thehighstreetjournal.com/ghanaian-smes-must-embrace-ai-and-cybersecurity-as-digital-threats-intensify/",
-      "source": "The High Street Journal",
-      "published": "2026-12-03T14:00:00.000Z",
-      "summary": "Growing cyber threats and financial losses expose the vulnerabilities of businesses, making digital security an essential part of business operations."
     }
   ]
 };
