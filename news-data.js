@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-07T05:04:45.854Z",
+  "updated": "2026-12-07T05:14:45.869Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Ghana: An Appealing Destination for December Holidays, But Costly Living Dwarfing this Potential",
+      "link": "https://thehighstreetjournal.com/ghana-an-appealing-destination-for-december-holidays-but-costly-living-dwarfing-this-potential/",
+      "source": "The High Street Journal",
+      "published": "2026-12-07T05:05:00.000Z",
+      "summary": "Despite Ghana’s immense cultural appeal and festive December popularity, analysis by Appiah Kusi Adomako, Esq. reveals that high flight, visa, and lodging expenses make it significantly…"
+    },
     {
       "title": "Christmas in Ghana: How a Reduced Tourism Sector VAT Could Boost Arrivals",
       "link": "https://thehighstreetjournal.com/christmas-in-ghana-how-a-reduced-tourism-sector-vat-could-boost-arrivals/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-03T13:42:23.000Z",
       "summary": "The revised MCRs, which took effect with the recapitalisation cycle that concluded in mid-2021, increased the baseline equity insurers must hold."
-    },
-    {
-      "title": "Banking industry profitability held steady in quarter 3, 2026 but liquidity tightens – PwC",
-      "link": "https://www.myjoyonline.com/banking-industry-profitability-held-steady-in-quarter-3-2026-but-liquidity-tightens-pwc/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-03T13:17:28.000Z",
-      "summary": "Government securities fell to 35.2% of total assets, down from 37.5% in quarter 2, 2026, while the industry Loan-Deposit Ratio (LDR) rose to 32.3%, up from 27.9% in quarter 2 2026…"
     }
   ]
 };

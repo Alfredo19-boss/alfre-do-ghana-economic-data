@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-07T05:04:48.488Z",
+  "updated": "2026-12-07T05:14:48.322Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -16,6 +16,32 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "UN migration agency to extend support for US deportees in Cameroon",
+      "link": "https://www.myjoyonline.com/un-migration-agency-to-extend-support-for-us-deportees-in-cameroon/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T04:26:00.000Z",
+      "summary": "The UN migration agency said on Friday it would continue to assist 32 migrants currently in Cameroon after being deported by the United States, but would no longer offer the same assistance…",
+      "categories": [
+        "Africa",
+        "UN Migration Agency",
+        "US deportees"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Oil slips for third session on concerns about rising supplies, US economy",
+      "link": "https://www.myjoyonline.com/oil-slips-for-third-session-on-concerns-about-rising-supplies-us-economy/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T04:18:00.000Z",
+      "summary": "Oil prices slipped for a third straight session on Monday as investors focused on improved supplies and concerns about US economic growth, despite the ongoing conflict in the Middle East.",
+      "categories": [
+        "News",
+        "Oil prices",
+        "US-Iran war"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Alleged bisexual Ghanaian woman’s ordeal shows stakes of US Supreme Court deportation clash",
       "link": "https://www.myjoyonline.com/alleged-bisexual-ghanaian-womans-ordeal-shows-stakes-of-us-supreme-court-deportation-clash/",
@@ -93,32 +119,6 @@ window.GDC_PAPERS = {
       "categories": [
         "Africa",
         "study in China"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Botswana Star diamond set for world tour before it is cut up and auctioned",
-      "link": "https://www.myjoyonline.com/botswana-star-diamond-set-for-world-tour-before-it-is-cut-up-and-auctioned/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T03:15:00.000Z",
-      "summary": "One of the world's largest rough diamonds is to be cut up to create some of the biggest polished gemstones ever offered for sale.",
-      "categories": [
-        "Africa",
-        "Botswana",
-        "Star diamond"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Eisenkot says he’s ready to form Israeli government",
-      "link": "https://www.myjoyonline.com/eisenkot-says-hes-ready-to-form-israeli-government/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T03:07:00.000Z",
-      "summary": "Gadi Eisenkot has told Israel's president he is ready to form a government, putting him a step closer to replacing Benjamin Netanyahu as prime minister.",
-      "categories": [
-        "International",
-        "Gadi Eisenkot",
-        "Israel"
       ],
       "site": "https://www.myjoyonline.com/"
     },
