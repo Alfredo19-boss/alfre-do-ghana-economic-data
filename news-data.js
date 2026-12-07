@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-07T13:58:39.584Z",
+  "updated": "2026-12-07T14:08:40.090Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -27,6 +27,13 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-07T13:56:51.000Z",
       "summary": "The lawyer contends that the MP has missed more than fifteen sittings in each of the second and third meetings of the Second Session of the Ninth Parliament"
+    },
+    {
+      "title": "Aviation inspectors call for stronger collaboration with service providers to improve safety",
+      "link": "https://www.myjoyonline.com/aviation-inspectors-call-for-stronger-collaboration-with-service-providers-to-improve-safety/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T13:56:27.000Z",
+      "summary": "The Aviation Safety Inspectors Association of Ghana is calling for stronger collaboration and communication between aviation safety inspectors and service providers to improve safety…"
     },
     {
       "title": "BoG probes currency issues",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-04T04:19:00.000Z",
       "summary": "The Bank of Ghana (BoG) has described the growing wave of artificial intelligence (AI)-driven cyberattacks as a global technology pandemic, warning that financial institutions are…"
-    },
-    {
-      "title": "BoG says containing AI-powered cyberattacks remains the immediate priority",
-      "link": "https://www.myjoyonline.com/bog-says-containing-ai-powered-cyberattacks-remains-the-immediate-priority/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T03:58:00.000Z",
-      "summary": "The Bank of Ghana (BoG) says containing artificial intelligence-powered cyberattacks and minimising their impact on financial institutions remain its immediate priority as the global…"
     }
   ]
 };

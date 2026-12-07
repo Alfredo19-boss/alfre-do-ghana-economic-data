@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-07T13:59:10.541Z",
+  "updated": "2026-12-07T14:09:11.683Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,84 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "‘Mentor the next generation’ – Dagaaba leaders in Techiman charged to guide the youth",
+      "link": "https://www.myjoyonline.com/mentor-the-next-generation-dagaaba-leaders-in-techiman-charged-to-guide-the-youth/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T14:08:08.000Z",
+      "summary": "Leaders of the Dagaaba community in Techiman have been charged to take active roles in mentoring the youth. The call was made over the weekend during the Techiman Dagaaba Youth…",
+      "categories": [
+        "Regional",
+        "Dagaaba leaders",
+        "Techiman",
+        "Youth"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "ANEG Foundation installs waste bins to promote proper disposal in Natriku",
+      "link": "https://www.myjoyonline.com/aneg-foundation-installs-waste-bins-to-promote-proper-disposal-in-natriku/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T14:06:07.000Z",
+      "summary": "The ANEG Foundation has installed waste bins at selected locations in Natriku in the Shai Osudoku District of the Greater Accra Region as part of an initiative to promote proper waste…",
+      "categories": [
+        "Regional",
+        "ANEG Foundation",
+        "disposal",
+        "natriku",
+        "Waste bins"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Tragedy hits Agape Gospel Band: 8 members die in Mwanga road accident",
+      "link": "https://ghanaiantimes.com.gh/tragedy-hits-agape-gospel-band-8-members-die-in-mwanga-road-accident/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-07T14:05:35.000Z",
+      "summary": "Eight members of Tanzania’s Agape Gospel Band have died following a fatal road accident in Mwanga District, Kilimanjaro Region. The Band’s management confirmed the deaths in an official…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "ANEG Foundation, Golden Exotics promote tree planting in Natriku",
+      "link": "https://www.myjoyonline.com/aneg-foundation-golden-exotics-promote-tree-planting-in-natriku/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T14:02:12.000Z",
+      "summary": "The ANEG Foundation, in partnership with Golden Exotics Limited and Fairtrade, has held a tree-planting exercise at Natriku in the Shai Osudoku District of the Greater Accra Region as part…",
+      "categories": [
+        "Regional",
+        "ANEG Foundation",
+        "Golden Exotics",
+        "Tree planting"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "GACL warns motorists against exceeding five-minute drop-off limit at Accra International Airport",
+      "link": "https://ghanaiantimes.com.gh/gacl-warns-motorists-against-exceeding-five-minute-drop-off-limit-at-accra-international-airport/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-07T14:00:10.000Z",
+      "summary": "The Ghana Airports Company Limited (GACL) has reminded motorists dropping off and picking up passengers at the Accra International Airport to comply with designated parking and traffic…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Krachi West MCE urges youth to embrace poultry, aquaculture farming",
+      "link": "https://www.graphic.com.gh/news/general-news/krachi-west-mce-urges-youth-to-embrace-poultry-aquaculture-farming.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-07T13:57:47.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Aviation inspectors call for stronger collaboration with service providers to improve safety",
       "link": "https://www.myjoyonline.com/aviation-inspectors-call-for-stronger-collaboration-with-service-providers-to-improve-safety/",
@@ -126,49 +204,6 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "AI transforming cross-border mobility for accountants – Maame Yaa Tiwaa",
-      "link": "https://www.myjoyonline.com/ai-transforming-cross-border-mobility-for-accountants-maame-yaa-tiwaa/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T13:25:16.000Z",
-      "summary": "West Africa’s accountancy profession must move beyond viewing regional mobility as simply the movement of professionals across borders and recognise it as the transfer of expertise…",
-      "categories": [
-        "News",
-        "Accountants",
-        "AI",
-        "cross-border mobility",
-        "Maame Yaa Tiwaa"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghanaian coffee producers battle foreign competition, financing and labour constraints",
-      "link": "https://www.myjoyonline.com/ghanaian-coffee-producers-battle-foreign-competition-financing-and-labour-constraints/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T13:25:13.000Z",
-      "summary": "Local coffee producersare calling for increased financial support, skills development and investment in the sector to help them compete with established foreign brands and expand their…",
-      "categories": [
-        "Agribusiness",
-        "Business",
-        "HP Business 4",
-        "Coffee",
-        "Ghana Coffee Week e"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Supreme Court’s supervisory jurisdiction is being abused – Justice Ackaah-Boafo",
-      "link": "https://www.myjoyonline.com/supreme-courts-supervisory-jurisdiction-is-being-abused-justice-ackaah-boafo/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T13:24:05.000Z",
-      "summary": "A Supreme Court Justice, Kweku Ackaah-Boafo, says the court's supervisory jurisdiction is being abused, with an increasing number of judicial review applications adding to its workload.",
-      "categories": [
-        "National",
-        "Supreme Court",
-        "The Law 101"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "400 farmers get 4,000 layer birds under Nkoko nkitinkiti",
       "link": "https://ghanaiantimes.com.gh/400-farmers-get-4000-layer-birds-under-nkoko-nkitinkiti/",
       "source": "Ghanaian Times",
@@ -235,17 +270,6 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Ghana TVET Service condemns cutlass attack at St John Technical Institute",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-tvet-service-condemns-cutlass-attack-at-st-john-technical-institute.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-07T11:34:17.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
       "title": "ECG Accra East to clamp down on illegal power theft",
       "link": "https://ghanaiantimes.com.gh/ecg-accra-east-to-clamp-down-on-illegal-power-theft/",
       "source": "Ghanaian Times",
@@ -286,28 +310,6 @@ window.GDC_PAPERS = {
       "summary": "THE Ghana Taekwondo Federation (GTF) has stepped up efforts to identify the next generation of taekwondo champions, bringing 282 students from nine schools and a community club together in…",
       "categories": [
         "Sports"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Ghana’s Black Wonders whipCameroon 6-1 in DAFCON Group C clash",
-      "link": "https://ghanaiantimes.com.gh/ghanas-black-wonders-whipcameroon-6-1-in-dafcon-group-c-clash/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-07T08:13:27.000Z",
-      "summary": "THE Black Wonders, Ghana’s national deaf football team, continued their impressive run at the 2026 Deaf Africa Cup of Nations (DAFCON) in Ethiopia, registering a commanding 6-1 victory over…",
-      "categories": [
-        "Sports"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Reduce taxes on food services to save hospitality industry — Pretty Wings CEO",
-      "link": "https://ghanaiantimes.com.gh/reduce-taxes-on-food-services-to-save-hospitality-industry-pretty-wings-ceo/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-07T08:09:13.000Z",
-      "summary": "THE Chief Executive Officer (CEO) of Pretty Wings Food Services, Mrs Josephine Addo-Danquah, has called on the government to review the tax regime for businesses in the food and hospitality…",
-      "categories": [
-        "Business"
       ],
       "site": "https://ghanaiantimes.com.gh/"
     }
