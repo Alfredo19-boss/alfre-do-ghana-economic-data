@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-07T05:44:48.036Z",
+  "updated": "2026-12-07T05:54:47.600Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -17,6 +17,18 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Amin Adam to question Finance Minister in Parliament if GoldBod withholds forex updates",
+      "link": "https://www.myjoyonline.com/amin-adam-to-question-finance-minister-in-parliament-if-goldbod-withholds-forex-updates/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T05:49:35.000Z",
+      "summary": "Former Finance Minister Dr Mohammed Amin Adam says he will demand answers from the Minister for Finance in Parliament if the Ghana Gold Board (GoldBod) fails to publish its November foreign…",
+      "categories": [
+        "National",
+        "Politics"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Amin Adam demands disclosure of GoldBod’s hedging risks",
       "link": "https://www.myjoyonline.com/amin-adam-demands-disclosure-of-goldbods-hedging-risks/",
       "source": "MyJoyOnline",
@@ -29,6 +41,20 @@ window.GDC_PAPERS = {
         "Ghana Gold Board",
         "Goldbod",
         "Hedging risks"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Update payroll systems to conform with existing tax law – Elsie Appau-Klu",
+      "link": "https://www.myjoyonline.com/update-payroll-systems-to-conform-with-existing-tax-law-elsie-appau-klu/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T05:04:00.000Z",
+      "summary": "Employers and human resource (HR) professionals have been urged to urgently review their payroll systems, compensation structures, and employee tax arrangements.",
+      "categories": [
+        "Economy",
+        "National",
+        "Elsie Appau-Klu",
+        "Payroll system"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -52,6 +78,7 @@ window.GDC_PAPERS = {
       "summary": "Former Attorney-General and Minister for Justice Godfred Yeboah Dame has called on African leaders to show stronger political will and commitment to democratic governance to strengthen the…",
       "categories": [
         "Africa",
+        "HP News 5",
         "National",
         "African Court",
         "Godfred Yeboah Dame"
@@ -95,34 +122,6 @@ window.GDC_PAPERS = {
         "News",
         "Oil prices",
         "US-Iran war"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Alleged bisexual Ghanaian woman’s ordeal shows stakes of US Supreme Court deportation clash",
-      "link": "https://www.myjoyonline.com/alleged-bisexual-ghanaian-womans-ordeal-shows-stakes-of-us-supreme-court-deportation-clash/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T04:12:00.000Z",
-      "summary": "When a US immigration judge in February granted a 27-year-old trained nurse protection from being deported to her native Ghana, she thought she would be spared further persecution like she…",
-      "categories": [
-        "Diaspora",
-        "HP News 6",
-        "International",
-        "US Supreme Court"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Trump pardons Billie Holiday nearly 80 years after her drug conviction",
-      "link": "https://www.myjoyonline.com/trump-pardons-billie-holiday-nearly-80-years-after-her-drug-conviction/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T03:59:00.000Z",
-      "summary": "US President Donald Trump has pardoned American jazz singer Billie Holiday nearly 70 years after her death.",
-      "categories": [
-        "International",
-        "Music",
-        "Billie holiday",
-        "Pardon"
       ],
       "site": "https://www.myjoyonline.com/"
     },

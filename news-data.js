@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-07T05:44:46.037Z",
+  "updated": "2026-12-07T05:54:45.784Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -27,6 +27,13 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-07T05:05:00.000Z",
       "summary": "Despite Ghana’s immense cultural appeal and festive December popularity, analysis by Appiah Kusi Adomako, Esq. reveals that high flight, visa, and lodging expenses make it significantly…"
+    },
+    {
+      "title": "Update payroll systems to conform to new tax law – Elsie Appau-Klu",
+      "link": "https://www.myjoyonline.com/update-payroll-systems-to-conform-to-new-tax-law-elsie-appau-klu/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T05:04:00.000Z",
+      "summary": "Employers and human resource (HR) professionals have been urged to urgently review their payroll systems, compensation structures, and employee tax arrangements."
     },
     {
       "title": "Christmas in Ghana: How a Reduced Tourism Sector VAT Could Boost Arrivals",
@@ -62,6 +69,13 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-07T05:00:00.000Z",
       "summary": "Growing cybersecurity threats and the misuse of artificial intelligence are raising concerns over the need for stronger global regulation and safeguards."
+    },
+    {
+      "title": "CrossBoundary roundtable secures commitments to expand financing for youth and women-led SMEs",
+      "link": "https://www.myjoyonline.com/crossboundary-roundtable-secures-commitments-to-expand-financing-for-youth-and-women-led-smes/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T04:56:00.000Z",
+      "summary": "CrossBoundary Advisory has secured commitments from financial institutions, regulators and enterprise support organisations to improve access to financing for youth- and women-led small and…"
     },
     {
       "title": "Cyberattacks: Customers will not bear financial institutions’ losses – BoG",
@@ -1056,20 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-03T14:00:00.000Z",
       "summary": "Growing cyber threats and financial losses expose the vulnerabilities of businesses, making digital security an essential part of business operations."
-    },
-    {
-      "title": "Ghana curtails power exports to neighbouring countries to meet domestic demand – Energy Ministry",
-      "link": "https://www.myjoyonline.com/ghana-curtails-power-exports-to-neighbouring-countries-to-meet-domestic-demand-energy-ministry/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-03T13:42:29.000Z",
-      "summary": "Ghana is curtailing electricity exports to neighbouring countries to meet domestic demand amid ongoing maintenance work at some power generation plants."
-    },
-    {
-      "title": "Insurance penetration remains a challenge despite most insurers meeting minimum capital requirement – Deloitte",
-      "link": "https://www.myjoyonline.com/insurance-penetration-remains-a-challenge-despite-most-insurers-meeting-minimum-capital-requirement-deloitte/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-03T13:42:23.000Z",
-      "summary": "The revised MCRs, which took effect with the recapitalisation cycle that concluded in mid-2021, increased the baseline equity insurers must hold."
     }
   ]
 };
