@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-07T14:09:11.683Z",
+  "updated": "2026-12-07T14:19:09.633Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,60 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "President Mahama to meet Dutch PM Rob Jetten in The Hague today",
+      "link": "https://ghanaiantimes.com.gh/president-mahama-to-meet-dutch-pm-rob-jetten-in-the-hague-today/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-07T14:18:26.000Z",
+      "summary": "President John Dramani Mahama will on Monday hold bilateral talks with the Prime Minister of the Kingdom of the Netherlands, Rob Jetten, at The Hague. Before the meeting with the Prime…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "School building, health facility to community for use at Tapa Abotoase and Tapa Amanfrom",
+      "link": "https://www.graphic.com.gh/news/general-news/school-building-health-facility-to-community-for-use-at-tapa-abotoase-and-tapa-amanfrom.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-07T14:15:46.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "NDPC engages NETCODA-GH, Kwaebibirem Assembly on local development planning",
+      "link": "https://www.myjoyonline.com/ndpc-engages-netcoda-gh-kwaebibirem-assembly-on-local-development-planning/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T14:11:00.000Z",
+      "summary": "The National Development Planning Commission (NDPC) has engaged the Network for Community Development and Advocacy-Ghana (NETCODA-GH) and members of the Kwaebibirem Municipal Assembly on…",
+      "categories": [
+        "National",
+        "Kwaebibirem Assembly",
+        "NDPC",
+        "NETCODA-GH"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Toronto: One firearm linked to 13 shooting incidents as Peel police arrest 10 in GTA crime probe",
+      "link": "https://www.myjoyonline.com/toronto-one-firearm-linked-to-13-shooting-incidents-as-peel-police-arrest-10-in-gta-crime-probe/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T14:09:42.000Z",
+      "summary": "A single firearm allegedly linked to a series of shootings across the Greater Toronto Area (GTA) has become central to a major police investigation that has resulted in 10 arrests and 68…",
+      "categories": [
+        "International",
+        "News",
+        "Canada",
+        "GTA",
+        "Peel Police",
+        "Shooting",
+        "Toronto"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "‘Mentor the next generation’ – Dagaaba leaders in Techiman charged to guide the youth",
       "link": "https://www.myjoyonline.com/mentor-the-next-generation-dagaaba-leaders-in-techiman-charged-to-guide-the-youth/",
@@ -163,36 +217,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "GACL introduces queue-control measures at Accra International Airport ahead of Christmas rush",
-      "link": "https://www.myjoyonline.com/gacl-introduces-queue-control-measures-at-accra-international-airport-ahead-of-christmas-rush/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T13:36:52.000Z",
-      "summary": "The Ghana Airports Company Limited (GACL) has introduced queue-control measures at the Accra International Airport to ease passenger congestion during departure screening ahead of the…",
-      "categories": [
-        "HP News 3",
-        "National",
-        "News",
-        "Accra International Airport",
-        "Christmas",
-        "GACL"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Traffic Tech records 29.6% reduction in road crashes – MTTD",
-      "link": "https://www.myjoyonline.com/traffic-tech-records-29-6-reduction-in-road-crashes-mttd/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T13:29:29.000Z",
-      "summary": "The Motor Traffic and Transport Department (MTTD) of the Ghana Police Service says the introduction of the Traffic Tech system has contributed to a 29.6 per cent reduction in road traffic…",
-      "categories": [
-        "National",
-        "29.6%",
-        "Road crashes",
-        "Traffic Tech"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Mieza-Mea Alleah: New Graphic MD pledges transformation, open-door policy",
       "link": "https://www.graphic.com.gh/news/general-news/new-graphic-md-pledges-transformation-open-door-policy.html",
       "source": "Daily Graphic",
@@ -259,17 +283,6 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Students, teachers hail decision to ban unqualified BECE candidates",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-students-teachers-hail-decision-to-ban-unqualified-bece-candidates.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-07T11:44:42.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
       "title": "ECG Accra East to clamp down on illegal power theft",
       "link": "https://ghanaiantimes.com.gh/ecg-accra-east-to-clamp-down-on-illegal-power-theft/",
       "source": "Ghanaian Times",
@@ -297,17 +310,6 @@ window.GDC_PAPERS = {
       "source": "Ghanaian Times",
       "published": "2026-12-07T08:18:22.000Z",
       "summary": "Ghana’s Black Queens outclassed Papua New Guinea 7-0 to qualify for the final phase of the FIFA Women’s World Cup qualifying round. Ajegipina Zakaria scored a hat-trick to help Ghana win…",
-      "categories": [
-        "Sports"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "282 students take part in Tamale Taekwondo awareness programme",
-      "link": "https://ghanaiantimes.com.gh/282-students-take-part-in-tamale-taekwondo-awareness-programme/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-07T08:16:10.000Z",
-      "summary": "THE Ghana Taekwondo Federation (GTF) has stepped up efforts to identify the next generation of taekwondo champions, bringing 282 students from nine schools and a community club together in…",
       "categories": [
         "Sports"
       ],

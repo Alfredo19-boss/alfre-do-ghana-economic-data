@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-07T14:08:40.090Z",
+  "updated": "2026-12-07T14:18:38.832Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Mahama Launches Construction of Three Regional Airports to Boost Aviation Connectivity",
+      "link": "https://thehighstreetjournal.com/mahama-launches-construction-of-three-regional-airports-to-boost-aviation-connectivity/",
+      "source": "The High Street Journal",
+      "published": "2026-12-07T14:15:00.000Z",
+      "summary": "Ghana advances regional aviation ambitions with three new airports expected to strengthen domestic connectivity and support its bid to become a major West African transport hub."
+    },
     {
       "title": "Lawyer Sues Over Asante Akim North MP’s Prolonged Absence from Parliament",
       "link": "https://thehighstreetjournal.com/lawyer-sues-over-asante-akim-north-mps-prolonged-absence-from-parliament/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-04T05:00:00.000Z",
       "summary": "GRA has directed taxpayers and importers to pay through 23 designated banks following digital payment disruptions, highlighting the importance of resilient infrastructure for Ghana's…"
-    },
-    {
-      "title": "‘We are fighting with that enemy that we don’t know’ – BoG on AI threats",
-      "link": "https://www.myjoyonline.com/we-are-fighting-with-that-enemy-that-we-dont-know-bog-on-ai-threats/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T04:19:00.000Z",
-      "summary": "The Bank of Ghana (BoG) has described the growing wave of artificial intelligence (AI)-driven cyberattacks as a global technology pandemic, warning that financial institutions are…"
     }
   ]
 };
