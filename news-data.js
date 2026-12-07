@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-07T03:44:47.176Z",
+  "updated": "2026-12-07T03:54:45.191Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Report stolen funds to us – BoG urges bank customers",
+      "link": "https://www.myjoyonline.com/report-stolen-funds-to-us-bog-urges-bank-customers/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T02:36:00.000Z",
+      "summary": "The Bank of Ghana (BoG) has urged customers of financial institutions who have lost money through suspected cyberattacks to report such incidents directly to the central bank."
+    },
     {
       "title": "9 out of 21 banks within BoG’s 10% NPL threshold – PwC Quarterly Banking Report",
       "link": "https://www.myjoyonline.com/9-out-of-21-banks-within-bogs-10-npl-threshold-pwc-quarterly-banking-report/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-03T10:53:39.000Z",
       "summary": "Chai Energy PLC has launched a GH¢3.57 billion initial public offering (IPO), seeking to raise capital to acquire strategic interests in Ghana’s power generation sector and expand…"
-    },
-    {
-      "title": "Stakeholders call for suspension of proposed ban on cashew export",
-      "link": "https://www.ghanabusinessnews.com/2026/12/03/stakeholders-call-for-suspension-of-proposed-ban-on-cashew-export/",
-      "source": "Ghana Business News",
-      "published": "2026-12-03T10:04:51.000Z",
-      "summary": "Stakeholders in the cashew sector value chain in the Bono Region have called on the government to suspend the proposed three-month ban on exports of cashew, calling for broader and…"
     }
   ]
 };

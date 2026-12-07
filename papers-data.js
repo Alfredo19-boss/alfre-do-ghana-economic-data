@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-07T03:44:48.904Z",
+  "updated": "2026-12-07T03:54:47.258Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -16,6 +16,32 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Search for missing MH370 plane resumes, families say, as they ‘remain hopeful’",
+      "link": "https://www.myjoyonline.com/search-for-missing-mh370-plane-resumes-families-say-as-they-remain-hopeful/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T02:14:00.000Z",
+      "summary": "The search for the long-missing Malaysia Airlines plane MH370 has resumed, families of the victims have said, as they expressed hope that one of aviation's greatest mysteries would finally…",
+      "categories": [
+        "International",
+        "Malaysia",
+        "MH370 plane"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
+      "link": "https://www.myjoyonline.com/violence-in-dr-congo-is-worsening-ebola-outbreak-warns-who-chief/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T02:06:00.000Z",
+      "summary": "An unprecedented outbreak of Ebola is at risk of spiralling out of control due to \"relentless fighting\" in the Democratic Republic of the Congo, the head of the World Health Organisation…",
+      "categories": [
+        "Africa",
+        "Ebola",
+        "WHO"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Gambian president Adama Barrow wins third term in tight election",
       "link": "https://www.myjoyonline.com/gambian-president-adama-barrow-wins-third-term-in-tight-election/",
@@ -90,31 +116,6 @@ window.GDC_PAPERS = {
         "Chelsea",
         "Cole Palmer",
         "Morgan Rogers"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Real Madrid frustrated as 10 men held by Athletic",
-      "link": "https://www.myjoyonline.com/real-madrid-frustrated-as-10-men-held-by-athletic/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-06T23:01:00.000Z",
-      "summary": "Dean Huijsen earned 10-man Real Madrid a battling draw against Athletic Club - but Jose Mourinho's side still lost ground on La Liga leaders Barcelona.",
-      "categories": [
-        "Football",
-        "Real Madrid"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Amin Adam writes: Is GoldBod recording further losses?",
-      "link": "https://www.myjoyonline.com/amin-adam-writes-is-goldbod-recording-further-losses/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-06T22:53:56.000Z",
-      "summary": "Ten questions on GoldBod’s hedging operations and the delay in its November FX update I have been following GoldBod’s foreign exchange intermediation since it assumed responsibility for…",
-      "categories": [
-        "Opinion",
-        "Amin Adam",
-        "Goldbod"
       ],
       "site": "https://www.myjoyonline.com/"
     },
