@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-07T04:04:47.254Z",
+  "updated": "2026-12-07T04:14:48.718Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -16,6 +16,31 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria",
+      "link": "https://www.myjoyonline.com/from-adidas-to-the-un-why-mosaic-art-is-fuelling-a-row-between-morocco-and-algeria/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T03:35:00.000Z",
+      "summary": "Algeria's traditional zellige tilework has been inscribed on the UN's list of Intangible Cultural Heritage, despite objections from neighbouring Morocco, which says the craft is an…",
+      "categories": [
+        "Africa",
+        "Algeria",
+        "Mosiac art"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Young Africans increasingly keen to study and work in China, report shows",
+      "link": "https://www.myjoyonline.com/young-africans-increasingly-keen-to-study-and-work-in-china-report-shows/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T03:24:00.000Z",
+      "summary": "China is now almost as popular as Western Europe among young Africans looking to move abroad for work and education, a new survey has found.",
+      "categories": [
+        "Africa",
+        "study in China"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Botswana Star diamond set for world tour before it is cut up and auctioned",
       "link": "https://www.myjoyonline.com/botswana-star-diamond-set-for-world-tour-before-it-is-cut-up-and-auctioned/",
@@ -93,32 +118,6 @@ window.GDC_PAPERS = {
         "Africa",
         "Ebola",
         "WHO"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Gambian president Adama Barrow wins third term in tight election",
-      "link": "https://www.myjoyonline.com/gambian-president-adama-barrow-wins-third-term-in-tight-election/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T00:03:00.000Z",
-      "summary": "Gambian President Adama Barrow has won a third term in office after narrowly beating his main opposition rival.",
-      "categories": [
-        "Africa",
-        "Adama Barrow",
-        "Gambia"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "New plot lines and corners of Hogwarts – Harry Potter cast on the new TV show",
-      "link": "https://www.myjoyonline.com/new-plot-lines-and-corners-of-hogwarts-harry-potter-cast-on-the-new-tv-show/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-06T23:53:00.000Z",
-      "summary": "A quarter of a century after the first Harry Potter film and almost 30 years after the publication of the first book, the story of the world's most famous wizard is being told again.",
-      "categories": [
-        "International",
-        "Movies",
-        "Harry Potter"
       ],
       "site": "https://www.myjoyonline.com/"
     },
