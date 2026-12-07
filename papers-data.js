@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-07T14:59:10.088Z",
+  "updated": "2026-12-07T15:09:10.323Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,45 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Agribusiness entrepreneur calls for platforms linking farmers directly to buyers",
+      "link": "https://www.myjoyonline.com/agribusiness-entrepreneur-calls-for-platforms-linking-farmers-directly-to-buyers/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T15:08:09.000Z",
+      "summary": "Agribusiness entrepreneur and Founder of Abedag Farms Vieltome Foods, Veronica Bagrviel, is calling for more platforms to connect farmers directly to buyers and reduce the risk of…",
+      "categories": [
+        "National",
+        "Agribusiness Entrepreneur",
+        "farmers to ready markets"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "GACL announces strict parking measures at Accra Airport ahead of busy travel season",
+      "link": "https://www.myjoyonline.com/gacl-announces-strict-parking-measures-at-accra-airport-ahead-of-busy-travel-season/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T15:05:56.000Z",
+      "summary": "The Ghana Airports Company Limited (GACL) has introduced stricter parking and passenger pick-up measures at the Accra International Airport ahead of the busy travel season, warning that…",
+      "categories": [
+        "National",
+        "GACL",
+        "Parking"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Trainee nurses and midwives contemplate quitting over soaring fees, unemployment",
+      "link": "https://www.myjoyonline.com/trainee-nurses-and-midwives-contemplate-quitting-over-soaring-fees-unemployment/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T14:59:41.000Z",
+      "summary": "The Ghana Nurse-Midwife Trainees' Association (GNMTA) says many of its members are contemplating withdrawing from the profession due to soaring school fees and years of unemployment after…",
+      "categories": [
+        "Regional",
+        "Trainee nurses and midwives",
+        "Unemployment"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Changing presidential term limit requires constitutional referendum – Victoria Bright",
       "link": "https://www.myjoyonline.com/changing-presidential-term-limit-requires-constitutional-referendum-victoria-bright/",
@@ -92,51 +131,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "‘It is a step in a good direction’ – Kudus on Tottenham draw against Arsenal",
-      "link": "https://www.myjoyonline.com/it-is-a-step-in-a-good-direction-kudus-on-tottenham-draw-against-arsenal/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T14:38:11.000Z",
-      "summary": "Kudus scored his first goal of the season in the 37th minute to give Spurs the lead, but it was not enough as Gabriel Magalhães equalised for Arsenal in the second half with a header off…",
-      "categories": [
-        "Football",
-        "National",
-        "Arsenal",
-        "Mohammed Kudus",
-        "Premier League",
-        "Tottenham Hotspur"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "GRA intensifies tax compliance enforcement at various shopping malls in Accra",
-      "link": "https://www.myjoyonline.com/gra-intensifies-tax-compliance-enforcement-at-various-shopping-malls-in-accra/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T14:35:04.000Z",
-      "summary": "The Ghana Revenue Authority (GRA) has intensified its tax compliance enforcement activities, targeting businesses operating in major shopping malls across Accra as part of efforts to…",
-      "categories": [
-        "Business",
-        "HP Business 3",
-        "Accra",
-        "Accra Area Manager of Enforcement at the GRA",
-        "GRA",
-        "Joseph Annan"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Rayberth Company donates GH¢100,000 worth of bunk beds to GETFund",
-      "link": "https://www.myjoyonline.com/rayberth-company-donates-gh%c2%a2100000-worth-of-bunk-beds-to-getfund/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T14:34:58.000Z",
-      "summary": "Rayberth Company Limited has donated bunk beds valued at GH¢100,000 to the Ghana Education Trust Fund (GETFund) in support of efforts to improve educational infrastructure across the…",
-      "categories": [
-        "Education",
-        "GETFund",
-        "Rayberth Company"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Before Négritude, Regeneration",
       "link": "https://ghanaiantimes.com.gh/before-negritude-regeneration/",
       "source": "Ghanaian Times",
@@ -183,7 +177,7 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "President Mahama appoints Sir Sam Jonah to lead national airline task force",
+      "title": "Sam Jonah leads 4-member presidential task force for revival of Ghana’s national airline",
       "link": "https://www.graphic.com.gh/news/general-news/president-mahama-appoints-sir-sam-jonah-to-lead-national-airline-task-force.html",
       "source": "Daily Graphic",
       "published": "2026-12-07T14:08:55.000Z",
