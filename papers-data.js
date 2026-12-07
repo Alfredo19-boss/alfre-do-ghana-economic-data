@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-07T00:02:24.839Z",
+  "updated": "2026-12-07T00:12:23.176Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -61,6 +61,32 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+      "link": "https://www.myjoyonline.com/openai-and-anthropic-say-their-discovery-prompted-us-encryption-warning/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-06T22:23:00.000Z",
+      "summary": "OpenAI and Anthropic have said they were responsible for discoveries that prompted US National Security Agency (NSA) to issue a warning about encryption.",
+      "categories": [
+        "Technology",
+        "Anthropic",
+        "OpenAI"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "New Yorkers march to honour immigrant chef killed in subway attack",
+      "link": "https://www.myjoyonline.com/new-yorkers-march-to-honour-immigrant-chef-killed-in-subway-attack/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-06T22:11:00.000Z",
+      "summary": "Thousands of protesters marched across New York City's Brooklyn Bridge on Saturday demanding justice for a man who was brutally beaten to death on the subway.",
+      "categories": [
+        "International",
+        "immigrant chef",
+        "New York"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "The Pakistani dramas winning fans in India – despite the divide",
       "link": "https://www.myjoyonline.com/the-pakistani-dramas-winning-fans-in-india-despite-the-divide/",
       "source": "MyJoyOnline",
@@ -99,33 +125,6 @@ window.GDC_PAPERS = {
         "2026 Ashanti Region inter-school football competition",
         "NSA",
         "Professor Emmanuel Osei Sarpong"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Huang said ‘I do not recall’ and ‘I don’t know’ more than 250 times in closed-door testimony",
-      "link": "https://www.myjoyonline.com/huang-said-i-do-not-recall-and-i-dont-know-more-than-250-times-in-closed-door-testimony/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-06T21:41:00.000Z",
-      "summary": "Nvidia boss Jensen Huang said \"I do not recall\" 138 times and \"I do not know\" 122 times in a closed-door hearing with two congressional committees on Tuesday.",
-      "categories": [
-        "International",
-        "Jensen Huang",
-        "Nvidia"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "GPL 2026/27: AshantiGold edge Berekum Chelsea to return to winning ways",
-      "link": "https://www.myjoyonline.com/gpl-2026-27-ashantigold-edge-berekum-chelsea-to-return-to-winning-ways/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-06T21:36:01.000Z",
-      "summary": "The Miners took the lead in the 12th minute through Evans Antwi before Chelsea fought back to equalise through Diawisie Taylor in the 53rd minute.",
-      "categories": [
-        "Football",
-        "AshantiGold",
-        "Berekum Chelsea",
-        "Ghana Premier League"
       ],
       "site": "https://www.myjoyonline.com/"
     },
