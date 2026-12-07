@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-07T06:24:48.544Z",
+  "updated": "2026-12-07T06:45:15.682Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -13,9 +13,51 @@ window.GDC_PAPERS = {
     {
       "source": "MyJoyOnline",
       "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "source": "Ghanaian Times",
+      "site": "https://ghanaiantimes.com.gh/"
     }
   ],
   "items": [
+    {
+      "title": "High Court dismisses suit against La Pleasure Beach",
+      "link": "https://ghanaiantimes.com.gh/high-court-dismisses-suit-against-la-pleasure-beach/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-07T06:36:47.000Z",
+      "summary": "THE suit filed by Stanley Anyetei Nunoo, the man who described himself as Chairman of the Management Committee of La Pleasure Beach, against Hotel Investments (Ghana) Limited, La Palm Beach…",
+      "categories": [
+        "Crime",
+        "Hot!"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Etornam Rita Sey launches 5th book, The Pharaoh Theory, challenging Ghana’s corporate culture",
+      "link": "https://www.myjoyonline.com/etornam-rita-sey-launches-5th-book-the-pharaoh-theory-challenging-ghanas-corporate-culture/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T06:33:49.000Z",
+      "summary": "Renowned media personality and author Etornam Rita Sey has officially launched her fifth book, The Pharaoh Theory, at a well-attended ceremony at the British Council Auditorium in Accra.",
+      "categories": [
+        "National",
+        "Etornam Sey",
+        "The Pharaoh Theory"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "21-year-old remanded over alleged online sexual extortion scheme",
+      "link": "https://www.myjoyonline.com/21-year-old-remanded-over-alleged-online-sexual-extortion-scheme/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T06:33:00.000Z",
+      "summary": "A 21-year-old man has been remanded into police custody by the Assin Fosu District Court for allegedly blackmailing people with their intimate images and videos to extort money from them.",
+      "categories": [
+        "National",
+        "Extortion",
+        "Online"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": ".",
       "link": "https://www.myjoyonline.com/10033242500-2/",
@@ -28,6 +70,20 @@ window.GDC_PAPERS = {
         "APL",
         "Bank of Ghana",
         "Heritage Cedi Notes"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Sagnarigu MP proposes tighter borrowing rules to prevent another debt crisis",
+      "link": "https://www.myjoyonline.com/sagnarigu-mp-proposes-tighter-borrowing-rules-to-prevent-another-debt-crisis/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T06:13:00.000Z",
+      "summary": "The Member of Parliament for Sagnarigu, Atta Issah, has proposed tougher fiscal controls, including strict enforcement of a 45 per cent debt-to-GDP ceiling, to prevent Ghana from sliding…",
+      "categories": [
+        "National",
+        "Borrowing",
+        "Debt",
+        "Sagnarigu MP"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -84,49 +140,6 @@ window.GDC_PAPERS = {
         "Government",
         "Press Freedom",
         "Sulemana Braimah"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Tano South MP donates two ambulances to boost emergency healthcare",
-      "link": "https://www.myjoyonline.com/tano-south-mp-donates-two-ambulances-to-boost-emergency-healthcare/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T05:33:00.000Z",
-      "summary": "Residents of Dermaa and Techimantia in the Tano South Municipality are expected to benefit from improved access to emergency medical care following the donation of two ambulances to the…",
-      "categories": [
-        "National",
-        "Ambulances",
-        "Charles Asiedu",
-        "Tano South MP"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Amin Adam demands disclosure of GoldBod’s hedging risks",
-      "link": "https://www.myjoyonline.com/amin-adam-demands-disclosure-of-goldbods-hedging-risks/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T05:27:13.000Z",
-      "summary": "Former Finance Minister Dr Mohammed Amin Adam has questioned whether the Ghana Gold Board (GoldBod) can meet its financial obligations arising from its gold hedging transactions, and called…",
-      "categories": [
-        "National",
-        "Politics",
-        "Amin Adam",
-        "Ghana Gold Board",
-        "Goldbod",
-        "Hedging risks"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Book review: The Pharaoh Theory by Etornam Sey",
-      "link": "https://www.myjoyonline.com/book-review-the-pharaoh-theory-by-etornam-sey/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T05:16:00.000Z",
-      "summary": "The Pharaoh Theory is a work of contemporary Ghanaian fiction that examines modern economic servitude, specifically how the conventional \"8-to-5\" corporate cycle conditions bright, capable…",
-      "categories": [
-        "Books",
-        "National",
-        "The Pharaoh Theory"
       ],
       "site": "https://www.myjoyonline.com/"
     },
