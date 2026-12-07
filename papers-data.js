@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-07T11:49:08.803Z",
+  "updated": "2026-12-07T11:59:08.675Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,43 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Inspire Cape Coast 2026 draws full house, highlights opportunities in media, events and tourism",
+      "link": "https://www.myjoyonline.com/inspire-cape-coast-2026-draws-full-house-highlights-opportunities-in-media-events-and-tourism/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T11:54:49.000Z",
+      "summary": "The second edition of Inspire Cape Coast has drawn a full house, bringing industry leaders and emerging talents together to explore opportunities in media, events and tourism.",
+      "categories": [
+        "Events",
+        "HP Entertainment 2",
+        "Event",
+        "Inspire Cape Coast",
+        "Media",
+        "Tourism"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "NSA boss Sarpong names proposed venues for 2027 U-20 AFCON",
+      "link": "https://www.myjoyonline.com/nsa-boss-sarpong-names-proposed-venues-for-2027-u-20-afcon/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T11:49:36.000Z",
+      "summary": "Osei Sarpong’s list left out the Accra Sports Stadium, naming the Baba Yara Sports Stadium in Kumasi, Cape Coast Sports Stadium, and Essipong Stadium alongside Nduom Sports Complex as…",
+      "categories": [
+        "Football",
+        "HP Sports 2",
+        "National",
+        "News",
+        "Sports",
+        "2027 U-20 AFCON",
+        "Accra Sports Stadium",
+        "Ghana",
+        "Ghana Football Association",
+        "National Sports Authority",
+        "Professor Emmanuel Osei Sarpong"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "#EchoAt18: Before Tidal Rave Festival, there was a campus magazine and a community of creatives",
       "link": "https://www.myjoyonline.com/echoat18-before-tidal-rave-festival-there-was-a-campus-magazine-and-a-community-of-creatives/",
       "source": "MyJoyOnline",
@@ -35,6 +72,17 @@ window.GDC_PAPERS = {
         "Tidal Rave"
       ],
       "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Students, teachers hail decision to ban unqualified BECE candidates",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-students-teachers-hail-decision-to-ban-unqualified-bece-candidates.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-07T11:44:42.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "NPP demands police probe into removal of Zebilla farmer’s award tricycle",
@@ -98,6 +146,7 @@ window.GDC_PAPERS = {
       "summary": "Essien, who serves as the assistant coach of FC Nordsjaelland, has been given a five-game ban for joining the unlicensed gambling operator.",
       "categories": [
         "Football",
+        "HP Sports 3",
         "National",
         "Danish Football Disciplinary Body",
         "Michael essien",
@@ -117,37 +166,6 @@ window.GDC_PAPERS = {
         "Dubai",
         "Ghana",
         "Minerals Commission"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Government to invest US$2.2 billion in energy infrastructure under New Economy programme",
-      "link": "https://www.myjoyonline.com/government-to-invest-us2-2-billion-in-energy-infrastructure-under-new-economy-programme/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T10:45:54.000Z",
-      "summary": "The investment represents 22% of the US$10 billion earmarked for Ghana’s New Economy programme from 2027 to 2030. It will fund new power plants, an upgrade to the national grid and the…",
-      "categories": [
-        "Business",
-        "Energy",
-        "24-hour economy",
-        "Dr. Ato Forson",
-        "Energy Minstry",
-        "Finance Ministry",
-        "new economy"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "GATUT launched to champion welfare and career advancement of university technicians",
-      "link": "https://www.myjoyonline.com/gatut-launched-to-champion-welfare-and-career-advancement-of-university-technicians/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T10:45:29.000Z",
-      "summary": "Technicians in Ghana’s technical universities have officially launched the Ghana Association of Technical University Technicians (GATUT), with a commitment to unite members across the…",
-      "categories": [
-        "Education",
-        "Regional",
-        "Ghana Association of Technical University Technicians (GATUT)",
-        "Welfare"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -300,17 +318,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/education/ghana-news-prioritise-moral-character-formation-with-academic-excellence-rev-dr-opuni-frimpong-urges-students.html",
       "source": "Daily Graphic",
       "published": "2026-12-07T07:38:27.000Z",
-      "summary": "",
-      "categories": [
-        "Education"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "CITG graduates 234 candidates",
-      "link": "https://www.graphic.com.gh/news/education/ghana-news-citg-graduates-234-candidates.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-07T07:35:08.000Z",
       "summary": "",
       "categories": [
         "Education"
