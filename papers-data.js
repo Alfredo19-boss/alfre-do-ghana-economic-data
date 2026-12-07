@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-07T15:49:11.059Z",
+  "updated": "2026-12-07T15:59:10.585Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,36 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "President Mahama cuts sod for New Bono Regional Airport at Nsuatre",
+      "link": "https://www.graphic.com.gh/news/general-news/president-mahama-cuts-sod-for-new-bono-regional-airport-at-nsuatre.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-07T15:54:53.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Ghana’s Black Wonders to face hosts Ethiopia for place in Deaf AFCON final",
+      "link": "https://www.myjoyonline.com/ghanas-black-wonders-to-face-hosts-ethiopia-for-place-in-deaf-afcon-final/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T15:52:38.000Z",
+      "summary": "The Black Wonders booked their place in the last four after finishing top of Group C, following a 1-1 draw with defending champions Senegal at the Abebe Bikila Stadium in Addis Ababa.",
+      "categories": [
+        "Football",
+        "National",
+        "Sports",
+        "Black Wonders",
+        "DAFCON 2026",
+        "Ethiopia",
+        "Haruna Mubarak",
+        "Mali",
+        "Senegal"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "ISARIC Members’ Assembly examines global readiness for future infectious disease outbreaks",
       "link": "https://www.myjoyonline.com/isaric-members-assembly-examines-global-readiness-for-future-infectious-disease-outbreaks/",
@@ -130,21 +160,6 @@ window.GDC_PAPERS = {
         "News",
         "Dr Charles Nyaaba",
         "Pwalugu Dam"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "14 lawyers prepare legal action against State, GES over Obuasi SHTS abuse scandal",
-      "link": "https://www.myjoyonline.com/14-lawyers-prepare-legal-action-against-state-ges-over-obuasi-shts-abuse-scandal/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T15:17:55.000Z",
-      "summary": "A 14-member legal team is preparing civil action against the State and the Ghana Education Service (GES) on behalf of six victims of the alleged sexual abuse scandal at Obuasi Senior High…",
-      "categories": [
-        "HP News 3",
-        "National",
-        "court",
-        "GES",
-        "Obuasi SHTS"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -290,17 +305,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/see-new-drop-off-pick-up-rules-at-accra-international-airport-as-travel-season-begins.html",
       "source": "Daily Graphic",
       "published": "2026-12-07T12:20:45.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Ghana’s BRICS partner status strategic, not ideological — Prof. Kipo-Sunyehzi",
-      "link": "https://www.graphic.com.gh/news/general-news/ghanas-brics-partner-status-strategic-not-ideological-prof-kipo-sunyehzi.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-07T12:13:27.000Z",
       "summary": "",
       "categories": [
         "General News"
