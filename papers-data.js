@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-07T01:02:24.567Z",
+  "updated": "2026-12-07T01:54:47.569Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -265,18 +265,6 @@ window.GDC_PAPERS = {
       "source": "Ghanaian Times",
       "published": "2026-12-04T01:57:06.000Z",
       "summary": "The Ghana National Fire Service (GNFS), Upper East Regional Command, has conducted a fire and rescue simulation exercise at the National Communications Authority (NCA) in collaboration with…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "GES celebrates International Day Of Persons With Disabilities, increases Feeding Grant To GH₵15",
-      "link": "https://ghanaiantimes.com.gh/ges-celebrates-international-day-of-persons-with-disabilities-increases-feeding-grant-to-gh%e2%82%b515/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-04T01:52:37.000Z",
-      "summary": "The Ghana Education Service (GES) has joined the world to celebrate the strength, talent, resilience and limitless potential of Persons With Disabilities as the world marks International…",
       "categories": [
         "Hot!",
         "News"
