@@ -3,7 +3,7 @@
  * Do not edit by hand; the next scheduled run overwrites this file.
  */
 window.GDC_AUTO = {
-  "updated": "2026-12-07T14:05:54.714Z",
+  "updated": "2026-12-07T15:05:54.149Z",
   "values": {
     "fx.usd": {
       "value": 11.8026,
@@ -31,7 +31,7 @@ window.GDC_AUTO = {
       "note": "Per ounce"
     },
     "cocoa.usdPerTonne": {
-      "value": 5474,
+      "value": 5502,
       "date": "2026-12-07",
       "source": "ICE New York cocoa futures",
       "url": "https://finance.yahoo.com/quote/CC=F",
@@ -608,12 +608,12 @@ window.GDC_AUTO = {
       },
       {
         "date": "2026-12-07",
-        "value": 5474
+        "value": 5502
       }
     ]
   },
   "fxTable": {
-    "date": "2026-12-07",
+    "date": "2026-12-06",
     "rates": {
       "USD": {
         "ghs": 11.81,
@@ -688,51 +688,51 @@ window.GDC_AUTO = {
         "src": "BoG"
       },
       "AED": {
-        "ghs": 3.22145,
+        "ghs": 3.21378,
         "src": "market"
       },
       "INR": {
-        "ghs": 0.127387,
+        "ghs": 0.126694,
         "src": "market"
       },
       "SAR": {
-        "ghs": 3.15488,
+        "ghs": 3.14736,
         "src": "market"
       },
       "KES": {
-        "ghs": 0.0909339,
+        "ghs": 0.0906791,
         "src": "market"
       },
       "EGP": {
-        "ghs": 0.219419,
+        "ghs": 0.218881,
         "src": "market"
       },
       "MAD": {
-        "ghs": 1.16577,
+        "ghs": 1.1594,
         "src": "market"
       },
       "XAF": {
-        "ghs": 0.0195346,
+        "ghs": 0.0194868,
         "src": "market"
       },
       "TZS": {
-        "ghs": 0.00440329,
+        "ghs": 0.00439974,
         "src": "market"
       },
       "UGX": {
-        "ghs": 0.00274903,
+        "ghs": 0.00274818,
         "src": "market"
       },
       "ETB": {
-        "ghs": 0.0720952,
+        "ghs": 0.0729315,
         "src": "market"
       },
       "RWF": {
-        "ghs": 0.00800313,
+        "ghs": 0.00798218,
         "src": "market"
       },
       "BWP": {
-        "ghs": 0.829454,
+        "ghs": 0.828074,
         "src": "market"
       }
     },
@@ -861,6 +861,18 @@ window.GDC_AUTO = {
     }
   },
   "log": [
+    {
+      "at": "2026-12-07T15:05:54.149Z",
+      "messages": [
+        "BoG FX: fx.usd, fx.gbp, fx.eur; table 18 currencies",
+        "currency-api: fx.usd, fx.gbp, fx.eur, gold.usdPerOz; table 25 currencies",
+        "cocoa: ok",
+        "kept newer fx.usd from 2026-12-06",
+        "kept newer fx.gbp from 2026-12-06",
+        "kept newer fx.eur from 2026-12-06",
+        "kept newer gold.usdPerOz from 2026-12-07"
+      ]
+    },
     {
       "at": "2026-12-07T14:05:54.714Z",
       "messages": [
@@ -997,17 +1009,6 @@ window.GDC_AUTO = {
     },
     {
       "at": "2026-12-06T22:59:07.891Z",
-      "messages": [
-        "BoG FX: fx.usd, fx.gbp, fx.eur; table 18 currencies",
-        "currency-api: fx.usd, fx.gbp, fx.eur, gold.usdPerOz; table 25 currencies",
-        "cocoa: ok",
-        "kept newer fx.usd from 2026-12-06",
-        "kept newer fx.gbp from 2026-12-06",
-        "kept newer fx.eur from 2026-12-06"
-      ]
-    },
-    {
-      "at": "2026-12-06T21:59:06.777Z",
       "messages": [
         "BoG FX: fx.usd, fx.gbp, fx.eur; table 18 currencies",
         "currency-api: fx.usd, fx.gbp, fx.eur, gold.usdPerOz; table 25 currencies",

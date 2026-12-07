@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-07T14:49:09.898Z",
+  "updated": "2026-12-07T14:59:10.088Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,35 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Changing presidential term limit requires constitutional referendum – Victoria Bright",
+      "link": "https://www.myjoyonline.com/changing-presidential-term-limit-requires-constitutional-referendum-victoria-bright/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T14:52:20.000Z",
+      "summary": "International lawyer and entrepreneur Victoria Bright says Ghana's constitutional provisions on presidential term limits leave little room for ambiguity, arguing that any attempt to change…",
+      "categories": [
+        "National",
+        "News",
+        "presidential two-term",
+        "Victoria Bright"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "CPP communicator describes Mahama third-term calls as ‘constitutional coup d’état’",
+      "link": "https://www.myjoyonline.com/cpp-communicator-describes-mahama-third-term-calls-as-constitutional-coup-detat/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T14:50:33.000Z",
+      "summary": "The National Communications Director of the Convention People’s Party (CPP), Osei Kofi Acquah, has described discussions about a possible third presidential term for President John Dramani…",
+      "categories": [
+        "National",
+        "News",
+        "Politics",
+        "constitutional coup d’état",
+        "Third-term debate"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Young farmers must invest in irrigation to withstand climate change – Ghanaian Farmer CEO",
       "link": "https://www.myjoyonline.com/young-farmers-must-invest-in-irrigation-to-withstand-climate-change-ghanaian-farmer-ceo/",
@@ -108,21 +137,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Arrested galamsey miner reclaims over 200 football fields of land at Ntobroso",
-      "link": "https://www.myjoyonline.com/arrested-galamsey-miner-reclaims-over-200-football-fields-of-land-at-ntobroso/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T14:32:34.000Z",
-      "summary": "An illegal miner arrested during an operation by the National Anti-Illegal Mining Operations Secretariat (NAIMOS) at Ntobroso in the Atwima Mponua District of the Ashanti Region has been…",
-      "categories": [
-        "National",
-        "200 football fields",
-        "Galamsey miner",
-        "NAIMOS",
-        "Ntobroso"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Before Négritude, Regeneration",
       "link": "https://ghanaiantimes.com.gh/before-negritude-regeneration/",
       "source": "Ghanaian Times",
@@ -132,18 +146,6 @@ window.GDC_PAPERS = {
         "Features"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Canada: GTA Home Invasions – When violent crime puts children on the frontline",
-      "link": "https://www.myjoyonline.com/canada-gta-home-invasions-when-violent-crime-puts-children-on-the-frontline/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T14:23:02.000Z",
-      "summary": "A home is supposed to be a sanctuary. But for a Toronto resident near Woodbine Avenue and Danforth Avenue, that sense of security was allegedly shattered before dawn on Tuesday when five…",
-      "categories": [
-        "Features",
-        "News"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Nii Lantey Vanderpuye’s campaign denies claims of money to buy NDC delegates",
