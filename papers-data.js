@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-07T00:22:23.763Z",
+  "updated": "2026-12-07T00:32:23.289Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -30,6 +30,19 @@ window.GDC_PAPERS = {
         "Opinion",
         "Amin Adam",
         "Goldbod"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Real Betis score 99th minute winner at Atletico Madrid in 6-5 thriller",
+      "link": "https://www.myjoyonline.com/real-betis-score-99th-minute-winner-at-atletico-madrid-in-6-5-thriller/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-06T22:51:00.000Z",
+      "summary": "Real Betis scored nine minutes into stoppage time to secure an incredible 6-5 victory at Atletico Madrid on Sunday evening.",
+      "categories": [
+        "Football",
+        "Atletico Madrid",
+        "Real Betis"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -109,20 +122,6 @@ window.GDC_PAPERS = {
         "International",
         "immigrant chef",
         "New York"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "The Pakistani dramas winning fans in India – despite the divide",
-      "link": "https://www.myjoyonline.com/the-pakistani-dramas-winning-fans-in-india-despite-the-divide/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-06T22:02:00.000Z",
-      "summary": "That was the question a server at a coffee shop in the Indian city of Hyderabad asked 27-year-old content creator Saumya Sakshi after noticing a Pakistani drama playing on her phone.",
-      "categories": [
-        "International",
-        "Movies",
-        "India",
-        "Pakistani drama"
       ],
       "site": "https://www.myjoyonline.com/"
     },
