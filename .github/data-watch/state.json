@@ -1,6 +1,6 @@
 {
   "bog-sefd": {
-    "checked": "2026-12-04T17:39:05.235Z",
+    "checked": "2026-12-07T22:23:21.502Z",
     "seen": [
       "https://www.bog.gov.gh/econ_fin_data/summary-of-economic-and-financial-data-july-2026/",
       "https://www.bog.gov.gh/econ_fin_data/charts-summary-of-economic-and-financial-charts-july-2026/",
@@ -19,7 +19,7 @@
     ]
   },
   "bog-mpc": {
-    "checked": "2026-12-04T17:39:07.702Z",
+    "checked": "2026-12-07T22:23:23.995Z",
     "seen": [
       "https://www.bog.gov.gh/mpc_press_release/mpc-press-release-july-2026/",
       "https://www.bog.gov.gh/mpc_press_release/mpc-press-release-may-2026/",
@@ -32,7 +32,7 @@
     ]
   },
   "gss-home": {
-    "checked": "2026-12-04T17:39:08.658Z",
+    "checked": "2026-12-07T22:23:25.146Z",
     "seen": [
       "https://statsghana.gov.gh/CPI_Inflation_Cal.html",
       "https://statsghana.gov.gh/highlights/gdp-performance",
@@ -43,7 +43,7 @@
     ]
   },
   "mofep": {
-    "checked": "2026-12-04T17:39:09.714Z",
+    "checked": "2026-12-07T22:23:26.673Z",
     "seen": [
       "https://mofep.gov.gh/fiscal-data",
       "https://mofep.gov.gh/public-debt",
