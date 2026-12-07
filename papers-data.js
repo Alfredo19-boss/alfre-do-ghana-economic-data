@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-07T12:39:08.118Z",
+  "updated": "2026-12-07T12:59:07.834Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,50 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Mahama third-term agitation threatens constitutional democracy – Catholic Bishops Conference",
+      "link": "https://www.myjoyonline.com/mahama-third-term-agitation-threatens-constitutional-democracy-catholic-bishops-conference/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T12:57:50.000Z",
+      "summary": "The Ghana Catholic Bishops’ Conference has opposed growing calls for President John Dramani Mahama to remain in office beyond 2028, warning that attempts to secure a third term would…",
+      "categories": [
+        "National",
+        "News",
+        "Catholic Bishops Conference",
+        "constitutional democracy",
+        "Mahama",
+        "third-term"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Amma Prempeh to raise GH₵50,000 for Bonwire Weaving Centre renovation",
+      "link": "https://www.myjoyonline.com/amma-prempeh-to-raise-gh%e2%82%b550000-for-bonwire-weaving-centre-renovation/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T12:52:03.000Z",
+      "summary": "Ghanaian cultural advocate, Amma Prempeh, has launched a campaign to raise GH₵50,000 to renovate the Bonwire Weaving Centre and help preserve Ghana’s Kente weaving heritage.",
+      "categories": [
+        "Fashion",
+        "HP Entertainment 3",
+        "Ammah Prempeh",
+        "Bonwire Kente",
+        "Renovation"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Road Safety Campaign: Motorists warned against speeding",
+      "link": "https://www.myjoyonline.com/road-safety-campaign-motorists-warned-against-speeding/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T12:50:31.000Z",
+      "summary": "Motorists have been urged to observe prescribed speed limits and avoid speeding to reduce road accidents and save lives The call forms part of the Multimedia Group’s 2026/2027 Road Safety…",
+      "categories": [
+        "National",
+        "Motorists",
+        "Road Safety Campaign"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Malaysia renews search for missing MH370 aircraft 12 years after disappearance",
       "link": "https://www.myjoyonline.com/malaysia-renews-search-for-missing-mh370-aircraft-12-years-after-disappearance/",
@@ -102,59 +146,6 @@ window.GDC_PAPERS = {
         "Events",
         "Ras Kuuku",
         "Twelve Tr"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Mahama appoints Sir Sam Jonah to lead national airline implementation task force",
-      "link": "https://www.myjoyonline.com/mahama-appoints-sir-sam-jonah-to-lead-national-airline-implementation-task-force/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T12:02:58.000Z",
-      "summary": "President John Dramani Mahama has appointed business leader Sir Samuel Esson Jonah to chair a four-member Presidential Task Force tasked with developing an implementation plan for the…",
-      "categories": [
-        "Business",
-        "National",
-        "Top Story",
-        "Mahama",
-        "National airline",
-        "Sir Sam Jonah"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Inspire Cape Coast 2026 draws full house, highlights opportunities in media, events and tourism",
-      "link": "https://www.myjoyonline.com/inspire-cape-coast-2026-draws-full-house-highlights-opportunities-in-media-events-and-tourism/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T11:54:49.000Z",
-      "summary": "The second edition of Inspire Cape Coast has drawn a full house, bringing industry leaders and emerging talents together to explore opportunities in media, events and tourism.",
-      "categories": [
-        "Events",
-        "HP Entertainment 2",
-        "Event",
-        "Inspire Cape Coast",
-        "Media",
-        "Tourism"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "NSA boss Sarpong names proposed venues for 2027 U-20 AFCON",
-      "link": "https://www.myjoyonline.com/nsa-boss-sarpong-names-proposed-venues-for-2027-u-20-afcon/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T11:49:36.000Z",
-      "summary": "Osei Sarpong’s list left out the Accra Sports Stadium, naming the Baba Yara Sports Stadium in Kumasi, Cape Coast Sports Stadium, and Essipong Stadium alongside Nduom Sports Complex as…",
-      "categories": [
-        "Football",
-        "HP Sports 2",
-        "National",
-        "News",
-        "Sports",
-        "2027 U-20 AFCON",
-        "Accra Sports Stadium",
-        "Ghana",
-        "Ghana Football Association",
-        "National Sports Authority",
-        "Professor Emmanuel Osei Sarpong"
       ],
       "site": "https://www.myjoyonline.com/"
     },
