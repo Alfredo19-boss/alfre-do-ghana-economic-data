@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-07T00:52:23.224Z",
+  "updated": "2026-12-07T01:02:24.567Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,18 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Manchester City spent £420m on players after learning of charges verdict",
+      "link": "https://www.myjoyonline.com/manchester-city-spent-420m-on-players-after-learning-of-charges-verdict/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-06T23:22:00.000Z",
+      "summary": "Manchester City completed the signing of five players worth £420.8m after being sent a draft verdict of the Premier League charges against them - but before the decision was made public.",
+      "categories": [
+        "Football",
+        "Man City"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Palmer criticism ‘ridiculous’ says team-mate Rogers",
       "link": "https://www.myjoyonline.com/palmer-criticism-ridiculous-says-team-mate-rogers/",
@@ -109,19 +121,6 @@ window.GDC_PAPERS = {
         "Football",
         "Barceloma",
         "Raphinha"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Greece tax site temporarily taken offline over cyber-attack",
-      "link": "https://www.myjoyonline.com/greece-tax-site-temporarily-taken-offline-over-cyber-attack/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-06T22:31:00.000Z",
-      "summary": "Greece temporarily took its tax portal down as it responds to a cyber-attack targeting the government's core digital system.",
-      "categories": [
-        "International",
-        "cyber-attack",
-        "Greece"
       ],
       "site": "https://www.myjoyonline.com/"
     },
