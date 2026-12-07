@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-07T06:55:15.455Z",
+  "updated": "2026-12-07T07:05:15.755Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,62 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Beyond the notes: The Bank of Ghana’s resilience in a digital currency era",
+      "link": "https://ghanaiantimes.com.gh/beyond-the-notes-the-bank-of-ghanas-resilience-in-a-digital-currency-era/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-07T07:05:12.000Z",
+      "summary": "WHEN the Bank of Ghana unveiled the Ghana Cedi Heritage Series banknotes, the objective was far greater than introducing a redesigned currency. The initiative sought to celebrate Ghana’s…",
+      "categories": [
+        "Features"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "President Mahama in The Hague for bilateral talks with Dutch PM Rob Jetten",
+      "link": "https://www.graphic.com.gh/news/general-news/president-mahama-in-the-hague-for-bilateral-talks-with-dutch-pm-rob-jetten.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-07T07:02:48.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Bagbin urges reforms to improve prison conditions",
+      "link": "https://ghanaiantimes.com.gh/bagbin-urges-reforms-to-improve-prison-conditions/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-07T07:02:37.000Z",
+      "summary": "THE Speaker of Parliament, Mr Alban Sumana Kingsford Bagbin, has called for urgent reforms to improve prison conditions in the country, describing the living conditions of inmates as worse…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "New Bono airport must deliver on its promise",
+      "link": "https://ghanaiantimes.com.gh/new-bono-airport-must-deliver-on-its-promise/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-07T06:59:08.000Z",
+      "summary": "THE decision to construct a new regional airport at Nsoatre in the Bono Region presents an opportunity to improve air transport, stimulate economic activity and open up the region to…",
+      "categories": [
+        "Editorial"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "'Two terms is two terms': Bawumia rejects third term debate",
+      "link": "https://www.graphic.com.gh/news/politics/two-terms-is-two-terms-bawumia-rejects-third-term-debate.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-07T06:56:44.000Z",
+      "summary": "",
+      "categories": [
+        "Politics"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "High Court dismisses suit against La Pleasure Beach",
       "link": "https://ghanaiantimes.com.gh/high-court-dismisses-suit-against-la-pleasure-beach/",
@@ -203,28 +259,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/ashaiman-assembly-outlines-interventions-to-boost-agriculture.html",
       "source": "Daily Graphic",
       "published": "2026-12-06T13:43:32.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "President Mahama announces local food procurement law and minimum guaranteed prices",
-      "link": "https://www.graphic.com.gh/news/general-news/mahama-announces-local-food-procurement-law-and-minimum-guaranteed-prices.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-06T13:27:06.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "All 3 suspects in killing of Ghanaian teenager Javits Badu arrested in New York",
-      "link": "https://www.graphic.com.gh/news/general-news/all-three-suspects-in-javits-badu-killing-in-us-arrested-foreign-affairs-ministry-confirms.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-06T12:48:43.000Z",
       "summary": "",
       "categories": [
         "General News"
