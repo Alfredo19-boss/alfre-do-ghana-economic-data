@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-07T15:18:43.064Z",
+  "updated": "2026-12-07T15:28:40.575Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "One Pwalugu Dam not enough to boost food production – Nyaaba",
+      "link": "https://www.myjoyonline.com/one-pwalugu-dam-not-enough-to-boost-food-production-nyaaba/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T15:18:56.000Z",
+      "summary": "The former Executive Director of the Peasant Farmers Association of Ghana, Dr Charles Nyaaba, says the planned construction of the Pwalugu Multipurpose Dam alone will not be sufficient to…"
+    },
     {
       "title": "Ghana’s Digital Economy: Are Rural Businesses Being Left Behind?",
       "link": "https://thehighstreetjournal.com/ghanas-digital-economy-are-rural-businesses-being-left-behind/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-04T05:02:00.000Z",
       "summary": "Ahead of Ghana’s 70th independence anniversary, the Excellence Movement urges public institutions to reject mediocrity and embrace exceptional standards. Demanding prompt banknote…"
-    },
-    {
-      "title": "Corruption Tops Threats to Africa’s Public Finances, ACCA Survey Finds",
-      "link": "https://thehighstreetjournal.com/corruption-tops-threats-to-africas-public-finances-acca-survey-finds/",
-      "source": "The High Street Journal",
-      "published": "2026-12-04T05:01:00.000Z",
-      "summary": "ACCA warns that corruption is Africa’s biggest public finance threat, as mounting debt costs, weak financial reporting and inflation deepen pressure on government budgets."
     }
   ]
 };

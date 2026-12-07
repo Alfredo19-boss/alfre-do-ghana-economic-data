@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-07T15:19:10.529Z",
+  "updated": "2026-12-07T15:29:10.763Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -42,6 +42,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-07T15:17:55.000Z",
       "summary": "A 14-member legal team is preparing civil action against the State and the Ghana Education Service (GES) on behalf of six victims of the alleged sexual abuse scandal at Obuasi Senior High…",
       "categories": [
+        "HP News 3",
         "National",
         "court",
         "GES",
