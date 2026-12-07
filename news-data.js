@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-07T13:48:38.592Z",
+  "updated": "2026-12-07T13:58:39.584Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,20 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Lawyer Sues Over Asante Akim North MP’s Prolonged Absence from Parliament",
+      "link": "https://thehighstreetjournal.com/lawyer-sues-over-asante-akim-north-mps-prolonged-absence-from-parliament/",
+      "source": "The High Street Journal",
+      "published": "2026-12-07T13:56:51.000Z",
+      "summary": "The lawyer contends that the MP has missed more than fifteen sittings in each of the second and third meetings of the Second Session of the Ninth Parliament"
+    },
+    {
+      "title": "BoG probes currency issues",
+      "link": "https://www.myjoyonline.com/bog-probes-currency-issues/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T13:45:57.000Z",
+      "summary": "The findings will inform measures to strengthen the Bank’s quality assurance processes, internal controls, and oversight of external service providers, in line with its commitment to…"
+    },
     {
       "title": "Ghanaian coffee producers battle foreign competition, financing and labour constraints",
       "link": "https://www.myjoyonline.com/ghanaian-coffee-producers-battle-foreign-competition-financing-and-labour-constraints/",
@@ -1056,20 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-04T03:58:00.000Z",
       "summary": "The Bank of Ghana (BoG) says containing artificial intelligence-powered cyberattacks and minimising their impact on financial institutions remain its immediate priority as the global…"
-    },
-    {
-      "title": "Over 200,000 attempts to breach financial systems in a day – BoG reveals",
-      "link": "https://www.myjoyonline.com/over-200000-attempts-to-breach-financial-systems-in-a-day-bog-reveals/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T03:41:00.000Z",
-      "summary": "The Bank of Ghana (BoG) has revealed that some regulated financial institutions have reported more than 200,000 attempts to breach their systems in a single day, exposing the scale of the…"
-    },
-    {
-      "title": "Ivory Coast cocoa smuggling to Ghana is lower than expected, sources say",
-      "link": "https://www.myjoyonline.com/ivory-coast-cocoa-smuggling-to-ghana-is-lower-than-expected-sources-say/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T03:25:00.000Z",
-      "summary": "The flow of smuggled cocoa from Ivory Coast into neighbouring countries has been far lower than traders expected, despite a wide price gap with Ghana and others, and ahead of the European…"
     }
   ]
 };

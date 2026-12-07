@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-07T13:49:09.108Z",
+  "updated": "2026-12-07T13:59:10.541Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,55 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Aviation inspectors call for stronger collaboration with service providers to improve safety",
+      "link": "https://www.myjoyonline.com/aviation-inspectors-call-for-stronger-collaboration-with-service-providers-to-improve-safety/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T13:56:27.000Z",
+      "summary": "The Aviation Safety Inspectors Association of Ghana is calling for stronger collaboration and communication between aviation safety inspectors and service providers to improve safety…",
+      "categories": [
+        "Business",
+        "Transport",
+        "Aviation Safety Inspectors Association of Ghana",
+        "Peter Akwetey"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ghana’s Supreme Court is the only one in the world that sits every week – Justice Ackaah-Boafo",
+      "link": "https://www.myjoyonline.com/ghanas-supreme-court-is-the-only-one-in-the-world-that-sits-every-week-justice-ackaah-boafo/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T13:53:45.000Z",
+      "summary": "A Supreme Court Justice, Kweku Ackaah-Boafo, has described Ghana's Supreme Court's weekly sitting schedule as unusual, claiming it is the only apex court in the world that sits every week.",
+      "categories": [
+        "National",
+        "Supreme Court"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Kete Krachi: Visually impaired farmer on how he was targeting National Best Farmer award",
+      "link": "https://www.graphic.com.gh/news/general-news/kete-krachi-visually-impaired-farmer-on-how-he-was-targeting-national-best-farmer-award.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-07T13:53:02.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Catholic Bishops oppose calls for Mahama’s third term, urge him to reaffirm two-term limit",
+      "link": "https://ghanaiantimes.com.gh/catholic-bishops-oppose-calls-for-mahamas-third-term-urge-him-to-reaffirm-two-term-limit/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-07T13:51:19.000Z",
+      "summary": "The Ghana Catholic Bishops’ Conference has opposed calls for President John Dramani Mahama to seek a third term in office, urging him to reaffirm his commitment to the two-term presidential…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
     {
       "title": "BoG probes currency issues",
       "link": "https://www.myjoyonline.com/bog-probes-currency-issues/",
@@ -120,37 +169,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Mahama must forcefully reject third-term calls – Catholic Bishops’ President",
-      "link": "https://www.myjoyonline.com/mahama-must-forcefully-reject-third-term-calls-catholic-bishops-president/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T13:20:26.000Z",
-      "summary": "The President of the Ghana Catholic Bishops Conference, Most Rev. Matthew Kwasi Gyamfi, has urged President John Dramani Mahama to once again publicly and forcefully reject growing calls…",
-      "categories": [
-        "National",
-        "News",
-        "Catholic Bishops' President",
-        "Mahama",
-        "Most Rev. Matthew Kwasi Gyamfi",
-        "third-term calls"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Mahama cuts sod for Sunyani Airport as Wa, Bolgatanga projects await launch before year-end",
-      "link": "https://www.myjoyonline.com/mahama-cuts-sod-for-sunyani-airport-as-wa-bolgatanga-projects-await-launch-before-year-end/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T13:16:54.000Z",
-      "summary": "President John Dramani Mahama is overseeing the construction of three regional airports in the Bono, Upper East and Upper West Regions, with each facility expected to be completed within 24…",
-      "categories": [
-        "National",
-        "News",
-        "airports",
-        "Mahama",
-        "runways"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "400 farmers get 4,000 layer birds under Nkoko nkitinkiti",
       "link": "https://ghanaiantimes.com.gh/400-farmers-get-4000-layer-birds-under-nkoko-nkitinkiti/",
       "source": "Ghanaian Times",
@@ -228,17 +246,6 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Farmers lauded for role in food security",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-farmers-lauded-for-role-in-food-security.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-07T08:36:58.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
       "title": "ECG Accra East to clamp down on illegal power theft",
       "link": "https://ghanaiantimes.com.gh/ecg-accra-east-to-clamp-down-on-illegal-power-theft/",
       "source": "Ghanaian Times",
@@ -299,17 +306,6 @@ window.GDC_PAPERS = {
       "source": "Ghanaian Times",
       "published": "2026-12-07T08:09:13.000Z",
       "summary": "THE Chief Executive Officer (CEO) of Pretty Wings Food Services, Mrs Josephine Addo-Danquah, has called on the government to review the tax regime for businesses in the food and hospitality…",
-      "categories": [
-        "Business"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "GSE-CI dips 14.52 points as market records GH¢15.9m in trades",
-      "link": "https://ghanaiantimes.com.gh/gse-ci-dips-14-52-points-as-market-records-gh%c2%a215-9m-in-trades/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-07T08:07:42.000Z",
-      "summary": "THE Ghana Stock Exchange (GSE) Composite Index declined by 14.52 points on Thursday, December 3, 2026, to close at 13,570.55 points, from the previous day’s 13,585.07 points. Despite the…",
       "categories": [
         "Business"
       ],
