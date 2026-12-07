@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-07T07:05:15.755Z",
+  "updated": "2026-12-07T07:15:16.271Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ghana’s New Economy and poultry ambition: Driving feed innovation, research and industry partnerships for sustainable growth",
+      "link": "https://ghanaiantimes.com.gh/ghanas-new-economy-and-poultry-ambition-driving-feed-innovation-research-and-industry-partnerships-for-sustainable-growth/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-07T07:12:27.000Z",
+      "summary": "AGRICULTURE plays a key role in national development. Ghana’s economy has largely been sustained by agriculture basically through food and animal production. Within the animal production…",
+      "categories": [
+        "Features"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
     {
       "title": "Beyond the notes: The Bank of Ghana’s resilience in a digital currency era",
       "link": "https://ghanaiantimes.com.gh/beyond-the-notes-the-bank-of-ghanas-resilience-in-a-digital-currency-era/",
