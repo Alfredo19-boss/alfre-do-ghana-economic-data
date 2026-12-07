@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-07T12:59:07.834Z",
+  "updated": "2026-12-07T13:09:08.359Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,45 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Three Ashanti Region basic schools win 2026 Jan Binder Awards for Environmental Stewardship",
+      "link": "https://www.myjoyonline.com/three-ashanti-region-basic-schools-win-2026-jan-binder-awards-for-environmental-stewardship/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T13:06:27.000Z",
+      "summary": "Three basic schools in the Ashanti Region have received cash awards for their efforts to maintain clean and healthy learning environments under the 2026 Jan Binder Awards. Kadus STEM…",
+      "categories": [
+        "Education",
+        "Ashanti Region",
+        "Environmental stewardship",
+        "Jan Binder"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "CDD-Ghana uncovers inconsistencies in political parties’ financial records, calls for new law",
+      "link": "https://www.myjoyonline.com/cdd-ghana-uncovers-inconsistencies-in-political-parties-financial-records-calls-for-new-law/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T13:01:17.000Z",
+      "summary": "The Centre for Democratic Development Ghana (CDD-Ghana) has uncovered significant inconsistencies between the Electoral Commission's (EC) financial records and audited accounts submitted by…",
+      "categories": [
+        "National",
+        "CDD-Ghana",
+        "EC",
+        "Political parties"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "400 farmers get 4,000 layer birds under Nkoko nkitinkiti",
+      "link": "https://ghanaiantimes.com.gh/400-farmers-get-4000-layer-birds-under-nkoko-nkitinkiti/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-07T13:01:15.000Z",
+      "summary": "Four hundred farmers in the Central Gonja District of the Savannah Region have received 4,000 vaccinated layer birds, feed and veterinary medicines in a major boost to household incomes and…",
+      "categories": [
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
     {
       "title": "Mahama third-term agitation threatens constitutional democracy – Catholic Bishops Conference",
       "link": "https://www.myjoyonline.com/mahama-third-term-agitation-threatens-constitutional-democracy-catholic-bishops-conference/",
@@ -122,32 +161,15 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Ghana’s coastal erosion crisis: Can better wave testing help sea defences last?",
-      "link": "https://www.myjoyonline.com/ghanas-coastal-erosion-crisis-can-better-wave-testing-help-sea-defences-last/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T12:12:02.000Z",
-      "summary": "In mid-April 2026, tidal waves washed through Fuveme in the Volta Region's Anloga District, displacing hundreds of people. Residents said several neighbouring communities were washed away…",
+      "title": "Ghana is a constitutional democracy, not a theocracy - Catholic Bishops to third term 'prophets'",
+      "link": "https://www.graphic.com.gh/news/politics/ghana-is-a-constitutional-democracy-not-a-theocracy-catholic-bishops-to-third-term-prophets.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-07T12:12:21.000Z",
+      "summary": "",
       "categories": [
-        "News",
-        "Research",
-        "Coastal erosion",
-        "sea defences",
-        "wave testing"
+        "Politics"
       ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ras Kuuku, other artistes headline TTI’s 40th anniversary celebration",
-      "link": "https://www.myjoyonline.com/ras-kuuku-other-artistes-headline-ttis-40th-anniversary-celebration/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T12:05:47.000Z",
-      "summary": "Multiple award-winning musician Ras Kuuku will headline a night of performances to mark the 40th anniversary of the Twelve Tribes of Israel (T.T.I), a Rastafari organisation in Ghana.",
-      "categories": [
-        "Events",
-        "Ras Kuuku",
-        "Twelve Tr"
-      ],
-      "site": "https://www.myjoyonline.com/"
+      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "Students, teachers hail decision to ban unqualified BECE candidates",
@@ -192,6 +214,17 @@ window.GDC_PAPERS = {
         "Crime"
       ],
       "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "From Canada to farming: 74-year-old wins National Best Farmer",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-from-canada-to-farming-74-year-old-wins-national-best-farmer.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-07T08:25:02.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "Pres Mahama donates GH¢2m to World Cup-winning amputee team",
@@ -249,6 +282,17 @@ window.GDC_PAPERS = {
       "site": "https://ghanaiantimes.com.gh/"
     },
     {
+      "title": "Exhibitors, patrons commend organisers of Graphic-GREDA Housing Fair",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-exhibitors-patrons-commend-organisers-of-graphic-greda-housing-fair.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-07T08:09:09.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
       "title": "GSE-CI dips 14.52 points as market records GH¢15.9m in trades",
       "link": "https://ghanaiantimes.com.gh/gse-ci-dips-14-52-points-as-market-records-gh%c2%a215-9m-in-trades/",
       "source": "Ghanaian Times",
@@ -264,51 +308,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/ghana-news-govt-eyes-3bn-food-import-cut-commits-ghc550m-to-grain-storage-74-year-old-wins-national-best-farmer.html",
       "source": "Daily Graphic",
       "published": "2026-12-07T08:04:36.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Okyenhene honours Sir Sam Jonah with top Okyeman award",
-      "link": "https://ghanaiantimes.com.gh/okyenhene-honours-sir-sam-jonah-with-top-okyeman-award/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-07T08:03:23.000Z",
-      "summary": "THE Okyenhene, Osagyefo Amoatia Ofori Panin, has honoured renowned business mogul, Sir Sam Jonah, with the prestigious Okyeman Kanea Keseɛ award in recognition of his outstanding…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Ensuring inclusive primary healthcare delivery: Ministry of Health to recruit sign language interpreters",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-ensuring-inclusive-primary-healthcare-delivery-ministry-of-health-to-recruit-sign-language-interpreters.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-07T07:54:54.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Legal Aid Commission gets support from 1994/96 Law class",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-legal-aid-commission-gets-support-from-1994-96-law-class.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-07T07:51:59.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Encroachment of spaces around power infrastructure pose safety risks - ECG",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-encroachment-of-spaces-around-power-infrastructure-pose-safety-risks-ecg.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-07T07:43:27.000Z",
       "summary": "",
       "categories": [
         "General News"
