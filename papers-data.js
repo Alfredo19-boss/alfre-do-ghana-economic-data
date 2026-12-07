@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-06T23:02:23.084Z",
+  "updated": "2026-12-07T00:02:24.839Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -61,6 +61,34 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "The Pakistani dramas winning fans in India – despite the divide",
+      "link": "https://www.myjoyonline.com/the-pakistani-dramas-winning-fans-in-india-despite-the-divide/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-06T22:02:00.000Z",
+      "summary": "That was the question a server at a coffee shop in the Indian city of Hyderabad asked 27-year-old content creator Saumya Sakshi after noticing a Pakistani drama playing on her phone.",
+      "categories": [
+        "International",
+        "Movies",
+        "India",
+        "Pakistani drama"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Chicago Med star Marlyne Barrett dies aged 48",
+      "link": "https://www.myjoyonline.com/chicago-med-star-marlyne-barrett-dies-aged-48/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-06T21:53:00.000Z",
+      "summary": "Actress Marlyne Barrett, best known for playing Maggie Lockwood in the US TV series Chicago Med, has died at the age of 48.",
+      "categories": [
+        "International",
+        "Movies",
+        "Chicago Med",
+        "Marlyne Barrett"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "NSA Director calls for national team opportunities for standout talents from inter-school football competition",
       "link": "https://www.myjoyonline.com/nsa-director-calls-for-national-team-opportunities-for-standout-talents-from-inter-school-football-competition/",
       "source": "MyJoyOnline",
@@ -98,33 +126,6 @@ window.GDC_PAPERS = {
         "AshantiGold",
         "Berekum Chelsea",
         "Ghana Premier League"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Doctor highlights workplace stress as a risk to safety & productivity",
-      "link": "https://www.myjoyonline.com/doctor-highlights-workplace-stress-as-a-risk-to-safety-productivity/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-06T21:32:00.000Z",
-      "summary": "An emergency medicine physician has warned that excessive workplace pressure, long shifts, and inadequate rest could impair concentration, increase errors, and compromise safety…",
-      "categories": [
-        "News"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Kudus scores season opener with brilliant strike against Arsenal",
-      "link": "https://www.myjoyonline.com/kudus-scores-season-opener-with-brilliant-strike-against-arsenal/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-06T21:27:54.000Z",
-      "summary": "Kudus scored an acrobatic goal in the 1-1 stalemate at the Emirates as Roberto De Zerbi's side walked away with a point in the fixture.",
-      "categories": [
-        "Football",
-        "HP Sports 2",
-        "National",
-        "Arsenal",
-        "Mohammed Kudus",
-        "Tottenham Hotspur"
       ],
       "site": "https://www.myjoyonline.com/"
     },
