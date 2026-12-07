@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-07T15:29:10.763Z",
+  "updated": "2026-12-07T15:39:10.872Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,75 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "AmCham Ghana holds 37th Thanksgiving Dinner and Awards Night to strengthen US-Ghana business ties",
+      "link": "https://www.myjoyonline.com/amcham-ghana-holds-37th-thanksgiving-dinner-and-awards-night-to-strengthen-us-ghana-business-ties/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T15:34:07.000Z",
+      "summary": "The American Chamber of Commerce, Ghana (AmCham Ghana), has held its 37th Annual Thanksgiving Dinner and Awards Night, bringing together investors, business leaders, policymakers, diplomats…",
+      "categories": [
+        "Business",
+        "Economy",
+        "HP Business 7",
+        "AmCham",
+        "US-Ghana"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Centre for Plant Medicine Research moves to establish Ghana's first snake farm",
+      "link": "https://www.graphic.com.gh/news/general-news/centre-for-plant-medicine-research-moves-to-establish-ghanas-first-snake-farm.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-07T15:32:41.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "NDC National Chairman aspirant warns against divisive leadership, pledges to empower branch structures",
+      "link": "https://www.myjoyonline.com/ndc-national-chairman-aspirant-warns-against-divisive-leadership-pledges-to-empower-branch-structures/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T15:32:11.000Z",
+      "summary": "National Democratic Congress (NDC) National Chairman aspirant, Dr Akwasi Oppong-Fosu, has called for calm and courageous leadership to unite the party, warning that aggressive and divisive…",
+      "categories": [
+        "Politics",
+        "Regional",
+        "divisive leadership",
+        "Dr Akwasi Oppong-Fosu",
+        "NDC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "22-year-old KNUST student wins GH¢1 million in Telecel Mahitte Promo final draw in Kumasi",
+      "link": "https://www.myjoyonline.com/22-year-old-knust-student-wins-gh%c2%a21-million-in-telecel-mahitte-promo-final-draw-in-kumasi/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T15:32:07.000Z",
+      "summary": "A 22-year-old Level 200 student of the Kwame Nkrumah University of Science and Technology (KNUST), Margaret Osei, has emerged as the winner of GH¢1 million in the third draw of the ‘Telecel…",
+      "categories": [
+        "National",
+        "elecel Mahitte Promo",
+        "GH¢1 million",
+        "KNUST student"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "National Best Youth Poultry Farmer urges young farmers to embrace technology",
+      "link": "https://www.myjoyonline.com/national-best-youth-poultry-farmer-urges-young-farmers-to-embrace-technology/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T15:25:55.000Z",
+      "summary": "The National Best Youth Poultry Farmer, Jackson Kojo Asabil, is encouraging young farmers to leverage technology to build profitable and sustainable farms.",
+      "categories": [
+        "National",
+        "National Best Youth Poultry Farmer",
+        "Technology",
+        "Youth"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "One Pwalugu Dam not enough to boost food production – Nyaaba",
       "link": "https://www.myjoyonline.com/one-pwalugu-dam-not-enough-to-boost-food-production-nyaaba/",
@@ -73,62 +142,6 @@ window.GDC_PAPERS = {
         "National",
         "GACL",
         "Parking"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Trainee nurses and midwives contemplate quitting over soaring fees, unemployment",
-      "link": "https://www.myjoyonline.com/trainee-nurses-and-midwives-contemplate-quitting-over-soaring-fees-unemployment/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T14:59:41.000Z",
-      "summary": "The Ghana Nurse-Midwife Trainees' Association (GNMTA) says many of its members are contemplating withdrawing from the profession due to soaring school fees and years of unemployment after…",
-      "categories": [
-        "Regional",
-        "Trainee nurses and midwives",
-        "Unemployment"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Changing presidential term limit requires constitutional referendum – Victoria Bright",
-      "link": "https://www.myjoyonline.com/changing-presidential-term-limit-requires-constitutional-referendum-victoria-bright/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T14:52:20.000Z",
-      "summary": "International lawyer and entrepreneur Victoria Bright says Ghana's constitutional provisions on presidential term limits leave little room for ambiguity, arguing that any attempt to change…",
-      "categories": [
-        "National",
-        "News",
-        "presidential two-term",
-        "Victoria Bright"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "CPP communicator describes Mahama third-term calls as ‘constitutional coup d’état’",
-      "link": "https://www.myjoyonline.com/cpp-communicator-describes-mahama-third-term-calls-as-constitutional-coup-detat/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T14:50:33.000Z",
-      "summary": "The National Communications Director of the Convention People’s Party (CPP), Osei Kofi Acquah, has described discussions about a possible third presidential term for President John Dramani…",
-      "categories": [
-        "National",
-        "News",
-        "Politics",
-        "constitutional coup d’état",
-        "Third-term debate"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Young farmers must invest in irrigation to withstand climate change – Ghanaian Farmer CEO",
-      "link": "https://www.myjoyonline.com/young-farmers-must-invest-in-irrigation-to-withstand-climate-change-ghanaian-farmer-ceo/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T14:47:28.000Z",
-      "summary": "Chief Executive Officer of the Ghanaian Farmer, Enyonam Manye, is urging young Ghanaian farmers to invest in irrigation, improved seeds and professional agricultural expertise to build…",
-      "categories": [
-        "National",
-        "Irrigation",
-        "withstand climate change",
-        "Young farmers"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -288,17 +301,6 @@ window.GDC_PAPERS = {
       "summary": "",
       "categories": [
         "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "'Ghana is a constitutional democracy, not a theocracy' - Catholic Bishops to third term 'prophets'",
-      "link": "https://www.graphic.com.gh/news/politics/ghana-is-a-constitutional-democracy-not-a-theocracy-catholic-bishops-to-third-term-prophets.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-07T12:12:21.000Z",
-      "summary": "",
-      "categories": [
-        "Politics"
       ],
       "site": "https://www.graphic.com.gh/"
     },

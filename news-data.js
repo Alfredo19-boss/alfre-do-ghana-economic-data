@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-07T15:28:40.575Z",
+  "updated": "2026-12-07T15:38:40.660Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "AmCham Ghana holds 37th Thanksgiving Dinner and Awards Night to strengthen US-Ghana business ties",
+      "link": "https://www.myjoyonline.com/amcham-ghana-holds-37th-thanksgiving-dinner-and-awards-night-to-strengthen-us-ghana-business-ties/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T15:34:07.000Z",
+      "summary": "The American Chamber of Commerce, Ghana (AmCham Ghana), has held its 37th Annual Thanksgiving Dinner and Awards Night, bringing together investors, business leaders, policymakers, diplomats…"
+    },
     {
       "title": "One Pwalugu Dam not enough to boost food production – Nyaaba",
       "link": "https://www.myjoyonline.com/one-pwalugu-dam-not-enough-to-boost-food-production-nyaaba/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-04T05:03:00.000Z",
       "summary": "Tomatoes account for GH¢1.60 of every GH¢100 households spend, compared with just one pesewa for shrimps. Their 95% price surge exposes Ghana’s seasonal supply challenges and strengthens…"
-    },
-    {
-      "title": "Cedi Note Errors: Excellence Movement Calls for Higher National Standards as Ghana Approaches 70",
-      "link": "https://thehighstreetjournal.com/cedi-note-errors-excellence-movement-calls-for-higher-national-standards-as-ghana-approaches-70/",
-      "source": "The High Street Journal",
-      "published": "2026-12-04T05:02:00.000Z",
-      "summary": "Ahead of Ghana’s 70th independence anniversary, the Excellence Movement urges public institutions to reject mediocrity and embrace exceptional standards. Demanding prompt banknote…"
     }
   ]
 };
