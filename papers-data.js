@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-07T04:54:47.288Z",
+  "updated": "2026-12-07T05:04:48.488Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -24,6 +24,7 @@ window.GDC_PAPERS = {
       "summary": "When a US immigration judge in February granted a 27-year-old trained nurse protection from being deported to her native Ghana, she thought she would be spared further persecution like she…",
       "categories": [
         "Diaspora",
+        "HP News 6",
         "International",
         "US Supreme Court"
       ],

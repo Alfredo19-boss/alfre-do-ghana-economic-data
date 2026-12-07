@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-07T04:54:45.095Z",
+  "updated": "2026-12-07T05:04:45.854Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,41 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Christmas in Ghana: How a Reduced Tourism Sector VAT Could Boost Arrivals",
+      "link": "https://thehighstreetjournal.com/christmas-in-ghana-how-a-reduced-tourism-sector-vat-could-boost-arrivals/",
+      "source": "The High Street Journal",
+      "published": "2026-12-07T05:03:00.000Z",
+      "summary": "Analysis by Appiah Kusi Adomako, Esq. demonstrates how reducing Ghana’s hospitality VAT from 20 to 12 percent can lower hotel rates, encourage longer visitor stays, boost local business…"
+    },
+    {
+      "title": "Financing Reparations: Ghana Identifies New Sources of Capital for Africa",
+      "link": "https://thehighstreetjournal.com/financing-reparations-ghana-identifies-new-sources-of-capital-for-africa/",
+      "source": "The High Street Journal",
+      "published": "2026-12-07T05:02:00.000Z",
+      "summary": "Ghana outlines financing options, including debt relief, diaspora bonds and private investment, to fund reparatory justice and advance Africa's development agenda."
+    },
+    {
+      "title": "T-Bills Demand Drops By 36% as Government Raises 91-Day & 364-Day Yields",
+      "link": "https://thehighstreetjournal.com/t-bills-demand-drops-by-36-as-government-raises-91-day-364-day-yields/",
+      "source": "The High Street Journal",
+      "published": "2026-12-07T05:01:00.000Z",
+      "summary": "Ghana’s T-Bills auction recorded 35.83% undersubscription, with government accepting GH¢4.75 billion against its GH¢9.63 billion target, as yields increased on 91-day and 364-day…"
+    },
+    {
+      "title": "Textile Investment Projects Jump 158% Across Eastern and Southern Africa",
+      "link": "https://thehighstreetjournal.com/textile-investment-projects-jump-158/",
+      "source": "The High Street Journal",
+      "published": "2026-12-07T05:00:00.000Z",
+      "summary": "The development comes as manufacturing strengthens its position as a destination for new investment across the 21-member regional bloc"
+    },
+    {
+      "title": "Is the World Funding Its Own AI Threat?",
+      "link": "https://thehighstreetjournal.com/is-the-world-funding-its-own-ai-threat/",
+      "source": "The High Street Journal",
+      "published": "2026-12-07T05:00:00.000Z",
+      "summary": "Growing cybersecurity threats and the misuse of artificial intelligence are raising concerns over the need for stronger global regulation and safeguards."
+    },
     {
       "title": "Cyberattacks: Customers will not bear financial institutions’ losses – BoG",
       "link": "https://www.myjoyonline.com/cyberattacks-customers-will-not-bear-financial-institutions-losses-bog/",
@@ -1035,41 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-03T13:17:28.000Z",
       "summary": "Government securities fell to 35.2% of total assets, down from 37.5% in quarter 2, 2026, while the industry Loan-Deposit Ratio (LDR) rose to 32.3%, up from 27.9% in quarter 2 2026…"
-    },
-    {
-      "title": "Ecobank, GCB, 4 others maintain top 6 places in banking industry – PwC",
-      "link": "https://www.myjoyonline.com/ecobank-gcb-4-others-maintain-top-6-places-in-banking-industry-pwc/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-03T12:56:30.000Z",
-      "summary": "According to the PwC Quarterly Banking League Table, Zenith Bank (+10.8%) and Fidelity (+7.3%) recorded the strongest quarter-on-quarter asset growth in the tier, while Ecobank was the only…"
-    },
-    {
-      "title": "G+D Apologises for Spelling Error on Ghana’s GH¢5 Heritage Banknote",
-      "link": "https://thehighstreetjournal.com/gd-apologises-for-spelling-error-on-ghanas-gh%c2%a25-heritage-banknote/",
-      "source": "The High Street Journal",
-      "published": "2026-12-03T12:21:13.000Z",
-      "summary": "The German banknote printer admits a design oversight that led to the misspelling of James Emman Kwegyir Aggrey’s name and promises a correction in the next production run."
-    },
-    {
-      "title": "Russian Film Festival Opens in Accra, Spotlighting Cinema as a Bridge Between Cultures",
-      "link": "https://thehighstreetjournal.com/russian-film-festival-opens-in-accra-spotlighting-cinema-as-a-bridge-between-cultures/",
-      "source": "The High Street Journal",
-      "published": "2026-12-03T12:08:56.000Z",
-      "summary": "From wartime stories to cultural diplomacy, the second Russian Film Festival in Accra brings Ghana and Russia closer through the power of cinema and shared creative aspirations."
-    },
-    {
-      "title": "Budget 2027: Can Ghana’s energy sector reform unlock industrialisation and value addition in the mining sector?",
-      "link": "https://www.myjoyonline.com/budget-2027-can-ghanas-energy-sector-reform-unlock-industrialisation-and-value-addition-in-the-mining-sector/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-03T11:54:34.000Z",
-      "summary": "Such projects as the steel-producing plants, oil refinery… which we are planning….. as well as Volta and Bui electrification schemes….Energy is an indispensable element in…"
-    },
-    {
-      "title": "Private sector role in power distribution could save Ghana $2b – Minister",
-      "link": "https://www.ghanabusinessnews.com/2026/12/03/private-sector-role-in-power-distribution-could-save-ghana-2b-minister/",
-      "source": "Ghana Business News",
-      "published": "2026-12-03T11:36:19.000Z",
-      "summary": "Bunso Cocoa College in the Eastern Region has graduated 80 students in Diploma in Agronomy and Extension (Cocoa and Coffee), urging the government and relevant state authorities to…"
     }
   ]
 };
