@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-07T04:14:48.718Z",
+  "updated": "2026-12-07T04:24:47.453Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -16,6 +16,47 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Trump appoints Michael Waltz as White House press secretary",
+      "link": "https://www.myjoyonline.com/trump-appoints-michael-waltz-as-white-house-press-secretary/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T03:50:00.000Z",
+      "summary": "US President Donald Trump announced on Friday that he has chosen Michael Waltz, the US ambassador to the UN, as the third White House press secretary of his second term.",
+      "categories": [
+        "International",
+        "Michael Waltz",
+        "White House Press Secretary"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Trump pardons Billie Holiday nearly 80 years after her drug conviction",
+      "link": "https://www.myjoyonline.com/trump-pardons-billie-holiday-nearly-80-years-after-her-drug-conviction/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T03:49:00.000Z",
+      "summary": "US President Donald Trump has pardoned American jazz singer Billie Holiday nearly 70 years after her death.",
+      "categories": [
+        "International",
+        "Music",
+        "Billie holiday",
+        "Pardon"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "FBI investigating Alice Huang for foreign agent violations, CBS News reports",
+      "link": "https://www.myjoyonline.com/fbi-investigating-alice-huang-for-foreign-agent-violations-cbs-news-reports/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T03:43:00.000Z",
+      "summary": "The Justice Department is looking into whether Alice Huang, the Chinese businesswoman whose affair with Nvidia CEO Jensen Huang triggered his short-lived exit, potentially violated a US…",
+      "categories": [
+        "International",
+        "Alice Huang",
+        "FBI",
+        "Jensen Huang"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria",
       "link": "https://www.myjoyonline.com/from-adidas-to-the-un-why-mosaic-art-is-fuelling-a-row-between-morocco-and-algeria/",
@@ -78,46 +119,6 @@ window.GDC_PAPERS = {
         "National",
         "Bank of Ghana (BoG)",
         "Banking cyber attack"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Report stolen funds to us – BoG urges bank customers",
-      "link": "https://www.myjoyonline.com/report-stolen-funds-to-us-bog-urges-bank-customers/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T02:36:00.000Z",
-      "summary": "The Bank of Ghana (BoG) has urged customers of financial institutions who have lost money through suspected cyberattacks to report such incidents directly to the central bank.",
-      "categories": [
-        "Banking and Finance",
-        "National",
-        "Bank of Ghana",
-        "Banking cyber attack"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Search for missing MH370 plane resumes, families say, as they ‘remain hopeful’",
-      "link": "https://www.myjoyonline.com/search-for-missing-mh370-plane-resumes-families-say-as-they-remain-hopeful/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T02:14:00.000Z",
-      "summary": "The search for the long-missing Malaysia Airlines plane MH370 has resumed, families of the victims have said, as they expressed hope that one of aviation's greatest mysteries would finally…",
-      "categories": [
-        "International",
-        "Malaysia",
-        "MH370 plane"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
-      "link": "https://www.myjoyonline.com/violence-in-dr-congo-is-worsening-ebola-outbreak-warns-who-chief/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T02:06:00.000Z",
-      "summary": "An unprecedented outbreak of Ebola is at risk of spiralling out of control due to \"relentless fighting\" in the Democratic Republic of the Congo, the head of the World Health Organisation…",
-      "categories": [
-        "Africa",
-        "Ebola",
-        "WHO"
       ],
       "site": "https://www.myjoyonline.com/"
     },
