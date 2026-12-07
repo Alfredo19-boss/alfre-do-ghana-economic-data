@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-07T07:15:16.271Z",
+  "updated": "2026-12-07T07:25:18.618Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,32 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "NMC appoints new heads for Graphic, GNA",
+      "link": "https://ghanaiantimes.com.gh/nmc-appoints-new-heads-for-graphic-gna/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-07T07:18:18.000Z",
+      "summary": "THE National Media Commission (NMC) has appointed legal and corporate management professional, Mr Mieza-Mea Alleah, as the new Managing Director of the Graphic Communications Group Ltd…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Mahama to meet Dutch King, Prime Minister during Netherlands visit",
+      "link": "https://www.myjoyonline.com/mahama-to-meet-dutch-king-prime-minister-during-netherlands-visit/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T07:12:54.000Z",
+      "summary": "President John Dramani Mahama is expected to hold talks with the King of the Netherlands and Prime Minister Rob Jetten as part of a three-day official visit to the European country from…",
+      "categories": [
+        "National",
+        "Dutch King",
+        "Mahama",
+        "Netherlands"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Ghana’s New Economy and poultry ambition: Driving feed innovation, research and industry partnerships for sustainable growth",
       "link": "https://ghanaiantimes.com.gh/ghanas-new-economy-and-poultry-ambition-driving-feed-innovation-research-and-industry-partnerships-for-sustainable-growth/",
@@ -193,20 +219,6 @@ window.GDC_PAPERS = {
         "National",
         "Mahama",
         "Third term"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Sulemana Braimah dismisses claims of new RSF press freedom ranking as hoax",
-      "link": "https://www.myjoyonline.com/sulemana-braimah-dismisses-claims-of-new-rsf-press-freedom-ranking-as-hoax/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T05:39:00.000Z",
-      "summary": "The Executive Director of the Media Foundation for West Africa (MFWA), Sulemana Braimah, has cautioned journalists against publishing unverified information after several media…",
-      "categories": [
-        "National",
-        "Government",
-        "Press Freedom",
-        "Sulemana Braimah"
       ],
       "site": "https://www.myjoyonline.com/"
     },
