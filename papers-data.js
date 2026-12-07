@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-07T13:39:08.424Z",
+  "updated": "2026-12-07T13:49:09.108Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,12 +21,28 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "BoG probes currency issues",
+      "link": "https://www.myjoyonline.com/bog-probes-currency-issues/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T13:45:57.000Z",
+      "summary": "The findings will inform measures to strengthen the Bank’s quality assurance processes, internal controls, and oversight of external service providers, in line with its commitment to…",
+      "categories": [
+        "Banking and Finance",
+        "Business",
+        "BoG",
+        "Dr. Asiama",
+        "Heritage Series banknotes"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "GACL introduces queue-control measures at Accra International Airport ahead of Christmas rush",
       "link": "https://www.myjoyonline.com/gacl-introduces-queue-control-measures-at-accra-international-airport-ahead-of-christmas-rush/",
       "source": "MyJoyOnline",
       "published": "2026-12-07T13:36:52.000Z",
       "summary": "The Ghana Airports Company Limited (GACL) has introduced queue-control measures at the Accra International Airport to ease passenger congestion during departure screening ahead of the…",
       "categories": [
+        "HP News 3",
         "National",
         "News",
         "Accra International Airport",
@@ -131,19 +147,6 @@ window.GDC_PAPERS = {
         "airports",
         "Mahama",
         "runways"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Abuakwa South MP rewards 17 teachers at memorial awards, pushes for education equity",
-      "link": "https://www.myjoyonline.com/abuakwa-south-mp-rewards-17-teachers-at-memorial-awards-pushes-for-education-equity/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T13:16:42.000Z",
-      "summary": "Seventeen teachers in the Abuakwa South Municipality have received awards for their outstanding contribution to education at the second edition of the Akosua Agyeiwaa Memorial Municipal…",
-      "categories": [
-        "Education",
-        "News",
-        "Abuakwa South"
       ],
       "site": "https://www.myjoyonline.com/"
     },
