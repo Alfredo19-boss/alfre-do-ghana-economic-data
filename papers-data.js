@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-07T03:34:47.220Z",
+  "updated": "2026-12-07T03:44:48.904Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -16,6 +16,44 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Gambian president Adama Barrow wins third term in tight election",
+      "link": "https://www.myjoyonline.com/gambian-president-adama-barrow-wins-third-term-in-tight-election/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T00:03:00.000Z",
+      "summary": "Gambian President Adama Barrow has won a third term in office after narrowly beating his main opposition rival.",
+      "categories": [
+        "Africa",
+        "Adama Barrow",
+        "Gambia"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "New plot lines and corners of Hogwarts – Harry Potter cast on the new TV show",
+      "link": "https://www.myjoyonline.com/new-plot-lines-and-corners-of-hogwarts-harry-potter-cast-on-the-new-tv-show/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-06T23:53:00.000Z",
+      "summary": "A quarter of a century after the first Harry Potter film and almost 30 years after the publication of the first book, the story of the world's most famous wizard is being told again.",
+      "categories": [
+        "International",
+        "Movies",
+        "Harry Potter"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Dozens killed in attacks in Nigerian plateau, local group says",
+      "link": "https://www.myjoyonline.com/dozens-killed-in-attacks-in-nigerian-plateau-local-group-says/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-06T23:44:00.000Z",
+      "summary": "Dozens of people are thought to have been killed in a wave of attacks on villages in Nigeria's central Plateau State.",
+      "categories": [
+        "Africa",
+        "Nigeria"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "The powerful figures and detail behind Man City deception – over 958 pages",
       "link": "https://www.myjoyonline.com/the-powerful-figures-and-detail-behind-man-city-deception-over-958-pages/",
@@ -77,46 +115,6 @@ window.GDC_PAPERS = {
         "Opinion",
         "Amin Adam",
         "Goldbod"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Real Betis score 99th minute winner at Atletico Madrid in 6-5 thriller",
-      "link": "https://www.myjoyonline.com/real-betis-score-99th-minute-winner-at-atletico-madrid-in-6-5-thriller/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-06T22:51:00.000Z",
-      "summary": "Real Betis scored nine minutes into stoppage time to secure an incredible 6-5 victory at Atletico Madrid on Sunday evening.",
-      "categories": [
-        "Football",
-        "Atletico Madrid",
-        "Real Betis"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "GoldBod’s November FX update overdue as banks ration dollars – Amin Adam",
-      "link": "https://www.myjoyonline.com/goldbods-november-fx-update-overdue-as-banks-ration-dollars-amin-adam/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-06T22:46:40.000Z",
-      "summary": "Former Finance Minister and Ranking Member on Parliament’s Finance Committee, Dr Mohammed Amin Adam, has raised concerns over the delay in the Ghana Gold Board’s (GoldBod) November foreign…",
-      "categories": [
-        "National",
-        "Amin Adam",
-        "Banks"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Amin Adam demands full disclosure of GoldBod’s gold hedges, derivative deals",
-      "link": "https://www.myjoyonline.com/amin-adam-demands-full-disclosure-of-goldbods-gold-hedges-derivative-deals/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-06T22:42:21.000Z",
-      "summary": "Former Finance Minister and Ranking Member on Parliament’s Finance Committee, Dr Mohammed Amin Adam, has demanded full disclosure of the Ghana Gold Board’s (GoldBod) gold hedging…",
-      "categories": [
-        "National",
-        "Amin Adam",
-        "Goldbod",
-        "Losses"
       ],
       "site": "https://www.myjoyonline.com/"
     },
