@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-07T04:34:48.191Z",
+  "updated": "2026-12-07T04:54:47.288Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -16,6 +16,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Alleged bisexual Ghanaian woman’s ordeal shows stakes of US Supreme Court deportation clash",
+      "link": "https://www.myjoyonline.com/alleged-bisexual-ghanaian-womans-ordeal-shows-stakes-of-us-supreme-court-deportation-clash/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T04:12:00.000Z",
+      "summary": "When a US immigration judge in February granted a 27-year-old trained nurse protection from being deported to her native Ghana, she thought she would be spared further persecution like she…",
+      "categories": [
+        "Diaspora",
+        "International",
+        "US Supreme Court"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Trump pardons Billie Holiday nearly 80 years after her drug conviction",
       "link": "https://www.myjoyonline.com/trump-pardons-billie-holiday-nearly-80-years-after-her-drug-conviction/",
@@ -105,20 +118,6 @@ window.GDC_PAPERS = {
         "International",
         "Gadi Eisenkot",
         "Israel"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Cyberattacks: Customers will not bear financial institutions’ losses – BoG",
-      "link": "https://www.myjoyonline.com/cyberattacks-customers-will-not-bear-financial-institutions-losses-bog/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T02:55:00.000Z",
-      "summary": "The Bank of Ghana (BoG) has assured customers of financial institutions that they will not bear losses incurred by regulated entities due to cyberattacks.",
-      "categories": [
-        "Banking and Finance",
-        "National",
-        "Bank of Ghana (BoG)",
-        "Banking cyber attack"
       ],
       "site": "https://www.myjoyonline.com/"
     },
