@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-07T05:14:48.322Z",
+  "updated": "2026-12-07T05:44:48.036Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -16,6 +16,62 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Amin Adam demands disclosure of GoldBod’s hedging risks",
+      "link": "https://www.myjoyonline.com/amin-adam-demands-disclosure-of-goldbods-hedging-risks/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T05:27:13.000Z",
+      "summary": "Former Finance Minister Dr Mohammed Amin Adam has questioned whether the Ghana Gold Board (GoldBod) can meet its financial obligations arising from its gold hedging transactions, and called…",
+      "categories": [
+        "National",
+        "Politics",
+        "Amin Adam",
+        "Ghana Gold Board",
+        "Goldbod",
+        "Hedging risks"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "CrossBoundary roundtable secures commitments to expand financing for youth and women-led SMEs",
+      "link": "https://www.myjoyonline.com/crossboundary-roundtable-secures-commitments-to-expand-financing-for-youth-and-women-led-smes/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T04:56:00.000Z",
+      "summary": "CrossBoundary Advisory has secured commitments from financial institutions, regulators and enterprise support organisations to improve access to financing for youth- and women-led small and…",
+      "categories": [
+        "Economy",
+        "CrossBoundary"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Sovereignty cannot be an excuse to undermine African Court – Godfred Dame",
+      "link": "https://www.myjoyonline.com/sovereignty-cannot-be-an-excuse-to-undermine-african-court-godfred-dame/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T04:47:00.000Z",
+      "summary": "Former Attorney-General and Minister for Justice Godfred Yeboah Dame has called on African leaders to show stronger political will and commitment to democratic governance to strengthen the…",
+      "categories": [
+        "Africa",
+        "National",
+        "African Court",
+        "Godfred Yeboah Dame"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "200 expectant mothers in Bia West receive free ultrasound scans",
+      "link": "https://www.myjoyonline.com/200-expectant-mothers-in-bia-west-receive-free-ultrasound-scans/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T04:33:00.000Z",
+      "summary": "For many expectant mothers in Sefwi Elluokrom and neighbouring communities in the Bia West District of the Western North Region, accessing an ultrasound scan has often meant travelling long…",
+      "categories": [
+        "Health",
+        "Bia West",
+        "Telecel Ghana Foundation",
+        "ultrasound"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "UN migration agency to extend support for US deportees in Cameroon",
       "link": "https://www.myjoyonline.com/un-migration-agency-to-extend-support-for-us-deportees-in-cameroon/",
@@ -67,58 +123,6 @@ window.GDC_PAPERS = {
         "Music",
         "Billie holiday",
         "Pardon"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Trump appoints Michael Waltz as White House press secretary",
-      "link": "https://www.myjoyonline.com/trump-appoints-michael-waltz-as-white-house-press-secretary/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T03:50:00.000Z",
-      "summary": "US President Donald Trump announced on Friday that he has chosen Michael Waltz, the US ambassador to the UN, as the third White House press secretary of his second term.",
-      "categories": [
-        "International",
-        "Michael Waltz",
-        "White House Press Secretary"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "FBI investigating Alice Huang for foreign agent violations, CBS News reports",
-      "link": "https://www.myjoyonline.com/fbi-investigating-alice-huang-for-foreign-agent-violations-cbs-news-reports/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T03:43:00.000Z",
-      "summary": "The Justice Department is looking into whether Alice Huang, the Chinese businesswoman whose affair with Nvidia CEO Jensen Huang triggered his short-lived exit, potentially violated a US…",
-      "categories": [
-        "International",
-        "Alice Huang",
-        "FBI",
-        "Jensen Huang"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria",
-      "link": "https://www.myjoyonline.com/from-adidas-to-the-un-why-mosaic-art-is-fuelling-a-row-between-morocco-and-algeria/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T03:35:00.000Z",
-      "summary": "Algeria's traditional zellige tilework has been inscribed on the UN's list of Intangible Cultural Heritage, despite objections from neighbouring Morocco, which says the craft is an…",
-      "categories": [
-        "Africa",
-        "Algeria",
-        "Mosiac art"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Young Africans increasingly keen to study and work in China, report shows",
-      "link": "https://www.myjoyonline.com/young-africans-increasingly-keen-to-study-and-work-in-china-report-shows/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T03:24:00.000Z",
-      "summary": "China is now almost as popular as Western Europe among young Africans looking to move abroad for work and education, a new survey has found.",
-      "categories": [
-        "Africa",
-        "study in China"
       ],
       "site": "https://www.myjoyonline.com/"
     },
