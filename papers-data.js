@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-07T11:09:08.366Z",
+  "updated": "2026-12-07T11:19:08.013Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Michael Essien handed 5-game coaching suspension over gambling company ambassadorial role",
+      "link": "https://www.myjoyonline.com/michael-essien-handed-5-game-coaching-suspension-over-gambling-company-ambassadorial-role/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T11:11:50.000Z",
+      "summary": "Essien, who serves as the assistant coach of FC Nordsjaelland, has been given a five-game ban for joining the unlicensed gambling operator.",
+      "categories": [
+        "Football",
+        "National",
+        "Danish Football Disciplinary Body",
+        "Michael essien",
+        "Nordsjaelland"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Maxwell Klu Highlights Ghana’s Mining Opportunities at Dubai",
       "link": "https://www.myjoyonline.com/maxwell-klu-highlights-ghanas-mining-opportunities-at-dubai/",
@@ -120,23 +135,6 @@ window.GDC_PAPERS = {
         "barbaric",
         "Torkor Atolia",
         "traditional justice practices"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Toilet shortage disrupts learning for over 1,000 pupils at Adako Jachie",
-      "link": "https://www.myjoyonline.com/toilet-shortage-disrupts-learning-for-over-1000-pupils-at-adako-jachie/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T10:22:17.000Z",
-      "summary": "More than 1,000 pupils of Adako Jachie Basic and Junior High School in the Ejisu Municipality of the Ashanti Region are relying on public toilets in the community following the demolition…",
-      "categories": [
-        "Education",
-        "HP News 3",
-        "Regional",
-        "Adako Jachie",
-        "Ejisu",
-        "Pupils",
-        "toilet shortage"
       ],
       "site": "https://www.myjoyonline.com/"
     },
