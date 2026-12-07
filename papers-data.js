@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-07T11:39:08.328Z",
+  "updated": "2026-12-07T11:49:08.803Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,22 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "#EchoAt18: Before Tidal Rave Festival, there was a campus magazine and a community of creatives",
+      "link": "https://www.myjoyonline.com/echoat18-before-tidal-rave-festival-there-was-a-campus-magazine-and-a-community-of-creatives/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T11:47:01.000Z",
+      "summary": "EchoHouse turns 18 this year. Its story begins at Kwame Nkrumah University of Science and Technology (KNUST), where a group of students started a magazine and found an audience that would…",
+      "categories": [
+        "Art & Design",
+        "Arts and Culture",
+        "Events",
+        "campus magazine",
+        "creatives",
+        "Tidal Rave"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "NPP demands police probe into removal of Zebilla farmer’s award tricycle",
       "link": "https://www.myjoyonline.com/npp-demands-police-probe-into-removal-of-zebilla-farmers-award-tricycle/",
@@ -132,20 +148,6 @@ window.GDC_PAPERS = {
         "Regional",
         "Ghana Association of Technical University Technicians (GATUT)",
         "Welfare"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Daily Insight for CEOs: Translating Strategic Ambition into 2027 Priorities",
-      "link": "https://www.myjoyonline.com/daily-insight-for-ceos-translating-strategic-ambition-into-2027-priorities/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T10:34:00.000Z",
-      "summary": "Every organisation enters a new year with ambitions. Some seek market expansion; others pursue digital transformation, operational improvement, stronger profitability or increased market…",
-      "categories": [
-        "Business",
-        "CEOs",
-        "Daily Insight",
-        "Strategic Ambition"
       ],
       "site": "https://www.myjoyonline.com/"
     },
