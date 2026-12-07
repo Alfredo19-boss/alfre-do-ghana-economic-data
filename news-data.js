@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-07T15:08:40.303Z",
+  "updated": "2026-12-07T15:18:43.064Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Ghana’s Digital Economy: Are Rural Businesses Being Left Behind?",
+      "link": "https://thehighstreetjournal.com/ghanas-digital-economy-are-rural-businesses-being-left-behind/",
+      "source": "The High Street Journal",
+      "published": "2026-12-07T15:18:20.000Z",
+      "summary": "Rural businesses face persistent barriers to accessing the digital tools and services driving Ghana’s growing economy."
+    },
     {
       "title": "GRA intensifies tax compliance enforcement at various shopping malls in Accra",
       "link": "https://www.myjoyonline.com/gra-intensifies-tax-compliance-enforcement-at-various-shopping-malls-in-accra/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-04T05:01:00.000Z",
       "summary": "ACCA warns that corruption is Africa’s biggest public finance threat, as mounting debt costs, weak financial reporting and inflation deepen pressure on government budgets."
-    },
-    {
-      "title": "Mahama Challenges AU States to Unlock US$1.2bn in Annual Revenue to Fund Africa’s Development",
-      "link": "https://thehighstreetjournal.com/mahama-challenges-au-states-to-unlock-us1-2bn-in-annual-revenue-to-fund-africas-development/",
-      "source": "The High Street Journal",
-      "published": "2026-12-04T05:00:00.000Z",
-      "summary": "Mahama is pushing African countries to implement the 0.2% AU import levy, unlock US$1.2 billion annually and strengthen domestic financing to reduce dependence on external development…"
     }
   ]
 };

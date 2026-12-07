@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-07T15:09:10.323Z",
+  "updated": "2026-12-07T15:19:10.529Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,35 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "One Pwalugu Dam not enough to boost food production – Nyaaba",
+      "link": "https://www.myjoyonline.com/one-pwalugu-dam-not-enough-to-boost-food-production-nyaaba/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T15:18:56.000Z",
+      "summary": "The former Executive Director of the Peasant Farmers Association of Ghana, Dr Charles Nyaaba, says the planned construction of the Pwalugu Multipurpose Dam alone will not be sufficient to…",
+      "categories": [
+        "Agribusiness",
+        "National",
+        "News",
+        "Dr Charles Nyaaba",
+        "Pwalugu Dam"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "14 lawyers prepare legal action against State, GES over Obuasi SHTS abuse scandal",
+      "link": "https://www.myjoyonline.com/14-lawyers-prepare-legal-action-against-state-ges-over-obuasi-shts-abuse-scandal/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T15:17:55.000Z",
+      "summary": "A 14-member legal team is preparing civil action against the State and the Ghana Education Service (GES) on behalf of six victims of the alleged sexual abuse scandal at Obuasi Senior High…",
+      "categories": [
+        "National",
+        "court",
+        "GES",
+        "Obuasi SHTS"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Agribusiness entrepreneur calls for platforms linking farmers directly to buyers",
       "link": "https://www.myjoyonline.com/agribusiness-entrepreneur-calls-for-platforms-linking-farmers-directly-to-buyers/",
@@ -99,34 +128,6 @@ window.GDC_PAPERS = {
         "Irrigation",
         "withstand climate change",
         "Young farmers"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Enyonam Manye calls for subsidised soil testing to cut farmers’ production costs",
-      "link": "https://www.myjoyonline.com/enyonam-manye-calls-for-subsidised-soil-testing-to-cut-farmers-production-costs/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T14:44:53.000Z",
-      "summary": "Chief Executive Officer of the Ghanaian Farmer, Enyonam Manye, is urging government to subsidise soil testing services to help farmers make informed planting decisions and reduce the cost…",
-      "categories": [
-        "National",
-        "cut farmers’ production costs",
-        "Enyonam Manye",
-        "subsidised soil"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Kojo Shoes donates 550 pairs of footwear worth GH¢126,600 to GETFUND to support schools",
-      "link": "https://www.myjoyonline.com/kojo-shoes-donates-550-pairs-of-footwear-worth-gh%c2%a2126600-to-getfund-to-support-schools/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T14:39:54.000Z",
-      "summary": "Kojo Shoes Company has donated 550 pairs of footwear valued at GH¢126,600 to the Ghana Education Trust Fund (GETFund) to support students’ welfare and improve the learning environment…",
-      "categories": [
-        "Education",
-        "Footwear",
-        "GETFund",
-        "Kojo Shoes"
       ],
       "site": "https://www.myjoyonline.com/"
     },
