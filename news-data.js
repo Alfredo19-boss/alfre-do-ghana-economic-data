@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-07T14:28:38.917Z",
+  "updated": "2026-12-07T14:38:38.568Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "GRA intensifies tax compliance enforcement at various shopping malls in Accra",
+      "link": "https://www.myjoyonline.com/gra-intensifies-tax-compliance-enforcement-at-various-shopping-malls-in-accra/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T14:35:04.000Z",
+      "summary": "The Ghana Revenue Authority (GRA) has intensified its tax compliance enforcement activities, targeting businesses operating in major shopping malls across Accra as part of efforts to…"
+    },
     {
       "title": "Mahama Launches Construction of Three Regional Airports to Boost Aviation Connectivity",
       "link": "https://thehighstreetjournal.com/mahama-launches-construction-of-three-regional-airports-to-boost-aviation-connectivity/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-04T05:00:00.000Z",
       "summary": "Mahama is pushing African countries to implement the 0.2% AU import levy, unlock US$1.2 billion annually and strengthen domestic financing to reduce dependence on external development…"
-    },
-    {
-      "title": "GRA Turns to Bank Payments as Digital Tax Collection Faces Disruptions",
-      "link": "https://thehighstreetjournal.com/gra-turns-to-bank-payments-as-digital-tax-collection-faces-disruptions/",
-      "source": "The High Street Journal",
-      "published": "2026-12-04T05:00:00.000Z",
-      "summary": "GRA has directed taxpayers and importers to pay through 23 designated banks following digital payment disruptions, highlighting the importance of resilient infrastructure for Ghana's…"
     }
   ]
 };

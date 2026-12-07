@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-07T14:29:10.391Z",
+  "updated": "2026-12-07T14:39:09.650Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,66 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "‘It is a step in a good direction’ – Kudus on Tottenham draw against Arsenal",
+      "link": "https://www.myjoyonline.com/it-is-a-step-in-a-good-direction-kudus-on-tottenham-draw-against-arsenal/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T14:38:11.000Z",
+      "summary": "Kudus scored his first goal of the season in the 37th minute to give Spurs the lead, but it was not enough as Gabriel Magalhães equalised for Arsenal in the second half with a header off…",
+      "categories": [
+        "Football",
+        "National",
+        "Arsenal",
+        "Mohammed Kudus",
+        "Premier League",
+        "Tottenham Hotspur"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "GRA intensifies tax compliance enforcement at various shopping malls in Accra",
+      "link": "https://www.myjoyonline.com/gra-intensifies-tax-compliance-enforcement-at-various-shopping-malls-in-accra/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T14:35:04.000Z",
+      "summary": "The Ghana Revenue Authority (GRA) has intensified its tax compliance enforcement activities, targeting businesses operating in major shopping malls across Accra as part of efforts to…",
+      "categories": [
+        "Business",
+        "HP Business 3",
+        "Accra",
+        "Accra Area Manager of Enforcement at the GRA",
+        "GRA",
+        "Joseph Annan"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Rayberth Company donates GH¢100,000 worth of bunk beds to GETFund",
+      "link": "https://www.myjoyonline.com/rayberth-company-donates-gh%c2%a2100000-worth-of-bunk-beds-to-getfund/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T14:34:58.000Z",
+      "summary": "Rayberth Company Limited has donated bunk beds valued at GH¢100,000 to the Ghana Education Trust Fund (GETFund) in support of efforts to improve educational infrastructure across the…",
+      "categories": [
+        "Education",
+        "GETFund",
+        "Rayberth Company"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Arrested galamsey miner reclaims over 200 football fields of land at Ntobroso",
+      "link": "https://www.myjoyonline.com/arrested-galamsey-miner-reclaims-over-200-football-fields-of-land-at-ntobroso/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T14:32:34.000Z",
+      "summary": "An illegal miner arrested during an operation by the National Anti-Illegal Mining Operations Secretariat (NAIMOS) at Ntobroso in the Atwima Mponua District of the Ashanti Region has been…",
+      "categories": [
+        "National",
+        "200 football fields",
+        "Galamsey miner",
+        "NAIMOS",
+        "Ntobroso"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Before Négritude, Regeneration",
       "link": "https://ghanaiantimes.com.gh/before-negritude-regeneration/",
@@ -110,6 +170,17 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "President Mahama appoints Sir Sam Jonah to lead national airline task force",
+      "link": "https://www.graphic.com.gh/news/general-news/president-mahama-appoints-sir-sam-jonah-to-lead-national-airline-task-force.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-07T14:08:55.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
       "title": "‘Mentor the next generation’ – Dagaaba leaders in Techiman charged to guide the youth",
       "link": "https://www.myjoyonline.com/mentor-the-next-generation-dagaaba-leaders-in-techiman-charged-to-guide-the-youth/",
       "source": "MyJoyOnline",
@@ -124,21 +195,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "ANEG Foundation installs waste bins to promote proper disposal in Natriku",
-      "link": "https://www.myjoyonline.com/aneg-foundation-installs-waste-bins-to-promote-proper-disposal-in-natriku/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T14:06:07.000Z",
-      "summary": "The ANEG Foundation has installed waste bins at selected locations in Natriku in the Shai Osudoku District of the Greater Accra Region as part of an initiative to promote proper waste…",
-      "categories": [
-        "Regional",
-        "ANEG Foundation",
-        "disposal",
-        "natriku",
-        "Waste bins"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Tragedy hits Agape Gospel Band: 8 members die in Mwanga road accident",
       "link": "https://ghanaiantimes.com.gh/tragedy-hits-agape-gospel-band-8-members-die-in-mwanga-road-accident/",
       "source": "Ghanaian Times",
@@ -149,20 +205,6 @@ window.GDC_PAPERS = {
         "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "ANEG Foundation, Golden Exotics promote tree planting in Natriku",
-      "link": "https://www.myjoyonline.com/aneg-foundation-golden-exotics-promote-tree-planting-in-natriku/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T14:02:12.000Z",
-      "summary": "The ANEG Foundation, in partnership with Golden Exotics Limited and Fairtrade, has held a tree-planting exercise at Natriku in the Shai Osudoku District of the Greater Accra Region as part…",
-      "categories": [
-        "Regional",
-        "ANEG Foundation",
-        "Golden Exotics",
-        "Tree planting"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "GACL warns motorists against exceeding five-minute drop-off limit at Accra International Airport",
@@ -186,32 +228,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Aviation inspectors call for stronger collaboration with service providers to improve safety",
-      "link": "https://www.myjoyonline.com/aviation-inspectors-call-for-stronger-collaboration-with-service-providers-to-improve-safety/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T13:56:27.000Z",
-      "summary": "The Aviation Safety Inspectors Association of Ghana is calling for stronger collaboration and communication between aviation safety inspectors and service providers to improve safety…",
-      "categories": [
-        "Business",
-        "Transport",
-        "Aviation Safety Inspectors Association of Ghana",
-        "Peter Akwetey"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana’s Supreme Court is the only one in the world that sits every week – Justice Ackaah-Boafo",
-      "link": "https://www.myjoyonline.com/ghanas-supreme-court-is-the-only-one-in-the-world-that-sits-every-week-justice-ackaah-boafo/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T13:53:45.000Z",
-      "summary": "A Supreme Court Justice, Kweku Ackaah-Boafo, has described Ghana's Supreme Court's weekly sitting schedule as unusual, claiming it is the only apex court in the world that sits every week.",
-      "categories": [
-        "National",
-        "Supreme Court"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Kete Krachi: Visually impaired farmer on how he was targeting National Best Farmer award",
@@ -288,17 +304,6 @@ window.GDC_PAPERS = {
       "summary": "",
       "categories": [
         "Politics"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Students, teachers hail decision to ban unqualified BECE candidates",
-      "link": "https://www.graphic.com.gh/news/education/ghana-news-students-teachers-hail-decision-to-ban-unqualified-bece-candidates.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-07T11:44:42.000Z",
-      "summary": "",
-      "categories": [
-        "Education"
       ],
       "site": "https://www.graphic.com.gh/"
     },
