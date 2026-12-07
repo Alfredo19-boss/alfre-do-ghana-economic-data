@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-07T04:24:47.453Z",
+  "updated": "2026-12-07T04:34:48.191Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -17,6 +17,20 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Trump pardons Billie Holiday nearly 80 years after her drug conviction",
+      "link": "https://www.myjoyonline.com/trump-pardons-billie-holiday-nearly-80-years-after-her-drug-conviction/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T03:59:00.000Z",
+      "summary": "US President Donald Trump has pardoned American jazz singer Billie Holiday nearly 70 years after her death.",
+      "categories": [
+        "International",
+        "Music",
+        "Billie holiday",
+        "Pardon"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Trump appoints Michael Waltz as White House press secretary",
       "link": "https://www.myjoyonline.com/trump-appoints-michael-waltz-as-white-house-press-secretary/",
       "source": "MyJoyOnline",
@@ -26,20 +40,6 @@ window.GDC_PAPERS = {
         "International",
         "Michael Waltz",
         "White House Press Secretary"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Trump pardons Billie Holiday nearly 80 years after her drug conviction",
-      "link": "https://www.myjoyonline.com/trump-pardons-billie-holiday-nearly-80-years-after-her-drug-conviction/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T03:49:00.000Z",
-      "summary": "US President Donald Trump has pardoned American jazz singer Billie Holiday nearly 70 years after her death.",
-      "categories": [
-        "International",
-        "Music",
-        "Billie holiday",
-        "Pardon"
       ],
       "site": "https://www.myjoyonline.com/"
     },
