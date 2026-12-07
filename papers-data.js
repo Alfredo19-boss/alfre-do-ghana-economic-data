@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-07T15:59:10.585Z",
+  "updated": "2026-12-07T16:09:10.514Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,32 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Evelyn Appiah Donyin",
+      "link": "https://www.myjoyonline.com/evelyn-appiah-donyin/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T15:57:14.000Z",
+      "summary": "Very Rev. Samuel Kwaku Opoku -Wesley Methodist Church, Opanin Stephen Yaw Boachie (Abuakwa Abusuapanin) Nana Owusu Damoah Ameyaw III (Boabeng Hene), Nana Yaa Akoriwa II (Boabeng Hemaa)…",
+      "categories": [
+        "Obituary",
+        "Evelyn Appiah Donyin"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "CDD-Ghana calls for action against individuals pushing third-term agenda",
+      "link": "https://www.myjoyonline.com/cdd-ghana-calls-for-action-against-individuals-pushing-third-term-agenda/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T15:56:45.000Z",
+      "summary": "The Centre for Democratic Development Ghana (CDD-Ghana) has rejected calls for a third presidential term in Ghana, urging authorities and political parties to hold individuals promoting the…",
+      "categories": [
+        "National",
+        "Top Story",
+        "CDD-Ghana",
+        "third presidential term"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "President Mahama cuts sod for New Bono Regional Airport at Nsuatre",
       "link": "https://www.graphic.com.gh/news/general-news/president-mahama-cuts-sod-for-new-bono-regional-airport-at-nsuatre.html",
@@ -39,6 +65,7 @@ window.GDC_PAPERS = {
       "summary": "The Black Wonders booked their place in the last four after finishing top of Group C, following a 1-1 draw with defending champions Senegal at the Abebe Bikila Stadium in Addis Ababa.",
       "categories": [
         "Football",
+        "HP Sports 1",
         "National",
         "Sports",
         "Black Wonders",
@@ -72,6 +99,7 @@ window.GDC_PAPERS = {
       "summary": "The two teams played out a 2-2 draw on matchday 13 of the league, with the Mauve and Yellows twice coming from behind to salvage a point.",
       "categories": [
         "Football",
+        "HP Sports 3",
         "Ghana Premier League",
         "Ibrahim Tanko",
         "Karela United",
@@ -112,6 +140,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-07T15:32:11.000Z",
       "summary": "National Democratic Congress (NDC) National Chairman aspirant, Dr Akwasi Oppong-Fosu, has called for calm and courageous leadership to unite the party, warning that aggressive and divisive…",
       "categories": [
+        "In Focus",
         "Politics",
         "Regional",
         "divisive leadership",
@@ -131,35 +160,6 @@ window.GDC_PAPERS = {
         "elecel Mahitte Promo",
         "GH¢1 million",
         "KNUST student"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "National Best Youth Poultry Farmer urges young farmers to embrace technology",
-      "link": "https://www.myjoyonline.com/national-best-youth-poultry-farmer-urges-young-farmers-to-embrace-technology/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T15:25:55.000Z",
-      "summary": "The National Best Youth Poultry Farmer, Jackson Kojo Asabil, is encouraging young farmers to leverage technology to build profitable and sustainable farms.",
-      "categories": [
-        "National",
-        "National Best Youth Poultry Farmer",
-        "Technology",
-        "Youth"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "One Pwalugu Dam not enough to boost food production – Nyaaba",
-      "link": "https://www.myjoyonline.com/one-pwalugu-dam-not-enough-to-boost-food-production-nyaaba/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T15:18:56.000Z",
-      "summary": "The former Executive Director of the Peasant Farmers Association of Ghana, Dr Charles Nyaaba, says the planned construction of the Pwalugu Multipurpose Dam alone will not be sufficient to…",
-      "categories": [
-        "Agribusiness",
-        "National",
-        "News",
-        "Dr Charles Nyaaba",
-        "Pwalugu Dam"
       ],
       "site": "https://www.myjoyonline.com/"
     },
