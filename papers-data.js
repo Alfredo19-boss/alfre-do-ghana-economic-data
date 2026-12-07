@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-07T06:05:14.505Z",
+  "updated": "2026-12-07T06:14:48.729Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -32,6 +32,20 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "Tano South MP donates two ambulances to boost emergency healthcare",
+      "link": "https://www.myjoyonline.com/tano-south-mp-donates-two-ambulances-to-boost-emergency-healthcare/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T05:33:00.000Z",
+      "summary": "Residents of Dermaa and Techimantia in the Tano South Municipality are expected to benefit from improved access to emergency medical care following the donation of two ambulances to the…",
+      "categories": [
+        "National",
+        "Ambulances",
+        "Charles Asiedu",
+        "Tano South MP"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Amin Adam demands disclosure of GoldBod’s hedging risks",
       "link": "https://www.myjoyonline.com/amin-adam-demands-disclosure-of-goldbods-hedging-risks/",
       "source": "MyJoyOnline",
@@ -40,6 +54,7 @@ window.GDC_PAPERS = {
       "categories": [
         "National",
         "Politics",
+        "Top Story",
         "Amin Adam",
         "Ghana Gold Board",
         "Goldbod",
@@ -112,19 +127,6 @@ window.GDC_PAPERS = {
         "Bia West",
         "Telecel Ghana Foundation",
         "ultrasound"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "UN migration agency to extend support for US deportees in Cameroon",
-      "link": "https://www.myjoyonline.com/un-migration-agency-to-extend-support-for-us-deportees-in-cameroon/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T04:26:00.000Z",
-      "summary": "The UN migration agency said on Friday it would continue to assist 32 migrants currently in Cameroon after being deported by the United States, but would no longer offer the same assistance…",
-      "categories": [
-        "Africa",
-        "UN Migration Agency",
-        "US deportees"
       ],
       "site": "https://www.myjoyonline.com/"
     },
