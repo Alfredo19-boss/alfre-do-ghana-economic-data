@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-07T13:28:37.413Z",
+  "updated": "2026-12-07T13:38:37.521Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Ghanaian coffee producers battle foreign competition, financing and labour constraints",
+      "link": "https://www.myjoyonline.com/ghanaian-coffee-producers-battle-foreign-competition-financing-and-labour-constraints/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T13:25:13.000Z",
+      "summary": "Local coffee producersare calling for increased financial support, skills development and investment in the sector to help them compete with established foreign brands and expand their…"
+    },
     {
       "title": "How Free Are You to Distribute Your Property in a Will? The Law of Testamentary Freedom",
       "link": "https://thehighstreetjournal.com/how-free-are-you-to-distribute-your-property-in-a-will-the-law-of-testamentary-freedom/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-04T03:25:00.000Z",
       "summary": "The flow of smuggled cocoa from Ivory Coast into neighbouring countries has been far lower than traders expected, despite a wide price gap with Ghana and others, and ahead of the European…"
-    },
-    {
-      "title": "Thousands of AI agents are constantly trying to breach financial systems – Saqib Nasir",
-      "link": "https://www.myjoyonline.com/thousands-of-ai-agents-are-constantly-trying-to-breach-financial-systems-saqib-nasir/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T03:17:00.000Z",
-      "summary": "CEO of CIS Ghana/MOJO Payments, Saqib Nasir, has warned of a growing cybersecurity threat to financial institutions as thousands of artificial intelligence (AI) agents are deployed to…"
     }
   ]
 };

@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-07T13:29:07.841Z",
+  "updated": "2026-12-07T13:39:08.424Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,46 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "GACL introduces queue-control measures at Accra International Airport ahead of Christmas rush",
+      "link": "https://www.myjoyonline.com/gacl-introduces-queue-control-measures-at-accra-international-airport-ahead-of-christmas-rush/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T13:36:52.000Z",
+      "summary": "The Ghana Airports Company Limited (GACL) has introduced queue-control measures at the Accra International Airport to ease passenger congestion during departure screening ahead of the…",
+      "categories": [
+        "National",
+        "News",
+        "Accra International Airport",
+        "Christmas",
+        "GACL"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Traffic Tech records 29.6% reduction in road crashes – MTTD",
+      "link": "https://www.myjoyonline.com/traffic-tech-records-29-6-reduction-in-road-crashes-mttd/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T13:29:29.000Z",
+      "summary": "The Motor Traffic and Transport Department (MTTD) of the Ghana Police Service says the introduction of the Traffic Tech system has contributed to a 29.6 per cent reduction in road traffic…",
+      "categories": [
+        "National",
+        "29.6%",
+        "Road crashes",
+        "Traffic Tech"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Mieza-Mea Alleah: New Graphic MD pledges transformation, open-door policy",
+      "link": "https://www.graphic.com.gh/news/general-news/new-graphic-md-pledges-transformation-open-door-policy.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-07T13:29:13.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "AI transforming cross-border mobility for accountants – Maame Yaa Tiwaa",
       "link": "https://www.myjoyonline.com/ai-transforming-cross-border-mobility-for-accountants-maame-yaa-tiwaa/",
@@ -104,36 +144,6 @@ window.GDC_PAPERS = {
         "Education",
         "News",
         "Abuakwa South"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Third-term prophecies driven by selfish interests, not God – Catholic Bishops’ President",
-      "link": "https://www.myjoyonline.com/third-term-prophecies-driven-by-selfish-interests-not-god-catholic-bishops-president/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T13:11:37.000Z",
-      "summary": "The President of the Ghana Catholic Bishops Conference, Most Rev. Matthew Kwasi Gyamfi, has described prophecies predicting that President John Dramani Mahama will remain in office beyond…",
-      "categories": [
-        "HP News 2",
-        "National",
-        "News",
-        "Catholic Bishops' President",
-        "God",
-        "Most Rev. Matthew Kwasi Gyamfi",
-        "Third-term prophecies"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Tokor Atolia: Anlo Warlord calls for African history and traditions in school curriculum",
-      "link": "https://www.myjoyonline.com/tokor-atolia-anlo-warlord-calls-for-african-history-and-traditions-in-school-curriculum/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T13:10:45.000Z",
-      "summary": "The Warlord of the Anlo State, Awadada Torgbui Agbesi Awusu II, has called for African history, traditions and indigenous knowledge to be incorporated into Ghana's education system from an…",
-      "categories": [
-        "National",
-        "African culture",
-        "Tokor Atolia"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -235,17 +245,6 @@ window.GDC_PAPERS = {
         "Crime"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "From Canada to farming: 74-year-old wins National Best Farmer",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-from-canada-to-farming-74-year-old-wins-national-best-farmer.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-07T08:25:02.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "Pres Mahama donates GH¢2m to World Cup-winning amputee team",
