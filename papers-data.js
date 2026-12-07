@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-07T16:29:10.578Z",
+  "updated": "2026-12-07T16:39:10.597Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,18 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Daniel Kwame Apenteng",
+      "link": "https://www.myjoyonline.com/daniel-kwame-apenteng/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T16:31:29.000Z",
+      "summary": "Osahene Owusu Ntow IV, Kontihene of Anum Traditional Area, Nana Okoh I, Ankobeahene of Anum Traditional Area, Odeneho Kwafo Akoto III, Omanhene of Akwamu Traditional Area, Nana Okensama…",
+      "categories": [
+        "Obituary",
+        "Daniel Kwame Apenteng"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Farmers must insure businesses, keep proper records to attract investment – Consultant",
       "link": "https://www.myjoyonline.com/farmers-must-insure-businesses-keep-proper-records-to-attract-investment-consultant/",
@@ -147,22 +159,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "NDC National Chairman aspirant warns against divisive leadership, pledges to empower branch structures",
-      "link": "https://www.myjoyonline.com/ndc-national-chairman-aspirant-warns-against-divisive-leadership-pledges-to-empower-branch-structures/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T15:32:11.000Z",
-      "summary": "National Democratic Congress (NDC) National Chairman aspirant, Dr Akwasi Oppong-Fosu, has called for calm and courageous leadership to unite the party, warning that aggressive and divisive…",
-      "categories": [
-        "In Focus",
-        "Politics",
-        "Regional",
-        "divisive leadership",
-        "Dr Akwasi Oppong-Fosu",
-        "NDC"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Before Négritude, Regeneration",
