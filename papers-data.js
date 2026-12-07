@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-07T15:39:10.872Z",
+  "updated": "2026-12-07T15:49:11.059Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,35 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "ISARIC Members’ Assembly examines global readiness for future infectious disease outbreaks",
+      "link": "https://www.myjoyonline.com/isaric-members-assembly-examines-global-readiness-for-future-infectious-disease-outbreaks/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T15:36:38.000Z",
+      "summary": "Fifteen years after its establishment, the International Severe Acute Respiratory and Emerging Infection Consortium (ISARIC) is examining how the global research community can respond more…",
+      "categories": [
+        "Opinion",
+        "Disease outbreaks",
+        "global readiness",
+        "ISARIC Members’ Assembly"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "GPL: ‘It’s worrying’ – Medeama boss Ibrahim Tanko rues missed opportunities in draw against Karela United",
+      "link": "https://www.myjoyonline.com/gpl-its-worrying-medeama-boss-ibrahim-tanko-rues-missed-opportunities-in-draw-against-karela-united/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T15:36:01.000Z",
+      "summary": "The two teams played out a 2-2 draw on matchday 13 of the league, with the Mauve and Yellows twice coming from behind to salvage a point.",
+      "categories": [
+        "Football",
+        "Ghana Premier League",
+        "Ibrahim Tanko",
+        "Karela United",
+        "Medeama"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "AmCham Ghana holds 37th Thanksgiving Dinner and Awards Night to strengthen US-Ghana business ties",
       "link": "https://www.myjoyonline.com/amcham-ghana-holds-37th-thanksgiving-dinner-and-awards-night-to-strengthen-us-ghana-business-ties/",
@@ -116,32 +145,6 @@ window.GDC_PAPERS = {
         "court",
         "GES",
         "Obuasi SHTS"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Agribusiness entrepreneur calls for platforms linking farmers directly to buyers",
-      "link": "https://www.myjoyonline.com/agribusiness-entrepreneur-calls-for-platforms-linking-farmers-directly-to-buyers/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T15:08:09.000Z",
-      "summary": "Agribusiness entrepreneur and Founder of Abedag Farms Vieltome Foods, Veronica Bagrviel, is calling for more platforms to connect farmers directly to buyers and reduce the risk of…",
-      "categories": [
-        "National",
-        "Agribusiness Entrepreneur",
-        "farmers to ready markets"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "GACL announces strict parking measures at Accra Airport ahead of busy travel season",
-      "link": "https://www.myjoyonline.com/gacl-announces-strict-parking-measures-at-accra-airport-ahead-of-busy-travel-season/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T15:05:56.000Z",
-      "summary": "The Ghana Airports Company Limited (GACL) has introduced stricter parking and passenger pick-up measures at the Accra International Airport ahead of the busy travel season, warning that…",
-      "categories": [
-        "National",
-        "GACL",
-        "Parking"
       ],
       "site": "https://www.myjoyonline.com/"
     },

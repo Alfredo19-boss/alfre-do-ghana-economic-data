@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-07T15:38:40.660Z",
+  "updated": "2026-12-07T15:48:40.680Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -82,7 +82,7 @@ window.GDC_NEWS = {
       "link": "https://www.myjoyonline.com/ghanaian-coffee-producers-battle-foreign-competition-financing-and-labour-constraints/",
       "source": "MyJoyOnline",
       "published": "2026-12-07T13:25:13.000Z",
-      "summary": "Local coffee producersare calling for increased financial support, skills development and investment in the sector to help them compete with established foreign brands and expand their…"
+      "summary": "Local coffee producers are calling for increased financial support, skills development and investment in the sector to help them compete with established foreign brands and expand their…"
     },
     {
       "title": "How Free Are You to Distribute Your Property in a Will? The Law of Testamentary Freedom",
