@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-07T14:19:09.633Z",
+  "updated": "2026-12-07T14:29:10.391Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,41 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Before Négritude, Regeneration",
+      "link": "https://ghanaiantimes.com.gh/before-negritude-regeneration/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-07T14:28:11.000Z",
+      "summary": "Although separated by decades, Seme and Senghor converged on what Africa brings to the world. Yet neither put in writing a binding rule that would hold the builders of African institutions…",
+      "categories": [
+        "Features"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Canada: GTA Home Invasions – When violent crime puts children on the frontline",
+      "link": "https://www.myjoyonline.com/canada-gta-home-invasions-when-violent-crime-puts-children-on-the-frontline/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T14:23:02.000Z",
+      "summary": "A home is supposed to be a sanctuary. But for a Toronto resident near Woodbine Avenue and Danforth Avenue, that sense of security was allegedly shattered before dawn on Tuesday when five…",
+      "categories": [
+        "Features",
+        "News"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Nii Lantey Vanderpuye’s campaign denies claims of money to buy NDC delegates",
+      "link": "https://ghanaiantimes.com.gh/nii-lantey-vanderpuyes-campaign-denies-claims-of-money-to-buy-ndc-delegates/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-07T14:22:07.000Z",
+      "summary": "The campaign team of aspiring NDC National Vice Chairman, Edwin Nii Lantey Vanderpuye, has denied reports that members of his campaign claimed they had money to buy delegates ahead of the…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
     {
       "title": "President Mahama to meet Dutch PM Rob Jetten in The Hague today",
       "link": "https://ghanaiantimes.com.gh/president-mahama-to-meet-dutch-pm-rob-jetten-in-the-hague-today/",
@@ -202,21 +237,6 @@ window.GDC_PAPERS = {
       "site": "https://ghanaiantimes.com.gh/"
     },
     {
-      "title": "BoG probes currency issues",
-      "link": "https://www.myjoyonline.com/bog-probes-currency-issues/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T13:45:57.000Z",
-      "summary": "The findings will inform measures to strengthen the Bank’s quality assurance processes, internal controls, and oversight of external service providers, in line with its commitment to…",
-      "categories": [
-        "Banking and Finance",
-        "Business",
-        "BoG",
-        "Dr. Asiama",
-        "Heritage Series banknotes"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Mieza-Mea Alleah: New Graphic MD pledges transformation, open-door policy",
       "link": "https://www.graphic.com.gh/news/general-news/new-graphic-md-pledges-transformation-open-door-policy.html",
       "source": "Daily Graphic",
@@ -290,28 +310,6 @@ window.GDC_PAPERS = {
       "summary": "The Accra East Region of the Electricity Company of Ghana (ECG) is set to launch a campaign against power theft, saying the practice is hurting its operations, especially at a time when…",
       "categories": [
         "Crime"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Pres Mahama donates GH¢2m to World Cup-winning amputee team",
-      "link": "https://ghanaiantimes.com.gh/pres-mahama-donates-gh%c2%a22m-to-world-cup-winning-amputee-team/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-07T08:22:25.000Z",
-      "summary": "President Mahama (second right) receives the trophy from Sports Minister Kofi Adams (second left), Sampson Deen (left) and some members of the Black Challenge team. President John Dramani…",
-      "categories": [
-        "Sports"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Black Queens outclass Papua New Guinea to reach final phase",
-      "link": "https://ghanaiantimes.com.gh/black-queens-outclass-papua-new-guinea-to-reach-final-phase/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-07T08:18:22.000Z",
-      "summary": "Ghana’s Black Queens outclassed Papua New Guinea 7-0 to qualify for the final phase of the FIFA Women’s World Cup qualifying round. Ajegipina Zakaria scored a hat-trick to help Ghana win…",
-      "categories": [
-        "Sports"
       ],
       "site": "https://ghanaiantimes.com.gh/"
     }
