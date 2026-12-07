@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-07T02:04:47.965Z",
+  "updated": "2026-12-07T02:14:47.341Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -13,10 +13,6 @@ window.GDC_PAPERS = {
     {
       "source": "MyJoyOnline",
       "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "source": "Ghanaian Times",
-      "site": "https://ghanaiantimes.com.gh/"
     }
   ],
   "items": [
@@ -211,41 +207,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Baba Sadiq presents letters of credence to Tinubu as Ghana’s High Commissioner to Nigeria",
-      "link": "https://ghanaiantimes.com.gh/baba-sadiq-presents-letters-of-credence-to-tinubu-as-ghanas-high-commissioner-to-nigeria/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-04T02:13:53.000Z",
-      "summary": "Ghana’s High Commissioner to Nigeria, Baba Sadiq, has formally assumed duty after presenting his Letters of Credence to President Bola Ahmed Tinubu of Nigeria. Mr Sadiq presented the…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Ghana begins talks to secure release of 73 Ghanaians detained In Libya",
-      "link": "https://ghanaiantimes.com.gh/ghana-begins-talks-to-secure-release-of-73-ghanaians-detained-in-libya/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-04T02:12:11.000Z",
-      "summary": "Minister for Foreign Affairs, Samuel Okudzeto Ablakwa, says he has commenced negotiations for the release of 73 Ghanaians held in various detention centres in Libya. Mr Ablakwa made the…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Six arrested, Bank of Ghana not compromised — Sam George assures Parliament",
-      "link": "https://ghanaiantimes.com.gh/six-arrested-bank-of-ghana-not-compromised-sam-george-assures-parliament/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-04T02:08:36.000Z",
-      "summary": "The Minister for Communications, Digital Technology and Innovations, Samuel Nartey George, has reassured Ghanaians that the Bank of Ghana has not been compromised, and that the country’s…",
-      "categories": [
-        "Uncategorized"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
     }
   ]
 };
