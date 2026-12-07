@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-07T06:14:48.729Z",
+  "updated": "2026-12-07T06:24:48.544Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -17,6 +17,35 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": ".",
+      "link": "https://www.myjoyonline.com/10033242500-2/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T06:18:27.000Z",
+      "summary": "The Africa Policy Lens (APL) has accused the Bank of Ghana (BoG) of using the redesign of the new cedi notes as a political tool to erase aspects of the country's political history. In a…",
+      "categories": [
+        "National",
+        "Politics",
+        "APL",
+        "Bank of Ghana",
+        "Heritage Cedi Notes"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Assin Fosu: Court remands mechanic over GH¢12,758 mobile money fraud allegation",
+      "link": "https://www.myjoyonline.com/assin-fosu-court-remands-mechanic-over-gh%c2%a212758-mobile-money-fraud-allegation/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T05:51:00.000Z",
+      "summary": "A motorcycle mechanic accused of transferring GH¢12,758 from a security officer’s mobile money account without authorisation has been remanded into police custody by the Assin Fosu District…",
+      "categories": [
+        "National",
+        "Assin Fosu",
+        "court",
+        "Mobile Money"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Amin Adam to question Finance Minister in Parliament if GoldBod withholds forex updates",
       "link": "https://www.myjoyonline.com/amin-adam-to-question-finance-minister-in-parliament-if-goldbod-withholds-forex-updates/",
       "source": "MyJoyOnline",
@@ -28,6 +57,33 @@ window.GDC_PAPERS = {
         "Amin Adam",
         "Finance Minister",
         "Goldbod"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Presbyterian Church Moderator tells Mahama to disregard third-term prophecies",
+      "link": "https://www.myjoyonline.com/presbyterian-church-moderator-tells-mahama-to-disregard-third-term-prophecies/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T05:44:00.000Z",
+      "summary": "The Moderator of the General Assembly of the Presbyterian Church of Ghana, Rt. Rev. Dr Abraham Nana Opare Kwakye, has urged President John Dramani Mahama to disregard religious prophecies…",
+      "categories": [
+        "National",
+        "Mahama",
+        "Third term"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Sulemana Braimah dismisses claims of new RSF press freedom ranking as hoax",
+      "link": "https://www.myjoyonline.com/sulemana-braimah-dismisses-claims-of-new-rsf-press-freedom-ranking-as-hoax/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T05:39:00.000Z",
+      "summary": "The Executive Director of the Media Foundation for West Africa (MFWA), Sulemana Braimah, has cautioned journalists against publishing unverified information after several media…",
+      "categories": [
+        "National",
+        "Government",
+        "Press Freedom",
+        "Sulemana Braimah"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -54,7 +110,6 @@ window.GDC_PAPERS = {
       "categories": [
         "National",
         "Politics",
-        "Top Story",
         "Amin Adam",
         "Ghana Gold Board",
         "Goldbod",
@@ -72,61 +127,6 @@ window.GDC_PAPERS = {
         "Books",
         "National",
         "The Pharaoh Theory"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Update payroll systems to conform with existing tax law – Elsie Appau-Klu",
-      "link": "https://www.myjoyonline.com/update-payroll-systems-to-conform-with-existing-tax-law-elsie-appau-klu/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T05:04:00.000Z",
-      "summary": "Employers and human resource (HR) professionals have been urged to urgently review their payroll systems, compensation structures, and employee tax arrangements.",
-      "categories": [
-        "Economy",
-        "National",
-        "Elsie Appau-Klu",
-        "Payroll system"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "CrossBoundary roundtable secures commitments to expand financing for youth and women-led SMEs",
-      "link": "https://www.myjoyonline.com/crossboundary-roundtable-secures-commitments-to-expand-financing-for-youth-and-women-led-smes/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T04:56:00.000Z",
-      "summary": "CrossBoundary Advisory has secured commitments from financial institutions, regulators and enterprise support organisations to improve access to financing for youth- and women-led small and…",
-      "categories": [
-        "Economy",
-        "CrossBoundary"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Sovereignty cannot be an excuse to undermine African Court – Godfred Dame",
-      "link": "https://www.myjoyonline.com/sovereignty-cannot-be-an-excuse-to-undermine-african-court-godfred-dame/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T04:47:00.000Z",
-      "summary": "Former Attorney-General and Minister for Justice Godfred Yeboah Dame has called on African leaders to show stronger political will and commitment to democratic governance to strengthen the…",
-      "categories": [
-        "Africa",
-        "HP News 5",
-        "National",
-        "African Court",
-        "Godfred Yeboah Dame"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "200 expectant mothers in Bia West receive free ultrasound scans",
-      "link": "https://www.myjoyonline.com/200-expectant-mothers-in-bia-west-receive-free-ultrasound-scans/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T04:33:00.000Z",
-      "summary": "For many expectant mothers in Sefwi Elluokrom and neighbouring communities in the Bia West District of the Western North Region, accessing an ultrasound scan has often meant travelling long…",
-      "categories": [
-        "Health",
-        "Bia West",
-        "Telecel Ghana Foundation",
-        "ultrasound"
       ],
       "site": "https://www.myjoyonline.com/"
     },
