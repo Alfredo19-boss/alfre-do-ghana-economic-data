@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-07T00:32:23.289Z",
+  "updated": "2026-12-07T00:52:23.224Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,32 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Palmer criticism ‘ridiculous’ says team-mate Rogers",
+      "link": "https://www.myjoyonline.com/palmer-criticism-ridiculous-says-team-mate-rogers/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-06T23:12:00.000Z",
+      "summary": "Chelsea attacking midfielder Morgan Rogers says critics of team-mate Cole Palmer \"don't know what they're talking about\".",
+      "categories": [
+        "Football",
+        "Chelsea",
+        "Cole Palmer",
+        "Morgan Rogers"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Real Madrid frustrated as 10 men held by Athletic",
+      "link": "https://www.myjoyonline.com/real-madrid-frustrated-as-10-men-held-by-athletic/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-06T23:01:00.000Z",
+      "summary": "Dean Huijsen earned 10-man Real Madrid a battling draw against Athletic Club - but Jose Mourinho's side still lost ground on La Liga leaders Barcelona.",
+      "categories": [
+        "Football",
+        "Real Madrid"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Amin Adam writes: Is GoldBod recording further losses?",
       "link": "https://www.myjoyonline.com/amin-adam-writes-is-goldbod-recording-further-losses/",
@@ -96,32 +122,6 @@ window.GDC_PAPERS = {
         "International",
         "cyber-attack",
         "Greece"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
-      "link": "https://www.myjoyonline.com/openai-and-anthropic-say-their-discovery-prompted-us-encryption-warning/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-06T22:23:00.000Z",
-      "summary": "OpenAI and Anthropic have said they were responsible for discoveries that prompted US National Security Agency (NSA) to issue a warning about encryption.",
-      "categories": [
-        "Technology",
-        "Anthropic",
-        "OpenAI"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "New Yorkers march to honour immigrant chef killed in subway attack",
-      "link": "https://www.myjoyonline.com/new-yorkers-march-to-honour-immigrant-chef-killed-in-subway-attack/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-06T22:11:00.000Z",
-      "summary": "Thousands of protesters marched across New York City's Brooklyn Bridge on Saturday demanding justice for a man who was brutally beaten to death on the subway.",
-      "categories": [
-        "International",
-        "immigrant chef",
-        "New York"
       ],
       "site": "https://www.myjoyonline.com/"
     },
