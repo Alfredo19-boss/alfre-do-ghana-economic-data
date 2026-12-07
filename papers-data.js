@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-07T11:19:08.013Z",
+  "updated": "2026-12-07T11:29:23.916Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,34 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ghana Russia Centre becomes first Ghanaian organisation inducted into the International DOBRO Association",
+      "link": "https://www.myjoyonline.com/ghana-russia-centre-becomes-first-ghanaian-organisation-inducted-into-the-international-dobro-association/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T11:22:30.000Z",
+      "summary": "The Ghana Russia Center for Commerce and Relations has become the first Ghanaian organisation to be inducted into the International Association of Volunteer and Non-Profit Organisations…",
+      "categories": [
+        "National",
+        "Ghana",
+        "John Aggrey",
+        "Russia"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Tano South ambulance fleet triples as MP hands over two new vehicles",
+      "link": "https://www.myjoyonline.com/tano-south-ambulance-fleet-triples-as-mp-hands-over-two-new-vehicles/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T11:20:50.000Z",
+      "summary": "Emergency healthcare delivery in the Tano South Municipality of the Ahafo Region has received a significant boost following the handover of two brand-new ambulances to the National…",
+      "categories": [
+        "Regional",
+        "Ambulances",
+        "Emergency healthcare",
+        "Tano South"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Michael Essien handed 5-game coaching suspension over gambling company ambassadorial role",
       "link": "https://www.myjoyonline.com/michael-essien-handed-5-game-coaching-suspension-over-gambling-company-ambassadorial-role/",
@@ -106,35 +134,6 @@ window.GDC_PAPERS = {
         "Chiefs",
         "Constitution",
         "powers"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Black Queens move 10 up places in latest FIFA ranking, climb to third in Africa",
-      "link": "https://www.myjoyonline.com/black-queens-move-10-up-places-in-latest-fifa-ranking-climb-to-third-in-africa/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T10:32:53.000Z",
-      "summary": "The Black Queens have moved ten places up in the latest outcoming, going to occupy the 55th position globally after the three wins.",
-      "categories": [
-        "Football",
-        "HP Sports 1",
-        "National",
-        "Black Queens",
-        "FIFA Ranking"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Torkor Atolia: Anlo Warlord urges Ghanaians not to label traditions barbaric",
-      "link": "https://www.myjoyonline.com/torkor-atolia-anlo-warlord-urges-ghanaians-not-to-label-traditions-barbaric/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T10:26:23.000Z",
-      "summary": "The Warlord of the Anlo State, Awadada Torgbui Agbesi Awusu II, has called for reforms to traditional justice practices, saying that indigenous systems should be preserved and adapted to…",
-      "categories": [
-        "National",
-        "barbaric",
-        "Torkor Atolia",
-        "traditional justice practices"
       ],
       "site": "https://www.myjoyonline.com/"
     },
