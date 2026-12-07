@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-07T16:18:40.072Z",
+  "updated": "2026-12-07T16:28:41.167Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Is Delay in GoldBod’s November Update Signalling Possible Losses? – Dr. Amin Adam",
+      "link": "https://thehighstreetjournal.com/is-delay-in-goldbods-november-update-signalling-possible-losses-dr-amin-adam/",
+      "source": "The High Street Journal",
+      "published": "2026-12-07T16:20:00.000Z",
+      "summary": "Former Finance Minister Amin Adam questions GoldBod’s delayed November FX update, raising concerns about possible hedging losses, declining gold prices, dollar liquidity and the need for…"
+    },
     {
       "title": "Farmers must insure businesses, keep proper records to attract investment – Consultant",
       "link": "https://www.myjoyonline.com/farmers-must-insure-businesses-keep-proper-records-to-attract-investment-consultant/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-04T06:03:00.000Z",
       "summary": "Telecel Ghana is set to unveil the third and final millionaire of its flagship M'ahitti Promo, bringing to a close one of the country's biggest customer reward campaigns in the…"
-    },
-    {
-      "title": "‘If there’s a loss, it’s not the customer’s loss’ – BoG on cyberattacks",
-      "link": "https://www.myjoyonline.com/if-theres-a-loss-its-not-the-customers-loss-bog-on-cyberattacks/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T05:54:00.000Z",
-      "summary": "The Bank of Ghana (BoG) has assured customers of financial institutions that they will not bear losses arising from cyberattacks on regulated financial institutions."
     }
   ]
 };

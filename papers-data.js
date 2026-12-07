@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-07T16:19:11.424Z",
+  "updated": "2026-12-07T16:29:10.578Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Farmers must insure businesses, keep proper records to attract investment – Consultant",
+      "link": "https://www.myjoyonline.com/farmers-must-insure-businesses-keep-proper-records-to-attract-investment-consultant/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T16:16:17.000Z",
+      "summary": "Senior Consultant at Deloitte, farmer and agriculture enthusiast, Charles Antwi, is urging farmers to prioritise insurance and proper record-keeping to protect their investments and improve…",
+      "categories": [
+        "Agribusiness",
+        "National",
+        "attract investment",
+        "Businesses",
+        "Farmers"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Evelyn Appiah Donyin",
       "link": "https://www.myjoyonline.com/evelyn-appiah-donyin/",
@@ -146,20 +161,6 @@ window.GDC_PAPERS = {
         "divisive leadership",
         "Dr Akwasi Oppong-Fosu",
         "NDC"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "22-year-old KNUST student wins GH¢1 million in Telecel Mahitte Promo final draw in Kumasi",
-      "link": "https://www.myjoyonline.com/22-year-old-knust-student-wins-gh%c2%a21-million-in-telecel-mahitte-promo-final-draw-in-kumasi/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T15:32:07.000Z",
-      "summary": "A 22-year-old Level 200 student of the Kwame Nkrumah University of Science and Technology (KNUST), Margaret Osei, has emerged as the winner of GH¢1 million in the third draw of the ‘Telecel…",
-      "categories": [
-        "National",
-        "elecel Mahitte Promo",
-        "GH¢1 million",
-        "KNUST student"
       ],
       "site": "https://www.myjoyonline.com/"
     },
