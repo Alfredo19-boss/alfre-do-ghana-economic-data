@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-07T12:19:07.767Z",
+  "updated": "2026-12-07T12:29:08.732Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,37 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Rare diseases in Ghana: Can AI help close the diagnostic gap?",
+      "link": "https://www.myjoyonline.com/rare-diseases-in-ghana-can-ai-help-close-the-diagnostic-gap/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T12:24:31.000Z",
+      "summary": "In May 2025, the World Health Assembly voted unanimously for the first resolution declaring rare diseases a global health priority. The World Health Organisation (WHO) says rare diseases…",
+      "categories": [
+        "Health",
+        "Research",
+        "AI",
+        "diagnostic gap",
+        "Rare diseases",
+        "WHO"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Rev. Michael Yaw Obeng launches 10 books to promote youth leadership, personal development",
+      "link": "https://www.myjoyonline.com/rev-michael-yaw-obeng-launches-10-books-to-promote-youth-leadership-personal-development/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T12:24:22.000Z",
+      "summary": "Founder of the African Youth Development Programme, Rev. Michael Yaw Obeng, has launched 10 books focusing on entrepreneurship, leadership, personal development, spirituality and career…",
+      "categories": [
+        "Education",
+        "National",
+        "Books",
+        "Rev. Michael Yaw Obeng",
+        "Youth"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Ghana’s BRICS partner status strategic, not ideological — Prof. Kipo-Sunyehzi",
       "link": "https://www.graphic.com.gh/news/general-news/ghanas-brics-partner-status-strategic-not-ideological-prof-kipo-sunyehzi.html",
@@ -141,21 +172,6 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "NPP demands police probe into removal of Zebilla farmer’s award tricycle",
-      "link": "https://www.myjoyonline.com/npp-demands-police-probe-into-removal-of-zebilla-farmers-award-tricycle/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T11:34:33.000Z",
-      "summary": "The New Patriotic Party (NPP) in the Zebilla Constituency has accused persons it describes as supporters of the governing National Democratic Congress (NDC) of taking away a tricycle…",
-      "categories": [
-        "Regional",
-        "Best Female Farmer",
-        "NPP",
-        "Tricycle",
-        "Zebilla"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Ghana TVET Service condemns cutlass attack at St John Technical Institute",
       "link": "https://www.graphic.com.gh/news/general-news/ghana-tvet-service-condemns-cutlass-attack-at-st-john-technical-institute.html",
       "source": "Daily Graphic",
@@ -165,20 +181,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Ghana Russia Centre becomes first Ghanaian organisation inducted into the International DOBRO Association",
-      "link": "https://www.myjoyonline.com/ghana-russia-centre-becomes-first-ghanaian-organisation-inducted-into-the-international-dobro-association/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T11:22:30.000Z",
-      "summary": "The Ghana Russia Center for Commerce and Relations has become the first Ghanaian organisation to be inducted into the International Association of Volunteer and Non-Profit Organisations…",
-      "categories": [
-        "National",
-        "Ghana",
-        "John Aggrey",
-        "Russia"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Farmers lauded for role in food security",
