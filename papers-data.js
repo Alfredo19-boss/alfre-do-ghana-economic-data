@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-08T16:58:44.654Z",
+  "updated": "2026-12-08T17:08:48.841Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -57,7 +57,6 @@ window.GDC_PAPERS = {
       "published": "2026-12-08T16:34:17.000Z",
       "summary": "Parliament has approved GH¢8.48 billion for the Ministry of Roads and Highways for the 2027 fiscal year. The approval followed the conclusion of debate on the ministry’s budget estimates on…",
       "categories": [
-        "HP News 5",
         "National",
         "Top Story",
         "2027",
@@ -114,6 +113,17 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/37-military-hospital-performs-first-cochlear-implant-surgery-on-toddler.html",
       "source": "Daily Graphic",
       "published": "2026-12-08T16:16:40.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "'La to become centre of tourism': President Mahama announces plan to redevelop La beachfront",
+      "link": "https://www.graphic.com.gh/news/general-news/la-to-become-centre-of-tourism-president-mahama-announces-plan-to-redevelop-la-beachfront.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-08T16:15:16.000Z",
       "summary": "",
       "categories": [
         "General News"
@@ -208,17 +218,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/fire-razes-six-bedroom-house-at-akyem-asene.html",
       "source": "Daily Graphic",
       "published": "2026-12-08T11:46:05.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Ayariga discloses how bus drivers, operators' 'funny interests' are working against Aayalolo contra-flow system",
-      "link": "https://www.graphic.com.gh/news/general-news/ayariga-discloses-how-funny-interests-from-bus-drivers-operators-are-working-against-aayalolo-contra-flow-system.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-08T09:49:03.000Z",
       "summary": "",
       "categories": [
         "General News"
