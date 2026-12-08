@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-08T14:19:10.953Z",
+  "updated": "2026-12-08T14:29:11.074Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -146,6 +146,17 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "NAIMOS officers to wear ID badges, body cameras over impersonation concerns",
+      "link": "https://www.graphic.com.gh/news/general-news/naimos-officers-to-wear-id-badges-body-cameras-over-impersonation-concerns.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-08T12:19:19.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
       "title": "Ghana Army to commence Exercise Starlight Stretch Plus",
       "link": "https://www.graphic.com.gh/news/general-news/ghana-army-to-commence-exercise-starlight-stretch-plus.html",
       "source": "Daily Graphic",
@@ -205,17 +216,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/ghana-news-chief-of-staff-installed-as-togbi-dzidefo-i.html",
       "source": "Daily Graphic",
       "published": "2026-12-08T07:30:11.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Our professions should positively impact society - Chief Justice",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-our-professions-should-positively-impact-society-chief-justice.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-08T07:27:17.000Z",
       "summary": "",
       "categories": [
         "General News"
