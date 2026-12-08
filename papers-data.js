@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-08T03:39:53.231Z",
+  "updated": "2026-12-08T03:49:52.886Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Haruna Mohammed calls for overhaul of political party financing laws",
+      "link": "https://www.myjoyonline.com/haruna-mohammed-calls-for-overhaul-of-political-party-financing-laws/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T02:34:00.000Z",
+      "summary": "Deputy General Secretary of the New Patriotic Party (NPP), Haruna Mohammed, has called for a review of Ghana’s political party financing laws to allow political parties to engage in…",
+      "categories": [
+        "Politics",
+        "Haruna Mohammed",
+        "NPP",
+        "political party financing"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Revise Political Parties Act to strengthen financial accountability – Haruna Mohammed",
       "link": "https://www.myjoyonline.com/revise-political-parties-act-to-strengthen-financial-accountability-haruna-mohammed/",
@@ -45,6 +59,20 @@ window.GDC_PAPERS = {
         "International",
         "Cocaine",
         "Heathrow"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Obuasi SHTS scandal: Victims seek court order to conceal identities",
+      "link": "https://www.myjoyonline.com/obuasi-shts-scandal-victims-seek-court-order-to-conceal-identities/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T01:24:00.000Z",
+      "summary": "Six students at the centre of the alleged sexual abuse scandal at Obuasi Senior High Technical School (SHTS) have turned to the High Court in Kumasi for protection against public…",
+      "categories": [
+        "News",
+        "court",
+        "Obuasi SHTS",
+        "Sex Scandal"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -99,34 +127,6 @@ window.GDC_PAPERS = {
         "Chelsea",
         "FA Cup",
         "Man United"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Somali ref to oversee Conference League fixture",
-      "link": "https://www.myjoyonline.com/somali-ref-to-oversee-conference-league-fixture/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T23:58:00.000Z",
-      "summary": "Somali referee Omar Artan has been appointed to officiate in the Conference League in a historic moment for European club football.",
-      "categories": [
-        "Africa",
-        "Football",
-        "Conference League",
-        "Omar Artan"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Pochettino criticises Premier League over Yoro injury",
-      "link": "https://www.myjoyonline.com/pochettino-criticises-premier-league-over-yoro-injury/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T23:50:00.000Z",
-      "summary": "Manchester United head coach Mauricio Pochettino says he is \"so disappointed\" with the Premier League for giving his team what he claims was insufficient preparation time for Saturday's…",
-      "categories": [
-        "Football",
-        "Leny Yoro",
-        "Mauricio Pochettino",
-        "Premier League"
       ],
       "site": "https://www.myjoyonline.com/"
     },
