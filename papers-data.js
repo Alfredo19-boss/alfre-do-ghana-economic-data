@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-08T05:39:54.144Z",
+  "updated": "2026-12-08T05:44:53.943Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,57 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Women must shape policy, not just hold office – ECOWAS Parliament Speaker",
+      "link": "https://www.myjoyonline.com/women-must-shape-policy-not-just-hold-office-ecowas-parliament-speaker-2/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T05:40:00.000Z",
+      "summary": "Hadja Memounatou Ibrahima, Speaker of the Economic Community of West African States (ECOWAS) Parliament, has called on women in West Africa to move beyond merely occupying leadership…",
+      "categories": [
+        "National",
+        "ECOWAS",
+        "Parliament"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Police warn motorists against fake Traffitech-GH traffic tickets",
+      "link": "https://www.myjoyonline.com/police-warn-motorists-against-fake-traffitech-gh-traffic-tickets/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T05:39:01.000Z",
+      "summary": "The Ghana Police Service has cautioned motorists to be on the alert for fraudsters who may exploit the introduction of the Traffitech-GH system to circulate fake traffic violation notices…",
+      "categories": [
+        "News"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Government moves to boost fish production",
+      "link": "https://www.myjoyonline.com/government-moves-to-boost-fish-production/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T05:33:00.000Z",
+      "summary": "Government is intensifying efforts to expand aquaculture and fisheries production to bridge Ghana’s annual fish supply deficit of about 500,000 metric tonnes.",
+      "categories": [
+        "National",
+        "Fish",
+        "Government"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Government to resume construction work on Pwalugu Dam Project in 2027",
+      "link": "https://www.myjoyonline.com/government-to-resume-construction-work-on-pwalugu-dam-project-in-2027/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T05:27:00.000Z",
+      "summary": "President John Dramani Mahama has announced that construction work on the stalled Multi-Purpose Dam Project at Pwalugu would begin next year.",
+      "categories": [
+        "National",
+        "Government",
+        "Mahama",
+        "Pwalugu Dam"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Paramount Chief urges farmers to treat farming as dignified business",
       "link": "https://www.myjoyonline.com/paramount-chief-urges-farmers-to-treat-farming-as-dignified-business/",
@@ -70,61 +121,6 @@ window.GDC_PAPERS = {
         "Health",
         "chronic diseases",
         "Ghana Medical Trust Fund (GMTF)"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "ADB congratulates National Best Farmer and all award winners nationwide",
-      "link": "https://www.myjoyonline.com/adb-congratulates-national-best-farmer-and-all-award-winners-nationwide/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T04:16:00.000Z",
-      "summary": "The Agricultural Development Bank (ADB) PLC has extended its warmest congratulations to the 2026 Overall National Best Farmer, Dr David Kwabena Mensah, and all award winners at the…",
-      "categories": [
-        "Agribusiness",
-        "National",
-        "ADB",
-        "National Best Farmer"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Fairtrade Africa launches fairer futures to secure cocoa farmers’ livelihoods",
-      "link": "https://www.myjoyonline.com/fairtrade-africa-launches-fairer-futures-to-secure-cocoa-farmers-livelihoods/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T04:05:00.000Z",
-      "summary": "The global cocoa industry is at a defining moment, and behind fluctuations in international cocoa prices lies a deeper challenge: the livelihoods of millions of farmers who sustain the…",
-      "categories": [
-        "Agribusiness",
-        "National",
-        "Cocoa",
-        "Fairtrade Africa"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Road Safety Campaign: Okada, aboboyaa and taxis are not exempt from Traffitech-GH",
-      "link": "https://www.myjoyonline.com/okada-aboboyaa-and-taxis-are-not-exempted-fromtraffitech-gh/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T04:02:27.000Z",
-      "summary": "Motorcycles (okada), tricycles (aboboyaa), taxis, trotros, ride-hailing vehicles and haulage trucks are among the vehicles covered by the Ghana Police Service’s new automated traffic…",
-      "categories": [
-        "News",
-        "Aboboyaa",
-        "okada",
-        "Vehicle"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "‘Anonymous donations are not acceptable under any campaign financing legislation’ – Inusah Fuseini",
-      "link": "https://www.myjoyonline.com/anonymous-donations-are-not-acceptable-under-any-campaign-financing-legislation-inusah-fuseini/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T03:53:00.000Z",
-      "summary": "Former Tamale Central MP Inusah Fuseini has called for sweeping reforms to Ghana’s campaign financing laws to eliminate anonymous political donations and strengthen accountability in…",
-      "categories": [
-        "Politics",
-        "Inusah Fuseini",
-        "political party financing"
       ],
       "site": "https://www.myjoyonline.com/"
     },
