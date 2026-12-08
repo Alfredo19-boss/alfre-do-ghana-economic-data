@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-07T16:39:10.597Z",
+  "updated": "2026-12-08T00:19:54.868Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,57 +21,171 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
-      "title": "Daniel Kwame Apenteng",
-      "link": "https://www.myjoyonline.com/daniel-kwame-apenteng/",
+      "title": "Man Utd drawn away to Chelsea in FA Cup third round",
+      "link": "https://www.myjoyonline.com/man-utd-drawn-away-to-chelsea-in-fa-cup-third-round/",
       "source": "MyJoyOnline",
-      "published": "2026-12-07T16:31:29.000Z",
-      "summary": "Osahene Owusu Ntow IV, Kontihene of Anum Traditional Area, Nana Okoh I, Ankobeahene of Anum Traditional Area, Odeneho Kwafo Akoto III, Omanhene of Akwamu Traditional Area, Nana Okensama…",
+      "published": "2026-12-08T00:06:00.000Z",
+      "summary": "Manchester United have been drawn away to Chelsea in the third round of the FA Cup - one of six all-Premier League ties.",
       "categories": [
-        "Obituary",
-        "Daniel Kwame Apenteng"
+        "Football",
+        "Chelsea",
+        "FA Cup",
+        "Man United"
       ],
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Farmers must insure businesses, keep proper records to attract investment – Consultant",
-      "link": "https://www.myjoyonline.com/farmers-must-insure-businesses-keep-proper-records-to-attract-investment-consultant/",
+      "title": "Somali ref to oversee Conference League fixture",
+      "link": "https://www.myjoyonline.com/somali-ref-to-oversee-conference-league-fixture/",
       "source": "MyJoyOnline",
-      "published": "2026-12-07T16:16:17.000Z",
-      "summary": "Senior Consultant at Deloitte, farmer and agriculture enthusiast, Charles Antwi, is urging farmers to prioritise insurance and proper record-keeping to protect their investments and improve…",
+      "published": "2026-12-07T23:58:00.000Z",
+      "summary": "Somali referee Omar Artan has been appointed to officiate in the Conference League in a historic moment for European club football.",
       "categories": [
-        "Agribusiness",
-        "National",
-        "attract investment",
-        "Businesses",
-        "Farmers"
+        "Africa",
+        "Football",
+        "Conference League",
+        "Omar Artan"
       ],
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Evelyn Appiah Donyin",
-      "link": "https://www.myjoyonline.com/evelyn-appiah-donyin/",
+      "title": "Pochettino criticises Premier League over Yoro injury",
+      "link": "https://www.myjoyonline.com/pochettino-criticises-premier-league-over-yoro-injury/",
       "source": "MyJoyOnline",
-      "published": "2026-12-07T15:57:14.000Z",
-      "summary": "Very Rev. Samuel Kwaku Opoku -Wesley Methodist Church, Opanin Stephen Yaw Boachie (Abuakwa Abusuapanin) Nana Owusu Damoah Ameyaw III (Boabeng Hene), Nana Yaa Akoriwa II (Boabeng Hemaa)…",
+      "published": "2026-12-07T23:50:00.000Z",
+      "summary": "Manchester United head coach Mauricio Pochettino says he is \"so disappointed\" with the Premier League for giving his team what he claims was insufficient preparation time for Saturday's…",
       "categories": [
-        "Obituary",
-        "Evelyn Appiah Donyin"
+        "Football",
+        "Leny Yoro",
+        "Mauricio Pochettino",
+        "Premier League"
       ],
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "CDD-Ghana calls for action against individuals pushing third-term agenda",
-      "link": "https://www.myjoyonline.com/cdd-ghana-calls-for-action-against-individuals-pushing-third-term-agenda/",
+      "title": "Bezos consortium wins approval to buy Liverpool stake",
+      "link": "https://www.myjoyonline.com/bezos-consortium-wins-approval-to-buy-liverpool-stake/",
       "source": "MyJoyOnline",
-      "published": "2026-12-07T15:56:45.000Z",
-      "summary": "The Centre for Democratic Development Ghana (CDD-Ghana) has rejected calls for a third presidential term in Ghana, urging authorities and political parties to hold individuals promoting the…",
+      "published": "2026-12-07T23:38:00.000Z",
+      "summary": "A consortium including Amazon founder Jeff Bezos has been approved by regulators to buy close to 40% of Liverpool from owners Fenway Sports Group.",
       "categories": [
-        "National",
-        "Top Story",
-        "CDD-Ghana",
-        "third presidential term"
+        "Football",
+        "Jeff Bezos",
+        "Liverpool"
       ],
       "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Former South African football star found murdered in Johannesburg",
+      "link": "https://www.myjoyonline.com/former-south-african-football-star-found-murdered-in-johannesburg/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T23:26:00.000Z",
+      "summary": "Former South Africa international footballer Thando Mngomeni has been found murdered in Johannesburg, local police said on Monday.",
+      "categories": [
+        "Africa",
+        "Football",
+        "Football star",
+        "South Africa"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "South Africa’s ports face fresh disruption after cyber threat",
+      "link": "https://www.myjoyonline.com/south-africas-ports-face-fresh-disruption-after-cyber-threat/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T23:14:00.000Z",
+      "summary": "South Africa's state-owned freight transport company, Transnet, has declared force majeure after a cyber threat disrupted operations at five of its container terminals.",
+      "categories": [
+        "Africa",
+        "Cyber threat",
+        "South Africa ports",
+        "Transnet"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Financial independence will empower ruling parties to challenge presidents – Haruna Mohammed",
+      "link": "https://www.myjoyonline.com/financial-independence-will-empower-ruling-parties-to-challenge-presidents-haruna-mohammed/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T23:03:00.000Z",
+      "summary": "Deputy General Secretary of the New Patriotic Party (NPP), Haruna Mohammed, has called for legal reforms to allow political parties to engage in commercial activities and reduce their…",
+      "categories": [
+        "Politics",
+        "Haruna Mohammed",
+        "NPP Deputy General Secretary",
+        "political party financing"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "NPP’s Haruna Mohammed wants political parties legally empowered to do business",
+      "link": "https://www.myjoyonline.com/npps-haruna-mohammed-wants-political-parties-legally-empowered-to-do-business/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T22:40:00.000Z",
+      "summary": "Deputy General Secretary of the New Patriotic Party (NPP), Haruna Mohammed, is advocating for reforms to Ghana’s political party financing laws to allow political parties to engage in…",
+      "categories": [
+        "HP News 7",
+        "Politics",
+        "Haruna Mohammed",
+        "NPP",
+        "political party financing"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "78th Mafi Hogbetsotso Festival set for December 7-12",
+      "link": "https://www.graphic.com.gh/news/general-news/78th-mafi-hogbetsotso-festival-set-for-december-7-12.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-07T17:19:22.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Amanfoɔ UK & Europe raise £40,000 for Prempeh College Visitors' Centre",
+      "link": "https://www.graphic.com.gh/news/general-news/amanfo-uk-europe-raise-gbp40-000-for-prempeh-college-visitors-centre.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-07T17:10:06.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Fifty 50 Club donates GH¢45,000 to support three critically ill patients",
+      "link": "https://www.graphic.com.gh/news/general-news/fifty-50-club-donates-ghc45-000-to-support-three-critically-ill-patients.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-07T16:58:20.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "AngloGold Ashanti supports Kumasi Central Prison with GH¢60,000 donation",
+      "link": "https://www.graphic.com.gh/news/general-news/anglogold-ashanti-supports-kumasi-central-prison-with-ghc60-000-donation.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-07T16:47:18.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Old Achimotan Association 2006 mark 20th anniversary with teachers' appreciation day",
+      "link": "https://www.graphic.com.gh/news/education/old-achimotan-association-2006-mark-20th-anniversary-with-teachers-appreciation-day.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-07T16:39:56.000Z",
+      "summary": "",
+      "categories": [
+        "Education"
+      ],
+      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "President Mahama cuts sod for New Bono Regional Airport at Nsuatre",
@@ -83,71 +197,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Ghana’s Black Wonders to face hosts Ethiopia for place in Deaf AFCON final",
-      "link": "https://www.myjoyonline.com/ghanas-black-wonders-to-face-hosts-ethiopia-for-place-in-deaf-afcon-final/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T15:52:38.000Z",
-      "summary": "The Black Wonders booked their place in the last four after finishing top of Group C, following a 1-1 draw with defending champions Senegal at the Abebe Bikila Stadium in Addis Ababa.",
-      "categories": [
-        "Football",
-        "HP Sports 1",
-        "National",
-        "Sports",
-        "Black Wonders",
-        "DAFCON 2026",
-        "Ethiopia",
-        "Haruna Mubarak",
-        "Mali",
-        "Senegal"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "ISARIC Members’ Assembly examines global readiness for future infectious disease outbreaks",
-      "link": "https://www.myjoyonline.com/isaric-members-assembly-examines-global-readiness-for-future-infectious-disease-outbreaks/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T15:36:38.000Z",
-      "summary": "Fifteen years after its establishment, the International Severe Acute Respiratory and Emerging Infection Consortium (ISARIC) is examining how the global research community can respond more…",
-      "categories": [
-        "Opinion",
-        "Disease outbreaks",
-        "global readiness",
-        "ISARIC Members’ Assembly"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "GPL: ‘It’s worrying’ – Medeama boss Ibrahim Tanko rues missed opportunities in draw against Karela United",
-      "link": "https://www.myjoyonline.com/gpl-its-worrying-medeama-boss-ibrahim-tanko-rues-missed-opportunities-in-draw-against-karela-united/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T15:36:01.000Z",
-      "summary": "The two teams played out a 2-2 draw on matchday 13 of the league, with the Mauve and Yellows twice coming from behind to salvage a point.",
-      "categories": [
-        "Football",
-        "HP Sports 3",
-        "Ghana Premier League",
-        "Ibrahim Tanko",
-        "Karela United",
-        "Medeama"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "AmCham Ghana holds 37th Thanksgiving Dinner and Awards Night to strengthen US-Ghana business ties",
-      "link": "https://www.myjoyonline.com/amcham-ghana-holds-37th-thanksgiving-dinner-and-awards-night-to-strengthen-us-ghana-business-ties/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T15:34:07.000Z",
-      "summary": "The American Chamber of Commerce, Ghana (AmCham Ghana), has held its 37th Annual Thanksgiving Dinner and Awards Night, bringing together investors, business leaders, policymakers, diplomats…",
-      "categories": [
-        "Business",
-        "Economy",
-        "HP Business 7",
-        "AmCham",
-        "US-Ghana"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Centre for Plant Medicine Research moves to establish Ghana's first snake farm",
@@ -207,17 +256,6 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Sam Jonah leads 4-member presidential task force for revival of Ghana’s national airline",
-      "link": "https://www.graphic.com.gh/news/general-news/president-mahama-appoints-sir-sam-jonah-to-lead-national-airline-task-force.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-07T14:08:55.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
       "title": "Tragedy hits Agape Gospel Band: 8 members die in Mwanga road accident",
       "link": "https://ghanaiantimes.com.gh/tragedy-hits-agape-gospel-band-8-members-die-in-mwanga-road-accident/",
       "source": "Ghanaian Times",
@@ -242,28 +280,6 @@ window.GDC_PAPERS = {
       "site": "https://ghanaiantimes.com.gh/"
     },
     {
-      "title": "Krachi West MCE urges youth to embrace poultry, aquaculture farming",
-      "link": "https://www.graphic.com.gh/news/general-news/krachi-west-mce-urges-youth-to-embrace-poultry-aquaculture-farming.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-07T13:57:47.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Kete Krachi: Visually impaired farmer on how he was targeting National Best Farmer award",
-      "link": "https://www.graphic.com.gh/news/general-news/kete-krachi-visually-impaired-farmer-on-how-he-was-targeting-national-best-farmer-award.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-07T13:53:02.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
       "title": "Catholic Bishops oppose calls for Mahama’s third term, urge him to reaffirm two-term limit",
       "link": "https://ghanaiantimes.com.gh/catholic-bishops-oppose-calls-for-mahamas-third-term-urge-him-to-reaffirm-two-term-limit/",
       "source": "Ghanaian Times",
@@ -276,17 +292,6 @@ window.GDC_PAPERS = {
       "site": "https://ghanaiantimes.com.gh/"
     },
     {
-      "title": "Mieza-Mea Alleah: New Graphic MD pledges transformation, open-door policy",
-      "link": "https://www.graphic.com.gh/news/general-news/new-graphic-md-pledges-transformation-open-door-policy.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-07T13:29:13.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
       "title": "400 farmers get 4,000 layer birds under Nkoko nkitinkiti",
       "link": "https://ghanaiantimes.com.gh/400-farmers-get-4000-layer-birds-under-nkoko-nkitinkiti/",
       "source": "Ghanaian Times",
@@ -296,17 +301,6 @@ window.GDC_PAPERS = {
         "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "See new drop-off, pick-up rules at Accra International Airport",
-      "link": "https://www.graphic.com.gh/news/general-news/see-new-drop-off-pick-up-rules-at-accra-international-airport-as-travel-season-begins.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-07T12:20:45.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "ECG Accra East to clamp down on illegal power theft",

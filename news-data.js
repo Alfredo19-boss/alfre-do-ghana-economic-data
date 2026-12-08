@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-07T16:38:40.247Z",
+  "updated": "2026-12-08T00:19:24.854Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,27 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "MTN Ghana Increases Network Investment Tenfold as Data Demand Pressures Infrastructure",
+      "link": "https://thehighstreetjournal.com/mtn-ghana-increases-network-investment-tenfold-as-data-demand-pressures-infrastructure/",
+      "source": "The High Street Journal",
+      "published": "2026-12-07T20:13:28.000Z",
+      "summary": "MTN Ghana is accelerating infrastructure investment with 500 new network sites, a tenfold increase, as rising data demand, AI adoption and 5G ambitions reshape telecommunications capacity…"
+    },
+    {
+      "title": "Uneasy Access to a Third Term: A Test of Democratic Consolidation in Ghana",
+      "link": "https://thehighstreetjournal.com/uneasy-access-to-a-third-term-a-test-of-democratic-consolidation-in-ghana/",
+      "source": "The High Street Journal",
+      "published": "2026-12-07T16:51:44.000Z",
+      "summary": "By: Rebecca Yakubu Akatue (PhD) (gbekay@yahoo.com) 1. Introduction Ghana has, since 1992, stood as a reference point for democratic stability in West Africa. In a region marked by coups…"
+    },
+    {
+      "title": "Centre for Plant Medicine Research moves to establish Ghana’s first snake farm",
+      "link": "https://www.myjoyonline.com/centre-for-plant-medicine-research-moves-to-establish-ghanas-first-snake-farm/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T16:50:19.000Z",
+      "summary": "The Centre for Plant Medicine Research (CPMR) at Mampong-Akuapem in the Eastern Region is in the process of establishing a sustainable snake farm in Ghana."
+    },
     {
       "title": "Is Delay in GoldBod’s November Update Signalling Possible Losses? – Dr. Amin Adam",
       "link": "https://thehighstreetjournal.com/is-delay-in-goldbods-november-update-signalling-possible-losses-dr-amin-adam/",
@@ -1049,27 +1070,6 @@ window.GDC_NEWS = {
       "source": "Ghana Business News",
       "published": "2026-12-04T08:04:33.000Z",
       "summary": "The Odumase-Krobo Circuit Court has remanded an uncle and his niece over the alleged possession and distribution of suspected cannabis at Sra, a suburb of Somanya in the Eastern Region."
-    },
-    {
-      "title": "COP31 Advanced Clean Energy Transition But Fell Short on Climate Finance, Stiell Says",
-      "link": "https://thehighstreetjournal.com/cop31-advanced-clean-energy-transition-but-fell-short-on-climate-finance-stiell-says/",
-      "source": "The High Street Journal",
-      "published": "2026-12-04T08:00:00.000Z",
-      "summary": "COP31 advanced clean energy and climate resilience efforts but failed to resolve disputes over fossil fuels and climate finance, prompting calls for stronger international cooperation and…"
-    },
-    {
-      "title": "Telecel Ghana drives inclusive digital future for young women through CyberHER Initiative",
-      "link": "https://www.myjoyonline.com/telecel-ghana-drives-inclusive-digital-future-for-young-women-through-cyberher-initiative/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T06:12:00.000Z",
-      "summary": "Telecel Ghana has reaffirmed its commitment to digital inclusion by supporting CyberHER, a cybersecurity training initiative designed to equip young women with industry-relevant skills to…"
-    },
-    {
-      "title": "Telecel Ghana to unveil third M’ahitti promo millionaire",
-      "link": "https://www.myjoyonline.com/telecel-ghana-to-unveil-third-mahitti-promo-millionaire/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T06:03:00.000Z",
-      "summary": "Telecel Ghana is set to unveil the third and final millionaire of its flagship M'ahitti Promo, bringing to a close one of the country's biggest customer reward campaigns in the…"
     }
   ]
 };
