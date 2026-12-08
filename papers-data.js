@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-08T14:49:12.146Z",
+  "updated": "2026-12-08T14:59:12.174Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,36 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "GES dismisses one, demotes 12 officials over Obuasi SHTS abuse scandal",
+      "link": "https://www.myjoyonline.com/ges-dismisses-one-demotes-12-officials-over-obuasi-shts-abuse-scandal/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T14:53:43.000Z",
+      "summary": "The Ghana Education Service (GES) has sanctioned 17 officials following an investigation into allegations of sexual abuse at Obuasi Senior High Technical School (SHTS). The disciplinary…",
+      "categories": [
+        "Education",
+        "HP News 3",
+        "National",
+        "GES",
+        "Obuasi SHTS",
+        "Sexual abuse"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Manslaughter inquiry into death of student in France",
+      "link": "https://www.myjoyonline.com/manslaughter-inquiry-into-death-of-student-in-france/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T14:52:23.000Z",
+      "summary": "A manslaughter investigation has been launched by French authorities after a British student died following an explosion.",
+      "categories": [
+        "International",
+        "France",
+        "Manslaughter",
+        "Student"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Obuasi SHTS headmaster dismissed over sexual abuse allegations; findings referred for prosecution",
       "link": "https://www.myjoyonline.com/obuasi-shts-headmaster-dismissed-over-sexual-abuse-allegations-findings-referred-for-prosecution/",
       "source": "MyJoyOnline",
@@ -29,6 +59,7 @@ window.GDC_PAPERS = {
       "categories": [
         "Education",
         "National",
+        "Top Story",
         "Headmaster",
         "Obuasi SHTS",
         "prosecution"
@@ -82,6 +113,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-08T13:49:25.000Z",
       "summary": "Former Vice President Dr Mahamudu Bawumia has described former President John Agyekum Kufuor as a father figure and mentor as he celebrates his birthday, crediting him with recognising his…",
       "categories": [
+        "HP News 9",
         "National",
         "Bawumia",
         "father",
@@ -116,34 +148,6 @@ window.GDC_PAPERS = {
         "Manasseh Azure Awuni",
         "Obuasi SHTS abuse report",
         "Parliament"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Foods that naturally lower cholesterol levels",
-      "link": "https://www.myjoyonline.com/foods-that-naturally-lower-cholesterol-levels/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T13:22:55.000Z",
-      "summary": "Fibre is a carbohydrate that binds cholesterol, which prevents its absorption into the blood.",
-      "categories": [
-        "Health",
-        "Cholesterol",
-        "Food"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Manasseh Azure demands sanctions for GES officials over Obuasi sexual abuse scandal",
-      "link": "https://www.myjoyonline.com/manasseh-azure-demands-sanctions-for-ges-officials-over-obuasi-sexual-abuse-scandal/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T13:22:23.000Z",
-      "summary": "Investigative journalist Manasseh Azure Awuni has called for sanctions against Ghana Education Service (GES) officials who allegedly failed to act on reports of sexual abuse at Obuasi…",
-      "categories": [
-        "Education",
-        "National",
-        "GES officials",
-        "Manasseh Azure",
-        "Obuasi abuse scandal"
       ],
       "site": "https://www.myjoyonline.com/"
     },
