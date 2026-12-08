@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-08T13:28:39.859Z",
+  "updated": "2026-12-08T13:38:40.425Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -174,6 +174,13 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-08T07:04:00.000Z",
       "summary": "Dr. Samuel Boateng, founder and CEO of Slamm Technologies and author of Beyond Breach: Where AI Meets Governance, has presented copies of his latest publication to a distinguished…"
+    },
+    {
+      "title": "OmniBSIC Bank renovates radiology reporting room at Korle Bu Teaching Hospital",
+      "link": "https://www.myjoyonline.com/omnibsic-bank-renovates-radiology-reporting-room-at-korle-bu-teaching-hospital/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T06:22:00.000Z",
+      "summary": "OmniBSIC Bank Ghana has renovated and handed over a reporting room to the Radiology Department of Korle Bu Teaching Hospital, reinforcing its commitment to supporting healthcare delivery…"
     },
     {
       "title": "Emirates Banks on Inflight Technology to Raise Competition for Global Travellers",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-04T20:44:04.000Z",
       "summary": "The New Patriotic Party (NPP) has congratulated farmers and fisherfolk across the country on the occasion of the 42nd National Farmers’ Day, urging the government to prioritise agriculture…"
-    },
-    {
-      "title": "Ghanaian institutions sweep top honours at Pan-African financial inclusion awards in Kigali",
-      "link": "https://www.myjoyonline.com/ghanaian-institutions-sweep-top-honours-at-pan-african-financial-inclusion-awards-in-kigali/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T20:29:00.000Z",
-      "summary": "Ghanaian community banks, credit unions and financial sector leaders have secured several top honours at the 2026 Pan-African Financial Inclusion Awards in Kigali, Rwanda, in a strong…"
     }
   ]
 };

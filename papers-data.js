@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-08T13:29:10.610Z",
+  "updated": "2026-12-08T13:39:10.405Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -27,6 +27,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-08T13:24:08.000Z",
       "summary": "The investigative committee established by the Ghana Education Service (GES) to probe allegations of sexual abuse at Obuasi Senior High Technical School has completed its report, with…",
       "categories": [
+        "HP News 4",
         "National",
         "News",
         "Manasseh Azure Awuni",
@@ -71,6 +72,7 @@ window.GDC_PAPERS = {
       "summary": "Power Distribution Services Ghana Limited (PDS) has given the Electricity Company of Ghana (ECG) 14 days to pay GH¢384.5 million it claims the power distributor has collected on its behalf…",
       "categories": [
         "News",
+        "Top Story",
         "ECG",
         "PDS"
       ],
