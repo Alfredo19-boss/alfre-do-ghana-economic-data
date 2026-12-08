@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-08T16:18:44.416Z",
+  "updated": "2026-12-08T16:28:43.914Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,46 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Gender Minister lauds Multimedia Group for amplifying marginalised voices through Impact Makers Foundation",
+      "link": "https://www.myjoyonline.com/gender-minister-lauds-multimedia-group-for-amplifying-marginalised-voices-through-impact-makers-foundation/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T16:22:51.000Z",
+      "summary": "The Minister for Gender, Children and Social Protection has commended the Multimedia Group for its commitment to public interest journalism and its efforts to amplify the voices of…",
+      "categories": [
+        "National",
+        "Dr. Agnes Naa Momo Lartey",
+        "Impact Makers Foundation",
+        "Multimedia Group"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "37 Military Hospital performs first cochlear implant surgery on toddler",
+      "link": "https://www.graphic.com.gh/news/general-news/37-military-hospital-performs-first-cochlear-implant-surgery-on-toddler.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-08T16:16:40.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Gyakie connects with fans at Accra Mall ahead of Gyakie Live Concert",
+      "link": "https://www.myjoyonline.com/gyakie-connects-with-fans-at-accra-mall-ahead-of-gyakie-live-concert/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T16:13:54.000Z",
+      "summary": "Ghanaian singer and songwriter Gyakie connected with fans during an interactive fan engagement activation at the Accra Mall on Saturday, December 6, ahead of her highly anticipated annual…",
+      "categories": [
+        "Music",
+        "News",
+        "Accra Mall",
+        "Gyakie",
+        "Gyakie Live Concert"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
       "link": "https://www.myjoyonline.com/alexandria-ocasio-cortez-to-run-for-senate-in-2028/",
@@ -116,32 +156,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Jackie Appiah Foundation empowers 100 orphans with skills training, start-up kits and scholarships",
-      "link": "https://www.myjoyonline.com/jackie-appiah-foundation-empowers-100-orphans-with-skills-training-start-up-kits-and-scholarships/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T15:29:26.000Z",
-      "summary": "The Jackie Appiah Foundation has brought together 100 children from four orphanages for a skills development programme aimed at equipping them with practical knowledge and opportunities for…",
-      "categories": [
-        "National",
-        "Jackie Appiah Foundation",
-        "Scholarships"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Africa’s Land Degradation Crisis: Why restoration efforts must begin with land rights and better governance",
-      "link": "https://www.myjoyonline.com/africas-land-degradation-crisis-why-restoration-efforts-must-begin-with-land-rights-and-better-governance/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T15:29:17.000Z",
-      "summary": "Africa's efforts to combat land degradation require more than environmental interventions. They also demand secure land rights, coordinated government policies and restoration strategies…",
-      "categories": [
-        "Opinion",
-        "Africa",
-        "Governance"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "SkyTrain trial: Court gives Asamoah's new lawyer one week to prepare",
       "link": "https://www.graphic.com.gh/news/general-news/skytrain-trial-court-gives-asamoahs-new-lawyer-one-week-to-prepare.html",
       "source": "Daily Graphic",
@@ -204,17 +218,6 @@ window.GDC_PAPERS = {
       "summary": "",
       "categories": [
         "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "KGL Group's US$10million Diagnostic Centre at Ridge Hospital hailed as model for corporate Ghana",
-      "link": "https://www.graphic.com.gh/news/health/kgl-groups-us-10million-diagnostic-centre-at-ridge-hospital-hailed-as-model-for-corporate-ghana.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-08T08:36:00.000Z",
-      "summary": "",
-      "categories": [
-        "Health"
       ],
       "site": "https://www.graphic.com.gh/"
     },
