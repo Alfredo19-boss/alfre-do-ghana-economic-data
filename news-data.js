@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-08T12:08:39.886Z",
+  "updated": "2026-12-08T12:18:40.408Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Coronation Insurance Ghana Ltd achieves ISO 9001:2015 Quality Management System Certification",
+      "link": "https://www.myjoyonline.com/coronation-insurance-ghana-ltd-achieves-iso-90012015-quality-management-system-certification/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T12:06:55.000Z",
+      "summary": "Certification underscores the company’s commitment to operational excellence, quality assurance and the continuous improvement of its insurance services. Coronation Insurance Ghana Ltd has…"
+    },
     {
       "title": "Over-regulation could kill innovation – AI experts to governments and regulators at GITEX Summit",
       "link": "https://www.myjoyonline.com/over-regulation-could-kill-innovation-ai-experts-to-governments-and-regulators-at-gitex-summit/",
@@ -62,6 +69,13 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-08T11:00:00.000Z",
       "summary": "Chinese technology provider expected in Ghana this month to conduct feasibility study on proposed system."
+    },
+    {
+      "title": "Margins ID Group expands African footprint with 15-year DR Congo ID contract",
+      "link": "https://www.myjoyonline.com/drc-makes-history-with-landmark-identity-programme-selects-ghanas-margins-id-group-as-strategic-partner/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T10:49:00.000Z",
+      "summary": "Ghanaian technology company Margins ID Group has secured a 15-year partnership with the Democratic Republic of the Congo (DRC) to develop, finance and operate the country's national…"
     },
     {
       "title": "Global Trade Set for $41 Trillion Record as AI Drives Expansion, UNCTAD Says",
@@ -132,13 +146,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-08T07:04:00.000Z",
       "summary": "Dr. Samuel Boateng, founder and CEO of Slamm Technologies and author of Beyond Breach: Where AI Meets Governance, has presented copies of his latest publication to a distinguished…"
-    },
-    {
-      "title": "DRC makes history with landmark identity programme, selects Ghana’s Margins ID Group as strategic partner",
-      "link": "https://www.myjoyonline.com/drc-makes-history-with-landmark-identity-programme-selects-ghanas-margins-id-group-as-strategic-partner/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T05:49:03.000Z",
-      "summary": "(15-year partnership with ONIP will see Margins design, build, finance, co-operate and transfer the country’s national ID system, with first identity cards free for every citizen.) For more…"
     },
     {
       "title": "Emirates Banks on Inflight Technology to Raise Competition for Global Travellers",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-04T18:20:38.000Z",
       "summary": "The Ghana Cocoa Board (COCOBOD) has commended Preferred by Nature and its consortium partners for supporting cocoa farmers in the Wassa Amenfi West Municipality of the Western Region…"
-    },
-    {
-      "title": "Gov’t to amend procurement law to promote made-in-Ghana food – Mahama",
-      "link": "https://www.myjoyonline.com/govt-to-amend-procurement-law-to-promote-made-in-ghana-food-mahama/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T18:01:26.000Z",
-      "summary": "President John Dramani Mahama says the government will amend the country’s procurement law to compel public institutions to prioritise locally produced food in their purchases."
     }
   ]
 };

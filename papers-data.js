@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-08T12:09:10.393Z",
+  "updated": "2026-12-08T12:19:11.082Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,61 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "High Court gives parties more time to settle GH¢20m negligence suit over Charles Amissah’s death",
+      "link": "https://www.myjoyonline.com/high-court-gives-parties-more-time-to-settle-gh%c2%a220m-negligence-suit-over-charles-amissahs-death/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T12:17:56.000Z",
+      "summary": "The General Jurisdiction Division of the Accra High Court has granted parties in the case involving hit-and-run victim Charles Amissah, who died in February, more time to continue…",
+      "categories": [
+        "National",
+        "Charles Amissah",
+        "High Court",
+        "Negligence suit"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Beyond diplomatic assurances: Can Ghana trust Russia’s commitment to end the recruitment of Ghanaians for the Ukraine war?",
+      "link": "https://www.myjoyonline.com/beyond-diplomatic-assurances-can-ghana-trust-russias-commitment-to-end-the-recruitment-of-ghanaians-for-the-ukraine-war/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T12:17:22.000Z",
+      "summary": "The Russian Embassy in Ghana subsequently confirmed that Ghanaian citizens would not serve in Russia under military contracts. While this provides some reassurance, the formulation appears…",
+      "categories": [
+        "Comp. Opinion",
+        "HP Opinion 1"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Michael Jackson’s Thriller jacket sells for $13.3m at auction",
+      "link": "https://www.myjoyonline.com/michael-jacksons-thriller-jacket-sells-for-13-3m-at-auction/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T12:16:27.000Z",
+      "summary": "The iconic red and black leather jacket worn by Michael Jackson in the video for his hit Thriller has sold at auction in Abu Dhabi to an unidentified buyer for $13.3m (£10.2m).",
+      "categories": [
+        "International",
+        "jacket",
+        "Michael Jackson",
+        "Thriller"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Mike Kesse challenges Christians to deepen their relationship with God in ‘Conversation’",
+      "link": "https://www.myjoyonline.com/mike-kesse-challenges-christians-to-deepen-their-relationship-with-god-in-conversation/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T12:08:52.000Z",
+      "summary": "Ghanaian gospel musician Mike Kesse is challenging Christians to reflect on their relationship with God and commitment to serving Him through his latest single, Conversation.",
+      "categories": [
+        "HP Entertainment 2",
+        "Music",
+        "Christians",
+        "Conversations",
+        "Mike Kesse"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Coronation Insurance Ghana Ltd achieves ISO 9001:2015 Quality Management System Certification",
       "link": "https://www.myjoyonline.com/coronation-insurance-ghana-ltd-achieves-iso-90012015-quality-management-system-certification/",
@@ -90,23 +145,6 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Bond market: Turnover surged by 111% to GH¢8.80bn",
-      "link": "https://www.myjoyonline.com/bond-market-turnover-surged-111-to-gh%c2%a28-80bn/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T11:47:19.000Z",
-      "summary": "Trading activity was concentrated in the 2031-2034 maturity segment, which accounted for 63.28% of total turnover at a weighted-average Yield-To-Maturity (YTM) of 14.52%.",
-      "categories": [
-        "Business",
-        "Stocks",
-        "BoG",
-        "Bond market",
-        "GSE",
-        "turnover",
-        "YTM"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Fire razes six-bedroom house at Akyem Asene",
       "link": "https://www.graphic.com.gh/news/general-news/fire-razes-six-bedroom-house-at-akyem-asene.html",
       "source": "Daily Graphic",
@@ -116,48 +154,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Aayalolo needs up to 200 buses to meet commuter demand – GAPTE",
-      "link": "https://www.myjoyonline.com/aayalolo-needs-up-to-200-buses-to-meet-commuter-demand-gapte/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T11:45:54.000Z",
-      "summary": "The Greater Accra Passenger Transport Executive (GAPTE) says the Aayalolo Bus Rapid Transit (BRT) system requires between 180 and 200 buses to adequately meet commuter demand and improve…",
-      "categories": [
-        "National",
-        "Aayalolo",
-        "Accra",
-        "GAPTE"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Nearly two-thirds of Ghanaians still rely on traditional cooking methods – World Bank",
-      "link": "https://www.myjoyonline.com/nearly-two-thirds-of-ghanaians-still-rely-on-traditional-cooking-methods-world-bank/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T11:38:41.000Z",
-      "summary": "Nearly two-thirds of Ghanaians continue to depend on rudimentary stoves and traditional cooking methods, exposing households to harmful smoke, worsening environmental degradation and…",
-      "categories": [
-        "National",
-        "Clean Cooking Policy",
-        "Ghanaians",
-        "rudimentary stoves"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Social media to be banned for under-16s from May",
-      "link": "https://www.myjoyonline.com/social-media-to-be-banned-for-under-16s-from-may/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T11:13:39.000Z",
-      "summary": "Children below the age of 16 in the UK will be barred from having social media accounts from Wednesday 26 May, the government has confirmed.",
-      "categories": [
-        "International",
-        "ban",
-        "May",
-        "Social Media"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Ayariga discloses how bus drivers, operators' 'funny interests' are working against Aayalolo contra-flow system",
