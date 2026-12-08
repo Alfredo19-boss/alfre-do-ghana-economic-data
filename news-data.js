@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-08T05:29:22.557Z",
+  "updated": "2026-12-08T05:39:27.714Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -15,12 +15,19 @@ window.GDC_NEWS = {
   "log": [
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (not an RSS/Atom feed)",
-    "The High Street Journal: failed (HTTP 403)",
+    "The High Street Journal: 10/10 stories",
     "Ghana Business News: 2/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Emirates Banks on Inflight Technology to Raise Competition for Global Travellers",
+      "link": "https://thehighstreetjournal.com/emirates-banks-on-inflight-technology-to-raise-competition-for-global-travellers/",
+      "source": "The High Street Journal",
+      "published": "2026-12-08T05:39:00.000Z",
+      "summary": "Emirates is investing in inflight entertainment, Starlink connectivity and cabin upgrades to strengthen its appeal to business and leisure travellers globally."
+    },
     {
       "title": "Ghanaians Must Pray Against Any Power Mishap as Extreme Heat Erodes Country’s Buffers",
       "link": "https://thehighstreetjournal.com/ghanaians-must-pray-against-any-power-mishap-as-extreme-heat-erodes-countrys-buffers/",
@@ -62,6 +69,13 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-08T05:00:00.000Z",
       "summary": "Ghana's new digital trade platform seeks to reduce business costs by making non-tariff barriers easier to report, track and resolve, strengthening trade competitiveness and cross-border…"
+    },
+    {
+      "title": "ADB congratulates National Best Farmer and all award winners nationwide",
+      "link": "https://www.myjoyonline.com/adb-congratulates-national-best-farmer-and-all-award-winners-nationwide/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T04:16:00.000Z",
+      "summary": "The Agricultural Development Bank (ADB) PLC has extended its warmest congratulations to the 2026 Overall National Best Farmer, Dr David Kwabena Mensah, and all award winners at the…"
     },
     {
       "title": "Fairtrade Africa launches fairer futures to secure cocoa farmers’ livelihoods",
@@ -1056,20 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-04T13:26:54.000Z",
       "summary": "The Minister for Food and Agriculture, Eric Opoku, says the government is working to transform Ghana’s agricultural sector from predominantly subsistence farming into a modern, commercially…"
-    },
-    {
-      "title": "Ambassador Smith Calls for U.S. Investment in Ghana’s Agriculture",
-      "link": "https://thehighstreetjournal.com/ambassador-smith-calls-for-u-s-investment-in-ghanas-agriculture/",
-      "source": "The High Street Journal",
-      "published": "2026-12-04T12:02:19.000Z",
-      "summary": "Ambassador Victor Smith calls for commercial partnerships to modernise farming, expand food processing and strengthen Ghana’s agricultural value chain."
-    },
-    {
-      "title": "MMFL Warns Customers Against Festive Season Mobile Money Fraud",
-      "link": "https://thehighstreetjournal.com/mmfl-warns-customers-against-festive-season-mobile-money-fraud/",
-      "source": "The High Street Journal",
-      "published": "2026-12-04T11:30:00.000Z",
-      "summary": "MMFL has cautioned mobile money customers against festive season fraud, urging them to verify contacts, protect confidential information and avoid approving unsolicited transactions."
     }
   ]
 };

@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-08T05:29:52.636Z",
+  "updated": "2026-12-08T05:39:54.144Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,32 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Paramount Chief urges farmers to treat farming as dignified business",
+      "link": "https://www.myjoyonline.com/paramount-chief-urges-farmers-to-treat-farming-as-dignified-business/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T05:21:00.000Z",
+      "summary": "Kuoro Issaka Zengh Kazie Tenjie, Paramount Chief of Lambussie Traditional Area, has urged farmers to treat farming as a profitable business to ensure food security and improve their…",
+      "categories": [
+        "National",
+        "Chief",
+        "Farmers"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Government pursues industrial-scale aquaculture to bridge fish supply deficit",
+      "link": "https://www.myjoyonline.com/government-pursues-industrial-scale-aquaculture-to-bridge-fish-supply-deficit/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T05:12:00.000Z",
+      "summary": "Government is pursuing the establishment of a Ghana Aquaculture Economic Zone to boost fish production and help close the country’s annual fish supply deficit of about 500,000 metric tonnes.",
+      "categories": [
+        "National",
+        "Aquaculture",
+        "Government"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "GRA records improvement in VAT compliance at Pokuase Interchange",
       "link": "https://www.myjoyonline.com/gra-records-improvement-in-vat-compliance-at-pokuase-interchange/",
       "source": "MyJoyOnline",
@@ -31,6 +57,33 @@ window.GDC_PAPERS = {
         "GRA",
         "Pokuase interchange",
         "VAT"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "GMTF rallies Ashanti chiefs, businesses in fight against financial burden of chronic diseases",
+      "link": "https://www.myjoyonline.com/gmtf-rallies-ashanti-chiefs-businesses-in-fight-against-financial-burden-of-chronic-diseases/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T04:25:00.000Z",
+      "summary": "The Ghana Medical Trust Fund (GMTF) has called on traditional authorities, corporate organisations and businesses in the Ashanti Region to join forces with the Fund to protect vulnerable…",
+      "categories": [
+        "Health",
+        "chronic diseases",
+        "Ghana Medical Trust Fund (GMTF)"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "ADB congratulates National Best Farmer and all award winners nationwide",
+      "link": "https://www.myjoyonline.com/adb-congratulates-national-best-farmer-and-all-award-winners-nationwide/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T04:16:00.000Z",
+      "summary": "The Agricultural Development Bank (ADB) PLC has extended its warmest congratulations to the 2026 Overall National Best Farmer, Dr David Kwabena Mensah, and all award winners at the…",
+      "categories": [
+        "Agribusiness",
+        "National",
+        "ADB",
+        "National Best Farmer"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -69,59 +122,6 @@ window.GDC_PAPERS = {
       "published": "2026-12-08T03:53:00.000Z",
       "summary": "Former Tamale Central MP Inusah Fuseini has called for sweeping reforms to Ghana’s campaign financing laws to eliminate anonymous political donations and strengthen accountability in…",
       "categories": [
-        "Politics",
-        "Inusah Fuseini",
-        "political party financing"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Proposed campaign financing law submitted to Attorney General – Inusah Fuseini",
-      "link": "https://www.myjoyonline.com/proposed-campaign-financing-law-submitted-to-attorney-general-inusah-fuseini/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T03:35:00.000Z",
-      "summary": "Former Tamale Central MP Inusah Fuseini has disclosed that a proposed campaign financing law has been submitted to the Attorney General for consideration.",
-      "categories": [
-        "Politics",
-        "Inusah Fuseini",
-        "political party financing"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Mafi marks 78th Hogbetsotso Festival with ancestral pilgrimage and call for unity",
-      "link": "https://www.myjoyonline.com/mafi-marks-78th-hogbetsotso-festival-with-ancestral-pilgrimage-and-call-for-unity/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T03:27:00.000Z",
-      "summary": "The chiefs and people of the Mafi Traditional Area in the Volta Region are celebrating the 78th Mafi Hogbetsotso Festival, with a renewed call for peace, unity and collective action to…",
-      "categories": [
-        "Events",
-        "Regional",
-        "Hogbetsotso Festiva",
-        "Mafi"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Can Nigeria’s opposition unite to stop Tinubu from winning a second term?",
-      "link": "https://www.myjoyonline.com/can-nigerias-opposition-unite-to-stop-tinubu-from-winning-a-second-term/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T03:20:00.000Z",
-      "summary": "Nigeria's opposition parties are struggling to agree on a single presidential candidate to challenge President Bola Tinubu in the January 16 election, with two of their leading contenders…",
-      "categories": [
-        "Africa",
-        "Nigeria"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Inusah Fuseini pushes for tougher laws on political campaign donations",
-      "link": "https://www.myjoyonline.com/inusah-fuseini-pushes-for-tougher-laws-on-political-campaign-donations/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T03:15:00.000Z",
-      "summary": "Former Tamale Central MP Inusah Fuseini is pushing for tougher laws to regulate political campaign donations, calling for limits on contributions and an end to anonymous funding of…",
-      "categories": [
-        "HP News 4",
         "Politics",
         "Inusah Fuseini",
         "political party financing"
