@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-08T04:19:53.983Z",
+  "updated": "2026-12-08T04:29:54.808Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Okada, aboboyaa and taxis are not exempted fromTraffitech-GH",
+      "link": "https://www.myjoyonline.com/okada-aboboyaa-and-taxis-are-not-exempted-fromtraffitech-gh/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T04:26:27.000Z",
+      "summary": "Motorcycles (okada), tricycles (aboboyaa), taxis, trotros, ride-hailing vehicles and haulage trucks are among the vehicles covered by the Ghana Police Service’s new automated traffic…",
+      "categories": [
+        "News",
+        "Aboboyaa",
+        "okada",
+        "Vehicle"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Can Nigeria’s opposition unite to stop Tinubu from winning a second term?",
       "link": "https://www.myjoyonline.com/can-nigerias-opposition-unite-to-stop-tinubu-from-winning-a-second-term/",
@@ -113,20 +127,6 @@ window.GDC_PAPERS = {
         "International",
         "Cocaine",
         "Heathrow"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Obuasi SHTS scandal: Victims seek court order to conceal identities",
-      "link": "https://www.myjoyonline.com/obuasi-shts-scandal-victims-seek-court-order-to-conceal-identities/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T01:24:00.000Z",
-      "summary": "Six students at the centre of the alleged sexual abuse scandal at Obuasi Senior High Technical School (SHTS) have turned to the High Court in Kumasi for protection against public…",
-      "categories": [
-        "News",
-        "court",
-        "Obuasi SHTS",
-        "Sex Scandal"
       ],
       "site": "https://www.myjoyonline.com/"
     },
