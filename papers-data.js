@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-08T01:29:53.127Z",
+  "updated": "2026-12-08T01:59:53.158Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "US pilot found with cocaine at Heathrow sentenced",
+      "link": "https://www.myjoyonline.com/us-pilot-found-with-cocaine-at-heathrow-sentenced/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T01:52:00.000Z",
+      "summary": "An American Airlines captain who turned up drunk at Heathrow to fly an aircraft to Dallas has been given a nine-month suspended jail sentence.",
+      "categories": [
+        "International",
+        "Cocaine",
+        "Heathrow"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "White House uses $300m in settlement funds for Trump’s DC projects",
       "link": "https://www.myjoyonline.com/white-house-uses-300m-in-settlement-funds-for-trumps-dc-projects/",
@@ -111,20 +124,6 @@ window.GDC_PAPERS = {
         "Football",
         "Jeff Bezos",
         "Liverpool"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Former South African football star found murdered in Johannesburg",
-      "link": "https://www.myjoyonline.com/former-south-african-football-star-found-murdered-in-johannesburg/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T23:26:00.000Z",
-      "summary": "Former South Africa international footballer Thando Mngomeni has been found murdered in Johannesburg, local police said on Monday.",
-      "categories": [
-        "Africa",
-        "Football",
-        "Football star",
-        "South Africa"
       ],
       "site": "https://www.myjoyonline.com/"
     },
