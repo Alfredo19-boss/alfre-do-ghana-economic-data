@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-08T11:59:10.866Z",
+  "updated": "2026-12-08T12:09:10.393Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,75 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Coronation Insurance Ghana Ltd achieves ISO 9001:2015 Quality Management System Certification",
+      "link": "https://www.myjoyonline.com/coronation-insurance-ghana-ltd-achieves-iso-90012015-quality-management-system-certification/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T12:06:55.000Z",
+      "summary": "Certification underscores the company’s commitment to operational excellence, quality assurance and the continuous improvement of its insurance services. Coronation Insurance Ghana Ltd has…",
+      "categories": [
+        "Banking and Finance",
+        "Business",
+        "Coronation Insurance"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Bethel Revival Choir brings Accra to life with Akpe Experience 2026",
+      "link": "https://www.myjoyonline.com/bethel-revival-choir-brings-accra-to-life-with-akpe-experience-2026/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T12:06:51.000Z",
+      "summary": "Bethel Revival Choir brought Accra to life with an electrifying gospel music concert at the third edition of its flagship event, Akpe Experience 2026.",
+      "categories": [
+        "Events",
+        "HP Entertainment 1",
+        "Accra",
+        "Akpe Experience 2026",
+        "Bethel Revival Choir"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Fredima honoured at 2026 Guinness Ghana DJ Awards with $2,000 cash gift and EV experience",
+      "link": "https://www.myjoyonline.com/fredima-honoured-at-2026-guinness-ghana-dj-awards-with-2000-cash-gift-and-ev-experience/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T12:03:56.000Z",
+      "summary": "Veteran Ghanaian music producer, sound engineer and industry icon Fred Kyei Mensah, popularly known as Fredima, was honoured with the Special Recognition Award (Culture Enabler) at the 2026…",
+      "categories": [
+        "Events",
+        "Music",
+        "News",
+        "2026 Guinness Ghana DJ Awards",
+        "Fredima"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Over-regulation could kill innovation – AI experts to governments and regulators at GITEX Summit",
+      "link": "https://www.myjoyonline.com/over-regulation-could-kill-innovation-ai-experts-to-governments-and-regulators-at-gitex-summit/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T12:01:27.000Z",
+      "summary": "At the opening panel discussion at the Dubai World Trade Centre in the United Arab Emirates, experts believe regulation is needed at a measured pace.",
+      "categories": [
+        "Business",
+        "Technology",
+        "AI",
+        "GITEX Summit",
+        "Omar Sultan"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ghana Army to commence Exercise Starlight Stretch Plus",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-army-to-commence-exercise-starlight-stretch-plus.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-08T11:55:07.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Bond market: Turnover surged by 111% to GH¢8.80bn",
       "link": "https://www.myjoyonline.com/bond-market-turnover-surged-111-to-gh%c2%a28-80bn/",
@@ -91,64 +160,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Republic Financial Holdings Ltd releases Sustainability Progress Report 2026",
-      "link": "https://www.myjoyonline.com/republic-financial-holdings-ltd-releases-sustainability-progress-report-2026/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T11:13:21.000Z",
-      "summary": "Republic Financial Holdings Limited (RFHL) has officially published its Sustainability Progress Report 2026, detailing the Group’s sustainability milestones for the financial year ended…",
-      "categories": [
-        "Banking and Finance",
-        "Business",
-        "Karen Yip Chuck",
-        "Republic Financial Holdings Ltd"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Charles Amissah’s family appeals for amicable settlement of GH¢20m negligence suit",
-      "link": "https://www.myjoyonline.com/charles-amissahs-family-appeals-for-amicable-settlement-of-gh%c2%a220m-negligence-suit/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T11:07:58.000Z",
-      "summary": "The High Court has adjourned a GH¢20 million negligence suit filed by the family of Charles Amissah, who died following a hit-and-run incident, as his sister, Dr Matilda Amissah, has…",
-      "categories": [
-        "HP News 1",
-        "National",
-        "News",
-        "Charles Amissah",
-        "hit and run",
-        "Negligence suit",
-        "Settlement"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "‘Already stepping up’: UK and Canada push back on US Arctic defence criticism",
-      "link": "https://www.myjoyonline.com/already-stepping-up-uk-and-canada-push-back-on-us-arctic-defence-criticism/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T11:06:17.000Z",
-      "summary": "The UK says it is \"already stepping up\" its Arctic defence and Canada says it is investing billions in its northern military presence after fresh criticism from the US was levelled at its…",
-      "categories": [
-        "International",
-        "Canada",
-        "UK",
-        "US"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Zimbabwe brings home remains of 12 ancestors from UK",
-      "link": "https://www.myjoyonline.com/zimbabwe-brings-home-remains-of-12-ancestors-from-uk/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T11:03:26.000Z",
-      "summary": "Zimbabwe has recovered the human remains of 12 of its ancestors from the UK, but authorities say they have yet to establish their identities or where they came from.",
-      "categories": [
-        "Africa",
-        "UK",
-        "Zimbabwe"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Ayariga discloses how bus drivers, operators' 'funny interests' are working against Aayalolo contra-flow system",
       "link": "https://www.graphic.com.gh/news/general-news/ayariga-discloses-how-funny-interests-from-bus-drivers-operators-are-working-against-aayalolo-contra-flow-system.html",
       "source": "Daily Graphic",
@@ -208,17 +219,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/smoking-cannabis-probably-causes-cancer-who.html",
       "source": "Daily Graphic",
       "published": "2026-12-08T07:19:25.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Missing 2024 award package: Best Marine Fisherman finally gets truck",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-missing-2024-award-package-best-marine-fisherman-finally-gets-truck.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-08T07:11:42.000Z",
       "summary": "",
       "categories": [
         "General News"

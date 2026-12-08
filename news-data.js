@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-08T11:58:40.063Z",
+  "updated": "2026-12-08T12:08:39.886Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,20 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Over-regulation could kill innovation – AI experts to governments and regulators at GITEX Summit",
+      "link": "https://www.myjoyonline.com/over-regulation-could-kill-innovation-ai-experts-to-governments-and-regulators-at-gitex-summit/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T12:01:27.000Z",
+      "summary": "At the opening panel discussion at the Dubai World Trade Centre in the United Arab Emirates, experts believe regulation is needed at a measured pace."
+    },
+    {
+      "title": "Banking Cyberattacks Reshape Customer Attitudes Towards Digital Transactions",
+      "link": "https://thehighstreetjournal.com/banking-cyberattacks-reshape-customer-attitudes-towards-digital-transactions/",
+      "source": "The High Street Journal",
+      "published": "2026-12-08T12:01:00.000Z",
+      "summary": "Customers say recent disruptions have made them more attentive to bank communications, transaction alerts, and online security, even as assurances over the safety of deposits strengthen…"
+    },
     {
       "title": "Bond market: Turnover surged by 111% to GH¢8.80bn",
       "link": "https://www.myjoyonline.com/bond-market-turnover-surged-111-to-gh%c2%a28-80bn/",
@@ -1056,20 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-04T18:01:26.000Z",
       "summary": "President John Dramani Mahama says the government will amend the country’s procurement law to compel public institutions to prioritise locally produced food in their purchases."
-    },
-    {
-      "title": "Saint Lucia Targets Ghanaian Capital to Unlock Caribbean Market Opportunities",
-      "link": "https://thehighstreetjournal.com/saint-lucia-targets-ghanaian-capital-to-unlock-caribbean-market-opportunities/",
-      "source": "The High Street Journal",
-      "published": "2026-12-04T17:43:07.000Z",
-      "summary": "Saint Lucia is courting Ghanaian investors across tourism, manufacturing, infrastructure and the blue economy, seeking to establish commercial links that could open Caribbean markets to…"
-    },
-    {
-      "title": "MTN Ghana Bets on Fibre Broadband as Rising Data Demand Exposes Limits of Mobile Connectivity",
-      "link": "https://thehighstreetjournal.com/mtn-ghana-bets-on-fibre-broadband-as-rising-data-demand-exposes-limits-of-mobile-connectivity/",
-      "source": "The High Street Journal",
-      "published": "2026-12-04T17:33:08.000Z",
-      "summary": "MTN Ghana is expanding fibre broadband as household data demand grows, positioning fixed connectivity as critical infrastructure for digital businesses, productivity, household consumption…"
     }
   ]
 };
