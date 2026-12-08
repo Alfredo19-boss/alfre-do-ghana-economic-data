@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-08T23:16:26.021Z",
+  "updated": "2026-12-08T23:46:27.980Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,32 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Bayern stunned at home by Slavia Prague in eight-goal thriller",
+      "link": "https://www.myjoyonline.com/bayern-stunned-at-home-by-slavia-prague-in-eight-goal-thriller/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T23:43:45.000Z",
+      "summary": "Bayern Munich were stunned by Slavia Prague as the visitors won an eight-goal thriller to earn their first victory in the Champions League for 19 years.",
+      "categories": [
+        "News",
+        "Bayern Munich",
+        "Slavia"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Man Utd held by Leipzig despite Mount goal",
+      "link": "https://www.myjoyonline.com/man-utd-held-by-leipzig-despite-mount-goal/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T23:11:52.000Z",
+      "summary": "Manchester United stumbled on Champions League duty once more as they failed to hold onto a lead for the second game running and were held to a draw by RB Leipzig.",
+      "categories": [
+        "News",
+        "Leipzig",
+        "Manchester"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Obuasi SHTS sex scandal: Full list of 17 officials sanctioned by GES",
       "link": "https://www.myjoyonline.com/obuasi-shts-sex-scandal-full-list-of-17-officials-sanctioned-by-ges/",
       "source": "MyJoyOnline",
@@ -34,6 +60,20 @@ window.GDC_PAPERS = {
         "Headmaster",
         "Obuasi SHTS",
         "Sex Scandal"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Late PSG equaliser denies Villa stunning win",
+      "link": "https://www.myjoyonline.com/late-psg-equaliser-denies-villa-stunning-win/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T22:38:00.000Z",
+      "summary": "Willian Pacho's late goal denied Aston Villa a crucial Champions League win as holders Paris St-Germain survived a huge scare to maintain their unbeaten run.",
+      "categories": [
+        "Football",
+        "Sports",
+        "PSG",
+        "Villa"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -106,48 +146,6 @@ window.GDC_PAPERS = {
       "categories": [
         "News",
         "German"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Businessman on GH¢100K bail over alleged car fraud",
-      "link": "https://www.myjoyonline.com/businessman-on-gh%c2%a2100k-bail-over-alleged-car-fraud/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T21:10:00.000Z",
-      "summary": "An Amasaman Circuit Court has granted Philip Owusu, a businessman accused of vehicle purchase fraud, bail of GH¢100,000 with two sureties.",
-      "categories": [
-        "Crime",
-        "Amasaman circuit court",
-        "Car Fraud"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-      "link": "https://www.myjoyonline.com/pentagon-prepares-to-pull-troops-from-europe-and-halt-ukraine-aid-if-us-government-shuts-down/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T21:06:00.000Z",
-      "summary": "US Defence Secretary Pete Hegseth has drafted a directive that would halt American support to Ukraine and withdraw troops from European countries if the US government shuts down.",
-      "categories": [
-        "News",
-        "Government",
-        "Pentagon",
-        "Ukraine",
-        "US"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Visually impaired persons demand accessible features on Heritage Series banknotes",
-      "link": "https://www.myjoyonline.com/visually-impaired-persons-demand-accessible-features-on-heritage-series-banknotes/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T20:34:06.000Z",
-      "summary": "Some visually impaired persons in the Ashanti Region have appealed to the Bank of Ghana (BoG) to prioritise their accessibility needs as the central bank works to address errors identified…",
-      "categories": [
-        "National",
-        "News",
-        "Heritage Series banknotes",
-        "Visually impaired persons"
       ],
       "site": "https://www.myjoyonline.com/"
     },
