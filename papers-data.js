@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-08T15:39:12.287Z",
+  "updated": "2026-12-08T15:48:44.097Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Obuasi SHTS headmaster Zakaria Abdulai dismissed by GES for 'sexual misconduct', 16 others sanctioned - Education Minister tells Parliament",
+      "link": "https://www.graphic.com.gh/news/general-news/obuasi-shts-headmaster-zakaria-abdulai-dismissed-by-ges-for-sexual-misconduct-16-others-sanctioned-education-minister-tells-parliament.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-08T15:34:30.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Sexual harassment, abuse have no place in Ghana’s schools -Education Minister",
       "link": "https://www.myjoyonline.com/sexual-harassment-abuse-have-no-place-in-ghanas-schools-education-minister/",
@@ -209,17 +220,6 @@ window.GDC_PAPERS = {
       "summary": "",
       "categories": [
         "Health"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "'He has spoken three times': Kwakye Ofosu rejects Bishops' call for another third-term denial",
-      "link": "https://www.graphic.com.gh/news/politics/he-has-spoken-three-times-kwakye-ofosu-rejects-bishops-call-for-another-third-term-denial.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-08T07:51:41.000Z",
-      "summary": "",
-      "categories": [
-        "Politics"
       ],
       "site": "https://www.graphic.com.gh/"
     },
