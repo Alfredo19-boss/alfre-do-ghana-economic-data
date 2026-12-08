@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-08T12:28:39.528Z",
+  "updated": "2026-12-08T12:48:40.013Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Goldbod’s weak grip softens cedi performance against dollar ahead of Christmas",
+      "link": "https://www.myjoyonline.com/goldbods-weak-grip-softens-cedi-performance-against-dollar-ahead-of-christmas/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T12:39:15.000Z",
+      "summary": "In the retail market, the pound and euro remained relatively flat at GH¢15.95 and GH¢13.45, while the dollar depreciated by 1.61% to GH¢12.40."
+    },
     {
       "title": "Coronation Insurance Ghana Ltd achieves ISO 9001:2015 Quality Management System Certification",
       "link": "https://www.myjoyonline.com/coronation-insurance-ghana-ltd-achieves-iso-90012015-quality-management-system-certification/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-04T19:29:35.000Z",
       "summary": "The 2026 Overall National Best Farmer, Dr David Kwabena Mensah, says his hard work in agriculture has earned him national recognition and an opportunity to shake hands with the President."
-    },
-    {
-      "title": "COCOBOD commends WACLI for boosting cocoa production in Wassa Amenfi Districts",
-      "link": "https://www.myjoyonline.com/cocobod-commends-wacli-for-boosting-cocoa-production-in-wassa-amenfi-districts/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T18:20:38.000Z",
-      "summary": "The Ghana Cocoa Board (COCOBOD) has commended Preferred by Nature and its consortium partners for supporting cocoa farmers in the Wassa Amenfi West Municipality of the Western Region…"
     }
   ]
 };

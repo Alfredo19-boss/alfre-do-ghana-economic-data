@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-08T12:29:10.324Z",
+  "updated": "2026-12-08T12:49:11.039Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,38 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Sports Ministry assures Black Maidens ‘unpaid bonuses will be paid accordingly’",
+      "link": "https://www.myjoyonline.com/sports-ministry-assures-black-maidens-unpaid-bonuses-will-be-paid-accordingly/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T12:46:22.000Z",
+      "summary": "Nana Joe Adarkwa’s side bowed out of the tournament at the quarter-final stage. However, the players have still not received their qualification bonuses and other incentives as promised.",
+      "categories": [
+        "Football",
+        "Black Maidens",
+        "Ministry of Sports Recreation"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Goldbod’s weak grip softens cedi performance against dollar ahead of Christmas",
+      "link": "https://www.myjoyonline.com/goldbods-weak-grip-softens-cedi-performance-against-dollar-ahead-of-christmas/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T12:39:15.000Z",
+      "summary": "In the retail market, the pound and euro remained relatively flat at GH¢15.95 and GH¢13.45, while the dollar depreciated by 1.61% to GH¢12.40.",
+      "categories": [
+        "Business",
+        "Economy",
+        "Cedi",
+        "Dollar",
+        "Euro",
+        "Goldbod",
+        "interbank market",
+        "Pound",
+        "retail market"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Mahama highlights strong Ghana-Netherlands ties, calls for deeper trade and investment cooperation",
       "link": "https://www.myjoyonline.com/mahama-highlights-strong-ghana-netherlands-ties-calls-for-deeper-trade-and-investment-cooperation/",
@@ -98,34 +130,6 @@ window.GDC_PAPERS = {
         "Christians",
         "Conversations",
         "Mike Kesse"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Coronation Insurance Ghana Ltd achieves ISO 9001:2015 Quality Management System Certification",
-      "link": "https://www.myjoyonline.com/coronation-insurance-ghana-ltd-achieves-iso-90012015-quality-management-system-certification/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T12:06:55.000Z",
-      "summary": "Certification underscores the company’s commitment to operational excellence, quality assurance and the continuous improvement of its insurance services. Coronation Insurance Ghana Ltd has…",
-      "categories": [
-        "Banking and Finance",
-        "Business",
-        "Coronation Insurance"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Bethel Revival Choir brings Accra to life with Akpe Experience 2026",
-      "link": "https://www.myjoyonline.com/bethel-revival-choir-brings-accra-to-life-with-akpe-experience-2026/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T12:06:51.000Z",
-      "summary": "Bethel Revival Choir brought Accra to life with an electrifying gospel music concert at the third edition of its flagship event, Akpe Experience 2026.",
-      "categories": [
-        "Events",
-        "HP Entertainment 1",
-        "Accra",
-        "Akpe Experience 2026",
-        "Bethel Revival Choir"
       ],
       "site": "https://www.myjoyonline.com/"
     },
