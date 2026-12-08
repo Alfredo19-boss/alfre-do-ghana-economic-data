@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-08T05:59:54.576Z",
+  "updated": "2026-12-08T06:04:53.341Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Lawyer asks Chief Justice to televise Supreme Court hearings on presidential term limits",
+      "link": "https://www.myjoyonline.com/lawyer-asks-chief-justice-to-televise-supreme-court-hearings-on-presidential-term-limits/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T06:00:00.000Z",
+      "summary": "Private legal practitioner and Editor of The Law Platform, Jonathan Owusu Asare, has appealed to the Chief Justice to make proceedings in cases concerning presidential term limits…",
+      "categories": [
+        "National",
+        "News",
+        "Chief Justice",
+        "Mahama",
+        "Supreme Court"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Pleyo chief adjudged Yilo Krobo Overall Best Farmer",
       "link": "https://www.myjoyonline.com/pleyo-chief-adjudged-yilo-krobo-overall-best-farmer/",
@@ -110,19 +125,6 @@ window.GDC_PAPERS = {
         "Government",
         "Mahama",
         "Pwalugu Dam"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Paramount Chief urges farmers to treat farming as dignified business",
-      "link": "https://www.myjoyonline.com/paramount-chief-urges-farmers-to-treat-farming-as-dignified-business/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T05:21:00.000Z",
-      "summary": "Kuoro Issaka Zengh Kazie Tenjie, Paramount Chief of Lambussie Traditional Area, has urged farmers to treat farming as a profitable business to ensure food security and improve their…",
-      "categories": [
-        "National",
-        "Chief",
-        "Farmers"
       ],
       "site": "https://www.myjoyonline.com/"
     },
