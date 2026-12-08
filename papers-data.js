@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-08T03:59:53.617Z",
+  "updated": "2026-12-08T04:09:53.838Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -29,6 +29,19 @@ window.GDC_PAPERS = {
       "categories": [
         "Africa",
         "Nigeria"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "State must fund political parties to demand accountability – Inusah Fuseini",
+      "link": "https://www.myjoyonline.com/state-must-fund-political-parties-to-demand-accountability-inusah-fuseini/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T02:53:00.000Z",
+      "summary": "Former Tamale Central MP Inusah Fuseini has called for the state to fund political parties as part of broader reforms to strengthen transparency and accountability in Ghana’s campaign…",
+      "categories": [
+        "Politics",
+        "Inusah Fuseini",
+        "political party financing"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -113,19 +126,6 @@ window.GDC_PAPERS = {
         "Governance",
         "Mahama",
         "NDC"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Finding out about Huang’s affair was ‘not good’, Nvidia’s top lawyer says",
-      "link": "https://www.myjoyonline.com/finding-out-about-huangs-affair-was-not-good-nvidias-top-lawyer-says/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T00:25:00.000Z",
-      "summary": "Nvidia's top lawyer said he did not know about Jensen Huang's affair with an alleged Chinese spy until it was reported in the media, adding that finding out that way was \"not good\".",
-      "categories": [
-        "International",
-        "Jensen Huang",
-        "Nvidia"
       ],
       "site": "https://www.myjoyonline.com/"
     },
