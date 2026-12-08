@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-08T01:59:53.158Z",
+  "updated": "2026-12-08T03:09:54.861Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -34,15 +34,16 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "White House uses $300m in settlement funds for Trump’s DC projects",
-      "link": "https://www.myjoyonline.com/white-house-uses-300m-in-settlement-funds-for-trumps-dc-projects/",
+      "title": "Between the pulpit and the Presidency: When moral authority meets constitutional authority",
+      "link": "https://www.myjoyonline.com/between-the-pulpit-and-the-presidency-when-moral-authority-meets-constitutional-authority/",
       "source": "MyJoyOnline",
-      "published": "2026-12-08T01:19:29.000Z",
-      "summary": "The Trump administration has used over $300m (£230m) in legal settlement payments to help fund Donald Trump's large-scale \"beautification\" projects in Washington DC, officials have…",
+      "published": "2026-12-08T00:34:00.000Z",
+      "summary": "There are moments in the life of a democracy when public interventions, however well-intentioned, invite us to reflect not only on the issues being addressed but also on how we address them.",
       "categories": [
-        "News",
-        "Donald Trump",
-        "White House"
+        "Opinion",
+        "Governance",
+        "Mahama",
+        "NDC"
       ],
       "site": "https://www.myjoyonline.com/"
     },
