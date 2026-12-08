@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-08T23:06:27.411Z",
+  "updated": "2026-12-08T23:16:22.650Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -15,7 +15,7 @@ window.GDC_NEWS = {
   "log": [
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (not an RSS/Atom feed)",
-    "The High Street Journal: failed (HTTP 403)",
+    "The High Street Journal: 10/10 stories",
     "Ghana Business News: 4/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: 0/0 stories"
@@ -27,6 +27,20 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-08T20:30:00.000Z",
       "summary": "Small and medium-sized enterprises (SMEs) have been urged to strengthen their business structures, governance and financial management systems to attract venture capital and private equity…"
+    },
+    {
+      "title": "Jospong’s Award-Winning Innovation Puts Investment in Young Talent into Focus",
+      "link": "https://thehighstreetjournal.com/jospongs-award-winning-innovation-puts-investment-in-young-talent-into-focus/",
+      "source": "The High Street Journal",
+      "published": "2026-12-08T19:50:47.000Z",
+      "summary": "Jospong's global-winning Grainfinity project shows how corporate investment in young professionals could generate new businesses, jobs and sustainable development opportunities."
+    },
+    {
+      "title": "Mahama Demands Prudent SSNIT Investments as Trust Targets La Palm Royal Beachfront Redevelopment",
+      "link": "https://thehighstreetjournal.com/mahama-demands-prudent-ssnit-investments-as-trust-targets-la-palm-royal-beachfront-redevelopment/",
+      "source": "The High Street Journal",
+      "published": "2026-12-08T19:00:00.000Z",
+      "summary": "The President urges transparency, commercial discipline, and sustainable returns from workers’ pension contributions as SSNIT plans to redevelop La Palm Royal Beach Hotel and transform the…"
     },
     {
       "title": "GSE to delist Aluworks on December 14",
@@ -1056,20 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-05T05:02:00.000Z",
       "summary": "Government has earmarked US$500 million for 1,050 kilometres of agricultural roads to improve market access and reduce post-harvest losses, as ADB raises concerns over falling maize prices."
-    },
-    {
-      "title": "Ghana’s Transport Reset Hinges on Integrated Infrastructure, Automotive Industry Growth",
-      "link": "https://thehighstreetjournal.com/ghanas-transport-reset-hinges-on-integrated-infrastructure-automotive-industry-growth/",
-      "source": "The High Street Journal",
-      "published": "2026-12-05T05:01:00.000Z",
-      "summary": "Ghana’s transport competitiveness requires integrated infrastructure, automotive industry development, technical skills and private investment, CADEG President Nana Adu Bonsu Prempeh says…"
-    },
-    {
-      "title": "Beyond the Bank Hall: Where is Ghana’s Biggest Cybersecurity Risk?",
-      "link": "https://thehighstreetjournal.com/beyond-the-bank-hall-where-is-ghanas-biggest-cybersecurity-risk/",
-      "source": "The High Street Journal",
-      "published": "2026-12-05T05:00:00.000Z",
-      "summary": "Ghana's banks must strengthen cybersecurity beyond internal systems, addressing customer vulnerabilities and third-party risks through stronger governance, public education and shared…"
     }
   ]
 };
