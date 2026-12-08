@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-08T06:04:53.341Z",
+  "updated": "2026-12-08T11:39:10.804Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,118 +21,125 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
-      "title": "Lawyer asks Chief Justice to televise Supreme Court hearings on presidential term limits",
-      "link": "https://www.myjoyonline.com/lawyer-asks-chief-justice-to-televise-supreme-court-hearings-on-presidential-term-limits/",
+      "title": "Social media to be banned for under-16s from May",
+      "link": "https://www.myjoyonline.com/social-media-to-be-banned-for-under-16s-from-may/",
       "source": "MyJoyOnline",
-      "published": "2026-12-08T06:00:00.000Z",
-      "summary": "Private legal practitioner and Editor of The Law Platform, Jonathan Owusu Asare, has appealed to the Chief Justice to make proceedings in cases concerning presidential term limits…",
+      "published": "2026-12-08T11:13:39.000Z",
+      "summary": "Children below the age of 16 in the UK will be barred from having social media accounts from Wednesday 26 May, the government has confirmed.",
       "categories": [
+        "International",
+        "ban",
+        "May",
+        "Social Media"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Republic Financial Holdings Ltd releases Sustainability Progress Report 2026",
+      "link": "https://www.myjoyonline.com/republic-financial-holdings-ltd-releases-sustainability-progress-report-2026/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T11:13:21.000Z",
+      "summary": "Republic Financial Holdings Limited (RFHL) has officially published its Sustainability Progress Report 2026, detailing the Group’s sustainability milestones for the financial year ended…",
+      "categories": [
+        "Banking and Finance",
+        "Business",
+        "Karen Yip Chuck",
+        "Republic Financial Holdings Ltd"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Charles Amissah’s family appeals for amicable settlement of GH¢20m negligence suit",
+      "link": "https://www.myjoyonline.com/charles-amissahs-family-appeals-for-amicable-settlement-of-gh%c2%a220m-negligence-suit/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T11:07:58.000Z",
+      "summary": "The High Court has adjourned a GH¢20 million negligence suit filed by the family of Charles Amissah, who died following a hit-and-run incident, as his sister, Dr Matilda Amissah, has…",
+      "categories": [
+        "HP News 1",
         "National",
         "News",
-        "Chief Justice",
-        "Mahama",
-        "Supreme Court"
+        "Charles Amissah",
+        "hit and run",
+        "Negligence suit",
+        "Settlement"
       ],
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Pleyo chief adjudged Yilo Krobo Overall Best Farmer",
-      "link": "https://www.myjoyonline.com/pleyo-chief-adjudged-yilo-krobo-overall-best-farmer/",
+      "title": "‘Already stepping up’: UK and Canada push back on US Arctic defence criticism",
+      "link": "https://www.myjoyonline.com/already-stepping-up-uk-and-canada-push-back-on-us-arctic-defence-criticism/",
       "source": "MyJoyOnline",
-      "published": "2026-12-08T05:54:00.000Z",
-      "summary": "Abraham Piorga, the Dadematse (community chief) of Pleyo, near Oterkpolu in the Yilo Krobo Municipality, has been adjudged the Overall Best Farmer at the 42nd National Farmers’ Day…",
+      "published": "2026-12-08T11:06:17.000Z",
+      "summary": "The UK says it is \"already stepping up\" its Arctic defence and Canada says it is investing billions in its northern military presence after fresh criticism from the US was levelled at its…",
       "categories": [
-        "National",
-        "Farmer",
-        "Krobo"
+        "International",
+        "Canada",
+        "UK",
+        "US"
       ],
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "DRC makes history with landmark identity programme, selects Ghana’s Margins ID Group as strategic partner",
-      "link": "https://www.myjoyonline.com/drc-makes-history-with-landmark-identity-programme-selects-ghanas-margins-id-group-as-strategic-partner/",
+      "title": "Zimbabwe brings home remains of 12 ancestors from UK",
+      "link": "https://www.myjoyonline.com/zimbabwe-brings-home-remains-of-12-ancestors-from-uk/",
       "source": "MyJoyOnline",
-      "published": "2026-12-08T05:49:03.000Z",
-      "summary": "(15-year partnership with ONIP will see Margins design, build, finance, co-operate and transfer the country’s national ID system, with first identity cards free for every citizen.) For more…",
+      "published": "2026-12-08T11:03:26.000Z",
+      "summary": "Zimbabwe has recovered the human remains of 12 of its ancestors from the UK, but authorities say they have yet to establish their identities or where they came from.",
       "categories": [
-        "National",
-        "Technology",
-        "DR Congo",
-        "DRC",
-        "Margins"
+        "Africa",
+        "UK",
+        "Zimbabwe"
       ],
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Ghana assures Indian pharmaceutical firms of support to expand investments",
-      "link": "https://www.myjoyonline.com/ghana-assures-indian-pharmaceutical-firms-of-support-to-expand-investments/",
+      "title": "Age Industries wins MTN Ghana’s inaugural business pitch competition",
+      "link": "https://www.myjoyonline.com/age-industries-wins-mtn-ghanas-inaugural-business-pitch-competition/",
       "source": "MyJoyOnline",
-      "published": "2026-12-08T05:48:00.000Z",
-      "summary": "The Government of Ghana has assured Indian pharmaceutical companies and other investors of its commitment to creating a conducive business environment to support their operations and…",
+      "published": "2026-12-08T11:03:09.000Z",
+      "summary": "Age Industries and Trading Company Limited has emerged as the overall winner of MTN Ghana’s inaugural National Business Pitch Competition, taking home the ultimate prize of GH¢300,000 to…",
       "categories": [
         "National",
+        "Telecom",
+        "Age Industrie",
         "Ghana",
-        "Investments"
+        "MTN"
       ],
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Women must shape policy, not just hold office – ECOWAS Parliament Speaker",
-      "link": "https://www.myjoyonline.com/women-must-shape-policy-not-just-hold-office-ecowas-parliament-speaker-2/",
+      "title": "Mahama to cut sod for SSNIT’s 3,000-seat Accra Convention Centre",
+      "link": "https://www.myjoyonline.com/mahama-to-cut-sod-for-ssnits-3000-seat-accra-convention-centre/",
       "source": "MyJoyOnline",
-      "published": "2026-12-08T05:40:00.000Z",
-      "summary": "Hadja Memounatou Ibrahima, Speaker of the Economic Community of West African States (ECOWAS) Parliament, has called on women in West Africa to move beyond merely occupying leadership…",
+      "published": "2026-12-08T11:02:19.000Z",
+      "summary": "Ghana is set to take another step towards expanding its capacity to host major international conferences, with President John Dramani Mahama scheduled to cut the sod for a new Accra…",
       "categories": [
         "National",
-        "ECOWAS",
-        "Parliament"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Police warn motorists against fake Traffitech-GH traffic tickets",
-      "link": "https://www.myjoyonline.com/police-warn-motorists-against-fake-traffitech-gh-traffic-tickets/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T05:39:01.000Z",
-      "summary": "The Ghana Police Service has cautioned motorists to be on the alert for fraudsters who may exploit the introduction of the Traffitech-GH system to circulate fake traffic violation notices…",
-      "categories": [
-        "News"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Government moves to boost fish production",
-      "link": "https://www.myjoyonline.com/government-moves-to-boost-fish-production/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T05:33:00.000Z",
-      "summary": "Government is intensifying efforts to expand aquaculture and fisheries production to bridge Ghana’s annual fish supply deficit of about 500,000 metric tonnes.",
-      "categories": [
-        "National",
-        "Fish",
-        "Government"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Government to resume construction work on Pwalugu Dam Project in 2027",
-      "link": "https://www.myjoyonline.com/government-to-resume-construction-work-on-pwalugu-dam-project-in-2027/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T05:27:00.000Z",
-      "summary": "President John Dramani Mahama has announced that construction work on the stalled Multi-Purpose Dam Project at Pwalugu would begin next year.",
-      "categories": [
-        "HP News 3",
-        "National",
-        "Government",
+        "Accra convention centre",
         "Mahama",
-        "Pwalugu Dam"
+        "SSNIT"
       ],
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "78th Mafi Hogbetsotso Festival set for December 7-12",
-      "link": "https://www.graphic.com.gh/news/general-news/78th-mafi-hogbetsotso-festival-set-for-december-7-12.html",
+      "title": "Kenya court declares $2.5bn US health deal unconstitutional",
+      "link": "https://www.myjoyonline.com/kenya-court-declares-2-5bn-us-health-deal-unconstitutional/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T10:58:30.000Z",
+      "summary": "Kenya's High Court has declared a $2.5bn (£1.9bn) health funding deal with the US unconstitutional, following a legal challenge over concerns about the privacy of citizens' medical data.",
+      "categories": [
+        "International",
+        "court",
+        "Kenya",
+        "US"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ayariga discloses how bus drivers, operators' 'funny interests' are working against Aayalolo contra-flow system",
+      "link": "https://www.graphic.com.gh/news/general-news/ayariga-discloses-how-funny-interests-from-bus-drivers-operators-are-working-against-aayalolo-contra-flow-system.html",
       "source": "Daily Graphic",
-      "published": "2026-12-07T17:19:22.000Z",
+      "published": "2026-12-08T09:49:03.000Z",
       "summary": "",
       "categories": [
         "General News"
@@ -140,10 +147,32 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Amanfoɔ UK & Europe raise £40,000 for Prempeh College Visitors' Centre",
-      "link": "https://www.graphic.com.gh/news/general-news/amanfo-uk-europe-raise-gbp40-000-for-prempeh-college-visitors-centre.html",
+      "title": "KGL Group's US$10million Diagnostic Centre at Ridge Hospital hailed as model for corporate Ghana",
+      "link": "https://www.graphic.com.gh/news/health/kgl-groups-us-10million-diagnostic-centre-at-ridge-hospital-hailed-as-model-for-corporate-ghana.html",
       "source": "Daily Graphic",
-      "published": "2026-12-07T17:10:06.000Z",
+      "published": "2026-12-08T08:36:00.000Z",
+      "summary": "",
+      "categories": [
+        "Health"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "'He has spoken three times': Kwakye Ofosu rejects Bishops' call for another third-term denial",
+      "link": "https://www.graphic.com.gh/news/politics/he-has-spoken-three-times-kwakye-ofosu-rejects-bishops-call-for-another-third-term-denial.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-08T07:51:41.000Z",
+      "summary": "",
+      "categories": [
+        "Politics"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Our professions should positively impact society - Chief Justice",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-our-professions-should-positively-impact-society-chief-justice.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-08T07:27:17.000Z",
       "summary": "",
       "categories": [
         "General News"
@@ -151,10 +180,10 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Fifty 50 Club donates GH¢45,000 to support three critically ill patients",
-      "link": "https://www.graphic.com.gh/news/general-news/fifty-50-club-donates-ghc45-000-to-support-three-critically-ill-patients.html",
+      "title": "First home need not be dream house - Deputy Minister to prospective homeowners",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-first-home-need-not-be-dream-house-deputy-minister-to-prospective-homeowners.html",
       "source": "Daily Graphic",
-      "published": "2026-12-07T16:58:20.000Z",
+      "published": "2026-12-08T07:22:45.000Z",
       "summary": "",
       "categories": [
         "General News"
@@ -162,10 +191,10 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "AngloGold Ashanti supports Kumasi Central Prison with GH¢60,000 donation",
-      "link": "https://www.graphic.com.gh/news/general-news/anglogold-ashanti-supports-kumasi-central-prison-with-ghc60-000-donation.html",
+      "title": "Smoking cannabis probably causes cancer - WHO",
+      "link": "https://www.graphic.com.gh/news/general-news/smoking-cannabis-probably-causes-cancer-who.html",
       "source": "Daily Graphic",
-      "published": "2026-12-07T16:47:18.000Z",
+      "published": "2026-12-08T07:19:25.000Z",
       "summary": "",
       "categories": [
         "General News"
@@ -173,35 +202,24 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Old Achimotan Association 2006 mark 20th anniversary with teachers' appreciation day",
-      "link": "https://www.graphic.com.gh/news/education/old-achimotan-association-2006-mark-20th-anniversary-with-teachers-appreciation-day.html",
+      "title": "Missing 2024 award package: Best Marine Fisherman finally gets truck",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-missing-2024-award-package-best-marine-fisherman-finally-gets-truck.html",
       "source": "Daily Graphic",
-      "published": "2026-12-07T16:39:56.000Z",
+      "published": "2026-12-08T07:11:42.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "GCB Bank Corporate Banking Team renovates Bishop Girls School",
+      "link": "https://www.graphic.com.gh/news/education/ghana-news-gcb-bank-corporate-banking-team-renovates-bishop-girls-school.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-08T07:04:31.000Z",
       "summary": "",
       "categories": [
         "Education"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "President Mahama cuts sod for New Bono Regional Airport at Nsuatre",
-      "link": "https://www.graphic.com.gh/news/general-news/president-mahama-cuts-sod-for-new-bono-regional-airport-at-nsuatre.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-07T15:54:53.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Centre for Plant Medicine Research moves to establish Ghana's first snake farm",
-      "link": "https://www.graphic.com.gh/news/general-news/centre-for-plant-medicine-research-moves-to-establish-ghanas-first-snake-farm.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-07T15:32:41.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
       ],
       "site": "https://www.graphic.com.gh/"
     },
@@ -239,17 +257,6 @@ window.GDC_PAPERS = {
         "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "School building, health facility to community for use at Tapa Abotoase and Tapa Amanfrom",
-      "link": "https://www.graphic.com.gh/news/general-news/school-building-health-facility-to-community-for-use-at-tapa-abotoase-and-tapa-amanfrom.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-07T14:15:46.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "Tragedy hits Agape Gospel Band: 8 members die in Mwanga road accident",

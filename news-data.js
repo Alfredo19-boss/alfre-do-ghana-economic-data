@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-08T06:04:23.564Z",
+  "updated": "2026-12-08T11:38:40.125Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -16,11 +16,95 @@ window.GDC_NEWS = {
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (not an RSS/Atom feed)",
     "The High Street Journal: 10/10 stories",
-    "Ghana Business News: 2/10 stories",
+    "Ghana Business News: 4/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Republic Financial Holdings Ltd releases Sustainability Progress Report 2026",
+      "link": "https://www.myjoyonline.com/republic-financial-holdings-ltd-releases-sustainability-progress-report-2026/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T11:13:21.000Z",
+      "summary": "Republic Financial Holdings Limited (RFHL) has officially published its Sustainability Progress Report 2026, detailing the Group’s sustainability milestones for the financial year ended…"
+    },
+    {
+      "title": "Age Industries wins MTN Ghana’s inaugural business pitch competition",
+      "link": "https://www.myjoyonline.com/age-industries-wins-mtn-ghanas-inaugural-business-pitch-competition/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T11:03:09.000Z",
+      "summary": "Age Industries and Trading Company Limited has emerged as the overall winner of MTN Ghana’s inaugural National Business Pitch Competition, taking home the ultimate prize of GH¢300,000 to…"
+    },
+    {
+      "title": "Mahama Backs Autonomous Rail Transport System For Ghana",
+      "link": "https://thehighstreetjournal.com/mahama-backs-autonomous-rail-transport-system-for-ghana/",
+      "source": "The High Street Journal",
+      "published": "2026-12-08T11:00:00.000Z",
+      "summary": "Chinese technology provider expected in Ghana this month to conduct feasibility study on proposed system."
+    },
+    {
+      "title": "Global Trade Set for $41 Trillion Record as AI Drives Expansion, UNCTAD Says",
+      "link": "https://thehighstreetjournal.com/global-trade-set-for-41-trillion-record/",
+      "source": "The High Street Journal",
+      "published": "2026-12-08T10:16:38.000Z",
+      "summary": "Global trade is projected to reach a record $41 trillion in 2026, with artificial intelligence-related products, higher commodity prices and expanding Asian manufacturing driving growth…"
+    },
+    {
+      "title": "UNDP Commits US$250,000 to Community Conservation and Livelihoods in Black Volta Basin",
+      "link": "https://thehighstreetjournal.com/undp-commits-us250000-to-community-conservation-and-livelihoods-in-black-volta-basin/",
+      "source": "The High Street Journal",
+      "published": "2026-12-08T10:00:00.000Z",
+      "summary": "UNDP has awarded US$250,000 to five Ghanaian organisations for community-led biodiversity conservation projects aimed at protecting natural resources, improving livelihoods and…"
+    },
+    {
+      "title": "ACCA, BoG deepen collaboration to advance 2027 non-interest banking rollout",
+      "link": "https://www.myjoyonline.com/acca-bog-deepen-collaboration-to-advance-2027-non-interest-banking-rollout/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T09:41:30.000Z",
+      "summary": "The Association of Chartered Certified Accountants (ACCA) and the Bank of Ghana (BoG) are intensifying preparations for the introduction of non-interest banking in Ghana, with three licence…"
+    },
+    {
+      "title": "Address mobile money payment surcharges – CUTS to BoG",
+      "link": "https://www.myjoyonline.com/address-mobile-money-payment-surcharges-cuts-to-bog/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T09:26:09.000Z",
+      "summary": "CUTS International Accra, a leading public policy think tank on consumer protection and competition policy is calling on the Bank of Ghana (BoG) to investigate reports that some merchants…"
+    },
+    {
+      "title": "Sam George meets Oti Regional Minister ahead of Girls-in-ICT climax",
+      "link": "https://www.myjoyonline.com/sam-george-meets-oti-regional-minister-ahead-of-girls-in-ict-climax/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T08:14:17.000Z",
+      "summary": "The Minister for Communication, Digital Technology and Innovations, Samuel Nartey George, has paid a courtesy call on the Oti Regional Minister, John Kwadwo Gyapong, ahead of the climax of…"
+    },
+    {
+      "title": "Traders get multiple channels to report trade barriers",
+      "link": "https://www.ghanabusinessnews.com/2026/12/08/traders-get-multiple-channels-to-report-trade-barriers/",
+      "source": "Ghana Business News",
+      "published": "2026-12-08T07:28:49.000Z",
+      "summary": "Traders and businesses can now report non-tariff barriers through multiple digital and offline channels under a national platform designed to improve the handling of trade-related…"
+    },
+    {
+      "title": "MTN Ghana builds 500 new network sites to improve service quality",
+      "link": "https://www.ghanabusinessnews.com/2026/12/08/mtn-ghana-builds-500-new-network-sites-to-improve-service-quality/",
+      "source": "Ghana Business News",
+      "published": "2026-12-08T07:23:03.000Z",
+      "summary": "Mr Rueben Opata, the Chief Technology Officer of MTN Ghana, says MTN Ghana is building 500 new network sites this year to improve service quality and meet growing demand for data and…"
+    },
+    {
+      "title": "GNA stringer reports alleged assault at Kasseh Market",
+      "link": "https://www.ghanabusinessnews.com/2026/12/08/gna-stringer-reports-alleged-assault-at-kasseh-market/",
+      "source": "Ghana Business News",
+      "published": "2026-12-08T07:17:45.000Z",
+      "summary": "A Ghana News Agency (GNA) stringer has reported an alleged assault and threats against his life while undertaking a follow-up report on sanitation at the Kasseh Market in the Ada East…"
+    },
+    {
+      "title": "Dr. Samuel Boateng presents copies of Beyond Breach to President Kufuor, BoG and business leaders",
+      "link": "https://www.myjoyonline.com/dr-samuel-boateng-presents-copies-of-beyond-breach-to-president-kufuor-bog-and-business-leaders/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T07:04:00.000Z",
+      "summary": "Dr. Samuel Boateng, founder and CEO of Slamm Technologies and author of Beyond Breach: Where AI Meets Governance, has presented copies of his latest publication to a distinguished…"
+    },
     {
       "title": "DRC makes history with landmark identity programme, selects Ghana’s Margins ID Group as strategic partner",
       "link": "https://www.myjoyonline.com/drc-makes-history-with-landmark-identity-programme-selects-ghanas-margins-id-group-as-strategic-partner/",
@@ -986,90 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-04T17:23:05.000Z",
       "summary": "AngloGold Ashanti Obuasi Mine has donated agricultural inputs, equipment, machinery and other assorted items valued at GH¢600,000 to support the 42nd National Farmers’ Day celebration…"
-    },
-    {
-      "title": "Ghana must strengthen cyber defences, not retreat from digital banking – Expert",
-      "link": "https://www.myjoyonline.com/ghana-must-strengthen-cyber-defences-not-retreat-from-digital-banking-expert/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T16:33:52.000Z",
-      "summary": "Financial management and digital finance expert Patrick Botchwey has urged Ghana to strengthen its cybersecurity systems rather than retreat from digital banking following the recent…"
-    },
-    {
-      "title": "Dr David Kwabena Mensah crowned overall National Best Farmer for 2026",
-      "link": "https://www.myjoyonline.com/dr-david-kwabena-mensah-crowned-overall-national-best-farmer-for-2026/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T15:40:21.000Z",
-      "summary": "Dr David Kwabena Mensah from the Bole District in the Savannah Region has been named the Overall National Best Farmer for 2026 at the 42nd National Farmers’ Day celebration in Sunyani."
-    },
-    {
-      "title": "UESD Graduates Urged to Turn Styrofoam Ban Into Business Opportunities",
-      "link": "https://thehighstreetjournal.com/uesd-graduates-urged-to-turn-styrofoam-ban-into-business-opportunities/",
-      "source": "The High Street Journal",
-      "published": "2026-12-04T15:26:00.000Z",
-      "summary": "UESD graduates have been urged to turn Ghana’s impending Styrofoam ban into entrepreneurial opportunities through locally developed sustainable packaging, while the University seeks…"
-    },
-    {
-      "title": "Gov’t to end individual fertiliser distribution; farmers urged to register at service centres",
-      "link": "https://www.myjoyonline.com/govt-to-end-individual-fertiliser-distribution-farmers-urged-to-register-at-service-centres/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T14:48:27.000Z",
-      "summary": "President John Dramani Mahama has announced plans to end the individual distribution of subsidised fertiliser to farmers, with supplies to be channelled through designated Farmer Service…"
-    },
-    {
-      "title": "Ghana must embrace research and technology to transform agriculture – Eric Opoku",
-      "link": "https://www.myjoyonline.com/ghana-must-embrace-research-and-technology-to-transform-agriculture-eric-opoku/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T13:54:19.000Z",
-      "summary": "The Minister for Food and Agriculture, Eric Opoku, says Ghana must take ownership of its agricultural transformation agenda by moving beyond conventional farming methods to embrace…"
-    },
-    {
-      "title": "Mahama calls for urgent measures to reduce Ghana’s food import bill",
-      "link": "https://www.myjoyonline.com/mahama-calls-for-urgent-measures-to-reduce-ghanas-food-import-bill/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T13:54:14.000Z",
-      "summary": "President John Dramani Mahama has called for concerted efforts to reduce Ghana's food import bill, insisting that the country must prioritise domestic production to strengthen food security…"
-    },
-    {
-      "title": "Gov’t allocates GH₵550m to build 10 modern storage centers to manage excess grain – Mahama",
-      "link": "https://www.myjoyonline.com/govt-allocates-gh%e2%82%b5550m-to-build-10-modern-storage-centers-to-manage-excess-grain-mahama/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T13:53:48.000Z",
-      "summary": "President John Mahama says the government has allocated GH¢550 million in the 2027 Budget to construct 10 modern agricultural storage centres to help manage excess grain production and…"
-    },
-    {
-      "title": "I never said I was banning cashew exports – Mahama clarifies 90-day restriction",
-      "link": "https://www.myjoyonline.com/i-never-said-i-was-banning-cashew-exports-mahama-clarifies-90-day-restriction/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T13:48:46.000Z",
-      "summary": "President John Dramani Mahama has clarified that government is not planning to impose a blanket ban on cashew exports, but rather a 90-day delay at the beginning of the harvesting season to…"
-    },
-    {
-      "title": "Gov’t is stepping up enforcement to combat illegal fishing, overfishing – Emelia Arthur",
-      "link": "https://www.myjoyonline.com/govt-is-stepping-up-enforcement-to-combat-illegal-fishing-overfishing-emelia-arthur/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T13:31:02.000Z",
-      "summary": "The Minister for Fisheries and Aquaculture, Emelia Arthur, says the government is strengthening fisheries governance, monitoring and enforcement to combat illegal fishing, overfishing and…"
-    },
-    {
-      "title": "Research, innovation key to modernising Ghana’s agriculture – Eric Opoku",
-      "link": "https://www.myjoyonline.com/research-innovation-key-to-modernising-ghanas-agriculture-eric-opoku/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T13:28:58.000Z",
-      "summary": "The Minister for Food and Agriculture, Eric Opoku, has stressed the importance of science, research, innovation and technology in transforming Ghana’s agricultural sector."
-    },
-    {
-      "title": "Farmers’ Day awards recognise excellence across agricultural value chain – Eric Opoku",
-      "link": "https://www.myjoyonline.com/farmers-day-awards-recognise-excellence-across-agricultural-value-chain-eric-opoku/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T13:28:32.000Z",
-      "summary": "The Minister for Food and Agriculture, Eric Opoku, says the National Farmers’ Day awards are designed to recognise excellence across the agricultural value chain and encourage broader…"
-    },
-    {
-      "title": "Fisheries sector to honour National Best Fisher with GH¢200,000 and truck – Minister",
-      "link": "https://www.myjoyonline.com/fisheries-sector-to-honour-national-best-fisher-with-gh%c2%a2200000-and-truck-minister/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T13:27:18.000Z",
-      "summary": "The fisheries and aquaculture sector is set to reward the overall National Best Fisher for 2026 with GH¢200,000 and a truck in recognition of outstanding contributions to the industry."
     }
   ]
 };
