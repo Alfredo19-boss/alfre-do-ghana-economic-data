@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-08T15:58:44.186Z",
+  "updated": "2026-12-08T16:08:46.384Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Harry wants to reconcile with family but hopes it will not take 10 years",
+      "link": "https://www.myjoyonline.com/harry-wants-to-reconcile-with-family-but-hopes-it-will-not-take-10-years/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T16:00:41.000Z",
+      "summary": "The Duke of Sussex has reiterated his desire to reconcile with his family - adding that \"hopefully it's not going to take 10 years\".",
+      "categories": [
+        "International",
+        "Duke of Sussex",
+        "Prince Harry",
+        "reconcile"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Mahama breaks ground for Accra International Convention Centre to boost business tourism and investment",
       "link": "https://www.myjoyonline.com/mahama-breaks-ground-for-accra-international-convention-centre-to-boost-business-tourism-and-investment/",
@@ -127,21 +141,6 @@ window.GDC_PAPERS = {
         "2026 edition",
         "Ghana Tourism Authority",
         "National Tourism Awards"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Share knowledge to drive environmental action, CSE boss Cheikh Mbow urges",
-      "link": "https://www.myjoyonline.com/share-knowledge-to-drive-environmental-action-cse-boss-cheikh-mbow-urges/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T15:13:32.000Z",
-      "summary": "Scientific knowledge must be shared and put to work if it is to help Africa confront its environmental challenges, Professor Cheikh Mbow, Director-General of Senegal's Centre for Ecological…",
-      "categories": [
-        "National",
-        "News",
-        "CSE",
-        "Environmental",
-        "knowledge"
       ],
       "site": "https://www.myjoyonline.com/"
     },
