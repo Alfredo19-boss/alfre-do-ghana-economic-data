@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-08T13:19:10.545Z",
+  "updated": "2026-12-08T13:29:10.610Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,75 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Obuasi SHTS abuse report to be presented to Parliament today – Manasseh",
+      "link": "https://www.myjoyonline.com/obuasi-shts-abuse-report-to-be-presented-to-parliament-today-manasseh/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T13:24:08.000Z",
+      "summary": "The investigative committee established by the Ghana Education Service (GES) to probe allegations of sexual abuse at Obuasi Senior High Technical School has completed its report, with…",
+      "categories": [
+        "National",
+        "News",
+        "Manasseh Azure Awuni",
+        "Obuasi SHTS abuse report",
+        "Parliament"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Foods that naturally lower cholesterol levels",
+      "link": "https://www.myjoyonline.com/foods-that-naturally-lower-cholesterol-levels/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T13:22:55.000Z",
+      "summary": "Fibre is a carbohydrate that binds cholesterol, which prevents its absorption into the blood.",
+      "categories": [
+        "Health",
+        "Cholesterol",
+        "Food"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Manasseh Azure demands sanctions for GES officials over Obuasi sexual abuse scandal",
+      "link": "https://www.myjoyonline.com/manasseh-azure-demands-sanctions-for-ges-officials-over-obuasi-sexual-abuse-scandal/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T13:22:23.000Z",
+      "summary": "Investigative journalist Manasseh Azure Awuni has called for sanctions against Ghana Education Service (GES) officials who allegedly failed to act on reports of sexual abuse at Obuasi…",
+      "categories": [
+        "Education",
+        "National",
+        "GES officials",
+        "Manasseh Azure",
+        "Obuasi abuse scandal"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "PDS gives ECG 14 days to pay GH¢384.5m or face legal action",
+      "link": "https://www.myjoyonline.com/pds-gives-ecg-14-days-to-pay-gh%c2%a2384-5m-or-face-legal-action/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T13:21:49.000Z",
+      "summary": "Power Distribution Services Ghana Limited (PDS) has given the Electricity Company of Ghana (ECG) 14 days to pay GH¢384.5 million it claims the power distributor has collected on its behalf…",
+      "categories": [
+        "News",
+        "ECG",
+        "PDS"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "World Bank Group highlights skills for success in evolving communications profession",
+      "link": "https://www.myjoyonline.com/world-bank-group-highlights-skills-for-success-in-evolving-communications-profession/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T13:18:27.000Z",
+      "summary": "The World Bank Group (WBG) has engaged students and faculty of the University of Media, Arts and Communication (UniMAC) on the changing demands of the communications profession…",
+      "categories": [
+        "News",
+        "Deo Onyango",
+        "World Bank"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "NPP challenges CDD-JoyNews findings on Bawumia’s use of state aircraft, insists all flights served official duties",
       "link": "https://www.myjoyonline.com/npp-challenges-cdd-joynews-findings-on-bawumias-use-of-state-aircraft-insists-all-flights-served-official-duties/",
@@ -63,77 +132,6 @@ window.GDC_PAPERS = {
         "Football",
         "Black Maidens",
         "Ministry of Sports Recreation"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Goldbod’s weak grip softens cedi performance against dollar ahead of Christmas",
-      "link": "https://www.myjoyonline.com/goldbods-weak-grip-softens-cedi-performance-against-dollar-ahead-of-christmas/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T12:39:15.000Z",
-      "summary": "In the retail market, the pound and euro remained relatively flat at GH¢15.95 and GH¢13.45, while the dollar depreciated by 1.61% to GH¢12.40.",
-      "categories": [
-        "Business",
-        "Economy",
-        "Cedi",
-        "Dollar",
-        "Euro",
-        "Goldbod",
-        "interbank market",
-        "Pound",
-        "retail market"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Mahama highlights strong Ghana-Netherlands ties, calls for deeper trade and investment cooperation",
-      "link": "https://www.myjoyonline.com/mahama-highlights-strong-ghana-netherlands-ties-calls-for-deeper-trade-and-investment-cooperation/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T12:23:50.000Z",
-      "summary": "President John Dramani Mahama has reaffirmed Ghana’s commitment to strengthening its longstanding relationship with the Netherlands, highlighting opportunities for increased trade…",
-      "categories": [
-        "National",
-        "Ghana-Netherlands",
-        "Mahama"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Mother of Henry Nowak’s killer detained after early prison sentence release",
-      "link": "https://www.myjoyonline.com/mother-of-henry-nowaks-killer-detained-after-early-prison-sentence-release/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T12:20:49.000Z",
-      "summary": "The mother of Henry Nowak's killer has been detained under immigration powers after she was released early from her prison sentence, the Home Office has said.",
-      "categories": [
-        "International",
-        "Henry Nowak",
-        "Killer"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "High Court gives parties more time to settle GH¢20m negligence suit over Charles Amissah’s death",
-      "link": "https://www.myjoyonline.com/high-court-gives-parties-more-time-to-settle-gh%c2%a220m-negligence-suit-over-charles-amissahs-death/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T12:17:56.000Z",
-      "summary": "The General Jurisdiction Division of the Accra High Court has granted parties in the case involving hit-and-run victim Charles Amissah, who died in February, more time to continue…",
-      "categories": [
-        "National",
-        "Charles Amissah",
-        "High Court",
-        "Negligence suit"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Beyond diplomatic assurances: Can Ghana trust Russia’s commitment to end the recruitment of Ghanaians for the Ukraine war?",
-      "link": "https://www.myjoyonline.com/beyond-diplomatic-assurances-can-ghana-trust-russias-commitment-to-end-the-recruitment-of-ghanaians-for-the-ukraine-war/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T12:17:22.000Z",
-      "summary": "The Russian Embassy in Ghana subsequently confirmed that Ghanaian citizens would not serve in Russia under military contracts. While this provides some reassurance, the formulation appears…",
-      "categories": [
-        "Comp. Opinion",
-        "HP Opinion 1"
       ],
       "site": "https://www.myjoyonline.com/"
     },

@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-08T13:18:39.610Z",
+  "updated": "2026-12-08T13:28:39.859Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Skytrain Trial: Asamoah Engages Kwabena Adu Kusi as New Counsel; Testimony Set for December 15",
+      "link": "https://thehighstreetjournal.com/skytrain-trial-asamoah-engages-kwabena-adu-kusi-as-new-counsel-testimony-set-for-december-15/",
+      "source": "The High Street Journal",
+      "published": "2026-12-08T13:25:00.000Z",
+      "summary": "Mr Asamoah's previous counsel, Mrs Victoria Barth, withdrew her representation on November 16, 2026, after the trial judge declined to defer his testimony pending the determination of…"
+    },
     {
       "title": "IPOs Explained: What It Means When a Company Goes Public",
       "link": "https://thehighstreetjournal.com/ipos-explained-what-it-means-when-a-company-goes-public/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-04T20:29:00.000Z",
       "summary": "Ghanaian community banks, credit unions and financial sector leaders have secured several top honours at the 2026 Pan-African Financial Inclusion Awards in Kigali, Rwanda, in a strong…"
-    },
-    {
-      "title": "KNUST Agric Science student wins National Best Youth in Poultry Farming",
-      "link": "https://www.myjoyonline.com/knust-agric-science-student-wins-national-best-youth-in-poultry-farming/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T20:21:44.000Z",
-      "summary": "A third-year student of the Kwame Nkrumah University of Science and Technology (KNUST) has won the National Best Youth in Poultry Farming award at the 42nd National Farmers' Day celebration…"
     }
   ]
 };
