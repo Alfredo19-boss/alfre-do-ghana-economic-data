@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-08T04:49:22.683Z",
+  "updated": "2026-12-08T05:09:22.855Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,48 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Ghanaians Must Pray Against Any Power Mishap as Extreme Heat Erodes Country’s Buffers",
+      "link": "https://thehighstreetjournal.com/ghanaians-must-pray-against-any-power-mishap-as-extreme-heat-erodes-countrys-buffers/",
+      "source": "The High Street Journal",
+      "published": "2026-12-08T05:05:00.000Z",
+      "summary": "Extreme heat has pushed Ghana’s peak demand to 4,981 MW against 5,132 MW available generation. With buffers eroded to a razor-thin 150 MW, any single power mishap could trigger widespread…"
+    },
+    {
+      "title": "Ghana’s 500,000-Tonne Fish Deficit Opens Investment Opportunities in Aquaculture Value Chain",
+      "link": "https://thehighstreetjournal.com/ghanas-500000-tonne-fish-deficit-opens-investment-opportunities-in-aquaculture-value-chain/",
+      "source": "The High Street Journal",
+      "published": "2026-12-08T05:03:00.000Z",
+      "summary": "Ghana is pursuing major aquaculture investments to close its 500,000-tonne fish deficit, reduce import dependence, lower production costs, strengthen value chains and create jobs across…"
+    },
+    {
+      "title": "CUTS Urges BoG to Probe & Curb Alleged Extra Fees Charged by Merchants on MoMo Payments",
+      "link": "https://thehighstreetjournal.com/cuts-urges-bog-to-probe-curb-alleged-extra-fees-charged-by-merchants-on-momo-payments/",
+      "source": "The High Street Journal",
+      "published": "2026-12-08T05:02:00.000Z",
+      "summary": "CUTS International Accra has urged the Bank of Ghana to investigate merchants charging extra fees for MoMo payments, warning that the practice disadvantages consumers, undermines digital…"
+    },
+    {
+      "title": "Fmr. Finance Minister Demands Answers to 10 Questions Over GoldBod’s Holdings, Hedging & FX Operations",
+      "link": "https://thehighstreetjournal.com/fmr-finance-minister-demands-answers-to-10-questions-over-goldbods-holdings-hedging-fx-operations/",
+      "source": "The High Street Journal",
+      "published": "2026-12-08T05:01:00.000Z",
+      "summary": "Dr. Amin Adam has posed ten questions demanding transparency on GoldBod’s gold holdings, hedging risks, financial performance and FX allocations, warning of a parliamentary question if…"
+    },
+    {
+      "title": "Ghana’s 70% Local Drug Production Target Opens Investment Window for Indian Pharmaceutical Firms",
+      "link": "https://thehighstreetjournal.com/ghanas-70-local-drug-production-target-opens-investment-window-for-indian-pharmaceutical-firms/",
+      "source": "The High Street Journal",
+      "published": "2026-12-08T05:00:00.000Z",
+      "summary": "Ghana's US$1 billion pharmaceutical investment ambition seeks to attract Indian manufacturers, raise local medicine production to 70%, reduce imports and establish the country as a regional…"
+    },
+    {
+      "title": "Digital Trade Platform Targets Ghana’s Costly Non-Tariff Barriers, Opens New Channel for Businesses",
+      "link": "https://thehighstreetjournal.com/digital-trade-platform-targets-ghanas-costly-non-tariff-barriers-opens-new-channel-for-businesses/",
+      "source": "The High Street Journal",
+      "published": "2026-12-08T05:00:00.000Z",
+      "summary": "Ghana's new digital trade platform seeks to reduce business costs by making non-tariff barriers easier to report, track and resolve, strengthening trade competitiveness and cross-border…"
+    },
     {
       "title": "MTN Ghana Increases Network Investment Tenfold as Data Demand Pressures Infrastructure",
       "link": "https://thehighstreetjournal.com/mtn-ghana-increases-network-investment-tenfold-as-data-demand-pressures-infrastructure/",
@@ -1028,48 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-04T10:44:53.000Z",
       "summary": "In his Farmers’ Day message on Friday, 4 December, Dr Forson paid tribute to the men and women who feed the nation. “You deserve better incomes and a better life for your families!” he…"
-    },
-    {
-      "title": "Ghana’s Farm Labour Crisis, Market Failures Threaten Agricultural Investment and Food Security",
-      "link": "https://thehighstreetjournal.com/ghanas-farm-labour-crisis-market-failures-threaten-agricultural-investment-and-food-security/",
-      "source": "The High Street Journal",
-      "published": "2026-12-04T10:30:00.000Z",
-      "summary": "Rising labour costs, weak markets, land degradation and climate risks are undermining Ghanaian farmers' profitability, threatening agricultural investment, domestic food production, rural…"
-    },
-    {
-      "title": "Mood in German car industry worsens significantly – Ifo Institute",
-      "link": "https://www.ghanabusinessnews.com/2026/12/04/mood-in-german-car-industry-worsens-significantly-ifo-ifo-institute/",
-      "source": "Ghana Business News",
-      "published": "2026-12-04T10:00:20.000Z",
-      "summary": "The mood in the German car industry deteriorated in November, with the ifo Institute's business climate index falling from minus 4.1 points in October to minus 12 points."
-    },
-    {
-      "title": "GSTS @117: Alumni Equip Students with 3D Printing, Robotics Skills",
-      "link": "https://thehighstreetjournal.com/gsts-117-alumni-equip-students-with-3d-printing-robotics-skills/",
-      "source": "The High Street Journal",
-      "published": "2026-12-04T09:43:06.000Z",
-      "summary": "GSTS alumni are supporting practical technical education through a STEM programme introducing students to 3D printing, robotics, artificial intelligence and aviation, with the aim of…"
-    },
-    {
-      "title": "Saint Lucia invites Ghanaian businesses to explore investment opportunities",
-      "link": "https://www.ghanabusinessnews.com/2026/12/04/saint-lucia-invites-ghanaian-businesses-to-explore-investment-opportunities/",
-      "source": "Ghana Business News",
-      "published": "2026-12-04T09:27:11.000Z",
-      "summary": "Saint Lucia has invited Ghanaian businesses and investors to explore opportunities in its tourism, manufacturing, infrastructure, real estate and blue economy sectors to deepen economic…"
-    },
-    {
-      "title": "AU levy could generate $1.2b annually – says Mahama",
-      "link": "https://www.ghanabusinessnews.com/2026/12/04/au-levy-could-generate-1-2b-annually-says-mahama/",
-      "source": "Ghana Business News",
-      "published": "2026-12-04T08:33:29.000Z",
-      "summary": "President John Dramani Mahama has urged African Union (AU) member states to fully implement a 0.2 per cent import levy to generate an estimated $1.2 billion annually and reduce the Union's…"
-    },
-    {
-      "title": "Court remands uncle, niece over suspected cannabis trade",
-      "link": "https://www.ghanabusinessnews.com/2026/12/04/court-remands-uncle-niece-over-suspected-cannabis-trade/",
-      "source": "Ghana Business News",
-      "published": "2026-12-04T08:04:33.000Z",
-      "summary": "The Odumase-Krobo Circuit Court has remanded an uncle and his niece over the alleged possession and distribution of suspected cannabis at Sra, a suburb of Somanya in the Eastern Region."
     }
   ]
 };

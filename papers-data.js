@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-08T04:49:52.608Z",
+  "updated": "2026-12-08T05:09:53.178Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,7 +21,7 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
-      "title": "Okada, aboboyaa and taxis are not exempted fromTraffitech-GH",
+      "title": "Road Safety Campaign: Okada, aboboyaa and taxis are not exempt from Traffitech-GH",
       "link": "https://www.myjoyonline.com/okada-aboboyaa-and-taxis-are-not-exempted-fromtraffitech-gh/",
       "source": "MyJoyOnline",
       "published": "2026-12-08T04:02:27.000Z",
