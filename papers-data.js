@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-08T12:19:11.082Z",
+  "updated": "2026-12-08T12:29:10.324Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,32 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Mahama highlights strong Ghana-Netherlands ties, calls for deeper trade and investment cooperation",
+      "link": "https://www.myjoyonline.com/mahama-highlights-strong-ghana-netherlands-ties-calls-for-deeper-trade-and-investment-cooperation/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T12:23:50.000Z",
+      "summary": "President John Dramani Mahama has reaffirmed Ghana’s commitment to strengthening its longstanding relationship with the Netherlands, highlighting opportunities for increased trade…",
+      "categories": [
+        "National",
+        "Ghana-Netherlands",
+        "Mahama"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Mother of Henry Nowak’s killer detained after early prison sentence release",
+      "link": "https://www.myjoyonline.com/mother-of-henry-nowaks-killer-detained-after-early-prison-sentence-release/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T12:20:49.000Z",
+      "summary": "The mother of Henry Nowak's killer has been detained under immigration powers after she was released early from her prison sentence, the Home Office has said.",
+      "categories": [
+        "International",
+        "Henry Nowak",
+        "Killer"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "High Court gives parties more time to settle GH¢20m negligence suit over Charles Amissah’s death",
       "link": "https://www.myjoyonline.com/high-court-gives-parties-more-time-to-settle-gh%c2%a220m-negligence-suit-over-charles-amissahs-death/",
@@ -100,36 +126,6 @@ window.GDC_PAPERS = {
         "Accra",
         "Akpe Experience 2026",
         "Bethel Revival Choir"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Fredima honoured at 2026 Guinness Ghana DJ Awards with $2,000 cash gift and EV experience",
-      "link": "https://www.myjoyonline.com/fredima-honoured-at-2026-guinness-ghana-dj-awards-with-2000-cash-gift-and-ev-experience/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T12:03:56.000Z",
-      "summary": "Veteran Ghanaian music producer, sound engineer and industry icon Fred Kyei Mensah, popularly known as Fredima, was honoured with the Special Recognition Award (Culture Enabler) at the 2026…",
-      "categories": [
-        "Events",
-        "Music",
-        "News",
-        "2026 Guinness Ghana DJ Awards",
-        "Fredima"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Over-regulation could kill innovation – AI experts to governments and regulators at GITEX Summit",
-      "link": "https://www.myjoyonline.com/over-regulation-could-kill-innovation-ai-experts-to-governments-and-regulators-at-gitex-summit/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T12:01:27.000Z",
-      "summary": "At the opening panel discussion at the Dubai World Trade Centre in the United Arab Emirates, experts believe regulation is needed at a measured pace.",
-      "categories": [
-        "Business",
-        "Technology",
-        "AI",
-        "GITEX Summit",
-        "Omar Sultan"
       ],
       "site": "https://www.myjoyonline.com/"
     },
