@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-08T16:28:43.914Z",
+  "updated": "2026-12-08T16:38:45.869Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,34 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "SSNIT to rebuild La Palm Royal Beach Hotel, redevelop beachfront – Mahama",
+      "link": "https://www.myjoyonline.com/ssnit-to-rebuild-la-palm-royal-beach-hotel-redevelop-beachfront-mahama/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T16:27:18.000Z",
+      "summary": "President John Mahama has announced plans by the Social Security and National Insurance Trust (SSNIT) to rebuild the La Palm Royal Beach Hotel into a modern hospitality facility and…",
+      "categories": [
+        "National",
+        "La Palm Royal Beach Hotel",
+        "SSNIT"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Gender Minister lauds The Multimedia Group for amplifying marginalised voices through Impact Makers Foundation",
+      "link": "https://www.myjoyonline.com/gender-minister-lauds-the-multimedia-group-for-amplifying-marginalised-voices-through-impact-makers-foundation/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T16:22:51.000Z",
+      "summary": "The Minister for Gender, Children and Social Protection has commended the Multimedia Group for its commitment to public interest journalism and its efforts to amplify the voices of…",
+      "categories": [
+        "HP News 1",
+        "National",
+        "Dr. Agnes Naa Momo Lartey",
+        "Impact Makers Foundation",
+        "Multimedia Group"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Gender Minister lauds Multimedia Group for amplifying marginalised voices through Impact Makers Foundation",
       "link": "https://www.myjoyonline.com/gender-minister-lauds-multimedia-group-for-amplifying-marginalised-voices-through-impact-makers-foundation/",
@@ -116,19 +144,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "NACOC grows from 7 to 81 district commands, reports 400 arrests and GH¢6.9m in restrained assets",
-      "link": "https://www.myjoyonline.com/nacoc-grows-from-7-to-81-district-commands-reports-400-arrests-and-gh%c2%a26-9m-in-restrained-assets/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T15:50:18.000Z",
-      "summary": "The Narcotics Control Commission (NACOC) says it now has district commands in all 16 regions for the first time. It has expanded from 7 to 81 commands since its leadership changed in March…",
-      "categories": [
-        "National",
-        "Assets",
-        "NACOC"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Obuasi SHTS headmaster Zakaria Abdulai dismissed by GES for 'sexual misconduct', 16 others sanctioned - Education Minister tells Parliament",
       "link": "https://www.graphic.com.gh/news/general-news/obuasi-shts-headmaster-zakaria-abdulai-dismissed-by-ges-for-sexual-misconduct-16-others-sanctioned-education-minister-tells-parliament.html",
       "source": "Daily Graphic",
@@ -138,22 +153,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Sexual harassment, abuse have no place in Ghana’s schools -Education Minister",
-      "link": "https://www.myjoyonline.com/sexual-harassment-abuse-have-no-place-in-ghanas-schools-education-minister/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T15:29:37.000Z",
-      "summary": "Education Minister Haruna Iddrisu has warned that sexual harassment, exploitation, intimidation and abuse of authority will not be tolerated in Ghana's educational institutions.",
-      "categories": [
-        "Education",
-        "National",
-        "News",
-        "Abuse",
-        "Education Minister",
-        "Sexual Harassment"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "SkyTrain trial: Court gives Asamoah's new lawyer one week to prepare",

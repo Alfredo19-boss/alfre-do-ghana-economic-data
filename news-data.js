@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-08T16:28:41.155Z",
+  "updated": "2026-12-08T16:38:42.508Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -15,12 +15,26 @@ window.GDC_NEWS = {
   "log": [
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (not an RSS/Atom feed)",
-    "The High Street Journal: failed (HTTP 403)",
+    "The High Street Journal: 10/10 stories",
     "Ghana Business News: 4/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Mahama Breaks Ground for Accra Convention Centre to Boost Business, Tourism and Job Creation",
+      "link": "https://thehighstreetjournal.com/mahama-breaks-ground-for-accra-convention-centre-to-boost-business-tourism-and-job-creation/",
+      "source": "The High Street Journal",
+      "published": "2026-12-08T16:25:09.000Z",
+      "summary": "The SSNIT-funded facility, expected to accommodate more than 3,000 delegates, is intended to position Ghana as a leading destination for international conferences, exhibitions and business…"
+    },
+    {
+      "title": "Limited Financial Education Could Worsen Poverty and Household Financial Insecurity",
+      "link": "https://thehighstreetjournal.com/limited-financial-education-could-worsen-poverty-and-household-financial-insecurity/",
+      "source": "The High Street Journal",
+      "published": "2026-12-08T16:23:42.000Z",
+      "summary": "Limited practical financial education is leaving young people inadequately prepared for managing income, household expenses, borrowing, and long-term financial commitments."
+    },
     {
       "title": "Africa’s Intra-Regional Trade Falls 5% as Exports Weaken in Third Quarter",
       "link": "https://thehighstreetjournal.com/africas-intra-regional-trade-falls-5/",
@@ -1056,20 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-05T01:28:00.000Z",
       "summary": "A loan product designed to help cocoa farmers and buyers overcome seasonal cash-flow difficulties has earned the Ajumako Enyan Essiam District Teachers’ Co-operative Credit Union…"
-    },
-    {
-      "title": "Ghana overtakes Nigeria as Africa’s best-performing stock market",
-      "link": "https://www.myjoyonline.com/ghana-overtakes-nigeria-as-africas-best-performing-stock-market/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T23:47:00.000Z",
-      "summary": "Ghana’s stock market has overtaken Nigeria’s as Africa’s best-performing equities market this year in local-currency terms, as a sharp retreat in Dangote Petroleum Refinery and…"
-    },
-    {
-      "title": "Wa Community Cooperative Credit Union wins Digital Transformation Award at Pan-African Awards in Kigali",
-      "link": "https://www.myjoyonline.com/wa-community-cooperative-credit-union-wins-digital-transformation-award-at-pan-african-awards-in-kigali/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T22:36:00.000Z",
-      "summary": "The Wa Community Co-operative Credit Union (WACCU) has won continental recognition for its investment in digital banking, following a major upgrade of its technology infrastructure to make…"
     }
   ]
 };
