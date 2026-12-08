@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-08T11:39:10.804Z",
+  "updated": "2026-12-08T11:49:10.102Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,62 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Bond market: Turnover surged 111% to GH¢8.80bn",
+      "link": "https://www.myjoyonline.com/bond-market-turnover-surged-111-to-gh%c2%a28-80bn/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T11:47:19.000Z",
+      "summary": "Trading activity was concentrated in the 2031-2034 maturity segment, which accounted for 63.28% of total turnover at a weighted-average Yield-To-Maturity (YTM) of 14.52%.",
+      "categories": [
+        "Business",
+        "Stocks",
+        "BoG",
+        "Bond market",
+        "GSE",
+        "turnover",
+        "YTM"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Fire razes six-bedroom house at Akyem Asene",
+      "link": "https://www.graphic.com.gh/news/general-news/fire-razes-six-bedroom-house-at-akyem-asene.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-08T11:46:05.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Aayalolo needs up to 200 buses to meet commuter demand – GAPTE",
+      "link": "https://www.myjoyonline.com/aayalolo-needs-up-to-200-buses-to-meet-commuter-demand-gapte/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T11:45:54.000Z",
+      "summary": "The Greater Accra Passenger Transport Executive (GAPTE) says the Aayalolo Bus Rapid Transit (BRT) system requires between 180 and 200 buses to adequately meet commuter demand and improve…",
+      "categories": [
+        "National",
+        "Aayalolo",
+        "Accra",
+        "GAPTE"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Nearly two-thirds of Ghanaians still rely on traditional cooking methods – World Bank",
+      "link": "https://www.myjoyonline.com/nearly-two-thirds-of-ghanaians-still-rely-on-traditional-cooking-methods-world-bank/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T11:38:41.000Z",
+      "summary": "Nearly two-thirds of Ghanaians continue to depend on rudimentary stoves and traditional cooking methods, exposing households to harmful smoke, worsening environmental degradation and…",
+      "categories": [
+        "National",
+        "Clean Cooking Policy",
+        "Ghanaians",
+        "rudimentary stoves"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Social media to be banned for under-16s from May",
       "link": "https://www.myjoyonline.com/social-media-to-be-banned-for-under-16s-from-may/",
@@ -89,49 +145,6 @@ window.GDC_PAPERS = {
         "Africa",
         "UK",
         "Zimbabwe"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Age Industries wins MTN Ghana’s inaugural business pitch competition",
-      "link": "https://www.myjoyonline.com/age-industries-wins-mtn-ghanas-inaugural-business-pitch-competition/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T11:03:09.000Z",
-      "summary": "Age Industries and Trading Company Limited has emerged as the overall winner of MTN Ghana’s inaugural National Business Pitch Competition, taking home the ultimate prize of GH¢300,000 to…",
-      "categories": [
-        "National",
-        "Telecom",
-        "Age Industrie",
-        "Ghana",
-        "MTN"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Mahama to cut sod for SSNIT’s 3,000-seat Accra Convention Centre",
-      "link": "https://www.myjoyonline.com/mahama-to-cut-sod-for-ssnits-3000-seat-accra-convention-centre/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T11:02:19.000Z",
-      "summary": "Ghana is set to take another step towards expanding its capacity to host major international conferences, with President John Dramani Mahama scheduled to cut the sod for a new Accra…",
-      "categories": [
-        "National",
-        "Accra convention centre",
-        "Mahama",
-        "SSNIT"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Kenya court declares $2.5bn US health deal unconstitutional",
-      "link": "https://www.myjoyonline.com/kenya-court-declares-2-5bn-us-health-deal-unconstitutional/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T10:58:30.000Z",
-      "summary": "Kenya's High Court has declared a $2.5bn (£1.9bn) health funding deal with the US unconstitutional, following a legal challenge over concerns about the privacy of citizens' medical data.",
-      "categories": [
-        "International",
-        "court",
-        "Kenya",
-        "US"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -209,17 +222,6 @@ window.GDC_PAPERS = {
       "summary": "",
       "categories": [
         "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "GCB Bank Corporate Banking Team renovates Bishop Girls School",
-      "link": "https://www.graphic.com.gh/news/education/ghana-news-gcb-bank-corporate-banking-team-renovates-bishop-girls-school.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-08T07:04:31.000Z",
-      "summary": "",
-      "categories": [
-        "Education"
       ],
       "site": "https://www.graphic.com.gh/"
     },
