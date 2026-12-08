@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-08T00:19:54.868Z",
+  "updated": "2026-12-08T00:29:54.157Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,45 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Finding out about Huang’s affair was ‘not good’, Nvidia’s top lawyer says",
+      "link": "https://www.myjoyonline.com/finding-out-about-huangs-affair-was-not-good-nvidias-top-lawyer-says/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T00:25:00.000Z",
+      "summary": "Nvidia's top lawyer said he did not know about Jensen Huang's affair with an alleged Chinese spy until it was reported in the media, adding that finding out that way was \"not good\".",
+      "categories": [
+        "International",
+        "Jensen Huang",
+        "Nvidia"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "White House uses $300m in settlement funds for Trump’s DC projects",
+      "link": "https://www.myjoyonline.com/white-house-uses-300m-in-settlement-funds-for-trumps-dc-projects/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T00:19:29.000Z",
+      "summary": "The Trump administration has used over $300m (£230m) in legal settlement payments to help fund Donald Trump's large-scale \"beautification\" projects in Washington DC, officials have…",
+      "categories": [
+        "News",
+        "Donald Trump",
+        "White House"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Maresca ‘did not speak’ about charges when joining Man City",
+      "link": "https://www.myjoyonline.com/maresca-did-not-speak-about-charges-when-joining-man-city/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T00:17:00.000Z",
+      "summary": "Manchester City manager Enzo Maresca says he \"did not speak\" to the club about its financial charges when he replaced Pep Guardiola in the summer and \"fully trusts\" the people in charge.",
+      "categories": [
+        "Football",
+        "Enzo Maresca",
+        "Man City"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Man Utd drawn away to Chelsea in FA Cup third round",
       "link": "https://www.myjoyonline.com/man-utd-drawn-away-to-chelsea-in-fa-cup-third-round/",
@@ -86,49 +125,6 @@ window.GDC_PAPERS = {
         "Football",
         "Football star",
         "South Africa"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "South Africa’s ports face fresh disruption after cyber threat",
-      "link": "https://www.myjoyonline.com/south-africas-ports-face-fresh-disruption-after-cyber-threat/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T23:14:00.000Z",
-      "summary": "South Africa's state-owned freight transport company, Transnet, has declared force majeure after a cyber threat disrupted operations at five of its container terminals.",
-      "categories": [
-        "Africa",
-        "Cyber threat",
-        "South Africa ports",
-        "Transnet"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Financial independence will empower ruling parties to challenge presidents – Haruna Mohammed",
-      "link": "https://www.myjoyonline.com/financial-independence-will-empower-ruling-parties-to-challenge-presidents-haruna-mohammed/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T23:03:00.000Z",
-      "summary": "Deputy General Secretary of the New Patriotic Party (NPP), Haruna Mohammed, has called for legal reforms to allow political parties to engage in commercial activities and reduce their…",
-      "categories": [
-        "Politics",
-        "Haruna Mohammed",
-        "NPP Deputy General Secretary",
-        "political party financing"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "NPP’s Haruna Mohammed wants political parties legally empowered to do business",
-      "link": "https://www.myjoyonline.com/npps-haruna-mohammed-wants-political-parties-legally-empowered-to-do-business/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T22:40:00.000Z",
-      "summary": "Deputy General Secretary of the New Patriotic Party (NPP), Haruna Mohammed, is advocating for reforms to Ghana’s political party financing laws to allow political parties to engage in…",
-      "categories": [
-        "HP News 7",
-        "Politics",
-        "Haruna Mohammed",
-        "NPP",
-        "political party financing"
       ],
       "site": "https://www.myjoyonline.com/"
     },
