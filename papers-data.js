@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-08T05:49:54.436Z",
+  "updated": "2026-12-08T05:54:53.803Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,34 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "DRC makes history with landmark identity programme, selects Ghana’s Margins ID Group as strategic partner",
+      "link": "https://www.myjoyonline.com/drc-makes-history-with-landmark-identity-programme-selects-ghanas-margins-id-group-as-strategic-partner/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T05:49:03.000Z",
+      "summary": "(15-year partnership with ONIP will see Margins design, build, finance, co-operate and transfer the country’s national ID system, with first identity cards free for every citizen.) For more…",
+      "categories": [
+        "National",
+        "Technology",
+        "DR Congo",
+        "DRC",
+        "Margins"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ghana assures Indian pharmaceutical firms of support to expand investments",
+      "link": "https://www.myjoyonline.com/ghana-assures-indian-pharmaceutical-firms-of-support-to-expand-investments/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T05:48:00.000Z",
+      "summary": "The Government of Ghana has assured Indian pharmaceutical companies and other investors of its commitment to creating a conducive business environment to support their operations and…",
+      "categories": [
+        "National",
+        "Ghana",
+        "Investments"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Women must shape policy, not just hold office – ECOWAS Parliament Speaker",
       "link": "https://www.myjoyonline.com/women-must-shape-policy-not-just-hold-office-ecowas-parliament-speaker-2/",
@@ -96,33 +124,6 @@ window.GDC_PAPERS = {
         "National",
         "Aquaculture",
         "Government"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "GRA records improvement in VAT compliance at Pokuase Interchange",
-      "link": "https://www.myjoyonline.com/gra-records-improvement-in-vat-compliance-at-pokuase-interchange/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T05:05:00.000Z",
-      "summary": "The Ghana Revenue Authority (GRA) has recorded an improvement in Value Added Tax (VAT) compliance among vehicles transporting goods following a second enforcement exercise at the Pokuase…",
-      "categories": [
-        "National",
-        "GRA",
-        "Pokuase interchange",
-        "VAT"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "GMTF rallies Ashanti chiefs, businesses in fight against financial burden of chronic diseases",
-      "link": "https://www.myjoyonline.com/gmtf-rallies-ashanti-chiefs-businesses-in-fight-against-financial-burden-of-chronic-diseases/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T04:25:00.000Z",
-      "summary": "The Ghana Medical Trust Fund (GMTF) has called on traditional authorities, corporate organisations and businesses in the Ashanti Region to join forces with the Fund to protect vulnerable…",
-      "categories": [
-        "Health",
-        "chronic diseases",
-        "Ghana Medical Trust Fund (GMTF)"
       ],
       "site": "https://www.myjoyonline.com/"
     },

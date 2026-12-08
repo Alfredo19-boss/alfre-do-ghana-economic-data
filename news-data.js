@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-08T05:49:22.710Z",
+  "updated": "2026-12-08T05:54:23.694Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "DRC makes history with landmark identity programme, selects Ghana’s Margins ID Group as strategic partner",
+      "link": "https://www.myjoyonline.com/drc-makes-history-with-landmark-identity-programme-selects-ghanas-margins-id-group-as-strategic-partner/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T05:49:03.000Z",
+      "summary": "(15-year partnership with ONIP will see Margins design, build, finance, co-operate and transfer the country’s national ID system, with first identity cards free for every citizen.) For more…"
+    },
     {
       "title": "Emirates Banks on Inflight Technology to Raise Competition for Global Travellers",
       "link": "https://thehighstreetjournal.com/emirates-banks-on-inflight-technology-to-raise-competition-for-global-travellers/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-04T13:27:18.000Z",
       "summary": "The fisheries and aquaculture sector is set to reward the overall National Best Fisher for 2026 with GH¢200,000 and a truck in recognition of outstanding contributions to the industry."
-    },
-    {
-      "title": "Feed Ghana Programme to transform farming into a wealth-generating business – Eric Opoku",
-      "link": "https://www.myjoyonline.com/feed-ghana-programme-to-transform-farming-into-a-wealth-generating-business-eric-opoku/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T13:26:54.000Z",
-      "summary": "The Minister for Food and Agriculture, Eric Opoku, says the government is working to transform Ghana’s agricultural sector from predominantly subsistence farming into a modern, commercially…"
     }
   ]
 };
