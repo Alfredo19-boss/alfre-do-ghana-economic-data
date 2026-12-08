@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-08T03:09:54.861Z",
+  "updated": "2026-12-08T03:39:53.231Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Revise Political Parties Act to strengthen financial accountability – Haruna Mohammed",
+      "link": "https://www.myjoyonline.com/revise-political-parties-act-to-strengthen-financial-accountability-haruna-mohammed/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T02:13:00.000Z",
+      "summary": "Deputy General Secretary of the New Patriotic Party (NPP), Haruna Mohammed, has called for a review of the Political Parties Act to strengthen financial accountability, promote…",
+      "categories": [
+        "Politics",
+        "Haruna Mohammed",
+        "NPP",
+        "Political parties Act",
+        "political party financing"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "US pilot found with cocaine at Heathrow sentenced",
       "link": "https://www.myjoyonline.com/us-pilot-found-with-cocaine-at-heathrow-sentenced/",
@@ -112,19 +127,6 @@ window.GDC_PAPERS = {
         "Leny Yoro",
         "Mauricio Pochettino",
         "Premier League"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Bezos consortium wins approval to buy Liverpool stake",
-      "link": "https://www.myjoyonline.com/bezos-consortium-wins-approval-to-buy-liverpool-stake/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T23:38:00.000Z",
-      "summary": "A consortium including Amazon founder Jeff Bezos has been approved by regulators to buy close to 40% of Liverpool from owners Fenway Sports Group.",
-      "categories": [
-        "Football",
-        "Jeff Bezos",
-        "Liverpool"
       ],
       "site": "https://www.myjoyonline.com/"
     },
