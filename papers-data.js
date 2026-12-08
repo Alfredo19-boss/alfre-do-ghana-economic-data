@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-08T05:09:53.178Z",
+  "updated": "2026-12-08T05:19:52.484Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "GRA records improvement in VAT compliance at Pokuase Interchange",
+      "link": "https://www.myjoyonline.com/gra-records-improvement-in-vat-compliance-at-pokuase-interchange/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T05:05:00.000Z",
+      "summary": "The Ghana Revenue Authority (GRA) has recorded an improvement in Value Added Tax (VAT) compliance among vehicles transporting goods following a second enforcement exercise at the Pokuase…",
+      "categories": [
+        "National",
+        "GRA",
+        "Pokuase interchange",
+        "VAT"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Road Safety Campaign: Okada, aboboyaa and taxis are not exempt from Traffitech-GH",
       "link": "https://www.myjoyonline.com/okada-aboboyaa-and-taxis-are-not-exempted-fromtraffitech-gh/",
@@ -111,20 +125,6 @@ window.GDC_PAPERS = {
         "Top Story",
         "Inusah Fuseini",
         "political party financing"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Australia police arrest accountant accused of spying for China",
-      "link": "https://www.myjoyonline.com/australia-police-arrest-accountant-accused-of-spying-for-china/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T02:50:11.000Z",
-      "summary": "Police have arrested an accountant on suspicion of spying for China, accusing him of hiring a private investigator to collect the personal details of a Hong Kong pro-democracy activist…",
-      "categories": [
-        "International",
-        "Australia",
-        "China",
-        "Spy"
       ],
       "site": "https://www.myjoyonline.com/"
     },
