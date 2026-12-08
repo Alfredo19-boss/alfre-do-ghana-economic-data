@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-08T16:08:46.384Z",
+  "updated": "2026-12-08T16:18:44.416Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,34 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+      "link": "https://www.myjoyonline.com/alexandria-ocasio-cortez-to-run-for-senate-in-2028/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T16:11:50.000Z",
+      "summary": "Democratic Representative Alexandria Ocasio-Cortez has announced she will run for a Senate seat in New York in 2028.",
+      "categories": [
+        "International",
+        "Alexandria Ocasio-Cortez",
+        "Senate"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "GMTF Administrator inspects Ridge Hospital site ahead of $10m KGL diagnostic centre construction",
+      "link": "https://www.myjoyonline.com/gmtf-administrator-inspects-ridge-hospital-site-ahead-of-10m-kgl-diagnostic-centre-construction/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T16:09:03.000Z",
+      "summary": "The Administrator of the Ghana Medical Trust Fund (GMTF), Adjoa Obuobia Darko-Opoku, has inspected the site for a proposed $10 million Diagnostic and Imaging Centre at the Greater Accra…",
+      "categories": [
+        "National",
+        "News",
+        "GMTF",
+        "KGL",
+        "Obuobia Darko-Opoku"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Harry wants to reconcile with family but hopes it will not take 10 years",
       "link": "https://www.myjoyonline.com/harry-wants-to-reconcile-with-family-but-hopes-it-will-not-take-10-years/",
@@ -110,37 +138,6 @@ window.GDC_PAPERS = {
         "Opinion",
         "Africa",
         "Governance"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Obuasi SHTS abuse: Government promises stronger reporting systems, student protection",
-      "link": "https://www.myjoyonline.com/obuasi-shts-abuse-government-promises-stronger-reporting-systems-student-protection/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T15:28:21.000Z",
-      "summary": "The government has announced plans to strengthen student protection and reporting systems across Ghana's secondary schools following allegations of sexual abuse involving female students at…",
-      "categories": [
-        "Education",
-        "National",
-        "News",
-        "Government",
-        "Obuasi SHTS",
-        "Obuasi SHTS abuse"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "GTA to host 2026 National Tourism Awards on December 18",
-      "link": "https://www.myjoyonline.com/gta-to-host-2026-national-tourism-awards-on-december-18/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T15:27:00.000Z",
-      "summary": "The Ghana Tourism Authority (GTA) is preparing to host the 2026 National Tourism Awards on Friday, 18 December, to recognise excellence and outstanding contributions to Ghana’s tourism…",
-      "categories": [
-        "News",
-        "Travel and Tourism",
-        "2026 edition",
-        "Ghana Tourism Authority",
-        "National Tourism Awards"
       ],
       "site": "https://www.myjoyonline.com/"
     },

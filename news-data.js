@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-08T16:08:43.298Z",
+  "updated": "2026-12-08T16:18:42.084Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -496,6 +496,13 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-07T07:33:28.000Z",
       "summary": "Multimedia Group Limited will serve as the official media partner for the second edition of the National Chicken Festival, scheduled for Thursday, December 24, 2026, at Independence Square…"
+    },
+    {
+      "title": "Youth group cites KGL boss as model for private-sector growth, urges government support",
+      "link": "https://www.myjoyonline.com/youth-group-cites-kgl-boss-as-model-for-private-sector-growth-urges-government-support/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-07T07:33:28.000Z",
+      "summary": "Youth in Accountable Governance has called on the government to provide greater support for Ghanaian entrepreneurs who contribute to job creation and national development, citing the work…"
     },
     {
       "title": "FACT-CHECK: Energy Minister Jinapor’s claim that Ghana has Africa’s highest number of electric vehicles FALSE",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-04T22:36:00.000Z",
       "summary": "The Wa Community Co-operative Credit Union (WACCU) has won continental recognition for its investment in digital banking, following a major upgrade of its technology infrastructure to make…"
-    },
-    {
-      "title": "No cashew export ban, only 90-day delay – Mahama clarifies",
-      "link": "https://www.myjoyonline.com/no-cashew-export-ban-only-90-day-delay-mahama-clarifies/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T22:32:04.000Z",
-      "summary": "President John Dramani Mahama has dismissed reports that his government intends to ban cashew exports, explaining that the proposed policy will only delay shipments for three months at the…"
     }
   ]
 };
