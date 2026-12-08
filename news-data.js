@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-08T05:19:22.785Z",
+  "updated": "2026-12-08T05:29:22.557Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -15,7 +15,7 @@ window.GDC_NEWS = {
   "log": [
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (not an RSS/Atom feed)",
-    "The High Street Journal: 10/10 stories",
+    "The High Street Journal: failed (HTTP 403)",
     "Ghana Business News: 2/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: 0/0 stories"
@@ -62,6 +62,13 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-08T05:00:00.000Z",
       "summary": "Ghana's new digital trade platform seeks to reduce business costs by making non-tariff barriers easier to report, track and resolve, strengthening trade competitiveness and cross-border…"
+    },
+    {
+      "title": "Fairtrade Africa launches fairer futures to secure cocoa farmers’ livelihoods",
+      "link": "https://www.myjoyonline.com/fairtrade-africa-launches-fairer-futures-to-secure-cocoa-farmers-livelihoods/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T04:05:00.000Z",
+      "summary": "The global cocoa industry is at a defining moment, and behind fluctuations in international cocoa prices lies a deeper challenge: the livelihoods of millions of farmers who sustain the…"
     },
     {
       "title": "MTN Ghana Increases Network Investment Tenfold as Data Demand Pressures Infrastructure",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-04T11:30:00.000Z",
       "summary": "MMFL has cautioned mobile money customers against festive season fraud, urging them to verify contacts, protect confidential information and avoid approving unsolicited transactions."
-    },
-    {
-      "title": "Commercial agriculture to get major share of US$10bn New Economy investment",
-      "link": "https://www.myjoyonline.com/commercial-agriculture-to-get-major-share-of-us10bn-new-economy-investment/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T10:44:53.000Z",
-      "summary": "In his Farmers’ Day message on Friday, 4 December, Dr Forson paid tribute to the men and women who feed the nation. “You deserve better incomes and a better life for your families!” he…"
     }
   ]
 };

@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-08T05:19:52.484Z",
+  "updated": "2026-12-08T05:29:52.636Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -31,6 +31,20 @@ window.GDC_PAPERS = {
         "GRA",
         "Pokuase interchange",
         "VAT"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Fairtrade Africa launches fairer futures to secure cocoa farmers’ livelihoods",
+      "link": "https://www.myjoyonline.com/fairtrade-africa-launches-fairer-futures-to-secure-cocoa-farmers-livelihoods/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T04:05:00.000Z",
+      "summary": "The global cocoa industry is at a defining moment, and behind fluctuations in international cocoa prices lies a deeper challenge: the livelihoods of millions of farmers who sustain the…",
+      "categories": [
+        "Agribusiness",
+        "National",
+        "Cocoa",
+        "Fairtrade Africa"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -109,20 +123,6 @@ window.GDC_PAPERS = {
       "categories": [
         "HP News 4",
         "Politics",
-        "Inusah Fuseini",
-        "political party financing"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "State must fund political parties to demand accountability – Inusah Fuseini",
-      "link": "https://www.myjoyonline.com/state-must-fund-political-parties-to-demand-accountability-inusah-fuseini/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T02:53:00.000Z",
-      "summary": "Former Tamale Central MP Inusah Fuseini has called for the state to fund political parties as part of broader reforms to strengthen transparency and accountability in Ghana’s campaign…",
-      "categories": [
-        "Politics",
-        "Top Story",
         "Inusah Fuseini",
         "political party financing"
       ],
