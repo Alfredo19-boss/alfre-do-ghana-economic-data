@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-08T05:54:53.803Z",
+  "updated": "2026-12-08T05:59:54.576Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Pleyo chief adjudged Yilo Krobo Overall Best Farmer",
+      "link": "https://www.myjoyonline.com/pleyo-chief-adjudged-yilo-krobo-overall-best-farmer/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T05:54:00.000Z",
+      "summary": "Abraham Piorga, the Dadematse (community chief) of Pleyo, near Oterkpolu in the Yilo Krobo Municipality, has been adjudged the Overall Best Farmer at the 42nd National Farmers’ Day…",
+      "categories": [
+        "National",
+        "Farmer",
+        "Krobo"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "DRC makes history with landmark identity programme, selects Ghana’s Margins ID Group as strategic partner",
       "link": "https://www.myjoyonline.com/drc-makes-history-with-landmark-identity-programme-selects-ghanas-margins-id-group-as-strategic-partner/",
@@ -110,20 +123,6 @@ window.GDC_PAPERS = {
         "National",
         "Chief",
         "Farmers"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Government pursues industrial-scale aquaculture to bridge fish supply deficit",
-      "link": "https://www.myjoyonline.com/government-pursues-industrial-scale-aquaculture-to-bridge-fish-supply-deficit/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T05:12:00.000Z",
-      "summary": "Government is pursuing the establishment of a Ghana Aquaculture Economic Zone to boost fish production and help close the country’s annual fish supply deficit of about 500,000 metric tonnes.",
-      "categories": [
-        "HP News 8",
-        "National",
-        "Aquaculture",
-        "Government"
       ],
       "site": "https://www.myjoyonline.com/"
     },
