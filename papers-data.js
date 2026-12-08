@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-08T16:38:45.869Z",
+  "updated": "2026-12-08T16:48:45.499Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,37 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Sarkodie petitions CHRAJ over alleged police, National Security raid on property",
+      "link": "https://www.myjoyonline.com/sarkodie-petitions-chraj-over-alleged-police-national-security-raid-on-property/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T16:35:53.000Z",
+      "summary": "Ghanaian rapper Michael Owusu Addo, popularly known as Sarkodie, has petitioned the Commission on Human Rights and Administrative Justice (CHRAJ) to investigate an alleged raid on his real…",
+      "categories": [
+        "HP News 2",
+        "National",
+        "CHRAJ",
+        "National Security",
+        "Police"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Parliament approves GH¢8.48bn for Roads and Highways Ministry in 2027",
+      "link": "https://www.myjoyonline.com/parliament-approves-gh%c2%a28-48bn-for-roads-and-highways-ministry-in-2027/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T16:34:17.000Z",
+      "summary": "Parliament has approved GH¢8.48 billion for the Ministry of Roads and Highways for the 2027 fiscal year. The approval followed the conclusion of debate on the ministry’s budget estimates on…",
+      "categories": [
+        "HP News 5",
+        "National",
+        "2027",
+        "Budget 2027",
+        "Parliament",
+        "Roads and Highways"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "SSNIT to rebuild La Palm Royal Beach Hotel, redevelop beachfront – Mahama",
       "link": "https://www.myjoyonline.com/ssnit-to-rebuild-la-palm-royal-beach-hotel-redevelop-beachfront-mahama/",
@@ -113,33 +144,6 @@ window.GDC_PAPERS = {
         "GMTF",
         "KGL",
         "Obuobia Darko-Opoku"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Harry wants to reconcile with family but hopes it will not take 10 years",
-      "link": "https://www.myjoyonline.com/harry-wants-to-reconcile-with-family-but-hopes-it-will-not-take-10-years/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T16:00:41.000Z",
-      "summary": "The Duke of Sussex has reiterated his desire to reconcile with his family - adding that \"hopefully it's not going to take 10 years\".",
-      "categories": [
-        "International",
-        "Duke of Sussex",
-        "Prince Harry",
-        "reconcile"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Mahama breaks ground for Accra International Convention Centre to boost business tourism and investment",
-      "link": "https://www.myjoyonline.com/mahama-breaks-ground-for-accra-international-convention-centre-to-boost-business-tourism-and-investment/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T15:53:25.000Z",
-      "summary": "President John Dramani Mahama has cut the sod for the construction of the Accra International Convention Centre, a project expected to strengthen Ghana’s capacity to host major…",
-      "categories": [
-        "HP Business 1",
-        "National",
-        "Accra International Convention Centre"
       ],
       "site": "https://www.myjoyonline.com/"
     },
