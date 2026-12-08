@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-08T15:29:12.626Z",
+  "updated": "2026-12-08T15:39:12.287Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,48 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Sexual harassment, abuse have no place in Ghana’s schools -Education Minister",
+      "link": "https://www.myjoyonline.com/sexual-harassment-abuse-have-no-place-in-ghanas-schools-education-minister/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T15:29:37.000Z",
+      "summary": "Education Minister Haruna Iddrisu has warned that sexual harassment, exploitation, intimidation and abuse of authority will not be tolerated in Ghana's educational institutions.",
+      "categories": [
+        "Education",
+        "National",
+        "News",
+        "Abuse",
+        "Education Minister",
+        "Sexual Harassment"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Jackie Appiah Foundation empowers 100 orphans with skills training, start-up kits and scholarships",
+      "link": "https://www.myjoyonline.com/jackie-appiah-foundation-empowers-100-orphans-with-skills-training-start-up-kits-and-scholarships/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T15:29:26.000Z",
+      "summary": "The Jackie Appiah Foundation has brought together 100 children from four orphanages for a skills development programme aimed at equipping them with practical knowledge and opportunities for…",
+      "categories": [
+        "National",
+        "Jackie Appiah Foundation",
+        "Scholarships"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Africa’s Land Degradation Crisis: Why restoration efforts must begin with land rights and better governance",
+      "link": "https://www.myjoyonline.com/africas-land-degradation-crisis-why-restoration-efforts-must-begin-with-land-rights-and-better-governance/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T15:29:17.000Z",
+      "summary": "Africa's efforts to combat land degradation require more than environmental interventions. They also demand secure land rights, coordinated government policies and restoration strategies…",
+      "categories": [
+        "Opinion",
+        "Africa",
+        "Governance"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Obuasi SHTS abuse: Government promises stronger reporting systems, student protection",
       "link": "https://www.myjoyonline.com/obuasi-shts-abuse-government-promises-stronger-reporting-systems-student-protection/",
@@ -90,51 +132,6 @@ window.GDC_PAPERS = {
         "News",
         "court",
         "Skytrain trial"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Odehyieba Priscilla releases new gospel single ‘Woa Na Waye’",
-      "link": "https://www.myjoyonline.com/odehyieba-priscilla-releases-new-gospel-single-woa-na-waye/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T15:00:46.000Z",
-      "summary": "Ghanaian gospel singer Odehyieba Priscilla has released a new single, Woa Na Waye, a highlife-inspired gospel song centred on thanksgiving and gratitude to God",
-      "categories": [
-        "HP Entertainment 3",
-        "Music",
-        "Odehyieba Priscilla",
-        "Woaa Na Waye"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Omar Sterling promises annual concert after successful Victory Through Harmony 10th anniversary",
-      "link": "https://www.myjoyonline.com/omar-sterling-promises-annual-concert-after-successful-victory-through-harmony-10th-anniversary/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T15:00:39.000Z",
-      "summary": "Ghanaian rapper Omar Sterling has promised to make his Victory Through Harmony anniversary concert an annual event following a successful celebration of the project's 10th anniversary at…",
-      "categories": [
-        "HP Entertainment 1",
-        "Music",
-        "News",
-        "Omar Sterling",
-        "Victory Through Harmony"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "GES dismisses one, demotes 12 officials over Obuasi SHTS abuse scandal",
-      "link": "https://www.myjoyonline.com/ges-dismisses-one-demotes-12-officials-over-obuasi-shts-abuse-scandal/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T14:53:43.000Z",
-      "summary": "The Ghana Education Service (GES) has sanctioned 17 officials following an investigation into allegations of sexual abuse at Obuasi Senior High Technical School (SHTS). The disciplinary…",
-      "categories": [
-        "Education",
-        "HP News 3",
-        "National",
-        "GES",
-        "Obuasi SHTS",
-        "Sexual abuse"
       ],
       "site": "https://www.myjoyonline.com/"
     },
