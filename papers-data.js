@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-08T15:19:11.652Z",
+  "updated": "2026-12-08T15:29:12.626Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,37 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Obuasi SHTS abuse: Government promises stronger reporting systems, student protection",
+      "link": "https://www.myjoyonline.com/obuasi-shts-abuse-government-promises-stronger-reporting-systems-student-protection/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T15:28:21.000Z",
+      "summary": "The government has announced plans to strengthen student protection and reporting systems across Ghana's secondary schools following allegations of sexual abuse involving female students at…",
+      "categories": [
+        "Education",
+        "National",
+        "News",
+        "Government",
+        "Obuasi SHTS",
+        "Obuasi SHTS abuse"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "GTA to host 2026 National Tourism Awards on December 18",
+      "link": "https://www.myjoyonline.com/gta-to-host-2026-national-tourism-awards-on-december-18/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T15:27:00.000Z",
+      "summary": "The Ghana Tourism Authority (GTA) is preparing to host the 2026 National Tourism Awards on Friday, 18 December, to recognise excellence and outstanding contributions to Ghana’s tourism…",
+      "categories": [
+        "News",
+        "Travel and Tourism",
+        "2026 edition",
+        "Ghana Tourism Authority",
+        "National Tourism Awards"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Share knowledge to drive environmental action, CSE boss Cheikh Mbow urges",
       "link": "https://www.myjoyonline.com/share-knowledge-to-drive-environmental-action-cse-boss-cheikh-mbow-urges/",
@@ -104,36 +135,6 @@ window.GDC_PAPERS = {
         "GES",
         "Obuasi SHTS",
         "Sexual abuse"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Manslaughter inquiry into death of student in France",
-      "link": "https://www.myjoyonline.com/manslaughter-inquiry-into-death-of-student-in-france/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T14:52:23.000Z",
-      "summary": "A manslaughter investigation has been launched by French authorities after a British student died following an explosion.",
-      "categories": [
-        "International",
-        "France",
-        "Manslaughter",
-        "Student"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Obuasi SHTS headmaster dismissed over sexual abuse allegations; findings referred for prosecution",
-      "link": "https://www.myjoyonline.com/obuasi-shts-headmaster-dismissed-over-sexual-abuse-allegations-findings-referred-for-prosecution/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T14:45:56.000Z",
-      "summary": "The Ghana Education Service (GES) has dismissed the former headmaster of Obuasi Senior High Technical School, Zakaria Abdulai, following an investigation into allegations of sexual abuse…",
-      "categories": [
-        "Education",
-        "National",
-        "Top Story",
-        "Headmaster",
-        "Obuasi SHTS",
-        "prosecution"
       ],
       "site": "https://www.myjoyonline.com/"
     },
