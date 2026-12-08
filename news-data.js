@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-08T14:58:41.992Z",
+  "updated": "2026-12-08T15:08:41.971Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Africa’s Intra-Regional Trade Falls 5% as Exports Weaken in Third Quarter",
+      "link": "https://thehighstreetjournal.com/africas-intra-regional-trade-falls-5/",
+      "source": "The High Street Journal",
+      "published": "2026-12-08T15:02:00.000Z",
+      "summary": "The value of goods traded within Africa dropped 5% between the second and third quarters, while the continent’s exports fell 3% and imports declined 1%"
+    },
     {
       "title": "The Evolving Story of Ghana’s Coffee: From the Sidelines to the Global Stage",
       "link": "https://thehighstreetjournal.com/the-evolving-story-of-ghanas-coffee-from-the-sidelines-to-the-global-stage/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-04T22:32:04.000Z",
       "summary": "President John Dramani Mahama has dismissed reports that his government intends to ban cashew exports, explaining that the proposed policy will only delay shipments for three months at the…"
-    },
-    {
-      "title": "Over 6,500 eggs, 500 chickens sold on first day of Joy FM Christmas sale",
-      "link": "https://www.myjoyonline.com/over-6500-eggs-500-chickens-sold-on-first-day-of-joy-fm-christmas-sale/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T20:45:17.000Z",
-      "summary": "More than 6,500 eggs and 500 chickens were sold on the first day of the Christmas Egg Sale at the Joy FM car park in Accra, as shoppers turned out in strong numbers to buy poultry products…"
     }
   ]
 };

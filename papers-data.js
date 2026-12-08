@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-08T14:59:12.174Z",
+  "updated": "2026-12-08T15:09:12.696Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,62 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Guinness Ghana DJ Awards 2026: See the complete winners list",
+      "link": "https://www.myjoyonline.com/guinness-ghana-dj-awards-2026-see-the-complete-winners-list/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T15:06:15.000Z",
+      "summary": "This year's Guinness Ghana DJ Awards Awards, hosted by Roselyn Felli and Jay Foley, aired live from the Palms Convention Centre in Accra on Joy Prime TV and other networks, and some of…",
+      "categories": [
+        "HP Entertainment 2",
+        "Music",
+        "Guinness Ghana DJ Awards 2026"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "SkyTrain trial: Court gives Asamoah’s new lawyer one week to prepare",
+      "link": "https://www.myjoyonline.com/skytrain-trial-court-gives-asamoahs-new-lawyer-one-week-to-prepare/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T15:05:37.000Z",
+      "summary": "The Accra High Court has adjourned the trial of the former Chief Executive Officer of the Ghana Infrastructure Investment Fund (GIIF), Solomon Asamoah, and a former Board Chairman of GIIF…",
+      "categories": [
+        "National",
+        "News",
+        "court",
+        "Skytrain trial"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Odehyieba Priscilla releases new gospel single ‘Woa Na Waye’",
+      "link": "https://www.myjoyonline.com/odehyieba-priscilla-releases-new-gospel-single-woa-na-waye/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T15:00:46.000Z",
+      "summary": "Ghanaian gospel singer Odehyieba Priscilla has released a new single, Woa Na Waye, a highlife-inspired gospel song centred on thanksgiving and gratitude to God",
+      "categories": [
+        "HP Entertainment 3",
+        "Music",
+        "Odehyieba Priscilla",
+        "Woaa Na Waye"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Omar Sterling promises annual concert after successful Victory Through Harmony 10th anniversary",
+      "link": "https://www.myjoyonline.com/omar-sterling-promises-annual-concert-after-successful-victory-through-harmony-10th-anniversary/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T15:00:39.000Z",
+      "summary": "Ghanaian rapper Omar Sterling has promised to make his Victory Through Harmony anniversary concert an annual event following a successful celebration of the project's 10th anniversary at…",
+      "categories": [
+        "HP Entertainment 1",
+        "Music",
+        "News",
+        "Omar Sterling",
+        "Victory Through Harmony"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "GES dismisses one, demotes 12 officials over Obuasi SHTS abuse scandal",
       "link": "https://www.myjoyonline.com/ges-dismisses-one-demotes-12-officials-over-obuasi-shts-abuse-scandal/",
@@ -81,21 +137,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Ayariga to meet Aayalolo operators over extended hours, more trips ahead of Christmas",
-      "link": "https://www.myjoyonline.com/ayariga-to-meet-aayalolo-operators-over-extended-hours-more-trips-ahead-of-christmas/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T14:15:37.000Z",
-      "summary": "The Minister for Local Government, Chieftaincy and Religious Affairs, Mahama Ayariga, has announced plans to hold an emergency meeting with operators of the Aayalolo bus service to review…",
-      "categories": [
-        "National",
-        "News",
-        "Aayalolo",
-        "Christmas",
-        "Mahama Ayariga"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "SkyTrain trial: Court gives Asamoah's new lawyer one week to prepare",
       "link": "https://www.graphic.com.gh/news/general-news/skytrain-trial-court-gives-asamoahs-new-lawyer-one-week-to-prepare.html",
       "source": "Daily Graphic",
@@ -105,51 +146,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Bawumia celebrates Kufuor, describes him as a father figure and mentor",
-      "link": "https://www.myjoyonline.com/bawumia-celebrates-kufuor-describes-him-as-a-father-figure-and-mentor/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T13:49:25.000Z",
-      "summary": "Former Vice President Dr Mahamudu Bawumia has described former President John Agyekum Kufuor as a father figure and mentor as he celebrates his birthday, crediting him with recognising his…",
-      "categories": [
-        "HP News 9",
-        "National",
-        "Bawumia",
-        "father",
-        "Kufuor",
-        "Mentor"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana Jamaica Homecoming Festival earmarked for 2027 return following landmark Accra debut",
-      "link": "https://www.myjoyonline.com/ghana-jamaica-homecoming-festival-earmarked-for-2027-return-following-landmark-accra-debut/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T13:42:26.000Z",
-      "summary": "Following the climax of the two-day Ghana Jamaica Homecoming Festival at the Legon Sports Stadium on December 5 in Accra, the festival’s founders have announced that the event will return…",
-      "categories": [
-        "Music",
-        "Accra",
-        "Ghana Jamaica Homecoming Festival"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Obuasi SHTS abuse report to be presented to Parliament today – Manasseh",
-      "link": "https://www.myjoyonline.com/obuasi-shts-abuse-report-to-be-presented-to-parliament-today-manasseh/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T13:24:08.000Z",
-      "summary": "The investigative committee established by the Ghana Education Service (GES) to probe allegations of sexual abuse at Obuasi Senior High Technical School has completed its report, with…",
-      "categories": [
-        "HP News 4",
-        "National",
-        "News",
-        "Manasseh Azure Awuni",
-        "Obuasi SHTS abuse report",
-        "Parliament"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "NPP Women's Organiser appeals to Muslim and traditional leaders to back Bawumia",
