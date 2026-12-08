@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-08T03:49:52.886Z",
+  "updated": "2026-12-08T03:59:53.617Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,32 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Can Nigeria’s opposition unite to stop Tinubu from winning a second term?",
+      "link": "https://www.myjoyonline.com/can-nigerias-opposition-unite-to-stop-tinubu-from-winning-a-second-term/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T03:20:00.000Z",
+      "summary": "Nigeria's opposition parties are struggling to agree on a single presidential candidate to challenge President Bola Tinubu in the January 16 election, with two of their leading contenders…",
+      "categories": [
+        "Africa",
+        "Nigeria"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Australia police arrest accountant accused of spying for China",
+      "link": "https://www.myjoyonline.com/australia-police-arrest-accountant-accused-of-spying-for-china/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T02:50:11.000Z",
+      "summary": "Police have arrested an accountant on suspicion of spying for China, accusing him of hiring a private investigator to collect the personal details of a Hong Kong pro-democracy activist…",
+      "categories": [
+        "International",
+        "Australia",
+        "China",
+        "Spy"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Haruna Mohammed calls for overhaul of political party financing laws",
       "link": "https://www.myjoyonline.com/haruna-mohammed-calls-for-overhaul-of-political-party-financing-laws/",
@@ -100,33 +126,6 @@ window.GDC_PAPERS = {
         "International",
         "Jensen Huang",
         "Nvidia"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Maresca ‘did not speak’ about charges when joining Man City",
-      "link": "https://www.myjoyonline.com/maresca-did-not-speak-about-charges-when-joining-man-city/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T00:17:00.000Z",
-      "summary": "Manchester City manager Enzo Maresca says he \"did not speak\" to the club about its financial charges when he replaced Pep Guardiola in the summer and \"fully trusts\" the people in charge.",
-      "categories": [
-        "Football",
-        "Enzo Maresca",
-        "Man City"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Man Utd drawn away to Chelsea in FA Cup third round",
-      "link": "https://www.myjoyonline.com/man-utd-drawn-away-to-chelsea-in-fa-cup-third-round/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T00:06:00.000Z",
-      "summary": "Manchester United have been drawn away to Chelsea in the third round of the FA Cup - one of six all-Premier League ties.",
-      "categories": [
-        "Football",
-        "Chelsea",
-        "FA Cup",
-        "Man United"
       ],
       "site": "https://www.myjoyonline.com/"
     },
