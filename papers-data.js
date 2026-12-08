@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-08T12:59:10.885Z",
+  "updated": "2026-12-08T13:09:10.828Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,22 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "NPP challenges CDD-JoyNews findings on Bawumia’s use of state aircraft, insists all flights served official duties",
+      "link": "https://www.myjoyonline.com/npp-challenges-cdd-joynews-findings-on-bawumias-use-of-state-aircraft-insists-all-flights-served-official-duties/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T13:06:08.000Z",
+      "summary": "The New Patriotic Party (NPP) has challenged findings by the Ghana Centre for Democratic Development (CDD-Ghana) and JoyNews that former Vice President Dr Mahamudu Bawumia and his wife…",
+      "categories": [
+        "News",
+        "Politics",
+        "Bawumia",
+        "CDD-JoyNews findings",
+        "NPP",
+        "state aircraft"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Irregularities in Common Fund and other statutory funds fell by nearly 40% in 2025 – Dr. Ato Forson",
       "link": "https://www.myjoyonline.com/irregularities-in-common-fund-and-other-statutory-funds-fell-by-nearly-40-in-2025-dr-ato-forson/",
@@ -122,20 +138,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Michael Jackson’s Thriller jacket sells for $13.3m at auction",
-      "link": "https://www.myjoyonline.com/michael-jacksons-thriller-jacket-sells-for-13-3m-at-auction/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T12:16:27.000Z",
-      "summary": "The iconic red and black leather jacket worn by Michael Jackson in the video for his hit Thriller has sold at auction in Abu Dhabi to an unidentified buyer for $13.3m (£10.2m).",
-      "categories": [
-        "International",
-        "jacket",
-        "Michael Jackson",
-        "Thriller"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Ghana Army to commence Exercise Starlight Stretch Plus",
       "link": "https://www.graphic.com.gh/news/general-news/ghana-army-to-commence-exercise-starlight-stretch-plus.html",
       "source": "Daily Graphic",
@@ -191,6 +193,17 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
+      "title": "Chief of Staff installed as Togbi Dzidefo I",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-chief-of-staff-installed-as-togbi-dzidefo-i.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-08T07:30:11.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
       "title": "Our professions should positively impact society - Chief Justice",
       "link": "https://www.graphic.com.gh/news/general-news/ghana-news-our-professions-should-positively-impact-society-chief-justice.html",
       "source": "Daily Graphic",
@@ -206,17 +219,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/ghana-news-first-home-need-not-be-dream-house-deputy-minister-to-prospective-homeowners.html",
       "source": "Daily Graphic",
       "published": "2026-12-08T07:22:45.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Smoking cannabis probably causes cancer - WHO",
-      "link": "https://www.graphic.com.gh/news/general-news/smoking-cannabis-probably-causes-cancer-who.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-08T07:19:25.000Z",
       "summary": "",
       "categories": [
         "General News"
