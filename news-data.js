@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-08T13:48:40.622Z",
+  "updated": "2026-12-08T13:58:40.408Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -76,6 +76,13 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-08T12:01:00.000Z",
       "summary": "Customers say recent disruptions have made them more attentive to bank communications, transaction alerts, and online security, even as assurances over the safety of deposits strengthen…"
+    },
+    {
+      "title": "Letshego opens new financing opportunities for green businesses in Ghana",
+      "link": "https://www.myjoyonline.com/letshego-opens-new-financing-opportunities-for-green-businesses-in-ghana/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T12:00:00.000Z",
+      "summary": "Letshego Ghana has launched its Green Lending Programme to help businesses finance the transition towards cleaner, more energy-efficient and environmentally sustainable operations. Launched…"
     },
     {
       "title": "Bond market: Turnover surged by 111% to GH¢8.80bn",
@@ -1060,13 +1067,6 @@ window.GDC_NEWS = {
     {
       "title": "Over 6,500 eggs, 500 chickens sold on first day of Joy FM Christmas sale",
       "link": "https://www.myjoyonline.com/over-6500-eggs-500-chickens-sold-on-first-day-of-joy-fm-christmas-sale/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T20:45:17.000Z",
-      "summary": "More than 6,500 eggs and 500 chickens were sold on the first day of the Christmas Egg Sale at the Joy FM car park in Accra, as shoppers turned out in strong numbers to buy poultry products…"
-    },
-    {
-      "title": "Over 6,500 crates of eggs, 500 chickens sold on first day of Joy FM Christmas sale",
-      "link": "https://www.myjoyonline.com/over-6500-crates-of-eggs-500-chickens-sold-on-first-day-of-joy-fm-christmas-sale/",
       "source": "MyJoyOnline",
       "published": "2026-12-04T20:45:17.000Z",
       "summary": "More than 6,500 eggs and 500 chickens were sold on the first day of the Christmas Egg Sale at the Joy FM car park in Accra, as shoppers turned out in strong numbers to buy poultry products…"

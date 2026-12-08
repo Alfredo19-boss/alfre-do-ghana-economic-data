@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-08T13:49:10.773Z",
+  "updated": "2026-12-08T13:59:11.090Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Bawumia celebrates Kufuor, describes him as a father figure and mentor",
+      "link": "https://www.myjoyonline.com/bawumia-celebrates-kufuor-describes-him-as-a-father-figure-and-mentor/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T13:49:25.000Z",
+      "summary": "Former Vice President Dr Mahamudu Bawumia has described former President John Agyekum Kufuor as a father figure and mentor as he celebrates his birthday, crediting him with recognising his…",
+      "categories": [
+        "National",
+        "Bawumia",
+        "father",
+        "Kufuor",
+        "Mentor"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Ghana Jamaica Homecoming Festival earmarked for 2027 return following landmark Accra debut",
       "link": "https://www.myjoyonline.com/ghana-jamaica-homecoming-festival-earmarked-for-2027-return-following-landmark-accra-debut/",
@@ -117,23 +132,6 @@ window.GDC_PAPERS = {
         "CDD-JoyNews findings",
         "NPP",
         "state aircraft"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Irregularities in Common Fund and other statutory funds fell by nearly 40% in 2025 – Dr. Ato Forson",
-      "link": "https://www.myjoyonline.com/irregularities-in-common-fund-and-other-statutory-funds-fell-by-nearly-40-in-2025-dr-ato-forson/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T12:49:02.000Z",
-      "summary": "Irregularities in the District Assemblies Common Fund and other statutory funds fell by GH¢81.55 million between 2024 and 2025, a decline of nearly 40%, Minister for Finance Dr. Cassiel Ato…",
-      "categories": [
-        "Business",
-        "Economy",
-        "Cash Irregularities",
-        "Common Fund",
-        "DACF",
-        "Dr. Ato Forson",
-        "Finance Ministry"
       ],
       "site": "https://www.myjoyonline.com/"
     },
