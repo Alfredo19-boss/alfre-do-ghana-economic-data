@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-08T13:59:11.090Z",
+  "updated": "2026-12-08T14:19:10.953Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,32 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ayariga to meet Aayalolo operators over extended hours, more trips ahead of Christmas",
+      "link": "https://www.myjoyonline.com/ayariga-to-meet-aayalolo-operators-over-extended-hours-more-trips-ahead-of-christmas/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T14:15:37.000Z",
+      "summary": "The Minister for Local Government, Chieftaincy and Religious Affairs, Mahama Ayariga, has announced plans to hold an emergency meeting with operators of the Aayalolo bus service to review…",
+      "categories": [
+        "National",
+        "News",
+        "Aayalolo",
+        "Christmas",
+        "Mahama Ayariga"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "SkyTrain trial: Court gives Asamoah's new lawyer one week to prepare",
+      "link": "https://www.graphic.com.gh/news/general-news/skytrain-trial-court-gives-asamoahs-new-lawyer-one-week-to-prepare.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-08T14:10:48.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Bawumia celebrates Kufuor, describes him as a father figure and mentor",
       "link": "https://www.myjoyonline.com/bawumia-celebrates-kufuor-describes-him-as-a-father-figure-and-mentor/",
@@ -120,22 +146,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "NPP challenges CDD-JoyNews findings on Bawumia’s use of state aircraft, insists all flights served official duties",
-      "link": "https://www.myjoyonline.com/npp-challenges-cdd-joynews-findings-on-bawumias-use-of-state-aircraft-insists-all-flights-served-official-duties/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T13:06:08.000Z",
-      "summary": "The New Patriotic Party (NPP) has challenged findings by the Ghana Centre for Democratic Development (CDD-Ghana) and JoyNews that former Vice President Dr Mahamudu Bawumia and his wife…",
-      "categories": [
-        "News",
-        "Politics",
-        "Bawumia",
-        "CDD-JoyNews findings",
-        "NPP",
-        "state aircraft"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Ghana Army to commence Exercise Starlight Stretch Plus",
       "link": "https://www.graphic.com.gh/news/general-news/ghana-army-to-commence-exercise-starlight-stretch-plus.html",
       "source": "Daily Graphic",
@@ -206,17 +216,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/ghana-news-our-professions-should-positively-impact-society-chief-justice.html",
       "source": "Daily Graphic",
       "published": "2026-12-08T07:27:17.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "First home need not be dream house - Deputy Minister to prospective homeowners",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-first-home-need-not-be-dream-house-deputy-minister-to-prospective-homeowners.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-08T07:22:45.000Z",
       "summary": "",
       "categories": [
         "General News"
