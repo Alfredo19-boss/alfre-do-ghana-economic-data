@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-08T17:08:48.841Z",
+  "updated": "2026-12-08T17:18:44.252Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,34 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Executive tied to Megaspeed charged with conspiring to divert Nvidia chips to China",
+      "link": "https://www.myjoyonline.com/executive-tied-to-megaspeed-charged-with-conspiring-to-divert-nvidia-chips-to-china/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T17:13:35.000Z",
+      "summary": "Nvidia computer chips were illegally sent on to China by an executive working for the Singaporean firm Megaspeed, according to a new legal filing.",
+      "categories": [
+        "International",
+        "China",
+        "Megaspeed",
+        "Nvidia"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Batman and Daredevil comic book creator Frank Miller dies at 69",
+      "link": "https://www.myjoyonline.com/batman-and-daredevil-comic-book-creator-frank-miller-dies-at-69/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T17:09:59.000Z",
+      "summary": "Frank Miller, the cartoonist and comic book writer who wrote stories for the Batman and Daredevil series has died at the age of 69.",
+      "categories": [
+        "International",
+        "Batman",
+        "Daredevil",
+        "Frank Miller"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Sister Derby reveals how ‘controversial’ tag cost her major brand deals",
       "link": "https://www.myjoyonline.com/sister-derby-reveals-how-controversial-tag-cost-her-major-brand-deals/",
@@ -129,34 +157,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Gyakie connects with fans at Accra Mall ahead of Gyakie Live Concert",
-      "link": "https://www.myjoyonline.com/gyakie-connects-with-fans-at-accra-mall-ahead-of-gyakie-live-concert/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T16:13:54.000Z",
-      "summary": "Ghanaian singer and songwriter Gyakie connected with fans during an interactive fan engagement activation at the Accra Mall on Saturday, December 6, ahead of her highly anticipated annual…",
-      "categories": [
-        "Music",
-        "News",
-        "Accra Mall",
-        "Gyakie",
-        "Gyakie Live Concert"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
-      "link": "https://www.myjoyonline.com/alexandria-ocasio-cortez-to-run-for-senate-in-2028/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T16:11:50.000Z",
-      "summary": "Democratic Representative Alexandria Ocasio-Cortez has announced she will run for a Senate seat in New York in 2028.",
-      "categories": [
-        "International",
-        "Alexandria Ocasio-Cortez",
-        "Senate"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Obuasi SHTS headmaster Zakaria Abdulai dismissed by GES for 'sexual misconduct', 16 others sanctioned - Education Minister tells Parliament",
