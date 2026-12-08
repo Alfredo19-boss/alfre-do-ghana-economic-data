@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-08T04:39:53.224Z",
+  "updated": "2026-12-08T04:49:52.608Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -31,6 +31,19 @@ window.GDC_PAPERS = {
         "Aboboyaa",
         "okada",
         "Vehicle"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "‘Anonymous donations are not acceptable under any campaign financing legislation’ – Inusah Fuseini",
+      "link": "https://www.myjoyonline.com/anonymous-donations-are-not-acceptable-under-any-campaign-financing-legislation-inusah-fuseini/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T03:53:00.000Z",
+      "summary": "Former Tamale Central MP Inusah Fuseini has called for sweeping reforms to Ghana’s campaign financing laws to eliminate anonymous political donations and strengthen accountability in…",
+      "categories": [
+        "Politics",
+        "Inusah Fuseini",
+        "political party financing"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -112,20 +125,6 @@ window.GDC_PAPERS = {
         "Australia",
         "China",
         "Spy"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Haruna Mohammed calls for overhaul of political party financing laws",
-      "link": "https://www.myjoyonline.com/haruna-mohammed-calls-for-overhaul-of-political-party-financing-laws/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T02:34:00.000Z",
-      "summary": "Deputy General Secretary of the New Patriotic Party (NPP), Haruna Mohammed, has called for a review of Ghana’s political party financing laws to allow political parties to engage in…",
-      "categories": [
-        "Politics",
-        "Haruna Mohammed",
-        "NPP",
-        "political party financing"
       ],
       "site": "https://www.myjoyonline.com/"
     },
