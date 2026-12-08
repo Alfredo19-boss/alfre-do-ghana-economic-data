@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-08T16:48:45.499Z",
+  "updated": "2026-12-08T16:58:44.654Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Sister Derby reveals how ‘controversial’ tag cost her major brand deals",
+      "link": "https://www.myjoyonline.com/sister-derby-reveals-how-controversial-tag-cost-her-major-brand-deals/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T16:44:38.000Z",
+      "summary": "Ghanaian musician and media personality Sister Derby has recounted how her perceived controversial image cost her several career opportunities, including brand endorsements",
+      "categories": [
+        "HP Entertainment 1",
+        "Radio & TV",
+        "Brand deals",
+        "controversial",
+        "Sister Derby"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Sarkodie petitions CHRAJ over alleged police, National Security raid on property",
       "link": "https://www.myjoyonline.com/sarkodie-petitions-chraj-over-alleged-police-national-security-raid-on-property/",
@@ -44,6 +59,7 @@ window.GDC_PAPERS = {
       "categories": [
         "HP News 5",
         "National",
+        "Top Story",
         "2027",
         "Budget 2027",
         "Parliament",
@@ -129,21 +145,6 @@ window.GDC_PAPERS = {
         "International",
         "Alexandria Ocasio-Cortez",
         "Senate"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "GMTF Administrator inspects Ridge Hospital site ahead of $10m KGL diagnostic centre construction",
-      "link": "https://www.myjoyonline.com/gmtf-administrator-inspects-ridge-hospital-site-ahead-of-10m-kgl-diagnostic-centre-construction/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T16:09:03.000Z",
-      "summary": "The Administrator of the Ghana Medical Trust Fund (GMTF), Adjoa Obuobia Darko-Opoku, has inspected the site for a proposed $10 million Diagnostic and Imaging Centre at the Greater Accra…",
-      "categories": [
-        "National",
-        "News",
-        "GMTF",
-        "KGL",
-        "Obuobia Darko-Opoku"
       ],
       "site": "https://www.myjoyonline.com/"
     },
