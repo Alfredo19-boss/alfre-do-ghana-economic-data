@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-08T13:38:40.425Z",
+  "updated": "2026-12-08T13:48:40.622Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "The Evolving Story of Ghana’s Coffee: From the Sidelines to the Global Stage",
+      "link": "https://thehighstreetjournal.com/the-evolving-story-of-ghanas-coffee-from-the-sidelines-to-the-global-stage/",
+      "source": "The High Street Journal",
+      "published": "2026-12-08T13:47:39.000Z",
+      "summary": "Ghana's coffee industry is emerging from years of neglect, driven by renewed investment, local brands, value addition and global demand, as stakeholders push to expand production, create…"
+    },
     {
       "title": "Skytrain Trial: Asamoah Engages Kwabena Adu Kusi as New Counsel; Testimony Set for December 15",
       "link": "https://thehighstreetjournal.com/skytrain-trial-asamoah-engages-kwabena-adu-kusi-as-new-counsel-testimony-set-for-december-15/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-04T20:45:17.000Z",
       "summary": "More than 6,500 eggs and 500 chickens were sold on the first day of the Christmas Egg Sale at the Joy FM car park in Accra, as shoppers turned out in strong numbers to buy poultry products…"
-    },
-    {
-      "title": "NPP celebrates farmers, urges government to prioritise agriculture",
-      "link": "https://www.myjoyonline.com/npp-celebrates-farmers-urges-government-to-prioritise-agriculture/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T20:44:04.000Z",
-      "summary": "The New Patriotic Party (NPP) has congratulated farmers and fisherfolk across the country on the occasion of the 42nd National Farmers’ Day, urging the government to prioritise agriculture…"
     }
   ]
 };

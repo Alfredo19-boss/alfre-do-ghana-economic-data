@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-08T13:39:10.405Z",
+  "updated": "2026-12-08T13:49:10.773Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ghana Jamaica Homecoming Festival earmarked for 2027 return following landmark Accra debut",
+      "link": "https://www.myjoyonline.com/ghana-jamaica-homecoming-festival-earmarked-for-2027-return-following-landmark-accra-debut/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T13:42:26.000Z",
+      "summary": "Following the climax of the two-day Ghana Jamaica Homecoming Festival at the Legon Sports Stadium on December 5 in Accra, the festival’s founders have announced that the event will return…",
+      "categories": [
+        "Music",
+        "Accra",
+        "Ghana Jamaica Homecoming Festival"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Obuasi SHTS abuse report to be presented to Parliament today – Manasseh",
       "link": "https://www.myjoyonline.com/obuasi-shts-abuse-report-to-be-presented-to-parliament-today-manasseh/",
@@ -121,19 +134,6 @@ window.GDC_PAPERS = {
         "DACF",
         "Dr. Ato Forson",
         "Finance Ministry"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Sports Ministry assures Black Maidens ‘unpaid bonuses will be paid accordingly’",
-      "link": "https://www.myjoyonline.com/sports-ministry-assures-black-maidens-unpaid-bonuses-will-be-paid-accordingly/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T12:46:22.000Z",
-      "summary": "Nana Joe Adarkwa’s side bowed out of the tournament at the quarter-final stage. However, the players have still not received their qualification bonuses and other incentives as promised.",
-      "categories": [
-        "Football",
-        "Black Maidens",
-        "Ministry of Sports Recreation"
       ],
       "site": "https://www.myjoyonline.com/"
     },
