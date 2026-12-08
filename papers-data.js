@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-08T14:29:11.074Z",
+  "updated": "2026-12-08T14:49:12.146Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,35 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Obuasi SHTS headmaster dismissed over sexual abuse allegations; findings referred for prosecution",
+      "link": "https://www.myjoyonline.com/obuasi-shts-headmaster-dismissed-over-sexual-abuse-allegations-findings-referred-for-prosecution/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T14:45:56.000Z",
+      "summary": "The Ghana Education Service (GES) has dismissed the former headmaster of Obuasi Senior High Technical School, Zakaria Abdulai, following an investigation into allegations of sexual abuse…",
+      "categories": [
+        "Education",
+        "National",
+        "Headmaster",
+        "Obuasi SHTS",
+        "prosecution"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "New Cedi note errors not fatal to integrity and security of notes – MASDA",
+      "link": "https://www.myjoyonline.com/new-cedi-note-errors-not-fatal-to-integrity-and-security-of-notes-masda/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T14:39:45.000Z",
+      "summary": "The Mass Action for Sustainable Development in Africa (MASDA) says the errors identified on some of the Bank of Ghana’s new Heritage Series banknotes do not undermine their integrity or…",
+      "categories": [
+        "National",
+        "Cedi",
+        "Cedi note",
+        "MASDA"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Ayariga to meet Aayalolo operators over extended hours, more trips ahead of Christmas",
       "link": "https://www.myjoyonline.com/ayariga-to-meet-aayalolo-operators-over-extended-hours-more-trips-ahead-of-christmas/",
@@ -119,31 +148,15 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "PDS gives ECG 14 days to pay GH¢384.5m or face legal action",
-      "link": "https://www.myjoyonline.com/pds-gives-ecg-14-days-to-pay-gh%c2%a2384-5m-or-face-legal-action/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T13:21:49.000Z",
-      "summary": "Power Distribution Services Ghana Limited (PDS) has given the Electricity Company of Ghana (ECG) 14 days to pay GH¢384.5 million it claims the power distributor has collected on its behalf…",
+      "title": "NPP Women's Organiser appeals to Muslim and traditional leaders to back Bawumia",
+      "link": "https://www.graphic.com.gh/news/politics/npp-womens-organiser-appeals-to-muslim-and-traditional-leaders-to-back-bawumia.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-08T12:43:40.000Z",
+      "summary": "",
       "categories": [
-        "News",
-        "Top Story",
-        "ECG",
-        "PDS"
+        "Politics"
       ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "World Bank Group highlights skills for success in evolving communications profession",
-      "link": "https://www.myjoyonline.com/world-bank-group-highlights-skills-for-success-in-evolving-communications-profession/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T13:18:27.000Z",
-      "summary": "The World Bank Group (WBG) has engaged students and faculty of the University of Media, Arts and Communication (UniMAC) on the changing demands of the communications profession…",
-      "categories": [
-        "News",
-        "Deo Onyango",
-        "World Bank"
-      ],
-      "site": "https://www.myjoyonline.com/"
+      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "NAIMOS officers to wear ID badges, body cameras over impersonation concerns",
@@ -208,17 +221,6 @@ window.GDC_PAPERS = {
       "summary": "",
       "categories": [
         "Politics"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Chief of Staff installed as Togbi Dzidefo I",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-chief-of-staff-installed-as-togbi-dzidefo-i.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-08T07:30:11.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
       ],
       "site": "https://www.graphic.com.gh/"
     },
