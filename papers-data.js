@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-08T05:44:53.943Z",
+  "updated": "2026-12-08T05:49:54.436Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -64,6 +64,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-08T05:27:00.000Z",
       "summary": "President John Dramani Mahama has announced that construction work on the stalled Multi-Purpose Dam Project at Pwalugu would begin next year.",
       "categories": [
+        "HP News 3",
         "National",
         "Government",
         "Mahama",
@@ -91,6 +92,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-08T05:12:00.000Z",
       "summary": "Government is pursuing the establishment of a Ghana Aquaculture Economic Zone to boost fish production and help close the country’s annual fish supply deficit of about 500,000 metric tonnes.",
       "categories": [
+        "HP News 8",
         "National",
         "Aquaculture",
         "Government"
