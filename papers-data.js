@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-08T04:29:54.808Z",
+  "updated": "2026-12-08T04:39:53.224Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -24,13 +24,40 @@ window.GDC_PAPERS = {
       "title": "Okada, aboboyaa and taxis are not exempted fromTraffitech-GH",
       "link": "https://www.myjoyonline.com/okada-aboboyaa-and-taxis-are-not-exempted-fromtraffitech-gh/",
       "source": "MyJoyOnline",
-      "published": "2026-12-08T04:26:27.000Z",
+      "published": "2026-12-08T04:02:27.000Z",
       "summary": "Motorcycles (okada), tricycles (aboboyaa), taxis, trotros, ride-hailing vehicles and haulage trucks are among the vehicles covered by the Ghana Police Service’s new automated traffic…",
       "categories": [
         "News",
         "Aboboyaa",
         "okada",
         "Vehicle"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Proposed campaign financing law submitted to Attorney General – Inusah Fuseini",
+      "link": "https://www.myjoyonline.com/proposed-campaign-financing-law-submitted-to-attorney-general-inusah-fuseini/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T03:35:00.000Z",
+      "summary": "Former Tamale Central MP Inusah Fuseini has disclosed that a proposed campaign financing law has been submitted to the Attorney General for consideration.",
+      "categories": [
+        "Politics",
+        "Inusah Fuseini",
+        "political party financing"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Mafi marks 78th Hogbetsotso Festival with ancestral pilgrimage and call for unity",
+      "link": "https://www.myjoyonline.com/mafi-marks-78th-hogbetsotso-festival-with-ancestral-pilgrimage-and-call-for-unity/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T03:27:00.000Z",
+      "summary": "The chiefs and people of the Mafi Traditional Area in the Volta Region are celebrating the 78th Mafi Hogbetsotso Festival, with a renewed call for peace, unity and collective action to…",
+      "categories": [
+        "Events",
+        "Regional",
+        "Hogbetsotso Festiva",
+        "Mafi"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -99,34 +126,6 @@ window.GDC_PAPERS = {
         "Haruna Mohammed",
         "NPP",
         "political party financing"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Revise Political Parties Act to strengthen financial accountability – Haruna Mohammed",
-      "link": "https://www.myjoyonline.com/revise-political-parties-act-to-strengthen-financial-accountability-haruna-mohammed/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T02:13:00.000Z",
-      "summary": "Deputy General Secretary of the New Patriotic Party (NPP), Haruna Mohammed, has called for a review of the Political Parties Act to strengthen financial accountability, promote…",
-      "categories": [
-        "Politics",
-        "Haruna Mohammed",
-        "NPP",
-        "Political parties Act",
-        "political party financing"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "US pilot found with cocaine at Heathrow sentenced",
-      "link": "https://www.myjoyonline.com/us-pilot-found-with-cocaine-at-heathrow-sentenced/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T01:52:00.000Z",
-      "summary": "An American Airlines captain who turned up drunk at Heathrow to fly an aircraft to Dallas has been given a nine-month suspended jail sentence.",
-      "categories": [
-        "International",
-        "Cocaine",
-        "Heathrow"
       ],
       "site": "https://www.myjoyonline.com/"
     },
