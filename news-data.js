@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-08T11:48:39.364Z",
+  "updated": "2026-12-08T11:58:40.063Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Bond market: Turnover surged by 111% to GH¢8.80bn",
+      "link": "https://www.myjoyonline.com/bond-market-turnover-surged-111-to-gh%c2%a28-80bn/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T11:47:19.000Z",
+      "summary": "Trading activity was concentrated in the 2031-2034 maturity segment, which accounted for 63.28% of total turnover at a weighted-average Yield-To-Maturity (YTM) of 14.52%."
+    },
     {
       "title": "Republic Financial Holdings Ltd releases Sustainability Progress Report 2026",
       "link": "https://www.myjoyonline.com/republic-financial-holdings-ltd-releases-sustainability-progress-report-2026/",
@@ -55,6 +62,13 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-08T10:00:00.000Z",
       "summary": "UNDP has awarded US$250,000 to five Ghanaian organisations for community-led biodiversity conservation projects aimed at protecting natural resources, improving livelihoods and…"
+    },
+    {
+      "title": "Spirit Mobile joins Federation of Communication Services",
+      "link": "https://www.myjoyonline.com/spirit-mobile-joins-federation-of-communication-services/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T09:50:00.000Z",
+      "summary": "Spirit Mobile, a UK-based, diaspora-focused Mobile Virtual Network Operator (MVNO), has announced its acceptance as the newest member of the prestigious Federation of Communication Services…"
     },
     {
       "title": "ACCA, BoG deepen collaboration to advance 2027 non-interest banking rollout",
@@ -1056,20 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-04T17:33:08.000Z",
       "summary": "MTN Ghana is expanding fibre broadband as household data demand grows, positioning fixed connectivity as critical infrastructure for digital businesses, productivity, household consumption…"
-    },
-    {
-      "title": "Ghana produced 723,000 metric tonnes of fish in 2025 – Fisheries Minister",
-      "link": "https://www.myjoyonline.com/ghana-produced-723000-metric-tonnes-of-fish-in-2025-fisheries-minister/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T17:25:53.000Z",
-      "summary": "Ghana produced approximately 723,000 metric tonnes of fish in 2025, with inland capture fisheries and aquaculture accounting for nearly 39 per cent of total production, the Minister for…"
-    },
-    {
-      "title": "AngloGold Ashanti Obuasi Mine donates GH¢600,000 worth of items to support Farmers’ Day celebrations in Ashanti Region",
-      "link": "https://www.myjoyonline.com/anglogold-ashanti-obuasi-mine-donates-gh%c2%a2600000-worth-of-items-to-support-farmers-day-celebrations-in-ashanti-region/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T17:23:05.000Z",
-      "summary": "AngloGold Ashanti Obuasi Mine has donated agricultural inputs, equipment, machinery and other assorted items valued at GH¢600,000 to support the 42nd National Farmers’ Day celebration…"
     }
   ]
 };
