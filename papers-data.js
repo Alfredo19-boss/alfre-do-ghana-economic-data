@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-08T00:29:54.157Z",
+  "updated": "2026-12-08T01:29:53.127Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,19 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "White House uses $300m in settlement funds for Trump’s DC projects",
+      "link": "https://www.myjoyonline.com/white-house-uses-300m-in-settlement-funds-for-trumps-dc-projects/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T01:19:29.000Z",
+      "summary": "The Trump administration has used over $300m (£230m) in legal settlement payments to help fund Donald Trump's large-scale \"beautification\" projects in Washington DC, officials have…",
+      "categories": [
+        "News",
+        "Donald Trump",
+        "White House"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Finding out about Huang’s affair was ‘not good’, Nvidia’s top lawyer says",
       "link": "https://www.myjoyonline.com/finding-out-about-huangs-affair-was-not-good-nvidias-top-lawyer-says/",
       "source": "MyJoyOnline",
@@ -30,19 +43,6 @@ window.GDC_PAPERS = {
         "International",
         "Jensen Huang",
         "Nvidia"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "White House uses $300m in settlement funds for Trump’s DC projects",
-      "link": "https://www.myjoyonline.com/white-house-uses-300m-in-settlement-funds-for-trumps-dc-projects/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T00:19:29.000Z",
-      "summary": "The Trump administration has used over $300m (£230m) in legal settlement payments to help fund Donald Trump's large-scale \"beautification\" projects in Washington DC, officials have…",
-      "categories": [
-        "News",
-        "Donald Trump",
-        "White House"
       ],
       "site": "https://www.myjoyonline.com/"
     },
