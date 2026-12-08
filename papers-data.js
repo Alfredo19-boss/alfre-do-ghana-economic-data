@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-08T15:09:12.696Z",
+  "updated": "2026-12-08T15:19:11.652Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Share knowledge to drive environmental action, CSE boss Cheikh Mbow urges",
+      "link": "https://www.myjoyonline.com/share-knowledge-to-drive-environmental-action-cse-boss-cheikh-mbow-urges/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T15:13:32.000Z",
+      "summary": "Scientific knowledge must be shared and put to work if it is to help Africa confront its environmental challenges, Professor Cheikh Mbow, Director-General of Senegal's Centre for Ecological…",
+      "categories": [
+        "National",
+        "News",
+        "CSE",
+        "Environmental",
+        "knowledge"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Guinness Ghana DJ Awards 2026: See the complete winners list",
       "link": "https://www.myjoyonline.com/guinness-ghana-dj-awards-2026-see-the-complete-winners-list/",
@@ -119,20 +134,6 @@ window.GDC_PAPERS = {
         "Headmaster",
         "Obuasi SHTS",
         "prosecution"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "New Cedi note errors not fatal to integrity and security of notes – MASDA",
-      "link": "https://www.myjoyonline.com/new-cedi-note-errors-not-fatal-to-integrity-and-security-of-notes-masda/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T14:39:45.000Z",
-      "summary": "The Mass Action for Sustainable Development in Africa (MASDA) says the errors identified on some of the Bank of Ghana’s new Heritage Series banknotes do not undermine their integrity or…",
-      "categories": [
-        "National",
-        "Cedi",
-        "Cedi note",
-        "MASDA"
       ],
       "site": "https://www.myjoyonline.com/"
     },
