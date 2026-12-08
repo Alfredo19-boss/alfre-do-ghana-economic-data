@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-08T13:08:40.104Z",
+  "updated": "2026-12-08T13:18:39.610Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "IPOs Explained: What It Means When a Company Goes Public",
+      "link": "https://thehighstreetjournal.com/ipos-explained-what-it-means-when-a-company-goes-public/",
+      "source": "The High Street Journal",
+      "published": "2026-12-08T13:11:00.000Z",
+      "summary": "An IPO lets a company sell shares to the public, and an investor who subscribes is buying a stake in the business, with no guarantee of dividends or gains"
+    },
     {
       "title": "Irregularities in Common Fund and other statutory funds fell by nearly 40% in 2025 – Dr. Ato Forson",
       "link": "https://www.myjoyonline.com/irregularities-in-common-fund-and-other-statutory-funds-fell-by-nearly-40-in-2025-dr-ato-forson/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-04T20:21:44.000Z",
       "summary": "A third-year student of the Kwame Nkrumah University of Science and Technology (KNUST) has won the National Best Youth in Poultry Farming award at the 42nd National Farmers' Day celebration…"
-    },
-    {
-      "title": "Bank cyber attacks: Six arrested in 48 hours",
-      "link": "https://www.ghanabusinessnews.com/2026/12/04/bank-cyber-attacks-six-arrested-in-48-hours/",
-      "source": "Ghana Business News",
-      "published": "2026-12-04T19:30:28.000Z",
-      "summary": "Sam George returns to Parliament with arrests after Tuesday’s assurances; eight banks await full online restoration as tighter payment-sector safeguards loom"
     }
   ]
 };
