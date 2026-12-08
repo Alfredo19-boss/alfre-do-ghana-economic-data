@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-08T12:48:40.013Z",
+  "updated": "2026-12-08T12:58:40.123Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Irregularities in Common Fund and other statutory funds fell by nearly 40% in 2025 – Dr. Ato Forson",
+      "link": "https://www.myjoyonline.com/irregularities-in-common-fund-and-other-statutory-funds-fell-by-nearly-40-in-2025-dr-ato-forson/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T12:49:02.000Z",
+      "summary": "Irregularities in the District Assemblies Common Fund and other statutory funds fell by GH¢81.55 million between 2024 and 2025, a decline of nearly 40%, Minister for Finance Dr. Cassiel Ato…"
+    },
     {
       "title": "Goldbod’s weak grip softens cedi performance against dollar ahead of Christmas",
       "link": "https://www.myjoyonline.com/goldbods-weak-grip-softens-cedi-performance-against-dollar-ahead-of-christmas/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "Ghana Business News",
       "published": "2026-12-04T19:30:28.000Z",
       "summary": "Sam George returns to Parliament with arrests after Tuesday’s assurances; eight banks await full online restoration as tighter payment-sector safeguards loom"
-    },
-    {
-      "title": "‘My sweat on the farm brought me to shake hands with the President’ – 2026 National Best Farmer",
-      "link": "https://www.myjoyonline.com/my-sweat-on-the-farm-brought-me-to-shake-hands-with-the-president-2026-national-best-farmer/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-04T19:29:35.000Z",
-      "summary": "The 2026 Overall National Best Farmer, Dr David Kwabena Mensah, says his hard work in agriculture has earned him national recognition and an opportunity to shake hands with the President."
     }
   ]
 };

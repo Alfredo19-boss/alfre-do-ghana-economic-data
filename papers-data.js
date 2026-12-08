@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-08T12:49:11.039Z",
+  "updated": "2026-12-08T12:59:10.885Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,23 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Irregularities in Common Fund and other statutory funds fell by nearly 40% in 2025 – Dr. Ato Forson",
+      "link": "https://www.myjoyonline.com/irregularities-in-common-fund-and-other-statutory-funds-fell-by-nearly-40-in-2025-dr-ato-forson/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T12:49:02.000Z",
+      "summary": "Irregularities in the District Assemblies Common Fund and other statutory funds fell by GH¢81.55 million between 2024 and 2025, a decline of nearly 40%, Minister for Finance Dr. Cassiel Ato…",
+      "categories": [
+        "Business",
+        "Economy",
+        "Cash Irregularities",
+        "Common Fund",
+        "DACF",
+        "Dr. Ato Forson",
+        "Finance Ministry"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Sports Ministry assures Black Maidens ‘unpaid bonuses will be paid accordingly’",
       "link": "https://www.myjoyonline.com/sports-ministry-assures-black-maidens-unpaid-bonuses-will-be-paid-accordingly/",
@@ -115,21 +132,6 @@ window.GDC_PAPERS = {
         "jacket",
         "Michael Jackson",
         "Thriller"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Mike Kesse challenges Christians to deepen their relationship with God in ‘Conversation’",
-      "link": "https://www.myjoyonline.com/mike-kesse-challenges-christians-to-deepen-their-relationship-with-god-in-conversation/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T12:08:52.000Z",
-      "summary": "Ghanaian gospel musician Mike Kesse is challenging Christians to reflect on their relationship with God and commitment to serving Him through his latest single, Conversation.",
-      "categories": [
-        "HP Entertainment 2",
-        "Music",
-        "Christians",
-        "Conversations",
-        "Mike Kesse"
       ],
       "site": "https://www.myjoyonline.com/"
     },
