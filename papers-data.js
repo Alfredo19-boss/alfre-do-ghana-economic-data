@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-08T15:48:44.097Z",
+  "updated": "2026-12-08T15:58:44.186Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,32 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Mahama breaks ground for Accra International Convention Centre to boost business tourism and investment",
+      "link": "https://www.myjoyonline.com/mahama-breaks-ground-for-accra-international-convention-centre-to-boost-business-tourism-and-investment/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T15:53:25.000Z",
+      "summary": "President John Dramani Mahama has cut the sod for the construction of the Accra International Convention Centre, a project expected to strengthen Ghana’s capacity to host major…",
+      "categories": [
+        "HP Business 1",
+        "National",
+        "Accra International Convention Centre"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "NACOC grows from 7 to 81 district commands, reports 400 arrests and GH¢6.9m in restrained assets",
+      "link": "https://www.myjoyonline.com/nacoc-grows-from-7-to-81-district-commands-reports-400-arrests-and-gh%c2%a26-9m-in-restrained-assets/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T15:50:18.000Z",
+      "summary": "The Narcotics Control Commission (NACOC) says it now has district commands in all 16 regions for the first time. It has expanded from 7 to 81 commands since its leadership changed in March…",
+      "categories": [
+        "National",
+        "Assets",
+        "NACOC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Obuasi SHTS headmaster Zakaria Abdulai dismissed by GES for 'sexual misconduct', 16 others sanctioned - Education Minister tells Parliament",
       "link": "https://www.graphic.com.gh/news/general-news/obuasi-shts-headmaster-zakaria-abdulai-dismissed-by-ges-for-sexual-misconduct-16-others-sanctioned-education-minister-tells-parliament.html",
@@ -116,33 +142,6 @@ window.GDC_PAPERS = {
         "CSE",
         "Environmental",
         "knowledge"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Guinness Ghana DJ Awards 2026: See the complete winners list",
-      "link": "https://www.myjoyonline.com/guinness-ghana-dj-awards-2026-see-the-complete-winners-list/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T15:06:15.000Z",
-      "summary": "This year's Guinness Ghana DJ Awards Awards, hosted by Roselyn Felli and Jay Foley, aired live from the Palms Convention Centre in Accra on Joy Prime TV and other networks, and some of…",
-      "categories": [
-        "HP Entertainment 2",
-        "Music",
-        "Guinness Ghana DJ Awards 2026"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "SkyTrain trial: Court gives Asamoah’s new lawyer one week to prepare",
-      "link": "https://www.myjoyonline.com/skytrain-trial-court-gives-asamoahs-new-lawyer-one-week-to-prepare/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T15:05:37.000Z",
-      "summary": "The Accra High Court has adjourned the trial of the former Chief Executive Officer of the Ghana Infrastructure Investment Fund (GIIF), Solomon Asamoah, and a former Board Chairman of GIIF…",
-      "categories": [
-        "National",
-        "News",
-        "court",
-        "Skytrain trial"
       ],
       "site": "https://www.myjoyonline.com/"
     },
