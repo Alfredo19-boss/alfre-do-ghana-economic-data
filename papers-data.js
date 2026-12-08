@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-08T04:09:53.838Z",
+  "updated": "2026-12-08T04:19:53.983Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -33,6 +33,20 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "Inusah Fuseini pushes for tougher laws on political campaign donations",
+      "link": "https://www.myjoyonline.com/inusah-fuseini-pushes-for-tougher-laws-on-political-campaign-donations/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T03:15:00.000Z",
+      "summary": "Former Tamale Central MP Inusah Fuseini is pushing for tougher laws to regulate political campaign donations, calling for limits on contributions and an end to anonymous funding of…",
+      "categories": [
+        "HP News 4",
+        "Politics",
+        "Inusah Fuseini",
+        "political party financing"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "State must fund political parties to demand accountability – Inusah Fuseini",
       "link": "https://www.myjoyonline.com/state-must-fund-political-parties-to-demand-accountability-inusah-fuseini/",
       "source": "MyJoyOnline",
@@ -40,6 +54,7 @@ window.GDC_PAPERS = {
       "summary": "Former Tamale Central MP Inusah Fuseini has called for the state to fund political parties as part of broader reforms to strengthen transparency and accountability in Ghana’s campaign…",
       "categories": [
         "Politics",
+        "Top Story",
         "Inusah Fuseini",
         "political party financing"
       ],
@@ -112,20 +127,6 @@ window.GDC_PAPERS = {
         "court",
         "Obuasi SHTS",
         "Sex Scandal"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Between the pulpit and the Presidency: When moral authority meets constitutional authority",
-      "link": "https://www.myjoyonline.com/between-the-pulpit-and-the-presidency-when-moral-authority-meets-constitutional-authority/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T00:34:00.000Z",
-      "summary": "There are moments in the life of a democracy when public interventions, however well-intentioned, invite us to reflect not only on the issues being addressed but also on how we address them.",
-      "categories": [
-        "Opinion",
-        "Governance",
-        "Mahama",
-        "NDC"
       ],
       "site": "https://www.myjoyonline.com/"
     },
