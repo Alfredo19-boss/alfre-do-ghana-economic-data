@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-08T17:18:41.312Z",
+  "updated": "2026-12-08T23:06:27.411Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -15,12 +15,26 @@ window.GDC_NEWS = {
   "log": [
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (not an RSS/Atom feed)",
-    "The High Street Journal: 10/10 stories",
+    "The High Street Journal: failed (HTTP 403)",
     "Ghana Business News: 4/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Investment-ready SMEs key to attracting private equity – GVCA",
+      "link": "https://www.myjoyonline.com/investment-ready-smes-key-to-attracting-private-equity-gvca/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T20:30:00.000Z",
+      "summary": "Small and medium-sized enterprises (SMEs) have been urged to strengthen their business structures, governance and financial management systems to attract venture capital and private equity…"
+    },
+    {
+      "title": "GSE to delist Aluworks on December 14",
+      "link": "https://www.myjoyonline.com/gse-to-delist-aluworks-on-december-14/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T18:10:03.000Z",
+      "summary": "The Ghana Stock Exchange (GSE) has announced plans to delist aluminium casting and cold-rolling company Aluworks PLC from its main equity market, effective December 14, 2026."
+    },
     {
       "title": "Mahama Breaks Ground for Accra Convention Centre to Boost Business, Tourism and Job Creation",
       "link": "https://thehighstreetjournal.com/mahama-breaks-ground-for-accra-convention-centre-to-boost-business-tourism-and-job-creation/",
@@ -1056,20 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-05T05:00:00.000Z",
       "summary": "Ghana's banks must strengthen cybersecurity beyond internal systems, addressing customer vulnerabilities and third-party risks through stronger governance, public education and shared…"
-    },
-    {
-      "title": "Armah-Kofi Buah launches GH¢200,000 fund to draw youth into farming",
-      "link": "https://www.myjoyonline.com/armah-kofi-buah-launches-gh%c2%a2200000-fund-to-draw-youth-into-farming/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-05T04:04:01.000Z",
-      "summary": "The initiative, which will be administered through the Ellembelle District Assembly, is expected to support agricultural ventures and create livelihood opportunities for young people who…"
-    },
-    {
-      "title": "Ajumako teachers’ credit union wins Best Product Innovation Credit Union of the Year at 2026 Pan-African Financial Inclusion Awards",
-      "link": "https://www.myjoyonline.com/ajumako-teachers-credit-union-wins-best-product-innovation-credit-union-of-the-year-at-2026-pan-african-financial-inclusion-awards/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-05T01:28:00.000Z",
-      "summary": "A loan product designed to help cocoa farmers and buyers overcome seasonal cash-flow difficulties has earned the Ajumako Enyan Essiam District Teachers’ Co-operative Credit Union…"
     }
   ]
 };

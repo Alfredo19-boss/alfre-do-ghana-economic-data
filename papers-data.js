@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-08T17:18:44.252Z",
+  "updated": "2026-12-08T23:06:30.890Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,120 +21,191 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
-      "title": "Executive tied to Megaspeed charged with conspiring to divert Nvidia chips to China",
-      "link": "https://www.myjoyonline.com/executive-tied-to-megaspeed-charged-with-conspiring-to-divert-nvidia-chips-to-china/",
+      "title": "Obuasi SHTS sex scandal: Full list of 17 officials sanctioned by GES",
+      "link": "https://www.myjoyonline.com/obuasi-shts-sex-scandal-full-list-of-17-officials-sanctioned-by-ges/",
       "source": "MyJoyOnline",
-      "published": "2026-12-08T17:13:35.000Z",
-      "summary": "Nvidia computer chips were illegally sent on to China by an executive working for the Singaporean firm Megaspeed, according to a new legal filing.",
+      "published": "2026-12-08T22:44:28.000Z",
+      "summary": "The Ghana Education Service (GES) has reprimanded 17 officials following investigations into allegations of sexual abuse involving female students at the Obuasi Senior High Technical School…",
       "categories": [
-        "International",
-        "China",
-        "Megaspeed",
-        "Nvidia"
+        "Education",
+        "News",
+        "Top Story",
+        "GES",
+        "Headmaster",
+        "Obuasi SHTS",
+        "Sex Scandal"
       ],
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Batman and Daredevil comic book creator Frank Miller dies at 69",
-      "link": "https://www.myjoyonline.com/batman-and-daredevil-comic-book-creator-frank-miller-dies-at-69/",
+      "title": "NACOC seizes 2,886 cannabis parcels, over 3 tonnes of tapentadol",
+      "link": "https://www.myjoyonline.com/nacoc-seizes-2886-cannabis-parcels-over-3-tonnes-of-tapentadol/",
       "source": "MyJoyOnline",
-      "published": "2026-12-08T17:09:59.000Z",
-      "summary": "Frank Miller, the cartoonist and comic book writer who wrote stories for the Batman and Daredevil series has died at the age of 69.",
+      "published": "2026-12-08T22:16:12.000Z",
+      "summary": "The Narcotics Control Commission (NACOC) has intercepted three suspected drug consignments, including more than three tonnes of tapentadol at the Tema Port, in a series of operations that…",
       "categories": [
-        "International",
-        "Batman",
-        "Daredevil",
-        "Frank Miller"
+        "Crime",
+        "HP News 2",
+        "National",
+        "News",
+        "Cannabis",
+        "Drugs",
+        "NACOC",
+        "Tapentadol"
       ],
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Sister Derby reveals how ‘controversial’ tag cost her major brand deals",
-      "link": "https://www.myjoyonline.com/sister-derby-reveals-how-controversial-tag-cost-her-major-brand-deals/",
+      "title": "37 Military Hospital makes history with first cochlear implant surgery on toddler",
+      "link": "https://www.myjoyonline.com/37-military-hospital-makes-history-with-first-cochlear-implant-surgery-on-toddler/",
       "source": "MyJoyOnline",
-      "published": "2026-12-08T16:44:38.000Z",
-      "summary": "Ghanaian musician and media personality Sister Derby has recounted how her perceived controversial image cost her several career opportunities, including brand endorsements",
+      "published": "2026-12-08T21:59:21.000Z",
+      "summary": "A 20-month-old child with hearing impairment in one ear has undergone a pioneering surgical procedure at the 37 Military Hospital in Accra, marking the hospital’s first cortical…",
       "categories": [
-        "HP Entertainment 1",
-        "Radio & TV",
-        "Brand deals",
-        "controversial",
-        "Sister Derby"
+        "Health",
+        "HP News 6",
+        "News",
+        "Hearing",
+        "Hospital",
+        "Surgery"
       ],
       "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Raphinha scores winner as Barcelona beat Man City",
+      "link": "https://www.myjoyonline.com/raphinha-scores-winner-as-barcelona-beat-man-city/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T21:27:13.000Z",
+      "summary": "In-form Barcelona showcased their Champions League credentials as Raphinha scored the winner to break Manchester City hearts at the Camp Nou.",
+      "categories": [
+        "International",
+        "Sports",
+        "Barcelona",
+        "Man City",
+        "Raphinha"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Protecting 17 million eyes: Ghana rolls out ISO-certified viewers for February 2027 eclipse",
+      "link": "https://www.graphic.com.gh/news/general-news/protecting-17-million-eyes-ghana-rolls-out-iso-certified-viewers-for-february-2027-eclipse.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-08T21:15:03.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Far right takes power in German state for first time since World War Two",
+      "link": "https://www.myjoyonline.com/far-right-takes-power-in-german-state-for-first-time-since-world-war-two/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T21:11:47.000Z",
+      "summary": "Lawmakers in Germany's eastern state of Saxony-Anhalt have voted for an AfD leader to become state premier, the first time the far right has won control of a regional government since World…",
+      "categories": [
+        "News",
+        "German"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Businessman on GH¢100K bail over alleged car fraud",
+      "link": "https://www.myjoyonline.com/businessman-on-gh%c2%a2100k-bail-over-alleged-car-fraud/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T21:10:00.000Z",
+      "summary": "An Amasaman Circuit Court has granted Philip Owusu, a businessman accused of vehicle purchase fraud, bail of GH¢100,000 with two sureties.",
+      "categories": [
+        "Crime",
+        "Amasaman circuit court",
+        "Car Fraud"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+      "link": "https://www.myjoyonline.com/pentagon-prepares-to-pull-troops-from-europe-and-halt-ukraine-aid-if-us-government-shuts-down/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T21:06:00.000Z",
+      "summary": "US Defence Secretary Pete Hegseth has drafted a directive that would halt American support to Ukraine and withdraw troops from European countries if the US government shuts down.",
+      "categories": [
+        "News",
+        "Government",
+        "Pentagon",
+        "Ukraine",
+        "US"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Visually impaired persons demand accessible features on Heritage Series banknotes",
+      "link": "https://www.myjoyonline.com/visually-impaired-persons-demand-accessible-features-on-heritage-series-banknotes/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T20:34:06.000Z",
+      "summary": "Some visually impaired persons in the Ashanti Region have appealed to the Bank of Ghana (BoG) to prioritise their accessibility needs as the central bank works to address errors identified…",
+      "categories": [
+        "National",
+        "News",
+        "Heritage Series banknotes",
+        "Visually impaired persons"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ghanaian charity calls for better dementia care in Ghana",
+      "link": "https://www.graphic.com.gh/news/general-news/ghanaian-charity-calls-for-better-dementia-care-in-ghana.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-08T17:59:05.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "Sarkodie petitions CHRAJ over alleged police, National Security raid on property",
-      "link": "https://www.myjoyonline.com/sarkodie-petitions-chraj-over-alleged-police-national-security-raid-on-property/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T16:35:53.000Z",
-      "summary": "Ghanaian rapper Michael Owusu Addo, popularly known as Sarkodie, has petitioned the Commission on Human Rights and Administrative Justice (CHRAJ) to investigate an alleged raid on his real…",
+      "link": "https://ghanaiantimes.com.gh/sarkodie-petitions-chraj-over-alleged-police-national-security-raid-on-property/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-08T17:43:32.000Z",
+      "summary": "Rapper Michael Owusu Addo, popularly known as Sarkodie, has petitioned the Commission on Human Rights and Administrative Justice (CHRAJ) to investigate an alleged raid on his real estate…",
       "categories": [
-        "HP News 2",
-        "National",
-        "CHRAJ",
-        "National Security",
-        "Police"
+        "Hot!",
+        "News"
       ],
-      "site": "https://www.myjoyonline.com/"
+      "site": "https://ghanaiantimes.com.gh/"
     },
     {
-      "title": "Parliament approves GH¢8.48bn for Roads and Highways Ministry in 2027",
-      "link": "https://www.myjoyonline.com/parliament-approves-gh%c2%a28-48bn-for-roads-and-highways-ministry-in-2027/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T16:34:17.000Z",
-      "summary": "Parliament has approved GH¢8.48 billion for the Ministry of Roads and Highways for the 2027 fiscal year. The approval followed the conclusion of debate on the ministry’s budget estimates on…",
+      "title": "'A world free of chemical weapons': President Mahama declares at OPCW Headquarters",
+      "link": "https://www.graphic.com.gh/news/general-news/a-world-free-of-chemical-weapons-president-mahama-declares-at-opcw-headquarters.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-08T17:42:12.000Z",
+      "summary": "",
       "categories": [
-        "National",
-        "Top Story",
-        "2027",
-        "Budget 2027",
-        "Parliament",
-        "Roads and Highways"
+        "General News"
       ],
-      "site": "https://www.myjoyonline.com/"
+      "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "SSNIT to rebuild La Palm Royal Beach Hotel, redevelop beachfront – Mahama",
-      "link": "https://www.myjoyonline.com/ssnit-to-rebuild-la-palm-royal-beach-hotel-redevelop-beachfront-mahama/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T16:27:18.000Z",
-      "summary": "President John Mahama has announced plans by the Social Security and National Insurance Trust (SSNIT) to rebuild the La Palm Royal Beach Hotel into a modern hospitality facility and…",
+      "title": "ORC inaugurates five-member Audit Committee to strengthen accountability, corporate governance",
+      "link": "https://ghanaiantimes.com.gh/orc-inaugurates-five-member-audit-committee-to-strengthen-accountability-corporate-governance/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-08T16:42:54.000Z",
+      "summary": "The Office of the Registrar of Companies (ORC) has inaugurated a newly constituted five-member Audit Committee as part of its ongoing efforts to strengthen institutional accountability…",
       "categories": [
-        "National",
-        "La Palm Royal Beach Hotel",
-        "SSNIT"
+        "News"
       ],
-      "site": "https://www.myjoyonline.com/"
+      "site": "https://ghanaiantimes.com.gh/"
     },
     {
-      "title": "Gender Minister lauds The Multimedia Group for amplifying marginalised voices through Impact Makers Foundation",
-      "link": "https://www.myjoyonline.com/gender-minister-lauds-the-multimedia-group-for-amplifying-marginalised-voices-through-impact-makers-foundation/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T16:22:51.000Z",
-      "summary": "The Minister for Gender, Children and Social Protection has commended the Multimedia Group for its commitment to public interest journalism and its efforts to amplify the voices of…",
+      "title": "QATAR Charity inaugurates school facilities in Madina Zongo, Baba Yara",
+      "link": "https://ghanaiantimes.com.gh/qatar-charity-inaugurates-school-facilities-in-madina-zongo-baba-yara/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-08T16:41:13.000Z",
+      "summary": "Qatar Charity, in collaboration with its international donor partners, has inaugurated newly constructed educational facilities at two existing schools in Madina Zongo and Baba Yara in the…",
       "categories": [
-        "HP News 1",
-        "National",
-        "Dr. Agnes Naa Momo Lartey",
-        "Impact Makers Foundation",
-        "Multimedia Group"
+        "Uncategorized"
       ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Gender Minister lauds Multimedia Group for amplifying marginalised voices through Impact Makers Foundation",
-      "link": "https://www.myjoyonline.com/gender-minister-lauds-multimedia-group-for-amplifying-marginalised-voices-through-impact-makers-foundation/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T16:22:51.000Z",
-      "summary": "The Minister for Gender, Children and Social Protection has commended the Multimedia Group for its commitment to public interest journalism and its efforts to amplify the voices of…",
-      "categories": [
-        "National",
-        "Dr. Agnes Naa Momo Lartey",
-        "Impact Makers Foundation",
-        "Multimedia Group"
-      ],
-      "site": "https://www.myjoyonline.com/"
+      "site": "https://ghanaiantimes.com.gh/"
     },
     {
       "title": "37 Military Hospital performs first cochlear implant surgery on toddler",
@@ -170,6 +241,65 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
+      "title": "GTA gears up for 2026 National Tourism Awards",
+      "link": "https://ghanaiantimes.com.gh/gta-gears-up-for-2026-national-tourism-awards/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-08T15:25:38.000Z",
+      "summary": "The Ghana Tourism Authority (GTA), under the auspices of the Ministry of Tourism, Culture and Creative Arts, is set to organise the 2026 National Tourism Awards to reward excellence in the…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Court can decide if six months’ leave for Asante Akim North MP was excessive — Yendi MP",
+      "link": "https://ghanaiantimes.com.gh/court-can-decide-if-six-months-leave-for-asante-akim-north-mp-was-excessive-yendi-mp/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-08T14:54:15.000Z",
+      "summary": "The Member of Parliament (MP) for Yendi, Abdul-Fatawu Alhassan, says the court has the power to determine whether the Speaker of Parliament acted reasonably in granting the MP for Asante…",
+      "categories": [
+        "Uncategorized"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Ghana Police strengthens ties with Dubai Police at World Police Summit",
+      "link": "https://ghanaiantimes.com.gh/ghana-police-strengthens-ties-with-dubai-police-at-world-police-summit/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-08T14:50:36.000Z",
+      "summary": "The Inspector-General of Police, Mr. Christian Tetteh Yohuno, has held high-level talks with senior officials of the Dubai Police to deepen cooperation, training, and capacity building for…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Assemblies cut irregularities by nearly 40% — Finance Minister demands recovery of GH¢18.77m",
+      "link": "https://ghanaiantimes.com.gh/assemblies-cut-irregularities-by-nearly-40-finance-minister-demands-recovery-of-gh%c2%a218-77m/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-08T14:42:07.000Z",
+      "summary": "Finance Minister, Dr. Cassiel Ato Forson, has commended Metropolitan, Municipal and District Assemblies (MMDAs) for significantly reducing irregularities in the District Assemblies Common…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Schools applaud Twisco for New ICT lab, classroom projects",
+      "link": "https://ghanaiantimes.com.gh/schools-applaud-twisco-for-new-ict-lab-classroom-projects/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-08T14:39:48.000Z",
+      "summary": "The leadership of Lekma 2 Primary School, Lekma 5 JHS and Omanjor M/A School has praised Twisco for investing in pupils’ future and marking a turning point in their education. Lekma 2…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
       "title": "SkyTrain trial: Court gives Asamoah's new lawyer one week to prepare",
       "link": "https://www.graphic.com.gh/news/general-news/skytrain-trial-court-gives-asamoahs-new-lawyer-one-week-to-prepare.html",
       "source": "Daily Graphic",
@@ -190,132 +320,6 @@ window.GDC_PAPERS = {
         "Politics"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "NAIMOS officers to wear ID badges, body cameras over impersonation concerns",
-      "link": "https://www.graphic.com.gh/news/general-news/naimos-officers-to-wear-id-badges-body-cameras-over-impersonation-concerns.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-08T12:19:19.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Ghana Army to commence Exercise Starlight Stretch Plus",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-army-to-commence-exercise-starlight-stretch-plus.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-08T11:55:07.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Fire razes six-bedroom house at Akyem Asene",
-      "link": "https://www.graphic.com.gh/news/general-news/fire-razes-six-bedroom-house-at-akyem-asene.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-08T11:46:05.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Before Négritude, Regeneration",
-      "link": "https://ghanaiantimes.com.gh/before-negritude-regeneration/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-07T14:28:11.000Z",
-      "summary": "Although separated by decades, Seme and Senghor converged on what Africa brings to the world. Yet neither put in writing a binding rule that would hold the builders of African institutions…",
-      "categories": [
-        "Features"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Nii Lantey Vanderpuye’s campaign denies claims of money to buy NDC delegates",
-      "link": "https://ghanaiantimes.com.gh/nii-lantey-vanderpuyes-campaign-denies-claims-of-money-to-buy-ndc-delegates/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-07T14:22:07.000Z",
-      "summary": "The campaign team of aspiring NDC National Vice Chairman, Edwin Nii Lantey Vanderpuye, has denied reports that members of his campaign claimed they had money to buy delegates ahead of the…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "President Mahama to meet Dutch PM Rob Jetten in The Hague today",
-      "link": "https://ghanaiantimes.com.gh/president-mahama-to-meet-dutch-pm-rob-jetten-in-the-hague-today/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-07T14:18:26.000Z",
-      "summary": "President John Dramani Mahama will on Monday hold bilateral talks with the Prime Minister of the Kingdom of the Netherlands, Rob Jetten, at The Hague. Before the meeting with the Prime…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Tragedy hits Agape Gospel Band: 8 members die in Mwanga road accident",
-      "link": "https://ghanaiantimes.com.gh/tragedy-hits-agape-gospel-band-8-members-die-in-mwanga-road-accident/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-07T14:05:35.000Z",
-      "summary": "Eight members of Tanzania’s Agape Gospel Band have died following a fatal road accident in Mwanga District, Kilimanjaro Region. The Band’s management confirmed the deaths in an official…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "GACL warns motorists against exceeding five-minute drop-off limit at Accra International Airport",
-      "link": "https://ghanaiantimes.com.gh/gacl-warns-motorists-against-exceeding-five-minute-drop-off-limit-at-accra-international-airport/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-07T14:00:10.000Z",
-      "summary": "The Ghana Airports Company Limited (GACL) has reminded motorists dropping off and picking up passengers at the Accra International Airport to comply with designated parking and traffic…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Catholic Bishops oppose calls for Mahama’s third term, urge him to reaffirm two-term limit",
-      "link": "https://ghanaiantimes.com.gh/catholic-bishops-oppose-calls-for-mahamas-third-term-urge-him-to-reaffirm-two-term-limit/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-07T13:51:19.000Z",
-      "summary": "The Ghana Catholic Bishops’ Conference has opposed calls for President John Dramani Mahama to seek a third term in office, urging him to reaffirm his commitment to the two-term presidential…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "400 farmers get 4,000 layer birds under Nkoko nkitinkiti",
-      "link": "https://ghanaiantimes.com.gh/400-farmers-get-4000-layer-birds-under-nkoko-nkitinkiti/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-07T13:01:15.000Z",
-      "summary": "Four hundred farmers in the Central Gonja District of the Savannah Region have received 4,000 vaccinated layer birds, feed and veterinary medicines in a major boost to household incomes and…",
-      "categories": [
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "ECG Accra East to clamp down on illegal power theft",
-      "link": "https://ghanaiantimes.com.gh/ecg-accra-east-to-clamp-down-on-illegal-power-theft/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-07T08:26:38.000Z",
-      "summary": "The Accra East Region of the Electricity Company of Ghana (ECG) is set to launch a campaign against power theft, saying the practice is hurting its operations, especially at a time when…",
-      "categories": [
-        "Crime"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
     }
   ]
 };
