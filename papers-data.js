@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-09T12:50:19.912Z",
+  "updated": "2026-12-09T13:00:20.601Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,50 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Enforcement, coordination gaps weakening anti-corruption efforts – Ayine",
+      "link": "https://www.myjoyonline.com/enforcement-coordination-gaps-weakening-anti-corruption-efforts-ayine/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T12:54:56.000Z",
+      "summary": "Attorney-General and Minister for Justice, Dr Dominic Ayine, has identified enforcement, coordination, consistency and leadership gaps as major challenges undermining Ghana’s fight against…",
+      "categories": [
+        "National",
+        "News",
+        "anti-corruption fight",
+        "Coordination",
+        "Enforcement",
+        "Ghana",
+        "leadership gaps"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Arsenal equaliser v Man City among VAR errors – Premier League’s Key Match Incidents Panel",
+      "link": "https://www.myjoyonline.com/arsenal-equaliser-v-man-city-among-var-errors-premier-leagues-key-match-incidents-panel/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T12:50:29.000Z",
+      "summary": "The panel also decided City should have been awarded a penalty for Viktor Gyokeres' handball in that same match - while Manchester United's Leny Yoro should have conceded a penalty and been…",
+      "categories": [
+        "Football",
+        "Arsenal",
+        "Manchester City"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "GACC urges government to operationalise Witness Protection Agency to strengthen anti-corruption fight",
+      "link": "https://www.myjoyonline.com/gacc-urges-government-to-operationalise-witness-protection-agency-to-strengthen-anti-corruption-fight/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T12:47:44.000Z",
+      "summary": "The Ghana Anti-Corruption Coalition (GACC) has called on the government to urgently operationalise the Witness Protection Agency to safeguard individuals who provide evidence in…",
+      "categories": [
+        "National",
+        "Anti-corruption",
+        "GACC",
+        "Mrs Beauty Emefa"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Single people more satisfied with their lives – study suggests",
       "link": "https://www.myjoyonline.com/single-people-more-satisfied-with-their-lives-study-suggests/",
@@ -88,53 +132,6 @@ window.GDC_PAPERS = {
         "Football",
         "Debibi United",
         "Ghana Premier League"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Tarkwa by the numbers, why Ghana’s real stake in Gold Fields is far bigger than public perception",
-      "link": "https://www.myjoyonline.com/tarkwa-by-the-numbers-why-ghanas-real-stake-in-gold-fields-is-far-bigger-than-public-perception/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T12:32:55.000Z",
-      "summary": "The general knowledge among Ghanaians is that Ghana gets only 10% from Tarkwa mine owned by Gold Fields and Government of Ghana. The knowledge generates an idea among some Ghanaians that…",
-      "categories": [
-        "Opinion",
-        "Gold Fields",
-        "public perception",
-        "Tarkwa by the numbers"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "No country is immune to corruption, including EU states – EU Ambassador",
-      "link": "https://www.myjoyonline.com/no-country-is-immune-to-corruption-including-eu-states-eu-ambassador/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T12:31:41.000Z",
-      "summary": "The European Union (EU) Ambassador to Ghana, Rune Skinnebach, says corruption remains a global challenge affecting all countries, including member states of the European Union.",
-      "categories": [
-        "HP News 3",
-        "National",
-        "Top Story",
-        "Corruption",
-        "EU",
-        "H.E. Rune Skinnebach",
-        "National Ethics and Anti-Corruption Action Plan"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "FoSCel urges sickle cell patients to take precautions amid hazy weather conditions",
-      "link": "https://www.myjoyonline.com/foscel-urges-sickle-cell-patients-to-take-precautions-amid-hazy-weather-conditions/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T12:29:56.000Z",
-      "summary": "The Focus on Sickle Cell Foundation (FoSCel) has urged persons living with Sickle Cell Disease (SCD), their caregivers and the general public to take precautionary measures following a…",
-      "categories": [
-        "Health",
-        "HP News 6",
-        "National",
-        "FoSCel",
-        "hazy weather",
-        "Sickle Cell"
       ],
       "site": "https://www.myjoyonline.com/"
     },
