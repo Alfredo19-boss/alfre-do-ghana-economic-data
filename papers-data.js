@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-09T03:16:23.798Z",
+  "updated": "2026-12-09T03:36:24.985Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -49,6 +49,20 @@ window.GDC_PAPERS = {
         "Ghana Muslim Forum",
         "John Mahama",
         "third-term"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Rubber processors start 24-hr operation as local purchases rise",
+      "link": "https://www.myjoyonline.com/rubber-processors-start-24-hr-operation-as-local-purchases-rise/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T01:01:00.000Z",
+      "summary": "Some local rubber processing factories have introduced three-shift operations running 24 hours a day as the raw rubber export ban improves raw material availability.",
+      "categories": [
+        "News",
+        "Plantation",
+        "Rubber",
+        "vegetation"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -121,19 +135,6 @@ window.GDC_PAPERS = {
         "Headmaster",
         "Obuasi SHTS",
         "Sex Scandal"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Obuasi SHTS: ‘Almost everybody who should have taken action looked away’ – Manasseh",
-      "link": "https://www.myjoyonline.com/obuasi-shts-almost-everybody-who-should-have-taken-action-looked-away-manasseh/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T22:44:00.000Z",
-      "summary": "Investigative journalist Manasseh Azure Awuni has condemned the widespread institutional failures that allowed alleged sexual abuse at the Obuasi Senior High Technical School (SHTS) to go…",
-      "categories": [
-        "Education",
-        "Manasseh Azure Awuni",
-        "Obuasi SHTS abuse"
       ],
       "site": "https://www.myjoyonline.com/"
     },
