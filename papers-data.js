@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-09T00:16:24.648Z",
+  "updated": "2026-12-09T02:16:23.967Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Muslim Forum urges Supreme Court to reject third-term presidential office suggestions",
+      "link": "https://www.myjoyonline.com/muslim-forum-urges-supreme-court-to-reject-third-term-presidential-office-suggestions/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T02:13:57.000Z",
+      "summary": "The Ghana Muslim Forum for Peace and Unity has called on the Supreme Court of Ghana to reject outright any attempt to smuggle a third term for President John Dramani Mahama through the…",
+      "categories": [
+        "National",
+        "Politics",
+        "Ghana Muslim Forum",
+        "John Mahama",
+        "third-term"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Obuasi SHTS sex scandal: I wasn’t surprised but impressed – Manasseh welcomes sanctions",
       "link": "https://www.myjoyonline.com/obuasi-shts-sex-scandal-i-wasnt-surprised-but-impressed-manasseh-welcomes-sanctions/",
@@ -124,21 +139,6 @@ window.GDC_PAPERS = {
         "Hearing",
         "Hospital",
         "Surgery"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Raphinha scores winner as Barcelona beat Man City",
-      "link": "https://www.myjoyonline.com/raphinha-scores-winner-as-barcelona-beat-man-city/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T21:27:13.000Z",
-      "summary": "In-form Barcelona showcased their Champions League credentials as Raphinha scored the winner to break Manchester City hearts at the Camp Nou.",
-      "categories": [
-        "International",
-        "Sports",
-        "Barcelona",
-        "Man City",
-        "Raphinha"
       ],
       "site": "https://www.myjoyonline.com/"
     },
