@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-09T13:20:47.610Z",
+  "updated": "2026-12-09T13:30:19.859Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,23 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Conduct of Public Officers Bill will strengthen asset checks, sanctions – Ayine",
+      "link": "https://www.myjoyonline.com/conduct-of-public-officers-bill-will-strengthen-asset-checks-sanctions-ayine/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T13:24:20.000Z",
+      "summary": "Attorney General and Minister for Justice, Dr Dominic Ayine, has urged Parliament to expedite the passage of the Conduct of Public Officers Bill to strengthen accountability, asset…",
+      "categories": [
+        "HP News 1",
+        "National",
+        "News",
+        "Attorney General",
+        "Conduct of Public Officers Bill",
+        "Dr Dominic Ayine",
+        "Parliament"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Constitution provides basis for lifestyle audits, but enforcement machinery is missing – Ayine",
       "link": "https://www.myjoyonline.com/constitution-provides-basis-for-lifestyle-audits-but-enforcement-machinery-is-missing-ayine/",
@@ -95,6 +112,17 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "Government to introduce civil procedure to recover unexplained wealth",
+      "link": "https://www.graphic.com.gh/news/general-news/government-to-introduce-civil-procedure-to-recover-unexplained-wealth.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-09T12:46:49.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
       "title": "Single people more satisfied with their lives – study suggests",
       "link": "https://www.myjoyonline.com/single-people-more-satisfied-with-their-lives-study-suggests/",
       "source": "MyJoyOnline",
@@ -119,22 +147,6 @@ window.GDC_PAPERS = {
         "News",
         "Corruption",
         "Dr Dominic Ayine"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Corruption fight must deliver prosecutions, recovery of stolen funds – EU Ambassador",
-      "link": "https://www.myjoyonline.com/corruption-fight-must-deliver-prosecutions-recovery-of-stolen-funds-eu-ambassador/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T12:41:28.000Z",
-      "summary": "The European Union (EU) Ambassador to Ghana, Rune Skinnebach, says the fight against corruption requires a firm commitment to investigate and prosecute perpetrators rather than engaging in…",
-      "categories": [
-        "National",
-        "Top Story",
-        "Corruption",
-        "EU",
-        "Ghana",
-        "National Ethic and Anti-Corruption Action Plan"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -209,17 +221,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/ghana-army-takes-over-presidential-guard-duties-at-jubilee-house.html",
       "source": "Daily Graphic",
       "published": "2026-12-09T09:08:29.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Land buyers urged to verify ownership before property acquisition",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-land-buyers-urged-to-verify-ownership-before-property-acquisition.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-09T08:55:04.000Z",
       "summary": "",
       "categories": [
         "General News"
