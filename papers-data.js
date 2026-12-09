@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-09T14:00:21.163Z",
+  "updated": "2026-12-09T14:10:19.890Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,34 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "MTN commits US$1.1bn to network upgrade as fibre cuts, battery theft disrupt services",
+      "link": "https://www.myjoyonline.com/mtn-commits-us1-1bn-to-network-upgrade-as-fibre-cuts-battery-theft-disrupt-services/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T14:05:56.000Z",
+      "summary": "MTN Ghana has announced a major investment in network infrastructure and technological advancement to improve service quality and address persistent connectivity challenges, including…",
+      "categories": [
+        "National",
+        "Fibre",
+        "MTN",
+        "US$1.1bn"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "University of Ghana’s Greenchip Advisers crowned champions of the 2026 National Stock Pitch Competition",
+      "link": "https://www.myjoyonline.com/university-of-ghanas-greenchip-advisers-crowned-champions-of-the-2026-national-stock-pitch-competition/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T13:59:55.000Z",
+      "summary": "Greenchip Advisers, representing the University of Ghana, have emerged as champions of the 2026 National Stock Pitch Competition following a keenly contested event that showcased the…",
+      "categories": [
+        "Stocks",
+        "2026 National Stock Pitch Competition",
+        "Greenchip",
+        "University of Ghana"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "GHS orders mandatory name tags, CCTV surveillance to curb hospital extortion",
       "link": "https://www.myjoyonline.com/ghs-orders-mandatory-name-tags-cctv-surveillance-to-curb-hospital-extortion/",
@@ -46,6 +74,21 @@ window.GDC_PAPERS = {
         "Corruption",
         "kissi agybeng",
         "OSP"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "‘Age is just a number’ – Akurugu responds to critics",
+      "link": "https://www.myjoyonline.com/age-is-just-a-number-akuruku-responds-to-critics/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T13:45:34.000Z",
+      "summary": "Young Ghanaian referee Angelous Akurugu has defended his appointment to officiate the Ghana Premier League clash between Asante Kotoko and Hearts of Oak, insisting he has handled…",
+      "categories": [
+        "Football",
+        "HP Sports 2",
+        "Angelous Akurugu",
+        "Asante Kotoko",
+        "Hearts of Oak"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -89,51 +132,6 @@ window.GDC_PAPERS = {
         "Africa",
         "Nigeria",
         "Prison"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "‘We fear for our lives’ – Cuban migrants deported by US to Africa left in limbo",
-      "link": "https://www.myjoyonline.com/we-fear-for-our-lives-cuban-migrants-deported-by-us-to-africa-left-in-limbo/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T13:29:14.000Z",
-      "summary": "Migrants deported from the US to African countries where they have no previous ties say they have been left in limbo without being told what legal status, if any, they hold in those nations.",
-      "categories": [
-        "International",
-        "Africa",
-        "Cuban",
-        "US"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "PPAG, Oxfam take HIV prevention education to Ankarful MA School to commemorate World AIDS Day",
-      "link": "https://www.myjoyonline.com/ppag-oxfam-take-hiv-prevention-education-to-ankarful-ma-school-to-commemorate-world-aids-day/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T13:28:44.000Z",
-      "summary": "The Planned Parenthood Association of Ghana (PPAG), in partnership with Oxfam under the Power to Choose Project, has engaged pupils of Ankarful MA School in an HIV and AIDS sensitisation…",
-      "categories": [
-        "Health",
-        "HIV prevention education",
-        "PPAG",
-        "World AIDS Day"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Conduct of Public Officers Bill will strengthen asset checks, sanctions – Ayine",
-      "link": "https://www.myjoyonline.com/conduct-of-public-officers-bill-will-strengthen-asset-checks-sanctions-ayine/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T13:24:20.000Z",
-      "summary": "Attorney General and Minister for Justice, Dr Dominic Ayine, has urged Parliament to expedite the passage of the Conduct of Public Officers Bill to strengthen accountability, asset…",
-      "categories": [
-        "HP News 1",
-        "National",
-        "News",
-        "Attorney General",
-        "Conduct of Public Officers Bill",
-        "Dr Dominic Ayine",
-        "Parliament"
       ],
       "site": "https://www.myjoyonline.com/"
     },

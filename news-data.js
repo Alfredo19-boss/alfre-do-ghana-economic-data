@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-09T13:59:51.350Z",
+  "updated": "2026-12-09T14:09:49.980Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "University of Ghana’s Greenchip Advisers crowned champions of the 2026 National Stock Pitch Competition",
+      "link": "https://www.myjoyonline.com/university-of-ghanas-greenchip-advisers-crowned-champions-of-the-2026-national-stock-pitch-competition/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T13:59:55.000Z",
+      "summary": "Greenchip Advisers, representing the University of Ghana, have emerged as champions of the 2026 National Stock Pitch Competition following a keenly contested event that showcased the…"
+    },
     {
       "title": "DNA Results Can Wait, Prosecution Need Not – Amanda Clinton on Obuasi SHTS Case",
       "link": "https://thehighstreetjournal.com/dna-results-can-wait-prosecution-need-not-amanda-clinton-on-obuasi-shts-case/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-05T16:00:20.000Z",
       "summary": "The investment brings together African-backed financing and British production capabilities around a story centred on the Nigerian diaspora"
-    },
-    {
-      "title": "FMI celebrates Ghanaian farmers and fishers on 42nd National Farmers’ Day",
-      "link": "https://www.myjoyonline.com/fmi-celebrates-ghanaian-farmers-and-fishers-on-42nd-national-farmers-day/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-05T15:31:20.000Z",
-      "summary": "The Frimpong-Manso Institute (FMI) has joined the nation in celebrating hardworking farmers and fishers as Ghana marks the 42nd edition of National Farmers’ Day on Friday, December 4, 2026."
     }
   ]
 };
