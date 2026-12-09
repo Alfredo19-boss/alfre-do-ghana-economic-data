@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-09T04:16:24.530Z",
+  "updated": "2026-12-09T04:26:24.322Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -50,6 +50,32 @@ window.GDC_PAPERS = {
         "Ghana",
         "Gold",
         "Goldbod"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Trump’s sharp-tongued defender Steven Cheung to leave White House",
+      "link": "https://www.myjoyonline.com/trumps-sharp-tongued-defender-steven-cheung-to-leave-white-house/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T02:28:00.000Z",
+      "summary": "Steven Cheung, the White House communications director, said Tuesday he will leave the Trump administration early next year, the latest in a string of departures since Republicans'…",
+      "categories": [
+        "International",
+        "Steven Cheung",
+        "White House"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "US Senate narrowly rejects bid to stop Trump’s Saudi nuclear deal",
+      "link": "https://www.myjoyonline.com/us-senate-narrowly-rejects-bid-to-stop-trumps-saudi-nuclear-deal/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T02:19:00.000Z",
+      "summary": "The Republican-led US Senate narrowly rejected a resolution on Tuesday that would have blocked a civilian nuclear cooperation agreement ‌with Saudi Arabia, but the measure's Democratic…",
+      "categories": [
+        "International",
+        "Donald Trump",
+        "Saudi nuclear deal"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -105,32 +131,6 @@ window.GDC_PAPERS = {
         "International",
         "Drug rape",
         "National Crime Agency"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Julius Debrah honoured with Togbi Dzidefo I title at Duamenefa anniversary",
-      "link": "https://www.myjoyonline.com/julius-debrah-honoured-with-togbi-dzidefo-i-title-at-duamenefa-anniversary/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T01:33:00.000Z",
-      "summary": "The Chief of Staff, Dr Julius Debrah, has received a traditional honour in the Volta Region, where he was installed as Togbi Dzidefo I during celebrations marking the 10th anniversary of…",
-      "categories": [
-        "News",
-        "Julius Debrah"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Rubber processors start 24-hr operation as local purchases rise",
-      "link": "https://www.myjoyonline.com/rubber-processors-start-24-hr-operation-as-local-purchases-rise/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T01:01:00.000Z",
-      "summary": "Some local rubber processing factories have introduced three-shift operations running 24 hours a day as the raw rubber export ban improves raw material availability.",
-      "categories": [
-        "News",
-        "Plantation",
-        "Rubber",
-        "vegetation"
       ],
       "site": "https://www.myjoyonline.com/"
     },
