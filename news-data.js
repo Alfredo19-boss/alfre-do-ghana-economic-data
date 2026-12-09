@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-09T14:39:49.902Z",
+  "updated": "2026-12-09T14:49:50.236Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -97,6 +97,13 @@ window.GDC_NEWS = {
       "source": "Ghana Business News",
       "published": "2026-12-09T07:03:08.000Z",
       "summary": "Dr John Pokoo, the Head of Programmes, Technology and Security at the Kofi Annan International Peacekeeping Training Centre (KAIPTC), has urged Ghana to exercise caution in its pursuit of…"
+    },
+    {
+      "title": "Mahama decries years of poor maintenance of AICC, admonishes SSNIT over new facility",
+      "link": "https://www.myjoyonline.com/mahama-decries-years-of-poor-maintenance-of-aicc-admonishes-ssnit-over-new-facility/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T06:17:00.000Z",
+      "summary": "President John Mahama has decried the poor maintenance of the Accra International Conference Centre (AICC), saying the government is spending significant amounts of money to rehabilitate…"
     },
     {
       "title": "Mahama praises Ato Forson for paying workers’ SSNIT contributions in full",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-05T18:27:22.000Z",
       "summary": "Vendors at The Multimedia Group Limited's two-day Eggs and More Market recorded massive sales, with their products selling out completely as the event ended on Saturday, December 5, 2026."
-    },
-    {
-      "title": "18 years of truth-telling: The story of Ghana Business News",
-      "link": "https://www.ghanabusinessnews.com/2026/12/05/18-years-of-truth-telling-the-story-of-ghana-business-news/",
-      "source": "Ghana Business News",
-      "published": "2026-12-05T16:12:54.000Z",
-      "summary": "“It was a cool December 6 evening in 2008. It was a Saturday. Not your usual weekend of rest. It was a full day for me. I have been going back and forth with Chris Bennet on going live,”…"
     }
   ]
 };

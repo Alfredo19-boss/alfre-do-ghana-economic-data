@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-09T14:40:20.189Z",
+  "updated": "2026-12-09T14:50:20.520Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,98 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Accra can rival Africa’s top cities for international conferences- President John Mahama",
+      "link": "https://ghanaiantimes.com.gh/accra-can-rival-africas-top-cities-for-international-conferences-president-john-mahama/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-09T14:49:19.000Z",
+      "summary": "President John Dramani Mahama has said there is no reason why Accra cannot compete with Kigali, Nairobi, Cape Town and other leading international conference destinations to host major…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Police probe Tema home attack that killed mother, injured baby",
+      "link": "https://ghanaiantimes.com.gh/police-probe-tema-home-attack-that-killed-mother-injured-baby-2/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-09T14:47:17.000Z",
+      "summary": "The Tema Regional Police Command is investigating the suspected murder of a woman and the attempted murder of her infant daughter at Community 11, Tema. The deceased has been identified as…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "‘1:3:3 policy is dead’ – Amin Adam questions job creation under 24-hour Economy",
+      "link": "https://www.myjoyonline.com/133-policy-is-dead-amin-adam-questions-job-creation-under-24-hour-economy/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T14:46:31.000Z",
+      "summary": "Former Finance Minister Dr Mohammed Amin Adam has declared the government's 1:3:3 employment model under the 24-hour Economy programme ineffective, arguing that businesses operating around…",
+      "categories": [
+        "National",
+        "Amin Adam",
+        "Government",
+        "Jobs",
+        "NDC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Police probe Tema home attack that killed mother, injured baby",
+      "link": "https://ghanaiantimes.com.gh/police-probe-tema-home-attack-that-killed-mother-injured-baby/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-09T14:45:04.000Z",
+      "summary": "The Tema Regional Police Command is investigating the suspected murder of a woman and the attempted murder of her infant daughter at Community 11, Tema. The deceased has been identified as…",
+      "categories": [
+        "Uncategorized"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Russian Film Festival ends in Accra with calls for Ghana-Russia film partnerships",
+      "link": "https://www.myjoyonline.com/russian-film-festival-ends-in-accra-with-calls-for-ghana-russia-film-partnerships/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T14:43:33.000Z",
+      "summary": "The Second Russian Film Festival in Accra has ended with renewed calls for stronger cultural and creative partnerships between Ghanaian and Russian filmmakers.",
+      "categories": [
+        "Events",
+        "Accra",
+        "Russian Film Festival"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "African Union congratulates Adama Barrow on re-election as Gambian President",
+      "link": "https://www.myjoyonline.com/african-union-congratulates-adama-barrow-on-re-election-as-gambian-president/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T14:41:51.000Z",
+      "summary": "The Chairperson of the African Union (AU) Commission, Mahmoud Ali Youssouf, has congratulated Adama Barrow on his re-election as President of The Gambia following the announcement of the…",
+      "categories": [
+        "Africa",
+        "Adama Barrow",
+        "African Union",
+        "Gambia"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Three arrested over GH¢68,000 armed robbery at Tema Community 11",
+      "link": "https://www.myjoyonline.com/three-arrested-over-gh%c2%a268000-armed-robbery-at-tema-community-11/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T14:38:21.000Z",
+      "summary": "The Tema Regional Police Command has arrested three suspects in connection with an armed robbery at Community 11, Tema, during which a resident was allegedly dispossessed of GH¢68,000, a…",
+      "categories": [
+        "Crime",
+        "HP News 7",
+        "National",
+        "Armed robbery",
+        "Tema Community 11"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "AG outlines 5 measures to strengthen Ghana’s anti-corruption fight",
       "link": "https://www.myjoyonline.com/ag-outlines-5-measures-to-strengthen-ghanas-anti-corruption-fight/",
@@ -56,6 +148,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-09T14:33:43.000Z",
       "summary": "The Tema Regional Police Command has launched an investigation into a robbery in which a motorbike rider was allegedly stabbed and robbed of his motorcycle and mobile phone at Adjei-Kojo.",
       "categories": [
+        "HP News 4",
         "National",
         "Adjei-Kojo",
         "Police",
@@ -79,35 +172,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Public officers risk high crime charge over unexplained wealth – Ayine",
-      "link": "https://www.myjoyonline.com/public-officers-risk-high-crime-charge-over-unexplained-wealth-ayine/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T14:24:36.000Z",
-      "summary": "Attorney-General and Minister for Justice, Dr Dominic Ayine, has warned that public officers who acquire assets they cannot justify through legitimate sources of income risk breaching the…",
-      "categories": [
-        "National",
-        "News",
-        "Dr Dominic Ayine",
-        "high crime",
-        "Public officers"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "‘Men can apply’: Women’s Development Bank opens recruitment for multiple roles",
-      "link": "https://www.myjoyonline.com/men-can-apply-womens-development-bank-opens-recruitment-for-multiple-roles/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T14:24:26.000Z",
-      "summary": "The Women’s Development Bank has opened applications for operational and support staff ahead of its planned operations in 2027, with the government clarifying that the recruitment exercise…",
-      "categories": [
-        "Banking and Finance",
-        "National",
-        "Recruitment",
-        "women's development bank"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Krachi Nchumuru Assembly holds town hall meeting at Banda",
       "link": "https://www.graphic.com.gh/news/politics/krachi-nchumuru-assembly-holds-town-hall-meeting-at-banda.html",
       "source": "Daily Graphic",
@@ -117,36 +181,6 @@ window.GDC_PAPERS = {
         "Politics"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Akurugu denies favouring Kotoko in Super Clash",
-      "link": "https://www.myjoyonline.com/akurugu-denies-favouring-kotoko-in-super-clash/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T14:18:27.000Z",
-      "summary": "Referee Angelous Akurugu has denied entering the Super Clash between Asante Kotoko and Hearts of Oak with the intention of favouring either side, following criticism of his officiating",
-      "categories": [
-        "Football",
-        "HP Sports 3",
-        "Angelous Akurugu",
-        "Asante Kotoko",
-        "Hearts of Oak",
-        "Super Clash"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Police investigate suspected murder of woman, 16-month-old daughter hospitalised",
-      "link": "https://www.myjoyonline.com/police-investigate-suspected-murder-of-woman-16-month-old-daughter-hospitalised/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T14:17:23.000Z",
-      "summary": "The Tema Regional Police Command has launched investigations into the suspected murder of a woman, Freda Afi Nuworkpor, at Community 11 in Tema, which also left her one-y…",
-      "categories": [
-        "Crime",
-        "National",
-        "Police",
-        "Tema"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Being first to register land does not necessarily make you the owner - Supreme Court rules",
@@ -277,39 +311,6 @@ window.GDC_PAPERS = {
       "summary": "The Ghana Football Association (GFA) has informed clubs that the second Registration Window for the 2026/2027 season will be open from Friday, December 18, and will close on Sunday, January…",
       "categories": [
         "Sports"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Fury wary of flu but predicts ‘early night’ against Joshua",
-      "link": "https://ghanaiantimes.com.gh/fury-wary-of-flu-but-predicts-early-night-against-joshua/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-09T07:55:59.000Z",
-      "summary": "Tyson Fury says he will need just one round to work out how to approach his fight with Anthony Joshua and is expecting an “early night” against his British heavyweight rival. The two former…",
-      "categories": [
-        "Foriegn"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Somali ref to oversee Conference League fixture",
-      "link": "https://ghanaiantimes.com.gh/somali-ref-to-oversee-conference-league-fixture/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-09T07:54:41.000Z",
-      "summary": "Somali referee, Omar Artan, has been appointed to officiate in the Conference League in a historic moment for European club football. The 34-year-old will take charge of the match between…",
-      "categories": [
-        "Foriegn"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Ethiopian athlete Gesese found dead",
-      "link": "https://ghanaiantimes.com.gh/ethiopian-athlete-gesese-found-dead/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-09T07:53:10.000Z",
-      "summary": "Ethiopian athlete, Frehiwot Gesese, has been found dead at her home in the capital Addis Ababa. Police say the main suspect in Gesese’s death was her husband, an athlete and a former…",
-      "categories": [
-        "Foriegn"
       ],
       "site": "https://ghanaiantimes.com.gh/"
     }
