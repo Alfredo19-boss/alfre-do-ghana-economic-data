@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-09T11:30:21.550Z",
+  "updated": "2026-12-09T11:40:20.528Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,31 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "GMTF commits GH¢52m to expand neurosurgical care at Korle Bu",
+      "link": "https://www.graphic.com.gh/news/health/gmtf-commits-ghc52m-to-expand-neurosurgical-care-at-korle-bu.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-09T11:30:40.000Z",
+      "summary": "",
+      "categories": [
+        "Health"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Beyond the opposition: Why Ghana must back the raw cashew export restriction—and protect farmers",
+      "link": "https://www.myjoyonline.com/beyond-the-opposition-why-ghana-must-back-the-raw-cashew-export-restriction-and-protect-farmers/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T11:29:57.000Z",
+      "summary": "On 16th November, 2026, I thought my dream of seeing a fully supported cashew processing sector was becoming a reality when President John Dramani Mahama commissioned the Nadkansco Cashew…",
+      "categories": [
+        "Opinion",
+        "Cashew",
+        "Export",
+        "Farmers"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Ghana’s economy expands 6.9% in Q3 2026, driven by services and industry",
       "link": "https://www.myjoyonline.com/ghanas-economy-expands-6-9-in-q3-2026-driven-by-services-and-industry/",
       "source": "MyJoyOnline",
@@ -30,6 +55,7 @@ window.GDC_PAPERS = {
         "Business",
         "Economy",
         "HP Business 1",
+        "National",
         "Dr Alhassan Iddrisu",
         "Ghana",
         "Government Statistician"
@@ -132,19 +158,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "GREDA urges prospective homeowners to engage qualified building professionals",
-      "link": "https://www.myjoyonline.com/greda-urges-prospective-homeowners-to-engage-qualified-building-professionals/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T10:47:47.000Z",
-      "summary": "The Executive Director of the Ghana Real Estate Developers Association (GREDA), Samuel Amegayibor, has urged people planning to build their own homes to engage qualified construction…",
-      "categories": [
-        "HP News 2",
-        "News",
-        "Building"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Ghana Army takes over presidential guard duties at Jubilee House",
       "link": "https://www.graphic.com.gh/news/general-news/ghana-army-takes-over-presidential-guard-duties-at-jubilee-house.html",
       "source": "Daily Graphic",
@@ -231,17 +244,6 @@ window.GDC_PAPERS = {
         "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Education Ministry to distribute certified eclipse glasses to pupils",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-education-ministry-to-distribute-certified-eclipse-glasses-to-pupils.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-09T08:05:06.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "Ghana Pencak Silat team in Uzbekistan for 21st World Championship 2026",

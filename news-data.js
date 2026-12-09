@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-09T11:29:51.809Z",
+  "updated": "2026-12-09T11:39:50.522Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Ghana’s economy expands 6.9% in Q3 2026, driven by services and industry",
+      "link": "https://www.myjoyonline.com/ghanas-economy-expands-6-9-in-q3-2026-driven-by-services-and-industry/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T11:26:09.000Z",
+      "summary": "Ghana’s economy grew by 6.9% in the third quarter of 2026, up from 5.3% recorded during the same period in 2025, largely driven by stronger performances in the services and industry…"
+    },
     {
       "title": "World Bank-backed Guarantees to Unlock Lending for Ghanaian SMEs",
       "link": "https://thehighstreetjournal.com/world-bank-backed-guarantees-to-unlock-lending-for-ghanaian-smes/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-05T14:00:43.000Z",
       "summary": "The new GH¢2 note eases awkward coin clatter for churchgoers and tippers, though recipients may see smaller offerings and tips than before."
-    },
-    {
-      "title": "Manufacturing attracts 65% of new investment in COMESA as regional FDI reaches $36 billion",
-      "link": "https://thehighstreetjournal.com/manufacturing-gets65investment-in-comesa/",
-      "source": "The High Street Journal",
-      "published": "2026-12-05T13:00:11.000Z",
-      "summary": "The sector accounted for 65% of announced greenfield investment value, compared with 16% a year earlier"
     }
   ]
 };
