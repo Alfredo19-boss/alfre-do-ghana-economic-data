@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-09T13:00:20.601Z",
+  "updated": "2026-12-09T13:10:25.335Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,12 +21,28 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Political will to fight corruption means little without action – CHRAJ Commissioner",
+      "link": "https://www.myjoyonline.com/political-will-to-fight-corruption-means-little-without-action-chraj-commissioner/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T12:58:16.000Z",
+      "summary": "The Commissioner of the Commission on Human Rights and Administrative Justice (CHRAJ), Dr Joseph Akanjolenur Whittal, says political commitment to fighting corruption is meaningless without…",
+      "categories": [
+        "HP News 2",
+        "National",
+        "CHRAJ",
+        "Corruption",
+        "NEACAP"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Enforcement, coordination gaps weakening anti-corruption efforts – Ayine",
       "link": "https://www.myjoyonline.com/enforcement-coordination-gaps-weakening-anti-corruption-efforts-ayine/",
       "source": "MyJoyOnline",
       "published": "2026-12-09T12:54:56.000Z",
       "summary": "Attorney-General and Minister for Justice, Dr Dominic Ayine, has identified enforcement, coordination, consistency and leadership gaps as major challenges undermining Ghana’s fight against…",
       "categories": [
+        "HP News 8",
         "National",
         "News",
         "anti-corruption fight",
@@ -119,19 +135,6 @@ window.GDC_PAPERS = {
         "Mexico",
         "Samson Deen",
         "The quiet gem"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Debibi United and CEO charged by GFA after Basake Holy Stars win",
-      "link": "https://www.myjoyonline.com/debibi-united-and-ceo-charged-by-gfa-after-basake-holy-stars-win/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T12:38:57.000Z",
-      "summary": "The charge stems from allegations that some of the club's supporters threw objects at a match official during the matchday 13 match.",
-      "categories": [
-        "Football",
-        "Debibi United",
-        "Ghana Premier League"
       ],
       "site": "https://www.myjoyonline.com/"
     },
