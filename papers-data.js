@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-09T13:40:19.891Z",
+  "updated": "2026-12-09T13:50:19.818Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "18-year-old referee Akurugu responds to criticism after Kotoko-Hearts clash",
+      "link": "https://www.myjoyonline.com/18-year-old-referee-akurugu-responds-to-criticism-after-kotoko-hearts-clash/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T13:45:34.000Z",
+      "summary": "Young Ghanaian referee Angelous Akurugu has defended his ability to officiate high-profile matches after facing criticism over his age following the Ghana Premier League clash between…",
+      "categories": [
+        "Football",
+        "HP Sports 2",
+        "Angelous Akurugu",
+        "Asante Kotoko",
+        "Hearts of Oak"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "They exposed alleged corruption, now two Nigerian journalists face prison",
       "link": "https://www.myjoyonline.com/they-exposed-alleged-corruption-now-two-nigerian-journalists-face-prison/",
@@ -93,6 +108,17 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "Being first to register land does not necessarily make you the owner - Supreme Court rules",
+      "link": "https://www.graphic.com.gh/news/general-news/being-first-to-register-land-does-not-necessarily-make-you-the-owner-supreme-court-rules.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-09T13:02:35.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
       "title": "Political will to fight corruption means little without action – CHRAJ Commissioner",
       "link": "https://www.myjoyonline.com/political-will-to-fight-corruption-means-little-without-action-chraj-commissioner/",
       "source": "MyJoyOnline",
@@ -122,19 +148,6 @@ window.GDC_PAPERS = {
         "Enforcement",
         "Ghana",
         "leadership gaps"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Arsenal equaliser v Man City among VAR errors – Premier League’s Key Match Incidents Panel",
-      "link": "https://www.myjoyonline.com/arsenal-equaliser-v-man-city-among-var-errors-premier-leagues-key-match-incidents-panel/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T12:50:29.000Z",
-      "summary": "The panel also decided City should have been awarded a penalty for Viktor Gyokeres' handball in that same match - while Manchester United's Leny Yoro should have conceded a penalty and been…",
-      "categories": [
-        "Football",
-        "Arsenal",
-        "Manchester City"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -209,17 +222,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/osp-and-eoco-plan-formal-mou-to-strengthen-anti-corruption-fight.html",
       "source": "Daily Graphic",
       "published": "2026-12-09T11:12:27.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Ghana Army takes over presidential guard duties at Jubilee House",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-army-takes-over-presidential-guard-duties-at-jubilee-house.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-09T09:08:29.000Z",
       "summary": "",
       "categories": [
         "General News"
