@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-09T14:10:19.890Z",
+  "updated": "2026-12-09T14:20:19.693Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,90 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Police investigate suspected murder of woman, 16-month-old daughter hospitalised",
+      "link": "https://www.myjoyonline.com/police-investigate-suspected-murder-of-woman-16-month-old-daughter-hospitalised/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T14:17:23.000Z",
+      "summary": "The Tema Regional Police Command has launched investigations into the suspected murder of a woman, Freda Afi Nuworkpor, at Community 11 in Tema, which also left her one-y…",
+      "categories": [
+        "Crime",
+        "National",
+        "Police",
+        "Tema"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Being first to register land does not necessarily make you the owner – Supreme Court rules",
+      "link": "https://www.myjoyonline.com/being-first-to-register-land-does-not-necessarily-make-you-the-owner-supreme-court-rules/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T14:17:07.000Z",
+      "summary": "The Supreme Court has explained that although registering a land is important in land transactions, it cannot cure a defective title and validate an otherwise invalid transaction, or…",
+      "categories": [
+        "National",
+        "Land",
+        "Supreme Court"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Vice President launches five-year anti-corruption plan, swears in 43-member committee",
+      "link": "https://www.myjoyonline.com/vice-president-launches-five-year-anti-corruption-plan-swears-in-43-member-committee/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T14:15:48.000Z",
+      "summary": "Vice President Professor Jane Naana Opoku-Agyemang has launched Ghana's five-year National Ethics and Anti-Corruption Action Plan (NEACAP) for 2026 to 2030, calling on public officials…",
+      "categories": [
+        "National",
+        "Top Story",
+        "2026 to 2030",
+        "National Ethics and Anti-Corruption Action Plan (NEACAP)",
+        "Vice President"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "What customer experience management is and what it is not",
+      "link": "https://www.myjoyonline.com/what-customer-experience-management-is-and-what-it-is-not/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T14:13:16.000Z",
+      "summary": "Customer Experience has become one of the most frequently used terms in business today. Businesses talk about becoming customer-centric. Customer experience appears in strategic plans…",
+      "categories": [
+        "Opinion",
+        "Amanda Akushie",
+        "Customer Service"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "2027 U-20 AFCON: NSA boss blames poor state of floodlights for Accra Sports Stadium omission",
+      "link": "https://www.myjoyonline.com/2027-u-20-afcon-nsa-boss-blames-poor-state-of-floodlights-for-accra-sports-stadium-omission/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T14:07:49.000Z",
+      "summary": "The Accra Sports Stadium, which has served as one of the venues for competitive games, is not included in the stadium to host the continental tournament, with the NSA opting for the Baba…",
+      "categories": [
+        "Football",
+        "National",
+        "2027 U-20 AFCON",
+        "Accra Sports Stadium",
+        "NSA",
+        "Professor Emmanuel Osei Sarpong"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Government plans textile and garment industrial park at Agbogbloshie",
+      "link": "https://www.myjoyonline.com/government-plans-textile-and-garment-industrial-park-at-agbogbloshie/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T14:07:47.000Z",
+      "summary": "The government has reiterated plans to transform the Agbogbloshie redevelopment site in Accra into a textile and garment industrial park expected to create thousands of jobs, particularly…",
+      "categories": [
+        "National",
+        "News",
+        "Agbogbloshie"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "MTN commits US$1.1bn to network upgrade as fibre cuts, battery theft disrupt services",
       "link": "https://www.myjoyonline.com/mtn-commits-us1-1bn-to-network-upgrade-as-fibre-cuts-battery-theft-disrupt-services/",
@@ -45,93 +129,6 @@ window.GDC_PAPERS = {
         "2026 National Stock Pitch Competition",
         "Greenchip",
         "University of Ghana"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "GHS orders mandatory name tags, CCTV surveillance to curb hospital extortion",
-      "link": "https://www.myjoyonline.com/ghs-orders-mandatory-name-tags-cctv-surveillance-to-curb-hospital-extortion/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T13:54:45.000Z",
-      "summary": "The Director-General of the Ghana Health Service (GHS), Dr. Samuel Kaba Akoriyea, has ordered all health workers nationwide to strictly wear name tags and directed facility management to…",
-      "categories": [
-        "Health",
-        "National",
-        "CCTV cameras",
-        "Ghana Health Service (GHS)",
-        "Hospitals"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Tackling corruption can sometimes be hectic – Kissi Agyebeng",
-      "link": "https://www.myjoyonline.com/tackling-corruption-can-sometimes-be-hectic-kissi-agyebeng/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T13:52:14.000Z",
-      "summary": "The Special Prosecutor, Kissi Agyebeng, has acknowledged that tackling corruption can sometimes be a difficult and demanding undertaking but says the launch of Ghana's National Ethics and…",
-      "categories": [
-        "National",
-        "Corruption",
-        "kissi agybeng",
-        "OSP"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "‘Age is just a number’ – Akurugu responds to critics",
-      "link": "https://www.myjoyonline.com/age-is-just-a-number-akuruku-responds-to-critics/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T13:45:34.000Z",
-      "summary": "Young Ghanaian referee Angelous Akurugu has defended his appointment to officiate the Ghana Premier League clash between Asante Kotoko and Hearts of Oak, insisting he has handled…",
-      "categories": [
-        "Football",
-        "HP Sports 2",
-        "Angelous Akurugu",
-        "Asante Kotoko",
-        "Hearts of Oak"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "‘It is not the first time I have proven myself in games of this nature’ – Akuruku responds to critics",
-      "link": "https://www.myjoyonline.com/it-is-not-the-first-time-i-have-proven-myself-in-games-of-this-nature-akuruku-responds-to-critics/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T13:45:34.000Z",
-      "summary": "Young Ghanaian referee Angelous Akurugu has defended his appointment to officiate the Ghana Premier League clash between Asante Kotoko and Hearts of Oak, insisting he has handled…",
-      "categories": [
-        "Football",
-        "HP Sports 2",
-        "Angelous Akurugu",
-        "Asante Kotoko",
-        "Hearts of Oak"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "18-year-old referee Akurugu responds to criticism after Kotoko-Hearts clash",
-      "link": "https://www.myjoyonline.com/18-year-old-referee-akurugu-responds-to-criticism-after-kotoko-hearts-clash/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T13:45:34.000Z",
-      "summary": "Young Ghanaian referee Angelous Akurugu has defended his ability to officiate high-profile matches after facing criticism over his age following the Ghana Premier League clash between…",
-      "categories": [
-        "Football",
-        "HP Sports 2",
-        "Angelous Akurugu",
-        "Asante Kotoko",
-        "Hearts of Oak"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "They exposed alleged corruption, now two Nigerian journalists face prison",
-      "link": "https://www.myjoyonline.com/they-exposed-alleged-corruption-now-two-nigerian-journalists-face-prison/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T13:34:23.000Z",
-      "summary": "When an unconscious man was carried out of a courtroom in Nigeria's capital, Abuja, last Tuesday, Daniel Ojukwu's uncle did not immediately recognise his nephew.",
-      "categories": [
-        "Africa",
-        "Nigeria",
-        "Prison"
       ],
       "site": "https://www.myjoyonline.com/"
     },
