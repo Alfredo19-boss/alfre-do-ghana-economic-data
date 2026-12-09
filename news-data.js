@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-09T11:59:50.822Z",
+  "updated": "2026-12-09T12:09:48.678Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Ghana, Netherlands Deepen Strategic Cooperation With $100m Education and Agriculture Partnership",
+      "link": "https://thehighstreetjournal.com/ghana-netherlands-deepen-strategic-cooperation-with-100m-education-and-agriculture-partnership/",
+      "source": "The High Street Journal",
+      "published": "2026-12-09T12:00:00.000Z",
+      "summary": "President Mahama’s official visit to the Netherlands has secured commitments spanning cultural restitution, drug trafficking, food security, port modernisation and international financial…"
+    },
     {
       "title": "Engineers call for competitive energy procurement processes to boost investor confidence",
       "link": "https://www.myjoyonline.com/engineers-call-for-competitive-energy-procurement-processes-to-boost-investor-confidence/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-05T15:00:52.000Z",
       "summary": "Easing inflation at 5.4% and a falling reference rate encourage longer-term bank loans for business growth and jobs, making macroeconomic stability vital to protect."
-    },
-    {
-      "title": "Mahama Orders Paralympic Standards for All Future Stadia, Including Borteyman Sports City",
-      "link": "https://thehighstreetjournal.com/mahamaorders-paralympic-standards/",
-      "source": "The High Street Journal",
-      "published": "2026-12-05T15:00:13.000Z",
-      "summary": "President John Dramani Mahama has directed that all future sports infrastructure projects in Ghana, including the proposed Sports City at Borteyman, meet Paralympic standards, signalling a…"
     }
   ]
 };

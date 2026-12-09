@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-09T12:00:20.907Z",
+  "updated": "2026-12-09T12:10:19.046Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,58 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Iran in public shutdown over flu outbreak and gas shortages",
+      "link": "https://www.myjoyonline.com/iran-in-public-shutdown-over-flu-outbreak-and-gas-shortages/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T12:02:12.000Z",
+      "summary": "Tens of millions of people across Iran are observing an impromptu shutdown declared by the government over fuel shortages exacerbated by a war with the US and Israel and the spread of flu.",
+      "categories": [
+        "International",
+        "Flu",
+        "Gas",
+        "Iran"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "“The process is too slow” – Hawa Koomson on Obuasi SHTS case",
+      "link": "https://www.myjoyonline.com/the-process-is-too-slow-hawa-koomson-on-obuasi-shts-case/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T11:58:40.000Z",
+      "summary": "The National Women’s Organiser of the New Patriotic Party (NPP), Hawa Koomson, has commended the Ghana Education Service (GES) for dismissing the headmaster of Obuasi Senior High Technical…",
+      "categories": [
+        "National",
+        "Hawa Koomson",
+        "Obuasi SHTS"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "GREDA cautions homeowners against confusing draftsmen with architects",
+      "link": "https://www.myjoyonline.com/greda-cautions-homeowners-against-confusing-draftsmen-with-architects/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T11:58:02.000Z",
+      "summary": "The Executive Director of the Ghana Real Estate Developers Association (GREDA), Samuel Amegayibor, has cautioned the public against confusing the roles of draftsmen and architects when…",
+      "categories": [
+        "National",
+        "Architects",
+        "Draftsmen",
+        "GREDA"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "NPA donates GH¢100,000 to support cancer patients at Korle Bu",
+      "link": "https://www.graphic.com.gh/news/general-news/npa-donates-ghc100-000-to-support-cancer-patients-at-korle-bu.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-09T11:55:15.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Irish woman reunited with sons who were kept from her in Egypt",
       "link": "https://www.myjoyonline.com/irish-woman-reunited-with-sons-who-were-kept-from-her-in-egypt/",
@@ -113,19 +165,6 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "TikTok first company to be fined under Australia’s social media ban",
-      "link": "https://www.myjoyonline.com/tiktok-first-company-to-be-fined-under-australias-social-media-ban/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T11:40:35.000Z",
-      "summary": "TikTok has become the first company to be fined for alleged offences linked to Australia's social media ban for under-16s.",
-      "categories": [
-        "International",
-        "Australia",
-        "TikTok"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "GMTF commits GH¢52m to expand neurosurgical care at Korle Bu",
       "link": "https://www.graphic.com.gh/news/health/gmtf-commits-ghc52m-to-expand-neurosurgical-care-at-korle-bu.html",
       "source": "Daily Graphic",
@@ -135,37 +174,6 @@ window.GDC_PAPERS = {
         "Health"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Beyond the opposition: Why Ghana must back the raw cashew export restriction—and protect farmers",
-      "link": "https://www.myjoyonline.com/beyond-the-opposition-why-ghana-must-back-the-raw-cashew-export-restriction-and-protect-farmers/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T11:29:57.000Z",
-      "summary": "On 16th November, 2026, I thought my dream of seeing a fully supported cashew processing sector was becoming a reality when President John Dramani Mahama commissioned the Nadkansco Cashew…",
-      "categories": [
-        "Opinion",
-        "Cashew",
-        "Export",
-        "Farmers"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana’s economy expands 6.9% in Q3 2026, driven by services and industry",
-      "link": "https://www.myjoyonline.com/ghanas-economy-expands-6-9-in-q3-2026-driven-by-services-and-industry/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T11:26:09.000Z",
-      "summary": "Ghana’s economy grew by 6.9% in the third quarter of 2026, up from 5.3% recorded during the same period in 2025, largely driven by stronger performances in the services and industry…",
-      "categories": [
-        "Business",
-        "Economy",
-        "HP Business 1",
-        "National",
-        "Dr Alhassan Iddrisu",
-        "Ghana",
-        "Government Statistician"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "OSP and EOCO plan formal MoU to strengthen anti-corruption fight",
@@ -205,17 +213,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/ghana-news-engineering-excellence-awards-ensure-safety-in-public-infrastructural-projects-joyce-mogtari.html",
       "source": "Daily Graphic",
       "published": "2026-12-09T08:46:27.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Common Fund, other statutory funds irregularities fall by 40%",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-common-fund-other-statutory-funds-irregularities-fall-by-40.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-09T08:27:15.000Z",
       "summary": "",
       "categories": [
         "General News"
