@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-09T14:30:20.375Z",
+  "updated": "2026-12-09T14:40:20.189Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,49 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "AG outlines 5 measures to strengthen Ghana’s anti-corruption fight",
+      "link": "https://www.myjoyonline.com/ag-outlines-5-measures-to-strengthen-ghanas-anti-corruption-fight/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T14:37:35.000Z",
+      "summary": "Attorney General and Minister for Justice, Dr Dominic Ayine, has outlined five measures the government intends to pursue to strengthen Ghana’s anti-corruption framework, including tougher…",
+      "categories": [
+        "National",
+        "News",
+        "anti-corruption fight",
+        "Attorney General",
+        "Ghana"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Jospong Group’s Annual Thanksgiving to offer nationwide free health screening",
+      "link": "https://www.myjoyonline.com/jospong-groups-annual-thanksgiving-to-offer-nationwide-free-health-screening/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T14:37:17.000Z",
+      "summary": "The Jospong Group of Companies, in collaboration with the Ghana Medical Association (GMA), is set to provide free medical screening and healthcare services to more than 20,000 people…",
+      "categories": [
+        "Health",
+        "National",
+        "Health screening",
+        "Jospong Group of Companies"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Police investigate robbery, stabbing of motorbike rider at Adjei-Kojo",
+      "link": "https://www.myjoyonline.com/police-investigate-robbery-stabbing-of-motorbike-rider-at-adjei-kojo/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T14:33:43.000Z",
+      "summary": "The Tema Regional Police Command has launched an investigation into a robbery in which a motorbike rider was allegedly stabbed and robbed of his motorcycle and mobile phone at Adjei-Kojo.",
+      "categories": [
+        "National",
+        "Adjei-Kojo",
+        "Police",
+        "Robbery"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Karela United sack Nurudeen Amadu after seven successive matches without a win",
       "link": "https://www.myjoyonline.com/karela-united-sack-nurudeen-amadu-after-seven-successive-matches-without-a-win/",
@@ -102,47 +145,6 @@ window.GDC_PAPERS = {
         "National",
         "Police",
         "Tema"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Being first to register land does not necessarily make you the owner – Supreme Court rules",
-      "link": "https://www.myjoyonline.com/being-first-to-register-land-does-not-necessarily-make-you-the-owner-supreme-court-rules/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T14:17:07.000Z",
-      "summary": "The Supreme Court has explained that although registering a land is important in land transactions, it cannot cure a defective title and validate an otherwise invalid transaction, or…",
-      "categories": [
-        "National",
-        "Land",
-        "Supreme Court"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Vice President launches five-year anti-corruption plan, swears in 43-member committee",
-      "link": "https://www.myjoyonline.com/vice-president-launches-five-year-anti-corruption-plan-swears-in-43-member-committee/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T14:15:48.000Z",
-      "summary": "Vice President Professor Jane Naana Opoku-Agyemang has launched Ghana's five-year National Ethics and Anti-Corruption Action Plan (NEACAP) for 2026 to 2030, calling on public officials…",
-      "categories": [
-        "National",
-        "Top Story",
-        "2026 to 2030",
-        "National Ethics and Anti-Corruption Action Plan (NEACAP)",
-        "Vice President"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "What customer experience management is and what it is not",
-      "link": "https://www.myjoyonline.com/what-customer-experience-management-is-and-what-it-is-not/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T14:13:16.000Z",
-      "summary": "Customer Experience has become one of the most frequently used terms in business today. Businesses talk about becoming customer-centric. Customer experience appears in strategic plans…",
-      "categories": [
-        "Opinion",
-        "Amanda Akushie",
-        "Customer Service"
       ],
       "site": "https://www.myjoyonline.com/"
     },
