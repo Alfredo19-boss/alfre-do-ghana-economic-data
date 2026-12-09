@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-09T10:00:20.486Z",
+  "updated": "2026-12-09T10:10:21.780Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -104,6 +104,17 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "Land buyers urged to verify ownership before property acquisition",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-land-buyers-urged-to-verify-ownership-before-property-acquisition.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-09T08:55:04.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
       "title": "Aayalolo long-haul contra-flow trips more profitable, but face resistance – Ayariga",
       "link": "https://www.myjoyonline.com/aayalolo-long-haul-contra-flow-trips-more-profitable-but-face-resistance-ayariga/",
       "source": "MyJoyOnline",
@@ -117,6 +128,17 @@ window.GDC_PAPERS = {
         "Trips"
       ],
       "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Engineering Excellence Awards: Ensure safety in public infrastructural projects - Joyce Mogtari",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-engineering-excellence-awards-ensure-safety-in-public-infrastructural-projects-joyce-mogtari.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-09T08:46:27.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "TCDA says CEO has not attained 60, dismisses retirement reports",
@@ -133,6 +155,28 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "Common Fund, other statutory funds irregularities fall by 40%",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-common-fund-other-statutory-funds-irregularities-fall-by-40.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-09T08:27:15.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "GES drops gavel: Obuasi SHTS Head, 16 others sanctioned - Over sexual misconduct allegations",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-ges-drops-gavel-obuasi-shts-head-16-others-sanctioned-over-sexual-misconduct-allegations.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-09T08:21:53.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
       "title": "Kojo Shoes donates 550 pairs of footwear to GETFund",
       "link": "https://ghanaiantimes.com.gh/kojo-shoes-donates-550-pairs-of-footwear-to-getfund/",
       "source": "Ghanaian Times",
@@ -144,6 +188,17 @@ window.GDC_PAPERS = {
       "site": "https://ghanaiantimes.com.gh/"
     },
     {
+      "title": "Good supervision key to effective local governance - Vice-President",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-good-supervision-key-to-effective-local-governance-vice-president.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-09T08:07:16.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
       "title": "Amelordzi adjudged Keta’s best farmer •10 others, KETASCO receive awards",
       "link": "https://ghanaiantimes.com.gh/amelordzi-adjudged-ketas-best-farmer-10-others-ketasco-receive-awards/",
       "source": "Ghanaian Times",
@@ -153,6 +208,17 @@ window.GDC_PAPERS = {
         "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Education Ministry to distribute certified eclipse glasses to pupils",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-education-ministry-to-distribute-certified-eclipse-glasses-to-pupils.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-09T08:05:06.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "Ghana Pencak Silat team in Uzbekistan for 21st World Championship 2026",
@@ -210,6 +276,17 @@ window.GDC_PAPERS = {
       "site": "https://ghanaiantimes.com.gh/"
     },
     {
+      "title": "AME Zion Dominion Society marks 10th anniversary, dedicates chapel",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-ame-zion-dominion-society-marks-10th-anniversary-dedicates-chapel.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-09T07:53:56.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
       "title": "Ethiopian athlete Gesese found dead",
       "link": "https://ghanaiantimes.com.gh/ethiopian-athlete-gesese-found-dead/",
       "source": "Ghanaian Times",
@@ -235,83 +312,6 @@ window.GDC_PAPERS = {
         "Russia"
       ],
       "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Kasoa trotro drivers strike over colleague's stabbing by passenger",
-      "link": "https://www.graphic.com.gh/news/general-news/kasoa-trotro-drivers-strike-over-colleagues-stabbing-by-passenger.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-09T06:56:40.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Single people more satisfied with their lives - study suggests",
-      "link": "https://www.graphic.com.gh/news/general-news/single-people-more-satisfied-with-their-lives-study-suggests.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-09T06:47:16.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Work begins on 3000-seater SSNIT Convention Centre",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-work-begins-on-3000-seater-ssnit-convention-centre.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-09T06:46:43.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "50 Students compete for Junior Graphic essay prize",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-50-students-compete-for-junior-graphic-essay-prize.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-09T06:40:29.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Protecting 17 million eyes: Ghana rolls out ISO-certified viewers for February 2027 eclipse",
-      "link": "https://www.graphic.com.gh/news/general-news/protecting-17-million-eyes-ghana-rolls-out-iso-certified-viewers-for-february-2027-eclipse.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-08T21:15:03.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Ghanaian charity calls for better dementia care in Ghana",
-      "link": "https://www.graphic.com.gh/news/general-news/ghanaian-charity-calls-for-better-dementia-care-in-ghana.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-08T17:59:05.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "'A world free of chemical weapons': President Mahama declares at OPCW Headquarters",
-      "link": "https://www.graphic.com.gh/news/general-news/a-world-free-of-chemical-weapons-president-mahama-declares-at-opcw-headquarters.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-08T17:42:12.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
     }
   ]
 };
