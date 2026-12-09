@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-08T23:46:27.980Z",
+  "updated": "2026-12-09T00:16:24.648Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,22 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Obuasi SHTS sex scandal: I wasn’t surprised but impressed – Manasseh welcomes sanctions",
+      "link": "https://www.myjoyonline.com/obuasi-shts-sex-scandal-i-wasnt-surprised-but-impressed-manasseh-welcomes-sanctions/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T00:05:22.000Z",
+      "summary": "JoyNews investigative correspondent Manasseh Azure Awuni says the disciplinary action taken against officials of the Obuasi Senior High Technical School (SHTS) should serve as a warning to…",
+      "categories": [
+        "HP News 1",
+        "News",
+        "Education",
+        "GES",
+        "Obuasi SHTS",
+        "Rape"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Bayern stunned at home by Slavia Prague in eight-goal thriller",
       "link": "https://www.myjoyonline.com/bayern-stunned-at-home-by-slavia-prague-in-eight-goal-thriller/",
@@ -136,18 +152,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Far right takes power in German state for first time since World War Two",
-      "link": "https://www.myjoyonline.com/far-right-takes-power-in-german-state-for-first-time-since-world-war-two/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T21:11:47.000Z",
-      "summary": "Lawmakers in Germany's eastern state of Saxony-Anhalt have voted for an AfD leader to become state premier, the first time the far right has won control of a regional government since World…",
-      "categories": [
-        "News",
-        "German"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Ghanaian charity calls for better dementia care in Ghana",
