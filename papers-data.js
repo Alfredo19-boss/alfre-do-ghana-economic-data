@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-09T12:40:20.422Z",
+  "updated": "2026-12-09T12:50:19.912Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,77 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Single people more satisfied with their lives – study suggests",
+      "link": "https://www.myjoyonline.com/single-people-more-satisfied-with-their-lives-study-suggests/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T12:46:08.000Z",
+      "summary": "Single adults who embrace their relationship status and appreciate the freedom of single life tend to report higher overall life satisfaction, according to a new study published in Sage…",
+      "categories": [
+        "In Focus",
+        "Lifestyle",
+        "Lives",
+        "Single"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Govt’s commitment to fighting corruption is not mere rhetoric – Attorney General",
+      "link": "https://www.myjoyonline.com/govts-commitment-to-fighting-corruption-is-not-mere-rhetoric-attorney-general/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T12:45:11.000Z",
+      "summary": "Attorney-General and Minister for Justice, Dr Dominic Ayine, says the government’s commitment to fighting corruption must be demonstrated through concrete actions rather than public…",
+      "categories": [
+        "National",
+        "News",
+        "Corruption",
+        "Dr Dominic Ayine"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Corruption fight must deliver prosecutions, recovery of stolen funds – EU Ambassador",
+      "link": "https://www.myjoyonline.com/corruption-fight-must-deliver-prosecutions-recovery-of-stolen-funds-eu-ambassador/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T12:41:28.000Z",
+      "summary": "The European Union (EU) Ambassador to Ghana, Rune Skinnebach, says the fight against corruption requires a firm commitment to investigate and prosecute perpetrators rather than engaging in…",
+      "categories": [
+        "National",
+        "Top Story",
+        "Corruption",
+        "EU",
+        "Ghana",
+        "National Ethic and Anti-Corruption Action Plan"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "The quiet gem: Samson Deen and the men who conquered Mexico",
+      "link": "https://www.myjoyonline.com/the-quiet-gem-samson-deen-and-the-men-who-conquered-mexico-2/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T12:39:14.000Z",
+      "summary": "ON SATURDAY, 5 December, the Black Challenge took the World Cup they won in Mexico to Jubilee House and handed it to President John Dramani Mahama. He received them warmly and gave the team…",
+      "categories": [
+        "Opinion",
+        "Mexico",
+        "Samson Deen",
+        "The quiet gem"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Debibi United and CEO charged by GFA after Basake Holy Stars win",
+      "link": "https://www.myjoyonline.com/debibi-united-and-ceo-charged-by-gfa-after-basake-holy-stars-win/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T12:38:57.000Z",
+      "summary": "The charge stems from allegations that some of the club's supporters threw objects at a match official during the matchday 13 match.",
+      "categories": [
+        "Football",
+        "Debibi United",
+        "Ghana Premier League"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Tarkwa by the numbers, why Ghana’s real stake in Gold Fields is far bigger than public perception",
       "link": "https://www.myjoyonline.com/tarkwa-by-the-numbers-why-ghanas-real-stake-in-gold-fields-is-far-bigger-than-public-perception/",
@@ -41,6 +112,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-09T12:31:41.000Z",
       "summary": "The European Union (EU) Ambassador to Ghana, Rune Skinnebach, says corruption remains a global challenge affecting all countries, including member states of the European Union.",
       "categories": [
+        "HP News 3",
         "National",
         "Top Story",
         "Corruption",
@@ -76,75 +148,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Lifestyle audits should be introduced as laws of general application – Edem Senanu",
-      "link": "https://www.myjoyonline.com/lifestyle-audits-should-be-introduced-as-laws-of-general-application-edem-senanu/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T12:28:42.000Z",
-      "summary": "The Chairperson of the African Union Advisory Board Against Corruption (AUABC), Edem Senanu, has called for lifestyle audits and reverse burden provisions to be introduced as laws of…",
-      "categories": [
-        "HP News 1",
-        "National",
-        "Law",
-        "Lifestyle audits"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ethiopian Airlines to manage Air Mozambique under 10-year contract",
-      "link": "https://www.myjoyonline.com/ethiopian-airlines-to-manage-air-mozambique-under-10-year-contract/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T12:22:40.000Z",
-      "summary": "Ethiopian Airlines has signed a 10-year management agreement to oversee the operations of Mozambique’s state-owned national carrier, Air Mozambique, as the government seeks to revive the…",
-      "categories": [
-        "Africa",
-        "Travel",
-        "air mozambique",
-        "Ethiopian Airlines"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Iran in public shutdown over flu outbreak and gas shortages",
-      "link": "https://www.myjoyonline.com/iran-in-public-shutdown-over-flu-outbreak-and-gas-shortages/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T12:02:12.000Z",
-      "summary": "Tens of millions of people across Iran are observing an impromptu shutdown declared by the government over fuel shortages exacerbated by a war with the US and Israel and the spread of flu.",
-      "categories": [
-        "International",
-        "Flu",
-        "Gas",
-        "Iran"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "“The process is too slow” – Hawa Koomson on Obuasi SHTS case",
-      "link": "https://www.myjoyonline.com/the-process-is-too-slow-hawa-koomson-on-obuasi-shts-case/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T11:58:40.000Z",
-      "summary": "The National Women’s Organiser of the New Patriotic Party (NPP), Hawa Koomson, has commended the Ghana Education Service (GES) for dismissing the headmaster of Obuasi Senior High Technical…",
-      "categories": [
-        "National",
-        "Hawa Koomson",
-        "Obuasi SHTS"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "GREDA cautions homeowners against confusing draftsmen with architects",
-      "link": "https://www.myjoyonline.com/greda-cautions-homeowners-against-confusing-draftsmen-with-architects/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T11:58:02.000Z",
-      "summary": "The Executive Director of the Ghana Real Estate Developers Association (GREDA), Samuel Amegayibor, has cautioned the public against confusing the roles of draftsmen and architects when…",
-      "categories": [
-        "National",
-        "Architects",
-        "Draftsmen",
-        "GREDA"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "NPA donates GH¢100,000 to support cancer patients at Korle Bu",
