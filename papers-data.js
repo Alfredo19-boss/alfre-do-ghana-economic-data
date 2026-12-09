@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-09T11:40:20.528Z",
+  "updated": "2026-12-09T11:50:21.025Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,82 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "South Sudan candidate wants to pay presidential nomination fee in cows",
+      "link": "https://www.myjoyonline.com/south-sudan-candidate-wants-to-pay-presidential-nomination-fee-in-cows/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T11:46:33.000Z",
+      "summary": "Could a presidential candidate turn up at an electoral commission office with a herd of cattle to pay the fee for running for office?",
+      "categories": [
+        "International",
+        "Cow",
+        "Presidential nomination",
+        "South Sudan"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ghana's economy grows 6.9% in Q3 2026",
+      "link": "https://www.graphic.com.gh/news/general-news/ghanas-economy-grows-6-9-in-q3-2026.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-09T11:45:47.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Africa Basketball Festival partners FIBA Africa Zone 3",
+      "link": "https://www.myjoyonline.com/africa-basketball-festival-partners-fiba-africa-zone-3/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T11:45:30.000Z",
+      "summary": "The partnership, which is expected to take effect in 2027, will see basketball federations in member countries work closely with the ABF Local Organising Committee (LOC) to facilitate the…",
+      "categories": [
+        "Other Sports",
+        "Africa Basketball Festival",
+        "FIBA Africa Zone 3"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
+      "link": "https://www.myjoyonline.com/flights-cancelled-across-japan-after-outage-hits-travel-software-firm-amadeus/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T11:43:26.000Z",
+      "summary": "More than 110 flights were cancelled in Japan after reported outages at dozens of airports across the country.",
+      "categories": [
+        "International",
+        "Flights",
+        "Japan",
+        "Travel"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "President Mahama appoints Dr Ahmed Dawale Mohammed as NPA Deputy Chief Executive",
+      "link": "https://www.graphic.com.gh/news/general-news/president-mahama-appoints-dr-ahmed-dawale-mohammed-as-npa-deputy-chief-executive.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-09T11:40:50.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "TikTok first company to be fined under Australia’s social media ban",
+      "link": "https://www.myjoyonline.com/tiktok-first-company-to-be-fined-under-australias-social-media-ban/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T11:40:35.000Z",
+      "summary": "TikTok has become the first company to be fined for alleged offences linked to Australia's social media ban for under-16s.",
+      "categories": [
+        "International",
+        "Australia",
+        "TikTok"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "GMTF commits GH¢52m to expand neurosurgical care at Korle Bu",
       "link": "https://www.graphic.com.gh/news/health/gmtf-commits-ghc52m-to-expand-neurosurgical-care-at-korle-bu.html",
@@ -101,63 +177,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "GRA Customs Commissioner commends AIA Preventive Officers for professionalism and excellent service",
-      "link": "https://www.myjoyonline.com/gra-customs-commissioner-commends-aia-preventive-officers-for-professionalism-and-excellent-service/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T11:03:04.000Z",
-      "summary": "The Commissioner of the Customs Division of the Ghana Revenue Authority (GRA), Mr Aaron Kanor, has showered praises on officers and men of the Preventive Unit of the Accra International…",
-      "categories": [
-        "HP News 5",
-        "National",
-        "AIA Preventive Officers",
-        "GRA Customs Commissioner"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana, Netherlands to establish joint anti-drug trafficking headquarters in Accra",
-      "link": "https://www.myjoyonline.com/ghana-netherlands-to-establish-joint-anti-drug-trafficking-headquarters-in-accra/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T10:57:46.000Z",
-      "summary": "Ghana and the Netherlands have agreed to establish a joint anti-drug trafficking cooperation headquarters in Accra as part of efforts to strengthen collaboration against the illicit drug…",
-      "categories": [
-        "National",
-        "Top Story",
-        "anti-drug trafficking",
-        "Ghana",
-        "Netherlands"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "We taught the machine to think. Now who is it working for?",
-      "link": "https://www.myjoyonline.com/we-taught-the-machine-to-think-now-who-is-it-working-for/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T10:51:42.000Z",
-      "summary": "Strip away the branding and artificial intelligence begins with us. These systems are built from what people have written, said, recorded and coded, then scaled up to work at speed. They do…",
-      "categories": [
-        "In Focus",
-        "Opinion",
-        "Machine",
-        "think",
-        "working"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ferrari boss says controversial EV was launched in wrong colour",
-      "link": "https://www.myjoyonline.com/ferrari-boss-says-controversial-ev-was-launched-in-wrong-colour/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T10:48:20.000Z",
-      "summary": "The Ferrari Luce, the supercar maker's first electric vehicle, was released in the wrong colour, the firm's boss Benedetto Vigna has said.",
-      "categories": [
-        "International",
-        "EV",
-        "Ferrari"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Ghana Army takes over presidential guard duties at Jubilee House",
       "link": "https://www.graphic.com.gh/news/general-news/ghana-army-takes-over-presidential-guard-duties-at-jubilee-house.html",
       "source": "Daily Graphic",
@@ -202,17 +221,6 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "GES drops gavel: Obuasi SHTS Head, 16 others sanctioned - Over sexual misconduct allegations",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-ges-drops-gavel-obuasi-shts-head-16-others-sanctioned-over-sexual-misconduct-allegations.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-09T08:21:53.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
       "title": "Kojo Shoes donates 550 pairs of footwear to GETFund",
       "link": "https://ghanaiantimes.com.gh/kojo-shoes-donates-550-pairs-of-footwear-to-getfund/",
       "source": "Ghanaian Times",
@@ -222,17 +230,6 @@ window.GDC_PAPERS = {
         "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Good supervision key to effective local governance - Vice-President",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-good-supervision-key-to-effective-local-governance-vice-president.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-09T08:07:16.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "Amelordzi adjudged Keta’s best farmer •10 others, KETASCO receive awards",
