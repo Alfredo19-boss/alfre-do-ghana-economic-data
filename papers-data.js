@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-09T03:46:24.356Z",
+  "updated": "2026-12-09T04:06:23.591Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -125,15 +125,16 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Bayern stunned at home by Slavia Prague in eight-goal thriller",
-      "link": "https://www.myjoyonline.com/bayern-stunned-at-home-by-slavia-prague-in-eight-goal-thriller/",
+      "title": "Cyber-attack shuts online operations of Australia’s largest supermarket",
+      "link": "https://www.myjoyonline.com/cyber-attack-shuts-online-operations-of-australias-largest-supermarket/",
       "source": "MyJoyOnline",
-      "published": "2026-12-08T23:43:45.000Z",
-      "summary": "Bayern Munich were stunned by Slavia Prague as the visitors won an eight-goal thriller to earn their first victory in the Champions League for 19 years.",
+      "published": "2026-12-09T00:05:00.000Z",
+      "summary": "Woolworths, Australia’s biggest supermarket chain, has kept its online operations shut for a second day after detecting a potential cyber-attack, as the government held an emergency meeting…",
       "categories": [
-        "News",
-        "Bayern Munich",
-        "Slavia"
+        "International",
+        "Australia",
+        "Cyber attacks",
+        "Woolworths"
       ],
       "site": "https://www.myjoyonline.com/"
     },
