@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-09T10:20:21.086Z",
+  "updated": "2026-12-09T10:50:21.126Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+      "link": "https://www.myjoyonline.com/houthi-projectile-hits-riyadh-skyscraper-injuring-at-least-13-saudi-officials-say/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T10:42:44.000Z",
+      "summary": "At least 13 people have been injured after one of the tallest skyscrapers in the Saudi capital, Riyadh, was damaged in an attack by Yemen's Houthi movement, authorities say.",
+      "categories": [
+        "International",
+        "Houthi",
+        "Riyadh skyscraper",
+        "Saudi"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "GACC urges government to operationalise the Witness Protection Agency",
       "link": "https://www.myjoyonline.com/gacc-urges-government-to-operationalise-the-witness-protection-agency/",
@@ -153,20 +167,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "TCDA says CEO has not attained 60, dismisses retirement reports",
-      "link": "https://www.myjoyonline.com/tcda-says-ceo-has-not-attained-60-dismisses-retirement-reports/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T08:43:43.000Z",
-      "summary": "The Tree Crops Development Authority (TCDA) has dismissed media reports claiming its Chief Executive Officer, Dr Andy Osei Okrah, has attained the compulsory retirement age of 60 but…",
-      "categories": [
-        "National",
-        "Andy Osei Okrah",
-        "Retirement age",
-        "TCDA"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Common Fund, other statutory funds irregularities fall by 40%",
