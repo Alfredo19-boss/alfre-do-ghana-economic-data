@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-09T14:50:20.520Z",
+  "updated": "2026-12-09T15:00:20.624Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,80 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "NDC suspends Odododiodoo’s Jonathan Ashitey for three months",
+      "link": "https://ghanaiantimes.com.gh/ndc-suspends-odododiodoos-jonathan-ashitey-for-three-months/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-09T14:58:40.000Z",
+      "summary": "The Greater Accra Regional Secretariat of the National Democratic Congress (NDC) has suspended Jonathan Ashitey, a member of the Odododiodoo Constituency, for three months over alleged…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "GHANA@70 BRAZIL 2027 TO SHOWCASE GHANA AT THE RIO CARNIVAL",
+      "link": "https://ghanaiantimes.com.gh/ghana70-brazil-2027-to-showcase-ghana-at-the-rio-carnival/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-09T14:56:30.000Z",
+      "summary": "Ghana is set to take its culture, history, tourism and economic opportunities to Brazil in 2027 through Ghana@70 Brazil 2027, an initiative designed to leverage the international visibility…",
+      "categories": [
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Village of Hope Celebrates 30 Years of Transforming Lives",
+      "link": "https://ghanaiantimes.com.gh/village-of-hope-celebrates-30-years-of-transforming-lives/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-09T14:54:57.000Z",
+      "summary": "The Village of Hope has marked 30 years of transforming the lives of vulnerable and needy children, with its leadership, alumni, traditional authorities and partners giving thanks to God…",
+      "categories": [
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "OSP, EOCO to sign MoU to strengthen fight against corruption",
+      "link": "https://ghanaiantimes.com.gh/osp-eoco-to-sign-mou-to-strengthen-fight-against-corruption/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-09T14:52:03.000Z",
+      "summary": "The Office of the Special Prosecutor (OSP) and the Economic and Organised Crime Office (EOCO) are working towards a formal Memorandum of Understanding (MoU) to improve information sharing…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Hawa Koomson defends appeal to Muslims to back Bawumia",
+      "link": "https://www.myjoyonline.com/hawa-koomson-defends-appeal-to-muslims-to-back-bawumia/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T14:51:23.000Z",
+      "summary": "The NPP’s National Women’s Organiser, Mavis Hawa Koomson, says she has done nothing wrong by asking Muslims to back Dr Mahamudu Bawumia, and has rejected claims that she is campaigning on…",
+      "categories": [
+        "National",
+        "Politics",
+        "Bawumia",
+        "Hawa Koomson"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Grammy-winning singer James Taylor’s Massachusetts home destroyed by fire",
+      "link": "https://www.myjoyonline.com/grammy-winning-singer-james-taylors-massachusetts-home-destroyed-by-fire/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T14:50:37.000Z",
+      "summary": "The home of Grammy-winning singer-songwriter James Taylor in western Massachusetts was destroyed by a fire, resulting in \"catastrophic damage\" to the house.",
+      "categories": [
+        "International",
+        "Grammy",
+        "James Taylor",
+        "Massachusetts"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Accra can rival Africa’s top cities for international conferences- President John Mahama",
       "link": "https://ghanaiantimes.com.gh/accra-can-rival-africas-top-cities-for-international-conferences-president-john-mahama/",
       "source": "Ghanaian Times",
@@ -31,6 +105,21 @@ window.GDC_PAPERS = {
         "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Beyond the classroom: Schools Farms Initiative seeks to give SHS students an alternative to galamsey",
+      "link": "https://www.myjoyonline.com/beyond-the-classroom-schools-farms-initiative-seeks-to-give-shs-students-an-alternative-to-galamsey/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T14:48:43.000Z",
+      "summary": "The National Schools Farms Initiative is expected to give Senior High School (SHS) students practical farming skills that could help them earn a living after completing school, while also…",
+      "categories": [
+        "Agribusiness",
+        "National",
+        "Galamsey",
+        "Schools Farms Initiative",
+        "SHS"
+      ],
+      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Police probe Tema home attack that killed mother, injured baby",
@@ -98,6 +187,17 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "Health, Finance ministers urged to help complete abandoned Agenda 111 hospital project at Kpassa",
+      "link": "https://www.graphic.com.gh/news/general-news/complete-abandoned-agenda-111-hospital-project-at-kpassa.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-09T14:39:37.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
       "title": "Three arrested over GH¢68,000 armed robbery at Tema Community 11",
       "link": "https://www.myjoyonline.com/three-arrested-over-gh%c2%a268000-armed-robbery-at-tema-community-11/",
       "source": "MyJoyOnline",
@@ -124,50 +224,6 @@ window.GDC_PAPERS = {
         "anti-corruption fight",
         "Attorney General",
         "Ghana"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Jospong Group’s Annual Thanksgiving to offer nationwide free health screening",
-      "link": "https://www.myjoyonline.com/jospong-groups-annual-thanksgiving-to-offer-nationwide-free-health-screening/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T14:37:17.000Z",
-      "summary": "The Jospong Group of Companies, in collaboration with the Ghana Medical Association (GMA), is set to provide free medical screening and healthcare services to more than 20,000 people…",
-      "categories": [
-        "Health",
-        "National",
-        "Health screening",
-        "Jospong Group of Companies"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Police investigate robbery, stabbing of motorbike rider at Adjei-Kojo",
-      "link": "https://www.myjoyonline.com/police-investigate-robbery-stabbing-of-motorbike-rider-at-adjei-kojo/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T14:33:43.000Z",
-      "summary": "The Tema Regional Police Command has launched an investigation into a robbery in which a motorbike rider was allegedly stabbed and robbed of his motorcycle and mobile phone at Adjei-Kojo.",
-      "categories": [
-        "HP News 4",
-        "National",
-        "Adjei-Kojo",
-        "Police",
-        "Robbery"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Karela United sack Nurudeen Amadu after seven successive matches without a win",
-      "link": "https://www.myjoyonline.com/karela-united-sack-nurudeen-amadu-after-seven-successive-matches-without-a-win/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T14:26:20.000Z",
-      "summary": "The former FC Samartex boss has been shown the exit following the team's seven-game winless run in the Ghanaian top flight.",
-      "categories": [
-        "Football",
-        "National",
-        "Ghana Premier League",
-        "Karela United",
-        "Nurudeen Amadu"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -249,17 +305,6 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Ghana's economy grows 6.9% in Q3 2026",
-      "link": "https://www.graphic.com.gh/news/general-news/ghanas-economy-grows-6-9-in-q3-2026.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-09T11:45:47.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
       "title": "Kojo Shoes donates 550 pairs of footwear to GETFund",
       "link": "https://ghanaiantimes.com.gh/kojo-shoes-donates-550-pairs-of-footwear-to-getfund/",
       "source": "Ghanaian Times",
@@ -267,50 +312,6 @@ window.GDC_PAPERS = {
       "summary": "Kojo Shoes Company has donated 550 pairs of footwear valued at GH¢126,600 to the Ghana Education Trust Fund (GETFund) to support students’ welfare and improve the learning environment…",
       "categories": [
         "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Amelordzi adjudged Keta’s best farmer •10 others, KETASCO receive awards",
-      "link": "https://ghanaiantimes.com.gh/amelordzi-adjudged-ketas-best-farmer-10-others-ketasco-receive-awards/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-09T08:07:11.000Z",
-      "summary": "A 55-year-old farmer, Mr Ignatius C.K. Amelordzi, from Anyako-Fiadokpo, has been adjudged the overall best farmer in the Keta Municipality of the Volta Region. He received a tricycle…",
-      "categories": [
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Ghana Pencak Silat team in Uzbekistan for 21st World Championship 2026",
-      "link": "https://ghanaiantimes.com.gh/ghana-pencak-silat-team-in-uzbekistan-for-21st-world-championship-2026/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-09T08:03:39.000Z",
-      "summary": "The Ghana Pencak Silat Federation (GPSF) left Accra last Friday for Uzbekistan to participate in the seven-day Pencak Silat Championship 2026. The year’s prestigious event is the 21st…",
-      "categories": [
-        "Sports"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "It’ll be a dream to qualify to the World Cup- Jennifer Cudjoe",
-      "link": "https://ghanaiantimes.com.gh/itll-be-a-dream-to-qualify-to-the-world-cup-jennifer-cudjoe/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-09T07:59:17.000Z",
-      "summary": "Black Queens Deputy Captain, Jennifer Cudjoe, believes the current players have what it takes to grab one of the tickets to the FIFA Women’s World Cup. The dynamic midfielder is optimistic…",
-      "categories": [
-        "Sports"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "FA sets Dec 18 for 2nd registration window for 2026/27",
-      "link": "https://ghanaiantimes.com.gh/fa-sets-dec-18-for-2nd-registration-window-for-2026-27/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-09T07:57:45.000Z",
-      "summary": "The Ghana Football Association (GFA) has informed clubs that the second Registration Window for the 2026/2027 season will be open from Friday, December 18, and will close on Sunday, January…",
-      "categories": [
-        "Sports"
       ],
       "site": "https://ghanaiantimes.com.gh/"
     }

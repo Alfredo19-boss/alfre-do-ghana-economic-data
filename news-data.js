@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-09T14:49:50.236Z",
+  "updated": "2026-12-09T14:59:50.536Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Beyond the classroom: Schools Farms Initiative seeks to give SHS students an alternative to galamsey",
+      "link": "https://www.myjoyonline.com/beyond-the-classroom-schools-farms-initiative-seeks-to-give-shs-students-an-alternative-to-galamsey/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T14:48:43.000Z",
+      "summary": "The National Schools Farms Initiative is expected to give Senior High School (SHS) students practical farming skills that could help them earn a living after completing school, while also…"
+    },
     {
       "title": "‘Men can apply’: Women’s Development Bank opens recruitment for multiple roles",
       "link": "https://www.myjoyonline.com/men-can-apply-womens-development-bank-opens-recruitment-for-multiple-roles/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-05T19:00:00.000Z",
       "summary": "The festival's second edition has renewed conversations about international film partnerships, skills development and opportunities to strengthen Ghana's creative economy through…"
-    },
-    {
-      "title": "Vendors record massive sales, sell out as Joy FM’s Eggs and More Market ends",
-      "link": "https://www.myjoyonline.com/vendors-record-massive-sales-sell-out-as-joy-fms-eggs-and-more-market-ends/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-05T18:27:22.000Z",
-      "summary": "Vendors at The Multimedia Group Limited's two-day Eggs and More Market recorded massive sales, with their products selling out completely as the event ended on Saturday, December 5, 2026."
     }
   ]
 };
