@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-09T03:36:24.985Z",
+  "updated": "2026-12-09T03:46:24.356Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,22 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Africa is paying to industrialise everyone but itself – Professor Douglas Boateng",
+      "link": "https://www.myjoyonline.com/africa-is-paying-to-industrialise-everyone-but-itself-professor-douglas-boateng/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T03:40:31.000Z",
+      "summary": "Africa will not industrialise through declarations, tariff schedules or goodwill, but through what its governments deliberately choose to buy. That was the central message of Ing. Professor…",
+      "categories": [
+        "International",
+        "National",
+        "News",
+        "Africa",
+        "Industrialisation",
+        "Prof Douglas Boateng"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "GoldBod gambled with Ghana’s gold, and its loss means more trouble ahead",
       "link": "https://www.myjoyonline.com/goldbod-gambled-with-ghanas-gold-and-its-loss-means-more-trouble-ahead/",
@@ -49,6 +65,32 @@ window.GDC_PAPERS = {
         "Ghana Muslim Forum",
         "John Mahama",
         "third-term"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "GREDA demands 30-day land title registration to protect property buyers",
+      "link": "https://www.myjoyonline.com/greda-demands-30-day-land-title-registration-to-protect-property-buyers/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T02:02:00.000Z",
+      "summary": "The Ghana Real Estate Developers Association (GREDA) has challenged the government to make land title registration a 30-day process, arguing that prolonged delays are frustrating property…",
+      "categories": [
+        "News",
+        "GREDA",
+        "Land",
+        "Lands Commission"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Julius Debrah honoured with Togbi Dzidefo I title at Duamenefa anniversary",
+      "link": "https://www.myjoyonline.com/julius-debrah-honoured-with-togbi-dzidefo-i-title-at-duamenefa-anniversary/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T01:33:00.000Z",
+      "summary": "The Chief of Staff, Dr Julius Debrah, has received a traditional honour in the Volta Region, where he was installed as Togbi Dzidefo I during celebrations marking the 10th anniversary of…",
+      "categories": [
+        "News",
+        "Julius Debrah"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -92,49 +134,6 @@ window.GDC_PAPERS = {
         "News",
         "Bayern Munich",
         "Slavia"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Man Utd held by Leipzig despite Mount goal",
-      "link": "https://www.myjoyonline.com/man-utd-held-by-leipzig-despite-mount-goal/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T23:11:52.000Z",
-      "summary": "Manchester United stumbled on Champions League duty once more as they failed to hold onto a lead for the second game running and were held to a draw by RB Leipzig.",
-      "categories": [
-        "News",
-        "Leipzig",
-        "Manchester"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Obuasi SHTS: Manasseh Azure says GES sanctions send strong warning to teachers",
-      "link": "https://www.myjoyonline.com/obuasi-shts-manasseh-azure-says-ges-sanctions-send-strong-warning-to-teachers/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T23:06:00.000Z",
-      "summary": "Investigative journalist Manasseh Azure Awuni says the sanctions imposed by the Ghana Education Service (GES) following his documentary on Obuasi Senior High Technical School send a strong…",
-      "categories": [
-        "Education",
-        "Manasseh Azure Awuni",
-        "Obuasi SHTS abuse"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Obuasi SHTS sex scandal: Full list of 17 officials sanctioned by GES",
-      "link": "https://www.myjoyonline.com/obuasi-shts-sex-scandal-full-list-of-17-officials-sanctioned-by-ges/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T22:44:28.000Z",
-      "summary": "The Ghana Education Service (GES) has reprimanded 17 officials following investigations into allegations of sexual abuse involving female students at the Obuasi Senior High Technical School…",
-      "categories": [
-        "Education",
-        "News",
-        "Top Story",
-        "GES",
-        "Headmaster",
-        "Obuasi SHTS",
-        "Sex Scandal"
       ],
       "site": "https://www.myjoyonline.com/"
     },
