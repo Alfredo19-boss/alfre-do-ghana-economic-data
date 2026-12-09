@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-09T11:10:20.791Z",
+  "updated": "2026-12-09T11:20:21.540Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,12 +21,24 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "OSP and EOCO plan formal MoU to strengthen anti-corruption fight",
+      "link": "https://www.graphic.com.gh/news/general-news/osp-and-eoco-plan-formal-mou-to-strengthen-anti-corruption-fight.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-09T11:12:27.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
       "title": "Rev. Obofour explains why he no longer shares miracle videos on social media",
       "link": "https://www.myjoyonline.com/rev-obofour-explains-why-he-no-longer-shares-miracle-videos-on-social-media/",
       "source": "MyJoyOnline",
       "published": "2026-12-09T11:06:47.000Z",
       "summary": "The Founder and Leader of Anointed Palace Chapel (APC), Reverend Obofour, has explained why he no longer shares videos of miracles and healing sessions on social media, citing concerns…",
       "categories": [
+        "HP News 3",
         "National",
         "Rev. Obofour",
         "Social Media"
@@ -286,17 +298,6 @@ window.GDC_PAPERS = {
         "Foriegn"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "AME Zion Dominion Society marks 10th anniversary, dedicates chapel",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-ame-zion-dominion-society-marks-10th-anniversary-dedicates-chapel.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-09T07:53:56.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "Ethiopian athlete Gesese found dead",
