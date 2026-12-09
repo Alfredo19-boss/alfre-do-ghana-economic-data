@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-09T09:50:20.800Z",
+  "updated": "2026-12-09T10:00:20.486Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Obuasi SHTS abuse: NDC’s Steven Odarteifio urges focus on justice for victims",
+      "link": "https://www.myjoyonline.com/obuasi-shts-abuse-ndcs-steven-odarteifio-urges-focus-on-justice-for-victims/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T09:46:50.000Z",
+      "summary": "NDC's Steven Nhyira Odarteifio has urged the public to focus on justice for victims of the Obuasi Senior High Technical School (SHTS) sexual abuse scandal rather than engaging in what he…",
+      "categories": [
+        "National",
+        "News",
+        "justice for victims",
+        "Obuasi SHTS scandal"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Obuasi SHTS scandal must focus on justice for victims, not blame –Steven Odarteifio",
       "link": "https://www.myjoyonline.com/obuasi-shts-scandal-must-focus-on-justice-for-victims-not-blame-steven-odarteifio/",
@@ -265,19 +279,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "GH¢52m lifeline for brain surgery as GMTF upgrades Korle Bu theatres and ICU",
-      "link": "https://www.myjoyonline.com/gh%c2%a252m-lifeline-for-brain-surgery-as-gmtf-upgrades-korle-bu-theatres-and-icu/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T06:30:14.000Z",
-      "summary": "The Ghana Medical Trust Fund (GMTF) is committing an estimated GH¢52 million to renovate and expand two neurosurgical operating theatres and the Intensive Care Unit (ICU) at the Korle Bu…",
-      "categories": [
-        "Health",
-        "Ghana Medical Trust Fund (GMTF)",
-        "Korle Bu"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Protecting 17 million eyes: Ghana rolls out ISO-certified viewers for February 2027 eclipse",
