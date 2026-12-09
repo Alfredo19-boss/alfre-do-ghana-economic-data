@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-09T04:26:24.322Z",
+  "updated": "2026-12-09T04:36:23.669Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -37,6 +37,32 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "UK Culture Minister does not rule out household levy to fund BBC",
+      "link": "https://www.myjoyonline.com/uk-culture-minister-does-not-rule-out-household-levy-to-fund-bbc/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T03:04:00.000Z",
+      "summary": "British Culture Minister Lisa Nandy said the government had not ruled out charging a levy on every household in the country when asked Tuesday how the BBC will be funded over the next…",
+      "categories": [
+        "International",
+        "BBC",
+        "UK Culture Minister"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Obuasi SHTS scandal: Manasseh Azure welcomes punishment of officials who looked away",
+      "link": "https://www.myjoyonline.com/obuasi-shts-scandal-manasseh-azure-welcomes-punishment-of-officials-who-looked-away/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T02:55:00.000Z",
+      "summary": "Investigative journalist Manasseh Azure Awuni has welcomed sanctions against education officials who failed to act on reports of sexual abuse involving female students at the Obuasi Senior…",
+      "categories": [
+        "Education",
+        "Manasseh Azure Awuni",
+        "Obuasi SHTS abuse"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "GoldBod gambled with Ghana’s gold, and its loss means more trouble ahead",
       "link": "https://www.myjoyonline.com/goldbod-gambled-with-ghanas-gold-and-its-loss-means-more-trouble-ahead/",
       "source": "MyJoyOnline",
@@ -50,6 +76,19 @@ window.GDC_PAPERS = {
         "Ghana",
         "Gold",
         "Goldbod"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "UK’s crumbling parliament set for £3 billion repair, with bigger bill to follow",
+      "link": "https://www.myjoyonline.com/uks-crumbling-parliament-set-for-3-billion-repair-with-bigger-bill-to-follow/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T02:37:00.000Z",
+      "summary": "British lawmakers voted on Tuesday for an initial £3 billion ($3.9 billion) refurbishment plan for the Houses of Parliament, aiming to save one of the most famous buildings in ​Britain and…",
+      "categories": [
+        "International",
+        "Houses of Parliament",
+        "Repairs"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -91,46 +130,6 @@ window.GDC_PAPERS = {
         "Ghana Muslim Forum",
         "John Mahama",
         "third-term"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Australia’s most populous state bans smart glasses in public schools",
-      "link": "https://www.myjoyonline.com/australias-most-populous-state-bans-smart-glasses-in-public-schools/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T02:10:00.000Z",
-      "summary": "The Australian state of New South Wales said on Wednesday it would ban ​the use of smart glasses in public ‌schools, calling them an \"insidious\" technology that posed risks for staff and…",
-      "categories": [
-        "International",
-        "Australia",
-        "Smart Glasses"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "GREDA demands 30-day land title registration to protect property buyers",
-      "link": "https://www.myjoyonline.com/greda-demands-30-day-land-title-registration-to-protect-property-buyers/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T02:02:00.000Z",
-      "summary": "The Ghana Real Estate Developers Association (GREDA) has challenged the government to make land title registration a 30-day process, arguing that prolonged delays are frustrating property…",
-      "categories": [
-        "News",
-        "GREDA",
-        "Land",
-        "Lands Commission"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Thousands involved in online drug rape networks, says UK’s National Crime Agency",
-      "link": "https://www.myjoyonline.com/thousands-involved-in-online-drug-rape-networks-says-uks-national-crime-agency/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T01:56:00.000Z",
-      "summary": "Thousands of abusers around the world are involved in online drug rape networks, the UK's National Crime Agency (NCA) has said.",
-      "categories": [
-        "International",
-        "Drug rape",
-        "National Crime Agency"
       ],
       "site": "https://www.myjoyonline.com/"
     },
