@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-09T04:46:23.953Z",
+  "updated": "2026-12-09T09:39:53.321Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,114 +21,262 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
-      "title": "GREDA demands 30-day land title registration to protect property buyers",
-      "link": "https://www.myjoyonline.com/greda-demands-30-day-land-title-registration-to-protect-property-buyers-2/",
+      "title": "Krofrom Market project stalls amid reported National Security intervention",
+      "link": "https://www.myjoyonline.com/krofrom-market-project-stalls-amid-reported-national-security-intervention/",
       "source": "MyJoyOnline",
-      "published": "2026-12-09T04:37:36.000Z",
-      "summary": "The Ghana Real Estate Developers Association (GREDA) has challenged the government to make land title registration a 30-day process, arguing that prolonged delays are frustrating property…",
+      "published": "2026-12-09T09:09:44.000Z",
+      "summary": "The redevelopment of the long-delayed Krofrom Market in Kumasi is facing fresh uncertainty following a reported intervention by National Security that has seen a newly appointed contractor…",
       "categories": [
-        "News",
-        "GREDA",
-        "kand"
+        "Regional",
+        "Contractor",
+        "Krofrom Market",
+        "Kumasi",
+        "national security intervention"
       ],
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Africa is paying to industrialise everyone but itself – Professor Douglas Boateng",
-      "link": "https://www.myjoyonline.com/africa-is-paying-to-industrialise-everyone-but-itself-professor-douglas-boateng/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T03:40:31.000Z",
-      "summary": "Africa will not industrialise through declarations, tariff schedules or goodwill, but through what its governments deliberately choose to buy. That was the central message of Ing. Professor…",
+      "title": "Ghana Army takes over presidential guard duties at Jubilee House",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-army-takes-over-presidential-guard-duties-at-jubilee-house.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-09T09:08:29.000Z",
+      "summary": "",
       "categories": [
-        "International",
-        "National",
-        "News",
-        "Africa",
-        "Industrialisation",
-        "Prof Douglas Boateng"
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Government plans solar-powered EV charging stations across Ghana – Jinapor",
+      "link": "https://www.myjoyonline.com/government-plans-solar-powered-ev-charging-stations-across-ghana-jinapor/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T09:02:47.000Z",
+      "summary": "The government is developing plans to integrate electric vehicle (EV) charging infrastructure with solar power solutions as part of efforts to accelerate Ghana’s transition to cleaner…",
+      "categories": [
+        "Business",
+        "HP Business 5",
+        "Transport",
+        "Dr John Abdulai Jinapor",
+        "Minister of Energy and Green Transition"
       ],
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "US halts contributions to Ebola hazard bonuses, calls on DRC to do more",
-      "link": "https://www.myjoyonline.com/us-halts-contributions-to-ebola-hazard-bonuses-calls-on-drc-to-do-more/",
+      "title": "MOWAG raises alarm over bodies kept on floors, upright in some mortuaries",
+      "link": "https://www.myjoyonline.com/mowag-raises-alarm-over-bodies-kept-on-floors-upright-in-some-mortuaries/",
       "source": "MyJoyOnline",
-      "published": "2026-12-09T03:22:00.000Z",
-      "summary": "The US State Department has stopped the use of its funds to ​pay hazard bonuses to Ebola responders employed by the Democratic Republic of Congo's government, according to official guidance…",
-      "categories": [
-        "Africa",
-        "DR Congo",
-        "Ebola",
-        "US government"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Up to 200 platforms face UK under-16 social media ban, unless they remove addictive features",
-      "link": "https://www.myjoyonline.com/up-to-200-platforms-face-uk-under-16-social-media-ban-unless-they-remove-addictive-features/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T03:13:00.000Z",
-      "summary": "Britain's ​planned ban on social media access for under-16s could cover as many as 200 platforms, from TikTok ‌to Pinterest, but companies can escape the restrictions by removing features…",
-      "categories": [
-        "International",
-        "Social media ban",
-        "UK"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "UK Culture Minister does not rule out household levy to fund BBC",
-      "link": "https://www.myjoyonline.com/uk-culture-minister-does-not-rule-out-household-levy-to-fund-bbc/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T03:04:00.000Z",
-      "summary": "British Culture Minister Lisa Nandy said the government had not ruled out charging a levy on every household in the country when asked Tuesday how the BBC will be funded over the next…",
-      "categories": [
-        "International",
-        "BBC",
-        "UK Culture Minister"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Obuasi SHTS scandal: Manasseh Azure welcomes punishment of officials who looked away",
-      "link": "https://www.myjoyonline.com/obuasi-shts-scandal-manasseh-azure-welcomes-punishment-of-officials-who-looked-away/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T02:55:00.000Z",
-      "summary": "Investigative journalist Manasseh Azure Awuni has welcomed sanctions against education officials who failed to act on reports of sexual abuse involving female students at the Obuasi Senior…",
-      "categories": [
-        "Education",
-        "Manasseh Azure Awuni",
-        "Obuasi SHTS abuse"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "GoldBod gambled with Ghana’s gold, and its loss means more trouble ahead",
-      "link": "https://www.myjoyonline.com/goldbod-gambled-with-ghanas-gold-and-its-loss-means-more-trouble-ahead/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T02:44:17.000Z",
-      "summary": "There is a time for polite questions and a time for diplomacy. And there is a time to call a thing by its true name. This is that time – to call a spade a spade. GoldBod, the institution…",
+      "published": "2026-12-09T08:59:34.000Z",
+      "summary": "The Mortuary Workers Association of Ghana (MOWAG) has raised concerns over poor conditions at mortuary facilities across the country, saying inadequate storage space has forced some…",
       "categories": [
         "National",
-        "Opinion",
-        "Amin Adam",
-        "Bank of Ghana",
+        "Bodies",
+        "Mortuaries",
+        "MOWAG"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Aayalolo long-haul contra-flow trips more profitable, but face resistance – Ayariga",
+      "link": "https://www.myjoyonline.com/aayalolo-long-haul-contra-flow-trips-more-profitable-but-face-resistance-ayariga/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T08:52:14.000Z",
+      "summary": "The Minister of Local Government, Chieftaincy and Religious Affairs, Mahama Ayariga, has alleged that vested interests are undermining efforts to expand the Aayalolo bus service’s…",
+      "categories": [
+        "National",
+        "Aayalolo",
+        "contra flow",
+        "Mahama Ayariga",
+        "Trips"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "TCDA says CEO has not attained 60, dismisses retirement reports",
+      "link": "https://www.myjoyonline.com/tcda-says-ceo-has-not-attained-60-dismisses-retirement-reports/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T08:43:43.000Z",
+      "summary": "The Tree Crops Development Authority (TCDA) has dismissed media reports claiming its Chief Executive Officer, Dr Andy Osei Okrah, has attained the compulsory retirement age of 60 but…",
+      "categories": [
+        "National",
+        "Andy Osei Okrah",
+        "Retirement age",
+        "TCDA"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Kojo Shoes donates 550 pairs of footwear to GETFund",
+      "link": "https://ghanaiantimes.com.gh/kojo-shoes-donates-550-pairs-of-footwear-to-getfund/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-09T08:12:19.000Z",
+      "summary": "Kojo Shoes Company has donated 550 pairs of footwear valued at GH¢126,600 to the Ghana Education Trust Fund (GETFund) to support students’ welfare and improve the learning environment…",
+      "categories": [
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Amelordzi adjudged Keta’s best farmer •10 others, KETASCO receive awards",
+      "link": "https://ghanaiantimes.com.gh/amelordzi-adjudged-ketas-best-farmer-10-others-ketasco-receive-awards/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-09T08:07:11.000Z",
+      "summary": "A 55-year-old farmer, Mr Ignatius C.K. Amelordzi, from Anyako-Fiadokpo, has been adjudged the overall best farmer in the Keta Municipality of the Volta Region. He received a tricycle…",
+      "categories": [
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Ghana Pencak Silat team in Uzbekistan for 21st World Championship 2026",
+      "link": "https://ghanaiantimes.com.gh/ghana-pencak-silat-team-in-uzbekistan-for-21st-world-championship-2026/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-09T08:03:39.000Z",
+      "summary": "The Ghana Pencak Silat Federation (GPSF) left Accra last Friday for Uzbekistan to participate in the seven-day Pencak Silat Championship 2026. The year’s prestigious event is the 21st…",
+      "categories": [
+        "Sports"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "It’ll be a dream to qualify to the World Cup- Jennifer Cudjoe",
+      "link": "https://ghanaiantimes.com.gh/itll-be-a-dream-to-qualify-to-the-world-cup-jennifer-cudjoe/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-09T07:59:17.000Z",
+      "summary": "Black Queens Deputy Captain, Jennifer Cudjoe, believes the current players have what it takes to grab one of the tickets to the FIFA Women’s World Cup. The dynamic midfielder is optimistic…",
+      "categories": [
+        "Sports"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "FA sets Dec 18 for 2nd registration window for 2026/27",
+      "link": "https://ghanaiantimes.com.gh/fa-sets-dec-18-for-2nd-registration-window-for-2026-27/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-09T07:57:45.000Z",
+      "summary": "The Ghana Football Association (GFA) has informed clubs that the second Registration Window for the 2026/2027 season will be open from Friday, December 18, and will close on Sunday, January…",
+      "categories": [
+        "Sports"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Fury wary of flu but predicts ‘early night’ against Joshua",
+      "link": "https://ghanaiantimes.com.gh/fury-wary-of-flu-but-predicts-early-night-against-joshua/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-09T07:55:59.000Z",
+      "summary": "Tyson Fury says he will need just one round to work out how to approach his fight with Anthony Joshua and is expecting an “early night” against his British heavyweight rival. The two former…",
+      "categories": [
+        "Foriegn"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Somali ref to oversee Conference League fixture",
+      "link": "https://ghanaiantimes.com.gh/somali-ref-to-oversee-conference-league-fixture/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-09T07:54:41.000Z",
+      "summary": "Somali referee, Omar Artan, has been appointed to officiate in the Conference League in a historic moment for European club football. The 34-year-old will take charge of the match between…",
+      "categories": [
+        "Foriegn"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Ethiopian athlete Gesese found dead",
+      "link": "https://ghanaiantimes.com.gh/ethiopian-athlete-gesese-found-dead/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-09T07:53:10.000Z",
+      "summary": "Ethiopian athlete, Frehiwot Gesese, has been found dead at her home in the capital Addis Ababa. Police say the main suspect in Gesese’s death was her husband, an athlete and a former…",
+      "categories": [
+        "Foriegn"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Russia’s A7 payments group met senior Ghanaians over gold-for-oil deal – FT report",
+      "link": "https://www.myjoyonline.com/russias-a7-payments-group-met-senior-ghanaians-over-gold-for-oil-deal-ft-report/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T07:18:19.000Z",
+      "summary": "The head of a vast Kremlin-backed money laundering operation met with Ghana’s finance minister and central bank chief to discuss a deal to swap gold for Russian oil as Moscow seeks to use…",
+      "categories": [
+        "HP News 1",
+        "National",
+        "News",
         "Ghana",
         "Gold",
-        "Goldbod"
+        "Russia"
       ],
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "UK’s crumbling parliament set for £3 billion repair, with bigger bill to follow",
-      "link": "https://www.myjoyonline.com/uks-crumbling-parliament-set-for-3-billion-repair-with-bigger-bill-to-follow/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T02:37:00.000Z",
-      "summary": "British lawmakers voted on Tuesday for an initial £3 billion ($3.9 billion) refurbishment plan for the Houses of Parliament, aiming to save one of the most famous buildings in ​Britain and…",
+      "title": "Kasoa trotro drivers strike over colleague's stabbing by passenger",
+      "link": "https://www.graphic.com.gh/news/general-news/kasoa-trotro-drivers-strike-over-colleagues-stabbing-by-passenger.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-09T06:56:40.000Z",
+      "summary": "",
       "categories": [
-        "International",
-        "Houses of Parliament",
-        "Repairs"
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Single people more satisfied with their lives - study suggests",
+      "link": "https://www.graphic.com.gh/news/general-news/single-people-more-satisfied-with-their-lives-study-suggests.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-09T06:47:16.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Work begins on 3000-seater SSNIT Convention Centre",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-work-begins-on-3000-seater-ssnit-convention-centre.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-09T06:46:43.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "50 Students compete for Junior Graphic essay prize",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-50-students-compete-for-junior-graphic-essay-prize.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-09T06:40:29.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "GH¢52m lifeline for brain surgery as GMTF upgrades Korle Bu theatres and ICU",
+      "link": "https://www.myjoyonline.com/gh%c2%a252m-lifeline-for-brain-surgery-as-gmtf-upgrades-korle-bu-theatres-and-icu/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T06:30:14.000Z",
+      "summary": "The Ghana Medical Trust Fund (GMTF) is committing an estimated GH¢52 million to renovate and expand two neurosurgical operating theatres and the Intensive Care Unit (ICU) at the Korle Bu…",
+      "categories": [
+        "Health",
+        "Ghana Medical Trust Fund (GMTF)",
+        "Korle Bu"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Mahama to honour Prof Allotey at maiden National STEM Day",
+      "link": "https://www.myjoyonline.com/mahama-to-honour-prof-allotey-at-maiden-national-stem-day/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T06:29:35.000Z",
+      "summary": "President John Dramani Mahama is to confer a posthumous national honour on Ghanaian mathematical physicist Professor Francis Kofi Allotey at the country's inaugural National Science…",
+      "categories": [
+        "National",
+        "News",
+        "Mathematician",
+        "Prof Allotey",
+        "STEM"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -155,18 +303,6 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Sarkodie petitions CHRAJ over alleged police, National Security raid on property",
-      "link": "https://ghanaiantimes.com.gh/sarkodie-petitions-chraj-over-alleged-police-national-security-raid-on-property/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-08T17:43:32.000Z",
-      "summary": "Rapper Michael Owusu Addo, popularly known as Sarkodie, has petitioned the Commission on Human Rights and Administrative Justice (CHRAJ) to investigate an alleged raid on his real estate…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
       "title": "'A world free of chemical weapons': President Mahama declares at OPCW Headquarters",
       "link": "https://www.graphic.com.gh/news/general-news/a-world-free-of-chemical-weapons-president-mahama-declares-at-opcw-headquarters.html",
       "source": "Daily Graphic",
@@ -174,142 +310,6 @@ window.GDC_PAPERS = {
       "summary": "",
       "categories": [
         "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "ORC inaugurates five-member Audit Committee to strengthen accountability, corporate governance",
-      "link": "https://ghanaiantimes.com.gh/orc-inaugurates-five-member-audit-committee-to-strengthen-accountability-corporate-governance/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-08T16:42:54.000Z",
-      "summary": "The Office of the Registrar of Companies (ORC) has inaugurated a newly constituted five-member Audit Committee as part of its ongoing efforts to strengthen institutional accountability…",
-      "categories": [
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "QATAR Charity inaugurates school facilities in Madina Zongo, Baba Yara",
-      "link": "https://ghanaiantimes.com.gh/qatar-charity-inaugurates-school-facilities-in-madina-zongo-baba-yara/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-08T16:41:13.000Z",
-      "summary": "Qatar Charity, in collaboration with its international donor partners, has inaugurated newly constructed educational facilities at two existing schools in Madina Zongo and Baba Yara in the…",
-      "categories": [
-        "Uncategorized"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "37 Military Hospital performs first cochlear implant surgery on toddler",
-      "link": "https://www.graphic.com.gh/news/general-news/37-military-hospital-performs-first-cochlear-implant-surgery-on-toddler.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-08T16:16:40.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "'La to become centre of tourism': President Mahama announces plan to redevelop La beachfront",
-      "link": "https://www.graphic.com.gh/news/general-news/la-to-become-centre-of-tourism-president-mahama-announces-plan-to-redevelop-la-beachfront.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-08T16:15:16.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Obuasi SHTS headmaster Zakaria Abdulai dismissed by GES for 'sexual misconduct', 16 others sanctioned - Education Minister tells Parliament",
-      "link": "https://www.graphic.com.gh/news/general-news/obuasi-shts-headmaster-zakaria-abdulai-dismissed-by-ges-for-sexual-misconduct-16-others-sanctioned-education-minister-tells-parliament.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-08T15:34:30.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "GTA gears up for 2026 National Tourism Awards",
-      "link": "https://ghanaiantimes.com.gh/gta-gears-up-for-2026-national-tourism-awards/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-08T15:25:38.000Z",
-      "summary": "The Ghana Tourism Authority (GTA), under the auspices of the Ministry of Tourism, Culture and Creative Arts, is set to organise the 2026 National Tourism Awards to reward excellence in the…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Court can decide if six months’ leave for Asante Akim North MP was excessive — Yendi MP",
-      "link": "https://ghanaiantimes.com.gh/court-can-decide-if-six-months-leave-for-asante-akim-north-mp-was-excessive-yendi-mp/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-08T14:54:15.000Z",
-      "summary": "The Member of Parliament (MP) for Yendi, Abdul-Fatawu Alhassan, says the court has the power to determine whether the Speaker of Parliament acted reasonably in granting the MP for Asante…",
-      "categories": [
-        "Uncategorized"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Ghana Police strengthens ties with Dubai Police at World Police Summit",
-      "link": "https://ghanaiantimes.com.gh/ghana-police-strengthens-ties-with-dubai-police-at-world-police-summit/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-08T14:50:36.000Z",
-      "summary": "The Inspector-General of Police, Mr. Christian Tetteh Yohuno, has held high-level talks with senior officials of the Dubai Police to deepen cooperation, training, and capacity building for…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Assemblies cut irregularities by nearly 40% — Finance Minister demands recovery of GH¢18.77m",
-      "link": "https://ghanaiantimes.com.gh/assemblies-cut-irregularities-by-nearly-40-finance-minister-demands-recovery-of-gh%c2%a218-77m/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-08T14:42:07.000Z",
-      "summary": "Finance Minister, Dr. Cassiel Ato Forson, has commended Metropolitan, Municipal and District Assemblies (MMDAs) for significantly reducing irregularities in the District Assemblies Common…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Schools applaud Twisco for New ICT lab, classroom projects",
-      "link": "https://ghanaiantimes.com.gh/schools-applaud-twisco-for-new-ict-lab-classroom-projects/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-08T14:39:48.000Z",
-      "summary": "The leadership of Lekma 2 Primary School, Lekma 5 JHS and Omanjor M/A School has praised Twisco for investing in pupils’ future and marking a turning point in their education. Lekma 2…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "SkyTrain trial: Court gives Asamoah's new lawyer one week to prepare",
-      "link": "https://www.graphic.com.gh/news/general-news/skytrain-trial-court-gives-asamoahs-new-lawyer-one-week-to-prepare.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-08T14:10:48.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "NPP Women's Organiser appeals to Muslim and traditional leaders to back Bawumia",
-      "link": "https://www.graphic.com.gh/news/politics/npp-womens-organiser-appeals-to-muslim-and-traditional-leaders-to-back-bawumia.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-08T12:43:40.000Z",
-      "summary": "",
-      "categories": [
-        "Politics"
       ],
       "site": "https://www.graphic.com.gh/"
     }

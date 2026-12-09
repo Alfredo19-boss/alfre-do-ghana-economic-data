@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-09T04:46:21.860Z",
+  "updated": "2026-12-09T09:39:51.188Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -16,11 +16,109 @@ window.GDC_NEWS = {
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (not an RSS/Atom feed)",
     "The High Street Journal: 10/10 stories",
-    "Ghana Business News: 4/10 stories",
+    "Ghana Business News: 3/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Government plans solar-powered EV charging stations across Ghana – Jinapor",
+      "link": "https://www.myjoyonline.com/government-plans-solar-powered-ev-charging-stations-across-ghana-jinapor/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T09:02:47.000Z",
+      "summary": "The government is developing plans to integrate electric vehicle (EV) charging infrastructure with solar power solutions as part of efforts to accelerate Ghana’s transition to cleaner…"
+    },
+    {
+      "title": "Women-led Businesses Offer Banks $1.6trn Financing Opportunity, BII Says",
+      "link": "https://thehighstreetjournal.com/women-led-businesses-offer-banks-1-6tn-financing-opportunity-bii-says/",
+      "source": "The High Street Journal",
+      "published": "2026-12-09T09:00:00.000Z",
+      "summary": "BII identifies a $1.6 trillion gender-financing opportunity, urging Ghanaian lenders to rethink risk assessment, collateral requirements and support for women-led businesses."
+    },
+    {
+      "title": "SSNIT to commence rebuilding La Palm Royal Beach Hotel",
+      "link": "https://www.ghanabusinessnews.com/2026/12/09/ssnit-to-commence-rebuilding-la-palm-royal-beach-hotel/",
+      "source": "Ghana Business News",
+      "published": "2026-12-09T07:10:40.000Z",
+      "summary": "President John Dramani Mahama has announced that the Social Security and National Investment Trust (SSNIT) will commence the rebuilding of the La Palm Royal Beach Hotel into a modern hotel."
+    },
+    {
+      "title": "Ghana must proceed cautiously with plans on deep-sea gold mining – Dr Pokoo",
+      "link": "https://www.ghanabusinessnews.com/2026/12/09/ghana-must-proceed-cautiously-with-plans-on-deep-sea-gold-mining-dr-pokoo/",
+      "source": "Ghana Business News",
+      "published": "2026-12-09T07:03:08.000Z",
+      "summary": "Dr John Pokoo, the Head of Programmes, Technology and Security at the Kofi Annan International Peacekeeping Training Centre (KAIPTC), has urged Ghana to exercise caution in its pursuit of…"
+    },
+    {
+      "title": "Mahama praises Ato Forson for paying workers’ SSNIT contributions in full",
+      "link": "https://www.myjoyonline.com/mahama-praises-ato-forson-for-paying-workers-ssnit-contributions-in-full/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T05:54:14.000Z",
+      "summary": "Speaking at the sod-cutting ceremony for the Accra Convention Centre, President Mahama credited the minister with ensuring that SSNIT had the funds to undertake projects such as the…"
+    },
+    {
+      "title": "GoldBod steps up dollar supply to ease pressure on cedi, targets additional $120m sale",
+      "link": "https://www.myjoyonline.com/goldbod-steps-up-dollar-supply-to-ease-pressure-on-cedi-targets-additional-120m-sale/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T05:44:00.000Z",
+      "summary": "The Ghana Gold Board (GoldBod) has stepped up its supply of dollars to the forex market in a bid to ease the recent pressure on the Ghana cedi."
+    },
+    {
+      "title": "Northern Ghana Targets 175,000 Jobs Through Proposed Agro-Industrial Parks",
+      "link": "https://thehighstreetjournal.com/northern-ghana-targets-175000-jobs-through-proposed-agro-industrial-parks/",
+      "source": "The High Street Journal",
+      "published": "2026-12-09T05:05:00.000Z",
+      "summary": "Northern Ghana is targeting 175,000 jobs through proposed agro-ecological parks covering 201,000 hectares, alongside major investments in irrigation, agricultural processing, logistics and…"
+    },
+    {
+      "title": "Gov’t Allocates GH¢8.48bn to Roads Ministry for 2027 Infrastructure Development",
+      "link": "https://thehighstreetjournal.com/ghana-allocates-gh%c2%a28-48bn-to-roads-ministry-for-2027-infrastructure-development/",
+      "source": "The High Street Journal",
+      "published": "2026-12-09T05:03:00.000Z",
+      "summary": "Parliament has approved GH¢8.48 billion for the Ministry of Roads and Highways for 2027, with a significant portion expected to support road construction, rehabilitation and maintenance…"
+    },
+    {
+      "title": "Ghana’s Mining Reclamation Gaps Threaten Deep-Sea Gold Exploration Ambitions",
+      "link": "https://thehighstreetjournal.com/ghanas-mining-reclamation-gaps-threaten-deep-sea-gold-exploration-ambitions/",
+      "source": "The High Street Journal",
+      "published": "2026-12-09T05:02:00.000Z",
+      "summary": "Ghana’s unresolved mining pollution and weak reclamation practices are raising concerns about offshore gold exploration, with KAIPTC warning that marine ecosystems could face significant…"
+    },
+    {
+      "title": "Will Stone-Covered Road Medians Worsen Flood Risks When Rains Return?",
+      "link": "https://thehighstreetjournal.com/will-stone-covered-road-medians-worsen-flood-risks-when-rains-return/",
+      "source": "The High Street Journal",
+      "published": "2026-12-09T05:01:00.000Z",
+      "summary": "Architect Tony Yaw Asare warns that replacing greenery with impermeable stone coverings could increase surface runoff and place additional pressure on Accra’s already strained drainage…"
+    },
+    {
+      "title": "WHO, UN University Partner to Strengthen Climate-Resilient Health Systems",
+      "link": "https://thehighstreetjournal.com/who-un-university-partner-to-strengthen-climate-resilient-health-systems/",
+      "source": "The High Street Journal",
+      "published": "2026-12-09T05:00:00.000Z",
+      "summary": "WHO and UNU Global Health have signed a three-year partnership to strengthen research, institutional capacity and health systems' preparedness for climate-related threats across the Eastern…"
+    },
+    {
+      "title": "FAO Calls for Sustained Investment in Agriculture as Global Development Funding Tightens",
+      "link": "https://thehighstreetjournal.com/fao-calls-for-sustained-investment-in-agriculture-as-global-development-funding-tightens/",
+      "source": "The High Street Journal",
+      "published": "2026-12-09T05:00:00.000Z",
+      "summary": "The FAO is seeking sustained agricultural financing and stronger partnerships as Ghana hosts global discussions on food security, climate resilience, value chain investment and agrifood…"
+    },
+    {
+      "title": "Ghana’s Democratic Record Remains a Key Asset in Attracting Long-Term Investment Amid Third-Term Debate",
+      "link": "https://thehighstreetjournal.com/ghanas-democratic-record-remains-a-key-asset-in-attracting-long-term-investment-amid-third-term-debate/",
+      "source": "The High Street Journal",
+      "published": "2026-12-09T05:00:00.000Z",
+      "summary": "Senyo Kwasi Hosi’s comments on third-term advocacy highlight the economic value of Ghana’s democratic stability to long-term investment."
+    },
+    {
+      "title": "BoG rules out planned FX intermediation in December but stands ready to curb volatility",
+      "link": "https://www.myjoyonline.com/bog-rules-out-planned-fx-intermediation-in-december-but-stands-ready-to-curb-volatility/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T04:58:00.000Z",
+      "summary": "The Bank of Ghana (BoG) has indicated that it does not anticipate any foreign exchange (FX) intermediation in December 2026 but remains ready to intervene if necessary to maintain orderly…"
+    },
     {
       "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
       "link": "https://www.myjoyonline.com/executive-linked-to-megaspeed-charged-with-diverting-nvidia-chips-worth-billions-to-china/",
@@ -216,6 +314,13 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-08T09:26:09.000Z",
       "summary": "CUTS International Accra, a leading public policy think tank on consumer protection and competition policy is calling on the Bank of Ghana (BoG) to investigate reports that some merchants…"
+    },
+    {
+      "title": "Japan Motors rebrands as JM Mobility, launches three Geely electric vehicle models",
+      "link": "https://www.myjoyonline.com/japan-motors-rebrands-as-jm-mobility-launches-three-geely-electric-vehicle-models/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T08:37:00.000Z",
+      "summary": "Japan Motors Trading Limited has rebranded as JM Mobility, marking a strategic shift towards sustainable transportation and expanding its presence in Ghana’s emerging electric vehicle…"
     },
     {
       "title": "Sam George meets Oti Regional Minister ahead of Girls-in-ICT climax",
@@ -965,111 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-05T12:00:07.000Z",
       "summary": "Analysts urge stronger financial sector cybersecurity after a cyberattack disrupted online banking, forcing affected banks to open Saturday to serve customers in person."
-    },
-    {
-      "title": "Food is now a weapon; Ghana must take control – CIKOD Executive Director",
-      "link": "https://www.myjoyonline.com/food-is-now-a-weapon-ghana-must-take-control-cikod-executive-director/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-05T11:47:33.000Z",
-      "summary": "As Ghana marked the 42nd National Farmers' Day under the theme, “Our Farmers, Our Food, Our Future,” the Executive Director of the Centre for Indigenous Knowledge and Organisational…"
-    },
-    {
-      "title": "Ghana must invest in cybersecurity capacity to withstand future attacks – Senyo Hosi",
-      "link": "https://www.myjoyonline.com/ghana-must-invest-in-cybersecurity-capacity-to-withstand-future-attacks-senyo-hosi/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-05T10:48:17.000Z",
-      "summary": "Convener of the OneGhana Movement and Trustee of the Ghana Coalition Against Galamsey, Senyo Hosi, has called for increased investment in Ghana's cybersecurity infrastructure and…"
-    },
-    {
-      "title": "Gold Prices Climb Steadily but Remain Shy of the USD 4,000 Mark",
-      "link": "https://thehighstreetjournal.com/gold-prices-climb-steadily-but-remain-shy-of-the-usd-4000-mark/",
-      "source": "The High Street Journal",
-      "published": "2026-12-05T10:15:23.000Z",
-      "summary": "Gold prices are rebounding toward USD 3,800 per ounce on safe-haven demand, staying below USD 4,000 amid rate headwinds while supporting Ghana’s export earnings."
-    },
-    {
-      "title": "Ghana lagging in cybersecurity preparedness, API security must be strengthened – Cybersecurity consultant",
-      "link": "https://www.myjoyonline.com/ghana-lagging-in-cybersecurity-preparedness-api-security-must-be-strengthened-cybersecurity-consultant/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-05T10:00:18.000Z",
-      "summary": "Cybersecurity consultant Martin Ofori-Atta Williams says Ghana is lagging in its preparedness to deal with cyberattacks, warning that the absence of adequate intelligence and technical…"
-    },
-    {
-      "title": "Mahama Unveils Next Phase of Nkoko Nkitinkiti, Highlights Processing of Poultry Products",
-      "link": "https://thehighstreetjournal.com/mahama-unveils-next-phase-of-nkoko-nkitinkiti-highlights-processing-of-poultry-products/",
-      "source": "The High Street Journal",
-      "published": "2026-12-05T09:00:01.000Z",
-      "summary": "President Mahama is launching Nkoko Nkitinkiti phase two alongside new processing hubs and GEXIM outgrower schemes to boost domestic poultry and cut food imports."
-    },
-    {
-      "title": "Beyond Bumper Harvests: Why Deliberate Market Creation Must Anchor Ghana’s Agric Push",
-      "link": "https://thehighstreetjournal.com/beyond-bumper-harvests-why-deliberate-market-creation-must-anchor-ghanas-agric-push/",
-      "source": "The High Street Journal",
-      "published": "2026-12-05T08:00:11.000Z",
-      "summary": "Ghana must pair rising farm output with coordinated off-take markets, storage, processing, and lower production costs to keep farmers profitable and food affordable."
-    },
-    {
-      "title": "ALX Africa Spotlights 30 Young Builders; Says Investing in Talent Critical to Africa’s Economic Transformation",
-      "link": "https://thehighstreetjournal.com/alx-africa-spotlights-30-young-builders-says-investing-in-talent-critical-to-africas-economic-transformation/",
-      "source": "The High Street Journal",
-      "published": "2026-12-05T08:00:00.000Z",
-      "summary": "ALX Africa's ALX 30 initiative celebrates 30 African innovators and entrepreneurs, demonstrating how investment in skills, mentorship and professional networks can drive job creation…"
-    },
-    {
-      "title": "Your Parents Aren’t Psychic. They’ve Just Been Young, Dumb and Dangerously Confident Before! That’s Precisely Why They’re Worth Listening To",
-      "link": "https://thehighstreetjournal.com/your-parents-arent-psychic-theyve-just-been-young-dumb-and-dangerously-confident-before-thats-precisely-why-theyre-worth-listening-to/",
-      "source": "The High Street Journal",
-      "published": "2026-12-05T07:49:40.000Z",
-      "summary": "Parents may not always be right, but listening to their experiences can help young people avoid costly mistakes, build trust and make better decisions."
-    },
-    {
-      "title": "Dunkwa Area Teachers Co-operative Credit Union earns continental recognition in Kigali",
-      "link": "https://www.myjoyonline.com/dunkwa-area-teachers-co-operative-credit-union-earns-continental-recognition-in-kigali/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-05T07:42:11.000Z",
-      "summary": "The Dunkwa Area Teachers Co-operative Credit Union has received continental recognition, winning the Outstanding Credit Union in Financial Education of the Year award for its work in…"
-    },
-    {
-      "title": "Almost two thirds of German electricity comes from renewables",
-      "link": "https://www.ghanabusinessnews.com/2026/12/05/almost-two-thirds-of-german-electricity-comes-from-renewables/",
-      "source": "Ghana Business News",
-      "published": "2026-12-05T07:41:23.000Z",
-      "summary": "The share of renewable energy in German electricity production rose to almost two-thirds over the summer months, the Federal Statistics Office reported on Friday, based on preliminary data."
-    },
-    {
-      "title": "Ghana Shippers’ Authority crowned Africa’s best in shipping and trade facilitation",
-      "link": "https://www.myjoyonline.com/ghana-shippers-authority-crowned-africas-best-in-shipping-and-trade-facilitation/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-05T07:22:47.000Z",
-      "summary": "The Ghana Shippers’ Authority (GSA) has been named Africa’s Most Outstanding Institution in Shipping and Trade Facilitation at the 2026 Africa Development Conference and Awards in Mauritius."
-    },
-    {
-      "title": "Centre engages stakeholders in workshop to start snake farm",
-      "link": "https://www.ghanabusinessnews.com/2026/12/05/centre-engages-stakeholders-in-workshop-to-start-snake-farm/",
-      "source": "Ghana Business News",
-      "published": "2026-12-05T07:14:37.000Z",
-      "summary": "The Centre for Plant Medicine Research (CPMR) at Mampong-Akuapem, has engaged both local and international researchers on plans for establishing a snake farm."
-    },
-    {
-      "title": "AGRA supports 2026 Farmers’ Day award winners with cash prizes",
-      "link": "https://www.myjoyonline.com/agra-supports-2026-farmers-day-award-winners-with-cash-prizes/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-05T07:00:00.000Z",
-      "summary": "AGRA has supported outstanding farmers across Ghana with cash prizes as part of the 2026 National, Regional and District Farmers’ Day celebrations, reinforcing its commitment to recognising…"
-    },
-    {
-      "title": "Civil society coalition for AfCFTA calls for disability inclusion in 24-Hour Economy",
-      "link": "https://www.ghanabusinessnews.com/2026/12/05/civil-society-coalition-for-afcfta-calls-for-disability-inclusion-in-24-hour-economy/",
-      "source": "Ghana Business News",
-      "published": "2026-12-05T06:52:00.000Z",
-      "summary": "The Civil Society Coalition for African Continental Free Trade Area (CSCAfCFTA) has called for greater disability inclusion, decent work and access to justice in Ghana’s 24-Hour Economy and…"
-    },
-    {
-      "title": "From Speeches to Action: Farmers Seek Solutions to Persistent Production Challenges",
-      "link": "https://thehighstreetjournal.com/from-speeches-to-action-farmers-seek-solutions-to-persistent-production-challenges/",
-      "source": "The High Street Journal",
-      "published": "2026-12-05T05:05:00.000Z",
-      "summary": "Farmers look to government to turn Farmers’ Day commitments into tangible improvements in production, financing, irrigation and market access before next year’s celebration."
     }
   ]
 };
