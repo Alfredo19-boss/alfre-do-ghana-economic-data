@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-09T13:09:54.983Z",
+  "updated": "2026-12-09T13:20:17.845Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "DNA Results Can Wait, Prosecution Need Not – Amanda Clinton on Obuasi SHTS Case",
+      "link": "https://thehighstreetjournal.com/dna-results-can-wait-prosecution-need-not-amanda-clinton-on-obuasi-shts-case/",
+      "source": "The High Street Journal",
+      "published": "2026-12-09T13:12:26.000Z",
+      "summary": "Legal practitioner Amanda Clinton backs the Attorney General’s move to prosecute the dismissed Obuasi SHTS headmaster, stressing that criminal proceedings need not await DNA results."
+    },
     {
       "title": "Ghana, Netherlands Deepen Strategic Cooperation With $100m Education and Agriculture Partnership",
       "link": "https://thehighstreetjournal.com/ghana-netherlands-deepen-strategic-cooperation-with-100m-education-and-agriculture-partnership/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-05T15:31:20.000Z",
       "summary": "The Frimpong-Manso Institute (FMI) has joined the nation in celebrating hardworking farmers and fishers as Ghana marks the 42nd edition of National Farmers’ Day on Friday, December 4, 2026."
-    },
-    {
-      "title": "Easing Inflation at 5.4% and Falling Reference Rate Set Stage for Longer-Term Business Loans",
-      "link": "https://thehighstreetjournal.com/easing-inflation-at-5-4-and-falling-reference-rate-set-stage-for-longer-term-business-loans/",
-      "source": "The High Street Journal",
-      "published": "2026-12-05T15:00:52.000Z",
-      "summary": "Easing inflation at 5.4% and a falling reference rate encourage longer-term bank loans for business growth and jobs, making macroeconomic stability vital to protect."
     }
   ]
 };

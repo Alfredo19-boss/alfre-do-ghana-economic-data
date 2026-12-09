@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-09T13:10:25.335Z",
+  "updated": "2026-12-09T13:20:47.610Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Constitution provides basis for lifestyle audits, but enforcement machinery is missing – Ayine",
+      "link": "https://www.myjoyonline.com/constitution-provides-basis-for-lifestyle-audits-but-enforcement-machinery-is-missing-ayine/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T13:15:48.000Z",
+      "summary": "The Attorney-General and Minister for Justice, Dr Dominic Ayine, has said Ghana's 1992 Constitution already provides a legal basis for conducting lifestyle audits of public officers, but…",
+      "categories": [
+        "National",
+        "1992 Constitution",
+        "Lifestyle audits",
+        "Public officers"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Political will to fight corruption means little without action – CHRAJ Commissioner",
       "link": "https://www.myjoyonline.com/political-will-to-fight-corruption-means-little-without-action-chraj-commissioner/",
@@ -121,20 +135,6 @@ window.GDC_PAPERS = {
         "EU",
         "Ghana",
         "National Ethic and Anti-Corruption Action Plan"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "The quiet gem: Samson Deen and the men who conquered Mexico",
-      "link": "https://www.myjoyonline.com/the-quiet-gem-samson-deen-and-the-men-who-conquered-mexico-2/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T12:39:14.000Z",
-      "summary": "ON SATURDAY, 5 December, the Black Challenge took the World Cup they won in Mexico to Jubilee House and handed it to President John Dramani Mahama. He received them warmly and gave the team…",
-      "categories": [
-        "Opinion",
-        "Mexico",
-        "Samson Deen",
-        "The quiet gem"
       ],
       "site": "https://www.myjoyonline.com/"
     },
