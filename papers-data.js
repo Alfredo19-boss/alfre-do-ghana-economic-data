@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-09T13:50:19.818Z",
+  "updated": "2026-12-09T14:00:21.163Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,50 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "GHS orders mandatory name tags, CCTV surveillance to curb hospital extortion",
+      "link": "https://www.myjoyonline.com/ghs-orders-mandatory-name-tags-cctv-surveillance-to-curb-hospital-extortion/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T13:54:45.000Z",
+      "summary": "The Director-General of the Ghana Health Service (GHS), Dr. Samuel Kaba Akoriyea, has ordered all health workers nationwide to strictly wear name tags and directed facility management to…",
+      "categories": [
+        "Health",
+        "National",
+        "CCTV cameras",
+        "Ghana Health Service (GHS)",
+        "Hospitals"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Tackling corruption can sometimes be hectic – Kissi Agyebeng",
+      "link": "https://www.myjoyonline.com/tackling-corruption-can-sometimes-be-hectic-kissi-agyebeng/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T13:52:14.000Z",
+      "summary": "The Special Prosecutor, Kissi Agyebeng, has acknowledged that tackling corruption can sometimes be a difficult and demanding undertaking but says the launch of Ghana's National Ethics and…",
+      "categories": [
+        "National",
+        "Corruption",
+        "kissi agybeng",
+        "OSP"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "‘It is not the first time I have proven myself in games of this nature’ – Akuruku responds to critics",
+      "link": "https://www.myjoyonline.com/it-is-not-the-first-time-i-have-proven-myself-in-games-of-this-nature-akuruku-responds-to-critics/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T13:45:34.000Z",
+      "summary": "Young Ghanaian referee Angelous Akurugu has defended his appointment to officiate the Ghana Premier League clash between Asante Kotoko and Hearts of Oak, insisting he has handled…",
+      "categories": [
+        "Football",
+        "HP Sports 2",
+        "Angelous Akurugu",
+        "Asante Kotoko",
+        "Hearts of Oak"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "18-year-old referee Akurugu responds to criticism after Kotoko-Hearts clash",
       "link": "https://www.myjoyonline.com/18-year-old-referee-akurugu-responds-to-criticism-after-kotoko-hearts-clash/",
@@ -94,20 +138,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Constitution provides basis for lifestyle audits, but enforcement machinery is missing – Ayine",
-      "link": "https://www.myjoyonline.com/constitution-provides-basis-for-lifestyle-audits-but-enforcement-machinery-is-missing-ayine/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T13:15:48.000Z",
-      "summary": "The Attorney-General and Minister for Justice, Dr Dominic Ayine, has said Ghana's 1992 Constitution already provides a legal basis for conducting lifestyle audits of public officers, but…",
-      "categories": [
-        "National",
-        "1992 Constitution",
-        "Lifestyle audits",
-        "Public officers"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Being first to register land does not necessarily make you the owner - Supreme Court rules",
       "link": "https://www.graphic.com.gh/news/general-news/being-first-to-register-land-does-not-necessarily-make-you-the-owner-supreme-court-rules.html",
       "source": "Daily Graphic",
@@ -119,37 +149,15 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Political will to fight corruption means little without action – CHRAJ Commissioner",
-      "link": "https://www.myjoyonline.com/political-will-to-fight-corruption-means-little-without-action-chraj-commissioner/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T12:58:16.000Z",
-      "summary": "The Commissioner of the Commission on Human Rights and Administrative Justice (CHRAJ), Dr Joseph Akanjolenur Whittal, says political commitment to fighting corruption is meaningless without…",
+      "title": "See full list of 43 members tasked with overseeing Ghana's anti-corruption plan",
+      "link": "https://www.graphic.com.gh/news/general-news/see-full-list-of-43-members-tasked-with-overseeing-ghanas-anti-corruption-plan.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-09T12:49:57.000Z",
+      "summary": "",
       "categories": [
-        "HP News 2",
-        "National",
-        "CHRAJ",
-        "Corruption",
-        "NEACAP"
+        "General News"
       ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Enforcement, coordination gaps weakening anti-corruption efforts – Ayine",
-      "link": "https://www.myjoyonline.com/enforcement-coordination-gaps-weakening-anti-corruption-efforts-ayine/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T12:54:56.000Z",
-      "summary": "Attorney-General and Minister for Justice, Dr Dominic Ayine, has identified enforcement, coordination, consistency and leadership gaps as major challenges undermining Ghana’s fight against…",
-      "categories": [
-        "HP News 8",
-        "National",
-        "News",
-        "anti-corruption fight",
-        "Coordination",
-        "Enforcement",
-        "Ghana",
-        "leadership gaps"
-      ],
-      "site": "https://www.myjoyonline.com/"
+      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "Government to introduce civil procedure to recover unexplained wealth",
@@ -167,6 +175,17 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/when-witnesses-are-silenced-corruption-thrives-gacc-demands-action-on-witness-protection-law.html",
       "source": "Daily Graphic",
       "published": "2026-12-09T12:28:48.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Agriculture Minister urges FAO to make farm technologies affordable to Ghanaian farmers",
+      "link": "https://www.graphic.com.gh/news/general-news/agriculture-minister-urges-fao-to-make-farm-technologies-affordable-to-ghanaian-farmers.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-09T12:16:06.000Z",
       "summary": "",
       "categories": [
         "General News"
@@ -200,28 +219,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/president-mahama-appoints-dr-ahmed-dawale-mohammed-as-npa-deputy-chief-executive.html",
       "source": "Daily Graphic",
       "published": "2026-12-09T11:40:50.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "GMTF commits GH¢52m to expand neurosurgical care at Korle Bu",
-      "link": "https://www.graphic.com.gh/news/health/gmtf-commits-ghc52m-to-expand-neurosurgical-care-at-korle-bu.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-09T11:30:40.000Z",
-      "summary": "",
-      "categories": [
-        "Health"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "OSP and EOCO plan formal MoU to strengthen anti-corruption fight",
-      "link": "https://www.graphic.com.gh/news/general-news/osp-and-eoco-plan-formal-mou-to-strengthen-anti-corruption-fight.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-09T11:12:27.000Z",
       "summary": "",
       "categories": [
         "General News"
