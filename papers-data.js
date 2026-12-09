@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-09T04:36:23.669Z",
+  "updated": "2026-12-09T04:46:23.953Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,19 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "GREDA demands 30-day land title registration to protect property buyers",
+      "link": "https://www.myjoyonline.com/greda-demands-30-day-land-title-registration-to-protect-property-buyers-2/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T04:37:36.000Z",
+      "summary": "The Ghana Real Estate Developers Association (GREDA) has challenged the government to make land title registration a 30-day process, arguing that prolonged delays are frustrating property…",
+      "categories": [
+        "News",
+        "GREDA",
+        "kand"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Africa is paying to industrialise everyone but itself – Professor Douglas Boateng",
       "link": "https://www.myjoyonline.com/africa-is-paying-to-industrialise-everyone-but-itself-professor-douglas-boateng/",
       "source": "MyJoyOnline",
@@ -33,6 +46,33 @@ window.GDC_PAPERS = {
         "Africa",
         "Industrialisation",
         "Prof Douglas Boateng"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "US halts contributions to Ebola hazard bonuses, calls on DRC to do more",
+      "link": "https://www.myjoyonline.com/us-halts-contributions-to-ebola-hazard-bonuses-calls-on-drc-to-do-more/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T03:22:00.000Z",
+      "summary": "The US State Department has stopped the use of its funds to ​pay hazard bonuses to Ebola responders employed by the Democratic Republic of Congo's government, according to official guidance…",
+      "categories": [
+        "Africa",
+        "DR Congo",
+        "Ebola",
+        "US government"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Up to 200 platforms face UK under-16 social media ban, unless they remove addictive features",
+      "link": "https://www.myjoyonline.com/up-to-200-platforms-face-uk-under-16-social-media-ban-unless-they-remove-addictive-features/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T03:13:00.000Z",
+      "summary": "Britain's ​planned ban on social media access for under-16s could cover as many as 200 platforms, from TikTok ‌to Pinterest, but companies can escape the restrictions by removing features…",
+      "categories": [
+        "International",
+        "Social media ban",
+        "UK"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -89,47 +129,6 @@ window.GDC_PAPERS = {
         "International",
         "Houses of Parliament",
         "Repairs"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Trump’s sharp-tongued defender Steven Cheung to leave White House",
-      "link": "https://www.myjoyonline.com/trumps-sharp-tongued-defender-steven-cheung-to-leave-white-house/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T02:28:00.000Z",
-      "summary": "Steven Cheung, the White House communications director, said Tuesday he will leave the Trump administration early next year, the latest in a string of departures since Republicans'…",
-      "categories": [
-        "International",
-        "Steven Cheung",
-        "White House"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "US Senate narrowly rejects bid to stop Trump’s Saudi nuclear deal",
-      "link": "https://www.myjoyonline.com/us-senate-narrowly-rejects-bid-to-stop-trumps-saudi-nuclear-deal/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T02:19:00.000Z",
-      "summary": "The Republican-led US Senate narrowly rejected a resolution on Tuesday that would have blocked a civilian nuclear cooperation agreement ‌with Saudi Arabia, but the measure's Democratic…",
-      "categories": [
-        "International",
-        "Donald Trump",
-        "Saudi nuclear deal"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Muslim Forum urges Supreme Court to reject third-term presidential office suggestions",
-      "link": "https://www.myjoyonline.com/muslim-forum-urges-supreme-court-to-reject-third-term-presidential-office-suggestions/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T02:13:57.000Z",
-      "summary": "The Ghana Muslim Forum for Peace and Unity has called on the Supreme Court of Ghana to reject outright any attempt to smuggle a third term for President John Dramani Mahama through the…",
-      "categories": [
-        "National",
-        "Politics",
-        "Ghana Muslim Forum",
-        "John Mahama",
-        "third-term"
       ],
       "site": "https://www.myjoyonline.com/"
     },
