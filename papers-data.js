@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-09T10:50:21.126Z",
+  "updated": "2026-12-09T11:00:20.798Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,45 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "We taught the machine to think. Now who is it working for?",
+      "link": "https://www.myjoyonline.com/we-taught-the-machine-to-think-now-who-is-it-working-for/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T10:51:42.000Z",
+      "summary": "Strip away the branding and artificial intelligence begins with us. These systems are built from what people have written, said, recorded and coded, then scaled up to work at speed. They do…",
+      "categories": [
+        "Opinion",
+        "Machine",
+        "think",
+        "working"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ferrari boss says controversial EV was launched in wrong colour",
+      "link": "https://www.myjoyonline.com/ferrari-boss-says-controversial-ev-was-launched-in-wrong-colour/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T10:48:20.000Z",
+      "summary": "The Ferrari Luce, the supercar maker's first electric vehicle, was released in the wrong colour, the firm's boss Benedetto Vigna has said.",
+      "categories": [
+        "International",
+        "EV",
+        "Ferrari"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "GREDA urges prospective homeowners to engage qualified building professionals",
+      "link": "https://www.myjoyonline.com/greda-urges-prospective-homeowners-to-engage-qualified-building-professionals/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T10:47:47.000Z",
+      "summary": "The Executive Director of the Ghana Real Estate Developers Association (GREDA), Samuel Amegayibor, has urged people planning to build their own homes to engage qualified construction…",
+      "categories": [
+        "News",
+        "Building"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
       "link": "https://www.myjoyonline.com/houthi-projectile-hits-riyadh-skyscraper-injuring-at-least-13-saudi-officials-say/",
@@ -103,35 +142,6 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Government plans solar-powered EV charging stations across Ghana – Jinapor",
-      "link": "https://www.myjoyonline.com/government-plans-solar-powered-ev-charging-stations-across-ghana-jinapor/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T09:02:47.000Z",
-      "summary": "The government is developing plans to integrate electric vehicle (EV) charging infrastructure with solar power solutions as part of efforts to accelerate Ghana’s transition to cleaner…",
-      "categories": [
-        "Business",
-        "HP Business 5",
-        "Transport",
-        "Dr John Abdulai Jinapor",
-        "Minister of Energy and Green Transition"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "MOWAG raises alarm over bodies kept on floors, upright in some mortuaries",
-      "link": "https://www.myjoyonline.com/mowag-raises-alarm-over-bodies-kept-on-floors-upright-in-some-mortuaries/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T08:59:34.000Z",
-      "summary": "The Mortuary Workers Association of Ghana (MOWAG) has raised concerns over poor conditions at mortuary facilities across the country, saying inadequate storage space has forced some…",
-      "categories": [
-        "National",
-        "Bodies",
-        "Mortuaries",
-        "MOWAG"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Land buyers urged to verify ownership before property acquisition",
       "link": "https://www.graphic.com.gh/news/general-news/ghana-news-land-buyers-urged-to-verify-ownership-before-property-acquisition.html",
       "source": "Daily Graphic",
@@ -141,21 +151,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Aayalolo long-haul contra-flow trips more profitable, but face resistance – Ayariga",
-      "link": "https://www.myjoyonline.com/aayalolo-long-haul-contra-flow-trips-more-profitable-but-face-resistance-ayariga/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T08:52:14.000Z",
-      "summary": "The Minister of Local Government, Chieftaincy and Religious Affairs, Mahama Ayariga, has alleged that vested interests are undermining efforts to expand the Aayalolo bus service’s…",
-      "categories": [
-        "National",
-        "Aayalolo",
-        "contra flow",
-        "Mahama Ayariga",
-        "Trips"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Engineering Excellence Awards: Ensure safety in public infrastructural projects - Joyce Mogtari",
