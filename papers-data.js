@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-09T12:10:19.046Z",
+  "updated": "2026-12-09T12:30:19.532Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ethiopian Airlines to manage Air Mozambique under 10-year contract",
+      "link": "https://www.myjoyonline.com/ethiopian-airlines-to-manage-air-mozambique-under-10-year-contract/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T12:22:40.000Z",
+      "summary": "Ethiopian Airlines has signed a 10-year management agreement to oversee the operations of Mozambique’s state-owned national carrier, Air Mozambique, as the government seeks to revive the…",
+      "categories": [
+        "Africa",
+        "Travel",
+        "air mozambique",
+        "Ethiopian Airlines"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Iran in public shutdown over flu outbreak and gas shortages",
       "link": "https://www.myjoyonline.com/iran-in-public-shutdown-over-flu-outbreak-and-gas-shortages/",
@@ -136,20 +150,6 @@ window.GDC_PAPERS = {
         "Other Sports",
         "Africa Basketball Festival",
         "FIBA Africa Zone 3"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
-      "link": "https://www.myjoyonline.com/flights-cancelled-across-japan-after-outage-hits-travel-software-firm-amadeus/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T11:43:26.000Z",
-      "summary": "More than 110 flights were cancelled in Japan after reported outages at dozens of airports across the country.",
-      "categories": [
-        "International",
-        "Flights",
-        "Japan",
-        "Travel"
       ],
       "site": "https://www.myjoyonline.com/"
     },
