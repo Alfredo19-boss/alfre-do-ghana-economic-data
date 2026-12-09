@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-09T15:00:20.624Z",
+  "updated": "2026-12-09T15:10:24.810Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,30 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "“We are feeling it in our pockets” — Ahiafor on cedi gains",
+      "link": "https://ghanaiantimes.com.gh/we-are-feeling-it-in-our-pockets-ahiafor-on-cedi-gains/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-09T15:07:23.000Z",
+      "summary": "The First Deputy Speaker of Parliament, Bernard Ahiafor, says the appreciation of the Ghanaian cedi against the US dollar is bringing financial relief to Ghanaians. He argued that the…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Three suspects arrested, arraigned over GH¢68,000 armed robbery in Tema",
+      "link": "https://ghanaiantimes.com.gh/three-suspects-arrested-arraigned-over-gh%c2%a268000-armed-robbery-in-tema/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-09T15:04:38.000Z",
+      "summary": "The Tema Regional Police Command has arrested and prosecuted three suspects in connection with an armed robbery at Community 11, Tema, during which a resident was allegedly robbed of…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
     {
       "title": "NDC suspends Odododiodoo’s Jonathan Ashitey for three months",
       "link": "https://ghanaiantimes.com.gh/ndc-suspends-odododiodoos-jonathan-ashitey-for-three-months/",
@@ -147,17 +171,6 @@ window.GDC_PAPERS = {
         "NDC"
       ],
       "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Police probe Tema home attack that killed mother, injured baby",
-      "link": "https://ghanaiantimes.com.gh/police-probe-tema-home-attack-that-killed-mother-injured-baby/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-09T14:45:04.000Z",
-      "summary": "The Tema Regional Police Command is investigating the suspected murder of a woman and the attempted murder of her infant daughter at Community 11, Tema. The deceased has been identified as…",
-      "categories": [
-        "Uncategorized"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
     },
     {
       "title": "Russian Film Festival ends in Accra with calls for Ghana-Russia film partnerships",
@@ -303,17 +316,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Kojo Shoes donates 550 pairs of footwear to GETFund",
-      "link": "https://ghanaiantimes.com.gh/kojo-shoes-donates-550-pairs-of-footwear-to-getfund/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-09T08:12:19.000Z",
-      "summary": "Kojo Shoes Company has donated 550 pairs of footwear valued at GH¢126,600 to the Ghana Education Trust Fund (GETFund) to support students’ welfare and improve the learning environment…",
-      "categories": [
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
     }
   ]
 };

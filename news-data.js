@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-09T14:59:50.536Z",
+  "updated": "2026-12-09T15:09:52.926Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "New Cattle Market to Strengthen Ashaiman’s Livestock Trade and Revenue Base",
+      "link": "https://thehighstreetjournal.com/new-cattle-market-to-strengthen-ashaimans-livestock-trade-and-revenue-base/",
+      "source": "The High Street Journal",
+      "published": "2026-12-09T15:06:02.000Z",
+      "summary": "Ashaiman plans a cattle market and livestock ranch in its Industrial Development Area to retain local trade, support businesses, improve land use and strengthen municipal economic activity."
+    },
     {
       "title": "Beyond the classroom: Schools Farms Initiative seeks to give SHS students an alternative to galamsey",
       "link": "https://www.myjoyonline.com/beyond-the-classroom-schools-farms-initiative-seeks-to-give-shs-students-an-alternative-to-galamsey/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-05T20:41:54.000Z",
       "summary": "The Ghana Investment Fund for Electronic Communications (GIFEC) says it requires more than GH¢1 billion to upgrade about 2,016 rural telephony sites across the country, warning that the…"
-    },
-    {
-      "title": "Second Russian Film Festival Closes with Fresh Prospects for Ghana-Russia Creative Collaboration",
-      "link": "https://thehighstreetjournal.com/second-russian-film-festival-closes-with-fresh-prospects-for-ghana-russia-creative-collaboration/",
-      "source": "The High Street Journal",
-      "published": "2026-12-05T19:00:00.000Z",
-      "summary": "The festival's second edition has renewed conversations about international film partnerships, skills development and opportunities to strengthen Ghana's creative economy through…"
     }
   ]
 };
