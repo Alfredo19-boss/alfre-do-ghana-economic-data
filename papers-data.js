@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-09T15:10:24.810Z",
+  "updated": "2026-12-09T15:20:21.442Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,78 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "ACTIVATE Project invests over GH¢3.8m in Damongo Agricultural College to boost youth agribusiness and skills development",
+      "link": "https://www.myjoyonline.com/activate-project-invests-over-gh%c2%a23-8m-in-damongo-agricultural-college-to-boost-youth-agribusiness-and-skills-development/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T15:16:27.000Z",
+      "summary": "The Damongo College of Agriculture and Allied Sciences (DCAAS) has received a total investment of GH¢3,861,783.60 from the World University Service of Canada (WUSC)-implemented ACTIVATE…",
+      "categories": [
+        "Regional",
+        "ACTIVATE Project",
+        "Agribusiness",
+        "Damongo Agricultural College",
+        "Youth"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "NCPTA proposes 7 measures to improve safety in schools",
+      "link": "https://www.myjoyonline.com/ncpta-proposes-7-measures-to-improve-safety-in-schools/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T15:13:38.000Z",
+      "summary": "The National Council of Parents Teachers Association (NCPTA) has proposed a seven-point charter to strengthen child protection systems and make schools safer for students following reported…",
+      "categories": [
+        "Education",
+        "National",
+        "News",
+        "NCPTA",
+        "Raphael Kofi Gapson",
+        "schools"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Former Obuasi SHTS headmaster charged with rape, remanded until December 23",
+      "link": "https://www.myjoyonline.com/former-obuasi-shts-headmaster-charged-with-rape-remanded-until-december-23/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T15:12:19.000Z",
+      "summary": "The former headmaster of Obuasi Senior High Technical School, Zakaria Abdulai, has been remanded into police custody by the Bekwai District Court after being charged with rape in a case…",
+      "categories": [
+        "National",
+        "Top Story",
+        "Obuasi",
+        "Obuasi SHTS",
+        "Rape charges",
+        "Remanded"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Health Ministry calls for intensified action to end gender-based violence",
+      "link": "https://www.myjoyonline.com/health-ministry-calls-for-intensified-action-to-end-gender-based-violence/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T15:12:14.000Z",
+      "summary": "The Ministry of Health has called on stakeholders across Ghana to intensify efforts to prevent and eliminate gender-based violence, particularly against women and girls, as the global…",
+      "categories": [
+        "Health",
+        "National",
+        "Gender-Based Violence",
+        "Health Ministry"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Former Obuasi SHTS headmaster Zakaria Abdulai charged with rape, court remands him in police custody",
+      "link": "https://www.graphic.com.gh/news/general-news/former-obuasi-shts-headmaster-zakaria-abdulai-charged-with-rape-court-remands-him-in-police-custody.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-09T15:11:37.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "“We are feeling it in our pockets” — Ahiafor on cedi gains",
       "link": "https://ghanaiantimes.com.gh/we-are-feeling-it-in-our-pockets-ahiafor-on-cedi-gains/",
@@ -173,33 +245,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Russian Film Festival ends in Accra with calls for Ghana-Russia film partnerships",
-      "link": "https://www.myjoyonline.com/russian-film-festival-ends-in-accra-with-calls-for-ghana-russia-film-partnerships/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T14:43:33.000Z",
-      "summary": "The Second Russian Film Festival in Accra has ended with renewed calls for stronger cultural and creative partnerships between Ghanaian and Russian filmmakers.",
-      "categories": [
-        "Events",
-        "Accra",
-        "Russian Film Festival"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "African Union congratulates Adama Barrow on re-election as Gambian President",
-      "link": "https://www.myjoyonline.com/african-union-congratulates-adama-barrow-on-re-election-as-gambian-president/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T14:41:51.000Z",
-      "summary": "The Chairperson of the African Union (AU) Commission, Mahmoud Ali Youssouf, has congratulated Adama Barrow on his re-election as President of The Gambia following the announcement of the…",
-      "categories": [
-        "Africa",
-        "Adama Barrow",
-        "African Union",
-        "Gambia"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Health, Finance ministers urged to help complete abandoned Agenda 111 hospital project at Kpassa",
       "link": "https://www.graphic.com.gh/news/general-news/complete-abandoned-agenda-111-hospital-project-at-kpassa.html",
       "source": "Daily Graphic",
@@ -211,36 +256,6 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Three arrested over GH¢68,000 armed robbery at Tema Community 11",
-      "link": "https://www.myjoyonline.com/three-arrested-over-gh%c2%a268000-armed-robbery-at-tema-community-11/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T14:38:21.000Z",
-      "summary": "The Tema Regional Police Command has arrested three suspects in connection with an armed robbery at Community 11, Tema, during which a resident was allegedly dispossessed of GH¢68,000, a…",
-      "categories": [
-        "Crime",
-        "HP News 7",
-        "National",
-        "Armed robbery",
-        "Tema Community 11"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "AG outlines 5 measures to strengthen Ghana’s anti-corruption fight",
-      "link": "https://www.myjoyonline.com/ag-outlines-5-measures-to-strengthen-ghanas-anti-corruption-fight/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T14:37:35.000Z",
-      "summary": "Attorney General and Minister for Justice, Dr Dominic Ayine, has outlined five measures the government intends to pursue to strengthen Ghana’s anti-corruption framework, including tougher…",
-      "categories": [
-        "National",
-        "News",
-        "anti-corruption fight",
-        "Attorney General",
-        "Ghana"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Krachi Nchumuru Assembly holds town hall meeting at Banda",
       "link": "https://www.graphic.com.gh/news/politics/krachi-nchumuru-assembly-holds-town-hall-meeting-at-banda.html",
       "source": "Daily Graphic",
@@ -248,6 +263,17 @@ window.GDC_PAPERS = {
       "summary": "",
       "categories": [
         "Politics"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Police investigate suspected strangulation attack that killed Tema mother, injured baby",
+      "link": "https://www.graphic.com.gh/news/general-news/police-investigate-suspected-murder-of-tema-woman-16-month-old-daughter-hospitalised.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-09T14:06:52.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
       ],
       "site": "https://www.graphic.com.gh/"
     },
@@ -289,28 +315,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/when-witnesses-are-silenced-corruption-thrives-gacc-demands-action-on-witness-protection-law.html",
       "source": "Daily Graphic",
       "published": "2026-12-09T12:28:48.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Agriculture Minister urges FAO to make farm technologies affordable to Ghanaian farmers",
-      "link": "https://www.graphic.com.gh/news/general-news/agriculture-minister-urges-fao-to-make-farm-technologies-affordable-to-ghanaian-farmers.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-09T12:16:06.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "NPA donates GH¢100,000 to support cancer patients at Korle Bu",
-      "link": "https://www.graphic.com.gh/news/general-news/npa-donates-ghc100-000-to-support-cancer-patients-at-korle-bu.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-09T11:55:15.000Z",
       "summary": "",
       "categories": [
         "General News"
