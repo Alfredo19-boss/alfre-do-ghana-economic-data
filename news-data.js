@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-09T10:59:50.316Z",
+  "updated": "2026-12-09T11:09:53.654Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "World Bank-backed Guarantees to Unlock Lending for Ghanaian SMEs",
+      "link": "https://thehighstreetjournal.com/world-bank-backed-guarantees-to-unlock-lending-for-ghanaian-smes/",
+      "source": "The High Street Journal",
+      "published": "2026-12-09T11:06:55.000Z",
+      "summary": "A US$333 million World Bank-backed guarantee arrangement will free up capital for FirstRand subsidiaries, including FNB Ghana, to expand lending to smaller businesses."
+    },
     {
       "title": "Government plans solar-powered EV charging stations across Ghana – Jinapor",
       "link": "https://www.myjoyonline.com/government-plans-solar-powered-ev-charging-stations-across-ghana-jinapor/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-05T13:00:11.000Z",
       "summary": "The sector accounted for 65% of announced greenfield investment value, compared with 16% a year earlier"
-    },
-    {
-      "title": "Analysts Urge Stronger Cyber Defences as Banks Open Saturday After Attack",
-      "link": "https://thehighstreetjournal.com/analysts-urge-stronger-cyber-defences-as-banks-open-saturday-after-attack/",
-      "source": "The High Street Journal",
-      "published": "2026-12-05T12:00:07.000Z",
-      "summary": "Analysts urge stronger financial sector cybersecurity after a cyberattack disrupted online banking, forcing affected banks to open Saturday to serve customers in person."
     }
   ]
 };

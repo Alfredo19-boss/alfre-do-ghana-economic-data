@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-09T11:00:20.798Z",
+  "updated": "2026-12-09T11:10:20.791Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,12 +21,55 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Rev. Obofour explains why he no longer shares miracle videos on social media",
+      "link": "https://www.myjoyonline.com/rev-obofour-explains-why-he-no-longer-shares-miracle-videos-on-social-media/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T11:06:47.000Z",
+      "summary": "The Founder and Leader of Anointed Palace Chapel (APC), Reverend Obofour, has explained why he no longer shares videos of miracles and healing sessions on social media, citing concerns…",
+      "categories": [
+        "National",
+        "Rev. Obofour",
+        "Social Media"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "GRA Customs Commissioner commends AIA Preventive Officers for professionalism and excellent service",
+      "link": "https://www.myjoyonline.com/gra-customs-commissioner-commends-aia-preventive-officers-for-professionalism-and-excellent-service/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T11:03:04.000Z",
+      "summary": "The Commissioner of the Customs Division of the Ghana Revenue Authority (GRA), Mr Aaron Kanor, has showered praises on officers and men of the Preventive Unit of the Accra International…",
+      "categories": [
+        "HP News 5",
+        "National",
+        "AIA Preventive Officers",
+        "GRA Customs Commissioner"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ghana, Netherlands to establish joint anti-drug trafficking headquarters in Accra",
+      "link": "https://www.myjoyonline.com/ghana-netherlands-to-establish-joint-anti-drug-trafficking-headquarters-in-accra/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T10:57:46.000Z",
+      "summary": "Ghana and the Netherlands have agreed to establish a joint anti-drug trafficking cooperation headquarters in Accra as part of efforts to strengthen collaboration against the illicit drug…",
+      "categories": [
+        "National",
+        "Top Story",
+        "anti-drug trafficking",
+        "Ghana",
+        "Netherlands"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "We taught the machine to think. Now who is it working for?",
       "link": "https://www.myjoyonline.com/we-taught-the-machine-to-think-now-who-is-it-working-for/",
       "source": "MyJoyOnline",
       "published": "2026-12-09T10:51:42.000Z",
       "summary": "Strip away the branding and artificial intelligence begins with us. These systems are built from what people have written, said, recorded and coded, then scaled up to work at speed. They do…",
       "categories": [
+        "In Focus",
         "Opinion",
         "Machine",
         "think",
@@ -54,6 +97,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-09T10:47:47.000Z",
       "summary": "The Executive Director of the Ghana Real Estate Developers Association (GREDA), Samuel Amegayibor, has urged people planning to build their own homes to engage qualified construction…",
       "categories": [
+        "HP News 2",
         "News",
         "Building"
       ],
@@ -66,6 +110,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-09T10:42:44.000Z",
       "summary": "At least 13 people have been injured after one of the tallest skyscrapers in the Saudi capital, Riyadh, was damaged in an attack by Yemen's Houthi movement, authorities say.",
       "categories": [
+        "HP News 10",
         "International",
         "Houthi",
         "Riyadh skyscraper",
@@ -80,53 +125,11 @@ window.GDC_PAPERS = {
       "published": "2026-12-09T10:12:17.000Z",
       "summary": "The Executive Secretary of the Ghana Anti-Corruption Coalition (GACC), Mrs Beauty Emefa Narteh, says corruption thrives when individuals who provide evidence in criminal investigations are…",
       "categories": [
+        "HP News 4",
         "National",
         "Anti-corruption",
         "GACC",
         "Mrs. Beauty Emefa Narteh"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Obuasi SHTS abuse: NDC’s Steven Odarteifio urges focus on justice for victims",
-      "link": "https://www.myjoyonline.com/obuasi-shts-abuse-ndcs-steven-odarteifio-urges-focus-on-justice-for-victims/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T09:46:50.000Z",
-      "summary": "NDC's Steven Nhyira Odarteifio has urged the public to focus on justice for victims of the Obuasi Senior High Technical School (SHTS) sexual abuse scandal rather than engaging in what he…",
-      "categories": [
-        "National",
-        "News",
-        "justice for victims",
-        "Obuasi SHTS scandal"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Obuasi SHTS scandal must focus on justice for victims, not blame –Steven Odarteifio",
-      "link": "https://www.myjoyonline.com/obuasi-shts-scandal-must-focus-on-justice-for-victims-not-blame-steven-odarteifio/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T09:46:50.000Z",
-      "summary": "NDC's Steven Nhyira Odarteifio has urged the public to focus on justice for victims of the Obuasi Senior High Technical School (SHTS) sexual abuse scandal rather than engaging in what he…",
-      "categories": [
-        "National",
-        "News",
-        "justice for victims",
-        "Obuasi SHTS scandal"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Krofrom Market project stalls amid reported National Security intervention",
-      "link": "https://www.myjoyonline.com/krofrom-market-project-stalls-amid-reported-national-security-intervention/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T09:09:44.000Z",
-      "summary": "The redevelopment of the long-delayed Krofrom Market in Kumasi is facing fresh uncertainty following a reported intervention by National Security that has seen a newly appointed contractor…",
-      "categories": [
-        "Regional",
-        "Contractor",
-        "Krofrom Market",
-        "Kumasi",
-        "national security intervention"
       ],
       "site": "https://www.myjoyonline.com/"
     },
