@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-09T03:06:24.681Z",
+  "updated": "2026-12-09T03:16:23.798Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -95,6 +95,19 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "Obuasi SHTS: Manasseh Azure says GES sanctions send strong warning to teachers",
+      "link": "https://www.myjoyonline.com/obuasi-shts-manasseh-azure-says-ges-sanctions-send-strong-warning-to-teachers/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T23:06:00.000Z",
+      "summary": "Investigative journalist Manasseh Azure Awuni says the sanctions imposed by the Ghana Education Service (GES) following his documentary on Obuasi Senior High Technical School send a strong…",
+      "categories": [
+        "Education",
+        "Manasseh Azure Awuni",
+        "Obuasi SHTS abuse"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Obuasi SHTS sex scandal: Full list of 17 officials sanctioned by GES",
       "link": "https://www.myjoyonline.com/obuasi-shts-sex-scandal-full-list-of-17-officials-sanctioned-by-ges/",
       "source": "MyJoyOnline",
@@ -112,29 +125,15 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Late PSG equaliser denies Villa stunning win",
-      "link": "https://www.myjoyonline.com/late-psg-equaliser-denies-villa-stunning-win/",
+      "title": "Obuasi SHTS: ‘Almost everybody who should have taken action looked away’ – Manasseh",
+      "link": "https://www.myjoyonline.com/obuasi-shts-almost-everybody-who-should-have-taken-action-looked-away-manasseh/",
       "source": "MyJoyOnline",
-      "published": "2026-12-08T22:38:00.000Z",
-      "summary": "Willian Pacho's late goal denied Aston Villa a crucial Champions League win as holders Paris St-Germain survived a huge scare to maintain their unbeaten run.",
-      "categories": [
-        "Football",
-        "Sports",
-        "PSG",
-        "Villa"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Obuasi SHTS: I wasn’t surprised by parliamentary briefing, I was impressed by it – Manasseh Azure",
-      "link": "https://www.myjoyonline.com/obuasi-shts-i-wasnt-surprised-by-parliamentary-briefing-i-was-impressed-by-it-manasseh-azure/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T22:25:00.000Z",
-      "summary": "Investigative journalist Manasseh Azure Awuni has welcomed the disciplinary action taken against officials implicated in the sexual abuse scandal at the Obuasi Senior High Technical School…",
+      "published": "2026-12-08T22:44:00.000Z",
+      "summary": "Investigative journalist Manasseh Azure Awuni has condemned the widespread institutional failures that allowed alleged sexual abuse at the Obuasi Senior High Technical School (SHTS) to go…",
       "categories": [
         "Education",
-        "Manasseh Azure Awini",
-        "Obuasi SHTS"
+        "Manasseh Azure Awuni",
+        "Obuasi SHTS abuse"
       ],
       "site": "https://www.myjoyonline.com/"
     },
