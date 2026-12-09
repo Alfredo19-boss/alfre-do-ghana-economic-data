@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-09T13:30:19.859Z",
+  "updated": "2026-12-09T13:40:19.891Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,47 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "They exposed alleged corruption, now two Nigerian journalists face prison",
+      "link": "https://www.myjoyonline.com/they-exposed-alleged-corruption-now-two-nigerian-journalists-face-prison/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T13:34:23.000Z",
+      "summary": "When an unconscious man was carried out of a courtroom in Nigeria's capital, Abuja, last Tuesday, Daniel Ojukwu's uncle did not immediately recognise his nephew.",
+      "categories": [
+        "Africa",
+        "Nigeria",
+        "Prison"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "‘We fear for our lives’ – Cuban migrants deported by US to Africa left in limbo",
+      "link": "https://www.myjoyonline.com/we-fear-for-our-lives-cuban-migrants-deported-by-us-to-africa-left-in-limbo/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T13:29:14.000Z",
+      "summary": "Migrants deported from the US to African countries where they have no previous ties say they have been left in limbo without being told what legal status, if any, they hold in those nations.",
+      "categories": [
+        "International",
+        "Africa",
+        "Cuban",
+        "US"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "PPAG, Oxfam take HIV prevention education to Ankarful MA School to commemorate World AIDS Day",
+      "link": "https://www.myjoyonline.com/ppag-oxfam-take-hiv-prevention-education-to-ankarful-ma-school-to-commemorate-world-aids-day/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T13:28:44.000Z",
+      "summary": "The Planned Parenthood Association of Ghana (PPAG), in partnership with Oxfam under the Power to Choose Project, has engaged pupils of Ankarful MA School in an HIV and AIDS sensitisation…",
+      "categories": [
+        "Health",
+        "HIV prevention education",
+        "PPAG",
+        "World AIDS Day"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Conduct of Public Officers Bill will strengthen asset checks, sanctions – Ayine",
       "link": "https://www.myjoyonline.com/conduct-of-public-officers-bill-will-strengthen-asset-checks-sanctions-ayine/",
@@ -98,20 +139,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "GACC urges government to operationalise Witness Protection Agency to strengthen anti-corruption fight",
-      "link": "https://www.myjoyonline.com/gacc-urges-government-to-operationalise-witness-protection-agency-to-strengthen-anti-corruption-fight/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T12:47:44.000Z",
-      "summary": "The Ghana Anti-Corruption Coalition (GACC) has called on the government to urgently operationalise the Witness Protection Agency to safeguard individuals who provide evidence in…",
-      "categories": [
-        "National",
-        "Anti-corruption",
-        "GACC",
-        "Mrs Beauty Emefa"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Government to introduce civil procedure to recover unexplained wealth",
       "link": "https://www.graphic.com.gh/news/general-news/government-to-introduce-civil-procedure-to-recover-unexplained-wealth.html",
       "source": "Daily Graphic",
@@ -121,34 +148,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Single people more satisfied with their lives – study suggests",
-      "link": "https://www.myjoyonline.com/single-people-more-satisfied-with-their-lives-study-suggests/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T12:46:08.000Z",
-      "summary": "Single adults who embrace their relationship status and appreciate the freedom of single life tend to report higher overall life satisfaction, according to a new study published in Sage…",
-      "categories": [
-        "In Focus",
-        "Lifestyle",
-        "Lives",
-        "Single"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Govt’s commitment to fighting corruption is not mere rhetoric – Attorney General",
-      "link": "https://www.myjoyonline.com/govts-commitment-to-fighting-corruption-is-not-mere-rhetoric-attorney-general/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T12:45:11.000Z",
-      "summary": "Attorney-General and Minister for Justice, Dr Dominic Ayine, says the government’s commitment to fighting corruption must be demonstrated through concrete actions rather than public…",
-      "categories": [
-        "National",
-        "News",
-        "Corruption",
-        "Dr Dominic Ayine"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "'When witnesses are silenced, corruption thrives': GACC demands action on Witness Protection law",
