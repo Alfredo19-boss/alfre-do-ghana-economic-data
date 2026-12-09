@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-09T14:19:49.261Z",
+  "updated": "2026-12-09T14:29:49.905Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "‘Men can apply’: Women’s Development Bank opens recruitment for multiple roles",
+      "link": "https://www.myjoyonline.com/men-can-apply-womens-development-bank-opens-recruitment-for-multiple-roles/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T14:24:26.000Z",
+      "summary": "The Women’s Development Bank has opened applications for operational and support staff ahead of its planned operations in 2027, with the government clarifying that the recruitment exercise…"
+    },
     {
       "title": "University of Ghana’s Greenchip Advisers crowned champions of the 2026 National Stock Pitch Competition",
       "link": "https://www.myjoyonline.com/university-of-ghanas-greenchip-advisers-crowned-champions-of-the-2026-national-stock-pitch-competition/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "Ghana Business News",
       "published": "2026-12-05T16:12:54.000Z",
       "summary": "“It was a cool December 6 evening in 2008. It was a Saturday. Not your usual weekend of rest. It was a full day for me. I have been going back and forth with Chris Bennet on going live,”…"
-    },
-    {
-      "title": "Afreximbank-backed CANEX Creations invests in BBC drama series ‘Wahala’",
-      "link": "https://thehighstreetjournal.com/afreximbank-backed-canex-creations/",
-      "source": "The High Street Journal",
-      "published": "2026-12-05T16:00:20.000Z",
-      "summary": "The investment brings together African-backed financing and British production capabilities around a story centred on the Nigerian diaspora"
     }
   ]
 };

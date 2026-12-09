@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-09T14:20:19.693Z",
+  "updated": "2026-12-09T14:30:20.375Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,77 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Karela United sack Nurudeen Amadu after seven successive matches without a win",
+      "link": "https://www.myjoyonline.com/karela-united-sack-nurudeen-amadu-after-seven-successive-matches-without-a-win/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T14:26:20.000Z",
+      "summary": "The former FC Samartex boss has been shown the exit following the team's seven-game winless run in the Ghanaian top flight.",
+      "categories": [
+        "Football",
+        "National",
+        "Ghana Premier League",
+        "Karela United",
+        "Nurudeen Amadu"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Public officers risk high crime charge over unexplained wealth – Ayine",
+      "link": "https://www.myjoyonline.com/public-officers-risk-high-crime-charge-over-unexplained-wealth-ayine/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T14:24:36.000Z",
+      "summary": "Attorney-General and Minister for Justice, Dr Dominic Ayine, has warned that public officers who acquire assets they cannot justify through legitimate sources of income risk breaching the…",
+      "categories": [
+        "National",
+        "News",
+        "Dr Dominic Ayine",
+        "high crime",
+        "Public officers"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "‘Men can apply’: Women’s Development Bank opens recruitment for multiple roles",
+      "link": "https://www.myjoyonline.com/men-can-apply-womens-development-bank-opens-recruitment-for-multiple-roles/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T14:24:26.000Z",
+      "summary": "The Women’s Development Bank has opened applications for operational and support staff ahead of its planned operations in 2027, with the government clarifying that the recruitment exercise…",
+      "categories": [
+        "Banking and Finance",
+        "National",
+        "Recruitment",
+        "women's development bank"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Krachi Nchumuru Assembly holds town hall meeting at Banda",
+      "link": "https://www.graphic.com.gh/news/politics/krachi-nchumuru-assembly-holds-town-hall-meeting-at-banda.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-09T14:18:30.000Z",
+      "summary": "",
+      "categories": [
+        "Politics"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Akurugu denies favouring Kotoko in Super Clash",
+      "link": "https://www.myjoyonline.com/akurugu-denies-favouring-kotoko-in-super-clash/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T14:18:27.000Z",
+      "summary": "Referee Angelous Akurugu has denied entering the Super Clash between Asante Kotoko and Hearts of Oak with the intention of favouring either side, following criticism of his officiating",
+      "categories": [
+        "Football",
+        "HP Sports 3",
+        "Angelous Akurugu",
+        "Asante Kotoko",
+        "Hearts of Oak",
+        "Super Clash"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Police investigate suspected murder of woman, 16-month-old daughter hospitalised",
       "link": "https://www.myjoyonline.com/police-investigate-suspected-murder-of-woman-16-month-old-daughter-hospitalised/",
@@ -72,63 +143,6 @@ window.GDC_PAPERS = {
         "Opinion",
         "Amanda Akushie",
         "Customer Service"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "2027 U-20 AFCON: NSA boss blames poor state of floodlights for Accra Sports Stadium omission",
-      "link": "https://www.myjoyonline.com/2027-u-20-afcon-nsa-boss-blames-poor-state-of-floodlights-for-accra-sports-stadium-omission/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T14:07:49.000Z",
-      "summary": "The Accra Sports Stadium, which has served as one of the venues for competitive games, is not included in the stadium to host the continental tournament, with the NSA opting for the Baba…",
-      "categories": [
-        "Football",
-        "National",
-        "2027 U-20 AFCON",
-        "Accra Sports Stadium",
-        "NSA",
-        "Professor Emmanuel Osei Sarpong"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Government plans textile and garment industrial park at Agbogbloshie",
-      "link": "https://www.myjoyonline.com/government-plans-textile-and-garment-industrial-park-at-agbogbloshie/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T14:07:47.000Z",
-      "summary": "The government has reiterated plans to transform the Agbogbloshie redevelopment site in Accra into a textile and garment industrial park expected to create thousands of jobs, particularly…",
-      "categories": [
-        "National",
-        "News",
-        "Agbogbloshie"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "MTN commits US$1.1bn to network upgrade as fibre cuts, battery theft disrupt services",
-      "link": "https://www.myjoyonline.com/mtn-commits-us1-1bn-to-network-upgrade-as-fibre-cuts-battery-theft-disrupt-services/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T14:05:56.000Z",
-      "summary": "MTN Ghana has announced a major investment in network infrastructure and technological advancement to improve service quality and address persistent connectivity challenges, including…",
-      "categories": [
-        "National",
-        "Fibre",
-        "MTN",
-        "US$1.1bn"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "University of Ghana’s Greenchip Advisers crowned champions of the 2026 National Stock Pitch Competition",
-      "link": "https://www.myjoyonline.com/university-of-ghanas-greenchip-advisers-crowned-champions-of-the-2026-national-stock-pitch-competition/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T13:59:55.000Z",
-      "summary": "Greenchip Advisers, representing the University of Ghana, have emerged as champions of the 2026 National Stock Pitch Competition following a keenly contested event that showcased the…",
-      "categories": [
-        "Stocks",
-        "2026 National Stock Pitch Competition",
-        "Greenchip",
-        "University of Ghana"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -203,17 +217,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/ghanas-economy-grows-6-9-in-q3-2026.html",
       "source": "Daily Graphic",
       "published": "2026-12-09T11:45:47.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "President Mahama appoints Dr Ahmed Dawale Mohammed as NPA Deputy Chief Executive",
-      "link": "https://www.graphic.com.gh/news/general-news/president-mahama-appoints-dr-ahmed-dawale-mohammed-as-npa-deputy-chief-executive.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-09T11:40:50.000Z",
       "summary": "",
       "categories": [
         "General News"
