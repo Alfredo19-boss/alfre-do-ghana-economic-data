@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-09T12:30:19.532Z",
+  "updated": "2026-12-09T12:40:20.422Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,77 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Tarkwa by the numbers, why Ghana’s real stake in Gold Fields is far bigger than public perception",
+      "link": "https://www.myjoyonline.com/tarkwa-by-the-numbers-why-ghanas-real-stake-in-gold-fields-is-far-bigger-than-public-perception/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T12:32:55.000Z",
+      "summary": "The general knowledge among Ghanaians is that Ghana gets only 10% from Tarkwa mine owned by Gold Fields and Government of Ghana. The knowledge generates an idea among some Ghanaians that…",
+      "categories": [
+        "Opinion",
+        "Gold Fields",
+        "public perception",
+        "Tarkwa by the numbers"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "No country is immune to corruption, including EU states – EU Ambassador",
+      "link": "https://www.myjoyonline.com/no-country-is-immune-to-corruption-including-eu-states-eu-ambassador/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T12:31:41.000Z",
+      "summary": "The European Union (EU) Ambassador to Ghana, Rune Skinnebach, says corruption remains a global challenge affecting all countries, including member states of the European Union.",
+      "categories": [
+        "National",
+        "Top Story",
+        "Corruption",
+        "EU",
+        "H.E. Rune Skinnebach",
+        "National Ethics and Anti-Corruption Action Plan"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "FoSCel urges sickle cell patients to take precautions amid hazy weather conditions",
+      "link": "https://www.myjoyonline.com/foscel-urges-sickle-cell-patients-to-take-precautions-amid-hazy-weather-conditions/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T12:29:56.000Z",
+      "summary": "The Focus on Sickle Cell Foundation (FoSCel) has urged persons living with Sickle Cell Disease (SCD), their caregivers and the general public to take precautionary measures following a…",
+      "categories": [
+        "Health",
+        "HP News 6",
+        "National",
+        "FoSCel",
+        "hazy weather",
+        "Sickle Cell"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "'When witnesses are silenced, corruption thrives': GACC demands action on Witness Protection law",
+      "link": "https://www.graphic.com.gh/news/general-news/when-witnesses-are-silenced-corruption-thrives-gacc-demands-action-on-witness-protection-law.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-09T12:28:48.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Lifestyle audits should be introduced as laws of general application – Edem Senanu",
+      "link": "https://www.myjoyonline.com/lifestyle-audits-should-be-introduced-as-laws-of-general-application-edem-senanu/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T12:28:42.000Z",
+      "summary": "The Chairperson of the African Union Advisory Board Against Corruption (AUABC), Edem Senanu, has called for lifestyle audits and reverse burden provisions to be introduced as laws of…",
+      "categories": [
+        "HP News 1",
+        "National",
+        "Law",
+        "Lifestyle audits"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Ethiopian Airlines to manage Air Mozambique under 10-year contract",
       "link": "https://www.myjoyonline.com/ethiopian-airlines-to-manage-air-mozambique-under-10-year-contract/",
@@ -87,49 +158,6 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Irish woman reunited with sons who were kept from her in Egypt",
-      "link": "https://www.myjoyonline.com/irish-woman-reunited-with-sons-who-were-kept-from-her-in-egypt/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T11:50:31.000Z",
-      "summary": "An Irish woman has been reunited with her children who had been kept from her in Egypt by her ex-partner for more than four years.",
-      "categories": [
-        "International",
-        "Egypt",
-        "IRISH",
-        "sons"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Engineers call for competitive energy procurement processes to boost investor confidence",
-      "link": "https://www.myjoyonline.com/engineers-call-for-competitive-energy-procurement-processes-to-boost-investor-confidence/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T11:48:08.000Z",
-      "summary": "A former Deputy Chief Executive in Charge of Engineering and Operations at the Volta River Authority (VRA), Ing. Emmanuel Dankwa Osafo, is calling for competitive procurement practices in…",
-      "categories": [
-        "Business",
-        "Energy",
-        "HP Business 7",
-        "Ing. Emmanuel Dankwa Osafo",
-        "Volta River Authority (VRA)"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "South Sudan candidate wants to pay presidential nomination fee in cows",
-      "link": "https://www.myjoyonline.com/south-sudan-candidate-wants-to-pay-presidential-nomination-fee-in-cows/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T11:46:33.000Z",
-      "summary": "Could a presidential candidate turn up at an electoral commission office with a herd of cattle to pay the fee for running for office?",
-      "categories": [
-        "International",
-        "Cow",
-        "Presidential nomination",
-        "South Sudan"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Ghana's economy grows 6.9% in Q3 2026",
       "link": "https://www.graphic.com.gh/news/general-news/ghanas-economy-grows-6-9-in-q3-2026.html",
       "source": "Daily Graphic",
@@ -139,19 +167,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Africa Basketball Festival partners FIBA Africa Zone 3",
-      "link": "https://www.myjoyonline.com/africa-basketball-festival-partners-fiba-africa-zone-3/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T11:45:30.000Z",
-      "summary": "The partnership, which is expected to take effect in 2027, will see basketball federations in member countries work closely with the ABF Local Organising Committee (LOC) to facilitate the…",
-      "categories": [
-        "Other Sports",
-        "Africa Basketball Festival",
-        "FIBA Africa Zone 3"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "President Mahama appoints Dr Ahmed Dawale Mohammed as NPA Deputy Chief Executive",
@@ -202,17 +217,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/ghana-news-land-buyers-urged-to-verify-ownership-before-property-acquisition.html",
       "source": "Daily Graphic",
       "published": "2026-12-09T08:55:04.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Engineering Excellence Awards: Ensure safety in public infrastructural projects - Joyce Mogtari",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-engineering-excellence-awards-ensure-safety-in-public-infrastructural-projects-joyce-mogtari.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-09T08:46:27.000Z",
       "summary": "",
       "categories": [
         "General News"
