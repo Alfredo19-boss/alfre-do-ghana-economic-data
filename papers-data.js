@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-09T09:39:53.321Z",
+  "updated": "2026-12-09T09:50:20.800Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Obuasi SHTS scandal must focus on justice for victims, not blame –Steven Odarteifio",
+      "link": "https://www.myjoyonline.com/obuasi-shts-scandal-must-focus-on-justice-for-victims-not-blame-steven-odarteifio/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T09:46:50.000Z",
+      "summary": "NDC's Steven Nhyira Odarteifio has urged the public to focus on justice for victims of the Obuasi Senior High Technical School (SHTS) sexual abuse scandal rather than engaging in what he…",
+      "categories": [
+        "National",
+        "News",
+        "justice for victims",
+        "Obuasi SHTS scandal"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Krofrom Market project stalls amid reported National Security intervention",
       "link": "https://www.myjoyonline.com/krofrom-market-project-stalls-amid-reported-national-security-intervention/",
@@ -262,21 +276,6 @@ window.GDC_PAPERS = {
         "Health",
         "Ghana Medical Trust Fund (GMTF)",
         "Korle Bu"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Mahama to honour Prof Allotey at maiden National STEM Day",
-      "link": "https://www.myjoyonline.com/mahama-to-honour-prof-allotey-at-maiden-national-stem-day/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T06:29:35.000Z",
-      "summary": "President John Dramani Mahama is to confer a posthumous national honour on Ghanaian mathematical physicist Professor Francis Kofi Allotey at the country's inaugural National Science…",
-      "categories": [
-        "National",
-        "News",
-        "Mathematician",
-        "Prof Allotey",
-        "STEM"
       ],
       "site": "https://www.myjoyonline.com/"
     },
