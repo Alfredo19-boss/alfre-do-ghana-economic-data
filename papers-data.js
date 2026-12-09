@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-09T11:20:21.540Z",
+  "updated": "2026-12-09T11:30:21.550Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,35 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ghana’s economy expands 6.9% in Q3 2026, driven by services and industry",
+      "link": "https://www.myjoyonline.com/ghanas-economy-expands-6-9-in-q3-2026-driven-by-services-and-industry/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T11:26:09.000Z",
+      "summary": "Ghana’s economy grew by 6.9% in the third quarter of 2026, up from 5.3% recorded during the same period in 2025, largely driven by stronger performances in the services and industry…",
+      "categories": [
+        "Business",
+        "Economy",
+        "HP Business 1",
+        "Dr Alhassan Iddrisu",
+        "Ghana",
+        "Government Statistician"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Rev Obofour says ‘pull him down’ politics is rife in the church",
+      "link": "https://www.myjoyonline.com/rev-obofour-says-pull-him-down-politics-is-rife-in-the-church/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T11:21:27.000Z",
+      "summary": "The Founder and Leader of Anointed Palace Chapel (APC), Reverend Kwaku Agyei Antwi, popularly known as Rev. Obofour, has described the church as a political institution, arguing that…",
+      "categories": [
+        "National",
+        "Church",
+        "Rev. Obofour"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "OSP and EOCO plan formal MoU to strengthen anti-corruption fight",
       "link": "https://www.graphic.com.gh/news/general-news/osp-and-eoco-plan-formal-mou-to-strengthen-anti-corruption-fight.html",
@@ -112,36 +141,6 @@ window.GDC_PAPERS = {
         "HP News 2",
         "News",
         "Building"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
-      "link": "https://www.myjoyonline.com/houthi-projectile-hits-riyadh-skyscraper-injuring-at-least-13-saudi-officials-say/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T10:42:44.000Z",
-      "summary": "At least 13 people have been injured after one of the tallest skyscrapers in the Saudi capital, Riyadh, was damaged in an attack by Yemen's Houthi movement, authorities say.",
-      "categories": [
-        "HP News 10",
-        "International",
-        "Houthi",
-        "Riyadh skyscraper",
-        "Saudi"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "GACC urges government to operationalise the Witness Protection Agency",
-      "link": "https://www.myjoyonline.com/gacc-urges-government-to-operationalise-the-witness-protection-agency/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T10:12:17.000Z",
-      "summary": "The Executive Secretary of the Ghana Anti-Corruption Coalition (GACC), Mrs Beauty Emefa Narteh, says corruption thrives when individuals who provide evidence in criminal investigations are…",
-      "categories": [
-        "HP News 4",
-        "National",
-        "Anti-corruption",
-        "GACC",
-        "Mrs. Beauty Emefa Narteh"
       ],
       "site": "https://www.myjoyonline.com/"
     },
