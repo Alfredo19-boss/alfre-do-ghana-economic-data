@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-09T11:49:51.132Z",
+  "updated": "2026-12-09T11:59:50.822Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -16,11 +16,18 @@ window.GDC_NEWS = {
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (not an RSS/Atom feed)",
     "The High Street Journal: 10/10 stories",
-    "Ghana Business News: 3/10 stories",
+    "Ghana Business News: 2/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Engineers call for competitive energy procurement processes to boost investor confidence",
+      "link": "https://www.myjoyonline.com/engineers-call-for-competitive-energy-procurement-processes-to-boost-investor-confidence/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T11:48:08.000Z",
+      "summary": "A former Deputy Chief Executive in Charge of Engineering and Operations at the Volta River Authority (VRA), Ing. Emmanuel Dankwa Osafo, is calling for competitive procurement practices in…"
+    },
     {
       "title": "Ghana’s economy expands 6.9% in Q3 2026, driven by services and industry",
       "link": "https://www.myjoyonline.com/ghanas-economy-expands-6-9-in-q3-2026-driven-by-services-and-industry/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-05T15:00:13.000Z",
       "summary": "President John Dramani Mahama has directed that all future sports infrastructure projects in Ghana, including the proposed Sports City at Borteyman, meet Paralympic standards, signalling a…"
-    },
-    {
-      "title": "New GH¢2 Note Brings Relief to Churchgoers and Tippers—Though Ushers and Waiters May Have Mixed Feelings",
-      "link": "https://thehighstreetjournal.com/new-gh%c2%a22-note-brings-relief-to-churchgoers-and-tippers-though-ushers-and-waiters-may-have-mixed-feelings/",
-      "source": "The High Street Journal",
-      "published": "2026-12-05T14:00:43.000Z",
-      "summary": "The new GH¢2 note eases awkward coin clatter for churchgoers and tippers, though recipients may see smaller offerings and tips than before."
     }
   ]
 };

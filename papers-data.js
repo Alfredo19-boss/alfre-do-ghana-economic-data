@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-09T11:50:21.025Z",
+  "updated": "2026-12-09T12:00:20.907Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,35 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Irish woman reunited with sons who were kept from her in Egypt",
+      "link": "https://www.myjoyonline.com/irish-woman-reunited-with-sons-who-were-kept-from-her-in-egypt/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T11:50:31.000Z",
+      "summary": "An Irish woman has been reunited with her children who had been kept from her in Egypt by her ex-partner for more than four years.",
+      "categories": [
+        "International",
+        "Egypt",
+        "IRISH",
+        "sons"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Engineers call for competitive energy procurement processes to boost investor confidence",
+      "link": "https://www.myjoyonline.com/engineers-call-for-competitive-energy-procurement-processes-to-boost-investor-confidence/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T11:48:08.000Z",
+      "summary": "A former Deputy Chief Executive in Charge of Engineering and Operations at the Volta River Authority (VRA), Ing. Emmanuel Dankwa Osafo, is calling for competitive procurement practices in…",
+      "categories": [
+        "Business",
+        "Energy",
+        "HP Business 7",
+        "Ing. Emmanuel Dankwa Osafo",
+        "Volta River Authority (VRA)"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "South Sudan candidate wants to pay presidential nomination fee in cows",
       "link": "https://www.myjoyonline.com/south-sudan-candidate-wants-to-pay-presidential-nomination-fee-in-cows/",
@@ -139,19 +168,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Rev Obofour says ‘pull him down’ politics is rife in the church",
-      "link": "https://www.myjoyonline.com/rev-obofour-says-pull-him-down-politics-is-rife-in-the-church/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T11:21:27.000Z",
-      "summary": "The Founder and Leader of Anointed Palace Chapel (APC), Reverend Kwaku Agyei Antwi, popularly known as Rev. Obofour, has described the church as a political institution, arguing that…",
-      "categories": [
-        "National",
-        "Church",
-        "Rev. Obofour"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "OSP and EOCO plan formal MoU to strengthen anti-corruption fight",
       "link": "https://www.graphic.com.gh/news/general-news/osp-and-eoco-plan-formal-mou-to-strengthen-anti-corruption-fight.html",
       "source": "Daily Graphic",
@@ -161,20 +177,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Rev. Obofour explains why he no longer shares miracle videos on social media",
-      "link": "https://www.myjoyonline.com/rev-obofour-explains-why-he-no-longer-shares-miracle-videos-on-social-media/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T11:06:47.000Z",
-      "summary": "The Founder and Leader of Anointed Palace Chapel (APC), Reverend Obofour, has explained why he no longer shares videos of miracles and healing sessions on social media, citing concerns…",
-      "categories": [
-        "HP News 3",
-        "National",
-        "Rev. Obofour",
-        "Social Media"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Ghana Army takes over presidential guard duties at Jubilee House",
