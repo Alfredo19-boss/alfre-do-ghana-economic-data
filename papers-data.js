@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-09T10:10:21.780Z",
+  "updated": "2026-12-09T10:20:21.086Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "GACC urges government to operationalise the Witness Protection Agency",
+      "link": "https://www.myjoyonline.com/gacc-urges-government-to-operationalise-the-witness-protection-agency/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T10:12:17.000Z",
+      "summary": "The Executive Secretary of the Ghana Anti-Corruption Coalition (GACC), Mrs Beauty Emefa Narteh, says corruption thrives when individuals who provide evidence in criminal investigations are…",
+      "categories": [
+        "National",
+        "Anti-corruption",
+        "GACC",
+        "Mrs. Beauty Emefa Narteh"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Obuasi SHTS abuse: NDC’s Steven Odarteifio urges focus on justice for victims",
       "link": "https://www.myjoyonline.com/obuasi-shts-abuse-ndcs-steven-odarteifio-urges-focus-on-justice-for-victims/",
@@ -296,22 +310,6 @@ window.GDC_PAPERS = {
         "Foriegn"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Russia’s A7 payments group met senior Ghanaians over gold-for-oil deal – FT report",
-      "link": "https://www.myjoyonline.com/russias-a7-payments-group-met-senior-ghanaians-over-gold-for-oil-deal-ft-report/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T07:18:19.000Z",
-      "summary": "The head of a vast Kremlin-backed money laundering operation met with Ghana’s finance minister and central bank chief to discuss a deal to swap gold for Russian oil as Moscow seeks to use…",
-      "categories": [
-        "HP News 1",
-        "National",
-        "News",
-        "Ghana",
-        "Gold",
-        "Russia"
-      ],
-      "site": "https://www.myjoyonline.com/"
     }
   ]
 };
