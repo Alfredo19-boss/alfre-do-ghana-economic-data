@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-09T02:16:23.967Z",
+  "updated": "2026-12-09T02:46:24.797Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,23 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "GoldBod gambled with Ghana’s gold, and its loss means more trouble ahead",
+      "link": "https://www.myjoyonline.com/goldbod-gambled-with-ghanas-gold-and-its-loss-means-more-trouble-ahead/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T02:44:17.000Z",
+      "summary": "There is a time for polite questions and a time for diplomacy. And there is a time to call a thing by its true name. This is that time – to call a spade a spade. GoldBod, the institution…",
+      "categories": [
+        "National",
+        "Opinion",
+        "Amin Adam",
+        "Bank of Ghana",
+        "Ghana",
+        "Gold",
+        "Goldbod"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Muslim Forum urges Supreme Court to reject third-term presidential office suggestions",
       "link": "https://www.myjoyonline.com/muslim-forum-urges-supreme-court-to-reject-third-term-presidential-office-suggestions/",
@@ -123,22 +140,6 @@ window.GDC_PAPERS = {
         "Drugs",
         "NACOC",
         "Tapentadol"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "37 Military Hospital makes history with first cochlear implant surgery on toddler",
-      "link": "https://www.myjoyonline.com/37-military-hospital-makes-history-with-first-cochlear-implant-surgery-on-toddler/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T21:59:21.000Z",
-      "summary": "A 20-month-old child with hearing impairment in one ear has undergone a pioneering surgical procedure at the 37 Military Hospital in Accra, marking the hospital’s first cortical…",
-      "categories": [
-        "Health",
-        "HP News 6",
-        "News",
-        "Hearing",
-        "Hospital",
-        "Surgery"
       ],
       "site": "https://www.myjoyonline.com/"
     },

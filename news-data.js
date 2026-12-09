@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-09T02:16:21.945Z",
+  "updated": "2026-12-09T02:46:22.527Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,20 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+      "link": "https://www.myjoyonline.com/executive-linked-to-megaspeed-charged-with-diverting-nvidia-chips-worth-billions-to-china/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T21:53:00.000Z",
+      "summary": "Nvidia computer chips were illegally sent to China by an executive working on behalf of the Singaporean firm Megaspeed, according to a new legal filing."
+    },
+    {
+      "title": "Network disruptions on MTN attributable to theft, other factors",
+      "link": "https://www.myjoyonline.com/network-disruptions-on-mtn-attributable-to-theft-other-factors/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-08T21:31:00.000Z",
+      "summary": "The MTN Ghana has attributed recent network disruptions in Takoradi and parts of the Western Region to theft of underground cables and prolonged power outages."
+    },
     {
       "title": "Investment-ready SMEs key to attracting private equity – GVCA",
       "link": "https://www.myjoyonline.com/investment-ready-smes-key-to-attracting-private-equity-gvca/",
@@ -1056,20 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-05T05:05:00.000Z",
       "summary": "Farmers look to government to turn Farmers’ Day commitments into tangible improvements in production, financing, irrigation and market access before next year’s celebration."
-    },
-    {
-      "title": "Ghana’s Fish Consumption Hits 25kg Per Person, Exceeding Global Average",
-      "link": "https://thehighstreetjournal.com/ghanas-fish-consumption-hits-25kg-per-person-exceeding-global-average/",
-      "source": "The High Street Journal",
-      "published": "2026-12-05T05:03:00.000Z",
-      "summary": "Ghana consumes 20 to 25 kilogrammes of fish per person annually but faces a 500,000-metric-tonne production gap, prompting calls for greater private investment in fisheries and aquaculture."
-    },
-    {
-      "title": "Government Earmarks $500m for 1,050km of Agricultural Roads",
-      "link": "https://thehighstreetjournal.com/government-earmarks-500m-for-1050km-of-agriculture-roads/",
-      "source": "The High Street Journal",
-      "published": "2026-12-05T05:02:00.000Z",
-      "summary": "Government has earmarked US$500 million for 1,050 kilometres of agricultural roads to improve market access and reduce post-harvest losses, as ADB raises concerns over falling maize prices."
     }
   ]
 };
