@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-09T02:46:24.797Z",
+  "updated": "2026-12-09T03:06:24.681Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -126,20 +126,15 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "NACOC seizes 2,886 cannabis parcels, over 3 tonnes of tapentadol",
-      "link": "https://www.myjoyonline.com/nacoc-seizes-2886-cannabis-parcels-over-3-tonnes-of-tapentadol/",
+      "title": "Obuasi SHTS: I wasn’t surprised by parliamentary briefing, I was impressed by it – Manasseh Azure",
+      "link": "https://www.myjoyonline.com/obuasi-shts-i-wasnt-surprised-by-parliamentary-briefing-i-was-impressed-by-it-manasseh-azure/",
       "source": "MyJoyOnline",
-      "published": "2026-12-08T22:16:12.000Z",
-      "summary": "The Narcotics Control Commission (NACOC) has intercepted three suspected drug consignments, including more than three tonnes of tapentadol at the Tema Port, in a series of operations that…",
+      "published": "2026-12-08T22:25:00.000Z",
+      "summary": "Investigative journalist Manasseh Azure Awuni has welcomed the disciplinary action taken against officials implicated in the sexual abuse scandal at the Obuasi Senior High Technical School…",
       "categories": [
-        "Crime",
-        "HP News 2",
-        "National",
-        "News",
-        "Cannabis",
-        "Drugs",
-        "NACOC",
-        "Tapentadol"
+        "Education",
+        "Manasseh Azure Awini",
+        "Obuasi SHTS"
       ],
       "site": "https://www.myjoyonline.com/"
     },
