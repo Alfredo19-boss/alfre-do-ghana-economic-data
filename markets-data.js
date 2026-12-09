@@ -1,10 +1,10 @@
 window.GDC_MARKETS = {
-  "updated": "2026-12-09T04:06:19.334Z",
+  "updated": "2026-12-09T04:16:19.479Z",
   "note": "Market prices as last traded, from Yahoo Finance, with the cedi pairs on a daily mid-market rate. Exchanges close overnight and at weekends, so a price carries the moment it was quoted.",
   "source": "Yahoo Finance, with daily mid-market rates for the cedi",
   "log": [
     "cedi mid-rates: 6 pairs from https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@latest/v1/currencies/usd.json",
-    "exchange table: 49 currencies, 2026-12-07",
+    "exchange table: 49 currencies, 2026-12-08",
     "indices: 9/9 fresh, 9 held",
     "commodities: 10/10 fresh, 10 held",
     "crypto: 2/2 fresh, 2 held",
@@ -21,7 +21,7 @@ window.GDC_MARKETS = {
         "prev": 7404.2,
         "change": -147.12,
         "pct": -1.99,
-        "at": "2026-12-08T21:27:48.000Z",
+        "at": "2026-12-08T21:00:00.000Z",
         "history": [
           {
             "date": "2026-09-15",
@@ -274,7 +274,7 @@ window.GDC_MARKETS = {
         "prev": 50935.33,
         "change": -196.53,
         "pct": -0.39,
-        "at": "2026-12-08T21:30:37.000Z",
+        "at": "2026-12-08T21:00:00.000Z",
         "history": [
           {
             "date": "2026-09-15",
@@ -1033,11 +1033,11 @@ window.GDC_MARKETS = {
         "name": "DAX · Frankfurt",
         "unit": "",
         "dec": 0,
-        "value": 25758.99,
+        "value": 25759,
         "prev": 25558.8,
-        "change": 200.19,
+        "change": 200.2,
         "pct": 0.78,
-        "at": "2026-12-08T17:00:00.000Z",
+        "at": "2026-12-08T16:30:00.000Z",
         "history": [
           {
             "date": "2026-09-15",
@@ -1281,7 +1281,7 @@ window.GDC_MARKETS = {
           },
           {
             "date": "2026-12-08",
-            "value": 25758.99
+            "value": 25759
           }
         ]
       },
@@ -1290,11 +1290,11 @@ window.GDC_MARKETS = {
         "name": "Nikkei 225 · Tokyo",
         "unit": "",
         "dec": 0,
-        "value": 59293.57,
+        "value": 59375.93,
         "prev": 61609.9,
-        "change": -2316.33,
-        "pct": -3.76,
-        "at": "2026-12-09T03:51:10.000Z",
+        "change": -2233.97,
+        "pct": -3.63,
+        "at": "2026-12-09T04:01:10.000Z",
         "history": [
           {
             "date": "2026-09-16",
@@ -1514,7 +1514,7 @@ window.GDC_MARKETS = {
           },
           {
             "date": "2026-12-09",
-            "value": 59293.57
+            "value": 59375.93
           }
         ]
       },
@@ -1523,11 +1523,11 @@ window.GDC_MARKETS = {
         "name": "Hang Seng · Hong Kong",
         "unit": "",
         "dec": 0,
-        "value": 22305.63,
+        "value": 22324.93,
         "prev": 22663.35,
-        "change": -357.72,
-        "pct": -1.58,
-        "at": "2026-12-09T03:51:10.000Z",
+        "change": -338.42,
+        "pct": -1.49,
+        "at": "2026-12-09T04:01:10.000Z",
         "history": [
           {
             "date": "2026-09-16",
@@ -1771,7 +1771,7 @@ window.GDC_MARKETS = {
           },
           {
             "date": "2026-12-09",
-            "value": 22305.63
+            "value": 22324.93
           }
         ]
       },
@@ -2029,11 +2029,11 @@ window.GDC_MARKETS = {
         "name": "Nifty 50 · India",
         "unit": "",
         "dec": 0,
-        "value": 25981.55,
+        "value": 26032.95,
         "prev": 25648.5,
-        "change": 333.05,
-        "pct": 1.3,
-        "at": "2026-12-09T04:06:12.000Z",
+        "change": 384.45,
+        "pct": 1.5,
+        "at": "2026-12-09T04:16:11.000Z",
         "history": [
           {
             "date": "2026-09-16",
@@ -2273,7 +2273,7 @@ window.GDC_MARKETS = {
           },
           {
             "date": "2026-12-09",
-            "value": 25981.55
+            "value": 26032.95
           }
         ]
       }
@@ -2284,11 +2284,11 @@ window.GDC_MARKETS = {
         "name": "Gold",
         "unit": "US$/oz",
         "dec": 0,
-        "value": 3800.6,
+        "value": 3803.2,
         "prev": 3770.9,
-        "change": 29.7,
-        "pct": 0.79,
-        "at": "2026-12-09T03:56:06.000Z",
+        "change": 32.3,
+        "pct": 0.86,
+        "at": "2026-12-09T04:06:04.000Z",
         "history": [
           {
             "date": "2026-09-16",
@@ -2572,7 +2572,7 @@ window.GDC_MARKETS = {
           },
           {
             "date": "2026-12-09",
-            "value": 3800.6
+            "value": 3803.2
           }
         ]
       },
@@ -2581,11 +2581,11 @@ window.GDC_MARKETS = {
         "name": "Silver",
         "unit": "US$/oz",
         "dec": 2,
-        "value": 45.5,
+        "value": 45.52,
         "prev": 45.926,
-        "change": -0.426,
-        "pct": -0.93,
-        "at": "2026-12-09T03:56:05.000Z",
+        "change": -0.406,
+        "pct": -0.88,
+        "at": "2026-12-09T04:05:55.000Z",
         "history": [
           {
             "date": "2026-09-16",
@@ -2869,7 +2869,7 @@ window.GDC_MARKETS = {
           },
           {
             "date": "2026-12-09",
-            "value": 45.5
+            "value": 45.52
           }
         ]
       },
@@ -2878,11 +2878,11 @@ window.GDC_MARKETS = {
         "name": "Copper",
         "unit": "US$/lb",
         "dec": 2,
-        "value": 5.609,
+        "value": 5.606,
         "prev": 5.618,
-        "change": -0.009,
-        "pct": -0.16,
-        "at": "2026-12-09T03:56:01.000Z",
+        "change": -0.012,
+        "pct": -0.21,
+        "at": "2026-12-09T04:05:38.000Z",
         "history": [
           {
             "date": "2026-09-16",
@@ -3166,7 +3166,7 @@ window.GDC_MARKETS = {
           },
           {
             "date": "2026-12-09",
-            "value": 5.609
+            "value": 5.606
           }
         ]
       },
@@ -3175,11 +3175,11 @@ window.GDC_MARKETS = {
         "name": "Crude oil · WTI",
         "unit": "US$/bbl",
         "dec": 2,
-        "value": 82.4,
+        "value": 82.39,
         "prev": 84.36,
-        "change": -1.96,
-        "pct": -2.32,
-        "at": "2026-12-09T03:56:08.000Z",
+        "change": -1.97,
+        "pct": -2.34,
+        "at": "2026-12-09T04:06:10.000Z",
         "history": [
           {
             "date": "2026-09-16",
@@ -3463,7 +3463,7 @@ window.GDC_MARKETS = {
           },
           {
             "date": "2026-12-09",
-            "value": 82.4
+            "value": 82.39
           }
         ]
       },
@@ -3476,7 +3476,7 @@ window.GDC_MARKETS = {
         "prev": 92.94,
         "change": -4.45,
         "pct": -4.79,
-        "at": "2026-12-09T03:52:25.000Z",
+        "at": "2026-12-09T04:05:27.000Z",
         "history": [
           {
             "date": "2026-09-16",
@@ -3769,11 +3769,11 @@ window.GDC_MARKETS = {
         "name": "Natural gas",
         "unit": "US$/MMBtu",
         "dec": 2,
-        "value": 3.582,
+        "value": 3.594,
         "prev": 3.659,
-        "change": -0.077,
-        "pct": -2.1,
-        "at": "2026-12-09T03:56:13.000Z",
+        "change": -0.065,
+        "pct": -1.78,
+        "at": "2026-12-09T04:06:07.000Z",
         "history": [
           {
             "date": "2026-09-16",
@@ -4073,7 +4073,7 @@ window.GDC_MARKETS = {
           },
           {
             "date": "2026-12-09",
-            "value": 3.582
+            "value": 3.594
           }
         ]
       },
@@ -4616,11 +4616,11 @@ window.GDC_MARKETS = {
         "name": "Maize",
         "unit": "US¢/bu",
         "dec": 1,
-        "value": 452.25,
+        "value": 452.5,
         "prev": 450,
-        "change": 2.25,
-        "pct": 0.5,
-        "at": "2026-12-09T03:53:40.000Z",
+        "change": 2.5,
+        "pct": 0.56,
+        "at": "2026-12-09T04:05:49.000Z",
         "history": [
           {
             "date": "2026-09-16",
@@ -4860,7 +4860,7 @@ window.GDC_MARKETS = {
           },
           {
             "date": "2026-12-09",
-            "value": 452.25
+            "value": 452.5
           }
         ]
       },
@@ -4869,11 +4869,11 @@ window.GDC_MARKETS = {
         "name": "Cotton",
         "unit": "US¢/lb",
         "dec": 2,
-        "value": 89.81,
+        "value": 89.89,
         "prev": 86.51,
-        "change": 3.3,
-        "pct": 3.81,
-        "at": "2026-12-09T03:45:00.000Z",
+        "change": 3.38,
+        "pct": 3.91,
+        "at": "2026-12-09T03:56:10.000Z",
         "history": [
           {
             "date": "2026-09-15",
@@ -5117,7 +5117,7 @@ window.GDC_MARKETS = {
           },
           {
             "date": "2026-12-09",
-            "value": 89.81
+            "value": 89.89
           }
         ]
       }
@@ -5128,11 +5128,11 @@ window.GDC_MARKETS = {
         "name": "Bitcoin",
         "unit": "US$",
         "dec": 0,
-        "value": 47376.09,
+        "value": 47342.32,
         "prev": 43018.336,
-        "change": 4357.75,
-        "pct": 10.13,
-        "at": "2026-12-09T04:06:12.000Z",
+        "change": 4323.98,
+        "pct": 10.05,
+        "at": "2026-12-09T04:16:15.000Z",
         "history": [
           {
             "date": "2026-09-16",
@@ -5472,7 +5472,7 @@ window.GDC_MARKETS = {
           },
           {
             "date": "2026-12-09",
-            "value": 47376.09
+            "value": 47342.32
           }
         ]
       },
@@ -5481,11 +5481,11 @@ window.GDC_MARKETS = {
         "name": "Ethereum",
         "unit": "US$",
         "dec": 0,
-        "value": 1419.8,
+        "value": 1418.78,
         "prev": 1327.8859,
-        "change": 91.9141,
-        "pct": 6.92,
-        "at": "2026-12-09T04:06:13.000Z",
+        "change": 90.8941,
+        "pct": 6.85,
+        "at": "2026-12-09T04:16:09.000Z",
         "history": [
           {
             "date": "2026-09-16",
@@ -5825,7 +5825,7 @@ window.GDC_MARKETS = {
           },
           {
             "date": "2026-12-09",
-            "value": 1419.8
+            "value": 1418.78
           }
         ]
       }
@@ -8038,11 +8038,11 @@ window.GDC_MARKETS = {
         "name": "Euro in dollars",
         "unit": "US$",
         "dec": 4,
-        "value": 1.0865,
+        "value": 1.0868,
         "prev": 1.0844,
-        "change": 0.0021,
-        "pct": 0.19,
-        "at": "2026-12-09T04:06:07.000Z",
+        "change": 0.0024,
+        "pct": 0.22,
+        "at": "2026-12-09T04:16:07.000Z",
         "history": [
           {
             "date": "2026-09-16",
@@ -8342,7 +8342,7 @@ window.GDC_MARKETS = {
           },
           {
             "date": "2026-12-09",
-            "value": 1.0865
+            "value": 1.0868
           }
         ]
       },
@@ -8351,11 +8351,11 @@ window.GDC_MARKETS = {
         "name": "Pound in dollars",
         "unit": "US$",
         "dec": 4,
-        "value": 1.3018,
+        "value": 1.302,
         "prev": 1.3017,
-        "change": 0.0001,
-        "pct": 0.01,
-        "at": "2026-12-09T04:06:07.000Z",
+        "change": 0.0003,
+        "pct": 0.02,
+        "at": "2026-12-09T04:16:07.000Z",
         "history": [
           {
             "date": "2026-09-16",
@@ -8675,7 +8675,7 @@ window.GDC_MARKETS = {
           },
           {
             "date": "2026-12-09",
-            "value": 1.3018
+            "value": 1.302
           }
         ]
       },
@@ -10884,301 +10884,301 @@ window.GDC_MARKETS = {
     ]
   },
   "exchange": {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "rates": {
       "USD": {
         "name": "US dollar",
         "place": "United States",
-        "ghs": 11.830785,
-        "per": 0.084525244
+        "ghs": 11.924737,
+        "per": 0.083859293
       },
       "EUR": {
         "name": "Euro",
         "place": "Euro area",
-        "ghs": 12.813869,
-        "per": 0.078040445
+        "ghs": 12.945688,
+        "per": 0.077245797
       },
       "GBP": {
         "name": "British pound",
         "place": "United Kingdom",
-        "ghs": 15.374113,
-        "per": 0.065044403
+        "ghs": 15.509044,
+        "per": 0.064478508
       },
       "CNY": {
         "name": "Chinese yuan",
         "place": "China",
-        "ghs": 1.7746513,
-        "per": 0.56349099
+        "ghs": 1.7872049,
+        "per": 0.55953293
       },
       "JPY": {
         "name": "Japanese yen",
         "place": "Japan",
-        "ghs": 0.073624225,
-        "per": 13.582486
+        "ghs": 0.07427351,
+        "per": 13.46375
       },
       "CHF": {
         "name": "Swiss franc",
         "place": "Switzerland",
-        "ghs": 13.869581,
-        "per": 0.072100234
+        "ghs": 13.959956,
+        "per": 0.071633463
       },
       "CAD": {
         "name": "Canadian dollar",
         "place": "Canada",
-        "ghs": 8.3176504,
-        "per": 0.12022626
+        "ghs": 8.3671044,
+        "per": 0.11951566
       },
       "AUD": {
         "name": "Australian dollar",
         "place": "Australia",
-        "ghs": 7.7950458,
-        "per": 0.12828661
+        "ghs": 7.8441241,
+        "per": 0.12748396
       },
       "INR": {
         "name": "Indian rupee",
         "place": "India",
-        "ghs": 0.12738686,
-        "per": 7.850103
+        "ghs": 0.12883542,
+        "per": 7.7618407
       },
       "AED": {
         "name": "UAE dirham",
         "place": "United Arab Emirates",
-        "ghs": 3.2214527,
-        "per": 0.31041896
+        "ghs": 3.2470353,
+        "per": 0.30797325
       },
       "SAR": {
         "name": "Saudi riyal",
         "place": "Saudi Arabia",
-        "ghs": 3.154876,
-        "per": 0.31696967
+        "ghs": 3.1799298,
+        "per": 0.31447235
       },
       "QAR": {
         "name": "Qatari riyal",
         "place": "Qatar",
-        "ghs": 3.2502157,
-        "per": 0.30767189
+        "ghs": 3.2760266,
+        "per": 0.30524783
       },
       "TRY": {
         "name": "Turkish lira",
         "place": "Türkiye",
-        "ghs": 0.23186532,
-        "per": 4.3128485
+        "ghs": 0.23362583,
+        "per": 4.2803487
       },
       "BRL": {
         "name": "Brazilian real",
         "place": "Brazil",
-        "ghs": 2.0731064,
-        "per": 0.48236791
+        "ghs": 2.0961732,
+        "per": 0.47705981
       },
       "RUB": {
         "name": "Russian rouble",
         "place": "Russia",
-        "ghs": 0.14186207,
-        "per": 7.0491004
+        "ghs": 0.14286261,
+        "per": 6.9997319
       },
       "SEK": {
         "name": "Swedish krona",
         "place": "Sweden",
-        "ghs": 1.1409646,
-        "per": 0.87645135
+        "ghs": 1.1527597,
+        "per": 0.8674835
       },
       "NOK": {
         "name": "Norwegian krone",
         "place": "Norway",
-        "ghs": 1.1939835,
-        "per": 0.83753249
+        "ghs": 1.2070138,
+        "per": 0.82849094
       },
       "DKK": {
         "name": "Danish krone",
         "place": "Denmark",
-        "ghs": 1.7144302,
-        "per": 0.58328417
+        "ghs": 1.7321591,
+        "per": 0.57731418
       },
       "SGD": {
         "name": "Singapore dollar",
         "place": "Singapore",
-        "ghs": 9.1365562,
-        "per": 0.10945043
+        "ghs": 9.2217362,
+        "per": 0.10843945
       },
       "HKD": {
         "name": "Hong Kong dollar",
         "place": "Hong Kong",
-        "ghs": 1.5100277,
-        "per": 0.6622395
+        "ghs": 1.5228283,
+        "per": 0.65667285
       },
       "KRW": {
         "name": "South Korean won",
         "place": "South Korea",
-        "ghs": 0.0090036563,
-        "per": 111.06599
+        "ghs": 0.0090276705,
+        "per": 110.77055
       },
       "NGN": {
         "name": "Nigerian naira",
         "place": "Nigeria",
-        "ghs": 0.0087266666,
-        "per": 114.59129
+        "ghs": 0.0088026766,
+        "per": 113.60181
       },
       "XOF": {
         "name": "CFA franc BCEAO",
         "place": "West Africa",
-        "ghs": 0.019534617,
-        "per": 51.191176
+        "ghs": 0.019735574,
+        "per": 50.669921
       },
       "XAF": {
         "name": "CFA franc BEAC",
         "place": "Central Africa",
-        "ghs": 0.019534617,
-        "per": 51.191176
+        "ghs": 0.019735574,
+        "per": 50.669921
       },
       "ZAR": {
         "name": "South African rand",
         "place": "South Africa",
-        "ghs": 0.679804,
-        "per": 1.4710122
+        "ghs": 0.68683508,
+        "per": 1.4559536
       },
       "KES": {
         "name": "Kenyan shilling",
         "place": "Kenya",
-        "ghs": 0.090933902,
-        "per": 10.996999
+        "ghs": 0.091649037,
+        "per": 10.911189
       },
       "UGX": {
         "name": "Ugandan shilling",
         "place": "Uganda",
-        "ghs": 0.0027490308,
-        "per": 363.76456
+        "ghs": 0.0027683922,
+        "per": 361.22049
       },
       "TZS": {
         "name": "Tanzanian shilling",
         "place": "Tanzania",
-        "ghs": 0.0044032943,
-        "per": 227.1027
+        "ghs": 0.0044467464,
+        "per": 224.88353
       },
       "RWF": {
         "name": "Rwandan franc",
         "place": "Rwanda",
-        "ghs": 0.0080031272,
-        "per": 124.95116
+        "ghs": 0.0080650826,
+        "per": 123.99129
       },
       "ETB": {
         "name": "Ethiopian birr",
         "place": "Ethiopia",
-        "ghs": 0.072095167,
-        "per": 13.870555
+        "ghs": 0.072539409,
+        "per": 13.78561
       },
       "EGP": {
         "name": "Egyptian pound",
         "place": "Egypt",
-        "ghs": 0.21941925,
-        "per": 4.5574853
+        "ghs": 0.22035046,
+        "per": 4.5382251
       },
       "MAD": {
         "name": "Moroccan dirham",
         "place": "Morocco",
-        "ghs": 1.1657695,
-        "per": 0.85780249
+        "ghs": 1.1730085,
+        "per": 0.85250874
       },
       "TND": {
         "name": "Tunisian dinar",
         "place": "Tunisia",
-        "ghs": 3.8488248,
-        "per": 0.25981957
+        "ghs": 3.8829372,
+        "per": 0.257537
       },
       "DZD": {
         "name": "Algerian dinar",
         "place": "Algeria",
-        "ghs": 0.085250985,
-        "per": 11.73007
+        "ghs": 0.086063473,
+        "per": 11.619331
       },
       "LRD": {
         "name": "Liberian dollar",
         "place": "Liberia",
-        "ghs": 0.072494593,
-        "per": 13.794132
+        "ghs": 0.072920363,
+        "per": 13.713591
       },
       "SLE": {
         "name": "Sierra Leonean leone",
         "place": "Sierra Leone",
-        "ghs": 0.51281922,
-        "per": 1.9500049
+        "ghs": 0.51421871,
+        "per": 1.9446978
       },
       "GMD": {
         "name": "Gambian dalasi",
         "place": "The Gambia",
-        "ghs": 0.1593928,
-        "per": 6.273809
+        "ghs": 0.16017356,
+        "per": 6.2432276
       },
       "GNF": {
         "name": "Guinean franc",
         "place": "Guinea",
-        "ghs": 0.0013336451,
-        "per": 749.82468
+        "ghs": 0.0013429871,
+        "per": 744.60879
       },
       "CVE": {
         "name": "Cape Verdean escudo",
         "place": "Cape Verde",
-        "ghs": 0.11620448,
-        "per": 8.6055199
+        "ghs": 0.11739991,
+        "per": 8.517894
       },
       "ZMW": {
         "name": "Zambian kwacha",
         "place": "Zambia",
-        "ghs": 0.55744483,
-        "per": 1.7938995
+        "ghs": 0.55953262,
+        "per": 1.7872059
       },
       "BWP": {
         "name": "Botswana pula",
         "place": "Botswana",
-        "ghs": 0.8294538,
-        "per": 1.2056127
+        "ghs": 0.83917728,
+        "per": 1.1916433
       },
       "MUR": {
         "name": "Mauritian rupee",
         "place": "Mauritius",
-        "ghs": 0.25380434,
-        "per": 3.9400429
+        "ghs": 0.25673963,
+        "per": 3.8949967
       },
       "NAD": {
         "name": "Namibian dollar",
         "place": "Namibia",
-        "ghs": 0.679804,
-        "per": 1.4710122
+        "ghs": 0.68683508,
+        "per": 1.4559536
       },
       "MWK": {
         "name": "Malawian kwacha",
         "place": "Malawi",
-        "ghs": 0.0068330684,
-        "per": 146.34714
+        "ghs": 0.0068780939,
+        "per": 145.38912
       },
       "MZN": {
         "name": "Mozambican metical",
         "place": "Mozambique",
-        "ghs": 0.18519515,
-        "per": 5.3997095
+        "ghs": 0.18666811,
+        "per": 5.3571016
       },
       "AOA": {
         "name": "Angolan kwanza",
         "place": "Angola",
-        "ghs": 0.012862335,
-        "per": 77.746381
+        "ghs": 0.012990766,
+        "per": 76.977753
       },
       "CDF": {
         "name": "Congolese franc",
         "place": "DR Congo",
-        "ghs": 0.0051060806,
-        "per": 195.84493
+        "ghs": 0.005151493,
+        "per": 194.11848
       },
       "ZWL": {
         "name": "Zimbabwean dollar",
         "place": "Zimbabwe",
-        "ghs": 0.00017685049,
-        "per": 5654.4938
+        "ghs": 0.00017883006,
+        "per": 5591.9009
       },
       "XDR": {
         "name": "IMF special drawing right",
         "place": "International Monetary Fund",
-        "ghs": 15.795104,
-        "per": 0.063310759
+        "ghs": 15.959384,
+        "per": 0.062659059
       }
     }
   }

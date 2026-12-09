@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-09T04:06:23.591Z",
+  "updated": "2026-12-09T04:16:24.530Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -69,6 +69,19 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "Australia’s most populous state bans smart glasses in public schools",
+      "link": "https://www.myjoyonline.com/australias-most-populous-state-bans-smart-glasses-in-public-schools/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T02:10:00.000Z",
+      "summary": "The Australian state of New South Wales said on Wednesday it would ban ​the use of smart glasses in public ‌schools, calling them an \"insidious\" technology that posed risks for staff and…",
+      "categories": [
+        "International",
+        "Australia",
+        "Smart Glasses"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "GREDA demands 30-day land title registration to protect property buyers",
       "link": "https://www.myjoyonline.com/greda-demands-30-day-land-title-registration-to-protect-property-buyers/",
       "source": "MyJoyOnline",
@@ -79,6 +92,19 @@ window.GDC_PAPERS = {
         "GREDA",
         "Land",
         "Lands Commission"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Thousands involved in online drug rape networks, says UK’s National Crime Agency",
+      "link": "https://www.myjoyonline.com/thousands-involved-in-online-drug-rape-networks-says-uks-national-crime-agency/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T01:56:00.000Z",
+      "summary": "Thousands of abusers around the world are involved in online drug rape networks, the UK's National Crime Agency (NCA) has said.",
+      "categories": [
+        "International",
+        "Drug rape",
+        "National Crime Agency"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -105,36 +131,6 @@ window.GDC_PAPERS = {
         "Plantation",
         "Rubber",
         "vegetation"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Obuasi SHTS sex scandal: I wasn’t surprised but impressed – Manasseh welcomes sanctions",
-      "link": "https://www.myjoyonline.com/obuasi-shts-sex-scandal-i-wasnt-surprised-but-impressed-manasseh-welcomes-sanctions/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T00:05:22.000Z",
-      "summary": "JoyNews investigative correspondent Manasseh Azure Awuni says the disciplinary action taken against officials of the Obuasi Senior High Technical School (SHTS) should serve as a warning to…",
-      "categories": [
-        "HP News 1",
-        "News",
-        "Education",
-        "GES",
-        "Obuasi SHTS",
-        "Rape"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Cyber-attack shuts online operations of Australia’s largest supermarket",
-      "link": "https://www.myjoyonline.com/cyber-attack-shuts-online-operations-of-australias-largest-supermarket/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T00:05:00.000Z",
-      "summary": "Woolworths, Australia’s biggest supermarket chain, has kept its online operations shut for a second day after detecting a potential cyber-attack, as the government held an emergency meeting…",
-      "categories": [
-        "International",
-        "Australia",
-        "Cyber attacks",
-        "Woolworths"
       ],
       "site": "https://www.myjoyonline.com/"
     },
