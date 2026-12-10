@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-10T03:11:13.210Z",
+  "updated": "2026-12-10T03:16:13.955Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,34 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Martinez says Birmingham is ‘ugly’ and like a ‘cemetery’",
+      "link": "https://www.myjoyonline.com/martinez-says-birmingham-is-ugly-and-like-a-cemetery/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T00:21:00.000Z",
+      "summary": "Former Aston Villa goalkeeper Emi Martinez has described Birmingham as \"ugly\" and a \"cemetery\".",
+      "categories": [
+        "Football",
+        "Birmingham",
+        "Chelsea",
+        "Emi Martinez"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Widow of Diogo Jota pays tribute at Anfield",
+      "link": "https://www.myjoyonline.com/widow-of-diogo-jota-pays-tribute-at-anfield/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T00:13:00.000Z",
+      "summary": "The widow of Liverpool FC player Diogo Jota has paid tribute to her late husband at Anfield along with members of the Porto squad - where he spent a season on loan - before Wednesday's…",
+      "categories": [
+        "Football",
+        "Anfield",
+        "Diogo Jota",
+        "Liverpool"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Eriksen retires months after second collapse on pitch",
       "link": "https://www.myjoyonline.com/eriksen-retires-months-after-second-collapse-on-pitch/",
@@ -101,36 +129,6 @@ window.GDC_PAPERS = {
         "Sports",
         "Liverpool",
         "Porto"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "How Liverpool’s comeback kings were dethroned",
-      "link": "https://www.myjoyonline.com/how-liverpools-comeback-kings-were-dethroned/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T23:05:00.000Z",
-      "summary": "Liverpool are a club renowned for European comebacks. Think the 2005 Champions League final. Think of the extraordinary recovery from two goals down - twice - to beat Borussia Dortmund in…",
-      "categories": [
-        "Football",
-        "fc porto",
-        "Liverpool"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "It pains me that I don’t have parents to send them money – Fameye",
-      "link": "https://www.myjoyonline.com/it-pains-me-that-i-dont-have-parents-to-send-them-money-fameye/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T23:00:57.000Z",
-      "summary": "Ghanaian musician Peter Famiyeh Bozah widely known as Fameye has opened up about the emotional pain of growing up without his parents, revealing that one of his biggest regrets is not…",
-      "categories": [
-        "Arts and Culture",
-        "HP Entertainment 2",
-        "Radio & TV",
-        "Fameye",
-        "Music",
-        "Our Day Concert",
-        "Parents"
       ],
       "site": "https://www.myjoyonline.com/"
     },
