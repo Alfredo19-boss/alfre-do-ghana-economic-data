@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-10T03:36:13.623Z",
+  "updated": "2026-12-10T03:41:13.993Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -22,15 +22,44 @@ window.GDC_PAPERS = {
   "items": [
     {
       "title": "Bawumia, Bagbin and chiefs from Ghana and Burkina Faso bid farewell to Lawra Paramount Chief",
+      "link": "https://www.myjoyonline.com/bawumia-bagbin-and-chiefs-from-ghana-and-burkina-faso-bid-farewell-to-lawra-paramount-chief-2/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T03:36:27.000Z",
+      "summary": "Lawra stood still. It was not just a funeral; it was grief mixed with celebration, tears mixed with drumming, and pain mixed with pride.",
+      "categories": [
+        "News",
+        "disead",
+        "Ghan"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Nvidia cuts Jensen Huang’s salary to $1 and warns of potential fines after alleged China spy scandal",
       "link": "https://www.myjoyonline.com/bawumia-bagbin-and-chiefs-from-ghana-and-burkina-faso-bid-farewell-to-lawra-paramount-chief/",
       "source": "MyJoyOnline",
-      "published": "2026-12-10T03:32:47.000Z",
+      "published": "2026-12-10T03:03:47.000Z",
       "summary": "Nvidia has cut Jensen Huang's salary to $1 after reinstating him as chief executive and warned it may face large fines for potential breaches of US export restrictions, new filings show.",
       "categories": [
+        "International",
         "National",
         "News",
         "Huang",
         "Nvidia"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Sudden wealth among public officers must trigger scrutiny – Domelevo",
+      "link": "https://www.myjoyonline.com/sudden-wealth-among-public-officers-must-trigger-scrutiny-domelevo/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T02:50:00.000Z",
+      "summary": "Former Auditor-General and Board Chairman of the Economic and Organised Crime Office (EOCO), Daniel Domelevo, says public officers who accumulate wealth disproportionate to their known…",
+      "categories": [
+        "National",
+        "Daniel Domelevo",
+        "EOCO",
+        "lifestyle audit",
+        "Sudden wealth"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -96,32 +125,6 @@ window.GDC_PAPERS = {
         "Africa",
         "DR Congo",
         "Dubai"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Andrew Tate charged in UK with sexual activity with a child",
-      "link": "https://www.myjoyonline.com/andrew-tate-charged-in-uk-with-sexual-activity-with-a-child/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T00:30:00.000Z",
-      "summary": "Andrew Tate has been charged with four offences of sexual activity with a 15-year-old girl in 2012, the Crown Prosecution Service has announced.",
-      "categories": [
-        "International",
-        "Andrew Tate"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Martinez says Birmingham is ‘ugly’ and like a ‘cemetery’",
-      "link": "https://www.myjoyonline.com/martinez-says-birmingham-is-ugly-and-like-a-cemetery/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T00:21:00.000Z",
-      "summary": "Former Aston Villa goalkeeper Emi Martinez has described Birmingham as \"ugly\" and a \"cemetery\".",
-      "categories": [
-        "Football",
-        "Birmingham",
-        "Chelsea",
-        "Emi Martinez"
       ],
       "site": "https://www.myjoyonline.com/"
     },
