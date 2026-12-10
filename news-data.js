@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-10T16:42:10.719Z",
+  "updated": "2026-12-10T16:52:08.811Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Real sector economy surges as consumer spending, retail sales, manufacturing activities grow",
+      "link": "https://www.myjoyonline.com/real-sector-economy-surges-as-consumer-spending-retail-sales-manufacturing-activities-grow/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T16:45:30.000Z",
+      "summary": "According to the November 2026 Monetary Policy report, domestic VAT collections in September 2026 increased by 24.7% year-on-year to GH¢2.040 billion, up from GH¢1.635 billion in September…"
+    },
     {
       "title": "Afreximbank Targets $500 Billion in Offshore African Assets to Finance Africa’s Development",
       "link": "https://thehighstreetjournal.com/afreximbank-targets-500b-offshore-assets/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-07T08:50:48.000Z",
       "summary": "Nine banks in Ghana have met or exceeded the Bank of Ghana’s (BoG) target of reducing non-performing loans (NPLs) to 10% or below, as the banking sector records a decline in bad loans ahead…"
-    },
-    {
-      "title": "Multimedia Group to serve as media partner for this year’s National Chicken Festival",
-      "link": "https://www.myjoyonline.com/multimedia-group-to-serve-as-media-partner-for-this-years-national-chicken-festival/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T07:33:28.000Z",
-      "summary": "Multimedia Group Limited will serve as the official media partner for the second edition of the National Chicken Festival, scheduled for Thursday, December 24, 2026, at Independence Square…"
     }
   ]
 };

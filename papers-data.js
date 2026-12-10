@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-10T16:42:41.230Z",
+  "updated": "2026-12-10T16:52:39.595Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,81 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ejisu police investigate suspected murder of teenager found in water tank",
+      "link": "https://www.myjoyonline.com/ejisu-police-investigate-suspected-murder-of-teenager-found-in-water-tank/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T16:50:16.000Z",
+      "summary": "Police in Ejisu in the Ashanti Region have launched a murder investigation following the death of a 17-year-old boy whose body was found in an abandoned plastic water tank at Asotwe. The…",
+      "categories": [
+        "Crime",
+        "Regional",
+        "Asotwe",
+        "Murder",
+        "Police",
+        "Water tank"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Real sector economy surges as consumer spending, retail sales, manufacturing activities grow",
+      "link": "https://www.myjoyonline.com/real-sector-economy-surges-as-consumer-spending-retail-sales-manufacturing-activities-grow/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T16:45:30.000Z",
+      "summary": "According to the November 2026 Monetary Policy report, domestic VAT collections in September 2026 increased by 24.7% year-on-year to GH¢2.040 billion, up from GH¢1.635 billion in September…",
+      "categories": [
+        "Business",
+        "Economy",
+        "BoG",
+        "Cement sales",
+        "Construction",
+        "consumer spending",
+        "Manufacturing",
+        "retail sales",
+        "VAT"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Hawa Koomson clarifies Agbogbloshie remarks, says comments were not intended to promote one religion over another",
+      "link": "https://ghanaiantimes.com.gh/hawa-koomson-clarifies-agbogbloshie-remarks-says-comments-were-not-intended-to-promote-one-religion-over-another/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-10T16:45:22.000Z",
+      "summary": "The New Patriotic Party’s (NPP) National Women’s Organiser, Mavis Hawa Koomson, has clarified her recent remarks during an engagement with party supporters at Agbogbloshie Market in Accra…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Black Queens draw Haiti in final World Cup Play-Off",
+      "link": "https://ghanaiantimes.com.gh/black-queens-draw-haiti-in-final-world-cup-play-off/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-10T16:43:23.000Z",
+      "summary": "The Black Queens are one win away from ending their long wait for a FIFA Women’s World Cup appearance after being drawn against Haiti in the final play-off pathway to the 2027 tournament in…",
+      "categories": [
+        "Hot!",
+        "Sports"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "MTN Ghana restores services after technical disruption",
+      "link": "https://www.myjoyonline.com/mtn-ghana-restores-services-after-technical-disruption/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T16:42:32.000Z",
+      "summary": "MTN Ghana says it has resolved a technical challenge that disrupted calls and internet services for some of its customers.",
+      "categories": [
+        "National",
+        "News",
+        "Technology",
+        "internet services",
+        "MTN",
+        "technical disruption"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Björkegren backs Black Queens to beat Haiti and reach World Cup",
       "link": "https://ghanaiantimes.com.gh/bjorkegren-backs-black-queens-to-beat-haiti-and-reach-world-cup/",
@@ -141,51 +216,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "NDC executive member pays courtesy visit to Volta Regional Minister ahead of national elections",
-      "link": "https://www.myjoyonline.com/ndc-executive-member-pays-courtesy-visit-to-volta-regional-minister-ahead-of-national-elections/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T15:40:20.000Z",
-      "summary": "An Executive Member of the National Democratic Congress (NDC) from the Ketu North Constituency, Emmanuel Korby Agbevanu, has paid a courtesy visit to the Volta Regional Minister, James…",
-      "categories": [
-        "Regional",
-        "Emmanuel Korby Agevanu",
-        "Ketu North Constituency",
-        "NDC"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ashigbey calls for action against Manso Akataniase chief over galamsey admission",
-      "link": "https://www.myjoyonline.com/ashigbey-calls-for-action-against-manso-akataniase-chief-over-galamsey-admission/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T15:37:25.000Z",
-      "summary": "The Convener of the Media Coalition Against Illegal Mining, Kenneth Ashigbey, has called on the state to take action against the Chief of Manso Akataniase, Nana Owusu Ababio II, following…",
-      "categories": [
-        "HP News 1",
-        "National",
-        "News",
-        "Galamsey",
-        "Kenneth Ashigbey",
-        "State"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Sweet tongues, venomous hearts, cheap loyalty and zero conviction",
-      "link": "https://www.myjoyonline.com/sweet-tongues-venomous-hearts-cheap-loyalty-and-zero-conviction/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T15:34:34.000Z",
-      "summary": "Some people have mastered the art of pretending to be loyal. Their tongues drip with honey, but their hearts harbour venom🐍. They will eulogise you to the highest heavens today and make…",
-      "categories": [
-        "Opinion",
-        "cheap loyalty",
-        "Sweet tongues",
-        "venomous hearts",
-        "zero conviction"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Agbogbloshie to become textile and garment industrial park – Trade Minister",
       "link": "https://www.graphic.com.gh/news/general-news/agbogbloshie-to-become-textile-and-garment-industrial-park-trade-minister.html",
       "source": "Daily Graphic",
@@ -294,28 +324,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Mahama cuts sod for construction of Accra Convention Centre",
-      "link": "https://ghanaiantimes.com.gh/mahama-cuts-sod-for-construction-of-accra-convention-centre/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-10T08:10:07.000Z",
-      "summary": "President John Dramani Mahama has cut the sod for the construction of the Accra Convention Centre at the Ghana International Trade Fair Centre in La, Accra, in a move to position Ghana as a…",
-      "categories": [
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "7 attain ITTF Int’l Umpire status",
-      "link": "https://ghanaiantimes.com.gh/7-attain-ittf-intl-umpire-status/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-10T08:07:56.000Z",
-      "summary": "Seven Ghanaians have attained International Umpire (IU) status in 2026, marking a significant milestone in the Ghana Table Tennis Association’s (GTTA) efforts to strengthen officiating…",
-      "categories": [
-        "Sports"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
     }
   ]
 };
