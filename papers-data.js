@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-10T18:42:40.495Z",
+  "updated": "2026-12-10T18:47:42.184Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "TDC promises litigation-free land, affordable housing at JoyNews Republic Bank Habitat Fair",
+      "link": "https://www.myjoyonline.com/tdc-promises-litigation-free-land-affordable-housing-at-joynews-republic-bank-habitat-fair/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T18:40:19.000Z",
+      "summary": "Prospective homeowners seeking affordable housing and land in the Volta Region have an opportunity to explore options from TDC Ghana Ltd at the Republic Bank JoyNews Habitat Fair. The…",
+      "categories": [
+        "Events",
+        "Habitat Fair",
+        "Joynews republic bank",
+        "TDC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Parliament Summons Communications Minister over MTN network outage",
       "link": "https://www.graphic.com.gh/news/general-news/parliament-summons-communications-minister-over-mtn-network-outage.html",
@@ -172,23 +186,6 @@ window.GDC_PAPERS = {
         "Ghana",
         "John Mahama",
         "Terrorism"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Report Manso Akataniase chief to police over galamsey remarks – Ashigbey",
-      "link": "https://www.myjoyonline.com/report-manso-akataniase-chief-to-police-over-galamsey-remarks-ashigbey/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T17:40:34.000Z",
-      "summary": "The Convener of the Media Coalition Against Illegal Mining Kenneth Ashigbey, has urged journalists and members of the public to report the Chief of Manso Akataniase, Nana Owusu Ababio II…",
-      "categories": [
-        "National",
-        "News",
-        "Galamsey",
-        "Illegal mining",
-        "Kenneth Ashigbey",
-        "Manso Akataniase Chief",
-        "Media"
       ],
       "site": "https://www.myjoyonline.com/"
     },
