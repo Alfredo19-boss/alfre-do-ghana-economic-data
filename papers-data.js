@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-10T19:12:38.422Z",
+  "updated": "2026-12-10T19:17:41.055Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -27,6 +27,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-10T19:06:29.000Z",
       "summary": "All rivers in Ghana will be designated as protected areas in 2027 under a nationwide drive by the Environmental Protection Authority (EPA) to curb pollution, the authority says.",
       "categories": [
+        "HP News 2",
         "National",
         "News",
         "EPA",
@@ -79,13 +80,15 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "TDC promises litigation-free land, affordable housing at JoyNews Republic Bank Habitat Fair",
+      "title": "TDC promises litigation-free land, affordable housing at Republic Bank-JoyNews Habitat Fair",
       "link": "https://www.myjoyonline.com/tdc-promises-litigation-free-land-affordable-housing-at-joynews-republic-bank-habitat-fair/",
       "source": "MyJoyOnline",
       "published": "2026-12-10T18:40:19.000Z",
       "summary": "Prospective homeowners seeking affordable housing and land in the Volta Region have an opportunity to explore options from TDC Ghana Ltd at the Republic Bank JoyNews Habitat Fair. The…",
       "categories": [
         "Events",
+        "HP News 6",
+        "National",
         "Habitat Fair",
         "Joynews republic bank",
         "TDC"
