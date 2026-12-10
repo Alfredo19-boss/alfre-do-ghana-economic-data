@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-10T05:31:14.618Z",
+  "updated": "2026-12-10T05:46:15.007Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,47 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "2027 Budget: Behind the GH¢48bn headline, three million children still wait for a classroom (Part 1)",
+      "link": "https://www.myjoyonline.com/2027-budget-behind-the-gh%c2%a248bn-headline-three-million-children-still-wait-for-a-classroom-part-1/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T05:42:34.000Z",
+      "summary": "When the 2027 Budget Statement announced GH¢48 billion for education, the figure was built to be repeated.",
+      "categories": [
+        "Opinion",
+        "2027 Budget",
+        "Dr Prince Hamid Armah"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Public office must come with greater financial scrutiny – Transparency International Ghana",
+      "link": "https://www.myjoyonline.com/public-office-must-come-with-greater-financial-scrutiny-transparency-international-ghana/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T05:40:00.000Z",
+      "summary": "Executive Director of Transparency International Ghana, Mary Awelana Addah, has called for greater financial scrutiny of public officers, insisting that individuals entrusted with public…",
+      "categories": [
+        "HP News 6",
+        "National",
+        "lifestyle audit",
+        "Mary Addah",
+        "Transparency International Ghana"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "WPV urges Mahama to reaffirm commitment to constitutional term limit",
+      "link": "https://www.myjoyonline.com/wpv-urges-mahama-to-reaffirm-commitment-to-constitutional-term-limit/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T05:35:00.000Z",
+      "summary": "World Peace Volunteers (WPV), a Ghanaian civil society organisation, has called on President John Mahama to make a clear and unequivocal public declaration reaffirming his commitment to…",
+      "categories": [
+        "National",
+        "Mahama",
+        "WPV"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Mahama ties Ghana’s 2027 AU Chairmanship to 70 years of independence",
       "link": "https://www.myjoyonline.com/mahama-ties-ghanas-2027-au-chairmanship-to-70-years-of-independence/",
@@ -87,46 +128,6 @@ window.GDC_PAPERS = {
         "Agbodza",
         "concrete mixer",
         "Police"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "The future of money is not just digital: Rethinking the role of physical currency in Ghana",
-      "link": "https://www.myjoyonline.com/the-future-of-money-is-not-just-digital-rethinking-the-role-of-physical-currency-in-ghana/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T05:13:00.000Z",
-      "summary": "Ghana is building one of Africa's most active digital economies. In August 2026 alone, Ghanaians made more than one billion mobile money transactions worth GH¢518.8 billion, according to…",
-      "categories": [
-        "Opinion",
-        "Heritage Series"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana steps up preparations for 2027 UN women’s rights conference",
-      "link": "https://www.myjoyonline.com/ghana-steps-up-preparations-for-2027-un-womens-rights-conference/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T05:07:00.000Z",
-      "summary": "The Ministry of Gender, Children and Social Protection is engaging national stakeholders to shape Ghana’s position ahead of the 71st session of the United Nations Commission on the Status…",
-      "categories": [
-        "In Focus",
-        "National",
-        "Dr Agnes Naa Momo Lartey",
-        "Ghana"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Tamale Teaching Hospital to double oxygen capacity as GMTF moves to replace failing plant",
-      "link": "https://www.myjoyonline.com/tamale-teaching-hospital-to-double-oxygen-capacity-as-gmtf-moves-to-replace-failing-plant/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T05:02:00.000Z",
-      "summary": "The Ghana Medical Trust Fund (GMTF) has begun construction of a new medical oxygen plant at the Tamale Teaching Hospital to replace its ageing and failing facility and strengthen the…",
-      "categories": [
-        "Health",
-        "Ghana Medical Care Trust Fund",
-        "Oxygen plant",
-        "Tamale Teaching Hospital (TTH)"
       ],
       "site": "https://www.myjoyonline.com/"
     },
