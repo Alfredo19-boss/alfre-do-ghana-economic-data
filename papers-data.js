@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-10T17:17:39.529Z",
+  "updated": "2026-12-10T17:37:43.297Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Police arrest Nigerian national over mobile money robbery attempt at Kukurantumi",
+      "link": "https://www.graphic.com.gh/news/general-news/police-arrest-nigerian-national-over-mobile-money-robbery-attempt-at-kukurantumi.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-10T17:26:30.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Otumfuo destools Yabihene",
       "link": "https://www.graphic.com.gh/news/general-news/otumfuo-destools-yabihene.html",
@@ -317,17 +328,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/ghana-news-tdc-assures-buyers-of-simple-property-acquisition-process.html",
       "source": "Daily Graphic",
       "published": "2026-12-10T08:16:26.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "President Mahama arrives in Ouagadougou for bilateral talks with President Traoré",
-      "link": "https://www.graphic.com.gh/news/general-news/president-mahama-arrives-in-ouagadougou-for-bilateral-talks-with-president-traore.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-10T08:15:35.000Z",
       "summary": "",
       "categories": [
         "General News"
