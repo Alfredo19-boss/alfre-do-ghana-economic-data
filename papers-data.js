@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-10T15:02:41.227Z",
+  "updated": "2026-12-10T15:12:39.996Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,31 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "GH¢8bn COCOBOD debt threatens cocoa buying companies – Minority",
+      "link": "https://www.myjoyonline.com/gh%c2%a28bn-cocobod-debt-threatens-cocoa-buying-companies-minority/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T15:12:04.000Z",
+      "summary": "The Minority in Parliament has warned that mounting debts owed by the Ghana Cocoa Board (COCOBOD) to Licensed Buying Companies (LBCs) threaten the survival of the companies and could…",
+      "categories": [
+        "Politics",
+        "COCOBOD",
+        "Minority Chief Whip"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Asanko Gold Ghana, Rabotec Ghana Limited, to rebuild fire-ravaged Police Barracks at Manso Abore",
+      "link": "https://www.myjoyonline.com/asanko-gold-ghana-rabotec-ghana-limited-to-rebuild-fire-ravaged-police-barracks-at-manso-abore/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T15:10:16.000Z",
+      "summary": "Asanko Gold Ghana Ltd and one of its business partners, Rabotec Ghana Limited, have pledged to rebuild the police barracks at Manso Abore in the Amansie West District of the Ashanti Region…",
+      "categories": [
+        "Business",
+        "Asanko Gold"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "CDD-Ghana raises alarm over corruption, attacks on journalists and abuse of power",
       "link": "https://www.myjoyonline.com/cdd-ghana-raises-alarm-over-corruption-attacks-on-journalists-and-abuse-of-power/",
@@ -102,41 +127,6 @@ window.GDC_PAPERS = {
         "Burundi",
         "DR Congo",
         "Kabila"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana draws Haiti in Women’s World Cup Play-offs",
-      "link": "https://www.myjoyonline.com/ghana-draws-haiti-in-womens-world-cup-play-offs/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T14:37:01.000Z",
-      "summary": "Ghana’s Black Queens will face Haiti for a place at the 2027 FIFA Women’s World Cup following Thursday’s draw in Rio de Janeiro, Brazil. Ghana, who are chasing a first world cup appearance…",
-      "categories": [
-        "Comp. Sports",
-        "Football",
-        "HP Sports 1",
-        "Sports",
-        "Black Queens",
-        "Ghana",
-        "Hairi",
-        "Haiti",
-        "Morocco",
-        "Women's World Cup"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "AGI calls for relief for manufacturers as electricity tariffs rise by over 40%",
-      "link": "https://www.myjoyonline.com/agi-calls-for-relief-for-manufacturers-as-electricity-tariffs-rise-by-over-40/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T14:17:28.000Z",
-      "summary": "The Association of Ghana Industries (AGI) is calling for relief for manufacturers following an increase of more than 40 percent in electricity tariffs, which it says has significantly…",
-      "categories": [
-        "Business",
-        "Economy",
-        "HP Business 2",
-        "AGI",
-        "electricity tariffs"
       ],
       "site": "https://www.myjoyonline.com/"
     },

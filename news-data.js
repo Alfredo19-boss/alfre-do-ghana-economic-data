@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-10T15:02:11.031Z",
+  "updated": "2026-12-10T15:12:09.184Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "From the Sidelines to Mainstay: How COCOBOD is Revamping Ghana’s Coffee Industry",
+      "link": "https://thehighstreetjournal.com/from-the-sidelines-to-mainstay-how-cocobod-is-revamping-ghanas-coffee-industry/",
+      "source": "The High Street Journal",
+      "published": "2026-12-10T15:03:00.000Z",
+      "summary": "COCOBOD is pursuing a coffee industry revival through improved production, farmer support, traceability, local consumption, value addition and strategic partnerships, aiming to create jobs…"
+    },
     {
       "title": "Services Deliver Nearly Two-Thirds of September Growth, Leaving Ghana’s Economy Leaning on One Engine",
       "link": "https://thehighstreetjournal.com/services-deliver-nearly-two-thirds-of-september-growth-leaving-ghanas-economy-leaning-on-one-engine/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-07T05:04:00.000Z",
       "summary": "Employers and human resource (HR) professionals have been urged to urgently review their payroll systems, compensation structures, and employee tax arrangements."
-    },
-    {
-      "title": "Christmas in Ghana: How a Reduced Tourism Sector VAT Could Boost Arrivals",
-      "link": "https://thehighstreetjournal.com/christmas-in-ghana-how-a-reduced-tourism-sector-vat-could-boost-arrivals/",
-      "source": "The High Street Journal",
-      "published": "2026-12-07T05:03:00.000Z",
-      "summary": "Analysis by Appiah Kusi Adomako, Esq. demonstrates how reducing Ghana’s hospitality VAT from 20 to 12 percent can lower hotel rates, encourage longer visitor stays, boost local business…"
     }
   ]
 };
