@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-10T04:36:13.916Z",
+  "updated": "2026-12-10T04:41:14.782Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Tang Palace Hotel ushers in Christmas with tree-lighting ceremony",
+      "link": "https://www.myjoyonline.com/tang-palace-hotel-ushers-in-christmas-with-tree-lighting-ceremony/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T04:39:00.000Z",
+      "summary": "Tang Palace Hotel has ushered in the Christmas season with a colourful tree-lighting ceremony, bringing together guests, tourism industry stakeholders and members of the hospitality…",
+      "categories": [
+        "Events",
+        "Regional",
+        "Christmas tree-lighting",
+        "Tang Palace Hotel"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Ghanaians want lifestyle audit laws to fight corruption – Mary Addah",
       "link": "https://www.myjoyonline.com/ghanaians-want-lifestyle-audit-laws-to-fight-corruption-mary-addah/",
@@ -110,19 +124,6 @@ window.GDC_PAPERS = {
         "National",
         "Daniel Domelevo",
         "lifestyle audit"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "22-year-old student wins GH¢1m in Telecel M’ahitti promo",
-      "link": "https://www.myjoyonline.com/22-year-old-student-wins-gh%c2%a21m-in-telecel-mahitti-promo/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T03:18:00.000Z",
-      "summary": "A 22-year-old student at Kwame Nkrumah University of Science and Technology (KNUST) has won GH¢1 million in the final draw of the Telecel M'ahitti Promo, closing one of the biggest customer…",
-      "categories": [
-        "National",
-        "Margaret Osei",
-        "Telecel M’ahitti"
       ],
       "site": "https://www.myjoyonline.com/"
     },
