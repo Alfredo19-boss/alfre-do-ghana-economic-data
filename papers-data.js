@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-10T17:37:43.297Z",
+  "updated": "2026-12-10T17:47:40.314Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,47 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Report Manso Akataniase chief to police over galamsey remarks – Ashigbey",
+      "link": "https://www.myjoyonline.com/report-manso-akataniase-chief-to-police-over-galamsey-remarks-ashigbey/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T17:40:34.000Z",
+      "summary": "The Convener of the Media Coalition Against Illegal Mining Kenneth Ashigbey, has urged journalists and members of the public to report the Chief of Manso Akataniase, Nana Owusu Ababio II…",
+      "categories": [
+        "National",
+        "News",
+        "Galamsey",
+        "Illegal mining",
+        "Kenneth Ashigbey",
+        "Manso Akataniase Chief",
+        "Media"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Sunyani schools to close for Paramount Chief's coronation",
+      "link": "https://www.graphic.com.gh/news/general-news/sunyani-schools-to-close-for-paramount-chiefs-coronation.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-10T17:39:20.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Luigi Mangione must face state murder trial, New York court rules",
+      "link": "https://www.myjoyonline.com/luigi-mangione-must-face-state-murder-trial-new-york-court-rules/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T17:35:27.000Z",
+      "summary": "Luigi Mangione will face a state trial in the killing of a health insurance boss after a New York court rejected his argument that his guilty plea in a federal case bars a separate trial.",
+      "categories": [
+        "International",
+        "Luigi Mangione",
+        "New York"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Police arrest Nigerian national over mobile money robbery attempt at Kukurantumi",
       "link": "https://www.graphic.com.gh/news/general-news/police-arrest-nigerian-national-over-mobile-money-robbery-attempt-at-kukurantumi.html",
@@ -180,23 +221,6 @@ window.GDC_PAPERS = {
       "site": "https://ghanaiantimes.com.gh/"
     },
     {
-      "title": "MTN Ghana restores services after technical disruption",
-      "link": "https://www.myjoyonline.com/mtn-ghana-restores-services-after-technical-disruption/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T16:42:32.000Z",
-      "summary": "MTN Ghana says it has resolved a technical challenge that disrupted calls and internet services for some of its customers.",
-      "categories": [
-        "HP News 7",
-        "National",
-        "News",
-        "Technology",
-        "internet services",
-        "MTN",
-        "technical disruption"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Björkegren backs Black Queens to beat Haiti and reach World Cup",
       "link": "https://ghanaiantimes.com.gh/bjorkegren-backs-black-queens-to-beat-haiti-and-reach-world-cup/",
       "source": "Ghanaian Times",
@@ -231,19 +255,6 @@ window.GDC_PAPERS = {
         "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "The missing five years",
-      "link": "https://www.myjoyonline.com/the-missing-five-years/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T16:31:56.000Z",
-      "summary": "A Ghanaian civil servant who turns 60 must leave public service and begin drawing, or waiting to draw, a pension. Yet in the international statistics used to compare nations, that same…",
-      "categories": [
-        "Opinion",
-        "five",
-        "Missing"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "NPP Disowns Collins Owusu Amankwah over Bank of Ghana comments, refers him to Disciplinary Committee",
@@ -317,17 +328,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/services-have-been-restored-mtn-ghana-resolves-outage-which-coincided-with-viral-data-anomaly.html",
       "source": "Daily Graphic",
       "published": "2026-12-10T09:21:55.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "TDC assures buyers of simple property acquisition process",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-tdc-assures-buyers-of-simple-property-acquisition-process.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-10T08:16:26.000Z",
       "summary": "",
       "categories": [
         "General News"
