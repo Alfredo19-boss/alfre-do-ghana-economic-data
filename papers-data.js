@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-10T04:01:14.179Z",
+  "updated": "2026-12-10T04:06:13.681Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,30 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Supreme Court seems inclined to allow Trump ‘third-country’ deportations, but may set limits",
+      "link": "https://www.myjoyonline.com/supreme-court-seems-inclined-to-allow-trump-third-country-deportations-but-may-set-limits/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T03:56:00.000Z",
+      "summary": "Conservative US Supreme Court justices appeared inclined on Wednesday to let President Donald Trump's administration continue its policy of rapidly deporting migrants to countries where…",
+      "categories": [
+        "International",
+        "US deportation"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "US House votes to avert shutdown as Senate fails to advance its own package",
+      "link": "https://www.myjoyonline.com/us-house-votes-to-avert-shutdown-as-senate-fails-to-advance-its-own-package/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T03:45:00.000Z",
+      "summary": "The US House of Representatives on Wednesday overwhelmingly approved a spending bill to extend government funding ‌past a Friday deadline, while the Senate failed to advance its own…",
+      "categories": [
+        "International",
+        "US Government shutdown"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Bawumia, Bagbin and chiefs from Ghana and Burkina Faso bid farewell to Lawra Paramount Chief",
       "link": "https://www.myjoyonline.com/bawumia-bagbin-and-chiefs-from-ghana-and-burkina-faso-bid-farewell-to-lawra-paramount-chief-2/",
@@ -96,33 +120,6 @@ window.GDC_PAPERS = {
         "News",
         "Huang",
         "Nvidia"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Over 66 million African women battling mental health disorders – Senegal’s First Lady calls for action",
-      "link": "https://www.myjoyonline.com/over-66-million-african-women-battling-mental-health-disorders-senegals-first-lady-calls-for-action/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T03:01:00.000Z",
-      "summary": "Senegal’s First Lady, Aida Faye, has called for urgent investment in women’s mental health, revealing that more than 66 million women across Africa are living with depression or serious…",
-      "categories": [
-        "Africa",
-        "Aida Faye",
-        "Mental Health",
-        "Senegal’s First Lady"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "The potential of AI in healthcare administration",
-      "link": "https://www.myjoyonline.com/the-potential-of-ai-in-healthcare-administration/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T02:51:28.000Z",
-      "summary": "When you talk about AI in healthcare, the conversation will almost certainly focus on disease diagnosis and treatment. Some of the most impactful applications of AI may actually be in…",
-      "categories": [
-        "Opinion",
-        "AI",
-        "Health"
       ],
       "site": "https://www.myjoyonline.com/"
     },
