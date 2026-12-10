@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-10T18:47:13.076Z",
+  "updated": "2026-12-10T18:52:09.561Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Euroworld Projects wins Real Estate/Construction Company of the Year at Ghana Business Awards 2026",
+      "link": "https://www.myjoyonline.com/euroworld-projects-wins-real-estate-construction-company-of-the-year-at-ghana-business-awards-2026/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T18:48:41.000Z",
+      "summary": "Euroworld Projects Limited has been named Real Estate/Construction Company of the Year at the 2026 Ghana Business Awards in recognition of its contribution to Ghana’s property development…"
+    },
     {
       "title": "Africa’s Green Transition Must Deliver Jobs, Reliable Power and Industrial Growth – Ashigbey",
       "link": "https://thehighstreetjournal.com/africas-green-transition-must-deliver-jobs-energy-access-and-local-industrial-growth/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-07T10:01:46.000Z",
       "summary": "Telecel Ghana has received multiple awards at the 8th National Technology and Communications Awards (NTCA), demonstrating its leadership in Ghana’s telecommunications industry."
-    },
-    {
-      "title": "Shipowners call for transparent, cost-based regulation of shipping charges",
-      "link": "https://www.myjoyonline.com/shipowners-call-for-transparent-cost-based-regulation-of-shipping-charges/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T09:59:53.000Z",
-      "summary": "An Executive Member of the Shipowners and Agents Association of Ghana (SOAAG), Mr. Adam Imoru Ayarna has called for a transparent and commercially informed framework for regulating shipping…"
     }
   ]
 };
