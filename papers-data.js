@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-10T18:27:41.195Z",
+  "updated": "2026-12-10T18:32:39.840Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Asanko Gold, Rabotec to rebuild fire-ravaged Manso Abore police barracks",
+      "link": "https://www.graphic.com.gh/news/general-news/asanko-gold-rabotec-to-rebuild-fire-ravaged-manso-abore-police-barracks.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-10T18:31:05.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Police arrest two over 355 slabs of suspected cannabis, reject GH¢50,000 bribe",
       "link": "https://www.graphic.com.gh/news/general-news/police-arrest-two-over-355-slabs-of-suspected-cannabis-reject-ghc50-000-bribe.html",
@@ -173,6 +184,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-10T17:35:27.000Z",
       "summary": "Luigi Mangione will face a state trial in the killing of a health insurance boss after a New York court rejected his argument that his guilty plea in a federal case bars a separate trial.",
       "categories": [
+        "HP News 10",
         "International",
         "Luigi Mangione",
         "New York"
@@ -312,17 +324,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/ghana-india-trade-hits-7-97bn-as-deputy-trade-minister-seeks-deeper-business-ties.html",
       "source": "Daily Graphic",
       "published": "2026-12-10T09:40:56.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "GRA Commissioner commends airport Customs officers over efficient passenger handling, projecting Ghana's image",
-      "link": "https://www.graphic.com.gh/news/general-news/gra-commissioner-commends-airport-customs-officers-over-efficient-passenger-handling-projecting-ghanas-image.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-10T09:34:31.000Z",
       "summary": "",
       "categories": [
         "General News"
