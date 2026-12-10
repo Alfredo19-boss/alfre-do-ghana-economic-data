@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-10T19:37:37.713Z",
+  "updated": "2026-12-10T19:42:40.594Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Amin Adam questions GoldBod’s forex operations over IMF commitments",
+      "link": "https://www.myjoyonline.com/amin-adam-questions-goldbods-forex-operations-over-imf-commitments/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T19:33:47.000Z",
+      "summary": "Former Finance Minister Dr Mohammed Amin Adam has questioned the Ghana Gold Board’s (GoldBod) compliance with Ghana’s commitments under the International Monetary Fund (IMF) programme…",
+      "categories": [
+        "National",
+        "Amin Adam",
+        "Goldbod"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Wa College of Education converts Principal’s bungalow into hostel amid accommodation pressure",
       "link": "https://www.myjoyonline.com/wa-college-of-education-converts-principals-bungalow-into-hostel-amid-accommodation-pressure/",
@@ -116,20 +129,6 @@ window.GDC_PAPERS = {
         "JoyNews",
         "Mortgages",
         "Solar Systems"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Military action alone cannot end Sahel insecurity – Mahama",
-      "link": "https://www.myjoyonline.com/military-action-alone-cannot-end-sahel-insecurity-mahama/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T18:49:41.000Z",
-      "summary": "President John Dramani Mahama says a military approach alone cannot resolve the persistent insecurity confronting Burkina Faso, Mali and Niger, calling for greater attention to the…",
-      "categories": [
-        "National",
-        "Burkina Faso",
-        "John Mahama",
-        "Sahel"
       ],
       "site": "https://www.myjoyonline.com/"
     },
