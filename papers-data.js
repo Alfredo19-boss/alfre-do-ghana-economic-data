@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-10T03:16:13.955Z",
+  "updated": "2026-12-10T03:21:13.521Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,31 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "‘No more dresses from Dubai’, Goma finds glamour amid DR Congo war",
+      "link": "https://www.myjoyonline.com/no-more-dresses-from-dubai-goma-finds-glamour-amid-dr-congo-war/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T01:50:00.000Z",
+      "summary": "Kakule Ndugu Shalom, a trader at Virunga Market in the eastern Democratic Republic of the Congo city of Goma, is impressed by what he has just witnessed.",
+      "categories": [
+        "Africa",
+        "DR Congo",
+        "Dubai"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Andrew Tate charged in UK with sexual activity with a child",
+      "link": "https://www.myjoyonline.com/andrew-tate-charged-in-uk-with-sexual-activity-with-a-child/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T00:30:00.000Z",
+      "summary": "Andrew Tate has been charged with four offences of sexual activity with a 15-year-old girl in 2012, the Crown Prosecution Service has announced.",
+      "categories": [
+        "International",
+        "Andrew Tate"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Martinez says Birmingham is ‘ugly’ and like a ‘cemetery’",
       "link": "https://www.myjoyonline.com/martinez-says-birmingham-is-ugly-and-like-a-cemetery/",
@@ -102,33 +127,6 @@ window.GDC_PAPERS = {
         "GHS 1.6 billion Initial Public Offerings",
         "IPO",
         "Securities and Exchanges Commission (SEC)"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
-      "link": "https://www.myjoyonline.com/federal-reserve-hikes-us-interest-rate-and-signals-further-rises-likely-in-2027/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T23:13:00.000Z",
-      "summary": "The US Federal Reserve has hiked interest rates and signalled more increases are likely despite pressure from President Donald Trump to lower them instead.",
-      "categories": [
-        "International",
-        "News",
-        "US Federal Reserve"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Porto score two late goals to stun Liverpool",
-      "link": "https://www.myjoyonline.com/porto-score-two-late-goals-to-stun-liverpool/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T23:09:50.000Z",
-      "summary": "Porto scored two late goals to pull off a brilliant comeback and take all three points against Liverpool in the Champions League.",
-      "categories": [
-        "Football",
-        "Sports",
-        "Liverpool",
-        "Porto"
       ],
       "site": "https://www.myjoyonline.com/"
     },
