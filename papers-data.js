@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-10T16:02:41.044Z",
+  "updated": "2026-12-10T16:12:38.380Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Minority demands briefing over MTN network disruption",
+      "link": "https://www.myjoyonline.com/minority-demands-briefing-over-mtn-network-disruption/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T16:03:49.000Z",
+      "summary": "The Minority in Parliament is demanding an urgent briefing from the National Security apparatus and the Minister for Communication, Digital Technology and Innovations following a network…",
+      "categories": [
+        "National",
+        "Minority",
+        "MTN Network",
+        "Network disruption"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "2027 outlook for global Islamic banks neutral – Fitch",
       "link": "https://www.myjoyonline.com/2027-outlook-for-global-islamic-banks-neutral-fitch/",
@@ -122,22 +136,6 @@ window.GDC_PAPERS = {
         "Dr Michel Sidibé",
         "Galien Africa Vice-President",
         "women's mental health"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana to invest US$1.5bn in mineral processing under Pillar 4 of New Economy- Finance Minister",
-      "link": "https://www.myjoyonline.com/ghana-to-invest-us1-5bn-in-mineral-processing-under-pillar-4-of-new-economy-finance-minister/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T15:24:43.000Z",
-      "summary": "In a video explaining the pillar, Dr. Ato Forson said Ghana had spent generations exporting raw minerals while much of the value from processing them went abroad.",
-      "categories": [
-        "Business",
-        "Economy",
-        "Bauxite",
-        "Dr. Ato Forson",
-        "new economy",
-        "Western Corridor Railway"
       ],
       "site": "https://www.myjoyonline.com/"
     },
