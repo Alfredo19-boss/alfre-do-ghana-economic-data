@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-10T18:07:42.665Z",
+  "updated": "2026-12-10T18:17:41.749Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "'AI cannot replace compassion': NHIA charges inducted specialists",
+      "link": "https://www.graphic.com.gh/news/health/ai-cannot-replace-compassion-nhia-charges-inducted-specialists.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-10T18:11:43.000Z",
+      "summary": "",
+      "categories": [
+        "Health"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Poor access hampered firefighting efforts at Akwatialine-Bombay blaze – GNFS",
       "link": "https://www.myjoyonline.com/poor-access-hampered-firefighting-efforts-at-akwatialine-bombay-blaze-gnfs/",
@@ -45,6 +56,22 @@ window.GDC_PAPERS = {
         "disinformation",
         "Dr. Ibn Chambas",
         "Press Freedom"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "“Too little, too late” – Cocoa buyers say COCOBOD’s GH¢3.2bn not enough to clear GH¢8.6bn arrears",
+      "link": "https://www.myjoyonline.com/too-little-too-late-cocoa-buyers-say-cocobods-gh3-2bn-not-enough-to-clear-gh8-6bn-arrears/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T17:53:06.000Z",
+      "summary": "Ghana's cocoa buyers and marketers say government's GH¢3.2 billion payment to clear part of what the Ghana Cocoa Board (COCOBOD) owes them is \"too little, too late\". Chief Executive of the…",
+      "categories": [
+        "Analysis",
+        "Business",
+        "HP Research 1",
+        "National",
+        "cocoa buyers",
+        "COCOBOD"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -155,20 +182,6 @@ window.GDC_PAPERS = {
         "National",
         "Amin Adam",
         "Goldbod"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "583 cases of online gender-based violence recorded across five platforms – GJA Vice President",
-      "link": "https://www.myjoyonline.com/583-cases-of-online-gender-based-violence-recorded-across-five-platforms-gja-vice-president/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T17:04:48.000Z",
-      "summary": "The Vice President of the Ghana Journalists Association (GJA), Rebecca Ekpe, has called for stronger media intervention against online gender-based violence following the recording of 583…",
-      "categories": [
-        "In Focus",
-        "National",
-        "Gender-Based Violence",
-        "GJA"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -305,17 +318,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/government-repatriates-remains-of-ghanaian-woman-who-died-shortly-after-arriving-in-china.html",
       "source": "Daily Graphic",
       "published": "2026-12-10T09:34:11.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "'Services have been restored': MTN Ghana resolves outage which coincided with viral data anomaly",
-      "link": "https://www.graphic.com.gh/news/general-news/services-have-been-restored-mtn-ghana-resolves-outage-which-coincided-with-viral-data-anomaly.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-10T09:21:55.000Z",
       "summary": "",
       "categories": [
         "General News"
