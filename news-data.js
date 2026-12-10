@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-10T05:55:43.757Z",
+  "updated": "2026-12-10T06:05:43.510Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "SEC revenue projected to hit GH¢130m as investor confidence returns to Ghana’s capital market – Avedzi",
+      "link": "https://www.myjoyonline.com/sec-revenue-projected-to-hit-gh%c2%a2130m-as-investor-confidence-returns-to-ghanas-capital-market-avedzi/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T05:58:00.000Z",
+      "summary": "The Securities and Exchange Commission (SEC) says its revenue is expected to reach about GH¢130 million by the end of 2026, following a significant improvement in its revenue generation…"
+    },
     {
       "title": "Ghana’s Economy Is Growing. But Who Is Really Feeling It?",
       "link": "https://thehighstreetjournal.com/ghanas-economy-is-growing-but-who-is-really-feeling-it/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-06T11:52:45.000Z",
       "summary": "Cocoa Processing Company says it has cleared some outstanding debts, secured funding for factory upgrades and begun preparations to increase processing capacity as it works towards…"
-    },
-    {
-      "title": "From Job Seekers to Job Creators: 6 Ghanaians Showcase the Economic Power of Skills & Opportunity",
-      "link": "https://thehighstreetjournal.com/from-job-seekers-to-job-creators-6-ghanaians-showcase-the-economic-power-of-skills-opportunity/",
-      "source": "The High Street Journal",
-      "published": "2026-12-06T11:30:34.000Z",
-      "summary": "Six Ghanaians featured in ALX 30 demonstrate how skills development and opportunity can transform careers into entrepreneurship, innovation and job creation, spanning agricultural…"
     }
   ]
 };

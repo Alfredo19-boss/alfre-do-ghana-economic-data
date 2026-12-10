@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-10T05:56:13.467Z",
+  "updated": "2026-12-10T06:06:14.686Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,8 +21,49 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
-      "title": "Saankara leads Okai Mintah by 22 points in NDC youth organiser contest",
-      "link": "https://www.myjoyonline.com/saankara-leads-okai-mintah-by-22-points-in-ndc-youth-organiser-contest/",
+      "title": "Mahama’s Burkina Faso visit to explore security, railway and economic partnerships",
+      "link": "https://www.myjoyonline.com/mahamas-burkina-faso-visit-to-explore-security-railway-and-economic-partnerships/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T06:00:00.000Z",
+      "summary": "President John Dramani Mahama is set to undertake a three-day State Visit to Burkina Faso from Thursday, December 10, with discussions expected to centre on security, infrastructure and…",
+      "categories": [
+        "National",
+        "Burkina Faso",
+        "Mahama",
+        "Security"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "SEC revenue projected to hit GH¢130m as investor confidence returns to Ghana’s capital market – Avedzi",
+      "link": "https://www.myjoyonline.com/sec-revenue-projected-to-hit-gh%c2%a2130m-as-investor-confidence-returns-to-ghanas-capital-market-avedzi/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T05:58:00.000Z",
+      "summary": "The Securities and Exchange Commission (SEC) says its revenue is expected to reach about GH¢130 million by the end of 2026, following a significant improvement in its revenue generation…",
+      "categories": [
+        "Banking and Finance",
+        "National",
+        "James Klutse Avedzi",
+        "Securities and Exchange Commission (SEC)"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Gomoa Central NPP inaugurates strategic working committees to spearhead election 2028",
+      "link": "https://www.myjoyonline.com/gomoa-central-npp-inaugurates-strategic-working-committees-to-spearhead-election-2028/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T05:54:00.000Z",
+      "summary": "The Gomoa Central Constituency branch of the New Patriotic Party (NPP) has inaugurated strategic working committees to drive grassroots mobilisation and win more members by 2028.",
+      "categories": [
+        "National",
+        "Gomoa Central",
+        "NPP"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Saankara leads Okai Mintah by 22 points in NDC youth organiser contest – Global Info Analytics",
+      "link": "https://www.myjoyonline.com/saankara-leads-okai-mintah-by-22-points-in-ndc-youth-organiser-contest-global-info-analytics/",
       "source": "MyJoyOnline",
       "published": "2026-12-10T05:49:00.000Z",
       "summary": "Basiera Saankara is ahead of Emmanuel Okai Mintah in the race for the National Democratic Congress (NDC) National Youth Organiser position, with a 22-percentage-point lead among committed…",
@@ -50,6 +91,20 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "Saankara leads Okai Mintah by 22 points in NDC youth organiser contest",
+      "link": "https://www.myjoyonline.com/saankara-leads-okai-mintah-by-22-points-in-ndc-youth-organiser-contest/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T05:49:00.000Z",
+      "summary": "Basiera Saankara is ahead of Emmanuel Okai Mintah in the race for the National Democratic Congress (NDC) National Youth Organiser position, with a 22-percentage-point lead among committed…",
+      "categories": [
+        "National",
+        "NDC",
+        "Okai Mintah",
+        "Saankara"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Interior Minister announces vehicle seizures over unpaid TraffiTech fines",
       "link": "https://www.myjoyonline.com/interior-minister-announces-vehicle-seizures-over-unpaid-traffitech-fines/",
       "source": "MyJoyOnline",
@@ -72,60 +127,6 @@ window.GDC_PAPERS = {
         "Opinion",
         "2027 Budget",
         "Dr Prince Hamid Armah"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Public office must come with greater financial scrutiny – Transparency International Ghana",
-      "link": "https://www.myjoyonline.com/public-office-must-come-with-greater-financial-scrutiny-transparency-international-ghana/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T05:40:00.000Z",
-      "summary": "Executive Director of Transparency International Ghana, Mary Awelana Addah, has called for greater financial scrutiny of public officers, insisting that individuals entrusted with public…",
-      "categories": [
-        "HP News 6",
-        "National",
-        "lifestyle audit",
-        "Mary Addah",
-        "Transparency International Ghana"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Vice President presents 226 Pick-up vehicles to Coordinating Directors to boost local governance",
-      "link": "https://www.myjoyonline.com/vice-president-presents-226-pick-up-vehicles-to-coordinating-directors-to-boost-local-governance/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T05:39:00.000Z",
-      "summary": "Vice President Prof. Naana Jane Opoku-Agyemang has presented Great Wall pick-up vehicles to Metropolitan, Municipal and District Coordinating Directors nationwide to strengthen local…",
-      "categories": [
-        "National",
-        "Mahama Ayariga",
-        "Vice President"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "WPV urges Mahama to reaffirm commitment to constitutional term limit",
-      "link": "https://www.myjoyonline.com/wpv-urges-mahama-to-reaffirm-commitment-to-constitutional-term-limit/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T05:35:00.000Z",
-      "summary": "World Peace Volunteers (WPV), a Ghanaian civil society organisation, has called on President John Mahama to make a clear and unequivocal public declaration reaffirming his commitment to…",
-      "categories": [
-        "National",
-        "Mahama",
-        "WPV"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Mahama ties Ghana’s 2027 AU Chairmanship to 70 years of independence",
-      "link": "https://www.myjoyonline.com/mahama-ties-ghanas-2027-au-chairmanship-to-70-years-of-independence/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T05:30:09.000Z",
-      "summary": "President John Mahama has linked Ghana’s assumption of the African Union (AU) Chairmanship in 2027 to the continent’s quest for economic emancipation, technological advancement, industrial…",
-      "categories": [
-        "National",
-        "AU",
-        "Mahama"
       ],
       "site": "https://www.myjoyonline.com/"
     },
