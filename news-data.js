@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-10T16:52:08.811Z",
+  "updated": "2026-12-10T17:02:13.909Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Passenger arrivals increased by 41% year-on-year in nine months of 2026",
+      "link": "https://www.myjoyonline.com/passenger-arrivals-increased-by-41-year-on-year-in-nine-months-of-2026/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T16:53:25.000Z",
+      "summary": "According to the November 2026 Monetary Policy Report, on a month-on-month basis, however, passenger arrivals declined by 6.1% in September 2026, compared with the 154,079 arrivals recorded…"
+    },
     {
       "title": "Real sector economy surges as consumer spending, retail sales, manufacturing activities grow",
       "link": "https://www.myjoyonline.com/real-sector-economy-surges-as-consumer-spending-retail-sales-manufacturing-activities-grow/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-07T09:35:00.000Z",
       "summary": "The technology conference will bring together business leaders, innovators, entrepreneurs and technology enthusiasts to examine how messaging is transforming communication, commerce and…"
-    },
-    {
-      "title": "Nine banks meet BoG’s 10% bad loan target as industry NPL ratio falls to 15.4%",
-      "link": "https://www.myjoyonline.com/nine-banks-meet-bogs-10-bad-loan-target-as-industry-npl-ratio-falls-to-15-4/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T08:50:48.000Z",
-      "summary": "Nine banks in Ghana have met or exceeded the Bank of Ghana’s (BoG) target of reducing non-performing loans (NPLs) to 10% or below, as the banking sector records a decline in bad loans ahead…"
     }
   ]
 };

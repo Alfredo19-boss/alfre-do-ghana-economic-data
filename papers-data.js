@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-10T16:52:39.595Z",
+  "updated": "2026-12-10T17:02:42.694Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,49 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "JoyNews Republic Bank Habitat Fair 2026 opens Friday with over 85 exhibitors showcasing housing solutions",
+      "link": "https://www.myjoyonline.com/joynews-republic-bank-habitat-fair-2026-opens-friday-with-over-85-exhibitors-showcasing-housing-solutions/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T17:01:48.000Z",
+      "summary": "The 2026 JoyNews Republic Bank Habitat Fair is set to begin on Friday, December 11, at the forecourt of the State House in Accra, with more than 85 exhibitors expected to showcase products…",
+      "categories": [
+        "Business",
+        "Events",
+        "National",
+        "JoyNews Republic Bank Habitat Fair 2026"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Pres Mahama begins three-day state visit to Burkina Faso",
+      "link": "https://ghanaiantimes.com.gh/pres-mahama-begins-three-day-state-visit-to-burkina-faso/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-10T16:57:26.000Z",
+      "summary": "President John Dramani Mahama has commenced a three-day State Visit to Burkina Faso aimed at strengthening bilateral relations and deepening cooperation between the two countries in peace…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Passenger arrivals increased by 41% year-on-year in nine months of 2026",
+      "link": "https://www.myjoyonline.com/passenger-arrivals-increased-by-41-year-on-year-in-nine-months-of-2026/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T16:53:25.000Z",
+      "summary": "According to the November 2026 Monetary Policy Report, on a month-on-month basis, however, passenger arrivals declined by 6.1% in September 2026, compared with the 154,079 arrivals recorded…",
+      "categories": [
+        "Business",
+        "Economy",
+        "Airport",
+        "BoG",
+        "Laden container traffic",
+        "Passenger Arrivals",
+        "Ports activity"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Ejisu police investigate suspected murder of teenager found in water tank",
       "link": "https://www.myjoyonline.com/ejisu-police-investigate-suspected-murder-of-teenager-found-in-water-tank/",
       "source": "MyJoyOnline",
@@ -28,6 +71,7 @@ window.GDC_PAPERS = {
       "summary": "Police in Ejisu in the Ashanti Region have launched a murder investigation following the death of a 17-year-old boy whose body was found in an abandoned plastic water tank at Asotwe. The…",
       "categories": [
         "Crime",
+        "HP News 1",
         "Regional",
         "Asotwe",
         "Murder",
@@ -60,7 +104,7 @@ window.GDC_PAPERS = {
       "link": "https://ghanaiantimes.com.gh/hawa-koomson-clarifies-agbogbloshie-remarks-says-comments-were-not-intended-to-promote-one-religion-over-another/",
       "source": "Ghanaian Times",
       "published": "2026-12-10T16:45:22.000Z",
-      "summary": "The New Patriotic Party’s (NPP) National Women’s Organiser, Mavis Hawa Koomson, has clarified her recent remarks during an engagement with party supporters at Agbogbloshie Market in Accra…",
+      "summary": "President John Dramani Mahama has commenced a three-day State Visit to Burkina Faso aimed at strengthening bilateral relations and deepening cooperation between the two countries in peace…",
       "categories": [
         "Hot!",
         "News"
@@ -74,8 +118,8 @@ window.GDC_PAPERS = {
       "published": "2026-12-10T16:43:23.000Z",
       "summary": "The Black Queens are one win away from ending their long wait for a FIFA Women’s World Cup appearance after being drawn against Haiti in the final play-off pathway to the 2027 tournament in…",
       "categories": [
-        "Hot!",
-        "Sports"
+        "Business",
+        "Hot!"
       ],
       "site": "https://ghanaiantimes.com.gh/"
     },
@@ -188,34 +232,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "2027 outlook for global Islamic banks neutral – Fitch",
-      "link": "https://www.myjoyonline.com/2027-outlook-for-global-islamic-banks-neutral-fitch/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T16:00:25.000Z",
-      "summary": "The London-based ratings agency expects most rated Islamic banks to maintain solid liquidity, sound profitability, strong capital buffers and stable asset quality.",
-      "categories": [
-        "News"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Advancing digital economy tops GITEX global agenda",
-      "link": "https://www.myjoyonline.com/advancing-digital-economy-tops-gitex-global-agenda/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T15:46:46.000Z",
-      "summary": "Organised by inD, GITEX GLOBAL takes place after a year of massive tech shifts in which global economies have been tested, digital security frameworks questioned, and markets redefined amid…",
-      "categories": [
-        "Business",
-        "Technology",
-        "GITEX GLOBAL 2026",
-        "Google",
-        "Huawei",
-        "Microsoft",
-        "Oracle"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Agbogbloshie to become textile and garment industrial park – Trade Minister",
       "link": "https://www.graphic.com.gh/news/general-news/agbogbloshie-to-become-textile-and-garment-industrial-park-trade-minister.html",
       "source": "Daily Graphic",
@@ -302,17 +318,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Govt clears Agbogbloshie site for construction of West Africa’s largest garment factory",
-      "link": "https://ghanaiantimes.com.gh/govt-clears-agbogbloshie-site-for-construction-of-west-africas-largest-garment-factory/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-10T08:12:25.000Z",
-      "summary": "The government is set to establish the largest garment and textile factory in West Africa on the reclaimed Agbogbloshie site in Accra, with an estimated investment of US$1 billion and the…",
-      "categories": [
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
     },
     {
       "title": "JM Mobility showcases Geely EX2, Nissan Magnate at fair",
