@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-10T03:51:13.845Z",
+  "updated": "2026-12-10T03:56:13.690Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -34,6 +34,19 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "22-year-old student wins GH¢1m in Telecel M’ahitti promo",
+      "link": "https://www.myjoyonline.com/22-year-old-student-wins-gh%c2%a21m-in-telecel-mahitti-promo/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T03:18:00.000Z",
+      "summary": "A 22-year-old student at Kwame Nkrumah University of Science and Technology (KNUST) has won GH¢1 million in the final draw of the Telecel M'ahitti Promo, closing one of the biggest customer…",
+      "categories": [
+        "National",
+        "Margaret Osei",
+        "Telecel M’ahitti"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Rubio calls Ukraine’s Zelensky ‘ungrateful’ for questioning Trump’s support",
       "link": "https://www.myjoyonline.com/rubio-calls-ukraines-zelensky-ungrateful-for-questioning-trumps-support-2/",
       "source": "MyJoyOnline",
@@ -42,6 +55,19 @@ window.GDC_PAPERS = {
       "categories": [
         "News",
         "Rubio"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Telecel Ghana rewards Dream Car Promo winners with cash prizes",
+      "link": "https://www.myjoyonline.com/telecel-ghana-rewards-dream-car-promo-winners-with-cash-prizes/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T03:10:00.000Z",
+      "summary": "Telecel Ghana has rewarded four lucky customers with cash prizes under its Dream Car Promo for the month of October, reaffirming its commitment to appreciating and recognising customers for…",
+      "categories": [
+        "National",
+        "Dream Car Promo",
+        "Telecel Ghana"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -101,33 +127,6 @@ window.GDC_PAPERS = {
         "EOCO",
         "lifestyle audit",
         "Sudden wealth"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Oil drifts down on supply outlook, stronger dollar",
-      "link": "https://www.myjoyonline.com/oil-drifts-down-on-supply-outlook-stronger-dollar/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T02:32:00.000Z",
-      "summary": "Oil prices fell in early trade on Thursday, extending losses from the previous session on signs of ample supply in the US and a stronger dollar after the US Federal Reserve raised rates and…",
-      "categories": [
-        "International",
-        "Oil prices",
-        "US-Iran war"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Domelevo pushes for aggressive recovery of proceeds of corruption",
-      "link": "https://www.myjoyonline.com/domelevo-pushes-for-aggressive-recovery-of-proceeds-of-corruption/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T02:24:00.000Z",
-      "summary": "Former Auditor-General and Board Chairman of the Economic and Organised Crime Office (EOCO), Daniel Domelevo, is advocating a more aggressive approach to recovering the proceeds of…",
-      "categories": [
-        "National",
-        "Corruption",
-        "Daniel Domelevo",
-        "Lifestyle audit bill"
       ],
       "site": "https://www.myjoyonline.com/"
     },
