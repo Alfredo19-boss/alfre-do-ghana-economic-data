@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-10T02:56:14.133Z",
+  "updated": "2026-12-10T03:01:14.068Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -40,6 +40,19 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+      "link": "https://www.myjoyonline.com/federal-reserve-hikes-us-interest-rate-and-signals-further-rises-likely-in-2027/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T23:13:00.000Z",
+      "summary": "The US Federal Reserve has hiked interest rates and signalled more increases are likely despite pressure from President Donald Trump to lower them instead.",
+      "categories": [
+        "International",
+        "News",
+        "US Federal Reserve"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Porto score two late goals to stun Liverpool",
       "link": "https://www.myjoyonline.com/porto-score-two-late-goals-to-stun-liverpool/",
       "source": "MyJoyOnline",
@@ -50,6 +63,19 @@ window.GDC_PAPERS = {
         "Sports",
         "Liverpool",
         "Porto"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "How Liverpool’s comeback kings were dethroned",
+      "link": "https://www.myjoyonline.com/how-liverpools-comeback-kings-were-dethroned/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T23:05:00.000Z",
+      "summary": "Liverpool are a club renowned for European comebacks. Think the 2005 Champions League final. Think of the extraordinary recovery from two goals down - twice - to beat Borussia Dortmund in…",
+      "categories": [
+        "Football",
+        "fc porto",
+        "Liverpool"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -109,37 +135,6 @@ window.GDC_PAPERS = {
         "National",
         "Daniel Domelevo",
         "procurement laws"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Former NBA star Malik Beasley pleads guilty in sports betting case",
-      "link": "https://www.myjoyonline.com/former-nba-star-malik-beasley-pleads-guilty-in-sports-betting-case/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T22:16:00.000Z",
-      "summary": "Former NBA player Malik Beasley has pleaded guilty to a federal charge relating to illegal sports gambling in a New York court on Wednesday.",
-      "categories": [
-        "International",
-        "Other Sports",
-        "Malik Beasley",
-        "Sports betting"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Real Madrid put four past Arsenal in Champions League thriller",
-      "link": "https://www.myjoyonline.com/ecg-races-to-restore-power-after-fire-hits-tema-substations/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T22:10:12.000Z",
-      "summary": "Real Madrid scored four first-half goals to win a Champions League thriller at Emirates Stadium as Arsenal's winless run extended to six games.",
-      "categories": [
-        "Football",
-        "National",
-        "News",
-        "Sports",
-        "Arsenal",
-        "Champions League",
-        "Real Madrid"
       ],
       "site": "https://www.myjoyonline.com/"
     },
