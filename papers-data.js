@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-10T15:22:39.017Z",
+  "updated": "2026-12-10T15:32:40.839Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,53 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "COCOBOD begins GH¢3.2bn payment to Licensed Buying Companies – Deputy Finance Minister",
+      "link": "https://www.myjoyonline.com/cocobod-begins-gh%c2%a23-2bn-payment-to-licensed-buying-companies-deputy-finance-minister/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T15:30:52.000Z",
+      "summary": "The Ghana Cocoa Board (COCOBOD) has begun paying GH¢3.2 billion in arrears owed to Licensed Buying Companies (LBCs), Deputy Minister for Finance Thomas Nyarko Ampem has told Parliament. He…",
+      "categories": [
+        "Agribusiness",
+        "National",
+        "COCOBOD",
+        "Deputy Finance Minister",
+        "Licensed buying companies"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Galien Africa Vice-President calls for increased funding for women’s mental health",
+      "link": "https://www.myjoyonline.com/galien-africa-vice-president-calls-for-increased-funding-for-womens-mental-health/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T15:25:04.000Z",
+      "summary": "The Vice-President of Galien Africa, Dr Michel Sidibé, has called on African governments to move beyond policy declarations and take concrete steps to address women's mental health…",
+      "categories": [
+        "Africa",
+        "Health",
+        "National",
+        "Dr Michel Sidibé",
+        "Galien Africa Vice-President",
+        "women's mental health"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ghana to invest US$1.5bn in mineral processing under Pillar 4 of New Economy- Finance Minister",
+      "link": "https://www.myjoyonline.com/ghana-to-invest-us1-5bn-in-mineral-processing-under-pillar-4-of-new-economy-finance-minister/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T15:24:43.000Z",
+      "summary": "In a video explaining the pillar, Dr. Ato Forson said Ghana had spent generations exporting raw minerals while much of the value from processing them went abroad.",
+      "categories": [
+        "Business",
+        "Economy",
+        "Bauxite",
+        "Dr. Ato Forson",
+        "new economy",
+        "Western Corridor Railway"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Minority warns of imminent collapse of cocoa buying companies over unpaid debts",
       "link": "https://www.myjoyonline.com/minority-warns-of-imminent-collapse-of-cocoa-buying-companies-over-unpaid-debts/",
@@ -82,42 +129,6 @@ window.GDC_PAPERS = {
         "National",
         "Accountant",
         "C-suite"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "GH¢8bn COCOBOD debt threatens cocoa buying companies – Minority",
-      "link": "https://www.myjoyonline.com/gh%c2%a28bn-cocobod-debt-threatens-cocoa-buying-companies-minority/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T15:12:04.000Z",
-      "summary": "The Minority in Parliament has warned that mounting debts owed by the Ghana Cocoa Board (COCOBOD) to Licensed Buying Companies (LBCs) threaten the survival of the companies and could…",
-      "categories": [
-        "Politics",
-        "COCOBOD",
-        "Minority Chief Whip"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Asanko Gold Ghana, Rabotec Ghana Limited, to rebuild fire-ravaged Police Barracks at Manso Abore",
-      "link": "https://www.myjoyonline.com/asanko-gold-ghana-rabotec-ghana-limited-to-rebuild-fire-ravaged-police-barracks-at-manso-abore/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T15:10:16.000Z",
-      "summary": "Asanko Gold Ghana Ltd and one of its business partners, Rabotec Ghana Limited, have pledged to rebuild the police barracks at Manso Abore in the Amansie West District of the Ashanti Region…",
-      "categories": [
-        "Business",
-        "Asanko Gold"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "CDD-Ghana raises alarm over corruption, attacks on journalists and abuse of power",
-      "link": "https://www.myjoyonline.com/cdd-ghana-raises-alarm-over-corruption-attacks-on-journalists-and-abuse-of-power/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T15:02:01.000Z",
-      "summary": "The Centre for Democratic Development Ghana(CDD-Ghana) has called for stronger human rights institutions and greater accountability from public authorities, warning that many citizens…",
-      "categories": [
-        "News"
       ],
       "site": "https://www.myjoyonline.com/"
     },

@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-10T15:22:09.258Z",
+  "updated": "2026-12-10T15:32:09.963Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Ghana to invest US$1.5bn in mineral processing under Pillar 4 of New Economy- Finance Minister",
+      "link": "https://www.myjoyonline.com/ghana-to-invest-us1-5bn-in-mineral-processing-under-pillar-4-of-new-economy-finance-minister/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T15:24:43.000Z",
+      "summary": "In a video explaining the pillar, Dr. Ato Forson said Ghana had spent generations exporting raw minerals while much of the value from processing them went abroad."
+    },
     {
       "title": "Asanko Gold Ghana, Rabotec Ghana Limited, to rebuild fire-ravaged Police Barracks at Manso Abore",
       "link": "https://www.myjoyonline.com/asanko-gold-ghana-rabotec-ghana-limited-to-rebuild-fire-ravaged-police-barracks-at-manso-abore/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-07T05:05:00.000Z",
       "summary": "Despite Ghana’s immense cultural appeal and festive December popularity, analysis by Appiah Kusi Adomako, Esq. reveals that high flight, visa, and lodging expenses make it significantly…"
-    },
-    {
-      "title": "Update payroll systems to conform to new tax law – Elsie Appau-Klu",
-      "link": "https://www.myjoyonline.com/update-payroll-systems-to-conform-to-new-tax-law-elsie-appau-klu/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T05:04:00.000Z",
-      "summary": "Employers and human resource (HR) professionals have been urged to urgently review their payroll systems, compensation structures, and employee tax arrangements."
     }
   ]
 };
