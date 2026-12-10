@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-10T02:51:14.452Z",
+  "updated": "2026-12-10T02:56:14.133Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -87,6 +87,19 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "Unexplained wealth laws do not violate natural justice – Domelevo",
+      "link": "https://www.myjoyonline.com/unexplained-wealth-laws-do-not-violate-natural-justice-domelevo/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T22:54:00.000Z",
+      "summary": "Former Auditor-General and Board Chairman of the Economic and Organised Crime Office (EOCO), Daniel Domelevo, has dismissed concerns that proposed laws targeting unexplained wealth violate…",
+      "categories": [
+        "National",
+        "Daniel Domelevo",
+        "Unexplained wealth"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Public officers can enrich themselves without breaking procurement laws – Domelevo",
       "link": "https://www.myjoyonline.com/public-officers-can-enrich-themselves-without-breaking-procurement-laws-domelevo/",
       "source": "MyJoyOnline",
@@ -127,19 +140,6 @@ window.GDC_PAPERS = {
         "Arsenal",
         "Champions League",
         "Real Madrid"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Diana’s iconic ‘revenge dress’ sells for $5.8m at New York auction",
-      "link": "https://www.myjoyonline.com/dianas-iconic-revenge-dress-sells-for-5-8m-at-new-york-auction/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T22:05:00.000Z",
-      "summary": "The iconic \"revenge dress\" worn by Diana, Princess of Wales, sold at auction for $5.8m (£4.5m) at Sotheby's in New York, which said it beat the \"world auction record for any fashion…",
-      "categories": [
-        "International",
-        "Princess Diana",
-        "Revenge dress"
       ],
       "site": "https://www.myjoyonline.com/"
     },
