@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-10T17:12:42.829Z",
+  "updated": "2026-12-10T17:17:39.529Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Otumfuo destools Yabihene",
+      "link": "https://www.graphic.com.gh/news/general-news/otumfuo-destools-yabihene.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-10T17:16:19.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "583 cases of online gender-based violence recorded across five platforms – GJA Vice President",
       "link": "https://www.myjoyonline.com/583-cases-of-online-gender-based-violence-recorded-across-five-platforms-gja-vice-president/",
@@ -317,17 +328,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/president-mahama-arrives-in-ouagadougou-for-bilateral-talks-with-president-traore.html",
       "source": "Daily Graphic",
       "published": "2026-12-10T08:15:35.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "JM Mobility showcases Geely EX2, Nissan Magnate at fair",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-jm-mobility-showcases-geely-ex2-nissan-magnate-at-fair.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-10T08:10:13.000Z",
       "summary": "",
       "categories": [
         "General News"
