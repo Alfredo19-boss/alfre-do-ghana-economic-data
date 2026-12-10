@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-10T06:15:42.729Z",
+  "updated": "2026-12-10T15:02:11.031Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,160 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Services Deliver Nearly Two-Thirds of September Growth, Leaving Ghana’s Economy Leaning on One Engine",
+      "link": "https://thehighstreetjournal.com/services-deliver-nearly-two-thirds-of-september-growth-leaving-ghanas-economy-leaning-on-one-engine/",
+      "source": "The High Street Journal",
+      "published": "2026-12-10T14:25:00.000Z",
+      "summary": "Services grew by 8.2 percent, with information and communication and transport and storage leading. Industry grew by 4.1 percent, and agriculture by 2.9 percent."
+    },
+    {
+      "title": "AGI calls for relief for manufacturers as electricity tariffs rise by over 40%",
+      "link": "https://www.myjoyonline.com/agi-calls-for-relief-for-manufacturers-as-electricity-tariffs-rise-by-over-40/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T14:17:28.000Z",
+      "summary": "The Association of Ghana Industries (AGI) is calling for relief for manufacturers following an increase of more than 40 percent in electricity tariffs, which it says has significantly…"
+    },
+    {
+      "title": "Effective Audit and Assurance: Building Investor Confidence through Transparency and Accountability",
+      "link": "https://www.myjoyonline.com/effective-audit-and-assurance-building-investor-confidence-through-transparency-and-accountability/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T14:04:04.000Z",
+      "summary": "Investor confidence is often viewed as a by-product of economic growth. In reality, it is one of its most important enablers. In an era characterised by economic uncertainty, geopolitical…"
+    },
+    {
+      "title": "Deloitte urges indigenous firms to leverage local content fund for upstream growth",
+      "link": "https://www.myjoyonline.com/deloitte-urges-indigenous-firms-to-leverage-local-content-fund-for-upstream-growth/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T13:40:43.000Z",
+      "summary": "In a bid to increase participation in the upstream oil and gas sectors, Deloitte has encouraged local players to leverage the local fund content when it’s fully operational. The call…"
+    },
+    {
+      "title": "Oil Industry Needs $17.7 Trillion Investment Through 2050 to Meet Demand, OPEC Says",
+      "link": "https://thehighstreetjournal.com/oil-industry-needs-17-7-tn-investment/",
+      "source": "The High Street Journal",
+      "published": "2026-12-10T13:27:00.000Z",
+      "summary": "The $17.7 trillion requirement also reflects the challenge of replacing production lost through natural decline rates across existing oilfields,"
+    },
+    {
+      "title": "Agric sector growth slows to 3.8% in Q3 2026 as fishing contracts sharply",
+      "link": "https://www.myjoyonline.com/agric-sector-growth-slows-to-3-8-in-q3-2026-as-fishing-contracts-sharply/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T13:16:35.000Z",
+      "summary": "Ghana’s agriculture sector recorded a significant slowdown in the third quarter of 2026, with growth declining to 3.8% from 8.6% in the same period last year, raising concerns about the…"
+    },
+    {
+      "title": "Rising commercial rents pushing businesses out of city centres – Economist",
+      "link": "https://www.myjoyonline.com/rising-commercial-rents-pushing-businesses-out-of-city-centres-economist/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T13:02:58.000Z",
+      "summary": "Policy analyst and economist Dr Peter Tekper says rising commercial rents are driving businesses out of major commercial centres, increasing operational costs and threatening government…"
+    },
+    {
+      "title": "Will Mahama’s Burkina Faso Visit Resolve Ghana’s Cross-Border Trade Challenges?",
+      "link": "https://thehighstreetjournal.com/will-mahamas-burkina-faso-visit-resolve-ghanas-cross-border-trade-challenges/",
+      "source": "The High Street Journal",
+      "published": "2026-12-10T13:00:00.000Z",
+      "summary": "Mahama’s three-day state visit seeks to strengthen cross-border trade, address recurring export restrictions and expand transport and economic cooperation between Ghana and Burkina Faso."
+    },
+    {
+      "title": "UN Chief Raises Alarm Over Growing Attacks on Human Rights",
+      "link": "https://thehighstreetjournal.com/un-chief-raises-alarm-over-growing-attacks-on-human-rights/",
+      "source": "The High Street Journal",
+      "published": "2026-12-10T12:34:01.000Z",
+      "summary": "The UN Secretary-General cites surveillance, suppression of peaceful protests, conflicts and climate change among growing threats to fundamental freedoms worldwide. The United Nations…"
+    },
+    {
+      "title": "AVSIAG donates GH¢100,000 worth of items to 37 Military Hospital",
+      "link": "https://www.myjoyonline.com/avsiag-donates-gh%c2%a2100000-worth-of-items-to-37-military-hospital/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T12:04:00.000Z",
+      "summary": "The Aviation Safety Inspectors Association of Ghana (AVSIAG) has donated medical equipment and consumables worth GH¢100,000 to the Burns and Wound Services Unit of the 37 Military Hospital…"
+    },
+    {
+      "title": "Accommodation and Food Services Shrink 5.5% Despite Strong Growth in Ghana’s Services Economy",
+      "link": "https://thehighstreetjournal.com/accommodation-and-food-services-shrink-5-5-despite-strong-growth-in-ghanas-services-economy/",
+      "source": "The High Street Journal",
+      "published": "2026-12-10T12:00:00.000Z",
+      "summary": "Ghana’s accommodation and food services contracted by 5.5% in Q3 2026 despite 9.0% services sector growth, highlighting uneven business performance across the country’s expanding services…"
+    },
+    {
+      "title": "Boost for Africa’s instant payment systems as banks, fintechs join forces to drive inclusive digital infrastructure",
+      "link": "https://www.myjoyonline.com/boost-for-africas-instant-payment-systems-as-banks-fintechs-join-forces-to-drive-inclusive-digital-infrastructure/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T11:38:49.000Z",
+      "summary": "Leaders from African banks, fintechs, payment systems and digital platforms have formed a private sector coalition to speed up the development of inclusive Digital Public Infrastructure…"
+    },
+    {
+      "title": "The Seven Forces Reshaping African Supply Chains in 2027",
+      "link": "https://thehighstreetjournal.com/the-seven-forces-reshaping-african-supply-chains-in-2027/",
+      "source": "The High Street Journal",
+      "published": "2026-12-10T11:27:50.000Z",
+      "summary": "The year 2027 will see several regulatory changes kick in in a short space of time and African supply chain leaders who treat policy shifts as a planned input; priced and scenario-tested…"
+    },
+    {
+      "title": "Fishing Industry Contracts 17.5% as Ghana’s Agricultural Economy Records Uneven Growth",
+      "link": "https://thehighstreetjournal.com/fishing-industry-contracts-17-5-as-ghanas-agricultural-economy-records-uneven-growth/",
+      "source": "The High Street Journal",
+      "published": "2026-12-10T11:18:00.000Z",
+      "summary": "Ghana’s fishing industry contracted by 17.5% in Q3 2026, the agricultural sector’s sharpest decline, contrasting with stronger performances in forestry, livestock and crop production during…"
+    },
+    {
+      "title": "Oil and Gas Surge Lifts Ghana’s Q3 Growth to 6.9% as Non-Oil Economy Slows",
+      "link": "https://thehighstreetjournal.com/oil-and-gas-surge-lifts-ghanas-q3-growth-to-6-9-as-non-oil-economy-slows/",
+      "source": "The High Street Journal",
+      "published": "2026-12-10T10:06:31.000Z",
+      "summary": "Ghana’s economy grew by 6.9% in Q3 2026, supported by a 21.3% oil and gas expansion, while non-oil GDP growth moderated to 6.3%, signalling uneven economic momentum."
+    },
+    {
+      "title": "About 1,400 Northern Region entrepreneurs pitch for Adwumawura grants",
+      "link": "https://www.myjoyonline.com/about-1400-northern-region-entrepreneurs-pitch-for-adwumawura-grants/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T09:35:24.000Z",
+      "summary": "About 1,400 aspiring entrepreneurs in the Northern Region have presented their business proposals under the government’s Adwumawura Programme as they seek financial support to establish or…"
+    },
+    {
+      "title": "Energy Commission Pushes Energy Efficiency to Cut Business Costs and Ease Pressure on Power Supply",
+      "link": "https://thehighstreetjournal.com/energy-commission-pushes-energy-efficiency-to-cut-business-costs-and-ease-pressure-on-power-supply/",
+      "source": "The High Street Journal",
+      "published": "2026-12-10T09:31:57.000Z",
+      "summary": "# Energy Commission Pushes Energy Efficiency to Cut Business Costs and Ease Pressure on Power Supply The Energy Commission is stepping up efforts to promote energy efficiency among…"
+    },
+    {
+      "title": "Goldfields Tarkwa mining lease, Section 44 and the Bill Ghana pays later",
+      "link": "https://www.myjoyonline.com/goldfields-tarkwa-mining-lease-section-44-and-the-bill-ghana-pays-later/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T08:38:13.000Z",
+      "summary": "Over the past year, the renewal of Gold Fields' five Tarkwa mining leases, which expire in April 2027, has drawn comment from multiple stakeholders and citizens. Traditional authorities and…"
+    },
+    {
+      "title": "World Bank Group, FirstRand to boost small business lending, climate finance and jobs across sub-Saharan Africa",
+      "link": "https://www.myjoyonline.com/world-bank-group-firstrand-to-boost-small-business-lending-climate-finance-and-jobs-across-sub-saharan-africa/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T07:17:14.000Z",
+      "summary": "The Multilateral Investment Guarantee Agency (MIGA), home of the World Bank Group Guarantee Platform, has issued guarantees to South Africa’s FirstRand to support the group’s retail and…"
+    },
+    {
+      "title": "CIB Ghana holds investiture of Dr. Ellen Ohene-Afoakwa as President of the Institute",
+      "link": "https://www.myjoyonline.com/cib-ghana-holds-investiture-of-dr-ellen-ohene-afoakwa-as-president-of-the-institute/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T07:04:19.000Z",
+      "summary": "Chartered Institute of Bankers (CIB) Ghana has formally installed Dr. Mrs. Ellen Ohene-Afoakwa, FCIB, as its President for a two-year term at the 2026 Governor’s Day, its annual event in…"
+    },
+    {
+      "title": "Low fine payment compliance threatens TraffiTech roll-out – Minister",
+      "link": "https://www.ghanabusinessnews.com/2026/12/10/low-fine-payment-compliance-threatens-traffitech-roll-out-minister/",
+      "source": "Ghana Business News",
+      "published": "2026-12-10T07:03:28.000Z",
+      "summary": "Alhaji Mohammed Mubarak Muntaka, Minister of the Interior, has raised concern about the growing non-compliance of TraffiTech fine payments by offenders, saying this could undermine the…"
+    },
+    {
+      "title": "Stakeholders seek legal mandate for gas aggregator",
+      "link": "https://www.ghanabusinessnews.com/2026/12/10/stakeholders-seek-legal-mandate-for-gas-aggregator/",
+      "source": "Ghana Business News",
+      "published": "2026-12-10T06:55:16.000Z",
+      "summary": "Stakeholders in Ghana's petroleum and energy sectors have called for the National Gas Aggregator's mandate to be formally established in law."
+    },
     {
       "title": "SEC revenue projected to hit GH¢130m as investor confidence returns to Ghana’s capital market – Avedzi",
       "link": "https://www.myjoyonline.com/sec-revenue-projected-to-hit-gh%c2%a2130m-as-investor-confidence-returns-to-ghanas-capital-market-avedzi/",
@@ -916,160 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-07T05:03:00.000Z",
       "summary": "Analysis by Appiah Kusi Adomako, Esq. demonstrates how reducing Ghana’s hospitality VAT from 20 to 12 percent can lower hotel rates, encourage longer visitor stays, boost local business…"
-    },
-    {
-      "title": "Financing Reparations: Ghana Identifies New Sources of Capital for Africa",
-      "link": "https://thehighstreetjournal.com/financing-reparations-ghana-identifies-new-sources-of-capital-for-africa/",
-      "source": "The High Street Journal",
-      "published": "2026-12-07T05:02:00.000Z",
-      "summary": "Ghana outlines financing options, including debt relief, diaspora bonds and private investment, to fund reparatory justice and advance Africa's development agenda."
-    },
-    {
-      "title": "T-Bills Demand Drops By 36% as Government Raises 91-Day & 364-Day Yields",
-      "link": "https://thehighstreetjournal.com/t-bills-demand-drops-by-36-as-government-raises-91-day-364-day-yields/",
-      "source": "The High Street Journal",
-      "published": "2026-12-07T05:01:00.000Z",
-      "summary": "Ghana’s T-Bills auction recorded 35.83% undersubscription, with government accepting GH¢4.75 billion against its GH¢9.63 billion target, as yields increased on 91-day and 364-day…"
-    },
-    {
-      "title": "Textile Investment Projects Jump 158% Across Eastern and Southern Africa",
-      "link": "https://thehighstreetjournal.com/textile-investment-projects-jump-158/",
-      "source": "The High Street Journal",
-      "published": "2026-12-07T05:00:00.000Z",
-      "summary": "The development comes as manufacturing strengthens its position as a destination for new investment across the 21-member regional bloc"
-    },
-    {
-      "title": "Is the World Funding Its Own AI Threat?",
-      "link": "https://thehighstreetjournal.com/is-the-world-funding-its-own-ai-threat/",
-      "source": "The High Street Journal",
-      "published": "2026-12-07T05:00:00.000Z",
-      "summary": "Growing cybersecurity threats and the misuse of artificial intelligence are raising concerns over the need for stronger global regulation and safeguards."
-    },
-    {
-      "title": "CrossBoundary roundtable secures commitments to expand financing for youth and women-led SMEs",
-      "link": "https://www.myjoyonline.com/crossboundary-roundtable-secures-commitments-to-expand-financing-for-youth-and-women-led-smes/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T04:56:00.000Z",
-      "summary": "CrossBoundary Advisory has secured commitments from financial institutions, regulators and enterprise support organisations to improve access to financing for youth- and women-led small and…"
-    },
-    {
-      "title": "Cyberattacks: Customers will not bear financial institutions’ losses – BoG",
-      "link": "https://www.myjoyonline.com/cyberattacks-customers-will-not-bear-financial-institutions-losses-bog/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T02:55:00.000Z",
-      "summary": "The Bank of Ghana (BoG) has assured customers of financial institutions that they will not bear losses incurred by regulated entities due to cyberattacks."
-    },
-    {
-      "title": "Report stolen funds to us – BoG urges bank customers",
-      "link": "https://www.myjoyonline.com/report-stolen-funds-to-us-bog-urges-bank-customers/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T02:36:00.000Z",
-      "summary": "The Bank of Ghana (BoG) has urged customers of financial institutions who have lost money through suspected cyberattacks to report such incidents directly to the central bank."
-    },
-    {
-      "title": "9 out of 21 banks within BoG’s 10% NPL threshold – PwC Quarterly Banking Report",
-      "link": "https://www.myjoyonline.com/9-out-of-21-banks-within-bogs-10-npl-threshold-pwc-quarterly-banking-report/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-06T21:26:57.000Z",
-      "summary": "The average gross Non-Performing Loans (NPL) ratio of banks improved to 15.4% in quarter 3 2026, as nine of 21 banks are now within the Bank of Ghana’s 10% threshold. This is up from six…"
-    },
-    {
-      "title": "9 banks within BoG’s 10% NPL threshold – PwC Quarterly Banking Report",
-      "link": "https://www.myjoyonline.com/9-banks-within-bogs-10-npl-threshold-pwc-quarterly-banking-report/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-06T21:26:57.000Z",
-      "summary": "The average gross Non-Performing Loans (NPL) ratio of banks improved to 15.4% in quarter 3 2026, as nine banks are now within the Bank of Ghana’s 10% threshold. This is up from six…"
-    },
-    {
-      "title": "Tech, investment leaders from over 120 countries converge in Dubai to drive clarity on AI’s shifting priorities",
-      "link": "https://www.myjoyonline.com/tech-investment-leaders-from-over-120-countries-converge-in-dubai-to-drive-clarity-on-ais-shifting-priorities/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-06T21:05:38.000Z",
-      "summary": "With more than 6,000 exhibitors and 10,000-plus tech brands on show, GITEX GLOBAL 2026 is moving ahead at full scale, arriving at a pivotal moment for the tech industry. AI is advancing at…"
-    },
-    {
-      "title": "T-bills auction: Government records 35% decline in target, interest rates surge as investor interest wanes",
-      "link": "https://www.myjoyonline.com/t-bills-auction-government-records-35-decline-in-target-interest-rates-surge-as-investor-interest-wanes/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-06T20:43:39.000Z",
-      "summary": "The auction target was about GH¢9.6 billion, but investors submitted bids worth GH¢6.18 billion."
-    },
-    {
-      "title": "Ambassador Smith engages Harvard scholars to channel academic expertise into National development",
-      "link": "https://www.myjoyonline.com/ambassador-smith-engages-harvard-scholars-to-channel-academic-expertise-into-national-development/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-06T19:37:39.000Z",
-      "summary": "Ghana’s Ambassador to the United States, Victor Emmanuel Smith, has proposed a partnership to connect Ghanaian academics, researchers and business professionals in the US with institutions…"
-    },
-    {
-      "title": "Standard Chartered restores digital banking services in some countries after outage",
-      "link": "https://www.myjoyonline.com/standard-chartered-restores-digital-banking-services-in-some-countries-after-outage/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-06T19:21:59.000Z",
-      "summary": "Standard Chartered (STAN.L), opens new tab said on Sunday it had ​restored mobile banking in markets including Singapore ‌and Hong Kong after temporarily suspending internet and mobile…"
-    },
-    {
-      "title": "Labour Minister urges Russia to invest in local processing of gold, cocoa and bauxite",
-      "link": "https://www.myjoyonline.com/labour-minister-urges-russia-to-invest-in-local-processing-of-gold-cocoa-and-bauxite/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-06T19:18:44.000Z",
-      "summary": "Labour, Employment and Relations Minister Emmanuel Kwadwo Agyekum has urged Russia to invest in local processing of gold, cocoa and bauxite, saying the country must move beyond exporting…"
-    },
-    {
-      "title": "Wealth must benefit society, not just business owners – Chief of Staff",
-      "link": "https://www.myjoyonline.com/wealth-must-benefit-society-not-just-business-owners-chief-of-staff/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-06T17:58:46.000Z",
-      "summary": "Chief of Staff, Julius Debrah, has urged Ghanaian businesses to look beyond profit-making and ensure that the wealth they create also improves the lives of people and communities."
-    },
-    {
-      "title": "Unlocking Ghana’s Tourism Potential: 4 Strategic Policy Reforms to Lower Costs & Boost Visitor Arrivals",
-      "link": "https://thehighstreetjournal.com/unlocking-ghanas-tourism-potential-4-strategic-policy-reforms-to-lower-costs-boost-visitor-arrivals/",
-      "source": "The High Street Journal",
-      "published": "2026-12-06T15:00:02.000Z",
-      "summary": "Appiah Kusi Adomako, Esq. outlines a strategic four point policy roadmap lowering hospitality taxes, removing airport infrastructure charges, cutting visa fees, and adopting dynamic hotel…"
-    },
-    {
-      "title": "ROAACCU wins African award for youth financial literacy",
-      "link": "https://www.myjoyonline.com/roaaccu-wins-african-award-for-youth-financial-literacy/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-06T14:01:52.000Z",
-      "summary": "The Rubber Outgrowers and Agents Association Co-operative Credit Union Ltd. (ROAACCU) has won a continental award for its efforts to promote financial literacy among children and young…"
-    },
-    {
-      "title": "Food Gluts Push Ajumako Farmers to Sell Cassava at Half Previous Prices",
-      "link": "https://thehighstreetjournal.com/food-gluts-push-ajumako-farmers-to-sell-cassava-at-half-previous-prices/",
-      "source": "The High Street Journal",
-      "published": "2026-12-06T14:00:17.000Z",
-      "summary": "Ajumako farmers are demanding agro-processing factories, storage facilities and reliable market arrangements as food gluts slash cassava prices, worsen post-harvest losses and threaten…"
-    },
-    {
-      "title": "NHIA licenses 27 private health insurance entities to boost UHC",
-      "link": "https://www.ghanabusinessnews.com/2026/12/06/nhia-licenses-27-private-health-insurance-entities-to-boost-uhc/",
-      "source": "Ghana Business News",
-      "published": "2026-12-06T13:03:24.000Z",
-      "summary": "The National Health Insurance Authority (NHIA) has licensed 27 private health insurance entities to strengthen regulation, promote consumer confidence and expand access to healthcare as…"
-    },
-    {
-      "title": "AGI Seeks Stronger Engineering Partnerships to Boost Local Manufacturing and Industrial Growth",
-      "link": "https://thehighstreetjournal.com/agi-seeks-stronger-engineering-partnerships-to-boost-local-manufacturing-and-industrial-growth/",
-      "source": "The High Street Journal",
-      "published": "2026-12-06T13:00:41.000Z",
-      "summary": "AGI is seeking stronger partnerships with engineering professionals to improve manufacturing efficiency, develop local technologies, strengthen industrial competitiveness and accelerate…"
-    },
-    {
-      "title": "Why Your Wallet Still Feels Squeezed at 5.4% Inflation: 10 Items Driving Up Household Costs",
-      "link": "https://thehighstreetjournal.com/why-your-wallet-still-feels-squeezed-at-5-4-inflation-10-items-driving-up-household-costs/",
-      "source": "The High Street Journal",
-      "published": "2026-12-06T12:00:32.000Z",
-      "summary": "Ten items, led by shrimps, fresh tomatoes, and ginger, surged over 30% in November, making cutting back essential to avoid personal inflation spikes."
-    },
-    {
-      "title": "CPC outlines 15-month turnaround after inheriting $39m loan and GH¢245m tax debt",
-      "link": "https://www.myjoyonline.com/cpc-outlines-15-month-turnaround-after-inheriting-39m-loan-and-gh%c2%a2245m-tax-debt/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-06T11:52:45.000Z",
-      "summary": "Cocoa Processing Company says it has cleared some outstanding debts, secured funding for factory upgrades and begun preparations to increase processing capacity as it works towards…"
     }
   ]
 };
