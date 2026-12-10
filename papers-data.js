@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-10T03:31:14.041Z",
+  "updated": "2026-12-10T03:36:13.623Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,47 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Bawumia, Bagbin and chiefs from Ghana and Burkina Faso bid farewell to Lawra Paramount Chief",
+      "link": "https://www.myjoyonline.com/bawumia-bagbin-and-chiefs-from-ghana-and-burkina-faso-bid-farewell-to-lawra-paramount-chief/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T03:32:47.000Z",
+      "summary": "Nvidia has cut Jensen Huang's salary to $1 after reinstating him as chief executive and warned it may face large fines for potential breaches of US export restrictions, new filings show.",
+      "categories": [
+        "National",
+        "News",
+        "Huang",
+        "Nvidia"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Oil drifts down on supply outlook, stronger dollar",
+      "link": "https://www.myjoyonline.com/oil-drifts-down-on-supply-outlook-stronger-dollar/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T02:32:00.000Z",
+      "summary": "Oil prices fell in early trade on Thursday, extending losses from the previous session on signs of ample supply in the US and a stronger dollar after the US Federal Reserve raised rates and…",
+      "categories": [
+        "International",
+        "Oil prices",
+        "US-Iran war"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Domelevo pushes for aggressive recovery of proceeds of corruption",
+      "link": "https://www.myjoyonline.com/domelevo-pushes-for-aggressive-recovery-of-proceeds-of-corruption/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T02:24:00.000Z",
+      "summary": "Former Auditor-General and Board Chairman of the Economic and Organised Crime Office (EOCO), Daniel Domelevo, is advocating a more aggressive approach to recovering the proceeds of…",
+      "categories": [
+        "National",
+        "Corruption",
+        "Daniel Domelevo",
+        "Lifestyle audit bill"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "EU institutions agree on legal framework for digital euro",
       "link": "https://www.myjoyonline.com/eu-institutions-agree-on-legal-framework-for-digital-euro/",
@@ -81,45 +122,6 @@ window.GDC_PAPERS = {
         "Birmingham",
         "Chelsea",
         "Emi Martinez"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Widow of Diogo Jota pays tribute at Anfield",
-      "link": "https://www.myjoyonline.com/widow-of-diogo-jota-pays-tribute-at-anfield/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T00:13:00.000Z",
-      "summary": "The widow of Liverpool FC player Diogo Jota has paid tribute to her late husband at Anfield along with members of the Porto squad - where he spent a season on loan - before Wednesday's…",
-      "categories": [
-        "Football",
-        "Anfield",
-        "Diogo Jota",
-        "Liverpool"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Eriksen retires months after second collapse on pitch",
-      "link": "https://www.myjoyonline.com/eriksen-retires-months-after-second-collapse-on-pitch/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T00:02:00.000Z",
-      "summary": "Christian Eriksen, the Denmark midfielder who twice collapsed while on international duty, has retired at the age of 34.",
-      "categories": [
-        "Football",
-        "Christian Eriksen"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Recovering stolen wealth will make corruption unattractive – Domelevo",
-      "link": "https://www.myjoyonline.com/recovering-stolen-wealth-will-make-corruption-unattractive-domelevo/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T23:51:00.000Z",
-      "summary": "Former Auditor-General and Board Chairman of the Economic and Organised Crime Office (EOCO), Daniel Domelevo, says recovering illicitly acquired wealth is critical to making corruption and…",
-      "categories": [
-        "National",
-        "Corruption",
-        "Daniel Domelevo"
       ],
       "site": "https://www.myjoyonline.com/"
     },
