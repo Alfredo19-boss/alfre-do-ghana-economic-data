@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-10T05:06:13.431Z",
+  "updated": "2026-12-10T05:16:14.056Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,18 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "The future of money is not just digital: Rethinking the role of physical currency in Ghana",
+      "link": "https://www.myjoyonline.com/the-future-of-money-is-not-just-digital-rethinking-the-role-of-physical-currency-in-ghana/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T05:13:00.000Z",
+      "summary": "Ghana is building one of Africa's most active digital economies. In August 2026 alone, Ghanaians made more than one billion mobile money transactions worth GH¢518.8 billion, according to…",
+      "categories": [
+        "Opinion",
+        "Heritage Series"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Tamale Teaching Hospital to double oxygen capacity as GMTF moves to replace failing plant",
       "link": "https://www.myjoyonline.com/tamale-teaching-hospital-to-double-oxygen-capacity-as-gmtf-moves-to-replace-failing-plant/",
@@ -115,21 +127,6 @@ window.GDC_PAPERS = {
         "Britain",
         "Meta",
         "WhatsApp"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Fidelity Bank opens branches in Obuasi and Krapa-Ejisu to take network to 84",
-      "link": "https://www.myjoyonline.com/fidelity-bank-opens-branches-in-obuasi-and-krapa-ejisu-to-take-network-to-84/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T04:06:00.000Z",
-      "summary": "Fidelity Bank Ghana PLC has opened new branches in Obuasi and Krapa-Ejisu, bringing its total branch network to 84 nationwide and 16 across the Ashanti Region, as the Bank deepens its…",
-      "categories": [
-        "Banking and Finance",
-        "National",
-        "Fidelity Bank",
-        "Krapa-Ejisu",
-        "Obuasi"
       ],
       "site": "https://www.myjoyonline.com/"
     },
