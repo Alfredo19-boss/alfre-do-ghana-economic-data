@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-10T19:22:38.015Z",
+  "updated": "2026-12-10T19:32:41.937Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Hospitality businesses without EPA permits risk prosecution under new law – Ejisu EPA Director",
+      "link": "https://www.myjoyonline.com/hospitality-businesses-without-epa-permits-risk-prosecution-under-new-law-ejisu-epa-director/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T19:23:29.000Z",
+      "summary": "Hospitality businesses operating without valid Environmental Protection Authority (EPA) permits risk prosecution, imprisonment, or payment of penalties amounting to three times their…",
+      "categories": [
+        "Regional",
+        "Ejisu",
+        "Environmental Protection Authority (EPA)",
+        "Hospitality businesses"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Mahama calls for immediate end to Sudan war",
       "link": "https://www.myjoyonline.com/mahama-calls-for-immediate-end-to-sudan-war/",
@@ -134,21 +148,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Ghana must focus on real sector growth and Jobs",
-      "link": "https://www.myjoyonline.com/ghana-must-focus-on-real-sector-growth-and-jobs/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T18:36:32.000Z",
-      "summary": "Accuracy in the production of national currency matters, and institutional accountability must never be compromised. But Ghana must learn to distinguish between minor, correctable technical…",
-      "categories": [
-        "Comp. Opinion",
-        "HP Opinion 1",
-        "GDP",
-        "Jobs",
-        "Real sector"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Asanko Gold, Rabotec to rebuild fire-ravaged Manso Abore police barracks",
