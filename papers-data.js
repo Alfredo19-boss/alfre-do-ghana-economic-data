@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-10T20:07:51.082Z",
+  "updated": "2026-12-10T20:22:42.643Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,22 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Asamoah Gyan sees glimpse of himself in 15-year-old nephew",
+      "link": "https://www.myjoyonline.com/asamoah-gyan-sees-glimpse-of-himself-in-15-year-old-nephew/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T20:13:14.000Z",
+      "summary": "Former Black Stars captain Asamoah Gyan believes his 15-year-old nephew has inherited some of his footballing qualities, with the youngster showing promising signs as he develops his game.",
+      "categories": [
+        "Football",
+        "HP Sports 3",
+        "Sports",
+        "Asamoah Gyan",
+        "Denzel Gyan",
+        "Joseph Ayinga-Walter"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Asantehene destools Chief of Yabe over land sales and insubordination",
       "link": "https://www.myjoyonline.com/asantehene-destools-chief-of-yabe-over-land-sales-and-insubordination/",
@@ -90,8 +106,8 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Wa College of Education converts Principal’s bungalow into hostel amid accommodation pressure",
-      "link": "https://www.myjoyonline.com/wa-college-of-education-converts-principals-bungalow-into-hostel-amid-accommodation-pressure/",
+      "title": "Wa NJA College of Education converts Principal’s bungalow into hostel amid accommodation pressure",
+      "link": "https://www.myjoyonline.com/wa-nja-college-of-education-converts-principals-bungalow-into-hostel-amid-accommodation-pressure/",
       "source": "MyJoyOnline",
       "published": "2026-12-10T19:30:18.000Z",
       "summary": "Nusrat Jahan Ahmadiyya College of Education in Wa has matriculated 454 freshers for the 2026/2027 academic year amid growing pressure on its accommodation facilities.",
@@ -103,29 +119,15 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Jospong Group takes 2026 Thanksgiving celebration to streets, schedules nationwide health screening",
-      "link": "https://www.myjoyonline.com/jospong-group-takes-2026-thanksgiving-celebration-to-streets-schedules-nationwide-health-screening/",
+      "title": "Wa College of Education converts Principal’s bungalow into hostel amid accommodation pressure",
+      "link": "https://www.myjoyonline.com/wa-college-of-education-converts-principals-bungalow-into-hostel-amid-accommodation-pressure/",
       "source": "MyJoyOnline",
-      "published": "2026-12-10T19:28:09.000Z",
-      "summary": "The Jospong Group has taken its 2026 Annual Thanksgiving Week celebration beyond the church auditorium, combining worship, street evangelism and community engagement ahead of Friday’s grand…",
-      "categories": [
-        "National",
-        "Health screening",
-        "Jospong Group"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Hospitality businesses without EPA permits risk prosecution under new law – Ejisu EPA Director",
-      "link": "https://www.myjoyonline.com/hospitality-businesses-without-epa-permits-risk-prosecution-under-new-law-ejisu-epa-director/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T19:23:29.000Z",
-      "summary": "Hospitality businesses operating without valid Environmental Protection Authority (EPA) permits risk prosecution, imprisonment, or payment of penalties amounting to three times their…",
+      "published": "2026-12-10T19:30:18.000Z",
+      "summary": "Nusrat Jahan Ahmadiyya College of Education in Wa has matriculated 454 freshers for the 2026/2027 academic year amid growing pressure on its accommodation facilities.",
       "categories": [
         "Regional",
-        "Ejisu",
-        "Environmental Protection Authority (EPA)",
-        "Hospitality businesses"
+        "Freshers",
+        "Nusrat Jahan Ahmadiyya College of Education"
       ],
       "site": "https://www.myjoyonline.com/"
     },
