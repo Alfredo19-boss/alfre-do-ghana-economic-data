@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-10T20:02:40.007Z",
+  "updated": "2026-12-10T20:07:51.082Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Asantehene destools Chief of Yabe over land sales and insubordination",
+      "link": "https://www.myjoyonline.com/asantehene-destools-chief-of-yabe-over-land-sales-and-insubordination/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T20:00:05.000Z",
+      "summary": "The Asantehene, Otumfuo Osei Tutu II, has destooled the Chief of Yabe in the Atwima Kwanwoma District, Kontomere Kwame Frimpong Ababio, over alleged unauthorized sale of lands and…",
+      "categories": [
+        "Regional",
+        "Asantehene",
+        "Chief of Yabe"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "GJA Vice President urges media houses to sustain gender-based violence advocacy beyond 16 Days campaign",
       "link": "https://www.myjoyonline.com/gja-vice-president-urges-media-houses-to-sustain-gender-based-violence-advocacy-beyond-16-days-campaign/",
@@ -113,20 +126,6 @@ window.GDC_PAPERS = {
         "Ejisu",
         "Environmental Protection Authority (EPA)",
         "Hospitality businesses"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Mahama calls for immediate end to Sudan war",
-      "link": "https://www.myjoyonline.com/mahama-calls-for-immediate-end-to-sudan-war/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T19:16:10.000Z",
-      "summary": "President John Dramani Mahama has called for an immediate end to the protracted conflict in Sudan, describing the war as senseless and urging efforts to restore peace in the country.",
-      "categories": [
-        "National",
-        "humanitarian crises",
-        "Sudan",
-        "War"
       ],
       "site": "https://www.myjoyonline.com/"
     },
