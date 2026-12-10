@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-10T16:12:38.380Z",
+  "updated": "2026-12-10T16:22:38.956Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,22 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "BoG announces revised monetary policy framework and operational guidelines for monetary policy instruments",
+      "link": "https://www.myjoyonline.com/bog-announces-revised-monetary-policy-framework-and-operational-guidelines-for-monetary-policy-instruments/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T16:20:33.000Z",
+      "summary": "Section 27 of the Bank of Ghana Act, 2002 (Act 612), as amended, establishes a Monetary Policy Committee (MPC) responsible for formulating the Bank’s monetary policy.",
+      "categories": [
+        "Banking and Finance",
+        "Business",
+        "BoG",
+        "CRR",
+        "Inflation Targeting",
+        "MPR"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Minority demands briefing over MTN network disruption",
       "link": "https://www.myjoyonline.com/minority-demands-briefing-over-mtn-network-disruption/",
       "source": "MyJoyOnline",
@@ -28,6 +44,7 @@ window.GDC_PAPERS = {
       "summary": "The Minority in Parliament is demanding an urgent briefing from the National Security apparatus and the Minister for Communication, Digital Technology and Innovations following a network…",
       "categories": [
         "National",
+        "Top Story",
         "Minority",
         "MTN Network",
         "Network disruption"
@@ -115,27 +132,11 @@ window.GDC_PAPERS = {
       "summary": "The Ghana Cocoa Board (COCOBOD) has begun paying GH¢3.2 billion in arrears owed to Licensed Buying Companies (LBCs), Deputy Minister for Finance Thomas Nyarko Ampem has told Parliament. He…",
       "categories": [
         "Agribusiness",
+        "HP News 2",
         "National",
-        "Top Story",
         "COCOBOD",
         "Deputy Finance Minister",
         "Licensed buying companies"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Galien Africa Vice-President calls for increased funding for women’s mental health",
-      "link": "https://www.myjoyonline.com/galien-africa-vice-president-calls-for-increased-funding-for-womens-mental-health/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T15:25:04.000Z",
-      "summary": "The Vice-President of Galien Africa, Dr Michel Sidibé, has called on African governments to move beyond policy declarations and take concrete steps to address women's mental health…",
-      "categories": [
-        "Africa",
-        "Health",
-        "National",
-        "Dr Michel Sidibé",
-        "Galien Africa Vice-President",
-        "women's mental health"
       ],
       "site": "https://www.myjoyonline.com/"
     },
