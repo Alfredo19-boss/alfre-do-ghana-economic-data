@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-10T16:22:38.956Z",
+  "updated": "2026-12-10T16:32:44.709Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,31 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "The missing five years",
+      "link": "https://www.myjoyonline.com/the-missing-five-years/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T16:31:56.000Z",
+      "summary": "A Ghanaian civil servant who turns 60 must leave public service and begin drawing, or waiting to draw, a pension. Yet in the international statistics used to compare nations, that same…",
+      "categories": [
+        "Opinion",
+        "five",
+        "Missing"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "NPP Disowns Collins Owusu Amankwah over Bank of Ghana comments, refers him to Disciplinary Committee",
+      "link": "https://ghanaiantimes.com.gh/npp-disowns-collins-owusu-amankwah-over-bank-of-ghana-comments-refers-him-to-disciplinary-committee/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-10T16:27:09.000Z",
+      "summary": "The New Patriotic Party (NPP) has disassociated itself from comments made by Collins Owusu Amankwah on the errors in the Bank of Ghana’s Heritage Series Banknotes. Mr.Amankwah, who is the…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
     {
       "title": "BoG announces revised monetary policy framework and operational guidelines for monetary policy instruments",
       "link": "https://www.myjoyonline.com/bog-announces-revised-monetary-policy-framework-and-operational-guidelines-for-monetary-policy-instruments/",
@@ -121,22 +146,6 @@ window.GDC_PAPERS = {
         "Sweet tongues",
         "venomous hearts",
         "zero conviction"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "COCOBOD begins GH¢3.2bn payment to Licensed Buying Companies – Deputy Finance Minister",
-      "link": "https://www.myjoyonline.com/cocobod-begins-gh%c2%a23-2bn-payment-to-licensed-buying-companies-deputy-finance-minister/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T15:30:52.000Z",
-      "summary": "The Ghana Cocoa Board (COCOBOD) has begun paying GH¢3.2 billion in arrears owed to Licensed Buying Companies (LBCs), Deputy Minister for Finance Thomas Nyarko Ampem has told Parliament. He…",
-      "categories": [
-        "Agribusiness",
-        "HP News 2",
-        "National",
-        "COCOBOD",
-        "Deputy Finance Minister",
-        "Licensed buying companies"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -300,17 +309,6 @@ window.GDC_PAPERS = {
       "source": "Ghanaian Times",
       "published": "2026-12-10T07:54:59.000Z",
       "summary": "Anthony Joshua has opened up on his tirade following his second defeat to Oleksandr Usyk in 2022, saying he felt “alone” and that he should have conducted himself better. Usyk beat Joshua…",
-      "categories": [
-        "Foriegn"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Nadal doubts Djokovic’s ability to claim record 25th Grand Slam",
-      "link": "https://ghanaiantimes.com.gh/nadal-doubts-djokovics-ability-to-claim-record-25th-grand-slam/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-10T07:54:13.000Z",
-      "summary": "Rafael Nadal does not believe his old rival, Novak Djokovic, will win a record 25th Grand Slam title despite the Serb’s remarkable longevity and physical resilience. Djokovic, who last won…",
       "categories": [
         "Foriegn"
       ],

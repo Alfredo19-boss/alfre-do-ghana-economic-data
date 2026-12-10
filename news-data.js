@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-10T16:22:08.868Z",
+  "updated": "2026-12-10T16:32:10.533Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,20 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Afreximbank Targets $500 Billion in Offshore African Assets to Finance Africa’s Development",
+      "link": "https://thehighstreetjournal.com/afreximbank-targets-500b-offshore-assets/",
+      "source": "The High Street Journal",
+      "published": "2026-12-10T16:25:00.000Z",
+      "summary": "The African Export-Import Bank (Afreximbank) is seeking to mobilise more African-owned capital for investment on the continent, as an estimated $500 billion in assets under management…"
+    },
+    {
+      "title": "BoG announces revised monetary policy framework and operational guidelines for monetary policy instruments",
+      "link": "https://www.myjoyonline.com/bog-announces-revised-monetary-policy-framework-and-operational-guidelines-for-monetary-policy-instruments/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T16:20:33.000Z",
+      "summary": "Section 27 of the Bank of Ghana Act, 2002 (Act 612), as amended, establishes a Monetary Policy Committee (MPC) responsible for formulating the Bank’s monetary policy."
+    },
     {
       "title": "Advancing digital economy tops GITEX global agenda",
       "link": "https://www.myjoyonline.com/advancing-digital-economy-tops-gitex-global-agenda/",
@@ -1056,20 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-07T07:33:28.000Z",
       "summary": "Multimedia Group Limited will serve as the official media partner for the second edition of the National Chicken Festival, scheduled for Thursday, December 24, 2026, at Independence Square…"
-    },
-    {
-      "title": "Youth group cites KGL boss as model for private-sector growth, urges government support",
-      "link": "https://www.myjoyonline.com/youth-group-cites-kgl-boss-as-model-for-private-sector-growth-urges-government-support/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T07:33:28.000Z",
-      "summary": "Youth in Accountable Governance has called on the government to provide greater support for Ghanaian entrepreneurs who contribute to job creation and national development, citing the work…"
-    },
-    {
-      "title": "FACT-CHECK: Energy Minister Jinapor’s claim that Ghana has Africa’s highest number of electric vehicles FALSE",
-      "link": "https://www.myjoyonline.com/fact-check-energy-minister-jinapors-claim-that-ghana-has-africas-highest-number-of-electric-vehicles-false/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T07:28:02.000Z",
-      "summary": "JoyNews Research has fact-checked a claim by the Minister for Energy and Green Transition, Dr John Abdulai Jinapor, that Ghana has the highest number of electric vehicles (EVs) in Africa…"
     }
   ]
 };
