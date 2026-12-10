@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-10T18:52:38.444Z",
+  "updated": "2026-12-10T18:57:39.505Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,35 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Military action alone cannot end Sahel insecurity – Mahama",
+      "link": "https://www.myjoyonline.com/military-action-alone-cannot-end-sahel-insecurity-mahama/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T18:49:41.000Z",
+      "summary": "President John Dramani Mahama says a military approach alone cannot resolve the persistent insecurity confronting Burkina Faso, Mali and Niger, calling for greater attention to the…",
+      "categories": [
+        "National",
+        "Burkina Faso",
+        "John Mahama",
+        "Sahel"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Euroworld Projects wins Real Estate/Construction Company of the Year at Ghana Business Awards 2026",
+      "link": "https://www.myjoyonline.com/euroworld-projects-wins-real-estate-construction-company-of-the-year-at-ghana-business-awards-2026/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T18:48:41.000Z",
+      "summary": "Euroworld Projects Limited has been named Real Estate/Construction Company of the Year at the 2026 Ghana Business Awards in recognition of its contribution to Ghana’s property development…",
+      "categories": [
+        "Business",
+        "National",
+        "Euroworld Projects",
+        "Ghana Business Awards",
+        "Real Estate"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "TDC promises litigation-free land, affordable housing at JoyNews Republic Bank Habitat Fair",
       "link": "https://www.myjoyonline.com/tdc-promises-litigation-free-land-affordable-housing-at-joynews-republic-bank-habitat-fair/",
@@ -152,40 +181,6 @@ window.GDC_PAPERS = {
         "cocoa buyers",
         "cocoa marketers Ghana",
         "COCOBOD"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "“Too little, too late”: Cocoa buyers say COCOBOD’s GH¢3.2bn not enough to clear GH¢8.6bn arrears",
-      "link": "https://www.myjoyonline.com/too-little-too-late-cocoa-buyers-say-cocobods-gh%c2%a23-2bn-not-enough-to-clear-gh%c2%a28-6bn-arrears/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T17:53:06.000Z",
-      "summary": "Ghana's cocoa buyers and marketers say government's GH¢3.2 billion payment to clear part of what the Ghana Cocoa Board (COCOBOD) owes them is \"too little, too late\". Chief Executive of the…",
-      "categories": [
-        "Analysis",
-        "Business",
-        "HP Research 1",
-        "National",
-        "cocoa buyers",
-        "COCOBOD"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana will maintain ties with Burkina Faso despite terrorist attack on tomato traders – Mahama",
-      "link": "https://www.myjoyonline.com/ghana-will-maintain-ties-with-burkina-faso-despite-terrorist-attack-on-tomato-traders-mahama/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T17:45:30.000Z",
-      "summary": "President John Dramani Mahama has reaffirmed Ghana’s commitment to maintaining strong relations with Burkina Faso despite security challenges in the country, including the killing of…",
-      "categories": [
-        "HP News 4",
-        "National",
-        "Politics",
-        "Burkina Faso",
-        "Democracy",
-        "Ghana",
-        "John Mahama",
-        "Terrorism"
       ],
       "site": "https://www.myjoyonline.com/"
     },
