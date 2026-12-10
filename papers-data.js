@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-10T17:47:40.314Z",
+  "updated": "2026-12-10T17:57:42.500Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,23 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ghana will maintain ties with Burkina Faso despite terrorist attack on tomato traders – Mahama",
+      "link": "https://www.myjoyonline.com/ghana-will-maintain-ties-with-burkina-faso-despite-terrorist-attack-on-tomato-traders-mahama/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T17:45:30.000Z",
+      "summary": "President John Dramani Mahama has reaffirmed Ghana’s commitment to maintaining strong relations with Burkina Faso despite security challenges in the country, including the killing of…",
+      "categories": [
+        "National",
+        "Politics",
+        "Burkina Faso",
+        "Democracy",
+        "Ghana",
+        "John Mahama",
+        "Terrorism"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Report Manso Akataniase chief to police over galamsey remarks – Ashigbey",
       "link": "https://www.myjoyonline.com/report-manso-akataniase-chief-to-police-over-galamsey-remarks-ashigbey/",
@@ -174,25 +191,6 @@ window.GDC_PAPERS = {
         "Murder",
         "Police",
         "Water tank"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Real sector economy surges as consumer spending, retail sales, manufacturing activities grow",
-      "link": "https://www.myjoyonline.com/real-sector-economy-surges-as-consumer-spending-retail-sales-manufacturing-activities-grow/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T16:45:30.000Z",
-      "summary": "According to the November 2026 Monetary Policy report, domestic VAT collections in September 2026 increased by 24.7% year-on-year to GH¢2.040 billion, up from GH¢1.635 billion in September…",
-      "categories": [
-        "Business",
-        "Economy",
-        "BoG",
-        "Cement sales",
-        "Construction",
-        "consumer spending",
-        "Manufacturing",
-        "retail sales",
-        "VAT"
       ],
       "site": "https://www.myjoyonline.com/"
     },

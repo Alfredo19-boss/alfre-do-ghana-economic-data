@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-10T17:47:08.995Z",
+  "updated": "2026-12-10T17:57:09.635Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "“Too little, too late”: Cocoa buyers say COCOBOD’s GH¢3.2bn not enough to clear GH¢8.6bn arrears",
+      "link": "https://www.myjoyonline.com/too-little-too-late-cocoa-buyers-say-cocobods-gh%c2%a23-2bn-not-enough-to-clear-gh%c2%a28-6bn-arrears/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T17:53:06.000Z",
+      "summary": "Ghana's cocoa buyers and marketers say government's GH¢3.2 billion payment to clear part of what the Ghana Cocoa Board (COCOBOD) owes them is \"too little, too late\". Chief Executive of the…"
+    },
     {
       "title": "Number of advertised jobs rises by 22% year-on-year as of September 2026",
       "link": "https://www.myjoyonline.com/number-of-advertised-jobs-rises-by-22-year-on-year-as-of-september-2026/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-07T09:53:32.000Z",
       "summary": "The Shipowners and Agents Association of Ghana (SOAAG) has rejected suggestions that shipping lines are solely responsible for congestion and the accumulation of empty containers at the…"
-    },
-    {
-      "title": "Elliot Dadey traces KGL Foundation’s origins to grandfather’s philosophy of service",
-      "link": "https://www.myjoyonline.com/elliot-dadey-traces-kgl-foundations-origins-to-grandfathers-philosophy-of-service/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T09:53:25.000Z",
-      "summary": "The Chief Executive Officer of the KGL Foundation, Elliot Dadey, has traced the organisation’s founding philosophy to the values of service instilled in him by his grandfather. Speaking at…"
     }
   ]
 };
