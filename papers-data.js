@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-10T19:57:43.694Z",
+  "updated": "2026-12-10T20:02:40.007Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "GJA Vice President urges media houses to sustain gender-based violence advocacy beyond 16 Days campaign",
+      "link": "https://www.myjoyonline.com/gja-vice-president-urges-media-houses-to-sustain-gender-based-violence-advocacy-beyond-16-days-campaign/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T19:58:05.000Z",
+      "summary": "The Vice President of the Ghana Journalists Association (GJA), Rebecca Ekpe, has urged media organisations to move beyond periodic awareness campaigns and institutionalise year-round…",
+      "categories": [
+        "National",
+        "genda-based violence",
+        "GJA",
+        "REbecca Ekpe"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Investigate questionable contracts, payments and procurement – Auditor-General tells journalists",
       "link": "https://www.myjoyonline.com/investigate-questionable-contracts-payments-and-procurement-auditor-general-tells-journalists/",
@@ -113,21 +127,6 @@ window.GDC_PAPERS = {
         "humanitarian crises",
         "Sudan",
         "War"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Parliament summons Communications Minister, MTN and NCA over network disruption",
-      "link": "https://www.myjoyonline.com/parliament-summons-communications-minister-mtn-and-nca-over-network-disruption/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T19:14:54.000Z",
-      "summary": "Parliament has directed the Minister of Communication, Digital Technology and Innovations, Samuel Nartey George, to brief the House on the nationwide telecommunications network disruption…",
-      "categories": [
-        "National",
-        "News",
-        "Communications Minister",
-        "MTN network outage",
-        "Parliament"
       ],
       "site": "https://www.myjoyonline.com/"
     },
