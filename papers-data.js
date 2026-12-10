@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-10T06:06:14.686Z",
+  "updated": "2026-12-10T06:16:13.298Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,49 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Mahama targets $1bn investment in tourism and creative industries by 2030",
+      "link": "https://www.myjoyonline.com/mahama-targets-1bn-investment-in-tourism-and-creative-industries-by-2030/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T06:13:00.000Z",
+      "summary": "President John Dramani Mahama has announced plans to mobilise up to US$1 billion for Ghana’s tourism, culture and creative industries between 2027 and 2030 as part of efforts to turn…",
+      "categories": [
+        "National",
+        "Investment",
+        "Mahama",
+        "Tourism"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Govt must break digital lottery monopoly for every cedi to count",
+      "link": "https://www.myjoyonline.com/govt-must-break-digital-lottery-monopoly-for-every-cedi-to-count/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T06:10:44.000Z",
+      "summary": "Every day, thousands of Ghanaians spend their hard-earned money buying lottery electronic tickets, hoping for a lucky break. For many, it is a small investment for a better life. For the…",
+      "categories": [
+        "National",
+        "Opinion",
+        "KGL",
+        "Lottery",
+        "NLA"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ayamdo calls for stronger border surveillance amid Sahel security threats",
+      "link": "https://www.myjoyonline.com/ayamdo-calls-for-stronger-border-surveillance-amid-sahel-security-threats/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T06:07:00.000Z",
+      "summary": "Major General William Azure Ayamdo (Retired), Deputy National Security Coordinator, has called for increased security vigilance along the borders of the Northern and Savannah Regions…",
+      "categories": [
+        "National",
+        "Ayamdo",
+        "Sahel",
+        "Security"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Mahama’s Burkina Faso visit to explore security, railway and economic partnerships",
       "link": "https://www.myjoyonline.com/mahamas-burkina-faso-visit-to-explore-security-railway-and-economic-partnerships/",
@@ -87,46 +130,6 @@ window.GDC_PAPERS = {
         "Instagram",
         "Social media ban",
         "TikTok"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Saankara leads Okai Mintah by 22 points in NDC youth organiser contest",
-      "link": "https://www.myjoyonline.com/saankara-leads-okai-mintah-by-22-points-in-ndc-youth-organiser-contest/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T05:49:00.000Z",
-      "summary": "Basiera Saankara is ahead of Emmanuel Okai Mintah in the race for the National Democratic Congress (NDC) National Youth Organiser position, with a 22-percentage-point lead among committed…",
-      "categories": [
-        "National",
-        "NDC",
-        "Okai Mintah",
-        "Saankara"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Interior Minister announces vehicle seizures over unpaid TraffiTech fines",
-      "link": "https://www.myjoyonline.com/interior-minister-announces-vehicle-seizures-over-unpaid-traffitech-fines/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T05:44:00.000Z",
-      "summary": "The Interior Minister, Mohammed Mubarak Muntaka, has announced plans for the police to clamp down on motorists who fail to pay fines issued under the TraffiTech automated traffic…",
-      "categories": [
-        "National",
-        "Muntaka",
-        "TraffiTech"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "2027 Budget: Behind the GH¢48bn headline, three million children still wait for a classroom (Part 1)",
-      "link": "https://www.myjoyonline.com/2027-budget-behind-the-gh%c2%a248bn-headline-three-million-children-still-wait-for-a-classroom-part-1/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T05:42:34.000Z",
-      "summary": "When the 2027 Budget Statement announced GH¢48 billion for education, the figure was built to be repeated.",
-      "categories": [
-        "Opinion",
-        "2027 Budget",
-        "Dr Prince Hamid Armah"
       ],
       "site": "https://www.myjoyonline.com/"
     },
