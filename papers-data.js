@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-10T03:06:13.080Z",
+  "updated": "2026-12-10T03:11:13.210Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,31 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Eriksen retires months after second collapse on pitch",
+      "link": "https://www.myjoyonline.com/eriksen-retires-months-after-second-collapse-on-pitch/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T00:02:00.000Z",
+      "summary": "Christian Eriksen, the Denmark midfielder who twice collapsed while on international duty, has retired at the age of 34.",
+      "categories": [
+        "Football",
+        "Christian Eriksen"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Recovering stolen wealth will make corruption unattractive – Domelevo",
+      "link": "https://www.myjoyonline.com/recovering-stolen-wealth-will-make-corruption-unattractive-domelevo/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T23:51:00.000Z",
+      "summary": "Former Auditor-General and Board Chairman of the Economic and Organised Crime Office (EOCO), Daniel Domelevo, says recovering illicitly acquired wealth is critical to making corruption and…",
+      "categories": [
+        "National",
+        "Corruption",
+        "Daniel Domelevo"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Domelevo dismisses fears over burden of proof in unexplained wealth cases",
       "link": "https://www.myjoyonline.com/domelevo-dismisses-fears-over-burden-of-proof-in-unexplained-wealth-cases/",
@@ -106,35 +131,6 @@ window.GDC_PAPERS = {
         "Music",
         "Our Day Concert",
         "Parents"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "NACOC busts South African woman with 5.15kg suspected cocaine at Accra airport",
-      "link": "https://www.myjoyonline.com/nacoc-busts-south-african-woman-with-5-15kg-suspected-cocaine-at-accra-airport/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T22:54:01.000Z",
-      "summary": "Operatives of the Narcotics Control Commission (NACOC) have foiled an attempt by a South African national to traffic 5.15 kilogrammes of a whitish substance suspected to be cocaine out of…",
-      "categories": [
-        "Crime",
-        "HP News 3",
-        "News",
-        "Arrest",
-        "Cocaine",
-        "South Africa"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Unexplained wealth laws do not violate natural justice – Domelevo",
-      "link": "https://www.myjoyonline.com/unexplained-wealth-laws-do-not-violate-natural-justice-domelevo/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T22:54:00.000Z",
-      "summary": "Former Auditor-General and Board Chairman of the Economic and Organised Crime Office (EOCO), Daniel Domelevo, has dismissed concerns that proposed laws targeting unexplained wealth violate…",
-      "categories": [
-        "National",
-        "Daniel Domelevo",
-        "Unexplained wealth"
       ],
       "site": "https://www.myjoyonline.com/"
     },
