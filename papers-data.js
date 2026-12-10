@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-10T05:26:13.603Z",
+  "updated": "2026-12-10T05:31:14.618Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,16 +21,72 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Mahama ties Ghana’s 2027 AU Chairmanship to 70 years of independence",
+      "link": "https://www.myjoyonline.com/mahama-ties-ghanas-2027-au-chairmanship-to-70-years-of-independence/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T05:30:09.000Z",
+      "summary": "President John Mahama has linked Ghana’s assumption of the African Union (AU) Chairmanship in 2027 to the continent’s quest for economic emancipation, technological advancement, industrial…",
+      "categories": [
+        "National",
+        "AU",
+        "Mahama"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ghana’s next energy challenge: Building a financially sustainable power sector",
+      "link": "https://www.myjoyonline.com/ghanas-next-energy-challenge-building-a-financially-sustainable-power-sector/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T05:25:00.000Z",
+      "summary": "Over the past decade, Ghana's power sector has undergone a significant transformation",
+      "categories": [
+        "Opinion",
+        "Power Sector",
+        "Priscilla Agyare"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "GES closes Sunyani basic schools for Omanhene’s coronation",
       "link": "https://www.myjoyonline.com/ges-closes-sunyani-basic-schools-for-omanhenes-coronation/",
       "source": "MyJoyOnline",
       "published": "2026-12-10T05:23:35.000Z",
       "summary": "The Ghana Education Service (GES) has directed all public and private basic schools within the Sunyani Traditional Area to close on Friday, December 11, 2026, to allow for the coronation of…",
       "categories": [
+        "HP News 1",
         "News",
         "Education",
         "GES",
         "Sunyani"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Amin Adam urges Northern Ghana to emulate Kwahu Easter Festival to boost tourism",
+      "link": "https://www.myjoyonline.com/amin-adam-urges-northern-ghana-to-emulate-kwahu-easter-festival-to-boost-tourism/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T05:21:00.000Z",
+      "summary": "Dr Mohammed Amin Adam, a former Minister of Finance, has urged people in Northern Ghana to take their cultural, tourism and development activities seriously as part of efforts to unlock the…",
+      "categories": [
+        "National",
+        "Amin Adam",
+        "Kwahu Easter",
+        "Northern Ghana"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Agbodza backs police crackdown on concrete mixer trucks damaging roads",
+      "link": "https://www.myjoyonline.com/agbodza-backs-police-crackdown-on-concrete-mixer-trucks-damaging-roads/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T05:14:00.000Z",
+      "summary": "The Minister for Roads and Highways, Kwame Governs Agbodza, has pledged the Ministry’s full support to the Ghana Police Service to address the growing menace of concrete mixer trucks…",
+      "categories": [
+        "HP News 2",
+        "National",
+        "Agbodza",
+        "concrete mixer",
+        "Police"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -53,6 +109,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-10T05:07:00.000Z",
       "summary": "The Ministry of Gender, Children and Social Protection is engaging national stakeholders to shape Ghana’s position ahead of the 71st session of the United Nations Commission on the Status…",
       "categories": [
+        "In Focus",
         "National",
         "Dr Agnes Naa Momo Lartey",
         "Ghana"
@@ -70,62 +127,6 @@ window.GDC_PAPERS = {
         "Ghana Medical Care Trust Fund",
         "Oxygen plant",
         "Tamale Teaching Hospital (TTH)"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "2027 Budget offers young Ghanaians no clear path to jobs – Oppong Nkrumah",
-      "link": "https://www.myjoyonline.com/2027-budget-offers-young-ghanaians-no-clear-path-to-jobs-oppong-nkrumah/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T04:50:00.000Z",
-      "summary": "Ranking Member of Parliament’s Economy and Development Committee, Kojo Oppong Nkrumah, has accused the NDC government of pursuing economic policies that deprive young Ghanaians of jobs and…",
-      "categories": [
-        "Politics",
-        "2027 Budget",
-        "Kojo Oppong Nkrumah"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Sunyani chieftaincy dispute deepens as Queen Mother rejects Yaw Agyare’s enstoolment",
-      "link": "https://www.myjoyonline.com/sunyani-chieftaincy-dispute-deepens-as-queen-mother-rejects-yaw-agyares-enstoolment/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T04:47:55.000Z",
-      "summary": "A fresh dispute has erupted over the Sunyani Omanhene Stool, with the Paramount Queen Mother, Nana Akosua Asor Duaa Brayie II, rejecting the planned coronation of Mr Yaw Agyare and…",
-      "categories": [
-        "National",
-        "News",
-        "Chief",
-        "Sunyani",
-        "Sunyani chieftancy"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Tang Palace Hotel ushers in Christmas with tree-lighting ceremony",
-      "link": "https://www.myjoyonline.com/tang-palace-hotel-ushers-in-christmas-with-tree-lighting-ceremony/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T04:39:00.000Z",
-      "summary": "Tang Palace Hotel has ushered in the Christmas season with a colourful tree-lighting ceremony, bringing together guests, tourism industry stakeholders and members of the hospitality…",
-      "categories": [
-        "Events",
-        "Regional",
-        "Christmas tree-lighting",
-        "Tang Palace Hotel"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghanaians want lifestyle audit laws to fight corruption – Mary Addah",
-      "link": "https://www.myjoyonline.com/ghanaians-want-lifestyle-audit-laws-to-fight-corruption-mary-addah/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T04:31:00.000Z",
-      "summary": "Executive Director of Transparency International Ghana, Mary Awelana Addah, says Ghanaians are keen to see the introduction of lifestyle audit laws to strengthen the fight against…",
-      "categories": [
-        "National",
-        "lifestyle audit",
-        "Mary Awelana Addah",
-        "Transparency International Ghana"
       ],
       "site": "https://www.myjoyonline.com/"
     },
