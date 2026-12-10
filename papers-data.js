@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-10T05:21:14.380Z",
+  "updated": "2026-12-10T05:26:13.603Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "GES closes Sunyani basic schools for Omanhene’s coronation",
+      "link": "https://www.myjoyonline.com/ges-closes-sunyani-basic-schools-for-omanhenes-coronation/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T05:23:35.000Z",
+      "summary": "The Ghana Education Service (GES) has directed all public and private basic schools within the Sunyani Traditional Area to close on Friday, December 11, 2026, to allow for the coronation of…",
+      "categories": [
+        "News",
+        "Education",
+        "GES",
+        "Sunyani"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "The future of money is not just digital: Rethinking the role of physical currency in Ghana",
       "link": "https://www.myjoyonline.com/the-future-of-money-is-not-just-digital-rethinking-the-role-of-physical-currency-in-ghana/",
@@ -112,20 +126,6 @@ window.GDC_PAPERS = {
         "lifestyle audit",
         "Mary Awelana Addah",
         "Transparency International Ghana"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Kasoa drivers abandon three routes after colleague’s fatal stabbing",
-      "link": "https://www.myjoyonline.com/kasoa-drivers-abandon-three-routes-after-colleagues-fatal-stabbing/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T04:18:00.000Z",
-      "summary": "Commercial transport services on three routes in Kasoa have been disrupted after drivers withdrew their vehicles in protest against the killing of a colleague allegedly attacked by a…",
-      "categories": [
-        "National",
-        "News",
-        "Commercial vehicle",
-        "Trotro"
       ],
       "site": "https://www.myjoyonline.com/"
     },
