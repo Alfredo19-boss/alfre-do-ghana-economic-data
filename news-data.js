@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-10T15:32:09.963Z",
+  "updated": "2026-12-10T15:42:08.920Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "COCOBOD begins GH¢3.2bn payment to Licensed Buying Companies – Deputy Finance Minister",
+      "link": "https://www.myjoyonline.com/cocobod-begins-gh%c2%a23-2bn-payment-to-licensed-buying-companies-deputy-finance-minister/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T15:30:52.000Z",
+      "summary": "The Ghana Cocoa Board (COCOBOD) has begun paying GH¢3.2 billion in arrears owed to Licensed Buying Companies (LBCs), Deputy Minister for Finance Thomas Nyarko Ampem has told Parliament. He…"
+    },
     {
       "title": "Ghana to invest US$1.5bn in mineral processing under Pillar 4 of New Economy- Finance Minister",
       "link": "https://www.myjoyonline.com/ghana-to-invest-us1-5bn-in-mineral-processing-under-pillar-4-of-new-economy-finance-minister/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "Ghana Business News",
       "published": "2026-12-07T06:45:58.000Z",
       "summary": "A confidential Deutsche Bank due diligence report raised concerns about Ecobank Nigeria Limited's role as a financial gatekeeper, identifying potential deficiencies and weaknesses in…"
-    },
-    {
-      "title": "Ghana: An Appealing Destination for December Holidays, But Costly Living Dwarfing this Potential",
-      "link": "https://thehighstreetjournal.com/ghana-an-appealing-destination-for-december-holidays-but-costly-living-dwarfing-this-potential/",
-      "source": "The High Street Journal",
-      "published": "2026-12-07T05:05:00.000Z",
-      "summary": "Despite Ghana’s immense cultural appeal and festive December popularity, analysis by Appiah Kusi Adomako, Esq. reveals that high flight, visa, and lodging expenses make it significantly…"
     }
   ]
 };

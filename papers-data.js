@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-10T15:32:40.839Z",
+  "updated": "2026-12-10T15:42:38.979Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,51 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "NDC executive member pays courtesy visit to Volta Regional Minister ahead of national elections",
+      "link": "https://www.myjoyonline.com/ndc-executive-member-pays-courtesy-visit-to-volta-regional-minister-ahead-of-national-elections/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T15:40:20.000Z",
+      "summary": "An Executive Member of the National Democratic Congress (NDC) from the Ketu North Constituency, Emmanuel Korby Agbevanu, has paid a courtesy visit to the Volta Regional Minister, James…",
+      "categories": [
+        "Regional",
+        "Emmanuel Korby Agevanu",
+        "Ketu North Constituency",
+        "NDC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ashigbey calls for action against Manso Akataniase chief over galamsey admission",
+      "link": "https://www.myjoyonline.com/ashigbey-calls-for-action-against-manso-akataniase-chief-over-galamsey-admission/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T15:37:25.000Z",
+      "summary": "The Convener of the Media Coalition Against Illegal Mining, Kenneth Ashigbey, has called on the state to take action against the Chief of Manso Akataniase, Nana Owusu Ababio II, following…",
+      "categories": [
+        "HP News 1",
+        "National",
+        "News",
+        "Galamsey",
+        "Kenneth Ashigbey",
+        "State"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Sweet tongues, venomous hearts, cheap loyalty and zero conviction",
+      "link": "https://www.myjoyonline.com/sweet-tongues-venomous-hearts-cheap-loyalty-and-zero-conviction/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T15:34:34.000Z",
+      "summary": "Some people have mastered the art of pretending to be loyal. Their tongues drip with honey, but their hearts harbour venom🐍. They will eulogise you to the highest heavens today and make…",
+      "categories": [
+        "Opinion",
+        "cheap loyalty",
+        "Sweet tongues",
+        "venomous hearts",
+        "zero conviction"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "COCOBOD begins GH¢3.2bn payment to Licensed Buying Companies – Deputy Finance Minister",
       "link": "https://www.myjoyonline.com/cocobod-begins-gh%c2%a23-2bn-payment-to-licensed-buying-companies-deputy-finance-minister/",
       "source": "MyJoyOnline",
@@ -29,6 +74,7 @@ window.GDC_PAPERS = {
       "categories": [
         "Agribusiness",
         "National",
+        "Top Story",
         "COCOBOD",
         "Deputy Finance Minister",
         "Licensed buying companies"
@@ -89,46 +135,6 @@ window.GDC_PAPERS = {
       "categories": [
         "Obituary",
         "Agnes Harriet Carr"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Aspire Executive Institute mentors Odorgonno SHS students on Chartered Accountancy",
-      "link": "https://www.myjoyonline.com/aspire-executive-institute-mentors-odorgonno-shs-students-on-chartered-accountancy/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T15:18:27.000Z",
-      "summary": "Aspire Executive Institute has organised a mentorship programme for business students of Odorgonno Senior High School (SHS) to encourage them to pursue professional qualifications in…",
-      "categories": [
-        "Education",
-        "Regional",
-        "Aspire Executive Institute",
-        "Odorgonno SHS"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "GHEL joins EPA-led committee to restore rivers damaged by illegal mining",
-      "link": "https://www.myjoyonline.com/ghel-joins-epa-led-committee-to-restore-rivers-damaged-by-illegal-mining/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T15:17:17.000Z",
-      "summary": "Ghana Heavy Equipment Limited (GHEL) has pledged to deploy its heavy equipment and land reclamation expertise to support efforts to restore rivers and water bodies degraded by illegal…",
-      "categories": [
-        "News",
-        "Ghana Heavy Equipment Limited",
-        "GHEL"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Accountants urged to develop strategic leadership skills for C-suite roles",
-      "link": "https://www.myjoyonline.com/accountants-urged-to-develop-strategic-leadership-skills-for-c-suite-roles/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T15:14:28.000Z",
-      "summary": "Accountants seeking to advance into executive leadership positions have been urged to develop strategic thinking, commercial awareness and effective communication skills beyond their…",
-      "categories": [
-        "National",
-        "Accountant",
-        "C-suite"
       ],
       "site": "https://www.myjoyonline.com/"
     },
