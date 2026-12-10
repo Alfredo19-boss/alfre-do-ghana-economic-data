@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-10T04:10:43.104Z",
+  "updated": "2026-12-10T04:15:42.777Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Fidelity Bank opens branches in Obuasi and Krapa-Ejisu to take network to 84",
+      "link": "https://www.myjoyonline.com/fidelity-bank-opens-branches-in-obuasi-and-krapa-ejisu-to-take-network-to-84/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T04:06:00.000Z",
+      "summary": "Fidelity Bank Ghana PLC has opened new branches in Obuasi and Krapa-Ejisu, bringing its total branch network to 84 nationwide and 16 across the Ashanti Region, as the Bank deepens its…"
+    },
     {
       "title": "Businesses told to patch systems over vulnerability in Microsoft software",
       "link": "https://www.myjoyonline.com/businesses-told-to-patch-systems-over-vulnerability-in-microsoft-software-2/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-06T08:56:04.000Z",
       "summary": "By Appiah Kusi Adomako, Esq Ghana is one of the countries many people want to visit. The Year of Return, Christmas in Ghana, and Detty December have consistently driven volumes of…"
-    },
-    {
-      "title": "How Meal Planning Around 10 Cheaper Staples Can Stretch Your Cedi as Inflation Drops to 5.4%",
-      "link": "https://thehighstreetjournal.com/how-meal-planning-around-10-cheaper-staples-can-stretch-your-cedi-as-inflation-drops-to-5-4/",
-      "source": "The High Street Journal",
-      "published": "2026-12-06T08:00:55.000Z",
-      "summary": "Ten staple foods, led by maize, apples, and Bambara beans, saw sharp price drops in November, helping households who plan meals around them stretch their cedi."
     }
   ]
 };
