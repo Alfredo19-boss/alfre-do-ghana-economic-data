@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-10T03:21:13.521Z",
+  "updated": "2026-12-10T03:26:15.109Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,18 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Authorities warn adding BBC levy to council tax could see non-payment rise",
+      "link": "https://www.myjoyonline.com/authorities-warn-adding-bbc-levy-to-council-tax-could-see-non-payment-rise/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T01:59:00.000Z",
+      "summary": "Authorities have warned against adding a levy to fund the BBC to council tax bills, saying the move could increase non-payment.",
+      "categories": [
+        "International",
+        "BBC levy"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "‘No more dresses from Dubai’, Goma finds glamour amid DR Congo war",
       "link": "https://www.myjoyonline.com/no-more-dresses-from-dubai-goma-finds-glamour-amid-dr-congo-war/",
@@ -108,25 +120,6 @@ window.GDC_PAPERS = {
         "National",
         "Daniel Domelevo",
         "Unexplained wealth"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Fidelity Bank extends GH¢1.6bn IPO deadline to December 11",
-      "link": "https://www.myjoyonline.com/fidelity-bank-ipo-deadline-extended-december-11/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T23:15:00.000Z",
-      "summary": "Fidelity Bank Ghana PLC has extended the closing date of its GH¢1.6 billion Initial Public Offering (IPO) by two working days, following disruptions to banking applications and digital…",
-      "categories": [
-        "Banking and Finance",
-        "Business",
-        "Comp. Business",
-        "HP Business 1",
-        "National",
-        "Fidelity Bank Ghana Plc",
-        "GHS 1.6 billion Initial Public Offerings",
-        "IPO",
-        "Securities and Exchanges Commission (SEC)"
       ],
       "site": "https://www.myjoyonline.com/"
     },
