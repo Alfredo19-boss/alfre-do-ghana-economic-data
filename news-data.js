@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-10T15:12:09.184Z",
+  "updated": "2026-12-10T15:22:09.258Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Asanko Gold Ghana, Rabotec Ghana Limited, to rebuild fire-ravaged Police Barracks at Manso Abore",
+      "link": "https://www.myjoyonline.com/asanko-gold-ghana-rabotec-ghana-limited-to-rebuild-fire-ravaged-police-barracks-at-manso-abore/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T15:10:16.000Z",
+      "summary": "Asanko Gold Ghana Ltd and one of its business partners, Rabotec Ghana Limited, have pledged to rebuild the police barracks at Manso Abore in the Amansie West District of the Ashanti Region…"
+    },
     {
       "title": "From the Sidelines to Mainstay: How COCOBOD is Revamping Ghana’s Coffee Industry",
       "link": "https://thehighstreetjournal.com/from-the-sidelines-to-mainstay-how-cocobod-is-revamping-ghanas-coffee-industry/",
@@ -1060,13 +1067,6 @@ window.GDC_NEWS = {
     {
       "title": "Update payroll systems to conform to new tax law – Elsie Appau-Klu",
       "link": "https://www.myjoyonline.com/update-payroll-systems-to-conform-to-new-tax-law-elsie-appau-klu/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T05:04:00.000Z",
-      "summary": "Employers and human resource (HR) professionals have been urged to urgently review their payroll systems, compensation structures, and employee tax arrangements."
-    },
-    {
-      "title": "Update payroll systems to conform with existing tax law – Elsie Appau-Klu",
-      "link": "https://www.myjoyonline.com/update-payroll-systems-to-conform-with-existing-tax-law-elsie-appau-klu/",
       "source": "MyJoyOnline",
       "published": "2026-12-07T05:04:00.000Z",
       "summary": "Employers and human resource (HR) professionals have been urged to urgently review their payroll systems, compensation structures, and employee tax arrangements."

@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-10T15:12:39.996Z",
+  "updated": "2026-12-10T15:22:39.017Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,71 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Minority warns of imminent collapse of cocoa buying companies over unpaid debts",
+      "link": "https://www.myjoyonline.com/minority-warns-of-imminent-collapse-of-cocoa-buying-companies-over-unpaid-debts/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T15:22:01.000Z",
+      "summary": "The Minority in Parliament has warned of an imminent collapse of some Licensed Buying Companies (LBCs) over the failure of the Ghana Cocoa Board (COCOBOD) to settle outstanding debts owed…",
+      "categories": [
+        "Politics",
+        "Cocoa",
+        "Frank Annoh-Dompreh"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Agnes Harriet Carr",
+      "link": "https://www.myjoyonline.com/agnes-harriet-carr/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T15:20:11.000Z",
+      "summary": "Announcement of Death “I fought the good fight, I finished my race and kept the faith.” – 2 Timothy 4:7 It is with great sadness we announce the passing of Agnes Harriet Carr (Nee Savage)…",
+      "categories": [
+        "Obituary",
+        "Agnes Harriet Carr"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Aspire Executive Institute mentors Odorgonno SHS students on Chartered Accountancy",
+      "link": "https://www.myjoyonline.com/aspire-executive-institute-mentors-odorgonno-shs-students-on-chartered-accountancy/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T15:18:27.000Z",
+      "summary": "Aspire Executive Institute has organised a mentorship programme for business students of Odorgonno Senior High School (SHS) to encourage them to pursue professional qualifications in…",
+      "categories": [
+        "Education",
+        "Regional",
+        "Aspire Executive Institute",
+        "Odorgonno SHS"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "GHEL joins EPA-led committee to restore rivers damaged by illegal mining",
+      "link": "https://www.myjoyonline.com/ghel-joins-epa-led-committee-to-restore-rivers-damaged-by-illegal-mining/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T15:17:17.000Z",
+      "summary": "Ghana Heavy Equipment Limited (GHEL) has pledged to deploy its heavy equipment and land reclamation expertise to support efforts to restore rivers and water bodies degraded by illegal…",
+      "categories": [
+        "News",
+        "Ghana Heavy Equipment Limited",
+        "GHEL"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Accountants urged to develop strategic leadership skills for C-suite roles",
+      "link": "https://www.myjoyonline.com/accountants-urged-to-develop-strategic-leadership-skills-for-c-suite-roles/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T15:14:28.000Z",
+      "summary": "Accountants seeking to advance into executive leadership positions have been urged to develop strategic thinking, commercial awareness and effective communication skills beyond their…",
+      "categories": [
+        "National",
+        "Accountant",
+        "C-suite"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "GH¢8bn COCOBOD debt threatens cocoa buying companies – Minority",
       "link": "https://www.myjoyonline.com/gh%c2%a28bn-cocobod-debt-threatens-cocoa-buying-companies-minority/",
@@ -53,80 +118,6 @@ window.GDC_PAPERS = {
       "summary": "The Centre for Democratic Development Ghana(CDD-Ghana) has called for stronger human rights institutions and greater accountability from public authorities, warning that many citizens…",
       "categories": [
         "News"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "NRSA cautions motorists against using high beams during harmattan",
-      "link": "https://www.myjoyonline.com/nrsa-cautions-motorists-against-using-high-beams-during-harmattan/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T14:53:54.000Z",
-      "summary": "The National Road Safety Authority (NRSA) has cautioned motorists against using high-beam headlights during the harmattan season, warning that the practice could worsen visibility and…",
-      "categories": [
-        "National",
-        "News",
-        "Harmattan",
-        "hazy conditions",
-        "high-beam headlights",
-        "NRSA"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "NPP dissociates itself from Collins Amankwah’s comments on BoG, refers him to the disciplinary committee",
-      "link": "https://www.myjoyonline.com/npp-dissociates-itself-from-collins-amankwahs-comments-on-bog-refers-him-to-the-disciplinary-committee/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T14:50:34.000Z",
-      "summary": "The New Patriotic Party (NPP) has dissociated itself from comments made by its Deputy Director of Intelligence and Security, Collins Owusu Amankwah, on calls for the dismissal of Bank of…",
-      "categories": [
-        "News",
-        "Politics",
-        "BoG",
-        "Collins Amankwah",
-        "NPP"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana needs long-term housing policy to prevent abandoned projects – Economist",
-      "link": "https://www.myjoyonline.com/ghana-needs-long-term-housing-policy-to-prevent-abandoned-projects-economist/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T14:49:01.000Z",
-      "summary": "Policy analyst and economist Dr Peter Tekper has called for a national housing policy that transcends political party manifestoes, arguing that Ghana's housing challenges will persist…",
-      "categories": [
-        "National",
-        "News",
-        "Dr Peter Tekper",
-        "National Housing Policy",
-        "political manifestoes"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Flow Mineral Water urges FDA to intensify quality checks on locally produced drinking water",
-      "link": "https://www.myjoyonline.com/flow-mineral-water-urges-fda-to-intensify-quality-checks-on-locally-produced-drinking-water/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T14:43:39.000Z",
-      "summary": "The Head of Public Relations at Flow Natural Mineral Water, Rev. Isaac Honor, has called on the Food and Drugs Authority (FDA) to intensify quality control checks on locally produced…",
-      "categories": [
-        "News",
-        "FDA",
-        "Flow Natural Mineral Water",
-        "locally produced water"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Kabila’s rebels ask Burundi to stay out of DR Congo conflict",
-      "link": "https://www.myjoyonline.com/kabilas-rebels-ask-burundi-to-stay-out-of-dr-congo-conflict/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T14:38:04.000Z",
-      "summary": "Rebel leaders from a movement led by former DR Congo President Joseph Kabila say they have secured assurances of neutrality from Burundi in the conflict in eastern Democratic Republic of…",
-      "categories": [
-        "International",
-        "Burundi",
-        "DR Congo",
-        "Kabila"
       ],
       "site": "https://www.myjoyonline.com/"
     },
