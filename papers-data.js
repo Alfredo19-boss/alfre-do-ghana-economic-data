@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-10T17:57:42.500Z",
+  "updated": "2026-12-10T18:07:42.665Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,12 +21,57 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Poor access hampered firefighting efforts at Akwatialine-Bombay blaze – GNFS",
+      "link": "https://www.myjoyonline.com/poor-access-hampered-firefighting-efforts-at-akwatialine-bombay-blaze-gnfs/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T17:56:05.000Z",
+      "summary": "The Ghana National Fire Service (GNFS) has blamed poor accessibility for delayed efforts in controlling the spread of a fire outbreak at the Akwatialine-Bombay suburb of Kumasi.",
+      "categories": [
+        "Regional",
+        "Akwatialine fire",
+        "GNFS"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Fight against disinformation must not undermine press freedom – Ibn Chambas",
+      "link": "https://www.myjoyonline.com/fight-against-disinformation-must-not-undermine-press-freedom-ibn-chambas/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T17:53:52.000Z",
+      "summary": "Former President of the ECOWAS Commission, Dr Mohamed Ibn Chambas, has cautioned West African governments against using the fight against disinformation as a justification to restrict press…",
+      "categories": [
+        "National",
+        "News",
+        "disinformation",
+        "Dr. Ibn Chambas",
+        "Press Freedom"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "“Too little, too late”: Cocoa buyers say COCOBOD’s GH¢3.2bn not enough to clear GH¢8.6bn arrears",
+      "link": "https://www.myjoyonline.com/too-little-too-late-cocoa-buyers-say-cocobods-gh%c2%a23-2bn-not-enough-to-clear-gh%c2%a28-6bn-arrears/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T17:53:06.000Z",
+      "summary": "Ghana's cocoa buyers and marketers say government's GH¢3.2 billion payment to clear part of what the Ghana Cocoa Board (COCOBOD) owes them is \"too little, too late\". Chief Executive of the…",
+      "categories": [
+        "Analysis",
+        "Business",
+        "HP Research 1",
+        "National",
+        "cocoa buyers",
+        "COCOBOD"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Ghana will maintain ties with Burkina Faso despite terrorist attack on tomato traders – Mahama",
       "link": "https://www.myjoyonline.com/ghana-will-maintain-ties-with-burkina-faso-despite-terrorist-attack-on-tomato-traders-mahama/",
       "source": "MyJoyOnline",
       "published": "2026-12-10T17:45:30.000Z",
       "summary": "President John Dramani Mahama has reaffirmed Ghana’s commitment to maintaining strong relations with Burkina Faso despite security challenges in the country, including the killing of…",
       "categories": [
+        "HP News 1",
         "National",
         "Politics",
         "Burkina Faso",
@@ -101,50 +146,29 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
+      "title": "Amin Adam accuses GoldBod of falling short of $800m forex sales target in November",
+      "link": "https://www.myjoyonline.com/amin-adam-accuses-goldbod-of-falling-short-of-800m-forex-sales-target-in-november/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T17:15:00.000Z",
+      "summary": "Former Finance Minister Dr Mohammed Amin Adam has accused the Ghana Gold Board (GoldBod) of falling significantly short of its promised foreign exchange sales to commercial banks in…",
+      "categories": [
+        "National",
+        "Amin Adam",
+        "Goldbod"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "583 cases of online gender-based violence recorded across five platforms – GJA Vice President",
       "link": "https://www.myjoyonline.com/583-cases-of-online-gender-based-violence-recorded-across-five-platforms-gja-vice-president/",
       "source": "MyJoyOnline",
       "published": "2026-12-10T17:04:48.000Z",
       "summary": "The Vice President of the Ghana Journalists Association (GJA), Rebecca Ekpe, has called for stronger media intervention against online gender-based violence following the recording of 583…",
       "categories": [
-        "HP News 3",
+        "In Focus",
         "National",
         "Gender-Based Violence",
         "GJA"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Number of advertised jobs rises by 22% year-on-year as of September 2026",
-      "link": "https://www.myjoyonline.com/number-of-advertised-jobs-rises-by-22-year-on-year-as-of-september-2026/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T17:03:35.000Z",
-      "summary": "In total, 3,456 job adverts were recorded in September 2026, compared with 2,831 for the same period in 2025.",
-      "categories": [
-        "Business",
-        "Economy",
-        "advertised jobs",
-        "BoG",
-        "MPR",
-        "Online",
-        "Pension contributors",
-        "print",
-        "SSNIT"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "JoyNews Republic Bank Habitat Fair 2026 opens Friday with over 85 exhibitors showcasing housing solutions",
-      "link": "https://www.myjoyonline.com/joynews-republic-bank-habitat-fair-2026-opens-friday-with-over-85-exhibitors-showcasing-housing-solutions/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T17:01:48.000Z",
-      "summary": "The 2026 JoyNews Republic Bank Habitat Fair is set to begin on Friday, December 11, at the forecourt of the State House in Accra, with more than 85 exhibitors expected to showcase products…",
-      "categories": [
-        "Business",
-        "Events",
-        "In Focus",
-        "National",
-        "JoyNews Republic Bank Habitat Fair 2026"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -159,40 +183,6 @@ window.GDC_PAPERS = {
         "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Passenger arrivals increased by 41% year-on-year in nine months of 2026",
-      "link": "https://www.myjoyonline.com/passenger-arrivals-increased-by-41-year-on-year-in-nine-months-of-2026/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T16:53:25.000Z",
-      "summary": "According to the November 2026 Monetary Policy Report, on a month-on-month basis, however, passenger arrivals declined by 6.1% in September 2026, compared with the 154,079 arrivals recorded…",
-      "categories": [
-        "Business",
-        "Economy",
-        "Airport",
-        "BoG",
-        "Laden container traffic",
-        "Passenger Arrivals",
-        "Ports activity"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ejisu police investigate suspected murder of teenager found in water tank",
-      "link": "https://www.myjoyonline.com/ejisu-police-investigate-suspected-murder-of-teenager-found-in-water-tank/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T16:50:16.000Z",
-      "summary": "Police in Ejisu in the Ashanti Region have launched a murder investigation following the death of a 17-year-old boy whose body was found in an abandoned plastic water tank at Asotwe. The…",
-      "categories": [
-        "Crime",
-        "HP News 1",
-        "Regional",
-        "Asotwe",
-        "Murder",
-        "Police",
-        "Water tank"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Hawa Koomson clarifies Agbogbloshie remarks, says comments were not intended to promote one religion over another",

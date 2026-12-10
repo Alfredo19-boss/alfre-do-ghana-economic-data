@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-10T17:57:09.635Z",
+  "updated": "2026-12-10T18:07:10.985Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Africa’s Green Transition Must Deliver Jobs, Reliable Power and Industrial Growth – Ashigbey",
+      "link": "https://thehighstreetjournal.com/africas-green-transition-must-deliver-jobs-energy-access-and-local-industrial-growth/",
+      "source": "The High Street Journal",
+      "published": "2026-12-10T18:00:00.000Z",
+      "summary": "Africa must align its green transition with energy access, industrialisation and decent employment, while strengthening local mineral processing, technical skills and affordable financing…"
+    },
     {
       "title": "“Too little, too late”: Cocoa buyers say COCOBOD’s GH¢3.2bn not enough to clear GH¢8.6bn arrears",
       "link": "https://www.myjoyonline.com/too-little-too-late-cocoa-buyers-say-cocobods-gh%c2%a23-2bn-not-enough-to-clear-gh%c2%a28-6bn-arrears/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-07T09:59:53.000Z",
       "summary": "An Executive Member of the Shipowners and Agents Association of Ghana (SOAAG), Mr. Adam Imoru Ayarna has called for a transparent and commercially informed framework for regulating shipping…"
-    },
-    {
-      "title": "Port congestion is a shared industry challenge – shipping lines say",
-      "link": "https://www.myjoyonline.com/port-congestion-is-a-shared-industry-challenge-shipping-lines-say/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T09:53:32.000Z",
-      "summary": "The Shipowners and Agents Association of Ghana (SOAAG) has rejected suggestions that shipping lines are solely responsible for congestion and the accumulation of empty containers at the…"
     }
   ]
 };
