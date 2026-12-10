@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-10T03:26:15.109Z",
+  "updated": "2026-12-10T03:31:14.041Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "EU institutions agree on legal framework for digital euro",
+      "link": "https://www.myjoyonline.com/eu-institutions-agree-on-legal-framework-for-digital-euro/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T02:06:00.000Z",
+      "summary": "The Council of the European Union said on Thursday it had reached a deal with the European Parliament on legislation governing a digital euro ​and cash safeguards, including caps on the…",
+      "categories": [
+        "International",
+        "Digital euro",
+        "EU"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Authorities warn adding BBC levy to council tax could see non-payment rise",
       "link": "https://www.myjoyonline.com/authorities-warn-adding-bbc-levy-to-council-tax-could-see-non-payment-rise/",
@@ -107,19 +120,6 @@ window.GDC_PAPERS = {
         "National",
         "Corruption",
         "Daniel Domelevo"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Domelevo dismisses fears over burden of proof in unexplained wealth cases",
-      "link": "https://www.myjoyonline.com/domelevo-dismisses-fears-over-burden-of-proof-in-unexplained-wealth-cases/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T23:33:00.000Z",
-      "summary": "Former Auditor-General and Board Chairman of the Economic and Organised Crime Office (EOCO), Daniel Domelevo, has dismissed concerns that requiring individuals to explain the source of…",
-      "categories": [
-        "National",
-        "Daniel Domelevo",
-        "Unexplained wealth"
       ],
       "site": "https://www.myjoyonline.com/"
     },
