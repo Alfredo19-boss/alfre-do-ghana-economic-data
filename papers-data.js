@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-10T02:26:17.900Z",
+  "updated": "2026-12-10T02:51:14.452Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -87,6 +87,19 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "Public officers can enrich themselves without breaking procurement laws – Domelevo",
+      "link": "https://www.myjoyonline.com/public-officers-can-enrich-themselves-without-breaking-procurement-laws-domelevo/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T22:35:00.000Z",
+      "summary": "Former Auditor-General and Board Chairman of the Economic and Organised Crime Office (EOCO), Daniel Domelevo, has warned that public officers can exploit weaknesses in the procurement…",
+      "categories": [
+        "National",
+        "Daniel Domelevo",
+        "procurement laws"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Former NBA star Malik Beasley pleads guilty in sports betting case",
       "link": "https://www.myjoyonline.com/former-nba-star-malik-beasley-pleads-guilty-in-sports-betting-case/",
       "source": "MyJoyOnline",
@@ -127,19 +140,6 @@ window.GDC_PAPERS = {
         "International",
         "Princess Diana",
         "Revenge dress"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
-      "link": "https://www.myjoyonline.com/megaspeed-denies-links-to-man-accused-of-diverting-nvidia-chips-to-china/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T21:54:00.000Z",
-      "summary": "Megaspeed has denied it has any ties to a man accused of smuggling billions of dollars' worth of Nvidia chips into China.",
-      "categories": [
-        "International",
-        "Megaspeed",
-        "Nvidia"
       ],
       "site": "https://www.myjoyonline.com/"
     },
