@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-10T18:57:39.505Z",
+  "updated": "2026-12-10T19:07:40.724Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "From Republic Bank to Clifton Homes: Companies showcasing housing solutions at JoyNews Habitat Fair",
+      "link": "https://www.myjoyonline.com/from-republic-bank-to-clifton-homes-companies-showcasing-housing-solutions-at-joynews-habitat-fair/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T18:58:32.000Z",
+      "summary": "The 2026 Republic Bank JoyNews Habitat Fair is bringing together property developers, financial institutions, construction companies and home-service providers to offer prospective…",
+      "categories": [
+        "News",
+        "Habitat Fair",
+        "JoyNews",
+        "Mortgages",
+        "Solar Systems"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Military action alone cannot end Sahel insecurity – Mahama",
       "link": "https://www.myjoyonline.com/military-action-alone-cannot-end-sahel-insecurity-mahama/",
@@ -64,7 +79,7 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Parliament Summons Communications Minister over MTN network outage",
+      "title": "Parliament Summons Communication Minister over MTN network outage",
       "link": "https://www.graphic.com.gh/news/general-news/parliament-summons-communications-minister-over-mtn-network-outage.html",
       "source": "Daily Graphic",
       "published": "2026-12-10T18:38:21.000Z",
@@ -163,24 +178,6 @@ window.GDC_PAPERS = {
         "disinformation",
         "Dr. Ibn Chambas",
         "Press Freedom"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "“Too little, too late” – Cocoa buyers say COCOBOD’s GH¢3.2bn not enough to clear GH¢8.6bn arrears",
-      "link": "https://www.myjoyonline.com/too-little-too-late-cocoa-buyers-say-cocobods-gh3-2bn-not-enough-to-clear-gh8-6bn-arrears/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T17:53:06.000Z",
-      "summary": "Ghana's cocoa buyers and marketers say government's GH¢3.2 billion payment to clear part of what the Ghana Cocoa Board (COCOBOD) owes them is \"too little, too late\". Chief Executive of the…",
-      "categories": [
-        "Analysis",
-        "Business",
-        "HP News 1",
-        "HP Research 1",
-        "National",
-        "cocoa buyers",
-        "cocoa marketers Ghana",
-        "COCOBOD"
       ],
       "site": "https://www.myjoyonline.com/"
     },
