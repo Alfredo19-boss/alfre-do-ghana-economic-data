@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-10T05:46:15.007Z",
+  "updated": "2026-12-10T05:56:13.467Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,48 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Saankara leads Okai Mintah by 22 points in NDC youth organiser contest",
+      "link": "https://www.myjoyonline.com/saankara-leads-okai-mintah-by-22-points-in-ndc-youth-organiser-contest/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T05:49:00.000Z",
+      "summary": "Basiera Saankara is ahead of Emmanuel Okai Mintah in the race for the National Democratic Congress (NDC) National Youth Organiser position, with a 22-percentage-point lead among committed…",
+      "categories": [
+        "National",
+        "NDC",
+        "Okai Mintah",
+        "Saankara"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "More kids on Instagram and TikTok than before Australia’s social media ban, survey shows",
+      "link": "https://www.myjoyonline.com/more-kids-on-instagram-and-tiktok-than-before-australias-social-media-ban-survey-shows/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T05:49:00.000Z",
+      "summary": "More Australian kids were using platforms like Instagram and TikTok six months after Australia's social media ban for children began than before it, according to a report by the country's…",
+      "categories": [
+        "International",
+        "Australia",
+        "Instagram",
+        "Social media ban",
+        "TikTok"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Interior Minister announces vehicle seizures over unpaid TraffiTech fines",
+      "link": "https://www.myjoyonline.com/interior-minister-announces-vehicle-seizures-over-unpaid-traffitech-fines/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T05:44:00.000Z",
+      "summary": "The Interior Minister, Mohammed Mubarak Muntaka, has announced plans for the police to clamp down on motorists who fail to pay fines issued under the TraffiTech automated traffic…",
+      "categories": [
+        "National",
+        "Muntaka",
+        "TraffiTech"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "2027 Budget: Behind the GH¢48bn headline, three million children still wait for a classroom (Part 1)",
       "link": "https://www.myjoyonline.com/2027-budget-behind-the-gh%c2%a248bn-headline-three-million-children-still-wait-for-a-classroom-part-1/",
@@ -49,6 +91,19 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "Vice President presents 226 Pick-up vehicles to Coordinating Directors to boost local governance",
+      "link": "https://www.myjoyonline.com/vice-president-presents-226-pick-up-vehicles-to-coordinating-directors-to-boost-local-governance/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T05:39:00.000Z",
+      "summary": "Vice President Prof. Naana Jane Opoku-Agyemang has presented Great Wall pick-up vehicles to Metropolitan, Municipal and District Coordinating Directors nationwide to strengthen local…",
+      "categories": [
+        "National",
+        "Mahama Ayariga",
+        "Vice President"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "WPV urges Mahama to reaffirm commitment to constitutional term limit",
       "link": "https://www.myjoyonline.com/wpv-urges-mahama-to-reaffirm-commitment-to-constitutional-term-limit/",
       "source": "MyJoyOnline",
@@ -71,63 +126,6 @@ window.GDC_PAPERS = {
         "National",
         "AU",
         "Mahama"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana’s next energy challenge: Building a financially sustainable power sector",
-      "link": "https://www.myjoyonline.com/ghanas-next-energy-challenge-building-a-financially-sustainable-power-sector/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T05:25:00.000Z",
-      "summary": "Over the past decade, Ghana's power sector has undergone a significant transformation",
-      "categories": [
-        "Opinion",
-        "Power Sector",
-        "Priscilla Agyare"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "GES closes Sunyani basic schools for Omanhene’s coronation",
-      "link": "https://www.myjoyonline.com/ges-closes-sunyani-basic-schools-for-omanhenes-coronation/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T05:23:35.000Z",
-      "summary": "The Ghana Education Service (GES) has directed all public and private basic schools within the Sunyani Traditional Area to close on Friday, December 11, 2026, to allow for the coronation of…",
-      "categories": [
-        "HP News 1",
-        "News",
-        "Education",
-        "GES",
-        "Sunyani"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Amin Adam urges Northern Ghana to emulate Kwahu Easter Festival to boost tourism",
-      "link": "https://www.myjoyonline.com/amin-adam-urges-northern-ghana-to-emulate-kwahu-easter-festival-to-boost-tourism/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T05:21:00.000Z",
-      "summary": "Dr Mohammed Amin Adam, a former Minister of Finance, has urged people in Northern Ghana to take their cultural, tourism and development activities seriously as part of efforts to unlock the…",
-      "categories": [
-        "National",
-        "Amin Adam",
-        "Kwahu Easter",
-        "Northern Ghana"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Agbodza backs police crackdown on concrete mixer trucks damaging roads",
-      "link": "https://www.myjoyonline.com/agbodza-backs-police-crackdown-on-concrete-mixer-trucks-damaging-roads/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T05:14:00.000Z",
-      "summary": "The Minister for Roads and Highways, Kwame Governs Agbodza, has pledged the Ministry’s full support to the Ghana Police Service to address the growing menace of concrete mixer trucks…",
-      "categories": [
-        "HP News 2",
-        "National",
-        "Agbodza",
-        "concrete mixer",
-        "Police"
       ],
       "site": "https://www.myjoyonline.com/"
     },
