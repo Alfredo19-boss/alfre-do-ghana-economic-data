@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-10T04:51:13.594Z",
+  "updated": "2026-12-10T05:01:14.458Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -77,6 +77,20 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "Kasoa drivers abandon three routes after colleague’s fatal stabbing",
+      "link": "https://www.myjoyonline.com/kasoa-drivers-abandon-three-routes-after-colleagues-fatal-stabbing/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T04:18:00.000Z",
+      "summary": "Commercial transport services on three routes in Kasoa have been disrupted after drivers withdrew their vehicles in protest against the killing of a colleague allegedly attacked by a…",
+      "categories": [
+        "National",
+        "News",
+        "Commercial vehicle",
+        "Trotro"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Britain probes Meta over access for rival AI agents on WhatsApp",
       "link": "https://www.myjoyonline.com/britain-probes-meta-over-access-for-rival-ai-agents-on-whatsapp/",
       "source": "MyJoyOnline",
@@ -114,18 +128,6 @@ window.GDC_PAPERS = {
       "categories": [
         "International",
         "US deportation"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "US House votes to avert shutdown as Senate fails to advance its own package",
-      "link": "https://www.myjoyonline.com/us-house-votes-to-avert-shutdown-as-senate-fails-to-advance-its-own-package/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T03:45:00.000Z",
-      "summary": "The US House of Representatives on Wednesday overwhelmingly approved a spending bill to extend government funding ‌past a Friday deadline, while the Senate failed to advance its own…",
-      "categories": [
-        "International",
-        "US Government shutdown"
       ],
       "site": "https://www.myjoyonline.com/"
     },
