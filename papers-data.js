@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-10T18:17:41.749Z",
+  "updated": "2026-12-10T18:27:41.195Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,33 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Police arrest two over 355 slabs of suspected cannabis, reject GH¢50,000 bribe",
+      "link": "https://www.graphic.com.gh/news/general-news/police-arrest-two-over-355-slabs-of-suspected-cannabis-reject-ghc50-000-bribe.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-10T18:25:56.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Ghana will not abandon Burkina Faso, Mali and Niger despite ECOWAS exit – Mahama",
+      "link": "https://www.myjoyonline.com/ghana-will-not-abandon-burkina-faso-mali-and-niger-despite-ecowas-exit-mahama/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T18:17:23.000Z",
+      "summary": "President John Dramani Mahama has reaffirmed Ghana’s commitment to maintaining diplomatic, economic and security relations with Burkina Faso, despite its withdrawal from the Economic…",
+      "categories": [
+        "National",
+        "Burkina Faso",
+        "ECOWAS",
+        "Ghana",
+        "Niger",
+        "Sahel States"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "'AI cannot replace compassion': NHIA charges inducted specialists",
       "link": "https://www.graphic.com.gh/news/health/ai-cannot-replace-compassion-nhia-charges-inducted-specialists.html",
@@ -68,9 +95,11 @@ window.GDC_PAPERS = {
       "categories": [
         "Analysis",
         "Business",
+        "HP News 1",
         "HP Research 1",
         "National",
         "cocoa buyers",
+        "cocoa marketers Ghana",
         "COCOBOD"
       ],
       "site": "https://www.myjoyonline.com/"
@@ -98,7 +127,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-10T17:45:30.000Z",
       "summary": "President John Dramani Mahama has reaffirmed Ghana’s commitment to maintaining strong relations with Burkina Faso despite security challenges in the country, including the killing of…",
       "categories": [
-        "HP News 1",
+        "HP News 4",
         "National",
         "Politics",
         "Burkina Faso",
@@ -171,19 +200,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Amin Adam accuses GoldBod of falling short of $800m forex sales target in November",
-      "link": "https://www.myjoyonline.com/amin-adam-accuses-goldbod-of-falling-short-of-800m-forex-sales-target-in-november/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T17:15:00.000Z",
-      "summary": "Former Finance Minister Dr Mohammed Amin Adam has accused the Ghana Gold Board (GoldBod) of falling significantly short of its promised foreign exchange sales to commercial banks in…",
-      "categories": [
-        "National",
-        "Amin Adam",
-        "Goldbod"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Pres Mahama begins three-day state visit to Burkina Faso",
@@ -307,17 +323,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/gra-commissioner-commends-airport-customs-officers-over-efficient-passenger-handling-projecting-ghanas-image.html",
       "source": "Daily Graphic",
       "published": "2026-12-10T09:34:31.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Government repatriates remains of Ghanaian woman who died shortly after arriving in China",
-      "link": "https://www.graphic.com.gh/news/general-news/government-repatriates-remains-of-ghanaian-woman-who-died-shortly-after-arriving-in-china.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-10T09:34:11.000Z",
       "summary": "",
       "categories": [
         "General News"
