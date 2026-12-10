@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-10T19:17:41.055Z",
+  "updated": "2026-12-10T19:22:38.015Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,35 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Mahama calls for immediate end to Sudan war",
+      "link": "https://www.myjoyonline.com/mahama-calls-for-immediate-end-to-sudan-war/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T19:16:10.000Z",
+      "summary": "President John Dramani Mahama has called for an immediate end to the protracted conflict in Sudan, describing the war as senseless and urging efforts to restore peace in the country.",
+      "categories": [
+        "National",
+        "humanitarian crises",
+        "Sudan",
+        "War"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Parliament summons Communications Minister, MTN and NCA over network disruption",
+      "link": "https://www.myjoyonline.com/parliament-summons-communications-minister-mtn-and-nca-over-network-disruption/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T19:14:54.000Z",
+      "summary": "Parliament has directed the Minister of Communication, Digital Technology and Innovations, Samuel Nartey George, to brief the House on the nationwide telecommunications network disruption…",
+      "categories": [
+        "National",
+        "News",
+        "Communications Minister",
+        "MTN network outage",
+        "Parliament"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "EPA to designate all rivers in Ghana as protected areas in 2027",
       "link": "https://www.myjoyonline.com/epa-to-designate-all-rivers-in-ghana-as-protected-areas-in-2027/",
@@ -144,22 +173,6 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Ghana will not abandon Burkina Faso, Mali and Niger despite ECOWAS exit – Mahama",
-      "link": "https://www.myjoyonline.com/ghana-will-not-abandon-burkina-faso-mali-and-niger-despite-ecowas-exit-mahama/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T18:17:23.000Z",
-      "summary": "President John Dramani Mahama has reaffirmed Ghana’s commitment to maintaining diplomatic, economic and security relations with Burkina Faso, despite its withdrawal from the Economic…",
-      "categories": [
-        "National",
-        "Burkina Faso",
-        "ECOWAS",
-        "Ghana",
-        "Niger",
-        "Sahel States"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "'AI cannot replace compassion': NHIA charges inducted specialists",
       "link": "https://www.graphic.com.gh/news/health/ai-cannot-replace-compassion-nhia-charges-inducted-specialists.html",
       "source": "Daily Graphic",
@@ -169,19 +182,6 @@ window.GDC_PAPERS = {
         "Health"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Poor access hampered firefighting efforts at Akwatialine-Bombay blaze – GNFS",
-      "link": "https://www.myjoyonline.com/poor-access-hampered-firefighting-efforts-at-akwatialine-bombay-blaze-gnfs/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T17:56:05.000Z",
-      "summary": "The Ghana National Fire Service (GNFS) has blamed poor accessibility for delayed efforts in controlling the spread of a fire outbreak at the Akwatialine-Bombay suburb of Kumasi.",
-      "categories": [
-        "Regional",
-        "Akwatialine fire",
-        "GNFS"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Sunyani schools to close for Paramount Chief's coronation",
