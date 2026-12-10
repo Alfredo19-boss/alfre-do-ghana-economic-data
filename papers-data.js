@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-10T20:22:42.643Z",
+  "updated": "2026-12-10T20:47:48.191Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Attijariwafa Bank’s 55.22% stake purchase triggers takeover offer for Société Générale Ghana shareholders",
+      "link": "https://www.myjoyonline.com/attijariwafa-banks-55-22-stake-purchase-triggers-takeover-offer-for-societe-generale-ghana-shareholders/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T20:43:08.000Z",
+      "summary": "Attijariwafa Bank (AWB) has announced plans to acquire a 55.22% stake in Société Générale Ghana PLC (SGG) from SG Financial Services Holding, a transaction that will trigger a mandatory…",
+      "categories": [
+        "Banking and Finance",
+        "Business",
+        "Economy",
+        "Attijariwafa Bank",
+        "Société Générale Ghana PLC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Asamoah Gyan sees glimpse of himself in 15-year-old nephew",
       "link": "https://www.myjoyonline.com/asamoah-gyan-sees-glimpse-of-himself-in-15-year-old-nephew/",
@@ -108,19 +123,6 @@ window.GDC_PAPERS = {
     {
       "title": "Wa NJA College of Education converts Principal’s bungalow into hostel amid accommodation pressure",
       "link": "https://www.myjoyonline.com/wa-nja-college-of-education-converts-principals-bungalow-into-hostel-amid-accommodation-pressure/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T19:30:18.000Z",
-      "summary": "Nusrat Jahan Ahmadiyya College of Education in Wa has matriculated 454 freshers for the 2026/2027 academic year amid growing pressure on its accommodation facilities.",
-      "categories": [
-        "Regional",
-        "Freshers",
-        "Nusrat Jahan Ahmadiyya College of Education"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Wa College of Education converts Principal’s bungalow into hostel amid accommodation pressure",
-      "link": "https://www.myjoyonline.com/wa-college-of-education-converts-principals-bungalow-into-hostel-amid-accommodation-pressure/",
       "source": "MyJoyOnline",
       "published": "2026-12-10T19:30:18.000Z",
       "summary": "Nusrat Jahan Ahmadiyya College of Education in Wa has matriculated 454 freshers for the 2026/2027 academic year amid growing pressure on its accommodation facilities.",
