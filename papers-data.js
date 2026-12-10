@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-10T04:06:13.681Z",
+  "updated": "2026-12-10T04:11:13.910Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Fidelity Bank opens branches in Obuasi and Krapa-Ejisu to take network to 84",
+      "link": "https://www.myjoyonline.com/fidelity-bank-opens-branches-in-obuasi-and-krapa-ejisu-to-take-network-to-84/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T04:06:00.000Z",
+      "summary": "Fidelity Bank Ghana PLC has opened new branches in Obuasi and Krapa-Ejisu, bringing its total branch network to 84 nationwide and 16 across the Ashanti Region, as the Bank deepens its…",
+      "categories": [
+        "Banking and Finance",
+        "National",
+        "Fidelity Bank",
+        "Krapa-Ejisu",
+        "Obuasi"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Supreme Court seems inclined to allow Trump ‘third-country’ deportations, but may set limits",
       "link": "https://www.myjoyonline.com/supreme-court-seems-inclined-to-allow-trump-third-country-deportations-but-may-set-limits/",
@@ -105,21 +120,6 @@ window.GDC_PAPERS = {
         "National",
         "Dream Car Promo",
         "Telecel Ghana"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Nvidia cuts Jensen Huang’s salary to $1 and warns of potential fines after alleged China spy scandal",
-      "link": "https://www.myjoyonline.com/bawumia-bagbin-and-chiefs-from-ghana-and-burkina-faso-bid-farewell-to-lawra-paramount-chief/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T03:03:47.000Z",
-      "summary": "Nvidia has cut Jensen Huang's salary to $1 after reinstating him as chief executive and warned it may face large fines for potential breaches of US export restrictions, new filings show.",
-      "categories": [
-        "International",
-        "National",
-        "News",
-        "Huang",
-        "Nvidia"
       ],
       "site": "https://www.myjoyonline.com/"
     },
