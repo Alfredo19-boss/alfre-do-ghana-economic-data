@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-10T03:56:13.690Z",
+  "updated": "2026-12-10T04:01:14.179Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -30,6 +30,19 @@ window.GDC_PAPERS = {
         "News",
         "disead",
         "Ghan"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Domelevo makes case for investigating public officers whose wealth exceeds their income",
+      "link": "https://www.myjoyonline.com/domelevo-makes-case-for-investigating-public-officers-whose-wealth-exceeds-their-income/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T03:34:00.000Z",
+      "summary": "Former Auditor-General and Board Chairman of the Economic and Organised Crime Office (EOCO), Daniel Domelevo, has made a strong case for investigating public officers whose accumulated…",
+      "categories": [
+        "National",
+        "Daniel Domelevo",
+        "lifestyle audit"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -101,32 +114,15 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Businesses told to patch systems over vulnerability in Microsoft software",
-      "link": "https://www.myjoyonline.com/businesses-told-to-patch-systems-over-vulnerability-in-microsoft-software-2/",
+      "title": "The potential of AI in healthcare administration",
+      "link": "https://www.myjoyonline.com/the-potential-of-ai-in-healthcare-administration/",
       "source": "MyJoyOnline",
-      "published": "2026-12-10T02:51:19.000Z",
-      "summary": "Businesses in the UK have been told to take \"immediate action\" over a \"critical vulnerability\" with a Microsoft software platform.",
+      "published": "2026-12-10T02:51:28.000Z",
+      "summary": "When you talk about AI in healthcare, the conversation will almost certainly focus on disease diagnosis and treatment. Some of the most impactful applications of AI may actually be in…",
       "categories": [
-        "Business",
-        "News",
-        "Technology",
-        "dogware",
-        "Microsoft"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Sudden wealth among public officers must trigger scrutiny – Domelevo",
-      "link": "https://www.myjoyonline.com/sudden-wealth-among-public-officers-must-trigger-scrutiny-domelevo/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T02:50:00.000Z",
-      "summary": "Former Auditor-General and Board Chairman of the Economic and Organised Crime Office (EOCO), Daniel Domelevo, says public officers who accumulate wealth disproportionate to their known…",
-      "categories": [
-        "National",
-        "Daniel Domelevo",
-        "EOCO",
-        "lifestyle audit",
-        "Sudden wealth"
+        "Opinion",
+        "AI",
+        "Health"
       ],
       "site": "https://www.myjoyonline.com/"
     },
