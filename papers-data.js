@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-10T18:32:39.840Z",
+  "updated": "2026-12-10T18:42:40.495Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,32 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Parliament Summons Communications Minister over MTN network outage",
+      "link": "https://www.graphic.com.gh/news/general-news/parliament-summons-communications-minister-over-mtn-network-outage.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-10T18:38:21.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Ghana must focus on real sector growth and Jobs",
+      "link": "https://www.myjoyonline.com/ghana-must-focus-on-real-sector-growth-and-jobs/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T18:36:32.000Z",
+      "summary": "Accuracy in the production of national currency matters, and institutional accountability must never be compromised. But Ghana must learn to distinguish between minor, correctable technical…",
+      "categories": [
+        "Comp. Opinion",
+        "HP Opinion 1",
+        "GDP",
+        "Jobs",
+        "Real sector"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Asanko Gold, Rabotec to rebuild fire-ravaged Manso Abore police barracks",
       "link": "https://www.graphic.com.gh/news/general-news/asanko-gold-rabotec-to-rebuild-fire-ravaged-manso-abore-police-barracks.html",
@@ -178,20 +204,6 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Luigi Mangione must face state murder trial, New York court rules",
-      "link": "https://www.myjoyonline.com/luigi-mangione-must-face-state-murder-trial-new-york-court-rules/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T17:35:27.000Z",
-      "summary": "Luigi Mangione will face a state trial in the killing of a health insurance boss after a New York court rejected his argument that his guilty plea in a federal case bars a separate trial.",
-      "categories": [
-        "HP News 10",
-        "International",
-        "Luigi Mangione",
-        "New York"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Police arrest Nigerian national over mobile money robbery attempt at Kukurantumi",
       "link": "https://www.graphic.com.gh/news/general-news/police-arrest-nigerian-national-over-mobile-money-robbery-attempt-at-kukurantumi.html",
       "source": "Daily Graphic",
@@ -318,17 +330,6 @@ window.GDC_PAPERS = {
         "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Ghana, India trade hits $7.97bn as Deputy Trade Minister seeks deeper business ties",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-india-trade-hits-7-97bn-as-deputy-trade-minister-seeks-deeper-business-ties.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-10T09:40:56.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
     }
   ]
 };
