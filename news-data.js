@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-10T05:00:42.531Z",
+  "updated": "2026-12-10T05:05:42.381Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,34 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Ghana’s Economy Is Growing. But Who Is Really Feeling It?",
+      "link": "https://thehighstreetjournal.com/ghanas-economy-is-growing-but-who-is-really-feeling-it/",
+      "source": "The High Street Journal",
+      "published": "2026-12-10T05:05:00.000Z",
+      "summary": "Economic activity expanded by 6.3% in September, but the fortunes of farmers, manufacturers and service businesses tell very different stories."
+    },
+    {
+      "title": "Agricultural Growth Slows to 2.9% as Ghana’s Farming Momentum Fades",
+      "link": "https://thehighstreetjournal.com/agricultural-growth-slows-to-2-9-as-ghanas-farming-momentum-fades/",
+      "source": "The High Street Journal",
+      "published": "2026-12-10T05:03:00.000Z",
+      "summary": "Ghana’s economy expanded to GH¢392.4 billion in Q3 2026 as real GDP growth reached 6.9 percent. The expansion was driven by booming services and oil sectors, offsetting slower agricultural…"
+    },
+    {
+      "title": "Ghana’s GDP Expands to GH¢392 Billion as Growth Surges By 6.9% in 3rd Quarter of 2026",
+      "link": "https://thehighstreetjournal.com/ghanas-gdp-expands-to-gh%c2%a2392-billion-as-growth-surges-by-6-9-in-3rd-quarter-of-2026/",
+      "source": "The High Street Journal",
+      "published": "2026-12-10T05:02:00.000Z",
+      "summary": "Ghana’s economic momentum picked up significant speed in the third quarter of 2026, driven by rapid digital expansion, robust domestic spending, and a high-powered oil boom. Provisional…"
+    },
+    {
+      "title": "Ghana’s Capital Market Records GH¢431bn in Fixed-Income Trading as Equities Gain",
+      "link": "https://thehighstreetjournal.com/ghanas-capital-market-records-gh%c2%a2431bn-in-fixed-income-trading-as-equities-gain/",
+      "source": "The High Street Journal",
+      "published": "2026-12-10T05:01:00.000Z",
+      "summary": "Ghana's capital market recorded strong annual growth, with fixed-income trading doubling and equity trading value rising nearly 73 per cent amid increased corporate fundraising."
+    },
     {
       "title": "Fidelity Bank opens branches in Obuasi and Krapa-Ejisu to take network to 84",
       "link": "https://www.myjoyonline.com/fidelity-bank-opens-branches-in-obuasi-and-krapa-ejisu-to-take-network-to-84/",
@@ -1042,34 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-06T11:30:34.000Z",
       "summary": "Six Ghanaians featured in ALX 30 demonstrate how skills development and opportunity can transform careers into entrepreneurship, innovation and job creation, spanning agricultural…"
-    },
-    {
-      "title": "Keta Agriculture Faces Financing, Mechanisation Gaps Despite New Government Support",
-      "link": "https://thehighstreetjournal.com/keta-agriculture-faces-financing-mechanisation-gaps-despite-new-government-support/",
-      "source": "The High Street Journal",
-      "published": "2026-12-06T10:30:39.000Z",
-      "summary": "Keta’s agricultural growth faces financing, mechanisation and input challenges despite government interventions, prompting calls for private investment, affordable credit and youth…"
-    },
-    {
-      "title": "KGL Foundation marks 5 years, announces multi-million dollar fund to sustain its projects",
-      "link": "https://www.myjoyonline.com/kgl-foundation-marks-5-years-announces-multi-million-dollar-fund-to-sustain-its-projects/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-06T09:38:52.000Z",
-      "summary": "The KGL Foundation is planning to set up a multi-million-dollar endowment fund to ensure its development projects continue to benefit Ghanaians long after its founders are gone. The fund…"
-    },
-    {
-      "title": "Stone-Covered Medians: The Economic Cost of Losing Urban Greenery",
-      "link": "https://thehighstreetjournal.com/stone-covered-medians-the-economic-cost-of-losing-urban-greenery/",
-      "source": "The High Street Journal",
-      "published": "2026-12-06T09:30:53.000Z",
-      "summary": "Architect Tony Yaw Asare questions the long-term cost implications of replacing roadside greenery with stones, citing drainage, sanitation, and environmental concerns."
-    },
-    {
-      "title": "Ghana Ranks Among the Most Expensive Christmas Destinations to Visit",
-      "link": "https://thehighstreetjournal.com/ghana-ranks-among-the-most-expensive-christmas-destinations-to-visit/",
-      "source": "The High Street Journal",
-      "published": "2026-12-06T08:56:04.000Z",
-      "summary": "By Appiah Kusi Adomako, Esq Ghana is one of the countries many people want to visit. The Year of Return, Christmas in Ghana, and Detty December have consistently driven volumes of…"
     }
   ]
 };

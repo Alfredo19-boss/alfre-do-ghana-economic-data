@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-10T05:01:14.458Z",
+  "updated": "2026-12-10T05:06:13.431Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Tamale Teaching Hospital to double oxygen capacity as GMTF moves to replace failing plant",
+      "link": "https://www.myjoyonline.com/tamale-teaching-hospital-to-double-oxygen-capacity-as-gmtf-moves-to-replace-failing-plant/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T05:02:00.000Z",
+      "summary": "The Ghana Medical Trust Fund (GMTF) has begun construction of a new medical oxygen plant at the Tamale Teaching Hospital to replace its ageing and failing facility and strengthen the…",
+      "categories": [
+        "Health",
+        "Ghana Medical Care Trust Fund",
+        "Oxygen plant",
+        "Tamale Teaching Hospital (TTH)"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "2027 Budget offers young Ghanaians no clear path to jobs – Oppong Nkrumah",
       "link": "https://www.myjoyonline.com/2027-budget-offers-young-ghanaians-no-clear-path-to-jobs-oppong-nkrumah/",
@@ -116,18 +130,6 @@ window.GDC_PAPERS = {
         "Fidelity Bank",
         "Krapa-Ejisu",
         "Obuasi"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Supreme Court seems inclined to allow Trump ‘third-country’ deportations, but may set limits",
-      "link": "https://www.myjoyonline.com/supreme-court-seems-inclined-to-allow-trump-third-country-deportations-but-may-set-limits/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T03:56:00.000Z",
-      "summary": "Conservative US Supreme Court justices appeared inclined on Wednesday to let President Donald Trump's administration continue its policy of rapidly deporting migrants to countries where…",
-      "categories": [
-        "International",
-        "US deportation"
       ],
       "site": "https://www.myjoyonline.com/"
     },
