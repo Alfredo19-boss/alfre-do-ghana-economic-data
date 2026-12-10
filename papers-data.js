@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-10T19:32:41.937Z",
+  "updated": "2026-12-10T19:37:37.713Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,32 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Wa College of Education converts Principal’s bungalow into hostel amid accommodation pressure",
+      "link": "https://www.myjoyonline.com/wa-college-of-education-converts-principals-bungalow-into-hostel-amid-accommodation-pressure/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T19:30:18.000Z",
+      "summary": "Nusrat Jahan Ahmadiyya College of Education in Wa has matriculated 454 freshers for the 2026/2027 academic year amid growing pressure on its accommodation facilities.",
+      "categories": [
+        "Regional",
+        "Freshers",
+        "Nusrat Jahan Ahmadiyya College of Education"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Jospong Group takes 2026 Thanksgiving celebration to streets, schedules nationwide health screening",
+      "link": "https://www.myjoyonline.com/jospong-group-takes-2026-thanksgiving-celebration-to-streets-schedules-nationwide-health-screening/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T19:28:09.000Z",
+      "summary": "The Jospong Group has taken its 2026 Annual Thanksgiving Week celebration beyond the church auditorium, combining worship, street evangelism and community engagement ahead of Friday’s grand…",
+      "categories": [
+        "National",
+        "Health screening",
+        "Jospong Group"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Hospitality businesses without EPA permits risk prosecution under new law – Ejisu EPA Director",
       "link": "https://www.myjoyonline.com/hospitality-businesses-without-epa-permits-risk-prosecution-under-new-law-ejisu-epa-director/",
@@ -104,37 +130,6 @@ window.GDC_PAPERS = {
         "Burkina Faso",
         "John Mahama",
         "Sahel"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Euroworld Projects wins Real Estate/Construction Company of the Year at Ghana Business Awards 2026",
-      "link": "https://www.myjoyonline.com/euroworld-projects-wins-real-estate-construction-company-of-the-year-at-ghana-business-awards-2026/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T18:48:41.000Z",
-      "summary": "Euroworld Projects Limited has been named Real Estate/Construction Company of the Year at the 2026 Ghana Business Awards in recognition of its contribution to Ghana’s property development…",
-      "categories": [
-        "Business",
-        "National",
-        "Euroworld Projects",
-        "Ghana Business Awards",
-        "Real Estate"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "TDC promises litigation-free land, affordable housing at Republic Bank-JoyNews Habitat Fair",
-      "link": "https://www.myjoyonline.com/tdc-promises-litigation-free-land-affordable-housing-at-joynews-republic-bank-habitat-fair/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T18:40:19.000Z",
-      "summary": "Prospective homeowners seeking affordable housing and land in the Volta Region have an opportunity to explore options from TDC Ghana Ltd at the Republic Bank JoyNews Habitat Fair. The…",
-      "categories": [
-        "Events",
-        "HP News 6",
-        "National",
-        "Habitat Fair",
-        "Joynews republic bank",
-        "TDC"
       ],
       "site": "https://www.myjoyonline.com/"
     },
