@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-10T04:41:14.782Z",
+  "updated": "2026-12-10T04:51:13.594Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,34 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "2027 Budget offers young Ghanaians no clear path to jobs – Oppong Nkrumah",
+      "link": "https://www.myjoyonline.com/2027-budget-offers-young-ghanaians-no-clear-path-to-jobs-oppong-nkrumah/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T04:50:00.000Z",
+      "summary": "Ranking Member of Parliament’s Economy and Development Committee, Kojo Oppong Nkrumah, has accused the NDC government of pursuing economic policies that deprive young Ghanaians of jobs and…",
+      "categories": [
+        "Politics",
+        "2027 Budget",
+        "Kojo Oppong Nkrumah"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Sunyani chieftaincy dispute deepens as Queen Mother rejects Yaw Agyare’s enstoolment",
+      "link": "https://www.myjoyonline.com/sunyani-chieftaincy-dispute-deepens-as-queen-mother-rejects-yaw-agyares-enstoolment/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T04:47:55.000Z",
+      "summary": "A fresh dispute has erupted over the Sunyani Omanhene Stool, with the Paramount Queen Mother, Nana Akosua Asor Duaa Brayie II, rejecting the planned coronation of Mr Yaw Agyare and…",
+      "categories": [
+        "National",
+        "News",
+        "Chief",
+        "Sunyani",
+        "Sunyani chieftancy"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Tang Palace Hotel ushers in Christmas with tree-lighting ceremony",
       "link": "https://www.myjoyonline.com/tang-palace-hotel-ushers-in-christmas-with-tree-lighting-ceremony/",
@@ -98,32 +126,6 @@ window.GDC_PAPERS = {
       "categories": [
         "International",
         "US Government shutdown"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Bawumia, Bagbin and chiefs from Ghana and Burkina Faso bid farewell to Lawra Paramount Chief",
-      "link": "https://www.myjoyonline.com/bawumia-bagbin-and-chiefs-from-ghana-and-burkina-faso-bid-farewell-to-lawra-paramount-chief-2/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T03:36:27.000Z",
-      "summary": "Lawra stood still. It was not just a funeral; it was grief mixed with celebration, tears mixed with drumming, and pain mixed with pride.",
-      "categories": [
-        "News",
-        "disead",
-        "Ghan"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Domelevo makes case for investigating public officers whose wealth exceeds their income",
-      "link": "https://www.myjoyonline.com/domelevo-makes-case-for-investigating-public-officers-whose-wealth-exceeds-their-income/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T03:34:00.000Z",
-      "summary": "Former Auditor-General and Board Chairman of the Economic and Organised Crime Office (EOCO), Daniel Domelevo, has made a strong case for investigating public officers whose accumulated…",
-      "categories": [
-        "National",
-        "Daniel Domelevo",
-        "lifestyle audit"
       ],
       "site": "https://www.myjoyonline.com/"
     },
