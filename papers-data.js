@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-10T05:16:14.056Z",
+  "updated": "2026-12-10T05:21:14.380Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -29,6 +29,19 @@ window.GDC_PAPERS = {
       "categories": [
         "Opinion",
         "Heritage Series"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ghana steps up preparations for 2027 UN women’s rights conference",
+      "link": "https://www.myjoyonline.com/ghana-steps-up-preparations-for-2027-un-womens-rights-conference/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T05:07:00.000Z",
+      "summary": "The Ministry of Gender, Children and Social Protection is engaging national stakeholders to shape Ghana’s position ahead of the 71st session of the United Nations Commission on the Status…",
+      "categories": [
+        "National",
+        "Dr Agnes Naa Momo Lartey",
+        "Ghana"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -113,20 +126,6 @@ window.GDC_PAPERS = {
         "News",
         "Commercial vehicle",
         "Trotro"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Britain probes Meta over access for rival AI agents on WhatsApp",
-      "link": "https://www.myjoyonline.com/britain-probes-meta-over-access-for-rival-ai-agents-on-whatsapp/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T04:12:00.000Z",
-      "summary": "Britain's competition regulator launched an investigation into ​Meta on Wednesday over concerns the company may ‌be favouring its own AI services on WhatsApp at the expense of rival…",
-      "categories": [
-        "International",
-        "Britain",
-        "Meta",
-        "WhatsApp"
       ],
       "site": "https://www.myjoyonline.com/"
     },
