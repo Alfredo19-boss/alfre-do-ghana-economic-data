@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-10T19:42:40.594Z",
+  "updated": "2026-12-10T19:47:41.266Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,22 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Police arrest two over 355 suspected cannabis slabs concealed in charcoal",
+      "link": "https://www.myjoyonline.com/police-arrest-two-over-355-suspected-cannabis-slabs-concealed-in-charcoal/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T19:42:47.000Z",
+      "summary": "The police have arrested two persons for allegedly possessing 355 compressed slabs of substances suspected to be cannabis at Nsapor on the Berekum-Dormaa highway in the Bono Region.",
+      "categories": [
+        "Crime",
+        "National",
+        "News",
+        "bribe",
+        "Police",
+        "suspected cannabis"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Amin Adam questions GoldBod’s forex operations over IMF commitments",
       "link": "https://www.myjoyonline.com/amin-adam-questions-goldbods-forex-operations-over-imf-commitments/",
@@ -114,21 +130,6 @@ window.GDC_PAPERS = {
         "News",
         "EPA",
         "Rivers"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "From Republic Bank to Clifton Homes: Companies showcasing housing solutions at JoyNews Habitat Fair",
-      "link": "https://www.myjoyonline.com/from-republic-bank-to-clifton-homes-companies-showcasing-housing-solutions-at-joynews-habitat-fair/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T18:58:32.000Z",
-      "summary": "The 2026 Republic Bank JoyNews Habitat Fair is bringing together property developers, financial institutions, construction companies and home-service providers to offer prospective…",
-      "categories": [
-        "News",
-        "Habitat Fair",
-        "JoyNews",
-        "Mortgages",
-        "Solar Systems"
       ],
       "site": "https://www.myjoyonline.com/"
     },
