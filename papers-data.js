@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-10T19:07:40.724Z",
+  "updated": "2026-12-10T19:12:38.422Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "EPA to designate all rivers in Ghana as protected areas in 2027",
+      "link": "https://www.myjoyonline.com/epa-to-designate-all-rivers-in-ghana-as-protected-areas-in-2027/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T19:06:29.000Z",
+      "summary": "All rivers in Ghana will be designated as protected areas in 2027 under a nationwide drive by the Environmental Protection Authority (EPA) to curb pollution, the authority says.",
+      "categories": [
+        "National",
+        "News",
+        "EPA",
+        "Rivers"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "From Republic Bank to Clifton Homes: Companies showcasing housing solutions at JoyNews Habitat Fair",
       "link": "https://www.myjoyonline.com/from-republic-bank-to-clifton-homes-companies-showcasing-housing-solutions-at-joynews-habitat-fair/",
@@ -163,21 +177,6 @@ window.GDC_PAPERS = {
         "Regional",
         "Akwatialine fire",
         "GNFS"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Fight against disinformation must not undermine press freedom – Ibn Chambas",
-      "link": "https://www.myjoyonline.com/fight-against-disinformation-must-not-undermine-press-freedom-ibn-chambas/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T17:53:52.000Z",
-      "summary": "Former President of the ECOWAS Commission, Dr Mohamed Ibn Chambas, has cautioned West African governments against using the fight against disinformation as a justification to restrict press…",
-      "categories": [
-        "National",
-        "News",
-        "disinformation",
-        "Dr. Ibn Chambas",
-        "Press Freedom"
       ],
       "site": "https://www.myjoyonline.com/"
     },
