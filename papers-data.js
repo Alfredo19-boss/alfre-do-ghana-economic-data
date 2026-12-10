@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-10T03:01:14.068Z",
+  "updated": "2026-12-10T03:06:13.080Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Domelevo dismisses fears over burden of proof in unexplained wealth cases",
+      "link": "https://www.myjoyonline.com/domelevo-dismisses-fears-over-burden-of-proof-in-unexplained-wealth-cases/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T23:33:00.000Z",
+      "summary": "Former Auditor-General and Board Chairman of the Economic and Organised Crime Office (EOCO), Daniel Domelevo, has dismissed concerns that requiring individuals to explain the source of…",
+      "categories": [
+        "National",
+        "Daniel Domelevo",
+        "Unexplained wealth"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Fidelity Bank extends GH¢1.6bn IPO deadline to December 11",
       "link": "https://www.myjoyonline.com/fidelity-bank-ipo-deadline-extended-december-11/",
@@ -122,19 +135,6 @@ window.GDC_PAPERS = {
         "National",
         "Daniel Domelevo",
         "Unexplained wealth"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Public officers can enrich themselves without breaking procurement laws – Domelevo",
-      "link": "https://www.myjoyonline.com/public-officers-can-enrich-themselves-without-breaking-procurement-laws-domelevo/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T22:35:00.000Z",
-      "summary": "Former Auditor-General and Board Chairman of the Economic and Organised Crime Office (EOCO), Daniel Domelevo, has warned that public officers can exploit weaknesses in the procurement…",
-      "categories": [
-        "National",
-        "Daniel Domelevo",
-        "procurement laws"
       ],
       "site": "https://www.myjoyonline.com/"
     },
