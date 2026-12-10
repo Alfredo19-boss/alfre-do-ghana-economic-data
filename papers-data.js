@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-10T04:16:14.312Z",
+  "updated": "2026-12-10T04:21:13.453Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Britain probes Meta over access for rival AI agents on WhatsApp",
+      "link": "https://www.myjoyonline.com/britain-probes-meta-over-access-for-rival-ai-agents-on-whatsapp/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T04:12:00.000Z",
+      "summary": "Britain's competition regulator launched an investigation into ​Meta on Wednesday over concerns the company may ‌be favouring its own AI services on WhatsApp at the expense of rival…",
+      "categories": [
+        "International",
+        "Britain",
+        "Meta",
+        "WhatsApp"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Fidelity Bank opens branches in Obuasi and Krapa-Ejisu to take network to 84",
       "link": "https://www.myjoyonline.com/fidelity-bank-opens-branches-in-obuasi-and-krapa-ejisu-to-take-network-to-84/",
@@ -107,19 +121,6 @@ window.GDC_PAPERS = {
       "categories": [
         "News",
         "Rubio"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Telecel Ghana rewards Dream Car Promo winners with cash prizes",
-      "link": "https://www.myjoyonline.com/telecel-ghana-rewards-dream-car-promo-winners-with-cash-prizes/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T03:10:00.000Z",
-      "summary": "Telecel Ghana has rewarded four lucky customers with cash prizes under its Dream Car Promo for the month of October, reaffirming its commitment to appreciating and recognising customers for…",
-      "categories": [
-        "National",
-        "Dream Car Promo",
-        "Telecel Ghana"
       ],
       "site": "https://www.myjoyonline.com/"
     },
