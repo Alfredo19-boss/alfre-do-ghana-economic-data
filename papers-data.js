@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-10T16:32:44.709Z",
+  "updated": "2026-12-10T16:42:41.230Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,42 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Björkegren backs Black Queens to beat Haiti and reach World Cup",
+      "link": "https://ghanaiantimes.com.gh/bjorkegren-backs-black-queens-to-beat-haiti-and-reach-world-cup/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-10T16:41:40.000Z",
+      "summary": "Black Queens head coach Kim Lars Björkegren says Ghana have the potential to beat Haiti and secure a place at the 2027 FIFA Women’s World Cup. The draw in Rio de Janeiro paired Ghana with…",
+      "categories": [
+        "Hot!",
+        "Sports"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "GNFS contains two fires at Baa Duli in Tolon District",
+      "link": "https://ghanaiantimes.com.gh/gnfs-contains-two-fires-at-baa-duli-in-tolon-district/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-10T16:39:08.000Z",
+      "summary": "Firefighters from the Tolon District Fire Station have successfully extinguished two separate fires at Baa Duli, preventing further damage to two households. The crew responded to a…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Ashanti Regional Minister hosts NDC General Secretary Fiifi Kwetey",
+      "link": "https://ghanaiantimes.com.gh/ashanti-regional-minister-hosts-ndc-general-secretary-fiifi-kwetey/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-10T16:35:32.000Z",
+      "summary": "The Ashanti Regional Minister has hosted the General Secretary of the National Democratic Congress (NDC), Fiifi Fiavi Kwetey, at the Ashanti Regional Coordinating Council (RCC). Their…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
     {
       "title": "The missing five years",
       "link": "https://www.myjoyonline.com/the-missing-five-years/",
@@ -278,39 +314,6 @@ window.GDC_PAPERS = {
       "summary": "Seven Ghanaians have attained International Umpire (IU) status in 2026, marking a significant milestone in the Ghana Table Tennis Association’s (GTTA) efforts to strengthen officiating…",
       "categories": [
         "Sports"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "GAF holds maiden open marathon to promote fitness, unity",
-      "link": "https://ghanaiantimes.com.gh/gaf-holds-maiden-open-marathon-to-promote-fitness-unity/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-10T08:04:34.000Z",
-      "summary": "The Ghana Armed Forces (GAF) has held its maiden Open Marathon to promote physical fitness, healthy living and stronger relations between the military and civilian communities. The event…",
-      "categories": [
-        "Sports"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Bishop Boxing Promotions breaks new grounds • Signs deal with AWSN to stream African women boxing championships",
-      "link": "https://ghanaiantimes.com.gh/bishop-boxing-promotions-breaks-new-grounds-signs-deal-with-awsn-to-stream-african-women-boxing-championships/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-10T08:01:42.000Z",
-      "summary": "African women’s boxing is set to gain international exposure following a historic distribution and sponsorship agreement between Bishop Boxing Promotions (BBP) and the All Women’s Sports…",
-      "categories": [
-        "Sports"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Joshua admits outburst after Usyk loss ‘wasn’t right’",
-      "link": "https://ghanaiantimes.com.gh/joshua-admits-outburst-after-usyk-loss-wasnt-right/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-10T07:54:59.000Z",
-      "summary": "Anthony Joshua has opened up on his tirade following his second defeat to Oleksandr Usyk in 2022, saying he felt “alone” and that he should have conducted himself better. Usyk beat Joshua…",
-      "categories": [
-        "Foriegn"
       ],
       "site": "https://ghanaiantimes.com.gh/"
     }
