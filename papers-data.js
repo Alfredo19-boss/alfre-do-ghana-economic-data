@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-10T19:47:41.266Z",
+  "updated": "2026-12-10T19:57:43.694Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Investigate questionable contracts, payments and procurement – Auditor-General tells journalists",
+      "link": "https://www.myjoyonline.com/investigate-questionable-contracts-payments-and-procurement-auditor-general-tells-journalists/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T19:49:30.000Z",
+      "summary": "The Auditor-General, Dr Pamela Graham, has challenged journalists to move beyond routine reporting and intensify investigations into public spending to strengthen accountability.",
+      "categories": [
+        "National",
+        "Auditor-General",
+        "Journalists"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Police arrest two over 355 suspected cannabis slabs concealed in charcoal",
       "link": "https://www.myjoyonline.com/police-arrest-two-over-355-suspected-cannabis-slabs-concealed-in-charcoal/",
@@ -115,21 +128,6 @@ window.GDC_PAPERS = {
         "Communications Minister",
         "MTN network outage",
         "Parliament"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "EPA to designate all rivers in Ghana as protected areas in 2027",
-      "link": "https://www.myjoyonline.com/epa-to-designate-all-rivers-in-ghana-as-protected-areas-in-2027/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T19:06:29.000Z",
-      "summary": "All rivers in Ghana will be designated as protected areas in 2027 under a nationwide drive by the Environmental Protection Authority (EPA) to curb pollution, the authority says.",
-      "categories": [
-        "HP News 2",
-        "National",
-        "News",
-        "EPA",
-        "Rivers"
       ],
       "site": "https://www.myjoyonline.com/"
     },
