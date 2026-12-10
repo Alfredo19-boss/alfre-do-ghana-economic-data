@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-10T15:42:08.920Z",
+  "updated": "2026-12-10T15:52:08.505Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Advancing digital economy tops GITEX global agenda",
+      "link": "https://www.myjoyonline.com/advancing-digital-economy-tops-gitex-global-agenda/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T15:46:46.000Z",
+      "summary": "Organised by inD, GITEX GLOBAL takes place after a year of massive tech shifts in which global economies have been tested, digital security frameworks questioned, and markets redefined amid…"
+    },
     {
       "title": "COCOBOD begins GH¢3.2bn payment to Licensed Buying Companies – Deputy Finance Minister",
       "link": "https://www.myjoyonline.com/cocobod-begins-gh%c2%a23-2bn-payment-to-licensed-buying-companies-deputy-finance-minister/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-07T07:28:02.000Z",
       "summary": "JoyNews Research has fact-checked a claim by the Minister for Energy and Green Transition, Dr John Abdulai Jinapor, that Ghana has the highest number of electric vehicles (EVs) in Africa…"
-    },
-    {
-      "title": "Banking on weak controls: Deutsche Bank report flagged gaps in Ecobank Nigeria’s anti-money laundering programme",
-      "link": "https://www.ghanabusinessnews.com/2026/12/07/banking-on-weak-controls-deutsche-bank-report-flagged-gaps-in-ecobank-nigerias-anti-money-laundering-programme/",
-      "source": "Ghana Business News",
-      "published": "2026-12-07T06:45:58.000Z",
-      "summary": "A confidential Deutsche Bank due diligence report raised concerns about Ecobank Nigeria Limited's role as a financial gatekeeper, identifying potential deficiencies and weaknesses in…"
     }
   ]
 };

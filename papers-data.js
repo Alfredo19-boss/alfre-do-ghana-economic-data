@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-10T15:42:38.979Z",
+  "updated": "2026-12-10T15:52:38.967Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,23 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Advancing digital economy tops GITEX global agenda",
+      "link": "https://www.myjoyonline.com/advancing-digital-economy-tops-gitex-global-agenda/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T15:46:46.000Z",
+      "summary": "Organised by inD, GITEX GLOBAL takes place after a year of massive tech shifts in which global economies have been tested, digital security frameworks questioned, and markets redefined amid…",
+      "categories": [
+        "Business",
+        "Technology",
+        "GITEX GLOBAL 2026",
+        "Google",
+        "Huawei",
+        "Microsoft",
+        "Oracle"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "NDC executive member pays courtesy visit to Volta Regional Minister ahead of national elections",
       "link": "https://www.myjoyonline.com/ndc-executive-member-pays-courtesy-visit-to-volta-regional-minister-ahead-of-national-elections/",
@@ -123,18 +140,6 @@ window.GDC_PAPERS = {
         "Politics",
         "Cocoa",
         "Frank Annoh-Dompreh"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Agnes Harriet Carr",
-      "link": "https://www.myjoyonline.com/agnes-harriet-carr/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T15:20:11.000Z",
-      "summary": "Announcement of Death “I fought the good fight, I finished my race and kept the faith.” – 2 Timothy 4:7 It is with great sadness we announce the passing of Agnes Harriet Carr (Nee Savage)…",
-      "categories": [
-        "Obituary",
-        "Agnes Harriet Carr"
       ],
       "site": "https://www.myjoyonline.com/"
     },
