@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-10T04:21:13.453Z",
+  "updated": "2026-12-10T04:36:13.916Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ghanaians want lifestyle audit laws to fight corruption – Mary Addah",
+      "link": "https://www.myjoyonline.com/ghanaians-want-lifestyle-audit-laws-to-fight-corruption-mary-addah/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T04:31:00.000Z",
+      "summary": "Executive Director of Transparency International Ghana, Mary Awelana Addah, says Ghanaians are keen to see the introduction of lifestyle audit laws to strengthen the fight against…",
+      "categories": [
+        "National",
+        "lifestyle audit",
+        "Mary Awelana Addah",
+        "Transparency International Ghana"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Britain probes Meta over access for rival AI agents on WhatsApp",
       "link": "https://www.myjoyonline.com/britain-probes-meta-over-access-for-rival-ai-agents-on-whatsapp/",
@@ -109,18 +123,6 @@ window.GDC_PAPERS = {
         "National",
         "Margaret Osei",
         "Telecel M’ahitti"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Rubio calls Ukraine’s Zelensky ‘ungrateful’ for questioning Trump’s support",
-      "link": "https://www.myjoyonline.com/rubio-calls-ukraines-zelensky-ungrateful-for-questioning-trumps-support-2/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T03:11:00.000Z",
-      "summary": "US Secretary of State Marco Rubio has accused Ukrainian President Volodymyr Zelensky of being \"ungrateful\" after he suggested that the Trump administration did not want Ukraine to win the…",
-      "categories": [
-        "News",
-        "Rubio"
       ],
       "site": "https://www.myjoyonline.com/"
     },
