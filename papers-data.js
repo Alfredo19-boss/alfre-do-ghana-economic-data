@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-10T03:41:13.993Z",
+  "updated": "2026-12-10T03:46:14.171Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -34,6 +34,18 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "Rubio calls Ukraine’s Zelensky ‘ungrateful’ for questioning Trump’s support",
+      "link": "https://www.myjoyonline.com/rubio-calls-ukraines-zelensky-ungrateful-for-questioning-trumps-support-2/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T03:11:00.000Z",
+      "summary": "US Secretary of State Marco Rubio has accused Ukrainian President Volodymyr Zelensky of being \"ungrateful\" after he suggested that the Trump administration did not want Ukraine to win the…",
+      "categories": [
+        "News",
+        "Rubio"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Nvidia cuts Jensen Huang’s salary to $1 and warns of potential fines after alleged China spy scandal",
       "link": "https://www.myjoyonline.com/bawumia-bagbin-and-chiefs-from-ghana-and-burkina-faso-bid-farewell-to-lawra-paramount-chief/",
       "source": "MyJoyOnline",
@@ -45,6 +57,20 @@ window.GDC_PAPERS = {
         "News",
         "Huang",
         "Nvidia"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Over 66 million African women battling mental health disorders – Senegal’s First Lady calls for action",
+      "link": "https://www.myjoyonline.com/over-66-million-african-women-battling-mental-health-disorders-senegals-first-lady-calls-for-action/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T03:01:00.000Z",
+      "summary": "Senegal’s First Lady, Aida Faye, has called for urgent investment in women’s mental health, revealing that more than 66 million women across Africa are living with depression or serious…",
+      "categories": [
+        "Africa",
+        "Aida Faye",
+        "Mental Health",
+        "Senegal’s First Lady"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -100,31 +126,6 @@ window.GDC_PAPERS = {
         "International",
         "Digital euro",
         "EU"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Authorities warn adding BBC levy to council tax could see non-payment rise",
-      "link": "https://www.myjoyonline.com/authorities-warn-adding-bbc-levy-to-council-tax-could-see-non-payment-rise/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T01:59:00.000Z",
-      "summary": "Authorities have warned against adding a levy to fund the BBC to council tax bills, saying the move could increase non-payment.",
-      "categories": [
-        "International",
-        "BBC levy"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "‘No more dresses from Dubai’, Goma finds glamour amid DR Congo war",
-      "link": "https://www.myjoyonline.com/no-more-dresses-from-dubai-goma-finds-glamour-amid-dr-congo-war/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T01:50:00.000Z",
-      "summary": "Kakule Ndugu Shalom, a trader at Virunga Market in the eastern Democratic Republic of the Congo city of Goma, is impressed by what he has just witnessed.",
-      "categories": [
-        "Africa",
-        "DR Congo",
-        "Dubai"
       ],
       "site": "https://www.myjoyonline.com/"
     },
