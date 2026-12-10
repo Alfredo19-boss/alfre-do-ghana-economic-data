@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-10T00:36:13.686Z",
+  "updated": "2026-12-10T02:26:17.900Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -87,6 +87,20 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "Former NBA star Malik Beasley pleads guilty in sports betting case",
+      "link": "https://www.myjoyonline.com/former-nba-star-malik-beasley-pleads-guilty-in-sports-betting-case/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T22:16:00.000Z",
+      "summary": "Former NBA player Malik Beasley has pleaded guilty to a federal charge relating to illegal sports gambling in a New York court on Wednesday.",
+      "categories": [
+        "International",
+        "Other Sports",
+        "Malik Beasley",
+        "Sports betting"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Real Madrid put four past Arsenal in Champions League thriller",
       "link": "https://www.myjoyonline.com/ecg-races-to-restore-power-after-fire-hits-tema-substations/",
       "source": "MyJoyOnline",
@@ -126,18 +140,6 @@ window.GDC_PAPERS = {
         "International",
         "Megaspeed",
         "Nvidia"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Businesses told to patch systems over vulnerability in Microsoft software",
-      "link": "https://www.myjoyonline.com/businesses-told-to-patch-systems-over-vulnerability-in-microsoft-software/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T21:42:00.000Z",
-      "summary": "Businesses in the UK have been told to take \"immediate action\" over a \"critical vulnerability\" with a Microsoft software platform.",
-      "categories": [
-        "Technology",
-        "Microsoft software"
       ],
       "site": "https://www.myjoyonline.com/"
     },
