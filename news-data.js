@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-09T15:19:51.629Z",
+  "updated": "2026-12-10T00:35:44.987Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -16,11 +16,109 @@ window.GDC_NEWS = {
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (not an RSS/Atom feed)",
     "The High Street Journal: 10/10 stories",
-    "Ghana Business News: 2/10 stories",
+    "Ghana Business News: 4/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Fidelity Bank extends GH¢1.6bn IPO deadline to December 11",
+      "link": "https://www.myjoyonline.com/fidelity-bank-ipo-deadline-extended-december-11/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T23:15:00.000Z",
+      "summary": "Fidelity Bank Ghana PLC has extended the closing date of its GH¢1.6 billion Initial Public Offering (IPO) by two working days, following disruptions to banking applications and digital…"
+    },
+    {
+      "title": "Businesses told to patch systems over vulnerability in Microsoft software",
+      "link": "https://www.myjoyonline.com/businesses-told-to-patch-systems-over-vulnerability-in-microsoft-software/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T21:42:00.000Z",
+      "summary": "Businesses in the UK have been told to take \"immediate action\" over a \"critical vulnerability\" with a Microsoft software platform."
+    },
+    {
+      "title": "ABOA Urges Businesses to Sustain Acceptance of New Cedi Notes Amid Printing Concerns",
+      "link": "https://thehighstreetjournal.com/aboa-urges-businesses-to-sustain-acceptance-of-new-cedi-notes-amid-printing-concerns/",
+      "source": "The High Street Journal",
+      "published": "2026-12-09T20:17:34.000Z",
+      "summary": "ABOA has urged businesses and consumers to continue accepting Ghana's new banknotes, warning that public rejection could disrupt commercial transactions and undermine confidence in the…"
+    },
+    {
+      "title": "MTN cuts off Channel Partners: Did Prof. Adei warn us?",
+      "link": "https://www.ghanabusinessnews.com/2026/12/09/mtn-cuts-off-channel-partners-did-prof-adei-warn-us/",
+      "source": "Ghana Business News",
+      "published": "2026-12-09T19:42:22.000Z",
+      "summary": "In May last year Ghanaian economist, Emeritus Prof. Stephen Adei raised concerns about what he called the \"unchecked growth\" of MTN Ghana and its potential threat to the Ghanaian economy."
+    },
+    {
+      "title": "President Mahama constitutes four-member task force to revive national airline",
+      "link": "https://www.ghanabusinessnews.com/2026/12/09/president-mahama-constitutes-four-member-task-force-to-revive-national-airline/",
+      "source": "Ghana Business News",
+      "published": "2026-12-09T19:16:35.000Z",
+      "summary": "President John Dramani Mahama has constituted a four-member Presidential Task Force to develop an implementation plan for the establishment of a commercially viable national airline."
+    },
+    {
+      "title": "“Dead on arrival” – Dr Amin Adam casts doubt on 2027 Budget’s New Economy Programme",
+      "link": "https://www.myjoyonline.com/dead-on-arrival-dr-amin-adam-casts-doubt-on-2027-budgets-new-economy-programme/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T18:39:53.000Z",
+      "summary": "Former Finance Minister Dr Mohammed Amin Adam has launched a blistering attack on government’s much-touted New Economy Programmer in the 2027 Budget, describing it as “dead on arrival” and…"
+    },
+    {
+      "title": "“You want jobs in 2027, but they’re promising one in 2030” – Dr Amin Adam accuses gov’t of betraying Ghana’s jobless youth",
+      "link": "https://www.myjoyonline.com/you-want-jobs-in-2027-but-theyre-promising-one-in-2030-dr-amin-adam-accuses-govt-of-betraying-ghanas-jobless-youth/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T18:28:30.000Z",
+      "summary": "Former Finance Minister Dr Mohammed Amin Adam has accused the government of betraying Ghana’s unemployed youth with the 2027 Budget, saying it has postponed their hopes to 2030 while…"
+    },
+    {
+      "title": "Japan Motors unveils new corporate identity, now called JM Mobility",
+      "link": "https://www.myjoyonline.com/japan-motors-unveils-new-corporate-identity-now-called-jm-mobility/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T18:25:30.000Z",
+      "summary": "Japan Motors Trading Company Limited (JMTC) has officially unveiled its new corporate identity, JM Mobility, marking a significant milestone in the company's corporate journey and…"
+    },
+    {
+      "title": "Ghana’s Economic Engine Gears Up as Monthly Growth Speeds to 6.3% in Sept. from 5.7% Last Year",
+      "link": "https://thehighstreetjournal.com/ghanas-economic-engine-gears-up-as-monthly-growth-speeds-to-6-3-in-sept-from-5-7-last-year/",
+      "source": "The High Street Journal",
+      "published": "2026-12-09T17:30:58.000Z",
+      "summary": "Ghana's monthly economic growth reached 6.3% in September 2026, up from 5.7% in 2025, according to Ghana Statistical Service data. The acceleration was spearheaded by services, particularly…"
+    },
+    {
+      "title": "MobileMoney Fintech Bets on Local Talent to Drive Financial Innovation",
+      "link": "https://thehighstreetjournal.com/mobilemoney-fintech-bets-on-local-talent-to-drive-financial-innovation/",
+      "source": "The High Street Journal",
+      "published": "2026-12-09T17:25:00.000Z",
+      "summary": "MobileMoney plans to sustain its Fintech Lab annually, investing in local technology talent to develop financial solutions, improve customer protection and strengthen innovation across…"
+    },
+    {
+      "title": "Explorco engages Chinese Embassy as it prepares to finalise Voltaian Basin drilling rig contract",
+      "link": "https://www.myjoyonline.com/explorco-engages-chinese-embassy-as-it-prepares-to-finalise-voltaian-basin-drilling-rig-contract/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T17:12:32.000Z",
+      "summary": "GNPC Exploration and Production Limited (Explorco) has engaged the Chinese Embassy in Ghana as it prepares to finalise a contract with a Chinese firm for a drilling rig to support its…"
+    },
+    {
+      "title": "New Tomato Varieties Could Cut Ghana’s Import Dependence as Government Backs Seed Production",
+      "link": "https://thehighstreetjournal.com/new-tomato-varieties-could-cut-ghanas-import-dependence-as-government-backs-seed-production/",
+      "source": "The High Street Journal",
+      "published": "2026-12-09T16:54:47.000Z",
+      "summary": "Government funding is supporting CSIR-CRI's production of two improved tomato varieties, with researchers targeting higher yields, reduced imports, improved shelf life and stronger domestic…"
+    },
+    {
+      "title": "ICDFA urges GRA to adopt growth-oriented tax policies to unlock domestic capital for local industries",
+      "link": "https://www.myjoyonline.com/icdfa-urges-gra-to-adopt-growth-oriented-tax-policies-to-unlock-domestic-capital-for-local-industries/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T16:17:12.000Z",
+      "summary": "The call comes at a time when Ghana is pursuing fiscal reforms and the GRA has extended consultations on the proposed New Income Tax Bill, which is now expected to be submitted to…"
+    },
+    {
+      "title": "Businesses, individuals to benefit from improved asset quality of banks",
+      "link": "https://www.myjoyonline.com/businesses-individuals-to-benefit-from-improved-asset-quality-of-banks/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T15:59:42.000Z",
+      "summary": "Despite an improvement in their asset quality, the financial intermediaries are mindful of the risk profile of borrowers and their ability to repay their loans."
+    },
     {
       "title": "New Cattle Market to Strengthen Ashaiman’s Livestock Trade and Revenue Base",
       "link": "https://thehighstreetjournal.com/new-cattle-market-to-strengthen-ashaimans-livestock-trade-and-revenue-base/",
@@ -972,104 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-06T08:00:55.000Z",
       "summary": "Ten staple foods, led by maize, apples, and Bambara beans, saw sharp price drops in November, helping households who plan meals around them stretch their cedi."
-    },
-    {
-      "title": "Falling harvests push Ghanaian farmer to rethink how food is grown",
-      "link": "https://www.myjoyonline.com/falling-harvests-push-ghanaian-farmer-to-rethink-how-food-is-grown/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-06T07:15:00.000Z",
-      "summary": "A decade ago, Gellin Magnanbi Joseph harvested up to 10,000 yam tubers from 10 acres of land in Ghana's Oti Region. Today, he gets between 3,000 and 4,000. As unpredictable rainfall and…"
-    },
-    {
-      "title": "BOPP Credit Union named Best Credit Union in Agricultural Financing at Pan-African FIAC Awards in Kigali",
-      "link": "https://www.myjoyonline.com/bopp-credit-union-named-best-credit-union-in-agricultural-financing-at-pan-african-fiac-awards-in-kigali/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-06T06:35:19.000Z",
-      "summary": "The Benso Oil Palm Plantation Co-operative Credit Union Limited has won continental recognition for its support for farmers and agribusinesses, taking the Best Credit Union in Agricultural…"
-    },
-    {
-      "title": "Mponua Community Bank named Best Community Bank in Agriculture Finance at 2026 FIAC Awards in Kigali",
-      "link": "https://www.myjoyonline.com/mponua-community-bank-named-best-community-bank-in-agriculture-finance-at-2026-fiac-awards-in-kigali/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-06T06:04:00.000Z",
-      "summary": "Mponua Community Bank has won a continental award for its contribution to agricultural financing, in recognition of its support for smallholder farmers, agribusinesses and rural…"
-    },
-    {
-      "title": "Cerelac Promo Draws 140,000 Entries in Nationwide Campaign",
-      "link": "https://thehighstreetjournal.com/cerelac-promo-draws-140000-entries-in-nationwide-campaign/",
-      "source": "The High Street Journal",
-      "published": "2026-12-06T05:19:34.000Z",
-      "summary": "Nestlé Ghana's first nationwide Cerelac promotion attracted 140,000 entries, rewarding consumers with cash prizes, scholarships and an overseas trip."
-    },
-    {
-      "title": "Less Than Half of Public Institutions Financially Resilient —ACCA",
-      "link": "https://thehighstreetjournal.com/less-than-half-of-public-institutions-financially-resilient-acca/",
-      "source": "The High Street Journal",
-      "published": "2026-12-06T05:05:00.000Z",
-      "summary": "ACCA warns mounting debt, inflation and climate pressures are weakening government finances, with only 44% of surveyed finance professionals considering public institutions financially…"
-    },
-    {
-      "title": "Cyber Threats Put Construction Projects, Investments at Risk",
-      "link": "https://thehighstreetjournal.com/cyber-threats-put-construction-projects-investments-at-risk/",
-      "source": "The High Street Journal",
-      "published": "2026-12-06T05:03:00.000Z",
-      "summary": "Ghana’s construction boom faces growing cyber threats, exposing contractors, investors and infrastructure projects to payment fraud, data breaches, operational disruptions and costly delays."
-    },
-    {
-      "title": "Ghana AI Innovation Challenge Opens 2027 Applications, Offers GH₵50,000 in Prizes",
-      "link": "https://thehighstreetjournal.com/ghana-ai-innovation-challenge-opens/",
-      "source": "The High Street Journal",
-      "published": "2026-12-06T05:02:00.000Z",
-      "summary": "Applications close on March 29, 2027, with individuals and teams of up to five members eligible to participate"
-    },
-    {
-      "title": "Food and Agriculture Attract Largest Share of Sustainable Greenfield Investment in Eastern, Southern Africa",
-      "link": "https://thehighstreetjournal.com/food-and-agriculture-attract-investment/",
-      "source": "The High Street Journal",
-      "published": "2026-12-06T05:01:00.000Z",
-      "summary": "The shift towards food and agriculture comes as governments and investors face growing pressure to strengthen food systems, agricultural productivity and supply chains"
-    },
-    {
-      "title": "Only Two COMESA Countries Offer Electronic Licence Issuance, UNCTAD Finds",
-      "link": "https://thehighstreetjournal.com/comesa-countries-electronic-licence/",
-      "source": "The High Street Journal",
-      "published": "2026-12-06T05:00:00.000Z",
-      "summary": "The report found that 17 of the 21 member states, representing 81% of the bloc, provide online information on licensing requirements"
-    },
-    {
-      "title": "Ghana’s Go Networking Organization LBG wins social impact award at Global Entrepreneurs Festival in Cairo",
-      "link": "https://www.myjoyonline.com/ghanas-go-networking-organization-lbg-wins-social-impact-award-at-global-entrepreneurs-festival-in-cairo/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-05T23:34:46.000Z",
-      "summary": "The award recognises the organisation’s outstanding contribution to social change, particularly through its healthcare support, skills development, and job creation initiatives in…"
-    },
-    {
-      "title": "Awuah-Darko appointed new CEO of Cocoa Processing Company",
-      "link": "https://www.myjoyonline.com/awuah-darko-appointed-new-ceo-of-cocoa-processing-company/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-05T23:27:16.000Z",
-      "summary": "Mr Awuah-Darko received his appointment letter on Monday, November 30, 2026, signed by the Secretary to the President, Callistus Mahama. He is expected to assume office on Monday, December…"
-    },
-    {
-      "title": "ICU-Ghana, GAWU demand better wages and working conditions for banana workers",
-      "link": "https://www.myjoyonline.com/icu-ghana-gawu-demand-better-wages-and-working-conditions-for-banana-workers/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-05T21:24:19.000Z",
-      "summary": "The Industrial and Commercial Workers' Union (ICU-Ghana) and the General Agricultural Workers' Union (GAWU) have called for improved wages and working conditions for workers in Ghana's…"
-    },
-    {
-      "title": "Sam Jonah becomes first recipient of elevated ‘Okyeman Kanea Keseε’ honour",
-      "link": "https://www.myjoyonline.com/sam-jonah-becomes-first-recipient-of-elevated-okyeman-kanea-kese%ce%b5-honour/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-05T20:58:18.000Z",
-      "summary": "Ghanaian business leader and philanthropist Sir Sam Jonah has become the first recipient of the elevated Okyeman Kanea Keseε honour, which the Okyenhene, Osagyefuo Amoatia Ofori Panin…"
-    },
-    {
-      "title": "Over GH¢1bn needed to upgrade 2,016 rural telephony sites to 4G – GIFEC",
-      "link": "https://www.myjoyonline.com/over-gh%c2%a21bn-needed-to-upgrade-2016-rural-telephony-sites-to-4g-gifec/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-05T20:41:54.000Z",
-      "summary": "The Ghana Investment Fund for Electronic Communications (GIFEC) says it requires more than GH¢1 billion to upgrade about 2,016 rural telephony sites across the country, warning that the…"
     }
   ]
 };

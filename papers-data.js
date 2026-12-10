@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-09T15:20:21.442Z",
+  "updated": "2026-12-10T00:36:13.686Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,65 +21,247 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
-      "title": "ACTIVATE Project invests over GH¢3.8m in Damongo Agricultural College to boost youth agribusiness and skills development",
-      "link": "https://www.myjoyonline.com/activate-project-invests-over-gh%c2%a23-8m-in-damongo-agricultural-college-to-boost-youth-agribusiness-and-skills-development/",
+      "title": "Fidelity Bank extends GH¢1.6bn IPO deadline to December 11",
+      "link": "https://www.myjoyonline.com/fidelity-bank-ipo-deadline-extended-december-11/",
       "source": "MyJoyOnline",
-      "published": "2026-12-09T15:16:27.000Z",
-      "summary": "The Damongo College of Agriculture and Allied Sciences (DCAAS) has received a total investment of GH¢3,861,783.60 from the World University Service of Canada (WUSC)-implemented ACTIVATE…",
+      "published": "2026-12-09T23:15:00.000Z",
+      "summary": "Fidelity Bank Ghana PLC has extended the closing date of its GH¢1.6 billion Initial Public Offering (IPO) by two working days, following disruptions to banking applications and digital…",
       "categories": [
-        "Regional",
-        "ACTIVATE Project",
-        "Agribusiness",
-        "Damongo Agricultural College",
-        "Youth"
+        "Banking and Finance",
+        "Business",
+        "Comp. Business",
+        "HP Business 1",
+        "National",
+        "Fidelity Bank Ghana Plc",
+        "GHS 1.6 billion Initial Public Offerings",
+        "IPO",
+        "Securities and Exchanges Commission (SEC)"
       ],
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "NCPTA proposes 7 measures to improve safety in schools",
-      "link": "https://www.myjoyonline.com/ncpta-proposes-7-measures-to-improve-safety-in-schools/",
+      "title": "Porto score two late goals to stun Liverpool",
+      "link": "https://www.myjoyonline.com/porto-score-two-late-goals-to-stun-liverpool/",
       "source": "MyJoyOnline",
-      "published": "2026-12-09T15:13:38.000Z",
-      "summary": "The National Council of Parents Teachers Association (NCPTA) has proposed a seven-point charter to strengthen child protection systems and make schools safer for students following reported…",
+      "published": "2026-12-09T23:09:50.000Z",
+      "summary": "Porto scored two late goals to pull off a brilliant comeback and take all three points against Liverpool in the Champions League.",
       "categories": [
-        "Education",
+        "Football",
+        "Sports",
+        "Liverpool",
+        "Porto"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "It pains me that I don’t have parents to send them money – Fameye",
+      "link": "https://www.myjoyonline.com/it-pains-me-that-i-dont-have-parents-to-send-them-money-fameye/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T23:00:57.000Z",
+      "summary": "Ghanaian musician Peter Famiyeh Bozah widely known as Fameye has opened up about the emotional pain of growing up without his parents, revealing that one of his biggest regrets is not…",
+      "categories": [
+        "Arts and Culture",
+        "HP Entertainment 2",
+        "Radio & TV",
+        "Fameye",
+        "Music",
+        "Our Day Concert",
+        "Parents"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "NACOC busts South African woman with 5.15kg suspected cocaine at Accra airport",
+      "link": "https://www.myjoyonline.com/nacoc-busts-south-african-woman-with-5-15kg-suspected-cocaine-at-accra-airport/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T22:54:01.000Z",
+      "summary": "Operatives of the Narcotics Control Commission (NACOC) have foiled an attempt by a South African national to traffic 5.15 kilogrammes of a whitish substance suspected to be cocaine out of…",
+      "categories": [
+        "Crime",
+        "HP News 3",
+        "News",
+        "Arrest",
+        "Cocaine",
+        "South Africa"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Real Madrid put four past Arsenal in Champions League thriller",
+      "link": "https://www.myjoyonline.com/ecg-races-to-restore-power-after-fire-hits-tema-substations/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T22:10:12.000Z",
+      "summary": "Real Madrid scored four first-half goals to win a Champions League thriller at Emirates Stadium as Arsenal's winless run extended to six games.",
+      "categories": [
+        "Football",
         "National",
         "News",
-        "NCPTA",
-        "Raphael Kofi Gapson",
-        "schools"
+        "Sports",
+        "Arsenal",
+        "Champions League",
+        "Real Madrid"
       ],
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Former Obuasi SHTS headmaster charged with rape, remanded until December 23",
-      "link": "https://www.myjoyonline.com/former-obuasi-shts-headmaster-charged-with-rape-remanded-until-december-23/",
+      "title": "Diana’s iconic ‘revenge dress’ sells for $5.8m at New York auction",
+      "link": "https://www.myjoyonline.com/dianas-iconic-revenge-dress-sells-for-5-8m-at-new-york-auction/",
       "source": "MyJoyOnline",
-      "published": "2026-12-09T15:12:19.000Z",
-      "summary": "The former headmaster of Obuasi Senior High Technical School, Zakaria Abdulai, has been remanded into police custody by the Bekwai District Court after being charged with rape in a case…",
+      "published": "2026-12-09T22:05:00.000Z",
+      "summary": "The iconic \"revenge dress\" worn by Diana, Princess of Wales, sold at auction for $5.8m (£4.5m) at Sotheby's in New York, which said it beat the \"world auction record for any fashion…",
       "categories": [
-        "National",
-        "Top Story",
-        "Obuasi",
-        "Obuasi SHTS",
-        "Rape charges",
-        "Remanded"
+        "International",
+        "Princess Diana",
+        "Revenge dress"
       ],
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Health Ministry calls for intensified action to end gender-based violence",
-      "link": "https://www.myjoyonline.com/health-ministry-calls-for-intensified-action-to-end-gender-based-violence/",
+      "title": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
+      "link": "https://www.myjoyonline.com/megaspeed-denies-links-to-man-accused-of-diverting-nvidia-chips-to-china/",
       "source": "MyJoyOnline",
-      "published": "2026-12-09T15:12:14.000Z",
-      "summary": "The Ministry of Health has called on stakeholders across Ghana to intensify efforts to prevent and eliminate gender-based violence, particularly against women and girls, as the global…",
+      "published": "2026-12-09T21:54:00.000Z",
+      "summary": "Megaspeed has denied it has any ties to a man accused of smuggling billions of dollars' worth of Nvidia chips into China.",
       "categories": [
-        "Health",
-        "National",
-        "Gender-Based Violence",
-        "Health Ministry"
+        "International",
+        "Megaspeed",
+        "Nvidia"
       ],
       "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Businesses told to patch systems over vulnerability in Microsoft software",
+      "link": "https://www.myjoyonline.com/businesses-told-to-patch-systems-over-vulnerability-in-microsoft-software/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-09T21:42:00.000Z",
+      "summary": "Businesses in the UK have been told to take \"immediate action\" over a \"critical vulnerability\" with a Microsoft software platform.",
+      "categories": [
+        "Technology",
+        "Microsoft software"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "'You are undermining our work': GAREB challenges rent control over agent remarks",
+      "link": "https://www.graphic.com.gh/news/general-news/you-are-undermining-our-work-gareb-challenges-rent-control-over-agent-remarks.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-09T17:13:05.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Former Adaklu DCE disputes claims NPP failed to complete projects",
+      "link": "https://www.graphic.com.gh/news/politics/former-adaklu-dce-disputes-claims-npp-failed-to-complete-projects.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-09T16:35:58.000Z",
+      "summary": "",
+      "categories": [
+        "Politics"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Bekwai court remands Zakaria Abdulai over alleged rape of Obuasi SHS student",
+      "link": "https://ghanaiantimes.com.gh/bekwai-court-remands-zakaria-abdulai-over-alleged-rape-of-obuasi-shs-student/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-09T15:58:05.000Z",
+      "summary": "The Bekwai District Court has remanded Zakaria Abdulai into police custody over an alleged rape case involving a female student of Obuasi Senior High Technical School. According to a press…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "TVET voucher project targets skills gap, youth unemployment",
+      "link": "https://ghanaiantimes.com.gh/tvet-voucher-project-targets-skills-gap-youth-unemployment/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-09T15:55:40.000Z",
+      "summary": "The fifth phase of the Ghana TVET Voucher Project (GTVP) has been launched in Damongo, with a call on the youth and artisans to acquire practical skills to improve their employment…",
+      "categories": [
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Plan energy efficiency into buildings from start – Deputy Minister",
+      "link": "https://ghanaiantimes.com.gh/plan-energy-efficiency-into-buildings-from-start-deputy-minister-2/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-09T15:55:14.000Z",
+      "summary": "The Deputy Minister of Energy and Green Transition, Mr Richard Gyan-Mensah, has urged architects, engineers and property developers to make energy efficiency a key consideration in building…",
+      "categories": [
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Eight arrested over illegal mining in Pra Anum Forest Reserve",
+      "link": "https://www.graphic.com.gh/news/general-news/eight-arrested-over-illegal-mining-in-pra-anum-forest-reserve.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-09T15:53:47.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Minister calls for investment in youth-led social enterprises",
+      "link": "https://ghanaiantimes.com.gh/minister-calls-for-investment-in-youth-led-social-enterprises/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-09T15:50:06.000Z",
+      "summary": "The Minister of Youth Development and Empowerment, Mr George Opare Addo, has called for increased investment in youth-led social enterprises to enable young people to create jobs, address…",
+      "categories": [
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Nandom MCE highlights agricultural interventions, irrigation projects",
+      "link": "https://ghanaiantimes.com.gh/nandom-mce-highlights-agricultural-interventions-irrigation-projects/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-09T15:48:29.000Z",
+      "summary": "The Municipal Chief Executive (MCE) for Nandom, Mr Anthony Ziniel, has highlighted various government interventions and development projects aimed at improving agricultural productivity…",
+      "categories": [
+        "Uncategorized"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Mion honours 42-year-old farmer District Best Farmer",
+      "link": "https://ghanaiantimes.com.gh/mion-honours-42-year-old-farmer-district-best-farmer/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-09T15:43:51.000Z",
+      "summary": "A 42-year-old farmer from Wagambo, Mr Uwumborn Maadir, has been adjudged the overall Best Farmer in the Mion District of the Northern Region at the 42nd National Farmers’ Day celebration…",
+      "categories": [
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Immigration Training School wins best security agency in agriculture award",
+      "link": "https://ghanaiantimes.com.gh/immigration-training-school-wins-best-security-agency-in-agriculture-award/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-09T15:42:19.000Z",
+      "summary": "The Ghana Immigration Service (GIS) Mid-Country Training School at Tepa has been adjudged the 2026 Municipal Best Security Agency in Practical Agriculture for its contribution to food…",
+      "categories": [
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Africa urged to strengthen electrical standards to improve power safety",
+      "link": "https://ghanaiantimes.com.gh/africa-urged-to-strengthen-electrical-standards-to-improve-power-safety/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-09T15:41:27.000Z",
+      "summary": "African countries have been urged to strengthen quality assurance systems and harmonise electrotechnical standards to improve the safety and reliability of electricity supply and facilitate…",
+      "categories": [
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
     },
     {
       "title": "Former Obuasi SHTS headmaster Zakaria Abdulai charged with rape, court remands him in police custody",
@@ -91,158 +273,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "“We are feeling it in our pockets” — Ahiafor on cedi gains",
-      "link": "https://ghanaiantimes.com.gh/we-are-feeling-it-in-our-pockets-ahiafor-on-cedi-gains/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-09T15:07:23.000Z",
-      "summary": "The First Deputy Speaker of Parliament, Bernard Ahiafor, says the appreciation of the Ghanaian cedi against the US dollar is bringing financial relief to Ghanaians. He argued that the…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Three suspects arrested, arraigned over GH¢68,000 armed robbery in Tema",
-      "link": "https://ghanaiantimes.com.gh/three-suspects-arrested-arraigned-over-gh%c2%a268000-armed-robbery-in-tema/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-09T15:04:38.000Z",
-      "summary": "The Tema Regional Police Command has arrested and prosecuted three suspects in connection with an armed robbery at Community 11, Tema, during which a resident was allegedly robbed of…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "NDC suspends Odododiodoo’s Jonathan Ashitey for three months",
-      "link": "https://ghanaiantimes.com.gh/ndc-suspends-odododiodoos-jonathan-ashitey-for-three-months/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-09T14:58:40.000Z",
-      "summary": "The Greater Accra Regional Secretariat of the National Democratic Congress (NDC) has suspended Jonathan Ashitey, a member of the Odododiodoo Constituency, for three months over alleged…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "GHANA@70 BRAZIL 2027 TO SHOWCASE GHANA AT THE RIO CARNIVAL",
-      "link": "https://ghanaiantimes.com.gh/ghana70-brazil-2027-to-showcase-ghana-at-the-rio-carnival/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-09T14:56:30.000Z",
-      "summary": "Ghana is set to take its culture, history, tourism and economic opportunities to Brazil in 2027 through Ghana@70 Brazil 2027, an initiative designed to leverage the international visibility…",
-      "categories": [
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Village of Hope Celebrates 30 Years of Transforming Lives",
-      "link": "https://ghanaiantimes.com.gh/village-of-hope-celebrates-30-years-of-transforming-lives/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-09T14:54:57.000Z",
-      "summary": "The Village of Hope has marked 30 years of transforming the lives of vulnerable and needy children, with its leadership, alumni, traditional authorities and partners giving thanks to God…",
-      "categories": [
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "OSP, EOCO to sign MoU to strengthen fight against corruption",
-      "link": "https://ghanaiantimes.com.gh/osp-eoco-to-sign-mou-to-strengthen-fight-against-corruption/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-09T14:52:03.000Z",
-      "summary": "The Office of the Special Prosecutor (OSP) and the Economic and Organised Crime Office (EOCO) are working towards a formal Memorandum of Understanding (MoU) to improve information sharing…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Hawa Koomson defends appeal to Muslims to back Bawumia",
-      "link": "https://www.myjoyonline.com/hawa-koomson-defends-appeal-to-muslims-to-back-bawumia/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T14:51:23.000Z",
-      "summary": "The NPP’s National Women’s Organiser, Mavis Hawa Koomson, says she has done nothing wrong by asking Muslims to back Dr Mahamudu Bawumia, and has rejected claims that she is campaigning on…",
-      "categories": [
-        "National",
-        "Politics",
-        "Bawumia",
-        "Hawa Koomson"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Grammy-winning singer James Taylor’s Massachusetts home destroyed by fire",
-      "link": "https://www.myjoyonline.com/grammy-winning-singer-james-taylors-massachusetts-home-destroyed-by-fire/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T14:50:37.000Z",
-      "summary": "The home of Grammy-winning singer-songwriter James Taylor in western Massachusetts was destroyed by a fire, resulting in \"catastrophic damage\" to the house.",
-      "categories": [
-        "International",
-        "Grammy",
-        "James Taylor",
-        "Massachusetts"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Accra can rival Africa’s top cities for international conferences- President John Mahama",
-      "link": "https://ghanaiantimes.com.gh/accra-can-rival-africas-top-cities-for-international-conferences-president-john-mahama/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-09T14:49:19.000Z",
-      "summary": "President John Dramani Mahama has said there is no reason why Accra cannot compete with Kigali, Nairobi, Cape Town and other leading international conference destinations to host major…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Beyond the classroom: Schools Farms Initiative seeks to give SHS students an alternative to galamsey",
-      "link": "https://www.myjoyonline.com/beyond-the-classroom-schools-farms-initiative-seeks-to-give-shs-students-an-alternative-to-galamsey/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T14:48:43.000Z",
-      "summary": "The National Schools Farms Initiative is expected to give Senior High School (SHS) students practical farming skills that could help them earn a living after completing school, while also…",
-      "categories": [
-        "Agribusiness",
-        "National",
-        "Galamsey",
-        "Schools Farms Initiative",
-        "SHS"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Police probe Tema home attack that killed mother, injured baby",
-      "link": "https://ghanaiantimes.com.gh/police-probe-tema-home-attack-that-killed-mother-injured-baby-2/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-09T14:47:17.000Z",
-      "summary": "The Tema Regional Police Command is investigating the suspected murder of a woman and the attempted murder of her infant daughter at Community 11, Tema. The deceased has been identified as…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "‘1:3:3 policy is dead’ – Amin Adam questions job creation under 24-hour Economy",
-      "link": "https://www.myjoyonline.com/133-policy-is-dead-amin-adam-questions-job-creation-under-24-hour-economy/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T14:46:31.000Z",
-      "summary": "Former Finance Minister Dr Mohammed Amin Adam has declared the government's 1:3:3 employment model under the 24-hour Economy programme ineffective, arguing that businesses operating around…",
-      "categories": [
-        "National",
-        "Amin Adam",
-        "Government",
-        "Jobs",
-        "NDC"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Health, Finance ministers urged to help complete abandoned Agenda 111 hospital project at Kpassa",
@@ -278,43 +308,10 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Being first to register land does not necessarily make you the owner - Supreme Court rules",
-      "link": "https://www.graphic.com.gh/news/general-news/being-first-to-register-land-does-not-necessarily-make-you-the-owner-supreme-court-rules.html",
+      "title": "AFESTACC 2026: President Mahama urges investment in skills development to drive Africa’s industrial growth",
+      "link": "https://www.graphic.com.gh/news/general-news/afestacc-2026-president-mahama-urges-investment-in-skills-development-to-drive-africas-industrial-growth.html",
       "source": "Daily Graphic",
-      "published": "2026-12-09T13:02:35.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "See full list of 43 members tasked with overseeing Ghana's anti-corruption plan",
-      "link": "https://www.graphic.com.gh/news/general-news/see-full-list-of-43-members-tasked-with-overseeing-ghanas-anti-corruption-plan.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-09T12:49:57.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Government to introduce civil procedure to recover unexplained wealth",
-      "link": "https://www.graphic.com.gh/news/general-news/government-to-introduce-civil-procedure-to-recover-unexplained-wealth.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-09T12:46:49.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "'When witnesses are silenced, corruption thrives': GACC demands action on Witness Protection law",
-      "link": "https://www.graphic.com.gh/news/general-news/when-witnesses-are-silenced-corruption-thrives-gacc-demands-action-on-witness-protection-law.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-09T12:28:48.000Z",
+      "published": "2026-12-09T13:59:35.000Z",
       "summary": "",
       "categories": [
         "General News"
