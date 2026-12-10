@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-10T03:46:14.171Z",
+  "updated": "2026-12-10T03:51:13.845Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -75,6 +75,21 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "Businesses told to patch systems over vulnerability in Microsoft software",
+      "link": "https://www.myjoyonline.com/businesses-told-to-patch-systems-over-vulnerability-in-microsoft-software-2/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T02:51:19.000Z",
+      "summary": "Businesses in the UK have been told to take \"immediate action\" over a \"critical vulnerability\" with a Microsoft software platform.",
+      "categories": [
+        "Business",
+        "News",
+        "Technology",
+        "dogware",
+        "Microsoft"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Sudden wealth among public officers must trigger scrutiny – Domelevo",
       "link": "https://www.myjoyonline.com/sudden-wealth-among-public-officers-must-trigger-scrutiny-domelevo/",
       "source": "MyJoyOnline",
@@ -113,19 +128,6 @@ window.GDC_PAPERS = {
         "Corruption",
         "Daniel Domelevo",
         "Lifestyle audit bill"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "EU institutions agree on legal framework for digital euro",
-      "link": "https://www.myjoyonline.com/eu-institutions-agree-on-legal-framework-for-digital-euro/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T02:06:00.000Z",
-      "summary": "The Council of the European Union said on Thursday it had reached a deal with the European Parliament on legislation governing a digital euro ​and cash safeguards, including caps on the…",
-      "categories": [
-        "International",
-        "Digital euro",
-        "EU"
       ],
       "site": "https://www.myjoyonline.com/"
     },

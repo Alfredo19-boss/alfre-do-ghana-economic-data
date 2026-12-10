@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-10T03:45:42.711Z",
+  "updated": "2026-12-10T03:50:44.209Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -22,18 +22,18 @@ window.GDC_NEWS = {
   ],
   "items": [
     {
+      "title": "Businesses told to patch systems over vulnerability in Microsoft software",
+      "link": "https://www.myjoyonline.com/businesses-told-to-patch-systems-over-vulnerability-in-microsoft-software-2/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T02:51:19.000Z",
+      "summary": "Businesses in the UK have been told to take \"immediate action\" over a \"critical vulnerability\" with a Microsoft software platform."
+    },
+    {
       "title": "Fidelity Bank extends GH¢1.6bn IPO deadline to December 11",
       "link": "https://www.myjoyonline.com/fidelity-bank-ipo-deadline-extended-december-11/",
       "source": "MyJoyOnline",
       "published": "2026-12-09T23:15:00.000Z",
       "summary": "Fidelity Bank Ghana PLC has extended the closing date of its GH¢1.6 billion Initial Public Offering (IPO) by two working days, following disruptions to banking applications and digital…"
-    },
-    {
-      "title": "Businesses told to patch systems over vulnerability in Microsoft software",
-      "link": "https://www.myjoyonline.com/businesses-told-to-patch-systems-over-vulnerability-in-microsoft-software/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T21:42:00.000Z",
-      "summary": "Businesses in the UK have been told to take \"immediate action\" over a \"critical vulnerability\" with a Microsoft software platform."
     },
     {
       "title": "ABOA Urges Businesses to Sustain Acceptance of New Cedi Notes Amid Printing Concerns",
