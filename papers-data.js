@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-10T15:52:38.967Z",
+  "updated": "2026-12-10T16:02:41.044Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "2027 outlook for global Islamic banks neutral – Fitch",
+      "link": "https://www.myjoyonline.com/2027-outlook-for-global-islamic-banks-neutral-fitch/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T16:00:25.000Z",
+      "summary": "The London-based ratings agency expects most rated Islamic banks to maintain solid liquidity, sound profitability, strong capital buffers and stable asset quality.",
+      "categories": [
+        "News"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Advancing digital economy tops GITEX global agenda",
       "link": "https://www.myjoyonline.com/advancing-digital-economy-tops-gitex-global-agenda/",
@@ -127,19 +138,6 @@ window.GDC_PAPERS = {
         "Dr. Ato Forson",
         "new economy",
         "Western Corridor Railway"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Minority warns of imminent collapse of cocoa buying companies over unpaid debts",
-      "link": "https://www.myjoyonline.com/minority-warns-of-imminent-collapse-of-cocoa-buying-companies-over-unpaid-debts/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T15:22:01.000Z",
-      "summary": "The Minority in Parliament has warned of an imminent collapse of some Licensed Buying Companies (LBCs) over the failure of the Ghana Cocoa Board (COCOBOD) to settle outstanding debts owed…",
-      "categories": [
-        "Politics",
-        "Cocoa",
-        "Frank Annoh-Dompreh"
       ],
       "site": "https://www.myjoyonline.com/"
     },
