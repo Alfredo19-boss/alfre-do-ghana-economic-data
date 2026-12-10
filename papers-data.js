@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-10T17:02:42.694Z",
+  "updated": "2026-12-10T17:12:42.829Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,39 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "583 cases of online gender-based violence recorded across five platforms – GJA Vice President",
+      "link": "https://www.myjoyonline.com/583-cases-of-online-gender-based-violence-recorded-across-five-platforms-gja-vice-president/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T17:04:48.000Z",
+      "summary": "The Vice President of the Ghana Journalists Association (GJA), Rebecca Ekpe, has called for stronger media intervention against online gender-based violence following the recording of 583…",
+      "categories": [
+        "HP News 3",
+        "National",
+        "Gender-Based Violence",
+        "GJA"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Number of advertised jobs rises by 22% year-on-year as of September 2026",
+      "link": "https://www.myjoyonline.com/number-of-advertised-jobs-rises-by-22-year-on-year-as-of-september-2026/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T17:03:35.000Z",
+      "summary": "In total, 3,456 job adverts were recorded in September 2026, compared with 2,831 for the same period in 2025.",
+      "categories": [
+        "Business",
+        "Economy",
+        "advertised jobs",
+        "BoG",
+        "MPR",
+        "Online",
+        "Pension contributors",
+        "print",
+        "SSNIT"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "JoyNews Republic Bank Habitat Fair 2026 opens Friday with over 85 exhibitors showcasing housing solutions",
       "link": "https://www.myjoyonline.com/joynews-republic-bank-habitat-fair-2026-opens-friday-with-over-85-exhibitors-showcasing-housing-solutions/",
       "source": "MyJoyOnline",
@@ -29,6 +62,7 @@ window.GDC_PAPERS = {
       "categories": [
         "Business",
         "Events",
+        "In Focus",
         "National",
         "JoyNews Republic Bank Habitat Fair 2026"
       ],
@@ -130,6 +164,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-10T16:42:32.000Z",
       "summary": "MTN Ghana says it has resolved a technical challenge that disrupted calls and internet services for some of its customers.",
       "categories": [
+        "HP News 7",
         "National",
         "News",
         "Technology",
@@ -199,37 +234,6 @@ window.GDC_PAPERS = {
         "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "BoG announces revised monetary policy framework and operational guidelines for monetary policy instruments",
-      "link": "https://www.myjoyonline.com/bog-announces-revised-monetary-policy-framework-and-operational-guidelines-for-monetary-policy-instruments/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T16:20:33.000Z",
-      "summary": "Section 27 of the Bank of Ghana Act, 2002 (Act 612), as amended, establishes a Monetary Policy Committee (MPC) responsible for formulating the Bank’s monetary policy.",
-      "categories": [
-        "Banking and Finance",
-        "Business",
-        "BoG",
-        "CRR",
-        "Inflation Targeting",
-        "MPR"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Minority demands briefing over MTN network disruption",
-      "link": "https://www.myjoyonline.com/minority-demands-briefing-over-mtn-network-disruption/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T16:03:49.000Z",
-      "summary": "The Minority in Parliament is demanding an urgent briefing from the National Security apparatus and the Minister for Communication, Digital Technology and Innovations following a network…",
-      "categories": [
-        "National",
-        "Top Story",
-        "Minority",
-        "MTN Network",
-        "Network disruption"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Agbogbloshie to become textile and garment industrial park – Trade Minister",

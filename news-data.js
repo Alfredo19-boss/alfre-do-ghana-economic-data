@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-10T17:02:13.909Z",
+  "updated": "2026-12-10T17:12:11.342Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,20 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Number of advertised jobs rises by 22% year-on-year as of September 2026",
+      "link": "https://www.myjoyonline.com/number-of-advertised-jobs-rises-by-22-year-on-year-as-of-september-2026/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T17:03:35.000Z",
+      "summary": "In total, 3,456 job adverts were recorded in September 2026, compared with 2,831 for the same period in 2025."
+    },
+    {
+      "title": "JoyNews Republic Bank Habitat Fair 2026 opens Friday with over 85 exhibitors showcasing housing solutions",
+      "link": "https://www.myjoyonline.com/joynews-republic-bank-habitat-fair-2026-opens-friday-with-over-85-exhibitors-showcasing-housing-solutions/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T17:01:48.000Z",
+      "summary": "The 2026 JoyNews Republic Bank Habitat Fair is set to begin on Friday, December 11, at the forecourt of the State House in Accra, with more than 85 exhibitors expected to showcase products…"
+    },
     {
       "title": "Passenger arrivals increased by 41% year-on-year in nine months of 2026",
       "link": "https://www.myjoyonline.com/passenger-arrivals-increased-by-41-year-on-year-in-nine-months-of-2026/",
@@ -1056,20 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-07T09:53:25.000Z",
       "summary": "The Chief Executive Officer of the KGL Foundation, Elliot Dadey, has traced the organisation’s founding philosophy to the values of service instilled in him by his grandfather. Speaking at…"
-    },
-    {
-      "title": "GRA postpones New Income Tax Bill to allow further consultations with businesses",
-      "link": "https://www.myjoyonline.com/gra-postpones-new-income-tax-bill-to-allow-further-consultations-with-businesses/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T09:38:23.000Z",
-      "summary": "The Ghana Revenue Authority (GRA) has postponed plans to submit the proposed New Income Tax Bill to Parliament until March 2027 to allow further consultations with businesses…"
-    },
-    {
-      "title": "Dodo Summit 2026 to Explore the Future of the Messenger Economy in Ghana",
-      "link": "https://thehighstreetjournal.com/dodo-summit-2026-to-explore-the-future-of-the-messenger-economy-in-ghana/",
-      "source": "The High Street Journal",
-      "published": "2026-12-07T09:35:00.000Z",
-      "summary": "The technology conference will bring together business leaders, innovators, entrepreneurs and technology enthusiasts to examine how messaging is transforming communication, commerce and…"
     }
   ]
 };
