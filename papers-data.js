@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-11T08:53:48.132Z",
+  "updated": "2026-12-11T09:03:49.373Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "REMAPSEN urges African media leaders to make mental health a sustained public health priority",
+      "link": "https://www.myjoyonline.com/remapsen-urges-african-media-leaders-to-make-mental-health-a-sustained-public-health-priority/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-11T08:55:31.000Z",
+      "summary": "The African Media Network for the Promotion of Health and Environment (REMAPSEN), Nigeria, has urged media leaders across Africa to make mental health a sustained public health and human…",
+      "categories": [
+        "Africa",
+        "African media leaders",
+        "Mental Health",
+        "REMAPSEN"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "ghana news Exhibitors, prospective property owners propose quarterly housing fair",
       "link": "https://www.graphic.com.gh/news/general-news/ghana-news-exhibitors-prospective-property-owners-propose-quarterly-housing-fair.html",
@@ -48,7 +62,7 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Sunyani queenmother on why coronation of Omanhene cannot go ahead",
+      "title": "Sunyani Queen Mother on why coronation of Omanhene cannot go ahead",
       "link": "https://www.graphic.com.gh/news/general-news/sunyani-queenmother-on-why-coronation-of-omanhene-cannot-go-ahead.html",
       "source": "Daily Graphic",
       "published": "2026-12-11T08:40:49.000Z",
@@ -164,19 +178,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Gideon Boako warns new borrowing could reverse Ghana’s debt reduction gains",
-      "link": "https://www.myjoyonline.com/gideon-boako-warns-new-borrowing-could-reverse-ghanas-debt-reduction-gains/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-11T07:00:00.000Z",
-      "summary": "Tano North MP, Dr Gideon Boako, has warned that Ghana's recent progress in reducing public debt could be undermined by additional borrowing and the government's financing decisions ahead of…",
-      "categories": [
-        "National",
-        "Gideon Boako",
-        "Loan"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "GRA shuts down TV assembly company at Shai Hills over tax records",

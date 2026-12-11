@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-11T08:53:17.385Z",
+  "updated": "2026-12-11T09:03:17.492Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Oil to Retain 30% of Global Energy Mix by 2050, OPEC Projects",
+      "link": "https://thehighstreetjournal.com/oil-to-retain-30-of-global-energy/",
+      "source": "The High Street Journal",
+      "published": "2026-12-11T08:57:46.000Z",
+      "summary": "The projections were outlined in OPEC's November 2026 special edition of its OPEC Bulletin, published to mark the 10th anniversary of the Declaration of Cooperation (DoC)"
+    },
     {
       "title": "NDC taking credit for economic gains from NPP policies – Bawumia",
       "link": "https://www.myjoyonline.com/ndc-taking-credit-for-economic-gains-from-npp-policies-bawumia/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-07T20:13:28.000Z",
       "summary": "MTN Ghana is accelerating infrastructure investment with 500 new network sites, a tenfold increase, as rising data demand, AI adoption and 5G ambitions reshape telecommunications capacity…"
-    },
-    {
-      "title": "Uneasy Access to a Third Term: A Test of Democratic Consolidation in Ghana",
-      "link": "https://thehighstreetjournal.com/uneasy-access-to-a-third-term-a-test-of-democratic-consolidation-in-ghana/",
-      "source": "The High Street Journal",
-      "published": "2026-12-07T16:51:44.000Z",
-      "summary": "By: Rebecca Yakubu Akatue (PhD) (gbekay@yahoo.com) 1. Introduction Ghana has, since 1992, stood as a reference point for democratic stability in West Africa. In a region marked by coups…"
     }
   ]
 };
