@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-11T11:33:48.088Z",
+  "updated": "2026-12-11T11:43:47.718Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,33 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "HACSA celebrates 10 years of connecting Africa and its diaspora at Sankofa Summit",
+      "link": "https://www.myjoyonline.com/hacsa-celebrates-10-years-of-connecting-africa-and-its-diaspora-at-sankofa-summit/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-11T11:40:27.000Z",
+      "summary": "The Heritage and Cultural Society of Africa (HACSA) is marking its 10th anniversary with a gathering of African and international leaders, policymakers, entrepreneurs, academics and…",
+      "categories": [
+        "National",
+        "HACSA",
+        "Sankofa Summit"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Asokore Mampong demolition renders hundreds homeless ahead of Pelele stream drain reconstruction",
+      "link": "https://www.myjoyonline.com/asokore-mampong-demolition-renders-hundreds-homeless-ahead-of-pelele-stream-drain-reconstruction/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-11T11:31:00.000Z",
+      "summary": "Hundreds of residents occupying makeshift shelters along the Pelele stream in the Asokore Mampong municipality have been rendered homeless after the local assembly commenced a major…",
+      "categories": [
+        "HP News 3",
+        "Regional",
+        "Asokore Mampong",
+        "Pelele stream"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "NDC says it is ready for December 12 youth and women’s organiser elections",
       "link": "https://www.myjoyonline.com/ndc-says-it-is-ready-for-december-12-youth-and-womens-organiser-elections/",
@@ -42,6 +69,7 @@ window.GDC_PAPERS = {
       "summary": "Two young men have reportedly died following a suspected mob attack at Shama Junction, Nkwanta, in the Western Region, amid allegations that they were severely assaulted and forced to drink…",
       "categories": [
         "Crime",
+        "HP News 2",
         "Regional",
         "mob attack",
         "petrol drinking",
@@ -112,37 +140,6 @@ window.GDC_PAPERS = {
         "African media",
         "government investment",
         "Mental Healthcare"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Mortgages, homes, building materials and more on display at Republic Bank–JoyNews Habitat Fair",
-      "link": "https://www.myjoyonline.com/mortgages-homes-building-materials-and-more-on-display-at-republic-bank-joynews-habitat-fair/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-11T10:39:34.000Z",
-      "summary": "Whether you are looking to buy your first home, build a property, renovate an existing space or invest in real estate, the Republic Bank–JoyNews Habitat Fair is offering an opportunity to…",
-      "categories": [
-        "Business",
-        "Events",
-        "National",
-        "Top Story",
-        "JoyNews Republic Bank Habitat Fair",
-        "State House"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Eddie Nketiah scores in Crystal Palace Europa League draw against Jagiellonia",
-      "link": "https://www.myjoyonline.com/eddie-nketiah-scores-in-crystal-palace-europa-league-draw-against-jagiellonia/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-11T10:32:55.000Z",
-      "summary": "Nketiah scored the equaliser for Thomas Frank's side as they fought from behind to seal a point on the road in their matchday six fixture in the European competition.",
-      "categories": [
-        "Football",
-        "Crystal Palace",
-        "Eddie Nketiah",
-        "Europa league",
-        "Jagiellonia"
       ],
       "site": "https://www.myjoyonline.com/"
     },

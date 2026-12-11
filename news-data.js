@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-11T11:33:17.514Z",
+  "updated": "2026-12-11T11:43:17.039Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -15,7 +15,7 @@ window.GDC_NEWS = {
   "log": [
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (not an RSS/Atom feed)",
-    "The High Street Journal: 10/10 stories",
+    "The High Street Journal: failed (HTTP 403)",
     "Ghana Business News: 4/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: 0/0 stories"
@@ -45,6 +45,13 @@ window.GDC_NEWS = {
     {
       "title": "NDC taking credit for economic gains from NPP policies – Bawumia",
       "link": "https://www.myjoyonline.com/ndc-taking-credit-for-economic-gains-from-npp-policies-bawumia/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-11T08:26:37.000Z",
+      "summary": "New Patriotic Party (NPP) flagbearer Dr Mahamudu Bawumia has challenged President John Mahama's government to identify the specific policies it credits for Ghana's improving economic…"
+    },
+    {
+      "title": "NPP laid the foundation for current economic stability – Bawumia",
+      "link": "https://www.myjoyonline.com/npp-laid-the-foundation-for-current-economic-stability-bawumia/",
       "source": "MyJoyOnline",
       "published": "2026-12-11T08:26:37.000Z",
       "summary": "New Patriotic Party (NPP) flagbearer Dr Mahamudu Bawumia has challenged President John Mahama's government to identify the specific policies it credits for Ghana's improving economic…"
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-08T05:00:00.000Z",
       "summary": "Ghana's new digital trade platform seeks to reduce business costs by making non-tariff barriers easier to report, track and resolve, strengthening trade competitiveness and cross-border…"
-    },
-    {
-      "title": "ADB congratulates National Best Farmer and all award winners nationwide",
-      "link": "https://www.myjoyonline.com/adb-congratulates-national-best-farmer-and-all-award-winners-nationwide/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T04:16:00.000Z",
-      "summary": "The Agricultural Development Bank (ADB) PLC has extended its warmest congratulations to the 2026 Overall National Best Farmer, Dr David Kwabena Mensah, and all award winners at the…"
     }
   ]
 };
