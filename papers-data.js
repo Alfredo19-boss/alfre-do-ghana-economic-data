@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-11T09:53:48.258Z",
+  "updated": "2026-12-11T10:03:48.770Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,49 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Mahama’s Burkina Faso visit offers chance to deepen Ghana-Sahel ties – IPR Director",
+      "link": "https://www.myjoyonline.com/mahamas-burkina-faso-visit-offers-chance-to-deepen-ghana-sahel-ties-ipr-director/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-11T10:00:19.000Z",
+      "summary": "The Director of the Institute of Presidential Research (IPR), V. L. K. Djokoto, has described President John Dramani Mahama’s visit to Burkina Faso as an important opportunity to strengthen…",
+      "categories": [
+        "National",
+        "Burkina Faso",
+        "IPR Director",
+        "Mahama"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Gideon Boako questions government’s no-borrowing pledge after €225m Northern Ghana water loan approval",
+      "link": "https://www.myjoyonline.com/gideon-boako-questions-governments-no-borrowing-pledge-after-e225m-northern-ghana-water-loan-approval/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-11T09:58:32.000Z",
+      "summary": "Tano North Member of Parliament, Dr Gideon Boako, has questioned the government’s commitment to financing its proposed US$10 billion New Economy Programme without new borrowing, following…",
+      "categories": [
+        "National",
+        "Borrowing",
+        "Gideon Boako",
+        "Government"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "GPL: Medeama cautious ahead of away game against Berekum Chelsea on December 13",
+      "link": "https://www.myjoyonline.com/gpl-medeama-cautious-ahead-of-away-game-against-berekum-chelsea-on-december-13/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-11T09:57:02.000Z",
+      "summary": "Ibrahim Tanko's side were held to a 2-2 draw against Karela United at TNA Park over the weekend.",
+      "categories": [
+        "Football",
+        "Benjamin Willie Graham",
+        "Berekum Chelsea",
+        "Ghana Premier League",
+        "Medeama"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Amin Adam writes: Back to Goldbod",
       "link": "https://www.myjoyonline.com/amin-adam-writes-back-to-goldbod/",
@@ -93,35 +136,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Experience AI launched in Ghana to equip teachers and learners with artificial intelligence skills",
-      "link": "https://www.myjoyonline.com/experience-ai-launched-in-ghana-to-equip-teachers-and-learners-with-artificial-intelligence-skills/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-11T09:00:34.000Z",
-      "summary": "Experience AI, an educational programme aimed at equipping teachers and learners with knowledge and practical skills in Artificial Intelligence (AI), has officially been launched in Ghana…",
-      "categories": [
-        "Education",
-        "News",
-        "Experience AI",
-        "Students",
-        "Teachers"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "REMAPSEN urges African media leaders to make mental health a sustained public health priority",
-      "link": "https://www.myjoyonline.com/remapsen-urges-african-media-leaders-to-make-mental-health-a-sustained-public-health-priority/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-11T08:55:31.000Z",
-      "summary": "The African Media Network for the Promotion of Health and Environment (REMAPSEN), Nigeria, has urged media leaders across Africa to make mental health a sustained public health and human…",
-      "categories": [
-        "Africa",
-        "African media leaders",
-        "Mental Health",
-        "REMAPSEN"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "ghana news Exhibitors, prospective property owners propose quarterly housing fair",
       "link": "https://www.graphic.com.gh/news/general-news/ghana-news-exhibitors-prospective-property-owners-propose-quarterly-housing-fair.html",
       "source": "Daily Graphic",
@@ -131,23 +145,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Parliament reschedules meeting with Sam George, MTN Ghana and NCA over December 9 network disruption",
-      "link": "https://www.myjoyonline.com/parliament-reschedules-meeting-with-sam-george-mtn-ghana-and-nca-over-december-9-network-disruption/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-11T08:42:19.000Z",
-      "summary": "Parliament has rescheduled a meeting with the Minister for Communication, Digital Technology and Innovations, Samuel Nartey George, MTN Ghana and the National Communications Authority (NCA)…",
-      "categories": [
-        "HP News 2",
-        "National",
-        "MTN Ghana",
-        "NCA",
-        "Network disruption",
-        "Parliament",
-        "Sam George"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Sunyani Queen Mother on why coronation of Omanhene cannot go ahead",
