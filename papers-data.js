@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-11T12:13:47.269Z",
+  "updated": "2026-12-11T12:33:47.837Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "NDC investigates vote-buying allegations ahead of national youth and women’s elections",
+      "link": "https://www.myjoyonline.com/ndc-investigates-vote-buying-allegations-ahead-of-national-youth-and-womens-elections/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-11T12:30:55.000Z",
+      "summary": "The National Democratic Congress (NDC) says it is still dealing with concerns arising from its regional internal elections, including allegations of vote buying, as it prepares for its…",
+      "categories": [
+        "National",
+        "Politics",
+        "Acting Director of Elections",
+        "NDC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Former Kotoko defender Gideon Baah backs Mahama’s $13m Sports Fund directive",
       "link": "https://www.myjoyonline.com/former-kotoko-defender-gideon-baah-backs-mahamas-13m-sports-fund-directive/",
@@ -144,20 +158,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Ibrahim Osman scores as Brighton hold Monaco at home in Conference League",
-      "link": "https://www.myjoyonline.com/ibrahim-osman-scores-as-brighton-hold-monaco-at-home-in-conference-league/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-11T10:48:34.000Z",
-      "summary": "The forward was among the goal scorers as Fabian Hurzeler's side played out a 2-2 draw with the Ligue 1 side at the Amex Stadium.",
-      "categories": [
-        "Football",
-        "Brighton",
-        "Conference Legaue",
-        "Ibrahim Osman"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Professional footballers face 'double the risk' of motor neurone disease",
