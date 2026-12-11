@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-11T08:43:48.148Z",
+  "updated": "2026-12-11T08:53:48.132Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,44 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "ghana news Exhibitors, prospective property owners propose quarterly housing fair",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-exhibitors-prospective-property-owners-propose-quarterly-housing-fair.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-11T08:51:54.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Parliament reschedules meeting with Sam George, MTN Ghana and NCA over December 9 network disruption",
+      "link": "https://www.myjoyonline.com/parliament-reschedules-meeting-with-sam-george-mtn-ghana-and-nca-over-december-9-network-disruption/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-11T08:42:19.000Z",
+      "summary": "Parliament has rescheduled a meeting with the Minister for Communication, Digital Technology and Innovations, Samuel Nartey George, MTN Ghana and the National Communications Authority (NCA)…",
+      "categories": [
+        "National",
+        "MTN Ghana",
+        "NCA",
+        "Network disruption",
+        "Parliament",
+        "Sam George"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Sunyani queenmother on why coronation of Omanhene cannot go ahead",
+      "link": "https://www.graphic.com.gh/news/general-news/sunyani-queenmother-on-why-coronation-of-omanhene-cannot-go-ahead.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-11T08:40:49.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Sports Ministry considers NPC request for 20 acres for national disability sports stadium",
       "link": "https://www.myjoyonline.com/sports-ministry-considers-npc-request-for-20-acres-for-national-disability-sports-stadium/",
@@ -56,6 +94,7 @@ window.GDC_PAPERS = {
       "summary": "New Patriotic Party (NPP) flagbearer Dr Mahamudu Bawumia has challenged President John Mahama's government to identify the specific policies it credits for Ghana's improving economic…",
       "categories": [
         "Economy",
+        "HP News 1",
         "Politics",
         "Bawumia",
         "NDC",
@@ -174,24 +213,6 @@ window.GDC_PAPERS = {
       "site": "https://ghanaiantimes.com.gh/"
     },
     {
-      "title": "UDS stripped of historic World Cup football title over ineligible player",
-      "link": "https://www.myjoyonline.com/uds-stripped-of-historic-world-cup-football-title-over-ineligible-player/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-11T06:06:12.000Z",
-      "summary": "The University for Development Studies (UDS) has been stripped of its 2025 FISU University World Cup football title after an investigation found that an ineligible player featured in its…",
-      "categories": [
-        "Football",
-        "HP News 8",
-        "HP Sports 1",
-        "National",
-        "News",
-        "Sports",
-        "2025 FISU University World Cup",
-        "University for Development Studies (UDS)"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "GRIDCo adds 72.5MVA capacity to Kumasi power network",
       "link": "https://ghanaiantimes.com.gh/gridco-adds-72-5mva-capacity-to-kumasi-power-network/",
       "source": "Ghanaian Times",
@@ -286,28 +307,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/road-lines-foundation-unveils-pedestrian-crossing-new-horizon-special-school-at-cantonments-in-accra.html",
       "source": "Daily Graphic",
       "published": "2026-12-10T23:08:13.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Parliament Summons Communication Minister over MTN network outage",
-      "link": "https://www.graphic.com.gh/news/general-news/parliament-summons-communications-minister-over-mtn-network-outage.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-10T18:38:21.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Asanko Gold, Rabotec to rebuild fire-ravaged Manso Abore police barracks",
-      "link": "https://www.graphic.com.gh/news/general-news/asanko-gold-rabotec-to-rebuild-fire-ravaged-manso-abore-police-barracks.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-10T18:31:05.000Z",
       "summary": "",
       "categories": [
         "General News"
