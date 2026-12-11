@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-11T08:33:47.433Z",
+  "updated": "2026-12-11T08:43:48.148Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,34 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Sports Ministry considers NPC request for 20 acres for national disability sports stadium",
+      "link": "https://www.myjoyonline.com/sports-ministry-considers-npc-request-for-20-acres-for-national-disability-sports-stadium/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-11T08:37:17.000Z",
+      "summary": "The Ministry of Sports and Recreation is considering a request by the National Paralympic Committee of Ghana (NPC Ghana) for 20 acres of land at the Borteyman Sports Complex to build a…",
+      "categories": [
+        "Football",
+        "HP Sports 2",
+        "Amputee World Cup",
+        "Black Challenge",
+        "Borteyman"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Gideon Boako: Government can’t claim fiscal prudence through selective accounting",
+      "link": "https://www.myjoyonline.com/gideon-boako-government-cant-claim-fiscal-prudence-through-selective-accounting/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-11T08:32:05.000Z",
+      "summary": "Tano North MP, Dr Gideon Boako, has cautioned the government against presenting its borrowing strategy in a way that separates individual projects from Ghana's overall public debt…",
+      "categories": [
+        "National",
+        "Gideon Boako",
+        "Loan"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "NDC taking credit for economic gains from NPP policies – Bawumia",
       "link": "https://www.myjoyonline.com/ndc-taking-credit-for-economic-gains-from-npp-policies-bawumia/",
@@ -164,21 +192,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Mahama challenges Africa to scrap visa barriers and deepen unity",
-      "link": "https://www.myjoyonline.com/mahama-challenges-africa-to-scrap-visa-barriers-and-deepen-unity/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-11T06:04:16.000Z",
-      "summary": "President John Dramani Mahama has called on African leaders to match their commitment to Pan-Africanism with concrete measures to dismantle visa restrictions, expand intra-African trade and…",
-      "categories": [
-        "In Focus",
-        "News",
-        "Africa",
-        "Mahama",
-        "Pan Adricanism"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "GRIDCo adds 72.5MVA capacity to Kumasi power network",
       "link": "https://ghanaiantimes.com.gh/gridco-adds-72-5mva-capacity-to-kumasi-power-network/",
       "source": "Ghanaian Times",
@@ -223,23 +236,6 @@ window.GDC_PAPERS = {
         "Sports"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "When a nation debates presidential succession instead of national progress",
-      "link": "https://www.myjoyonline.com/when-a-nation-debates-presidential-succession-instead-of-national-progress/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-11T05:58:22.000Z",
-      "summary": "Any unlawful attempt to circumvent Ghana's presidential term limits must be firmly resisted, irrespective of the political party involved. Equally, we must resist the temptation to allow…",
-      "categories": [
-        "Features",
-        "National",
-        "Opinion",
-        "3rd term",
-        "Jimmy Aglah",
-        "Presidential succession",
-        "Republic of Uncommon Sense"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Human trafficking in sports: Sports Ministry to establish database of athletes, agents • To protect talents from exploitation",
