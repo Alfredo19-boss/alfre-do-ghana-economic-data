@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-11T12:33:17.306Z",
+  "updated": "2026-12-11T12:43:17.493Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "MTN Pledges Stronger Network Resilience After December 9 Disruption, Announces $1.1bn Investment",
+      "link": "https://thehighstreetjournal.com/mtn-pledges-stronger-network-resilience-after-december-9-disruption-announces-1-1bn-investment/",
+      "source": "The High Street Journal",
+      "published": "2026-12-11T12:36:00.000Z",
+      "summary": "MTN Ghana has apologised for its December 9 network disruption and pledged stronger systems, while advancing a US$1.1 billion investment programme to expand coverage and improve…"
+    },
     {
       "title": "Access Bank Commits $100m to Green Financing for EVs, Solar and Industry",
       "link": "https://thehighstreetjournal.com/access-bank-commits-100m-to-green-financing-for-evs-solar-and-industry/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-08T05:01:00.000Z",
       "summary": "Dr. Amin Adam has posed ten questions demanding transparency on GoldBod’s gold holdings, hedging risks, financial performance and FX allocations, warning of a parliamentary question if…"
-    },
-    {
-      "title": "Ghana’s 70% Local Drug Production Target Opens Investment Window for Indian Pharmaceutical Firms",
-      "link": "https://thehighstreetjournal.com/ghanas-70-local-drug-production-target-opens-investment-window-for-indian-pharmaceutical-firms/",
-      "source": "The High Street Journal",
-      "published": "2026-12-08T05:00:00.000Z",
-      "summary": "Ghana's US$1 billion pharmaceutical investment ambition seeks to attract Indian manufacturers, raise local medicine production to 70%, reduce imports and establish the country as a regional…"
     }
   ]
 };

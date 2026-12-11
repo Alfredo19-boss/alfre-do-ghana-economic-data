@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-11T12:33:47.837Z",
+  "updated": "2026-12-11T12:43:48.034Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,50 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Former Zoomlion workers protest over 18 months of unpaid allowances",
+      "link": "https://www.myjoyonline.com/former-zoomlion-workers-protest-over-18-months-of-unpaid-allowances/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-11T12:37:48.000Z",
+      "summary": "Former workers of Zoomlion Ghana Limited have staged a protest in Accra over the non-payment of allowances they say have accumulated over an 18-month period, accusing the government of…",
+      "categories": [
+        "National",
+        "Former Zoomlion",
+        "Protest",
+        "Unpaid allowances"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Cabinet approves establishment of dedicated TVET Fund – Haruna Iddrisu",
+      "link": "https://www.myjoyonline.com/cabinet-approves-establishment-of-dedicated-tvet-fund-haruna-iddrisu/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-11T12:35:11.000Z",
+      "summary": "The Minister of Education, Haruna Iddrisu, has announced that Cabinet has approved the establishment of a dedicated Technical and Vocational Education and Training (TVET) Fund to provide…",
+      "categories": [
+        "Education",
+        "National",
+        "Cabinet",
+        "TVET",
+        "TVET Fund"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ghana AIDS Commission calls for dedicated funding for antiretroviral drugs in Ghana",
+      "link": "https://www.myjoyonline.com/ghana-aids-commission-calls-for-dedicated-funding-for-antiretroviral-drugs-in-ghana/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-11T12:31:46.000Z",
+      "summary": "The Ghana AIDS Commission (GAC) has raised concerns over the lack of a dedicated budget line for antiretroviral drugs (ARVs), despite government’s decision to uncap the National Health…",
+      "categories": [
+        "National",
+        "News",
+        "Ghana AIDS Commission",
+        "HIV treatment",
+        "Sustainable funding"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "NDC investigates vote-buying allegations ahead of national youth and women’s elections",
       "link": "https://www.myjoyonline.com/ndc-investigates-vote-buying-allegations-ahead-of-national-youth-and-womens-elections/",
@@ -100,51 +144,6 @@ window.GDC_PAPERS = {
         "National",
         "HACSA",
         "Sankofa Summit"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Asokore Mampong demolition renders hundreds homeless ahead of Pelele stream drain reconstruction",
-      "link": "https://www.myjoyonline.com/asokore-mampong-demolition-renders-hundreds-homeless-ahead-of-pelele-stream-drain-reconstruction/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-11T11:31:00.000Z",
-      "summary": "Hundreds of residents occupying makeshift shelters along the Pelele stream in the Asokore Mampong municipality have been rendered homeless after the local assembly commenced a major…",
-      "categories": [
-        "HP News 3",
-        "Regional",
-        "Asokore Mampong",
-        "Pelele stream"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "NDC says it is ready for December 12 youth and women’s organiser elections",
-      "link": "https://www.myjoyonline.com/ndc-says-it-is-ready-for-december-12-youth-and-womens-organiser-elections/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-11T11:28:53.000Z",
-      "summary": "The National Democratic Congress (NDC) says it is fully prepared for Saturday’s elections to select its National Youth Organiser and National Women’s Organiser, with the party expressing…",
-      "categories": [
-        "National",
-        "Politics",
-        "Elections",
-        "NDC"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Two young men killed in suspected mob attack at Shama Junction; victims allegedly forced to drink petrol",
-      "link": "https://www.myjoyonline.com/two-young-men-killed-in-suspected-mob-attack-at-shama-junction-victims-allegedly-forced-to-drink-petrol/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-11T11:27:05.000Z",
-      "summary": "Two young men have reportedly died following a suspected mob attack at Shama Junction, Nkwanta, in the Western Region, amid allegations that they were severely assaulted and forced to drink…",
-      "categories": [
-        "Crime",
-        "HP News 2",
-        "Regional",
-        "mob attack",
-        "petrol drinking",
-        "Shama Junction",
-        "Western Region"
       ],
       "site": "https://www.myjoyonline.com/"
     },
