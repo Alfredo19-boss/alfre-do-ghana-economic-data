@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-11T10:13:16.978Z",
+  "updated": "2026-12-11T10:43:20.947Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Ghana’s EV Revolution: How Spiro Ghana is Innovatively Powering the Country’s Green Transition",
+      "link": "https://thehighstreetjournal.com/ghanas-ev-revolution-how-spiro-ghana-is-innovatively-powering-the-countrys-green-transition/",
+      "source": "The High Street Journal",
+      "published": "2026-12-11T10:42:29.000Z",
+      "summary": "Spiro Ghana is advancing clean mobility through innovative electric motorbikes, battery-swapping infrastructure, solar-powered stations and smart safety technology, while providing…"
+    },
     {
       "title": "Oil to Retain 30% of Global Energy Mix by 2050, OPEC Projects",
       "link": "https://thehighstreetjournal.com/oil-to-retain-30-of-global-energy/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-08T04:05:00.000Z",
       "summary": "The global cocoa industry is at a defining moment, and behind fluctuations in international cocoa prices lies a deeper challenge: the livelihoods of millions of farmers who sustain the…"
-    },
-    {
-      "title": "MTN Ghana Increases Network Investment Tenfold as Data Demand Pressures Infrastructure",
-      "link": "https://thehighstreetjournal.com/mtn-ghana-increases-network-investment-tenfold-as-data-demand-pressures-infrastructure/",
-      "source": "The High Street Journal",
-      "published": "2026-12-07T20:13:28.000Z",
-      "summary": "MTN Ghana is accelerating infrastructure investment with 500 new network sites, a tenfold increase, as rising data demand, AI adoption and 5G ambitions reshape telecommunications capacity…"
     }
   ]
 };

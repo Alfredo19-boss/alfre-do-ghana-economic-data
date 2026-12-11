@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-11T10:13:47.883Z",
+  "updated": "2026-12-11T10:43:48.587Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,37 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Mortgages, homes, building materials and more on display at Republic Bank–JoyNews Habitat Fair",
+      "link": "https://www.myjoyonline.com/mortgages-homes-building-materials-and-more-on-display-at-republic-bank-joynews-habitat-fair/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-11T10:39:34.000Z",
+      "summary": "Whether you are looking to buy your first home, build a property, renovate an existing space or invest in real estate, the Republic Bank–JoyNews Habitat Fair is offering an opportunity to…",
+      "categories": [
+        "Business",
+        "Events",
+        "National",
+        "Top Story",
+        "JoyNews Republic Bank Habitat Fair",
+        "State House"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Eddie Nketiah scores in Crystal Palace Europa League draw against Jagiellonia",
+      "link": "https://www.myjoyonline.com/eddie-nketiah-scores-in-crystal-palace-europa-league-draw-against-jagiellonia/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-11T10:32:55.000Z",
+      "summary": "Nketiah scored the equaliser for Thomas Frank's side as they fought from behind to seal a point on the road in their matchday six fixture in the European competition.",
+      "categories": [
+        "Football",
+        "Crystal Palace",
+        "Eddie Nketiah",
+        "Europa league",
+        "Jagiellonia"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Telecel Ghana Foundation refurbishes Mother and Baby Unit at Kumasi South Hospital",
       "link": "https://www.myjoyonline.com/telecel-ghana-foundation-refurbishes-mother-and-baby-unit-at-kumasi-south-hospital/",
@@ -110,32 +141,6 @@ window.GDC_PAPERS = {
         "GRA",
         "Shai Hills",
         "TV"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Two terms is enough: Ghana must bury the third-term fantasy for good",
-      "link": "https://www.myjoyonline.com/two-terms-is-enough-ghana-must-bury-the-third-term-fantasy-for-good/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-11T10:00:43.000Z",
-      "summary": "Every few years, Ghana is forced to have a debate we should have settled long ago. It starts quietly, with a pastor on a pulpit, a party foot-soldier on radio, or a chief at a durbar. Then…",
-      "categories": [
-        "Opinion",
-        "Ghana"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Mahama’s Burkina Faso visit offers chance to deepen Ghana-Sahel ties – IPR Director",
-      "link": "https://www.myjoyonline.com/mahamas-burkina-faso-visit-offers-chance-to-deepen-ghana-sahel-ties-ipr-director/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-11T10:00:19.000Z",
-      "summary": "The Director of the Institute of Presidential Research (IPR), V. L. K. Djokoto, has described President John Dramani Mahama’s visit to Burkina Faso as an important opportunity to strengthen…",
-      "categories": [
-        "National",
-        "Burkina Faso",
-        "IPR Director",
-        "Mahama"
       ],
       "site": "https://www.myjoyonline.com/"
     },
