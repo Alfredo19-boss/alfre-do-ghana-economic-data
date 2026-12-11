@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-11T09:13:48.200Z",
+  "updated": "2026-12-11T09:23:47.537Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "World Champions without a home ground",
+      "link": "https://www.myjoyonline.com/world-champions-without-a-home-ground/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-11T09:16:31.000Z",
+      "summary": "At Jubilee House on 5 December, captain Richard Arthur Opentil grinned as he and President John Dramani Mahama held up the World Cup. Ghana’s amputee footballers, the Black Challenge, had…",
+      "categories": [
+        "Football",
+        "National",
+        "Black Challenge",
+        "Kofi Adams",
+        "Samson Deen"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "UDS to appeal decision stripping them of World University Cup title over age-cheating",
       "link": "https://www.myjoyonline.com/uds-to-appeal-decision-stripping-them-of-world-university-cup-title-over-age-cheating/",
@@ -82,6 +97,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-11T08:42:19.000Z",
       "summary": "Parliament has rescheduled a meeting with the Minister for Communication, Digital Technology and Innovations, Samuel Nartey George, MTN Ghana and the National Communications Authority (NCA)…",
       "categories": [
+        "HP News 2",
         "National",
         "MTN Ghana",
         "NCA",
@@ -143,19 +159,6 @@ window.GDC_PAPERS = {
         "Bawumia",
         "NDC",
         "NPP policies"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Today’s Front pages: Friday, December 11, 2026",
-      "link": "https://www.myjoyonline.com/todays-front-pages-friday-december-11-2026/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-11T08:23:37.000Z",
-      "summary": "Myjoyonline.com brings you the front pages of the various newspapers across the country.",
-      "categories": [
-        "In Focus",
-        "National",
-        "Newspaper Front pages"
       ],
       "site": "https://www.myjoyonline.com/"
     },
