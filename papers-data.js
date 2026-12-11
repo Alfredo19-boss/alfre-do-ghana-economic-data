@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-11T10:43:48.587Z",
+  "updated": "2026-12-11T10:53:47.343Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,60 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ibrahim Osman scores as Brighton hold Monaco at home in Conference League",
+      "link": "https://www.myjoyonline.com/ibrahim-osman-scores-as-brighton-hold-monaco-at-home-in-conference-league/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-11T10:48:34.000Z",
+      "summary": "The forward was among the goal scorers as Fabian Hurzeler's side played out a 2-2 draw with the Ligue 1 side at the Amex Stadium.",
+      "categories": [
+        "Football",
+        "Brighton",
+        "Conference Legaue",
+        "Ibrahim Osman"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Human rights protection is key to accountability and good governance – Manhyia South MP",
+      "link": "https://www.myjoyonline.com/human-rights-protection-is-key-to-accountability-and-good-governance-manhyia-south-mp/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-11T10:45:33.000Z",
+      "summary": "The Member of Parliament for Manhyia South, Nana Agyei Baffour Awuah, has stressed that the protection of fundamental human rights is essential to achieving accountability, probity and good…",
+      "categories": [
+        "National",
+        "Accountability",
+        "fundamental human rights"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Obuasi SHTS allegations raise questions about institutions’ duty to protect children – Gloria Emeka",
+      "link": "https://www.myjoyonline.com/obuasi-shts-allegations-raise-questions-about-institutions-duty-to-protect-children-gloria-emeka/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-11T10:43:27.000Z",
+      "summary": "The National Advocacy Advisor at SOS Children’s Villages Ghana, Gloria Emeka, has called on government authorities, relevant institutions and members of the public to strengthen efforts to…",
+      "categories": [
+        "National",
+        "Human rights",
+        "SOS Advisor"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "African media must hold governments accountable for mental health spending – REMAPSEN Director",
+      "link": "https://www.myjoyonline.com/african-media-must-hold-governments-accountable-for-mental-health-spending-remapsen-director/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-11T10:41:40.000Z",
+      "summary": "The Executive Director of the African Media Network for the Promotion of Health and Environment (REMAPSEN), Coulibaly Zié Oumar, has called on African media organisations to intensify…",
+      "categories": [
+        "National",
+        "African media",
+        "government investment",
+        "Mental Healthcare"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Mortgages, homes, building materials and more on display at Republic Bank–JoyNews Habitat Fair",
       "link": "https://www.myjoyonline.com/mortgages-homes-building-materials-and-more-on-display-at-republic-bank-joynews-habitat-fair/",
@@ -79,18 +133,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "NPP General Secretary defends Hawa Koomson over religious appeal to Muslim voters",
-      "link": "https://www.myjoyonline.com/npp-general-secretary-defends-hawa-koomson-over-religious-appeal-to-muslim-voters/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-11T10:05:41.000Z",
-      "summary": "The New Patriotic Party (NPP) General Secretary, Justin Kodua Frimpong, has defended the party’s National Women’s Organiser, Hawa Koomson, following her appeal to Muslims to vote for the…",
-      "categories": [
-        "National",
-        "Politics"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Professional footballers face 'double the risk' of motor neurone disease",
       "link": "https://www.graphic.com.gh/news/health/professional-footballers-face-double-the-risk-of-motor-neurone-disease.html",
       "source": "Daily Graphic",
@@ -100,49 +142,6 @@ window.GDC_PAPERS = {
         "Health"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Vice President urges Ghana Sports Fund leadership to prioritise less-funded sports, athlete welfare",
-      "link": "https://www.myjoyonline.com/vice-president-urges-ghana-sports-fund-leadership-to-prioritise-less-funded-sports-athlete-welfare/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-11T10:03:28.000Z",
-      "summary": "Vice President Professor Naana Jane Opoku-Agyemang has urged the leadership of the Ghana Sports Fund (GSF) to prioritise less-funded sporting disciplines and strengthen athlete welfare to…",
-      "categories": [
-        "National",
-        "Ghana Sports Fund",
-        "Vice President"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Two men arrested over alleged theft of 20 car batteries in Lapaz, Racecourse and other Accra areas",
-      "link": "https://www.myjoyonline.com/two-men-arrested-over-alleged-theft-of-20-car-batteries-in-lapaz-racecourse-and-other-accra-areas/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-11T10:02:18.000Z",
-      "summary": "Two men have been arrested over the alleged theft of about 20 car batteries from parked vehicles in Lapaz and other parts of Accra.",
-      "categories": [
-        "Crime",
-        "HP News 5",
-        "National",
-        "Batteries",
-        "Lapaz",
-        "Viral video"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "GRA shuts down TV assembly company at Shai Hills over tax records",
-      "link": "https://www.myjoyonline.com/gra-shuts-down-tv-assembly-company-at-shai-hills-over-tax-records/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-11T10:01:21.000Z",
-      "summary": "The Ghana Revenue Authority (GRA) has shut down a company at an industrial enclave at Shai Hills for failing to produce tax records during a compliance enforcement exercise.",
-      "categories": [
-        "National",
-        "GRA",
-        "Shai Hills",
-        "TV"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Ecobank offers long mortgage repayment period",

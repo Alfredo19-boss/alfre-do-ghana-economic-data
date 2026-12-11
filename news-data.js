@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-11T10:43:20.947Z",
+  "updated": "2026-12-11T10:53:16.886Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -27,6 +27,13 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-11T10:42:29.000Z",
       "summary": "Spiro Ghana is advancing clean mobility through innovative electric motorbikes, battery-swapping infrastructure, solar-powered stations and smart safety technology, while providing…"
+    },
+    {
+      "title": "Mortgages, homes, building materials and more on display at Republic Bank–JoyNews Habitat Fair",
+      "link": "https://www.myjoyonline.com/mortgages-homes-building-materials-and-more-on-display-at-republic-bank-joynews-habitat-fair/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-11T10:39:34.000Z",
+      "summary": "Whether you are looking to buy your first home, build a property, renovate an existing space or invest in real estate, the Republic Bank–JoyNews Habitat Fair is offering an opportunity to…"
     },
     {
       "title": "Oil to Retain 30% of Global Energy Mix by 2050, OPEC Projects",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-08T04:16:00.000Z",
       "summary": "The Agricultural Development Bank (ADB) PLC has extended its warmest congratulations to the 2026 Overall National Best Farmer, Dr David Kwabena Mensah, and all award winners at the…"
-    },
-    {
-      "title": "Fairtrade Africa launches fairer futures to secure cocoa farmers’ livelihoods",
-      "link": "https://www.myjoyonline.com/fairtrade-africa-launches-fairer-futures-to-secure-cocoa-farmers-livelihoods/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T04:05:00.000Z",
-      "summary": "The global cocoa industry is at a defining moment, and behind fluctuations in international cocoa prices lies a deeper challenge: the livelihoods of millions of farmers who sustain the…"
     }
   ]
 };
