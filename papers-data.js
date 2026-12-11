@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-11T08:03:47.845Z",
+  "updated": "2026-12-11T08:13:48.131Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "ghana news Royal Savannah Fest and Investment Expo: Govt targets $11.5bn investment in northern Ghana",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-royal-savannah-fest-and-investment-expo-govt-targets-11-5bn-investment-in-northern-ghana.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-11T08:04:02.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Stripes that keep children safe",
       "link": "https://www.myjoyonline.com/stripes-that-keep-children-safe-2/",
@@ -305,17 +316,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/asanko-gold-rabotec-to-rebuild-fire-ravaged-manso-abore-police-barracks.html",
       "source": "Daily Graphic",
       "published": "2026-12-10T18:31:05.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Police arrest two over 355 slabs of suspected cannabis, reject GH¢50,000 bribe",
-      "link": "https://www.graphic.com.gh/news/general-news/police-arrest-two-over-355-slabs-of-suspected-cannabis-reject-ghc50-000-bribe.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-10T18:25:56.000Z",
       "summary": "",
       "categories": [
         "General News"
