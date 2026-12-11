@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-11T10:53:47.343Z",
+  "updated": "2026-12-11T11:33:48.088Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,47 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "NDC says it is ready for December 12 youth and women’s organiser elections",
+      "link": "https://www.myjoyonline.com/ndc-says-it-is-ready-for-december-12-youth-and-womens-organiser-elections/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-11T11:28:53.000Z",
+      "summary": "The National Democratic Congress (NDC) says it is fully prepared for Saturday’s elections to select its National Youth Organiser and National Women’s Organiser, with the party expressing…",
+      "categories": [
+        "National",
+        "Politics",
+        "Elections",
+        "NDC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Two young men killed in suspected mob attack at Shama Junction; victims allegedly forced to drink petrol",
+      "link": "https://www.myjoyonline.com/two-young-men-killed-in-suspected-mob-attack-at-shama-junction-victims-allegedly-forced-to-drink-petrol/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-11T11:27:05.000Z",
+      "summary": "Two young men have reportedly died following a suspected mob attack at Shama Junction, Nkwanta, in the Western Region, amid allegations that they were severely assaulted and forced to drink…",
+      "categories": [
+        "Crime",
+        "Regional",
+        "mob attack",
+        "petrol drinking",
+        "Shama Junction",
+        "Western Region"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Hold on: GTEC directs UENR Council on purported renewal of appointment of Prof Opuni-Frimpong as Pro-VC",
+      "link": "https://www.graphic.com.gh/news/general-news/hold-on-gtec-directs-uenr-council-on-purported-renewal-of-appointment-of-prof-opuni-frimpong-as-pro-vc.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-11T11:17:11.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Ibrahim Osman scores as Brighton hold Monaco at home in Conference League",
       "link": "https://www.myjoyonline.com/ibrahim-osman-scores-as-brighton-hold-monaco-at-home-in-conference-league/",
@@ -106,33 +147,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Telecel Ghana Foundation refurbishes Mother and Baby Unit at Kumasi South Hospital",
-      "link": "https://www.myjoyonline.com/telecel-ghana-foundation-refurbishes-mother-and-baby-unit-at-kumasi-south-hospital/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-11T10:09:50.000Z",
-      "summary": "The Telecel Ghana Foundation has refurbished the Mother and Baby Unit of the Kumasi South Hospital to improve healthcare delivery for mothers and newborn babies in the Ashanti Region.",
-      "categories": [
-        "Regional",
-        "Kumasi South Hospital",
-        "Telecel Ghana Foundation"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Kufuor Foundation, AGRA promote local rice through tasting event with former President Kufuor",
-      "link": "https://www.myjoyonline.com/kufuor-foundation-agra-promote-local-rice-through-tasting-event-with-former-president-kufuor/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-11T10:08:34.000Z",
-      "summary": "Former President John Agyekum Kufuor has called on agricultural sector stakeholders to provide the necessary policy support and incentives to boost local rice production and reduce Ghana’s…",
-      "categories": [
-        "National",
-        "Ghana Rice",
-        "Kufuor Foundation",
-        "rice tasting"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Professional footballers face 'double the risk' of motor neurone disease",
       "link": "https://www.graphic.com.gh/news/health/professional-footballers-face-double-the-risk-of-motor-neurone-disease.html",
       "source": "Daily Graphic",
@@ -203,17 +217,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/sunyani-queenmother-on-why-coronation-of-omanhene-cannot-go-ahead.html",
       "source": "Daily Graphic",
       "published": "2026-12-11T08:40:49.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Architects Registration Council admits 83 new members",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-architects-registration-council-admits-83-new-members.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-11T08:40:25.000Z",
       "summary": "",
       "categories": [
         "General News"
