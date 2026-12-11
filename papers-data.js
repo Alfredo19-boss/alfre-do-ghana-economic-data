@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-11T08:13:48.131Z",
+  "updated": "2026-12-11T08:33:47.433Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,34 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "NDC taking credit for economic gains from NPP policies – Bawumia",
+      "link": "https://www.myjoyonline.com/ndc-taking-credit-for-economic-gains-from-npp-policies-bawumia/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-11T08:26:37.000Z",
+      "summary": "New Patriotic Party (NPP) flagbearer Dr Mahamudu Bawumia has challenged President John Mahama's government to identify the specific policies it credits for Ghana's improving economic…",
+      "categories": [
+        "Economy",
+        "Politics",
+        "Bawumia",
+        "NDC",
+        "NPP policies"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Today’s Front pages: Friday, December 11, 2026",
+      "link": "https://www.myjoyonline.com/todays-front-pages-friday-december-11-2026/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-11T08:23:37.000Z",
+      "summary": "Myjoyonline.com brings you the front pages of the various newspapers across the country.",
+      "categories": [
+        "In Focus",
+        "National",
+        "Newspaper Front pages"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "ghana news Royal Savannah Fest and Investment Expo: Govt targets $11.5bn investment in northern Ghana",
       "link": "https://www.graphic.com.gh/news/general-news/ghana-news-royal-savannah-fest-and-investment-expo-govt-targets-11-5bn-investment-in-northern-ghana.html",
@@ -46,6 +74,20 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "€225m Northern Water Loan exposes contradiction in government’s fiscal messaging – Gideon Boako",
+      "link": "https://www.myjoyonline.com/e225m-northern-water-loan-exposes-contradiction-in-governments-fiscal-messaging-gideon-boako/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-11T07:21:00.000Z",
+      "summary": "Tano North MP, Dr Gideon Boako, has accused the government of presenting inconsistent messages about its borrowing policy following Parliament’s approval of a €225 million European…",
+      "categories": [
+        "National",
+        "Ato Forson",
+        "Gideon Boako",
+        "Government"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Burkina Faso confers highest honour on President John Mahama",
       "link": "https://www.graphic.com.gh/news/general-news/burkina-faso-confers-highest-honour-on-president-john-mahama.html",
       "source": "Daily Graphic",
@@ -55,6 +97,19 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Gideon Boako warns new borrowing could reverse Ghana’s debt reduction gains",
+      "link": "https://www.myjoyonline.com/gideon-boako-warns-new-borrowing-could-reverse-ghanas-debt-reduction-gains/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-11T07:00:00.000Z",
+      "summary": "Tano North MP, Dr Gideon Boako, has warned that Ghana's recent progress in reducing public debt could be undermined by additional borrowing and the government's financing decisions ahead of…",
+      "categories": [
+        "National",
+        "Gideon Boako",
+        "Loan"
+      ],
+      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "GRA shuts down TV assembly company at Shai Hills over tax records",
@@ -218,65 +273,6 @@ window.GDC_PAPERS = {
         "Foriegn"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Stripes that keep children safe",
-      "link": "https://www.myjoyonline.com/stripes-that-keep-children-safe/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-11T05:36:48.000Z",
-      "summary": "\"Please don't leave me behind.\" The words are printed on the polo shirts of the pupils of New Horizon Special School in Cantonments, Accra. On Wednesday, December 9, 2026, the Road Lines…",
-      "categories": [
-        "Opinion",
-        "Children",
-        "Peter Agbeko",
-        "Road Lines Foundation",
-        "stripes"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Karaga farmers appeal for support to boost production",
-      "link": "https://www.myjoyonline.com/karaga-farmers-appeal-for-support-to-boost-production/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-11T05:32:00.000Z",
-      "summary": "Crop farmers in Karaga have appealed to the government and other stakeholders to provide them with essential agricultural inputs and good feeder roads to improve production.",
-      "categories": [
-        "National",
-        "Farmers",
-        "Karaga"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Joy FM’s Family Party in the Park returns with bigger attractions scheduled for December 26",
-      "link": "https://www.myjoyonline.com/joy-fms-family-party-in-the-park-returns-with-bigger-attractions-scheduled-for-december-26/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-11T05:30:01.000Z",
-      "summary": "Joy FM is set to bring families together for a day of music, games and entertainment at the 2026 edition of its Family Party in the Park, scheduled for December 26 at the Aburi Botanical…",
-      "categories": [
-        "Arts and Culture",
-        "Comp. Entertainment",
-        "Composition",
-        "HP Entertainment 1",
-        "HP News 3",
-        "News",
-        "Family Party",
-        "Joy FM"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Nukpenu seeks inclusion of former executives in NDC electoral college",
-      "link": "https://www.myjoyonline.com/nukpenu-seeks-inclusion-of-former-executives-in-ndc-electoral-college/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-11T05:26:00.000Z",
-      "summary": "Anthony Kwame Mensah Nukpenu, a Deputy National Organiser aspirant of the governing National Democratic Congress (NDC), has pledged to push for constitutional reforms to allow former party…",
-      "categories": [
-        "National",
-        "NDC",
-        "Nukpenu"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Viral video leads to arrest of two over alleged theft of 20 car batteries in Lapaz and nearby communities",

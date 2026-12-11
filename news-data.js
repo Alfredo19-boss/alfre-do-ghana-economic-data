@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-11T08:13:17.536Z",
+  "updated": "2026-12-11T08:33:16.829Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "NDC taking credit for economic gains from NPP policies – Bawumia",
+      "link": "https://www.myjoyonline.com/ndc-taking-credit-for-economic-gains-from-npp-policies-bawumia/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-11T08:26:37.000Z",
+      "summary": "New Patriotic Party (NPP) flagbearer Dr Mahamudu Bawumia has challenged President John Mahama's government to identify the specific policies it credits for Ghana's improving economic…"
+    },
     {
       "title": "Parliament summons Minister over nationwide MTN network outage",
       "link": "https://www.ghanabusinessnews.com/2026/12/11/parliament-summons-minister-over-nationwide-mtn-network-outage/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-07T16:51:44.000Z",
       "summary": "By: Rebecca Yakubu Akatue (PhD) (gbekay@yahoo.com) 1. Introduction Ghana has, since 1992, stood as a reference point for democratic stability in West Africa. In a region marked by coups…"
-    },
-    {
-      "title": "Centre for Plant Medicine Research moves to establish Ghana’s first snake farm",
-      "link": "https://www.myjoyonline.com/centre-for-plant-medicine-research-moves-to-establish-ghanas-first-snake-farm/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T16:50:19.000Z",
-      "summary": "The Centre for Plant Medicine Research (CPMR) at Mampong-Akuapem in the Eastern Region is in the process of establishing a sustainable snake farm in Ghana."
     }
   ]
 };
