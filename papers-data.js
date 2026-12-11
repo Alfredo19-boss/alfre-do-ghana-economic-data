@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-11T09:43:47.482Z",
+  "updated": "2026-12-11T09:53:48.258Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Amin Adam writes: Back to Goldbod",
+      "link": "https://www.myjoyonline.com/amin-adam-writes-back-to-goldbod/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-11T09:40:54.000Z",
+      "summary": "Earlier this week, I asked legitimate questions about the Ghana Gold Board’s (GoldBod) failure to publish its November foreign exchange performance and its projection for December. Every…",
+      "categories": [
+        "News"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Government inaugurates 12 cooperative mining societies in Bole to promote responsible mining",
       "link": "https://www.myjoyonline.com/government-inaugurates-12-cooperative-mining-societies-in-bole-to-promote-responsible-mining/",
@@ -148,21 +159,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Sports Ministry considers NPC request for 20 acres for national disability sports stadium",
-      "link": "https://www.myjoyonline.com/sports-ministry-considers-npc-request-for-20-acres-for-national-disability-sports-stadium/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-11T08:37:17.000Z",
-      "summary": "The Ministry of Sports and Recreation is considering a request by the National Paralympic Committee of Ghana (NPC Ghana) for 20 acres of land at the Borteyman Sports Complex to build a…",
-      "categories": [
-        "Football",
-        "HP Sports 2",
-        "Amputee World Cup",
-        "Black Challenge",
-        "Borteyman"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "ghana news Royal Savannah Fest and Investment Expo: Govt targets $11.5bn investment in northern Ghana",
