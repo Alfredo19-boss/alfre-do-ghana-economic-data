@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-11T07:33:48.327Z",
+  "updated": "2026-12-11T08:03:47.845Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Stripes that keep children safe",
+      "link": "https://www.myjoyonline.com/stripes-that-keep-children-safe-2/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-11T07:50:40.000Z",
+      "summary": "\"Please don't leave me behind.\" The words are printed on the polo shirts of the pupils of New Horizon Special School in Cantonments, Accra. On Wednesday, December 9, 2026, the Road Lines…",
+      "categories": [
+        "Opinion",
+        "Children",
+        "Safe",
+        "stripes"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Burkina Faso confers highest honour on President John Mahama",
       "link": "https://www.graphic.com.gh/news/general-news/burkina-faso-confers-highest-honour-on-president-john-mahama.html",
@@ -250,19 +264,6 @@ window.GDC_PAPERS = {
         "National",
         "NDC",
         "Nukpenu"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "MPs call for coordinated national action to tackle Ghana’s air pollution",
-      "link": "https://www.myjoyonline.com/mps-call-for-coordinated-national-action-to-tackle-ghanas-air-pollution-2/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-11T05:20:00.000Z",
-      "summary": "Members of Parliament (MPs) have called for urgent, coordinated national action to tackle air pollution, warning that the deteriorating quality of air in Ghana’s cities poses a serious…",
-      "categories": [
-        "National",
-        "Ghana",
-        "Pollution"
       ],
       "site": "https://www.myjoyonline.com/"
     },
