@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-11T09:03:49.373Z",
+  "updated": "2026-12-11T09:13:48.200Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,36 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "UDS to appeal decision stripping them of World University Cup title over age-cheating",
+      "link": "https://www.myjoyonline.com/uds-to-appeal-decision-stripping-them-of-world-university-cup-title-over-age-cheating/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-11T09:09:38.000Z",
+      "summary": "The University for Development Studies (UDS) will appeal the decision by the International University Sports Federation (FISU) to strip the university of its 2025 FISU University World Cup…",
+      "categories": [
+        "Football",
+        "HP Sports 2",
+        "FISU Games",
+        "UDS",
+        "World University Games"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Experience AI launched in Ghana to equip teachers and learners with artificial intelligence skills",
+      "link": "https://www.myjoyonline.com/experience-ai-launched-in-ghana-to-equip-teachers-and-learners-with-artificial-intelligence-skills/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-11T09:00:34.000Z",
+      "summary": "Experience AI, an educational programme aimed at equipping teachers and learners with knowledge and practical skills in Artificial Intelligence (AI), has officially been launched in Ghana…",
+      "categories": [
+        "Education",
+        "News",
+        "Experience AI",
+        "Students",
+        "Teachers"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "REMAPSEN urges African media leaders to make mental health a sustained public health priority",
       "link": "https://www.myjoyonline.com/remapsen-urges-african-media-leaders-to-make-mental-health-a-sustained-public-health-priority/",
@@ -139,34 +169,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Stripes that keep children safe",
-      "link": "https://www.myjoyonline.com/stripes-that-keep-children-safe-2/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-11T07:50:40.000Z",
-      "summary": "\"Please don't leave me behind.\" The words are printed on the polo shirts of the pupils of New Horizon Special School in Cantonments, Accra. On Wednesday, December 9, 2026, the Road Lines…",
-      "categories": [
-        "Opinion",
-        "Children",
-        "Safe",
-        "stripes"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "€225m Northern Water Loan exposes contradiction in government’s fiscal messaging – Gideon Boako",
-      "link": "https://www.myjoyonline.com/e225m-northern-water-loan-exposes-contradiction-in-governments-fiscal-messaging-gideon-boako/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-11T07:21:00.000Z",
-      "summary": "Tano North MP, Dr Gideon Boako, has accused the government of presenting inconsistent messages about its borrowing policy following Parliament’s approval of a €225 million European…",
-      "categories": [
-        "National",
-        "Ato Forson",
-        "Gideon Boako",
-        "Government"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Burkina Faso confers highest honour on President John Mahama",
