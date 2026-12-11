@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-10T20:47:09.826Z",
+  "updated": "2026-12-11T07:33:17.482Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,160 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Parliament summons Minister over nationwide MTN network outage",
+      "link": "https://www.ghanabusinessnews.com/2026/12/11/parliament-summons-minister-over-nationwide-mtn-network-outage/",
+      "source": "Ghana Business News",
+      "published": "2026-12-11T06:53:18.000Z",
+      "summary": "Parliament has directed the Minister of Communication, Digital Technology and Innovations, Mr Samuel Nartey George, to brief the House on the nationwide telecommunications network…"
+    },
+    {
+      "title": "Experts call for green finance access for local businesses",
+      "link": "https://www.ghanabusinessnews.com/2026/12/11/experts-call-for-green-finance-access-for-local-businesses/",
+      "source": "Ghana Business News",
+      "published": "2026-12-11T06:45:38.000Z",
+      "summary": "Experts have warned that inadequate financing could exclude local businesses from Africa's green transition, calling for targeted support to help them scale sustainable enterprises."
+    },
+    {
+      "title": "Access Bank launches $100m green lending programme to finance clean energy investments",
+      "link": "https://www.ghanabusinessnews.com/2026/12/11/access-bank-launches-100m-green-lending-programme-to-finance-clean-energy-investments/",
+      "source": "Ghana Business News",
+      "published": "2026-12-11T06:41:33.000Z",
+      "summary": "Access Bank Ghana PLC has introduced a $100 million green lending programme to support investments in electric mobility, solar energy, and cleaner production methods across industry…"
+    },
+    {
+      "title": "Ghana Parliament approves GH¢41.72b for education in 2027 budget",
+      "link": "https://www.ghanabusinessnews.com/2026/12/11/ghana-parliament-approves-gh%c2%a241-72b-for-education-in-2027-budget/",
+      "source": "Ghana Business News",
+      "published": "2026-12-11T06:31:02.000Z",
+      "summary": "Parliament has approved GH¢41.72 billion for the Ministry of Education for the 2027 financial year to support ongoing reforms, infrastructure expansion and key interventions in the…"
+    },
+    {
+      "title": "Instead of Fighting Over China Malls, Ghanaians Should Invest in Them – The Future of Retail is Malls",
+      "link": "https://thehighstreetjournal.com/instead-of-fighting-over-china-malls-ghanaians-should-invest-in-them-the-future-of-retail-is-malls/",
+      "source": "The High Street Journal",
+      "published": "2026-12-11T05:05:00.000Z",
+      "summary": "Ghanaian traders, particularly GUTA members, should shift from opposing Chinese-owned malls to mobilising domestic capital to build Ghanaian-owned shopping centres, creating convenient…"
+    },
+    {
+      "title": "Ghana Offers New Economic Partnership as Burkina Faso Reconsiders Regional Ties",
+      "link": "https://thehighstreetjournal.com/ghana-offers-new-economic-partnership-as-burkina-faso-reconsiders-regional-ties/",
+      "source": "The High Street Journal",
+      "published": "2026-12-11T05:03:00.000Z",
+      "summary": "Ghana offers itself as a key trade and economic partner to Burkina Faso, with expanded access to ports, energy, and regional markets."
+    },
+    {
+      "title": "$500M in Investment, Over 200K Jobs to be Created: Spiro’s Bold Plan for Ghana’s Green Transition in 2027",
+      "link": "https://thehighstreetjournal.com/500m-in-investment-over-200k-jobs-to-be-created-spiros-bold-plan-for-ghanas-green-transition-in-2027/",
+      "source": "The High Street Journal",
+      "published": "2026-12-11T05:02:00.000Z",
+      "summary": "Spiro plans a $500 million investment in Ghana’s electric mobility sector, deploying 25,000 additional motorbikes, 90 battery-swap stations and expanding local manufacturing, with ambitions…"
+    },
+    {
+      "title": "Gold Fields Ghana Foundation Transfers GH¢8.67m to Complement Damang’s 14-Year-Old Legacy Fund",
+      "link": "https://thehighstreetjournal.com/gold-fields-ghana-foundation-transfers-gh%c2%a28-67m-to-complement-damangs-14-year-old-legacy-fund/",
+      "source": "The High Street Journal",
+      "published": "2026-12-11T05:01:00.000Z",
+      "summary": "Gold Fields Ghana Foundation transfers GH¢8.67 million to complement its GH¢9.78 million legacy fund, supporting community development and sustaining existing projects"
+    },
+    {
+      "title": "Newmont Invests GH¢1.7m in AI Laboratories to Expand Digital Skills in Mining Communities",
+      "link": "https://thehighstreetjournal.com/newmont-invests-gh%c2%a21-7m-in-ai-laboratories-to-expand-digital-skills-in-mining-communities/",
+      "source": "The High Street Journal",
+      "published": "2026-12-11T05:00:00.000Z",
+      "summary": "Newmont has invested GH¢1.7 million in six AI laboratories across Ashanti and Ahafo to equip students in mining communities with robotics and digital skills."
+    },
+    {
+      "title": "Surging Imports Widen Ghana’s Real Trade Gap Despite Export Growth",
+      "link": "https://thehighstreetjournal.com/surging-imports-widen-ghanas-real-trade-gap-despite-export-growth/",
+      "source": "The High Street Journal",
+      "published": "2026-12-11T05:00:00.000Z",
+      "summary": "Exports rebounded strongly in the third quarter, but faster import growth widened the real trade deficit to GH¢5.41 billion, dragging down overall economic growth."
+    },
+    {
+      "title": "GSS targets more accurate picture of Ghana’s economy through rebasing",
+      "link": "https://www.myjoyonline.com/gss-targets-more-accurate-picture-of-ghanas-economy-through-rebasing/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-11T04:40:00.000Z",
+      "summary": "The Ghana Statistical Service (GSS) is undertaking a comprehensive rebasing of the country’s Gross Domestic Product (GDP) to provide a more accurate picture of the size and structure of the…"
+    },
+    {
+      "title": "Sectors driving Ghana’s economic growth employ relatively few people – GSS",
+      "link": "https://www.myjoyonline.com/sectors-driving-ghanas-economic-growth-employ-relatively-few-people-gss/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-11T03:55:00.000Z",
+      "summary": "The Ghana Statistical Service (GSS) says the sectors driving Ghana’s economic growth employ relatively few people, explaining why many Ghanaians are yet to feel the impact of the country’s…"
+    },
+    {
+      "title": "Fishing, hospitality struggle despite strong economic growth – GSS",
+      "link": "https://www.myjoyonline.com/fishing-hospitality-struggle-despite-strong-economic-growth-gss/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-11T03:34:00.000Z",
+      "summary": "Ghana’s strong economic growth is masking significant difficulties in some sectors where many Ghanaians earn their livelihoods, Deputy Government Statistician Francis Mensah has revealed."
+    },
+    {
+      "title": "GSS explains why Ghanaians are not feeling the economic growth",
+      "link": "https://www.myjoyonline.com/gss-explains-why-ghanaians-are-not-feeling-the-economic-growth/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-11T02:43:00.000Z",
+      "summary": "The Ghana Statistical Service (GSS) has explained why the country's strong economic growth figures are not translating into improved living conditions for many Ghanaians."
+    },
+    {
+      "title": "Ghanaians justified in questioning impact of economic growth – Deputy Government Statistician",
+      "link": "https://www.myjoyonline.com/ghanaians-justified-in-questioning-impact-of-economic-growth-deputy-government-statistician/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-11T02:21:00.000Z",
+      "summary": "Deputy Government Statistician Francis Mensah says Ghanaians are justified in questioning the impact of the country's economic growth on their livelihoods, particularly when the expansion…"
+    },
+    {
+      "title": "Savannah Region gets new Minerals Commission office complex as government unveils major mining reforms",
+      "link": "https://www.myjoyonline.com/savannah-region-gets-new-minerals-commission-office-complex-as-government-unveils-major-mining-reforms/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-11T02:02:00.000Z",
+      "summary": "The Minister for Lands and Natural Resources, Emmanuel Armah-Kofi Buah, has commissioned a newly constructed Minerals Commission regional office complex in Bole in the Savannah Region, in a…"
+    },
+    {
+      "title": "Goal Mapping Africa Leadership Summit 2027 To equip African leaders to unlock human potential",
+      "link": "https://www.myjoyonline.com/goal-mapping-africa-leadership-summit-2027-to-equip-african-leaders-to-unlock-human-potential/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-11T01:27:44.000Z",
+      "summary": "The Association of Ghana Industries (AGI) has called on small and medium-sized enterprises (SMEs) to embrace proper planning, goal setting and accountability as essential tools for business…"
+    },
+    {
+      "title": "‘GDP is not about jobs’ – Deputy Government Statistician",
+      "link": "https://www.myjoyonline.com/gdp-is-not-about-jobs-deputy-government-statistician/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T23:32:00.000Z",
+      "summary": "Deputy Government Statistician Francis Bright Mensah has defended Ghana’s economic growth figures, explaining that an expansion in Gross Domestic Product (GDP) does not necessarily…"
+    },
+    {
+      "title": "Economic growth alone is no guarantee of job creation – Deputy Government Statistician",
+      "link": "https://www.myjoyonline.com/economic-growth-alone-is-no-guarantee-of-job-creation-deputy-government-statistician/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T22:57:00.000Z",
+      "summary": "Deputy Government Statistician Francis Mensah says Ghana’s economic growth figures do not necessarily translate into job creation or improved livelihoods for ordinary Ghanaians."
+    },
+    {
+      "title": "GSS explains why strong economic growth may not mean more jobs",
+      "link": "https://www.myjoyonline.com/gss-explains-why-strong-economic-growth-may-not-mean-more-jobs/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T22:35:00.000Z",
+      "summary": "The Ghana Statistical Service (GSS) has explained why strong economic growth figures may not necessarily translate into more jobs, higher incomes and improved living conditions for ordinary…"
+    },
+    {
+      "title": "Prof Azila-Gbettor proposes policy reforms to sustain family-owned businesses",
+      "link": "https://www.myjoyonline.com/prof-azila-gbettor-proposes-policy-reforms-to-sustain-family-owned-businesses/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T22:23:00.000Z",
+      "summary": "The Dean of the Ho Technical University Business School, Prof. Maxwell Edem Azila-Gbettor, is calling for policy reforms to strengthen the governance of family-owned businesses and secure…"
+    },
+    {
+      "title": "Attijariwafa Bank’s 55.22% stake purchase triggers takeover offer for Société Générale Ghana shareholders",
+      "link": "https://www.myjoyonline.com/attijariwafa-banks-55-22-stake-purchase-triggers-takeover-offer-for-societe-generale-ghana-shareholders/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T20:43:08.000Z",
+      "summary": "Attijariwafa Bank (AWB) has announced plans to acquire a 55.22% stake in Société Générale Ghana PLC (SGG) from SG Financial Services Holding, a transaction that will trigger a mandatory…"
+    },
     {
       "title": "Euroworld Projects wins Real Estate/Construction Company of the Year at Ghana Business Awards 2026",
       "link": "https://www.myjoyonline.com/euroworld-projects-wins-real-estate-construction-company-of-the-year-at-ghana-business-awards-2026/",
@@ -50,7 +204,7 @@ window.GDC_NEWS = {
       "summary": "In total, 3,456 job adverts were recorded in September 2026, compared with 2,831 for the same period in 2025."
     },
     {
-      "title": "JoyNews Republic Bank Habitat Fair 2026 opens Friday with over 85 exhibitors showcasing housing solutions",
+      "title": "JoyNews Republic Bank Habitat Fair 2026 opens tomorrow with over 85 exhibitors showcasing housing solutions",
       "link": "https://www.myjoyonline.com/joynews-republic-bank-habitat-fair-2026-opens-friday-with-over-85-exhibitors-showcasing-housing-solutions/",
       "source": "MyJoyOnline",
       "published": "2026-12-10T17:01:48.000Z",
@@ -83,6 +237,13 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-10T16:20:33.000Z",
       "summary": "Section 27 of the Bank of Ghana Act, 2002 (Act 612), as amended, establishes a Monetary Policy Committee (MPC) responsible for formulating the Bank’s monetary policy."
+    },
+    {
+      "title": "2027 outlook for global Islamic banks neutral – Fitch",
+      "link": "https://www.myjoyonline.com/2027-outlook-for-global-islamic-banks-neutral-fitch/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-10T16:00:25.000Z",
+      "summary": "The London-based ratings agency expects most rated Islamic banks to maintain solid liquidity, sound profitability, strong capital buffers and stable asset quality."
     },
     {
       "title": "Advancing digital economy tops GITEX global agenda",
@@ -909,167 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-07T16:50:19.000Z",
       "summary": "The Centre for Plant Medicine Research (CPMR) at Mampong-Akuapem in the Eastern Region is in the process of establishing a sustainable snake farm in Ghana."
-    },
-    {
-      "title": "Is Delay in GoldBod’s November Update Signalling Possible Losses? – Dr. Amin Adam",
-      "link": "https://thehighstreetjournal.com/is-delay-in-goldbods-november-update-signalling-possible-losses-dr-amin-adam/",
-      "source": "The High Street Journal",
-      "published": "2026-12-07T16:20:00.000Z",
-      "summary": "Former Finance Minister Amin Adam questions GoldBod’s delayed November FX update, raising concerns about possible hedging losses, declining gold prices, dollar liquidity and the need for…"
-    },
-    {
-      "title": "Farmers must insure businesses, keep proper records to attract investment – Consultant",
-      "link": "https://www.myjoyonline.com/farmers-must-insure-businesses-keep-proper-records-to-attract-investment-consultant/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T16:16:17.000Z",
-      "summary": "Senior Consultant at Deloitte, farmer and agriculture enthusiast, Charles Antwi, is urging farmers to prioritise insurance and proper record-keeping to protect their investments and improve…"
-    },
-    {
-      "title": "Can Some Children Sell Their Deceased Father’s House Without the Consent of the Others?",
-      "link": "https://thehighstreetjournal.com/can-some-children-sell-their-deceased-fathers-house-without-the-consent-of-the-others/",
-      "source": "The High Street Journal",
-      "published": "2026-12-07T16:08:46.000Z",
-      "summary": "It is not uncommon for disagreements to arise among family members over the disposal of property left behind by a deceased relative. In some instances, a group of beneficiaries, perhaps…"
-    },
-    {
-      "title": "AmCham Ghana holds 37th Thanksgiving Dinner and Awards Night to strengthen US-Ghana business ties",
-      "link": "https://www.myjoyonline.com/amcham-ghana-holds-37th-thanksgiving-dinner-and-awards-night-to-strengthen-us-ghana-business-ties/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T15:34:07.000Z",
-      "summary": "The American Chamber of Commerce, Ghana (AmCham Ghana), has held its 37th Annual Thanksgiving Dinner and Awards Night, bringing together investors, business leaders, policymakers, diplomats…"
-    },
-    {
-      "title": "One Pwalugu Dam not enough to boost food production – Nyaaba",
-      "link": "https://www.myjoyonline.com/one-pwalugu-dam-not-enough-to-boost-food-production-nyaaba/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T15:18:56.000Z",
-      "summary": "The former Executive Director of the Peasant Farmers Association of Ghana, Dr Charles Nyaaba, says the planned construction of the Pwalugu Multipurpose Dam alone will not be sufficient to…"
-    },
-    {
-      "title": "Ghana’s Digital Economy: Are Rural Businesses Being Left Behind?",
-      "link": "https://thehighstreetjournal.com/ghanas-digital-economy-are-rural-businesses-being-left-behind/",
-      "source": "The High Street Journal",
-      "published": "2026-12-07T15:18:20.000Z",
-      "summary": "Rural businesses face persistent barriers to accessing the digital tools and services driving Ghana’s growing economy."
-    },
-    {
-      "title": "GRA intensifies tax compliance enforcement at various shopping malls in Accra",
-      "link": "https://www.myjoyonline.com/gra-intensifies-tax-compliance-enforcement-at-various-shopping-malls-in-accra/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T14:35:04.000Z",
-      "summary": "The Ghana Revenue Authority (GRA) has intensified its tax compliance enforcement activities, targeting businesses operating in major shopping malls across Accra as part of efforts to…"
-    },
-    {
-      "title": "Mahama Launches Construction of Three Regional Airports to Boost Aviation Connectivity",
-      "link": "https://thehighstreetjournal.com/mahama-launches-construction-of-three-regional-airports-to-boost-aviation-connectivity/",
-      "source": "The High Street Journal",
-      "published": "2026-12-07T14:15:00.000Z",
-      "summary": "Ghana advances regional aviation ambitions with three new airports expected to strengthen domestic connectivity and support its bid to become a major West African transport hub."
-    },
-    {
-      "title": "Lawyer Sues Over Asante Akim North MP’s Prolonged Absence from Parliament",
-      "link": "https://thehighstreetjournal.com/lawyer-sues-over-asante-akim-north-mps-prolonged-absence-from-parliament/",
-      "source": "The High Street Journal",
-      "published": "2026-12-07T13:56:51.000Z",
-      "summary": "The lawyer contends that the MP has missed more than fifteen sittings in each of the second and third meetings of the Second Session of the Ninth Parliament"
-    },
-    {
-      "title": "Aviation inspectors call for stronger collaboration with service providers to improve safety",
-      "link": "https://www.myjoyonline.com/aviation-inspectors-call-for-stronger-collaboration-with-service-providers-to-improve-safety/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T13:56:27.000Z",
-      "summary": "The Aviation Safety Inspectors Association of Ghana is calling for stronger collaboration and communication between aviation safety inspectors and service providers to improve safety…"
-    },
-    {
-      "title": "BoG probes currency issues",
-      "link": "https://www.myjoyonline.com/bog-probes-currency-issues/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T13:45:57.000Z",
-      "summary": "The findings will inform measures to strengthen the Bank’s quality assurance processes, internal controls, and oversight of external service providers, in line with its commitment to…"
-    },
-    {
-      "title": "Ghanaian coffee producers battle foreign competition, financing and labour constraints",
-      "link": "https://www.myjoyonline.com/ghanaian-coffee-producers-battle-foreign-competition-financing-and-labour-constraints/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T13:25:13.000Z",
-      "summary": "Local coffee producers are calling for increased financial support, skills development and investment in the sector to help them compete with established foreign brands and expand their…"
-    },
-    {
-      "title": "How Free Are You to Distribute Your Property in a Will? The Law of Testamentary Freedom",
-      "link": "https://thehighstreetjournal.com/how-free-are-you-to-distribute-your-property-in-a-will-the-law-of-testamentary-freedom/",
-      "source": "The High Street Journal",
-      "published": "2026-12-07T13:10:00.000Z",
-      "summary": "Making a will allows a person to determine who should receive their property, what each beneficiary should receive and, sometimes, the conditions upon which such property should be enjoyed…"
-    },
-    {
-      "title": "AI Adoption Among Ghanaian SMEs: Opportunities Grow as Inequality Concerns Persist",
-      "link": "https://thehighstreetjournal.com/ai-adoption-among-ghanaian-smes-opportunities-grow-as-inequality-concerns-persist/",
-      "source": "The High Street Journal",
-      "published": "2026-12-07T12:37:18.000Z",
-      "summary": "Artificial intelligence is creating new opportunities for Ghanaian businesses, but financial constraints, limited digital skills, and infrastructure gaps could leave smaller enterprises…"
-    },
-    {
-      "title": "Mahama appoints Sir Sam Jonah to lead national airline implementation task force",
-      "link": "https://www.myjoyonline.com/mahama-appoints-sir-sam-jonah-to-lead-national-airline-implementation-task-force/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T12:02:58.000Z",
-      "summary": "President John Dramani Mahama has appointed business leader Sir Samuel Esson Jonah to chair a four-member Presidential Task Force tasked with developing an implementation plan for the…"
-    },
-    {
-      "title": "Maxwell Klu Highlights Ghana’s Mining Opportunities at Dubai",
-      "link": "https://www.myjoyonline.com/maxwell-klu-highlights-ghanas-mining-opportunities-at-dubai/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T11:00:33.000Z",
-      "summary": "The Deputy Chief Executive Officer of the Minerals Commission in charge of Small-Scale Mining and Industrial Minerals, Maxwell Yao Akpene Klu, has called for increased investment in the…"
-    },
-    {
-      "title": "GSTS @117: Students Explore Cactus-Based Solution to Water Pollution",
-      "link": "https://thehighstreetjournal.com/gsts-117-students-explore-cactus-based-solution-to-water-pollution/",
-      "source": "The High Street Journal",
-      "published": "2026-12-07T11:00:00.000Z",
-      "summary": "GSTS students are testing cactus mucilage to remove suspended particles from polluted water, exploring affordable treatment methods while identifying further research needed to tackle…"
-    },
-    {
-      "title": "Government to invest US$2.2 billion in energy infrastructure under New Economy programme",
-      "link": "https://www.myjoyonline.com/government-to-invest-us2-2-billion-in-energy-infrastructure-under-new-economy-programme/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T10:45:54.000Z",
-      "summary": "The investment represents 22% of the US$10 billion earmarked for Ghana’s New Economy programme from 2027 to 2030. It will fund new power plants, an upgrade to the national grid and the…"
-    },
-    {
-      "title": "Daily Insight for CEOs: Translating Strategic Ambition into 2027 Priorities",
-      "link": "https://www.myjoyonline.com/daily-insight-for-ceos-translating-strategic-ambition-into-2027-priorities/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T10:34:00.000Z",
-      "summary": "Every organisation enters a new year with ambitions. Some seek market expansion; others pursue digital transformation, operational improvement, stronger profitability or increased market…"
-    },
-    {
-      "title": "COMESA Cross-Border M&A Sales Fall 41% as Acquisition Activity Remains Concentrated",
-      "link": "https://thehighstreetjournal.com/comesa-cross-border-ma-sales-fall-41/",
-      "source": "The High Street Journal",
-      "published": "2026-12-07T10:26:00.000Z",
-      "summary": "Despite the drop in transaction value, the number of cross-border M&A sales increased, indicating that the decline was driven more by the size of deals"
-    },
-    {
-      "title": "Telecel Ghana promotes digital innovation and growth at Tech in Ghana Conference",
-      "link": "https://www.myjoyonline.com/telecel-ghana-promotes-digital-innovation-and-growth-at-tech-in-ghana-conference/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T10:08:41.000Z",
-      "summary": "Telecel Ghana has called for stronger collaboration among government, industry and technology experts to build the infrastructure, skills and talent needed to accelerate Artificial…"
-    },
-    {
-      "title": "Creation of security interest over property as collateral does not confer ownership of property – BoG to regulated financial institutions",
-      "link": "https://www.myjoyonline.com/creation-of-security-interest-over-property-as-collateral-does-not-confer-ownership-of-property-bog-to-regulated-financial-institutions/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T10:08:01.000Z",
-      "summary": "Consequently, the existence of a mortgage, charge, or other form of security interest over a building does not discharge any existing liabilities associated with the property, including…"
-    },
-    {
-      "title": "Telecel Ghana dominates National Technology and Communications Awards 2026",
-      "link": "https://www.myjoyonline.com/telecel-ghana-dominates-national-technology-and-communications-awards-2026/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-07T10:01:46.000Z",
-      "summary": "Telecel Ghana has received multiple awards at the 8th National Technology and Communications Awards (NTCA), demonstrating its leadership in Ghana’s telecommunications industry."
     }
   ]
 };

@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-10T20:47:48.191Z",
+  "updated": "2026-12-11T07:33:48.327Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,117 +21,272 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
-      "title": "Attijariwafa Bank’s 55.22% stake purchase triggers takeover offer for Société Générale Ghana shareholders",
-      "link": "https://www.myjoyonline.com/attijariwafa-banks-55-22-stake-purchase-triggers-takeover-offer-for-societe-generale-ghana-shareholders/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T20:43:08.000Z",
-      "summary": "Attijariwafa Bank (AWB) has announced plans to acquire a 55.22% stake in Société Générale Ghana PLC (SGG) from SG Financial Services Holding, a transaction that will trigger a mandatory…",
+      "title": "Burkina Faso confers highest honour on President John Mahama",
+      "link": "https://www.graphic.com.gh/news/general-news/burkina-faso-confers-highest-honour-on-president-john-mahama.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-11T07:02:05.000Z",
+      "summary": "",
       "categories": [
-        "Banking and Finance",
-        "Business",
-        "Economy",
-        "Attijariwafa Bank",
-        "Société Générale Ghana PLC"
+        "General News"
       ],
-      "site": "https://www.myjoyonline.com/"
+      "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Asamoah Gyan sees glimpse of himself in 15-year-old nephew",
-      "link": "https://www.myjoyonline.com/asamoah-gyan-sees-glimpse-of-himself-in-15-year-old-nephew/",
+      "title": "GRA shuts down TV assembly company at Shai Hills over tax records",
+      "link": "https://www.graphic.com.gh/news/general-news/gra-shuts-down-tv-assembly-company-at-shai-hills-over-tax-records.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-11T06:52:42.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "GES reverses school closure directive for Sunyani Paramount Chief's coronation",
+      "link": "https://www.graphic.com.gh/news/general-news/ges-reverses-school-closure-directive-for-sunyani-paramount-chiefs-coronation.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-11T06:44:22.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "A Rocha Ghana demands accountability for mining-related human rights abuses",
+      "link": "https://ghanaiantimes.com.gh/a-rocha-ghana-demands-accountability-for-mining-related-human-rights-abuses/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-11T06:13:48.000Z",
+      "summary": "Mining companies and state institutions must be held accountable for the displacement of communities, destruction of livelihoods and pollution of water bodies caused by mining, A Rocha…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "UDS stripped of historic World Cup football title over ineligible player",
+      "link": "https://www.myjoyonline.com/uds-stripped-of-historic-world-cup-football-title-over-ineligible-player/",
       "source": "MyJoyOnline",
-      "published": "2026-12-10T20:13:14.000Z",
-      "summary": "Former Black Stars captain Asamoah Gyan believes his 15-year-old nephew has inherited some of his footballing qualities, with the youngster showing promising signs as he develops his game.",
+      "published": "2026-12-11T06:06:12.000Z",
+      "summary": "The University for Development Studies (UDS) has been stripped of its 2025 FISU University World Cup football title after an investigation found that an ineligible player featured in its…",
       "categories": [
         "Football",
-        "HP Sports 3",
-        "Sports",
-        "Asamoah Gyan",
-        "Denzel Gyan",
-        "Joseph Ayinga-Walter"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Asantehene destools Chief of Yabe over land sales and insubordination",
-      "link": "https://www.myjoyonline.com/asantehene-destools-chief-of-yabe-over-land-sales-and-insubordination/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T20:00:05.000Z",
-      "summary": "The Asantehene, Otumfuo Osei Tutu II, has destooled the Chief of Yabe in the Atwima Kwanwoma District, Kontomere Kwame Frimpong Ababio, over alleged unauthorized sale of lands and…",
-      "categories": [
-        "Regional",
-        "Asantehene",
-        "Chief of Yabe"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "GJA Vice President urges media houses to sustain gender-based violence advocacy beyond 16 Days campaign",
-      "link": "https://www.myjoyonline.com/gja-vice-president-urges-media-houses-to-sustain-gender-based-violence-advocacy-beyond-16-days-campaign/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T19:58:05.000Z",
-      "summary": "The Vice President of the Ghana Journalists Association (GJA), Rebecca Ekpe, has urged media organisations to move beyond periodic awareness campaigns and institutionalise year-round…",
-      "categories": [
-        "National",
-        "genda-based violence",
-        "GJA",
-        "REbecca Ekpe"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Investigate questionable contracts, payments and procurement – Auditor-General tells journalists",
-      "link": "https://www.myjoyonline.com/investigate-questionable-contracts-payments-and-procurement-auditor-general-tells-journalists/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T19:49:30.000Z",
-      "summary": "The Auditor-General, Dr Pamela Graham, has challenged journalists to move beyond routine reporting and intensify investigations into public spending to strengthen accountability.",
-      "categories": [
-        "National",
-        "Auditor-General",
-        "Journalists"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Police arrest two over 355 suspected cannabis slabs concealed in charcoal",
-      "link": "https://www.myjoyonline.com/police-arrest-two-over-355-suspected-cannabis-slabs-concealed-in-charcoal/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T19:42:47.000Z",
-      "summary": "The police have arrested two persons for allegedly possessing 355 compressed slabs of substances suspected to be cannabis at Nsapor on the Berekum-Dormaa highway in the Bono Region.",
-      "categories": [
-        "Crime",
+        "HP News 8",
+        "HP Sports 1",
         "National",
         "News",
-        "bribe",
-        "Police",
-        "suspected cannabis"
+        "Sports",
+        "2025 FISU University World Cup",
+        "University for Development Studies (UDS)"
       ],
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Amin Adam questions GoldBod’s forex operations over IMF commitments",
-      "link": "https://www.myjoyonline.com/amin-adam-questions-goldbods-forex-operations-over-imf-commitments/",
+      "title": "Mahama challenges Africa to scrap visa barriers and deepen unity",
+      "link": "https://www.myjoyonline.com/mahama-challenges-africa-to-scrap-visa-barriers-and-deepen-unity/",
       "source": "MyJoyOnline",
-      "published": "2026-12-10T19:33:47.000Z",
-      "summary": "Former Finance Minister Dr Mohammed Amin Adam has questioned the Ghana Gold Board’s (GoldBod) compliance with Ghana’s commitments under the International Monetary Fund (IMF) programme…",
+      "published": "2026-12-11T06:04:16.000Z",
+      "summary": "President John Dramani Mahama has called on African leaders to match their commitment to Pan-Africanism with concrete measures to dismantle visa restrictions, expand intra-African trade and…",
+      "categories": [
+        "In Focus",
+        "News",
+        "Africa",
+        "Mahama",
+        "Pan Adricanism"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "GRIDCo adds 72.5MVA capacity to Kumasi power network",
+      "link": "https://ghanaiantimes.com.gh/gridco-adds-72-5mva-capacity-to-kumasi-power-network/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-11T06:03:48.000Z",
+      "summary": "The Ghana Grid Company Limited (GRIDCo) has completed the installation of a fifth feeder at its Ridge Substation in Kumasi, adding 72.5 Megavolt-Amperes (MVA) of capacity to the facility as…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Crackdown on traffic offenders: Govt to chase penalty defaulters • Police to tow vehicles at owners’ cost",
+      "link": "https://ghanaiantimes.com.gh/crackdown-on-traffic-offenders-govt-to-chase-penalty-defaulters-police-to-tow-vehicles-at-owners-cost/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-11T06:03:00.000Z",
+      "summary": "The government has announced plans to pursue motorists who have defaulted on fines imposed under the TraffiTech initiative after more than 100,000 traffic offences were recorded, with only…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "MoSR to rehabilitate 3 stadia in 2027 fiscal year",
+      "link": "https://ghanaiantimes.com.gh/mosr-to-rehabilitate-3-stadia-in-2027-fiscal-year/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-11T06:00:42.000Z",
+      "summary": "Parliament has approved a budgetary allocation of GH¢784.4 million to the Ministry of Sports and Recreation for the 2027 fiscal year. The amount represents a 35.2 per cent increase over the…",
+      "categories": [
+        "Sports"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "At launch of Ghana Sports Fund: Prioritise neglected disciplines, women, para-athletes • Veep charges Fund’s Board",
+      "link": "https://ghanaiantimes.com.gh/at-launch-of-ghana-sports-fund-prioritise-neglected-disciplines-women-para-athletes-veep-charges-funds-board/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-11T05:58:46.000Z",
+      "summary": "The Vice-President, Professor Jane Naana Opoku-Agyemang, has called on the Ghana Sports Fund (GSF) to prioritise neglected sporting disciplines, women and athletes with disabilities in the…",
+      "categories": [
+        "Sports"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "When a nation debates presidential succession instead of national progress",
+      "link": "https://www.myjoyonline.com/when-a-nation-debates-presidential-succession-instead-of-national-progress/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-11T05:58:22.000Z",
+      "summary": "Any unlawful attempt to circumvent Ghana's presidential term limits must be firmly resisted, irrespective of the political party involved. Equally, we must resist the temptation to allow…",
+      "categories": [
+        "Features",
+        "National",
+        "Opinion",
+        "3rd term",
+        "Jimmy Aglah",
+        "Presidential succession",
+        "Republic of Uncommon Sense"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Human trafficking in sports: Sports Ministry to establish database of athletes, agents • To protect talents from exploitation",
+      "link": "https://ghanaiantimes.com.gh/human-trafficking-in-sports-sports-ministry-to-establish-database-of-athletes-agents-to-protect-talents-from-exploitation/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-11T05:54:11.000Z",
+      "summary": "The Ministry of Sports and Recreation (MoSR) says it will establish a national database of athletes and agents to prevent human trafficking and protect young talents from exploitation…",
+      "categories": [
+        "Sports"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Ga Central wins 2nd ‘Who Is Who?’ Inter-Community Football Gala",
+      "link": "https://ghanaiantimes.com.gh/ga-central-wins-2nd-who-is-who-inter-community-football-gala/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-11T05:50:03.000Z",
+      "summary": "The Ga Central Municipal Assembly defeated Ga West Municipal Assembly to emerge winners of the second edition of an Inter-Community Football Gala held at the Assemblies of God School Park…",
+      "categories": [
+        "Sports"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Fury says next fight already agreed as he dismisses ‘sausage’ Joshua",
+      "link": "https://ghanaiantimes.com.gh/fury-says-next-fight-already-agreed-as-he-dismisses-sausage-joshua/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-11T05:47:46.000Z",
+      "summary": "Tyson Fury said he was so confident of dismantling “sausage” Anthony Joshua in their all-British heavyweight showdown that he has already booked his next fight. The former world champions…",
+      "categories": [
+        "Foriegn"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Stripes that keep children safe",
+      "link": "https://www.myjoyonline.com/stripes-that-keep-children-safe/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-11T05:36:48.000Z",
+      "summary": "\"Please don't leave me behind.\" The words are printed on the polo shirts of the pupils of New Horizon Special School in Cantonments, Accra. On Wednesday, December 9, 2026, the Road Lines…",
+      "categories": [
+        "Opinion",
+        "Children",
+        "Peter Agbeko",
+        "Road Lines Foundation",
+        "stripes"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Karaga farmers appeal for support to boost production",
+      "link": "https://www.myjoyonline.com/karaga-farmers-appeal-for-support-to-boost-production/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-11T05:32:00.000Z",
+      "summary": "Crop farmers in Karaga have appealed to the government and other stakeholders to provide them with essential agricultural inputs and good feeder roads to improve production.",
       "categories": [
         "National",
-        "Amin Adam",
-        "Goldbod"
+        "Farmers",
+        "Karaga"
       ],
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Wa NJA College of Education converts Principal’s bungalow into hostel amid accommodation pressure",
-      "link": "https://www.myjoyonline.com/wa-nja-college-of-education-converts-principals-bungalow-into-hostel-amid-accommodation-pressure/",
+      "title": "Joy FM’s Family Party in the Park returns with bigger attractions scheduled for December 26",
+      "link": "https://www.myjoyonline.com/joy-fms-family-party-in-the-park-returns-with-bigger-attractions-scheduled-for-december-26/",
       "source": "MyJoyOnline",
-      "published": "2026-12-10T19:30:18.000Z",
-      "summary": "Nusrat Jahan Ahmadiyya College of Education in Wa has matriculated 454 freshers for the 2026/2027 academic year amid growing pressure on its accommodation facilities.",
+      "published": "2026-12-11T05:30:01.000Z",
+      "summary": "Joy FM is set to bring families together for a day of music, games and entertainment at the 2026 edition of its Family Party in the Park, scheduled for December 26 at the Aburi Botanical…",
       "categories": [
-        "Regional",
-        "Freshers",
-        "Nusrat Jahan Ahmadiyya College of Education"
+        "Arts and Culture",
+        "Comp. Entertainment",
+        "Composition",
+        "HP Entertainment 1",
+        "HP News 3",
+        "News",
+        "Family Party",
+        "Joy FM"
       ],
       "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Nukpenu seeks inclusion of former executives in NDC electoral college",
+      "link": "https://www.myjoyonline.com/nukpenu-seeks-inclusion-of-former-executives-in-ndc-electoral-college/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-11T05:26:00.000Z",
+      "summary": "Anthony Kwame Mensah Nukpenu, a Deputy National Organiser aspirant of the governing National Democratic Congress (NDC), has pledged to push for constitutional reforms to allow former party…",
+      "categories": [
+        "National",
+        "NDC",
+        "Nukpenu"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "MPs call for coordinated national action to tackle Ghana’s air pollution",
+      "link": "https://www.myjoyonline.com/mps-call-for-coordinated-national-action-to-tackle-ghanas-air-pollution-2/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-11T05:20:00.000Z",
+      "summary": "Members of Parliament (MPs) have called for urgent, coordinated national action to tackle air pollution, warning that the deteriorating quality of air in Ghana’s cities poses a serious…",
+      "categories": [
+        "National",
+        "Ghana",
+        "Pollution"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Viral video leads to arrest of two over alleged theft of 20 car batteries in Lapaz and nearby communities",
+      "link": "https://www.graphic.com.gh/news/general-news/viral-video-leads-to-arrest-of-two-over-alleged-theft-of-20-car-batteries-in-lapaz-and-nearby-communities.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-11T00:51:47.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Road Lines Foundation unveils pedestrian crossing New Horizon Special School at Cantonments in Accra",
+      "link": "https://www.graphic.com.gh/news/general-news/road-lines-foundation-unveils-pedestrian-crossing-new-horizon-special-school-at-cantonments-in-accra.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-10T23:08:13.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "Parliament Summons Communication Minister over MTN network outage",
@@ -165,156 +320,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "'AI cannot replace compassion': NHIA charges inducted specialists",
-      "link": "https://www.graphic.com.gh/news/health/ai-cannot-replace-compassion-nhia-charges-inducted-specialists.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-10T18:11:43.000Z",
-      "summary": "",
-      "categories": [
-        "Health"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Sunyani schools to close for Paramount Chief's coronation",
-      "link": "https://www.graphic.com.gh/news/general-news/sunyani-schools-to-close-for-paramount-chiefs-coronation.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-10T17:39:20.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Police arrest Nigerian national over mobile money robbery attempt at Kukurantumi",
-      "link": "https://www.graphic.com.gh/news/general-news/police-arrest-nigerian-national-over-mobile-money-robbery-attempt-at-kukurantumi.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-10T17:26:30.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Otumfuo destools Yabihene",
-      "link": "https://www.graphic.com.gh/news/general-news/otumfuo-destools-yabihene.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-10T17:16:19.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Pres Mahama begins three-day state visit to Burkina Faso",
-      "link": "https://ghanaiantimes.com.gh/pres-mahama-begins-three-day-state-visit-to-burkina-faso/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-10T16:57:26.000Z",
-      "summary": "President John Dramani Mahama has commenced a three-day State Visit to Burkina Faso aimed at strengthening bilateral relations and deepening cooperation between the two countries in peace…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Hawa Koomson clarifies Agbogbloshie remarks, says comments were not intended to promote one religion over another",
-      "link": "https://ghanaiantimes.com.gh/hawa-koomson-clarifies-agbogbloshie-remarks-says-comments-were-not-intended-to-promote-one-religion-over-another/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-10T16:45:22.000Z",
-      "summary": "President John Dramani Mahama has commenced a three-day State Visit to Burkina Faso aimed at strengthening bilateral relations and deepening cooperation between the two countries in peace…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Black Queens draw Haiti in final World Cup Play-Off",
-      "link": "https://ghanaiantimes.com.gh/black-queens-draw-haiti-in-final-world-cup-play-off/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-10T16:43:23.000Z",
-      "summary": "The Black Queens are one win away from ending their long wait for a FIFA Women’s World Cup appearance after being drawn against Haiti in the final play-off pathway to the 2027 tournament in…",
-      "categories": [
-        "Business",
-        "Hot!"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Björkegren backs Black Queens to beat Haiti and reach World Cup",
-      "link": "https://ghanaiantimes.com.gh/bjorkegren-backs-black-queens-to-beat-haiti-and-reach-world-cup/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-10T16:41:40.000Z",
-      "summary": "Black Queens head coach Kim Lars Björkegren says Ghana have the potential to beat Haiti and secure a place at the 2027 FIFA Women’s World Cup. The draw in Rio de Janeiro paired Ghana with…",
-      "categories": [
-        "Hot!",
-        "Sports"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "GNFS contains two fires at Baa Duli in Tolon District",
-      "link": "https://ghanaiantimes.com.gh/gnfs-contains-two-fires-at-baa-duli-in-tolon-district/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-10T16:39:08.000Z",
-      "summary": "Firefighters from the Tolon District Fire Station have successfully extinguished two separate fires at Baa Duli, preventing further damage to two households. The crew responded to a…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Ashanti Regional Minister hosts NDC General Secretary Fiifi Kwetey",
-      "link": "https://ghanaiantimes.com.gh/ashanti-regional-minister-hosts-ndc-general-secretary-fiifi-kwetey/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-10T16:35:32.000Z",
-      "summary": "The Ashanti Regional Minister has hosted the General Secretary of the National Democratic Congress (NDC), Fiifi Fiavi Kwetey, at the Ashanti Regional Coordinating Council (RCC). Their…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "NPP Disowns Collins Owusu Amankwah over Bank of Ghana comments, refers him to Disciplinary Committee",
-      "link": "https://ghanaiantimes.com.gh/npp-disowns-collins-owusu-amankwah-over-bank-of-ghana-comments-refers-him-to-disciplinary-committee/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-10T16:27:09.000Z",
-      "summary": "The New Patriotic Party (NPP) has disassociated itself from comments made by Collins Owusu Amankwah on the errors in the Bank of Ghana’s Heritage Series Banknotes. Mr.Amankwah, who is the…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Agbogbloshie to become textile and garment industrial park – Trade Minister",
-      "link": "https://www.graphic.com.gh/news/general-news/agbogbloshie-to-become-textile-and-garment-industrial-park-trade-minister.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-10T11:28:49.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "GRIDCo National Service Personnel refurbish library for Mampong School for the Deaf",
-      "link": "https://ghanaiantimes.com.gh/gridco-national-service-personnel-refurbish-library-for-mampong-school-for-the-deaf/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-10T10:59:13.000Z",
-      "summary": "The 2025/26 National Service Personnel of the Ghana Grid Company Limited (GRIDCo) have handed over a refurbished and fully equipped 72-seater library to the Mampong Akuapem School for the…",
-      "categories": [
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
     }
   ]
 };
