@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-11T11:53:48.376Z",
+  "updated": "2026-12-11T12:03:48.025Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -27,6 +27,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-11T11:50:54.000Z",
       "summary": "The Minister for Local Government, Mahama Ayariga, has announced an increase in the number of buses deployed for the Christmas contraflow operations from 60 to 102, alongside extended…",
       "categories": [
+        "HP News 1",
         "National",
         "Christmas",
         "GAPTE",
