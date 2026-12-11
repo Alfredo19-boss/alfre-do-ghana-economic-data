@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-11T11:43:47.718Z",
+  "updated": "2026-12-11T11:53:48.376Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Contraflow buses increase from 60 to 102 for Christmas as operating hours are extended",
+      "link": "https://www.myjoyonline.com/contraflow-buses-increase-from-60-to-102-for-christmas-as-operating-hours-are-extended/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-11T11:50:54.000Z",
+      "summary": "The Minister for Local Government, Mahama Ayariga, has announced an increase in the number of buses deployed for the Christmas contraflow operations from 60 to 102, alongside extended…",
+      "categories": [
+        "National",
+        "Christmas",
+        "GAPTE",
+        "Local Government Minister"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "HACSA celebrates 10 years of connecting Africa and its diaspora at Sankofa Summit",
       "link": "https://www.myjoyonline.com/hacsa-celebrates-10-years-of-connecting-africa-and-its-diaspora-at-sankofa-summit/",
@@ -126,20 +140,6 @@ window.GDC_PAPERS = {
         "National",
         "Human rights",
         "SOS Advisor"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "African media must hold governments accountable for mental health spending – REMAPSEN Director",
-      "link": "https://www.myjoyonline.com/african-media-must-hold-governments-accountable-for-mental-health-spending-remapsen-director/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-11T10:41:40.000Z",
-      "summary": "The Executive Director of the African Media Network for the Promotion of Health and Environment (REMAPSEN), Coulibaly Zié Oumar, has called on African media organisations to intensify…",
-      "categories": [
-        "National",
-        "African media",
-        "government investment",
-        "Mental Healthcare"
       ],
       "site": "https://www.myjoyonline.com/"
     },
