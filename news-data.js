@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-11T13:03:18.015Z",
+  "updated": "2026-12-11T13:13:17.141Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -183,7 +183,7 @@ window.GDC_NEWS = {
       "summary": "The Minister for Lands and Natural Resources, Emmanuel Armah-Kofi Buah, has commissioned a newly constructed Minerals Commission regional office complex in Bole in the Savannah Region, in a…"
     },
     {
-      "title": "Goal Mapping Africa Leadership Summit 2027 To equip African leaders to unlock human potential",
+      "title": "Goal Mapping Africa Leadership Summit 2027 to equip African leaders to unlock human potential",
       "link": "https://www.myjoyonline.com/goal-mapping-africa-leadership-summit-2027-to-equip-african-leaders-to-unlock-human-potential/",
       "source": "MyJoyOnline",
       "published": "2026-12-11T01:27:44.000Z",

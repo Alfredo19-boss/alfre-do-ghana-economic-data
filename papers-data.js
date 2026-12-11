@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-11T13:03:48.313Z",
+  "updated": "2026-12-11T13:13:47.716Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,34 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "60-year-old man busted with 20 parcels of suspected indian hemp",
+      "link": "https://www.myjoyonline.com/60-year-old-man-busted-with-20-parcels-of-suspected-indian-hemp/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-11T13:10:48.000Z",
+      "summary": "A 60-year-old man has been arrested at Bonsu Nkwanta in the Western North Region for allegedly transporting 20 parcels of dried leaves suspected to be Indian hemp.",
+      "categories": [
+        "Crime",
+        "Indian hemp",
+        "Western North Region"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Joe Ghartey-led committee pledges peaceful NPP reorganisation, fair election in Kwesimintsim",
+      "link": "https://www.myjoyonline.com/joe-ghartey-led-committee-pledges-peaceful-npp-reorganisation-fair-election-in-kwesimintsim/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-11T13:01:21.000Z",
+      "summary": "A seven-member New Patriotic Party (NPP) Interim Committee, chaired by former Essikado-Ketan MP Joe Ghartey, has pledged to ensure a fair, transparent and peaceful reorganisation of the…",
+      "categories": [
+        "Politics",
+        "Regional",
+        "Joe Ghartey",
+        "Kwesimintsim",
+        "NPP"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Nigeria says AI has blocked millions of cyberattacks after passport data breach",
       "link": "https://www.myjoyonline.com/nigeria-says-ai-has-blocked-millions-of-cyberattacks-after-passport-data-breach/",
@@ -112,35 +140,6 @@ window.GDC_PAPERS = {
         "Cabinet",
         "TVET",
         "TVET Fund"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana AIDS Commission calls for dedicated funding for antiretroviral drugs in Ghana",
-      "link": "https://www.myjoyonline.com/ghana-aids-commission-calls-for-dedicated-funding-for-antiretroviral-drugs-in-ghana/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-11T12:31:46.000Z",
-      "summary": "The Ghana AIDS Commission (GAC) has raised concerns over the lack of a dedicated budget line for antiretroviral drugs (ARVs), despite government’s decision to uncap the National Health…",
-      "categories": [
-        "National",
-        "News",
-        "Ghana AIDS Commission",
-        "HIV treatment",
-        "Sustainable funding"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "NDC investigates vote-buying allegations ahead of national youth and women’s elections",
-      "link": "https://www.myjoyonline.com/ndc-investigates-vote-buying-allegations-ahead-of-national-youth-and-womens-elections/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-11T12:30:55.000Z",
-      "summary": "The National Democratic Congress (NDC) says it is still dealing with concerns arising from its regional internal elections, including allegations of vote buying, as it prepares for its…",
-      "categories": [
-        "National",
-        "Politics",
-        "Acting Director of Elections",
-        "NDC"
       ],
       "site": "https://www.myjoyonline.com/"
     },
