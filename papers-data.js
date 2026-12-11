@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-11T12:53:48.062Z",
+  "updated": "2026-12-11T13:03:48.313Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -28,6 +28,7 @@ window.GDC_PAPERS = {
       "summary": "Nigeria says it has blocked more than 72 million attempted cyber-attacks following a breach that exposed weaknesses in its immigration systems last year.",
       "categories": [
         "Africa",
+        "HP News 9",
         "AI",
         "Cyberattacks",
         "Nigeria"
