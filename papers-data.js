@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-11T09:33:47.958Z",
+  "updated": "2026-12-11T09:43:47.482Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Government inaugurates 12 cooperative mining societies in Bole to promote responsible mining",
+      "link": "https://www.myjoyonline.com/government-inaugurates-12-cooperative-mining-societies-in-bole-to-promote-responsible-mining/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-11T09:32:16.000Z",
+      "summary": "The government has inaugurated 12 cooperative mining societies in the Bole District of the Savannah Region as part of efforts to promote responsible small-scale mining and curb the…",
+      "categories": [
+        "News",
+        "Bole",
+        "Miniing societies",
+        "responsible mining"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Captain Traoré awards President Mahama Burkina Faso’s highest national honour",
       "link": "https://www.myjoyonline.com/captain-traore-awards-president-mahama-burkina-fasos-highest-national-honour/",
@@ -147,19 +161,6 @@ window.GDC_PAPERS = {
         "Amputee World Cup",
         "Black Challenge",
         "Borteyman"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Gideon Boako: Government can’t claim fiscal prudence through selective accounting",
-      "link": "https://www.myjoyonline.com/gideon-boako-government-cant-claim-fiscal-prudence-through-selective-accounting/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-11T08:32:05.000Z",
-      "summary": "Tano North MP, Dr Gideon Boako, has cautioned the government against presenting its borrowing strategy in a way that separates individual projects from Ghana's overall public debt…",
-      "categories": [
-        "National",
-        "Gideon Boako",
-        "Loan"
       ],
       "site": "https://www.myjoyonline.com/"
     },
