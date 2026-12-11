@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-11T12:43:48.034Z",
+  "updated": "2026-12-11T12:53:48.062Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,71 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Nigeria says AI has blocked millions of cyberattacks after passport data breach",
+      "link": "https://www.myjoyonline.com/nigeria-says-ai-has-blocked-millions-of-cyberattacks-after-passport-data-breach/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-11T12:49:59.000Z",
+      "summary": "Nigeria says it has blocked more than 72 million attempted cyber-attacks following a breach that exposed weaknesses in its immigration systems last year.",
+      "categories": [
+        "Africa",
+        "AI",
+        "Cyberattacks",
+        "Nigeria"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Rotary Club of Accra West brings Christmas cheer to orphans and children with special needs",
+      "link": "https://www.myjoyonline.com/rotary-club-of-accra-west-brings-christmas-cheer-to-orphans-and-children-with-special-needs/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-11T12:48:32.000Z",
+      "summary": "For many children, Christmas is a time of family gatherings, gifts and celebrations. But for children living with disabilities and those in care, the season can sometimes come with the…",
+      "categories": [
+        "News",
+        "Christmas joy",
+        "Rotary Club",
+        "Special needs"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Golden Star Wassa signs MoU with Benso communities to boost local development",
+      "link": "https://www.myjoyonline.com/golden-star-wassa-signs-mou-with-benso-communities-to-boost-local-development/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-11T12:48:31.000Z",
+      "summary": "Golden Star Wassa Limited has signed a Memorandum of Understanding (MoU) with its host communities in Benso in the Western Region to strengthen collaboration and promote local economic…",
+      "categories": [
+        "National",
+        "Regional",
+        "Benso",
+        "Development",
+        "Golden Star Wassa"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "How to tell whether you’re reading a bonus archive",
+      "link": "https://www.myjoyonline.com/how-to-tell-whether-you-re-reading-a-bonus-archive/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-11T12:45:03.000Z",
+      "summary": "How to tell whether you’re reading a bonus archive An entertainment website can keep an old promotion visible as an example while replacing its current offers elsewhere. The headline often…",
+      "categories": [
+        "News"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "GMTF breaks ground for new medical oxygen plant at Komfo Anokye Teaching Hospital",
+      "link": "https://www.graphic.com.gh/news/general-news/gmtf-breaks-ground-for-new-medical-oxygen-plant-at-komfo-anokye-teaching-hospital.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-11T12:44:12.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Former Zoomlion workers protest over 18 months of unpaid allowances",
       "link": "https://www.myjoyonline.com/former-zoomlion-workers-protest-over-18-months-of-unpaid-allowances/",
@@ -79,21 +144,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Former Kotoko defender Gideon Baah backs Mahama’s $13m Sports Fund directive",
-      "link": "https://www.myjoyonline.com/former-kotoko-defender-gideon-baah-backs-mahamas-13m-sports-fund-directive/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-11T12:05:24.000Z",
-      "summary": "During his meeting with the Black Challenge following their Amputee World Cup win, President Mahama revealed that he had directed the proceeds from Ghana participating at the summer…",
-      "categories": [
-        "Football",
-        "2026 World Cup",
-        "Black Stars",
-        "Gideon Baah",
-        "Sports Fund"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "NPP disowns Collins Owusu Amankwah Over Bank of Ghana comments, refers him to Disciplinary Committee",
       "link": "https://www.graphic.com.gh/news/politics/npp-disowns-collins-owusu-amankwah-over-bank-of-ghana-comments-refers-him-to-disciplinary-committee.html",
       "source": "Daily Graphic",
@@ -103,49 +153,6 @@ window.GDC_PAPERS = {
         "Politics"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Former Manhyia North MP retracts comments on BoG banknotes, apologises to Bawumia",
-      "link": "https://www.myjoyonline.com/former-manhyia-north-mp-retracts-comments-on-bog-banknotes-apologises-to-bawumia/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-11T12:03:59.000Z",
-      "summary": "Former Manhyia North Member of Parliament, Collins Owusu Amankwah, has rendered an unreserved apology to the leadership of the New Patriotic Party (NPP), including its flagbearer, Dr…",
-      "categories": [
-        "National",
-        "Politics",
-        "banknotes press briefing",
-        "Collins Owusu Amankwah",
-        "NPP leadership"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Contraflow buses increase from 60 to 102 for Christmas as operating hours are extended",
-      "link": "https://www.myjoyonline.com/contraflow-buses-increase-from-60-to-102-for-christmas-as-operating-hours-are-extended/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-11T11:50:54.000Z",
-      "summary": "The Minister for Local Government, Mahama Ayariga, has announced an increase in the number of buses deployed for the Christmas contraflow operations from 60 to 102, alongside extended…",
-      "categories": [
-        "HP News 1",
-        "National",
-        "Christmas",
-        "GAPTE",
-        "Local Government Minister"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "HACSA celebrates 10 years of connecting Africa and its diaspora at Sankofa Summit",
-      "link": "https://www.myjoyonline.com/hacsa-celebrates-10-years-of-connecting-africa-and-its-diaspora-at-sankofa-summit/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-11T11:40:27.000Z",
-      "summary": "The Heritage and Cultural Society of Africa (HACSA) is marking its 10th anniversary with a gathering of African and international leaders, policymakers, entrepreneurs, academics and…",
-      "categories": [
-        "National",
-        "HACSA",
-        "Sankofa Summit"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Hold on: GTEC directs UENR Council on purported renewal of appointment of Prof Opuni-Frimpong as Pro-VC",
@@ -207,17 +214,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/ghana-news-exhibitors-prospective-property-owners-propose-quarterly-housing-fair.html",
       "source": "Daily Graphic",
       "published": "2026-12-11T08:51:54.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "ECOWAS Parliament adopts strategy to tackle child labour, human trafficking",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-ecowas-parliament-adopts-strategy-to-tackle-child-labour-human-trafficking.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-11T08:46:45.000Z",
       "summary": "",
       "categories": [
         "General News"
