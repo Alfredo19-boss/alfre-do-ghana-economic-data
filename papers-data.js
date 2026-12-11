@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-11T09:23:47.537Z",
+  "updated": "2026-12-11T09:33:47.958Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,23 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Captain Traoré awards President Mahama Burkina Faso’s highest national honour",
+      "link": "https://www.myjoyonline.com/captain-traore-awards-president-mahama-burkina-fasos-highest-national-honour/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-11T09:24:15.000Z",
+      "summary": "President John Mahama has received Burkina Faso’s highest national honour, the Grand Cross distinction, alongside Botswana’s President Duma Boko. The two leaders were conferred the honour…",
+      "categories": [
+        "Africa",
+        "HP News 4",
+        "National",
+        "Burkina Faso",
+        "Captain Traore",
+        "Mahama",
+        "National honour"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "World Champions without a home ground",
       "link": "https://www.myjoyonline.com/world-champions-without-a-home-ground/",
@@ -143,22 +160,6 @@ window.GDC_PAPERS = {
         "National",
         "Gideon Boako",
         "Loan"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "NDC taking credit for economic gains from NPP policies – Bawumia",
-      "link": "https://www.myjoyonline.com/ndc-taking-credit-for-economic-gains-from-npp-policies-bawumia/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-11T08:26:37.000Z",
-      "summary": "New Patriotic Party (NPP) flagbearer Dr Mahamudu Bawumia has challenged President John Mahama's government to identify the specific policies it credits for Ghana's improving economic…",
-      "categories": [
-        "Economy",
-        "HP News 1",
-        "Politics",
-        "Bawumia",
-        "NDC",
-        "NPP policies"
       ],
       "site": "https://www.myjoyonline.com/"
     },
