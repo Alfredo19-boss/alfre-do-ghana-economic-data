@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-11T10:03:48.770Z",
+  "updated": "2026-12-11T10:13:47.883Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,111 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Telecel Ghana Foundation refurbishes Mother and Baby Unit at Kumasi South Hospital",
+      "link": "https://www.myjoyonline.com/telecel-ghana-foundation-refurbishes-mother-and-baby-unit-at-kumasi-south-hospital/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-11T10:09:50.000Z",
+      "summary": "The Telecel Ghana Foundation has refurbished the Mother and Baby Unit of the Kumasi South Hospital to improve healthcare delivery for mothers and newborn babies in the Ashanti Region.",
+      "categories": [
+        "Regional",
+        "Kumasi South Hospital",
+        "Telecel Ghana Foundation"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Kufuor Foundation, AGRA promote local rice through tasting event with former President Kufuor",
+      "link": "https://www.myjoyonline.com/kufuor-foundation-agra-promote-local-rice-through-tasting-event-with-former-president-kufuor/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-11T10:08:34.000Z",
+      "summary": "Former President John Agyekum Kufuor has called on agricultural sector stakeholders to provide the necessary policy support and incentives to boost local rice production and reduce Ghana’s…",
+      "categories": [
+        "National",
+        "Ghana Rice",
+        "Kufuor Foundation",
+        "rice tasting"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "NPP General Secretary defends Hawa Koomson over religious appeal to Muslim voters",
+      "link": "https://www.myjoyonline.com/npp-general-secretary-defends-hawa-koomson-over-religious-appeal-to-muslim-voters/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-11T10:05:41.000Z",
+      "summary": "The New Patriotic Party (NPP) General Secretary, Justin Kodua Frimpong, has defended the party’s National Women’s Organiser, Hawa Koomson, following her appeal to Muslims to vote for the…",
+      "categories": [
+        "National",
+        "Politics"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Professional footballers face 'double the risk' of motor neurone disease",
+      "link": "https://www.graphic.com.gh/news/health/professional-footballers-face-double-the-risk-of-motor-neurone-disease.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-11T10:03:45.000Z",
+      "summary": "",
+      "categories": [
+        "Health"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Vice President urges Ghana Sports Fund leadership to prioritise less-funded sports, athlete welfare",
+      "link": "https://www.myjoyonline.com/vice-president-urges-ghana-sports-fund-leadership-to-prioritise-less-funded-sports-athlete-welfare/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-11T10:03:28.000Z",
+      "summary": "Vice President Professor Naana Jane Opoku-Agyemang has urged the leadership of the Ghana Sports Fund (GSF) to prioritise less-funded sporting disciplines and strengthen athlete welfare to…",
+      "categories": [
+        "National",
+        "Ghana Sports Fund",
+        "Vice President"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Two men arrested over alleged theft of 20 car batteries in Lapaz, Racecourse and other Accra areas",
+      "link": "https://www.myjoyonline.com/two-men-arrested-over-alleged-theft-of-20-car-batteries-in-lapaz-racecourse-and-other-accra-areas/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-11T10:02:18.000Z",
+      "summary": "Two men have been arrested over the alleged theft of about 20 car batteries from parked vehicles in Lapaz and other parts of Accra.",
+      "categories": [
+        "Crime",
+        "HP News 5",
+        "National",
+        "Batteries",
+        "Lapaz",
+        "Viral video"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "GRA shuts down TV assembly company at Shai Hills over tax records",
+      "link": "https://www.myjoyonline.com/gra-shuts-down-tv-assembly-company-at-shai-hills-over-tax-records/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-11T10:01:21.000Z",
+      "summary": "The Ghana Revenue Authority (GRA) has shut down a company at an industrial enclave at Shai Hills for failing to produce tax records during a compliance enforcement exercise.",
+      "categories": [
+        "National",
+        "GRA",
+        "Shai Hills",
+        "TV"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Two terms is enough: Ghana must bury the third-term fantasy for good",
+      "link": "https://www.myjoyonline.com/two-terms-is-enough-ghana-must-bury-the-third-term-fantasy-for-good/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-11T10:00:43.000Z",
+      "summary": "Every few years, Ghana is forced to have a debate we should have settled long ago. It starts quietly, with a pastor on a pulpit, a party foot-soldier on radio, or a chief at a durbar. Then…",
+      "categories": [
+        "Opinion",
+        "Ghana"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Mahama’s Burkina Faso visit offers chance to deepen Ghana-Sahel ties – IPR Director",
       "link": "https://www.myjoyonline.com/mahamas-burkina-faso-visit-offers-chance-to-deepen-ghana-sahel-ties-ipr-director/",
       "source": "MyJoyOnline",
@@ -35,111 +140,54 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Gideon Boako questions government’s no-borrowing pledge after €225m Northern Ghana water loan approval",
-      "link": "https://www.myjoyonline.com/gideon-boako-questions-governments-no-borrowing-pledge-after-e225m-northern-ghana-water-loan-approval/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-11T09:58:32.000Z",
-      "summary": "Tano North Member of Parliament, Dr Gideon Boako, has questioned the government’s commitment to financing its proposed US$10 billion New Economy Programme without new borrowing, following…",
+      "title": "Ecobank offers long mortgage repayment period",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-ecobank-offers-long-mortgage-repayment-period.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-11T09:12:55.000Z",
+      "summary": "",
       "categories": [
-        "National",
-        "Borrowing",
-        "Gideon Boako",
-        "Government"
+        "General News"
       ],
-      "site": "https://www.myjoyonline.com/"
+      "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "GPL: Medeama cautious ahead of away game against Berekum Chelsea on December 13",
-      "link": "https://www.myjoyonline.com/gpl-medeama-cautious-ahead-of-away-game-against-berekum-chelsea-on-december-13/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-11T09:57:02.000Z",
-      "summary": "Ibrahim Tanko's side were held to a 2-2 draw against Karela United at TNA Park over the weekend.",
+      "title": "Kuber Realty showcases integrated housing solutions at Graphic-GREDA Fair",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-kuber-realty-showcases-integrated-housing-solutions-at-graphic-greda-fair.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-11T09:07:36.000Z",
+      "summary": "",
       "categories": [
-        "Football",
-        "Benjamin Willie Graham",
-        "Berekum Chelsea",
-        "Ghana Premier League",
-        "Medeama"
+        "General News"
       ],
-      "site": "https://www.myjoyonline.com/"
+      "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Amin Adam writes: Back to Goldbod",
-      "link": "https://www.myjoyonline.com/amin-adam-writes-back-to-goldbod/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-11T09:40:54.000Z",
-      "summary": "Earlier this week, I asked legitimate questions about the Ghana Gold Board’s (GoldBod) failure to publish its November foreign exchange performance and its projection for December. Every…",
+      "title": "Sethi Realty offers 10-year rent-to-own plan for homeowners",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-sethi-realty-offers-10-year-rent-to-own-plan-for-homeowners.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-11T09:00:42.000Z",
+      "summary": "",
       "categories": [
-        "News"
+        "General News"
       ],
-      "site": "https://www.myjoyonline.com/"
+      "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Government inaugurates 12 cooperative mining societies in Bole to promote responsible mining",
-      "link": "https://www.myjoyonline.com/government-inaugurates-12-cooperative-mining-societies-in-bole-to-promote-responsible-mining/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-11T09:32:16.000Z",
-      "summary": "The government has inaugurated 12 cooperative mining societies in the Bole District of the Savannah Region as part of efforts to promote responsible small-scale mining and curb the…",
-      "categories": [
-        "News",
-        "Bole",
-        "Miniing societies",
-        "responsible mining"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Captain Traoré awards President Mahama Burkina Faso’s highest national honour",
-      "link": "https://www.myjoyonline.com/captain-traore-awards-president-mahama-burkina-fasos-highest-national-honour/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-11T09:24:15.000Z",
-      "summary": "President John Mahama has received Burkina Faso’s highest national honour, the Grand Cross distinction, alongside Botswana’s President Duma Boko. The two leaders were conferred the honour…",
-      "categories": [
-        "Africa",
-        "HP News 4",
-        "National",
-        "Burkina Faso",
-        "Captain Traore",
-        "Mahama",
-        "National honour"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "World Champions without a home ground",
-      "link": "https://www.myjoyonline.com/world-champions-without-a-home-ground/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-11T09:16:31.000Z",
-      "summary": "At Jubilee House on 5 December, captain Richard Arthur Opentil grinned as he and President John Dramani Mahama held up the World Cup. Ghana’s amputee footballers, the Black Challenge, had…",
-      "categories": [
-        "Football",
-        "National",
-        "Black Challenge",
-        "Kofi Adams",
-        "Samson Deen"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "UDS to appeal decision stripping them of World University Cup title over age-cheating",
-      "link": "https://www.myjoyonline.com/uds-to-appeal-decision-stripping-them-of-world-university-cup-title-over-age-cheating/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-11T09:09:38.000Z",
-      "summary": "The University for Development Studies (UDS) will appeal the decision by the International University Sports Federation (FISU) to strip the university of its 2025 FISU University World Cup…",
-      "categories": [
-        "Football",
-        "HP Sports 2",
-        "FISU Games",
-        "UDS",
-        "World University Games"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "ghana news Exhibitors, prospective property owners propose quarterly housing fair",
+      "title": "Exhibitors, prospective property owners propose quarterly housing fair",
       "link": "https://www.graphic.com.gh/news/general-news/ghana-news-exhibitors-prospective-property-owners-propose-quarterly-housing-fair.html",
       "source": "Daily Graphic",
       "published": "2026-12-11T08:51:54.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "ECOWAS Parliament adopts strategy to tackle child labour, human trafficking",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-ecowas-parliament-adopts-strategy-to-tackle-child-labour-human-trafficking.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-11T08:46:45.000Z",
       "summary": "",
       "categories": [
         "General News"
@@ -158,43 +206,10 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "ghana news Royal Savannah Fest and Investment Expo: Govt targets $11.5bn investment in northern Ghana",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-royal-savannah-fest-and-investment-expo-govt-targets-11-5bn-investment-in-northern-ghana.html",
+      "title": "Architects Registration Council admits 83 new members",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-architects-registration-council-admits-83-new-members.html",
       "source": "Daily Graphic",
-      "published": "2026-12-11T08:04:02.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Burkina Faso confers highest honour on President John Mahama",
-      "link": "https://www.graphic.com.gh/news/general-news/burkina-faso-confers-highest-honour-on-president-john-mahama.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-11T07:02:05.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "GRA shuts down TV assembly company at Shai Hills over tax records",
-      "link": "https://www.graphic.com.gh/news/general-news/gra-shuts-down-tv-assembly-company-at-shai-hills-over-tax-records.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-11T06:52:42.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "GES reverses school closure directive for Sunyani Paramount Chief's coronation",
-      "link": "https://www.graphic.com.gh/news/general-news/ges-reverses-school-closure-directive-for-sunyani-paramount-chiefs-coronation.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-11T06:44:22.000Z",
+      "published": "2026-12-11T08:40:25.000Z",
       "summary": "",
       "categories": [
         "General News"
@@ -291,28 +306,6 @@ window.GDC_PAPERS = {
         "Foriegn"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Viral video leads to arrest of two over alleged theft of 20 car batteries in Lapaz and nearby communities",
-      "link": "https://www.graphic.com.gh/news/general-news/viral-video-leads-to-arrest-of-two-over-alleged-theft-of-20-car-batteries-in-lapaz-and-nearby-communities.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-11T00:51:47.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Road Lines Foundation unveils pedestrian crossing New Horizon Special School at Cantonments in Accra",
-      "link": "https://www.graphic.com.gh/news/general-news/road-lines-foundation-unveils-pedestrian-crossing-new-horizon-special-school-at-cantonments-in-accra.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-10T23:08:13.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
     }
   ]
 };
