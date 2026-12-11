@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-11T12:03:17.099Z",
+  "updated": "2026-12-11T12:13:16.810Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Access Bank Commits $100m to Green Financing for EVs, Solar and Industry",
+      "link": "https://thehighstreetjournal.com/access-bank-commits-100m-to-green-financing-for-evs-solar-and-industry/",
+      "source": "The High Street Journal",
+      "published": "2026-12-11T12:12:00.000Z",
+      "summary": "Access Bank Ghana PLC has committed $100 million to financing investments in electric mobility, solar energy and cleaner industrial production, positioning the bank to tap into growing…"
+    },
     {
       "title": "Ghana’s EV Revolution: How Spiro Ghana is Innovatively Powering the Country’s Green Transition",
       "link": "https://thehighstreetjournal.com/ghanas-ev-revolution-how-spiro-ghana-is-innovatively-powering-the-countrys-green-transition/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-08T05:00:00.000Z",
       "summary": "Ghana's US$1 billion pharmaceutical investment ambition seeks to attract Indian manufacturers, raise local medicine production to 70%, reduce imports and establish the country as a regional…"
-    },
-    {
-      "title": "Digital Trade Platform Targets Ghana’s Costly Non-Tariff Barriers, Opens New Channel for Businesses",
-      "link": "https://thehighstreetjournal.com/digital-trade-platform-targets-ghanas-costly-non-tariff-barriers-opens-new-channel-for-businesses/",
-      "source": "The High Street Journal",
-      "published": "2026-12-08T05:00:00.000Z",
-      "summary": "Ghana's new digital trade platform seeks to reduce business costs by making non-tariff barriers easier to report, track and resolve, strengthening trade competitiveness and cross-border…"
     }
   ]
 };

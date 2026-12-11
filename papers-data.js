@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-11T12:03:48.025Z",
+  "updated": "2026-12-11T12:13:47.269Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,47 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Former Kotoko defender Gideon Baah backs Mahama’s $13m Sports Fund directive",
+      "link": "https://www.myjoyonline.com/former-kotoko-defender-gideon-baah-backs-mahamas-13m-sports-fund-directive/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-11T12:05:24.000Z",
+      "summary": "During his meeting with the Black Challenge following their Amputee World Cup win, President Mahama revealed that he had directed the proceeds from Ghana participating at the summer…",
+      "categories": [
+        "Football",
+        "2026 World Cup",
+        "Black Stars",
+        "Gideon Baah",
+        "Sports Fund"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "NPP disowns Collins Owusu Amankwah Over Bank of Ghana comments, refers him to Disciplinary Committee",
+      "link": "https://www.graphic.com.gh/news/politics/npp-disowns-collins-owusu-amankwah-over-bank-of-ghana-comments-refers-him-to-disciplinary-committee.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-11T12:04:06.000Z",
+      "summary": "",
+      "categories": [
+        "Politics"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Former Manhyia North MP retracts comments on BoG banknotes, apologises to Bawumia",
+      "link": "https://www.myjoyonline.com/former-manhyia-north-mp-retracts-comments-on-bog-banknotes-apologises-to-bawumia/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-11T12:03:59.000Z",
+      "summary": "Former Manhyia North Member of Parliament, Collins Owusu Amankwah, has rendered an unreserved apology to the leadership of the New Patriotic Party (NPP), including its flagbearer, Dr…",
+      "categories": [
+        "National",
+        "Politics",
+        "banknotes press briefing",
+        "Collins Owusu Amankwah",
+        "NPP leadership"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Contraflow buses increase from 60 to 102 for Christmas as operating hours are extended",
       "link": "https://www.myjoyonline.com/contraflow-buses-increase-from-60-to-102-for-christmas-as-operating-hours-are-extended/",
@@ -119,32 +160,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Human rights protection is key to accountability and good governance – Manhyia South MP",
-      "link": "https://www.myjoyonline.com/human-rights-protection-is-key-to-accountability-and-good-governance-manhyia-south-mp/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-11T10:45:33.000Z",
-      "summary": "The Member of Parliament for Manhyia South, Nana Agyei Baffour Awuah, has stressed that the protection of fundamental human rights is essential to achieving accountability, probity and good…",
-      "categories": [
-        "National",
-        "Accountability",
-        "fundamental human rights"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Obuasi SHTS allegations raise questions about institutions’ duty to protect children – Gloria Emeka",
-      "link": "https://www.myjoyonline.com/obuasi-shts-allegations-raise-questions-about-institutions-duty-to-protect-children-gloria-emeka/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-11T10:43:27.000Z",
-      "summary": "The National Advocacy Advisor at SOS Children’s Villages Ghana, Gloria Emeka, has called on government authorities, relevant institutions and members of the public to strengthen efforts to…",
-      "categories": [
-        "National",
-        "Human rights",
-        "SOS Advisor"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Professional footballers face 'double the risk' of motor neurone disease",
       "link": "https://www.graphic.com.gh/news/health/professional-footballers-face-double-the-risk-of-motor-neurone-disease.html",
       "source": "Daily Graphic",
@@ -204,17 +219,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/ghana-news-ecowas-parliament-adopts-strategy-to-tackle-child-labour-human-trafficking.html",
       "source": "Daily Graphic",
       "published": "2026-12-11T08:46:45.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Sunyani Queen Mother on why coronation of Omanhene cannot go ahead",
-      "link": "https://www.graphic.com.gh/news/general-news/sunyani-queenmother-on-why-coronation-of-omanhene-cannot-go-ahead.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-11T08:40:49.000Z",
       "summary": "",
       "categories": [
         "General News"
