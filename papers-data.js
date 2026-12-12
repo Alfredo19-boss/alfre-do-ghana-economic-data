@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-11T13:13:47.716Z",
+  "updated": "2026-12-12T01:10:21.149Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,93 +21,10 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
-      "title": "60-year-old man busted with 20 parcels of suspected indian hemp",
-      "link": "https://www.myjoyonline.com/60-year-old-man-busted-with-20-parcels-of-suspected-indian-hemp/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-11T13:10:48.000Z",
-      "summary": "A 60-year-old man has been arrested at Bonsu Nkwanta in the Western North Region for allegedly transporting 20 parcels of dried leaves suspected to be Indian hemp.",
-      "categories": [
-        "Crime",
-        "Indian hemp",
-        "Western North Region"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Joe Ghartey-led committee pledges peaceful NPP reorganisation, fair election in Kwesimintsim",
-      "link": "https://www.myjoyonline.com/joe-ghartey-led-committee-pledges-peaceful-npp-reorganisation-fair-election-in-kwesimintsim/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-11T13:01:21.000Z",
-      "summary": "A seven-member New Patriotic Party (NPP) Interim Committee, chaired by former Essikado-Ketan MP Joe Ghartey, has pledged to ensure a fair, transparent and peaceful reorganisation of the…",
-      "categories": [
-        "Politics",
-        "Regional",
-        "Joe Ghartey",
-        "Kwesimintsim",
-        "NPP"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Nigeria says AI has blocked millions of cyberattacks after passport data breach",
-      "link": "https://www.myjoyonline.com/nigeria-says-ai-has-blocked-millions-of-cyberattacks-after-passport-data-breach/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-11T12:49:59.000Z",
-      "summary": "Nigeria says it has blocked more than 72 million attempted cyber-attacks following a breach that exposed weaknesses in its immigration systems last year.",
-      "categories": [
-        "Africa",
-        "HP News 9",
-        "AI",
-        "Cyberattacks",
-        "Nigeria"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Rotary Club of Accra West brings Christmas cheer to orphans and children with special needs",
-      "link": "https://www.myjoyonline.com/rotary-club-of-accra-west-brings-christmas-cheer-to-orphans-and-children-with-special-needs/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-11T12:48:32.000Z",
-      "summary": "For many children, Christmas is a time of family gatherings, gifts and celebrations. But for children living with disabilities and those in care, the season can sometimes come with the…",
-      "categories": [
-        "News",
-        "Christmas joy",
-        "Rotary Club",
-        "Special needs"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Golden Star Wassa signs MoU with Benso communities to boost local development",
-      "link": "https://www.myjoyonline.com/golden-star-wassa-signs-mou-with-benso-communities-to-boost-local-development/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-11T12:48:31.000Z",
-      "summary": "Golden Star Wassa Limited has signed a Memorandum of Understanding (MoU) with its host communities in Benso in the Western Region to strengthen collaboration and promote local economic…",
-      "categories": [
-        "National",
-        "Regional",
-        "Benso",
-        "Development",
-        "Golden Star Wassa"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "How to tell whether you’re reading a bonus archive",
-      "link": "https://www.myjoyonline.com/how-to-tell-whether-you-re-reading-a-bonus-archive/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-11T12:45:03.000Z",
-      "summary": "How to tell whether you’re reading a bonus archive An entertainment website can keep an old promotion visible as an example while replacing its current offers elsewhere. The headline often…",
-      "categories": [
-        "News"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "GMTF breaks ground for new medical oxygen plant at Komfo Anokye Teaching Hospital",
-      "link": "https://www.graphic.com.gh/news/general-news/gmtf-breaks-ground-for-new-medical-oxygen-plant-at-komfo-anokye-teaching-hospital.html",
+      "title": "Aisha Huang deported to China after serving four-and-a-half-year jail term",
+      "link": "https://www.graphic.com.gh/news/general-news/aisha-huang-deported-to-china-after-serving-four-and-a-half-year-jail-term.html",
       "source": "Daily Graphic",
-      "published": "2026-12-11T12:44:12.000Z",
+      "published": "2026-12-12T00:47:49.000Z",
       "summary": "",
       "categories": [
         "General News"
@@ -115,108 +32,199 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Former Zoomlion workers protest over 18 months of unpaid allowances",
-      "link": "https://www.myjoyonline.com/former-zoomlion-workers-protest-over-18-months-of-unpaid-allowances/",
+      "title": "Don’t just announce GH¢30bn; show implementation schedule — Awingobit tells government",
+      "link": "https://www.myjoyonline.com/dont-just-announce-gh%c2%a230bn-show-implementation-schedule-awingobit-tells-government/",
       "source": "MyJoyOnline",
-      "published": "2026-12-11T12:37:48.000Z",
-      "summary": "Former workers of Zoomlion Ghana Limited have staged a protest in Accra over the non-payment of allowances they say have accumulated over an 18-month period, accusing the government of…",
+      "published": "2026-12-12T00:08:18.000Z",
+      "summary": "The government must spell out when and how it intends to deploy the GH¢30 billion earmarked for its 2027 economic programme, the Executive Secretary of the Importers and Exporters…",
       "categories": [
-        "National",
-        "Former Zoomlion",
-        "Protest",
-        "Unpaid allowances"
+        "News",
+        "Awingobit",
+        "exporters",
+        "Ghana",
+        "Importers"
       ],
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Cabinet approves establishment of dedicated TVET Fund – Haruna Iddrisu",
-      "link": "https://www.myjoyonline.com/cabinet-approves-establishment-of-dedicated-tvet-fund-haruna-iddrisu/",
+      "title": "Twicy leans into romance on mellow Afrobeats track ‘Loving You’",
+      "link": "https://www.myjoyonline.com/twicy-leans-into-romance-on-mellow-afrobeats-track-loving-you/",
       "source": "MyJoyOnline",
-      "published": "2026-12-11T12:35:11.000Z",
-      "summary": "The Minister of Education, Haruna Iddrisu, has announced that Cabinet has approved the establishment of a dedicated Technical and Vocational Education and Training (TVET) Fund to provide…",
+      "published": "2026-12-11T22:59:27.000Z",
+      "summary": "The song embraces a relatively understated musical direction, allowing its rhythmic foundation and the artiste's vocal delivery to establish its atmosphere.",
       "categories": [
-        "Education",
-        "National",
-        "Cabinet",
-        "TVET",
-        "TVET Fund"
+        "Arts and Culture",
+        "Music",
+        "Afrobeats",
+        "Loving You",
+        "New music",
+        "Twicy"
       ],
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "NPP disowns Collins Owusu Amankwah Over Bank of Ghana comments, refers him to Disciplinary Committee",
-      "link": "https://www.graphic.com.gh/news/politics/npp-disowns-collins-owusu-amankwah-over-bank-of-ghana-comments-refers-him-to-disciplinary-committee.html",
+      "title": "KGL Group has no interest in partisan politics, prioritises national development – Dr Kojo Opoku",
+      "link": "https://www.myjoyonline.com/kgl-group-has-no-interest-in-partisan-politics-prioritises-national-development-dr-kojo-opoku/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-11T22:51:34.000Z",
+      "summary": "Financial economist and academic Dr Razak Kojo Opoku has expressed strong confidence in the nationalistic and non-partisan character of the KGL Group of Companies, emphasising that the…",
+      "categories": [
+        "National",
+        "KGL Group",
+        "Kojo Opoku",
+        "Partisan Politics"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Gideon Aryeequaye leads Creative Arts Agency’s push for a pension scheme for creatives",
+      "link": "https://www.myjoyonline.com/gideon-aryeequaye-leads-creative-arts-agencys-push-for-a-pension-scheme-for-creatives/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-11T22:19:39.000Z",
+      "summary": "he Creative Arts Agency, led by Acting Executive Secretary Gideon Aryeequaye, convened the My Art, My Ark! Dialogue in Accra to explore a pension scheme for creative practitioners whose…",
+      "categories": [
+        "Arts and Culture",
+        "Comp. Entertainment",
+        "Events",
+        "HP Entertainment 2",
+        "Radio & TV",
+        "Creative Arts Agency",
+        "creatives",
+        "Gideon Aryeequaye",
+        "Pension scheme"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "ICAG reviews foreign accountancy qualifications, says membership and practice rights not automatic",
+      "link": "https://www.myjoyonline.com/icag-reviews-foreign-accountancy-qualifications-says-membership-and-practice-rights-not-automatic/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-11T21:27:53.000Z",
+      "summary": "The Institute of Chartered Accountants, Ghana (ICAG) is undertaking a comprehensive review of its recognition and exemption arrangements for foreign professional accountancy qualifications…",
+      "categories": [
+        "Banking and Finance",
+        "National",
+        "accountancy",
+        "Ghana",
+        "ICAG"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "ICAG reaffirms commitment to professional standards, integrity and effective regulation of accountancy profession in Ghana",
+      "link": "https://www.myjoyonline.com/icag-reaffirms-commitment-to-professional-standards-integrity-and-effective-regulation-of-accountancy-profession-in-ghana/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-11T21:19:32.000Z",
+      "summary": "The Institute of Chartered Accountants, Ghana (ICAG) has reaffirmed its commitment to upholding professional standards, protecting the integrity of the Chartered Accountant designation and…",
+      "categories": [
+        "National",
+        "accountancy",
+        "Ghana",
+        "ICAG"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Cheddar alleges wife was assaulted and arrested during property enforcement",
+      "link": "https://www.graphic.com.gh/news/general-news/cheddar-alleges-wife-was-assaulted-and-arrested-during-property-enforcement.html",
       "source": "Daily Graphic",
-      "published": "2026-12-11T12:04:06.000Z",
+      "published": "2026-12-11T21:09:42.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "La Traditional Council: Police and bailiffs enforced court order at Cheddar's property",
+      "link": "https://www.graphic.com.gh/news/general-news/la-traditional-council-police-and-bailiffs-enforced-court-order-at-cheddars-property.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-11T20:42:20.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Your accounting profit is not your taxable income: Who is building your bridge, and will it hold?",
+      "link": "https://www.myjoyonline.com/your-accounting-profit-is-not-your-taxable-income-who-is-building-your-bridge-and-will-it-hold/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-11T20:04:32.000Z",
+      "summary": "Your accountants say you made GH₵10 million. The tax computation may disagree, and it’s the one that counts. Your accounting profit is not your taxable profit. You probably know that…",
+      "categories": [
+        "Opinion",
+        "accounting profit",
+        "taxable income"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Photos: Mahama joins Burkina Faso to commemorate 66th National Day",
+      "link": "https://www.myjoyonline.com/photos-mahama-joins-burkina-faso-to-commemorate-66th-national-day/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-11T19:59:04.000Z",
+      "summary": "President John Mahama on Friday joined the people of Burkina Faso to commemorate the country’s 66th National Day as part of his three-day State Visit to the country.",
+      "categories": [
+        "National",
+        "Photo Story",
+        "Burkina Faso",
+        "Mahama"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Muskets, drums, and dance: Inside the coronation of the Sunyanimanhene",
+      "link": "https://www.graphic.com.gh/news/general-news/muskets-drums-and-dance-inside-the-coronation-of-the-sunyanimanhene.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-11T17:00:23.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "MTN directed to compensate 2.8 million customers over network outage",
+      "link": "https://www.graphic.com.gh/news/general-news/mtn-directed-to-compensate-2-8-million-customers-over-network-outage.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-11T16:48:30.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Were you affected by the MTN network disruption? This is what you will receive as compensation",
+      "link": "https://www.graphic.com.gh/news/general-news/were-you-affected-by-the-mtn-network-disruption-this-is-what-you-will-receive-as-compensation.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-11T16:28:12.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Video captures dramatic standoff during reported arrest of Cheddar",
+      "link": "https://www.graphic.com.gh/news/general-news/video-captures-dramatic-standoff-during-reported-arrest-of-cheddar.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-11T15:47:38.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "'You cannot inherit a foundation and claim you laid it': Bawumia on Ghana's economy",
+      "link": "https://www.graphic.com.gh/news/politics/you-cannot-inherit-a-foundation-and-claim-you-laid-it-bawumia-on-ghanas-economy.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-11T14:34:49.000Z",
       "summary": "",
       "categories": [
         "Politics"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Hold on: GTEC directs UENR Council on purported renewal of appointment of Prof Opuni-Frimpong as Pro-VC",
-      "link": "https://www.graphic.com.gh/news/general-news/hold-on-gtec-directs-uenr-council-on-purported-renewal-of-appointment-of-prof-opuni-frimpong-as-pro-vc.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-11T11:17:11.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Professional footballers face 'double the risk' of motor neurone disease",
-      "link": "https://www.graphic.com.gh/news/health/professional-footballers-face-double-the-risk-of-motor-neurone-disease.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-11T10:03:45.000Z",
-      "summary": "",
-      "categories": [
-        "Health"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Ecobank offers long mortgage repayment period",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-ecobank-offers-long-mortgage-repayment-period.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-11T09:12:55.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Kuber Realty showcases integrated housing solutions at Graphic-GREDA Fair",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-kuber-realty-showcases-integrated-housing-solutions-at-graphic-greda-fair.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-11T09:07:36.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Sethi Realty offers 10-year rent-to-own plan for homeowners",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-sethi-realty-offers-10-year-rent-to-own-plan-for-homeowners.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-11T09:00:42.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Exhibitors, prospective property owners propose quarterly housing fair",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-exhibitors-prospective-property-owners-propose-quarterly-housing-fair.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-11T08:51:54.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
       ],
       "site": "https://www.graphic.com.gh/"
     },

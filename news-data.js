@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-11T13:13:17.141Z",
+  "updated": "2026-12-12T01:09:50.249Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -16,11 +16,151 @@ window.GDC_NEWS = {
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (not an RSS/Atom feed)",
     "The High Street Journal: 10/10 stories",
-    "Ghana Business News: 4/10 stories",
+    "Ghana Business News: 5/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "ICAG reviews foreign accountancy qualifications, says membership and practice rights not automatic",
+      "link": "https://www.myjoyonline.com/icag-reviews-foreign-accountancy-qualifications-says-membership-and-practice-rights-not-automatic/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-11T21:27:53.000Z",
+      "summary": "The Institute of Chartered Accountants, Ghana (ICAG) is undertaking a comprehensive review of its recognition and exemption arrangements for foreign professional accountancy qualifications…"
+    },
+    {
+      "title": "NCA Compels MTN Ghana to Compensate Customers Over Network Failure",
+      "link": "https://thehighstreetjournal.com/nca-compels-mtn-ghana-to-compensate-customers-over-network-failure/",
+      "source": "The High Street Journal",
+      "published": "2026-12-11T19:42:54.000Z",
+      "summary": "The regulator has ordered automatic compensation for affected customers and demanded an incident report from MTN Ghana, warning of possible sanctions over the network outage."
+    },
+    {
+      "title": "Societe Generale announces postponement of EGM until further notice",
+      "link": "https://www.myjoyonline.com/societe-generale-announces-postponement-of-egm-until-further-notice/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-11T18:51:45.000Z",
+      "summary": "Societe Generale Bank has announced to all shareholders that the Extraordinary General Meeting (EGM)scheduled for Monday, 14th December 2026, has been postponed until further notice. This…"
+    },
+    {
+      "title": "Republic Bank–JoyNews Habitat Fair Day One ends with massive patronage; public urged to seize remaining opportunities",
+      "link": "https://www.myjoyonline.com/republic-bankjoynews-habitat-fair-day-one-ends-with-massive-patronage-public-urged-to-seize-remaining-opportunities/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-11T18:38:37.000Z",
+      "summary": "The first day of the 2026 Republic Bank–JoyNews Habitat Fair has ended successfully, recording massive patronage as prospective homeowners, property investors and members of the public…"
+    },
+    {
+      "title": "Chai Energy extends IPO to December 17, 2026",
+      "link": "https://www.myjoyonline.com/chai-energy-extends-ipo-to-december-17-2026/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-11T18:19:31.000Z",
+      "summary": "According to a circular to the investing public, the extension provides prospective investors with additional time to participate in the offering and secure their investment."
+    },
+    {
+      "title": "Abagona Legacy Holdings launches Lattice Energy to enter Ghana’s petroleum supply chain",
+      "link": "https://www.myjoyonline.com/abagona-legacy-holdings-launches-lattice-energy-to-enter-ghanas-petroleum-supply-chain/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-11T18:15:29.000Z",
+      "summary": "Abagona Legacy Holdings has launched a new subsidiary, Lattice Energy Limited, to enter Ghana’s bulk petroleum importation, distribution and export sector, with plans to serve businesses…"
+    },
+    {
+      "title": "Stanbic Bank Ghana appoints Tara Squire as Head of Personal and Private Banking",
+      "link": "https://www.myjoyonline.com/stanbic-bank-ghana-appoints-tara-squire-as-head-of-personal-and-private-banking/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-11T18:08:18.000Z",
+      "summary": "Stanbic Bank Ghana has appointed Tara Squire as Head of Personal and Private Banking to lead the bank’s Personal and Private Banking business, bringing more than 25 years of leadership…"
+    },
+    {
+      "title": "Increased short-term debt has a tendency to increase rollover and refinancing risks – BoG",
+      "link": "https://www.myjoyonline.com/increased-short-term-debt-has-a-tendency-to-increase-rollover-and-refinancing-risks-bog/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-11T17:59:40.000Z",
+      "summary": "In its November 2026 Monetary Policy report, the Central Bank said the domestic debt profile was dominated by short-term instruments mainly reflecting an increase in 364-day bills, at the…"
+    },
+    {
+      "title": "Republic Bank–JoyNews Habitat Fair opens with call for stronger housing partnerships",
+      "link": "https://www.myjoyonline.com/republic-bank-joynews-habitat-fair-opens-with-call-for-stronger-housing-partnerships/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-11T17:40:47.000Z",
+      "summary": "The 2026 Republic Bank–JoyNews Habitat Fair has officially opened at the forecourt of the State House in Accra, bringing together more than 85 exhibitors across Ghana’s housing and…"
+    },
+    {
+      "title": "Republic Bank–JoyNews Habitat Fair: Deputy Works and Housing Minister urges stronger partnerships to address Ghana’s housing deficit",
+      "link": "https://www.myjoyonline.com/republic-bank-joynews-habitat-fair-deputy-works-and-housing-minister-urges-stronger-partnerships-to-address-ghanas-housing-deficit/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-11T17:28:58.000Z",
+      "summary": "Deputy Minister for Works and Housing, Gizella Tetteh-Agbotui, has called for stronger collaboration between government, financial institutions and private developers to address Ghana’s…"
+    },
+    {
+      "title": "Minority urges COCOBOD to settle GH¢2b indebtedness to LBCs for 2025/2026 cocoa season",
+      "link": "https://www.ghanabusinessnews.com/2026/12/11/minority-urges-cocobod-to-settle-gh%c2%a22b-indebtedness-to-lbcs-for-2025-2026-cocoa-season/",
+      "source": "Ghana Business News",
+      "published": "2026-12-11T16:09:39.000Z",
+      "summary": "Mr Akwasi Gyamfi Onyina-Acheampong, the New Patriotic Party (NPP) Member of Parliament for Kwabre East, has described the Ghana Cocoa Board's (COCOBOD) refusal to pay outstanding debts owed…"
+    },
+    {
+      "title": "GSE records over 63,000 transactions, 17 losers in November 2026, but annual return stood at 56%",
+      "link": "https://www.myjoyonline.com/gse-records-over-63000-transactions-17-losers-in-november-2026-but-annual-return-stood-at-56/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-11T16:00:37.000Z",
+      "summary": "According to the summary of the November 2026 Market Activities, the equity market extended its positive performance into the close of November 2026."
+    },
+    {
+      "title": "Faulty cooling system at MTN data centre caused network disruption in Accra – Sam George",
+      "link": "https://www.myjoyonline.com/faulty-cooling-system-at-mtn-data-centre-caused-network-disruption-in-accra-sam-george/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-11T15:14:58.000Z",
+      "summary": "A switch room at one of MTN Ghana’s data centres in Accra recorded temperatures above 60 degrees Celsius before a manual shutdown of network equipment disrupted services for approximately…"
+    },
+    {
+      "title": "Want to Beat Accra’s Christmas Traffic? An Aayalolo Bus May Be Nearby",
+      "link": "https://thehighstreetjournal.com/want-to-beat-accras-christmas-traffic-an-aayalolo-bus-may-be-nearby/",
+      "source": "The High Street Journal",
+      "published": "2026-12-11T15:00:00.000Z",
+      "summary": "Ministry deploys 102 Aayalolo buses and extends operating hours to ease festive-season commuting pressure across three major Accra corridors."
+    },
+    {
+      "title": "Obuasi Abuse Case: Gender Justice Network Calls for Overhaul of School Protection System",
+      "link": "https://thehighstreetjournal.com/obuasi-abuse-case-gender-justice-network-calls-for-overhaul-of-school-protection-system/",
+      "source": "The High Street Journal",
+      "published": "2026-12-11T14:31:36.000Z",
+      "summary": "Gender Justice Network is demanding stronger school protection systems, independent abuse-reporting channels and investigations into alleged failures by officials in the Obuasi sexual abuse…"
+    },
+    {
+      "title": "Reach for Change, Impact Hub and WAN-Hive join forces to support women entrepreneurs",
+      "link": "https://www.myjoyonline.com/reach-for-change-impact-hub-and-wan-hive-join-forces-to-support-women-entrepreneurs/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-11T14:07:27.000Z",
+      "summary": "Reach for Change Ghana, in partnership with Impact Hub Accra and WAN-Hive Ghana, has officially launched the Pluralistic Civil Society: Building Women-led Social Enterprises for Local…"
+    },
+    {
+      "title": "ACCA Summit 2026 to spotlight AI, digital skills and professional development",
+      "link": "https://www.myjoyonline.com/acca-summit-2026-to-spotlight-ai-digital-skills-and-professional-development/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-11T14:04:01.000Z",
+      "summary": "The Association of Chartered Certified Accountants (ACCA) Ghana will on Saturday, December 12, 2026, host a summit bringing together accounting professionals, employers, students and…"
+    },
+    {
+      "title": "Walter Bond to Ghanaian entrepreneurs: Build rituals, not just habits",
+      "link": "https://www.myjoyonline.com/walter-bond-to-ghanaian-entrepreneurs-build-rituals-not-just-habits/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-11T13:59:01.000Z",
+      "summary": "Ghanaian entrepreneurs have been challenged to stop relying on good intentions and start building deliberate daily rituals if they want their businesses to make real progress. The charge…"
+    },
+    {
+      "title": "More patrons troop to Republic Bank–JoyNews Habitat Fair to explore homeownership, building solutions",
+      "link": "https://www.myjoyonline.com/more-patrons-troop-to-republic-bank-joynews-habitat-fair-to-explore-homeownership-building-solutions/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-11T13:45:59.000Z",
+      "summary": "More people are trooping to the State House forecourt in Accra to participate in the JoyNews Republic Bank Habitat Fair, as prospective homeowners, property investors, builders and members…"
+    },
+    {
+      "title": "Financing Gaps Threaten Local Businesses’ Participation in Africa’s Green Economy",
+      "link": "https://thehighstreetjournal.com/financing-gaps-threaten-local-businesses-participation-in-africas-green-economy/",
+      "source": "The High Street Journal",
+      "published": "2026-12-11T13:24:00.000Z",
+      "summary": "Experts warn that financing gaps could sideline African businesses from the green economy, urging targeted credit, technical support and investment partnerships to help local enterprises…"
+    },
     {
       "title": "MTN Pledges Stronger Network Resilience After December 9 Disruption, Announces $1.1bn Investment",
       "link": "https://thehighstreetjournal.com/mtn-pledges-stronger-network-resilience-after-december-9-disruption-announces-1-1bn-investment/",
@@ -260,7 +400,7 @@ window.GDC_NEWS = {
       "summary": "The 2026 JoyNews Republic Bank Habitat Fair is set to begin on Friday, December 11, at the forecourt of the State House in Accra, with more than 85 exhibitors expected to showcase products…"
     },
     {
-      "title": "Passenger arrivals increased by 41% year-on-year in nine months of 2026",
+      "title": "Passenger arrivals at airport increased by 41% year-on-year in nine months of 2026",
       "link": "https://www.myjoyonline.com/passenger-arrivals-increased-by-41-year-on-year-in-nine-months-of-2026/",
       "source": "MyJoyOnline",
       "published": "2026-12-10T16:53:25.000Z",
@@ -930,146 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-08T11:13:21.000Z",
       "summary": "Republic Financial Holdings Limited (RFHL) has officially published its Sustainability Progress Report 2026, detailing the Group’s sustainability milestones for the financial year ended…"
-    },
-    {
-      "title": "Age Industries wins MTN Ghana’s inaugural business pitch competition",
-      "link": "https://www.myjoyonline.com/age-industries-wins-mtn-ghanas-inaugural-business-pitch-competition/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T11:03:09.000Z",
-      "summary": "Age Industries and Trading Company Limited has emerged as the overall winner of MTN Ghana’s inaugural National Business Pitch Competition, taking home the ultimate prize of GH¢300,000 to…"
-    },
-    {
-      "title": "Mahama Backs Autonomous Rail Transport System For Ghana",
-      "link": "https://thehighstreetjournal.com/mahama-backs-autonomous-rail-transport-system-for-ghana/",
-      "source": "The High Street Journal",
-      "published": "2026-12-08T11:00:00.000Z",
-      "summary": "Chinese technology provider expected in Ghana this month to conduct feasibility study on proposed system."
-    },
-    {
-      "title": "Margins ID Group expands African footprint with 15-year DR Congo ID contract",
-      "link": "https://www.myjoyonline.com/drc-makes-history-with-landmark-identity-programme-selects-ghanas-margins-id-group-as-strategic-partner/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T10:49:00.000Z",
-      "summary": "Ghanaian technology company Margins ID Group has secured a 15-year partnership with the Democratic Republic of the Congo (DRC) to develop, finance and operate the country's national…"
-    },
-    {
-      "title": "Global Trade Set for $41 Trillion Record as AI Drives Expansion, UNCTAD Says",
-      "link": "https://thehighstreetjournal.com/global-trade-set-for-41-trillion-record/",
-      "source": "The High Street Journal",
-      "published": "2026-12-08T10:16:38.000Z",
-      "summary": "Global trade is projected to reach a record $41 trillion in 2026, with artificial intelligence-related products, higher commodity prices and expanding Asian manufacturing driving growth…"
-    },
-    {
-      "title": "UNDP Commits US$250,000 to Community Conservation and Livelihoods in Black Volta Basin",
-      "link": "https://thehighstreetjournal.com/undp-commits-us250000-to-community-conservation-and-livelihoods-in-black-volta-basin/",
-      "source": "The High Street Journal",
-      "published": "2026-12-08T10:00:00.000Z",
-      "summary": "UNDP has awarded US$250,000 to five Ghanaian organisations for community-led biodiversity conservation projects aimed at protecting natural resources, improving livelihoods and…"
-    },
-    {
-      "title": "Spirit Mobile joins Federation of Communication Services",
-      "link": "https://www.myjoyonline.com/spirit-mobile-joins-federation-of-communication-services/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T09:50:00.000Z",
-      "summary": "Spirit Mobile, a UK-based, diaspora-focused Mobile Virtual Network Operator (MVNO), has announced its acceptance as the newest member of the prestigious Federation of Communication Services…"
-    },
-    {
-      "title": "ACCA, BoG deepen collaboration to advance 2027 non-interest banking rollout",
-      "link": "https://www.myjoyonline.com/acca-bog-deepen-collaboration-to-advance-2027-non-interest-banking-rollout/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T09:41:30.000Z",
-      "summary": "The Association of Chartered Certified Accountants (ACCA) and the Bank of Ghana (BoG) are intensifying preparations for the introduction of non-interest banking in Ghana, with three licence…"
-    },
-    {
-      "title": "Address mobile money payment surcharges – CUTS to BoG",
-      "link": "https://www.myjoyonline.com/address-mobile-money-payment-surcharges-cuts-to-bog/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T09:26:09.000Z",
-      "summary": "CUTS International Accra, a leading public policy think tank on consumer protection and competition policy is calling on the Bank of Ghana (BoG) to investigate reports that some merchants…"
-    },
-    {
-      "title": "Japan Motors rebrands as JM Mobility, launches three Geely electric vehicle models",
-      "link": "https://www.myjoyonline.com/japan-motors-rebrands-as-jm-mobility-launches-three-geely-electric-vehicle-models/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T08:37:00.000Z",
-      "summary": "Japan Motors Trading Limited has rebranded as JM Mobility, marking a strategic shift towards sustainable transportation and expanding its presence in Ghana’s emerging electric vehicle…"
-    },
-    {
-      "title": "Sam George meets Oti Regional Minister ahead of Girls-in-ICT climax",
-      "link": "https://www.myjoyonline.com/sam-george-meets-oti-regional-minister-ahead-of-girls-in-ict-climax/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T08:14:17.000Z",
-      "summary": "The Minister for Communication, Digital Technology and Innovations, Samuel Nartey George, has paid a courtesy call on the Oti Regional Minister, John Kwadwo Gyapong, ahead of the climax of…"
-    },
-    {
-      "title": "Traders get multiple channels to report trade barriers",
-      "link": "https://www.ghanabusinessnews.com/2026/12/08/traders-get-multiple-channels-to-report-trade-barriers/",
-      "source": "Ghana Business News",
-      "published": "2026-12-08T07:28:49.000Z",
-      "summary": "Traders and businesses can now report non-tariff barriers through multiple digital and offline channels under a national platform designed to improve the handling of trade-related…"
-    },
-    {
-      "title": "MTN Ghana builds 500 new network sites to improve service quality",
-      "link": "https://www.ghanabusinessnews.com/2026/12/08/mtn-ghana-builds-500-new-network-sites-to-improve-service-quality/",
-      "source": "Ghana Business News",
-      "published": "2026-12-08T07:23:03.000Z",
-      "summary": "Mr Rueben Opata, the Chief Technology Officer of MTN Ghana, says MTN Ghana is building 500 new network sites this year to improve service quality and meet growing demand for data and…"
-    },
-    {
-      "title": "GNA stringer reports alleged assault at Kasseh Market",
-      "link": "https://www.ghanabusinessnews.com/2026/12/08/gna-stringer-reports-alleged-assault-at-kasseh-market/",
-      "source": "Ghana Business News",
-      "published": "2026-12-08T07:17:45.000Z",
-      "summary": "A Ghana News Agency (GNA) stringer has reported an alleged assault and threats against his life while undertaking a follow-up report on sanitation at the Kasseh Market in the Ada East…"
-    },
-    {
-      "title": "Dr. Samuel Boateng presents copies of Beyond Breach to President Kufuor, BoG and business leaders",
-      "link": "https://www.myjoyonline.com/dr-samuel-boateng-presents-copies-of-beyond-breach-to-president-kufuor-bog-and-business-leaders/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T07:04:00.000Z",
-      "summary": "Dr. Samuel Boateng, founder and CEO of Slamm Technologies and author of Beyond Breach: Where AI Meets Governance, has presented copies of his latest publication to a distinguished…"
-    },
-    {
-      "title": "OmniBSIC Bank renovates radiology reporting room at Korle Bu Teaching Hospital",
-      "link": "https://www.myjoyonline.com/omnibsic-bank-renovates-radiology-reporting-room-at-korle-bu-teaching-hospital/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T06:22:00.000Z",
-      "summary": "OmniBSIC Bank Ghana has renovated and handed over a reporting room to the Radiology Department of Korle Bu Teaching Hospital, reinforcing its commitment to supporting healthcare delivery…"
-    },
-    {
-      "title": "Emirates Banks on Inflight Technology to Raise Competition for Global Travellers",
-      "link": "https://thehighstreetjournal.com/emirates-banks-on-inflight-technology-to-raise-competition-for-global-travellers/",
-      "source": "The High Street Journal",
-      "published": "2026-12-08T05:39:00.000Z",
-      "summary": "Emirates is investing in inflight entertainment, Starlink connectivity and cabin upgrades to strengthen its appeal to business and leisure travellers globally."
-    },
-    {
-      "title": "Ghanaians Must Pray Against Any Power Mishap as Extreme Heat Erodes Country’s Buffers",
-      "link": "https://thehighstreetjournal.com/ghanaians-must-pray-against-any-power-mishap-as-extreme-heat-erodes-countrys-buffers/",
-      "source": "The High Street Journal",
-      "published": "2026-12-08T05:05:00.000Z",
-      "summary": "Extreme heat has pushed Ghana’s peak demand to 4,981 MW against 5,132 MW available generation. With buffers eroded to a razor-thin 150 MW, any single power mishap could trigger widespread…"
-    },
-    {
-      "title": "Ghana’s 500,000-Tonne Fish Deficit Opens Investment Opportunities in Aquaculture Value Chain",
-      "link": "https://thehighstreetjournal.com/ghanas-500000-tonne-fish-deficit-opens-investment-opportunities-in-aquaculture-value-chain/",
-      "source": "The High Street Journal",
-      "published": "2026-12-08T05:03:00.000Z",
-      "summary": "Ghana is pursuing major aquaculture investments to close its 500,000-tonne fish deficit, reduce import dependence, lower production costs, strengthen value chains and create jobs across…"
-    },
-    {
-      "title": "CUTS Urges BoG to Probe & Curb Alleged Extra Fees Charged by Merchants on MoMo Payments",
-      "link": "https://thehighstreetjournal.com/cuts-urges-bog-to-probe-curb-alleged-extra-fees-charged-by-merchants-on-momo-payments/",
-      "source": "The High Street Journal",
-      "published": "2026-12-08T05:02:00.000Z",
-      "summary": "CUTS International Accra has urged the Bank of Ghana to investigate merchants charging extra fees for MoMo payments, warning that the practice disadvantages consumers, undermines digital…"
-    },
-    {
-      "title": "Fmr. Finance Minister Demands Answers to 10 Questions Over GoldBod’s Holdings, Hedging & FX Operations",
-      "link": "https://thehighstreetjournal.com/fmr-finance-minister-demands-answers-to-10-questions-over-goldbods-holdings-hedging-fx-operations/",
-      "source": "The High Street Journal",
-      "published": "2026-12-08T05:01:00.000Z",
-      "summary": "Dr. Amin Adam has posed ten questions demanding transparency on GoldBod’s gold holdings, hedging risks, financial performance and FX allocations, warning of a parliamentary question if…"
     }
   ]
 };
