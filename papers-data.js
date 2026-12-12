@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-12T01:10:21.149Z",
+  "updated": "2026-12-12T01:30:21.282Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,7 +21,18 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
-      "title": "Aisha Huang deported to China after serving four-and-a-half-year jail term",
+      "title": "Why Game Covers Borrow Familiar Objects From the Everyday World",
+      "link": "https://www.myjoyonline.com/why-game-covers-borrow-familiar-objects-from-the-everyday-world/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-12T01:21:42.000Z",
+      "summary": "Why Game Covers Borrow Familiar Objects From the Everyday World A game tile can make a whole imagined world feel almost ordinary by placing a familiar object in the middle of it. A sturdy…",
+      "categories": [
+        "News"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Aisha Huang deported after serving four-and-a-half-year jail term",
       "link": "https://www.graphic.com.gh/news/general-news/aisha-huang-deported-to-china-after-serving-four-and-a-half-year-jail-term.html",
       "source": "Daily Graphic",
       "published": "2026-12-12T00:47:49.000Z",
@@ -156,20 +167,6 @@ window.GDC_PAPERS = {
         "Opinion",
         "accounting profit",
         "taxable income"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Photos: Mahama joins Burkina Faso to commemorate 66th National Day",
-      "link": "https://www.myjoyonline.com/photos-mahama-joins-burkina-faso-to-commemorate-66th-national-day/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-11T19:59:04.000Z",
-      "summary": "President John Mahama on Friday joined the people of Burkina Faso to commemorate the country’s 66th National Day as part of his three-day State Visit to the country.",
-      "categories": [
-        "National",
-        "Photo Story",
-        "Burkina Faso",
-        "Mahama"
       ],
       "site": "https://www.myjoyonline.com/"
     },
