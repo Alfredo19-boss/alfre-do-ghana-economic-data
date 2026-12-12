@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-12T17:40:30.904Z",
+  "updated": "2026-12-12T17:45:31.078Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ensign Global University, partners celebrate 10 years of Health2Go",
+      "link": "https://www.graphic.com.gh/news/health/ensign-global-university-partners-celebrate-10-years-of-health2go.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-12T17:39:59.000Z",
+      "summary": "",
+      "categories": [
+        "Health"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "No soldiers deployed for NDC youth, women’s elections — Defence Ministry",
       "link": "https://www.myjoyonline.com/no-soldiers-deployed-for-ndc-youth-womens-elections-defence-ministry/",
@@ -213,17 +224,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/end-foreign-exploitation-of-africas-minerals-mahama.html",
       "source": "Daily Graphic",
       "published": "2026-12-12T11:41:09.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Visually impaired farmer targets regional, national awards",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-visually-impaired-farmer-targets-regional-national-awards.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-12T11:02:19.000Z",
       "summary": "",
       "categories": [
         "General News"
