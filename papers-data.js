@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-12T17:30:31.552Z",
+  "updated": "2026-12-12T17:40:30.904Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -27,6 +27,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-12T17:24:24.000Z",
       "summary": "The Ministry of Defence has denied deploying military personnel to the ongoing National Democratic Congress (NDC) National Youth and Women’s Wing elections at Mampong-Akuapem in the Eastern…",
       "categories": [
+        "HP News 4",
         "National",
         "News",
         "NDC",
