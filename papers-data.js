@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-12T17:45:31.078Z",
+  "updated": "2026-12-12T17:55:31.040Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -80,6 +80,7 @@ window.GDC_PAPERS = {
       "summary": "Lynx Electronics, the audio and electronics brand of Lynx Entertainment, has showcased its range of locally tuned audio products at its event dubbed \"Lynx Clarity Fest,\" a promotional event…",
       "categories": [
         "Art & Design",
+        "Comp. Entertainment",
         "Music",
         "Clarity Fest",
         "Lynx Electronics"
