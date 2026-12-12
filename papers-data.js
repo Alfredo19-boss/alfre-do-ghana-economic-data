@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-12T18:55:30.346Z",
+  "updated": "2026-12-12T19:00:31.257Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Abigail Elorm Akwambea Mensah elected NDC National Women's Organiser",
+      "link": "https://www.graphic.com.gh/news/politics/abigail-elorm-akwambea-mensah-elected-ndc-national-womens-organiser.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-12T18:58:12.000Z",
+      "summary": "",
+      "categories": [
+        "Politics"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "GPL: Hearts end winless run with 1-0 victory over All Blacks",
       "link": "https://www.myjoyonline.com/gpl-hearts-end-winless-run-with-1-0-victory-over-all-blacks/",
@@ -221,17 +232,6 @@ window.GDC_PAPERS = {
       "summary": "",
       "categories": [
         "Politics"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Driver killed in Ford, HOWO trailer collision on Komenda–Takoradi Highway",
-      "link": "https://www.graphic.com.gh/news/general-news/driver-killed-in-ford-howo-trailer-collision-on-komenda-takoradi-highway.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-12T12:35:00.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
       ],
       "site": "https://www.graphic.com.gh/"
     },
