@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-12T04:39:50.627Z",
+  "updated": "2026-12-12T05:09:50.028Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,34 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "MoMo Has Overtaken Banking Instead of Complementing It, Leaving Financial Sector Exposed",
+      "link": "https://thehighstreetjournal.com/momo-has-overtaken-banking-instead-of-complementing-it-leaving-financial-sector-exposed/",
+      "source": "The High Street Journal",
+      "published": "2026-12-12T05:05:00.000Z",
+      "summary": "Senyo Hosi warns that mobile money’s dominance over traditional banking exposes Ghana’s financial system to fraud, urging stronger safeguards, verified merchant accounts, transaction limits…"
+    },
+    {
+      "title": "Christmas: Ghana’s Hidden Engine for Tourism and Economic Growth",
+      "link": "https://thehighstreetjournal.com/christmas-ghanas-hidden-engine-for-tourism-and-economic-growth/",
+      "source": "The High Street Journal",
+      "published": "2026-12-12T05:03:00.000Z",
+      "summary": "Ghana’s Christmas celebrations unite families, stimulate businesses and attract visitors, offering opportunities to grow festive tourism and strengthen the economy."
+    },
+    {
+      "title": "ACCA Summit to Examine AI’s Impact on Accounting Jobs and Business Decisions",
+      "link": "https://thehighstreetjournal.com/acca-summit-to-examine-ais-impact-on-accounting-jobs-and-business-decisions/",
+      "source": "The High Street Journal",
+      "published": "2026-12-12T05:02:00.000Z",
+      "summary": "ACCA’s 2026 summit will examine how AI and automation are reshaping accounting jobs, business decision-making and the skills required of future finance professionals."
+    },
+    {
+      "title": "CSA Assures Public of Security of Ghana’s New E-Visa Platform After Hackers Expose Flaws in Old System",
+      "link": "https://thehighstreetjournal.com/csa-assures-public-of-security-of-ghanas-new-e-visa-platform-after-hackers-expose-flaws-in-old-system/",
+      "source": "The High Street Journal",
+      "published": "2026-12-12T05:01:00.000Z",
+      "summary": "The Cyber Security Authority says vulnerabilities identified in the former visa processing system have been addressed following its replacement with a new e-Visa platform in May 2026. The…"
+    },
     {
       "title": "ICAG reviews foreign accountancy qualifications, says membership and practice rights not automatic",
       "link": "https://www.myjoyonline.com/icag-reviews-foreign-accountancy-qualifications-says-membership-and-practice-rights-not-automatic/",
@@ -1042,34 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-08T12:01:27.000Z",
       "summary": "At the opening panel discussion at the Dubai World Trade Centre in the United Arab Emirates, experts believe regulation is needed at a measured pace."
-    },
-    {
-      "title": "Banking Cyberattacks Reshape Customer Attitudes Towards Digital Transactions",
-      "link": "https://thehighstreetjournal.com/banking-cyberattacks-reshape-customer-attitudes-towards-digital-transactions/",
-      "source": "The High Street Journal",
-      "published": "2026-12-08T12:01:00.000Z",
-      "summary": "Customers say recent disruptions have made them more attentive to bank communications, transaction alerts, and online security, even as assurances over the safety of deposits strengthen…"
-    },
-    {
-      "title": "Letshego opens new financing opportunities for green businesses in Ghana",
-      "link": "https://www.myjoyonline.com/letshego-opens-new-financing-opportunities-for-green-businesses-in-ghana/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T12:00:00.000Z",
-      "summary": "Letshego Ghana has launched its Green Lending Programme to help businesses finance the transition towards cleaner, more energy-efficient and environmentally sustainable operations. Launched…"
-    },
-    {
-      "title": "Bond market: Turnover surged by 111% to GH¢8.80bn",
-      "link": "https://www.myjoyonline.com/bond-market-turnover-surged-111-to-gh%c2%a28-80bn/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T11:47:19.000Z",
-      "summary": "Trading activity was concentrated in the 2031-2034 maturity segment, which accounted for 63.28% of total turnover at a weighted-average Yield-To-Maturity (YTM) of 14.52%."
-    },
-    {
-      "title": "Republic Financial Holdings Ltd releases Sustainability Progress Report 2026",
-      "link": "https://www.myjoyonline.com/republic-financial-holdings-ltd-releases-sustainability-progress-report-2026/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T11:13:21.000Z",
-      "summary": "Republic Financial Holdings Limited (RFHL) has officially published its Sustainability Progress Report 2026, detailing the Group’s sustainability milestones for the financial year ended…"
     }
   ]
 };
