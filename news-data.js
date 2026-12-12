@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-12T16:34:59.656Z",
+  "updated": "2026-12-12T16:39:59.869Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "‘Guinea fowls flew to Burkina Faso’ claim: “It was a wicked lie to tarnish my image” — Mahama hits back",
+      "link": "https://www.myjoyonline.com/guinea-fowls-flew-to-burkina-faso-claim-it-was-a-wicked-lie-to-tarnish-my-image-mahama-hits-back/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-12T16:25:00.000Z",
+      "summary": "President John Dramani Mahama has revisited the controversy surrounding the Savannah Accelerated Development Authority (SADA) guinea fowl project, describing claims that the birds flew from…"
+    },
     {
       "title": "Atlantic Lithium takeover vote delayed as Lands Ministry consent remains outstanding",
       "link": "https://www.myjoyonline.com/atlantic-lithium-takeover-vote-delayed-as-lands-ministry-consent-remains-outstanding/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-09T04:58:00.000Z",
       "summary": "The Bank of Ghana (BoG) has indicated that it does not anticipate any foreign exchange (FX) intermediation in December 2026 but remains ready to intervene if necessary to maintain orderly…"
-    },
-    {
-      "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
-      "link": "https://www.myjoyonline.com/executive-linked-to-megaspeed-charged-with-diverting-nvidia-chips-worth-billions-to-china/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T21:53:00.000Z",
-      "summary": "Nvidia computer chips were illegally sent to China by an executive working on behalf of the Singaporean firm Megaspeed, according to a new legal filing."
     }
   ]
 };
