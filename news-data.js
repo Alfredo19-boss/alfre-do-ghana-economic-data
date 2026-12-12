@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-12T19:00:01.795Z",
+  "updated": "2026-12-12T19:04:59.873Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Republic Bank–JOYNEWS Habitat Fair records massive turnout, strong sales on Day 2",
+      "link": "https://www.myjoyonline.com/republic-bank-joynews-habitat-fair-records-massive-turnout-strong-sales-on-day-2/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-12T19:03:37.000Z",
+      "summary": "The second day of the Republic Bank–JOYNEWS Habitat Fair has ended with massive patronage and impressive sales, as more members of the public thronged the State House forecourt in Accra to…"
+    },
     {
       "title": "Mahama Tours Burkina Faso Textile, Shea Processing Plants as Ghana Seeks Industrial Ties",
       "link": "https://thehighstreetjournal.com/mahama-tours-burkina-faso-textile-factory/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-09T05:00:00.000Z",
       "summary": "The FAO is seeking sustained agricultural financing and stronger partnerships as Ghana hosts global discussions on food security, climate resilience, value chain investment and agrifood…"
-    },
-    {
-      "title": "Ghana’s Democratic Record Remains a Key Asset in Attracting Long-Term Investment Amid Third-Term Debate",
-      "link": "https://thehighstreetjournal.com/ghanas-democratic-record-remains-a-key-asset-in-attracting-long-term-investment-amid-third-term-debate/",
-      "source": "The High Street Journal",
-      "published": "2026-12-09T05:00:00.000Z",
-      "summary": "Senyo Kwasi Hosi’s comments on third-term advocacy highlight the economic value of Ghana’s democratic stability to long-term investment."
     }
   ]
 };
