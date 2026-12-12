@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-12T21:55:30.165Z",
+  "updated": "2026-12-12T22:15:30.665Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Jordan Ayew gets brace as Sheffield United beat Burnley",
+      "link": "https://www.myjoyonline.com/jordan-ayew-gets-brace-as-sheffield-united-beat-burnley/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-12T22:09:14.000Z",
+      "summary": "The forward scored the first and third goals for Chris Wilder's side in the 3-0 win over Burnley on Saturday afternoon.",
+      "categories": [
+        "Football",
+        "Championship",
+        "Jordan Ayew",
+        "Sheffield United"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Man City earn late draw with Chelsea in thriller",
       "link": "https://www.myjoyonline.com/man-city-earn-late-draw-with-chelsea-in-thriller/",
@@ -197,20 +211,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Mercy Yaba Bredu to be laid to rest on December 19 at New Akyem Tafo",
-      "link": "https://www.myjoyonline.com/mercy-yaba-bredu-to-be-laid-to-rest-on-december-19-at-new-akyem-tafo/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-12T17:11:45.000Z",
-      "summary": "The late Mercy Yaba Bredu, the 24-year-old Ghanaian student who died shortly after arriving in China to pursue a master's degree, is expected to be laid to rest on Saturday, December 19…",
-      "categories": [
-        "HP News 9",
-        "National",
-        "Mercy Yaba Bredu",
-        "New Akyem Tafo"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "NDC Youth Elections: Outgoing organiser Opare-Addo cautions against money and gifts",
