@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-12T19:10:00.099Z",
+  "updated": "2026-12-12T20:59:59.401Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -22,7 +22,7 @@ window.GDC_NEWS = {
   ],
   "items": [
     {
-      "title": "Republic Bank–JOYNEWS Habitat Fair records massive turnout, strong sales on Day 2",
+      "title": "Republic Bank–JoyNews Habitat Fair records massive turnout, strong sales on Day 2",
       "link": "https://www.myjoyonline.com/republic-bank-joynews-habitat-fair-records-massive-turnout-strong-sales-on-day-2/",
       "source": "MyJoyOnline",
       "published": "2026-12-12T19:03:37.000Z",
