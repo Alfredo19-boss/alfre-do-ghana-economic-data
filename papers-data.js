@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-12T17:55:31.040Z",
+  "updated": "2026-12-12T18:10:30.489Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,38 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Basiera Saankara defeats Okai Mintah to win NDC National Youth Organiser race",
+      "link": "https://www.myjoyonline.com/basiera-saankara-defeats-okai-mintah-to-win-ndc-national-youth-organiser-race/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-12T18:05:42.000Z",
+      "summary": "Basiera Saankara has been elected National Youth Organiser of the National Democratic Congress (NDC), defeating fellow contender Emmanuel Okai Mintah in the party’s national youth and…",
+      "categories": [
+        "News",
+        "Election",
+        "NDC",
+        "Youth"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Abigail Elorm defeats Betty Krosbi in NDC women’s organiser race",
+      "link": "https://www.myjoyonline.com/abigail-elorm-defeats-betty-krosbi-in-ndc-womens-organiser-race/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-12T18:03:41.000Z",
+      "summary": "Abigail Elorm Akwambea Mensah has been elected National Women Organiser of the governing National Democratic Congress (NDC), defeating former Member of Parliament for Afram Plains North…",
+      "categories": [
+        "HP News 2",
+        "News",
+        "Politics",
+        "Betty Krosbi",
+        "Election",
+        "Elorm Mensah",
+        "Women",
+        "Youth"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Ensign Global University, partners celebrate 10 years of Health2Go",
       "link": "https://www.graphic.com.gh/news/health/ensign-global-university-partners-celebrate-10-years-of-health2go.html",
@@ -129,39 +161,6 @@ window.GDC_PAPERS = {
         "Ghanaian universities",
         "Governance",
         "Infrastructure"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Atlantic Lithium takeover vote delayed as Lands Ministry consent remains outstanding",
-      "link": "https://www.myjoyonline.com/atlantic-lithium-takeover-vote-delayed-as-lands-ministry-consent-remains-outstanding/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-12T15:44:21.000Z",
-      "summary": "Shareholders were due to vote on Monday on a US$210 million Chinese takeover of the company behind Ghana's first lithium mine. The vote is now off until next year, and one of the approvals…",
-      "categories": [
-        "Analysis",
-        "HP Research 3",
-        "Mining",
-        "National",
-        "Research",
-        "Atlantic Lithium",
-        "Lands Ministry"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Unite and unlock your full potential — Asiedu Nketiah tells NDC women",
-      "link": "https://www.myjoyonline.com/work-on-your-unity-asiedu-nketiah-to-womens-wing/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-12T15:39:12.000Z",
-      "summary": "National Chairman of the National Democratic Congress (NDC), Johnson Asiedu Nketiah, has urged the party’s Women’s Wing to strengthen its unity to improve its performance and harness its…",
-      "categories": [
-        "HP News 3",
-        "National",
-        "Politics",
-        "NDC",
-        "Unity",
-        "Women’s Wing"
       ],
       "site": "https://www.myjoyonline.com/"
     },

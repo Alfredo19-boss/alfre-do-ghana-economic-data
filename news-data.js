@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-12T17:55:00.444Z",
+  "updated": "2026-12-12T18:10:00.249Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Mahama Tours Burkina Faso Textile, Shea Processing Plants as Ghana Seeks Industrial Ties",
+      "link": "https://thehighstreetjournal.com/mahama-tours-burkina-faso-textile-factory/",
+      "source": "The High Street Journal",
+      "published": "2026-12-12T18:03:47.000Z",
+      "summary": "TexForce, inaugurated in September 2026, manufactures uniforms for Burkina Faso’s defence and security forces, Volunteers for the Defence of the Homeland and the civilian market"
+    },
     {
       "title": "‘Guinea fowls flew to Burkina Faso’ claim: “It was a wicked lie to tarnish my image” — Mahama hits back",
       "link": "https://www.myjoyonline.com/guinea-fowls-flew-to-burkina-faso-claim-it-was-a-wicked-lie-to-tarnish-my-image-mahama-hits-back/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-09T05:00:00.000Z",
       "summary": "Senyo Kwasi Hosi’s comments on third-term advocacy highlight the economic value of Ghana’s democratic stability to long-term investment."
-    },
-    {
-      "title": "BoG rules out planned FX intermediation in December but stands ready to curb volatility",
-      "link": "https://www.myjoyonline.com/bog-rules-out-planned-fx-intermediation-in-december-but-stands-ready-to-curb-volatility/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T04:58:00.000Z",
-      "summary": "The Bank of Ghana (BoG) has indicated that it does not anticipate any foreign exchange (FX) intermediation in December 2026 but remains ready to intervene if necessary to maintain orderly…"
     }
   ]
 };
