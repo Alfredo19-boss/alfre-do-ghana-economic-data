@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-12T18:10:30.489Z",
+  "updated": "2026-12-12T18:15:31.135Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,12 +21,24 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Ministry of Defence assures political neutrality of armed forces after claims of soldier deployment to NDC polls",
+      "link": "https://www.graphic.com.gh/news/general-news/ministry-of-defence-assures-political-neutrality-of-armed-forces-after-claims-of-soldier-deployment-to-ndc-polls.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-12T18:09:22.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
       "title": "Basiera Saankara defeats Okai Mintah to win NDC National Youth Organiser race",
       "link": "https://www.myjoyonline.com/basiera-saankara-defeats-okai-mintah-to-win-ndc-national-youth-organiser-race/",
       "source": "MyJoyOnline",
       "published": "2026-12-12T18:05:42.000Z",
       "summary": "Basiera Saankara has been elected National Youth Organiser of the National Democratic Congress (NDC), defeating fellow contender Emmanuel Okai Mintah in the party’s national youth and…",
       "categories": [
+        "HP News 3",
         "News",
         "Election",
         "NDC",
@@ -140,7 +152,7 @@ window.GDC_PAPERS = {
       "summary": "President John Dramani Mahama has revisited the controversy surrounding the Savannah Accelerated Development Authority (SADA) guinea fowl project, describing claims that the birds flew from…",
       "categories": [
         "Agribusiness",
-        "HP News 2",
+        "HP News 5",
         "News",
         "Agric",
         "Guinea fowl",
@@ -213,17 +225,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/guinness-ghana-recalls-malta-guinness-batch-after-consumer-complaint.html",
       "source": "Daily Graphic",
       "published": "2026-12-12T12:28:39.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "End foreign exploitation of Africa's minerals – Mahama",
-      "link": "https://www.graphic.com.gh/news/general-news/end-foreign-exploitation-of-africas-minerals-mahama.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-12T11:41:09.000Z",
       "summary": "",
       "categories": [
         "General News"
