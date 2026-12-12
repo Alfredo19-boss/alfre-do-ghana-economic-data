@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-12T16:30:30.483Z",
+  "updated": "2026-12-12T16:35:30.755Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "University Administrators deserve recognition, fair pay and decision-making roles – TUSAAG",
+      "link": "https://www.myjoyonline.com/university-administrators-deserve-recognition-fair-pay-and-decision-making-roles-tusaag/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-12T16:30:40.000Z",
+      "summary": "The National President of the Technical Universities Senior Administrators Association of Ghana (TUSAAG), Stanley Akamiri Abopaam, has called for greater recognition, fair pay, and…",
+      "categories": [
+        "National",
+        "TUSAAG",
+        "University administrators"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Good governance, not infrastructure alone, will define the future of Ghanaian universities – STU Pro VC",
       "link": "https://www.myjoyonline.com/good-governance-not-infrastructure-alone-will-define-the-future-of-ghanaian-universities-stu-pro-vc/",
@@ -54,7 +67,7 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Work on your unity – Asiedu Nketiah to Women’s Wing",
+      "title": "Unite and unlock your full potential — Asiedu Nketiah tells NDC women",
       "link": "https://www.myjoyonline.com/work-on-your-unity-asiedu-nketiah-to-womens-wing/",
       "source": "MyJoyOnline",
       "published": "2026-12-12T15:39:12.000Z",
@@ -139,20 +152,6 @@ window.GDC_PAPERS = {
         "Telecom",
         "MTN",
         "Republic Bank–JoyNews Habitat Fair"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Vote-selling is the problem, not vote-buying – Fifi Kwetey",
-      "link": "https://www.myjoyonline.com/vote-selling-is-the-problem-not-vote-buying-fifi-kwetey/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-12T15:29:22.000Z",
-      "summary": "General Secretary of the National Democratic Congress (NDC), Fifi Fiavi Kwetey, says the practice of delegates demanding money from aspirants is a major challenge in the party’s elections…",
-      "categories": [
-        "National",
-        "Politics",
-        "Elections",
-        "Vote-selling"
       ],
       "site": "https://www.myjoyonline.com/"
     },
