@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-12T21:00:30.278Z",
+  "updated": "2026-12-12T21:05:30.454Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -32,7 +32,7 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Republic Bank–JOYNEWS Habitat Fair records massive turnout, strong sales on Day 2",
+      "title": "Republic Bank–JoyNews Habitat Fair records massive turnout, strong sales on Day 2",
       "link": "https://www.myjoyonline.com/republic-bank-joynews-habitat-fair-records-massive-turnout-strong-sales-on-day-2/",
       "source": "MyJoyOnline",
       "published": "2026-12-12T19:03:37.000Z",
