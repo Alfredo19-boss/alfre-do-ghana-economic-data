@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-12T05:30:22.098Z",
+  "updated": "2026-12-12T06:00:22.515Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,22 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Mortgages, land and building deals take centre stage as Republic Bank–JoyNews Habitat Fair enters Day 2",
+      "link": "https://www.myjoyonline.com/mortgages-land-and-building-deals-take-centre-stage-as-republic-bank-joynews-habitat-fair-enters-day-2/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-12T05:50:29.000Z",
+      "summary": "The search for a home, suitable land or reliable building materials is expected to draw more prospective property owners to the State House forecourt in Accra today as the 2026 Republic…",
+      "categories": [
+        "Top Story",
+        "habitat",
+        "Home",
+        "House",
+        "Joy News",
+        "Republic Bank"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Anthony Joshua defeats Tyson Fury to win WBA ‘super’ heavyweight title",
       "link": "https://www.myjoyonline.com/anthony-joshua-defeats-tyson-fury-to-win-wba-super-heavyweight-title/",
@@ -126,25 +142,6 @@ window.GDC_PAPERS = {
         "KGL Group",
         "Kojo Opoku",
         "Partisan Politics"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Gideon Aryeequaye leads Creative Arts Agency’s push for a pension scheme for creatives",
-      "link": "https://www.myjoyonline.com/gideon-aryeequaye-leads-creative-arts-agencys-push-for-a-pension-scheme-for-creatives/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-11T22:19:39.000Z",
-      "summary": "he Creative Arts Agency, led by Acting Executive Secretary Gideon Aryeequaye, convened the My Art, My Ark! Dialogue in Accra to explore a pension scheme for creative practitioners whose…",
-      "categories": [
-        "Arts and Culture",
-        "Comp. Entertainment",
-        "Events",
-        "HP Entertainment 2",
-        "Radio & TV",
-        "Creative Arts Agency",
-        "creatives",
-        "Gideon Aryeequaye",
-        "Pension scheme"
       ],
       "site": "https://www.myjoyonline.com/"
     },
