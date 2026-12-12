@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-12T18:15:31.135Z",
+  "updated": "2026-12-12T18:50:31.118Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "141 new officer cadets graduate from Ghana National Fire Service Academy",
+      "link": "https://www.graphic.com.gh/news/general-news/141-new-officer-cadets-graduate-from-ghana-national-fire-service-academy.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-12T18:45:46.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Ministry of Defence assures political neutrality of armed forces after claims of soldier deployment to NDC polls",
       "link": "https://www.graphic.com.gh/news/general-news/ministry-of-defence-assures-political-neutrality-of-armed-forces-after-claims-of-soldier-deployment-to-ndc-polls.html",
@@ -214,17 +225,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/driver-killed-in-ford-howo-trailer-collision-on-komenda-takoradi-highway.html",
       "source": "Daily Graphic",
       "published": "2026-12-12T12:35:00.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Guinness Ghana recalls Malta Guinness batch after consumer complaint",
-      "link": "https://www.graphic.com.gh/news/general-news/guinness-ghana-recalls-malta-guinness-batch-after-consumer-complaint.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-12T12:28:39.000Z",
       "summary": "",
       "categories": [
         "General News"
