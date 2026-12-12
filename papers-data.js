@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-12T21:50:30.550Z",
+  "updated": "2026-12-12T21:55:30.165Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Man City earn late draw with Chelsea in thriller",
+      "link": "https://www.myjoyonline.com/man-city-earn-late-draw-with-chelsea-in-thriller/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-12T21:50:15.000Z",
+      "summary": "Colwill gave Chelsea the lead after 20 minutes from a superbly worked set-piece that also involved Rogers and Pedro Neto before the defender applied the finishing touch from close range.",
+      "categories": [
+        "Football",
+        "Chelsea",
+        "Manchester City",
+        "Premier League"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "GPL 2026/27: Samartex hold Vision FC in Tema",
       "link": "https://www.myjoyonline.com/gpl-2026-27-samartex-hold-vision-fc-in-tema/",
@@ -195,21 +209,6 @@ window.GDC_PAPERS = {
         "National",
         "Mercy Yaba Bredu",
         "New Akyem Tafo"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Lynx Electronics showcases new audio products at Clarity Fest",
-      "link": "https://www.myjoyonline.com/lynx-electronics-showcases-new-audio-products-at-clarity-fest/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-12T17:00:00.000Z",
-      "summary": "Lynx Electronics, the audio and electronics brand of Lynx Entertainment, has showcased its range of locally tuned audio products at its event dubbed \"Lynx Clarity Fest,\" a promotional event…",
-      "categories": [
-        "Art & Design",
-        "Comp. Entertainment",
-        "Music",
-        "Clarity Fest",
-        "Lynx Electronics"
       ],
       "site": "https://www.myjoyonline.com/"
     },
