@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-12T16:45:30.546Z",
+  "updated": "2026-12-12T17:20:30.046Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,30 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Minerals Commission opens Savannah regional office in Bole",
+      "link": "https://www.graphic.com.gh/news/general-news/minerals-commission-opens-savannah-regional-office-in-bole.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-12T17:12:28.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Mercy Yaba Bredu to be laid to rest on December 19 at New Akyem Tafo",
+      "link": "https://www.myjoyonline.com/mercy-yaba-bredu-to-be-laid-to-rest-on-december-19-at-new-akyem-tafo/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-12T17:11:45.000Z",
+      "summary": "The late Mercy Yaba Bredu, the 24-year-old Ghanaian student who died shortly after arriving in China to pursue a master's degree, is expected to be laid to rest on Saturday, December 19…",
+      "categories": [
+        "National",
+        "Mercy Yaba Bredu",
+        "New Akyem Tafo"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "University Administrators deserve recognition, fair pay and decision-making roles – TUSAAG",
       "link": "https://www.myjoyonline.com/university-administrators-deserve-recognition-fair-pay-and-decision-making-roles-tusaag/",
@@ -140,22 +164,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "We’re not interested in politics; development is our priority – Otumfuo",
-      "link": "https://www.myjoyonline.com/were-not-interested-in-politics-development-is-our-priority-otumfuo/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-12T15:34:17.000Z",
-      "summary": "The Asantehene, Otumfuo Osei Tutu II, says the Ashanti Regional House of Chiefs is concerned about the development of the region, not politicking.",
-      "categories": [
-        "HP News 6",
-        "National",
-        "Asantehene",
-        "Developement",
-        "Otumfuo Osei Tutu II",
-        "Politics"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Don't let money influence your vote – Fifi Kwetey tells NDC delegates",
       "link": "https://www.graphic.com.gh/news/general-news/dont-let-money-influence-your-vote-fifi-kwetey-tells-ndc-delegates.html",
       "source": "Daily Graphic",
@@ -215,17 +223,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/ghana-news-visually-impaired-farmer-targets-regional-national-awards.html",
       "source": "Daily Graphic",
       "published": "2026-12-12T11:02:19.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Chasing headlines, courting hypertension: The silent health crisis in newsrooms",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-chasing-headlines-courting-hypertension-the-silent-health-crisis-in-newsrooms.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-12T10:55:29.000Z",
       "summary": "",
       "categories": [
         "General News"
