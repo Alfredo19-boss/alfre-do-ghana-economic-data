@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-12T19:05:31.045Z",
+  "updated": "2026-12-12T19:10:31.850Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,32 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "NDC Youth Organiser Election: Saankara defeats Okai Mintah by 160 votes",
+      "link": "https://www.graphic.com.gh/news/politics/ndc-youth-organiser-election-saankara-defeats-okai-mintah-by-160-votes.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-12T19:09:04.000Z",
+      "summary": "",
+      "categories": [
+        "Politics"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Republic Bank–JOYNEWS Habitat Fair records massive turnout, strong sales on Day 2",
+      "link": "https://www.myjoyonline.com/republic-bank-joynews-habitat-fair-records-massive-turnout-strong-sales-on-day-2/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-12T19:03:37.000Z",
+      "summary": "The second day of the Republic Bank–JOYNEWS Habitat Fair has ended with massive patronage and impressive sales, as more members of the public thronged the State House forecourt in Accra to…",
+      "categories": [
+        "Business",
+        "Events",
+        "National",
+        "Top Story",
+        "Republic Bank–JoyNews Habitat Fair"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Abigail Elorm Akwambea Mensah elected NDC National Women's Organiser",
       "link": "https://www.graphic.com.gh/news/politics/abigail-elorm-akwambea-mensah-elected-ndc-national-womens-organiser.html",
@@ -187,22 +213,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "‘Guinea fowls flew to Burkina Faso’ claim: “It was a wicked lie to tarnish my image” — Mahama hits back",
-      "link": "https://www.myjoyonline.com/guinea-fowls-flew-to-burkina-faso-claim-it-was-a-wicked-lie-to-tarnish-my-image-mahama-hits-back/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-12T16:25:00.000Z",
-      "summary": "President John Dramani Mahama has revisited the controversy surrounding the Savannah Accelerated Development Authority (SADA) guinea fowl project, describing claims that the birds flew from…",
-      "categories": [
-        "Agribusiness",
-        "HP News 5",
-        "News",
-        "Agric",
-        "Guinea fowl",
-        "Mahama"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "NDC Youth Elections: Outgoing organiser Opare-Addo cautions against money and gifts",
       "link": "https://www.graphic.com.gh/news/politics/ndc-youth-elections-outgoing-organiser-opare-addo-cautions-against-money-and-gifts.html",
       "source": "Daily Graphic",
@@ -221,17 +231,6 @@ window.GDC_PAPERS = {
       "summary": "",
       "categories": [
         "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "NDC elects new Women's and Youth Organisers today",
-      "link": "https://www.graphic.com.gh/news/politics/ndc-elects-new-womens-and-youth-organisers-today.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-12T15:08:39.000Z",
-      "summary": "",
-      "categories": [
-        "Politics"
       ],
       "site": "https://www.graphic.com.gh/"
     },
