@@ -1,5 +1,5 @@
 window.GDC_MARKETS = {
-  "updated": "2026-12-12T05:29:48.361Z",
+  "updated": "2026-12-12T05:39:48.280Z",
   "note": "Market prices as last traded, from Yahoo Finance, with the cedi pairs on a daily mid-market rate. Exchanges close overnight and at weekends, so a price carries the moment it was quoted.",
   "source": "Yahoo Finance, with daily mid-market rates for the cedi",
   "log": [
@@ -3295,10 +3295,10 @@ window.GDC_MARKETS = {
         "name": "Crude oil · WTI",
         "unit": "US$/bbl",
         "dec": 2,
-        "value": 76.95,
+        "value": 77.2,
         "prev": 81.59,
-        "change": -4.64,
-        "pct": -5.69,
+        "change": -4.39,
+        "pct": -5.38,
         "at": "2026-12-11T21:59:58.000Z",
         "history": [
           {
@@ -3591,7 +3591,7 @@ window.GDC_MARKETS = {
           },
           {
             "date": "2026-12-11",
-            "value": 76.95
+            "value": 77.2
           }
         ]
       },
@@ -3905,10 +3905,10 @@ window.GDC_MARKETS = {
         "name": "Natural gas",
         "unit": "US$/MMBtu",
         "dec": 2,
-        "value": 4.001,
+        "value": 3.971,
         "prev": 3.477,
-        "change": 0.524,
-        "pct": 15.07,
+        "change": 0.494,
+        "pct": 14.21,
         "at": "2026-12-11T21:59:55.000Z",
         "history": [
           {
@@ -4217,7 +4217,7 @@ window.GDC_MARKETS = {
           },
           {
             "date": "2026-12-11",
-            "value": 4.001
+            "value": 3.971
           }
         ]
       },
@@ -5320,11 +5320,11 @@ window.GDC_MARKETS = {
         "name": "Bitcoin",
         "unit": "US$",
         "dec": 0,
-        "value": 47571.38,
+        "value": 47525.57,
         "prev": 47297.52,
-        "change": 273.86,
-        "pct": 0.58,
-        "at": "2026-12-12T05:29:43.000Z",
+        "change": 228.05,
+        "pct": 0.48,
+        "at": "2026-12-12T05:39:40.000Z",
         "history": [
           {
             "date": "2026-09-16",
@@ -5676,7 +5676,7 @@ window.GDC_MARKETS = {
           },
           {
             "date": "2026-12-12",
-            "value": 47571.38
+            "value": 47525.57
           }
         ]
       },
@@ -5685,11 +5685,11 @@ window.GDC_MARKETS = {
         "name": "Ethereum",
         "unit": "US$",
         "dec": 0,
-        "value": 1459.6,
+        "value": 1459.33,
         "prev": 1428.8314,
-        "change": 30.7686,
-        "pct": 2.15,
-        "at": "2026-12-12T05:29:38.000Z",
+        "change": 30.4986,
+        "pct": 2.13,
+        "at": "2026-12-12T05:39:45.000Z",
         "history": [
           {
             "date": "2026-09-16",
@@ -6041,7 +6041,7 @@ window.GDC_MARKETS = {
           },
           {
             "date": "2026-12-12",
-            "value": 1459.6
+            "value": 1459.33
           }
         ]
       }
