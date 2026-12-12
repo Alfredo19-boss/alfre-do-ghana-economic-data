@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-12T21:05:30.454Z",
+  "updated": "2026-12-12T21:50:30.550Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "GPL 2026/27: Samartex hold Vision FC in Tema",
+      "link": "https://www.myjoyonline.com/gpl-2026-27-samartex-hold-vision-fc-in-tema/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-12T21:44:31.000Z",
+      "summary": "The two teams met in Tema New Town on matchday 14 of Ghana's top flight, with Vision FC looking to give the home crowd something to cheer.",
+      "categories": [
+        "Football",
+        "Ghana Premier League",
+        "Samartex",
+        "Vision FC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "NDC Youth Organiser Election: Saankara defeats Okai Mintah by 160 votes",
       "link": "https://www.graphic.com.gh/news/politics/ndc-youth-organiser-election-saankara-defeats-okai-mintah-by-160-votes.html",
@@ -196,19 +210,6 @@ window.GDC_PAPERS = {
         "Music",
         "Clarity Fest",
         "Lynx Electronics"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "University Administrators deserve recognition, fair pay and decision-making roles – TUSAAG",
-      "link": "https://www.myjoyonline.com/university-administrators-deserve-recognition-fair-pay-and-decision-making-roles-tusaag/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-12T16:30:40.000Z",
-      "summary": "The National President of the Technical Universities Senior Administrators Association of Ghana (TUSAAG), Stanley Akamiri Abopaam, has called for greater recognition, fair pay, and…",
-      "categories": [
-        "National",
-        "TUSAAG",
-        "University administrators"
       ],
       "site": "https://www.myjoyonline.com/"
     },
