@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-12T17:20:30.046Z",
+  "updated": "2026-12-12T17:30:31.552Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "No soldiers deployed for NDC youth, women’s elections — Defence Ministry",
+      "link": "https://www.myjoyonline.com/no-soldiers-deployed-for-ndc-youth-womens-elections-defence-ministry/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-12T17:24:24.000Z",
+      "summary": "The Ministry of Defence has denied deploying military personnel to the ongoing National Democratic Congress (NDC) National Youth and Women’s Wing elections at Mampong-Akuapem in the Eastern…",
+      "categories": [
+        "National",
+        "News",
+        "NDC",
+        "Women",
+        "Youth"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Minerals Commission opens Savannah regional office in Bole",
       "link": "https://www.graphic.com.gh/news/general-news/minerals-commission-opens-savannah-regional-office-in-bole.html",
@@ -38,9 +53,24 @@ window.GDC_PAPERS = {
       "published": "2026-12-12T17:11:45.000Z",
       "summary": "The late Mercy Yaba Bredu, the 24-year-old Ghanaian student who died shortly after arriving in China to pursue a master's degree, is expected to be laid to rest on Saturday, December 19…",
       "categories": [
+        "HP News 9",
         "National",
         "Mercy Yaba Bredu",
         "New Akyem Tafo"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Lynx Electronics showcases new audio products at Clarity Fest",
+      "link": "https://www.myjoyonline.com/lynx-electronics-showcases-new-audio-products-at-clarity-fest/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-12T17:00:00.000Z",
+      "summary": "Lynx Electronics, the audio and electronics brand of Lynx Entertainment, has showcased its range of locally tuned audio products at its event dubbed \"Lynx Clarity Fest,\" a promotional event…",
+      "categories": [
+        "Art & Design",
+        "Music",
+        "Clarity Fest",
+        "Lynx Electronics"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -123,22 +153,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Don’t be hungry for power to entertain fake 3rd-term prophecies – Sir John tells Mahama",
-      "link": "https://www.myjoyonline.com/dont-be-hungry-for-power-to-entertain-fake-3rd-term-prophecies-sir-john-tells-mahama/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-12T15:37:48.000Z",
-      "summary": "The Atwima Nwabiagya South Constituency Secretary of the New Patriotic Party (NPP), John Kwame Duodu, popularly known as Sir John, has called on the President to publicly reject third-term…",
-      "categories": [
-        "HP News 7",
-        "National",
-        "Politics",
-        "3rd-term prophecies",
-        "President John Mahama",
-        "Sir John"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "NDC Youth Elections: Outgoing organiser Opare-Addo cautions against money and gifts",
       "link": "https://www.graphic.com.gh/news/politics/ndc-youth-elections-outgoing-organiser-opare-addo-cautions-against-money-and-gifts.html",
       "source": "Daily Graphic",
@@ -148,20 +162,6 @@ window.GDC_PAPERS = {
         "Politics"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Obuasi SHTS scandal: There’s a complete breakdown of discipline in our schools – Sulemana Braimah",
-      "link": "https://www.myjoyonline.com/obuasi-shts-scandal-theres-a-complete-breakdown-of-discipline-in-our-schools-sulemana-braimah/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-12T15:36:20.000Z",
-      "summary": "The Executive Director of the Media Foundation for West Africa (MFWA), Sulemana Braimah, has raised concerns about what he describes as a complete breakdown of discipline in Ghana's schools…",
-      "categories": [
-        "HP News 8",
-        "National",
-        "Discipline",
-        "Obuasi SHTS"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Don't let money influence your vote – Fifi Kwetey tells NDC delegates",
