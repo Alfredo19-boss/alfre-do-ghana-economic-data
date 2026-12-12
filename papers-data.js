@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-12T18:50:31.118Z",
+  "updated": "2026-12-12T18:55:30.346Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,26 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "GPL: Hearts end winless run with 1-0 victory over All Blacks",
+      "link": "https://www.myjoyonline.com/gpl-hearts-end-winless-run-with-1-0-victory-over-all-blacks/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-12T18:48:41.000Z",
+      "summary": "Hearts of Oak returned to winning ways with a narrow 1-0 victory over Swedru All Blacks in the Ghana Premier League on Saturday. John Antwi’s 37th minute goal made the difference in what…",
+      "categories": [
+        "Comp. Sports",
+        "Football",
+        "HP Sports 2",
+        "Sports",
+        "Accra Hearts of Oak",
+        "All Blacks",
+        "Ghana",
+        "Hearts of Oak",
+        "John Antwi",
+        "Phobians"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "141 new officer cadets graduate from Ghana National Fire Service Academy",
       "link": "https://www.graphic.com.gh/news/general-news/141-new-officer-cadets-graduate-from-ghana-national-fire-service-academy.html",
@@ -168,22 +188,6 @@ window.GDC_PAPERS = {
         "Agric",
         "Guinea fowl",
         "Mahama"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Good governance, not infrastructure alone, will define the future of Ghanaian universities – STU Pro VC",
-      "link": "https://www.myjoyonline.com/good-governance-not-infrastructure-alone-will-define-the-future-of-ghanaian-universities-stu-pro-vc/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-12T16:11:00.000Z",
-      "summary": "The Pro Vice-Chancellor of Sunyani Technical University (STU), Ing. Prof. Julius Ceasar Puoza, has called for stronger governance systems and effective professional administration, arguing…",
-      "categories": [
-        "National",
-        "News",
-        "Regional",
-        "Ghanaian universities",
-        "Governance",
-        "Infrastructure"
       ],
       "site": "https://www.myjoyonline.com/"
     },
