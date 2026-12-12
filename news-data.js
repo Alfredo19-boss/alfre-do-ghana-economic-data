@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-12T05:59:51.213Z",
+  "updated": "2026-12-12T16:30:00.480Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -16,11 +16,116 @@ window.GDC_NEWS = {
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (not an RSS/Atom feed)",
     "The High Street Journal: 10/10 stories",
-    "Ghana Business News: 5/10 stories",
+    "Ghana Business News: 3/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Atlantic Lithium takeover vote delayed as Lands Ministry consent remains outstanding",
+      "link": "https://www.myjoyonline.com/atlantic-lithium-takeover-vote-delayed-as-lands-ministry-consent-remains-outstanding/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-12T15:44:21.000Z",
+      "summary": "Shareholders were due to vote on Monday on a US$210 million Chinese takeover of the company behind Ghana's first lithium mine. The vote is now off until next year, and one of the approvals…"
+    },
+    {
+      "title": "MTN showcases home broadband solutions at Republic Bank–JOYNEWS Habitat Fair",
+      "link": "https://www.myjoyonline.com/mtn-showcases-home-broadband-solutions-at-republic-bank-joynews-habitat-fair/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-12T15:33:01.000Z",
+      "summary": "MTN Ghana is using the Republic Bank–JOYNEWS Habitat Fair to showcase its home broadband solutions, highlighting the growing importance of reliable internet connectivity in modern homes."
+    },
+    {
+      "title": "Republic Bank–JOYNEWS Habitat Fair Day 2: Patrons grab unbeatable deals on homes and building materials",
+      "link": "https://www.myjoyonline.com/republic-bank-joynews-habitat-fair-day-2-patrons-grab-unbeatable-deals-on-homes-building-materials/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-12T15:01:24.000Z",
+      "summary": "The second day of the 2026 Republic Bank–JOYNEWS Habitat Fair is underway at the State House forecourt in Accra, with prospective homeowners, property investors, builders and members of the…"
+    },
+    {
+      "title": "Ghanaian Diaspora Remittances Reach $7.8 Billion, Surpassing Cocoa Earnings, Mahama Says",
+      "link": "https://thehighstreetjournal.com/ghanaian-diaspora-remittances-reach-7-8b/",
+      "source": "The High Street Journal",
+      "published": "2026-12-12T15:00:22.000Z",
+      "summary": "The inflows, which support household spending, property development and business investment, highlight the growing importance of the diaspora to Ghana’s external earnings"
+    },
+    {
+      "title": "Gomashie Urges Young Africans to Build Leadership Skills for Continent’s Growth",
+      "link": "https://thehighstreetjournal.com/young-africans-tobuild-leadership-skills/",
+      "source": "The High Street Journal",
+      "published": "2026-12-12T14:00:10.000Z",
+      "summary": "Tourism Minister Abla Dzifa Gomashie and AUDA-NEPAD’s CEO urged young Africans at ISWA 2026 to build leadership skills and seize opportunities for continental transformation."
+    },
+    {
+      "title": "Guinness Ghana Recalls Affected Batch of Canned Malta Guinness Following Viral Quality Complaints",
+      "link": "https://thehighstreetjournal.com/guinness-ghana-recalls-affected-batch-of-canned-malta-guinness-following-viral-quality-complaints/",
+      "source": "The High Street Journal",
+      "published": "2026-12-12T13:12:57.000Z",
+      "summary": "Guinness Ghana is recalling an affected batch of canned Malta Guinness and investigating with the FDA after viral videos showed unusual colour and taste."
+    },
+    {
+      "title": "With Just a Ghanacard, With or Without Driver’s License, You Can Land a Job with Spiro’s Green Mobility",
+      "link": "https://thehighstreetjournal.com/with-just-a-ghanacard-with-or-without-drivers-license-you-can-land-a-job-with-spiros-green-mobility/",
+      "source": "The High Street Journal",
+      "published": "2026-12-12T13:00:36.000Z",
+      "summary": "Spiro Ghana is lowering barriers to green mobility employment, allowing young people to access electric motorbikes with a Ghana Card, offering on-site DVLA licensing, safety training and…"
+    },
+    {
+      "title": "Ghana Targets $3 Billion Agricultural Investment to Cut Food Import Bill",
+      "link": "https://thehighstreetjournal.com/ghana-targets-3b-agricultural-investment/",
+      "source": "The High Street Journal",
+      "published": "2026-12-12T12:00:41.000Z",
+      "summary": "Speaking to members of the Ghanaian community in Burkina Faso, the president said Ghana spends nearly $3 billion annually importing food"
+    },
+    {
+      "title": "Ghana Reviews Child Online Protection Laws as UNICEF Warns of Rising Abuse Reports",
+      "link": "https://thehighstreetjournal.com/ghanareviews-child-online-protection-laws/",
+      "source": "The High Street Journal",
+      "published": "2026-12-12T11:00:40.000Z",
+      "summary": "UNICEF raised concerns about the growing risks children face online, including what it described as a sharp increase in reports of online child sexual abuse material linked to Ghana"
+    },
+    {
+      "title": "OPEC Says Oil Downturn Cost Nearly 500,000 Jobs Before Pandemic Demand Collapse",
+      "link": "https://thehighstreetjournal.com/opec-says-oil-downturn-cost-jobs/",
+      "source": "The High Street Journal",
+      "published": "2026-12-12T10:00:12.000Z",
+      "summary": "The 2014–2016 downturn resulted in nearly $1 trillion in oil industry investments being frozen or discontinued"
+    },
+    {
+      "title": "Ghana and Burkina Faso Sign Sweeping Trade, Rail, Energy, and Gold Deals to Unlock $1bn+ Corridor",
+      "link": "https://thehighstreetjournal.com/ghana-and-burkina-faso-sign-sweeping-trade-rail-energy-and-gold-deals-to-unlock-1bn-corridor/",
+      "source": "The High Street Journal",
+      "published": "2026-12-12T09:05:20.000Z",
+      "summary": "Ghana and Burkina Faso signed major bilateral deals on rail, inland ports, aviation, power exports, gold governance, agriculture, and security to boost trade."
+    },
+    {
+      "title": "Rivers, rights and the cost of gold: Mining in Ghana on Human Rights Day",
+      "link": "https://www.ghanabusinessnews.com/2026/12/12/rivers-rights-and-the-cost-of-gold-mining-in-ghana-on-human-rights-day/",
+      "source": "Ghana Business News",
+      "published": "2026-12-12T08:59:47.000Z",
+      "summary": "In a farming community in Ghana's mining belt, a farmer who once cultivated all year round now plants only in the rainy season, because the river/stream that fed his land has been destroyed."
+    },
+    {
+      "title": "Insolvencies in Germany climb despite economic upswing",
+      "link": "https://www.ghanabusinessnews.com/2026/12/12/insolvencies-in-germany-climb-despite-economic-upswing/",
+      "source": "Ghana Business News",
+      "published": "2026-12-12T08:46:11.000Z",
+      "summary": "The number of company insolvencies in Germany has continued to rise this year, despite a pickup in the economy, according data released on Friday by the Statistical Office."
+    },
+    {
+      "title": "You to Me Are Everything: When Romance Had a Soundtrack",
+      "link": "https://thehighstreetjournal.com/you-to-me-are-everything-when-romance-had-a-soundtrack/",
+      "source": "The High Street Journal",
+      "published": "2026-12-12T08:11:12.000Z",
+      "summary": "Long before Tinder, blue ticks and the ridiculous notion of playing hard to get, men had a rather effective weapon of mass seduction: good music. A decent sound system, a bottle of cheap…"
+    },
+    {
+      "title": "Beyond Owning Malls: Filling Shelves With Made-in-Ghana Products Must Define the Future of Retail",
+      "link": "https://thehighstreetjournal.com/beyond-owning-malls-filling-shelves-with-made-in-ghana-products-must-define-the-future-of-retail/",
+      "source": "The High Street Journal",
+      "published": "2026-12-12T08:06:52.000Z",
+      "summary": "To secure Ghana's retail future, local investors must build modern shopping malls while government policy and entrepreneurs deliberately fill shelves with Made-in-Ghana goods."
+    },
     {
       "title": "MoMo Has Overtaken Banking Instead of Complementing It, Leaving Financial Sector Exposed",
       "link": "https://thehighstreetjournal.com/momo-has-overtaken-banking-instead-of-complementing-it-leaving-financial-sector-exposed/",
@@ -965,111 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-08T21:53:00.000Z",
       "summary": "Nvidia computer chips were illegally sent to China by an executive working on behalf of the Singaporean firm Megaspeed, according to a new legal filing."
-    },
-    {
-      "title": "Network disruptions on MTN attributable to theft, other factors",
-      "link": "https://www.myjoyonline.com/network-disruptions-on-mtn-attributable-to-theft-other-factors/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T21:31:00.000Z",
-      "summary": "The MTN Ghana has attributed recent network disruptions in Takoradi and parts of the Western Region to theft of underground cables and prolonged power outages."
-    },
-    {
-      "title": "Investment-ready SMEs key to attracting private equity – GVCA",
-      "link": "https://www.myjoyonline.com/investment-ready-smes-key-to-attracting-private-equity-gvca/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T20:30:00.000Z",
-      "summary": "Small and medium-sized enterprises (SMEs) have been urged to strengthen their business structures, governance and financial management systems to attract venture capital and private equity…"
-    },
-    {
-      "title": "Jospong’s Award-Winning Innovation Puts Investment in Young Talent into Focus",
-      "link": "https://thehighstreetjournal.com/jospongs-award-winning-innovation-puts-investment-in-young-talent-into-focus/",
-      "source": "The High Street Journal",
-      "published": "2026-12-08T19:50:47.000Z",
-      "summary": "Jospong's global-winning Grainfinity project shows how corporate investment in young professionals could generate new businesses, jobs and sustainable development opportunities."
-    },
-    {
-      "title": "Mahama Demands Prudent SSNIT Investments as Trust Targets La Palm Royal Beachfront Redevelopment",
-      "link": "https://thehighstreetjournal.com/mahama-demands-prudent-ssnit-investments-as-trust-targets-la-palm-royal-beachfront-redevelopment/",
-      "source": "The High Street Journal",
-      "published": "2026-12-08T19:00:00.000Z",
-      "summary": "The President urges transparency, commercial discipline, and sustainable returns from workers’ pension contributions as SSNIT plans to redevelop La Palm Royal Beach Hotel and transform the…"
-    },
-    {
-      "title": "GSE to delist Aluworks on December 14",
-      "link": "https://www.myjoyonline.com/gse-to-delist-aluworks-on-december-14/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T18:10:03.000Z",
-      "summary": "The Ghana Stock Exchange (GSE) has announced plans to delist aluminium casting and cold-rolling company Aluworks PLC from its main equity market, effective December 14, 2026."
-    },
-    {
-      "title": "Mahama Breaks Ground for Accra Convention Centre to Boost Business, Tourism and Job Creation",
-      "link": "https://thehighstreetjournal.com/mahama-breaks-ground-for-accra-convention-centre-to-boost-business-tourism-and-job-creation/",
-      "source": "The High Street Journal",
-      "published": "2026-12-08T16:25:09.000Z",
-      "summary": "The SSNIT-funded facility, expected to accommodate more than 3,000 delegates, is intended to position Ghana as a leading destination for international conferences, exhibitions and business…"
-    },
-    {
-      "title": "Limited Financial Education Could Worsen Poverty and Household Financial Insecurity",
-      "link": "https://thehighstreetjournal.com/limited-financial-education-could-worsen-poverty-and-household-financial-insecurity/",
-      "source": "The High Street Journal",
-      "published": "2026-12-08T16:23:42.000Z",
-      "summary": "Limited practical financial education is leaving young people inadequately prepared for managing income, household expenses, borrowing, and long-term financial commitments."
-    },
-    {
-      "title": "Africa’s Intra-Regional Trade Falls 5% as Exports Weaken in Third Quarter",
-      "link": "https://thehighstreetjournal.com/africas-intra-regional-trade-falls-5/",
-      "source": "The High Street Journal",
-      "published": "2026-12-08T15:02:00.000Z",
-      "summary": "The value of goods traded within Africa dropped 5% between the second and third quarters, while the continent’s exports fell 3% and imports declined 1%"
-    },
-    {
-      "title": "The Evolving Story of Ghana’s Coffee: From the Sidelines to the Global Stage",
-      "link": "https://thehighstreetjournal.com/the-evolving-story-of-ghanas-coffee-from-the-sidelines-to-the-global-stage/",
-      "source": "The High Street Journal",
-      "published": "2026-12-08T13:47:39.000Z",
-      "summary": "Ghana's coffee industry is emerging from years of neglect, driven by renewed investment, local brands, value addition and global demand, as stakeholders push to expand production, create…"
-    },
-    {
-      "title": "Skytrain Trial: Asamoah Engages Kwabena Adu Kusi as New Counsel; Testimony Set for December 15",
-      "link": "https://thehighstreetjournal.com/skytrain-trial-asamoah-engages-kwabena-adu-kusi-as-new-counsel-testimony-set-for-december-15/",
-      "source": "The High Street Journal",
-      "published": "2026-12-08T13:25:00.000Z",
-      "summary": "Mr Asamoah's previous counsel, Mrs Victoria Barth, withdrew her representation on November 16, 2026, after the trial judge declined to defer his testimony pending the determination of…"
-    },
-    {
-      "title": "IPOs Explained: What It Means When a Company Goes Public",
-      "link": "https://thehighstreetjournal.com/ipos-explained-what-it-means-when-a-company-goes-public/",
-      "source": "The High Street Journal",
-      "published": "2026-12-08T13:11:00.000Z",
-      "summary": "An IPO lets a company sell shares to the public, and an investor who subscribes is buying a stake in the business, with no guarantee of dividends or gains"
-    },
-    {
-      "title": "Irregularities in Common Fund and other statutory funds fell by nearly 40% in 2025 – Dr. Ato Forson",
-      "link": "https://www.myjoyonline.com/irregularities-in-common-fund-and-other-statutory-funds-fell-by-nearly-40-in-2025-dr-ato-forson/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T12:49:02.000Z",
-      "summary": "Irregularities in the District Assemblies Common Fund and other statutory funds fell by GH¢81.55 million between 2024 and 2025, a decline of nearly 40%, Minister for Finance Dr. Cassiel Ato…"
-    },
-    {
-      "title": "Goldbod’s weak grip softens cedi performance against dollar ahead of Christmas",
-      "link": "https://www.myjoyonline.com/goldbods-weak-grip-softens-cedi-performance-against-dollar-ahead-of-christmas/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T12:39:15.000Z",
-      "summary": "In the retail market, the pound and euro remained relatively flat at GH¢15.95 and GH¢13.45, while the dollar depreciated by 1.61% to GH¢12.40."
-    },
-    {
-      "title": "Coronation Insurance Ghana Ltd achieves ISO 9001:2015 Quality Management System Certification",
-      "link": "https://www.myjoyonline.com/coronation-insurance-ghana-ltd-achieves-iso-90012015-quality-management-system-certification/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T12:06:55.000Z",
-      "summary": "Certification underscores the company’s commitment to operational excellence, quality assurance and the continuous improvement of its insurance services. Coronation Insurance Ghana Ltd has…"
-    },
-    {
-      "title": "Over-regulation could kill innovation – AI experts to governments and regulators at GITEX Summit",
-      "link": "https://www.myjoyonline.com/over-regulation-could-kill-innovation-ai-experts-to-governments-and-regulators-at-gitex-summit/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-08T12:01:27.000Z",
-      "summary": "At the opening panel discussion at the Dubai World Trade Centre in the United Arab Emirates, experts believe regulation is needed at a measured pace."
     }
   ]
 };
