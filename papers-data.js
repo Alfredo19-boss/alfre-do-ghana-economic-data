@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-12T16:40:30.425Z",
+  "updated": "2026-12-12T16:45:30.546Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -30,6 +30,22 @@ window.GDC_PAPERS = {
         "National",
         "TUSAAG",
         "University administrators"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "‘Guinea fowls flew to Burkina Faso’ claim: “It was a wicked lie to tarnish my image” — Mahama hits back",
+      "link": "https://www.myjoyonline.com/guinea-fowls-flew-to-burkina-faso-claim-it-was-a-wicked-lie-to-tarnish-my-image-mahama-hits-back/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-12T16:25:00.000Z",
+      "summary": "President John Dramani Mahama has revisited the controversy surrounding the Savannah Accelerated Development Authority (SADA) guinea fowl project, describing claims that the birds flew from…",
+      "categories": [
+        "Agribusiness",
+        "HP News 2",
+        "News",
+        "Agric",
+        "Guinea fowl",
+        "Mahama"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -73,7 +89,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-12T15:39:12.000Z",
       "summary": "National Chairman of the National Democratic Congress (NDC), Johnson Asiedu Nketiah, has urged the party’s Women’s Wing to strengthen its unity to improve its performance and harness its…",
       "categories": [
-        "HP News 2",
+        "HP News 3",
         "National",
         "Politics",
         "NDC",
@@ -136,22 +152,6 @@ window.GDC_PAPERS = {
         "Developement",
         "Otumfuo Osei Tutu II",
         "Politics"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "MTN showcases home broadband solutions at Republic Bank–JOYNEWS Habitat Fair",
-      "link": "https://www.myjoyonline.com/mtn-showcases-home-broadband-solutions-at-republic-bank-joynews-habitat-fair/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-12T15:33:01.000Z",
-      "summary": "MTN Ghana is using the Republic Bank–JOYNEWS Habitat Fair to showcase its home broadband solutions, highlighting the growing importance of reliable internet connectivity in modern homes.",
-      "categories": [
-        "Business",
-        "Events",
-        "National",
-        "Telecom",
-        "MTN",
-        "Republic Bank–JoyNews Habitat Fair"
       ],
       "site": "https://www.myjoyonline.com/"
     },
