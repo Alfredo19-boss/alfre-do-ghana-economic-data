@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-12T01:30:21.282Z",
+  "updated": "2026-12-12T04:40:21.346Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "NDC delegates set for high-stakes youth, women’s elections today",
+      "link": "https://www.myjoyonline.com/ndc-delegates-set-for-high-stakes-youth-womens-elections-today/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-12T04:36:36.000Z",
+      "summary": "The National Democratic Congress (NDC) is preparing for a major shake-up of its youth and women’s leadership as delegates gather at Anagkazo in the Eastern Region to elect new national…",
+      "categories": [
+        "News",
+        "NDC",
+        "Women",
+        "Youth"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Why Game Covers Borrow Familiar Objects From the Everyday World",
       "link": "https://www.myjoyonline.com/why-game-covers-borrow-familiar-objects-from-the-everyday-world/",
@@ -156,19 +170,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Your accounting profit is not your taxable income: Who is building your bridge, and will it hold?",
-      "link": "https://www.myjoyonline.com/your-accounting-profit-is-not-your-taxable-income-who-is-building-your-bridge-and-will-it-hold/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-11T20:04:32.000Z",
-      "summary": "Your accountants say you made GH₵10 million. The tax computation may disagree, and it’s the one that counts. Your accounting profit is not your taxable profit. You probably know that…",
-      "categories": [
-        "Opinion",
-        "accounting profit",
-        "taxable income"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Muskets, drums, and dance: Inside the coronation of the Sunyanimanhene",
