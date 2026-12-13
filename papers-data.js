@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-13T08:05:38.412Z",
+  "updated": "2026-12-13T08:45:37.368Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,18 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Mahama disappointed GH¢20m film fund remains undisbursed",
+      "link": "https://www.myjoyonline.com/mahama-disappointed-gh%c2%a220m-film-fund-remains-undisbursed/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-13T08:39:42.000Z",
+      "summary": "President John Dramani Mahama has questioned the Ghanaian film industry’s capacity to utilise government funding effectively. This follows what he describes as delays in disbursing the…",
+      "categories": [
+        "HP Entertainment 2",
+        "Movies"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Big Ghun’s Vibes The Movie wins two awards at REFFA 2026",
       "link": "https://www.myjoyonline.com/big-ghuns-vibes-the-movie-wins-two-awards-at-reffa-2026/",
@@ -116,20 +128,6 @@ window.GDC_PAPERS = {
         "Chelsea",
         "Manchester City",
         "Premier League"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "GPL 2026/27: Samartex hold Vision FC in Tema",
-      "link": "https://www.myjoyonline.com/gpl-2026-27-samartex-hold-vision-fc-in-tema/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-12T21:44:31.000Z",
-      "summary": "The two teams met in Tema New Town on matchday 14 of Ghana's top flight, with Vision FC looking to give the home crowd something to cheer.",
-      "categories": [
-        "Football",
-        "Ghana Premier League",
-        "Samartex",
-        "Vision FC"
       ],
       "site": "https://www.myjoyonline.com/"
     },
