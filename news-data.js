@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-13T11:55:06.866Z",
+  "updated": "2026-12-13T12:00:11.132Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Ghana This Week: Ei, What a Country!",
+      "link": "https://thehighstreetjournal.com/ghana-this-week-ei-what-a-country/",
+      "source": "The High Street Journal",
+      "published": "2026-12-13T12:00:00.000Z",
+      "summary": "Ghana's economy is growing, politicians are jostling for power, businesses face tax checks, electricity remains a concern, and ordinary citizens keep navigating life's daily struggles."
+    },
     {
       "title": "Republic Bank–JoyNews Habitat Fair opens for final day, exhibitors ready to welcome last-minute patrons",
       "link": "https://www.myjoyonline.com/republic-bank-joynews-habitat-fair-opens-for-final-day-exhibitors-ready-to-welcome-last-minute-patrons/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-09T09:00:00.000Z",
       "summary": "BII identifies a $1.6 trillion gender-financing opportunity, urging Ghanaian lenders to rethink risk assessment, collateral requirements and support for women-led businesses."
-    },
-    {
-      "title": "SSNIT to commence rebuilding La Palm Royal Beach Hotel",
-      "link": "https://www.ghanabusinessnews.com/2026/12/09/ssnit-to-commence-rebuilding-la-palm-royal-beach-hotel/",
-      "source": "Ghana Business News",
-      "published": "2026-12-09T07:10:40.000Z",
-      "summary": "President John Dramani Mahama has announced that the Social Security and National Investment Trust (SSNIT) will commence the rebuilding of the La Palm Royal Beach Hotel into a modern hotel."
     }
   ]
 };

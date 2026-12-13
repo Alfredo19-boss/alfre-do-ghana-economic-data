@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-13T11:55:37.967Z",
+  "updated": "2026-12-13T12:00:39.120Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
+      "link": "https://www.myjoyonline.com/canada-and-india-will-cut-or-eliminate-most-bilateral-tariffs-carney-says/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-13T11:58:07.000Z",
+      "summary": "Canada and India have reached a milestone in their trade relationship, their leaders said on Saturday, as they concluded negotiations on an agreement to cut or wipe out tariffs on almost…",
+      "categories": [
+        "International",
+        "Canada",
+        "Carney",
+        "India"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
       "link": "https://www.myjoyonline.com/ex-catalan-president-renews-independence-call-after-returning-to-spain-from-exile/",
@@ -113,20 +127,6 @@ window.GDC_PAPERS = {
         "National",
         "Exhibitors",
         "Republic Bank–JoyNews Habitat Fair"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Adjiringanor North Motorway Residents Association marks 10 years of spreading Christmas joy to underprivileged children",
-      "link": "https://www.myjoyonline.com/adjiringanor-north-motorway-residents-association-marks-10-years-of-spreading-christmas-joy-to-underprivileged-children/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-13T11:26:22.000Z",
-      "summary": "The spirit of Christmas came alive at Adjiringanor as the Adjiringanor North Motorway Extension Residents Association marked the 10th anniversary of its annual Christmas charity project…",
-      "categories": [
-        "National",
-        "10 years",
-        "Adjiringanor North Motorway Extension Residents Association",
-        "Christmas joy"
       ],
       "site": "https://www.myjoyonline.com/"
     },
