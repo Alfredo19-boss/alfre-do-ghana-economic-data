@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-13T23:10:48.331Z",
+  "updated": "2026-12-13T23:25:45.994Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "T-bills: Government fails to meet target again; yields on 91-day and one-year bills surge",
+      "link": "https://www.myjoyonline.com/t-bills-government-fails-to-meet-target-again-yields-on-91-day-and-one-year-bills-surge/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-13T23:22:26.000Z",
+      "summary": "The government failed to meet its treasury bills target again as investor interest continued to fall short of expectations. According to the latest Bank of Ghana auction results, the…"
+    },
     {
       "title": "PETROSOL wins three awards at 2026 Ghana Oil & Gas Awards",
       "link": "https://www.myjoyonline.com/petrosol-wins-three-awards-at-2026-ghana-oil-gas-awards/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-09T17:12:32.000Z",
       "summary": "GNPC Exploration and Production Limited (Explorco) has engaged the Chinese Embassy in Ghana as it prepares to finalise a contract with a Chinese firm for a drilling rig to support its…"
-    },
-    {
-      "title": "New Tomato Varieties Could Cut Ghana’s Import Dependence as Government Backs Seed Production",
-      "link": "https://thehighstreetjournal.com/new-tomato-varieties-could-cut-ghanas-import-dependence-as-government-backs-seed-production/",
-      "source": "The High Street Journal",
-      "published": "2026-12-09T16:54:47.000Z",
-      "summary": "Government funding is supporting CSIR-CRI's production of two improved tomato varieties, with researchers targeting higher yields, reduced imports, improved shelf life and stronger domestic…"
     }
   ]
 };
