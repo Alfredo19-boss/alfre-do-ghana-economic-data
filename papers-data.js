@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-13T09:35:38.900Z",
+  "updated": "2026-12-13T10:10:37.108Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Republic Bank-JoyNews Habitat Fair: Last chance to explore great homeownership deals as exhibition ends today",
+      "link": "https://www.myjoyonline.com/republic-bank-joynews-habitat-fair-last-chance-to-explore-great-homeownership-deals-as-exhibition-ends-today/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-13T10:07:27.000Z",
+      "summary": "Vendors and exhibitors at the 2026 Republic Bank–JoyNews Habitat Fair have been urged to make the most of the final day of the exhibition as members of the public get one last opportunity…",
+      "categories": [
+        "National",
+        "Habitat Fair",
+        "Republic Bank"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Mahama disappointed GH¢20m film fund remains undisbursed",
       "link": "https://www.myjoyonline.com/mahama-disappointed-gh%c2%a220m-film-fund-remains-undisbursed/",
@@ -41,6 +54,17 @@ window.GDC_PAPERS = {
       "categories": [
         "HP Entertainment 1",
         "Movies"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Amin Adam warns of reversal in economic stability, cites rising inflation, debt and cedi depreciation",
+      "link": "https://www.myjoyonline.com/amin-adam-warns-of-reversal-in-economic-stability-cites-rising-inflation-debt-and-cedi-depreciation/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-13T07:07:00.000Z",
+      "summary": "Former Finance Minister Dr Mohammed Amin Adam has raised concerns about what he describes as a reversal of Ghana’s economic stability under the National Democratic Congress (NDC)…",
+      "categories": [
+        "National"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -100,34 +124,6 @@ window.GDC_PAPERS = {
         "Fuel tanker explosion",
         "Jema",
         "Kintampo South"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Jordan Ayew gets brace as Sheffield United beat Burnley",
-      "link": "https://www.myjoyonline.com/jordan-ayew-gets-brace-as-sheffield-united-beat-burnley/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-12T22:09:14.000Z",
-      "summary": "The forward scored the first and third goals for Chris Wilder's side in the 3-0 win over Burnley on Saturday afternoon.",
-      "categories": [
-        "Football",
-        "Championship",
-        "Jordan Ayew",
-        "Sheffield United"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Man City earn late draw with Chelsea in thriller",
-      "link": "https://www.myjoyonline.com/man-city-earn-late-draw-with-chelsea-in-thriller/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-12T21:50:15.000Z",
-      "summary": "Colwill gave Chelsea the lead after 20 minutes from a superbly worked set-piece that also involved Rogers and Pedro Neto before the defender applied the finishing touch from close range.",
-      "categories": [
-        "Football",
-        "Chelsea",
-        "Manchester City",
-        "Premier League"
       ],
       "site": "https://www.myjoyonline.com/"
     },
