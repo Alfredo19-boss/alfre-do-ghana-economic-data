@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-13T11:05:37.272Z",
+  "updated": "2026-12-13T11:10:38.229Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,35 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "HACSA calls for support to expand Tech4Girls programme after training more than 350 girls",
+      "link": "https://www.myjoyonline.com/hacsa-calls-for-support-to-expand-tech4girls-programme-after-training-more-than-350-girls/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-13T11:08:39.000Z",
+      "summary": "The Heritage and Cultural Society of Africa (HACSA) is seeking support from stakeholders to renovate an acquired campus in Accra into an innovation and heritage hub as it looks to expand…",
+      "categories": [
+        "Education",
+        "National",
+        "HACSA",
+        "Tech4Girls"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Couple allegedly attacked in Shama after man offers police evidence on mob killing of two young men",
+      "link": "https://www.myjoyonline.com/couple-allegedly-attacked-in-shama-after-man-offers-police-evidence-on-mob-killing-of-two-young-men/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-13T11:04:37.000Z",
+      "summary": "A man and his wife have allegedly been attacked at Shama Nkwanta Junction in the Western Region after he offered to assist police with evidence relating to the deaths of two young men in…",
+      "categories": [
+        "Regional",
+        "Couple",
+        "mob killing",
+        "police evidence",
+        "Shama"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Two killed, hundreds injured in gas tanker explosion",
       "link": "https://www.graphic.com.gh/news/general-news/two-killed-hundreds-injured-in-gas-tanker-explosion.html",
@@ -149,31 +178,6 @@ window.GDC_PAPERS = {
         "National",
         "film fund",
         "Mahama"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Amin Adam challenges NDC to explain why Ghana’s reserves have fallen to 4.4 months of import cover",
-      "link": "https://www.myjoyonline.com/amin-adam-challenges-ndc-to-explain-why-ghanas-reserves-have-fallen-to-4-4-months-of-import-cover/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-13T08:09:00.000Z",
-      "summary": "Former Finance Minister Dr Mohammed Amin Adam has challenged the governing National Democratic Congress (NDC) to explain the decline in Ghana’s gross international reserves, which he says…",
-      "categories": [
-        "National",
-        "Amin Adam",
-        "Government"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Big Ghun’s Vibes The Movie wins two awards at REFFA 2026",
-      "link": "https://www.myjoyonline.com/big-ghuns-vibes-the-movie-wins-two-awards-at-reffa-2026/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-13T07:35:49.000Z",
-      "summary": "Ghanaian filmmaker and rapper Nicholas Tetteh Nartey, popularly known as Big Ghun, has won two awards at the 2026 Regal Film Festival and Awards (REFFA) with his debut feature film, Vibes…",
-      "categories": [
-        "HP Entertainment 1",
-        "Movies"
       ],
       "site": "https://www.myjoyonline.com/"
     },
