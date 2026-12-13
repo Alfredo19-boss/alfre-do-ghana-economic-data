@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-13T11:30:37.242Z",
+  "updated": "2026-12-13T11:35:38.924Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "500 applications and no luck: A top student’s battle to find a job in China",
+      "link": "https://www.myjoyonline.com/500-applications-and-no-luck-a-top-students-battle-to-find-a-job-in-china/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-13T11:31:37.000Z",
+      "summary": "With a knot of anxiety in her stomach, a wad of her family's savings, and a pack of ready-to-eat sausage her mother had squeezed into her luggage, *Xiao Zhang was ready to set off on a…",
+      "categories": [
+        "International",
+        "Applications",
+        "China",
+        "Job"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Republic Bank–JoyNews Habitat Fair opens for final day, exhibitors ready to welcome last-minute patrons",
       "link": "https://www.myjoyonline.com/republic-bank-joynews-habitat-fair-opens-for-final-day-exhibitors-ready-to-welcome-last-minute-patrons/",
@@ -164,21 +178,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Mahama urges African filmmakers to tell continent’s own stories",
-      "link": "https://www.myjoyonline.com/mahama-urges-african-filmmakers-to-tell-continents-own-stories/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-13T10:23:11.000Z",
-      "summary": "President John Dramani Mahama has called on African filmmakers to take greater responsibility for telling the continent’s stories, warning that failure to do so could allow outsiders to…",
-      "categories": [
-        "Movies",
-        "National",
-        "Africa",
-        "film",
-        "Mahama"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "NDC Youth Organiser Election: Saankara defeats Okai Mintah by 160 votes",

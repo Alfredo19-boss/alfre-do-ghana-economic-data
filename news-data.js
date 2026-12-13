@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-13T11:30:07.161Z",
+  "updated": "2026-12-13T11:35:09.013Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Republic Bank–JoyNews Habitat Fair opens for final day, exhibitors ready to welcome last-minute patrons",
+      "link": "https://www.myjoyonline.com/republic-bank-joynews-habitat-fair-opens-for-final-day-exhibitors-ready-to-welcome-last-minute-patrons/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-13T11:27:13.000Z",
+      "summary": "The 2026 Republic Bank–JoyNews Habitat Fair is officially open for its final day today, Sunday, December 13, with prospective homeowners, property investors, vendors and members of the…"
+    },
     {
       "title": "Free Meter Testing Programme Targets Electricity Billing Accuracy and Business Confidence",
       "link": "https://thehighstreetjournal.com/free-meter-testing-programme-targets-electricity-billing-accuracy-and-business-confidence/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "Ghana Business News",
       "published": "2026-12-09T07:10:40.000Z",
       "summary": "President John Dramani Mahama has announced that the Social Security and National Investment Trust (SSNIT) will commence the rebuilding of the La Palm Royal Beach Hotel into a modern hotel."
-    },
-    {
-      "title": "Ghana must proceed cautiously with plans on deep-sea gold mining – Dr Pokoo",
-      "link": "https://www.ghanabusinessnews.com/2026/12/09/ghana-must-proceed-cautiously-with-plans-on-deep-sea-gold-mining-dr-pokoo/",
-      "source": "Ghana Business News",
-      "published": "2026-12-09T07:03:08.000Z",
-      "summary": "Dr John Pokoo, the Head of Programmes, Technology and Security at the Kofi Annan International Peacekeeping Training Centre (KAIPTC), has urged Ghana to exercise caution in its pursuit of…"
     }
   ]
 };
