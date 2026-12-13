@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-13T22:51:17.597Z",
+  "updated": "2026-12-13T22:56:17.490Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "GPL 2026/27: Felix Mortu breaks hearts as Karela United edges Debibi United",
+      "link": "https://www.myjoyonline.com/gpl-2026-27-felix-mortu-breaks-hearts-as-karela-united-edges-debibi-united/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-13T22:53:33.000Z",
+      "summary": "Felix Mortu scored the match-winner, netting deep into stoppage time to hand the Pride and Passion all three points in their matchday 14 encounter.",
+      "categories": [
+        "Football",
+        "Ghana Premier League",
+        "Karela United"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "PETROSOL wins three awards at 2026 Ghana Oil & Gas Awards",
       "link": "https://www.myjoyonline.com/petrosol-wins-three-awards-at-2026-ghana-oil-gas-awards/",
@@ -112,20 +125,6 @@ window.GDC_PAPERS = {
         "Football",
         "BBC Sports Personality of the Year 2026",
         "Harry Kane"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Barcelona put six past struggling Malaga in La Liga",
-      "link": "https://www.myjoyonline.com/barcelona-put-six-past-struggling-malaga-in-la-liga/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-13T21:16:00.000Z",
-      "summary": "Fermin Lopez and Gabriel Jesus both scored twice as Barcelona demolished bottom club Malaga to go 11 points clear at the top of La Liga.",
-      "categories": [
-        "Football",
-        "Barcelona",
-        "La Liga",
-        "Malaga"
       ],
       "site": "https://www.myjoyonline.com/"
     },
