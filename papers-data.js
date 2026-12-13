@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-13T10:35:37.271Z",
+  "updated": "2026-12-13T10:45:38.770Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "BoG urged to probe merchants charging extra fees for mobile money payments",
+      "link": "https://www.graphic.com.gh/news/general-news/bog-urged-to-probe-merchants-charging-extra-fees-for-mobile-money-payments.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-13T10:40:04.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Mahama urges African filmmakers to tell continent’s own stories",
       "link": "https://www.myjoyonline.com/mahama-urges-african-filmmakers-to-tell-continents-own-stories/",
@@ -204,17 +215,6 @@ window.GDC_PAPERS = {
       "summary": "",
       "categories": [
         "Politics"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Don't let money influence your vote – Fifi Kwetey tells NDC delegates",
-      "link": "https://www.graphic.com.gh/news/general-news/dont-let-money-influence-your-vote-fifi-kwetey-tells-ndc-delegates.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-12T15:20:41.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
       ],
       "site": "https://www.graphic.com.gh/"
     },
