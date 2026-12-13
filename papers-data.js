@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-13T11:50:39.164Z",
+  "updated": "2026-12-13T11:55:37.967Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,33 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
+      "link": "https://www.myjoyonline.com/ex-catalan-president-renews-independence-call-after-returning-to-spain-from-exile/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-13T11:53:38.000Z",
+      "summary": "The former separatist leader of the Catalonia region, Carles Puigdemont, has renewed his call for independence after returning to Spain following nine years in self-imposed exile.",
+      "categories": [
+        "International",
+        "Carles Puigdemont",
+        "Exile",
+        "Spain"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Belgium’s prime minister resigns after failed budget negotiations",
+      "link": "https://www.myjoyonline.com/belgiums-prime-minister-resigns-after-failed-budget-negotiations/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-13T11:50:25.000Z",
+      "summary": "The royal palace said on Saturday that King Philippe had accepted the resignation and the government had been asked to continue handling day-to-day affairs, meaning De Wever will remain in…",
+      "categories": [
+        "International",
+        "Belgium",
+        "Resign"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "ECG urges customers to adopt prudent electricity-use practices",
       "link": "https://www.myjoyonline.com/ecg-urges-customers-to-adopt-prudent-electricity-use-practices/",
@@ -100,35 +127,6 @@ window.GDC_PAPERS = {
         "10 years",
         "Adjiringanor North Motorway Extension Residents Association",
         "Christmas joy"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "HACSA calls for support to expand Tech4Girls programme after training more than 350 girls",
-      "link": "https://www.myjoyonline.com/hacsa-calls-for-support-to-expand-tech4girls-programme-after-training-more-than-350-girls/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-13T11:08:39.000Z",
-      "summary": "The Heritage and Cultural Society of Africa (HACSA) is seeking support from stakeholders to renovate an acquired campus in Accra into an innovation and heritage hub as it looks to expand…",
-      "categories": [
-        "Education",
-        "National",
-        "HACSA",
-        "Tech4Girls"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Couple allegedly attacked in Shama after man offers police evidence on mob killing of two young men",
-      "link": "https://www.myjoyonline.com/couple-allegedly-attacked-in-shama-after-man-offers-police-evidence-on-mob-killing-of-two-young-men/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-13T11:04:37.000Z",
-      "summary": "A man and his wife have allegedly been attacked at Shama Nkwanta Junction in the Western Region after he offered to assist police with evidence relating to the deaths of two young men in…",
-      "categories": [
-        "Regional",
-        "Couple",
-        "mob killing",
-        "police evidence",
-        "Shama"
       ],
       "site": "https://www.myjoyonline.com/"
     },
