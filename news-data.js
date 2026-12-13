@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-13T22:55:47.805Z",
+  "updated": "2026-12-13T23:10:48.331Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -125,6 +125,13 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-13T11:15:52.000Z",
       "summary": "Ghana's free meter testing programme seeks to improve electricity billing accuracy, reduce disputes and strengthen business confidence through nationwide verification infrastructure…"
+    },
+    {
+      "title": "Extinguishing ownership by monopsony: The unconstitutional displacement of Ghana’s cocoa farmers’ property rights",
+      "link": "https://www.myjoyonline.com/extinguishing-ownership-by-monopsony-the-unconstitutional-displacement-of-ghanas-cocoa-farmers-property-rights/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-13T10:55:00.000Z",
+      "summary": "Ghana’s nearly one million cocoa farmers sustain a vital industry. As the world’s second-largest producer after Côte d’Ivoire, Ghana’s cocoa sector supports over a million farm households…"
     },
     {
       "title": "ALX Alumni, Learners Create Nearly 62,000 Jobs Across Africa as Skills-Led Businesses Gain Ground",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-09T16:54:47.000Z",
       "summary": "Government funding is supporting CSIR-CRI's production of two improved tomato varieties, with researchers targeting higher yields, reduced imports, improved shelf life and stronger domestic…"
-    },
-    {
-      "title": "ICDFA urges GRA to adopt growth-oriented tax policies to unlock domestic capital for local industries",
-      "link": "https://www.myjoyonline.com/icdfa-urges-gra-to-adopt-growth-oriented-tax-policies-to-unlock-domestic-capital-for-local-industries/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T16:17:12.000Z",
-      "summary": "The call comes at a time when Ghana is pursuing fiscal reforms and the GRA has extended consultations on the proposed New Income Tax Bill, which is now expected to be submitted to…"
     }
   ]
 };
