@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-13T10:15:37.697Z",
+  "updated": "2026-12-13T10:25:36.238Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Mahama urges African filmmakers to tell continent’s own stories",
+      "link": "https://www.myjoyonline.com/mahama-urges-african-filmmakers-to-tell-continents-own-stories/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-13T10:23:11.000Z",
+      "summary": "President John Dramani Mahama has called on African filmmakers to take greater responsibility for telling the continent’s stories, warning that failure to do so could allow outsiders to…",
+      "categories": [
+        "Movies",
+        "National",
+        "Africa",
+        "film",
+        "Mahama"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Republic Bank-JoyNews Habitat Fair: Last chance to explore great homeownership deals as exhibition ends today",
       "link": "https://www.myjoyonline.com/republic-bank-joynews-habitat-fair-last-chance-to-explore-great-homeownership-deals-as-exhibition-ends-today/",
@@ -108,21 +123,6 @@ window.GDC_PAPERS = {
         "Felicia Adjei",
         "Fuel tanker blast",
         "Jema"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "He doesn’t need coaching – Jordan Ayew draws praise from Sheffield boss Wilder",
-      "link": "https://www.myjoyonline.com/he-doesnt-need-coaching-jordan-ayew-draws-praise-from-sheffield-boss-wilder/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-12T22:19:28.000Z",
-      "summary": "Ayew scored twice in the first half to inspire Sheffield United to a comfortable win at Bramall Lane, claiming the Man of the Match award for his impressive outing.",
-      "categories": [
-        "Football",
-        "National",
-        "Chris Wilder",
-        "Jordan Ayew",
-        "Sheffield United"
       ],
       "site": "https://www.myjoyonline.com/"
     },
