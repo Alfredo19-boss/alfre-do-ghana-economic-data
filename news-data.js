@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-13T07:40:07.298Z",
+  "updated": "2026-12-13T08:05:08.859Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -16,11 +16,18 @@ window.GDC_NEWS = {
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (not an RSS/Atom feed)",
     "The High Street Journal: 10/10 stories",
-    "Ghana Business News: 2/10 stories",
+    "Ghana Business News: 1/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Guarding Ghana’s Cyberspace: Advocacy Begins for Creation of a Cyber Czar with Emergency Freezing Powers",
+      "link": "https://thehighstreetjournal.com/guarding-ghanas-cyberspace-advocacy-begins-for-creation-of-a-cyber-czar-with-emergency-freezing-powers/",
+      "source": "The High Street Journal",
+      "published": "2026-12-13T08:00:06.000Z",
+      "summary": "Following a major cyberattack on Ghana's digital payment systems, analyst Senyo Hosi proposes a statutory Cyber Czar with emergency asset freezing powers to halt illicit transaction flows…"
+    },
     {
       "title": "Mahama Invites Diaspora to Tap Into Phase Two of ‘Nkoko Nkitinkiti’ and Northern Guinea Fowl Outgrower Scheme",
       "link": "https://thehighstreetjournal.com/mahama-invites-diaspora-to-tap-into-phase-two-of-nkoko-nkitinkiti-and-northern-guinea-fowl-outgrower-scheme/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-09T05:44:00.000Z",
       "summary": "The Ghana Gold Board (GoldBod) has stepped up its supply of dollars to the forex market in a bid to ease the recent pressure on the Ghana cedi."
-    },
-    {
-      "title": "Northern Ghana Targets 175,000 Jobs Through Proposed Agro-Industrial Parks",
-      "link": "https://thehighstreetjournal.com/northern-ghana-targets-175000-jobs-through-proposed-agro-industrial-parks/",
-      "source": "The High Street Journal",
-      "published": "2026-12-09T05:05:00.000Z",
-      "summary": "Northern Ghana is targeting 175,000 jobs through proposed agro-ecological parks covering 201,000 hectares, alongside major investments in irrigation, agricultural processing, logistics and…"
     }
   ]
 };
