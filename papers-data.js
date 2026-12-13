@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-13T22:36:19.927Z",
+  "updated": "2026-12-13T22:46:17.949Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,34 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "PETROSOL wins three awards at 2026 Ghana Oil & Gas Awards",
+      "link": "https://www.myjoyonline.com/petrosol-wins-three-awards-at-2026-ghana-oil-gas-awards/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-13T22:44:28.000Z",
+      "summary": "PETROSOL Platinum Energy PLC has picked up three awards at the 13th Ghana Oil & Gas Awards, adding to the company's growing profile in Ghana's downstream petroleum industry. The awards…",
+      "categories": [
+        "Business",
+        "Energy",
+        "HP Business 2",
+        "2026 Ghana Oil & Gas Awards",
+        "PETROSOL Platinum Energy PLC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Bayern suffer first league defeat of season at Hoffenheim",
+      "link": "https://www.myjoyonline.com/bayern-suffer-first-league-defeat-of-season-at-hoffenheim/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-13T22:05:00.000Z",
+      "summary": "An injury-hit Bayern Munich side suffered their first Bundesliga defeat of the season as Adam Hlozek scored twice to earn struggling Hoffenheim a surprise win.",
+      "categories": [
+        "Football",
+        "Bayern Munich",
+        "Hoffenheim"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Burnham rejects claims his Man City dealings look ‘dodgy’",
       "link": "https://www.myjoyonline.com/burnham-rejects-claims-his-man-city-dealings-look-dodgy/",
@@ -98,34 +126,6 @@ window.GDC_PAPERS = {
         "Barcelona",
         "La Liga",
         "Malaga"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Republic Bank–JoyNews Habitat Fair: A look back in pictures",
-      "link": "https://www.myjoyonline.com/republic-bank-joynews-habitat-fair-a-look-back-in-pictures/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-13T20:55:59.000Z",
-      "summary": "Three days of business, innovation and homeownership opportunities! The 2026 Republic Bank–JoyNews Habitat Fair brought together more than 85 exhibitors and hundreds of visitors at the…",
-      "categories": [
-        "HP News 9",
-        "National",
-        "Photo Story",
-        "Republic Bank–JoyNews Habitat Fair"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Joy FM Festival of Nine Lessons and Carols 2026 celebrates Christmas with scripture, music and poetry",
-      "link": "https://www.myjoyonline.com/joy-fm-festival-of-nine-lessons-and-carols-2026-celebrates-christmas-with-scripture-music-and-poetry/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-13T20:20:48.000Z",
-      "summary": "Joy FM has brought the Christmas spirit alive with its 2026 Festival of Nine Lessons and Carols, an engaging evening of scripture readings, choral performances, spoken-word poetry and…",
-      "categories": [
-        "Events",
-        "HP News 1",
-        "National",
-        "Joy FM Festival of Nine Lessons and Carols 2026"
       ],
       "site": "https://www.myjoyonline.com/"
     },
