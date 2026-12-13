@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-13T11:40:38.530Z",
+  "updated": "2026-12-13T11:45:38.868Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+      "link": "https://www.myjoyonline.com/family-of-slain-chef-liang-jie-cai-calls-for-unity-as-rallies-honour-him-across-us/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-13T11:42:16.000Z",
+      "summary": "Hundreds of thousands of people marched across the US on Saturday to protest the killing of a Chinese immigrant chef in a New York subway attack.",
+      "categories": [
+        "International",
+        "Family",
+        "Liang Jie Cai",
+        "US"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Mahama to deliver presidential keynote address at APD 2027",
       "link": "https://www.myjoyonline.com/mahama-to-deliver-presidential-keynote-address-at-apd-2027/",
@@ -139,21 +153,6 @@ window.GDC_PAPERS = {
         "Regional",
         "GES",
         "SLOAS"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ford driver killed in collision with trailer on Komenda–Takoradi Highway",
-      "link": "https://www.myjoyonline.com/ford-driver-killed-in-collision-with-howo-trailer-on-komenda-takoradi-highway/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-13T10:49:05.000Z",
-      "summary": "A driver has been killed in a fatal road accident involving a Ford vehicle and a HOWO trailer on the Komenda–Takoradi Highway near Komenda Asemasa No. 1 in the Central Region.",
-      "categories": [
-        "HP News 8",
-        "Regional",
-        "Ford",
-        "HOWO",
-        "Komenda–Takoradi Highway"
       ],
       "site": "https://www.myjoyonline.com/"
     },
