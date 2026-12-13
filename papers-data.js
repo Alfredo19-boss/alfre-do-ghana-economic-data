@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-13T23:26:17.551Z",
+  "updated": "2026-12-13T23:31:17.607Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,24 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "T-bills: Government fails to meet target again; yields on 91-day and one-year bills surge",
+      "link": "https://www.myjoyonline.com/t-bills-government-fails-to-meet-target-again-yields-on-91-day-and-one-year-bills-surge/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-13T23:22:26.000Z",
+      "summary": "The government failed to meet its treasury bills target again as investor interest continued to fall short of expectations. According to the latest Bank of Ghana auction results, the…",
+      "categories": [
+        "Business",
+        "Economy",
+        "182-day",
+        "364-day",
+        "91-day",
+        "BoG",
+        "Interest rates",
+        "T-Bills"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "GPL 2026/27: Felix Mortu breaks hearts as Karela United edges Debibi United",
       "link": "https://www.myjoyonline.com/gpl-2026-27-felix-mortu-breaks-hearts-as-karela-united-edges-debibi-united/",
@@ -45,6 +63,22 @@ window.GDC_PAPERS = {
         "HP Business 2",
         "2026 Ghana Oil & Gas Awards",
         "PETROSOL Platinum Energy PLC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "ECOWAS biometric ID card to become valid travel document across West Africa from January 2027",
+      "link": "https://www.myjoyonline.com/ecowas-biometric-id-card-to-become-valid-travel-document-across-west-africa-from-january-2027/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-13T22:30:00.000Z",
+      "summary": "Travelling across West Africa could become easier from January 2027, with ECOWAS member states set to recognise the bloc's biometric identity card as a valid travel document at official…",
+      "categories": [
+        "Africa",
+        "Business",
+        "Economy",
+        "HP Business 3",
+        "HP News 6",
+        "National"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -99,32 +133,6 @@ window.GDC_PAPERS = {
         "Crystal Palace",
         "Jean-Philippe Mateta",
         "Man United"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Photos: A night of carols, celebration at Joy FM’s 2026 Nine Lessons and Carols",
-      "link": "https://www.myjoyonline.com/photos-a-night-of-carols-celebration-at-joy-fms-2026-nine-lessons-and-carols/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-13T21:29:19.000Z",
-      "summary": "Joy FM brought the Christmas spirit alive with its 2026 Festival of Nine Lessons and Carols, an evening of scripture readings, soulful choral performances, spoken-word poetry and laughter…",
-      "categories": [
-        "National",
-        "News",
-        "Joy FM's 2026 Nine Lessons and Carols"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Kane wins BBC Sports Personality of the Year 2026",
-      "link": "https://www.myjoyonline.com/kane-wins-bbc-sports-personality-of-the-year-2026/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-13T21:25:00.000Z",
-      "summary": "England captain Harry Kane has been named BBC Sports Personality of the Year 2026.",
-      "categories": [
-        "Football",
-        "BBC Sports Personality of the Year 2026",
-        "Harry Kane"
       ],
       "site": "https://www.myjoyonline.com/"
     },

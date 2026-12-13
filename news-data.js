@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-13T23:25:45.994Z",
+  "updated": "2026-12-13T23:30:46.941Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -34,6 +34,13 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-13T22:44:28.000Z",
       "summary": "PETROSOL Platinum Energy PLC has picked up three awards at the 13th Ghana Oil & Gas Awards, adding to the company's growing profile in Ghana's downstream petroleum industry. The awards…"
+    },
+    {
+      "title": "ECOWAS biometric ID card to become valid travel document across West Africa from January 2027",
+      "link": "https://www.myjoyonline.com/ecowas-biometric-id-card-to-become-valid-travel-document-across-west-africa-from-january-2027/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-13T22:30:00.000Z",
+      "summary": "Travelling across West Africa could become easier from January 2027, with ECOWAS member states set to recognise the bloc's biometric identity card as a valid travel document at official…"
     },
     {
       "title": "Ghana’s $1 Billion Burkina Faso Trade Drives Push for Faster Cargo Transit",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-09T17:25:00.000Z",
       "summary": "MobileMoney plans to sustain its Fintech Lab annually, investing in local technology talent to develop financial solutions, improve customer protection and strengthen innovation across…"
-    },
-    {
-      "title": "Explorco engages Chinese Embassy as it prepares to finalise Voltaian Basin drilling rig contract",
-      "link": "https://www.myjoyonline.com/explorco-engages-chinese-embassy-as-it-prepares-to-finalise-voltaian-basin-drilling-rig-contract/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T17:12:32.000Z",
-      "summary": "GNPC Exploration and Production Limited (Explorco) has engaged the Chinese Embassy in Ghana as it prepares to finalise a contract with a Chinese firm for a drilling rig to support its…"
     }
   ]
 };
