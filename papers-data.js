@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-13T11:20:39.998Z",
+  "updated": "2026-12-13T11:30:37.242Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,35 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Republic Bank–JoyNews Habitat Fair opens for final day, exhibitors ready to welcome last-minute patrons",
+      "link": "https://www.myjoyonline.com/republic-bank-joynews-habitat-fair-opens-for-final-day-exhibitors-ready-to-welcome-last-minute-patrons/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-13T11:27:13.000Z",
+      "summary": "The 2026 Republic Bank–JoyNews Habitat Fair is officially open for its final day today, Sunday, December 13, with prospective homeowners, property investors, vendors and members of the…",
+      "categories": [
+        "Business",
+        "Events",
+        "National",
+        "Exhibitors",
+        "Republic Bank–JoyNews Habitat Fair"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Adjiringanor North Motorway Residents Association marks 10 years of spreading Christmas joy to underprivileged children",
+      "link": "https://www.myjoyonline.com/adjiringanor-north-motorway-residents-association-marks-10-years-of-spreading-christmas-joy-to-underprivileged-children/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-13T11:26:22.000Z",
+      "summary": "The spirit of Christmas came alive at Adjiringanor as the Adjiringanor North Motorway Extension Residents Association marked the 10th anniversary of its annual Christmas charity project…",
+      "categories": [
+        "National",
+        "10 years",
+        "Adjiringanor North Motorway Extension Residents Association",
+        "Christmas joy"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "HACSA calls for support to expand Tech4Girls programme after training more than 350 girls",
       "link": "https://www.myjoyonline.com/hacsa-calls-for-support-to-expand-tech4girls-programme-after-training-more-than-350-girls/",
@@ -147,36 +176,6 @@ window.GDC_PAPERS = {
         "National",
         "Africa",
         "film",
-        "Mahama"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Republic Bank-JoyNews Habitat Fair: Last chance to explore great homeownership deals as exhibition ends today",
-      "link": "https://www.myjoyonline.com/republic-bank-joynews-habitat-fair-last-chance-to-explore-great-homeownership-deals-as-exhibition-ends-today/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-13T10:07:27.000Z",
-      "summary": "Vendors and exhibitors at the 2026 Republic Bank–JoyNews Habitat Fair have been urged to make the most of the final day of the exhibition as members of the public get one last opportunity…",
-      "categories": [
-        "National",
-        "Top Story",
-        "Habitat Fair",
-        "Republic Bank"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Mahama disappointed GH¢20m film fund remains undisbursed",
-      "link": "https://www.myjoyonline.com/mahama-disappointed-gh%c2%a220m-film-fund-remains-undisbursed/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-13T08:39:42.000Z",
-      "summary": "President John Dramani Mahama has questioned the Ghanaian film industry’s capacity to utilise government funding effectively. This follows what he describes as delays in disbursing the…",
-      "categories": [
-        "HP Entertainment 2",
-        "HP News 1",
-        "Movies",
-        "National",
-        "film fund",
         "Mahama"
       ],
       "site": "https://www.myjoyonline.com/"
