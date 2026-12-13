@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-13T23:30:46.941Z",
+  "updated": "2026-12-13T23:55:47.403Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Eurobond repayments of US$590m, US$580m due on January 2 and July 2, 2027",
+      "link": "https://www.myjoyonline.com/eurobond-repayments-of-us590m-us580m-due-on-january-2-and-july-2-2027/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-13T23:51:09.000Z",
+      "summary": "Eurobond repayments of US$590 million and US$580 million are due on January 2, 2027, and July 2, 2027, respectively. According to the Bank of Ghana, the government intends to pre-finance…"
+    },
     {
       "title": "T-bills: Government fails to meet target again; yields on 91-day and one-year bills surge",
       "link": "https://www.myjoyonline.com/t-bills-government-fails-to-meet-target-again-yields-on-91-day-and-one-year-bills-surge/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-09T17:30:58.000Z",
       "summary": "Ghana's monthly economic growth reached 6.3% in September 2026, up from 5.7% in 2025, according to Ghana Statistical Service data. The acceleration was spearheaded by services, particularly…"
-    },
-    {
-      "title": "MobileMoney Fintech Bets on Local Talent to Drive Financial Innovation",
-      "link": "https://thehighstreetjournal.com/mobilemoney-fintech-bets-on-local-talent-to-drive-financial-innovation/",
-      "source": "The High Street Journal",
-      "published": "2026-12-09T17:25:00.000Z",
-      "summary": "MobileMoney plans to sustain its Fintech Lab annually, investing in local technology talent to develop financial solutions, improve customer protection and strengthen innovation across…"
     }
   ]
 };

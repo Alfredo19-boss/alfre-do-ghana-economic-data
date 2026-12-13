@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-13T23:31:17.607Z",
+  "updated": "2026-12-13T23:56:17.251Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,23 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Eurobond repayments of US$590m, US$580m due on January 2 and July 2, 2027",
+      "link": "https://www.myjoyonline.com/eurobond-repayments-of-us590m-us580m-due-on-january-2-and-july-2-2027/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-13T23:51:09.000Z",
+      "summary": "Eurobond repayments of US$590 million and US$580 million are due on January 2, 2027, and July 2, 2027, respectively. According to the Bank of Ghana, the government intends to pre-finance…",
+      "categories": [
+        "Business",
+        "Economy",
+        "bilateral debt",
+        "BoG",
+        "DDEP",
+        "Eurobonds",
+        "Finance Ministry"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "T-bills: Government fails to meet target again; yields on 91-day and one-year bills surge",
       "link": "https://www.myjoyonline.com/t-bills-government-fails-to-meet-target-again-yields-on-91-day-and-one-year-bills-surge/",
@@ -119,20 +136,6 @@ window.GDC_PAPERS = {
         "Football",
         "Brighton",
         "Everton"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Mateta double helps Palace edge past Man United",
-      "link": "https://www.myjoyonline.com/mateta-double-helps-palace-edge-past-man-united/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-13T21:33:00.000Z",
-      "summary": "Manchester United remain in the Premier League relegation zone after Jean-Philippe Mateta's double secured a priceless victory for bottom club Crystal Palace.",
-      "categories": [
-        "Football",
-        "Crystal Palace",
-        "Jean-Philippe Mateta",
-        "Man United"
       ],
       "site": "https://www.myjoyonline.com/"
     },
