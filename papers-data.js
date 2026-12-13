@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-13T11:45:38.868Z",
+  "updated": "2026-12-13T11:50:39.164Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "ECG urges customers to adopt prudent electricity-use practices",
+      "link": "https://www.myjoyonline.com/ecg-urges-customers-to-adopt-prudent-electricity-use-practices/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-13T11:47:38.000Z",
+      "summary": "The Electricity Company of Ghana (ECG) is urging consumers in the Volta and Oti Regions to use electricity prudently to reduce pressure on the power distribution network, especially during…",
+      "categories": [
+        "Regional",
+        "Electricity Company of Ghana (ECG)",
+        "Ho Teaching Hospital"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
       "link": "https://www.myjoyonline.com/family-of-slain-chef-liang-jie-cai-calls-for-unity-as-rallies-honour-him-across-us/",
@@ -140,21 +153,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "GES warns education directors against unauthorised SLOAS training, GH¢75 fee collection",
-      "link": "https://www.myjoyonline.com/ges-warns-education-directors-against-unauthorised-sloas-training-gh%c2%a275-fee-collection/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-13T10:50:38.000Z",
-      "summary": "The Ghana Education Service (GES) has cautioned Regional, Metropolitan, Municipal and District Directors of Education against organising unauthorised training sessions on the Schools…",
-      "categories": [
-        "Education",
-        "National",
-        "Regional",
-        "GES",
-        "SLOAS"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Man sentenced to 10 years for snatching iPhone from Australian YouTuber at Ashaiman",
