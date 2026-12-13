@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-13T06:50:38.255Z",
+  "updated": "2026-12-13T07:40:38.011Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,18 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Big Ghun’s Vibes The Movie wins two awards at REFFA 2026",
+      "link": "https://www.myjoyonline.com/big-ghuns-vibes-the-movie-wins-two-awards-at-reffa-2026/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-13T07:35:49.000Z",
+      "summary": "Ghanaian filmmaker and rapper Nicholas Tetteh Nartey, popularly known as Big Ghun, has won two awards at the 2026 Regal Film Festival and Awards (REFFA) with his debut feature film, Vibes…",
+      "categories": [
+        "HP Entertainment 1",
+        "Movies"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Energy Minister John Jinapor donates GH¢100,000 to Damongo Nursing College, pledges administration block",
       "link": "https://www.myjoyonline.com/energy-minister-john-jinapor-donates-gh%c2%a2100000-to-damongo-nursing-college-pledges-administration-block/",
@@ -118,21 +130,6 @@ window.GDC_PAPERS = {
         "Ghana Premier League",
         "Samartex",
         "Vision FC"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "GRA’s Dr Desmond Bugbilla appointed to Pan-African AU Agenda 2063 Diplomatic Mission",
-      "link": "https://www.myjoyonline.com/gras-dr-desmond-bugbilla-appointed-to-pan-african-au-agenda-2063-diplomatic-mission/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-12T20:00:00.000Z",
-      "summary": "Dr Desmond Bugbilla of the Customs Division of the Ghana Revenue Authority (GRA) has been appointed a member of the Pan-African AU Agenda 2063 Diplomatic Mission.",
-      "categories": [
-        "National",
-        "News",
-        "Dr Desmond Bugbilla",
-        "GRA",
-        "Pan-African AU Agenda 2063 Diplomatic Mission"
       ],
       "site": "https://www.myjoyonline.com/"
     },
