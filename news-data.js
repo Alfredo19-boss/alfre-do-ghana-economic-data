@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-13T10:30:08.204Z",
+  "updated": "2026-12-13T10:35:10.065Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "ALX Alumni, Learners Create Nearly 62,000 Jobs Across Africa as Skills-Led Businesses Gain Ground",
+      "link": "https://thehighstreetjournal.com/alx-alumni-learners-create-nearly-62000-jobs-across-africa-as-skills-led-businesses-gain-ground/",
+      "source": "The High Street Journal",
+      "published": "2026-12-13T10:30:23.000Z",
+      "summary": "ALX Africa alumni and learners have created nearly 62,000 jobs and attracted over $7.4 million in capital, demonstrating how technology training and entrepreneurship can expand employment…"
+    },
     {
       "title": "Are Warnings About AI’s Dark Side Beginning to Materialise as Hackers Turn to Advanced Systems?",
       "link": "https://thehighstreetjournal.com/are-warnings-about-ais-dark-side-beginning-to-materialise-as-hackers-turn-to-advanced-systems/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-09T06:17:00.000Z",
       "summary": "President John Mahama has decried the poor maintenance of the Accra International Conference Centre (AICC), saying the government is spending significant amounts of money to rehabilitate…"
-    },
-    {
-      "title": "Mahama praises Ato Forson for paying workers’ SSNIT contributions in full",
-      "link": "https://www.myjoyonline.com/mahama-praises-ato-forson-for-paying-workers-ssnit-contributions-in-full/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T05:54:14.000Z",
-      "summary": "Speaking at the sod-cutting ceremony for the Accra Convention Centre, President Mahama credited the minister with ensuring that SSNIT had the funds to undertake projects such as the…"
     }
   ]
 };
