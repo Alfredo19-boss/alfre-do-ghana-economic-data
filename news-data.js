@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-13T11:10:06.925Z",
+  "updated": "2026-12-13T11:20:09.692Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Free Meter Testing Programme Targets Electricity Billing Accuracy and Business Confidence",
+      "link": "https://thehighstreetjournal.com/free-meter-testing-programme-targets-electricity-billing-accuracy-and-business-confidence/",
+      "source": "The High Street Journal",
+      "published": "2026-12-13T11:15:52.000Z",
+      "summary": "Ghana's free meter testing programme seeks to improve electricity billing accuracy, reduce disputes and strengthen business confidence through nationwide verification infrastructure…"
+    },
     {
       "title": "ALX Alumni, Learners Create Nearly 62,000 Jobs Across Africa as Skills-Led Businesses Gain Ground",
       "link": "https://thehighstreetjournal.com/alx-alumni-learners-create-nearly-62000-jobs-across-africa-as-skills-led-businesses-gain-ground/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "Ghana Business News",
       "published": "2026-12-09T07:03:08.000Z",
       "summary": "Dr John Pokoo, the Head of Programmes, Technology and Security at the Kofi Annan International Peacekeeping Training Centre (KAIPTC), has urged Ghana to exercise caution in its pursuit of…"
-    },
-    {
-      "title": "Mahama decries years of poor maintenance of AICC, admonishes SSNIT over new facility",
-      "link": "https://www.myjoyonline.com/mahama-decries-years-of-poor-maintenance-of-aicc-admonishes-ssnit-over-new-facility/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T06:17:00.000Z",
-      "summary": "President John Mahama has decried the poor maintenance of the Accra International Conference Centre (AICC), saying the government is spending significant amounts of money to rehabilitate…"
     }
   ]
 };
