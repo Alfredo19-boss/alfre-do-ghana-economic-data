@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-13T11:35:38.924Z",
+  "updated": "2026-12-13T11:40:38.530Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Mahama to deliver presidential keynote address at APD 2027",
+      "link": "https://www.myjoyonline.com/mahama-to-deliver-presidential-keynote-address-at-apd-2027/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-13T11:36:00.000Z",
+      "summary": "President John Dramani Mahama is expected to deliver the Presidential Keynote Address at the fifth edition of the Africa Prosperity Dialogues (APD 2027), scheduled for January 13 to 15…",
+      "categories": [
+        "News",
+        "APD 2027",
+        "Mahama"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "500 applications and no luck: A top student’s battle to find a job in China",
       "link": "https://www.myjoyonline.com/500-applications-and-no-luck-a-top-students-battle-to-find-a-job-in-china/",
@@ -154,19 +167,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "UBIDS to establish 4 computer labs after valedictorian’s appeal on Day 2 of 5th Congregation",
-      "link": "https://www.myjoyonline.com/ubids-to-establish-4-computer-labs-after-valedictorians-appeal-on-day-2-of-5th-congregation/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-13T10:47:46.000Z",
-      "summary": "Management of the University of Business and Integrated Development Studies (UBIDS) has initiated processes to establish four state-of-the-art computer laboratories for the Faculty of…",
-      "categories": [
-        "Education",
-        "Lab",
-        "UBIDS"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "BoG urged to probe merchants charging extra fees for mobile money payments",
