@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-13T06:45:08.092Z",
+  "updated": "2026-12-13T06:50:07.481Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -15,12 +15,47 @@ window.GDC_NEWS = {
   "log": [
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (not an RSS/Atom feed)",
-    "The High Street Journal: failed (HTTP 403)",
+    "The High Street Journal: 10/10 stories",
     "Ghana Business News: 2/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Mahama Invites Diaspora to Tap Into Phase Two of ‘Nkoko Nkitinkiti’ and Northern Guinea Fowl Outgrower Scheme",
+      "link": "https://thehighstreetjournal.com/mahama-invites-diaspora-to-tap-into-phase-two-of-nkoko-nkitinkiti-and-northern-guinea-fowl-outgrower-scheme/",
+      "source": "The High Street Journal",
+      "published": "2026-12-13T05:05:00.000Z",
+      "summary": "President Mahama announced major port, rail, and STC fleet expansions alongside new poultry and guinea fowl investment opportunities for the diaspora."
+    },
+    {
+      "title": "GH¢209.7M LOST TO CYBERCRIME IN NINE MONTHS: GHANA’S DIGITAL ECONOMY FACES A GROWING TRUST CRISIS",
+      "link": "https://thehighstreetjournal.com/gh%c2%a2209-7-million-lost-to-cybercrime-in-nine-months-ghanas-digital-economy-faces-a-growing-trust-crisis/",
+      "source": "The High Street Journal",
+      "published": "2026-12-13T05:04:00.000Z",
+      "summary": "Ghana's digital economy is expanding, but rising cybercrime losses are threatening consumer confidence, financial security and the future of digital transactions."
+    },
+    {
+      "title": "HOLLYWOOD’S AFRICAN OPPORTUNITY: CAN THE CONTINENT TURN GLOBAL FILM PRODUCTIONS INTO BILLIONS IN ECONOMIC VALUE?",
+      "link": "https://thehighstreetjournal.com/hollywoods-african-opportunity-can-the-continent-turn-global-film-productions-into-billions-in-economic-value/",
+      "source": "The High Street Journal",
+      "published": "2026-12-13T05:03:00.000Z",
+      "summary": "Hollywood's growing interest in African stories presents a major economic opportunity, but can the continent turn global film productions into lasting investment, jobs and business growth?"
+    },
+    {
+      "title": "AFRICAN MUSIC IS GOING GLOBAL, BUT WHO IS MAKING THE MONEY? THE ECONOMICS BEHIND THE CONTINENT’S MUSICAL EXPANSION",
+      "link": "https://thehighstreetjournal.com/african-music-is-going-global-but-who-is-making-the-money-the-economics-behind-the-continents-musical-expansion/",
+      "source": "The High Street Journal",
+      "published": "2026-12-13T05:01:00.000Z",
+      "summary": "African music is winning international recognition, but the real economic test is whether global popularity can translate into sustainable revenue, stronger music businesses and greater…"
+    },
+    {
+      "title": "BEYOND FAME: HOW CELEBRITY IMAGE IS SHAPING GHANA’S MULTI-MILLION-DOLLAR ADVERTISING BUSINESS",
+      "link": "https://thehighstreetjournal.com/beyond-fame-how-celebrity-image-is-shaping-ghanas-multi-million-dollar-advertising-business/",
+      "source": "The High Street Journal",
+      "published": "2026-12-13T05:00:00.000Z",
+      "summary": "As celebrity endorsements become big business, questions are emerging about how public image, personal identity and brand reputation influence commercial opportunities in Ghana."
+    },
     {
       "title": "Republic Bank–JoyNews Habitat Fair records massive turnout, strong sales on Day 2",
       "link": "https://www.myjoyonline.com/republic-bank-joynews-habitat-fair-records-massive-turnout-strong-sales-on-day-2/",
@@ -1035,41 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-09T05:05:00.000Z",
       "summary": "Northern Ghana is targeting 175,000 jobs through proposed agro-ecological parks covering 201,000 hectares, alongside major investments in irrigation, agricultural processing, logistics and…"
-    },
-    {
-      "title": "Gov’t Allocates GH¢8.48bn to Roads Ministry for 2027 Infrastructure Development",
-      "link": "https://thehighstreetjournal.com/ghana-allocates-gh%c2%a28-48bn-to-roads-ministry-for-2027-infrastructure-development/",
-      "source": "The High Street Journal",
-      "published": "2026-12-09T05:03:00.000Z",
-      "summary": "Parliament has approved GH¢8.48 billion for the Ministry of Roads and Highways for 2027, with a significant portion expected to support road construction, rehabilitation and maintenance…"
-    },
-    {
-      "title": "Ghana’s Mining Reclamation Gaps Threaten Deep-Sea Gold Exploration Ambitions",
-      "link": "https://thehighstreetjournal.com/ghanas-mining-reclamation-gaps-threaten-deep-sea-gold-exploration-ambitions/",
-      "source": "The High Street Journal",
-      "published": "2026-12-09T05:02:00.000Z",
-      "summary": "Ghana’s unresolved mining pollution and weak reclamation practices are raising concerns about offshore gold exploration, with KAIPTC warning that marine ecosystems could face significant…"
-    },
-    {
-      "title": "Will Stone-Covered Road Medians Worsen Flood Risks When Rains Return?",
-      "link": "https://thehighstreetjournal.com/will-stone-covered-road-medians-worsen-flood-risks-when-rains-return/",
-      "source": "The High Street Journal",
-      "published": "2026-12-09T05:01:00.000Z",
-      "summary": "Architect Tony Yaw Asare warns that replacing greenery with impermeable stone coverings could increase surface runoff and place additional pressure on Accra’s already strained drainage…"
-    },
-    {
-      "title": "WHO, UN University Partner to Strengthen Climate-Resilient Health Systems",
-      "link": "https://thehighstreetjournal.com/who-un-university-partner-to-strengthen-climate-resilient-health-systems/",
-      "source": "The High Street Journal",
-      "published": "2026-12-09T05:00:00.000Z",
-      "summary": "WHO and UNU Global Health have signed a three-year partnership to strengthen research, institutional capacity and health systems' preparedness for climate-related threats across the Eastern…"
-    },
-    {
-      "title": "FAO Calls for Sustained Investment in Agriculture as Global Development Funding Tightens",
-      "link": "https://thehighstreetjournal.com/fao-calls-for-sustained-investment-in-agriculture-as-global-development-funding-tightens/",
-      "source": "The High Street Journal",
-      "published": "2026-12-09T05:00:00.000Z",
-      "summary": "The FAO is seeking sustained agricultural financing and stronger partnerships as Ghana hosts global discussions on food security, climate resilience, value chain investment and agrifood…"
     }
   ]
 };
