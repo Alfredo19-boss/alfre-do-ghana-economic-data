@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-13T10:25:36.238Z",
+  "updated": "2026-12-13T10:30:38.355Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -57,7 +57,11 @@ window.GDC_PAPERS = {
       "summary": "President John Dramani Mahama has questioned the Ghanaian film industry’s capacity to utilise government funding effectively. This follows what he describes as delays in disbursing the…",
       "categories": [
         "HP Entertainment 2",
-        "Movies"
+        "HP News 1",
+        "Movies",
+        "National",
+        "film fund",
+        "Mahama"
       ],
       "site": "https://www.myjoyonline.com/"
     },
