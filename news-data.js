@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-13T12:10:08.809Z",
+  "updated": "2026-12-13T22:35:47.328Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -15,12 +15,82 @@ window.GDC_NEWS = {
   "log": [
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (not an RSS/Atom feed)",
-    "The High Street Journal: failed (HTTP 403)",
+    "The High Street Journal: 10/10 stories",
     "Ghana Business News: 0/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Ghana’s $1 Billion Burkina Faso Trade Drives Push for Faster Cargo Transit",
+      "link": "https://thehighstreetjournal.com/ghanas-1-billion-burkina-faso-trade/",
+      "source": "The High Street Journal",
+      "published": "2026-12-13T20:00:00.000Z",
+      "summary": "Ghana is seeking to strengthen its position as a trade gateway for landlocked Burkina Faso through a proposed inland container terminal at Paga, a project President John Dramani Mahama says…"
+    },
+    {
+      "title": "Republic Bank–JoyNews Habitat Fair closes after 3 days of massive patronage, strong sales and business deals",
+      "link": "https://www.myjoyonline.com/republic-bank-joynews-habitat-fair-closes-after-3-days-of-massive-patronage-strong-sales-and-business-deals/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-13T18:29:37.000Z",
+      "summary": "The 2026 Republic Bank–JoyNews Habitat Fair has ended successfully after three days of massive patronage, strong sales and fruitful business engagements, bringing together exhibitors and…"
+    },
+    {
+      "title": "FAO Director-General visits cocoa, fisheries facilities in Ghana, pays tribute to country’s first president",
+      "link": "https://www.myjoyonline.com/fao-director-general-visits-cocoa-fisheries-facilities-in-ghana-pays-tribute-to-countrys-first-president/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-13T18:24:02.000Z",
+      "summary": "The Food and Agriculture Organization (FAO) Director-General Qu Dongyu on Thursday wrapped up a four-day visit to Ghana during which he made chocolate, met with several ministers, visited a…"
+    },
+    {
+      "title": "SEC Moves To Make Capital Market Resilient Against Cyber Attacks",
+      "link": "https://thehighstreetjournal.com/sec-moves-to-make-capital-market-resilient-against-cyber-attacks/",
+      "source": "The High Street Journal",
+      "published": "2026-12-13T18:00:45.000Z",
+      "summary": "The SEC says it is stepping up efforts to strengthen cybersecurity across the capital market following recent attacks that affected market operators."
+    },
+    {
+      "title": "Ghana’s Palm Oil Expansion Faces Living Wage Challenge as 71% of Workers Earn Below Decent Income Threshold",
+      "link": "https://thehighstreetjournal.com/ghanas-palm-oil-expansion-faces-living-wage-challenge-as-71-of-workers-earn-below-decent-income-threshold/",
+      "source": "The High Street Journal",
+      "published": "2026-12-13T17:00:44.000Z",
+      "summary": "A new study exposes Ghana's oil palm industry's living wage gap, raising concerns about workforce welfare, productivity, employment security and the sustainability of agricultural expansion…"
+    },
+    {
+      "title": "Ghana Detects 645 Safety Deficiencies on 129 Vessels, Raising Maritime Trade Concerns",
+      "link": "https://thehighstreetjournal.com/ghana-detects-645-safety-deficiencies-on-129-vessels-raising-maritime-trade-concerns/",
+      "source": "The High Street Journal",
+      "published": "2026-12-13T16:00:17.000Z",
+      "summary": "Ghana detected 645 deficiencies on 129 vessels in 2025, highlighting maritime safety risks and the importance of stronger enforcement in protecting trade, port infrastructure and business…"
+    },
+    {
+      "title": "ECOWAS Summit Puts Single Currency, Trade Integration and Regional Financing in Focus",
+      "link": "https://thehighstreetjournal.com/ecowas-summit-puts-single-currency-trade-integration-and-regional-financing-in-focus/",
+      "source": "The High Street Journal",
+      "published": "2026-12-13T15:00:08.000Z",
+      "summary": "ECOWAS leaders are reviewing regional economic integration, the proposed ECO currency, institutional financing and trade relations, as President Mahama pushes dialogue to preserve…"
+    },
+    {
+      "title": "Kofi Adams visits Republic Bank-JoyNews Habitat Fair as exhibition opens to the public",
+      "link": "https://www.myjoyonline.com/kofi-adams-visits-republic-bank-joynews-habitat-fair-as-exhibition-opens-to-the-public/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-13T14:14:44.000Z",
+      "summary": "Sports and Recreation Minister Kofi Adams has been spotted at the 2026 Republic Bank–JoyNews Habitat Fair, as the three-day exhibition continues to attract attention from prospective…"
+    },
+    {
+      "title": "AGI Pushes Strategic Planning and Accountability as Key Drivers of SME Growth",
+      "link": "https://thehighstreetjournal.com/agi-pushes-strategic-planning-and-accountability-as-key-drivers-of-sme-growth/",
+      "source": "The High Street Journal",
+      "published": "2026-12-13T14:00:08.000Z",
+      "summary": "AGI is urging SMEs to strengthen strategic planning, goal setting and accountability, arguing that effective execution, workforce development and management systems are essential for…"
+    },
+    {
+      "title": "Ghana’s 5G Ambitions Face a Test as Network Challenges Persist",
+      "link": "https://thehighstreetjournal.com/ghanas-5g-ambitions-face-a-test-as-network-challenges-persist/",
+      "source": "The High Street Journal",
+      "published": "2026-12-13T13:00:55.000Z",
+      "summary": "Persistent network disruptions, mobile money fraud and connectivity gaps raise concerns about the telecommunications sector’s readiness for 5G expansion."
+    },
     {
       "title": "Tema Needs a 5th Berth as Its Attractiveness Triggers Surge in Cargo and Congestion- Mahama",
       "link": "https://thehighstreetjournal.com/tema-needs-a-5th-berth-as-its-attractiveness-triggers-surge-in-cargo-and-congestion-mahama/",
@@ -1000,76 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-09T15:59:42.000Z",
       "summary": "Despite an improvement in their asset quality, the financial intermediaries are mindful of the risk profile of borrowers and their ability to repay their loans."
-    },
-    {
-      "title": "New Cattle Market to Strengthen Ashaiman’s Livestock Trade and Revenue Base",
-      "link": "https://thehighstreetjournal.com/new-cattle-market-to-strengthen-ashaimans-livestock-trade-and-revenue-base/",
-      "source": "The High Street Journal",
-      "published": "2026-12-09T15:06:02.000Z",
-      "summary": "Ashaiman plans a cattle market and livestock ranch in its Industrial Development Area to retain local trade, support businesses, improve land use and strengthen municipal economic activity."
-    },
-    {
-      "title": "Beyond the classroom: Schools Farms Initiative seeks to give SHS students an alternative to galamsey",
-      "link": "https://www.myjoyonline.com/beyond-the-classroom-schools-farms-initiative-seeks-to-give-shs-students-an-alternative-to-galamsey/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T14:48:43.000Z",
-      "summary": "The National Schools Farms Initiative is expected to give Senior High School (SHS) students practical farming skills that could help them earn a living after completing school, while also…"
-    },
-    {
-      "title": "‘Men can apply’: Women’s Development Bank opens recruitment for multiple roles",
-      "link": "https://www.myjoyonline.com/men-can-apply-womens-development-bank-opens-recruitment-for-multiple-roles/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T14:24:26.000Z",
-      "summary": "The Women’s Development Bank has opened applications for operational and support staff ahead of its planned operations in 2027, with the government clarifying that the recruitment exercise…"
-    },
-    {
-      "title": "University of Ghana’s Greenchip Advisers crowned champions of the 2026 National Stock Pitch Competition",
-      "link": "https://www.myjoyonline.com/university-of-ghanas-greenchip-advisers-crowned-champions-of-the-2026-national-stock-pitch-competition/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T13:59:55.000Z",
-      "summary": "Greenchip Advisers, representing the University of Ghana, have emerged as champions of the 2026 National Stock Pitch Competition following a keenly contested event that showcased the…"
-    },
-    {
-      "title": "DNA Results Can Wait, Prosecution Need Not – Amanda Clinton on Obuasi SHTS Case",
-      "link": "https://thehighstreetjournal.com/dna-results-can-wait-prosecution-need-not-amanda-clinton-on-obuasi-shts-case/",
-      "source": "The High Street Journal",
-      "published": "2026-12-09T13:12:26.000Z",
-      "summary": "Legal practitioner Amanda Clinton backs the Attorney General’s move to prosecute the dismissed Obuasi SHTS headmaster, stressing that criminal proceedings need not await DNA results."
-    },
-    {
-      "title": "Ghana, Netherlands Deepen Strategic Cooperation With $100m Education and Agriculture Partnership",
-      "link": "https://thehighstreetjournal.com/ghana-netherlands-deepen-strategic-cooperation-with-100m-education-and-agriculture-partnership/",
-      "source": "The High Street Journal",
-      "published": "2026-12-09T12:00:00.000Z",
-      "summary": "President Mahama’s official visit to the Netherlands has secured commitments spanning cultural restitution, drug trafficking, food security, port modernisation and international financial…"
-    },
-    {
-      "title": "Engineers call for competitive energy procurement processes to boost investor confidence",
-      "link": "https://www.myjoyonline.com/engineers-call-for-competitive-energy-procurement-processes-to-boost-investor-confidence/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T11:48:08.000Z",
-      "summary": "A former Deputy Chief Executive in Charge of Engineering and Operations at the Volta River Authority (VRA), Ing. Emmanuel Dankwa Osafo, is calling for competitive procurement practices in…"
-    },
-    {
-      "title": "Ghana’s economy expands 6.9% in Q3 2026, driven by services and industry",
-      "link": "https://www.myjoyonline.com/ghanas-economy-expands-6-9-in-q3-2026-driven-by-services-and-industry/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T11:26:09.000Z",
-      "summary": "Ghana’s economy grew by 6.9% in the third quarter of 2026, up from 5.3% recorded during the same period in 2025, largely driven by stronger performances in the services and industry…"
-    },
-    {
-      "title": "World Bank-backed Guarantees to Unlock Lending for Ghanaian SMEs",
-      "link": "https://thehighstreetjournal.com/world-bank-backed-guarantees-to-unlock-lending-for-ghanaian-smes/",
-      "source": "The High Street Journal",
-      "published": "2026-12-09T11:06:55.000Z",
-      "summary": "A US$333 million World Bank-backed guarantee arrangement will free up capital for FirstRand subsidiaries, including FNB Ghana, to expand lending to smaller businesses."
-    },
-    {
-      "title": "Government plans solar-powered EV charging stations across Ghana – Jinapor",
-      "link": "https://www.myjoyonline.com/government-plans-solar-powered-ev-charging-stations-across-ghana-jinapor/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T09:02:47.000Z",
-      "summary": "The government is developing plans to integrate electric vehicle (EV) charging infrastructure with solar power solutions as part of efforts to accelerate Ghana’s transition to cleaner…"
     }
   ]
 };

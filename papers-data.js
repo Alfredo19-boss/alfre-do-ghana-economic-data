@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-13T12:10:40.203Z",
+  "updated": "2026-12-13T22:36:19.927Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,117 +21,119 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
-      "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
-      "link": "https://www.myjoyonline.com/serbia-explosion-survivors-describe-waking-to-screams-and-blasts-rocking-homes/",
+      "title": "Burnham rejects claims his Man City dealings look ‘dodgy’",
+      "link": "https://www.myjoyonline.com/burnham-rejects-claims-his-man-city-dealings-look-dodgy/",
       "source": "MyJoyOnline",
-      "published": "2026-12-13T12:08:16.000Z",
-      "summary": "Witnesses to a deadly blast at an explosives factory in Serbia have told the BBC how they woke to screams and explosions shattering their windows early on Saturday, leaving some survivors…",
+      "published": "2026-12-13T21:53:00.000Z",
+      "summary": "Andy Burnham has said he has acted with “full transparency” in declaring the 54 events he attended involving Manchester City during his time as the Mayor of Greater Manchester. Speaking to…",
       "categories": [
+        "Football",
         "International",
-        "Explosion",
-        "Serbia"
+        "Andy Burnham",
+        "Man City"
       ],
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
-      "link": "https://www.myjoyonline.com/blast-at-serbia-explosives-factory-kills-11-and-injures-more-than-1700/",
+      "title": "Brighton hold off Everton to end winless run",
+      "link": "https://www.myjoyonline.com/brighton-hold-off-everton-to-end-winless-run/",
       "source": "MyJoyOnline",
-      "published": "2026-12-13T12:03:32.000Z",
-      "summary": "At least 11 people have been killed and 1,772 injured in a massive overnight blast at a Serbian explosives factory near the capital Belgrade, local officials have said.",
+      "published": "2026-12-13T21:44:00.000Z",
+      "summary": "Pascal Gross and Charalampos Kostoulas were on target as Brighton ended a four-match winless streak in the Premier League with a deserved victory over a tepid Everton.",
       "categories": [
-        "International",
-        "Explosives",
-        "Serbia"
+        "Football",
+        "Brighton",
+        "Everton"
       ],
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
-      "link": "https://www.myjoyonline.com/canada-and-india-will-cut-or-eliminate-most-bilateral-tariffs-carney-says/",
+      "title": "Mateta double helps Palace edge past Man United",
+      "link": "https://www.myjoyonline.com/mateta-double-helps-palace-edge-past-man-united/",
       "source": "MyJoyOnline",
-      "published": "2026-12-13T11:58:07.000Z",
-      "summary": "Canada and India have reached a milestone in their trade relationship, their leaders said on Saturday, as they concluded negotiations on an agreement to cut or wipe out tariffs on almost…",
+      "published": "2026-12-13T21:33:00.000Z",
+      "summary": "Manchester United remain in the Premier League relegation zone after Jean-Philippe Mateta's double secured a priceless victory for bottom club Crystal Palace.",
       "categories": [
-        "International",
-        "Canada",
-        "Carney",
-        "India"
+        "Football",
+        "Crystal Palace",
+        "Jean-Philippe Mateta",
+        "Man United"
       ],
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
-      "link": "https://www.myjoyonline.com/ex-catalan-president-renews-independence-call-after-returning-to-spain-from-exile/",
+      "title": "Photos: A night of carols, celebration at Joy FM’s 2026 Nine Lessons and Carols",
+      "link": "https://www.myjoyonline.com/photos-a-night-of-carols-celebration-at-joy-fms-2026-nine-lessons-and-carols/",
       "source": "MyJoyOnline",
-      "published": "2026-12-13T11:53:38.000Z",
-      "summary": "The former separatist leader of the Catalonia region, Carles Puigdemont, has renewed his call for independence after returning to Spain following nine years in self-imposed exile.",
+      "published": "2026-12-13T21:29:19.000Z",
+      "summary": "Joy FM brought the Christmas spirit alive with its 2026 Festival of Nine Lessons and Carols, an evening of scripture readings, soulful choral performances, spoken-word poetry and laughter…",
       "categories": [
-        "International",
-        "Carles Puigdemont",
-        "Exile",
-        "Spain"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Belgium’s prime minister resigns after failed budget negotiations",
-      "link": "https://www.myjoyonline.com/belgiums-prime-minister-resigns-after-failed-budget-negotiations/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-13T11:50:25.000Z",
-      "summary": "The royal palace said on Saturday that King Philippe had accepted the resignation and the government had been asked to continue handling day-to-day affairs, meaning De Wever will remain in…",
-      "categories": [
-        "International",
-        "Belgium",
-        "Resign"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "ECG urges customers to adopt prudent electricity-use practices",
-      "link": "https://www.myjoyonline.com/ecg-urges-customers-to-adopt-prudent-electricity-use-practices/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-13T11:47:38.000Z",
-      "summary": "The Electricity Company of Ghana (ECG) is urging consumers in the Volta and Oti Regions to use electricity prudently to reduce pressure on the power distribution network, especially during…",
-      "categories": [
-        "Regional",
-        "Electricity Company of Ghana (ECG)",
-        "Ho Teaching Hospital"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
-      "link": "https://www.myjoyonline.com/family-of-slain-chef-liang-jie-cai-calls-for-unity-as-rallies-honour-him-across-us/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-13T11:42:16.000Z",
-      "summary": "Hundreds of thousands of people marched across the US on Saturday to protest the killing of a Chinese immigrant chef in a New York subway attack.",
-      "categories": [
-        "International",
-        "Family",
-        "Liang Jie Cai",
-        "US"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Mahama to deliver presidential keynote address at APD 2027",
-      "link": "https://www.myjoyonline.com/mahama-to-deliver-presidential-keynote-address-at-apd-2027/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-13T11:36:00.000Z",
-      "summary": "President John Dramani Mahama is expected to deliver the Presidential Keynote Address at the fifth edition of the Africa Prosperity Dialogues (APD 2027), scheduled for January 13 to 15…",
-      "categories": [
+        "National",
         "News",
-        "APD 2027",
-        "Mahama"
+        "Joy FM's 2026 Nine Lessons and Carols"
       ],
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Two killed, hundreds injured in gas tanker explosion",
-      "link": "https://www.graphic.com.gh/news/general-news/two-killed-hundreds-injured-in-gas-tanker-explosion.html",
+      "title": "Kane wins BBC Sports Personality of the Year 2026",
+      "link": "https://www.myjoyonline.com/kane-wins-bbc-sports-personality-of-the-year-2026/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-13T21:25:00.000Z",
+      "summary": "England captain Harry Kane has been named BBC Sports Personality of the Year 2026.",
+      "categories": [
+        "Football",
+        "BBC Sports Personality of the Year 2026",
+        "Harry Kane"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Barcelona put six past struggling Malaga in La Liga",
+      "link": "https://www.myjoyonline.com/barcelona-put-six-past-struggling-malaga-in-la-liga/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-13T21:16:00.000Z",
+      "summary": "Fermin Lopez and Gabriel Jesus both scored twice as Barcelona demolished bottom club Malaga to go 11 points clear at the top of La Liga.",
+      "categories": [
+        "Football",
+        "Barcelona",
+        "La Liga",
+        "Malaga"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Republic Bank–JoyNews Habitat Fair: A look back in pictures",
+      "link": "https://www.myjoyonline.com/republic-bank-joynews-habitat-fair-a-look-back-in-pictures/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-13T20:55:59.000Z",
+      "summary": "Three days of business, innovation and homeownership opportunities! The 2026 Republic Bank–JoyNews Habitat Fair brought together more than 85 exhibitors and hundreds of visitors at the…",
+      "categories": [
+        "HP News 9",
+        "National",
+        "Photo Story",
+        "Republic Bank–JoyNews Habitat Fair"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Joy FM Festival of Nine Lessons and Carols 2026 celebrates Christmas with scripture, music and poetry",
+      "link": "https://www.myjoyonline.com/joy-fm-festival-of-nine-lessons-and-carols-2026-celebrates-christmas-with-scripture-music-and-poetry/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-13T20:20:48.000Z",
+      "summary": "Joy FM has brought the Christmas spirit alive with its 2026 Festival of Nine Lessons and Carols, an engaging evening of scripture readings, choral performances, spoken-word poetry and…",
+      "categories": [
+        "Events",
+        "HP News 1",
+        "National",
+        "Joy FM Festival of Nine Lessons and Carols 2026"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Adabraka: Police arrest four over alleged unlicensed production of Akpeteshie-ethanol alcoholic beverages",
+      "link": "https://www.graphic.com.gh/news/general-news/adabraka-police-arrest-four-over-alleged-unlicensed-production-of-akpeteshie-ethanol-alcoholic-beverages.html",
       "source": "Daily Graphic",
-      "published": "2026-12-13T11:02:51.000Z",
+      "published": "2026-12-13T20:02:56.000Z",
       "summary": "",
       "categories": [
         "General News"
@@ -139,10 +141,10 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Two arrested after Police intercept vehicle with 1,522 cannabis slabs",
-      "link": "https://www.graphic.com.gh/news/general-news/two-arrested-after-police-intercept-vehicle-with-1-522-cannabis-slabs.html",
+      "title": "Police arrest 24, seize suspected narcotics in operations at Teshie, Nungua and Labadi",
+      "link": "https://www.graphic.com.gh/news/general-news/police-arrest-19-seize-suspected-drugs-in-teshie-raids.html",
       "source": "Daily Graphic",
-      "published": "2026-12-13T10:54:23.000Z",
+      "published": "2026-12-13T19:43:20.000Z",
       "summary": "",
       "categories": [
         "General News"
@@ -150,10 +152,10 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Man sentenced to 10 years for snatching iPhone from Australian YouTuber at Ashaiman",
-      "link": "https://www.graphic.com.gh/news/general-news/man-sentenced-to-10-years-for-snatching-iphone-from-australian-youtuber-at-ashaiman.html",
+      "title": "Ghana Medical Trust Fund begins construction of Western North's first medical oxygen plant",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-medical-trust-fund-begins-construction-of-western-norths-first-medical-oxygen-plant.html",
       "source": "Daily Graphic",
-      "published": "2026-12-13T10:47:46.000Z",
+      "published": "2026-12-13T19:40:01.000Z",
       "summary": "",
       "categories": [
         "General News"
@@ -161,10 +163,10 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "BoG urged to probe merchants charging extra fees for mobile money payments",
-      "link": "https://www.graphic.com.gh/news/general-news/bog-urged-to-probe-merchants-charging-extra-fees-for-mobile-money-payments.html",
+      "title": "President Mahama pushes ECOWAS to scrap yellow fever card for travel",
+      "link": "https://www.graphic.com.gh/news/general-news/president-mahama-pushes-ecowas-to-scrap-yellow-fever-card-for-travel.html",
       "source": "Daily Graphic",
-      "published": "2026-12-13T10:40:04.000Z",
+      "published": "2026-12-13T19:08:51.000Z",
       "summary": "",
       "categories": [
         "General News"
@@ -172,32 +174,10 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "NDC Youth Organiser Election: Saankara defeats Okai Mintah by 160 votes",
-      "link": "https://www.graphic.com.gh/news/politics/ndc-youth-organiser-election-saankara-defeats-okai-mintah-by-160-votes.html",
+      "title": "NACOC arrests Nigerian national with 22.75kg of suspected cocaine",
+      "link": "https://www.graphic.com.gh/news/general-news/nacoc-arrests-nigerian-national-with-22-75kg-of-suspected-cocaine.html",
       "source": "Daily Graphic",
-      "published": "2026-12-12T19:09:04.000Z",
-      "summary": "",
-      "categories": [
-        "Politics"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Abigail Elorm Akwambea Mensah elected NDC National Women's Organiser",
-      "link": "https://www.graphic.com.gh/news/politics/abigail-elorm-akwambea-mensah-elected-ndc-national-womens-organiser.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-12T18:58:12.000Z",
-      "summary": "",
-      "categories": [
-        "Politics"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "141 new officer cadets graduate from Ghana National Fire Service Academy",
-      "link": "https://www.graphic.com.gh/news/general-news/141-new-officer-cadets-graduate-from-ghana-national-fire-service-academy.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-12T18:45:46.000Z",
+      "published": "2026-12-13T16:14:37.000Z",
       "summary": "",
       "categories": [
         "General News"
@@ -205,10 +185,32 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Ministry of Defence assures political neutrality of armed forces after claims of soldier deployment to NDC polls",
-      "link": "https://www.graphic.com.gh/news/general-news/ministry-of-defence-assures-political-neutrality-of-armed-forces-after-claims-of-soldier-deployment-to-ndc-polls.html",
+      "title": "Ghana to earn millions from verified reductions in deforestation",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-to-earn-millions-from-verified-reductions-in-deforestation.html",
       "source": "Daily Graphic",
-      "published": "2026-12-12T18:09:22.000Z",
+      "published": "2026-12-13T15:43:26.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "'The money is still sitting in your fund': Mahama expresses disappointment over undisbursed film fund",
+      "link": "https://www.graphic.com.gh/news/general-news/the-money-is-still-sitting-in-your-fund-mahama-expresses-disappointment-over-undisbursed-film-fund.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-13T14:12:24.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "President Mahama renews call for ECOWAS-AES reconciliation and dialogue at Abuja summit",
+      "link": "https://www.graphic.com.gh/news/general-news/president-mahama-renews-call-for-ecowas-aes-reconciliation-and-dialogue-at-abuja-summit.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-13T13:34:14.000Z",
       "summary": "",
       "categories": [
         "General News"
