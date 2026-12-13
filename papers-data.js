@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-13T10:10:37.108Z",
+  "updated": "2026-12-13T10:15:37.697Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -28,6 +28,7 @@ window.GDC_PAPERS = {
       "summary": "Vendors and exhibitors at the 2026 Republic Bank–JoyNews Habitat Fair have been urged to make the most of the final day of the exhibition as members of the public get one last opportunity…",
       "categories": [
         "National",
+        "Top Story",
         "Habitat Fair",
         "Republic Bank"
       ],
@@ -42,6 +43,19 @@ window.GDC_PAPERS = {
       "categories": [
         "HP Entertainment 2",
         "Movies"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Amin Adam challenges NDC to explain why Ghana’s reserves have fallen to 4.4 months of import cover",
+      "link": "https://www.myjoyonline.com/amin-adam-challenges-ndc-to-explain-why-ghanas-reserves-have-fallen-to-4-4-months-of-import-cover/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-13T08:09:00.000Z",
+      "summary": "Former Finance Minister Dr Mohammed Amin Adam has challenged the governing National Democratic Congress (NDC) to explain the decline in Ghana’s gross international reserves, which he says…",
+      "categories": [
+        "National",
+        "Amin Adam",
+        "Government"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -109,21 +123,6 @@ window.GDC_PAPERS = {
         "Chris Wilder",
         "Jordan Ayew",
         "Sheffield United"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Two dead, about 100 injured in tanker explosion and fire at Jema",
-      "link": "https://www.myjoyonline.com/two-dead-about-100-injured-in-tanker-explosion-and-fire-at-jema/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-12T22:16:25.000Z",
-      "summary": "Two people have died and about 100 others sustained injuries after a tanker explosion triggered a major fire outbreak near the Jema Market in the Kintampo South District of the Bono East…",
-      "categories": [
-        "HP News 1",
-        "Regional",
-        "Fuel tanker explosion",
-        "Jema",
-        "Kintampo South"
       ],
       "site": "https://www.myjoyonline.com/"
     },
