@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-13T10:50:37.082Z",
+  "updated": "2026-12-13T10:55:37.760Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,18 +21,56 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
-      "title": "Ford driver killed in collision with HOWO trailer on Komenda–Takoradi Highway",
+      "title": "Two arrested after Police intercept vehicle with 1,522 cannabis slabs",
+      "link": "https://www.graphic.com.gh/news/general-news/two-arrested-after-police-intercept-vehicle-with-1-522-cannabis-slabs.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-13T10:54:23.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "GES warns education directors against unauthorised SLOAS training, GH¢75 fee collection",
+      "link": "https://www.myjoyonline.com/ges-warns-education-directors-against-unauthorised-sloas-training-gh%c2%a275-fee-collection/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-13T10:50:38.000Z",
+      "summary": "The Ghana Education Service (GES) has cautioned Regional, Metropolitan, Municipal and District Directors of Education against organising unauthorised training sessions on the Schools…",
+      "categories": [
+        "Education",
+        "National",
+        "Regional",
+        "GES",
+        "SLOAS"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ford driver killed in collision with trailer on Komenda–Takoradi Highway",
       "link": "https://www.myjoyonline.com/ford-driver-killed-in-collision-with-howo-trailer-on-komenda-takoradi-highway/",
       "source": "MyJoyOnline",
       "published": "2026-12-13T10:49:05.000Z",
       "summary": "A driver has been killed in a fatal road accident involving a Ford vehicle and a HOWO trailer on the Komenda–Takoradi Highway near Komenda Asemasa No. 1 in the Central Region.",
       "categories": [
+        "HP News 8",
         "Regional",
         "Ford",
         "HOWO",
         "Komenda–Takoradi Highway"
       ],
       "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Man sentenced to 10 years for snatching iPhone from Australian YouTuber at Ashaiman",
+      "link": "https://www.graphic.com.gh/news/general-news/man-sentenced-to-10-years-for-snatching-iphone-from-australian-youtuber-at-ashaiman.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-13T10:47:46.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "UBIDS to establish 4 computer labs after valedictorian’s appeal on Day 2 of 5th Congregation",
@@ -129,17 +167,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Amin Adam warns of reversal in economic stability, cites rising inflation, debt and cedi depreciation",
-      "link": "https://www.myjoyonline.com/amin-adam-warns-of-reversal-in-economic-stability-cites-rising-inflation-debt-and-cedi-depreciation/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-13T07:07:00.000Z",
-      "summary": "Former Finance Minister Dr Mohammed Amin Adam has raised concerns about what he describes as a reversal of Ghana’s economic stability under the National Democratic Congress (NDC)…",
-      "categories": [
-        "National"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "NDC Youth Organiser Election: Saankara defeats Okai Mintah by 160 votes",
       "link": "https://www.graphic.com.gh/news/politics/ndc-youth-organiser-election-saankara-defeats-okai-mintah-by-160-votes.html",
       "source": "Daily Graphic",
@@ -191,28 +218,6 @@ window.GDC_PAPERS = {
       "summary": "",
       "categories": [
         "Health"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Minerals Commission opens Savannah regional office in Bole",
-      "link": "https://www.graphic.com.gh/news/general-news/minerals-commission-opens-savannah-regional-office-in-bole.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-12T17:12:28.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "NDC Youth Elections: Outgoing organiser Opare-Addo cautions against money and gifts",
-      "link": "https://www.graphic.com.gh/news/politics/ndc-youth-elections-outgoing-organiser-opare-addo-cautions-against-money-and-gifts.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-12T15:37:35.000Z",
-      "summary": "",
-      "categories": [
-        "Politics"
       ],
       "site": "https://www.graphic.com.gh/"
     },
