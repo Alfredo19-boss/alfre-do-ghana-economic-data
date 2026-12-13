@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-13T12:05:39.089Z",
+  "updated": "2026-12-13T12:10:40.203Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+      "link": "https://www.myjoyonline.com/serbia-explosion-survivors-describe-waking-to-screams-and-blasts-rocking-homes/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-13T12:08:16.000Z",
+      "summary": "Witnesses to a deadly blast at an explosives factory in Serbia have told the BBC how they woke to screams and explosions shattering their windows early on Saturday, leaving some survivors…",
+      "categories": [
+        "International",
+        "Explosion",
+        "Serbia"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
       "link": "https://www.myjoyonline.com/blast-at-serbia-explosives-factory-kills-11-and-injures-more-than-1700/",
@@ -111,20 +124,6 @@ window.GDC_PAPERS = {
         "News",
         "APD 2027",
         "Mahama"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "500 applications and no luck: A top student’s battle to find a job in China",
-      "link": "https://www.myjoyonline.com/500-applications-and-no-luck-a-top-students-battle-to-find-a-job-in-china/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-13T11:31:37.000Z",
-      "summary": "With a knot of anxiety in her stomach, a wad of her family's savings, and a pack of ready-to-eat sausage her mother had squeezed into her luggage, *Xiao Zhang was ready to set off on a…",
-      "categories": [
-        "International",
-        "Applications",
-        "China",
-        "Job"
       ],
       "site": "https://www.myjoyonline.com/"
     },
