@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-13T12:00:11.132Z",
+  "updated": "2026-12-13T12:05:10.611Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Tema Needs a 5th Berth as Its Attractiveness Triggers Surge in Cargo and Congestion- Mahama",
+      "link": "https://thehighstreetjournal.com/tema-needs-a-5th-berth-as-its-attractiveness-triggers-surge-in-cargo-and-congestion-mahama/",
+      "source": "The High Street Journal",
+      "published": "2026-12-13T12:00:45.000Z",
+      "summary": "Ghana will build a fifth deep-water berth at Tema Port and a Paga container terminal to ease cargo congestion and speed Burkina Faso transit."
+    },
     {
       "title": "Ghana This Week: Ei, What a Country!",
       "link": "https://thehighstreetjournal.com/ghana-this-week-ei-what-a-country/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-09T09:02:47.000Z",
       "summary": "The government is developing plans to integrate electric vehicle (EV) charging infrastructure with solar power solutions as part of efforts to accelerate Ghana’s transition to cleaner…"
-    },
-    {
-      "title": "Women-led Businesses Offer Banks $1.6trn Financing Opportunity, BII Says",
-      "link": "https://thehighstreetjournal.com/women-led-businesses-offer-banks-1-6tn-financing-opportunity-bii-says/",
-      "source": "The High Street Journal",
-      "published": "2026-12-09T09:00:00.000Z",
-      "summary": "BII identifies a $1.6 trillion gender-financing opportunity, urging Ghanaian lenders to rethink risk assessment, collateral requirements and support for women-led businesses."
     }
   ]
 };

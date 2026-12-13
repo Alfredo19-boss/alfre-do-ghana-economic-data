@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-13T12:00:39.120Z",
+  "updated": "2026-12-13T12:05:39.089Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+      "link": "https://www.myjoyonline.com/blast-at-serbia-explosives-factory-kills-11-and-injures-more-than-1700/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-13T12:03:32.000Z",
+      "summary": "At least 11 people have been killed and 1,772 injured in a massive overnight blast at a Serbian explosives factory near the capital Belgrade, local officials have said.",
+      "categories": [
+        "International",
+        "Explosives",
+        "Serbia"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
       "link": "https://www.myjoyonline.com/canada-and-india-will-cut-or-eliminate-most-bilateral-tariffs-carney-says/",
@@ -112,21 +125,6 @@ window.GDC_PAPERS = {
         "Applications",
         "China",
         "Job"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Republic Bank–JoyNews Habitat Fair opens for final day, exhibitors ready to welcome last-minute patrons",
-      "link": "https://www.myjoyonline.com/republic-bank-joynews-habitat-fair-opens-for-final-day-exhibitors-ready-to-welcome-last-minute-patrons/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-13T11:27:13.000Z",
-      "summary": "The 2026 Republic Bank–JoyNews Habitat Fair is officially open for its final day today, Sunday, December 13, with prospective homeowners, property investors, vendors and members of the…",
-      "categories": [
-        "Business",
-        "Events",
-        "National",
-        "Exhibitors",
-        "Republic Bank–JoyNews Habitat Fair"
       ],
       "site": "https://www.myjoyonline.com/"
     },
