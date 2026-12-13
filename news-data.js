@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-13T22:45:47.367Z",
+  "updated": "2026-12-13T22:50:47.035Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "PETROSOL wins three awards at 2026 Ghana Oil & Gas Awards",
+      "link": "https://www.myjoyonline.com/petrosol-wins-three-awards-at-2026-ghana-oil-gas-awards/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-13T22:44:28.000Z",
+      "summary": "PETROSOL Platinum Energy PLC has picked up three awards at the 13th Ghana Oil & Gas Awards, adding to the company's growing profile in Ghana's downstream petroleum industry. The awards…"
+    },
     {
       "title": "Ghana’s $1 Billion Burkina Faso Trade Drives Push for Faster Cargo Transit",
       "link": "https://thehighstreetjournal.com/ghanas-1-billion-burkina-faso-trade/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-09T16:17:12.000Z",
       "summary": "The call comes at a time when Ghana is pursuing fiscal reforms and the GRA has extended consultations on the proposed New Income Tax Bill, which is now expected to be submitted to…"
-    },
-    {
-      "title": "Businesses, individuals to benefit from improved asset quality of banks",
-      "link": "https://www.myjoyonline.com/businesses-individuals-to-benefit-from-improved-asset-quality-of-banks/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T15:59:42.000Z",
-      "summary": "Despite an improvement in their asset quality, the financial intermediaries are mindful of the risk profile of borrowers and their ability to repay their loans."
     }
   ]
 };
