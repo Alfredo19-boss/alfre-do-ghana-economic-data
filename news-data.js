@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-13T08:45:06.108Z",
+  "updated": "2026-12-13T09:35:08.140Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Are Warnings About AI’s Dark Side Beginning to Materialise as Hackers Turn to Advanced Systems?",
+      "link": "https://thehighstreetjournal.com/are-warnings-about-ais-dark-side-beginning-to-materialise-as-hackers-turn-to-advanced-systems/",
+      "source": "The High Street Journal",
+      "published": "2026-12-13T09:30:17.000Z",
+      "summary": "As artificial intelligence becomes increasingly embedded in everyday activities, its growing use in sophisticated cyberattacks is raising fresh questions about the risks industry leaders…"
+    },
     {
       "title": "Guarding Ghana’s Cyberspace: Advocacy Begins for Creation of a Cyber Czar with Emergency Freezing Powers",
       "link": "https://thehighstreetjournal.com/guarding-ghanas-cyberspace-advocacy-begins-for-creation-of-a-cyber-czar-with-emergency-freezing-powers/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-09T05:54:14.000Z",
       "summary": "Speaking at the sod-cutting ceremony for the Accra Convention Centre, President Mahama credited the minister with ensuring that SSNIT had the funds to undertake projects such as the…"
-    },
-    {
-      "title": "GoldBod steps up dollar supply to ease pressure on cedi, targets additional $120m sale",
-      "link": "https://www.myjoyonline.com/goldbod-steps-up-dollar-supply-to-ease-pressure-on-cedi-targets-additional-120m-sale/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T05:44:00.000Z",
-      "summary": "The Ghana Gold Board (GoldBod) has stepped up its supply of dollars to the forex market in a bid to ease the recent pressure on the Ghana cedi."
     }
   ]
 };
