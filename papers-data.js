@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-13T10:45:38.770Z",
+  "updated": "2026-12-13T10:50:37.082Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,33 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ford driver killed in collision with HOWO trailer on Komenda–Takoradi Highway",
+      "link": "https://www.myjoyonline.com/ford-driver-killed-in-collision-with-howo-trailer-on-komenda-takoradi-highway/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-13T10:49:05.000Z",
+      "summary": "A driver has been killed in a fatal road accident involving a Ford vehicle and a HOWO trailer on the Komenda–Takoradi Highway near Komenda Asemasa No. 1 in the Central Region.",
+      "categories": [
+        "Regional",
+        "Ford",
+        "HOWO",
+        "Komenda–Takoradi Highway"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "UBIDS to establish 4 computer labs after valedictorian’s appeal on Day 2 of 5th Congregation",
+      "link": "https://www.myjoyonline.com/ubids-to-establish-4-computer-labs-after-valedictorians-appeal-on-day-2-of-5th-congregation/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-13T10:47:46.000Z",
+      "summary": "Management of the University of Business and Integrated Development Studies (UBIDS) has initiated processes to establish four state-of-the-art computer laboratories for the Faculty of…",
+      "categories": [
+        "Education",
+        "Lab",
+        "UBIDS"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "BoG urged to probe merchants charging extra fees for mobile money payments",
       "link": "https://www.graphic.com.gh/news/general-news/bog-urged-to-probe-merchants-charging-extra-fees-for-mobile-money-payments.html",
@@ -109,35 +136,6 @@ window.GDC_PAPERS = {
       "summary": "Former Finance Minister Dr Mohammed Amin Adam has raised concerns about what he describes as a reversal of Ghana’s economic stability under the National Democratic Congress (NDC)…",
       "categories": [
         "National"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Energy Minister John Jinapor donates GH¢100,000 to Damongo Nursing College, pledges administration block",
-      "link": "https://www.myjoyonline.com/energy-minister-john-jinapor-donates-gh%c2%a2100000-to-damongo-nursing-college-pledges-administration-block/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-12T22:31:00.000Z",
-      "summary": "The Minister for Energy and Green Transition, John Abdulai Jinapor, has donated GH¢100,000 to Damongo Nursing and Midwifery Training College to support its infrastructure development. He…",
-      "categories": [
-        "Regional",
-        "Damongo nursing",
-        "Energy Minister",
-        "John Jinapor"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Kintampo South MP Felicia Adjei expresses condolences after Jema tanker explosion",
-      "link": "https://www.myjoyonline.com/kintampo-south-mp-felicia-adjei-expresses-condolences-after-jema-tanker-explosion/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-12T22:21:53.000Z",
-      "summary": "The Member of Parliament for Kintampo South, Felicia Adjei, has expressed condolences to families affected by the tanker explosion at Jema, which left two people dead, about 100 injured and…",
-      "categories": [
-        "HP News 2",
-        "Regional",
-        "Felicia Adjei",
-        "Fuel tanker blast",
-        "Jema"
       ],
       "site": "https://www.myjoyonline.com/"
     },
