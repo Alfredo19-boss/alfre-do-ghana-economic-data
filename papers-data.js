@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-12T22:15:30.665Z",
+  "updated": "2026-12-13T06:45:38.850Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,65 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Energy Minister John Jinapor donates GH¢100,000 to Damongo Nursing College, pledges administration block",
+      "link": "https://www.myjoyonline.com/energy-minister-john-jinapor-donates-gh%c2%a2100000-to-damongo-nursing-college-pledges-administration-block/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-12T22:31:00.000Z",
+      "summary": "The Minister for Energy and Green Transition, John Abdulai Jinapor, has donated GH¢100,000 to Damongo Nursing and Midwifery Training College to support its infrastructure development. He…",
+      "categories": [
+        "Regional",
+        "Damongo nursing",
+        "Energy Minister",
+        "John Jinapor"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Kintampo South MP Felicia Adjei expresses condolences after Jema tanker explosion",
+      "link": "https://www.myjoyonline.com/kintampo-south-mp-felicia-adjei-expresses-condolences-after-jema-tanker-explosion/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-12T22:21:53.000Z",
+      "summary": "The Member of Parliament for Kintampo South, Felicia Adjei, has expressed condolences to families affected by the tanker explosion at Jema, which left two people dead, about 100 injured and…",
+      "categories": [
+        "HP News 2",
+        "Regional",
+        "Felicia Adjei",
+        "Fuel tanker blast",
+        "Jema"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "He doesn’t need coaching – Jordan Ayew draws praise from Sheffield boss Wilder",
+      "link": "https://www.myjoyonline.com/he-doesnt-need-coaching-jordan-ayew-draws-praise-from-sheffield-boss-wilder/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-12T22:19:28.000Z",
+      "summary": "Ayew scored twice in the first half to inspire Sheffield United to a comfortable win at Bramall Lane, claiming the Man of the Match award for his impressive outing.",
+      "categories": [
+        "Football",
+        "National",
+        "Chris Wilder",
+        "Jordan Ayew",
+        "Sheffield United"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Two dead, about 100 injured in tanker explosion and fire at Jema",
+      "link": "https://www.myjoyonline.com/two-dead-about-100-injured-in-tanker-explosion-and-fire-at-jema/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-12T22:16:25.000Z",
+      "summary": "Two people have died and about 100 others sustained injuries after a tanker explosion triggered a major fire outbreak near the Jema Market in the Kintampo South District of the Bono East…",
+      "categories": [
+        "HP News 1",
+        "Regional",
+        "Fuel tanker explosion",
+        "Jema",
+        "Kintampo South"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Jordan Ayew gets brace as Sheffield United beat Burnley",
       "link": "https://www.myjoyonline.com/jordan-ayew-gets-brace-as-sheffield-united-beat-burnley/",
@@ -63,6 +122,21 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "GRA’s Dr Desmond Bugbilla appointed to Pan-African AU Agenda 2063 Diplomatic Mission",
+      "link": "https://www.myjoyonline.com/gras-dr-desmond-bugbilla-appointed-to-pan-african-au-agenda-2063-diplomatic-mission/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-12T20:00:00.000Z",
+      "summary": "Dr Desmond Bugbilla of the Customs Division of the Ghana Revenue Authority (GRA) has been appointed a member of the Pan-African AU Agenda 2063 Diplomatic Mission.",
+      "categories": [
+        "National",
+        "News",
+        "Dr Desmond Bugbilla",
+        "GRA",
+        "Pan-African AU Agenda 2063 Diplomatic Mission"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "NDC Youth Organiser Election: Saankara defeats Okai Mintah by 160 votes",
       "link": "https://www.graphic.com.gh/news/politics/ndc-youth-organiser-election-saankara-defeats-okai-mintah-by-160-votes.html",
       "source": "Daily Graphic",
@@ -74,21 +148,6 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Republic Bank–JoyNews Habitat Fair records massive turnout, strong sales on Day 2",
-      "link": "https://www.myjoyonline.com/republic-bank-joynews-habitat-fair-records-massive-turnout-strong-sales-on-day-2/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-12T19:03:37.000Z",
-      "summary": "The second day of the Republic Bank–JOYNEWS Habitat Fair has ended with massive patronage and impressive sales, as more members of the public thronged the State House forecourt in Accra to…",
-      "categories": [
-        "Business",
-        "Events",
-        "National",
-        "Top Story",
-        "Republic Bank–JoyNews Habitat Fair"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Abigail Elorm Akwambea Mensah elected NDC National Women's Organiser",
       "link": "https://www.graphic.com.gh/news/politics/abigail-elorm-akwambea-mensah-elected-ndc-national-womens-organiser.html",
       "source": "Daily Graphic",
@@ -98,26 +157,6 @@ window.GDC_PAPERS = {
         "Politics"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "GPL: Hearts end winless run with 1-0 victory over All Blacks",
-      "link": "https://www.myjoyonline.com/gpl-hearts-end-winless-run-with-1-0-victory-over-all-blacks/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-12T18:48:41.000Z",
-      "summary": "Hearts of Oak returned to winning ways with a narrow 1-0 victory over Swedru All Blacks in the Ghana Premier League on Saturday. John Antwi’s 37th minute goal made the difference in what…",
-      "categories": [
-        "Comp. Sports",
-        "Football",
-        "HP Sports 2",
-        "Sports",
-        "Accra Hearts of Oak",
-        "All Blacks",
-        "Ghana",
-        "Hearts of Oak",
-        "John Antwi",
-        "Phobians"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "141 new officer cadets graduate from Ghana National Fire Service Academy",
@@ -142,39 +181,6 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Basiera Saankara defeats Okai Mintah to win NDC National Youth Organiser race",
-      "link": "https://www.myjoyonline.com/basiera-saankara-defeats-okai-mintah-to-win-ndc-national-youth-organiser-race/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-12T18:05:42.000Z",
-      "summary": "Basiera Saankara has been elected National Youth Organiser of the National Democratic Congress (NDC), defeating fellow contender Emmanuel Okai Mintah in the party’s national youth and…",
-      "categories": [
-        "HP News 3",
-        "News",
-        "Election",
-        "NDC",
-        "Youth"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Abigail Elorm defeats Betty Krosbi in NDC women’s organiser race",
-      "link": "https://www.myjoyonline.com/abigail-elorm-defeats-betty-krosbi-in-ndc-womens-organiser-race/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-12T18:03:41.000Z",
-      "summary": "Abigail Elorm Akwambea Mensah has been elected National Women Organiser of the governing National Democratic Congress (NDC), defeating former Member of Parliament for Afram Plains North…",
-      "categories": [
-        "HP News 2",
-        "News",
-        "Politics",
-        "Betty Krosbi",
-        "Election",
-        "Elorm Mensah",
-        "Women",
-        "Youth"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Ensign Global University, partners celebrate 10 years of Health2Go",
       "link": "https://www.graphic.com.gh/news/health/ensign-global-university-partners-celebrate-10-years-of-health2go.html",
       "source": "Daily Graphic",
@@ -184,22 +190,6 @@ window.GDC_PAPERS = {
         "Health"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "No soldiers deployed for NDC youth, women’s elections — Defence Ministry",
-      "link": "https://www.myjoyonline.com/no-soldiers-deployed-for-ndc-youth-womens-elections-defence-ministry/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-12T17:24:24.000Z",
-      "summary": "The Ministry of Defence has denied deploying military personnel to the ongoing National Democratic Congress (NDC) National Youth and Women’s Wing elections at Mampong-Akuapem in the Eastern…",
-      "categories": [
-        "HP News 4",
-        "National",
-        "News",
-        "NDC",
-        "Women",
-        "Youth"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Minerals Commission opens Savannah regional office in Bole",
