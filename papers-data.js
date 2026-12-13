@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-13T10:55:37.760Z",
+  "updated": "2026-12-13T11:05:37.272Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Two killed, hundreds injured in gas tanker explosion",
+      "link": "https://www.graphic.com.gh/news/general-news/two-killed-hundreds-injured-in-gas-tanker-explosion.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-13T11:02:51.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Two arrested after Police intercept vehicle with 1,522 cannabis slabs",
       "link": "https://www.graphic.com.gh/news/general-news/two-arrested-after-police-intercept-vehicle-with-1-522-cannabis-slabs.html",
@@ -207,17 +218,6 @@ window.GDC_PAPERS = {
       "summary": "",
       "categories": [
         "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Ensign Global University, partners celebrate 10 years of Health2Go",
-      "link": "https://www.graphic.com.gh/news/health/ensign-global-university-partners-celebrate-10-years-of-health2go.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-12T17:39:59.000Z",
-      "summary": "",
-      "categories": [
-        "Health"
       ],
       "site": "https://www.graphic.com.gh/"
     },
