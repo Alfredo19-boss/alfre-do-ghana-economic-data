@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-14T01:26:17.785Z",
+  "updated": "2026-12-14T01:31:17.872Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,24 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Credit to private sector increased by 37.2% year-on-year to GH¢135.70bn in October 2026",
+      "link": "https://www.myjoyonline.com/credit-conditions-increased-by-37-2-year-on-year-to-gh%c2%a2135-70bn-in-october-2026/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T01:22:08.000Z",
+      "summary": "Credit conditions in the banking sector improved in October 2026 relative to the previous year, supported by improved macroeconomic conditions. According to the Bank of Ghana, the expansion…",
+      "categories": [
+        "Banking and Finance",
+        "Business",
+        "HP Business 6",
+        "BoG",
+        "Commerce",
+        "credit",
+        "finance",
+        "Services"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Money supply grows 20% in 10 months of 2026",
       "link": "https://www.myjoyonline.com/money-supply-grows-20-in-10-months-of-2026/",
       "source": "MyJoyOnline",
@@ -29,6 +47,7 @@ window.GDC_PAPERS = {
       "categories": [
         "Banking and Finance",
         "Business",
+        "HP Business 5",
         "M2+",
         "Money suppy",
         "MPR",
@@ -47,6 +66,7 @@ window.GDC_PAPERS = {
       "categories": [
         "Business",
         "Economy",
+        "HP Business 1",
         "bilateral debt",
         "BoG",
         "DDEP",
@@ -64,6 +84,7 @@ window.GDC_PAPERS = {
       "categories": [
         "Business",
         "Economy",
+        "HP Business 4",
         "182-day",
         "364-day",
         "91-day",
@@ -127,20 +148,6 @@ window.GDC_PAPERS = {
         "Football",
         "Bayern Munich",
         "Hoffenheim"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Burnham rejects claims his Man City dealings look ‘dodgy’",
-      "link": "https://www.myjoyonline.com/burnham-rejects-claims-his-man-city-dealings-look-dodgy/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-13T21:53:00.000Z",
-      "summary": "Andy Burnham has said he has acted with “full transparency” in declaring the 54 events he attended involving Manchester City during his time as the Mayor of Greater Manchester. Speaking to…",
-      "categories": [
-        "Football",
-        "International",
-        "Andy Burnham",
-        "Man City"
       ],
       "site": "https://www.myjoyonline.com/"
     },
