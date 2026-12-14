@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-14T11:59:14.013Z",
+  "updated": "2026-12-14T12:09:15.681Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,21 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Mahama directs NPA to enforce six-month safety inspections for LPG tankers after Jema explosion",
+      "link": "https://www.myjoyonline.com/mahama-directs-npa-to-enforce-six-month-safety-inspections-for-lpg-tankers-after-jema-explosion/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T12:03:59.000Z",
+      "summary": "President John Dramani Mahama has directed the National Petroleum Authority (NPA) to enforce stricter safety requirements for vehicles transporting Liquefied Petroleum Gas (LPG), including…",
+      "categories": [
+        "National",
+        "Top Story",
+        "Jema explosion",
+        "LPG tankers",
+        "Mahama"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Manso Nkwanta Police arrest 10 suspects, seize suspected cannabis in Ashanti Region",
       "link": "https://www.myjoyonline.com/manso-nkwanta-police-arrest-10-suspects-seize-suspected-cannabis-in-ashanti-region/",
       "source": "MyJoyOnline",
@@ -28,6 +43,7 @@ window.GDC_PAPERS = {
       "summary": "The Manso Nkwanta Divisional Police Command has arrested 10 persons suspected to be involved in illicit drug activities during a series of swoop operations at Manso Atwere and Manso Adubia…",
       "categories": [
         "Crime",
+        "HP News 3",
         "Regional",
         "Manso Atwere and Manso Adubia",
         "Police",
@@ -132,21 +148,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Kumasi to enjoy improved power supply as GRIDCo prepares to energise new transmission lines by week’s end",
-      "link": "https://www.myjoyonline.com/kumasi-to-enjoy-improved-power-supply-as-gridco-prepares-to-energise-new-transmission-lines-by-weeks-end/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T10:42:03.000Z",
-      "summary": "The Ghana Grid Company, GRIDCo, is expected to fully energize new transmission lines from the Anwomaso substation to the Ridge Bulk Supply Point as it completes its month-long operations to…",
-      "categories": [
-        "HP News 2",
-        "Regional",
-        "GRIDCo",
-        "Kumasi",
-        "new transmission line"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "New 1,450MW power plant in Central Region to create 2,500 direct jobs - Dr Ato Forson",
