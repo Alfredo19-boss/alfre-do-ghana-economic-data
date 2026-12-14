@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-14T14:58:47.643Z",
+  "updated": "2026-12-14T15:08:47.820Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "From Compliance to Opportunity: Ghana’s Coffee Sector Set to Lead in Eco-Conscious Global Markets",
+      "link": "https://thehighstreetjournal.com/from-compliance-to-opportunity-ghanas-coffee-sector-set-to-lead-in-eco-conscious-global-markets/",
+      "source": "The High Street Journal",
+      "published": "2026-12-14T15:04:00.000Z",
+      "summary": "Ghana’s growing coffee sector is turning strict EU Deforestation Regulations into a strategic market opportunity. By embedding supply chain traceability, farm data, and sustainable…"
+    },
     {
       "title": "Accra – Kumasi Expressway: When infrastructure development meets property rights",
       "link": "https://www.myjoyonline.com/accra-kumasi-expressway-when-infrastructure-development-meets-property-rights/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-10T16:20:33.000Z",
       "summary": "Section 27 of the Bank of Ghana Act, 2002 (Act 612), as amended, establishes a Monetary Policy Committee (MPC) responsible for formulating the Bank’s monetary policy."
-    },
-    {
-      "title": "2027 outlook for global Islamic banks neutral – Fitch",
-      "link": "https://www.myjoyonline.com/2027-outlook-for-global-islamic-banks-neutral-fitch/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T16:00:25.000Z",
-      "summary": "The London-based ratings agency expects most rated Islamic banks to maintain solid liquidity, sound profitability, strong capital buffers and stable asset quality."
     }
   ]
 };

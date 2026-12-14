@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-14T14:59:18.636Z",
+  "updated": "2026-12-14T15:09:18.397Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,26 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ghana’s Black Wonders return home after fourth-place finish at Deaf AFCON, secure World Cup ticket",
+      "link": "https://www.myjoyonline.com/ghanas-black-wonders-return-home-after-fourth-place-finish-at-deaf-afcon-secure-world-cup-ticket/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T14:56:51.000Z",
+      "summary": "The Black Wonders ended their campaign outside the medal positions after losing 1-0 to Senegal in the third-place play-off.",
+      "categories": [
+        "Football",
+        "HP Sports 1",
+        "National",
+        "Sports",
+        "Cameroon",
+        "DAFCON 2026",
+        "Ghana Black Wonders",
+        "Haruna Mubarak",
+        "Kenya",
+        "Senegal"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Six suspected armed robbers arrested over gold heist at Nyankumase",
       "link": "https://www.myjoyonline.com/six-suspected-armed-robbers-arrested-over-gold-heist-at-nyankumase/",
@@ -130,20 +150,6 @@ window.GDC_PAPERS = {
         "Feeding ourselves to death",
         "KNUST Professor",
         "public health crisis"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "“Something was missing in Ghana’s politics” – Mussa Dankwa explains his move into polling",
-      "link": "https://www.myjoyonline.com/something-was-missing-in-ghanas-politics-mussa-dankwa-explains-his-move-into-polling/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T14:05:56.000Z",
-      "summary": "The Executive Director of Global InfoAnalytics, Mussa Dankwa, has attributed his decision to venture into public opinion polling to his frustration with the limited use of research and…",
-      "categories": [
-        "National",
-        "Ghana",
-        "Mussa Dankwa",
-        "Politics"
       ],
       "site": "https://www.myjoyonline.com/"
     },
