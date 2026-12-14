@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-14T12:59:15.368Z",
+  "updated": "2026-12-14T13:09:14.320Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Somalia brings back national airline after 35 years of civil war",
+      "link": "https://www.myjoyonline.com/somalia-brings-back-national-airline-after-35-years-of-civil-war/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T12:57:00.000Z",
+      "summary": "Somalia has officially relaunched its national airline, Somali Airlines, ending a 35-year absence from commercial aviation in a major step towards rebuilding the country’s aviation industry…",
+      "categories": [
+        "Africa",
+        "News",
+        "35 years of civil war",
+        "Somalia"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Charity towards children doesn’t fund terrorism; callousness does",
       "link": "https://www.myjoyonline.com/charity-towards-children-doesnt-fund-terrorism-callousness-does/",
@@ -141,20 +155,6 @@ window.GDC_PAPERS = {
         "Ecobank",
         "likeness",
         "Sarkodie"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "REFFA holds historic five-day celebration of global cinema and culture for 2026 edition",
-      "link": "https://www.myjoyonline.com/reffa-holds-historic-five-day-celebration-of-global-cinema-and-culture-for-2026-edition/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T12:23:55.000Z",
-      "summary": "The 2026 Regal Film Festival and Awards (REFFA) was concluded in Accra, celebrating filmmakers from more than 36 countries and recognising excellence in global cinema.",
-      "categories": [
-        "HP Entertainment 2",
-        "Movies",
-        "Cinema",
-        "REFFA 2026"
       ],
       "site": "https://www.myjoyonline.com/"
     },
