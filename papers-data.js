@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-14T01:11:17.909Z",
+  "updated": "2026-12-14T01:16:17.864Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,24 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Money supply grows 20% in 10 months of 2026",
+      "link": "https://www.myjoyonline.com/money-supply-grows-20-in-10-months-of-2026/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T01:06:58.000Z",
+      "summary": "The annual growth in broad money supply (M2+) increased to 20.5% in October 2026 from 8.2% in October 2025. This signalled more money in circulation. According to the November 2026 Monetary…",
+      "categories": [
+        "Banking and Finance",
+        "Business",
+        "M2+",
+        "Money suppy",
+        "MPR",
+        "NDA",
+        "NFA",
+        "OMO"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Eurobond repayments of US$590m, US$580m due on January 2 and July 2, 2027",
       "link": "https://www.myjoyonline.com/eurobond-repayments-of-us590m-us580m-due-on-january-2-and-july-2-2027/",
@@ -123,19 +141,6 @@ window.GDC_PAPERS = {
         "International",
         "Andy Burnham",
         "Man City"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Brighton hold off Everton to end winless run",
-      "link": "https://www.myjoyonline.com/brighton-hold-off-everton-to-end-winless-run/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-13T21:44:00.000Z",
-      "summary": "Pascal Gross and Charalampos Kostoulas were on target as Brighton ended a four-match winless streak in the Premier League with a deserved victory over a tepid Everton.",
-      "categories": [
-        "Football",
-        "Brighton",
-        "Everton"
       ],
       "site": "https://www.myjoyonline.com/"
     },
