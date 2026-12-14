@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-14T13:28:45.572Z",
+  "updated": "2026-12-14T13:38:44.081Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Oil and Gas Comeback Lifting Ghana’s Economic Growth After Years of Drag",
+      "link": "https://thehighstreetjournal.com/oil-and-gas-comeback-lifting-ghanas-economic-growth-after-years-of-drag/",
+      "source": "The High Street Journal",
+      "published": "2026-12-14T13:34:50.000Z",
+      "summary": "For five consecutive years, Ghana’s economy grew faster when oil and gas were excluded from the calculation of economic growth. In 2026, however, that trend is reversing, with the recovery…"
+    },
     {
       "title": "Prudential Bank appoints Olalekan Balogun as Managing Director/CEO",
       "link": "https://www.myjoyonline.com/prudential-bank-appoints-olalekan-balogun-as-managing-director-ceo/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-10T15:10:16.000Z",
       "summary": "Asanko Gold Ghana Ltd and one of its business partners, Rabotec Ghana Limited, have pledged to rebuild the police barracks at Manso Abore in the Amansie West District of the Ashanti Region…"
-    },
-    {
-      "title": "From the Sidelines to Mainstay: How COCOBOD is Revamping Ghana’s Coffee Industry",
-      "link": "https://thehighstreetjournal.com/from-the-sidelines-to-mainstay-how-cocobod-is-revamping-ghanas-coffee-industry/",
-      "source": "The High Street Journal",
-      "published": "2026-12-10T15:03:00.000Z",
-      "summary": "COCOBOD is pursuing a coffee industry revival through improved production, farmer support, traceability, local consumption, value addition and strategic partnerships, aiming to create jobs…"
     }
   ]
 };

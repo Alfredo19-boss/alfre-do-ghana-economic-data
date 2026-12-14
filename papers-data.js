@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-14T13:29:15.573Z",
+  "updated": "2026-12-14T13:39:14.405Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Jirapa crowned champions as SMK Cup 2026 lights up Wa",
+      "link": "https://www.myjoyonline.com/jirapa-crowned-champions-as-smk-cup-2026-lights-up-wa/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T13:34:23.000Z",
+      "summary": "Jirapa Municipal took home GHS10,000, a giant trophy and medals presented by Economic Advisor to the Vice President, Professor Sharif Mahmud Khalid, after overcoming hosts Wa Central 1-0 in…",
+      "categories": [
+        "Football",
+        "Jirapa",
+        "SMK Cup 2026"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Ayisi takes centre stage in explosive A-Konnekt Concert",
       "link": "https://www.myjoyonline.com/ayisi-takes-centre-stage-in-explosive-a-konnekt-concert/",
@@ -150,21 +163,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Kotoko boss Menzo bemoans ‘hard to accept’ penalty in defeat to Dreams FC",
-      "link": "https://www.myjoyonline.com/kotoko-boss-menzo-bemoans-hard-to-accept-penalty-in-defeat-to-dreams-fc/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T12:26:00.000Z",
-      "summary": "The Kumasi-based club lost over the weekend by a lone goal against Dreams FC at the University of Ghana Stadium.",
-      "categories": [
-        "Football",
-        "Asante Kotoko",
-        "Dreams Fc",
-        "Ghana Premier League",
-        "Stanley Menzo"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "GH¢1million support for Jema explosion victims – President Mahama",
