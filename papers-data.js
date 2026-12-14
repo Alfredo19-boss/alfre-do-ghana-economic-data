@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-14T13:09:14.320Z",
+  "updated": "2026-12-14T13:19:15.291Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "GES interdicts teacher over viral video with female student at Oti Boateng SHS",
+      "link": "https://www.graphic.com.gh/news/education/ges-interdicts-teacher-over-viral-video-with-female-student-at-oti-boateng-shs.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-14T13:06:46.000Z",
+      "summary": "",
+      "categories": [
+        "Education"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Somalia brings back national airline after 35 years of civil war",
       "link": "https://www.myjoyonline.com/somalia-brings-back-national-airline-after-35-years-of-civil-war/",
@@ -207,17 +218,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/ghana-news-president-mahama-pushes-ecowas-to-scrap-yellow-card-sets-priorities-for-au-chairmanship.html",
       "source": "Daily Graphic",
       "published": "2026-12-14T10:03:09.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Graphic Editor advocates stronger partnerships to address housing deficit",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-graphic-editor-advocates-stronger-partnerships-to-address-housing-deficit.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-14T09:52:31.000Z",
       "summary": "",
       "categories": [
         "General News"
