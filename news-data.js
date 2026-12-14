@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-14T01:15:47.583Z",
+  "updated": "2026-12-14T01:25:47.919Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Credit to private sector increased by 37.2% year-on-year to GH¢135.70bn in October 2026",
+      "link": "https://www.myjoyonline.com/credit-conditions-increased-by-37-2-year-on-year-to-gh%c2%a2135-70bn-in-october-2026/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T01:22:08.000Z",
+      "summary": "Credit conditions in the banking sector improved in October 2026 relative to the previous year, supported by improved macroeconomic conditions. According to the Bank of Ghana, the expansion…"
+    },
     {
       "title": "Money supply grows 20% in 10 months of 2026",
       "link": "https://www.myjoyonline.com/money-supply-grows-20-in-10-months-of-2026/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-09T18:28:30.000Z",
       "summary": "Former Finance Minister Dr Mohammed Amin Adam has accused the government of betraying Ghana’s unemployed youth with the 2027 Budget, saying it has postponed their hopes to 2030 while…"
-    },
-    {
-      "title": "Japan Motors unveils new corporate identity, now called JM Mobility",
-      "link": "https://www.myjoyonline.com/japan-motors-unveils-new-corporate-identity-now-called-jm-mobility/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T18:25:30.000Z",
-      "summary": "Japan Motors Trading Company Limited (JMTC) has officially unveiled its new corporate identity, JM Mobility, marking a significant milestone in the company's corporate journey and…"
     }
   ]
 };
