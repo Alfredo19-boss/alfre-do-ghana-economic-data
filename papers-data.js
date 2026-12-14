@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-14T15:09:18.397Z",
+  "updated": "2026-12-14T15:19:17.641Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,47 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Couple arrested over alleged sextortion of Pastor",
+      "link": "https://www.myjoyonline.com/couple-arrested-over-alleged-sextortion-of-pastor/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T15:15:12.000Z",
+      "summary": "The Police Service’s Cyber Vetting and Enforcement Team has arrested a couple at Keta in the Volta Region over the alleged sextortion of a pastor.",
+      "categories": [
+        "Crime",
+        "Couple",
+        "Pastor"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "GNFS extinguishes domestic fire at Klefe TV Pole",
+      "link": "https://www.myjoyonline.com/gnfs-extinguishes-domestic-fire-at-klefe-tv-pole/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T15:15:00.000Z",
+      "summary": "The Ghana National Fire Service (GNFS) has extinguished a domestic fire at Klefe TV Pole, near Sky Plus Hotel in the Volta Region, preventing it from spreading to adjoining properties.",
+      "categories": [
+        "National",
+        "News",
+        "Domestic Fire",
+        "GNFS",
+        "Klefe TV Pole"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Delta @ 20: Delta celebrates customers and gives back to communities in Ghana",
+      "link": "https://www.myjoyonline.com/delta-20-delta-celebrates-customers-and-gives-back-to-communities-in-ghana/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T15:00:00.000Z",
+      "summary": "As part of its year-long celebration marking 20 years of operations in Ghana, Delta Air Lines has hosted a customer appreciation event and made a donation to New Life Nungua Children’s Home…",
+      "categories": [
+        "Travel",
+        "Celebration",
+        "Delta"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Ghana’s Black Wonders return home after fourth-place finish at Deaf AFCON, secure World Cup ticket",
       "link": "https://www.myjoyonline.com/ghanas-black-wonders-return-home-after-fourth-place-finish-at-deaf-afcon-secure-world-cup-ticket/",
@@ -111,47 +152,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Anthea Foundation of SOS International College wins 2026 Kofi A. Tawiah Good Citizenship Challenge",
-      "link": "https://www.myjoyonline.com/anthea-foundation-of-sos-international-college-wins-2026-kofi-a-tawiah-good-citizenship-challenge/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T14:23:00.000Z",
-      "summary": "The Kofi A. Tawiah Foundation, in partnership with the National Commission for Civic Education (NCCE), has announced the winners of the 2026 Kofi A. Tawiah Good Citizenship Challenge…",
-      "categories": [
-        "Education",
-        "Anthea Foundation",
-        "SOS College"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Court grants prosecution final extension in Nana Baffour Awuah trial",
-      "link": "https://www.myjoyonline.com/court-grants-prosecution-final-extension-in-nana-baffour-awuah-trial/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T14:13:51.000Z",
-      "summary": "The Accra High Court has given the prosecution a final adjournment to file and serve its disclosures in the criminal case involving the Member of Parliament (MP) for Manhyia South, Nana…",
-      "categories": [
-        "HP News 1",
-        "National",
-        "court",
-        "Nana Baffour Awuah trial"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Feeding ourselves to death: KNUST Professor raises concerns over pesticides and public health crisis.",
-      "link": "https://www.myjoyonline.com/feeding-ourselves-to-death-knust-professor-raises-concerns-over-pesticides-and-public-health-crisis/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T14:09:31.000Z",
-      "summary": "The Kwame Nkrumah University of Science and Technology hosted one of their very own, Professor Osei Akoto as he delivered a professorial inaugural lecture to the academic discourse…",
-      "categories": [
-        "Opinion",
-        "Feeding ourselves to death",
-        "KNUST Professor",
-        "public health crisis"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "GES interdicts teacher over viral video with female student at Oti Boateng SHS",
