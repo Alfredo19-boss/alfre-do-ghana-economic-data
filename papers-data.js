@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-14T04:06:18.056Z",
+  "updated": "2026-12-14T04:11:17.460Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -54,6 +54,32 @@ window.GDC_PAPERS = {
         "NDA",
         "NFA",
         "OMO"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "MPs urge Home Secretary to ‘urgently review’ Prince Harry’s family security",
+      "link": "https://www.myjoyonline.com/mps-urge-home-secretary-to-urgently-review-prince-harrys-family-security/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T00:03:00.000Z",
+      "summary": "A cross-party group of MPs, including the leader of Reform UK Nigel Farage, are calling on the home secretary to \"personally and urgently\" review Prince Harry and his family's security.",
+      "categories": [
+        "International",
+        "Harry and Meghan"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Local rubber processors cannot absorb all domestic production – Traders Association",
+      "link": "https://www.myjoyonline.com/local-rubber-processors-cannot-absorb-all-domestic-production-traders-association/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-13T23:54:00.000Z",
+      "summary": "General Secretary of the Traders Association, Solomon Donkor, has challenged claims that local rubber processors have the capacity to absorb all domestic rubber production, citing financial…",
+      "categories": [
+        "Economy",
+        "National",
+        "Ghana Rubber Estate Limited (GREL)",
+        "Solomon Donkor"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -119,31 +145,6 @@ window.GDC_PAPERS = {
         "National",
         "Joana Quaye",
         "Richard Nii-Armarh Quaye (RNAQ)"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Canada’s former Prime Minister Paul Martin dies aged 88",
-      "link": "https://www.myjoyonline.com/canadas-former-prime-minister-paul-martin-dies-aged-88/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-13T23:11:00.000Z",
-      "summary": "Paul Martin, who served as the 21st prime minister of Canada from 2003 to 2006, has died aged 88, his family says.",
-      "categories": [
-        "International",
-        "Canada",
-        "Paul Martin"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Senate passes funding bill to avert US government shutdown",
-      "link": "https://www.myjoyonline.com/senate-passes-funding-bill-to-avert-us-government-shutdown/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-13T23:01:00.000Z",
-      "summary": "The US Senate has voted to approve a spending package, helping avert a government shutdown ahead of the holidays.",
-      "categories": [
-        "International",
-        "US Government shutdown"
       ],
       "site": "https://www.myjoyonline.com/"
     },
