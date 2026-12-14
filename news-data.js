@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-14T15:28:48.569Z",
+  "updated": "2026-12-14T15:38:46.985Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "POLICY | PENSIONS | DEMOGRAPHY, The Missing Five Years",
+      "link": "https://thehighstreetjournal.com/policy-pensions-demography/",
+      "source": "The High Street Journal",
+      "published": "2026-12-14T15:31:25.000Z",
+      "summary": "Ghana retires its public servants at 60. The world’s yardstick for old age begins at 65. Closing that gap, argues a statistician, calls for a phased, flexible and protective reform."
+    },
     {
       "title": "From Compliance to Opportunity: Ghana’s Coffee Sector Set to Lead in Eco-Conscious Global Markets",
       "link": "https://thehighstreetjournal.com/from-compliance-to-opportunity-ghanas-coffee-sector-set-to-lead-in-eco-conscious-global-markets/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-10T16:25:00.000Z",
       "summary": "The African Export-Import Bank (Afreximbank) is seeking to mobilise more African-owned capital for investment on the continent, as an estimated $500 billion in assets under management…"
-    },
-    {
-      "title": "BoG announces revised monetary policy framework and operational guidelines for monetary policy instruments",
-      "link": "https://www.myjoyonline.com/bog-announces-revised-monetary-policy-framework-and-operational-guidelines-for-monetary-policy-instruments/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T16:20:33.000Z",
-      "summary": "Section 27 of the Bank of Ghana Act, 2002 (Act 612), as amended, establishes a Monetary Policy Committee (MPC) responsible for formulating the Bank’s monetary policy."
     }
   ]
 };
