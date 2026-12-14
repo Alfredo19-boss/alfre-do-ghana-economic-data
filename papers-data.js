@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-14T14:49:17.967Z",
+  "updated": "2026-12-14T14:59:18.636Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,38 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Six suspected armed robbers arrested over gold heist at Nyankumase",
+      "link": "https://www.myjoyonline.com/six-suspected-armed-robbers-arrested-over-gold-heist-at-nyankumase/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T14:52:33.000Z",
+      "summary": "The Ashanti South Regional Police Command has arrested six suspected armed robbers, including a 56-year-old driver, for allegedly kidnapping a miner and making away with 30 pounds of gold…",
+      "categories": [
+        "Crime",
+        "Gold",
+        "Nyankumase"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Accra – Kumasi Expressway: When infrastructure development meets property rights",
+      "link": "https://www.myjoyonline.com/accra-kumasi-expressway-when-infrastructure-development-meets-property-rights/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T14:48:47.000Z",
+      "summary": "Ghana’s ambition to modernise its road infrastructure must be matched by an equally strong commitment to lawful land acquisition, fair compensation and the protection of livelihoods. The…",
+      "categories": [
+        "HP Business 4",
+        "HP Opinion 1",
+        "National",
+        "Transport",
+        "2020 (Act 1036)",
+        "Accra - Kumasi Expressway",
+        "Land Act",
+        "land compensation",
+        "land valuation"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Ghana beyond the third term debate, prioritizing constitutional order and national development",
       "link": "https://www.myjoyonline.com/ghana-beyond-the-third-term-debate-prioritizing-constitutional-order-and-national-development/",
@@ -112,34 +144,6 @@ window.GDC_PAPERS = {
         "Ghana",
         "Mussa Dankwa",
         "Politics"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "The third-term agenda: Should Ghanaians take Mahama at face value?",
-      "link": "https://www.myjoyonline.com/the-third-term-agenda-should-ghanaians-take-mahama-at-face-value/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T14:01:00.000Z",
-      "summary": "President John Dramani Mahama has publicly declared that he is not interested in a third presidential term. On 17 July 2026, during an engagement with citizens in the Volta Region, he…",
-      "categories": [
-        "Opinion",
-        "President John Mahama",
-        "Third-term agenda"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "High Court sets January 14 for trial of Mustapha Hamid, seven others in NPA–UPPF case",
-      "link": "https://www.myjoyonline.com/high-court-sets-january-14-for-trial-of-mustapha-hamid-seven-others-in-npa-uppf-case/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T13:53:07.000Z",
-      "summary": "The trial of former National Petroleum Authority (NPA) Chief Executive Officer, Mustapha Abdul-Hamid, and seven others over alleged corruption in connection with the NPA and the Unified…",
-      "categories": [
-        "National",
-        "Top Story",
-        "High Court",
-        "Mustapha Hamid",
-        "NPA-UPPF"
       ],
       "site": "https://www.myjoyonline.com/"
     },

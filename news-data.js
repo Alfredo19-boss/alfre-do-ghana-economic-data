@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-14T14:48:47.699Z",
+  "updated": "2026-12-14T14:58:47.643Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Accra – Kumasi Expressway: When infrastructure development meets property rights",
+      "link": "https://www.myjoyonline.com/accra-kumasi-expressway-when-infrastructure-development-meets-property-rights/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T14:48:47.000Z",
+      "summary": "Ghana’s ambition to modernise its road infrastructure must be matched by an equally strong commitment to lawful land acquisition, fair compensation and the protection of livelihoods. The…"
+    },
     {
       "title": "Gov’t Targets US$500m Investment to Cut Palm Oil Imports",
       "link": "https://thehighstreetjournal.com/govt-targets-us500m-investment-to-cut-palm-oil-imports/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-10T16:00:25.000Z",
       "summary": "The London-based ratings agency expects most rated Islamic banks to maintain solid liquidity, sound profitability, strong capital buffers and stable asset quality."
-    },
-    {
-      "title": "Advancing digital economy tops GITEX global agenda",
-      "link": "https://www.myjoyonline.com/advancing-digital-economy-tops-gitex-global-agenda/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T15:46:46.000Z",
-      "summary": "Organised by inD, GITEX GLOBAL takes place after a year of massive tech shifts in which global economies have been tested, digital security frameworks questioned, and markets redefined amid…"
     }
   ]
 };
