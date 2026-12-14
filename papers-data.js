@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-14T12:29:15.679Z",
+  "updated": "2026-12-14T12:39:14.673Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,77 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "NDC-USA executives meet Ghana’s Ambassador Victor Smith in Washington",
+      "link": "https://www.myjoyonline.com/ndc-usa-executives-meet-ghanas-ambassador-victor-smith-in-washington/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T12:33:15.000Z",
+      "summary": "The newly elected executives of the National Democratic Congress (NDC) USA Chapter have held a meeting with Ghana's Ambassador to the United States, Victor Smith, to discuss issues…",
+      "categories": [
+        "National",
+        "Politics",
+        "NDC",
+        "ndc -usa"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Mahama announces GH¢1m relief package, building materials for Jema explosion victims",
+      "link": "https://www.myjoyonline.com/mahama-announces-gh%c2%a21m-relief-package-building-materials-for-jema-explosion-victims/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T12:29:36.000Z",
+      "summary": "President John Dramani Mahama has announced a package of relief interventions for residents affected by the gas tanker explosion at Jema in the Bono East Region, including financial…",
+      "categories": [
+        "National",
+        "Jema explosion",
+        "Mahama"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "'One last adjournment': Court grants prosecution final extension in Nana Baffour Awuah trial",
+      "link": "https://www.graphic.com.gh/news/general-news/one-last-adjournment-court-grants-prosecution-final-extension-in-nana-baffour-awuah-trial.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-14T12:28:34.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Kotoko boss Menzo bemoans ‘hard to accept’ penalty in defeat to Dreams FC",
+      "link": "https://www.myjoyonline.com/kotoko-boss-menzo-bemoans-hard-to-accept-penalty-in-defeat-to-dreams-fc/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T12:26:00.000Z",
+      "summary": "The Kumasi-based club lost over the weekend by a lone goal against Dreams FC at the University of Ghana Stadium.",
+      "categories": [
+        "Football",
+        "Asante Kotoko",
+        "Dreams Fc",
+        "Ghana Premier League",
+        "Stanley Menzo"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Sarkodie wins GH¢150,000 court award against Ecobank over unauthorised use of his likeness in advert",
+      "link": "https://www.myjoyonline.com/sarkodie-wins-gh%c2%a2150000-court-award-against-ecobank-over-unauthorised-use-of-his-likeness-in-advert/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T12:25:19.000Z",
+      "summary": "Ghanaian rapper Michael Owusu Addo, popularly known as Sarkodie, has reportedly secured a court victory against Ecobank Ghana over the use of an individual resembling him in an advertising…",
+      "categories": [
+        "HP News 2",
+        "National",
+        "000",
+        "150",
+        "advert",
+        "Ecobank",
+        "likeness",
+        "Sarkodie"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "REFFA holds historic five-day celebration of global cinema and culture for 2026 edition",
       "link": "https://www.myjoyonline.com/reffa-holds-historic-five-day-celebration-of-global-cinema-and-culture-for-2026-edition/",
@@ -92,65 +163,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Mahama directs NPA to enforce six-month safety inspections for LPG tankers after Jema explosion",
-      "link": "https://www.myjoyonline.com/mahama-directs-npa-to-enforce-six-month-safety-inspections-for-lpg-tankers-after-jema-explosion/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T12:03:59.000Z",
-      "summary": "President John Dramani Mahama has directed the National Petroleum Authority (NPA) to enforce stricter safety requirements for vehicles transporting Liquefied Petroleum Gas (LPG), including…",
-      "categories": [
-        "National",
-        "Top Story",
-        "Jema explosion",
-        "LPG tankers",
-        "Mahama"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Manso Nkwanta Police arrest 10 suspects, seize suspected cannabis in Ashanti Region",
-      "link": "https://www.myjoyonline.com/manso-nkwanta-police-arrest-10-suspects-seize-suspected-cannabis-in-ashanti-region/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T11:53:34.000Z",
-      "summary": "The Manso Nkwanta Divisional Police Command has arrested 10 persons suspected to be involved in illicit drug activities during a series of swoop operations at Manso Atwere and Manso Adubia…",
-      "categories": [
-        "Crime",
-        "HP News 3",
-        "Regional",
-        "Manso Atwere and Manso Adubia",
-        "Police",
-        "Substance abuse"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Architecture as Ghana’s tourism economy: Changing the destination narrative!",
-      "link": "https://www.myjoyonline.com/architecture-as-ghanas-tourism-economy-changing-the-destination-narrative/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T11:50:27.000Z",
-      "summary": "Ghana’s tourism trajectory over the past eight years marks one of Africa’s most exceptional recoveries and merits a closer look. After tourism receipts plunged to just $387 million in 2020…",
-      "categories": [
-        "News",
-        "Opinion",
-        "Architecture",
-        "Ghana’s tourism economy"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Put Ghanaians’ welfare before economic gains in fight against galamsey – Awula Serwah",
-      "link": "https://www.myjoyonline.com/put-ghanaians-welfare-before-economic-gains-in-fight-against-galamsey-awula-serwah/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T11:14:17.000Z",
-      "summary": "Founder and Executive Director of Eco-Conscious Citizens, Awula Serwah, has called on authorities to prioritise the welfare of Ghanaians over short-term economic gains, warning that the…",
-      "categories": [
-        "National",
-        "Catastrophe",
-        "ecological",
-        "Ghana"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Police arrest vulcaniser and girlfriend over alleged sextortion of pastor",
       "link": "https://www.graphic.com.gh/news/general-news/police-arrest-vulcaniser-and-girlfriend-over-alleged-sextortion-of-pastor.html",
       "source": "Daily Graphic",
@@ -210,17 +222,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/ghana-news-land-guards-threaten-ghanas-housing-delivery-lawyer.html",
       "source": "Daily Graphic",
       "published": "2026-12-14T09:29:33.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "GREDA president loses $1.3m in property fraud",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-greda-president-loses-1-3m-in-property-fraud.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-14T09:24:25.000Z",
       "summary": "",
       "categories": [
         "General News"
