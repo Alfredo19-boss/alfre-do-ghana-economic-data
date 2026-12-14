@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-14T04:20:47.532Z",
+  "updated": "2026-12-14T10:28:44.902Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -16,11 +16,158 @@ window.GDC_NEWS = {
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (not an RSS/Atom feed)",
     "The High Street Journal: 10/10 stories",
-    "Ghana Business News: 0/10 stories",
+    "Ghana Business News: 2/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Vaseline introduces two new lotion variants targeting uneven skin tone and dryness",
+      "link": "https://www.myjoyonline.com/vaseline-introduces-two-new-lotion-variants-targeting-uneven-skin-tone-and-dryness/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T10:21:01.000Z",
+      "summary": "Vaseline has expanded its lotion range with two new products, Even Tone and Nourishing Argan Oil, as the brand seeks to offer consumers more options to meet their skincare needs. The…"
+    },
+    {
+      "title": "Ghana Stands to Gain as ECOWAS Pushes Deeper Regional Economic Integration",
+      "link": "https://thehighstreetjournal.com/ghana-stands-to-gain-as-ecowas-pushes-deeper-regional-economic-integration/",
+      "source": "The High Street Journal",
+      "published": "2026-12-14T09:24:52.000Z",
+      "summary": "Ghana could benefit from lower trade costs, improved market access, cheaper regional travel and stronger investment opportunities as ECOWAS advances economic integration, provided member…"
+    },
+    {
+      "title": "EU Affirms Commitment to Fuel Ghana’s Coffee Sector Through Sustainable Growth & Strategic Partnerships",
+      "link": "https://thehighstreetjournal.com/eu-affirms-commitment-to-fuel-ghanas-coffee-sector-through-sustainable-growth-strategic-partnerships/",
+      "source": "The High Street Journal",
+      "published": "2026-12-14T08:49:09.000Z",
+      "summary": "The European Union has reaffirmed its strategic commitment to developing Ghana's coffee sector. Through the Global Gateway strategy and ACP programme, the EU focuses on local value…"
+    },
+    {
+      "title": "TOR’s comeback earns double honours as Edmond Kombat wins CEO of the Year",
+      "link": "https://www.myjoyonline.com/tors-comeback-earns-double-honours-as-edmond-kombat-wins-ceo-of-the-year/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T07:51:48.000Z",
+      "summary": "The Tema Oil Refinery (TOR) has secured two major honours at the 13th Ghana Oil and Gas Awards, marking another milestone in the refinery’s recovery and efforts to reposition itself within…"
+    },
+    {
+      "title": "Minister announces proposed 1,450MW power plant for Central Region",
+      "link": "https://www.ghanabusinessnews.com/2026/12/14/minister-announces-proposed-1450mw-power-plant-for-central-region/",
+      "source": "Ghana Business News",
+      "published": "2026-12-14T07:02:58.000Z",
+      "summary": "Dr Cassiel Ato Baah Forson, Minister of Finance, has described the government’s proposed 1,450-megawatt (MW) power plant at Kafodzidzi-Abrobeano in the Central Region as a major investment…"
+    },
+    {
+      "title": "Three confirmed dead, 100 injured in Jema gas tanker explosion",
+      "link": "https://www.ghanabusinessnews.com/2026/12/14/three-confirmed-dead-100-injured-in-jema-gas-tanker-explosion/",
+      "source": "Ghana Business News",
+      "published": "2026-12-14T06:47:18.000Z",
+      "summary": "The Ghana National Fire Service (GNFS) has confirmed that three people died and about 100 others sustained injuries in a gas tanker explosion at Jema in the Kintampo South District on…"
+    },
+    {
+      "title": "Vice President commends AGRA’s efforts to transform Africa’s food systems and empower youth",
+      "link": "https://www.myjoyonline.com/vice-president-commends-agras-efforts-to-transform-africas-food-systems-and-empower-youth/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T06:23:52.000Z",
+      "summary": "Vice President Prof. Jane Naana Opoku-Agyemang has commended AGRA for its efforts to transform Ghana’s food systems, particularly its support for youth and girls in the agricultural sector."
+    },
+    {
+      "title": "Provident Insurance relaunches logo to capture emerging generation of customers",
+      "link": "https://www.myjoyonline.com/provident-insurance-relaunches-logo-to-capture-emerging-generation-of-customers/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T05:52:00.000Z",
+      "summary": "Provident Insurance has unveiled a new corporate logo as part of a strategic rebranding exercise to attract a younger generation of customers and respond to changing market demographics."
+    },
+    {
+      "title": "‘Our customers are now younger’ – Provident Insurance MD explains relaunching logo",
+      "link": "https://www.myjoyonline.com/our-customers-are-now-younger-provident-insurance-md-explains-relaunching-logo/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T05:22:00.000Z",
+      "summary": "Provident Insurance Managing Director Kenneth Doh says changing customer demographics and the rise of a younger generation of insurance consumers are behind the company’s decision to…"
+    },
+    {
+      "title": "Harmattan disrupts visibility as domestic airlines warn of flight delays, cancellations",
+      "link": "https://www.myjoyonline.com/harmattan-disrupts-visibility-as-domestic-airlines-warn-of-flight-delays-cancellations/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T05:08:00.000Z",
+      "summary": "Domestic airlines have cautioned passengers to brace for possible flight delays, rescheduling and cancellations as the prevailing harmattan conditions reduce visibility across the country."
+    },
+    {
+      "title": "Financial Institutions Show Interest in Financing Ghana–Burkina Faso Railway Extension",
+      "link": "https://thehighstreetjournal.com/financial-institutions-show-interest-in-financing-ghana-burkina-faso-railway-extension/",
+      "source": "The High Street Journal",
+      "published": "2026-12-14T05:05:05.000Z",
+      "summary": "Prospective financiers are considering funding the Nyinahin–Hamile extension to establish a rail freight link between Ghana’s seaports and Burkina Faso."
+    },
+    {
+      "title": "Frequent and Prolonged Power Outages Renew Questions About Ghana’s Power Reliability",
+      "link": "https://thehighstreetjournal.com/frequent-and-prolonged-power-outages-renew-questions-about-ghanas-power-reliability/",
+      "source": "The High Street Journal",
+      "published": "2026-12-14T05:03:00.000Z",
+      "summary": "Frequent and prolonged power outages, some approaching 24 hours, are disrupting households and businesses, raising fresh concerns about electricity reliability and Ghana’s growing digital…"
+    },
+    {
+      "title": "EXPLAINER: How ‘AI Agent Swarms’ Possibly Disrupted Ghana’s Financial Sector in the Cyberattack",
+      "link": "https://thehighstreetjournal.com/explainer-how-ai-agent-swarms-possibly-disrupted-ghanas-financial-sector-in-the-cyberattack/",
+      "source": "The High Street Journal",
+      "published": "2026-12-14T05:02:00.000Z",
+      "summary": "Senyo Hosi explains how coordinated AI-powered programmes could infiltrate systems, manipulate payment instructions and initiate fraudulent transactions, exposing weaknesses in Ghana’s…"
+    },
+    {
+      "title": "China’s Clean Energy Crown: The World’s Green Future Is Being Made in China",
+      "link": "https://thehighstreetjournal.com/chinas-clean-energy-crown-the-worlds-green-future-is-being-made-in-china/",
+      "source": "The High Street Journal",
+      "published": "2026-12-14T05:01:00.000Z",
+      "summary": "China dominates global clean-energy manufacturing, accounting for 89% of solar panels, 83% of batteries, 70% of wind turbines and 75% of electric vehicles, highlighting its central role in…"
+    },
+    {
+      "title": "Petrosol Makes Capital Market History, Sweeps Three Oil Industry Awards",
+      "link": "https://thehighstreetjournal.com/petrosol-makes-capital-market-history-sweeps-three-oil-industry-awards/",
+      "source": "The High Street Journal",
+      "published": "2026-12-14T05:00:00.000Z",
+      "summary": "PETROSOL's three awards show indigenous participation in Ghana's capital market, entrepreneurial leadership and corporate social responsibility, including its pioneering corporate bond…"
+    },
+    {
+      "title": "Thinking of Buying Shares? What to Read in a Prospectus",
+      "link": "https://thehighstreetjournal.com/thinking-of-buying-shares-what-to-read-in-a-prospectus/",
+      "source": "The High Street Journal",
+      "published": "2026-12-14T05:00:00.000Z",
+      "summary": "A prospectus helps investors assess a public securities offer by examining its terms, financial performance, risks, use of funds, shareholder rights and legal protections against misleading…"
+    },
+    {
+      "title": "Fuel prices set to drop again as petrol could hit GH¢11 per litre from Dec. 16",
+      "link": "https://www.myjoyonline.com/fuel-prices-set-to-drop-again-as-petrol-could-hit-gh%c2%a211-per-litre-from-dec-16/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T04:54:00.000Z",
+      "summary": "Prices of petroleum products are projected to decline significantly at the pumps from Wednesday, December 16, 2026, with petrol expected to sell at around GH¢11 per litre."
+    },
+    {
+      "title": "Ibrahim Mahama targets global mining prominence for Damang with over $1bn investment plan",
+      "link": "https://www.myjoyonline.com/ibrahim-mahama-targets-global-mining-prominence-for-damang-with-over-1bn-investment-plan/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T04:42:00.000Z",
+      "summary": "Businessman and Chairman of Engineers and Planners (E&P), Ibrahim Mahama, has unveiled an ambitious vision to transform the Damang Gold Mine into one of the most valuable mining assets in…"
+    },
+    {
+      "title": "Rubber export ban: 3 prospective investors pull out – CONRAG",
+      "link": "https://www.myjoyonline.com/rubber-export-ban-3-prospective-investors-pull-out-conrag/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T04:33:00.000Z",
+      "summary": "General Secretary of the Coalition, Mikiel Nyarku, warned that the policy risks undermining the growth of an industry that had become increasingly attractive to investors from other sectors…"
+    },
+    {
+      "title": "Rubber export ban driving away investors – CONRAG",
+      "link": "https://www.myjoyonline.com/rubber-export-ban-driving-away-investors-conrag/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T04:11:00.000Z",
+      "summary": "The Coalition of Natural Rubber Actors of Ghana (CONRAG) has warned that the government's ban on raw rubber exports is discouraging prospective investors and undermining the growth of the…"
+    },
+    {
+      "title": "Resolve processing challenges before fully implementing rubber export ban – Traders Association",
+      "link": "https://www.myjoyonline.com/resolve-processing-challenges-before-fully-implementing-rubber-export-ban-traders-association/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T03:08:00.000Z",
+      "summary": "The General Secretary of the Traders Association, Solomon Donkor, has urged the government to address the operational and financial challenges confronting local rubber processors before…"
+    },
     {
       "title": "Rubber export ban advocate’s factory shut for 9 months – Traders Association claims",
       "link": "https://www.myjoyonline.com/rubber-export-ban-advocates-factory-shut-for-9-months-traders-association-claims/",
@@ -923,153 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-10T12:04:00.000Z",
       "summary": "The Aviation Safety Inspectors Association of Ghana (AVSIAG) has donated medical equipment and consumables worth GH¢100,000 to the Burns and Wound Services Unit of the 37 Military Hospital…"
-    },
-    {
-      "title": "Accommodation and Food Services Shrink 5.5% Despite Strong Growth in Ghana’s Services Economy",
-      "link": "https://thehighstreetjournal.com/accommodation-and-food-services-shrink-5-5-despite-strong-growth-in-ghanas-services-economy/",
-      "source": "The High Street Journal",
-      "published": "2026-12-10T12:00:00.000Z",
-      "summary": "Ghana’s accommodation and food services contracted by 5.5% in Q3 2026 despite 9.0% services sector growth, highlighting uneven business performance across the country’s expanding services…"
-    },
-    {
-      "title": "Boost for Africa’s instant payment systems as banks, fintechs join forces to drive inclusive digital infrastructure",
-      "link": "https://www.myjoyonline.com/boost-for-africas-instant-payment-systems-as-banks-fintechs-join-forces-to-drive-inclusive-digital-infrastructure/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T11:38:49.000Z",
-      "summary": "Leaders from African banks, fintechs, payment systems and digital platforms have formed a private sector coalition to speed up the development of inclusive Digital Public Infrastructure…"
-    },
-    {
-      "title": "The Seven Forces Reshaping African Supply Chains in 2027",
-      "link": "https://thehighstreetjournal.com/the-seven-forces-reshaping-african-supply-chains-in-2027/",
-      "source": "The High Street Journal",
-      "published": "2026-12-10T11:27:50.000Z",
-      "summary": "The year 2027 will see several regulatory changes kick in in a short space of time and African supply chain leaders who treat policy shifts as a planned input; priced and scenario-tested…"
-    },
-    {
-      "title": "Fishing Industry Contracts 17.5% as Ghana’s Agricultural Economy Records Uneven Growth",
-      "link": "https://thehighstreetjournal.com/fishing-industry-contracts-17-5-as-ghanas-agricultural-economy-records-uneven-growth/",
-      "source": "The High Street Journal",
-      "published": "2026-12-10T11:18:00.000Z",
-      "summary": "Ghana’s fishing industry contracted by 17.5% in Q3 2026, the agricultural sector’s sharpest decline, contrasting with stronger performances in forestry, livestock and crop production during…"
-    },
-    {
-      "title": "Oil and Gas Surge Lifts Ghana’s Q3 Growth to 6.9% as Non-Oil Economy Slows",
-      "link": "https://thehighstreetjournal.com/oil-and-gas-surge-lifts-ghanas-q3-growth-to-6-9-as-non-oil-economy-slows/",
-      "source": "The High Street Journal",
-      "published": "2026-12-10T10:06:31.000Z",
-      "summary": "Ghana’s economy grew by 6.9% in Q3 2026, supported by a 21.3% oil and gas expansion, while non-oil GDP growth moderated to 6.3%, signalling uneven economic momentum."
-    },
-    {
-      "title": "About 1,400 Northern Region entrepreneurs pitch for Adwumawura grants",
-      "link": "https://www.myjoyonline.com/about-1400-northern-region-entrepreneurs-pitch-for-adwumawura-grants/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T09:35:24.000Z",
-      "summary": "About 1,400 aspiring entrepreneurs in the Northern Region have presented their business proposals under the government’s Adwumawura Programme as they seek financial support to establish or…"
-    },
-    {
-      "title": "Energy Commission Pushes Energy Efficiency to Cut Business Costs and Ease Pressure on Power Supply",
-      "link": "https://thehighstreetjournal.com/energy-commission-pushes-energy-efficiency-to-cut-business-costs-and-ease-pressure-on-power-supply/",
-      "source": "The High Street Journal",
-      "published": "2026-12-10T09:31:57.000Z",
-      "summary": "# Energy Commission Pushes Energy Efficiency to Cut Business Costs and Ease Pressure on Power Supply The Energy Commission is stepping up efforts to promote energy efficiency among…"
-    },
-    {
-      "title": "Goldfields Tarkwa mining lease, Section 44 and the Bill Ghana pays later",
-      "link": "https://www.myjoyonline.com/goldfields-tarkwa-mining-lease-section-44-and-the-bill-ghana-pays-later/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T08:38:13.000Z",
-      "summary": "Over the past year, the renewal of Gold Fields' five Tarkwa mining leases, which expire in April 2027, has drawn comment from multiple stakeholders and citizens. Traditional authorities and…"
-    },
-    {
-      "title": "World Bank Group, FirstRand to boost small business lending, climate finance and jobs across sub-Saharan Africa",
-      "link": "https://www.myjoyonline.com/world-bank-group-firstrand-to-boost-small-business-lending-climate-finance-and-jobs-across-sub-saharan-africa/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T07:17:14.000Z",
-      "summary": "The Multilateral Investment Guarantee Agency (MIGA), home of the World Bank Group Guarantee Platform, has issued guarantees to South Africa’s FirstRand to support the group’s retail and…"
-    },
-    {
-      "title": "CIB Ghana holds investiture of Dr. Ellen Ohene-Afoakwa as President of the Institute",
-      "link": "https://www.myjoyonline.com/cib-ghana-holds-investiture-of-dr-ellen-ohene-afoakwa-as-president-of-the-institute/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T07:04:19.000Z",
-      "summary": "Chartered Institute of Bankers (CIB) Ghana has formally installed Dr. Mrs. Ellen Ohene-Afoakwa, FCIB, as its President for a two-year term at the 2026 Governor’s Day, its annual event in…"
-    },
-    {
-      "title": "Low fine payment compliance threatens TraffiTech roll-out – Minister",
-      "link": "https://www.ghanabusinessnews.com/2026/12/10/low-fine-payment-compliance-threatens-traffitech-roll-out-minister/",
-      "source": "Ghana Business News",
-      "published": "2026-12-10T07:03:28.000Z",
-      "summary": "Alhaji Mohammed Mubarak Muntaka, Minister of the Interior, has raised concern about the growing non-compliance of TraffiTech fine payments by offenders, saying this could undermine the…"
-    },
-    {
-      "title": "Stakeholders seek legal mandate for gas aggregator",
-      "link": "https://www.ghanabusinessnews.com/2026/12/10/stakeholders-seek-legal-mandate-for-gas-aggregator/",
-      "source": "Ghana Business News",
-      "published": "2026-12-10T06:55:16.000Z",
-      "summary": "Stakeholders in Ghana's petroleum and energy sectors have called for the National Gas Aggregator's mandate to be formally established in law."
-    },
-    {
-      "title": "SEC revenue projected to hit GH¢130m as investor confidence returns to Ghana’s capital market – Avedzi",
-      "link": "https://www.myjoyonline.com/sec-revenue-projected-to-hit-gh%c2%a2130m-as-investor-confidence-returns-to-ghanas-capital-market-avedzi/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T05:58:00.000Z",
-      "summary": "The Securities and Exchange Commission (SEC) says its revenue is expected to reach about GH¢130 million by the end of 2026, following a significant improvement in its revenue generation…"
-    },
-    {
-      "title": "Ghana’s Economy Is Growing. But Who Is Really Feeling It?",
-      "link": "https://thehighstreetjournal.com/ghanas-economy-is-growing-but-who-is-really-feeling-it/",
-      "source": "The High Street Journal",
-      "published": "2026-12-10T05:05:00.000Z",
-      "summary": "Economic activity expanded by 6.3% in September, but the fortunes of farmers, manufacturers and service businesses tell very different stories."
-    },
-    {
-      "title": "Agricultural Growth Slows to 2.9% as Ghana’s Farming Momentum Fades",
-      "link": "https://thehighstreetjournal.com/agricultural-growth-slows-to-2-9-as-ghanas-farming-momentum-fades/",
-      "source": "The High Street Journal",
-      "published": "2026-12-10T05:03:00.000Z",
-      "summary": "Ghana’s economy expanded to GH¢392.4 billion in Q3 2026 as real GDP growth reached 6.9 percent. The expansion was driven by booming services and oil sectors, offsetting slower agricultural…"
-    },
-    {
-      "title": "Ghana’s GDP Expands to GH¢392 Billion as Growth Surges By 6.9% in 3rd Quarter of 2026",
-      "link": "https://thehighstreetjournal.com/ghanas-gdp-expands-to-gh%c2%a2392-billion-as-growth-surges-by-6-9-in-3rd-quarter-of-2026/",
-      "source": "The High Street Journal",
-      "published": "2026-12-10T05:02:00.000Z",
-      "summary": "Ghana’s economic momentum picked up significant speed in the third quarter of 2026, driven by rapid digital expansion, robust domestic spending, and a high-powered oil boom. Provisional…"
-    },
-    {
-      "title": "Ghana’s Capital Market Records GH¢431bn in Fixed-Income Trading as Equities Gain",
-      "link": "https://thehighstreetjournal.com/ghanas-capital-market-records-gh%c2%a2431bn-in-fixed-income-trading-as-equities-gain/",
-      "source": "The High Street Journal",
-      "published": "2026-12-10T05:01:00.000Z",
-      "summary": "Ghana's capital market recorded strong annual growth, with fixed-income trading doubling and equity trading value rising nearly 73 per cent amid increased corporate fundraising."
-    },
-    {
-      "title": "Fidelity Bank opens branches in Obuasi and Krapa-Ejisu to take network to 84",
-      "link": "https://www.myjoyonline.com/fidelity-bank-opens-branches-in-obuasi-and-krapa-ejisu-to-take-network-to-84/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T04:06:00.000Z",
-      "summary": "Fidelity Bank Ghana PLC has opened new branches in Obuasi and Krapa-Ejisu, bringing its total branch network to 84 nationwide and 16 across the Ashanti Region, as the Bank deepens its…"
-    },
-    {
-      "title": "Businesses told to patch systems over vulnerability in Microsoft software",
-      "link": "https://www.myjoyonline.com/businesses-told-to-patch-systems-over-vulnerability-in-microsoft-software-2/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T02:51:19.000Z",
-      "summary": "Businesses in the UK have been told to take \"immediate action\" over a \"critical vulnerability\" with a Microsoft software platform."
-    },
-    {
-      "title": "Fidelity Bank extends GH¢1.6bn IPO deadline to December 11",
-      "link": "https://www.myjoyonline.com/fidelity-bank-ipo-deadline-extended-december-11/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T23:15:00.000Z",
-      "summary": "Fidelity Bank Ghana PLC has extended the closing date of its GH¢1.6 billion Initial Public Offering (IPO) by two working days, following disruptions to banking applications and digital…"
-    },
-    {
-      "title": "ABOA Urges Businesses to Sustain Acceptance of New Cedi Notes Amid Printing Concerns",
-      "link": "https://thehighstreetjournal.com/aboa-urges-businesses-to-sustain-acceptance-of-new-cedi-notes-amid-printing-concerns/",
-      "source": "The High Street Journal",
-      "published": "2026-12-09T20:17:34.000Z",
-      "summary": "ABOA has urged businesses and consumers to continue accepting Ghana's new banknotes, warning that public rejection could disrupt commercial transactions and undermine confidence in the…"
     }
   ]
 };

@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-14T04:21:17.956Z",
+  "updated": "2026-12-14T10:29:15.154Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,130 +21,129 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
-      "title": "Rubber export ban advocate’s factory shut for 9 months – Traders Association claims",
-      "link": "https://www.myjoyonline.com/rubber-export-ban-advocates-factory-shut-for-9-months-traders-association-claims/",
+      "title": "Vaseline introduces two new lotion variants targeting uneven skin tone and dryness",
+      "link": "https://www.myjoyonline.com/vaseline-introduces-two-new-lotion-variants-targeting-uneven-skin-tone-and-dryness/",
       "source": "MyJoyOnline",
-      "published": "2026-12-14T02:37:00.000Z",
-      "summary": "The General Secretary of the Traders Association, Solomon Donkor, says the factory of one of the leading advocates of Ghana’s rubber export ban has remained shut for about nine months…",
+      "published": "2026-12-14T10:21:01.000Z",
+      "summary": "Vaseline has expanded its lotion range with two new products, Even Tone and Nourishing Argan Oil, as the brand seeks to offer consumers more options to meet their skincare needs. The…",
       "categories": [
-        "Economy",
+        "Business",
+        "dryness",
+        "lotion variants",
+        "skin tone",
+        "Vaseline"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "New 1,450MW power plant in Central Region to create 2,500 direct jobs - Dr Ato Forson",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-new-1-450mw-power-plant-in-central-region-to-create-2-500-direct-jobs-dr-ato-forson.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-14T10:18:20.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Ghana-Burkina Faso relations fully repaired - Foreign Affairs Minister",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-ghana-burkina-faso-relations-fully-repaired-foreign-affairs-minister.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-14T10:15:03.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Lebanese Community in Ghana awards scholarships to 29 undergraduate and postgraduate UniMAC students",
+      "link": "https://www.myjoyonline.com/lebanese-community-in-ghana-awards-scholarships-to-29-undergraduate-and-postgraduate-unimac-students/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T10:14:49.000Z",
+      "summary": "The Lebanese Community in Ghana has awarded scholarships to 29 students of the University of Media, Arts and Communication (UniMAC) for the 2025/2026 academic year. The beneficiaries…",
+      "categories": [
+        "Education",
+        "Lebanese Community",
+        "Scholarship",
+        "UNIMAC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "President Mahama pushes ECOWAS to scrap yellow card, - Sets priorities for AU Chairmanship",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-president-mahama-pushes-ecowas-to-scrap-yellow-card-sets-priorities-for-au-chairmanship.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-14T10:03:09.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Chiefs need economic support to help fight illegal mining – Prof Abotsi",
+      "link": "https://www.myjoyonline.com/chiefs-need-economic-support-to-help-fight-illegal-mining-prof-abotsi/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T09:56:24.000Z",
+      "summary": "The Dean of the University of Professional Studies, Accra (UPSA) School of Law, Professor Ernest Kofi Abotsi, says efforts to get traditional rulers to help combat illegal mining will yield…",
+      "categories": [
+        "HP News 1",
         "National",
-        "Ghana Rubber Estate Limited (GREL)",
-        "Solomon Donkor"
+        "Galamsey",
+        "Prof Enerst Kofi Abotsi",
+        "Traditional rulers"
       ],
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "39 dead in earthquake in north-west China – State media",
-      "link": "https://www.myjoyonline.com/39-dead-in-earthquake-in-north-west-china-state-media/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T02:15:00.000Z",
-      "summary": "At least 39 people have died and dozens are injured after a magnitude 5.8 earthquake struck Gansu province in China's north-west, state media report.",
+      "title": "Graphic Editor advocates stronger partnerships to address housing deficit",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-graphic-editor-advocates-stronger-partnerships-to-address-housing-deficit.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-14T09:52:31.000Z",
+      "summary": "",
       "categories": [
-        "International",
-        "China",
-        "Earthquake"
+        "General News"
       ],
-      "site": "https://www.myjoyonline.com/"
+      "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "‘We called it our morning coffee’: The deadly rise of cocaine in everyday life",
-      "link": "https://www.myjoyonline.com/we-called-it-our-morning-coffee-the-deadly-rise-of-cocaine-in-everyday-life/",
+      "title": "Colonial administration introduced gazetting of chiefs to control traditional leadership – Prof Abotsi",
+      "link": "https://www.myjoyonline.com/colonial-administration-introduced-gazetting-of-chiefs-to-control-traditional-leadership-prof-abotsi/",
       "source": "MyJoyOnline",
-      "published": "2026-12-14T02:06:00.000Z",
-      "summary": "The 27-year-old labourer, whose real name we are not using, would regularly cart bricks and supplies up and down ladders while high on cocaine.",
+      "published": "2026-12-14T09:50:41.000Z",
+      "summary": "The Dean of the University of Professional Studies, Accra (UPSA) School of Law, Professor Ernest Kofi Abotsi, says Ghana's system of recognising traditional rulers through gazetting is…",
       "categories": [
-        "International",
-        "Cocaine"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Credit to private sector increased by 37.2% year-on-year to GH¢135.70bn in October 2026",
-      "link": "https://www.myjoyonline.com/credit-conditions-increased-by-37-2-year-on-year-to-gh%c2%a2135-70bn-in-october-2026/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T01:22:08.000Z",
-      "summary": "Credit conditions in the banking sector improved in October 2026 relative to the previous year, supported by improved macroeconomic conditions. According to the Bank of Ghana, the expansion…",
-      "categories": [
-        "Banking and Finance",
-        "Business",
-        "HP Business 6",
-        "BoG",
-        "Commerce",
-        "credit",
-        "finance",
-        "Services"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Money supply grows 20% in 10 months of 2026",
-      "link": "https://www.myjoyonline.com/money-supply-grows-20-in-10-months-of-2026/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T01:06:58.000Z",
-      "summary": "The annual growth in broad money supply (M2+) increased to 20.5% in October 2026 from 8.2% in October 2025. This signalled more money in circulation. According to the November 2026 Monetary…",
-      "categories": [
-        "Banking and Finance",
-        "Business",
-        "HP Business 5",
-        "M2+",
-        "Money suppy",
-        "MPR",
-        "NDA",
-        "NFA",
-        "OMO"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "MPs urge Home Secretary to ‘urgently review’ Prince Harry’s family security",
-      "link": "https://www.myjoyonline.com/mps-urge-home-secretary-to-urgently-review-prince-harrys-family-security/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T00:03:00.000Z",
-      "summary": "A cross-party group of MPs, including the leader of Reform UK Nigel Farage, are calling on the home secretary to \"personally and urgently\" review Prince Harry and his family's security.",
-      "categories": [
-        "International",
-        "Harry and Meghan"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Local rubber processors cannot absorb all domestic production – Traders Association",
-      "link": "https://www.myjoyonline.com/local-rubber-processors-cannot-absorb-all-domestic-production-traders-association/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-13T23:54:00.000Z",
-      "summary": "General Secretary of the Traders Association, Solomon Donkor, has challenged claims that local rubber processors have the capacity to absorb all domestic rubber production, citing financial…",
-      "categories": [
-        "Economy",
         "National",
-        "Ghana Rubber Estate Limited (GREL)",
-        "Solomon Donkor"
+        "Chiefs",
+        "Enerst Kofi Abotsi",
+        "Traditional rulers"
       ],
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Eurobond repayments of US$590m, US$580m due on January 2 and July 2, 2027",
-      "link": "https://www.myjoyonline.com/eurobond-repayments-of-us590m-us580m-due-on-january-2-and-july-2-2027/",
+      "title": "Ghana has not significantly moved beyond colonial governance structures – Prof Abotsi",
+      "link": "https://www.myjoyonline.com/ghana-has-not-significantly-moved-beyond-colonial-governance-structures-prof-abotsi/",
       "source": "MyJoyOnline",
-      "published": "2026-12-13T23:51:09.000Z",
-      "summary": "Eurobond repayments of US$590 million and US$580 million are due on January 2, 2027, and July 2, 2027, respectively. According to the Bank of Ghana, the government intends to pre-finance…",
+      "published": "2026-12-14T09:49:32.000Z",
+      "summary": "The Dean of the University of Professional Studies, Accra (UPSA) School of Law, Professor Ernest Kofi Abotsi, says Ghana has failed to significantly depart from the governance structures…",
       "categories": [
-        "Business",
-        "Economy",
-        "HP Business 1",
-        "bilateral debt",
-        "BoG",
-        "DDEP",
-        "Eurobonds",
-        "Finance Ministry"
+        "HP News 5",
+        "National",
+        "colonia rules",
+        "Ghana",
+        "Independence Day Celebration",
+        "Prof Ernest Kofi Abotsi",
+        "UPSA"
       ],
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Adabraka: Police arrest four over alleged unlicensed production of Akpeteshie-ethanol alcoholic beverages",
-      "link": "https://www.graphic.com.gh/news/general-news/adabraka-police-arrest-four-over-alleged-unlicensed-production-of-akpeteshie-ethanol-alcoholic-beverages.html",
+      "title": "Land guards threaten Ghana’s housing delivery - Lawyer",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-land-guards-threaten-ghanas-housing-delivery-lawyer.html",
       "source": "Daily Graphic",
-      "published": "2026-12-13T20:02:56.000Z",
+      "published": "2026-12-14T09:29:33.000Z",
       "summary": "",
       "categories": [
         "General News"
@@ -152,10 +151,10 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Police arrest 24, seize suspected narcotics in operations at Teshie, Nungua and Labadi",
-      "link": "https://www.graphic.com.gh/news/general-news/police-arrest-19-seize-suspected-drugs-in-teshie-raids.html",
+      "title": "GREDA president loses $1.3m in property fraud",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-greda-president-loses-1-3m-in-property-fraud.html",
       "source": "Daily Graphic",
-      "published": "2026-12-13T19:43:20.000Z",
+      "published": "2026-12-14T09:24:25.000Z",
       "summary": "",
       "categories": [
         "General News"
@@ -163,10 +162,10 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Ghana Medical Trust Fund begins construction of Western North's first medical oxygen plant",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-medical-trust-fund-begins-construction-of-western-norths-first-medical-oxygen-plant.html",
+      "title": "Lordina Foundation holds 9th health screening - Benefits retired Assemblies of God ministers, spouses",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-lordina-foundation-holds-9th-health-screening-benefits-retired-assemblies-of-god-ministers-spouses.html",
       "source": "Daily Graphic",
-      "published": "2026-12-13T19:40:01.000Z",
+      "published": "2026-12-14T09:05:03.000Z",
       "summary": "",
       "categories": [
         "General News"
@@ -174,10 +173,39 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "President Mahama pushes ECOWAS to scrap yellow fever card for travel",
-      "link": "https://www.graphic.com.gh/news/general-news/president-mahama-pushes-ecowas-to-scrap-yellow-fever-card-for-travel.html",
+      "title": "Photos: Burkina Faso marks Independence Day with military parade",
+      "link": "https://www.myjoyonline.com/photos-burkina-faso-marks-independence-day-with-military-parade/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T09:03:38.000Z",
+      "summary": "Burkina Faso has marked its 66th Independence Day with a military parade, featuring a display of military personnel, security forces and national pride.",
+      "categories": [
+        "Africa",
+        "HP News 6",
+        "National",
+        "Burkina Faso",
+        "Independence Day"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Four arrested over alleged production of unlicensed alcoholic drinks in Adabraka",
+      "link": "https://www.myjoyonline.com/four-arrested-over-alleged-production-of-unlicensed-alcoholic-drinks-in-adabraka/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T08:58:52.000Z",
+      "summary": "Four men have been arrested by the Ghana Police Service for allegedly producing and distributing unlicensed alcoholic beverages made from a mixture of akpeteshie and ethanol at Adabraka in…",
+      "categories": [
+        "HP News 2",
+        "National",
+        "Accra",
+        "Alcoholic beverages"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Aayalolo deploys 102 buses for Christmas traffic management",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-aayalolo-deploys-102-buses-for-christmas-traffic-management.html",
       "source": "Daily Graphic",
-      "published": "2026-12-13T19:08:51.000Z",
+      "published": "2026-12-14T08:57:30.000Z",
       "summary": "",
       "categories": [
         "General News"
@@ -185,137 +213,108 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "NACOC arrests Nigerian national with 22.75kg of suspected cocaine",
-      "link": "https://www.graphic.com.gh/news/general-news/nacoc-arrests-nigerian-national-with-22-75kg-of-suspected-cocaine.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-13T16:14:37.000Z",
-      "summary": "",
+      "title": "Leicester City must be scratching their heads over Jordan Ayew exit – Chris Wilder",
+      "link": "https://www.myjoyonline.com/leicester-city-must-be-scratching-their-heads-over-jordan-ayew-exit-chris-wilder/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T08:52:55.000Z",
+      "summary": "Sheffield United manager Chris Wilder believes Leicester City may be regretting their decision to let Jordan Ayew leave after the Ghana captain delivered an impressive performance against…",
       "categories": [
-        "General News"
+        "Football",
+        "HP Sports 3",
+        "Andre Ayew",
+        "Burnley",
+        "Championships",
+        "Chris Wilder",
+        "Jordan Ayew",
+        "Sheffield United"
       ],
-      "site": "https://www.graphic.com.gh/"
+      "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Ghana to earn millions from verified reductions in deforestation",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-to-earn-millions-from-verified-reductions-in-deforestation.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-13T15:43:26.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "'The money is still sitting in your fund': Mahama expresses disappointment over undisbursed film fund",
-      "link": "https://www.graphic.com.gh/news/general-news/the-money-is-still-sitting-in-your-fund-mahama-expresses-disappointment-over-undisbursed-film-fund.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-13T14:12:24.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "President Mahama renews call for ECOWAS-AES reconciliation and dialogue at Abuja summit",
-      "link": "https://www.graphic.com.gh/news/general-news/president-mahama-renews-call-for-ecowas-aes-reconciliation-and-dialogue-at-abuja-summit.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-13T13:34:14.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Farmers honoured in regions across the country",
-      "link": "https://ghanaiantimes.com.gh/farmers-honoured-in-regions-across-the-country/",
+      "title": "Women remain sidelined in leadership despite gender equality laws — NETRIGHT",
+      "link": "https://ghanaiantimes.com.gh/women-remain-sidelined-in-leadership-despite-gender-equality-laws-netright/",
       "source": "Ghanaian Times",
-      "published": "2026-12-11T17:27:42.000Z",
-      "summary": "Farmers across the country had been honoured with vehicles, tricycles, farm machinery and other agricultural inputs for their contribution towards food security as part of activities of the…",
+      "published": "2026-12-14T08:52:05.000Z",
+      "summary": "WOMEN continue to face severe underrepresentation in Ghana’s leadership, with only 41 of the 276 parliamentary seats occupied by women and female representation in elected local government…",
       "categories": [
         "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
     },
     {
-      "title": "A Rocha Ghana demands accountability for mining-related human rights abuses",
-      "link": "https://ghanaiantimes.com.gh/a-rocha-ghana-demands-accountability-for-mining-related-human-rights-abuses/",
+      "title": "GSA introduces digital system to fight fake products",
+      "link": "https://ghanaiantimes.com.gh/gsa-introduces-digital-system-to-fight-fake-products/",
       "source": "Ghanaian Times",
-      "published": "2026-12-11T06:13:48.000Z",
-      "summary": "Mining companies and state institutions must be held accountable for the displacement of communities, destruction of livelihoods and pollution of water bodies caused by mining, A Rocha…",
+      "published": "2026-12-14T08:50:25.000Z",
+      "summary": "CONSUMERS will soon be able to determine whether products are genuine or counterfeit by simply scanning digital security labels on them with their mobile phone cameras under a new…",
       "categories": [
-        "Hot!",
         "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
     },
     {
-      "title": "GRIDCo adds 72.5MVA capacity to Kumasi power network",
-      "link": "https://ghanaiantimes.com.gh/gridco-adds-72-5mva-capacity-to-kumasi-power-network/",
+      "title": "Danny List Junior Golf Championship set for Dec 18 at Achimota Golf Club",
+      "link": "https://ghanaiantimes.com.gh/danny-list-junior-golf-championship-set-for-dec-18-at-achimota-golf-club/",
       "source": "Ghanaian Times",
-      "published": "2026-12-11T06:03:48.000Z",
-      "summary": "The Ghana Grid Company Limited (GRIDCo) has completed the installation of a fifth feeder at its Ridge Substation in Kumasi, adding 72.5 Megavolt-Amperes (MVA) of capacity to the facility as…",
+      "published": "2026-12-14T08:48:23.000Z",
+      "summary": "JUNIOR golfers from Ghana and beyond will converge on the Achimota Golf Club in Accra on Friday for the maiden Danny List Junior Golf Championship, a competition aimed at creating more…",
       "categories": [
-        "Hot!",
-        "News"
+        "Uncategorized"
       ],
       "site": "https://ghanaiantimes.com.gh/"
     },
     {
-      "title": "Crackdown on traffic offenders: Govt to chase penalty defaulters • Police to tow vehicles at owners’ cost",
-      "link": "https://ghanaiantimes.com.gh/crackdown-on-traffic-offenders-govt-to-chase-penalty-defaulters-police-to-tow-vehicles-at-owners-cost/",
+      "title": "Sports Minister outlines requirements to access GSF funding",
+      "link": "https://ghanaiantimes.com.gh/sports-minister-outlines-requirements-to-access-gsf-funding/",
       "source": "Ghanaian Times",
-      "published": "2026-12-11T06:03:00.000Z",
-      "summary": "The government has announced plans to pursue motorists who have defaulted on fines imposed under the TraffiTech initiative after more than 100,000 traffic offences were recorded, with only…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "MoSR to rehabilitate 3 stadia in 2027 fiscal year",
-      "link": "https://ghanaiantimes.com.gh/mosr-to-rehabilitate-3-stadia-in-2027-fiscal-year/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-11T06:00:42.000Z",
-      "summary": "Parliament has approved a budgetary allocation of GH¢784.4 million to the Ministry of Sports and Recreation for the 2027 fiscal year. The amount represents a 35.2 per cent increase over the…",
+      "published": "2026-12-14T08:46:00.000Z",
+      "summary": "SPORTS federations seeking financial support from the Ghana Sports Fund (GSF) will be required to disclose their Internally Generated Funds (IGF) before qualifying for support from the…",
       "categories": [
         "Sports"
       ],
       "site": "https://ghanaiantimes.com.gh/"
     },
     {
-      "title": "At launch of Ghana Sports Fund: Prioritise neglected disciplines, women, para-athletes • Veep charges Fund’s Board",
-      "link": "https://ghanaiantimes.com.gh/at-launch-of-ghana-sports-fund-prioritise-neglected-disciplines-women-para-athletes-veep-charges-funds-board/",
+      "title": "AJ triumphs over Tyson Fury in drab Cardiff showdown",
+      "link": "https://ghanaiantimes.com.gh/aj-triumphs-over-tyson-fury-in-drab-cardiff-showdown/",
       "source": "Ghanaian Times",
-      "published": "2026-12-11T05:58:46.000Z",
-      "summary": "The Vice-President, Professor Jane Naana Opoku-Agyemang, has called on the Ghana Sports Fund (GSF) to prioritise neglected sporting disciplines, women and athletes with disabilities in the…",
+      "published": "2026-12-14T08:44:03.000Z",
+      "summary": "Anthony Joshua won a majority decision over Tyson Fury on Friday following a 12-round bout that disproved the theory that all good things come to those who wait. It was a drab affair, one…",
+      "categories": [
+        "Foriegn"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "VAR takes centre stage in chaotic Man City-Chelsea game",
+      "link": "https://ghanaiantimes.com.gh/var-takes-centre-stage-in-chaotic-man-city-chelsea-game/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-14T08:41:55.000Z",
+      "summary": "Manchester City and Chelsea shared a remarkable 3-3 draw at the Etihad as Enzo Maresca was denied victory over the side he left just under a year ago. The Italian’s Chelsea exit was far…",
       "categories": [
         "Sports"
       ],
       "site": "https://ghanaiantimes.com.gh/"
     },
     {
-      "title": "Human trafficking in sports: Sports Ministry to establish database of athletes, agents • To protect talents from exploitation",
-      "link": "https://ghanaiantimes.com.gh/human-trafficking-in-sports-sports-ministry-to-establish-database-of-athletes-agents-to-protect-talents-from-exploitation/",
+      "title": "MTN Ghana launches audio advertising platform to reward subscribers",
+      "link": "https://ghanaiantimes.com.gh/mtn-ghana-launches-audio-advertising-platform-to-reward-subscribers/",
       "source": "Ghanaian Times",
-      "published": "2026-12-11T05:54:11.000Z",
-      "summary": "The Ministry of Sports and Recreation (MoSR) says it will establish a national database of athletes and agents to prevent human trafficking and protect young talents from exploitation…",
+      "published": "2026-12-14T08:32:00.000Z",
+      "summary": "MTN Ghana has launched a new advertising platform, known as MTN Audio Ads, to provide businesses and brands with innovative opportunities to reach audiences through audio content. The…",
       "categories": [
-        "Sports"
+        "Business"
       ],
       "site": "https://ghanaiantimes.com.gh/"
     },
     {
-      "title": "Ga Central wins 2nd ‘Who Is Who?’ Inter-Community Football Gala",
-      "link": "https://ghanaiantimes.com.gh/ga-central-wins-2nd-who-is-who-inter-community-football-gala/",
+      "title": "GSE equities market records sharp rise in trading activity",
+      "link": "https://ghanaiantimes.com.gh/gse-equities-market-records-sharp-rise-in-trading-activity/",
       "source": "Ghanaian Times",
-      "published": "2026-12-11T05:50:03.000Z",
-      "summary": "The Ga Central Municipal Assembly defeated Ga West Municipal Assembly to emerge winners of the second edition of an Inter-Community Football Gala held at the Assemblies of God School Park…",
+      "published": "2026-12-14T08:30:32.000Z",
+      "summary": "THE Ghana Stock Exchange (GSE) equities market ended the week under review on a positive note, with the benchmark indices recording gains amid a significant increase in trading activity and…",
       "categories": [
-        "Sports"
+        "Business"
       ],
       "site": "https://ghanaiantimes.com.gh/"
     }
