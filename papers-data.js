@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-14T10:39:14.882Z",
+  "updated": "2026-12-14T10:49:14.932Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Kumasi to enjoy improved power supply as GRIDCo prepares to energise new transmission lines by week’s end",
+      "link": "https://www.myjoyonline.com/kumasi-to-enjoy-improved-power-supply-as-gridco-prepares-to-energise-new-transmission-lines-by-weeks-end/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T10:42:03.000Z",
+      "summary": "The Ghana Grid Company, GRIDCo, is expected to fully energize new transmission lines from the Anwomaso substation to the Ridge Bulk Supply Point as it completes its month-long operations to…",
+      "categories": [
+        "HP News 2",
+        "Regional",
+        "GRIDCo",
+        "Kumasi",
+        "new transmission line"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "2026 Super Volleyball Championship underway after opening ceremony",
       "link": "https://www.myjoyonline.com/2026-super-volleyball-championship-underway-after-opening-ceremony/",
@@ -196,21 +211,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Photos: Burkina Faso marks Independence Day with military parade",
-      "link": "https://www.myjoyonline.com/photos-burkina-faso-marks-independence-day-with-military-parade/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T09:03:38.000Z",
-      "summary": "Burkina Faso has marked its 66th Independence Day with a military parade, featuring a display of military personnel, security forces and national pride.",
-      "categories": [
-        "Africa",
-        "HP News 6",
-        "National",
-        "Burkina Faso",
-        "Independence Day"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Aayalolo deploys 102 buses for Christmas traffic management",
