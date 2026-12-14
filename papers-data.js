@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-14T14:29:16.502Z",
+  "updated": "2026-12-14T14:39:17.391Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Court adjourns Adu-Boahene trial to December 17 to hear discontinuation application",
+      "link": "https://www.graphic.com.gh/news/general-news/court-adjourns-adu-boahene-trial-to-december-17-to-hear-discontinuation-application.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-14T14:27:57.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Anthea Foundation of SOS International College wins 2026 Kofi A. Tawiah Good Citizenship Challenge",
       "link": "https://www.myjoyonline.com/anthea-foundation-of-sos-international-college-wins-2026-kofi-a-tawiah-good-citizenship-challenge/",
@@ -203,17 +214,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/ghana-news-ghana-burkina-faso-relations-fully-repaired-foreign-affairs-minister.html",
       "source": "Daily Graphic",
       "published": "2026-12-14T10:15:03.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "President Mahama pushes ECOWAS to scrap yellow card, - Sets priorities for AU Chairmanship",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-president-mahama-pushes-ecowas-to-scrap-yellow-card-sets-priorities-for-au-chairmanship.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-14T10:03:09.000Z",
       "summary": "",
       "categories": [
         "General News"
