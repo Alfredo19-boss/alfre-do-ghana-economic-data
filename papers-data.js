@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-14T12:09:15.681Z",
+  "updated": "2026-12-14T12:19:16.513Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,63 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "GH¢1million support for Jema explosion victims – President Mahama",
+      "link": "https://www.graphic.com.gh/news/general-news/ghc1million-support-for-jema-explosion-victims-president-mahama.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-14T12:14:21.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "AfriYAN Ghana calls for increased participation in local governance",
+      "link": "https://www.myjoyonline.com/afriyan-ghana-calls-for-increased-participation-in-local-governance/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T12:13:49.000Z",
+      "summary": "The African Youth and Adolescents Network (AfriYAN Ghana) has called for increased youth participation in local governance to promote inclusive decision-making and accelerate development at…",
+      "categories": [
+        "National",
+        "News",
+        "AfriYAN Ghana",
+        "Local governance"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "VRA and NEDCo workers in Wa oppose proposed private sector participation in electricity distribution",
+      "link": "https://www.myjoyonline.com/vra-and-nedco-workers-in-wa-oppose-proposed-private-sector-participation-in-electricity-distribution/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T12:11:34.000Z",
+      "summary": "Workers of the Volta River Authority (VRA) and the Northern Electricity Distribution Company (NEDCo) in Wa have protested against the proposed Private Sector Participation (PSP) in…",
+      "categories": [
+        "HP News 4",
+        "Regional",
+        "NEDCo workers",
+        "Wa"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Star Oil welcomes Wanderlust Ghana team after 7,800km African expedition",
+      "link": "https://www.myjoyonline.com/star-oil-welcomes-wanderlust-ghana-team-after-7800km-african-expedition/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T12:04:52.000Z",
+      "summary": "Star Oil Ghana has welcomed the Wanderlust Ghana expedition team back to Accra after a 7,800-kilometre overland journey across eight African countries, using the occasion to highlight the…",
+      "categories": [
+        "Energy",
+        "HP Business 2",
+        "HP News 5",
+        "National",
+        "Other Sports",
+        "Philip Tieku",
+        "Star Oil",
+        "Wanderlust Ghana"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Mahama directs NPA to enforce six-month safety inspections for LPG tankers after Jema explosion",
       "link": "https://www.myjoyonline.com/mahama-directs-npa-to-enforce-six-month-safety-inspections-for-lpg-tankers-after-jema-explosion/",
@@ -89,52 +146,6 @@ window.GDC_PAPERS = {
         "Banking and Finance",
         "Business",
         "Stanbic Bank"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Precision Quality Internship graduates 608 interns, supports young entrepreneurs with start-up kits and seed capital",
-      "link": "https://www.myjoyonline.com/precision-quality-internship-graduates-608-interns-supports-young-entrepreneurs-with-start-up-kits-and-seed-capital/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T11:09:45.000Z",
-      "summary": "The Precision Quality Internship (PQI) program is reemphasizing calls for a shift towards practical and technical skills training to bridge the widening gap between industry demands and the…",
-      "categories": [
-        "National",
-        "Precision Quality Internship",
-        "technical skills",
-        "Youth Unemployment"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Star Oil backs Wanderlust Ghana’s 7,800km Namibia-Ghana World Cup expedition",
-      "link": "https://www.myjoyonline.com/star-oil-backs-wanderlust-ghanas-7800km-namibia-ghana-world-cup-expedition/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T11:09:34.000Z",
-      "summary": "Ghanaian indigenous oil marketing company, Star Oil, has reaffirmed its commitment to supporting initiatives that promote African integration and cross-border trade following its…",
-      "categories": [
-        "Business",
-        "Energy",
-        "HP Business 6",
-        "Kwabena Peprah",
-        "Star Oil",
-        "Wanderlust Ghana"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Finding Love In Accra Episode 7: A little turbulence",
-      "link": "https://www.myjoyonline.com/finding-love-in-accra-episode-7-a-little-turbulence/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T10:57:26.000Z",
-      "summary": "Read Also: Finding Love in Accra Episode 6: The morning after nothing happened By Friday, I was tired of being sensible about Kojo. I had gone to work. Come home. Listened to music. Spoken…",
-      "categories": [
-        "HP Lifestyle 1",
-        "HP Opinion 1",
-        "In Focus",
-        "Lifestyle",
-        "National",
-        "Finding Love in Accra"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -209,17 +220,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/ghana-news-greda-president-loses-1-3m-in-property-fraud.html",
       "source": "Daily Graphic",
       "published": "2026-12-14T09:24:25.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Lordina Foundation holds 9th health screening - Benefits retired Assemblies of God ministers, spouses",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-lordina-foundation-holds-9th-health-screening-benefits-retired-assemblies-of-god-ministers-spouses.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-14T09:05:03.000Z",
       "summary": "",
       "categories": [
         "General News"

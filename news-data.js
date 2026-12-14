@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-14T12:08:45.240Z",
+  "updated": "2026-12-14T12:18:44.784Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -15,12 +15,33 @@ window.GDC_NEWS = {
   "log": [
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (not an RSS/Atom feed)",
-    "The High Street Journal: failed (HTTP 403)",
+    "The High Street Journal: 10/10 stories",
     "Ghana Business News: 2/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Star Oil welcomes Wanderlust Ghana team after 7,800km African expedition",
+      "link": "https://www.myjoyonline.com/star-oil-welcomes-wanderlust-ghana-team-after-7800km-african-expedition/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T12:04:52.000Z",
+      "summary": "Star Oil Ghana has welcomed the Wanderlust Ghana expedition team back to Accra after a 7,800-kilometre overland journey across eight African countries, using the occasion to highlight the…"
+    },
+    {
+      "title": "Mahama Pledges GH¢1m Relief Package for Jema Gas Explosion Victims",
+      "link": "https://thehighstreetjournal.com/mahama-pledges-gh%c2%a21m-relief-package-for-jema-gas-explosion-victims/",
+      "source": "The High Street Journal",
+      "published": "2026-12-14T12:04:05.000Z",
+      "summary": "President announces medical bill coverage, support for bereaved families and reconstruction assistance, while directing the NPA to tighten tanker inspections and enforce safety standards."
+    },
+    {
+      "title": "Brewing Progress: How Ghana’s Coffee Industry is Driving National Export Goals & Economic Diversification",
+      "link": "https://thehighstreetjournal.com/brewing-progress-how-ghanas-coffee-industry-is-driving-national-export-goals-economic-diversification/",
+      "source": "The High Street Journal",
+      "published": "2026-12-14T12:00:00.000Z",
+      "summary": "Ghana’s expanding coffee industry aligns with national development initiatives to boost exports and diversify the economy. Facilitated by international trade partnerships, Ghanaian Robusta…"
+    },
     {
       "title": "Ghana’s Second-Largest City Gets Electricity Boost as Kumasi Transmission Upgrade Is Completed",
       "link": "https://thehighstreetjournal.com/ghanas-second-largest-city-gets-electricity-boost-as-kumasi-transmission-upgrade-is-completed/",
@@ -1049,27 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-10T14:04:04.000Z",
       "summary": "Investor confidence is often viewed as a by-product of economic growth. In reality, it is one of its most important enablers. In an era characterised by economic uncertainty, geopolitical…"
-    },
-    {
-      "title": "Deloitte urges indigenous firms to leverage local content fund for upstream growth",
-      "link": "https://www.myjoyonline.com/deloitte-urges-indigenous-firms-to-leverage-local-content-fund-for-upstream-growth/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T13:40:43.000Z",
-      "summary": "In a bid to increase participation in the upstream oil and gas sectors, Deloitte has encouraged local players to leverage the local fund content when it’s fully operational. The call…"
-    },
-    {
-      "title": "Oil Industry Needs $17.7 Trillion Investment Through 2050 to Meet Demand, OPEC Says",
-      "link": "https://thehighstreetjournal.com/oil-industry-needs-17-7-tn-investment/",
-      "source": "The High Street Journal",
-      "published": "2026-12-10T13:27:00.000Z",
-      "summary": "The $17.7 trillion requirement also reflects the challenge of replacing production lost through natural decline rates across existing oilfields,"
-    },
-    {
-      "title": "Agric sector growth slows to 3.8% in Q3 2026 as fishing contracts sharply",
-      "link": "https://www.myjoyonline.com/agric-sector-growth-slows-to-3-8-in-q3-2026-as-fishing-contracts-sharply/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T13:16:35.000Z",
-      "summary": "Ghana’s agriculture sector recorded a significant slowdown in the third quarter of 2026, with growth declining to 3.8% from 8.6% in the same period last year, raising concerns about the…"
     }
   ]
 };
