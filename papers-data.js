@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-14T03:26:17.594Z",
+  "updated": "2026-12-14T03:36:17.560Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -95,6 +95,18 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "Senate passes funding bill to avert US government shutdown",
+      "link": "https://www.myjoyonline.com/senate-passes-funding-bill-to-avert-us-government-shutdown/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-13T23:01:00.000Z",
+      "summary": "The US Senate has voted to approve a spending package, helping avert a government shutdown ahead of the holidays.",
+      "categories": [
+        "International",
+        "US Government shutdown"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "GPL 2026/27: Felix Mortu breaks hearts as Karela United edges Debibi United",
       "link": "https://www.myjoyonline.com/gpl-2026-27-felix-mortu-breaks-hearts-as-karela-united-edges-debibi-united/",
       "source": "MyJoyOnline",
@@ -133,22 +145,6 @@ window.GDC_PAPERS = {
         "HP Business 2",
         "2026 Ghana Oil & Gas Awards",
         "PETROSOL Platinum Energy PLC"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "ECOWAS biometric ID card to become valid travel document across West Africa from January 2027",
-      "link": "https://www.myjoyonline.com/ecowas-biometric-id-card-to-become-valid-travel-document-across-west-africa-from-january-2027/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-13T22:30:00.000Z",
-      "summary": "Travelling across West Africa could become easier from January 2027, with ECOWAS member states set to recognise the bloc's biometric identity card as a valid travel document at official…",
-      "categories": [
-        "Africa",
-        "Business",
-        "Economy",
-        "HP Business 3",
-        "HP News 6",
-        "National"
       ],
       "site": "https://www.myjoyonline.com/"
     },

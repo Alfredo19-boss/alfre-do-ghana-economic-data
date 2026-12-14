@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-14T03:25:46.593Z",
+  "updated": "2026-12-14T03:35:47.644Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -48,6 +48,13 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-13T23:22:26.000Z",
       "summary": "The government failed to meet its treasury bills target again as investor interest continued to fall short of expectations. According to the latest Bank of Ghana auction results, the…"
+    },
+    {
+      "title": "Traders challenge basis for rubber export ban, push for quota system",
+      "link": "https://www.myjoyonline.com/traders-challenge-basis-for-rubber-export-ban-push-for-quota-system/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-13T22:50:00.000Z",
+      "summary": "The Traders Association has challenged the government's decision to ban rubber exports, questioning the data used to justify the policy and calling for a quota system instead."
     },
     {
       "title": "PETROSOL wins three awards at 2026 Ghana Oil & Gas Awards",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "Ghana Business News",
       "published": "2026-12-09T19:16:35.000Z",
       "summary": "President John Dramani Mahama has constituted a four-member Presidential Task Force to develop an implementation plan for the establishment of a commercially viable national airline."
-    },
-    {
-      "title": "“Dead on arrival” – Dr Amin Adam casts doubt on 2027 Budget’s New Economy Programme",
-      "link": "https://www.myjoyonline.com/dead-on-arrival-dr-amin-adam-casts-doubt-on-2027-budgets-new-economy-programme/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T18:39:53.000Z",
-      "summary": "Former Finance Minister Dr Mohammed Amin Adam has launched a blistering attack on government’s much-touted New Economy Programmer in the 2027 Budget, describing it as “dead on arrival” and…"
     }
   ]
 };
