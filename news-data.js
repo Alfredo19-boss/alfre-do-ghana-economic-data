@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-14T11:08:43.656Z",
+  "updated": "2026-12-14T11:18:44.840Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,20 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Stanbic Bank Ghana brings telecoms, banking expertise together with appointment of Tara Squire",
+      "link": "https://www.myjoyonline.com/stanbic-bank-ghana-brings-telecoms-banking-expertise-together-with-appointment-of-tara-squire/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T11:13:51.000Z",
+      "summary": "Stanbic Bank Ghana has appointed Tara Squire as Head of Personal and Private Banking. Squire, a financial services and telecoms executive with more than 25 years of experience, joins from…"
+    },
+    {
+      "title": "Star Oil backs Wanderlust Ghana’s 7,800km Namibia-Ghana World Cup expedition",
+      "link": "https://www.myjoyonline.com/star-oil-backs-wanderlust-ghanas-7800km-namibia-ghana-world-cup-expedition/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T11:09:34.000Z",
+      "summary": "Ghanaian indigenous oil marketing company, Star Oil, has reaffirmed its commitment to supporting initiatives that promote African integration and cross-border trade following its…"
+    },
     {
       "title": "Must an Accused Person Testify Before Calling His Defence Witnesses? The Supreme Court Clarifies the Law",
       "link": "https://thehighstreetjournal.com/must-an-accused-person-testify-before-calling-his-defence-witnesses-the-supreme-court-clarifies-the-law/",
@@ -1056,20 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-10T13:02:58.000Z",
       "summary": "Policy analyst and economist Dr Peter Tekper says rising commercial rents are driving businesses out of major commercial centres, increasing operational costs and threatening government…"
-    },
-    {
-      "title": "Will Mahama’s Burkina Faso Visit Resolve Ghana’s Cross-Border Trade Challenges?",
-      "link": "https://thehighstreetjournal.com/will-mahamas-burkina-faso-visit-resolve-ghanas-cross-border-trade-challenges/",
-      "source": "The High Street Journal",
-      "published": "2026-12-10T13:00:00.000Z",
-      "summary": "Mahama’s three-day state visit seeks to strengthen cross-border trade, address recurring export restrictions and expand transport and economic cooperation between Ghana and Burkina Faso."
-    },
-    {
-      "title": "UN Chief Raises Alarm Over Growing Attacks on Human Rights",
-      "link": "https://thehighstreetjournal.com/un-chief-raises-alarm-over-growing-attacks-on-human-rights/",
-      "source": "The High Street Journal",
-      "published": "2026-12-10T12:34:01.000Z",
-      "summary": "The UN Secretary-General cites surveillance, suppression of peaceful protests, conflicts and climate change among growing threats to fundamental freedoms worldwide. The United Nations…"
     }
   ]
 };

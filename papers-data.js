@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-14T11:09:13.744Z",
+  "updated": "2026-12-14T11:19:15.105Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,63 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Put Ghanaians’ welfare before economic gains in fight against galamsey – Awula Serwah",
+      "link": "https://www.myjoyonline.com/put-ghanaians-welfare-before-economic-gains-in-fight-against-galamsey-awula-serwah/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T11:14:17.000Z",
+      "summary": "Founder and Executive Director of Eco-Conscious Citizens, Awula Serwah, has called on authorities to prioritise the welfare of Ghanaians over short-term economic gains, warning that the…",
+      "categories": [
+        "National",
+        "Catastrophe",
+        "ecological",
+        "Ghana"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Stanbic Bank Ghana brings telecoms, banking expertise together with appointment of Tara Squire",
+      "link": "https://www.myjoyonline.com/stanbic-bank-ghana-brings-telecoms-banking-expertise-together-with-appointment-of-tara-squire/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T11:13:51.000Z",
+      "summary": "Stanbic Bank Ghana has appointed Tara Squire as Head of Personal and Private Banking. Squire, a financial services and telecoms executive with more than 25 years of experience, joins from…",
+      "categories": [
+        "Banking and Finance",
+        "Business",
+        "Stanbic Bank"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Precision Quality Internship graduates 608 interns, supports young entrepreneurs with start-up kits and seed capital",
+      "link": "https://www.myjoyonline.com/precision-quality-internship-graduates-608-interns-supports-young-entrepreneurs-with-start-up-kits-and-seed-capital/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T11:09:45.000Z",
+      "summary": "The Precision Quality Internship (PQI) program is reemphasizing calls for a shift towards practical and technical skills training to bridge the widening gap between industry demands and the…",
+      "categories": [
+        "National",
+        "Precision Quality Internship",
+        "technical skills",
+        "Youth Unemployment"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Star Oil backs Wanderlust Ghana’s 7,800km Namibia-Ghana World Cup expedition",
+      "link": "https://www.myjoyonline.com/star-oil-backs-wanderlust-ghanas-7800km-namibia-ghana-world-cup-expedition/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T11:09:34.000Z",
+      "summary": "Ghanaian indigenous oil marketing company, Star Oil, has reaffirmed its commitment to supporting initiatives that promote African integration and cross-border trade following its…",
+      "categories": [
+        "Business",
+        "Energy",
+        "HP Business 6",
+        "Kwabena Peprah",
+        "Star Oil",
+        "Wanderlust Ghana"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Finding Love In Accra Episode 7: A little turbulence",
       "link": "https://www.myjoyonline.com/finding-love-in-accra-episode-7-a-little-turbulence/",
@@ -77,21 +134,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Vaseline introduces two new lotion variants targeting uneven skin tone and dryness",
-      "link": "https://www.myjoyonline.com/vaseline-introduces-two-new-lotion-variants-targeting-uneven-skin-tone-and-dryness/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T10:21:01.000Z",
-      "summary": "Vaseline has expanded its lotion range with two new products, Even Tone and Nourishing Argan Oil, as the brand seeks to offer consumers more options to meet their skincare needs. The…",
-      "categories": [
-        "Business",
-        "dryness",
-        "lotion variants",
-        "skin tone",
-        "Vaseline"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "New 1,450MW power plant in Central Region to create 2,500 direct jobs - Dr Ato Forson",
       "link": "https://www.graphic.com.gh/news/general-news/ghana-news-new-1-450mw-power-plant-in-central-region-to-create-2-500-direct-jobs-dr-ato-forson.html",
       "source": "Daily Graphic",
@@ -114,20 +156,6 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Lebanese Community in Ghana awards scholarships to 29 undergraduate and postgraduate UniMAC students",
-      "link": "https://www.myjoyonline.com/lebanese-community-in-ghana-awards-scholarships-to-29-undergraduate-and-postgraduate-unimac-students/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T10:14:49.000Z",
-      "summary": "The Lebanese Community in Ghana has awarded scholarships to 29 students of the University of Media, Arts and Communication (UniMAC) for the 2025/2026 academic year. The beneficiaries…",
-      "categories": [
-        "Education",
-        "Lebanese Community",
-        "Scholarship",
-        "UNIMAC"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "President Mahama pushes ECOWAS to scrap yellow card, - Sets priorities for AU Chairmanship",
       "link": "https://www.graphic.com.gh/news/general-news/ghana-news-president-mahama-pushes-ecowas-to-scrap-yellow-card-sets-priorities-for-au-chairmanship.html",
       "source": "Daily Graphic",
@@ -139,21 +167,6 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Chiefs need economic support to help fight illegal mining – Prof Abotsi",
-      "link": "https://www.myjoyonline.com/chiefs-need-economic-support-to-help-fight-illegal-mining-prof-abotsi/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T09:56:24.000Z",
-      "summary": "The Dean of the University of Professional Studies, Accra (UPSA) School of Law, Professor Ernest Kofi Abotsi, says efforts to get traditional rulers to help combat illegal mining will yield…",
-      "categories": [
-        "HP News 1",
-        "National",
-        "Galamsey",
-        "Prof Enerst Kofi Abotsi",
-        "Traditional rulers"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Graphic Editor advocates stronger partnerships to address housing deficit",
       "link": "https://www.graphic.com.gh/news/general-news/ghana-news-graphic-editor-advocates-stronger-partnerships-to-address-housing-deficit.html",
       "source": "Daily Graphic",
@@ -163,20 +176,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Colonial administration introduced gazetting of chiefs to control traditional leadership – Prof Abotsi",
-      "link": "https://www.myjoyonline.com/colonial-administration-introduced-gazetting-of-chiefs-to-control-traditional-leadership-prof-abotsi/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T09:50:41.000Z",
-      "summary": "The Dean of the University of Professional Studies, Accra (UPSA) School of Law, Professor Ernest Kofi Abotsi, says Ghana's system of recognising traditional rulers through gazetting is…",
-      "categories": [
-        "National",
-        "Chiefs",
-        "Enerst Kofi Abotsi",
-        "Traditional rulers"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Land guards threaten Ghana’s housing delivery - Lawyer",
