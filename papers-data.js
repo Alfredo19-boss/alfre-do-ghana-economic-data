@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-14T01:31:17.872Z",
+  "updated": "2026-12-14T03:21:17.422Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -139,15 +139,16 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Bayern suffer first league defeat of season at Hoffenheim",
-      "link": "https://www.myjoyonline.com/bayern-suffer-first-league-defeat-of-season-at-hoffenheim/",
+      "title": "Rubber export ban: Government failed to consult traders – Solomon Donkor",
+      "link": "https://www.myjoyonline.com/rubber-export-ban-government-failed-to-consult-traders-solomon-donkor/",
       "source": "MyJoyOnline",
-      "published": "2026-12-13T22:05:00.000Z",
-      "summary": "An injury-hit Bayern Munich side suffered their first Bundesliga defeat of the season as Adam Hlozek scored twice to earn struggling Hoffenheim a surprise win.",
+      "published": "2026-12-13T22:27:00.000Z",
+      "summary": "General Secretary of the Traders Association, Solomon Donkor, has accused the government of failing to consult traders before imposing the ban on rubber exports, warning that the decision…",
       "categories": [
-        "Football",
-        "Bayern Munich",
-        "Hoffenheim"
+        "Economy",
+        "National",
+        "Rubber export ban",
+        "Solomon Donkor"
       ],
       "site": "https://www.myjoyonline.com/"
     },

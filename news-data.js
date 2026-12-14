@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-14T01:30:46.997Z",
+  "updated": "2026-12-14T03:20:47.015Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -62,6 +62,13 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-13T22:30:00.000Z",
       "summary": "Travelling across West Africa could become easier from January 2027, with ECOWAS member states set to recognise the bloc's biometric identity card as a valid travel document at official…"
+    },
+    {
+      "title": "Rubber export ban: Government failed to consult traders – Solomon Donkor",
+      "link": "https://www.myjoyonline.com/rubber-export-ban-government-failed-to-consult-traders-solomon-donkor/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-13T22:27:00.000Z",
+      "summary": "General Secretary of the Traders Association, Solomon Donkor, has accused the government of failing to consult traders before imposing the ban on rubber exports, warning that the decision…"
     },
     {
       "title": "Ghana’s $1 Billion Burkina Faso Trade Drives Push for Faster Cargo Transit",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-09T18:39:53.000Z",
       "summary": "Former Finance Minister Dr Mohammed Amin Adam has launched a blistering attack on government’s much-touted New Economy Programmer in the 2027 Budget, describing it as “dead on arrival” and…"
-    },
-    {
-      "title": "“You want jobs in 2027, but they’re promising one in 2030” – Dr Amin Adam accuses gov’t of betraying Ghana’s jobless youth",
-      "link": "https://www.myjoyonline.com/you-want-jobs-in-2027-but-theyre-promising-one-in-2030-dr-amin-adam-accuses-govt-of-betraying-ghanas-jobless-youth/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-09T18:28:30.000Z",
-      "summary": "Former Finance Minister Dr Mohammed Amin Adam has accused the government of betraying Ghana’s unemployed youth with the 2027 Budget, saying it has postponed their hopes to 2030 while…"
     }
   ]
 };
