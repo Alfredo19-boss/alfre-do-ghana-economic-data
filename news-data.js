@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-14T13:48:45.808Z",
+  "updated": "2026-12-14T13:58:46.173Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Board Chairman of COMAC named ‘Oil & Gas Personality of the Year’",
+      "link": "https://www.myjoyonline.com/board-chairman-of-comac-named-oil-gas-personality-of-the-year/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T13:52:53.000Z",
+      "summary": "The Board Chairman of the Chamber of Oil Marketing Companies (COMAC), Gabriel Kumi, has been named Oil & Gas Personality of the Year (Downstream) at the 2026 Energy Awards. Mr. Kumi, who is…"
+    },
     {
       "title": "Oil and Gas Comeback Lifting Ghana’s Economic Growth After Years of Drag",
       "link": "https://thehighstreetjournal.com/oil-and-gas-comeback-lifting-ghanas-economic-growth-after-years-of-drag/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-10T15:24:43.000Z",
       "summary": "In a video explaining the pillar, Dr. Ato Forson said Ghana had spent generations exporting raw minerals while much of the value from processing them went abroad."
-    },
-    {
-      "title": "Asanko Gold Ghana, Rabotec Ghana Limited, to rebuild fire-ravaged Police Barracks at Manso Abore",
-      "link": "https://www.myjoyonline.com/asanko-gold-ghana-rabotec-ghana-limited-to-rebuild-fire-ravaged-police-barracks-at-manso-abore/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T15:10:16.000Z",
-      "summary": "Asanko Gold Ghana Ltd and one of its business partners, Rabotec Ghana Limited, have pledged to rebuild the police barracks at Manso Abore in the Amansie West District of the Ashanti Region…"
     }
   ]
 };

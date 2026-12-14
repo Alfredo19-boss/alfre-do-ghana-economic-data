@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-14T13:49:16.729Z",
+  "updated": "2026-12-14T13:59:16.446Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,48 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "High Court sets January 14, for trial of Mustapha Hamid, seven others in NPA–UPPF case",
+      "link": "https://www.myjoyonline.com/high-court-sets-january-14-for-trial-of-mustapha-hamid-seven-others-in-npa-uppf-case/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T13:53:07.000Z",
+      "summary": "The trial of former National Petroleum Authority (NPA) Chief Executive Officer, Mustapha Abdul-Hamid, and seven others over alleged corruption in connection with the NPA and the Unified…",
+      "categories": [
+        "National",
+        "High Court",
+        "Mustapha Hamid",
+        "NPA-UPPF"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Board Chairman of COMAC named ‘Oil & Gas Personality of the Year’",
+      "link": "https://www.myjoyonline.com/board-chairman-of-comac-named-oil-gas-personality-of-the-year/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T13:52:53.000Z",
+      "summary": "The Board Chairman of the Chamber of Oil Marketing Companies (COMAC), Gabriel Kumi, has been named Oil & Gas Personality of the Year (Downstream) at the 2026 Energy Awards. Mr. Kumi, who is…",
+      "categories": [
+        "Business",
+        "Energy",
+        "2026 Energy Awards",
+        "COMAC",
+        "Gabriel Kumi"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Prof. Khalid takes SMK Cup to Upper West, inspires call for more sporting opportunities",
+      "link": "https://www.myjoyonline.com/prof-khalid-takes-smk-cup-to-upper-west-inspires-call-for-more-sporting-opportunities/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T13:45:46.000Z",
+      "summary": "The Economic Advisor to the Vice President made the appeal while interacting with participants at the maiden edition of the SMK Cup in Wa on Saturday, December 12, 2026.",
+      "categories": [
+        "Football",
+        "Professor Sharif Mahmud Khalid",
+        "SMK Cup"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Abetifi Hospital: Traditional authorities protest 11-year project abandonment",
       "link": "https://www.myjoyonline.com/abetifi-hospital-traditional-authorities-protest-11-year-project-abandonment/",
@@ -90,21 +132,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Ayisi takes centre stage in explosive A-Konnekt Concert",
-      "link": "https://www.myjoyonline.com/ayisi-takes-centre-stage-in-explosive-a-konnekt-concert/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T13:20:16.000Z",
-      "summary": "Ghanaian musician Ayisi brought music lovers together for the A-Konnekt Concert at the Gold Coast Restaurant and Lounge in Accra on Saturday, December 12.",
-      "categories": [
-        "Music",
-        "A-Konnekt",
-        "Accra",
-        "Ayisi",
-        "concert"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "GES interdicts teacher over viral video with female student at Oti Boateng SHS",
       "link": "https://www.graphic.com.gh/news/education/ges-interdicts-teacher-over-viral-video-with-female-student-at-oti-boateng-shs.html",
       "source": "Daily Graphic",
@@ -114,33 +141,6 @@ window.GDC_PAPERS = {
         "Education"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Somalia brings back national airline after 35 years of civil war",
-      "link": "https://www.myjoyonline.com/somalia-brings-back-national-airline-after-35-years-of-civil-war/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T12:57:00.000Z",
-      "summary": "Somalia has officially relaunched its national airline, Somali Airlines, ending a 35-year absence from commercial aviation in a major step towards rebuilding the country’s aviation industry…",
-      "categories": [
-        "Africa",
-        "News",
-        "35 years of civil war",
-        "Somalia"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Charity towards children doesn’t fund terrorism; callousness does",
-      "link": "https://www.myjoyonline.com/charity-towards-children-doesnt-fund-terrorism-callousness-does/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T12:54:16.000Z",
-      "summary": "It was a Friday, around 5:15 pm at the traffic light on the Achimota-Tesano route. The traffic was slow as usual, and street hawkers were trying to make evening sales. She appeared…",
-      "categories": [
-        "News",
-        "callousness",
-        "Terrorism"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Osei-Assibey Antwi trial: Benjamin Owusu to testify on December 15 despite pending defence application",
