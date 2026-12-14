@@ -3,7 +3,7 @@
  * Do not edit by hand; the next scheduled run overwrites this file.
  */
 window.GDC_AUTO = {
-  "updated": "2026-12-14T00:36:22.946Z",
+  "updated": "2026-12-14T01:06:23.597Z",
   "values": {
     "fx.usd": {
       "value": 11.8359,
@@ -982,6 +982,15 @@ window.GDC_AUTO = {
   },
   "log": [
     {
+      "at": "2026-12-14T01:06:23.597Z",
+      "messages": [
+        "BoG FX: fx.usd, fx.gbp, fx.eur; table 18 currencies",
+        "currency-api: fx.usd, fx.gbp, fx.eur, gold.usdPerOz; table 25 currencies",
+        "cocoa: ok",
+        "kept newer cocoa.usdPerTonne from 2026-12-11"
+      ]
+    },
+    {
       "at": "2026-12-14T00:36:22.946Z",
       "messages": [
         "BoG FX: fx.usd, fx.gbp, fx.eur; table 18 currencies",
@@ -1091,15 +1100,6 @@ window.GDC_AUTO = {
     },
     {
       "at": "2026-12-13T09:15:43.914Z",
-      "messages": [
-        "BoG FX: fx.usd, fx.gbp, fx.eur; table 18 currencies",
-        "currency-api: fx.usd, fx.gbp, fx.eur, gold.usdPerOz; table 25 currencies",
-        "cocoa: ok",
-        "kept newer cocoa.usdPerTonne from 2026-12-11"
-      ]
-    },
-    {
-      "at": "2026-12-13T08:45:42.025Z",
       "messages": [
         "BoG FX: fx.usd, fx.gbp, fx.eur; table 18 currencies",
         "currency-api: fx.usd, fx.gbp, fx.eur, gold.usdPerOz; table 25 currencies",
