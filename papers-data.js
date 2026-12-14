@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-14T12:49:15.745Z",
+  "updated": "2026-12-14T12:59:15.368Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Charity towards children doesn’t fund terrorism; callousness does",
+      "link": "https://www.myjoyonline.com/charity-towards-children-doesnt-fund-terrorism-callousness-does/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T12:54:16.000Z",
+      "summary": "It was a Friday, around 5:15 pm at the traffic light on the Achimota-Tesano route. The traffic was slow as usual, and street hawkers were trying to make evening sales. She appeared…",
+      "categories": [
+        "News",
+        "callousness",
+        "Terrorism"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Prudential Bank appoints Olalekan Balogun as Managing Director/CEO",
       "link": "https://www.myjoyonline.com/prudential-bank-appoints-olalekan-balogun-as-managing-director-ceo/",
@@ -155,20 +168,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "AfriYAN Ghana calls for increased participation in local governance",
-      "link": "https://www.myjoyonline.com/afriyan-ghana-calls-for-increased-participation-in-local-governance/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T12:13:49.000Z",
-      "summary": "The African Youth and Adolescents Network (AfriYAN Ghana) has called for increased youth participation in local governance to promote inclusive decision-making and accelerate development at…",
-      "categories": [
-        "National",
-        "News",
-        "AfriYAN Ghana",
-        "Local governance"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Police arrest vulcaniser and girlfriend over alleged sextortion of pastor",
