@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-14T15:59:23.132Z",
+  "updated": "2026-12-14T16:09:17.228Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,18 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Kumasi transmission upgrade completed, power supply to improve-Felix Kwakye Ofosu",
+      "link": "https://ghanaiantimes.com.gh/kumasi-transmission-upgrade-completed-power-supply-to-improve-felix-kwakye-ofosu/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-14T16:00:55.000Z",
+      "summary": "The government has completed the upgrade of the major transmission line serving Kumasi, ending months of planned power interruptions in parts of the city, according to Minister for…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
     {
       "title": "Bawumia to prioritize youth job creation – Oppong Nkrumah",
       "link": "https://ghanaiantimes.com.gh/bawumia-to-prioritize-youth-job-creation-oppong-nkrumah/",
@@ -168,6 +180,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-14T15:20:05.000Z",
       "summary": "The Ghana National Fire Service (GNFS) has contained a domestic fire outbreak at Asawase, near the Pelele River in Kumasi, which engulfed several wooden structures used as dwelling places…",
       "categories": [
+        "HP News 10",
         "National",
         "News",
         "Asawase",
@@ -298,17 +311,6 @@ window.GDC_PAPERS = {
       "source": "Ghanaian Times",
       "published": "2026-12-14T08:52:05.000Z",
       "summary": "WOMEN continue to face severe underrepresentation in Ghana’s leadership, with only 41 of the 276 parliamentary seats occupied by women and female representation in elected local government…",
-      "categories": [
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "GSA introduces digital system to fight fake products",
-      "link": "https://ghanaiantimes.com.gh/gsa-introduces-digital-system-to-fight-fake-products/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-14T08:50:25.000Z",
-      "summary": "CONSUMERS will soon be able to determine whether products are genuine or counterfeit by simply scanning digital security labels on them with their mobile phone cameras under a new…",
       "categories": [
         "News"
       ],
