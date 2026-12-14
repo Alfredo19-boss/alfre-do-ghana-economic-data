@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-14T13:39:14.405Z",
+  "updated": "2026-12-14T13:49:16.729Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,62 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Abetifi Hospital: Traditional authorities protest 11-year project abandonment",
+      "link": "https://www.myjoyonline.com/abetifi-hospital-traditional-authorities-protest-11-year-project-abandonment/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T13:44:15.000Z",
+      "summary": "Traditional authorities in Kwahu in the Eastern Region have staged a protest over the prolonged abandonment of the Abetifi District Hospital project, demanding urgent government…",
+      "categories": [
+        "News",
+        "Abetifi Hospital",
+        "traditional authorities"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Upper West youth hail Prof. Khalid for innovative SMK Cup football competition",
+      "link": "https://www.myjoyonline.com/upper-west-youth-hail-prof-khalid-for-innovative-smk-cup-football-competition/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T13:41:18.000Z",
+      "summary": "The competition, held at the BK Adama Youth Resource Centre in Wa on Saturday, December 12, 2026, attracted widespread positive reactions on social media, with several residents commending…",
+      "categories": [
+        "Football",
+        "Professor Sharif Mahmud Khalid",
+        "SMK Cup"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "First Lady’s imported rice donation undermines local rice campaign – Dr Nyaaba",
+      "link": "https://www.myjoyonline.com/first-ladys-imported-rice-donation-undermines-local-rice-campaign-dr-nyaaba/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T13:41:07.000Z",
+      "summary": "A former Director of the Peasant Farmers Association of Ghana, Dr Charles Nyaaba, has criticised the First Lady, Lordina Mahama, for distributing imported Vietnamese rice to worshippers at…",
+      "categories": [
+        "National",
+        "News",
+        "Dr Charles Nyaaba",
+        "First lady",
+        "imported rice donation"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "New Economy programme to reduce Ghana’s dependence on imports – Chief of Staff",
+      "link": "https://www.myjoyonline.com/new-economy-programme-to-reduce-ghanas-dependence-on-imports-chief-of-staff/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T13:40:57.000Z",
+      "summary": "The government will use the New Economy programme to shift focus towards domestic production, local manufacturing and value addition to reduce dependence on imported goods, the Chief of…",
+      "categories": [
+        "National",
+        "News",
+        "Chief of Staff",
+        "Imports",
+        "new economy programme"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Jirapa crowned champions as SMK Cup 2026 lights up Wa",
       "link": "https://www.myjoyonline.com/jirapa-crowned-champions-as-smk-cup-2026-lights-up-wa/",
@@ -87,20 +143,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Prudential Bank appoints Olalekan Balogun as Managing Director/CEO",
-      "link": "https://www.myjoyonline.com/prudential-bank-appoints-olalekan-balogun-as-managing-director-ceo/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T12:44:26.000Z",
-      "summary": "Prudential Bank LTD (PBL) has announced the appointment of Olalekan Balogun as its new Managing Director and Chief Executive Officer (MD/CEO), following formal approval by the Bank of Ghana.",
-      "categories": [
-        "Banking and Finance",
-        "News",
-        "Olalekan Balogun",
-        "Prudential Bank"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Osei-Assibey Antwi trial: Benjamin Owusu to testify on December 15 despite pending defence application",
       "link": "https://www.graphic.com.gh/news/general-news/osei-assibey-antwi-trial-benjamin-owusu-to-testify-on-december-15-despite-pending-defence-application.html",
       "source": "Daily Graphic",
@@ -110,48 +152,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Gyakie returns with annual concert, thrills fans at Gyakie Live",
-      "link": "https://www.myjoyonline.com/gyakie-returns-with-annual-concert-thrills-fans-at-gyakie-live/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T12:39:16.000Z",
-      "summary": "Ghanaian singer Gyakie has returned with her annual concert, Gyakie Live, after a three-year break, treating fans to an evening of music and surprise performances at Ghud Park.",
-      "categories": [
-        "Events",
-        "HP Entertainment 3",
-        "concert",
-        "Gyakie",
-        "live"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "NDC-USA executives meet Ghana’s Ambassador Victor Smith in Washington",
-      "link": "https://www.myjoyonline.com/ndc-usa-executives-meet-ghanas-ambassador-victor-smith-in-washington/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T12:33:15.000Z",
-      "summary": "The newly elected executives of the National Democratic Congress (NDC) USA Chapter have held a meeting with Ghana's Ambassador to the United States, Victor Smith, to discuss issues…",
-      "categories": [
-        "National",
-        "Politics",
-        "NDC",
-        "ndc -usa"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Mahama announces GH¢1m relief package, building materials for Jema explosion victims",
-      "link": "https://www.myjoyonline.com/mahama-announces-gh%c2%a21m-relief-package-building-materials-for-jema-explosion-victims/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T12:29:36.000Z",
-      "summary": "President John Dramani Mahama has announced a package of relief interventions for residents affected by the gas tanker explosion at Jema in the Bono East Region, including financial…",
-      "categories": [
-        "National",
-        "Jema explosion",
-        "Mahama"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "'One last adjournment': Court grants prosecution final extension in Nana Baffour Awuah trial",
