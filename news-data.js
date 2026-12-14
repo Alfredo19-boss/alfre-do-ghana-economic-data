@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-14T12:38:44.620Z",
+  "updated": "2026-12-14T12:48:45.696Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -15,12 +15,19 @@ window.GDC_NEWS = {
   "log": [
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (not an RSS/Atom feed)",
-    "The High Street Journal: 10/10 stories",
+    "The High Street Journal: failed (HTTP 403)",
     "Ghana Business News: 2/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Prudential Bank appoints Olalekan Balogun as Managing Director/CEO",
+      "link": "https://www.myjoyonline.com/prudential-bank-appoints-olalekan-balogun-as-managing-director-ceo/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T12:44:26.000Z",
+      "summary": "Prudential Bank LTD (PBL) has announced the appointment of Olalekan Balogun as its new Managing Director and Chief Executive Officer (MD/CEO), following formal approval by the Bank of Ghana."
+    },
     {
       "title": "MoMAG Threatens Nationwide Strike Over Reduced Mobile Money Transaction Limits",
       "link": "https://thehighstreetjournal.com/momag-threatens-nationwide-strike-over-reduced-mobile-money-transaction-limits/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-10T15:03:00.000Z",
       "summary": "COCOBOD is pursuing a coffee industry revival through improved production, farmer support, traceability, local consumption, value addition and strategic partnerships, aiming to create jobs…"
-    },
-    {
-      "title": "Services Deliver Nearly Two-Thirds of September Growth, Leaving Ghana’s Economy Leaning on One Engine",
-      "link": "https://thehighstreetjournal.com/services-deliver-nearly-two-thirds-of-september-growth-leaving-ghanas-economy-leaning-on-one-engine/",
-      "source": "The High Street Journal",
-      "published": "2026-12-10T14:25:00.000Z",
-      "summary": "Services grew by 8.2 percent, with information and communication and transport and storage leading. Industry grew by 4.1 percent, and agriculture by 2.9 percent."
     }
   ]
 };

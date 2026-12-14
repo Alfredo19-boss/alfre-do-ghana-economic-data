@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-14T12:39:14.673Z",
+  "updated": "2026-12-14T12:49:15.745Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,46 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Prudential Bank appoints Olalekan Balogun as Managing Director/CEO",
+      "link": "https://www.myjoyonline.com/prudential-bank-appoints-olalekan-balogun-as-managing-director-ceo/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T12:44:26.000Z",
+      "summary": "Prudential Bank LTD (PBL) has announced the appointment of Olalekan Balogun as its new Managing Director and Chief Executive Officer (MD/CEO), following formal approval by the Bank of Ghana.",
+      "categories": [
+        "Banking and Finance",
+        "News",
+        "Olalekan Balogun",
+        "Prudential Bank"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Osei-Assibey Antwi trial: Benjamin Owusu to testify on December 15 despite pending defence application",
+      "link": "https://www.graphic.com.gh/news/general-news/osei-assibey-antwi-trial-benjamin-owusu-to-testify-on-december-15-despite-pending-defence-application.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-14T12:43:21.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Gyakie returns with annual concert, thrills fans at Gyakie Live",
+      "link": "https://www.myjoyonline.com/gyakie-returns-with-annual-concert-thrills-fans-at-gyakie-live/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T12:39:16.000Z",
+      "summary": "Ghanaian singer Gyakie has returned with her annual concert, Gyakie Live, after a three-year break, treating fans to an evening of music and surprise performances at Ghud Park.",
+      "categories": [
+        "Events",
+        "HP Entertainment 3",
+        "concert",
+        "Gyakie",
+        "live"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "NDC-USA executives meet Ghana’s Ambassador Victor Smith in Washington",
       "link": "https://www.myjoyonline.com/ndc-usa-executives-meet-ghanas-ambassador-victor-smith-in-washington/",
@@ -131,38 +171,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "VRA and NEDCo workers in Wa oppose proposed private sector participation in electricity distribution",
-      "link": "https://www.myjoyonline.com/vra-and-nedco-workers-in-wa-oppose-proposed-private-sector-participation-in-electricity-distribution/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T12:11:34.000Z",
-      "summary": "Workers of the Volta River Authority (VRA) and the Northern Electricity Distribution Company (NEDCo) in Wa have protested against the proposed Private Sector Participation (PSP) in…",
-      "categories": [
-        "HP News 4",
-        "Regional",
-        "NEDCo workers",
-        "Wa"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Star Oil welcomes Wanderlust Ghana team after 7,800km African expedition",
-      "link": "https://www.myjoyonline.com/star-oil-welcomes-wanderlust-ghana-team-after-7800km-african-expedition/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T12:04:52.000Z",
-      "summary": "Star Oil Ghana has welcomed the Wanderlust Ghana expedition team back to Accra after a 7,800-kilometre overland journey across eight African countries, using the occasion to highlight the…",
-      "categories": [
-        "Energy",
-        "HP Business 2",
-        "HP News 5",
-        "National",
-        "Other Sports",
-        "Philip Tieku",
-        "Star Oil",
-        "Wanderlust Ghana"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Police arrest vulcaniser and girlfriend over alleged sextortion of pastor",
       "link": "https://www.graphic.com.gh/news/general-news/police-arrest-vulcaniser-and-girlfriend-over-alleged-sextortion-of-pastor.html",
       "source": "Daily Graphic",
@@ -211,17 +219,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/ghana-news-graphic-editor-advocates-stronger-partnerships-to-address-housing-deficit.html",
       "source": "Daily Graphic",
       "published": "2026-12-14T09:52:31.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Land guards threaten Ghana’s housing delivery - Lawyer",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-land-guards-threaten-ghanas-housing-delivery-lawyer.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-14T09:29:33.000Z",
       "summary": "",
       "categories": [
         "General News"
