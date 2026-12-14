@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-14T15:19:17.641Z",
+  "updated": "2026-12-14T15:29:18.305Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,59 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Obuasi youth demonstrate, petition President to intervene for AGA to release 4 abandoned mining sites for community mining",
+      "link": "https://www.myjoyonline.com/obuasi-youth-demonstrate-petition-president-to-intervene-for-aga-to-release-4-abandoned-mining-sites-for-community-mining/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T15:24:01.000Z",
+      "summary": "Members of the Obuasi Youth Community Mining Association have petitioned President Mahama to intervene for AngloGold Ashanti (AGA) Obuasi Mine to relinquish four sites they describe as…",
+      "categories": [
+        "Regional",
+        "Community Mining",
+        "Mining sites",
+        "Obuasi youth"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Eni Ghana wins four awards at 13th Ghana Oil and Gas Awards",
+      "link": "https://www.myjoyonline.com/eni-ghana-wins-four-awards-at-13th-ghana-oil-and-gas-awards/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T15:21:30.000Z",
+      "summary": "Eni Ghana has received four awards at the 13th Ghana Oil and Gas Awards (GOGA), in recognition of its leadership, operational performance, health and safety standards, and contribution to…",
+      "categories": [
+        "National",
+        "13th Ghana Oil and Gas awards",
+        "Eni Ghana"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "GNFS contains fire at Asawase, several wooden structures affected",
+      "link": "https://www.myjoyonline.com/gnfs-contains-fire-at-asawase-several-wooden-structures-affected/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T15:20:05.000Z",
+      "summary": "The Ghana National Fire Service (GNFS) has contained a domestic fire outbreak at Asawase, near the Pelele River in Kumasi, which engulfed several wooden structures used as dwelling places…",
+      "categories": [
+        "National",
+        "News",
+        "Asawase",
+        "GNFS",
+        "wooden structures"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "President Mahama visits Jema explosion victims; orders nationwide inspection of fuel tankers and GH¢1m support",
+      "link": "https://www.graphic.com.gh/news/general-news/president-mahama-visits-jema-explosion-victims-orders-nationwide-inspection-of-fuel-tankers-and-ghc1m-support.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-14T15:19:19.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Couple arrested over alleged sextortion of Pastor",
       "link": "https://www.myjoyonline.com/couple-arrested-over-alleged-sextortion-of-pastor/",
@@ -89,56 +142,9 @@ window.GDC_PAPERS = {
       "summary": "The Ashanti South Regional Police Command has arrested six suspected armed robbers, including a 56-year-old driver, for allegedly kidnapping a miner and making away with 30 pounds of gold…",
       "categories": [
         "Crime",
+        "HP News 2",
         "Gold",
         "Nyankumase"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Accra – Kumasi Expressway: When infrastructure development meets property rights",
-      "link": "https://www.myjoyonline.com/accra-kumasi-expressway-when-infrastructure-development-meets-property-rights/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T14:48:47.000Z",
-      "summary": "Ghana’s ambition to modernise its road infrastructure must be matched by an equally strong commitment to lawful land acquisition, fair compensation and the protection of livelihoods. The…",
-      "categories": [
-        "HP Business 4",
-        "HP Opinion 1",
-        "National",
-        "Transport",
-        "2020 (Act 1036)",
-        "Accra - Kumasi Expressway",
-        "Land Act",
-        "land compensation",
-        "land valuation"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana beyond the third term debate, prioritizing constitutional order and national development",
-      "link": "https://www.myjoyonline.com/ghana-beyond-the-third-term-debate-prioritizing-constitutional-order-and-national-development/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T14:39:08.000Z",
-      "summary": "The ongoing public debate over the possibility of President John Dramani Mahamaserving a third presidential term has increasingly occupied Ghana’s political andpublic discourse.",
-      "categories": [
-        "Opinion",
-        "Ghana",
-        "national development",
-        "prioritizing constitutional"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Minority accuses Sam George of directing MTN to withdraw from communications committee meeting",
-      "link": "https://www.myjoyonline.com/minority-accuses-sam-george-of-directing-mtn-to-withdraw-from-communications-committee-meeting/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T14:35:49.000Z",
-      "summary": "The Minority in Parliament has accused Communications Minister Samuel Nartey George of preventing the National Communications Authority (NCA) and MTN Ghana from appearing before…",
-      "categories": [
-        "HP News 3",
-        "National",
-        "News",
-        "Minority",
-        "MTN"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -213,17 +219,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/ghana-news-new-1-450mw-power-plant-in-central-region-to-create-2-500-direct-jobs-dr-ato-forson.html",
       "source": "Daily Graphic",
       "published": "2026-12-14T10:18:20.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Ghana-Burkina Faso relations fully repaired - Foreign Affairs Minister",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-ghana-burkina-faso-relations-fully-repaired-foreign-affairs-minister.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-14T10:15:03.000Z",
       "summary": "",
       "categories": [
         "General News"
