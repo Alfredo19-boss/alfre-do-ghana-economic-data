@@ -3,39 +3,39 @@
  * .github/workflows/live-rates.yml every 20 minutes. Do not edit by hand.
  */
 window.GDC_LIVE = {
-  "updated": "2026-12-14T03:00:34.600Z",
+  "updated": "2026-12-14T03:05:35.286Z",
   "note": "Market quotes for the cedi, taken through the day. The Bank of Ghana's interbank rate, shown elsewhere on this page, is the official figure and is published once each morning.",
   "source": "Yahoo Finance",
   "quotes": {
     "usd": {
       "value": 11.8,
-      "at": "2026-12-14T02:51:01.000Z",
+      "at": "2026-12-14T03:01:38.000Z",
       "name": "US dollar",
       "prev": 11.92
     },
     "gbp": {
-      "value": 15.2383,
-      "at": "2026-12-14T02:55:42.000Z",
+      "value": 15.235,
+      "at": "2026-12-14T03:00:42.000Z",
       "name": "British pound",
-      "prev": 15.2356
+      "prev": 15.2383
     },
     "eur": {
-      "value": 12.7232,
-      "at": "2026-12-14T02:55:42.000Z",
+      "value": 12.7209,
+      "at": "2026-12-14T03:00:42.000Z",
       "name": "Euro",
-      "prev": 12.7216
+      "prev": 12.7232
     },
     "cny": {
-      "value": 1.7612,
-      "at": "2026-12-14T02:55:42.000Z",
+      "value": 1.7611,
+      "at": "2026-12-14T03:00:42.000Z",
       "name": "Chinese yuan",
-      "prev": 1.7613
+      "prev": 1.7612
     },
     "gold": {
-      "value": 3736.6,
-      "at": "2026-12-14T02:50:18.000Z",
+      "value": 3734.6,
+      "at": "2026-12-14T02:55:31.000Z",
       "name": "Gold, US$ an ounce",
-      "prev": 3738
+      "prev": 3736.6
     }
   }
 };
