@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-14T03:36:17.560Z",
+  "updated": "2026-12-14T03:41:17.196Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -95,6 +95,19 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "Canada’s former Prime Minister Paul Martin dies aged 88",
+      "link": "https://www.myjoyonline.com/canadas-former-prime-minister-paul-martin-dies-aged-88/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-13T23:11:00.000Z",
+      "summary": "Paul Martin, who served as the 21st prime minister of Canada from 2003 to 2006, has died aged 88, his family says.",
+      "categories": [
+        "International",
+        "Canada",
+        "Paul Martin"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Senate passes funding bill to avert US government shutdown",
       "link": "https://www.myjoyonline.com/senate-passes-funding-bill-to-avert-us-government-shutdown/",
       "source": "MyJoyOnline",
@@ -130,21 +143,6 @@ window.GDC_PAPERS = {
         "National",
         "Rubber export ban",
         "Solomon Donkor"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "PETROSOL wins three awards at 2026 Ghana Oil & Gas Awards",
-      "link": "https://www.myjoyonline.com/petrosol-wins-three-awards-at-2026-ghana-oil-gas-awards/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-13T22:44:28.000Z",
-      "summary": "PETROSOL Platinum Energy PLC has picked up three awards at the 13th Ghana Oil & Gas Awards, adding to the company's growing profile in Ghana's downstream petroleum industry. The awards…",
-      "categories": [
-        "Business",
-        "Energy",
-        "HP Business 2",
-        "2026 Ghana Oil & Gas Awards",
-        "PETROSOL Platinum Energy PLC"
       ],
       "site": "https://www.myjoyonline.com/"
     },
