@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-13T23:55:47.403Z",
+  "updated": "2026-12-14T01:10:47.903Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Money supply grows 20% in 10 months of 2026",
+      "link": "https://www.myjoyonline.com/money-supply-grows-20-in-10-months-of-2026/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T01:06:58.000Z",
+      "summary": "The annual growth in broad money supply (M2+) increased to 20.5% in October 2026 from 8.2% in October 2025. This signalled more money in circulation. According to the November 2026 Monetary…"
+    },
     {
       "title": "Eurobond repayments of US$590m, US$580m due on January 2 and July 2, 2027",
       "link": "https://www.myjoyonline.com/eurobond-repayments-of-us590m-us580m-due-on-january-2-and-july-2-2027/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-09T18:25:30.000Z",
       "summary": "Japan Motors Trading Company Limited (JMTC) has officially unveiled its new corporate identity, JM Mobility, marking a significant milestone in the company's corporate journey and…"
-    },
-    {
-      "title": "Ghana’s Economic Engine Gears Up as Monthly Growth Speeds to 6.3% in Sept. from 5.7% Last Year",
-      "link": "https://thehighstreetjournal.com/ghanas-economic-engine-gears-up-as-monthly-growth-speeds-to-6-3-in-sept-from-5-7-last-year/",
-      "source": "The High Street Journal",
-      "published": "2026-12-09T17:30:58.000Z",
-      "summary": "Ghana's monthly economic growth reached 6.3% in September 2026, up from 5.7% in 2025, according to Ghana Statistical Service data. The acceleration was spearheaded by services, particularly…"
     }
   ]
 };
