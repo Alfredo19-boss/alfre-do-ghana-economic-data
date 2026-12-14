@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-14T10:49:14.932Z",
+  "updated": "2026-12-14T11:09:13.744Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,22 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Finding Love In Accra Episode 7: A little turbulence",
+      "link": "https://www.myjoyonline.com/finding-love-in-accra-episode-7-a-little-turbulence/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T10:57:26.000Z",
+      "summary": "Read Also: Finding Love in Accra Episode 6: The morning after nothing happened By Friday, I was tired of being sensible about Kojo. I had gone to work. Come home. Listened to music. Spoken…",
+      "categories": [
+        "HP Lifestyle 1",
+        "HP Opinion 1",
+        "In Focus",
+        "Lifestyle",
+        "National",
+        "Finding Love in Accra"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Kumasi to enjoy improved power supply as GRIDCo prepares to energise new transmission lines by week’s end",
       "link": "https://www.myjoyonline.com/kumasi-to-enjoy-improved-power-supply-as-gridco-prepares-to-energise-new-transmission-lines-by-weeks-end/",
@@ -159,23 +175,6 @@ window.GDC_PAPERS = {
         "Chiefs",
         "Enerst Kofi Abotsi",
         "Traditional rulers"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana has not significantly moved beyond colonial governance structures – Prof Abotsi",
-      "link": "https://www.myjoyonline.com/ghana-has-not-significantly-moved-beyond-colonial-governance-structures-prof-abotsi/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T09:49:32.000Z",
-      "summary": "The Dean of the University of Professional Studies, Accra (UPSA) School of Law, Professor Ernest Kofi Abotsi, says Ghana has failed to significantly depart from the governance structures…",
-      "categories": [
-        "HP News 5",
-        "National",
-        "colonia rules",
-        "Ghana",
-        "Independence Day Celebration",
-        "Prof Ernest Kofi Abotsi",
-        "UPSA"
       ],
       "site": "https://www.myjoyonline.com/"
     },
