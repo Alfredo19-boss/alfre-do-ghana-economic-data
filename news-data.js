@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-14T10:28:44.902Z",
+  "updated": "2026-12-14T10:38:44.742Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Must an Accused Person Testify Before Calling His Defence Witnesses? The Supreme Court Clarifies the Law",
+      "link": "https://thehighstreetjournal.com/must-an-accused-person-testify-before-calling-his-defence-witnesses-the-supreme-court-clarifies-the-law/",
+      "source": "The High Street Journal",
+      "published": "2026-12-14T10:32:57.000Z",
+      "summary": "In a criminal trial, an accused person has considerable control over the substance of his defence. He determines the case he wishes to make, the witnesses he intends to call and whether he…"
+    },
     {
       "title": "Vaseline introduces two new lotion variants targeting uneven skin tone and dryness",
       "link": "https://www.myjoyonline.com/vaseline-introduces-two-new-lotion-variants-targeting-uneven-skin-tone-and-dryness/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-10T12:34:01.000Z",
       "summary": "The UN Secretary-General cites surveillance, suppression of peaceful protests, conflicts and climate change among growing threats to fundamental freedoms worldwide. The United Nations…"
-    },
-    {
-      "title": "AVSIAG donates GH¢100,000 worth of items to 37 Military Hospital",
-      "link": "https://www.myjoyonline.com/avsiag-donates-gh%c2%a2100000-worth-of-items-to-37-military-hospital/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T12:04:00.000Z",
-      "summary": "The Aviation Safety Inspectors Association of Ghana (AVSIAG) has donated medical equipment and consumables worth GH¢100,000 to the Burns and Wound Services Unit of the 37 Military Hospital…"
     }
   ]
 };

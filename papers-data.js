@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-14T10:29:15.154Z",
+  "updated": "2026-12-14T10:39:14.882Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,31 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "2026 Super Volleyball Championship underway after opening ceremony",
+      "link": "https://www.myjoyonline.com/2026-super-volleyball-championship-underway-after-opening-ceremony/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T10:29:15.000Z",
+      "summary": "The seven-day event features men's and women's teams from Ghana's security services (Police, Army, Air Force, Prisons, Navy) alongside international clubs such as Nigeria Customs and…",
+      "categories": [
+        "Other Sports",
+        "Super Volleyball Championship 2026"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "“We are too obsessed with politics, we never get down to governance” – Prof Abotsi",
+      "link": "https://www.myjoyonline.com/we-are-too-obsessed-with-politics-we-never-get-down-to-governance-prof-abotsi/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T10:27:43.000Z",
+      "summary": "Dean of the UPSA Law School, Professor E. Kofi Abotsi, has criticised Ghana’s excessive focus on partisan politics, saying the country’s attention to elections and political competition has…",
+      "categories": [
+        "National",
+        "governance issues",
+        "Politics"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Vaseline introduces two new lotion variants targeting uneven skin tone and dryness",
       "link": "https://www.myjoyonline.com/vaseline-introduces-two-new-lotion-variants-targeting-uneven-skin-tone-and-dryness/",
@@ -188,20 +213,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Four arrested over alleged production of unlicensed alcoholic drinks in Adabraka",
-      "link": "https://www.myjoyonline.com/four-arrested-over-alleged-production-of-unlicensed-alcoholic-drinks-in-adabraka/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T08:58:52.000Z",
-      "summary": "Four men have been arrested by the Ghana Police Service for allegedly producing and distributing unlicensed alcoholic beverages made from a mixture of akpeteshie and ethanol at Adabraka in…",
-      "categories": [
-        "HP News 2",
-        "National",
-        "Accra",
-        "Alcoholic beverages"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Aayalolo deploys 102 buses for Christmas traffic management",
       "link": "https://www.graphic.com.gh/news/general-news/ghana-news-aayalolo-deploys-102-buses-for-christmas-traffic-management.html",
       "source": "Daily Graphic",
@@ -211,24 +222,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Leicester City must be scratching their heads over Jordan Ayew exit – Chris Wilder",
-      "link": "https://www.myjoyonline.com/leicester-city-must-be-scratching-their-heads-over-jordan-ayew-exit-chris-wilder/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T08:52:55.000Z",
-      "summary": "Sheffield United manager Chris Wilder believes Leicester City may be regretting their decision to let Jordan Ayew leave after the Ghana captain delivered an impressive performance against…",
-      "categories": [
-        "Football",
-        "HP Sports 3",
-        "Andre Ayew",
-        "Burnley",
-        "Championships",
-        "Chris Wilder",
-        "Jordan Ayew",
-        "Sheffield United"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Women remain sidelined in leadership despite gender equality laws — NETRIGHT",
