@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-14T14:19:16.473Z",
+  "updated": "2026-12-14T14:29:16.502Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,12 +21,27 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Anthea Foundation of SOS International College wins 2026 Kofi A. Tawiah Good Citizenship Challenge",
+      "link": "https://www.myjoyonline.com/anthea-foundation-of-sos-international-college-wins-2026-kofi-a-tawiah-good-citizenship-challenge/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T14:23:00.000Z",
+      "summary": "The Kofi A. Tawiah Foundation, in partnership with the National Commission for Civic Education (NCCE), has announced the winners of the 2026 Kofi A. Tawiah Good Citizenship Challenge…",
+      "categories": [
+        "Education",
+        "Anthea Foundation",
+        "SOS College"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Court grants prosecution final extension in Nana Baffour Awuah trial",
       "link": "https://www.myjoyonline.com/court-grants-prosecution-final-extension-in-nana-baffour-awuah-trial/",
       "source": "MyJoyOnline",
       "published": "2026-12-14T14:13:51.000Z",
       "summary": "The Accra High Court has given the prosecution a final adjournment to file and serve its disclosures in the criminal case involving the Member of Parliament (MP) for Manhyia South, Nana…",
       "categories": [
+        "HP News 1",
+        "HP News 3",
         "National",
         "court",
         "Nana Baffour Awuah trial"
@@ -82,6 +97,7 @@ window.GDC_PAPERS = {
       "summary": "The trial of former National Petroleum Authority (NPA) Chief Executive Officer, Mustapha Abdul-Hamid, and seven others over alleged corruption in connection with the NPA and the Unified…",
       "categories": [
         "National",
+        "Top Story",
         "High Court",
         "Mustapha Hamid",
         "NPA-UPPF"
@@ -113,19 +129,6 @@ window.GDC_PAPERS = {
         "Football",
         "Professor Sharif Mahmud Khalid",
         "SMK Cup"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Abetifi Hospital: Traditional authorities protest 11-year project abandonment",
-      "link": "https://www.myjoyonline.com/abetifi-hospital-traditional-authorities-protest-11-year-project-abandonment/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T13:44:15.000Z",
-      "summary": "Traditional authorities in Kwahu in the Eastern Region have staged a protest over the prolonged abandonment of the Abetifi District Hospital project, demanding urgent government…",
-      "categories": [
-        "News",
-        "Abetifi Hospital",
-        "traditional authorities"
       ],
       "site": "https://www.myjoyonline.com/"
     },

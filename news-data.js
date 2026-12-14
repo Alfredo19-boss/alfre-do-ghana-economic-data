@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-14T14:18:46.056Z",
+  "updated": "2026-12-14T14:28:49.853Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Gov’t Targets US$500m Investment to Cut Palm Oil Imports",
+      "link": "https://thehighstreetjournal.com/govt-targets-us500m-investment-to-cut-palm-oil-imports/",
+      "source": "The High Street Journal",
+      "published": "2026-12-14T14:26:41.000Z",
+      "summary": "Ghana's proposed US$500 million oil palm programme targets 100,000 hectares, 250,000 jobs and lower import dependence, offering opportunities for agricultural industrialisation, foreign…"
+    },
     {
       "title": "Technology, Customer Experience to Reshape Global Auto Industry Competitiveness by 2035 – KPMG",
       "link": "https://thehighstreetjournal.com/technology-customer-experience-to-reshape-global-auto-industry-competitiveness-by-2035-kpmg/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-10T15:46:46.000Z",
       "summary": "Organised by inD, GITEX GLOBAL takes place after a year of massive tech shifts in which global economies have been tested, digital security frameworks questioned, and markets redefined amid…"
-    },
-    {
-      "title": "COCOBOD begins GH¢3.2bn payment to Licensed Buying Companies – Deputy Finance Minister",
-      "link": "https://www.myjoyonline.com/cocobod-begins-gh%c2%a23-2bn-payment-to-licensed-buying-companies-deputy-finance-minister/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T15:30:52.000Z",
-      "summary": "The Ghana Cocoa Board (COCOBOD) has begun paying GH¢3.2 billion in arrears owed to Licensed Buying Companies (LBCs), Deputy Minister for Finance Thomas Nyarko Ampem has told Parliament. He…"
     }
   ]
 };
