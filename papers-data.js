@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-14T12:19:16.513Z",
+  "updated": "2026-12-14T12:29:15.679Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "REFFA holds historic five-day celebration of global cinema and culture for 2026 edition",
+      "link": "https://www.myjoyonline.com/reffa-holds-historic-five-day-celebration-of-global-cinema-and-culture-for-2026-edition/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T12:23:55.000Z",
+      "summary": "The 2026 Regal Film Festival and Awards (REFFA) was concluded in Accra, celebrating filmmakers from more than 36 countries and recognising excellence in global cinema.",
+      "categories": [
+        "HP Entertainment 2",
+        "Movies",
+        "Cinema",
+        "REFFA 2026"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "GH¢1million support for Jema explosion victims – President Mahama",
       "link": "https://www.graphic.com.gh/news/general-news/ghc1million-support-for-jema-explosion-victims-president-mahama.html",
@@ -133,19 +147,6 @@ window.GDC_PAPERS = {
         "Catastrophe",
         "ecological",
         "Ghana"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Stanbic Bank Ghana brings telecoms, banking expertise together with appointment of Tara Squire",
-      "link": "https://www.myjoyonline.com/stanbic-bank-ghana-brings-telecoms-banking-expertise-together-with-appointment-of-tara-squire/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T11:13:51.000Z",
-      "summary": "Stanbic Bank Ghana has appointed Tara Squire as Head of Personal and Private Banking. Squire, a financial services and telecoms executive with more than 25 years of experience, joins from…",
-      "categories": [
-        "Banking and Finance",
-        "Business",
-        "Stanbic Bank"
       ],
       "site": "https://www.myjoyonline.com/"
     },

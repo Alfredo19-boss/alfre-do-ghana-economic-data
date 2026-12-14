@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-14T12:18:44.784Z",
+  "updated": "2026-12-14T12:28:45.398Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "MoMAG Threatens Nationwide Strike Over Reduced Mobile Money Transaction Limits",
+      "link": "https://thehighstreetjournal.com/momag-threatens-nationwide-strike-over-reduced-mobile-money-transaction-limits/",
+      "source": "The High Street Journal",
+      "published": "2026-12-14T12:26:00.000Z",
+      "summary": "MoMAG warns of nationwide strike as mobile money agents prepare to ration customer transactions from December 18 over reduced BoG limits."
+    },
     {
       "title": "Star Oil welcomes Wanderlust Ghana team after 7,800km African expedition",
       "link": "https://www.myjoyonline.com/star-oil-welcomes-wanderlust-ghana-team-after-7800km-african-expedition/",
@@ -517,6 +524,13 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-12T13:00:36.000Z",
       "summary": "Spiro Ghana is lowering barriers to green mobility employment, allowing young people to access electric motorbikes with a Ghana Card, offering on-site DVLA licensing, safety training and…"
+    },
+    {
+      "title": "Wanderlust Ghana completes 7,800km Namibia-to-Accra road expedition",
+      "link": "https://www.myjoyonline.com/wanderlust-ghana-completes-7800km-namibia-to-accra-road-expedition-2/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-12T12:16:46.000Z",
+      "summary": "Wanderlust Ghana has completed an ambitious 7,800-kilometre overland road expedition from Namibia to Ghana, travelling through eight African countries and 17 cities in a journey spanning…"
     },
     {
       "title": "Ghana Targets $3 Billion Agricultural Investment to Cut Food Import Bill",
@@ -1056,20 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-10T14:25:00.000Z",
       "summary": "Services grew by 8.2 percent, with information and communication and transport and storage leading. Industry grew by 4.1 percent, and agriculture by 2.9 percent."
-    },
-    {
-      "title": "AGI calls for relief for manufacturers as electricity tariffs rise by over 40%",
-      "link": "https://www.myjoyonline.com/agi-calls-for-relief-for-manufacturers-as-electricity-tariffs-rise-by-over-40/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T14:17:28.000Z",
-      "summary": "The Association of Ghana Industries (AGI) is calling for relief for manufacturers following an increase of more than 40 percent in electricity tariffs, which it says has significantly…"
-    },
-    {
-      "title": "Effective Audit and Assurance: Building Investor Confidence through Transparency and Accountability",
-      "link": "https://www.myjoyonline.com/effective-audit-and-assurance-building-investor-confidence-through-transparency-and-accountability/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T14:04:04.000Z",
-      "summary": "Investor confidence is often viewed as a by-product of economic growth. In reality, it is one of its most important enablers. In an era characterised by economic uncertainty, geopolitical…"
     }
   ]
 };
