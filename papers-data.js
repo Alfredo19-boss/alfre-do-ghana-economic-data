@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-14T03:21:17.422Z",
+  "updated": "2026-12-14T03:26:17.594Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -108,6 +108,20 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "Traders challenge basis for rubber export ban, push for quota system",
+      "link": "https://www.myjoyonline.com/traders-challenge-basis-for-rubber-export-ban-push-for-quota-system/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-13T22:50:00.000Z",
+      "summary": "The Traders Association has challenged the government's decision to ban rubber exports, questioning the data used to justify the policy and calling for a quota system instead.",
+      "categories": [
+        "Economy",
+        "National",
+        "Rubber export ban",
+        "Solomon Donkor"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "PETROSOL wins three awards at 2026 Ghana Oil & Gas Awards",
       "link": "https://www.myjoyonline.com/petrosol-wins-three-awards-at-2026-ghana-oil-gas-awards/",
       "source": "MyJoyOnline",
@@ -135,20 +149,6 @@ window.GDC_PAPERS = {
         "HP Business 3",
         "HP News 6",
         "National"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Rubber export ban: Government failed to consult traders – Solomon Donkor",
-      "link": "https://www.myjoyonline.com/rubber-export-ban-government-failed-to-consult-traders-solomon-donkor/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-13T22:27:00.000Z",
-      "summary": "General Secretary of the Traders Association, Solomon Donkor, has accused the government of failing to consult traders before imposing the ban on rubber exports, warning that the decision…",
-      "categories": [
-        "Economy",
-        "National",
-        "Rubber export ban",
-        "Solomon Donkor"
       ],
       "site": "https://www.myjoyonline.com/"
     },
