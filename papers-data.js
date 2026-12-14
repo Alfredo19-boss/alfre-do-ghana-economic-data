@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-14T14:09:15.520Z",
+  "updated": "2026-12-14T14:19:16.473Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,47 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Court grants prosecution final extension in Nana Baffour Awuah trial",
+      "link": "https://www.myjoyonline.com/court-grants-prosecution-final-extension-in-nana-baffour-awuah-trial/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T14:13:51.000Z",
+      "summary": "The Accra High Court has given the prosecution a final adjournment to file and serve its disclosures in the criminal case involving the Member of Parliament (MP) for Manhyia South, Nana…",
+      "categories": [
+        "National",
+        "court",
+        "Nana Baffour Awuah trial"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Feeding ourselves to death: KNUST Professor raises concerns over pesticides and public health crisis.",
+      "link": "https://www.myjoyonline.com/feeding-ourselves-to-death-knust-professor-raises-concerns-over-pesticides-and-public-health-crisis/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T14:09:31.000Z",
+      "summary": "The Kwame Nkrumah University of Science and Technology hosted one of their very own, Professor Osei Akoto as he delivered a professorial inaugural lecture to the academic discourse…",
+      "categories": [
+        "Opinion",
+        "Feeding ourselves to death",
+        "KNUST Professor",
+        "public health crisis"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "“Something was missing in Ghana’s politics” – Mussa Dankwa explains his move into polling",
+      "link": "https://www.myjoyonline.com/something-was-missing-in-ghanas-politics-mussa-dankwa-explains-his-move-into-polling/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T14:05:56.000Z",
+      "summary": "The Executive Director of Global InfoAnalytics, Mussa Dankwa, has attributed his decision to venture into public opinion polling to his frustration with the limited use of research and…",
+      "categories": [
+        "National",
+        "Ghana",
+        "Mussa Dankwa",
+        "Politics"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "The third-term agenda: Should Ghanaians take Mahama at face value?",
       "link": "https://www.myjoyonline.com/the-third-term-agenda-should-ghanaians-take-mahama-at-face-value/",
@@ -85,49 +126,6 @@ window.GDC_PAPERS = {
         "News",
         "Abetifi Hospital",
         "traditional authorities"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Upper West youth hail Prof. Khalid for innovative SMK Cup football competition",
-      "link": "https://www.myjoyonline.com/upper-west-youth-hail-prof-khalid-for-innovative-smk-cup-football-competition/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T13:41:18.000Z",
-      "summary": "The competition, held at the BK Adama Youth Resource Centre in Wa on Saturday, December 12, 2026, attracted widespread positive reactions on social media, with several residents commending…",
-      "categories": [
-        "Football",
-        "Professor Sharif Mahmud Khalid",
-        "SMK Cup"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "First Lady’s imported rice donation undermines local rice campaign – Dr Nyaaba",
-      "link": "https://www.myjoyonline.com/first-ladys-imported-rice-donation-undermines-local-rice-campaign-dr-nyaaba/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T13:41:07.000Z",
-      "summary": "A former Director of the Peasant Farmers Association of Ghana, Dr Charles Nyaaba, has criticised the First Lady, Lordina Mahama, for distributing imported Vietnamese rice to worshippers at…",
-      "categories": [
-        "National",
-        "News",
-        "Dr Charles Nyaaba",
-        "First lady",
-        "imported rice donation"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "New Economy programme to reduce Ghana’s dependence on imports – Chief of Staff",
-      "link": "https://www.myjoyonline.com/new-economy-programme-to-reduce-ghanas-dependence-on-imports-chief-of-staff/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T13:40:57.000Z",
-      "summary": "The government will use the New Economy programme to shift focus towards domestic production, local manufacturing and value addition to reduce dependence on imported goods, the Chief of…",
-      "categories": [
-        "National",
-        "News",
-        "Chief of Staff",
-        "Imports",
-        "new economy programme"
       ],
       "site": "https://www.myjoyonline.com/"
     },

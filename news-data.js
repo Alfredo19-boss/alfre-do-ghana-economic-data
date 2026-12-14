@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-14T14:08:46.175Z",
+  "updated": "2026-12-14T14:18:46.056Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Technology, Customer Experience to Reshape Global Auto Industry Competitiveness by 2035 – KPMG",
+      "link": "https://thehighstreetjournal.com/technology-customer-experience-to-reshape-global-auto-industry-competitiveness-by-2035-kpmg/",
+      "source": "The High Street Journal",
+      "published": "2026-12-14T14:12:00.000Z",
+      "summary": "KPMG projects technology and customer experience will redefine automotive competitiveness by 2035, with AI and software driving innovation, China strengthening its global position, and…"
+    },
     {
       "title": "Board Chairman of COMAC named ‘Oil & Gas Personality of the Year’",
       "link": "https://www.myjoyonline.com/board-chairman-of-comac-named-oil-gas-personality-of-the-year/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-10T15:30:52.000Z",
       "summary": "The Ghana Cocoa Board (COCOBOD) has begun paying GH¢3.2 billion in arrears owed to Licensed Buying Companies (LBCs), Deputy Minister for Finance Thomas Nyarko Ampem has told Parliament. He…"
-    },
-    {
-      "title": "Ghana to invest US$1.5bn in mineral processing under Pillar 4 of New Economy- Finance Minister",
-      "link": "https://www.myjoyonline.com/ghana-to-invest-us1-5bn-in-mineral-processing-under-pillar-4-of-new-economy-finance-minister/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T15:24:43.000Z",
-      "summary": "In a video explaining the pillar, Dr. Ato Forson said Ghana had spent generations exporting raw minerals while much of the value from processing them went abroad."
     }
   ]
 };
