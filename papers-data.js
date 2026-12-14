@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-14T04:11:17.460Z",
+  "updated": "2026-12-14T04:16:19.185Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,31 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "39 dead in earthquake in north-west China – State media",
+      "link": "https://www.myjoyonline.com/39-dead-in-earthquake-in-north-west-china-state-media/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T02:15:00.000Z",
+      "summary": "At least 39 people have died and dozens are injured after a magnitude 5.8 earthquake struck Gansu province in China's north-west, state media report.",
+      "categories": [
+        "International",
+        "China",
+        "Earthquake"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "‘We called it our morning coffee’: The deadly rise of cocaine in everyday life",
+      "link": "https://www.myjoyonline.com/we-called-it-our-morning-coffee-the-deadly-rise-of-cocaine-in-everyday-life/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T02:06:00.000Z",
+      "summary": "The 27-year-old labourer, whose real name we are not using, would regularly cart bricks and supplies up and down ladders while high on cocaine.",
+      "categories": [
+        "International",
+        "Cocaine"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Credit to private sector increased by 37.2% year-on-year to GH¢135.70bn in October 2026",
       "link": "https://www.myjoyonline.com/credit-conditions-increased-by-37-2-year-on-year-to-gh%c2%a2135-70bn-in-october-2026/",
@@ -112,39 +137,6 @@ window.GDC_PAPERS = {
         "Canada",
         "Foreign Spy Service",
         "Mark Carney"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "T-bills: Government fails to meet target again; yields on 91-day and one-year bills surge",
-      "link": "https://www.myjoyonline.com/t-bills-government-fails-to-meet-target-again-yields-on-91-day-and-one-year-bills-surge/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-13T23:22:26.000Z",
-      "summary": "The government failed to meet its treasury bills target again as investor interest continued to fall short of expectations. According to the latest Bank of Ghana auction results, the…",
-      "categories": [
-        "Business",
-        "Economy",
-        "HP Business 4",
-        "182-day",
-        "364-day",
-        "91-day",
-        "BoG",
-        "Interest rates",
-        "T-Bills"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "‘Happy anniversary, my beautiful darling’ – RNAQ celebrates estranged wife",
-      "link": "https://www.myjoyonline.com/happy-anniversary-my-beautiful-darling-rnaq-celebrates-estranged-wife/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-13T23:22:00.000Z",
-      "summary": "Businessman Richard Nii-Armah Quaye, aka RNAQ, has shared a heartfelt message celebrating his estranged wife, Joana Quaye, on their fifth anniversary.",
-      "categories": [
-        "HP News 7",
-        "National",
-        "Joana Quaye",
-        "Richard Nii-Armarh Quaye (RNAQ)"
       ],
       "site": "https://www.myjoyonline.com/"
     },
