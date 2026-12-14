@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-14T03:41:17.196Z",
+  "updated": "2026-12-14T03:51:18.350Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -76,6 +76,20 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "Canada has been quietly building its first ever foreign spy service, Carney says",
+      "link": "https://www.myjoyonline.com/canada-has-been-quietly-building-its-first-ever-foreign-spy-service-carney-says-2/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-13T23:33:00.000Z",
+      "summary": "Canada has been quietly building and operating a foreign intelligence network and will consider legislation next year to expand its powers, Prime Minister Mark Carney has revealed. Carney…",
+      "categories": [
+        "International",
+        "Canada",
+        "Foreign Spy Service",
+        "Mark Carney"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "T-bills: Government fails to meet target again; yields on 91-day and one-year bills surge",
       "link": "https://www.myjoyonline.com/t-bills-government-fails-to-meet-target-again-yields-on-91-day-and-one-year-bills-surge/",
       "source": "MyJoyOnline",
@@ -91,6 +105,20 @@ window.GDC_PAPERS = {
         "BoG",
         "Interest rates",
         "T-Bills"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "‘Happy anniversary, my beautiful darling’ – RNAQ celebrates estranged wife",
+      "link": "https://www.myjoyonline.com/happy-anniversary-my-beautiful-darling-rnaq-celebrates-estranged-wife/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-13T23:22:00.000Z",
+      "summary": "Businessman Richard Nii-Armah Quaye, aka RNAQ, has shared a heartfelt message celebrating his estranged wife, Joana Quaye, on their fifth anniversary.",
+      "categories": [
+        "HP News 7",
+        "National",
+        "Joana Quaye",
+        "Richard Nii-Armarh Quaye (RNAQ)"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -116,33 +144,6 @@ window.GDC_PAPERS = {
       "categories": [
         "International",
         "US Government shutdown"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "GPL 2026/27: Felix Mortu breaks hearts as Karela United edges Debibi United",
-      "link": "https://www.myjoyonline.com/gpl-2026-27-felix-mortu-breaks-hearts-as-karela-united-edges-debibi-united/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-13T22:53:33.000Z",
-      "summary": "Felix Mortu scored the match-winner, netting deep into stoppage time to hand the Pride and Passion all three points in their matchday 14 encounter.",
-      "categories": [
-        "Football",
-        "Ghana Premier League",
-        "Karela United"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Traders challenge basis for rubber export ban, push for quota system",
-      "link": "https://www.myjoyonline.com/traders-challenge-basis-for-rubber-export-ban-push-for-quota-system/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-13T22:50:00.000Z",
-      "summary": "The Traders Association has challenged the government's decision to ban rubber exports, questioning the data used to justify the policy and calling for a quota system instead.",
-      "categories": [
-        "Economy",
-        "National",
-        "Rubber export ban",
-        "Solomon Donkor"
       ],
       "site": "https://www.myjoyonline.com/"
     },
