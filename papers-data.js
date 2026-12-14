@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-14T15:39:16.952Z",
+  "updated": "2026-12-14T15:49:17.265Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,59 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Work begins now – Basiera Saankara",
+      "link": "https://ghanaiantimes.com.gh/work-begins-now-basiera-saankara/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-14T15:46:48.000Z",
+      "summary": "The newly elected National Youth Organiser of the National Democratic Congress (NDC), Basiera Saankarahas thanked delegates for the overwhelming confidence reposed in him through his…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "GNFS responds to two fires in Greater Accra",
+      "link": "https://ghanaiantimes.com.gh/gnfs-responds-to-two-fires-in-greater-accra/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-14T15:44:54.000Z",
+      "summary": "The Ghana National Fire Service (GNFS) responded to two separate commercial fire outbreaks in the Greater Accra Region on December 12 and 13, 2026. The first fire occurred at Banyard…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "TCDA announces 90-day delay on raw cashew nut exports for 2026/2027 season",
+      "link": "https://www.myjoyonline.com/tcda-announces-90-day-delay-on-raw-cashew-nut-exports-for-2026-2027-season/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T15:44:46.000Z",
+      "summary": "The Tree Crops Development Authority (TCDA) has announced a 90-day delay on the export of raw cashew nuts (RCN) for the 2026/2027 crop season as part of measures to prioritise local…",
+      "categories": [
+        "Agribusiness",
+        "News",
+        "2026/2027",
+        "cashew season",
+        "Regulatory directives"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Obuasi schools shut down ahead of miners’ protest",
+      "link": "https://www.myjoyonline.com/obuasi-schools-shut-down-ahead-of-miners-protest/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T15:41:29.000Z",
+      "summary": "Basic schools in Obuasi in the Ashanti Region have suspended classes ahead of a planned demonstration by small-scale miners over demands for access to portions of AngloGold Ashanti’s (AGA)…",
+      "categories": [
+        "HP News 2",
+        "News",
+        "miners",
+        "Obuasi"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Obuasi youth demonstrate, petition President to intervene for AGA to release 4 abandoned mining sites for community mining",
       "link": "https://www.myjoyonline.com/obuasi-youth-demonstrate-petition-president-to-intervene-for-aga-to-release-4-abandoned-mining-sites-for-community-mining/",
@@ -111,40 +164,6 @@ window.GDC_PAPERS = {
         "Travel",
         "Celebration",
         "Delta"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana’s Black Wonders return home after fourth-place finish at Deaf AFCON, secure World Cup ticket",
-      "link": "https://www.myjoyonline.com/ghanas-black-wonders-return-home-after-fourth-place-finish-at-deaf-afcon-secure-world-cup-ticket/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T14:56:51.000Z",
-      "summary": "The Black Wonders ended their campaign outside the medal positions after losing 1-0 to Senegal in the third-place play-off.",
-      "categories": [
-        "Football",
-        "HP Sports 1",
-        "National",
-        "Sports",
-        "Cameroon",
-        "DAFCON 2026",
-        "Ghana Black Wonders",
-        "Haruna Mubarak",
-        "Kenya",
-        "Senegal"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Six suspected armed robbers arrested over gold heist at Nyankumase",
-      "link": "https://www.myjoyonline.com/six-suspected-armed-robbers-arrested-over-gold-heist-at-nyankumase/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T14:52:33.000Z",
-      "summary": "The Ashanti South Regional Police Command has arrested six suspected armed robbers, including a 56-year-old driver, for allegedly kidnapping a miner and making away with 30 pounds of gold…",
-      "categories": [
-        "Crime",
-        "HP News 2",
-        "Gold",
-        "Nyankumase"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -288,28 +307,6 @@ window.GDC_PAPERS = {
       "summary": "Manchester City and Chelsea shared a remarkable 3-3 draw at the Etihad as Enzo Maresca was denied victory over the side he left just under a year ago. The Italian’s Chelsea exit was far…",
       "categories": [
         "Sports"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "MTN Ghana launches audio advertising platform to reward subscribers",
-      "link": "https://ghanaiantimes.com.gh/mtn-ghana-launches-audio-advertising-platform-to-reward-subscribers/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-14T08:32:00.000Z",
-      "summary": "MTN Ghana has launched a new advertising platform, known as MTN Audio Ads, to provide businesses and brands with innovative opportunities to reach audiences through audio content. The…",
-      "categories": [
-        "Business"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "GSE equities market records sharp rise in trading activity",
-      "link": "https://ghanaiantimes.com.gh/gse-equities-market-records-sharp-rise-in-trading-activity/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-14T08:30:32.000Z",
-      "summary": "THE Ghana Stock Exchange (GSE) equities market ended the week under review on a positive note, with the benchmark indices recording gains amid a significant increase in trading activity and…",
-      "categories": [
-        "Business"
       ],
       "site": "https://ghanaiantimes.com.gh/"
     }

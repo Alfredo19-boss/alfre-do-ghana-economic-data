@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-14T15:38:46.985Z",
+  "updated": "2026-12-14T15:48:47.513Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "TCDA announces 90-day delay on raw cashew nut exports for 2026/2027 season",
+      "link": "https://www.myjoyonline.com/tcda-announces-90-day-delay-on-raw-cashew-nut-exports-for-2026-2027-season/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T15:44:46.000Z",
+      "summary": "The Tree Crops Development Authority (TCDA) has announced a 90-day delay on the export of raw cashew nuts (RCN) for the 2026/2027 crop season as part of measures to prioritise local…"
+    },
     {
       "title": "POLICY | PENSIONS | DEMOGRAPHY, The Missing Five Years",
       "link": "https://thehighstreetjournal.com/policy-pensions-demography/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-10T16:45:30.000Z",
       "summary": "According to the November 2026 Monetary Policy report, domestic VAT collections in September 2026 increased by 24.7% year-on-year to GH¢2.040 billion, up from GH¢1.635 billion in September…"
-    },
-    {
-      "title": "Afreximbank Targets $500 Billion in Offshore African Assets to Finance Africa’s Development",
-      "link": "https://thehighstreetjournal.com/afreximbank-targets-500b-offshore-assets/",
-      "source": "The High Street Journal",
-      "published": "2026-12-10T16:25:00.000Z",
-      "summary": "The African Export-Import Bank (Afreximbank) is seeking to mobilise more African-owned capital for investment on the continent, as an estimated $500 billion in assets under management…"
     }
   ]
 };
