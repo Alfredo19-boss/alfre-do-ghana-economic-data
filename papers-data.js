@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-14T13:59:16.446Z",
+  "updated": "2026-12-14T14:09:15.520Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "The third-term agenda: Should Ghanaians take Mahama at face value?",
+      "link": "https://www.myjoyonline.com/the-third-term-agenda-should-ghanaians-take-mahama-at-face-value/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T14:01:00.000Z",
+      "summary": "President John Dramani Mahama has publicly declared that he is not interested in a third presidential term. On 17 July 2026, during an engagement with citizens in the Volta Region, he…",
+      "categories": [
+        "Opinion",
+        "President John Mahama",
+        "Third-term agenda"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "High Court sets January 14, for trial of Mustapha Hamid, seven others in NPA–UPPF case",
       "link": "https://www.myjoyonline.com/high-court-sets-january-14-for-trial-of-mustapha-hamid-seven-others-in-npa-uppf-case/",
@@ -115,19 +128,6 @@ window.GDC_PAPERS = {
         "Chief of Staff",
         "Imports",
         "new economy programme"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Jirapa crowned champions as SMK Cup 2026 lights up Wa",
-      "link": "https://www.myjoyonline.com/jirapa-crowned-champions-as-smk-cup-2026-lights-up-wa/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T13:34:23.000Z",
-      "summary": "Jirapa Municipal took home GHS10,000, a giant trophy and medals presented by Economic Advisor to the Vice President, Professor Sharif Mahmud Khalid, after overcoming hosts Wa Central 1-0 in…",
-      "categories": [
-        "Football",
-        "Jirapa",
-        "SMK Cup 2026"
       ],
       "site": "https://www.myjoyonline.com/"
     },
