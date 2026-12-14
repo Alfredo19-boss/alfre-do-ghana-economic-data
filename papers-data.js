@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-14T14:39:17.391Z",
+  "updated": "2026-12-14T14:49:17.967Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,35 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ghana beyond the third term debate, prioritizing constitutional order and national development",
+      "link": "https://www.myjoyonline.com/ghana-beyond-the-third-term-debate-prioritizing-constitutional-order-and-national-development/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T14:39:08.000Z",
+      "summary": "The ongoing public debate over the possibility of President John Dramani Mahamaserving a third presidential term has increasingly occupied Ghana’s political andpublic discourse.",
+      "categories": [
+        "Opinion",
+        "Ghana",
+        "national development",
+        "prioritizing constitutional"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Minority accuses Sam George of directing MTN to withdraw from communications committee meeting",
+      "link": "https://www.myjoyonline.com/minority-accuses-sam-george-of-directing-mtn-to-withdraw-from-communications-committee-meeting/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T14:35:49.000Z",
+      "summary": "The Minority in Parliament has accused Communications Minister Samuel Nartey George of preventing the National Communications Authority (NCA) and MTN Ghana from appearing before…",
+      "categories": [
+        "HP News 3",
+        "National",
+        "News",
+        "Minority",
+        "MTN"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Court adjourns Adu-Boahene trial to December 17 to hear discontinuation application",
       "link": "https://www.graphic.com.gh/news/general-news/court-adjourns-adu-boahene-trial-to-december-17-to-hear-discontinuation-application.html",
@@ -52,7 +81,6 @@ window.GDC_PAPERS = {
       "summary": "The Accra High Court has given the prosecution a final adjournment to file and serve its disclosures in the criminal case involving the Member of Parliament (MP) for Manhyia South, Nana…",
       "categories": [
         "HP News 1",
-        "HP News 3",
         "National",
         "court",
         "Nana Baffour Awuah trial"
@@ -101,7 +129,7 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "High Court sets January 14, for trial of Mustapha Hamid, seven others in NPA–UPPF case",
+      "title": "High Court sets January 14 for trial of Mustapha Hamid, seven others in NPA–UPPF case",
       "link": "https://www.myjoyonline.com/high-court-sets-january-14-for-trial-of-mustapha-hamid-seven-others-in-npa-uppf-case/",
       "source": "MyJoyOnline",
       "published": "2026-12-14T13:53:07.000Z",
@@ -112,34 +140,6 @@ window.GDC_PAPERS = {
         "High Court",
         "Mustapha Hamid",
         "NPA-UPPF"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Board Chairman of COMAC named ‘Oil & Gas Personality of the Year’",
-      "link": "https://www.myjoyonline.com/board-chairman-of-comac-named-oil-gas-personality-of-the-year/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T13:52:53.000Z",
-      "summary": "The Board Chairman of the Chamber of Oil Marketing Companies (COMAC), Gabriel Kumi, has been named Oil & Gas Personality of the Year (Downstream) at the 2026 Energy Awards. Mr. Kumi, who is…",
-      "categories": [
-        "Business",
-        "Energy",
-        "2026 Energy Awards",
-        "COMAC",
-        "Gabriel Kumi"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Prof. Khalid takes SMK Cup to Upper West, inspires call for more sporting opportunities",
-      "link": "https://www.myjoyonline.com/prof-khalid-takes-smk-cup-to-upper-west-inspires-call-for-more-sporting-opportunities/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T13:45:46.000Z",
-      "summary": "The Economic Advisor to the Vice President made the appeal while interacting with participants at the maiden edition of the SMK Cup in Wa on Saturday, December 12, 2026.",
-      "categories": [
-        "Football",
-        "Professor Sharif Mahmud Khalid",
-        "SMK Cup"
       ],
       "site": "https://www.myjoyonline.com/"
     },
