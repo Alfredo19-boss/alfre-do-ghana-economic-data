@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-14T11:18:44.840Z",
+  "updated": "2026-12-14T11:28:45.375Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Ghana’s Second-Largest City Gets Electricity Boost as Kumasi Transmission Upgrade Is Completed",
+      "link": "https://thehighstreetjournal.com/ghanas-second-largest-city-gets-electricity-boost-as-kumasi-transmission-upgrade-is-completed/",
+      "source": "The High Street Journal",
+      "published": "2026-12-14T11:20:51.000Z",
+      "summary": "K1–K2 transmission upgrade raises capacity from 364 MVA to nearly 1,000 MVA, strengthening electricity supply for Kumasi's growing industrial and commercial activities."
+    },
     {
       "title": "Stanbic Bank Ghana brings telecoms, banking expertise together with appointment of Tara Squire",
       "link": "https://www.myjoyonline.com/stanbic-bank-ghana-brings-telecoms-banking-expertise-together-with-appointment-of-tara-squire/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-10T13:16:35.000Z",
       "summary": "Ghana’s agriculture sector recorded a significant slowdown in the third quarter of 2026, with growth declining to 3.8% from 8.6% in the same period last year, raising concerns about the…"
-    },
-    {
-      "title": "Rising commercial rents pushing businesses out of city centres – Economist",
-      "link": "https://www.myjoyonline.com/rising-commercial-rents-pushing-businesses-out-of-city-centres-economist/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T13:02:58.000Z",
-      "summary": "Policy analyst and economist Dr Peter Tekper says rising commercial rents are driving businesses out of major commercial centres, increasing operational costs and threatening government…"
     }
   ]
 };
