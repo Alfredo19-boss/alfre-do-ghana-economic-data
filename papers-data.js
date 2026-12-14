@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-14T11:39:14.736Z",
+  "updated": "2026-12-14T11:59:14.013Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,35 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Manso Nkwanta Police arrest 10 suspects, seize suspected cannabis in Ashanti Region",
+      "link": "https://www.myjoyonline.com/manso-nkwanta-police-arrest-10-suspects-seize-suspected-cannabis-in-ashanti-region/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T11:53:34.000Z",
+      "summary": "The Manso Nkwanta Divisional Police Command has arrested 10 persons suspected to be involved in illicit drug activities during a series of swoop operations at Manso Atwere and Manso Adubia…",
+      "categories": [
+        "Crime",
+        "Regional",
+        "Manso Atwere and Manso Adubia",
+        "Police",
+        "Substance abuse"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Architecture as Ghana’s tourism economy: Changing the destination narrative!",
+      "link": "https://www.myjoyonline.com/architecture-as-ghanas-tourism-economy-changing-the-destination-narrative/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T11:50:27.000Z",
+      "summary": "Ghana’s tourism trajectory over the past eight years marks one of Africa’s most exceptional recoveries and merits a closer look. After tourism receipts plunged to just $387 million in 2020…",
+      "categories": [
+        "News",
+        "Opinion",
+        "Architecture",
+        "Ghana’s tourism economy"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Put Ghanaians’ welfare before economic gains in fight against galamsey – Awula Serwah",
       "link": "https://www.myjoyonline.com/put-ghanaians-welfare-before-economic-gains-in-fight-against-galamsey-awula-serwah/",
@@ -116,31 +145,6 @@ window.GDC_PAPERS = {
         "GRIDCo",
         "Kumasi",
         "new transmission line"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "2026 Super Volleyball Championship underway after opening ceremony",
-      "link": "https://www.myjoyonline.com/2026-super-volleyball-championship-underway-after-opening-ceremony/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T10:29:15.000Z",
-      "summary": "The seven-day event features men's and women's teams from Ghana's security services (Police, Army, Air Force, Prisons, Navy) alongside international clubs such as Nigeria Customs and…",
-      "categories": [
-        "Other Sports",
-        "Super Volleyball Championship 2026"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "“We are too obsessed with politics, we never get down to governance” – Prof Abotsi",
-      "link": "https://www.myjoyonline.com/we-are-too-obsessed-with-politics-we-never-get-down-to-governance-prof-abotsi/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T10:27:43.000Z",
-      "summary": "Dean of the UPSA Law School, Professor E. Kofi Abotsi, has criticised Ghana’s excessive focus on partisan politics, saying the country’s attention to elections and political competition has…",
-      "categories": [
-        "National",
-        "governance issues",
-        "Politics"
       ],
       "site": "https://www.myjoyonline.com/"
     },
