@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-14T11:29:15.365Z",
+  "updated": "2026-12-14T11:39:14.736Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -92,6 +92,17 @@ window.GDC_PAPERS = {
         "Finding Love in Accra"
       ],
       "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Police arrest vulcaniser and girlfriend over alleged sextortion of pastor",
+      "link": "https://www.graphic.com.gh/news/general-news/police-arrest-vulcaniser-and-girlfriend-over-alleged-sextortion-of-pastor.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-14T10:57:09.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "Kumasi to enjoy improved power supply as GRIDCo prepares to energise new transmission lines by week’s end",
@@ -204,17 +215,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/ghana-news-lordina-foundation-holds-9th-health-screening-benefits-retired-assemblies-of-god-ministers-spouses.html",
       "source": "Daily Graphic",
       "published": "2026-12-14T09:05:03.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Aayalolo deploys 102 buses for Christmas traffic management",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-aayalolo-deploys-102-buses-for-christmas-traffic-management.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-14T08:57:30.000Z",
       "summary": "",
       "categories": [
         "General News"
