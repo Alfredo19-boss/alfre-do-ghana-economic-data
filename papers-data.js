@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-14T15:49:17.265Z",
+  "updated": "2026-12-14T15:59:23.132Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,67 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Bawumia to prioritize youth job creation – Oppong Nkrumah",
+      "link": "https://ghanaiantimes.com.gh/bawumia-to-prioritize-youth-job-creation-oppong-nkrumah/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-14T15:59:05.000Z",
+      "summary": "Former Vice President Dr. Mahamudu Bawumia will prioritize youth job creation if elected, according to former Works and Housing Minister, Kojo Oppong Nkrumah. Speaking in Parliament, Mr…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Mussa Dankwah reveals he was born Paul Dankwah, embraced Islam at age seven",
+      "link": "https://ghanaiantimes.com.gh/mussa-dankwah-reveals-he-was-born-paul-dankwah-embraced-islam-at-age-seven/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-14T15:55:59.000Z",
+      "summary": "Pollster, Mussa Dankwah has revealed that he was born Paul Dankwah but changed his name to Mussa after embracing Islam at the age of seven. Speaking on The Upside Down Show with Frema…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "3 dead, 100 injured in Jema gas tanker fire – GNFS",
+      "link": "https://ghanaiantimes.com.gh/3-dead-100-injured-in-jema-gas-tanker-fire-gnfs/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-14T15:54:04.000Z",
+      "summary": "Three people have died and about 100 others sustained varying degrees of burns following a major gas tanker fire at Jema in the Kintampo South District of the Bono East Region. The Ghana…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "President Mahama visits Jema explosion victims, pledges government support",
+      "link": "https://ghanaiantimes.com.gh/president-mahama-visits-jema-explosion-victims-pledges-government-support/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-14T15:50:22.000Z",
+      "summary": "President John Dramani Mahama has today visited victims of the Jema gas tanker explosion and promised them government support. The President visited Jema in the Bono East Region on Monday…",
+      "categories": [
+        "Hot!",
+        "Uncategorized"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Galien Africa rebrands as AFYALIS AFRICA after 10-year partnership with Galien Foundation",
+      "link": "https://www.myjoyonline.com/galien-africa-rebrands-as-afyalis-africa-after-10-year-partnership-with-galien-foundation/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T15:49:44.000Z",
+      "summary": "Galien Africa has announced a new identity, AFYALIS AFRICA, as it prepares to operate independently following the end of its 10-year franchise agreement with The Galien Foundation on…",
+      "categories": [
+        "National",
+        "AFYALIS AFRICA",
+        "Galien Africa"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Work begins now – Basiera Saankara",
       "link": "https://ghanaiantimes.com.gh/work-begins-now-basiera-saankara/",
@@ -155,19 +216,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Delta @ 20: Delta celebrates customers and gives back to communities in Ghana",
-      "link": "https://www.myjoyonline.com/delta-20-delta-celebrates-customers-and-gives-back-to-communities-in-ghana/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T15:00:00.000Z",
-      "summary": "As part of its year-long celebration marking 20 years of operations in Ghana, Delta Air Lines has hosted a customer appreciation event and made a donation to New Life Nungua Children’s Home…",
-      "categories": [
-        "Travel",
-        "Celebration",
-        "Delta"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Court adjourns Adu-Boahene trial to December 17 to hear discontinuation application",
       "link": "https://www.graphic.com.gh/news/general-news/court-adjourns-adu-boahene-trial-to-december-17-to-hear-discontinuation-application.html",
       "source": "Daily Graphic",
@@ -263,50 +311,6 @@ window.GDC_PAPERS = {
       "summary": "CONSUMERS will soon be able to determine whether products are genuine or counterfeit by simply scanning digital security labels on them with their mobile phone cameras under a new…",
       "categories": [
         "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Danny List Junior Golf Championship set for Dec 18 at Achimota Golf Club",
-      "link": "https://ghanaiantimes.com.gh/danny-list-junior-golf-championship-set-for-dec-18-at-achimota-golf-club/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-14T08:48:23.000Z",
-      "summary": "JUNIOR golfers from Ghana and beyond will converge on the Achimota Golf Club in Accra on Friday for the maiden Danny List Junior Golf Championship, a competition aimed at creating more…",
-      "categories": [
-        "Uncategorized"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Sports Minister outlines requirements to access GSF funding",
-      "link": "https://ghanaiantimes.com.gh/sports-minister-outlines-requirements-to-access-gsf-funding/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-14T08:46:00.000Z",
-      "summary": "SPORTS federations seeking financial support from the Ghana Sports Fund (GSF) will be required to disclose their Internally Generated Funds (IGF) before qualifying for support from the…",
-      "categories": [
-        "Sports"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "AJ triumphs over Tyson Fury in drab Cardiff showdown",
-      "link": "https://ghanaiantimes.com.gh/aj-triumphs-over-tyson-fury-in-drab-cardiff-showdown/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-14T08:44:03.000Z",
-      "summary": "Anthony Joshua won a majority decision over Tyson Fury on Friday following a 12-round bout that disproved the theory that all good things come to those who wait. It was a drab affair, one…",
-      "categories": [
-        "Foriegn"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "VAR takes centre stage in chaotic Man City-Chelsea game",
-      "link": "https://ghanaiantimes.com.gh/var-takes-centre-stage-in-chaotic-man-city-chelsea-game/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-14T08:41:55.000Z",
-      "summary": "Manchester City and Chelsea shared a remarkable 3-3 draw at the Etihad as Enzo Maresca was denied victory over the side he left just under a year ago. The Italian’s Chelsea exit was far…",
-      "categories": [
-        "Sports"
       ],
       "site": "https://ghanaiantimes.com.gh/"
     }
