@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-14T04:16:19.185Z",
+  "updated": "2026-12-14T04:21:17.956Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Rubber export ban advocate’s factory shut for 9 months – Traders Association claims",
+      "link": "https://www.myjoyonline.com/rubber-export-ban-advocates-factory-shut-for-9-months-traders-association-claims/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T02:37:00.000Z",
+      "summary": "The General Secretary of the Traders Association, Solomon Donkor, says the factory of one of the leading advocates of Ghana’s rubber export ban has remained shut for about nine months…",
+      "categories": [
+        "Economy",
+        "National",
+        "Ghana Rubber Estate Limited (GREL)",
+        "Solomon Donkor"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "39 dead in earthquake in north-west China – State media",
       "link": "https://www.myjoyonline.com/39-dead-in-earthquake-in-north-west-china-state-media/",
@@ -123,20 +137,6 @@ window.GDC_PAPERS = {
         "DDEP",
         "Eurobonds",
         "Finance Ministry"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Canada has been quietly building its first ever foreign spy service, Carney says",
-      "link": "https://www.myjoyonline.com/canada-has-been-quietly-building-its-first-ever-foreign-spy-service-carney-says-2/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-13T23:33:00.000Z",
-      "summary": "Canada has been quietly building and operating a foreign intelligence network and will consider legislation next year to expand its powers, Prime Minister Mark Carney has revealed. Carney…",
-      "categories": [
-        "International",
-        "Canada",
-        "Foreign Spy Service",
-        "Mark Carney"
       ],
       "site": "https://www.myjoyonline.com/"
     },

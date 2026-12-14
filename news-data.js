@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-14T04:15:46.445Z",
+  "updated": "2026-12-14T04:20:47.532Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Rubber export ban advocate’s factory shut for 9 months – Traders Association claims",
+      "link": "https://www.myjoyonline.com/rubber-export-ban-advocates-factory-shut-for-9-months-traders-association-claims/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T02:37:00.000Z",
+      "summary": "The General Secretary of the Traders Association, Solomon Donkor, says the factory of one of the leading advocates of Ghana’s rubber export ban has remained shut for about nine months…"
+    },
     {
       "title": "Credit to private sector increased by 37.2% year-on-year to GH¢135.70bn in October 2026",
       "link": "https://www.myjoyonline.com/credit-conditions-increased-by-37-2-year-on-year-to-gh%c2%a2135-70bn-in-october-2026/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-09T20:17:34.000Z",
       "summary": "ABOA has urged businesses and consumers to continue accepting Ghana's new banknotes, warning that public rejection could disrupt commercial transactions and undermine confidence in the…"
-    },
-    {
-      "title": "MTN cuts off Channel Partners: Did Prof. Adei warn us?",
-      "link": "https://www.ghanabusinessnews.com/2026/12/09/mtn-cuts-off-channel-partners-did-prof-adei-warn-us/",
-      "source": "Ghana Business News",
-      "published": "2026-12-09T19:42:22.000Z",
-      "summary": "In May last year Ghanaian economist, Emeritus Prof. Stephen Adei raised concerns about what he called the \"unchecked growth\" of MTN Ghana and its potential threat to the Ghanaian economy."
     }
   ]
 };
