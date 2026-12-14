@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-14T03:50:47.220Z",
+  "updated": "2026-12-14T04:05:47.592Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -34,6 +34,13 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-14T01:06:58.000Z",
       "summary": "The annual growth in broad money supply (M2+) increased to 20.5% in October 2026 from 8.2% in October 2025. This signalled more money in circulation. According to the November 2026 Monetary…"
+    },
+    {
+      "title": "Local rubber processors cannot absorb all domestic production – Traders Association",
+      "link": "https://www.myjoyonline.com/local-rubber-processors-cannot-absorb-all-domestic-production-traders-association/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-13T23:54:00.000Z",
+      "summary": "General Secretary of the Traders Association, Solomon Donkor, has challenged claims that local rubber processors have the capacity to absorb all domestic rubber production, citing financial…"
     },
     {
       "title": "Eurobond repayments of US$590m, US$580m due on January 2 and July 2, 2027",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "Ghana Business News",
       "published": "2026-12-09T19:42:22.000Z",
       "summary": "In May last year Ghanaian economist, Emeritus Prof. Stephen Adei raised concerns about what he called the \"unchecked growth\" of MTN Ghana and its potential threat to the Ghanaian economy."
-    },
-    {
-      "title": "President Mahama constitutes four-member task force to revive national airline",
-      "link": "https://www.ghanabusinessnews.com/2026/12/09/president-mahama-constitutes-four-member-task-force-to-revive-national-airline/",
-      "source": "Ghana Business News",
-      "published": "2026-12-09T19:16:35.000Z",
-      "summary": "President John Dramani Mahama has constituted a four-member Presidential Task Force to develop an implementation plan for the establishment of a commercially viable national airline."
     }
   ]
 };
