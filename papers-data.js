@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-14T13:19:15.291Z",
+  "updated": "2026-12-14T13:29:15.573Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ayisi takes centre stage in explosive A-Konnekt Concert",
+      "link": "https://www.myjoyonline.com/ayisi-takes-centre-stage-in-explosive-a-konnekt-concert/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T13:20:16.000Z",
+      "summary": "Ghanaian musician Ayisi brought music lovers together for the A-Konnekt Concert at the Gold Coast Restaurant and Lounge in Accra on Saturday, December 12.",
+      "categories": [
+        "Music",
+        "A-Konnekt",
+        "Accra",
+        "Ayisi",
+        "concert"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "GES interdicts teacher over viral video with female student at Oti Boateng SHS",
       "link": "https://www.graphic.com.gh/news/education/ges-interdicts-teacher-over-viral-video-with-female-student-at-oti-boateng-shs.html",
@@ -148,24 +163,6 @@ window.GDC_PAPERS = {
         "Dreams Fc",
         "Ghana Premier League",
         "Stanley Menzo"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Sarkodie wins GH¢150,000 court award against Ecobank over unauthorised use of his likeness in advert",
-      "link": "https://www.myjoyonline.com/sarkodie-wins-gh%c2%a2150000-court-award-against-ecobank-over-unauthorised-use-of-his-likeness-in-advert/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T12:25:19.000Z",
-      "summary": "Ghanaian rapper Michael Owusu Addo, popularly known as Sarkodie, has reportedly secured a court victory against Ecobank Ghana over the use of an individual resembling him in an advertising…",
-      "categories": [
-        "HP News 2",
-        "National",
-        "000",
-        "150",
-        "advert",
-        "Ecobank",
-        "likeness",
-        "Sarkodie"
       ],
       "site": "https://www.myjoyonline.com/"
     },
