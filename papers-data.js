@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-15T11:02:34.019Z",
+  "updated": "2026-12-15T11:07:34.572Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,34 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ethiopian migrants drown crossing Zambia’s Zambezi River",
+      "link": "https://www.myjoyonline.com/ethiopian-migrants-drown-crossing-zambias-zambezi-river/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T11:02:59.000Z",
+      "summary": "The bodies of six Ethiopians and a Zambian national have been recovered from the Zambezi River in southern Zambia following a suspected drowning incident, police say.",
+      "categories": [
+        "Africa",
+        "Ethiopia",
+        "Zambezi River",
+        "Zambia"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
+      "link": "https://www.myjoyonline.com/millions-of-drivers-face-possible-payment-delays-after-car-finance-compensation-scheme-axed/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T11:00:16.000Z",
+      "summary": "Drivers who were mis-sold car finance could face more delays and upheaval in getting compensation after the UK's financial watchdog abandoned a scheme designed to ease the process.",
+      "categories": [
+        "International",
+        "drivers",
+        "payment",
+        "scheme"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "South Africa’s top court strikes down rape law in landmark ruling on consent",
       "link": "https://www.myjoyonline.com/south-africas-top-court-strikes-down-rape-law-in-landmark-ruling-on-consent/",
@@ -102,35 +130,6 @@ window.GDC_PAPERS = {
         "International",
         "Girl",
         "Killed"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana’s oil palm expansion policy targets 100,000 hectares and 250,000 jobs by 2032",
-      "link": "https://www.myjoyonline.com/ghanas-oil-palm-expansion-policy-targets-100000-hectares-and-250000-jobs-by-2032/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T10:40:13.000Z",
-      "summary": "The government is pursuing an ambitious oil palm expansion programme to position Ghana as a competitive producer capable of meeting domestic demand and supplying the wider West African…",
-      "categories": [
-        "Agribusiness",
-        "HP News 6",
-        "National",
-        "Oil",
-        "West African"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Fire destroys washing machine, mattresses and clothing at Tindonmologo in Bolgatanga",
-      "link": "https://www.myjoyonline.com/fire-destroys-washing-machine-mattresses-and-clothing-at-tindonmologo-in-bolgatanga/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T10:32:27.000Z",
-      "summary": "A fire at Tindonmologo in the Bolgatanga Municipality of the Upper East Region has destroyed a washing machine, mattresses, clothing and building materials. The fire occurred at House No…",
-      "categories": [
-        "Regional",
-        "Bolgatanga",
-        "Fire",
-        "Tindonmologo"
       ],
       "site": "https://www.myjoyonline.com/"
     },
