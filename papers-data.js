@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-15T09:18:04.555Z",
+  "updated": "2026-12-15T09:28:04.783Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -44,6 +44,19 @@ window.GDC_PAPERS = {
         "Bawa Rock",
         "IGP",
         "roman ridge police statition"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Mr Eazi brings Y2K nostalgia to ‘Sugar Daddy’ release party in Accra",
+      "link": "https://www.myjoyonline.com/mr-eazi-brings-y2k-nostalgia-to-sugar-daddy-release-party-in-accra/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T09:01:00.000Z",
+      "summary": "Mr Eazi transported Accra back to the early 2000s on Saturday, December 12, as he celebrated the release of his new single Sugar Daddy with a vibrant Y2K-themed party at Jamestown Coffee…",
+      "categories": [
+        "Music",
+        "Mr Eazi",
+        "Sugar daddy"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -215,21 +228,6 @@ window.GDC_PAPERS = {
         "Business"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "NPA assesses insurance coverage for businesses and tanker affected by the Jema explosion",
-      "link": "https://www.myjoyonline.com/npa-assesses-insurance-coverage-for-businesses-and-tanker-affected-by-the-jema-explosion/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T08:24:31.000Z",
-      "summary": "The National Petroleum Authority (NPA) says insurance arrangements could provide a route to recovery for the owners of businesses and property destroyed in the tanker explosion at Jema in…",
-      "categories": [
-        "HP News 3",
-        "National",
-        "Jema explosion",
-        "NPA",
-        "tanker"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Ga Community Bank PLC crosses GH¢200 million in assets",
