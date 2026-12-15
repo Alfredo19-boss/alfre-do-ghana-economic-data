@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-15T11:42:34.396Z",
+  "updated": "2026-12-15T11:52:35.331Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,33 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Parliament approves constitutional amendment allowing dual citizens to become MPs and Ministers",
+      "link": "https://www.myjoyonline.com/parliament-approves-constitutional-amendment-allowing-dual-citizens-to-become-mps-and-ministers/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T11:48:42.000Z",
+      "summary": "Parliament has passed a constitutional amendment to remove restrictions preventing Ghanaians with dual citizenship from contesting parliamentary elections and occupying certain key public…",
+      "categories": [
+        "National",
+        "Top Story",
+        "Dual Citizenship"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "We remain key contenders of the Ghana Premier League title – Hearts boss Nebojsa Kapor",
+      "link": "https://www.myjoyonline.com/we-remain-key-contenders-of-the-ghana-premier-league-title-hearts-boss-nebojsa-kapor/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T11:47:53.000Z",
+      "summary": "The Phobians got back to winning form with a hard-earned 1-0 triumph over Swedru All Blacks at the Accra Sports Stadium last Saturday.",
+      "categories": [
+        "Football",
+        "Ghana Premier League",
+        "Hearts of Oak",
+        "Nebojsa Kapor"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "MTN Ghana CEO visits Shiashie Data Centre to assess network resilience ahead of festive season",
       "link": "https://www.myjoyonline.com/mtn-ghana-ceo-visits-shiashie-data-centre-to-assess-network-resilience-ahead-of-festive-season/",
@@ -106,34 +133,6 @@ window.GDC_PAPERS = {
         "National",
         "Ghana",
         "West African health ministers"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ethiopian migrants drown crossing Zambia’s Zambezi River",
-      "link": "https://www.myjoyonline.com/ethiopian-migrants-drown-crossing-zambias-zambezi-river/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T11:02:59.000Z",
-      "summary": "The bodies of six Ethiopians and a Zambian national have been recovered from the Zambezi River in southern Zambia following a suspected drowning incident, police say.",
-      "categories": [
-        "Africa",
-        "Ethiopia",
-        "Zambezi River",
-        "Zambia"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
-      "link": "https://www.myjoyonline.com/millions-of-drivers-face-possible-payment-delays-after-car-finance-compensation-scheme-axed/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T11:00:16.000Z",
-      "summary": "Drivers who were mis-sold car finance could face more delays and upheaval in getting compensation after the UK's financial watchdog abandoned a scheme designed to ease the process.",
-      "categories": [
-        "International",
-        "drivers",
-        "payment",
-        "scheme"
       ],
       "site": "https://www.myjoyonline.com/"
     },
