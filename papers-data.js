@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-15T12:42:35.366Z",
+  "updated": "2026-12-15T12:47:36.491Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Iran will reopen Strait of Hormuz in 2 days if US honours Islamabad deal – Araghchi",
+      "link": "https://www.graphic.com.gh/news/general-news/iran-will-reopen-strait-of-hormuz-in-2-days-if-us-honours-islamabad-deal-araghchi.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-15T12:46:15.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Ghana Embassy steps in as four nationals spend up to 13 months in US detention",
       "link": "https://www.myjoyonline.com/ghana-embassy-steps-in-as-four-nationals-spend-up-to-13-months-in-us-detention/",
@@ -244,17 +255,6 @@ window.GDC_PAPERS = {
         "Foriegn"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Jema explosion: President orders stricter tanker checks - Announces GH¢1m package for victims",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-jema-explosion-president-orders-stricter-tanker-checks-announces-ghc1m-package-for-victims.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-15T08:43:04.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "Itauma to fight Makhmudov in February in London",
