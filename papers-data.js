@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-15T12:12:34.861Z",
+  "updated": "2026-12-15T12:22:34.488Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Billionaire Warren Buffett leaves millions for longtime employees",
+      "link": "https://www.myjoyonline.com/billionaire-warren-buffett-leaves-millions-for-longtime-employees/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T12:17:47.000Z",
+      "summary": "Billionaire investor and philanthropist Warren Buffett left millions of dollars to longtime employees in his will, including $3m (£2.3m) for his personal assistant.",
+      "categories": [
+        "International",
+        "Billionaire",
+        "Employees",
+        "Warren Buffett"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Ho Technical Institute faces investigation over alleged double PTA charges",
       "link": "https://www.myjoyonline.com/ho-technical-institute-faces-investigation-over-alleged-double-pta-charges/",
@@ -123,20 +137,6 @@ window.GDC_PAPERS = {
         "National",
         "Top Story",
         "Dual Citizenship"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "We remain key contenders of the Ghana Premier League title – Hearts boss Nebojsa Kapor",
-      "link": "https://www.myjoyonline.com/we-remain-key-contenders-of-the-ghana-premier-league-title-hearts-boss-nebojsa-kapor/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T11:47:53.000Z",
-      "summary": "The Phobians got back to winning form with a hard-earned 1-0 triumph over Swedru All Blacks at the Accra Sports Stadium last Saturday.",
-      "categories": [
-        "Football",
-        "Ghana Premier League",
-        "Hearts of Oak",
-        "Nebojsa Kapor"
       ],
       "site": "https://www.myjoyonline.com/"
     },
