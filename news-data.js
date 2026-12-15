@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-15T09:27:34.901Z",
+  "updated": "2026-12-15T09:37:33.751Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Kwadwo Poku accuses government of overlooking previous administration’s role in Kumasi power upgrade",
+      "link": "https://www.myjoyonline.com/kwadwo-poku-accuses-government-of-overlooking-previous-administrations-role-in-kumasi-power-upgrade/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T09:28:11.000Z",
+      "summary": "Energy analyst and Executive Director of the Institute for Energy Policies and Research (IEPR), Kwadwo Nsafoah Poku A former government appointee, has challenged Government Communications…"
+    },
     {
       "title": "Republic Bank offers single-digit mortgage rates to make homeownership more accessible",
       "link": "https://www.myjoyonline.com/republic-bank-offers-single-digit-mortgage-rates-to-make-homeownership-more-accessible/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-11T08:26:37.000Z",
       "summary": "New Patriotic Party (NPP) flagbearer Dr Mahamudu Bawumia has challenged President John Mahama's government to identify the specific policies it credits for Ghana's improving economic…"
-    },
-    {
-      "title": "Parliament summons Minister over nationwide MTN network outage",
-      "link": "https://www.ghanabusinessnews.com/2026/12/11/parliament-summons-minister-over-nationwide-mtn-network-outage/",
-      "source": "Ghana Business News",
-      "published": "2026-12-11T06:53:18.000Z",
-      "summary": "Parliament has directed the Minister of Communication, Digital Technology and Innovations, Mr Samuel Nartey George, to brief the House on the nationwide telecommunications network…"
     }
   ]
 };

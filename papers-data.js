@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-15T09:28:04.783Z",
+  "updated": "2026-12-15T09:38:04.781Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,64 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Quecy Official and Charly rate high as Ghana DJ Awards runs ‘Best Dressed’ poll",
+      "link": "https://www.myjoyonline.com/quecy-official-and-charly-rate-high-as-ghana-dj-awards-runs-best-dressed-poll/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T09:33:19.000Z",
+      "summary": "Top Ghanaian brand influencers, Quecy Official and Charly, are attracting attention as the Ghana DJ Awards invites fans to decide who deserves the title of Best Dressed at the 2026 edition…",
+      "categories": [
+        "Art & Design",
+        "Events",
+        "Fashion",
+        "Music",
+        "2026 Guiness Ghana DJ Awards",
+        "Best Dressed",
+        "Charly",
+        "Quecy Official"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "GRA warns hospitality businesses of sanctions over VAT non-compliance ahead of Christmas",
+      "link": "https://www.myjoyonline.com/gra-warns-hospitality-businesses-of-sanctions-over-vat-non-compliance-ahead-of-christmas/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T09:29:46.000Z",
+      "summary": "The Ghana Revenue Authority (GRA) has announced plans to intensify its Value Added Tax (VAT) enforcement operations among restaurants, pubs and hotels ahead of the Christmas festivities…",
+      "categories": [
+        "National",
+        "News",
+        "Christmas",
+        "GRA",
+        "VAT"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "'Never made any comment': Assemblies of God clarifies Rev. Wengam's position on presidential term limits",
+      "link": "https://www.graphic.com.gh/news/general-news/never-made-any-comment-assemblies-of-god-clarifies-rev-wengams-position-on-presidential-term-limits.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-15T09:29:09.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Kwadwo Poku accuses government of overlooking previous administration’s role in Kumasi power upgrade",
+      "link": "https://www.myjoyonline.com/kwadwo-poku-accuses-government-of-overlooking-previous-administrations-role-in-kumasi-power-upgrade/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T09:28:11.000Z",
+      "summary": "Energy analyst and Executive Director of the Institute for Energy Policies and Research (IEPR), Kwadwo Nsafoah Poku A former government appointee, has challenged Government Communications…",
+      "categories": [
+        "Energy",
+        "Regional",
+        "IEPR",
+        "Kumasi power upgrade"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Bronikrom community names road after Bantama MP Asenso-Boakye",
       "link": "https://www.myjoyonline.com/bronikrom-community-names-road-after-bantama-mp-asenso-boakye/",
       "source": "MyJoyOnline",
@@ -32,6 +90,17 @@ window.GDC_PAPERS = {
         "Bronikrom"
       ],
       "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Baba Sadiq assumes duty as Ghana’s High Commissioner to Nigeria",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-baba-sadiq-assumes-duty-as-ghanas-high-commissioner-to-nigeria.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-15T09:06:48.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "IGP praises Bawa-Rock for GH¢2.3m investment in Roman Ridge Police Station",
@@ -123,33 +192,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "One dead, four injured in Akooko road crash",
-      "link": "https://www.myjoyonline.com/one-dead-four-injured-in-akooko-road-crash/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T08:49:11.000Z",
-      "summary": "One person has died and four others have sustained injuries following a collision between two vehicles at Akooko.",
-      "categories": [
-        "News",
-        "Regional",
-        "Akooko"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "NPA to incorporate six-month inspections into existing tanker safety regime",
-      "link": "https://www.myjoyonline.com/npa-to-incorporate-six-month-inspections-into-existing-tanker-safety-regime/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T08:47:10.000Z",
-      "summary": "The National Petroleum Authority (NPA) says it will incorporate President John Dramani Mahama's directive for mandatory six-month inspections of petroleum tankers into its existing safety…",
-      "categories": [
-        "National",
-        "6 months inspection",
-        "NPA",
-        "Petroleum transport safety regime"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Pochettino: United ‘good enough’ to avoid relegation",
       "link": "https://ghanaiantimes.com.gh/pochettino-united-good-enough-to-avoid-relegation/",
       "source": "Ghanaian Times",
@@ -192,20 +234,6 @@ window.GDC_PAPERS = {
         "Foriegn"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "BHOBU ’97 launches GH¢500,000 legacy initiative ahead of 30th anniversary",
-      "link": "https://www.myjoyonline.com/bhobu-97-launches-gh%c2%a2500000-legacy-initiative-ahead-of-30th-anniversary/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T08:30:46.000Z",
-      "summary": "The 1997 Year Group of the Bishop Herman Old Boys’ Union (BHOBU ’97) has launched a GH¢500,000 fundraising initiative to support infrastructure development at Bishop Herman College and…",
-      "categories": [
-        "Education",
-        "Bishop Herman College",
-        "Bishop Herman Old Boys’ Union (BHOBU ’97)",
-        "legacy initiative"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Dreams FC stun Kotoko, Medeama end Chelsea’s 21-game home unbeaten run",
@@ -281,28 +309,6 @@ window.GDC_PAPERS = {
       "summary": "",
       "categories": [
         "Education"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "'Peace is indispensable to development': Chief of Staff at Mafi Hogbetsotso",
-      "link": "https://www.graphic.com.gh/news/general-news/peace-is-indispensable-to-development-chief-of-staff-at-mafi-hogbetsotso.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-14T17:59:42.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Man sentenced to five years for stealing Honda crown and sensor",
-      "link": "https://www.graphic.com.gh/news/general-news/man-sentenced-to-five-years-for-stealing-honda-crown-and-sensor.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-14T17:45:13.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
       ],
       "site": "https://www.graphic.com.gh/"
     }
