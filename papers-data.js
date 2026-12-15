@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-15T13:17:36.463Z",
+  "updated": "2026-12-15T13:22:36.815Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "GMWU Chairman urges unity and stronger leadership to protect miners’ welfare",
+      "link": "https://www.myjoyonline.com/gmwu-chairman-urges-unity-and-stronger-leadership-to-protect-miners-welfare/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T13:15:21.000Z",
+      "summary": "The Chairman of the Ghana Mineworkers’ Union (GMWU), Peter Baako Wilson, has urged union leaders to remain united and strengthen their commitment to protecting workers’ rights and improving…",
+      "categories": [
+        "National",
+        "News",
+        "GMWU",
+        "protect miners’ welfare",
+        "unity and stronger leadership"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Ghana should expect diplomatic and economic pressure over Anti-LGBTQ Bill – Analyst",
       "link": "https://www.myjoyonline.com/ghana-should-expect-diplomatic-and-economic-pressure-over-anti-lgbtq-bill-analyst/",
@@ -139,20 +154,6 @@ window.GDC_PAPERS = {
         "Ghana Embassy",
         "intervene",
         "US detention"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Mahama pledges $1m to Africa CDC’s West Africa centre, urges ECOWAS-AES health cooperation",
-      "link": "https://www.myjoyonline.com/mahama-pledges-1m-to-africa-cdcs-west-africa-centre-urges-ecowas-aes-health-cooperation/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T12:35:37.000Z",
-      "summary": "President John Dramani Mahama has pledged $1 million on behalf of Ghana to support the operations of the Africa Centres for Disease Control and Prevention (Africa CDC)'s Western Africa…",
-      "categories": [
-        "News",
-        "ECOWAS-AES",
-        "Mahama",
-        "West African"
       ],
       "site": "https://www.myjoyonline.com/"
     },
