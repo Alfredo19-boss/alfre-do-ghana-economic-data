@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-15T12:07:34.524Z",
+  "updated": "2026-12-15T12:12:34.861Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ho Technical Institute faces investigation over alleged double PTA charges",
+      "link": "https://www.myjoyonline.com/ho-technical-institute-faces-investigation-over-alleged-double-pta-charges/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T12:04:46.000Z",
+      "summary": "The Ghana TVET Service has threatened disciplinary action against heads and facilitators of Ho Technical Institute implicated in allegations that parents are being charged additional…",
+      "categories": [
+        "Education",
+        "National",
+        "Ho Technical Institute",
+        "PTA"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "ECG apologises over persistent outages, promises faster fault response during Christmas",
       "link": "https://www.myjoyonline.com/ecg-apologises-over-persistent-outages-promises-faster-fault-response-during-christmas/",
@@ -123,21 +137,6 @@ window.GDC_PAPERS = {
         "Ghana Premier League",
         "Hearts of Oak",
         "Nebojsa Kapor"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "MTN Ghana CEO visits Shiashie Data Centre to assess network resilience ahead of festive season",
-      "link": "https://www.myjoyonline.com/mtn-ghana-ceo-visits-shiashie-data-centre-to-assess-network-resilience-ahead-of-festive-season/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T11:36:02.000Z",
-      "summary": "MTN Ghana Chief Executive Officer, Stephen Blewett, has visited the company’s Data Centre at Shiashie in Accra to assess network performance and ongoing efforts to strengthen service…",
-      "categories": [
-        "National",
-        "News",
-        "Festive Season",
-        "MTN",
-        "Shiashi Data Centre"
       ],
       "site": "https://www.myjoyonline.com/"
     },
