@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-15T12:02:35.029Z",
+  "updated": "2026-12-15T12:07:34.524Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,33 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "ECG apologises over persistent outages, promises faster fault response during Christmas",
+      "link": "https://www.myjoyonline.com/ecg-apologises-over-persistent-outages-promises-faster-fault-response-during-christmas/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T12:00:10.000Z",
+      "summary": "The Electricity Company of Ghana (ECG) has apologised to customers affected by persistent power outages and fluctuations in electricity supply in parts of Accra and the Eastern Region…",
+      "categories": [
+        "HP News 1",
+        "National",
+        "ECG",
+        "Festive Season"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "US star Dionne Warwick, 86, announces retirement from performing",
+      "link": "https://www.myjoyonline.com/us-star-dionne-warwick-86-announces-retirement-from-performing/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T12:00:02.000Z",
+      "summary": "US singer Dionne Warwick has announced her retirement from performing after 66 years.",
+      "categories": [
+        "International",
+        "Dionne Warwick",
+        "US"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "VIDEO: Intoxicated man found asleep on train tracks at Tulaku",
       "link": "https://www.graphic.com.gh/news/general-news/video-intoxicated-man-found-asleep-on-train-tracks-at-tulaku.html",
@@ -111,40 +138,6 @@ window.GDC_PAPERS = {
         "Festive Season",
         "MTN",
         "Shiashi Data Centre"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Muftawu Nabila Abdulai nominated for SWAG Journalist of the Year",
-      "link": "https://www.myjoyonline.com/muftawu-nabila-abdulai-nominated-for-swag-journalist-of-the-year/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T11:33:21.000Z",
-      "summary": "JoySports' Muftawu Nabila Abdulai has been nominated for the Sports Writers Association of Ghana (SWAG) Journalist of the Year award.",
-      "categories": [
-        "Athletics",
-        "Boxing",
-        "Football",
-        "HP Sports 1",
-        "Sports",
-        "Muftawu Nabila Abdulai",
-        "SWAG Awards",
-        "SWAG Journalist of the Year"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "‘I have not been sacked’ – Ampofo Ankrah denies NSA dismissal",
-      "link": "https://www.myjoyonline.com/i-have-not-been-sacked-ampofo-ankrah-denies-nsa-dismissal/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T11:29:35.000Z",
-      "summary": "Ampofo Ankrah stated that media reports of his dismissal that he has been sacked were inaccurate, clarifying that he has only been suspended.",
-      "categories": [
-        "Athletics",
-        "Boxing",
-        "Football",
-        "Other Sports",
-        "NSA",
-        "yaw ampofo ankrah"
       ],
       "site": "https://www.myjoyonline.com/"
     },
