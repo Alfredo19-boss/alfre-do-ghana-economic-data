@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-15T13:52:34.785Z",
+  "updated": "2026-12-15T14:02:34.166Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Trade Ministry, World Bank and UNDP Propose Six-Month Pilot to Boost Ghana’s Industrialisation",
+      "link": "https://thehighstreetjournal.com/trade-ministry-world-bank-and-undp-propose-six-month-pilot-to-boost-ghanas-industrialisation/",
+      "source": "The High Street Journal",
+      "published": "2026-12-15T14:01:23.000Z",
+      "summary": "MOTAI, World Bank and UNDP explore six-month partnership to strengthen investment, expand market access and improve financing for businesses"
+    },
     {
       "title": "Sam Jonah calls for Presidential Transition Act review and reforms to state-owned enterprises",
       "link": "https://www.myjoyonline.com/sam-jonah-calls-for-presidential-transition-act-review-and-reforms-to-state-owned-enterprises/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-11T14:31:36.000Z",
       "summary": "Gender Justice Network is demanding stronger school protection systems, independent abuse-reporting channels and investigations into alleged failures by officials in the Obuasi sexual abuse…"
-    },
-    {
-      "title": "Reach for Change, Impact Hub and WAN-Hive join forces to support women entrepreneurs",
-      "link": "https://www.myjoyonline.com/reach-for-change-impact-hub-and-wan-hive-join-forces-to-support-women-entrepreneurs/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-11T14:07:27.000Z",
-      "summary": "Reach for Change Ghana, in partnership with Impact Hub Accra and WAN-Hive Ghana, has officially launched the Pluralistic Civil Society: Building Women-led Social Enterprises for Local…"
     }
   ]
 };
