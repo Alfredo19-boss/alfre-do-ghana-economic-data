@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-15T08:28:04.769Z",
+  "updated": "2026-12-15T08:38:05.334Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,31 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "BHOBU ’97 launches GH¢500,000 legacy initiative ahead of 30th anniversary",
+      "link": "https://www.myjoyonline.com/bhobu-97-launches-gh%c2%a2500000-legacy-initiative-ahead-of-30th-anniversary/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T08:30:46.000Z",
+      "summary": "The 1997 Year Group of the Bishop Herman Old Boys’ Union (BHOBU ’97) has launched a GH¢500,000 fundraising initiative to support infrastructure development at Bishop Herman College and…",
+      "categories": [
+        "Education",
+        "Bishop Herman College",
+        "Bishop Herman Old Boys’ Union (BHOBU ’97)",
+        "legacy initiative"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Dreams FC stun Kotoko, Medeama end Chelsea’s 21-game home unbeaten run",
+      "link": "https://ghanaiantimes.com.gh/dreams-fc-stun-kotoko-medeama-end-chelseas-21-game-home-unbeaten-run/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-15T08:30:25.000Z",
+      "summary": "Dreams FC claimed a priceless 1-0 victory over Asante Kotoko, while defending champions, Medeama SC, reinforced their title credentials with a 2-0 away triumph over Berekum Chelsea as…",
+      "categories": [
+        "Sports"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
       "title": "Petrosol wins 3 awards at Ghana Oil, Gas Awards",
       "link": "https://ghanaiantimes.com.gh/petrosol-wins-3-awards-at-ghana-oil-gas-awards/",
       "source": "Ghanaian Times",
@@ -30,6 +55,20 @@ window.GDC_PAPERS = {
         "Business"
       ],
       "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "NPA assesses insurance coverage for businesses and tanker affected by the Jema explosion",
+      "link": "https://www.myjoyonline.com/npa-assesses-insurance-coverage-for-businesses-and-tanker-affected-by-the-jema-explosion/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T08:24:31.000Z",
+      "summary": "The National Petroleum Authority (NPA) says insurance arrangements could provide a route to recovery for the owners of businesses and property destroyed in the tanker explosion at Jema in…",
+      "categories": [
+        "National",
+        "Jema explosion",
+        "NPA",
+        "tanker"
+      ],
+      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Ga Community Bank PLC crosses GH¢200 million in assets",
@@ -155,18 +194,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Corruption, poor working conditions threatening Ghana’s investment prospects — UN Global Compact",
-      "link": "https://ghanaiantimes.com.gh/corruption-poor-working-conditions-threatening-ghanas-investment-prospects-un-global-compact/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-15T07:54:18.000Z",
-      "summary": "Corruption, unethical business practices and poor working conditions are undermining Ghana’s prospects of attracting responsible investment, creating decent jobs and achieving inclusive…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
       "title": "Republic Bank offers single-digit mortgage rates to make homeownership more accessible",
       "link": "https://www.myjoyonline.com/republic-bank-offers-single-digit-mortgage-rates-to-make-homeownership-more-accessible/",
       "source": "MyJoyOnline",
@@ -196,20 +223,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Garden City University’s 140-bed teaching hospital project reaches 50% completion",
-      "link": "https://www.myjoyonline.com/garden-city-universitys-140-bed-teaching-hospital-project-reaches-50-completion/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T07:44:22.000Z",
-      "summary": "Construction of Garden City University College’s proposed 140-bed teaching hospital in Kumasi has reached 50 per cent completion, with the Chairman of Ghana’s Medical and Dental Council…",
-      "categories": [
-        "Education",
-        "Garden city University",
-        "Ghana medical and dental council",
-        "hospital project"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Lands Minister Armah-Kofi Buah says govt has decentralised galamsey fight; Assemblies are now leading charge",
       "link": "https://www.graphic.com.gh/news/general-news/ghana-news-govt-decentralises-galamsey-fight-assemblies-lead-charge-now-lands-minister.html",
       "source": "Daily Graphic",
@@ -230,21 +243,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Bono takes lead in national rollout of SEAH policy as minister calls for zero tolerance for abuse",
-      "link": "https://www.myjoyonline.com/bono-takes-lead-in-national-rollout-of-seah-policy-as-minister-calls-for-zero-tolerance-for-abuse/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T06:23:38.000Z",
-      "summary": "The Bono Region has become the first to begin nationwide dissemination of the Local Government Service’s Anti-Sexual Exploitation, Abuse and Harassment (SEAH) Policy, with Regional Minister…",
-      "categories": [
-        "News",
-        "Abuse",
-        "exploitation",
-        "SEAH",
-        "Sexual"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "These 10 teachers have been interdicted by GES over alleged sexual harassment (LIST)",
