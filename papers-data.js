@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-15T11:12:34.977Z",
+  "updated": "2026-12-15T11:17:35.439Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,18 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "This is my time to be recognised after 15 years in music – Kessewaa Kesse",
+      "link": "https://www.myjoyonline.com/this-is-my-time-to-be-recognised-after-15-years-in-music-kessewaa-kesse/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T11:09:09.000Z",
+      "summary": "Gospel singer Kessewaa Kesse says she believes it is time to gain recognition in the gospel music industry after more than 15 years in the business. Her comments follow the release of her…",
+      "categories": [
+        "Music",
+        "Kessewaa Kesse"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "UK must build more data centres to support AI, says ex-PM Blair",
       "link": "https://www.myjoyonline.com/uk-must-build-more-data-centres-to-support-ai-says-ex-pm-blair/",
@@ -116,21 +128,6 @@ window.GDC_PAPERS = {
         "National",
         "Ghana Scholarships Authority",
         "Ghana-Hungary scholarship"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Trump says ‘it takes two to tango’ to end war in Ukraine after Putin addresses G20",
-      "link": "https://www.myjoyonline.com/trump-says-it-takes-two-to-tango-to-end-war-in-ukraine-after-putin-addresses-g20/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T10:53:38.000Z",
-      "summary": "US President Donald Trump has said \"it takes two to tango\" to end the Ukraine war, pushing back against criticism of Russian President Vladimir Putin on the first day of the G20 summit.",
-      "categories": [
-        "International",
-        "G20",
-        "Putin",
-        "Trump",
-        "Ukraine"
       ],
       "site": "https://www.myjoyonline.com/"
     },
