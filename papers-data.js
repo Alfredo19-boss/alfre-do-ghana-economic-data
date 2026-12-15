@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-15T08:38:05.334Z",
+  "updated": "2026-12-15T08:48:04.006Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,50 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Pochettino: United ‘good enough’ to avoid relegation",
+      "link": "https://ghanaiantimes.com.gh/pochettino-united-good-enough-to-avoid-relegation/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-15T08:46:38.000Z",
+      "summary": "Manchester United Head Coach, Mauricio Pochettino, insisted his squad are “good enough” to avoid relegation despite now being level on points with bottom-of-the-table Crystal Palace after…",
+      "categories": [
+        "Foriegn"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "ghana news Jema explosion: President orders stricter tanker checks - Announces GH¢1m package for victims",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-jema-explosion-president-orders-stricter-tanker-checks-announces-ghc1m-package-for-victims.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-15T08:43:04.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Itauma to fight Makhmudov in February in London",
+      "link": "https://ghanaiantimes.com.gh/itauma-to-fight-makhmudov-in-february-in-london/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-15T08:41:13.000Z",
+      "summary": "British heavyweight, Moses Itauma, will return to the ring against Arslanbek Makhmudov on Saturday, February 6, at the O2 Arena in London. Itauma was stunned by Croatia’s Filip Hrgovic in a…",
+      "categories": [
+        "Foriegn"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Man City lawyer Pannick confident as appeal begins",
+      "link": "https://ghanaiantimes.com.gh/man-city-lawyer-pannick-confident-as-appeal-begins/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-15T08:38:34.000Z",
+      "summary": "Manchester City lawyer, Lord Pannick KC, said he was feeling “confident” when he arrived for the start of the club’s appeal against an independent commission’s verdict that they breached…",
+      "categories": [
+        "Foriegn"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
     {
       "title": "BHOBU ’97 launches GH¢500,000 legacy initiative ahead of 30th anniversary",
       "link": "https://www.myjoyonline.com/bhobu-97-launches-gh%c2%a2500000-legacy-initiative-ahead-of-30th-anniversary/",
@@ -63,6 +107,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-15T08:24:31.000Z",
       "summary": "The National Petroleum Authority (NPA) says insurance arrangements could provide a route to recovery for the owners of businesses and property destroyed in the tanker explosion at Jema in…",
       "categories": [
+        "HP News 3",
         "National",
         "Jema explosion",
         "NPA",
@@ -125,34 +170,13 @@ window.GDC_PAPERS = {
       "published": "2026-12-15T08:15:44.000Z",
       "summary": "The Chief Executive of the National Petroleum Authority (NPA), Edudzi Tamakloe, says the driver of the LPG tanker involved in the deadly Jema explosion spent about 40 minutes attempting to…",
       "categories": [
+        "HP News 1",
         "National",
         "Jema explosion",
         "LPG tanker",
         "NPA CEO"
       ],
       "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Himan-Prestea Council invests GH¢250,000 in 10 UMaT graduates",
-      "link": "https://ghanaiantimes.com.gh/himan-prestea-council-invests-gh%c2%a2250000-in-10-umat-graduates/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-15T08:12:33.000Z",
-      "summary": "Ten students sponsored by the Himan-Prestea Traditional Council have graduated from the University of Mines and Technology (UMaT), Tarkwa, after benefiting from a GH¢250,000 educational…",
-      "categories": [
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Actor Clark Peters visits Street Academy, advocates reading culture among children",
-      "link": "https://ghanaiantimes.com.gh/actor-clark-peters-visits-street-academy-advocates-reading-culture-among-children/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-15T08:08:28.000Z",
-      "summary": "Actor Clark Peters has called for greater investment in children’s education and reading habits, urging parents and educators to encourage the use of printed books alongside digital…",
-      "categories": [
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
     },
     {
       "title": "Today’s Front pages: Tuesday, December 15, 2026",
@@ -166,17 +190,6 @@ window.GDC_PAPERS = {
         "Newspaper Front pages"
       ],
       "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Study urges integration of indigenous practices into Ghana’s water management",
-      "link": "https://ghanaiantimes.com.gh/study-urges-integration-of-indigenous-practices-into-ghanas-water-management/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-15T08:04:10.000Z",
-      "summary": "Indigenous water management practices, including traditional methods of water collection, storage and protection, could strengthen Ghana’s resilience to climate change if integrated into…",
-      "categories": [
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
     },
     {
       "title": "NPA investigates Jema tanker explosion that killed three, preliminary findings point to LPG leak",
@@ -201,6 +214,7 @@ window.GDC_PAPERS = {
       "summary": "Republic Bank's Head of Mortgage Banking, Dan Adjetey Morhenu, says the bank is making home financing more accessible through reduced borrowing costs, encouraging prospective homeowners to…",
       "categories": [
         "Banking and Finance",
+        "HP News 2",
         "National",
         "2026 Republic Bank–JoyNews Habitat Fair",
         "mortgage rates",
@@ -296,17 +310,6 @@ window.GDC_PAPERS = {
       "summary": "",
       "categories": [
         "Politics"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "President Mahama visits Jema explosion victims; orders nationwide inspection of fuel tankers and GH¢1m support",
-      "link": "https://www.graphic.com.gh/news/general-news/president-mahama-visits-jema-explosion-victims-orders-nationwide-inspection-of-fuel-tankers-and-ghc1m-support.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-14T15:19:19.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
       ],
       "site": "https://www.graphic.com.gh/"
     }
