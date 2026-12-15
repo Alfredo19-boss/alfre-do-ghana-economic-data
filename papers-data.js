@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-15T11:17:35.439Z",
+  "updated": "2026-12-15T11:37:35.244Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,40 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Muftawu Nabila Abdulai nominated for SWAG Journalist of the Year",
+      "link": "https://www.myjoyonline.com/muftawu-nabila-abdulai-nominated-for-swag-journalist-of-the-year/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T11:33:21.000Z",
+      "summary": "JoySports' Muftawu Nabila Abdulai has been nominated for the Sports Writers Association of Ghana (SWAG) Journalist of the Year award.",
+      "categories": [
+        "Athletics",
+        "Boxing",
+        "Football",
+        "HP Sports 1",
+        "Sports",
+        "Muftawu Nabila Abdulai",
+        "SWAG Awards",
+        "SWAG Journalist of the Year"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "‘I have not been sacked’ – Ampofo Ankrah denies NSA dismissal",
+      "link": "https://www.myjoyonline.com/i-have-not-been-sacked-ampofo-ankrah-denies-nsa-dismissal/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T11:29:35.000Z",
+      "summary": "Ampofo Ankrah stated that media reports of his dismissal that he has been sacked were inaccurate, clarifying that he has only been suspended.",
+      "categories": [
+        "Athletics",
+        "Boxing",
+        "Football",
+        "Other Sports",
+        "NSA",
+        "yaw ampofo ankrah"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "This is my time to be recognised after 15 years in music – Kessewaa Kesse",
       "link": "https://www.myjoyonline.com/this-is-my-time-to-be-recognised-after-15-years-in-music-kessewaa-kesse/",
@@ -98,36 +132,6 @@ window.GDC_PAPERS = {
         "Africa",
         "rape law",
         "South Africa"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Freight Forwarders support directive to decouple shipping line release from cargo clearance",
-      "link": "https://www.myjoyonline.com/freight-forwarders-support-directive-to-decouple-shipping-line-release-from-cargo-clearance/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T10:57:08.000Z",
-      "summary": "The Council of Freight Forwarder Associations (CoFFA) has thrown its weight behind the Ministry of Finance’s directive to decouple shipping line release from cargo clearance processes at…",
-      "categories": [
-        "Business",
-        "HP Business 1",
-        "Transport",
-        "CoFFA",
-        "Freight Forwarders",
-        "Mr. Stephen Ajokatcher"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana-Hungary scholarship agreement not cancelled; renewal talks ongoing – Scholarships Authority",
-      "link": "https://www.myjoyonline.com/ghana-hungary-scholarship-agreement-not-cancelled-renewal-talks-ongoing-scholarships-authority/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T10:54:01.000Z",
-      "summary": "The Ghana Scholarships Authority has dismissed reports that Hungary has cancelled its scholarship arrangement with Ghana, assuring prospective applicants, students and parents that…",
-      "categories": [
-        "Education",
-        "National",
-        "Ghana Scholarships Authority",
-        "Ghana-Hungary scholarship"
       ],
       "site": "https://www.myjoyonline.com/"
     },
