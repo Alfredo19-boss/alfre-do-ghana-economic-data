@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-15T11:07:34.572Z",
+  "updated": "2026-12-15T11:12:34.977Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,34 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "UK must build more data centres to support AI, says ex-PM Blair",
+      "link": "https://www.myjoyonline.com/uk-must-build-more-data-centres-to-support-ai-says-ex-pm-blair/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T11:06:20.000Z",
+      "summary": "Former Prime Minister Sir Tony Blair has said the UK urgently needs to build more data centres in order to achieve the country's AI ambitions.",
+      "categories": [
+        "International",
+        "AI",
+        "Data",
+        "UK"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ghana hosts West African Health Ministers for regional health security meeting",
+      "link": "https://www.myjoyonline.com/ghana-hosts-west-african-health-ministers-for-regional-health-security-meeting/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T11:05:37.000Z",
+      "summary": "Ghana is set to host Health Ministers and key public health stakeholders from across Western Africa for a two-day meeting aimed at strengthening regional health security, advancing health…",
+      "categories": [
+        "Health",
+        "National",
+        "Ghana",
+        "West African health ministers"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Ethiopian migrants drown crossing Zambia’s Zambezi River",
       "link": "https://www.myjoyonline.com/ethiopian-migrants-drown-crossing-zambias-zambezi-river/",
@@ -103,33 +131,6 @@ window.GDC_PAPERS = {
         "Putin",
         "Trump",
         "Ukraine"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Japan-Ghana Exporters Association proposes vehicle conversion centres as alternative to import ban",
-      "link": "https://www.myjoyonline.com/japan-ghana-exporters-association-proposes-vehicle-conversion-centres-as-alternative-to-import-ban/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T10:52:30.000Z",
-      "summary": "The Japan-Ghana Exporters Association (JGEA) has appealed to the government to reconsider plans for the complete banning of the importation right-hand-steering vehicles and rather implement…",
-      "categories": [
-        "HP News 3",
-        "National",
-        "Ghana",
-        "right-hand-steering vehicle"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "A schoolboy killed a girl, then was acquitted on grounds of insanity, now her mum is suing",
-      "link": "https://www.myjoyonline.com/a-schoolboy-killed-a-girl-then-was-acquitted-on-grounds-of-insanity-now-her-mum-is-suing/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T10:41:55.000Z",
-      "summary": "In her new apartment on the outskirts of Malaysia's capital Kuala Lumpur, Aapple Wong carefully tidies her daughter's bedroom.",
-      "categories": [
-        "International",
-        "Girl",
-        "Killed"
       ],
       "site": "https://www.myjoyonline.com/"
     },
