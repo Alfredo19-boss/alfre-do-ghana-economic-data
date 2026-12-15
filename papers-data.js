@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-15T10:28:04.145Z",
+  "updated": "2026-12-15T10:38:04.857Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,47 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Fire destroys washing machine, mattresses and clothing at Tindonmologo in Bolgatanga",
+      "link": "https://www.myjoyonline.com/fire-destroys-washing-machine-mattresses-and-clothing-at-tindonmologo-in-bolgatanga/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T10:32:27.000Z",
+      "summary": "A fire at Tindonmologo in the Bolgatanga Municipality of the Upper East Region has destroyed a washing machine, mattresses, clothing and building materials. The fire occurred at House No…",
+      "categories": [
+        "Regional",
+        "Bolgatanga",
+        "Fire",
+        "Tindonmologo"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Telecom operators bear cost of relocating fibre affected by road projects – Chamber CEO",
+      "link": "https://www.myjoyonline.com/telecom-operators-bear-cost-of-relocating-fibre-affected-by-road-projects-chamber-ceo/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T10:29:04.000Z",
+      "summary": "Telecommunications operators in Ghana bear the cost of relocating their fibre-optic infrastructure when road construction projects affect their installations, the Chief Executive Officer of…",
+      "categories": [
+        "National",
+        "fibre cuts",
+        "Road Construction",
+        "telecom operators"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Man arrested for sleeping on railway tracks at Tulaku",
+      "link": "https://www.myjoyonline.com/man-arrested-for-sleeping-on-railway-tracks-at-tulaku/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T10:23:51.000Z",
+      "summary": "# Man arrested for sleeping on railway tracks at Tulaku A man has been arrested after he was found sleeping on railway tracks at Tulaku in the Greater Accra Region, prompting renewed…",
+      "categories": [
+        "National",
+        "Railway",
+        "Tulaku"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "‘This is the time’ – Laryea Kingston backs himself for Black Stars job",
       "link": "https://www.myjoyonline.com/this-is-the-time-laryea-kingston-backs-himself-for-black-stars-job/",
@@ -70,6 +111,8 @@ window.GDC_PAPERS = {
       "published": "2026-12-15T10:14:07.000Z",
       "summary": "The Ghana Digital and Telecoms Chamber says some road contractors begin mobilisation and construction activities without notifying telecommunications operators and other utility providers…",
       "categories": [
+        "HP News 1",
+        "National",
         "Telecom",
         "fibre optic",
         "Road Contractors",
@@ -88,46 +131,6 @@ window.GDC_PAPERS = {
         "Pain",
         "Sexual abuse",
         "Trauma"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "The Inconvenient Truth: We applaud the shopping trolley and ignore the production line",
-      "link": "https://www.myjoyonline.com/the-inconvenient-truth-we-applaud-the-shopping-trolley-and-ignore-the-production-line/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T10:06:55.000Z",
-      "summary": "Africa must increasingly celebrate productive entrepreneurs whose factories create opportunities at home, rather than conspicuous consumers whose purchases create employment in distant…",
-      "categories": [
-        "Opinion",
-        "Ing. Professor Douglas K. Boateng"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "EOCO must stop its lawless conduct: The PDS investigation is becoming an abuse of state power",
-      "link": "https://www.myjoyonline.com/eoco-must-stop-its-lawless-conduct-the-pds-investigation-is-becoming-an-abuse-of-state-power/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T10:02:32.000Z",
-      "summary": "The Economic and Organised Crime Office (EOCO) cannot claim to fight economic crime while its own conduct raises serious questions about respect for the law, constitutional rights, and the…",
-      "categories": [
-        "Opinion",
-        "EOCO",
-        "Patrick Sarpong"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Road construction, fibre cuts contributing to poor call and data services – Telecom Chamber",
-      "link": "https://www.myjoyonline.com/road-construction-fibre-cuts-contributing-to-poor-call-and-data-services-telecom-chamber/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T10:02:26.000Z",
-      "summary": "The Ghana Digital and Telecoms Chamber has identified damage to fibre-optic infrastructure during road construction as one of the major factors contributing to disruptions in call and data…",
-      "categories": [
-        "National",
-        "Telecom",
-        "data services",
-        "fibre cuts",
-        "Road Construction"
       ],
       "site": "https://www.myjoyonline.com/"
     },
