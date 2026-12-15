@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-15T09:58:04.426Z",
+  "updated": "2026-12-15T10:08:04.793Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,66 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "EOCO must stop its lawless conduct: The PDS investigation is becoming an abuse of state power",
+      "link": "https://www.myjoyonline.com/eoco-must-stop-its-lawless-conduct-the-pds-investigation-is-becoming-an-abuse-of-state-power/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T10:02:32.000Z",
+      "summary": "The Economic and Organised Crime Office (EOCO) cannot claim to fight economic crime while its own conduct raises serious questions about respect for the law, constitutional rights, and the…",
+      "categories": [
+        "Opinion",
+        "EOCO",
+        "Patrick Sarpong"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Road construction, fibre cuts contributing to poor call and data services – Telecom Chamber",
+      "link": "https://www.myjoyonline.com/road-construction-fibre-cuts-contributing-to-poor-call-and-data-services-telecom-chamber/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T10:02:26.000Z",
+      "summary": "The Ghana Digital and Telecoms Chamber has identified damage to fibre-optic infrastructure during road construction as one of the major factors contributing to disruptions in call and data…",
+      "categories": [
+        "National",
+        "Telecom",
+        "data services",
+        "fibre cuts",
+        "Road Construction"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "The Struggle for Reparations Is a Struggle for Liberation: Africa observes a moment of silence for the victims of colonialism and historical justice",
+      "link": "https://www.myjoyonline.com/the-struggle-for-reparations-is-a-struggle-for-liberation-africa-observes-a-moment-of-silence-for-the-victims-of-colonialism-and-historical-justice/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T10:01:38.000Z",
+      "summary": "Reparations for colonialism and slavery took centre stage on 14 December 2026 at the Continental Day of People's Action Against Colonialism in All Its Forms and Manifestations, initiated by…",
+      "categories": [
+        "Features",
+        "Africa",
+        "African-Americans",
+        "Colonialism",
+        "Reparations",
+        "slave trade",
+        "western influence"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "CoFFA backs new directive separating shipping line release from cargo clearance at Ghana’s ports",
+      "link": "https://www.myjoyonline.com/coffa-backs-new-directive-separating-shipping-line-release-from-cargo-clearance-at-ghanas-ports/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T09:54:41.000Z",
+      "summary": "The Council of Freight Forwarder Associations (CoFFA) says the separation of shipping line release from cargo clearance will help reduce delays, lower importers’ costs and ease congestion…",
+      "categories": [
+        "National",
+        "News",
+        "cargo clearance",
+        "cut port delays",
+        "Decoupling shipping line"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Iranian Foreign Minister Abbas Araghchi arrives in Accra for bilateral talks",
       "link": "https://www.graphic.com.gh/news/general-news/iranian-foreign-minister-abbas-araghchi-arrives-in-accra-for-bilateral-talks.html",
@@ -105,19 +165,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Bronikrom community names road after Bantama MP Asenso-Boakye",
-      "link": "https://www.myjoyonline.com/bronikrom-community-names-road-after-bantama-mp-asenso-boakye/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T09:13:03.000Z",
-      "summary": "A road in Bronikrom has been named after Bantama MP Francis Asenso-Boakye in recognition of his development interventions in the community and the wider constituency. The honour was…",
-      "categories": [
-        "National",
-        "Asenso-Boakye",
-        "Bronikrom"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Baba Sadiq assumes duty as Ghana’s High Commissioner to Nigeria",
       "link": "https://www.graphic.com.gh/news/general-news/ghana-news-baba-sadiq-assumes-duty-as-ghanas-high-commissioner-to-nigeria.html",
       "source": "Daily Graphic",
@@ -127,47 +174,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "IGP praises Bawa-Rock for GH¢2.3m investment in Roman Ridge Police Station",
-      "link": "https://www.myjoyonline.com/igp-praises-bawa-rock-for-gh%c2%a22-3m-investment-in-roman-ridge-police-station/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T09:06:37.000Z",
-      "summary": "The Inspector-General of Police, Christian Tetteh Yohuno, has commended Bawa-Rock Limited for investing more than GH¢2.3 million in the reconstruction of the Roman Ridge Police Station in…",
-      "categories": [
-        "National",
-        "Bawa Rock",
-        "IGP",
-        "roman ridge police statition"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Mr Eazi brings Y2K nostalgia to ‘Sugar Daddy’ release party in Accra",
-      "link": "https://www.myjoyonline.com/mr-eazi-brings-y2k-nostalgia-to-sugar-daddy-release-party-in-accra/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T09:01:00.000Z",
-      "summary": "Mr Eazi transported Accra back to the early 2000s on Saturday, December 12, as he celebrated the release of his new single Sugar Daddy with a vibrant Y2K-themed party at Jamestown Coffee…",
-      "categories": [
-        "Music",
-        "Mr Eazi",
-        "Sugar daddy"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "19-year-old bread seller found dead in unfinished building as police search for boyfriend",
-      "link": "https://www.myjoyonline.com/19-year-old-bread-seller-found-dead-in-unfinished-building-as-police-search-for-boyfriend/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T09:00:14.000Z",
-      "summary": "Police in Agona Swedru are searching for a man identified as Abeiku in connection with the suspected murder of his 19-year-old girlfriend, Portia Mensah.",
-      "categories": [
-        "Crime",
-        "National",
-        "Boyfriend",
-        "Murder"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Parliament passes anti-LGBTQ+ Bill...After amendments",

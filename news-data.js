@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-15T09:57:33.640Z",
+  "updated": "2026-12-15T10:07:33.840Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,20 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Road construction, fibre cuts contributing to poor call and data services – Telecom Chamber",
+      "link": "https://www.myjoyonline.com/road-construction-fibre-cuts-contributing-to-poor-call-and-data-services-telecom-chamber/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T10:02:26.000Z",
+      "summary": "The Ghana Digital and Telecoms Chamber has identified damage to fibre-optic infrastructure during road construction as one of the major factors contributing to disruptions in call and data…"
+    },
+    {
+      "title": "2027 Budget Falls Short on Forest and Watershed Protection – A Rocha Ghana",
+      "link": "https://thehighstreetjournal.com/2027-budget-falls-short-on-forest-and-watershed-protection-a-rocha-ghana/",
+      "source": "The High Street Journal",
+      "published": "2026-12-15T09:58:46.000Z",
+      "summary": "A Rocha Ghana warns that inadequate budgetary allocations could undermine Ghana's climate commitments and 2030 biodiversity conservation targets."
+    },
     {
       "title": "Kwadwo Poku accuses government of overlooking previous administration’s role in Kumasi power upgrade",
       "link": "https://www.myjoyonline.com/kwadwo-poku-accuses-government-of-overlooking-previous-administrations-role-in-kumasi-power-upgrade/",
@@ -1056,20 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-11T08:57:46.000Z",
       "summary": "The projections were outlined in OPEC's November 2026 special edition of its OPEC Bulletin, published to mark the 10th anniversary of the Declaration of Cooperation (DoC)"
-    },
-    {
-      "title": "NDC taking credit for economic gains from NPP policies – Bawumia",
-      "link": "https://www.myjoyonline.com/ndc-taking-credit-for-economic-gains-from-npp-policies-bawumia/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-11T08:26:37.000Z",
-      "summary": "New Patriotic Party (NPP) flagbearer Dr Mahamudu Bawumia has challenged President John Mahama's government to identify the specific policies it credits for Ghana's improving economic…"
-    },
-    {
-      "title": "NPP laid the foundation for current economic stability – Bawumia",
-      "link": "https://www.myjoyonline.com/npp-laid-the-foundation-for-current-economic-stability-bawumia/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-11T08:26:37.000Z",
-      "summary": "New Patriotic Party (NPP) flagbearer Dr Mahamudu Bawumia has challenged President John Mahama's government to identify the specific policies it credits for Ghana's improving economic…"
     }
   ]
 };
