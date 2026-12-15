@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-15T13:22:35.253Z",
+  "updated": "2026-12-15T13:27:34.950Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Fix land administration and court delays to attract investment – Sam Jonah",
+      "link": "https://www.myjoyonline.com/fix-land-administration-and-court-delays-to-attract-investment-sam-jonah/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T13:22:28.000Z",
+      "summary": "Business leader and mining executive Sam Jonah has identified weaknesses in Ghana’s land administration system and delays in the judiciary as major obstacles to private sector investment…"
+    },
     {
       "title": "Business confidence improving in Ghana – UKGCC 2026 Business Environment & Competitiveness Survey points out",
       "link": "https://www.myjoyonline.com/business-confidence-improving-in-ghana-ukgcc-2026-business-environment-competitiveness-survey-points-out/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-11T14:04:01.000Z",
       "summary": "The Association of Chartered Certified Accountants (ACCA) Ghana will on Saturday, December 12, 2026, host a summit bringing together accounting professionals, employers, students and…"
-    },
-    {
-      "title": "Walter Bond to Ghanaian entrepreneurs: Build rituals, not just habits",
-      "link": "https://www.myjoyonline.com/walter-bond-to-ghanaian-entrepreneurs-build-rituals-not-just-habits/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-11T13:59:01.000Z",
-      "summary": "Ghanaian entrepreneurs have been challenged to stop relying on good intentions and start building deliberate daily rituals if they want their businesses to make real progress. The charge…"
     }
   ]
 };

@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-15T13:22:36.815Z",
+  "updated": "2026-12-15T13:27:36.354Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Fix land administration and court delays to attract investment – Sam Jonah",
+      "link": "https://www.myjoyonline.com/fix-land-administration-and-court-delays-to-attract-investment-sam-jonah/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T13:22:28.000Z",
+      "summary": "Business leader and mining executive Sam Jonah has identified weaknesses in Ghana’s land administration system and delays in the judiciary as major obstacles to private sector investment…",
+      "categories": [
+        "Mining",
+        "National",
+        "court delays",
+        "Investment",
+        "Land administration"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "GMWU Chairman urges unity and stronger leadership to protect miners’ welfare",
       "link": "https://www.myjoyonline.com/gmwu-chairman-urges-unity-and-stronger-leadership-to-protect-miners-welfare/",
@@ -69,7 +84,7 @@ window.GDC_PAPERS = {
       "link": "https://www.myjoyonline.com/finding-love-in-accra-episode-8-almost/",
       "source": "MyJoyOnline",
       "published": "2026-12-15T13:11:55.000Z",
-      "summary": "I reached for his hand. Then stood there holding it, suddenly aware that opening a hotel room was easier than deciding what to do once you had. Nii looked at me. “You’re thinking very…",
+      "summary": "Read Also: Finding Love In Accra Episode 7: A little turbulence I reached for his hand. Then stood there holding it, suddenly aware that opening a hotel room was easier than deciding what…",
       "categories": [
         "HP Lifestyle 1",
         "In Focus",
@@ -140,20 +155,6 @@ window.GDC_PAPERS = {
         "alidu seidu",
         "OGC Nice",
         "Rennes"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana Embassy steps in as four nationals spend up to 13 months in US detention",
-      "link": "https://www.myjoyonline.com/ghana-embassy-steps-in-as-four-nationals-spend-up-to-13-months-in-us-detention/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T12:37:26.000Z",
-      "summary": "Four Ghanaian nationals who have lived in the United States for periods ranging from seven to 24 years are being held in US immigration detention, with their immigration cases still pending.",
-      "categories": [
-        "National",
-        "Ghana Embassy",
-        "intervene",
-        "US detention"
       ],
       "site": "https://www.myjoyonline.com/"
     },
