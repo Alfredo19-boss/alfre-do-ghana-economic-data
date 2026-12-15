@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-15T11:52:35.331Z",
+  "updated": "2026-12-15T11:57:34.710Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,33 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Moses Kwesi Baiden credits Mfantsipim with shaping his ambition and confidence",
+      "link": "https://www.myjoyonline.com/moses-kwesi-baiden-credits-mfantsipim-with-shaping-his-ambition-and-confidence/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T11:51:25.000Z",
+      "summary": "Founder and Chief Executive Officer of Margins ID Group, Moses Kwesi Baiden, has credited Mfantsipim School with shaping his ambition, discipline and confidence to achieve greatness.",
+      "categories": [
+        "National",
+        "Mfantsipim",
+        "Moses Kwesi Baiden"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Over 95% of mining workers on fixed-term, casual contracts – Mineworkers’ Union",
+      "link": "https://www.myjoyonline.com/over-95-of-mining-workers-on-fixed-term-casual-contracts-mineworkers-union/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T11:51:12.000Z",
+      "summary": "The General Secretary of the Ghana Mineworkers’ Union, Abdul-Moomin Gbana, says more than 95% of workers in Ghana’s mining industry are now engaged in fixed-term and casual employment…",
+      "categories": [
+        "National",
+        "News",
+        "Fixed-term contracts",
+        "Ghana’s miners"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Parliament approves constitutional amendment allowing dual citizens to become MPs and Ministers",
       "link": "https://www.myjoyonline.com/parliament-approves-constitutional-amendment-allowing-dual-citizens-to-become-mps-and-ministers/",
@@ -101,38 +128,10 @@ window.GDC_PAPERS = {
       "link": "https://www.myjoyonline.com/this-is-my-time-to-be-recognised-after-15-years-in-music-kessewaa-kesse/",
       "source": "MyJoyOnline",
       "published": "2026-12-15T11:09:09.000Z",
-      "summary": "Gospel singer Kessewaa Kesse says she believes it is time to gain recognition in the gospel music industry after more than 15 years in the business. Her comments follow the release of her…",
+      "summary": "Gospel singer Kessewaa Kesse says she believes it is time to gain recognition in the gospel music industry after more than 15 years in the business.",
       "categories": [
         "Music",
         "Kessewaa Kesse"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "UK must build more data centres to support AI, says ex-PM Blair",
-      "link": "https://www.myjoyonline.com/uk-must-build-more-data-centres-to-support-ai-says-ex-pm-blair/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T11:06:20.000Z",
-      "summary": "Former Prime Minister Sir Tony Blair has said the UK urgently needs to build more data centres in order to achieve the country's AI ambitions.",
-      "categories": [
-        "International",
-        "AI",
-        "Data",
-        "UK"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana hosts West African Health Ministers for regional health security meeting",
-      "link": "https://www.myjoyonline.com/ghana-hosts-west-african-health-ministers-for-regional-health-security-meeting/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T11:05:37.000Z",
-      "summary": "Ghana is set to host Health Ministers and key public health stakeholders from across Western Africa for a two-day meeting aimed at strengthening regional health security, advancing health…",
-      "categories": [
-        "Health",
-        "National",
-        "Ghana",
-        "West African health ministers"
       ],
       "site": "https://www.myjoyonline.com/"
     },
