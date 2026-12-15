@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-15T13:37:36.439Z",
+  "updated": "2026-12-15T13:42:36.381Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,12 +21,29 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Sam Jonah calls for Presidential Transition Act review and reforms to state-owned enterprises",
+      "link": "https://www.myjoyonline.com/sam-jonah-calls-for-presidential-transition-act-review-and-reforms-to-state-owned-enterprises/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T13:34:25.000Z",
+      "summary": "Business leader Sir Sam Jonah has called for a review of the Presidential Transition Act, arguing that frequent changes to boards of state-owned enterprises are exposing the institutions to…",
+      "categories": [
+        "Business",
+        "National",
+        "Presidential Transition",
+        "Reforms",
+        "Sir Sam Jonah",
+        "State Owned Enterprises"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Sky Train trial: Solomon Asamoah re-engages former lawyer, files fresh application to halt testimony",
       "link": "https://www.myjoyonline.com/sky-train-trial-solomon-asamoah-re-engages-former-lawyer-files-fresh-application-to-halt-testimony/",
       "source": "MyJoyOnline",
       "published": "2026-12-15T13:31:23.000Z",
       "summary": "Former Chief Executive Officer of the Ghana Infrastructure Investment Fund (GIIF), Solomon Asamoah, has re-engaged his former lawyer, Victoria Barth, and filed another application seeking…",
       "categories": [
+        "HP News 2",
         "National",
         "Sky train",
         "Solomon Asamoah"
@@ -130,20 +147,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "NPA raises petrol and LPG price floors, cuts diesel to GH¢15.97",
-      "link": "https://www.myjoyonline.com/npa-raises-petrol-and-lpg-price-floors-cuts-diesel-to-gh%c2%a215-97/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T13:04:07.000Z",
-      "summary": "The National Petroleum Authority (NPA) has increased the price floors for petrol and Liquefied Petroleum Gas (LPG) for the second pricing window of December 2026, effective Wednesday…",
-      "categories": [
-        "Energy",
-        "National",
-        "floor price",
-        "NPA"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Iran will reopen Strait of Hormuz in 2 days if US honours Islamabad deal – Araghchi",
