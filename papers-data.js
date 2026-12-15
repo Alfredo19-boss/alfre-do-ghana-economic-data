@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-15T11:57:34.710Z",
+  "updated": "2026-12-15T12:02:35.029Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,31 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "VIDEO: Intoxicated man found asleep on train tracks at Tulaku",
+      "link": "https://www.graphic.com.gh/news/general-news/video-intoxicated-man-found-asleep-on-train-tracks-at-tulaku.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-15T11:58:50.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "MTN Ghana announces plans to compensate customers affected by December 9 network disruption",
+      "link": "https://www.myjoyonline.com/mtn-ghana-announces-plans-to-compensate-customers-affected-by-december-9-network-disruption/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T11:56:59.000Z",
+      "summary": "MTN Ghana says it will provide relief to customers affected by the network disruption recorded on December 9, 2026, in line with a directive issued by the National Communications Authority…",
+      "categories": [
+        "National",
+        "News",
+        "MTN Ghana",
+        "Network disruption"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Moses Kwesi Baiden credits Mfantsipim with shaping his ambition and confidence",
       "link": "https://www.myjoyonline.com/moses-kwesi-baiden-credits-mfantsipim-with-shaping-his-ambition-and-confidence/",
@@ -120,18 +145,6 @@ window.GDC_PAPERS = {
         "Other Sports",
         "NSA",
         "yaw ampofo ankrah"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "This is my time to be recognised after 15 years in music – Kessewaa Kesse",
-      "link": "https://www.myjoyonline.com/this-is-my-time-to-be-recognised-after-15-years-in-music-kessewaa-kesse/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T11:09:09.000Z",
-      "summary": "Gospel singer Kessewaa Kesse says she believes it is time to gain recognition in the gospel music industry after more than 15 years in the business.",
-      "categories": [
-        "Music",
-        "Kessewaa Kesse"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -299,17 +312,6 @@ window.GDC_PAPERS = {
         "Business"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "TUSAAG demands reforms in technical university governance",
-      "link": "https://www.graphic.com.gh/news/education/ghana-news-tusaag-demands-reforms-in-technical-university-governance.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-15T08:18:01.000Z",
-      "summary": "",
-      "categories": [
-        "Education"
-      ],
-      "site": "https://www.graphic.com.gh/"
     }
   ]
 };
