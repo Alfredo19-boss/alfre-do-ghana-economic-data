@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-15T12:52:35.326Z",
+  "updated": "2026-12-15T13:07:36.190Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,29 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "'Not on Mahama's watch': Ablakwa rules out foreign military bases in Ghana",
+      "link": "https://www.graphic.com.gh/news/general-news/not-on-mahamas-watch-ablakwa-rules-out-foreign-military-bases-in-ghana.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-15T13:04:07.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "NPA raises petrol and LPG price floors, cuts diesel to GH¢15.97",
+      "link": "https://www.myjoyonline.com/npa-raises-petrol-and-lpg-price-floors-cuts-diesel-to-gh%c2%a215-97/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T13:04:07.000Z",
+      "summary": "The National Petroleum Authority (NPA) has increased the price floors for petrol and Liquefied Petroleum Gas (LPG) for the second pricing window of December 2026, effective Wednesday…",
+      "categories": [
+        "Energy",
+        "National"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Iran will reopen Strait of Hormuz in 2 days if US honours Islamabad deal – Araghchi",
       "link": "https://www.graphic.com.gh/news/general-news/iran-will-reopen-strait-of-hormuz-in-2-days-if-us-honours-islamabad-deal-araghchi.html",
@@ -133,20 +156,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Billionaire Warren Buffett leaves millions for longtime employees",
-      "link": "https://www.myjoyonline.com/billionaire-warren-buffett-leaves-millions-for-longtime-employees/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T12:17:47.000Z",
-      "summary": "Billionaire investor and philanthropist Warren Buffett left millions of dollars to longtime employees in his will, including $3m (£2.3m) for his personal assistant.",
-      "categories": [
-        "International",
-        "Billionaire",
-        "Employees",
-        "Warren Buffett"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "VIDEO: Intoxicated man found asleep on train tracks at Tulaku",
       "link": "https://www.graphic.com.gh/news/general-news/video-intoxicated-man-found-asleep-on-train-tracks-at-tulaku.html",
       "source": "Daily Graphic",
@@ -209,17 +218,6 @@ window.GDC_PAPERS = {
       "summary": "",
       "categories": [
         "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Parliament passes anti-LGBTQ+ Bill...After amendments",
-      "link": "https://www.graphic.com.gh/news/politics/ghana-news-parliament-passes-anti-lgbtq-bill-after-amendments.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-15T08:56:54.000Z",
-      "summary": "",
-      "categories": [
-        "Politics"
       ],
       "site": "https://www.graphic.com.gh/"
     },

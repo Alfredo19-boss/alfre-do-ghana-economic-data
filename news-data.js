@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-15T12:52:34.011Z",
+  "updated": "2026-12-15T13:07:34.571Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "NPA raises petrol and LPG price floors, cuts diesel to GH¢15.97",
+      "link": "https://www.myjoyonline.com/npa-raises-petrol-and-lpg-price-floors-cuts-diesel-to-gh%c2%a215-97/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T13:04:07.000Z",
+      "summary": "The National Petroleum Authority (NPA) has increased the price floors for petrol and Liquefied Petroleum Gas (LPG) for the second pricing window of December 2026, effective Wednesday…"
+    },
     {
       "title": "Fresh Twist in Skytrain Trial as Victoria Barth Returns to Represent Asamoah; New Application Delays Testimony",
       "link": "https://thehighstreetjournal.com/fresh-twist-in-skytrain-trial-as-victoria-barth-returns-to-represent-asamoah-new-application-delays-testimony/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-11T13:45:59.000Z",
       "summary": "More people are trooping to the State House forecourt in Accra to participate in the JoyNews Republic Bank Habitat Fair, as prospective homeowners, property investors, builders and members…"
-    },
-    {
-      "title": "Financing Gaps Threaten Local Businesses’ Participation in Africa’s Green Economy",
-      "link": "https://thehighstreetjournal.com/financing-gaps-threaten-local-businesses-participation-in-africas-green-economy/",
-      "source": "The High Street Journal",
-      "published": "2026-12-11T13:24:00.000Z",
-      "summary": "Experts warn that financing gaps could sideline African businesses from the green economy, urging targeted credit, technical support and investment partnerships to help local enterprises…"
     }
   ]
 };
