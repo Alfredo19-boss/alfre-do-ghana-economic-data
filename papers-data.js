@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-15T09:08:06.436Z",
+  "updated": "2026-12-15T09:18:04.555Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,33 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Bronikrom community names road after Bantama MP Asenso-Boakye",
+      "link": "https://www.myjoyonline.com/bronikrom-community-names-road-after-bantama-mp-asenso-boakye/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T09:13:03.000Z",
+      "summary": "A road in Bronikrom has been named after Bantama MP Francis Asenso-Boakye in recognition of his development interventions in the community and the wider constituency. The honour was…",
+      "categories": [
+        "National",
+        "Asenso-Boakye",
+        "Bronikrom"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "IGP praises Bawa-Rock for GH¢2.3m investment in Roman Ridge Police Station",
+      "link": "https://www.myjoyonline.com/igp-praises-bawa-rock-for-gh%c2%a22-3m-investment-in-roman-ridge-police-station/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T09:06:37.000Z",
+      "summary": "The Inspector-General of Police, Christian Tetteh Yohuno, has commended Bawa-Rock Limited for investing more than GH¢2.3 million in the reconstruction of the Roman Ridge Police Station in…",
+      "categories": [
+        "National",
+        "Bawa Rock",
+        "IGP",
+        "roman ridge police statition"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "19-year-old bread seller found dead in unfinished building as police search for boyfriend",
       "link": "https://www.myjoyonline.com/19-year-old-bread-seller-found-dead-in-unfinished-building-as-police-search-for-boyfriend/",
       "source": "MyJoyOnline",
@@ -33,6 +60,17 @@ window.GDC_PAPERS = {
         "Murder"
       ],
       "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Parliament passes anti-LGBTQ+ Bill...After amendments",
+      "link": "https://www.graphic.com.gh/news/politics/ghana-news-parliament-passes-anti-lgbtq-bill-after-amendments.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-15T08:56:54.000Z",
+      "summary": "",
+      "categories": [
+        "Politics"
+      ],
+      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "Ampem Darkoa thrash Prisons Ladies",
@@ -205,35 +243,6 @@ window.GDC_PAPERS = {
       "site": "https://ghanaiantimes.com.gh/"
     },
     {
-      "title": "NPA warns Ghanaians against approaching leaking fuel tankers after Jema explosion",
-      "link": "https://www.myjoyonline.com/npa-warns-ghanaians-against-approaching-leaking-fuel-tankers-after-jema-explosion/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T08:20:43.000Z",
-      "summary": "The Chief Executive of the National Petroleum Authority (NPA), Edudzi Tamakloe, has warned the public against approaching leaking petroleum tankers to take photographs and videos, following…",
-      "categories": [
-        "National",
-        "Fuel tanker",
-        "Jema explosion",
-        "NPA"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Driver spent about 40 minutes trying to detach leaking tanker before Jema explosion – NPA CEO",
-      "link": "https://www.myjoyonline.com/driver-spent-about-40-minutes-trying-to-detach-leaking-tanker-before-jema-explosion-npa-ceo/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T08:15:44.000Z",
-      "summary": "The Chief Executive of the National Petroleum Authority (NPA), Edudzi Tamakloe, says the driver of the LPG tanker involved in the deadly Jema explosion spent about 40 minutes attempting to…",
-      "categories": [
-        "HP News 1",
-        "National",
-        "Jema explosion",
-        "LPG tanker",
-        "NPA CEO"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Lands Minister Armah-Kofi Buah says govt has decentralised galamsey fight; Assemblies are now leading charge",
       "link": "https://www.graphic.com.gh/news/general-news/ghana-news-govt-decentralises-galamsey-fight-assemblies-lead-charge-now-lands-minister.html",
       "source": "Daily Graphic",
@@ -293,17 +302,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/man-sentenced-to-five-years-for-stealing-honda-crown-and-sensor.html",
       "source": "Daily Graphic",
       "published": "2026-12-14T17:45:13.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Kuapa Kookoo urges COCOBOD to pay invoices promptly",
-      "link": "https://www.graphic.com.gh/news/general-news/kuapa-kookoo-urges-cocobod-to-pay-invoices-promptly.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-14T17:30:43.000Z",
       "summary": "",
       "categories": [
         "General News"
