@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-15T12:47:36.491Z",
+  "updated": "2026-12-15T12:52:35.326Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -30,6 +30,34 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Black Star Experience edition of Christmas in Chorkor launches today",
+      "link": "https://www.myjoyonline.com/black-star-experience-edition-of-christmas-in-chorkor-launches-today/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T12:45:38.000Z",
+      "summary": "The Black Star Experience edition of Christmas in Chorkor officially launches today, Tuesday, 15 December 2026, at Chorkor Lantemaamli, with activities beginning at 6:00 p.m.",
+      "categories": [
+        "Events",
+        "HP Entertainment 1",
+        "Black Star Experience",
+        "Christmas in Chorkor"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "‘I didn’t hesitate after Nice interest’ – Alidu Seidu",
+      "link": "https://www.myjoyonline.com/i-didnt-hesitate-after-nice-interest-alidu-seidu/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T12:44:51.000Z",
+      "summary": "The 26-year-old sealed a season-long deal to Nice in the summer, allowing him to continue in the French league for another campaign.",
+      "categories": [
+        "Football",
+        "alidu seidu",
+        "OGC Nice",
+        "Rennes"
+      ],
+      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Ghana Embassy steps in as four nationals spend up to 13 months in US detention",
@@ -115,34 +143,6 @@ window.GDC_PAPERS = {
         "Billionaire",
         "Employees",
         "Warren Buffett"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ho Technical Institute faces investigation over alleged double PTA charges",
-      "link": "https://www.myjoyonline.com/ho-technical-institute-faces-investigation-over-alleged-double-pta-charges/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T12:04:46.000Z",
-      "summary": "The Ghana TVET Service has threatened disciplinary action against heads and facilitators of Ho Technical Institute implicated in allegations that parents are being charged additional…",
-      "categories": [
-        "Education",
-        "National",
-        "Ho Technical Institute",
-        "PTA"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "ECG apologises over persistent outages, promises faster fault response during Christmas",
-      "link": "https://www.myjoyonline.com/ecg-apologises-over-persistent-outages-promises-faster-fault-response-during-christmas/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T12:00:10.000Z",
-      "summary": "The Electricity Company of Ghana (ECG) has apologised to customers affected by persistent power outages and fluctuations in electricity supply in parts of Accra and the Eastern Region…",
-      "categories": [
-        "HP News 1",
-        "National",
-        "ECG",
-        "Festive Season"
       ],
       "site": "https://www.myjoyonline.com/"
     },
