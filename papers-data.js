@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-15T09:38:04.781Z",
+  "updated": "2026-12-15T09:58:04.426Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,32 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Iranian Foreign Minister Abbas Araghchi arrives in Accra for bilateral talks",
+      "link": "https://www.graphic.com.gh/news/general-news/iranian-foreign-minister-abbas-araghchi-arrives-in-accra-for-bilateral-talks.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-15T09:52:38.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Sawla Girls Model JHS, Bole SHS win NASCO Feeding Minds Digital Literacy Olympiad",
+      "link": "https://www.myjoyonline.com/sawla-girls-model-jhs-bole-shs-win-nasco-feeding-minds-digital-literacy-olympiad/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T09:51:29.000Z",
+      "summary": "Sawla Girls Model Junior High School and Bole Senior High School emerged as winners in the Junior High School and Senior High School categories, respectively, at the maiden Digital Literacy…",
+      "categories": [
+        "Education",
+        "Bole SHS",
+        "NASCO feeding minds",
+        "Olympiad",
+        "Sawla model jhs"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Quecy Official and Charly rate high as Ghana DJ Awards runs ‘Best Dressed’ poll",
       "link": "https://www.myjoyonline.com/quecy-official-and-charly-rate-high-as-ghana-dj-awards-runs-best-dressed-poll/",
@@ -177,21 +203,6 @@ window.GDC_PAPERS = {
       "site": "https://ghanaiantimes.com.gh/"
     },
     {
-      "title": "Luckiest Africa donates master control room to strengthen Fire Service oversight",
-      "link": "https://www.myjoyonline.com/luckiest-africa-donates-master-control-room-to-strengthen-fire-service-oversight/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T08:55:02.000Z",
-      "summary": "The Ghana National Fire Service (GNFS) is set to receive a master control room to strengthen its ability to monitor operations across the country. The facility, donated by Luckiest Africa…",
-      "categories": [
-        "National",
-        "fire serive",
-        "GNFS",
-        "Luckiest africa",
-        "master control room"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Pochettino: United ‘good enough’ to avoid relegation",
       "link": "https://ghanaiantimes.com.gh/pochettino-united-good-enough-to-avoid-relegation/",
       "source": "Ghanaian Times",
@@ -298,17 +309,6 @@ window.GDC_PAPERS = {
       "summary": "",
       "categories": [
         "Politics"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "These 10 teachers have been interdicted by GES over alleged sexual harassment (LIST)",
-      "link": "https://www.graphic.com.gh/news/education/these-10-teachers-have-been-interdicted-by-ges-over-alleged-sexual-harassment-list.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-14T20:17:17.000Z",
-      "summary": "",
-      "categories": [
-        "Education"
       ],
       "site": "https://www.graphic.com.gh/"
     }
