@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-15T08:58:04.770Z",
+  "updated": "2026-12-15T09:08:06.436Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "19-year-old bread seller found dead in unfinished building as police search for boyfriend",
+      "link": "https://www.myjoyonline.com/19-year-old-bread-seller-found-dead-in-unfinished-building-as-police-search-for-boyfriend/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T09:00:14.000Z",
+      "summary": "Police in Agona Swedru are searching for a man identified as Abeiku in connection with the suspected murder of his 19-year-old girlfriend, Portia Mensah.",
+      "categories": [
+        "Crime",
+        "National",
+        "Boyfriend",
+        "Murder"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Ampem Darkoa thrash Prisons Ladies",
       "link": "https://ghanaiantimes.com.gh/ampem-darkoa-thrash-prisons-ladies/",
@@ -41,6 +55,21 @@ window.GDC_PAPERS = {
         "Sports"
       ],
       "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Luckiest Africa donates master control room to strengthen Fire Service oversight",
+      "link": "https://www.myjoyonline.com/luckiest-africa-donates-master-control-room-to-strengthen-fire-service-oversight/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T08:55:02.000Z",
+      "summary": "The Ghana National Fire Service (GNFS) is set to receive a master control room to strengthen its ability to monitor operations across the country. The facility, donated by Luckiest Africa…",
+      "categories": [
+        "National",
+        "fire serive",
+        "GNFS",
+        "Luckiest africa",
+        "master control room"
+      ],
+      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "One dead, four injured in Akooko road crash",
@@ -81,7 +110,7 @@ window.GDC_PAPERS = {
       "site": "https://ghanaiantimes.com.gh/"
     },
     {
-      "title": "ghana news Jema explosion: President orders stricter tanker checks - Announces GH¢1m package for victims",
+      "title": "Jema explosion: President orders stricter tanker checks - Announces GH¢1m package for victims",
       "link": "https://www.graphic.com.gh/news/general-news/ghana-news-jema-explosion-president-orders-stricter-tanker-checks-announces-ghc1m-package-for-victims.html",
       "source": "Daily Graphic",
       "published": "2026-12-15T08:43:04.000Z",
@@ -205,34 +234,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Today’s Front pages: Tuesday, December 15, 2026",
-      "link": "https://www.myjoyonline.com/todays-front-pages-tuesday-december-15-2026/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T08:06:41.000Z",
-      "summary": "Myjoyonline.com brings you the front pages of the various newspapers across the country.",
-      "categories": [
-        "In Focus",
-        "National",
-        "Newspaper Front pages"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "NPA investigates Jema tanker explosion that killed three, preliminary findings point to LPG leak",
-      "link": "https://www.myjoyonline.com/npa-investigates-jema-tanker-explosion-that-killed-three-preliminary-findings-point-to-lpg-leak/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T08:02:57.000Z",
-      "summary": "The National Petroleum Authority (NPA) has launched investigations into the tanker explosion at Jema in the Bono East Region, which claimed three lives and left several others injured. The…",
-      "categories": [
-        "National",
-        "Accident",
-        "Explosion",
-        "NPA",
-        "tanker"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Lands Minister Armah-Kofi Buah says govt has decentralised galamsey fight; Assemblies are now leading charge",
       "link": "https://www.graphic.com.gh/news/general-news/ghana-news-govt-decentralises-galamsey-fight-assemblies-lead-charge-now-lands-minister.html",
       "source": "Daily Graphic",
@@ -251,6 +252,17 @@ window.GDC_PAPERS = {
       "summary": "",
       "categories": [
         "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "I’ll fulfil all campaign promises - New NDC National Women’s Organiser pledges",
+      "link": "https://www.graphic.com.gh/news/politics/ghana-news-ill-fulfil-all-campaign-promises-new-ndc-national-womens-organiser-pledges.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-15T07:30:14.000Z",
+      "summary": "",
+      "categories": [
+        "Politics"
       ],
       "site": "https://www.graphic.com.gh/"
     },
@@ -295,17 +307,6 @@ window.GDC_PAPERS = {
       "summary": "",
       "categories": [
         "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "'Anti-LGBTQ+ Bill' passed again, heads to President Mahama for assent",
-      "link": "https://www.graphic.com.gh/news/politics/anti-lgbtq-bill-passed-again-heads-to-president-mahama-for-assent.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-14T17:15:19.000Z",
-      "summary": "",
-      "categories": [
-        "Politics"
       ],
       "site": "https://www.graphic.com.gh/"
     }
