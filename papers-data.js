@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-15T11:37:35.244Z",
+  "updated": "2026-12-15T11:42:34.396Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "MTN Ghana CEO visits Shiashie Data Centre to assess network resilience ahead of festive season",
+      "link": "https://www.myjoyonline.com/mtn-ghana-ceo-visits-shiashie-data-centre-to-assess-network-resilience-ahead-of-festive-season/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T11:36:02.000Z",
+      "summary": "MTN Ghana Chief Executive Officer, Stephen Blewett, has visited the company’s Data Centre at Shiashie in Accra to assess network performance and ongoing efforts to strengthen service…",
+      "categories": [
+        "National",
+        "News",
+        "Festive Season",
+        "MTN",
+        "Shiashi Data Centre"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Muftawu Nabila Abdulai nominated for SWAG Journalist of the Year",
       "link": "https://www.myjoyonline.com/muftawu-nabila-abdulai-nominated-for-swag-journalist-of-the-year/",
@@ -119,19 +134,6 @@ window.GDC_PAPERS = {
         "drivers",
         "payment",
         "scheme"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "South Africa’s top court strikes down rape law in landmark ruling on consent",
-      "link": "https://www.myjoyonline.com/south-africas-top-court-strikes-down-rape-law-in-landmark-ruling-on-consent/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T10:57:25.000Z",
-      "summary": "South Africa’s highest court has declared parts of the country’s sexual offences law unconstitutional in a landmark ruling on consent in rape cases. Delivering its judgement on Tuesday, the…",
-      "categories": [
-        "Africa",
-        "rape law",
-        "South Africa"
       ],
       "site": "https://www.myjoyonline.com/"
     },
