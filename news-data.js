@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-15T10:07:33.840Z",
+  "updated": "2026-12-15T10:17:33.773Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Telecom Chamber says lack of notice from road contractors is exposing fibre-optic cables to damage",
+      "link": "https://www.myjoyonline.com/telecom-chamber-says-lack-of-notice-from-road-contractors-is-exposing-fibre-optic-cables-to-damage/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T10:14:07.000Z",
+      "summary": "The Ghana Digital and Telecoms Chamber says some road contractors begin mobilisation and construction activities without notifying telecommunications operators and other utility providers…"
+    },
     {
       "title": "Road construction, fibre cuts contributing to poor call and data services – Telecom Chamber",
       "link": "https://www.myjoyonline.com/road-construction-fibre-cuts-contributing-to-poor-call-and-data-services-telecom-chamber/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-11T10:39:34.000Z",
       "summary": "Whether you are looking to buy your first home, build a property, renovate an existing space or invest in real estate, the Republic Bank–JoyNews Habitat Fair is offering an opportunity to…"
-    },
-    {
-      "title": "Oil to Retain 30% of Global Energy Mix by 2050, OPEC Projects",
-      "link": "https://thehighstreetjournal.com/oil-to-retain-30-of-global-energy/",
-      "source": "The High Street Journal",
-      "published": "2026-12-11T08:57:46.000Z",
-      "summary": "The projections were outlined in OPEC's November 2026 special edition of its OPEC Bulletin, published to mark the 10th anniversary of the Declaration of Cooperation (DoC)"
     }
   ]
 };

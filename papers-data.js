@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-15T10:08:04.793Z",
+  "updated": "2026-12-15T10:18:04.719Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,29 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Who is protecting our girls? The pain beyond sexual abuse",
+      "link": "https://www.myjoyonline.com/who-is-protecting-our-girls-the-pain-beyond-sexual-abuse/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T10:11:21.000Z",
+      "summary": "The recent allegations of sexual abuse involving female students at a senior high school have troubled me deeply. Much of the public conversation has focused on what may have happened and…",
+      "categories": [
+        "Opinion"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "The Inconvenient Truth: We applaud the shopping trolley and ignore the production line",
+      "link": "https://www.myjoyonline.com/the-inconvenient-truth-we-applaud-the-shopping-trolley-and-ignore-the-production-line/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T10:06:55.000Z",
+      "summary": "Africa must increasingly celebrate productive entrepreneurs whose factories create opportunities at home, rather than conspicuous consumers whose purchases create employment in distant…",
+      "categories": [
+        "Opinion",
+        "Ing. Professor Douglas K. Boateng"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "EOCO must stop its lawless conduct: The PDS investigation is becoming an abuse of state power",
       "link": "https://www.myjoyonline.com/eoco-must-stop-its-lawless-conduct-the-pds-investigation-is-becoming-an-abuse-of-state-power/",
@@ -125,21 +148,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "GRA warns hospitality businesses of sanctions over VAT non-compliance ahead of Christmas",
-      "link": "https://www.myjoyonline.com/gra-warns-hospitality-businesses-of-sanctions-over-vat-non-compliance-ahead-of-christmas/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T09:29:46.000Z",
-      "summary": "The Ghana Revenue Authority (GRA) has announced plans to intensify its Value Added Tax (VAT) enforcement operations among restaurants, pubs and hotels ahead of the Christmas festivities…",
-      "categories": [
-        "National",
-        "News",
-        "Christmas",
-        "GRA",
-        "VAT"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "'Never made any comment': Assemblies of God clarifies Rev. Wengam's position on presidential term limits",
       "link": "https://www.graphic.com.gh/news/general-news/never-made-any-comment-assemblies-of-god-clarifies-rev-wengams-position-on-presidential-term-limits.html",
       "source": "Daily Graphic",
@@ -151,24 +159,32 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Kwadwo Poku accuses government of overlooking previous administration’s role in Kumasi power upgrade",
-      "link": "https://www.myjoyonline.com/kwadwo-poku-accuses-government-of-overlooking-previous-administrations-role-in-kumasi-power-upgrade/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T09:28:11.000Z",
-      "summary": "Energy analyst and Executive Director of the Institute for Energy Policies and Research (IEPR), Kwadwo Nsafoah Poku A former government appointee, has challenged Government Communications…",
-      "categories": [
-        "Energy",
-        "Regional",
-        "IEPR",
-        "Kumasi power upgrade"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Baba Sadiq assumes duty as Ghana’s High Commissioner to Nigeria",
       "link": "https://www.graphic.com.gh/news/general-news/ghana-news-baba-sadiq-assumes-duty-as-ghanas-high-commissioner-to-nigeria.html",
       "source": "Daily Graphic",
       "published": "2026-12-15T09:06:48.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Jospong Group to deepen collaboration with MMDAs for improved services",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-jospong-group-to-deepen-collaboration-with-mmdas-for-improved-services.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-15T09:03:56.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Resolutions must improve lives of people - Speaker to ECOWAS Parliament",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-resolutions-must-improve-lives-of-people-speaker-to-ecowas-parliament.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-15T09:00:51.000Z",
       "summary": "",
       "categories": [
         "General News"
@@ -286,35 +302,13 @@ window.GDC_PAPERS = {
       "site": "https://ghanaiantimes.com.gh/"
     },
     {
-      "title": "Lands Minister Armah-Kofi Buah says govt has decentralised galamsey fight; Assemblies are now leading charge",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-govt-decentralises-galamsey-fight-assemblies-lead-charge-now-lands-minister.html",
+      "title": "TUSAAG demands reforms in technical university governance",
+      "link": "https://www.graphic.com.gh/news/education/ghana-news-tusaag-demands-reforms-in-technical-university-governance.html",
       "source": "Daily Graphic",
-      "published": "2026-12-15T07:38:40.000Z",
+      "published": "2026-12-15T08:18:01.000Z",
       "summary": "",
       "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Majority Leader defends GH¢4.9bn National Security budget",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-majority-leader-defends-ghc4-9bn-national-security-budget.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-15T07:35:08.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "I’ll fulfil all campaign promises - New NDC National Women’s Organiser pledges",
-      "link": "https://www.graphic.com.gh/news/politics/ghana-news-ill-fulfil-all-campaign-promises-new-ndc-national-womens-organiser-pledges.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-15T07:30:14.000Z",
-      "summary": "",
-      "categories": [
-        "Politics"
+        "Education"
       ],
       "site": "https://www.graphic.com.gh/"
     }
