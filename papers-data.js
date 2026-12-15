@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-15T12:22:34.488Z",
+  "updated": "2026-12-15T12:27:34.985Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,36 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Philip Nai: Are we slowly killing the spirit of the boy child?",
+      "link": "https://www.myjoyonline.com/philip-nai-are-we-slowly-killing-the-spirit-of-the-boy-child/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T12:19:40.000Z",
+      "summary": "This is a conversation we need to have as a society, even if it makes some people uncomfortable.",
+      "categories": [
+        "Opinion",
+        "Parenting",
+        "Boy Child",
+        "Girl child",
+        "Philip Nai"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "I accepted my fate – Alidu Seidu on being told he was surplus to requirement at Rennes",
+      "link": "https://www.myjoyonline.com/i-accepted-my-fate-alidu-seidu-on-being-told-he-was-surplus-to-requirement-at-rennes/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T12:19:29.000Z",
+      "summary": "Seidu, who played at the 2026 FIFA World Cup with the Black Stars, was put up for sale by the French club during the summer but only ended up leaving on loan.",
+      "categories": [
+        "Football",
+        "National",
+        "alidu seidu",
+        "OGC Nice",
+        "Rennes"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Billionaire Warren Buffett leaves millions for longtime employees",
       "link": "https://www.myjoyonline.com/billionaire-warren-buffett-leaves-millions-for-longtime-employees/",
@@ -110,33 +140,6 @@ window.GDC_PAPERS = {
         "National",
         "Mfantsipim",
         "Moses Kwesi Baiden"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Over 95% of mining workers on fixed-term, casual contracts – Mineworkers’ Union",
-      "link": "https://www.myjoyonline.com/over-95-of-mining-workers-on-fixed-term-casual-contracts-mineworkers-union/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T11:51:12.000Z",
-      "summary": "The General Secretary of the Ghana Mineworkers’ Union, Abdul-Moomin Gbana, says more than 95% of workers in Ghana’s mining industry are now engaged in fixed-term and casual employment…",
-      "categories": [
-        "National",
-        "News",
-        "Fixed-term contracts",
-        "Ghana’s miners"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Parliament approves constitutional amendment allowing dual citizens to become MPs and Ministers",
-      "link": "https://www.myjoyonline.com/parliament-approves-constitutional-amendment-allowing-dual-citizens-to-become-mps-and-ministers/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T11:48:42.000Z",
-      "summary": "Parliament has passed a constitutional amendment to remove restrictions preventing Ghanaians with dual citizenship from contesting parliamentary elections and occupying certain key public…",
-      "categories": [
-        "National",
-        "Top Story",
-        "Dual Citizenship"
       ],
       "site": "https://www.myjoyonline.com/"
     },
