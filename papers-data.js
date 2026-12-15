@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-14T16:09:17.228Z",
+  "updated": "2026-12-15T08:18:05.159Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,11 +21,11 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
-      "title": "Kumasi transmission upgrade completed, power supply to improve-Felix Kwakye Ofosu",
-      "link": "https://ghanaiantimes.com.gh/kumasi-transmission-upgrade-completed-power-supply-to-improve-felix-kwakye-ofosu/",
+      "title": "Churches urged to tackle youth unemployment",
+      "link": "https://ghanaiantimes.com.gh/churches-urged-to-tackle-youth-unemployment/",
       "source": "Ghanaian Times",
-      "published": "2026-12-14T16:00:55.000Z",
-      "summary": "The government has completed the upgrade of the major transmission line serving Kumasi, ending months of planned power interruptions in parts of the city, according to Minister for…",
+      "published": "2026-12-15T08:16:06.000Z",
+      "summary": "Church leaders must go beyond preaching the gospel to equip unemployed young people with employable skills and economic opportunities to enable them to become self-reliant, the Founder and…",
       "categories": [
         "Hot!",
         "News"
@@ -33,161 +33,264 @@ window.GDC_PAPERS = {
       "site": "https://ghanaiantimes.com.gh/"
     },
     {
-      "title": "Bawumia to prioritize youth job creation – Oppong Nkrumah",
-      "link": "https://ghanaiantimes.com.gh/bawumia-to-prioritize-youth-job-creation-oppong-nkrumah/",
+      "title": "Himan-Prestea Council invests GH¢250,000 in 10 UMaT graduates",
+      "link": "https://ghanaiantimes.com.gh/himan-prestea-council-invests-gh%c2%a2250000-in-10-umat-graduates/",
       "source": "Ghanaian Times",
-      "published": "2026-12-14T15:59:05.000Z",
-      "summary": "Former Vice President Dr. Mahamudu Bawumia will prioritize youth job creation if elected, according to former Works and Housing Minister, Kojo Oppong Nkrumah. Speaking in Parliament, Mr…",
+      "published": "2026-12-15T08:12:33.000Z",
+      "summary": "Ten students sponsored by the Himan-Prestea Traditional Council have graduated from the University of Mines and Technology (UMaT), Tarkwa, after benefiting from a GH¢250,000 educational…",
       "categories": [
-        "Hot!",
         "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
     },
     {
-      "title": "Mussa Dankwah reveals he was born Paul Dankwah, embraced Islam at age seven",
-      "link": "https://ghanaiantimes.com.gh/mussa-dankwah-reveals-he-was-born-paul-dankwah-embraced-islam-at-age-seven/",
+      "title": "Actor Clark Peters visits Street Academy, advocates reading culture among children",
+      "link": "https://ghanaiantimes.com.gh/actor-clark-peters-visits-street-academy-advocates-reading-culture-among-children/",
       "source": "Ghanaian Times",
-      "published": "2026-12-14T15:55:59.000Z",
-      "summary": "Pollster, Mussa Dankwah has revealed that he was born Paul Dankwah but changed his name to Mussa after embracing Islam at the age of seven. Speaking on The Upside Down Show with Frema…",
+      "published": "2026-12-15T08:08:28.000Z",
+      "summary": "Actor Clark Peters has called for greater investment in children’s education and reading habits, urging parents and educators to encourage the use of printed books alongside digital…",
       "categories": [
-        "Hot!",
         "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
     },
     {
-      "title": "3 dead, 100 injured in Jema gas tanker fire – GNFS",
-      "link": "https://ghanaiantimes.com.gh/3-dead-100-injured-in-jema-gas-tanker-fire-gnfs/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-14T15:54:04.000Z",
-      "summary": "Three people have died and about 100 others sustained varying degrees of burns following a major gas tanker fire at Jema in the Kintampo South District of the Bono East Region. The Ghana…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "President Mahama visits Jema explosion victims, pledges government support",
-      "link": "https://ghanaiantimes.com.gh/president-mahama-visits-jema-explosion-victims-pledges-government-support/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-14T15:50:22.000Z",
-      "summary": "President John Dramani Mahama has today visited victims of the Jema gas tanker explosion and promised them government support. The President visited Jema in the Bono East Region on Monday…",
-      "categories": [
-        "Hot!",
-        "Uncategorized"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Galien Africa rebrands as AFYALIS AFRICA after 10-year partnership with Galien Foundation",
-      "link": "https://www.myjoyonline.com/galien-africa-rebrands-as-afyalis-africa-after-10-year-partnership-with-galien-foundation/",
+      "title": "Today’s Front pages: Tuesday, December 15, 2026",
+      "link": "https://www.myjoyonline.com/todays-front-pages-tuesday-december-15-2026/",
       "source": "MyJoyOnline",
-      "published": "2026-12-14T15:49:44.000Z",
-      "summary": "Galien Africa has announced a new identity, AFYALIS AFRICA, as it prepares to operate independently following the end of its 10-year franchise agreement with The Galien Foundation on…",
+      "published": "2026-12-15T08:06:41.000Z",
+      "summary": "Myjoyonline.com brings you the front pages of the various newspapers across the country.",
       "categories": [
+        "In Focus",
         "National",
-        "AFYALIS AFRICA",
-        "Galien Africa"
+        "Newspaper Front pages"
       ],
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Work begins now – Basiera Saankara",
-      "link": "https://ghanaiantimes.com.gh/work-begins-now-basiera-saankara/",
+      "title": "Study urges integration of indigenous practices into Ghana’s water management",
+      "link": "https://ghanaiantimes.com.gh/study-urges-integration-of-indigenous-practices-into-ghanas-water-management/",
       "source": "Ghanaian Times",
-      "published": "2026-12-14T15:46:48.000Z",
-      "summary": "The newly elected National Youth Organiser of the National Democratic Congress (NDC), Basiera Saankarahas thanked delegates for the overwhelming confidence reposed in him through his…",
+      "published": "2026-12-15T08:04:10.000Z",
+      "summary": "Indigenous water management practices, including traditional methods of water collection, storage and protection, could strengthen Ghana’s resilience to climate change if integrated into…",
       "categories": [
-        "Hot!",
         "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
     },
     {
-      "title": "GNFS responds to two fires in Greater Accra",
-      "link": "https://ghanaiantimes.com.gh/gnfs-responds-to-two-fires-in-greater-accra/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-14T15:44:54.000Z",
-      "summary": "The Ghana National Fire Service (GNFS) responded to two separate commercial fire outbreaks in the Greater Accra Region on December 12 and 13, 2026. The first fire occurred at Banyard…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "TCDA announces 90-day delay on raw cashew nut exports for 2026/2027 season",
-      "link": "https://www.myjoyonline.com/tcda-announces-90-day-delay-on-raw-cashew-nut-exports-for-2026-2027-season/",
+      "title": "NPA investigates Jema tanker explosion that killed three, preliminary findings point to LPG leak",
+      "link": "https://www.myjoyonline.com/npa-investigates-jema-tanker-explosion-that-killed-three-preliminary-findings-point-to-lpg-leak/",
       "source": "MyJoyOnline",
-      "published": "2026-12-14T15:44:46.000Z",
-      "summary": "The Tree Crops Development Authority (TCDA) has announced a 90-day delay on the export of raw cashew nuts (RCN) for the 2026/2027 crop season as part of measures to prioritise local…",
+      "published": "2026-12-15T08:02:57.000Z",
+      "summary": "The National Petroleum Authority (NPA) has launched investigations into the tanker explosion at Jema in the Bono East Region, which claimed three lives and left several others injured. The…",
+      "categories": [
+        "National",
+        "Accident",
+        "Explosion",
+        "NPA",
+        "tanker"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Corruption, poor working conditions threatening Ghana’s investment prospects — UN Global Compact",
+      "link": "https://ghanaiantimes.com.gh/corruption-poor-working-conditions-threatening-ghanas-investment-prospects-un-global-compact/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-15T07:54:18.000Z",
+      "summary": "Corruption, unethical business practices and poor working conditions are undermining Ghana’s prospects of attracting responsible investment, creating decent jobs and achieving inclusive…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Republic Bank offers single-digit mortgage rates to make homeownership more accessible",
+      "link": "https://www.myjoyonline.com/republic-bank-offers-single-digit-mortgage-rates-to-make-homeownership-more-accessible/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T07:50:00.000Z",
+      "summary": "Republic Bank's Head of Mortgage Banking, Dan Adjetey Morhenu, says the bank is making home financing more accessible through reduced borrowing costs, encouraging prospective homeowners to…",
+      "categories": [
+        "Banking and Finance",
+        "National",
+        "2026 Republic Bank–JoyNews Habitat Fair",
+        "mortgage rates",
+        "Republic Bank"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Luckiest Africa donates assorted items to three security agencies ahead of festive season",
+      "link": "https://www.myjoyonline.com/luckiest-africa-donates-assorted-items-to-three-security-agencies-ahead-of-festive-season/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T07:47:19.000Z",
+      "summary": "Luckiest Africa has donated assorted items to the Ghana Police Service, Ghana National Fire Service and Ghana Prisons Service in recognition of their role in maintaining law and order and…",
+      "categories": [
+        "Events",
+        "Donation",
+        "Ghana Police Service",
+        "Luckiest africa"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Garden City University’s 140-bed teaching hospital project reaches 50% completion",
+      "link": "https://www.myjoyonline.com/garden-city-universitys-140-bed-teaching-hospital-project-reaches-50-completion/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T07:44:22.000Z",
+      "summary": "Construction of Garden City University College’s proposed 140-bed teaching hospital in Kumasi has reached 50 per cent completion, with the Chairman of Ghana’s Medical and Dental Council…",
+      "categories": [
+        "Education",
+        "Garden city University",
+        "Ghana medical and dental council",
+        "hospital project"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Majority Leader defends GH¢4.9bn National Security budget",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-majority-leader-defends-ghc4-9bn-national-security-budget.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-15T07:35:08.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Aftermath of tanker explosion at Jema: Pres orders 6-monthly safety checks for LPG tankers • GH¢1m support for victims",
+      "link": "https://ghanaiantimes.com.gh/aftermath-of-tanker-explosion-at-jema-pres-orders-6-monthly-safety-checks-for-lpg-tankers-gh%c2%a21m-support-for-victims/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-15T07:34:04.000Z",
+      "summary": "President John Dramani Mahama has ordered the National Petroleum Authority (NPA) to enforce mandatory safety inspections of vehicles transporting Liquefied Petroleum Gas (LPG) and other…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "GAF holds maiden end-of-year joint religious parade",
+      "link": "https://ghanaiantimes.com.gh/gaf-holds-maiden-end-of-year-joint-religious-parade/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-15T07:28:47.000Z",
+      "summary": "The Ghana Armed Forces (GAF) has held its maiden end-of-year joint religious parade to offer thanksgiving to God for His protection, guidance and provision for personnel and their families…",
+      "categories": [
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "More Aayalolo buses for Christmas festivities",
+      "link": "https://ghanaiantimes.com.gh/more-aayalolo-buses-for-christmas-festivities/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-15T07:25:10.000Z",
+      "summary": "The government has increased the number of Aayalolo buses operating on the contraflow system from 60 to 102, with extended operating hours to ease traffic congestion and improve public…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Bono takes lead in national rollout of SEAH policy as minister calls for zero tolerance for abuse",
+      "link": "https://www.myjoyonline.com/bono-takes-lead-in-national-rollout-of-seah-policy-as-minister-calls-for-zero-tolerance-for-abuse/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T06:23:38.000Z",
+      "summary": "The Bono Region has become the first to begin nationwide dissemination of the Local Government Service’s Anti-Sexual Exploitation, Abuse and Harassment (SEAH) Policy, with Regional Minister…",
+      "categories": [
+        "News",
+        "Abuse",
+        "exploitation",
+        "SEAH",
+        "Sexual"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "TCDA commissions Upper West office, hires 13 local youth for shea, cashew and mango production",
+      "link": "https://www.myjoyonline.com/tcda-commissions-upper-west-office-hires-13-local-youth-for-shea-cashew-and-mango-production/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T06:17:27.000Z",
+      "summary": "The Tree Crops Development Authority (TCDA) has officially commissioned its Upper West Regional Office in Wa to decentralise agricultural governance, enforce sector regulations and…",
       "categories": [
         "Agribusiness",
-        "News",
-        "2026/2027",
-        "cashew season",
-        "Regulatory directives"
+        "Cashew",
+        "Shea",
+        "Tree"
       ],
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Obuasi schools shut down ahead of miners’ protest",
-      "link": "https://www.myjoyonline.com/obuasi-schools-shut-down-ahead-of-miners-protest/",
+      "title": "Gov’t and partners roll out US$63m climate resilience project in northern Ghana",
+      "link": "https://www.myjoyonline.com/govt-and-partners-roll-out-us63m-climate-resilience-project-in-northern-ghana/",
       "source": "MyJoyOnline",
-      "published": "2026-12-14T15:41:29.000Z",
-      "summary": "Basic schools in Obuasi in the Ashanti Region have suspended classes ahead of a planned demonstration by small-scale miners over demands for access to portions of AngloGold Ashanti’s (AGA)…",
-      "categories": [
-        "HP News 2",
-        "News",
-        "miners",
-        "Obuasi"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Obuasi youth demonstrate, petition President to intervene for AGA to release 4 abandoned mining sites for community mining",
-      "link": "https://www.myjoyonline.com/obuasi-youth-demonstrate-petition-president-to-intervene-for-aga-to-release-4-abandoned-mining-sites-for-community-mining/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T15:24:01.000Z",
-      "summary": "Members of the Obuasi Youth Community Mining Association have petitioned President Mahama to intervene for AngloGold Ashanti (AGA) Obuasi Mine to relinquish four sites they describe as…",
-      "categories": [
-        "Regional",
-        "Community Mining",
-        "Mining sites",
-        "Obuasi youth"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Eni Ghana wins four awards at 13th Ghana Oil and Gas Awards",
-      "link": "https://www.myjoyonline.com/eni-ghana-wins-four-awards-at-13th-ghana-oil-and-gas-awards/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T15:21:30.000Z",
-      "summary": "Eni Ghana has received four awards at the 13th Ghana Oil and Gas Awards (GOGA), in recognition of its leadership, operational performance, health and safety standards, and contribution to…",
+      "published": "2026-12-15T06:08:24.000Z",
+      "summary": "The Government of Ghana and international development partners have officially launched a US$63 million climate resilience initiative in Jirapa to shield smallholder farmers across northern…",
       "categories": [
         "National",
-        "13th Ghana Oil and Gas awards",
-        "Eni Ghana"
+        "News",
+        "Ghana",
+        "Government"
       ],
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "GNFS contains fire at Asawase, several wooden structures affected",
-      "link": "https://www.myjoyonline.com/gnfs-contains-fire-at-asawase-several-wooden-structures-affected/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T15:20:05.000Z",
-      "summary": "The Ghana National Fire Service (GNFS) has contained a domestic fire outbreak at Asawase, near the Pelele River in Kumasi, which engulfed several wooden structures used as dwelling places…",
+      "title": "These 10 teachers have been interdicted by GES over alleged sexual harassment (LIST)",
+      "link": "https://www.graphic.com.gh/news/education/these-10-teachers-have-been-interdicted-by-ges-over-alleged-sexual-harassment-list.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-14T20:17:17.000Z",
+      "summary": "",
       "categories": [
-        "HP News 10",
-        "National",
-        "News",
-        "Asawase",
-        "GNFS",
-        "wooden structures"
+        "Education"
       ],
-      "site": "https://www.myjoyonline.com/"
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "'Peace is indispensable to development': Chief of Staff at Mafi Hogbetsotso",
+      "link": "https://www.graphic.com.gh/news/general-news/peace-is-indispensable-to-development-chief-of-staff-at-mafi-hogbetsotso.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-14T17:59:42.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Man sentenced to five years for stealing Honda crown and sensor",
+      "link": "https://www.graphic.com.gh/news/general-news/man-sentenced-to-five-years-for-stealing-honda-crown-and-sensor.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-14T17:45:13.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Kuapa Kookoo urges COCOBOD to pay invoices promptly",
+      "link": "https://www.graphic.com.gh/news/general-news/kuapa-kookoo-urges-cocobod-to-pay-invoices-promptly.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-14T17:30:43.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "'Anti-LGBTQ+ Bill' passed again, heads to President Mahama for assent",
+      "link": "https://www.graphic.com.gh/news/politics/anti-lgbtq-bill-passed-again-heads-to-president-mahama-for-assent.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-14T17:15:19.000Z",
+      "summary": "",
+      "categories": [
+        "Politics"
+      ],
+      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "President Mahama visits Jema explosion victims; orders nationwide inspection of fuel tankers and GH¢1m support",
@@ -201,34 +304,6 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Couple arrested over alleged sextortion of Pastor",
-      "link": "https://www.myjoyonline.com/couple-arrested-over-alleged-sextortion-of-pastor/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T15:15:12.000Z",
-      "summary": "The Police Service’s Cyber Vetting and Enforcement Team has arrested a couple at Keta in the Volta Region over the alleged sextortion of a pastor.",
-      "categories": [
-        "Crime",
-        "Couple",
-        "Pastor"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "GNFS extinguishes domestic fire at Klefe TV Pole",
-      "link": "https://www.myjoyonline.com/gnfs-extinguishes-domestic-fire-at-klefe-tv-pole/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T15:15:00.000Z",
-      "summary": "The Ghana National Fire Service (GNFS) has extinguished a domestic fire at Klefe TV Pole, near Sky Plus Hotel in the Volta Region, preventing it from spreading to adjoining properties.",
-      "categories": [
-        "National",
-        "News",
-        "Domestic Fire",
-        "GNFS",
-        "Klefe TV Pole"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Court adjourns Adu-Boahene trial to December 17 to hear discontinuation application",
       "link": "https://www.graphic.com.gh/news/general-news/court-adjourns-adu-boahene-trial-to-december-17-to-hear-discontinuation-application.html",
       "source": "Daily Graphic",
@@ -238,83 +313,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "GES interdicts teacher over viral video with female student at Oti Boateng SHS",
-      "link": "https://www.graphic.com.gh/news/education/ges-interdicts-teacher-over-viral-video-with-female-student-at-oti-boateng-shs.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-14T13:06:46.000Z",
-      "summary": "",
-      "categories": [
-        "Education"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Osei-Assibey Antwi trial: Benjamin Owusu to testify on December 15 despite pending defence application",
-      "link": "https://www.graphic.com.gh/news/general-news/osei-assibey-antwi-trial-benjamin-owusu-to-testify-on-december-15-despite-pending-defence-application.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-14T12:43:21.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "'One last adjournment': Court grants prosecution final extension in Nana Baffour Awuah trial",
-      "link": "https://www.graphic.com.gh/news/general-news/one-last-adjournment-court-grants-prosecution-final-extension-in-nana-baffour-awuah-trial.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-14T12:28:34.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "GH¢1million support for Jema explosion victims – President Mahama",
-      "link": "https://www.graphic.com.gh/news/general-news/ghc1million-support-for-jema-explosion-victims-president-mahama.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-14T12:14:21.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Police arrest vulcaniser and girlfriend over alleged sextortion of pastor",
-      "link": "https://www.graphic.com.gh/news/general-news/police-arrest-vulcaniser-and-girlfriend-over-alleged-sextortion-of-pastor.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-14T10:57:09.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "New 1,450MW power plant in Central Region to create 2,500 direct jobs - Dr Ato Forson",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-new-1-450mw-power-plant-in-central-region-to-create-2-500-direct-jobs-dr-ato-forson.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-14T10:18:20.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Women remain sidelined in leadership despite gender equality laws — NETRIGHT",
-      "link": "https://ghanaiantimes.com.gh/women-remain-sidelined-in-leadership-despite-gender-equality-laws-netright/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-14T08:52:05.000Z",
-      "summary": "WOMEN continue to face severe underrepresentation in Ghana’s leadership, with only 41 of the 276 parliamentary seats occupied by women and female representation in elected local government…",
-      "categories": [
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
     }
   ]
 };

@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-14T16:08:47.205Z",
+  "updated": "2026-12-15T08:17:33.761Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -16,11 +16,193 @@ window.GDC_NEWS = {
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (not an RSS/Atom feed)",
     "The High Street Journal: 10/10 stories",
-    "Ghana Business News: 2/10 stories",
+    "Ghana Business News: 5/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Republic Bank offers single-digit mortgage rates to make homeownership more accessible",
+      "link": "https://www.myjoyonline.com/republic-bank-offers-single-digit-mortgage-rates-to-make-homeownership-more-accessible/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T07:50:00.000Z",
+      "summary": "Republic Bank's Head of Mortgage Banking, Dan Adjetey Morhenu, says the bank is making home financing more accessible through reduced borrowing costs, encouraging prospective homeowners to…"
+    },
+    {
+      "title": "Cedi maintains relative stability in 2026 despite reversal of last year’s gains",
+      "link": "https://www.ghanabusinessnews.com/2026/12/15/cedi-maintains-relative-stability-in-2026-despite-reversal-of-last-years-gains/",
+      "source": "Ghana Business News",
+      "published": "2026-12-15T06:18:58.000Z",
+      "summary": "The Ghana cedi has maintained relative stability in the foreign exchange market in 2026 despite reversing the substantial gains recorded against major international currencies in 2025, the…"
+    },
+    {
+      "title": "TCDA commissions Upper West office, hires 13 local youth for shea, cashew and mango production",
+      "link": "https://www.myjoyonline.com/tcda-commissions-upper-west-office-hires-13-local-youth-for-shea-cashew-and-mango-production/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T06:17:27.000Z",
+      "summary": "The Tree Crops Development Authority (TCDA) has officially commissioned its Upper West Regional Office in Wa to decentralise agricultural governance, enforce sector regulations and…"
+    },
+    {
+      "title": "Ghana’s direct tax revenue outpaces VAT growth in 2026 raking in GH¢79.76b",
+      "link": "https://www.ghanabusinessnews.com/2026/12/15/ghanas-direct-tax-revenue-outpaces-vat-growth-in-2026-raking-in-gh%c2%a279-76b/",
+      "source": "Ghana Business News",
+      "published": "2026-12-15T06:16:32.000Z",
+      "summary": "Ghana’s direct tax revenue grew by 26.9 per cent in the first nine months of 2026, outpacing the 18.1 per cent growth in domestic Value Added Tax (VAT) collections, according to the Bank of…"
+    },
+    {
+      "title": "In Okroase, galamsey is recruiting its own victims",
+      "link": "https://www.myjoyonline.com/in-okroase-galamsey-is-recruiting-its-own-victims/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T06:00:00.000Z",
+      "summary": "He walked past us as though we were not there."
+    },
+    {
+      "title": "Galamsey’s impact: Deadly mining pits, dying farms",
+      "link": "https://www.ghanabusinessnews.com/2026/12/15/galamseys-impact-deadly-mining-pits-dying-farms/",
+      "source": "Ghana Business News",
+      "published": "2026-12-15T05:59:40.000Z",
+      "summary": "Okroase was once known for its lush greenery and fertile farmlands. Today, deep, gaping pits scar its landscape."
+    },
+    {
+      "title": "Telecel HR Director calls for intentional career growth among young professionals",
+      "link": "https://www.myjoyonline.com/telecel-hr-director-calls-for-intentional-career-growth-among-young-professionals/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T05:55:43.000Z",
+      "summary": "The Human Resources Director of Telecel Ghana, Rachael Appenteng, has called on young professionals to take deliberate ownership of their career growth through continuous learning and…"
+    },
+    {
+      "title": "ACEACRES 2026 Opens Today as Africa’s Infrastructure Future Takes Centre Stage in Accra",
+      "link": "https://thehighstreetjournal.com/aceacres-2026-opens-today-as-africas-infrastructure-future-takes-centre-stage-in-accra/",
+      "source": "The High Street Journal",
+      "published": "2026-12-15T05:05:21.000Z",
+      "summary": "ACEACRES 2026 opens today in Accra, bringing together Africa’s built-environment leaders to explore infrastructure investment, technological innovation, sustainable construction and…"
+    },
+    {
+      "title": "The Tax By Location: Maybe Your Factory is Paying More Tax Because It’s Located in Accra or Tema",
+      "link": "https://thehighstreetjournal.com/the-tax-by-location-maybe-your-factory-is-paying-more-tax-because-its-located-in-accra-or-tema/",
+      "source": "The High Street Journal",
+      "published": "2026-12-15T05:05:00.000Z",
+      "summary": "Ghana’s location-based tax incentives reward manufacturers outside Accra and Tema with lower corporate tax rates, including significant concessions in northern regions, to encourage…"
+    },
+    {
+      "title": "When AI Heals and Hackers Strike: The New Risks to Healthcare",
+      "link": "https://thehighstreetjournal.com/when-ai-heals-and-hackers-strike-the-new-risks-to-healthcare/",
+      "source": "The High Street Journal",
+      "published": "2026-12-15T05:03:01.000Z",
+      "summary": "AI is transforming healthcare and food supply chains, but growing cyber threats expose critical systems to data breaches, service disruptions and risks to public safety."
+    },
+    {
+      "title": "Ghana’s Tax Burden: Heavy on Extractive, Banking Sectors, But Gentle on ‘Priority’ Economic Sectors",
+      "link": "https://thehighstreetjournal.com/ghanas-tax-burden-heavy-on-extractive-banking-sectors-but-gentle-on-priority-economic-sectors/",
+      "source": "The High Street Journal",
+      "published": "2026-12-15T05:03:00.000Z",
+      "summary": "Ghana’s 2026 tax framework places heavier burdens on mining, petroleum and financial sectors while offering significant concessions to waste management, rural banking and affordable housing…"
+    },
+    {
+      "title": "Finnish President Warns of Potential AI Catastrophe Within Six Months",
+      "link": "https://thehighstreetjournal.com/finnish-president-warns-of-ai-catastrophe/",
+      "source": "The High Street Journal",
+      "published": "2026-12-15T05:02:00.000Z",
+      "summary": "Stubb made the prediction during the G20 summit in Miami, where world leaders are engaging with senior artificial intelligence executives over the risks and opportunities"
+    },
+    {
+      "title": "World Bank Mobilises New Water Investments to Protect Livelihoods and Create Jobs",
+      "link": "https://thehighstreetjournal.com/world-bank-mobilises-new-water-investments-to-protect-livelihoods-and-create-jobs/",
+      "source": "The High Street Journal",
+      "published": "2026-12-15T05:01:00.000Z",
+      "summary": "The World Bank Group is mobilising new public and private investment in water infrastructure, targeting 100 million people with safe water and sanitation while strengthening agriculture…"
+    },
+    {
+      "title": "The New Race for Space: Why Africa Cannot Afford to Lag Behind",
+      "link": "https://thehighstreetjournal.com/the-new-race-for-space-why-africa-cannot-afford-to-lag-behind/",
+      "source": "The High Street Journal",
+      "published": "2026-12-15T05:00:00.000Z",
+      "summary": "As global powers and private technology companies expand their ambitions beyond Earth, questions over space sustainability, technological independence and Africa’s place in the emerging…"
+    },
+    {
+      "title": "Banks’ profit falls by 21% to GH¢9.9bn in 10 months of 2026",
+      "link": "https://www.myjoyonline.com/banks-profit-falls-by-21-to-gh%c2%a29-9bn-in-10-months-of-2026/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T02:04:51.000Z",
+      "summary": "The banking industry remained profitable at the end of October 2026, although profitability weakened. According to the November 2026 Monetary Policy Report (MPR), profit after tax (PAT)…"
+    },
+    {
+      "title": "Growth in banks’ investment holdings slowed down considerably to 8.4% in 10 months of 2026",
+      "link": "https://www.myjoyonline.com/growth-in-banks-investment-holdings-slowed-down-considerably-to-8-4-in-10-months-of-2026/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T00:55:30.000Z",
+      "summary": "Growth in banks’ investment holdings slowed considerably to 8.4% year-on-year at the end of October 2026, from 54.1% a year earlier. According to the November 2026 Monetary Policy Report…"
+    },
+    {
+      "title": "GSE market capitalization grew by 61% year-on-year to GH¢268.15bn in October 2026",
+      "link": "https://www.myjoyonline.com/gse-market-capitalization-grew-by-61-year-on-year-to-gh%c2%a2268-15bn-in-october-2026/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T00:06:26.000Z",
+      "summary": "Market capitalization on the Ghana Stock Exchange (GSE) hit GH¢268.15 billion in October 2026, an increase of 61.0% from GH¢166.53 billion in October 2025. According to data from the Bank…"
+    },
+    {
+      "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+      "link": "https://www.myjoyonline.com/meta-resolves-outage-after-instagram-facebook-and-whatsapp-go-down/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T21:04:00.000Z",
+      "summary": "An outage affecting Meta platforms that saw Instagram, Facebook and WhatsApp go down in the early hours of Monday morning has been resolved."
+    },
+    {
+      "title": "Lower trade barriers, cheaper flights headline ECOWAS economic integration drive",
+      "link": "https://thehighstreetjournal.com/lower-trade-barriers-cheaper-flights-headline-ecowas-economic-integration-drive/",
+      "source": "The High Street Journal",
+      "published": "2026-12-14T19:45:24.000Z",
+      "summary": "ECOWAS reforms could reduce trading costs, improve regional connectivity and expand Ghanaian businesses' market access, with implementation critical to unlocking investment, industrial…"
+    },
+    {
+      "title": "Growth, jobs and prosperity: are we asking the right questions?",
+      "link": "https://www.myjoyonline.com/growth-jobs-and-prosperity-are-we-asking-the-right-questions/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T19:41:54.000Z",
+      "summary": "One encouraging development in Ghana’s economic discourse is the growing attention to employment and other labour market outcomes. For a country where discussions of economic performance…"
+    },
+    {
+      "title": "Capemay Properties unveils VIYA Residences",
+      "link": "https://www.myjoyonline.com/capemay-properties-unveils-viya-residences/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T18:26:14.000Z",
+      "summary": "Capemay Properties Limited, a sister company of Kasapreko Company Limited and the developer behind The Signature Apartments, has officially unveiled VIYA Residences — The Space Between, a…"
+    },
+    {
+      "title": "Bond reopening to test investor appetite amid domestic financing pressures",
+      "link": "https://www.myjoyonline.com/bond-reopening-to-test-investor-appetite-amid-domestic-financing-pressures/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T17:43:02.000Z",
+      "summary": "Government’s decision to reopen two cedi-denominated Treasury bonds maturing in 2030 and 2033 will test investor appetite for longer-term sovereign securities as authorities seek to extend…"
+    },
+    {
+      "title": "Belleson Homes officially outdoors licensed real estate operations",
+      "link": "https://www.myjoyonline.com/belleson-homes-officially-outdoors-licensed-real-estate-operations/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T17:41:09.000Z",
+      "summary": "Belleson Homes Company Limited has obtained a licence from the Real Estate Agency Council (REAC), joining a group of 22 licensed real estate firms operating in Ghana. The company’s Founder…"
+    },
+    {
+      "title": "State Housing Company Fidelity Bank sign public sector mortgage deal",
+      "link": "https://www.myjoyonline.com/state-housing-company-fidelity-bank-sign-public-sector-mortgage-deal/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T17:33:37.000Z",
+      "summary": "Public sector workers in Ghana are set to benefit from a new mortgage financing partnership between the State Housing Company (SHC) and Fidelity Bank Ghana aimed at expanding homeownership…"
+    },
+    {
+      "title": "‘Paper economy’ argument is real; government should explain why living conditions are worsening – Amin Adam",
+      "link": "https://www.myjoyonline.com/paper-economy-argument-is-real-government-should-explain-why-living-conditions-are-worsening-amin-adam/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T16:58:25.000Z",
+      "summary": "The former Finance Minister, Dr. Mohammed Amin Adam, has insisted that the “paper economy” argument is real, and has challenged the government to explain why stability is slipping away and…"
+    },
+    {
+      "title": "Ghana’s Maritime Safety Enforcement Emerges as Key to Protecting Trade, Port Investments",
+      "link": "https://thehighstreetjournal.com/ghanas-maritime-safety-enforcement-emerges-as-key-to-protecting-trade-port-investments/",
+      "source": "The High Street Journal",
+      "published": "2026-12-14T16:16:00.000Z",
+      "summary": "Ghana's detection of 645 vessel deficiencies highlights the economic importance of maritime enforcement in protecting trade, reducing shipping risks, safeguarding port investments and…"
+    },
     {
       "title": "TCDA announces 90-day delay on raw cashew nut exports for 2026/2027 season",
       "link": "https://www.myjoyonline.com/tcda-announces-90-day-delay-on-raw-cashew-nut-exports-for-2026-2027-season/",
@@ -78,6 +260,13 @@ window.GDC_NEWS = {
       "summary": "For five consecutive years, Ghana’s economy grew faster when oil and gas were excluded from the calculation of economic growth. In 2026, however, that trend is reversing, with the recovery…"
     },
     {
+      "title": "Oyster Agribusiness unveils borehole project at Dabaah in Bono East Region",
+      "link": "https://www.myjoyonline.com/oyster-agribusiness-unveils-borehole-project-at-dabaah-in-bono-east-region/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T12:52:00.000Z",
+      "summary": "Oyster Agribusiness has unveiled a borehole at Dabaah in the Bono East Region as part of its 2026 Corporate Social Responsibility (CSR) initiative aimed at improving livelihoods and…"
+    },
+    {
       "title": "Prudential Bank appoints Olalekan Balogun as Managing Director/CEO",
       "link": "https://www.myjoyonline.com/prudential-bank-appoints-olalekan-balogun-as-managing-director-ceo/",
       "source": "MyJoyOnline",
@@ -90,6 +279,13 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-14T12:26:00.000Z",
       "summary": "MoMAG warns of nationwide strike as mobile money agents prepare to ration customer transactions from December 18 over reduced BoG limits."
+    },
+    {
+      "title": "Old Mutual Ghana donates free annual life insurance to Myra Immaculata Childhood School teachers",
+      "link": "https://www.myjoyonline.com/old-mutual-ghana-donates-free-annual-life-insurance-to-myra-immaculata-childhood-school-teachers/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-14T12:11:00.000Z",
+      "summary": "Old Mutual Ghana has extended complimentary group life insurance cover to teaching and non-teaching staff of Myra Immaculata Early Childhood Development School, reinforcing its commitment…"
     },
     {
       "title": "Star Oil welcomes Wanderlust Ghana team after 7,800km African expedition",
@@ -874,202 +1070,6 @@ window.GDC_NEWS = {
       "source": "Ghana Business News",
       "published": "2026-12-11T06:53:18.000Z",
       "summary": "Parliament has directed the Minister of Communication, Digital Technology and Innovations, Mr Samuel Nartey George, to brief the House on the nationwide telecommunications network…"
-    },
-    {
-      "title": "Experts call for green finance access for local businesses",
-      "link": "https://www.ghanabusinessnews.com/2026/12/11/experts-call-for-green-finance-access-for-local-businesses/",
-      "source": "Ghana Business News",
-      "published": "2026-12-11T06:45:38.000Z",
-      "summary": "Experts have warned that inadequate financing could exclude local businesses from Africa's green transition, calling for targeted support to help them scale sustainable enterprises."
-    },
-    {
-      "title": "Access Bank launches $100m green lending programme to finance clean energy investments",
-      "link": "https://www.ghanabusinessnews.com/2026/12/11/access-bank-launches-100m-green-lending-programme-to-finance-clean-energy-investments/",
-      "source": "Ghana Business News",
-      "published": "2026-12-11T06:41:33.000Z",
-      "summary": "Access Bank Ghana PLC has introduced a $100 million green lending programme to support investments in electric mobility, solar energy, and cleaner production methods across industry…"
-    },
-    {
-      "title": "Ghana Parliament approves GH¢41.72b for education in 2027 budget",
-      "link": "https://www.ghanabusinessnews.com/2026/12/11/ghana-parliament-approves-gh%c2%a241-72b-for-education-in-2027-budget/",
-      "source": "Ghana Business News",
-      "published": "2026-12-11T06:31:02.000Z",
-      "summary": "Parliament has approved GH¢41.72 billion for the Ministry of Education for the 2027 financial year to support ongoing reforms, infrastructure expansion and key interventions in the…"
-    },
-    {
-      "title": "Instead of Fighting Over China Malls, Ghanaians Should Invest in Them – The Future of Retail is Malls",
-      "link": "https://thehighstreetjournal.com/instead-of-fighting-over-china-malls-ghanaians-should-invest-in-them-the-future-of-retail-is-malls/",
-      "source": "The High Street Journal",
-      "published": "2026-12-11T05:05:00.000Z",
-      "summary": "Ghanaian traders, particularly GUTA members, should shift from opposing Chinese-owned malls to mobilising domestic capital to build Ghanaian-owned shopping centres, creating convenient…"
-    },
-    {
-      "title": "Ghana Offers New Economic Partnership as Burkina Faso Reconsiders Regional Ties",
-      "link": "https://thehighstreetjournal.com/ghana-offers-new-economic-partnership-as-burkina-faso-reconsiders-regional-ties/",
-      "source": "The High Street Journal",
-      "published": "2026-12-11T05:03:00.000Z",
-      "summary": "Ghana offers itself as a key trade and economic partner to Burkina Faso, with expanded access to ports, energy, and regional markets."
-    },
-    {
-      "title": "$500M in Investment, Over 200K Jobs to be Created: Spiro’s Bold Plan for Ghana’s Green Transition in 2027",
-      "link": "https://thehighstreetjournal.com/500m-in-investment-over-200k-jobs-to-be-created-spiros-bold-plan-for-ghanas-green-transition-in-2027/",
-      "source": "The High Street Journal",
-      "published": "2026-12-11T05:02:00.000Z",
-      "summary": "Spiro plans a $500 million investment in Ghana’s electric mobility sector, deploying 25,000 additional motorbikes, 90 battery-swap stations and expanding local manufacturing, with ambitions…"
-    },
-    {
-      "title": "Gold Fields Ghana Foundation Transfers GH¢8.67m to Complement Damang’s 14-Year-Old Legacy Fund",
-      "link": "https://thehighstreetjournal.com/gold-fields-ghana-foundation-transfers-gh%c2%a28-67m-to-complement-damangs-14-year-old-legacy-fund/",
-      "source": "The High Street Journal",
-      "published": "2026-12-11T05:01:00.000Z",
-      "summary": "Gold Fields Ghana Foundation transfers GH¢8.67 million to complement its GH¢9.78 million legacy fund, supporting community development and sustaining existing projects"
-    },
-    {
-      "title": "Newmont Invests GH¢1.7m in AI Laboratories to Expand Digital Skills in Mining Communities",
-      "link": "https://thehighstreetjournal.com/newmont-invests-gh%c2%a21-7m-in-ai-laboratories-to-expand-digital-skills-in-mining-communities/",
-      "source": "The High Street Journal",
-      "published": "2026-12-11T05:00:00.000Z",
-      "summary": "Newmont has invested GH¢1.7 million in six AI laboratories across Ashanti and Ahafo to equip students in mining communities with robotics and digital skills."
-    },
-    {
-      "title": "Surging Imports Widen Ghana’s Real Trade Gap Despite Export Growth",
-      "link": "https://thehighstreetjournal.com/surging-imports-widen-ghanas-real-trade-gap-despite-export-growth/",
-      "source": "The High Street Journal",
-      "published": "2026-12-11T05:00:00.000Z",
-      "summary": "Exports rebounded strongly in the third quarter, but faster import growth widened the real trade deficit to GH¢5.41 billion, dragging down overall economic growth."
-    },
-    {
-      "title": "GSS targets more accurate picture of Ghana’s economy through rebasing",
-      "link": "https://www.myjoyonline.com/gss-targets-more-accurate-picture-of-ghanas-economy-through-rebasing/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-11T04:40:00.000Z",
-      "summary": "The Ghana Statistical Service (GSS) is undertaking a comprehensive rebasing of the country’s Gross Domestic Product (GDP) to provide a more accurate picture of the size and structure of the…"
-    },
-    {
-      "title": "Sectors driving Ghana’s economic growth employ relatively few people – GSS",
-      "link": "https://www.myjoyonline.com/sectors-driving-ghanas-economic-growth-employ-relatively-few-people-gss/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-11T03:55:00.000Z",
-      "summary": "The Ghana Statistical Service (GSS) says the sectors driving Ghana’s economic growth employ relatively few people, explaining why many Ghanaians are yet to feel the impact of the country’s…"
-    },
-    {
-      "title": "Fishing, hospitality struggle despite strong economic growth – GSS",
-      "link": "https://www.myjoyonline.com/fishing-hospitality-struggle-despite-strong-economic-growth-gss/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-11T03:34:00.000Z",
-      "summary": "Ghana’s strong economic growth is masking significant difficulties in some sectors where many Ghanaians earn their livelihoods, Deputy Government Statistician Francis Mensah has revealed."
-    },
-    {
-      "title": "GSS explains why Ghanaians are not feeling the economic growth",
-      "link": "https://www.myjoyonline.com/gss-explains-why-ghanaians-are-not-feeling-the-economic-growth/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-11T02:43:00.000Z",
-      "summary": "The Ghana Statistical Service (GSS) has explained why the country's strong economic growth figures are not translating into improved living conditions for many Ghanaians."
-    },
-    {
-      "title": "Ghanaians justified in questioning impact of economic growth – Deputy Government Statistician",
-      "link": "https://www.myjoyonline.com/ghanaians-justified-in-questioning-impact-of-economic-growth-deputy-government-statistician/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-11T02:21:00.000Z",
-      "summary": "Deputy Government Statistician Francis Mensah says Ghanaians are justified in questioning the impact of the country's economic growth on their livelihoods, particularly when the expansion…"
-    },
-    {
-      "title": "Savannah Region gets new Minerals Commission office complex as government unveils major mining reforms",
-      "link": "https://www.myjoyonline.com/savannah-region-gets-new-minerals-commission-office-complex-as-government-unveils-major-mining-reforms/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-11T02:02:00.000Z",
-      "summary": "The Minister for Lands and Natural Resources, Emmanuel Armah-Kofi Buah, has commissioned a newly constructed Minerals Commission regional office complex in Bole in the Savannah Region, in a…"
-    },
-    {
-      "title": "Goal Mapping Africa Leadership Summit 2027 to equip African leaders to unlock human potential",
-      "link": "https://www.myjoyonline.com/goal-mapping-africa-leadership-summit-2027-to-equip-african-leaders-to-unlock-human-potential/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-11T01:27:44.000Z",
-      "summary": "The Association of Ghana Industries (AGI) has called on small and medium-sized enterprises (SMEs) to embrace proper planning, goal setting and accountability as essential tools for business…"
-    },
-    {
-      "title": "‘GDP is not about jobs’ – Deputy Government Statistician",
-      "link": "https://www.myjoyonline.com/gdp-is-not-about-jobs-deputy-government-statistician/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T23:32:00.000Z",
-      "summary": "Deputy Government Statistician Francis Bright Mensah has defended Ghana’s economic growth figures, explaining that an expansion in Gross Domestic Product (GDP) does not necessarily…"
-    },
-    {
-      "title": "Economic growth alone is no guarantee of job creation – Deputy Government Statistician",
-      "link": "https://www.myjoyonline.com/economic-growth-alone-is-no-guarantee-of-job-creation-deputy-government-statistician/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T22:57:00.000Z",
-      "summary": "Deputy Government Statistician Francis Mensah says Ghana’s economic growth figures do not necessarily translate into job creation or improved livelihoods for ordinary Ghanaians."
-    },
-    {
-      "title": "GSS explains why strong economic growth may not mean more jobs",
-      "link": "https://www.myjoyonline.com/gss-explains-why-strong-economic-growth-may-not-mean-more-jobs/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T22:35:00.000Z",
-      "summary": "The Ghana Statistical Service (GSS) has explained why strong economic growth figures may not necessarily translate into more jobs, higher incomes and improved living conditions for ordinary…"
-    },
-    {
-      "title": "Prof Azila-Gbettor proposes policy reforms to sustain family-owned businesses",
-      "link": "https://www.myjoyonline.com/prof-azila-gbettor-proposes-policy-reforms-to-sustain-family-owned-businesses/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T22:23:00.000Z",
-      "summary": "The Dean of the Ho Technical University Business School, Prof. Maxwell Edem Azila-Gbettor, is calling for policy reforms to strengthen the governance of family-owned businesses and secure…"
-    },
-    {
-      "title": "Attijariwafa Bank’s 55.22% stake purchase triggers takeover offer for Société Générale Ghana shareholders",
-      "link": "https://www.myjoyonline.com/attijariwafa-banks-55-22-stake-purchase-triggers-takeover-offer-for-societe-generale-ghana-shareholders/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T20:43:08.000Z",
-      "summary": "Attijariwafa Bank (AWB) has announced plans to acquire a 55.22% stake in Société Générale Ghana PLC (SGG) from SG Financial Services Holding, a transaction that will trigger a mandatory…"
-    },
-    {
-      "title": "Euroworld Projects wins Real Estate/Construction Company of the Year at Ghana Business Awards 2026",
-      "link": "https://www.myjoyonline.com/euroworld-projects-wins-real-estate-construction-company-of-the-year-at-ghana-business-awards-2026/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T18:48:41.000Z",
-      "summary": "Euroworld Projects Limited has been named Real Estate/Construction Company of the Year at the 2026 Ghana Business Awards in recognition of its contribution to Ghana’s property development…"
-    },
-    {
-      "title": "Africa’s Green Transition Must Deliver Jobs, Reliable Power and Industrial Growth – Ashigbey",
-      "link": "https://thehighstreetjournal.com/africas-green-transition-must-deliver-jobs-energy-access-and-local-industrial-growth/",
-      "source": "The High Street Journal",
-      "published": "2026-12-10T18:00:00.000Z",
-      "summary": "Africa must align its green transition with energy access, industrialisation and decent employment, while strengthening local mineral processing, technical skills and affordable financing…"
-    },
-    {
-      "title": "“Too little, too late”: Cocoa buyers say COCOBOD’s GH¢3.2bn not enough to clear GH¢8.6bn arrears",
-      "link": "https://www.myjoyonline.com/too-little-too-late-cocoa-buyers-say-cocobods-gh%c2%a23-2bn-not-enough-to-clear-gh%c2%a28-6bn-arrears/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T17:53:06.000Z",
-      "summary": "Ghana's cocoa buyers and marketers say government's GH¢3.2 billion payment to clear part of what the Ghana Cocoa Board (COCOBOD) owes them is \"too little, too late\". Chief Executive of the…"
-    },
-    {
-      "title": "Number of advertised jobs rises by 22% year-on-year as of September 2026",
-      "link": "https://www.myjoyonline.com/number-of-advertised-jobs-rises-by-22-year-on-year-as-of-september-2026/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T17:03:35.000Z",
-      "summary": "In total, 3,456 job adverts were recorded in September 2026, compared with 2,831 for the same period in 2025."
-    },
-    {
-      "title": "JoyNews Republic Bank Habitat Fair 2026 opens tomorrow with over 85 exhibitors showcasing housing solutions",
-      "link": "https://www.myjoyonline.com/joynews-republic-bank-habitat-fair-2026-opens-friday-with-over-85-exhibitors-showcasing-housing-solutions/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T17:01:48.000Z",
-      "summary": "The 2026 JoyNews Republic Bank Habitat Fair is set to begin on Friday, December 11, at the forecourt of the State House in Accra, with more than 85 exhibitors expected to showcase products…"
-    },
-    {
-      "title": "Passenger arrivals at airport increased by 41% year-on-year in nine months of 2026",
-      "link": "https://www.myjoyonline.com/passenger-arrivals-increased-by-41-year-on-year-in-nine-months-of-2026/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T16:53:25.000Z",
-      "summary": "According to the November 2026 Monetary Policy Report, on a month-on-month basis, however, passenger arrivals declined by 6.1% in September 2026, compared with the 154,079 arrivals recorded…"
-    },
-    {
-      "title": "Real sector economy surges as consumer spending, retail sales, manufacturing activities grow",
-      "link": "https://www.myjoyonline.com/real-sector-economy-surges-as-consumer-spending-retail-sales-manufacturing-activities-grow/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-10T16:45:30.000Z",
-      "summary": "According to the November 2026 Monetary Policy report, domestic VAT collections in September 2026 increased by 24.7% year-on-year to GH¢2.040 billion, up from GH¢1.635 billion in September…"
     }
   ]
 };
