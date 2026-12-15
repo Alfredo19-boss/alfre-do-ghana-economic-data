@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-15T12:27:33.443Z",
+  "updated": "2026-12-15T12:32:32.990Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Fresh Twist in Skytrain Trial as Victoria Barth Returns to Represent Asamoah; New Application Delays Testimony",
+      "link": "https://thehighstreetjournal.com/fresh-twist-in-skytrain-trial-as-victoria-barth-returns-to-represent-asamoah-new-application-delays-testimony/",
+      "source": "The High Street Journal",
+      "published": "2026-12-15T12:28:28.000Z",
+      "summary": "Mrs Barth’s return comes after Asamoah engaged a new lawyer, Kwabena Adu Kusi Esq., who appeared in court on December 8 and secured an adjournment to enable him to take instructions and…"
+    },
     {
       "title": "Volta Economic Corridor Positions Akosombo as Investment Hub for Logistics, Agriculture and Tourism",
       "link": "https://thehighstreetjournal.com/volta-economic-corridor-positions-akosombo-as-investment-hub-for-logistics-agriculture-and-tourism/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-11T13:24:00.000Z",
       "summary": "Experts warn that financing gaps could sideline African businesses from the green economy, urging targeted credit, technical support and investment partnerships to help local enterprises…"
-    },
-    {
-      "title": "MTN Pledges Stronger Network Resilience After December 9 Disruption, Announces $1.1bn Investment",
-      "link": "https://thehighstreetjournal.com/mtn-pledges-stronger-network-resilience-after-december-9-disruption-announces-1-1bn-investment/",
-      "source": "The High Street Journal",
-      "published": "2026-12-11T12:36:00.000Z",
-      "summary": "MTN Ghana has apologised for its December 9 network disruption and pledged stronger systems, while advancing a US$1.1 billion investment programme to expand coverage and improve…"
     }
   ]
 };

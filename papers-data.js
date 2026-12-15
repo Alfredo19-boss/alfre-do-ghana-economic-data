@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-15T12:27:34.985Z",
+  "updated": "2026-12-15T12:32:34.206Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "GPRTU opposes proposed April 2027 ban on imported right-hand-drive converted vehicles",
+      "link": "https://www.myjoyonline.com/gprtu-opposes-proposed-april-2027-ban-on-imported-right-hand-drive-converted-vehicles/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T12:26:57.000Z",
+      "summary": "The Ghana Private Road Transport Union (GPRTU) has threatened to take further action if the government proceeds with plans to ban the importation of right-hand-drive converted vehicles into…",
+      "categories": [
+        "National",
+        "News",
+        "Government",
+        "GPRTU",
+        "proposed right-hand-drive vehicle ban"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Philip Nai: Are we slowly killing the spirit of the boy child?",
       "link": "https://www.myjoyonline.com/philip-nai-are-we-slowly-killing-the-spirit-of-the-boy-child/",
@@ -127,19 +142,6 @@ window.GDC_PAPERS = {
         "News",
         "MTN Ghana",
         "Network disruption"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Moses Kwesi Baiden credits Mfantsipim with shaping his ambition and confidence",
-      "link": "https://www.myjoyonline.com/moses-kwesi-baiden-credits-mfantsipim-with-shaping-his-ambition-and-confidence/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T11:51:25.000Z",
-      "summary": "Founder and Chief Executive Officer of Margins ID Group, Moses Kwesi Baiden, has credited Mfantsipim School with shaping his ambition, discipline and confidence to achieve greatness.",
-      "categories": [
-        "National",
-        "Mfantsipim",
-        "Moses Kwesi Baiden"
       ],
       "site": "https://www.myjoyonline.com/"
     },
