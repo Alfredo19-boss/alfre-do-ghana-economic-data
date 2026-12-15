@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-15T08:48:04.006Z",
+  "updated": "2026-12-15T08:58:04.770Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,55 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ampem Darkoa thrash Prisons Ladies",
+      "link": "https://ghanaiantimes.com.gh/ampem-darkoa-thrash-prisons-ladies/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-15T08:56:27.000Z",
+      "summary": "The Northern Derby between FC Savannah and Tamale Super Ladies ended in a 1-1 draw at the Gusheigu Astro Turf, while defending champions, Ampem Darkoa Ladies, recorded a convincing 3-0 win…",
+      "categories": [
+        "Sports"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Legacy Rise Promotions, Kofi Abbrey headline 51st SWAG Awards honours",
+      "link": "https://ghanaiantimes.com.gh/legacy-rise-promotions-kofi-abbrey-headline-51st-swag-awards-honours/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-15T08:55:06.000Z",
+      "summary": "Boxing syndicate, Legacy Rise Promotions, and a former Black Stars winger, Winsor Kofi Abbrey, would be among the new faces to mount the podium to receive special awards at Friday’s 51st…",
+      "categories": [
+        "Sports"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "One dead, four injured in Akooko road crash",
+      "link": "https://www.myjoyonline.com/one-dead-four-injured-in-akooko-road-crash/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T08:49:11.000Z",
+      "summary": "One person has died and four others have sustained injuries following a collision between two vehicles at Akooko.",
+      "categories": [
+        "News",
+        "Regional",
+        "Akooko"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "NPA to incorporate six-month inspections into existing tanker safety regime",
+      "link": "https://www.myjoyonline.com/npa-to-incorporate-six-month-inspections-into-existing-tanker-safety-regime/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T08:47:10.000Z",
+      "summary": "The National Petroleum Authority (NPA) says it will incorporate President John Dramani Mahama's directive for mandatory six-month inspections of petroleum tankers into its existing safety…",
+      "categories": [
+        "National",
+        "6 months inspection",
+        "NPA",
+        "Petroleum transport safety regime"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Pochettino: United ‘good enough’ to avoid relegation",
       "link": "https://ghanaiantimes.com.gh/pochettino-united-good-enough-to-avoid-relegation/",
@@ -141,29 +190,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Shipping companies unfairly blamed for the high cost of doing business – SOAAG",
-      "link": "https://ghanaiantimes.com.gh/shipping-companies-unfairly-blamed-for-the-high-cost-of-doing-business-soaag/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-15T08:19:03.000Z",
-      "summary": "The Shipowners and Agents Association of Ghana (SOAAG) has defended shipping lines against criticisms over their local charges, insisting that the fees reflect operational costs and should…",
-      "categories": [
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Churches urged to tackle youth unemployment",
-      "link": "https://ghanaiantimes.com.gh/churches-urged-to-tackle-youth-unemployment/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-15T08:16:06.000Z",
-      "summary": "Church leaders must go beyond preaching the gospel to equip unemployed young people with employable skills and economic opportunities to enable them to become self-reliant, the Founder and…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
       "title": "Driver spent about 40 minutes trying to detach leaking tanker before Jema explosion – NPA CEO",
       "link": "https://www.myjoyonline.com/driver-spent-about-40-minutes-trying-to-detach-leaking-tanker-before-jema-explosion-npa-ceo/",
       "source": "MyJoyOnline",
@@ -203,36 +229,6 @@ window.GDC_PAPERS = {
         "Explosion",
         "NPA",
         "tanker"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Republic Bank offers single-digit mortgage rates to make homeownership more accessible",
-      "link": "https://www.myjoyonline.com/republic-bank-offers-single-digit-mortgage-rates-to-make-homeownership-more-accessible/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T07:50:00.000Z",
-      "summary": "Republic Bank's Head of Mortgage Banking, Dan Adjetey Morhenu, says the bank is making home financing more accessible through reduced borrowing costs, encouraging prospective homeowners to…",
-      "categories": [
-        "Banking and Finance",
-        "HP News 2",
-        "National",
-        "2026 Republic Bank–JoyNews Habitat Fair",
-        "mortgage rates",
-        "Republic Bank"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Luckiest Africa donates assorted items to three security agencies ahead of festive season",
-      "link": "https://www.myjoyonline.com/luckiest-africa-donates-assorted-items-to-three-security-agencies-ahead-of-festive-season/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T07:47:19.000Z",
-      "summary": "Luckiest Africa has donated assorted items to the Ghana Police Service, Ghana National Fire Service and Ghana Prisons Service in recognition of their role in maintaining law and order and…",
-      "categories": [
-        "Events",
-        "Donation",
-        "Ghana Police Service",
-        "Luckiest africa"
       ],
       "site": "https://www.myjoyonline.com/"
     },
