@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-15T10:57:32.629Z",
+  "updated": "2026-12-15T11:02:32.595Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,20 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Volta Economic Corridor Positions Akosombo as Investment Hub for Logistics, Agriculture and Tourism",
+      "link": "https://thehighstreetjournal.com/volta-economic-corridor-positions-akosombo-as-investment-hub-for-logistics-agriculture-and-tourism/",
+      "source": "The High Street Journal",
+      "published": "2026-12-15T10:59:55.000Z",
+      "summary": "The Volta Economic Corridor could unlock private investment in logistics, agriculture, fisheries and tourism, positioning Asuogyaman as a regional economic hub through improved…"
+    },
+    {
+      "title": "Freight Forwarders support directive to decouple shipping line release from cargo clearance",
+      "link": "https://www.myjoyonline.com/freight-forwarders-support-directive-to-decouple-shipping-line-release-from-cargo-clearance/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T10:57:08.000Z",
+      "summary": "The Council of Freight Forwarder Associations (CoFFA) has thrown its weight behind the Ministry of Finance’s directive to decouple shipping line release from cargo clearance processes at…"
+    },
     {
       "title": "Ghana’s oil palm expansion policy targets 100,000 hectares and 250,000 jobs by 2032",
       "link": "https://www.myjoyonline.com/ghanas-oil-palm-expansion-policy-targets-100000-hectares-and-250000-jobs-by-2032/",
@@ -1056,20 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-11T12:36:00.000Z",
       "summary": "MTN Ghana has apologised for its December 9 network disruption and pledged stronger systems, while advancing a US$1.1 billion investment programme to expand coverage and improve…"
-    },
-    {
-      "title": "Access Bank Commits $100m to Green Financing for EVs, Solar and Industry",
-      "link": "https://thehighstreetjournal.com/access-bank-commits-100m-to-green-financing-for-evs-solar-and-industry/",
-      "source": "The High Street Journal",
-      "published": "2026-12-11T12:12:00.000Z",
-      "summary": "Access Bank Ghana PLC has committed $100 million to financing investments in electric mobility, solar energy and cleaner industrial production, positioning the bank to tap into growing…"
-    },
-    {
-      "title": "Ghana’s EV Revolution: How Spiro Ghana is Innovatively Powering the Country’s Green Transition",
-      "link": "https://thehighstreetjournal.com/ghanas-ev-revolution-how-spiro-ghana-is-innovatively-powering-the-countrys-green-transition/",
-      "source": "The High Street Journal",
-      "published": "2026-12-11T10:42:29.000Z",
-      "summary": "Spiro Ghana is advancing clean mobility through innovative electric motorbikes, battery-swapping infrastructure, solar-powered stations and smart safety technology, while providing…"
     }
   ]
 };

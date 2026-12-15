@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-15T10:57:33.925Z",
+  "updated": "2026-12-15T11:02:34.019Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,49 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "South Africa’s top court strikes down rape law in landmark ruling on consent",
+      "link": "https://www.myjoyonline.com/south-africas-top-court-strikes-down-rape-law-in-landmark-ruling-on-consent/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T10:57:25.000Z",
+      "summary": "South Africa’s highest court has declared parts of the country’s sexual offences law unconstitutional in a landmark ruling on consent in rape cases. Delivering its judgement on Tuesday, the…",
+      "categories": [
+        "Africa",
+        "rape law",
+        "South Africa"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Freight Forwarders support directive to decouple shipping line release from cargo clearance",
+      "link": "https://www.myjoyonline.com/freight-forwarders-support-directive-to-decouple-shipping-line-release-from-cargo-clearance/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T10:57:08.000Z",
+      "summary": "The Council of Freight Forwarder Associations (CoFFA) has thrown its weight behind the Ministry of Finance’s directive to decouple shipping line release from cargo clearance processes at…",
+      "categories": [
+        "Business",
+        "HP Business 1",
+        "Transport",
+        "CoFFA",
+        "Freight Forwarders",
+        "Mr. Stephen Ajokatcher"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ghana-Hungary scholarship agreement not cancelled; renewal talks ongoing – Scholarships Authority",
+      "link": "https://www.myjoyonline.com/ghana-hungary-scholarship-agreement-not-cancelled-renewal-talks-ongoing-scholarships-authority/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T10:54:01.000Z",
+      "summary": "The Ghana Scholarships Authority has dismissed reports that Hungary has cancelled its scholarship arrangement with Ghana, assuring prospective applicants, students and parents that…",
+      "categories": [
+        "Education",
+        "National",
+        "Ghana Scholarships Authority",
+        "Ghana-Hungary scholarship"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Trump says ‘it takes two to tango’ to end war in Ukraine after Putin addresses G20",
       "link": "https://www.myjoyonline.com/trump-says-it-takes-two-to-tango-to-end-war-in-ukraine-after-putin-addresses-g20/",
@@ -42,6 +85,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-15T10:52:30.000Z",
       "summary": "The Japan-Ghana Exporters Association (JGEA) has appealed to the government to reconsider plans for the complete banning of the importation right-hand-steering vehicles and rather implement…",
       "categories": [
+        "HP News 3",
         "National",
         "Ghana",
         "right-hand-steering vehicle"
@@ -69,6 +113,7 @@ window.GDC_PAPERS = {
       "summary": "The government is pursuing an ambitious oil palm expansion programme to position Ghana as a competitive producer capable of meeting domestic demand and supplying the wider West African…",
       "categories": [
         "Agribusiness",
+        "HP News 6",
         "National",
         "Oil",
         "West African"
@@ -86,48 +131,6 @@ window.GDC_PAPERS = {
         "Bolgatanga",
         "Fire",
         "Tindonmologo"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Telecom operators bear cost of relocating fibre affected by road projects – Chamber CEO",
-      "link": "https://www.myjoyonline.com/telecom-operators-bear-cost-of-relocating-fibre-affected-by-road-projects-chamber-ceo/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T10:29:04.000Z",
-      "summary": "Telecommunications operators in Ghana bear the cost of relocating their fibre-optic infrastructure when road construction projects affect their installations, the Chief Executive Officer of…",
-      "categories": [
-        "National",
-        "fibre cuts",
-        "Road Construction",
-        "telecom operators"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Man arrested for sleeping on railway tracks at Tulaku",
-      "link": "https://www.myjoyonline.com/man-arrested-for-sleeping-on-railway-tracks-at-tulaku/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T10:23:51.000Z",
-      "summary": "# Man arrested for sleeping on railway tracks at Tulaku A man has been arrested after he was found sleeping on railway tracks at Tulaku in the Greater Accra Region, prompting renewed…",
-      "categories": [
-        "National",
-        "Railway",
-        "Tulaku"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "‘This is the time’ – Laryea Kingston backs himself for Black Stars job",
-      "link": "https://www.myjoyonline.com/this-is-the-time-laryea-kingston-backs-himself-for-black-stars-job/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T10:20:34.000Z",
-      "summary": "The coaching position has been vacant since the departure of Carlos Queiroz in October, with Kim Lars Björkegren stepping in on an interim basis for November’s Africa Cup of Nations (AFCON)…",
-      "categories": [
-        "Football",
-        "HP Sports 1",
-        "National",
-        "Black Stars",
-        "Laryea Kingston"
       ],
       "site": "https://www.myjoyonline.com/"
     },
