@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-15T12:32:34.206Z",
+  "updated": "2026-12-15T12:42:35.366Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,34 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ghana Embassy steps in as four nationals spend up to 13 months in US detention",
+      "link": "https://www.myjoyonline.com/ghana-embassy-steps-in-as-four-nationals-spend-up-to-13-months-in-us-detention/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T12:37:26.000Z",
+      "summary": "Four Ghanaian nationals who have lived in the United States for periods ranging from seven to 24 years are being held in US immigration detention, with their immigration cases still pending.",
+      "categories": [
+        "National",
+        "Ghana Embassy",
+        "intervene",
+        "US detention"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Mahama pledges $1m to Africa CDC’s West Africa centre, urges ECOWAS-AES health cooperation",
+      "link": "https://www.myjoyonline.com/mahama-pledges-1m-to-africa-cdcs-west-africa-centre-urges-ecowas-aes-health-cooperation/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T12:35:37.000Z",
+      "summary": "President John Dramani Mahama has pledged $1 million on behalf of Ghana to support the operations of the Africa Centres for Disease Control and Prevention (Africa CDC)'s Western Africa…",
+      "categories": [
+        "News",
+        "ECOWAS-AES",
+        "Mahama",
+        "West African"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "GPRTU opposes proposed April 2027 ban on imported right-hand-drive converted vehicles",
       "link": "https://www.myjoyonline.com/gprtu-opposes-proposed-april-2027-ban-on-imported-right-hand-drive-converted-vehicles/",
@@ -108,19 +136,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "US star Dionne Warwick, 86, announces retirement from performing",
-      "link": "https://www.myjoyonline.com/us-star-dionne-warwick-86-announces-retirement-from-performing/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T12:00:02.000Z",
-      "summary": "US singer Dionne Warwick has announced her retirement from performing after 66 years.",
-      "categories": [
-        "International",
-        "Dionne Warwick",
-        "US"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "VIDEO: Intoxicated man found asleep on train tracks at Tulaku",
       "link": "https://www.graphic.com.gh/news/general-news/video-intoxicated-man-found-asleep-on-train-tracks-at-tulaku.html",
       "source": "Daily Graphic",
@@ -130,20 +145,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "MTN Ghana announces plans to compensate customers affected by December 9 network disruption",
-      "link": "https://www.myjoyonline.com/mtn-ghana-announces-plans-to-compensate-customers-affected-by-december-9-network-disruption/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T11:56:59.000Z",
-      "summary": "MTN Ghana says it will provide relief to customers affected by the network disruption recorded on December 9, 2026, in line with a directive issued by the National Communications Authority…",
-      "categories": [
-        "National",
-        "News",
-        "MTN Ghana",
-        "Network disruption"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Iranian Foreign Minister Abbas Araghchi arrives in Accra for bilateral talks",
