@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-15T13:27:36.354Z",
+  "updated": "2026-12-15T13:37:36.439Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,32 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Sky Train trial: Solomon Asamoah re-engages former lawyer, files fresh application to halt testimony",
+      "link": "https://www.myjoyonline.com/sky-train-trial-solomon-asamoah-re-engages-former-lawyer-files-fresh-application-to-halt-testimony/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T13:31:23.000Z",
+      "summary": "Former Chief Executive Officer of the Ghana Infrastructure Investment Fund (GIIF), Solomon Asamoah, has re-engaged his former lawyer, Victoria Barth, and filed another application seeking…",
+      "categories": [
+        "National",
+        "Sky train",
+        "Solomon Asamoah"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Abetifi Presbyterian College moves to accelerate digital transformation as Principal unveils technology agenda",
+      "link": "https://www.myjoyonline.com/abetifi-presbyterian-college-moves-to-accelerate-digital-transformation-as-principal-unveils-technology-agenda/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T13:30:24.000Z",
+      "summary": "Abetifi Presbyterian College of Education is stepping up efforts to integrate technology into teaching, learning and institutional administration, with its new Principal, Professor Richard…",
+      "categories": [
+        "Education",
+        "National",
+        "Abetifi Presbyterian College"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Fix land administration and court delays to attract investment – Sam Jonah",
       "link": "https://www.myjoyonline.com/fix-land-administration-and-court-delays-to-attract-investment-sam-jonah/",
@@ -129,34 +155,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Black Star Experience edition of Christmas in Chorkor launches today",
-      "link": "https://www.myjoyonline.com/black-star-experience-edition-of-christmas-in-chorkor-launches-today/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T12:45:38.000Z",
-      "summary": "The Black Star Experience edition of Christmas in Chorkor officially launches today, Tuesday, 15 December 2026, at Chorkor Lantemaamli, with activities beginning at 6:00 p.m.",
-      "categories": [
-        "Events",
-        "HP Entertainment 1",
-        "Black Star Experience",
-        "Christmas in Chorkor"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "‘I didn’t hesitate after Nice interest’ – Alidu Seidu",
-      "link": "https://www.myjoyonline.com/i-didnt-hesitate-after-nice-interest-alidu-seidu/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T12:44:51.000Z",
-      "summary": "The 26-year-old sealed a season-long deal to Nice in the summer, allowing him to continue in the French league for another campaign.",
-      "categories": [
-        "Football",
-        "alidu seidu",
-        "OGC Nice",
-        "Rennes"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "VIDEO: Intoxicated man found asleep on train tracks at Tulaku",

@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-15T13:27:34.950Z",
+  "updated": "2026-12-15T13:37:34.809Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Sam Jonah calls for Presidential Transition Act review and reforms to state-owned enterprises",
+      "link": "https://www.myjoyonline.com/sam-jonah-calls-for-presidential-transition-act-review-and-reforms-to-state-owned-enterprises/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T13:34:25.000Z",
+      "summary": "Business leader Sir Sam Jonah has called for a review of the Presidential Transition Act, arguing that frequent changes to boards of state-owned enterprises are exposing the institutions to…"
+    },
     {
       "title": "Fix land administration and court delays to attract investment – Sam Jonah",
       "link": "https://www.myjoyonline.com/fix-land-administration-and-court-delays-to-attract-investment-sam-jonah/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-11T14:07:27.000Z",
       "summary": "Reach for Change Ghana, in partnership with Impact Hub Accra and WAN-Hive Ghana, has officially launched the Pluralistic Civil Society: Building Women-led Social Enterprises for Local…"
-    },
-    {
-      "title": "ACCA Summit 2026 to spotlight AI, digital skills and professional development",
-      "link": "https://www.myjoyonline.com/acca-summit-2026-to-spotlight-ai-digital-skills-and-professional-development/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-11T14:04:01.000Z",
-      "summary": "The Association of Chartered Certified Accountants (ACCA) Ghana will on Saturday, December 12, 2026, host a summit bringing together accounting professionals, employers, students and…"
     }
   ]
 };
