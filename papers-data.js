@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-15T08:18:05.159Z",
+  "updated": "2026-12-15T08:28:04.769Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,53 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Petrosol wins 3 awards at Ghana Oil, Gas Awards",
+      "link": "https://ghanaiantimes.com.gh/petrosol-wins-3-awards-at-ghana-oil-gas-awards/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-15T08:24:35.000Z",
+      "summary": "PETROSOL Platinum Energy PLC has received three prestigious awards at the 13th edition of the Ghana Oil and Gas Awards held in Accra, in recognition of its contribution to Ghana’s energy…",
+      "categories": [
+        "Business"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Ga Community Bank PLC crosses GH¢200 million in assets",
+      "link": "https://ghanaiantimes.com.gh/ga-community-bank-plc-crosses-gh%c2%a2200-million-in-assets/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-15T08:21:03.000Z",
+      "summary": "The Ga Community Bank PLC has crossed the GH¢200 million mark in total assets for the first time, recording GH¢206.44 million in 2025, up from GH¢173.35 million the previous year. The…",
+      "categories": [
+        "Business"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "NPA warns Ghanaians against approaching leaking fuel tankers after Jema explosion",
+      "link": "https://www.myjoyonline.com/npa-warns-ghanaians-against-approaching-leaking-fuel-tankers-after-jema-explosion/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T08:20:43.000Z",
+      "summary": "The Chief Executive of the National Petroleum Authority (NPA), Edudzi Tamakloe, has warned the public against approaching leaking petroleum tankers to take photographs and videos, following…",
+      "categories": [
+        "National",
+        "Fuel tanker",
+        "Jema explosion",
+        "NPA"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Shipping companies unfairly blamed for the high cost of doing business – SOAAG",
+      "link": "https://ghanaiantimes.com.gh/shipping-companies-unfairly-blamed-for-the-high-cost-of-doing-business-soaag/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-15T08:19:03.000Z",
+      "summary": "The Shipowners and Agents Association of Ghana (SOAAG) has defended shipping lines against criticisms over their local charges, insisting that the fees reflect operational costs and should…",
+      "categories": [
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
       "title": "Churches urged to tackle youth unemployment",
       "link": "https://ghanaiantimes.com.gh/churches-urged-to-tackle-youth-unemployment/",
       "source": "Ghanaian Times",
@@ -31,6 +78,20 @@ window.GDC_PAPERS = {
         "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Driver spent about 40 minutes trying to detach leaking tanker before Jema explosion – NPA CEO",
+      "link": "https://www.myjoyonline.com/driver-spent-about-40-minutes-trying-to-detach-leaking-tanker-before-jema-explosion-npa-ceo/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T08:15:44.000Z",
+      "summary": "The Chief Executive of the National Petroleum Authority (NPA), Edudzi Tamakloe, says the driver of the LPG tanker involved in the deadly Jema explosion spent about 40 minutes attempting to…",
+      "categories": [
+        "National",
+        "Jema explosion",
+        "LPG tanker",
+        "NPA CEO"
+      ],
+      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Himan-Prestea Council invests GH¢250,000 in 10 UMaT graduates",
@@ -149,6 +210,17 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "Lands Minister Armah-Kofi Buah says govt has decentralised galamsey fight; Assemblies are now leading charge",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-govt-decentralises-galamsey-fight-assemblies-lead-charge-now-lands-minister.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-15T07:38:40.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
       "title": "Majority Leader defends GH¢4.9bn National Security budget",
       "link": "https://www.graphic.com.gh/news/general-news/ghana-news-majority-leader-defends-ghc4-9bn-national-security-budget.html",
       "source": "Daily Graphic",
@@ -158,41 +230,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Aftermath of tanker explosion at Jema: Pres orders 6-monthly safety checks for LPG tankers • GH¢1m support for victims",
-      "link": "https://ghanaiantimes.com.gh/aftermath-of-tanker-explosion-at-jema-pres-orders-6-monthly-safety-checks-for-lpg-tankers-gh%c2%a21m-support-for-victims/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-15T07:34:04.000Z",
-      "summary": "President John Dramani Mahama has ordered the National Petroleum Authority (NPA) to enforce mandatory safety inspections of vehicles transporting Liquefied Petroleum Gas (LPG) and other…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "GAF holds maiden end-of-year joint religious parade",
-      "link": "https://ghanaiantimes.com.gh/gaf-holds-maiden-end-of-year-joint-religious-parade/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-15T07:28:47.000Z",
-      "summary": "The Ghana Armed Forces (GAF) has held its maiden end-of-year joint religious parade to offer thanksgiving to God for His protection, guidance and provision for personnel and their families…",
-      "categories": [
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "More Aayalolo buses for Christmas festivities",
-      "link": "https://ghanaiantimes.com.gh/more-aayalolo-buses-for-christmas-festivities/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-15T07:25:10.000Z",
-      "summary": "The government has increased the number of Aayalolo buses operating on the contraflow system from 60 to 102, with extended operating hours to ease traffic congestion and improve public…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
     },
     {
       "title": "Bono takes lead in national rollout of SEAH policy as minister calls for zero tolerance for abuse",
@@ -206,34 +243,6 @@ window.GDC_PAPERS = {
         "exploitation",
         "SEAH",
         "Sexual"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "TCDA commissions Upper West office, hires 13 local youth for shea, cashew and mango production",
-      "link": "https://www.myjoyonline.com/tcda-commissions-upper-west-office-hires-13-local-youth-for-shea-cashew-and-mango-production/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T06:17:27.000Z",
-      "summary": "The Tree Crops Development Authority (TCDA) has officially commissioned its Upper West Regional Office in Wa to decentralise agricultural governance, enforce sector regulations and…",
-      "categories": [
-        "Agribusiness",
-        "Cashew",
-        "Shea",
-        "Tree"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Gov’t and partners roll out US$63m climate resilience project in northern Ghana",
-      "link": "https://www.myjoyonline.com/govt-and-partners-roll-out-us63m-climate-resilience-project-in-northern-ghana/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T06:08:24.000Z",
-      "summary": "The Government of Ghana and international development partners have officially launched a US$63 million climate resilience initiative in Jirapa to shield smallholder farmers across northern…",
-      "categories": [
-        "National",
-        "News",
-        "Ghana",
-        "Government"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -297,17 +306,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/president-mahama-visits-jema-explosion-victims-orders-nationwide-inspection-of-fuel-tankers-and-ghc1m-support.html",
       "source": "Daily Graphic",
       "published": "2026-12-14T15:19:19.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Court adjourns Adu-Boahene trial to December 17 to hear discontinuation application",
-      "link": "https://www.graphic.com.gh/news/general-news/court-adjourns-adu-boahene-trial-to-december-17-to-hear-discontinuation-application.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-14T14:27:57.000Z",
       "summary": "",
       "categories": [
         "General News"
