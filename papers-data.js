@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-15T10:48:04.527Z",
+  "updated": "2026-12-15T10:57:33.925Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,34 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Trump says ‘it takes two to tango’ to end war in Ukraine after Putin addresses G20",
+      "link": "https://www.myjoyonline.com/trump-says-it-takes-two-to-tango-to-end-war-in-ukraine-after-putin-addresses-g20/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T10:53:38.000Z",
+      "summary": "US President Donald Trump has said \"it takes two to tango\" to end the Ukraine war, pushing back against criticism of Russian President Vladimir Putin on the first day of the G20 summit.",
+      "categories": [
+        "International",
+        "G20",
+        "Putin",
+        "Trump",
+        "Ukraine"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Japan-Ghana Exporters Association proposes vehicle conversion centres as alternative to import ban",
+      "link": "https://www.myjoyonline.com/japan-ghana-exporters-association-proposes-vehicle-conversion-centres-as-alternative-to-import-ban/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T10:52:30.000Z",
+      "summary": "The Japan-Ghana Exporters Association (JGEA) has appealed to the government to reconsider plans for the complete banning of the importation right-hand-steering vehicles and rather implement…",
+      "categories": [
+        "National",
+        "Ghana",
+        "right-hand-steering vehicle"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "A schoolboy killed a girl, then was acquitted on grounds of insanity, now her mum is suing",
       "link": "https://www.myjoyonline.com/a-schoolboy-killed-a-girl-then-was-acquitted-on-grounds-of-insanity-now-her-mum-is-suing/",
@@ -100,34 +128,6 @@ window.GDC_PAPERS = {
         "National",
         "Black Stars",
         "Laryea Kingston"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Accra to Bradenton: IMG Academy Discovery Open starts in Accra",
-      "link": "https://www.myjoyonline.com/accra-to-bradenton-img-academy-discovery-open-starts-in-accra/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T10:20:17.000Z",
-      "summary": "The tournament runs through Friday, December 18, 2026.",
-      "categories": [
-        "Tennis",
-        "IMG Academy",
-        "iMG Discovery open"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Obuasi SHTS sanctions must deter concealment of sexual abuse – Gender advocate",
-      "link": "https://www.myjoyonline.com/obuasi-shts-sanctions-must-deter-concealment-of-sexual-abuse-gender-advocate/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T10:16:02.000Z",
-      "summary": "Energy Analyst Kwadwo Poku says Ghana is not showing enough outrage over cases of sexual abuse involving teachers and students, warning that the growing tolerance of such conduct risks…",
-      "categories": [
-        "National",
-        "News",
-        "Ghana not angry enough",
-        "Sexual abuse",
-        "Students"
       ],
       "site": "https://www.myjoyonline.com/"
     },
