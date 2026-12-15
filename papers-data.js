@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-15T10:18:04.719Z",
+  "updated": "2026-12-15T10:28:04.145Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,13 +21,73 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "‘This is the time’ – Laryea Kingston backs himself for Black Stars job",
+      "link": "https://www.myjoyonline.com/this-is-the-time-laryea-kingston-backs-himself-for-black-stars-job/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T10:20:34.000Z",
+      "summary": "The coaching position has been vacant since the departure of Carlos Queiroz in October, with Kim Lars Björkegren stepping in on an interim basis for November’s Africa Cup of Nations (AFCON)…",
+      "categories": [
+        "Football",
+        "HP Sports 1",
+        "National",
+        "Black Stars",
+        "Laryea Kingston"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Accra to Bradenton: IMG Academy Discovery Open starts in Accra",
+      "link": "https://www.myjoyonline.com/accra-to-bradenton-img-academy-discovery-open-starts-in-accra/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T10:20:17.000Z",
+      "summary": "The tournament runs through Friday, December 18, 2026.",
+      "categories": [
+        "Tennis",
+        "IMG Academy",
+        "iMG Discovery open"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Obuasi SHTS sanctions must deter concealment of sexual abuse – Gender advocate",
+      "link": "https://www.myjoyonline.com/obuasi-shts-sanctions-must-deter-concealment-of-sexual-abuse-gender-advocate/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T10:16:02.000Z",
+      "summary": "Energy Analyst Kwadwo Poku says Ghana is not showing enough outrage over cases of sexual abuse involving teachers and students, warning that the growing tolerance of such conduct risks…",
+      "categories": [
+        "National",
+        "News",
+        "Ghana not angry enough",
+        "Sexual abuse",
+        "Students"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Telecom Chamber says lack of notice from road contractors is exposing fibre-optic cables to damage",
+      "link": "https://www.myjoyonline.com/telecom-chamber-says-lack-of-notice-from-road-contractors-is-exposing-fibre-optic-cables-to-damage/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T10:14:07.000Z",
+      "summary": "The Ghana Digital and Telecoms Chamber says some road contractors begin mobilisation and construction activities without notifying telecommunications operators and other utility providers…",
+      "categories": [
+        "Telecom",
+        "fibre optic",
+        "Road Contractors",
+        "Telecom chamber"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Who is protecting our girls? The pain beyond sexual abuse",
       "link": "https://www.myjoyonline.com/who-is-protecting-our-girls-the-pain-beyond-sexual-abuse/",
       "source": "MyJoyOnline",
       "published": "2026-12-15T10:11:21.000Z",
       "summary": "The recent allegations of sexual abuse involving female students at a senior high school have troubled me deeply. Much of the public conversation has focused on what may have happened and…",
       "categories": [
-        "Opinion"
+        "Opinion",
+        "Pain",
+        "Sexual abuse",
+        "Trauma"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -72,38 +132,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "The Struggle for Reparations Is a Struggle for Liberation: Africa observes a moment of silence for the victims of colonialism and historical justice",
-      "link": "https://www.myjoyonline.com/the-struggle-for-reparations-is-a-struggle-for-liberation-africa-observes-a-moment-of-silence-for-the-victims-of-colonialism-and-historical-justice/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T10:01:38.000Z",
-      "summary": "Reparations for colonialism and slavery took centre stage on 14 December 2026 at the Continental Day of People's Action Against Colonialism in All Its Forms and Manifestations, initiated by…",
-      "categories": [
-        "Features",
-        "Africa",
-        "African-Americans",
-        "Colonialism",
-        "Reparations",
-        "slave trade",
-        "western influence"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "CoFFA backs new directive separating shipping line release from cargo clearance at Ghana’s ports",
-      "link": "https://www.myjoyonline.com/coffa-backs-new-directive-separating-shipping-line-release-from-cargo-clearance-at-ghanas-ports/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T09:54:41.000Z",
-      "summary": "The Council of Freight Forwarder Associations (CoFFA) says the separation of shipping line release from cargo clearance will help reduce delays, lower importers’ costs and ease congestion…",
-      "categories": [
-        "National",
-        "News",
-        "cargo clearance",
-        "cut port delays",
-        "Decoupling shipping line"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Iranian Foreign Minister Abbas Araghchi arrives in Accra for bilateral talks",
       "link": "https://www.graphic.com.gh/news/general-news/iranian-foreign-minister-abbas-araghchi-arrives-in-accra-for-bilateral-talks.html",
       "source": "Daily Graphic",
@@ -113,39 +141,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Sawla Girls Model JHS, Bole SHS win NASCO Feeding Minds Digital Literacy Olympiad",
-      "link": "https://www.myjoyonline.com/sawla-girls-model-jhs-bole-shs-win-nasco-feeding-minds-digital-literacy-olympiad/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T09:51:29.000Z",
-      "summary": "Sawla Girls Model Junior High School and Bole Senior High School emerged as winners in the Junior High School and Senior High School categories, respectively, at the maiden Digital Literacy…",
-      "categories": [
-        "Education",
-        "Bole SHS",
-        "NASCO feeding minds",
-        "Olympiad",
-        "Sawla model jhs"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Quecy Official and Charly rate high as Ghana DJ Awards runs ‘Best Dressed’ poll",
-      "link": "https://www.myjoyonline.com/quecy-official-and-charly-rate-high-as-ghana-dj-awards-runs-best-dressed-poll/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T09:33:19.000Z",
-      "summary": "Top Ghanaian brand influencers, Quecy Official and Charly, are attracting attention as the Ghana DJ Awards invites fans to decide who deserves the title of Best Dressed at the 2026 edition…",
-      "categories": [
-        "Art & Design",
-        "Events",
-        "Fashion",
-        "Music",
-        "2026 Guiness Ghana DJ Awards",
-        "Best Dressed",
-        "Charly",
-        "Quecy Official"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "'Never made any comment': Assemblies of God clarifies Rev. Wengam's position on presidential term limits",
