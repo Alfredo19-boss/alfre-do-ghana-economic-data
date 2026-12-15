@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-15T13:42:36.381Z",
+  "updated": "2026-12-15T13:52:36.021Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,32 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Christian leaders support National Cathedral project at Ridge, call for financial and legal concerns to be resolved",
+      "link": "https://www.myjoyonline.com/christian-leaders-support-national-cathedral-project-at-ridge-call-for-financial-and-legal-concerns-to-be-resolved/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T13:46:30.000Z",
+      "summary": "Christian ecumenical bodies have backed the continuation of Ghana's controversial National Cathedral project at its existing site at Ridge in Accra but insist that construction must not…",
+      "categories": [
+        "National",
+        "Christian leaders",
+        "national cathedral"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "State closes case against Gifty Oware-Mensah; court sets February 1 for ruling on submission of no case",
+      "link": "https://www.myjoyonline.com/state-closes-case-against-gifty-oware-mensah-court-sets-february-1-for-ruling-on-submission-of-no-case/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T13:45:48.000Z",
+      "summary": "The Attorney-General has closed its case against former Deputy Executive Director of the National Service Authority (NSA), Gifty Oware-Mensah, following the conclusion of cross-examination…",
+      "categories": [
+        "National",
+        "court",
+        "Gifty Oware-Mensah"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Sam Jonah calls for Presidential Transition Act review and reforms to state-owned enterprises",
       "link": "https://www.myjoyonline.com/sam-jonah-calls-for-presidential-transition-act-review-and-reforms-to-state-owned-enterprises/",
@@ -105,35 +131,6 @@ window.GDC_PAPERS = {
         "Anti-LGBTQ Bill",
         "Ghana",
         "Ishmael Hlovor"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Business confidence improving in Ghana – UKGCC 2026 Business Environment & Competitiveness Survey points out",
-      "link": "https://www.myjoyonline.com/business-confidence-improving-in-ghana-ukgcc-2026-business-environment-competitiveness-survey-points-out/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T13:13:11.000Z",
-      "summary": "The UK-Ghana Chamber of Commerce’s (UKGCC) eighth edition of its annual Business Environment & Competitiveness Survey (BECS) for 2026 has revealed that business confidence improved in the…",
-      "categories": [
-        "Business",
-        "HP Business 1",
-        "2026 UKGCC BECS",
-        "UKGCC"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Finding Love In Accra Episode 8: Almost",
-      "link": "https://www.myjoyonline.com/finding-love-in-accra-episode-8-almost/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T13:11:55.000Z",
-      "summary": "Read Also: Finding Love In Accra Episode 7: A little turbulence I reached for his hand. Then stood there holding it, suddenly aware that opening a hotel room was easier than deciding what…",
-      "categories": [
-        "HP Lifestyle 1",
-        "In Focus",
-        "Lifestyle",
-        "National",
-        "Finding Love in Accra"
       ],
       "site": "https://www.myjoyonline.com/"
     },
