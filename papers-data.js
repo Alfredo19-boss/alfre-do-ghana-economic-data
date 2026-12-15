@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-15T10:38:04.857Z",
+  "updated": "2026-12-15T10:48:04.527Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,33 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "A schoolboy killed a girl, then was acquitted on grounds of insanity, now her mum is suing",
+      "link": "https://www.myjoyonline.com/a-schoolboy-killed-a-girl-then-was-acquitted-on-grounds-of-insanity-now-her-mum-is-suing/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T10:41:55.000Z",
+      "summary": "In her new apartment on the outskirts of Malaysia's capital Kuala Lumpur, Aapple Wong carefully tidies her daughter's bedroom.",
+      "categories": [
+        "International",
+        "Girl",
+        "Killed"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ghana’s oil palm expansion policy targets 100,000 hectares and 250,000 jobs by 2032",
+      "link": "https://www.myjoyonline.com/ghanas-oil-palm-expansion-policy-targets-100000-hectares-and-250000-jobs-by-2032/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T10:40:13.000Z",
+      "summary": "The government is pursuing an ambitious oil palm expansion programme to position Ghana as a competitive producer capable of meeting domestic demand and supplying the wider West African…",
+      "categories": [
+        "Agribusiness",
+        "National",
+        "Oil",
+        "West African"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Fire destroys washing machine, mattresses and clothing at Tindonmologo in Bolgatanga",
       "link": "https://www.myjoyonline.com/fire-destroys-washing-machine-mattresses-and-clothing-at-tindonmologo-in-bolgatanga/",
@@ -101,36 +128,6 @@ window.GDC_PAPERS = {
         "Ghana not angry enough",
         "Sexual abuse",
         "Students"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Telecom Chamber says lack of notice from road contractors is exposing fibre-optic cables to damage",
-      "link": "https://www.myjoyonline.com/telecom-chamber-says-lack-of-notice-from-road-contractors-is-exposing-fibre-optic-cables-to-damage/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T10:14:07.000Z",
-      "summary": "The Ghana Digital and Telecoms Chamber says some road contractors begin mobilisation and construction activities without notifying telecommunications operators and other utility providers…",
-      "categories": [
-        "HP News 1",
-        "National",
-        "Telecom",
-        "fibre optic",
-        "Road Contractors",
-        "Telecom chamber"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Who is protecting our girls? The pain beyond sexual abuse",
-      "link": "https://www.myjoyonline.com/who-is-protecting-our-girls-the-pain-beyond-sexual-abuse/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T10:11:21.000Z",
-      "summary": "The recent allegations of sexual abuse involving female students at a senior high school have troubled me deeply. Much of the public conversation has focused on what may have happened and…",
-      "categories": [
-        "Opinion",
-        "Pain",
-        "Sexual abuse",
-        "Trauma"
       ],
       "site": "https://www.myjoyonline.com/"
     },

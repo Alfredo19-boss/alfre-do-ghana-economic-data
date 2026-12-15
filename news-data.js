@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-15T10:37:34.572Z",
+  "updated": "2026-12-15T10:47:33.637Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -17,10 +17,17 @@ window.GDC_NEWS = {
     "Citi Newsroom: failed (not an RSS/Atom feed)",
     "The High Street Journal: 10/10 stories",
     "Ghana Business News: 5/10 stories",
-    "Ghana News Agency: 1/1 stories",
+    "Ghana News Agency: failed (HTTP 415)",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Ghana’s oil palm expansion policy targets 100,000 hectares and 250,000 jobs by 2032",
+      "link": "https://www.myjoyonline.com/ghanas-oil-palm-expansion-policy-targets-100000-hectares-and-250000-jobs-by-2032/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T10:40:13.000Z",
+      "summary": "The government is pursuing an ambitious oil palm expansion programme to position Ghana as a competitive producer capable of meeting domestic demand and supplying the wider West African…"
+    },
     {
       "title": "Telecom Chamber says lack of notice from road contractors is exposing fibre-optic cables to damage",
       "link": "https://www.myjoyonline.com/telecom-chamber-says-lack-of-notice-from-road-contractors-is-exposing-fibre-optic-cables-to-damage/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-11T10:42:29.000Z",
       "summary": "Spiro Ghana is advancing clean mobility through innovative electric motorbikes, battery-swapping infrastructure, solar-powered stations and smart safety technology, while providing…"
-    },
-    {
-      "title": "Mortgages, homes, building materials and more on display at Republic Bank–JoyNews Habitat Fair",
-      "link": "https://www.myjoyonline.com/mortgages-homes-building-materials-and-more-on-display-at-republic-bank-joynews-habitat-fair/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-11T10:39:34.000Z",
-      "summary": "Whether you are looking to buy your first home, build a property, renovate an existing space or invest in real estate, the Republic Bank–JoyNews Habitat Fair is offering an opportunity to…"
     }
   ]
 };
