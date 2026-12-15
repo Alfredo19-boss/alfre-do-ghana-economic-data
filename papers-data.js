@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-15T13:07:36.190Z",
+  "updated": "2026-12-15T13:12:36.210Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -39,7 +39,9 @@ window.GDC_PAPERS = {
       "summary": "The National Petroleum Authority (NPA) has increased the price floors for petrol and Liquefied Petroleum Gas (LPG) for the second pricing window of December 2026, effective Wednesday…",
       "categories": [
         "Energy",
-        "National"
+        "National",
+        "floor price",
+        "NPA"
       ],
       "site": "https://www.myjoyonline.com/"
     },
