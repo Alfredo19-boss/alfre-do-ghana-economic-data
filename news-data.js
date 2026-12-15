@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-15T13:12:34.886Z",
+  "updated": "2026-12-15T13:17:35.033Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Business confidence improving in Ghana – UKGCC 2026 Business Environment & Competitiveness Survey points out",
+      "link": "https://www.myjoyonline.com/business-confidence-improving-in-ghana-ukgcc-2026-business-environment-competitiveness-survey-points-out/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T13:13:11.000Z",
+      "summary": "The UK-Ghana Chamber of Commerce’s (UKGCC) eighth edition of its annual Business Environment & Competitiveness Survey (BECS) for 2026 has revealed that business confidence improved in the…"
+    },
     {
       "title": "NPA raises petrol and LPG price floors, cuts diesel to GH¢15.97",
       "link": "https://www.myjoyonline.com/npa-raises-petrol-and-lpg-price-floors-cuts-diesel-to-gh%c2%a215-97/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-11T13:59:01.000Z",
       "summary": "Ghanaian entrepreneurs have been challenged to stop relying on good intentions and start building deliberate daily rituals if they want their businesses to make real progress. The charge…"
-    },
-    {
-      "title": "More patrons troop to Republic Bank–JoyNews Habitat Fair to explore homeownership, building solutions",
-      "link": "https://www.myjoyonline.com/more-patrons-troop-to-republic-bank-joynews-habitat-fair-to-explore-homeownership-building-solutions/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-11T13:45:59.000Z",
-      "summary": "More people are trooping to the State House forecourt in Accra to participate in the JoyNews Republic Bank Habitat Fair, as prospective homeowners, property investors, builders and members…"
     }
   ]
 };

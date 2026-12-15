@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-15T13:12:36.210Z",
+  "updated": "2026-12-15T13:17:36.463Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,50 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ghana should expect diplomatic and economic pressure over Anti-LGBTQ Bill – Analyst",
+      "link": "https://www.myjoyonline.com/ghana-should-expect-diplomatic-and-economic-pressure-over-anti-lgbtq-bill-analyst/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T13:13:45.000Z",
+      "summary": "International relations analyst Dr Ishmael Hlovor says Ghana should expect diplomatic and economic pressure from some of its key international partners following Parliament’s latest passage…",
+      "categories": [
+        "National",
+        "News",
+        "Anti-LGBTQ Bill",
+        "Ghana",
+        "Ishmael Hlovor"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Business confidence improving in Ghana – UKGCC 2026 Business Environment & Competitiveness Survey points out",
+      "link": "https://www.myjoyonline.com/business-confidence-improving-in-ghana-ukgcc-2026-business-environment-competitiveness-survey-points-out/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T13:13:11.000Z",
+      "summary": "The UK-Ghana Chamber of Commerce’s (UKGCC) eighth edition of its annual Business Environment & Competitiveness Survey (BECS) for 2026 has revealed that business confidence improved in the…",
+      "categories": [
+        "Business",
+        "HP Business 1",
+        "2026 UKGCC BECS",
+        "UKGCC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Finding Love In Accra Episode 8: Almost",
+      "link": "https://www.myjoyonline.com/finding-love-in-accra-episode-8-almost/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T13:11:55.000Z",
+      "summary": "I reached for his hand. Then stood there holding it, suddenly aware that opening a hotel room was easier than deciding what to do once you had. Nii looked at me. “You’re thinking very…",
+      "categories": [
+        "HP Lifestyle 1",
+        "In Focus",
+        "Lifestyle",
+        "National",
+        "Finding Love in Accra"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "'Not on Mahama's watch': Ablakwa rules out foreign military bases in Ghana",
       "link": "https://www.graphic.com.gh/news/general-news/not-on-mahamas-watch-ablakwa-rules-out-foreign-military-bases-in-ghana.html",
@@ -109,51 +153,6 @@ window.GDC_PAPERS = {
         "ECOWAS-AES",
         "Mahama",
         "West African"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "GPRTU opposes proposed April 2027 ban on imported right-hand-drive converted vehicles",
-      "link": "https://www.myjoyonline.com/gprtu-opposes-proposed-april-2027-ban-on-imported-right-hand-drive-converted-vehicles/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T12:26:57.000Z",
-      "summary": "The Ghana Private Road Transport Union (GPRTU) has threatened to take further action if the government proceeds with plans to ban the importation of right-hand-drive converted vehicles into…",
-      "categories": [
-        "National",
-        "News",
-        "Government",
-        "GPRTU",
-        "proposed right-hand-drive vehicle ban"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Philip Nai: Are we slowly killing the spirit of the boy child?",
-      "link": "https://www.myjoyonline.com/philip-nai-are-we-slowly-killing-the-spirit-of-the-boy-child/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T12:19:40.000Z",
-      "summary": "This is a conversation we need to have as a society, even if it makes some people uncomfortable.",
-      "categories": [
-        "Opinion",
-        "Parenting",
-        "Boy Child",
-        "Girl child",
-        "Philip Nai"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "I accepted my fate – Alidu Seidu on being told he was surplus to requirement at Rennes",
-      "link": "https://www.myjoyonline.com/i-accepted-my-fate-alidu-seidu-on-being-told-he-was-surplus-to-requirement-at-rennes/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T12:19:29.000Z",
-      "summary": "Seidu, who played at the 2026 FIFA World Cup with the Black Stars, was put up for sale by the French club during the summer but only ended up leaving on loan.",
-      "categories": [
-        "Football",
-        "National",
-        "alidu seidu",
-        "OGC Nice",
-        "Rennes"
       ],
       "site": "https://www.myjoyonline.com/"
     },
