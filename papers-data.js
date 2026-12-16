@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-16T19:08:10.106Z",
+  "updated": "2026-12-16T19:37:42.436Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,36 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "105 arrested in special Christmas anti-drug operations across Ashanti South",
+      "link": "https://www.myjoyonline.com/105-arrested-in-special-christmas-anti-drug-operations-across-ashanti-south/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T19:26:39.000Z",
+      "summary": "The Ghana Police Service has arrested a total of 105 suspects during special Christmas security operations across several communities in the Ashanti South Region.",
+      "categories": [
+        "Crime",
+        "Regional",
+        "anti-drug operations",
+        "Ashanti South",
+        "Ghana Police Service"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Economy and Development Committee Vice Chair commends BoG Governor for taking responsibility for currency error",
+      "link": "https://www.myjoyonline.com/economy-and-development-committee-vice-chair-commends-bog-governor-for-taking-responsibility-for-currency-error/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T19:26:30.000Z",
+      "summary": "Vice Chairman of Parliament’s Economy and Development Committee, Kofi Arko Nokoe, has commended Bank of Ghana (BoG) Governor, Dr Johnson Pandit Asiama, for accepting responsibility and…",
+      "categories": [
+        "National",
+        "News",
+        "BoG Governor",
+        "currency error",
+        "Kofi Arko Nokoe"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Ghana, Japan sign financing agreement for proposed 540-metre Volivo Bridge",
       "link": "https://www.myjoyonline.com/ghana-japan-sign-financing-agreement-for-proposed-540-metre-volivo-bridge/",
@@ -108,33 +138,6 @@ window.GDC_PAPERS = {
         "Domain",
         "Gov.gh",
         "Sam George"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Media coverage of illicit financial flows growing, but depth lacking – MFWA study",
-      "link": "https://www.myjoyonline.com/media-coverage-of-illicit-financial-flows-growing-but-depth-lacking-mfwa-study/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T18:13:17.000Z",
-      "summary": "Media coverage of illicit financial flows (IFFs) and tax justice in Ghana has increased sharply in the last two years, but the quality, depth and independence of reporting remain weak, a…",
-      "categories": [
-        "National",
-        "illicit financial flows",
-        "Media"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "President Mahama praises Fisheries Minister Emelia Arthur over improved premix fuel supply",
-      "link": "https://www.myjoyonline.com/president-mahama-praises-fisheries-minister-emelia-arthur-over-improved-premix-fuel-supply/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T17:44:55.000Z",
-      "summary": "President John Dramani Mahama has praised the Minister for Fisheries and Aquaculture, Hon. Emelia Arthur, for improvements in the availability of premix fuel to fishing communities…",
-      "categories": [
-        "National",
-        "Emelia Arthur",
-        "Fisheries Minister",
-        "Premix Fuel"
       ],
       "site": "https://www.myjoyonline.com/"
     },
