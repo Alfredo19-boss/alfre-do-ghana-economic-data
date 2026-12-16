@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-16T18:38:09.546Z",
+  "updated": "2026-12-16T19:08:10.106Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,49 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ghana, Japan sign financing agreement for proposed 540-metre Volivo Bridge",
+      "link": "https://www.myjoyonline.com/ghana-japan-sign-financing-agreement-for-proposed-540-metre-volivo-bridge/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T19:04:24.000Z",
+      "summary": "Ghana and Japan have signed an Exchange of Notes for the proposed 540-metre Volivo Bridge Project II, which is expected to improve connectivity between the Greater Accra and Volta regions…",
+      "categories": [
+        "National",
+        "Ghana",
+        "Japan",
+        "Volivo Bridge"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Heads must roll after BoG probe into GH¢5 note spelling error – Evalue-Ajomoro-Gwira MP",
+      "link": "https://www.myjoyonline.com/heads-must-roll-after-bog-probe-into-gh%c2%a25-note-spelling-error-evalue-ajomoro-gwira-mp/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T19:04:23.000Z",
+      "summary": "Member of Parliament (MP) for Evalue-Ajomoro-Gwira and Vice Chairman of Parliament’s Economy and Development Committee, Kofi Arko Nokoe, says officials found responsible for the spelling…",
+      "categories": [
+        "National",
+        "News",
+        "BoG probe",
+        "GH¢5 note spelling error",
+        "Kofi Arko Nokoe"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "HeFRA shuts down Aphrodite Aesthetic Clinic over unlicensed liposuction procedure",
+      "link": "https://www.myjoyonline.com/hefra-shuts-down-aphrodite-aesthetic-clinic-over-unlicensed-liposuction-procedure/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T18:56:06.000Z",
+      "summary": "The Health Facilities Regulatory Agency (HeFRA) has shut down Aphrodite Aesthetic Clinic at Okpoi-Gonno, a suburb of Accra, after discovering that an unqualified individual was performing a…",
+      "categories": [
+        "Health",
+        "National",
+        "Aphrodite Aesthetic Clinic",
+        "Health Facilities Regulatory Agency (HEFRA)"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Beyond Nollywood: Why Ghana must learn the literature behind Nigeria’s storytelling",
       "link": "https://www.myjoyonline.com/beyond-nollywood-why-ghana-must-learn-the-literature-behind-nigerias-storytelling/",
@@ -92,48 +135,6 @@ window.GDC_PAPERS = {
         "Emelia Arthur",
         "Fisheries Minister",
         "Premix Fuel"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Victoria Joana Kyerematen",
-      "link": "https://www.myjoyonline.com/victoria-joana-kyerematen/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T17:43:35.000Z",
-      "summary": "The Kyerematen, Welsing and allied families wish to announce with deep sorrow and gratitude to God the passing of our beloved and cherished matriarch,",
-      "categories": [
-        "Obituary",
-        "Victoria Joana Kyerematen"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Review of Baffour Agyeman-Duah’s My Ghanaian Odyssey: A Journey Of Life, Second Edition (Digibooks, 2026)",
-      "link": "https://www.myjoyonline.com/review-of-baffour-agyeman-duahs-my-ghanaian-odyssey-a-journey-of-life-second-edition-digibooks-2026/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T17:39:47.000Z",
-      "summary": "My Ghanaian Odyssey is the extraordinary story of a boy born into a farming family in rural Ghana, in modest circumstances and with little opportunity, who grows into an internationally…",
-      "categories": [
-        "Books",
-        "book",
-        "My Ghanaian Odyssey",
-        "Review"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Fire destroys Chinese-owned home appliances warehouse at Abenkyi, properties worth millions of Cedis lost",
-      "link": "https://www.myjoyonline.com/fire-destroys-chinese-owned-home-appliances-warehouse-at-abenkyi-properties-worth-millions-of-cedis-lost/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T17:33:20.000Z",
-      "summary": "A devastating fire has destroyed a Chinese-owned home appliances warehouse at Abenkyi in Kumasi, with properties estimated to be worth millions of cedis lost.",
-      "categories": [
-        "HP News 10",
-        "News",
-        "Regional",
-        "Abenkyi",
-        "Fire",
-        "home appliances warehouse"
       ],
       "site": "https://www.myjoyonline.com/"
     },
