@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-16T18:17:39.963Z",
+  "updated": "2026-12-16T18:27:39.931Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "SEC Urges Investors To Prioritise Research As Stock Market Risks Persist",
+      "link": "https://thehighstreetjournal.com/sec-urges-investors-to-prioritise-research-as-stock-market-risks-persist/",
+      "source": "The High Street Journal",
+      "published": "2026-12-16T18:22:50.000Z",
+      "summary": "The SEC has urged investors to research companies, assess financial fundamentals, use licensed brokers and monitor portfolios, warning that stock market returns are uncertain and never…"
+    },
     {
       "title": "The Glass Window Craze: How Blind Lifting of Western Building Technologies Is Straining Africa’s Power",
       "link": "https://thehighstreetjournal.com/the-glass-window-craze-how-blind-lifting-of-western-building-technologies-is-straining-africas-power/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-13T10:30:23.000Z",
       "summary": "ALX Africa alumni and learners have created nearly 62,000 jobs and attracted over $7.4 million in capital, demonstrating how technology training and entrepreneurship can expand employment…"
-    },
-    {
-      "title": "Are Warnings About AI’s Dark Side Beginning to Materialise as Hackers Turn to Advanced Systems?",
-      "link": "https://thehighstreetjournal.com/are-warnings-about-ais-dark-side-beginning-to-materialise-as-hackers-turn-to-advanced-systems/",
-      "source": "The High Street Journal",
-      "published": "2026-12-13T09:30:17.000Z",
-      "summary": "As artificial intelligence becomes increasingly embedded in everyday activities, its growing use in sophisticated cyberattacks is raising fresh questions about the risks industry leaders…"
     }
   ]
 };

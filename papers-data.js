@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-16T18:18:10.093Z",
+  "updated": "2026-12-16T18:28:10.545Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,32 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Mr. President, please withhold your assent to Dual Citizenship Bill",
+      "link": "https://www.myjoyonline.com/mr-president-please-withhold-your-assent-to-dual-citizenship-bill/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T18:21:47.000Z",
+      "summary": "Parliament has passed the Constitution (Amendment) Bill, 2025, and the decision now rests with the President.",
+      "categories": [
+        "Opinion",
+        "Dual citizenship bill"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Government Agencies given December 31 deadline to migrate to .gov.gh domains – Sam George",
+      "link": "https://www.myjoyonline.com/government-agencies-given-december-31-deadline-to-migrate-to-gov-gh-domains-sam-george/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T18:20:49.000Z",
+      "summary": "Government agencies have until December 31, 2026, to move their official websites to the .gov.gh domain, Communications Minister Samuel Nartey George has announced.",
+      "categories": [
+        "National",
+        "Domain",
+        "Gov.gh",
+        "Sam George"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Media coverage of illicit financial flows growing, but depth lacking – MFWA study",
       "link": "https://www.myjoyonline.com/media-coverage-of-illicit-financial-flows-growing-but-depth-lacking-mfwa-study/",
@@ -111,36 +137,6 @@ window.GDC_PAPERS = {
         "Maternal health",
         "national male conference",
         "positive masculinity"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "GPHA reshuffle: Tanye-Kulono moved to Defence, Zumah named Acting D-G, Quayson takes Tema Port",
-      "link": "https://www.myjoyonline.com/gpha-reshuffle-tanye-kulono-moved-to-defence-zumah-named-acting-d-g-quayson-takes-tema-port/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T17:27:26.000Z",
-      "summary": "The Director-General of the Ghana Ports and Harbours Authority (GPHA), Major General Paul Seidu Tanye-Kulono, has been reassigned to the Ministry of Defence as part of changes to the…",
-      "categories": [
-        "HP News 4",
-        "National",
-        "Captain James R. Quayson",
-        "GPHA reshuffle",
-        "Major General Paul Seidu Tanye-Kulono",
-        "Tebon Zumah"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Two US air traffic controllers fired for leaving early before deadly LaGuardia crash",
-      "link": "https://www.myjoyonline.com/two-us-air-traffic-controllers-fired-for-leaving-early-before-deadly-laguardia-crash/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T17:23:21.000Z",
-      "summary": "The US Department of Transportation has fired two air traffic controllers who left their shifts early at LaGuardia Airport tower on the night a plane collided with a fire truck, injuring…",
-      "categories": [
-        "International",
-        "LaGuardia",
-        "traffic controllers",
-        "US"
       ],
       "site": "https://www.myjoyonline.com/"
     },
