@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-16T17:18:09.419Z",
+  "updated": "2026-12-16T17:28:09.277Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,47 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Two US air traffic controllers fired for leaving early before deadly LaGuardia crash",
+      "link": "https://www.myjoyonline.com/two-us-air-traffic-controllers-fired-for-leaving-early-before-deadly-laguardia-crash/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T17:23:21.000Z",
+      "summary": "The US Department of Transportation has fired two air traffic controllers who left their shifts early at LaGuardia Airport tower on the night a plane collided with a fire truck, injuring…",
+      "categories": [
+        "International",
+        "LaGuardia",
+        "traffic controllers",
+        "US"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "The Economics of Confusion: When MoMo becomes monetary policy",
+      "link": "https://www.myjoyonline.com/the-economics-of-confusion-when-momo-becomes-monetary-policy/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T17:23:04.000Z",
+      "summary": "The Economic Messiah has returned. This time, with a mobile phone to dismantle monetary economics. Dr Mahamudu Bawumia wants West Africa to abandon its pursuit of a common currency because…",
+      "categories": [
+        "HP Opinion 2",
+        "National",
+        "Opinion",
+        "Economics",
+        "MoMo",
+        "Monetary Policy"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ghana Standards Authority warns consumers against fake products ahead of Christmas",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-standards-authority-warns-consumers-against-fake-products-ahead-of-christmas.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-16T17:17:40.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "The Economics of Illusion: The curious arithmetic of phantom billions",
       "link": "https://www.myjoyonline.com/the-economics-of-illusion-the-curious-arithmetic-of-phantom-billions/",
@@ -91,6 +132,17 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "Shake-up at Ghana Ports and Harbours Authority; Director-General Tanye-Kulono reassigned as Zumah takes over",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-ports-and-harbours-authority-boss-fired.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-16T17:05:35.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
       "title": "Two UN peacekeepers killed by Israeli artillery fire in southern Syria, Guterres says",
       "link": "https://www.myjoyonline.com/two-un-peacekeepers-killed-by-israeli-artillery-fire-in-southern-syria-guterres-says/",
       "source": "MyJoyOnline",
@@ -101,34 +153,6 @@ window.GDC_PAPERS = {
         "Israeli",
         "Syria",
         "UN"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "US states sue OpenAI, Anthropic and Google to stop ‘ultrahazardous’ AI",
-      "link": "https://www.myjoyonline.com/us-states-sue-openai-anthropic-and-google-to-stop-ultrahazardous-ai/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T16:59:59.000Z",
-      "summary": "Four US states have filed a joint federal complaint seeking to block major firms from developing what they call \"ultrahazardous\" AI which could hurt humans.",
-      "categories": [
-        "International",
-        "AI",
-        "Google",
-        "ultrahazardous"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Unrest challenges Lebanese government’s pledge to disarm Hezbollah",
-      "link": "https://www.myjoyonline.com/unrest-challenges-lebanese-governments-pledge-to-disarm-hezbollah/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T16:54:40.000Z",
-      "summary": "For more than two weeks, Hezbollah, the Lebanese Shia Muslim militia and political party, has been mobilising its supporters in Beirut.",
-      "categories": [
-        "International",
-        "Hezbollah",
-        "Lebanese",
-        "Unrest"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -291,28 +315,6 @@ window.GDC_PAPERS = {
       "summary": "",
       "categories": [
         "Education"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Retired police officer lauds IGP's fight against crime, says Ghanaians are safe under him",
-      "link": "https://www.graphic.com.gh/news/general-news/retired-police-officer-lauds-igps-fight-against-crime-says-ghanaians-are-safe-under-him.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-16T12:49:15.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "HeFRA halts cosmetic fat removal medical procedure at clinic in Accra which was being livestreamed on Tiktok, shuts down clinic",
-      "link": "https://www.graphic.com.gh/news/general-news/hefra-halts-cosmetic-fat-removal-medical-procedure-at-clinic-in-accra-which-was-being-livestreamed-on-tiktok.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-16T12:41:55.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
       ],
       "site": "https://www.graphic.com.gh/"
     }
