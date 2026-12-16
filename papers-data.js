@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-16T07:07:02.470Z",
+  "updated": "2026-12-16T07:27:03.351Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Excessive monetisation of Ghana’s political process is undermining quality representation – Dr Darmoe",
+      "link": "https://www.myjoyonline.com/excessive-monetisation-of-ghanas-political-process-is-undermining-quality-representation-dr-darmoe/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T07:16:20.000Z",
+      "summary": "A Senior Lecturer at the Ghana Institute of Management and Public Administration (GIMPA), Dr Joseph Agyapong Darmoe, has warned that the excessive monetisation of Ghana’s political process…",
+      "categories": [
+        "National",
+        "Politics",
+        "Dr Joseph Agyapong Darmoe",
+        "GIMPA",
+        "Konrad Adenauer Stiftung Representative"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Supreme Court grants Sino-Africa title to portions of Borteyman, Nungua Farmlands",
       "link": "https://www.graphic.com.gh/news/general-news/supreme-court-grants-sino-africa-title-to-portions-of-borteyman-nungua-farmlands.html",
@@ -123,23 +138,6 @@ window.GDC_PAPERS = {
         "National",
         "Performance-based pay",
         "President John Mahama"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Anti-LGBTQ+ Bill: Most Rev. Gyamfi backs Bill’s objectives but raises questions over punishment",
-      "link": "https://www.myjoyonline.com/anti-lgbtq-bill-most-rev-gyamfi-backs-bills-objectives-but-raises-questions-over-punishment/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T05:10:07.000Z",
-      "summary": "President of the Ghana Catholic Bishops’ Conference, Most Rev. Matthew Kwasi Gyamfi, says the revised Human Sexual Rights and Family Values Bill, 2025, will have achieved its principal…",
-      "categories": [
-        "HP News 2",
-        "National",
-        "News",
-        "Family",
-        "Law",
-        "LGBTQ+",
-        "parliamenrt"
       ],
       "site": "https://www.myjoyonline.com/"
     },
