@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-16T15:48:10.576Z",
+  "updated": "2026-12-16T15:58:09.334Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Aer Lingus staff strike planned for 23 December",
+      "link": "https://www.myjoyonline.com/aer-lingus-staff-strike-planned-for-23-december/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T15:44:36.000Z",
+      "summary": "Aer Lingus cabin crew and office staff have voted to hold a 12-hour Christmas strike next week.",
+      "categories": [
+        "International",
+        "Aer Lingus",
+        "Strike"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Florida couple charged after pet raccoon kills baby at nursery",
       "link": "https://www.myjoyonline.com/florida-couple-charged-after-pet-raccoon-kills-baby-at-nursery/",
@@ -130,20 +143,6 @@ window.GDC_PAPERS = {
         "Dr Clement Abas Apaak",
         "foundational education",
         "Ministry of Education"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Learning in Golgotha: Nerebehi Technical Institute students learn under trees, eat on bare ground and sleep in overcrowded dormitories",
-      "link": "https://www.myjoyonline.com/learning-in-golgotha-nerebehi-technical-institute-students-learn-under-trees-eat-on-bare-ground-and-sleep-in-overcrowded-dormitories/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T14:57:42.000Z",
-      "summary": "From afar, it looks like a haven for teaching and learning, with its lush greenery and brightly painted classroom walls.",
-      "categories": [
-        "Education",
-        "Regional",
-        "Nerebehi Technical Institute",
-        "overcrowded dormitories"
       ],
       "site": "https://www.myjoyonline.com/"
     },
