@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-16T05:17:03.166Z",
+  "updated": "2026-12-16T05:27:02.906Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -63,6 +63,21 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "Ashanti NDC rejects claims of bloc support for Opong-Fosu",
+      "link": "https://www.myjoyonline.com/ashanti-ndc-rejects-claims-of-bloc-support-for-opong-fosu/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T04:11:00.000Z",
+      "summary": "The Ashanti Regional leadership of the National Democratic Congress (NDC) has distanced itself from claims that delegates from the region have agreed to throw their collective support…",
+      "categories": [
+        "News",
+        "Ashanti",
+        "NDC",
+        "Opong -Fosu",
+        "Politics"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "US airlines seek higher subsidies for small-town flights as fuel costs soar",
       "link": "https://www.myjoyonline.com/us-airlines-seek-higher-subsidies-for-small-town-flights-as-fuel-costs-soar/",
       "source": "MyJoyOnline",
@@ -112,18 +127,6 @@ window.GDC_PAPERS = {
         "National",
         "Anti-LGBT bill",
         "Prof Audrey Gadzekpo"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Cuba to pardon 709 prisoners before Christmas",
-      "link": "https://www.myjoyonline.com/cuba-to-pardon-709-prisoners-before-christmas/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T03:13:00.000Z",
-      "summary": "Cuba has announced presidential pardons for 709 prisoners ahead of Christmas, ​state-run newspaper Granma said on Tuesday, ‌in a decision the government said it had communicated to Pope Leo.",
-      "categories": [
-        "International",
-        "Cuba"
       ],
       "site": "https://www.myjoyonline.com/"
     },
