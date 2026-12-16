@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-16T20:17:43.220Z",
+  "updated": "2026-12-16T20:27:42.237Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,12 +21,27 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "President Mahama cuts sod for construction of Bolgatanga Airport, targets 24-month completion",
+      "link": "https://www.myjoyonline.com/president-mahama-cuts-sod-for-construction-of-bolgatanga-airport-targets-24-month-completion/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T20:20:34.000Z",
+      "summary": "President John Mahama says construction of the Bolgatanga Airport in the Upper East Region is expected to be completed within 24 months. Speaking at the sod-cutting ceremony, the President…",
+      "categories": [
+        "National",
+        "Top Story",
+        "Bolgatanga airport",
+        "Mahama"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "No evidence GH¢1 note image is that of a Zimbabwean – Arko Nokoe",
       "link": "https://www.myjoyonline.com/no-evidence-gh%c2%a21-note-image-is-that-of-a-zimbabwean-arko-nokoe/",
       "source": "MyJoyOnline",
       "published": "2026-12-16T20:14:25.000Z",
       "summary": "Vice Chairman of Parliament’s Economy and Development Committee, Kofi Arko Nokoe, has rejected claims that the woman whose image appears on the newly introduced GH¢1 Heritage Series…",
       "categories": [
+        "HP News 1",
         "National",
         "News",
         "GH¢1 note",
@@ -118,21 +133,6 @@ window.GDC_PAPERS = {
         "Ghana",
         "Japan",
         "Volivo Bridge"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Heads must roll after BoG probe into GH¢5 note spelling error – Evalue-Ajomoro-Gwira MP",
-      "link": "https://www.myjoyonline.com/heads-must-roll-after-bog-probe-into-gh%c2%a25-note-spelling-error-evalue-ajomoro-gwira-mp/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T19:04:23.000Z",
-      "summary": "Member of Parliament (MP) for Evalue-Ajomoro-Gwira and Vice Chairman of Parliament’s Economy and Development Committee, Kofi Arko Nokoe, says officials found responsible for the spelling…",
-      "categories": [
-        "National",
-        "News",
-        "BoG probe",
-        "GH¢5 note spelling error",
-        "Kofi Arko Nokoe"
       ],
       "site": "https://www.myjoyonline.com/"
     },
