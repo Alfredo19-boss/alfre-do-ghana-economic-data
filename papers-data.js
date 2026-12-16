@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-16T09:37:04.489Z",
+  "updated": "2026-12-16T09:47:04.082Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,50 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Child Rights International calls for independent institutions to take on some GES child-protection duties",
+      "link": "https://www.myjoyonline.com/child-rights-international-calls-for-independent-institutions-to-take-on-some-ges-child-protection-duties/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T09:42:43.000Z",
+      "summary": "The Executive Director of Child Rights International, Bright Appiah, has called for some child-protection responsibilities currently handled by the Ghana Education Service (GES) to be…",
+      "categories": [
+        "National",
+        "Child protection duties",
+        "Child Rights International",
+        "GES"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "‘Playing against Barcelona is not easy’ – Ghanaian midfielder Yussif Saidu",
+      "link": "https://www.myjoyonline.com/playing-against-barcelona-is-not-easy-ghanaian-midfielder-yussif-saidu/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T09:37:41.000Z",
+      "summary": "The 21-year-old played all minutes available for Real Zaragoza as they suffered a 3-0 loss to Barcelona in the Round of 32 of the cup competition.",
+      "categories": [
+        "Football",
+        "Barcelona",
+        "Copa del Rey",
+        "Real Zaragoza",
+        "Yussif Saidu"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Child abuse rehabilitation can cost up to GH¢99m and take 15 years – Bright Appiah",
+      "link": "https://www.myjoyonline.com/child-abuse-rehabilitation-can-cost-up-to-gh%c2%a299m-and-take-15-years-bright-appiah/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T09:36:54.000Z",
+      "summary": "The Executive Director of Child Rights International, Bright Appiah, says rehabilitating a child who has suffered abuse can take between 2 and 15 years and cost approximately GH¢99 million.",
+      "categories": [
+        "National",
+        "Bright Appiah",
+        "Child abuse",
+        "Child Rights International",
+        "Sexual abuse"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "AMA kills over 1,700 rats in Makola, Agbogbloshie and other Accra markets ahead of Christmas",
       "link": "https://www.myjoyonline.com/ama-kills-over-1700-rats-in-makola-agbogbloshie-and-other-accra-markets-ahead-of-christmas/",
@@ -58,6 +102,7 @@ window.GDC_PAPERS = {
       "categories": [
         "Health",
         "National",
+        "Top Story",
         "Immunisation",
         "Mahama",
         "Vaccines"
@@ -104,37 +149,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "I am here for the full Ghanaian experience – Errol Spence Jnr.",
-      "link": "https://www.myjoyonline.com/i-am-here-for-the-full-ghanaian-experience-errol-spence-jnr/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T08:23:57.000Z",
-      "summary": "Former unified welterweight world champion Errol Spence Jr. has expressed eagerness to explore Ghana’s rich culture after landing in the country. Spence, who arrived in Accra on Thursday…",
-      "categories": [
-        "Boxing",
-        "Comp. Sports",
-        "HP Sports 1",
-        "Sports",
-        "Errol Spence Jnr.",
-        "Ghana"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Businessman Afoko wants to take Union Uppers from Division Two to Ghana Premier League",
-      "link": "https://www.myjoyonline.com/businessman-afoko-wants-to-take-union-uppers-from-division-two-to-ghana-premier-league/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T08:23:55.000Z",
-      "summary": "There is a long way between the Upper East Division Two League and the Ghana Premier League. Awentami Paul Afoko knows that. But when he talks about Union Uppers, he is already thinking…",
-      "categories": [
-        "Football",
-        "Sports",
-        "Awentami Paul Afoko",
-        "Division Two",
-        "Ghana Premier League"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "ghana news NPP backs passage of anti-LGBTQ+ Bill",
       "link": "https://www.graphic.com.gh/news/politics/ghana-news-npp-backs-passage-of-anti-lgbtq-bill.html",
       "source": "Daily Graphic",
@@ -155,21 +169,6 @@ window.GDC_PAPERS = {
         "Health"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Excessive monetisation of Ghana’s political process is undermining quality representation – Dr Darmoe",
-      "link": "https://www.myjoyonline.com/excessive-monetisation-of-ghanas-political-process-is-undermining-quality-representation-dr-darmoe/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T07:16:20.000Z",
-      "summary": "A Senior Lecturer at the Ghana Institute of Management and Public Administration (GIMPA), Dr Joseph Agyapong Darmoe, has warned that the excessive monetisation of Ghana’s political process…",
-      "categories": [
-        "National",
-        "Politics",
-        "Dr Joseph Agyapong Darmoe",
-        "GIMPA",
-        "Konrad Adenauer Stiftung Representative"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Supreme Court grants Sino-Africa title to portions of Borteyman, Nungua Farmlands",

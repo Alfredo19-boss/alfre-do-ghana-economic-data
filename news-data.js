@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-16T09:36:33.795Z",
+  "updated": "2026-12-16T09:46:35.349Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Ghana Wants Schools to Buy Local Rice, Can It Get the Orders Right?",
+      "link": "https://thehighstreetjournal.com/ghana-wants-schools-to-buy-local-rice-can-it-get-the-orders-right/",
+      "source": "The High Street Journal",
+      "published": "2026-12-16T09:37:18.000Z",
+      "summary": "Ghana wants schools to buy locally grown rice. A school audit shows why better ordering could matter as much as where the grain comes from."
+    },
     {
       "title": "The Luckiest Extends Season 4 Impact with Support for Three Security Agencies",
       "link": "https://thehighstreetjournal.com/the-luckiest-extends-season-4-impact-with-support-for-three-security-agencies/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-12T14:00:10.000Z",
       "summary": "Tourism Minister Abla Dzifa Gomashie and AUDA-NEPAD’s CEO urged young Africans at ISWA 2026 to build leadership skills and seize opportunities for continental transformation."
-    },
-    {
-      "title": "Guinness Ghana Recalls Affected Batch of Canned Malta Guinness Following Viral Quality Complaints",
-      "link": "https://thehighstreetjournal.com/guinness-ghana-recalls-affected-batch-of-canned-malta-guinness-following-viral-quality-complaints/",
-      "source": "The High Street Journal",
-      "published": "2026-12-12T13:12:57.000Z",
-      "summary": "Guinness Ghana is recalling an affected batch of canned Malta Guinness and investigating with the FDA after viral videos showed unusual colour and taste."
     }
   ]
 };
