@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-16T21:27:43.959Z",
+  "updated": "2026-12-16T22:53:36.143Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,101 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "NDC will push Mahama to sacrifice appointees who threaten 2028 victory – Yammin",
+      "link": "https://www.myjoyonline.com/ndc-will-push-mahama-to-sacrifice-appointees-who-threaten-2028-victory-yammin/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T22:40:51.000Z",
+      "summary": "NDC National Organiser aspirant Joseph Yammin has warned that the party will push President John Mahama to remove government appointees whose conduct threatens its chances of retaining…",
+      "categories": [
+        "Politics",
+        "Angry NDC supporters",
+        "Joseph Yammin"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Mahama will have no choice but to sack appointees who neglect grassroots – Yammin",
+      "link": "https://www.myjoyonline.com/mahama-will-have-no-choice-but-to-sack-appointees-who-neglect-grassroots-yammin/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T22:19:00.000Z",
+      "summary": "NDC National Organiser aspirant Joseph Yammin has warned that President John Mahama will have no choice but to sack government appointees whose conduct threatens the party’s chances of…",
+      "categories": [
+        "Politics",
+        "Top Story",
+        "Joseph Yammin",
+        "President John Mahama"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Police arrest suspected arms trafficker, recover AK47 and G3 rifles",
+      "link": "https://www.myjoyonline.com/police-arrest-suspected-arms-trafficker-recover-ak47-and-g3-rifles/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T21:54:15.000Z",
+      "summary": "The Special Operations Assistant to the Inspector-General of Police (SOA) has arrested Sumarni Issahaku, an alleged arms trafficker and recovered two assault rifles during an…",
+      "categories": [
+        "Crime",
+        "arms trafficker"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Over 200 nabbed by Western Central Regional Command ahead of Yuletide",
+      "link": "https://www.myjoyonline.com/over-200-nabbed-by-western-central-regional-command-ahead-of-yuletide/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T21:42:00.000Z",
+      "summary": "A total of 250 suspects, comprising males and females aged 18 to 52, have been nabbed by the Western Central Regional Police Command in an intelligence-led swoop ahead of Yuletide.",
+      "categories": [
+        "Crime",
+        "Western Central Regional Command"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Six arrested over GH¢350,000 gold robbery at Nyankumase",
+      "link": "https://www.myjoyonline.com/six-arrested-over-gh%c2%a2350000-gold-robbery-at-nyankumase/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T21:33:00.000Z",
+      "summary": "The Ashanti South Police Command has arrested six suspected armed robbers, who kidnapped and robbed a miner of 30 pounds of gold, valued at GHS 350,000, at Nyankumasi, near Obuasi in the…",
+      "categories": [
+        "Crime",
+        "Gold robbery",
+        "Nyankumase"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "A-Plus secures GH¢1bn Absa financing for Gomoa Special Economic Zone",
+      "link": "https://www.myjoyonline.com/a-plus-secures-gh%c2%a21bn-absa-financing-for-gomoa-special-economic-zone/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T21:30:27.000Z",
+      "summary": "The Member of Parliament for Gomoa Central, Kwame Asare Obeng, popularly known as A-Plus, says he has secured a GH¢1 billion financing agreement with Absa Bank to support infrastructure…",
+      "categories": [
+        "Banking and Finance",
+        "Business",
+        "HP Business 2",
+        "A-Plus",
+        "Absa",
+        "Gomoa Eco Park",
+        "SEZ"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "A/R: Department of Gender engages transport operators to tackle abuse and child trafficking",
+      "link": "https://www.myjoyonline.com/a-r-department-of-gender-engages-transport-operators-to-tackle-abuse-and-child-trafficking/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T21:21:00.000Z",
+      "summary": "The Department of Gender has engaged transport operators in the Ashanti Region on their role in preventing gender-based violence, child trafficking and the abuse of women and children…",
+      "categories": [
+        "National",
+        "Ashanti Region",
+        "Child Trafficking",
+        "Department of Gender"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Police arrest five over suspected narcotic-laced drinks, unregistered drugs",
       "link": "https://www.myjoyonline.com/police-arrest-five-over-suspected-narcotic-laced-drinks-unregistered-drugs/",
       "source": "MyJoyOnline",
@@ -29,108 +124,6 @@ window.GDC_PAPERS = {
       "categories": [
         "News",
         "narcotic-laced drinks"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Early detection can save lives – Dr Dodzi-Antwi intensifies Hepatitis awareness campaign",
-      "link": "https://www.myjoyonline.com/early-detection-can-save-lives-dr-dodzi-antwi-intensifies-hepatitis-awareness-campaign/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T20:44:24.000Z",
-      "summary": "The Founder and Executive Director of True Vine Medical Outreach, Dr Josephine Dodzi-Antwi, has urged Ghanaians to prioritise regular screening and vaccination against hepatitis B, warning…",
-      "categories": [
-        "Health",
-        "Dr Dodzi-Antwi",
-        "Hepatitis"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Achimota School invites Okyenhene to serve as Special Guest of Honour at centenary celebrations",
-      "link": "https://www.myjoyonline.com/achimota-school-invites-okyenhene-to-serve-as-special-guest-of-honour-at-centenary-celebrations/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T20:43:05.000Z",
-      "summary": "Achimota School and the Old Achimotan Association (OAA) have invited the Okyenhene, Osagyefuo Amoatia Ofori Panin, to serve as Special Guest of Honour at the school's centenary celebrations…",
-      "categories": [
-        "National",
-        "Achimota School",
-        "Okyenhene",
-        "Old Achimotan Association (OAA)",
-        "Osagyefuo Amoatia Ofori Panin"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana’s music industry needs unity, not division – E.L, D-Black",
-      "link": "https://www.myjoyonline.com/ghanas-music-industry-needs-unity-not-division-e-l-d-black/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T20:37:27.000Z",
-      "summary": "Ghanaian rappers EL and D Black have called for greater unity and collaboration in the music industry, saying artistes must look beyond their differences and work together to grow the…",
-      "categories": [
-        "Arts and Culture",
-        "Music",
-        "D-Black",
-        "EL",
-        "Ghana's music industry"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "President Mahama cuts sod for construction of Bolgatanga Airport, targets 24-month completion",
-      "link": "https://www.myjoyonline.com/president-mahama-cuts-sod-for-construction-of-bolgatanga-airport-targets-24-month-completion/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T20:20:34.000Z",
-      "summary": "President John Mahama says construction of the Bolgatanga Airport in the Upper East Region is expected to be completed within 24 months. Speaking at the sod-cutting ceremony, the President…",
-      "categories": [
-        "National",
-        "Top Story",
-        "Bolgatanga airport",
-        "Mahama"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "No evidence GH¢1 note image is that of a Zimbabwean – Arko Nokoe",
-      "link": "https://www.myjoyonline.com/no-evidence-gh%c2%a21-note-image-is-that-of-a-zimbabwean-arko-nokoe/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T20:14:25.000Z",
-      "summary": "Vice Chairman of Parliament’s Economy and Development Committee, Kofi Arko Nokoe, has rejected claims that the woman whose image appears on the newly introduced GH¢1 Heritage Series…",
-      "categories": [
-        "HP News 1",
-        "National",
-        "News",
-        "GH¢1 note",
-        "Kofi Arko Nokoe",
-        "Zimbabwean"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Greater regional competitiveness key to Ghana’s beach soccer development – Yaw Ampofo Ankrah",
-      "link": "https://www.myjoyonline.com/greater-regional-competitiveness-key-to-ghanas-beach-soccer-development-yaw-ampofo-ankrah/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T19:52:13.000Z",
-      "summary": "Founder of Beach Soccer Ghana, Yaw Ampofo Ankrah, believes the continued development of the sport in the country depends on improving competitiveness across its coastal regions. The former…",
-      "categories": [
-        "Football",
-        "Sports",
-        "Ghana",
-        "National Sports Authority",
-        "yaw ampofo ankrah"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "2026 World Cup visa scandal: Yaw Ampofo Ankrah maintains denial of allegations",
-      "link": "https://www.myjoyonline.com/2026-world-cup-visa-scandal-yaw-ampofo-ankrah-maintains-denial-of-allegations/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T19:49:06.000Z",
-      "summary": "Speaking on Adom TV’s Fire for Fire programme on Friday, December 11, 2026, Ampofo Ankrah maintained that his position on the matter has remained consistent since the allegations first…",
-      "categories": [
-        "Football",
-        "Sports",
-        "National Sports Authority",
-        "yaw ampofo ankrah"
       ],
       "site": "https://www.myjoyonline.com/"
     },

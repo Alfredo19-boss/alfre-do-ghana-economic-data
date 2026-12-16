@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-16T21:27:40.747Z",
+  "updated": "2026-12-16T22:53:33.244Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -15,12 +15,19 @@ window.GDC_NEWS = {
   "log": [
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (not an RSS/Atom feed)",
-    "The High Street Journal: 10/10 stories",
+    "The High Street Journal: failed (HTTP 403)",
     "Ghana Business News: 4/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "A-Plus secures GH¢1bn Absa financing for Gomoa Special Economic Zone",
+      "link": "https://www.myjoyonline.com/a-plus-secures-gh%c2%a21bn-absa-financing-for-gomoa-special-economic-zone/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T21:30:27.000Z",
+      "summary": "The Member of Parliament for Gomoa Central, Kwame Asare Obeng, popularly known as A-Plus, says he has secured a GH¢1 billion financing agreement with Absa Bank to support infrastructure…"
+    },
     {
       "title": "Mahama Breaks Ground for $2.2-Kilometre Upper East Regional Airport",
       "link": "https://thehighstreetjournal.com/2-2-kilometre-upper-eastregional-airport/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-13T11:27:13.000Z",
       "summary": "The 2026 Republic Bank–JoyNews Habitat Fair is officially open for its final day today, Sunday, December 13, with prospective homeowners, property investors, vendors and members of the…"
-    },
-    {
-      "title": "Free Meter Testing Programme Targets Electricity Billing Accuracy and Business Confidence",
-      "link": "https://thehighstreetjournal.com/free-meter-testing-programme-targets-electricity-billing-accuracy-and-business-confidence/",
-      "source": "The High Street Journal",
-      "published": "2026-12-13T11:15:52.000Z",
-      "summary": "Ghana's free meter testing programme seeks to improve electricity billing accuracy, reduce disputes and strengthen business confidence through nationwide verification infrastructure…"
     }
   ]
 };
