@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-16T04:42:03.603Z",
+  "updated": "2026-12-16T04:47:03.494Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Prof Gadzekpo questions cost of passing anti-LGBT Bill three times",
+      "link": "https://www.myjoyonline.com/prof-gadzekpo-questions-cost-of-passing-anti-lgbt-bill-three-times/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T03:31:00.000Z",
+      "summary": "Chairperson of the Board of the Ghana Centre for Democratic Development (CDD-Ghana), Prof. Audrey Gadzekpo, has questioned Parliament's repeated expenditure of time and resources on the…",
+      "categories": [
+        "National",
+        "Anti-LGBT bill",
+        "Prof Audrey Gadzekpo"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Cuba to pardon 709 prisoners before Christmas",
       "link": "https://www.myjoyonline.com/cuba-to-pardon-709-prisoners-before-christmas/",
@@ -108,20 +121,10 @@ window.GDC_PAPERS = {
       "summary": "The Member of Parliament for Ho West, Emmanuel Kwasi Bedzrah, has defended Parliament’s decision to refer Professor H. Kwasi Prempeh to its Committee of Privileges and Immunities, insisting…",
       "categories": [
         "National",
-        "News"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Parliament must tolerate harsh criticism – Prof. Gadzekpo",
-      "link": "https://www.myjoyonline.com/parliament-must-tolerate-harsh-criticism-prof-gadzekpo/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T02:22:00.000Z",
-      "summary": "She argued that robust public debate is essential to democracy and that Parliament must be prepared to accommodate dissent, even when expressed in strong or uncomfortable language.",
-      "categories": [
-        "National",
-        "Parliament",
-        "Prof Audrey Gadzekpo"
+        "News",
+        "Law",
+        "LGBTQ",
+        "Prempeh"
       ],
       "site": "https://www.myjoyonline.com/"
     },
