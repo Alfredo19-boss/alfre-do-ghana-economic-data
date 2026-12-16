@@ -3,7 +3,7 @@
  * Do not edit by hand; the next scheduled run overwrites this file.
  */
 window.GDC_AUTO = {
-  "updated": "2026-12-16T07:13:46.330Z",
+  "updated": "2026-12-16T08:13:47.652Z",
   "values": {
     "fx.usd": {
       "value": 11.9,
@@ -856,51 +856,51 @@ window.GDC_AUTO = {
         "src": "BoG"
       },
       "AED": {
-        "ghs": 3.2458,
+        "ghs": 3.24988,
         "src": "market"
       },
       "INR": {
-        "ghs": 0.129334,
+        "ghs": 0.129751,
         "src": "market"
       },
       "SAR": {
-        "ghs": 3.17872,
+        "ghs": 3.18272,
         "src": "market"
       },
       "KES": {
-        "ghs": 0.0915633,
+        "ghs": 0.0915952,
         "src": "market"
       },
       "EGP": {
-        "ghs": 0.219454,
+        "ghs": 0.220049,
         "src": "market"
       },
       "MAD": {
-        "ghs": 1.16473,
+        "ghs": 1.16237,
         "src": "market"
       },
       "XAF": {
-        "ghs": 0.0195465,
+        "ghs": 0.0195913,
         "src": "market"
       },
       "TZS": {
-        "ghs": 0.00443147,
+        "ghs": 0.0044316,
         "src": "market"
       },
       "UGX": {
-        "ghs": 0.00275195,
+        "ghs": 0.00274963,
         "src": "market"
       },
       "ETB": {
-        "ghs": 0.073835,
+        "ghs": 0.0729965,
         "src": "market"
       },
       "RWF": {
-        "ghs": 0.00805994,
+        "ghs": 0.00806945,
         "src": "market"
       },
       "BWP": {
-        "ghs": 0.834417,
+        "ghs": 0.830508,
         "src": "market"
       }
     },
@@ -1030,6 +1030,14 @@ window.GDC_AUTO = {
   },
   "log": [
     {
+      "at": "2026-12-16T08:13:47.652Z",
+      "messages": [
+        "BoG FX: fx.usd, fx.gbp, fx.eur; table 18 currencies",
+        "currency-api: fx.usd, fx.gbp, fx.eur, gold.usdPerOz; table 25 currencies",
+        "cocoa: ok"
+      ]
+    },
+    {
       "at": "2026-12-16T07:13:46.330Z",
       "messages": [
         "BoG FX: fx.usd, fx.gbp, fx.eur; table 18 currencies",
@@ -1130,14 +1138,6 @@ window.GDC_AUTO = {
     },
     {
       "at": "2026-12-15T10:24:48.066Z",
-      "messages": [
-        "BoG FX: fx.usd, fx.gbp, fx.eur; table 18 currencies",
-        "currency-api: fx.usd, fx.gbp, fx.eur, gold.usdPerOz; table 25 currencies",
-        "cocoa: ok"
-      ]
-    },
-    {
-      "at": "2026-12-15T09:24:48.786Z",
       "messages": [
         "BoG FX: fx.usd, fx.gbp, fx.eur; table 18 currencies",
         "currency-api: fx.usd, fx.gbp, fx.eur, gold.usdPerOz; table 25 currencies",

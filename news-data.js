@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-16T07:56:32.916Z",
+  "updated": "2026-12-16T08:06:35.908Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -16,11 +16,25 @@ window.GDC_NEWS = {
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (not an RSS/Atom feed)",
     "The High Street Journal: 10/10 stories",
-    "Ghana Business News: 3/10 stories",
+    "Ghana Business News: 4/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "The Luckiest Extends Season 4 Impact with Support for Three Security Agencies",
+      "link": "https://thehighstreetjournal.com/the-luckiest-extends-season-4-impact-with-support-for-three-security-agencies/",
+      "source": "The High Street Journal",
+      "published": "2026-12-16T08:00:00.000Z",
+      "summary": "The Luckiest Draw has extended its Season 4 corporate social responsibility programme beyond prize winnings, equipping three security agencies with operational and ICT tools to support…"
+    },
+    {
+      "title": "Proposed vehicle import ban could hurt Ghana’s economy – Transport unions",
+      "link": "https://www.ghanabusinessnews.com/2026/12/16/proposed-vehicle-import-ban-could-hurt-ghanas-economy-transport-unions/",
+      "source": "Ghana Business News",
+      "published": "2026-12-16T07:58:01.000Z",
+      "summary": "Transport operators have warned that the proposed ban on the importation of converted right-hand-drive vehicles could have far-reaching economic consequences, including job losses and…"
+    },
     {
       "title": "SEC to Host Investor Education Webinar on Digital Investment Risks",
       "link": "https://thehighstreetjournal.com/sec-to-host-investor-education-webinar/",
@@ -1056,20 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-12T13:12:57.000Z",
       "summary": "Guinness Ghana is recalling an affected batch of canned Malta Guinness and investigating with the FDA after viral videos showed unusual colour and taste."
-    },
-    {
-      "title": "With Just a Ghanacard, With or Without Driver’s License, You Can Land a Job with Spiro’s Green Mobility",
-      "link": "https://thehighstreetjournal.com/with-just-a-ghanacard-with-or-without-drivers-license-you-can-land-a-job-with-spiros-green-mobility/",
-      "source": "The High Street Journal",
-      "published": "2026-12-12T13:00:36.000Z",
-      "summary": "Spiro Ghana is lowering barriers to green mobility employment, allowing young people to access electric motorbikes with a Ghana Card, offering on-site DVLA licensing, safety training and…"
-    },
-    {
-      "title": "Wanderlust Ghana completes 7,800km Namibia-to-Accra road expedition",
-      "link": "https://www.myjoyonline.com/wanderlust-ghana-completes-7800km-namibia-to-accra-road-expedition-2/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-12T12:16:46.000Z",
-      "summary": "Wanderlust Ghana has completed an ambitious 7,800-kilometre overland road expedition from Namibia to Ghana, travelling through eight African countries and 17 cities in a journey spanning…"
     }
   ]
 };

@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-16T07:57:03.731Z",
+  "updated": "2026-12-16T08:07:03.698Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -28,6 +28,17 @@ window.GDC_PAPERS = {
       "summary": "",
       "categories": [
         "Politics"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Why Yellow Fever vaccination certificate should not be removed as requirement for ECOWAS travel - Dr Nsiah Asare",
+      "link": "https://www.graphic.com.gh/news/health/why-yellow-fever-vaccination-certificate-should-not-be-removed-as-requirement-for-ecowas-travel-dr-nsiah-asare.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-16T07:29:03.000Z",
+      "summary": "",
+      "categories": [
+        "Health"
       ],
       "site": "https://www.graphic.com.gh/"
     },
@@ -202,17 +213,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/caesar-abagali-assumes-office-as-gna-general-manager.html",
       "source": "Daily Graphic",
       "published": "2026-12-15T17:44:20.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Prosecution closes case in Gifty Oware Mensah trial",
-      "link": "https://www.graphic.com.gh/news/general-news/prosecution-closes-case-in-gifty-oware-mensah-trial.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-15T17:23:57.000Z",
       "summary": "",
       "categories": [
         "General News"
