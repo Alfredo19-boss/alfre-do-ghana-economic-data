@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-16T22:53:36.143Z",
+  "updated": "2026-12-16T23:23:37.034Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "‘NDC made Mahama who is’ – Joseph Yammin on sacrificing appointees",
+      "link": "https://www.myjoyonline.com/ndc-made-mahama-who-is-joseph-yammin-on-sacrificing-appointees/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T22:58:00.000Z",
+      "summary": "National Democratic Congress (NDC) National Organiser aspirant Joseph Yammin has asserted the supremacy of the party over the government, warning that presidential appointees who neglect…",
+      "categories": [
+        "HP News 3",
+        "Politics",
+        "Joseph Yammin",
+        "NDC grassroots",
+        "President John Mahama"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "NDC will push Mahama to sacrifice appointees who threaten 2028 victory – Yammin",
       "link": "https://www.myjoyonline.com/ndc-will-push-mahama-to-sacrifice-appointees-who-threaten-2028-victory-yammin/",
@@ -112,18 +127,6 @@ window.GDC_PAPERS = {
         "Ashanti Region",
         "Child Trafficking",
         "Department of Gender"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Police arrest five over suspected narcotic-laced drinks, unregistered drugs",
-      "link": "https://www.myjoyonline.com/police-arrest-five-over-suspected-narcotic-laced-drinks-unregistered-drugs/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T21:12:00.000Z",
-      "summary": "The Special Operations Team (SOT) of the Ghana Police Service has arrested five persons for allegedly possessing drinks laced with suspected narcotics and unregistered drugs in Accra.",
-      "categories": [
-        "News",
-        "narcotic-laced drinks"
       ],
       "site": "https://www.myjoyonline.com/"
     },
