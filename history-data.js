@@ -3,7 +3,7 @@
  * Fetched by .github/workflows/history.yml. Do not edit by hand.
  */
 window.GDC_HISTORY = {
-  "updated": "2026-12-16T02:37:21.669Z",
+  "updated": "2026-12-16T17:35:56.212Z",
   "from": 1993,
   "source": "World Bank, World Development Indicators",
   "sourceUrl": "https://data.worldbank.org/country/ghana",
@@ -272,19 +272,19 @@ window.GDC_HISTORY = {
         },
         {
           "date": "2022",
-          "value": 3.804849782
+          "value": 3.80484981
         },
         {
           "date": "2023",
-          "value": 3.140091001
+          "value": 3.140090998
         },
         {
           "date": "2024",
-          "value": 5.847468543
+          "value": 5.847468495
         },
         {
           "date": "2025",
-          "value": 5.954417148
+          "value": 5.954417158
         }
       ]
     },
@@ -1257,11 +1257,15 @@ window.GDC_HISTORY = {
         },
         {
           "date": "2023",
-          "value": 25.59048623
+          "value": 25.36117968
         },
         {
           "date": "2024",
-          "value": 29.197466
+          "value": 30.11943315
+        },
+        {
+          "date": "2025",
+          "value": 40.75826723
         }
       ]
     },
@@ -1389,15 +1393,19 @@ window.GDC_HISTORY = {
         },
         {
           "date": "2022",
-          "value": 26.20533055
+          "value": 26.20533056
         },
         {
           "date": "2023",
-          "value": 26.27209917
+          "value": 26.02004991
         },
         {
           "date": "2024",
-          "value": 28.24406603
+          "value": 27.23547758
+        },
+        {
+          "date": "2025",
+          "value": 31.77079682
         }
       ]
     },
@@ -1529,11 +1537,15 @@ window.GDC_HISTORY = {
         },
         {
           "date": "2023",
-          "value": -0.682
+          "value": -0.659
         },
         {
           "date": "2024",
-          "value": 0.953
+          "value": 2.884
+        },
+        {
+          "date": "2025",
+          "value": 8.987
         }
       ]
     },
@@ -1673,7 +1685,7 @@ window.GDC_HISTORY = {
         },
         {
           "date": "2025",
-          "value": 114.2099053
+          "value": 114.2099083
         }
       ]
     },
@@ -2878,7 +2890,7 @@ window.GDC_HISTORY = {
         },
         {
           "date": "2026",
-          "value": 3693.8
+          "value": 3643.2
         }
       ]
     },
@@ -2995,7 +3007,7 @@ window.GDC_HISTORY = {
         },
         {
           "date": "2026",
-          "value": 5167
+          "value": 5182
         }
       ]
     }
