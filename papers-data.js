@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-16T19:37:42.436Z",
+  "updated": "2026-12-16T19:47:41.957Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "EKGS Culinary Institute holds 48th graduation",
+      "link": "https://www.myjoyonline.com/ekgs-culinary-institute-holds-48th-graduation/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T19:40:41.000Z",
+      "summary": "The EKGS Culinary Institute has held its 48th graduation ceremony, celebrating a new class of culinary professionals trained to compete on the global stage. The ceremony was held on the…",
+      "categories": [
+        "Photo Story",
+        "EKGS Culinary Institute",
+        "Graduation"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "105 arrested in special Christmas anti-drug operations across Ashanti South",
       "link": "https://www.myjoyonline.com/105-arrested-in-special-christmas-anti-drug-operations-across-ashanti-south/",
@@ -123,21 +136,6 @@ window.GDC_PAPERS = {
       "categories": [
         "Opinion",
         "Dual citizenship bill"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Government Agencies given December 31 deadline to migrate to .gov.gh domains – Sam George",
-      "link": "https://www.myjoyonline.com/government-agencies-given-december-31-deadline-to-migrate-to-gov-gh-domains-sam-george/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T18:20:49.000Z",
-      "summary": "Government agencies have until December 31, 2026, to move their official websites to the .gov.gh domain, Communications Minister Samuel Nartey George has announced.",
-      "categories": [
-        "HP News 1",
-        "National",
-        "Domain",
-        "Gov.gh",
-        "Sam George"
       ],
       "site": "https://www.myjoyonline.com/"
     },
