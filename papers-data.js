@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-16T04:52:03.181Z",
+  "updated": "2026-12-16T04:57:02.634Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -60,6 +60,22 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "Azumah Resources staff donate looms, uniforms and food items to St. Don Bosco Special School",
+      "link": "https://www.myjoyonline.com/azumah-resources-staff-donate-looms-uniforms-and-food-items-to-st-don-bosco-special-school/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T03:10:00.000Z",
+      "summary": "Staff of Azumah Resources Ghana Limited and their contractor partners have donated vocational equipment, clothing and festive provisions to St. Don Bosco Special School at Loho under an…",
+      "categories": [
+        "News",
+        "Azumah",
+        "Don Bosco",
+        "donate",
+        "looms",
+        "School"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Kourtney Kardashian Barker’s Lemme supplement brand sold in reported $1bn deal",
       "link": "https://www.myjoyonline.com/kourtney-kardashian-barkers-lemme-supplement-brand-sold-in-reported-1bn-deal/",
       "source": "MyJoyOnline",
@@ -110,20 +126,6 @@ window.GDC_PAPERS = {
         "Football",
         "Man City",
         "Ryan Cherki"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Morocco’s King Mohammed VI condemns healthcare failures, demands urgent reforms",
-      "link": "https://www.myjoyonline.com/moroccos-king-mohammed-vi-condemns-healthcare-failures-demands-urgent-reforms/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T02:31:00.000Z",
-      "summary": "Morocco’s King Mohammed VI has called for urgent and coordinated action to address widespread shortcomings in the country’s healthcare sector, describing the situation as unacceptable and a…",
-      "categories": [
-        "Africa",
-        "Healthcare",
-        "King Mohammed VI",
-        "Morocco"
       ],
       "site": "https://www.myjoyonline.com/"
     },
