@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-16T04:32:03.133Z",
+  "updated": "2026-12-16T04:37:04.446Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+      "link": "https://www.myjoyonline.com/trump-closes-g20-summit-saying-putin-wants-a-deal-but-zelensky-does-not/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T02:58:00.000Z",
+      "summary": "US President Donald Trump has defended his relationship with Russia’s Vladimir Putin as a positive, as he wrapped up the G20 summit marked by sharp divisions between Washington and its…",
+      "categories": [
+        "International",
+        "Donald Trump",
+        "G20 summit",
+        "Vladimir Putin",
+        "Zelensky"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Prince William criticises football finance regulations",
       "link": "https://www.myjoyonline.com/prince-william-criticises-football-finance-regulations/",
@@ -114,20 +129,6 @@ window.GDC_PAPERS = {
         "Dr. Benjamin Dzoboku",
         "Nana Kojo Asante",
         "Republic Bank"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "US immigration agent charged with murder over Alex Pretti shooting",
-      "link": "https://www.myjoyonline.com/us-immigration-agent-charged-with-murder-over-alex-pretti-shooting/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T01:03:57.000Z",
-      "summary": "A US immigration agent has been charged with murder over the killing of Alex Pretti, a US citizen, whose death in Minneapolis triggered nationwide protests earlier this year. Minnesota…",
-      "categories": [
-        "International",
-        "Alex Pretti",
-        "Immigration",
-        "US"
       ],
       "site": "https://www.myjoyonline.com/"
     },
