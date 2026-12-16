@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-16T07:26:33.284Z",
+  "updated": "2026-12-16T07:36:33.145Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "EV360 Opens Kwabenya Showroom, Targets Growth in Electric Vehicle Market",
+      "link": "https://thehighstreetjournal.com/ev360-opens-kwabenya-showroom-targets-growth-in-electric-vehicle-market/",
+      "source": "The High Street Journal",
+      "published": "2026-12-16T07:30:49.000Z",
+      "summary": "EV360 Ghana has opened a new showroom in Kwabenya, combining electric and hybrid vehicle sales with financing of up to seven years, charging solutions and after-sales support, while…"
+    },
     {
       "title": "Provident Insurance unveils refreshed corporate identity, reaffirms commitment to customers",
       "link": "https://www.myjoyonline.com/provident-insurance-unveils-refreshed-corporate-identity-reaffirms-commitment-to-customers/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-12T11:00:40.000Z",
       "summary": "UNICEF raised concerns about the growing risks children face online, including what it described as a sharp increase in reports of online child sexual abuse material linked to Ghana"
-    },
-    {
-      "title": "OPEC Says Oil Downturn Cost Nearly 500,000 Jobs Before Pandemic Demand Collapse",
-      "link": "https://thehighstreetjournal.com/opec-says-oil-downturn-cost-jobs/",
-      "source": "The High Street Journal",
-      "published": "2026-12-12T10:00:12.000Z",
-      "summary": "The 2014–2016 downturn resulted in nearly $1 trillion in oil industry investments being frozen or discontinued"
     }
   ]
 };
