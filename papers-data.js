@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-16T07:37:03.917Z",
+  "updated": "2026-12-16T07:47:03.966Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -45,6 +45,20 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Supreme Court strikes out A-G’s application to appeal suspension of Hanan’s trial",
+      "link": "https://www.myjoyonline.com/supreme-court-strikes-out-a-gs-application-to-appeal-suspension-of-hanans-trial/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T06:32:00.000Z",
+      "summary": "The Supreme Court has unanimously struck out an application by the Attorney-General seeking special leave to appeal against a Court of Appeal decision suspending the criminal trial of…",
+      "categories": [
+        "HP News 3",
+        "National",
+        "Abdul-Wahab Hanan",
+        "Supreme Court"
+      ],
+      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Telecel Ghana thanks media at end-of-year media soirée",
@@ -125,19 +139,6 @@ window.GDC_PAPERS = {
         "Africa",
         "Rape",
         "South Africa"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Mahama announces expansion of performance-based pay programme to 100 public institutions by 2027",
-      "link": "https://www.myjoyonline.com/mahama-announces-expansion-of-performance-based-pay-programme-to-100-public-institutions-by-2027/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T05:15:00.000Z",
-      "summary": "President John Mahama has announced plans to expand the government’s Linking Pay to Performance and Productivity (LPPP) initiative from 22 to 100 public institutions by 2027.",
-      "categories": [
-        "National",
-        "Performance-based pay",
-        "President John Mahama"
       ],
       "site": "https://www.myjoyonline.com/"
     },

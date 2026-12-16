@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-16T07:36:33.145Z",
+  "updated": "2026-12-16T07:46:33.760Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -16,11 +16,18 @@ window.GDC_NEWS = {
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (not an RSS/Atom feed)",
     "The High Street Journal: 10/10 stories",
-    "Ghana Business News: 5/10 stories",
+    "Ghana Business News: 4/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Six arrested over GH¢350,000 gold robbery at Nyankumase",
+      "link": "https://www.ghanabusinessnews.com/2026/12/16/six-arrested-over-gh%c2%a2350000-gold-robbery-at-nyankumase/",
+      "source": "Ghana Business News",
+      "published": "2026-12-16T07:43:00.000Z",
+      "summary": "The Ashanti South Police Command, has arrested six suspected armed robbers, who kidnapped and robbed a miner of 30 pounds of gold, valued at GH¢350,000, at Nyankumasi, near Obuasi in the…"
+    },
     {
       "title": "EV360 Opens Kwabenya Showroom, Targets Growth in Electric Vehicle Market",
       "link": "https://thehighstreetjournal.com/ev360-opens-kwabenya-showroom-targets-growth-in-electric-vehicle-market/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-12T12:00:41.000Z",
       "summary": "Speaking to members of the Ghanaian community in Burkina Faso, the president said Ghana spends nearly $3 billion annually importing food"
-    },
-    {
-      "title": "Ghana Reviews Child Online Protection Laws as UNICEF Warns of Rising Abuse Reports",
-      "link": "https://thehighstreetjournal.com/ghanareviews-child-online-protection-laws/",
-      "source": "The High Street Journal",
-      "published": "2026-12-12T11:00:40.000Z",
-      "summary": "UNICEF raised concerns about the growing risks children face online, including what it described as a sharp increase in reports of online child sexual abuse material linked to Ghana"
     }
   ]
 };
