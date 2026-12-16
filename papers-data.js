@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-16T04:57:02.634Z",
+  "updated": "2026-12-16T05:02:03.563Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Nvidia CEO Huang acknowledged more affairs with foreigners, sources say",
+      "link": "https://www.myjoyonline.com/nvidia-ceo-huang-acknowledged-more-affairs-with-foreigners-sources-say/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T03:56:00.000Z",
+      "summary": "Nvidia CEO Jensen Huang admitted to having multiple affairs with foreign nationals during a classified congressional hearing last week, two sources familiar with his testimony told Reuters.",
+      "categories": [
+        "International",
+        "Jensen Huang",
+        "Nvidia"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Protect children from pornography instead of criminalising LGBTQ people – Prof Gadzekpo",
       "link": "https://www.myjoyonline.com/protect-children-from-pornography-instead-of-criminalising-lgbtq-people-prof-gadzekpo/",
@@ -113,19 +126,6 @@ window.GDC_PAPERS = {
         "Football",
         "Financial regulation",
         "Prince William"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Cherki’s perfect response serves as reminder of magical talent",
-      "link": "https://www.myjoyonline.com/cherkis-perfect-response-serves-as-reminder-of-magical-talent/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T02:40:00.000Z",
-      "summary": "Rayan Cherki has been more accustomed to warming the bench than gracing the pitch in recent weeks but the mercurial Frenchman served a timely reminder of his undoubted talent on Tuesday…",
-      "categories": [
-        "Football",
-        "Man City",
-        "Ryan Cherki"
       ],
       "site": "https://www.myjoyonline.com/"
     },

@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-16T04:56:31.626Z",
+  "updated": "2026-12-16T05:01:36.088Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,34 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Minimizing Real Estate Risks: Sector Disconnect with Insurers, Bankers Fueling Losses After Accident",
+      "link": "https://thehighstreetjournal.com/minimizing-real-estate-risks-sector-disconnect-with-insurers-bankers-fueling-losses-after-accident/",
+      "source": "The High Street Journal",
+      "published": "2026-12-16T05:01:00.000Z",
+      "summary": "Excluding financial institutions and insurers during early project planning creates unmitigated risk factors and sky-high premiums . Consequently, uninsured property owners face total ruin…"
+    },
+    {
+      "title": "Africa’s Economic Sovereignty at Stake as Kwesi Pratt Challenges Global Financial Order",
+      "link": "https://thehighstreetjournal.com/africas-economic-sovereignty-at-stake-as-kwesi-pratt-challenges-global-financial-order/",
+      "source": "The High Street Journal",
+      "published": "2026-12-16T05:00:00.000Z",
+      "summary": "Kwesi Pratt Jnr says Africa's reparations campaign must address global financial governance, debt dependence, resource ownership and digital sovereignty, arguing for a more equitable…"
+    },
+    {
+      "title": "Oyster Agribusiness Invests in Water Access for Bono East Farming Community",
+      "link": "https://thehighstreetjournal.com/oyster-agribusiness-invests-in-water-access-for-bono-east-farming-community/",
+      "source": "The High Street Journal",
+      "published": "2026-12-16T05:00:00.000Z",
+      "summary": "Oyster Agribusiness has provided a borehole in Dabaah, Bono East Region, to improve access to safe drinking water, ease household burdens and support better living conditions."
+    },
+    {
+      "title": "Oil Comeback Lifts Ghana’s Economic Growth After Years of Drag",
+      "link": "https://thehighstreetjournal.com/oil-comeback-lifts-ghanas-economic-growth-after-years-of-drag/",
+      "source": "The High Street Journal",
+      "published": "2026-12-16T05:00:00.000Z",
+      "summary": "After five years of weighing on Ghana’s economic growth, oil and gas are driving stronger overall growth in 2026 despite slowing momentum in the non-oil economy"
+    },
     {
       "title": "Republic Bank and Atlantic Meridian EV partner to advance sustainable finance and electric mobility in Ghana",
       "link": "https://www.myjoyonline.com/republic-bank-and-atlantic-meridian-ev-partner-to-advance-sustainable-finance-and-electric-mobility-in-ghana/",
@@ -1042,34 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-12T08:11:12.000Z",
       "summary": "Long before Tinder, blue ticks and the ridiculous notion of playing hard to get, men had a rather effective weapon of mass seduction: good music. A decent sound system, a bottle of cheap…"
-    },
-    {
-      "title": "Beyond Owning Malls: Filling Shelves With Made-in-Ghana Products Must Define the Future of Retail",
-      "link": "https://thehighstreetjournal.com/beyond-owning-malls-filling-shelves-with-made-in-ghana-products-must-define-the-future-of-retail/",
-      "source": "The High Street Journal",
-      "published": "2026-12-12T08:06:52.000Z",
-      "summary": "To secure Ghana's retail future, local investors must build modern shopping malls while government policy and entrepreneurs deliberately fill shelves with Made-in-Ghana goods."
-    },
-    {
-      "title": "MoMo Has Overtaken Banking Instead of Complementing It, Leaving Financial Sector Exposed",
-      "link": "https://thehighstreetjournal.com/momo-has-overtaken-banking-instead-of-complementing-it-leaving-financial-sector-exposed/",
-      "source": "The High Street Journal",
-      "published": "2026-12-12T05:05:00.000Z",
-      "summary": "Senyo Hosi warns that mobile money’s dominance over traditional banking exposes Ghana’s financial system to fraud, urging stronger safeguards, verified merchant accounts, transaction limits…"
-    },
-    {
-      "title": "Christmas: Ghana’s Hidden Engine for Tourism and Economic Growth",
-      "link": "https://thehighstreetjournal.com/christmas-ghanas-hidden-engine-for-tourism-and-economic-growth/",
-      "source": "The High Street Journal",
-      "published": "2026-12-12T05:03:00.000Z",
-      "summary": "Ghana’s Christmas celebrations unite families, stimulate businesses and attract visitors, offering opportunities to grow festive tourism and strengthen the economy."
-    },
-    {
-      "title": "ACCA Summit to Examine AI’s Impact on Accounting Jobs and Business Decisions",
-      "link": "https://thehighstreetjournal.com/acca-summit-to-examine-ais-impact-on-accounting-jobs-and-business-decisions/",
-      "source": "The High Street Journal",
-      "published": "2026-12-12T05:02:00.000Z",
-      "summary": "ACCA’s 2026 summit will examine how AI and automation are reshaping accounting jobs, business decision-making and the skills required of future finance professionals."
     }
   ]
 };
