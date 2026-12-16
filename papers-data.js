@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-16T04:12:03.602Z",
+  "updated": "2026-12-16T04:17:03.343Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Morocco’s King Mohammed VI condemns healthcare failures, demands urgent reforms",
+      "link": "https://www.myjoyonline.com/moroccos-king-mohammed-vi-condemns-healthcare-failures-demands-urgent-reforms/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T02:31:00.000Z",
+      "summary": "Morocco’s King Mohammed VI has called for urgent and coordinated action to address widespread shortcomings in the country’s healthcare sector, describing the situation as unacceptable and a…",
+      "categories": [
+        "Africa",
+        "Healthcare",
+        "King Mohammed VI",
+        "Morocco"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Parliament must tolerate harsh criticism – Prof. Gadzekpo",
       "link": "https://www.myjoyonline.com/parliament-must-tolerate-harsh-criticism-prof-gadzekpo/",
@@ -117,20 +131,6 @@ window.GDC_PAPERS = {
         "Parliament",
         "Prof Audrey Gadzekpo",
         "Prof H Kwasi Prempeh"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "No version of anti-LGBT Bill is acceptable – Prof. Gadzekpo",
-      "link": "https://www.myjoyonline.com/no-version-of-anti-lgbt-bill-is-acceptable-prof-gadzekpo/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T00:08:00.000Z",
-      "summary": "Chairperson of the Board of the Ghana Centre for Democratic Development (CDD-Ghana), Prof. Audrey Gadzekpo, has rejected the latest version of the anti-LGBT Bill.",
-      "categories": [
-        "National",
-        "Anti-LGBT bill",
-        "CDD-Ghana",
-        "Prof Audrey Gadzekpo"
       ],
       "site": "https://www.myjoyonline.com/"
     },
