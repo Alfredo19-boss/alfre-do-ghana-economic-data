@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-16T16:48:09.683Z",
+  "updated": "2026-12-16T17:08:10.246Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,48 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Two UN peacekeepers killed by Israeli artillery fire in southern Syria, Guterres says",
+      "link": "https://www.myjoyonline.com/two-un-peacekeepers-killed-by-israeli-artillery-fire-in-southern-syria-guterres-says/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T17:02:25.000Z",
+      "summary": "Two UN peacekeepers from Nepal were killed when their position in the Golan Heights in southern Syria was struck by Israeli artillery fire, the UN's secretary general says.",
+      "categories": [
+        "International",
+        "Israeli",
+        "Syria",
+        "UN"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "US states sue OpenAI, Anthropic and Google to stop ‘ultrahazardous’ AI",
+      "link": "https://www.myjoyonline.com/us-states-sue-openai-anthropic-and-google-to-stop-ultrahazardous-ai/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T16:59:59.000Z",
+      "summary": "Four US states have filed a joint federal complaint seeking to block major firms from developing what they call \"ultrahazardous\" AI which could hurt humans.",
+      "categories": [
+        "International",
+        "AI",
+        "Google",
+        "ultrahazardous"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Unrest challenges Lebanese government’s pledge to disarm Hezbollah",
+      "link": "https://www.myjoyonline.com/unrest-challenges-lebanese-governments-pledge-to-disarm-hezbollah/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T16:54:40.000Z",
+      "summary": "For more than two weeks, Hezbollah, the Lebanese Shia Muslim militia and political party, has been mobilising its supporters in Beirut.",
+      "categories": [
+        "International",
+        "Hezbollah",
+        "Lebanese",
+        "Unrest"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "US soldier denies using secret information to win huge bet on Maduro operation",
       "link": "https://www.myjoyonline.com/us-soldier-denies-using-secret-information-to-win-huge-bet-on-maduro-operation/",
@@ -140,23 +182,10 @@ window.GDC_PAPERS = {
       "published": "2026-12-16T16:18:25.000Z",
       "summary": "Governor of the Bank of Ghana (BoG), Dr Johnson Asiama, has apologised to Ghanaians over errors identified on the newly introduced Heritage Series cedi notes.",
       "categories": [
+        "HP News 1",
         "National",
         "BoG",
         "Heritage Series"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Gold Coast University Chancellor calls for ethical leadership to address Ghana’s leadership deficit",
-      "link": "https://www.myjoyonline.com/gold-coast-university-chancellor-calls-for-ethical-leadership-to-address-ghanas-leadership-deficit/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T16:18:13.000Z",
-      "summary": "The Chancellor of Gold Coast University, Bishop Dr Gideon Titi Ofei, has called for a renewed commitment to ethical, competent and responsible leadership, describing Ghana’s leadership…",
-      "categories": [
-        "National",
-        "News",
-        "Dr. Titi Ofei",
-        "Gold Coast University"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -173,19 +202,6 @@ window.GDC_PAPERS = {
       "site": "https://ghanaiantimes.com.gh/"
     },
     {
-      "title": "More than 60% of Ghanaian children leave primary school without basic skills – Haruna Iddrisu",
-      "link": "https://www.myjoyonline.com/more-than-60-of-ghanaian-children-leave-primary-school-without-basic-skills-haruna-iddrisu/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T16:13:56.000Z",
-      "summary": "The Minister of Education, Haruna Iddrisu, has revealed that more than 60 per cent of children complete primary school without basic literacy and numeracy skills.",
-      "categories": [
-        "Education",
-        "Haruna Iddrisu",
-        "Maths"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "262 suspects arrested in special Christmas operations in Western Central",
       "link": "https://ghanaiantimes.com.gh/262-suspects-arrested-in-special-christmas-operations-in-western-central/",
       "source": "Ghanaian Times",
@@ -196,20 +212,6 @@ window.GDC_PAPERS = {
         "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "NPP External Branches urge Minority MPs to support Ghana dual citizenship amendment",
-      "link": "https://www.myjoyonline.com/npp-external-branches-urge-minority-mps-to-support-ghana-dual-citizenship-amendment/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T16:12:26.000Z",
-      "summary": "The Chairpersons Caucus of the 30 External Branches of the New Patriotic Party (NPP) has challenged the party’s Minority Caucus to support the passage of the Dual Citizenship Amendment…",
-      "categories": [
-        "National",
-        "Akufo-Addo",
-        "Diaspora",
-        "NPP"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Adu-Boahene, wife charged over GH¢28.4m Ghana Water Company deal",
