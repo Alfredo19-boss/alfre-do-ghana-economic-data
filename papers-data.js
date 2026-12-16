@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-16T08:07:03.698Z",
+  "updated": "2026-12-16T08:17:04.318Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -32,7 +32,7 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Why Yellow Fever vaccination certificate should not be removed as requirement for ECOWAS travel - Dr Nsiah Asare",
+      "title": "Why Yellow Fever vaccination certificate should not be removed as requirement for ECOWAS travel - Dr Nsiah-Asare",
       "link": "https://www.graphic.com.gh/news/health/why-yellow-fever-vaccination-certificate-should-not-be-removed-as-requirement-for-ecowas-travel-dr-nsiah-asare.html",
       "source": "Daily Graphic",
       "published": "2026-12-16T07:29:03.000Z",
