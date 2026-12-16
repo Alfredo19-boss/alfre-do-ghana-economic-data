@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-16T16:18:10.154Z",
+  "updated": "2026-12-16T16:28:09.638Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,83 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "ORAL: Kofi Akpaloo dragged to court over GH¢3.16m COCOBOD road contract",
+      "link": "https://ghanaiantimes.com.gh/oral-kofi-akpaloo-dragged-to-court-over-gh%c2%a23-16m-cocobod-road-contract/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-16T16:25:08.000Z",
+      "summary": "In what is now known as the “Apaloo COCOBOD Road Contract Case” on the ORAL Register of Cases, the Attorney General has charged the Founder and leader of the Liberal Party of Ghana (LPG)…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "How POMAA became POMAAH: LPG's Akpaloo accused of diverting COCOBOD cheques through lookalike company",
+      "link": "https://www.graphic.com.gh/news/general-news/how-pomaa-became-pomaah-lpgs-akpaloo-accused-of-diverting-cocobod-cheques-through-lookalike-company.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-16T16:23:44.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "President Mahama holds talks with Iranian Foreign Minister, calls for peace",
+      "link": "https://ghanaiantimes.com.gh/president-mahama-holds-talks-with-iranian-foreign-minister-calls-for-peace/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-16T16:22:20.000Z",
+      "summary": "President John Dramani Mahama has held fruitful talks with the visiting Foreign Minister of Iran, Dr. Seyyed Abbas Araghchi. The bilateral engagement covered key sectors of cooperation…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Supreme Court grants Sino Africa title to portions of Borteyman, Nungua Farmlands",
+      "link": "https://www.myjoyonline.com/supreme-court-grants-sino-africa-title-to-portions-of-borteyman-nungua-farmlands/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T16:21:45.000Z",
+      "summary": "The Supreme Court has dismissed an application by Royal Bell Investments Limited and other defendants seeking a review of its earlier judgment in a protracted land dispute involving Sino…",
+      "categories": [
+        "National",
+        "Borteyman",
+        "Nungua Farmlands",
+        "Sino Africa",
+        "Supreme Court"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "‘We’re sorry this happened’ – BoG Governor apologises over Heritage Series note errors",
+      "link": "https://www.myjoyonline.com/were-sorry-this-happened-bog-governor-apologises-over-heritage-series-note-errors/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T16:18:25.000Z",
+      "summary": "Governor of the Bank of Ghana (BoG), Dr Johnson Asiama, has apologised to Ghanaians over errors identified on the newly introduced Heritage Series cedi notes.",
+      "categories": [
+        "National",
+        "BoG",
+        "Heritage Series"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Gold Coast University Chancellor calls for ethical leadership to address Ghana’s leadership deficit",
+      "link": "https://www.myjoyonline.com/gold-coast-university-chancellor-calls-for-ethical-leadership-to-address-ghanas-leadership-deficit/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T16:18:13.000Z",
+      "summary": "The Chancellor of Gold Coast University, Bishop Dr Gideon Titi Ofei, has called for a renewed commitment to ethical, competent and responsible leadership, describing Ghana’s leadership…",
+      "categories": [
+        "National",
+        "News",
+        "Dr. Titi Ofei",
+        "Gold Coast University"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "GNFS safely relocates swarm of bees at Palm Front Hotel",
       "link": "https://ghanaiantimes.com.gh/gnfs-safely-relocates-swarm-of-bees-at-palm-front-hotel/",
@@ -138,31 +215,6 @@ window.GDC_PAPERS = {
       "site": "https://ghanaiantimes.com.gh/"
     },
     {
-      "title": "Heritage Series blunder: ‘We must establish whether it was intentional or accidental’ – BoG on GH¢5 mistake probe",
-      "link": "https://www.myjoyonline.com/heritage-series-blunder-we-must-establish-whether-it-was-intentional-or-accidental-bog-on-gh%c2%a25-mistake-probe/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T16:06:19.000Z",
-      "summary": "The Bank of Ghana’s Board is reviewing the conduct of officials involved in supervising the production of the new Heritage Series cedi notes following the spelling error on the GH¢5…",
-      "categories": [
-        "National",
-        "Top Story",
-        "Heritage Series",
-        "Mistage"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "2030 FIFA World Cup: Six hosts automatically qualify for tournament as qualification slots confirmed",
-      "link": "https://www.myjoyonline.com/2030-fifa-world-cup-six-hosts-automatically-qualify-for-tournament-as-qualification-slots-confirmed/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T16:03:56.000Z",
-      "summary": "All six countries hosting the 2030 FIFA World Cup will automatically qualify for the tournament, FIFA has confirmed. Morocco, Portugal and Spain will host the main competition, while…",
-      "categories": [
-        "News"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Forget ECO, use PAPSS, Mobile Money Interoperability – Dr. Bawumia to African leaders",
       "link": "https://ghanaiantimes.com.gh/forget-eco-use-papss-mobile-money-interoperability-dr-bawumia-to-african-leaders/",
       "source": "Ghanaian Times",
@@ -173,20 +225,6 @@ window.GDC_PAPERS = {
         "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "NACOC urges churches to use platforms to protect youth from substance abuse",
-      "link": "https://www.myjoyonline.com/nacoc-urges-churches-to-use-platforms-to-protect-youth-from-substance-abuse/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T16:00:42.000Z",
-      "summary": "The Director-General of the Narcotics Control Commission (NACOC), Major General Maxwell Obuba Mantey, has urged the Church of Pentecost and other religious bodies to use their platforms to…",
-      "categories": [
-        "National",
-        "Major General Maxwell Obuba Mantey",
-        "NACOC",
-        "Substance abuse"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "10 things we learnt from the BoG's appearance before Parliament over Heritage Series banknotes",
@@ -266,17 +304,6 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "National Security, GPHA simulate major emergency at Tema Port",
-      "link": "https://www.graphic.com.gh/news/general-news/national-security-gpha-simulate-major-emergency-at-tema-port.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-16T12:22:50.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
       "title": "TCDA opens Upper West office to boost shea, cashew, mango industries",
       "link": "https://ghanaiantimes.com.gh/tcda-opens-upper-west-office-to-boost-shea-cashew-mango-industries/",
       "source": "Ghanaian Times",
@@ -284,28 +311,6 @@ window.GDC_PAPERS = {
       "summary": "THE Tree Crop Development Authority (TCDA) has inaugurated its Upper West Regional office to coordinate its programmes, including registration, licensing and technical support closer to…",
       "categories": [
         "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Govt pays GH¢46.6m for Odaw River dredging works",
-      "link": "https://ghanaiantimes.com.gh/govt-pays-gh%c2%a246-6m-for-odaw-river-dredging-works/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-16T07:24:43.000Z",
-      "summary": "GOVERNMENT has paid GH¢46.6 million, representing 41 per cent of the GH¢114 million contract sum for the dredging of the Odaw River and selected tributaries under the Greater Accra…",
-      "categories": [
-        "Sports"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Black Wonders back home, secure World Cup qualification",
-      "link": "https://ghanaiantimes.com.gh/black-wonders-back-home-secure-world-cup-qualification/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-16T07:22:58.000Z",
-      "summary": "THE Ghana deaf football team, Black Wonders, on Monday returned home from Ethiopia, where they took part in the 2026 Deaf African Cup of Nations (DAFCON) competition. The Black Wonders…",
-      "categories": [
-        "Sports"
       ],
       "site": "https://ghanaiantimes.com.gh/"
     }
