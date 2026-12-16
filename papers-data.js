@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-16T20:37:43.782Z",
+  "updated": "2026-12-16T20:47:43.166Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,49 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Early detection can save lives – Dr Dodzi-Antwi intensifies Hepatitis awareness campaign",
+      "link": "https://www.myjoyonline.com/early-detection-can-save-lives-dr-dodzi-antwi-intensifies-hepatitis-awareness-campaign/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T20:44:24.000Z",
+      "summary": "The Founder and Executive Director of True Vine Medical Outreach, Dr Josephine Dodzi-Antwi, has urged Ghanaians to prioritise regular screening and vaccination against hepatitis B, warning…",
+      "categories": [
+        "Health",
+        "Dr Dodzi-Antwi",
+        "Hepatitis"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Achimota School invites Okyenhene to serve as Special Guest of Honour at centenary celebrations",
+      "link": "https://www.myjoyonline.com/achimota-school-invites-okyenhene-to-serve-as-special-guest-of-honour-at-centenary-celebrations/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T20:43:05.000Z",
+      "summary": "Achimota School and the Old Achimotan Association (OAA) have invited the Okyenhene, Osagyefuo Amoatia Ofori Panin, to serve as Special Guest of Honour at the school's centenary celebrations…",
+      "categories": [
+        "National",
+        "Achimota School",
+        "Okyenhene",
+        "Old Achimotan Association (OAA)",
+        "Osagyefuo Amoatia Ofori Panin"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ghana’s music industry needs unity, not division – E.L, D-Black",
+      "link": "https://www.myjoyonline.com/ghanas-music-industry-needs-unity-not-division-e-l-d-black/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T20:37:27.000Z",
+      "summary": "Ghanaian rappers EL and D Black have called for greater unity and collaboration in the music industry, saying artistes must look beyond their differences and work together to grow the…",
+      "categories": [
+        "Arts and Culture",
+        "Music",
+        "D-Black",
+        "EL",
+        "Ghana's music industry"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "President Mahama cuts sod for construction of Bolgatanga Airport, targets 24-month completion",
       "link": "https://www.myjoyonline.com/president-mahama-cuts-sod-for-construction-of-bolgatanga-airport-targets-24-month-completion/",
@@ -89,50 +132,6 @@ window.GDC_PAPERS = {
         "Photo Story",
         "EKGS Culinary Institute",
         "Graduation"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "105 arrested in special Christmas anti-drug operations across Ashanti South",
-      "link": "https://www.myjoyonline.com/105-arrested-in-special-christmas-anti-drug-operations-across-ashanti-south/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T19:26:39.000Z",
-      "summary": "The Ghana Police Service has arrested a total of 105 suspects during special Christmas security operations across several communities in the Ashanti South Region.",
-      "categories": [
-        "Crime",
-        "Regional",
-        "anti-drug operations",
-        "Ashanti South",
-        "Ghana Police Service"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Economy and Development Committee Vice Chair commends BoG Governor for taking responsibility for currency error",
-      "link": "https://www.myjoyonline.com/economy-and-development-committee-vice-chair-commends-bog-governor-for-taking-responsibility-for-currency-error/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T19:26:30.000Z",
-      "summary": "Vice Chairman of Parliament’s Economy and Development Committee, Kofi Arko Nokoe, has commended Bank of Ghana (BoG) Governor, Dr Johnson Pandit Asiama, for accepting responsibility and…",
-      "categories": [
-        "National",
-        "News",
-        "BoG Governor",
-        "currency error",
-        "Kofi Arko Nokoe"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana, Japan sign financing agreement for proposed 540-metre Volivo Bridge",
-      "link": "https://www.myjoyonline.com/ghana-japan-sign-financing-agreement-for-proposed-540-metre-volivo-bridge/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T19:04:24.000Z",
-      "summary": "Ghana and Japan have signed an Exchange of Notes for the proposed 540-metre Volivo Bridge Project II, which is expected to improve connectivity between the Greater Accra and Volta regions…",
-      "categories": [
-        "National",
-        "Ghana",
-        "Japan",
-        "Volivo Bridge"
       ],
       "site": "https://www.myjoyonline.com/"
     },
