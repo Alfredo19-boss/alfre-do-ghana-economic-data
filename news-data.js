@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-16T07:46:33.760Z",
+  "updated": "2026-12-16T07:56:32.916Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -16,11 +16,18 @@ window.GDC_NEWS = {
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (not an RSS/Atom feed)",
     "The High Street Journal: 10/10 stories",
-    "Ghana Business News: 4/10 stories",
+    "Ghana Business News: 3/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "SEC to Host Investor Education Webinar on Digital Investment Risks",
+      "link": "https://thehighstreetjournal.com/sec-to-host-investor-education-webinar/",
+      "source": "The High Street Journal",
+      "published": "2026-12-16T07:55:59.000Z",
+      "summary": "The webinar, scheduled for 8:30 a.m. on December 16, 2026, will be held under the theme “Invest Smart, Stay Safe: Investing Wisely, Building Wealth and Protecting Yourself in a Digital…"
+    },
     {
       "title": "Six arrested over GH¢350,000 gold robbery at Nyankumase",
       "link": "https://www.ghanabusinessnews.com/2026/12/16/six-arrested-over-gh%c2%a2350000-gold-robbery-at-nyankumase/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-12T12:16:46.000Z",
       "summary": "Wanderlust Ghana has completed an ambitious 7,800-kilometre overland road expedition from Namibia to Ghana, travelling through eight African countries and 17 cities in a journey spanning…"
-    },
-    {
-      "title": "Ghana Targets $3 Billion Agricultural Investment to Cut Food Import Bill",
-      "link": "https://thehighstreetjournal.com/ghana-targets-3b-agricultural-investment/",
-      "source": "The High Street Journal",
-      "published": "2026-12-12T12:00:41.000Z",
-      "summary": "Speaking to members of the Ghanaian community in Burkina Faso, the president said Ghana spends nearly $3 billion annually importing food"
     }
   ]
 };

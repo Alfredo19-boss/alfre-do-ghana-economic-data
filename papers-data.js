@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-16T07:47:03.966Z",
+  "updated": "2026-12-16T07:57:03.731Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "ghana news NPP backs passage of anti-LGBTQ+ Bill",
+      "link": "https://www.graphic.com.gh/news/politics/ghana-news-npp-backs-passage-of-anti-lgbtq-bill.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-16T07:49:57.000Z",
+      "summary": "",
+      "categories": [
+        "Politics"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Excessive monetisation of Ghana’s political process is undermining quality representation – Dr Darmoe",
       "link": "https://www.myjoyonline.com/excessive-monetisation-of-ghanas-political-process-is-undermining-quality-representation-dr-darmoe/",
@@ -202,17 +213,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/prosecution-closes-case-in-gifty-oware-mensah-trial.html",
       "source": "Daily Graphic",
       "published": "2026-12-15T17:23:57.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Speaker Bagbin refers CDD-Ghana's Prof. Prempeh to Privileges Committee over comments",
-      "link": "https://www.graphic.com.gh/news/general-news/speaker-bagbin-refers-cdd-ghanas-prof-prempeh-to-privileges-committee-over-comments.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-15T17:04:41.000Z",
       "summary": "",
       "categories": [
         "General News"
