@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-16T04:37:04.446Z",
+  "updated": "2026-12-16T04:42:03.603Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,31 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Cuba to pardon 709 prisoners before Christmas",
+      "link": "https://www.myjoyonline.com/cuba-to-pardon-709-prisoners-before-christmas/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T03:13:00.000Z",
+      "summary": "Cuba has announced presidential pardons for 709 prisoners ahead of Christmas, ​state-run newspaper Granma said on Tuesday, ‌in a decision the government said it had communicated to Pope Leo.",
+      "categories": [
+        "International",
+        "Cuba"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Kourtney Kardashian Barker’s Lemme supplement brand sold in reported $1bn deal",
+      "link": "https://www.myjoyonline.com/kourtney-kardashian-barkers-lemme-supplement-brand-sold-in-reported-1bn-deal/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T03:05:00.000Z",
+      "summary": "Kourtney Kardashian Barker's Lemme vitamin and supplement brand is being bought by German rival the Quality Group (TQG).",
+      "categories": [
+        "International",
+        "Barker's Lemme",
+        "Kourtney Kardashian"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
       "link": "https://www.myjoyonline.com/trump-closes-g20-summit-saying-putin-wants-a-deal-but-zelensky-does-not/",
@@ -76,6 +101,18 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "‘He has gone too far’ — Bedzrah on Prof. Prempeh’s ‘stupid law’ comment over anti-LGBTQ Bill",
+      "link": "https://www.myjoyonline.com/he-has-gone-too-far-bedzrah-on-prof-prempehs-stupid-law-comment-over-anti-lgbtq-bill/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T02:24:00.000Z",
+      "summary": "The Member of Parliament for Ho West, Emmanuel Kwasi Bedzrah, has defended Parliament’s decision to refer Professor H. Kwasi Prempeh to its Committee of Privileges and Immunities, insisting…",
+      "categories": [
+        "National",
+        "News"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Parliament must tolerate harsh criticism – Prof. Gadzekpo",
       "link": "https://www.myjoyonline.com/parliament-must-tolerate-harsh-criticism-prof-gadzekpo/",
       "source": "MyJoyOnline",
@@ -85,50 +122,6 @@ window.GDC_PAPERS = {
         "National",
         "Parliament",
         "Prof Audrey Gadzekpo"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Prof. Gadzekpo urges Parliament to drop contempt proceedings against H. Kwasi Prempeh",
-      "link": "https://www.myjoyonline.com/prof-gadzekpo-urges-parliament-to-drop-contempt-proceedings-against-h-kwasi-prempeh/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T02:06:00.000Z",
-      "summary": "Chairperson of CDD-Ghana, Prof. Audrey Gadzekpo, has urged Parliament to drop contempt proceedings against Prof. H. Kwasi Prempeh, warning against using parliamentary privileges to stifle…",
-      "categories": [
-        "National",
-        "CDD-Ghana",
-        "Prof Audrey Gadzekpo",
-        "Prof H. Kwasi Prempeh"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "‘Liability’ Fernandes among those who should not be at Man Utd – Rooney",
-      "link": "https://www.myjoyonline.com/liability-fernandes-among-those-who-should-not-be-at-man-utd-rooney/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T01:47:00.000Z",
-      "summary": "Manchester United's record goalscorer Wayne Rooney says captain Bruno Fernandes, Marcus Rashford, Luke Shaw and Harry Maguire should not still be at the club.",
-      "categories": [
-        "Football",
-        "Bruno Fernandes",
-        "Man United",
-        "Wayne Rooney"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Republic Bank and Atlantic Meridian EV partner to advance sustainable finance and electric mobility in Ghana",
-      "link": "https://www.myjoyonline.com/republic-bank-and-atlantic-meridian-ev-partner-to-advance-sustainable-finance-and-electric-mobility-in-ghana/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T01:16:56.000Z",
-      "summary": "Republic Bank (Ghana) PLC has signed a Memorandum of Understanding (MoU) with Atlantic Meridian EV (AMEV) to support electric mobility in Ghana, reinforcing the Bank’s commitment to…",
-      "categories": [
-        "Banking and Finance",
-        "Business",
-        "Atlantic Meridian",
-        "Dr. Benjamin Dzoboku",
-        "Nana Kojo Asante",
-        "Republic Bank"
       ],
       "site": "https://www.myjoyonline.com/"
     },
