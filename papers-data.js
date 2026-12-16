@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-16T16:08:10.338Z",
+  "updated": "2026-12-16T16:18:10.154Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,111 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "GNFS safely relocates swarm of bees at Palm Front Hotel",
+      "link": "https://ghanaiantimes.com.gh/gnfs-safely-relocates-swarm-of-bees-at-palm-front-hotel/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-16T16:17:20.000Z",
+      "summary": "The Suhum Municipal Fire Station of the Ghana National Fire Service (GNFS) has safely relocated a swarm of bees discovered in a tree within the premises of Palm Front Hotel in the Suhum…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "More than 60% of Ghanaian children leave primary school without basic skills – Haruna Iddrisu",
+      "link": "https://www.myjoyonline.com/more-than-60-of-ghanaian-children-leave-primary-school-without-basic-skills-haruna-iddrisu/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T16:13:56.000Z",
+      "summary": "The Minister of Education, Haruna Iddrisu, has revealed that more than 60 per cent of children complete primary school without basic literacy and numeracy skills.",
+      "categories": [
+        "Education",
+        "Haruna Iddrisu",
+        "Maths"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "262 suspects arrested in special Christmas operations in Western Central",
+      "link": "https://ghanaiantimes.com.gh/262-suspects-arrested-in-special-christmas-operations-in-western-central/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-16T16:12:55.000Z",
+      "summary": "The Police have arrested 262 suspects during intelligence-led swoops in the Western Central Region as part of Special Christmas Operations. The operations were carried out at Pensanom…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "NPP External Branches urge Minority MPs to support Ghana dual citizenship amendment",
+      "link": "https://www.myjoyonline.com/npp-external-branches-urge-minority-mps-to-support-ghana-dual-citizenship-amendment/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T16:12:26.000Z",
+      "summary": "The Chairpersons Caucus of the 30 External Branches of the New Patriotic Party (NPP) has challenged the party’s Minority Caucus to support the passage of the Dual Citizenship Amendment…",
+      "categories": [
+        "National",
+        "Akufo-Addo",
+        "Diaspora",
+        "NPP"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Adu-Boahene, wife charged over GH¢28.4m Ghana Water Company deal",
+      "link": "https://ghanaiantimes.com.gh/adu-boahene-wife-charged-over-gh%c2%a228-4m-ghana-water-company-deal/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-16T16:10:43.000Z",
+      "summary": "The Attorney General has charged Kwabena Adu-Boahene, his wife Angela Adjei-Boateng, and Advantage Solutions with stealing, defrauding by false pretence and money laundering in connection…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Ex-GWCL technology manager faces five charges in GH¢28.4m contract case",
+      "link": "https://www.myjoyonline.com/ex-gwcl-technology-manager-faces-five-charges-in-gh%c2%a228-4m-contract-case/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T16:09:45.000Z",
+      "summary": "A former Chief Manager of Technology and Innovation of the Ghana Water Company Limited (GWCL), Richard Appiah Otoo, has been charged with five offences over his alleged involvement in the…",
+      "categories": [
+        "National",
+        "GWCL",
+        "Internet",
+        "Richard Appiah Otoo"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Some leaders are born; others emerge, CAF 2028 – The Case for Dr Cassiel Ato Forson",
+      "link": "https://www.myjoyonline.com/some-leaders-are-born-others-emerge-caf-2028-the-case-for-dr-cassiel-ato-forson/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T16:09:31.000Z",
+      "summary": "In a little over two years, the tenure of His Excellency John Dramani Mahama as President of the Republic of Ghana will come to an end. It will mark another illustrious chapter in the…",
+      "categories": [
+        "HP Opinion 1",
+        "National",
+        "Opinion",
+        "2028",
+        "Ato Forson"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "NPP External Branches warn party leadership over alleged obstruction of Ghana dual citizenship amendment",
+      "link": "https://www.myjoyonline.com/npp-external-branches-warn-party-leadership-over-alleged-obstruction-of-ghana-dual-citizenship-amendment/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T16:08:18.000Z",
+      "summary": "The Chairpersons Caucus of the 30 External Branches of the New Patriotic Party (NPP) has warned that any attempt by the party’s leadership or Minority Caucus in Parliament to frustrate the…",
+      "categories": [
+        "National",
+        "Dual citizenship bill",
+        "NPP"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Iranian Foreign Minister pays courtesy call on National Chief Imam",
       "link": "https://ghanaiantimes.com.gh/iranian-foreign-minister-pays-courtesy-call-on-national-chief-imam/",
       "source": "Ghanaian Times",
@@ -31,6 +136,20 @@ window.GDC_PAPERS = {
         "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Heritage Series blunder: ‘We must establish whether it was intentional or accidental’ – BoG on GH¢5 mistake probe",
+      "link": "https://www.myjoyonline.com/heritage-series-blunder-we-must-establish-whether-it-was-intentional-or-accidental-bog-on-gh%c2%a25-mistake-probe/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T16:06:19.000Z",
+      "summary": "The Bank of Ghana’s Board is reviewing the conduct of officials involved in supervising the production of the new Heritage Series cedi notes following the spelling error on the GH¢5…",
+      "categories": [
+        "National",
+        "Top Story",
+        "Heritage Series",
+        "Mistage"
+      ],
+      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "2030 FIFA World Cup: Six hosts automatically qualify for tournament as qualification slots confirmed",
@@ -70,20 +189,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Former Ohio missionary jailed for 33 years for child sexual abuse in Haiti",
-      "link": "https://www.myjoyonline.com/former-ohio-missionary-jailed-for-33-years-for-child-sexual-abuse-in-haiti/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T16:00:27.000Z",
-      "summary": "A former missionary from the US state of Ohio has been sentenced to 33 years in prison for sexually abusing children in Haiti while working there.",
-      "categories": [
-        "International",
-        "Haiti",
-        "Ohio",
-        "US"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "10 things we learnt from the BoG's appearance before Parliament over Heritage Series banknotes",
       "link": "https://www.graphic.com.gh/news/general-news/10-things-we-learnt-from-the-bogs-appearance-before-parliament-over-heritage-series-banknotes.html",
       "source": "Daily Graphic",
@@ -93,77 +198,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Aer Lingus staff strike planned for 23 December",
-      "link": "https://www.myjoyonline.com/aer-lingus-staff-strike-planned-for-23-december/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T15:44:36.000Z",
-      "summary": "Aer Lingus cabin crew and office staff have voted to hold a 12-hour Christmas strike next week.",
-      "categories": [
-        "International",
-        "Aer Lingus",
-        "Strike"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Florida couple charged after pet raccoon kills baby at nursery",
-      "link": "https://www.myjoyonline.com/florida-couple-charged-after-pet-raccoon-kills-baby-at-nursery/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T15:41:54.000Z",
-      "summary": "A couple in Florida has been charged after their pet raccoon killed a four-month-old baby at a nursery they ran at their home.",
-      "categories": [
-        "International",
-        "Baby",
-        "Florida"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-      "link": "https://www.myjoyonline.com/us-envoys-kushner-and-witkoff-attend-largest-ukraine-russia-prisoner-swap/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T15:34:48.000Z",
-      "summary": "The second day of a prisoner-of-war swap between Russia and Ukraine is under way in Belarus in the presence of American special envoys Steve Witkoff and Jared Kushner.",
-      "categories": [
-        "International",
-        "Kushner",
-        "Ukraine-Russia",
-        "US",
-        "Witkoff"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "BoG to strengthen systems after currency spelling error – BoG Governor",
-      "link": "https://www.myjoyonline.com/bog-to-strengthen-systems-after-currency-spelling-error-bog-governor/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T15:22:07.000Z",
-      "summary": "Bank of Ghana (BoG) Governor Dr Johnson Asiama says the central bank will improve its internal systems after identifying spelling errors on some newly designed Heritage series notes. The…",
-      "categories": [
-        "National",
-        "News",
-        "BoG",
-        "currency spelling errors",
-        "Dr Johnson Asiama"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "The Church of Pentecost partners NACOC to establish drug rehabilitation support centre in Madina",
-      "link": "https://www.myjoyonline.com/the-church-of-pentecost-partners-nacoc-to-establish-drug-rehabilitation-support-centre-in-madina/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T15:21:48.000Z",
-      "summary": "The Church of Pentecost (COP) has partnered with the Narcotics Control Commission (NACOC) to establish a Drop-In Centre in Madina to provide support for people living with Substance Use…",
-      "categories": [
-        "National",
-        "Madina",
-        "NACOC",
-        "Substance Use Disorders",
-        "The Church of Pentecost (COP)"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "GH¢28.4m GWCL scandal: How a private company \"closely resembled\" state agency BNC, according to new charges",
@@ -272,39 +306,6 @@ window.GDC_PAPERS = {
       "summary": "THE Ghana deaf football team, Black Wonders, on Monday returned home from Ethiopia, where they took part in the 2026 Deaf African Cup of Nations (DAFCON) competition. The Black Wonders…",
       "categories": [
         "Sports"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Kotoko lament poor officiating after defeat to Dreams FC",
-      "link": "https://ghanaiantimes.com.gh/kotoko-lament-poor-officiating-after-defeat-to-dreams-fc/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-16T07:20:39.000Z",
-      "summary": "ASANTE Kotoko have criticised the standard of officiating in the Ghana Premier League (GPL) following their 1-0 defeat to Dreams FC, describing the penalty awarded against them as…",
-      "categories": [
-        "Sports"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "AFCON 2027 to feature separate opening ceremonies",
-      "link": "https://ghanaiantimes.com.gh/afcon-2027-to-feature-separate-opening-ceremonies/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-16T07:17:47.000Z",
-      "summary": "The Confédération Africaine de Football (CAF) has announced that Kenya, Tanzania and Uganda will each host an Official Opening Ceremony for the TotalEnergies CAF Africa Cup of Nations…",
-      "categories": [
-        "Foriegn"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Blame referee for ‘awful’ Joshua-Fury display -Promoter",
-      "link": "https://ghanaiantimes.com.gh/blame-referee-for-awful-joshua-fury-display-promoter/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-16T07:16:12.000Z",
-      "summary": "Boxing promoter, Frank Warren, believes referee Howard Foster must take some of the blame for the long-awaited clash between Anthony Joshua and Tyson Fury failing to live up to…",
-      "categories": [
-        "Foriegn"
       ],
       "site": "https://ghanaiantimes.com.gh/"
     }
