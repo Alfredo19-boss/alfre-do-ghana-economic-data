@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-16T18:28:10.545Z",
+  "updated": "2026-12-16T18:38:09.546Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,27 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Beyond Nollywood: Why Ghana must learn the literature behind Nigeria’s storytelling",
+      "link": "https://www.myjoyonline.com/beyond-nollywood-why-ghana-must-learn-the-literature-behind-nigerias-storytelling/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T18:24:29.000Z",
+      "summary": "At the recent Regal Film Festival and Awards (REFFA) in Accra on December 12, 2026, under the theme “Reimagining Africa: Stories Beyond Borders,” H.E. John Dramani Mahama made a remark in…",
+      "categories": [
+        "Arts and Culture",
+        "HP Entertainment 1",
+        "HP Opinion 3",
+        "Movies",
+        "National",
+        "Opinion",
+        "Ghana",
+        "Gideon Nii Nunoofio",
+        "Literature",
+        "Nollywood",
+        "storytelling"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Mr. President, please withhold your assent to Dual Citizenship Bill",
       "link": "https://www.myjoyonline.com/mr-president-please-withhold-your-assent-to-dual-citizenship-bill/",
@@ -39,6 +60,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-16T18:20:49.000Z",
       "summary": "Government agencies have until December 31, 2026, to move their official websites to the .gov.gh domain, Communications Minister Samuel Nartey George has announced.",
       "categories": [
+        "HP News 1",
         "National",
         "Domain",
         "Gov.gh",
@@ -125,20 +147,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Gender Ministry convenes national male conference to promote positive masculinity and improve maternal health",
-      "link": "https://www.myjoyonline.com/gender-ministry-convenes-national-male-conference-to-promote-positive-masculinity-and-improve-maternal-health/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T17:28:13.000Z",
-      "summary": "The Ministry of Gender, Children and Social Protection (MoGCSP), with support from the United Nations Population Fund (UNFPA) Ghana, has convened a National Male Conference on Positive…",
-      "categories": [
-        "National",
-        "Maternal health",
-        "national male conference",
-        "positive masculinity"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Ghana Standards Authority warns consumers against fake products ahead of Christmas",
