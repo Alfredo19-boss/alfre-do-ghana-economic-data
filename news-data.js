@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-16T19:57:39.660Z",
+  "updated": "2026-12-16T20:07:44.044Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Obuasi Abuse Case: UNOWAS Group Demands Full Disclosure of GES Investigations",
+      "link": "https://thehighstreetjournal.com/obuasi-abuse-case-unowas-group-demands-full-disclosure-of-ges-investigations/",
+      "source": "The High Street Journal",
+      "published": "2026-12-16T20:02:00.000Z",
+      "summary": "The UNOWAS Working Group on Women, Youth, Peace and Security has urged GES to publish its full investigation findings into the Obuasi school abuse case and strengthen safeguarding systems…"
+    },
     {
       "title": "SEC Urges Investors To Prioritise Research As Stock Market Risks Persist",
       "link": "https://thehighstreetjournal.com/sec-urges-investors-to-prioritise-research-as-stock-market-risks-persist/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-13T10:55:00.000Z",
       "summary": "Ghana’s nearly one million cocoa farmers sustain a vital industry. As the world’s second-largest producer after Côte d’Ivoire, Ghana’s cocoa sector supports over a million farm households…"
-    },
-    {
-      "title": "ALX Alumni, Learners Create Nearly 62,000 Jobs Across Africa as Skills-Led Businesses Gain Ground",
-      "link": "https://thehighstreetjournal.com/alx-alumni-learners-create-nearly-62000-jobs-across-africa-as-skills-led-businesses-gain-ground/",
-      "source": "The High Street Journal",
-      "published": "2026-12-13T10:30:23.000Z",
-      "summary": "ALX Africa alumni and learners have created nearly 62,000 jobs and attracted over $7.4 million in capital, demonstrating how technology training and entrepreneurship can expand employment…"
     }
   ]
 };
