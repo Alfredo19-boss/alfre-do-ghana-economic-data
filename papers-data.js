@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-16T06:37:03.539Z",
+  "updated": "2026-12-16T07:07:02.470Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Supreme Court grants Sino-Africa title to portions of Borteyman, Nungua Farmlands",
+      "link": "https://www.graphic.com.gh/news/general-news/supreme-court-grants-sino-africa-title-to-portions-of-borteyman-nungua-farmlands.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-16T06:59:35.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Telecel Ghana thanks media at end-of-year media soirée",
       "link": "https://www.myjoyonline.com/telecel-ghana-thanks-media-at-end-of-year-media-soiree/",
@@ -41,6 +52,7 @@ window.GDC_PAPERS = {
       "summary": "Provident Insurance has officially unveiled its refreshed corporate identity, marking a significant milestone in the company’s journey and reaffirming its commitment to excellence…",
       "categories": [
         "Economy",
+        "HP Business 2",
         "National",
         "Provident Insurance"
       ],
@@ -202,17 +214,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/speaker-bagbin-refers-cdd-ghanas-prof-prempeh-to-privileges-committee-over-comments.html",
       "source": "Daily Graphic",
       "published": "2026-12-15T17:04:41.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Knight Piésold takes Schools Initiative Programme to Fiaseman SHS",
-      "link": "https://www.graphic.com.gh/news/general-news/knight-piesold-takes-schools-initiative-programme-to-fiaseman-shs.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-15T16:56:19.000Z",
       "summary": "",
       "categories": [
         "General News"
