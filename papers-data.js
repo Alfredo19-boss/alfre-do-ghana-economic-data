@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-16T06:27:03.527Z",
+  "updated": "2026-12-16T06:37:03.539Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Telecel Ghana thanks media at end-of-year media soirée",
+      "link": "https://www.myjoyonline.com/telecel-ghana-thanks-media-at-end-of-year-media-soiree/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T06:05:00.000Z",
+      "summary": "Telecel Ghana hosted its 2026 End-of-Year Media Soirée to thank senior editors and journalists for their support and partnership throughout the year. The event took place at Labadi Beach…",
+      "categories": [
+        "National",
+        "Media soiree",
+        "Telecel Ghana"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Provident Insurance unveils refreshed corporate identity, reaffirms commitment to customers",
       "link": "https://www.myjoyonline.com/provident-insurance-unveils-refreshed-corporate-identity-reaffirms-commitment-to-customers/",
@@ -115,19 +128,6 @@ window.GDC_PAPERS = {
         "Law",
         "LGBTQ+",
         "parliamenrt"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Fatality rate in Congo’s Ebola outbreak reaches 50%",
-      "link": "https://www.myjoyonline.com/fatality-rate-in-congos-ebola-outbreak-reaches-50/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T05:02:00.000Z",
-      "summary": "Half of all confirmed Ebola patients in Democratic Republic of Congo's ongoing outbreak have ​died, government figures showed, with the proportion rising ‌steadily since the epidemic began…",
-      "categories": [
-        "Africa",
-        "DR Congo",
-        "Ebola"
       ],
       "site": "https://www.myjoyonline.com/"
     },
