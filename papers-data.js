@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-16T06:07:03.262Z",
+  "updated": "2026-12-16T06:17:04.406Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Oil rebounds on US inventory draw, shipping tensions",
+      "link": "https://www.myjoyonline.com/oil-rebounds-on-us-inventory-draw-shipping-tensions/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T05:33:00.000Z",
+      "summary": "Oil prices turned higher on Wednesday, bouncing off four-month lows after data showed ​an unexpected decline in US oil stockpiles and Middle East supply disruptions persisted, ‌though…",
+      "categories": [
+        "International",
+        "Oil prices",
+        "US-Iran war"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Mahama warns underperforming boards, CEOs of dissolution, termination of appointments",
       "link": "https://www.myjoyonline.com/mahama-warns-underperforming-boards-ceos-of-dissolution-termination-of-appointments/",
@@ -113,20 +126,6 @@ window.GDC_PAPERS = {
         "Technology",
         "Meta",
         "Michigan"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Anti-LGBT law will be difficult to implement – Prof. Gadzekpo",
-      "link": "https://www.myjoyonline.com/anti-lgbt-law-will-be-difficult-to-implement-prof-gadzekpo/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T04:32:00.000Z",
-      "summary": "Chairperson of the Ghana Centre for Democratic Development (CDD-Ghana) Board, Prof. Audrey Gadzekpo, has warned that the anti-LGBT legislation will be difficult to implement because it…",
-      "categories": [
-        "HP News 1",
-        "National",
-        "Anti-LGBT bill",
-        "Prof Audrey Gadzekpo"
       ],
       "site": "https://www.myjoyonline.com/"
     },
