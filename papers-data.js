@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-16T19:47:41.957Z",
+  "updated": "2026-12-16T19:57:42.361Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,35 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Greater regional competitiveness key to Ghana’s beach soccer development – Yaw Ampofo Ankrah",
+      "link": "https://www.myjoyonline.com/greater-regional-competitiveness-key-to-ghanas-beach-soccer-development-yaw-ampofo-ankrah/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T19:52:13.000Z",
+      "summary": "Founder of Beach Soccer Ghana, Yaw Ampofo Ankrah, believes the continued development of the sport in the country depends on improving competitiveness across its coastal regions. The former…",
+      "categories": [
+        "Football",
+        "Sports",
+        "Ghana",
+        "National Sports Authority",
+        "yaw ampofo ankrah"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "2026 World Cup visa scandal: Yaw Ampofo Ankrah maintains denial of allegations",
+      "link": "https://www.myjoyonline.com/2026-world-cup-visa-scandal-yaw-ampofo-ankrah-maintains-denial-of-allegations/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T19:49:06.000Z",
+      "summary": "Speaking on Adom TV’s Fire for Fire programme on Friday, December 11, 2026, Ampofo Ankrah maintained that his position on the matter has remained consistent since the allegations first…",
+      "categories": [
+        "Football",
+        "Sports",
+        "National Sports Authority",
+        "yaw ampofo ankrah"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "EKGS Culinary Institute holds 48th graduation",
       "link": "https://www.myjoyonline.com/ekgs-culinary-institute-holds-48th-graduation/",
@@ -103,39 +132,6 @@ window.GDC_PAPERS = {
         "National",
         "Aphrodite Aesthetic Clinic",
         "Health Facilities Regulatory Agency (HEFRA)"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Beyond Nollywood: Why Ghana must learn the literature behind Nigeria’s storytelling",
-      "link": "https://www.myjoyonline.com/beyond-nollywood-why-ghana-must-learn-the-literature-behind-nigerias-storytelling/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T18:24:29.000Z",
-      "summary": "At the recent Regal Film Festival and Awards (REFFA) in Accra on December 12, 2026, under the theme “Reimagining Africa: Stories Beyond Borders,” H.E. John Dramani Mahama made a remark in…",
-      "categories": [
-        "Arts and Culture",
-        "HP Entertainment 1",
-        "HP Opinion 3",
-        "Movies",
-        "National",
-        "Opinion",
-        "Ghana",
-        "Gideon Nii Nunoofio",
-        "Literature",
-        "Nollywood",
-        "storytelling"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Mr. President, please withhold your assent to Dual Citizenship Bill",
-      "link": "https://www.myjoyonline.com/mr-president-please-withhold-your-assent-to-dual-citizenship-bill/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T18:21:47.000Z",
-      "summary": "Parliament has passed the Constitution (Amendment) Bill, 2025, and the decision now rests with the President.",
-      "categories": [
-        "Opinion",
-        "Dual citizenship bill"
       ],
       "site": "https://www.myjoyonline.com/"
     },
