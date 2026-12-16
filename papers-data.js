@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-16T20:07:46.868Z",
+  "updated": "2026-12-16T20:17:43.220Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "No evidence GH¢1 note image is that of a Zimbabwean – Arko Nokoe",
+      "link": "https://www.myjoyonline.com/no-evidence-gh%c2%a21-note-image-is-that-of-a-zimbabwean-arko-nokoe/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T20:14:25.000Z",
+      "summary": "Vice Chairman of Parliament’s Economy and Development Committee, Kofi Arko Nokoe, has rejected claims that the woman whose image appears on the newly introduced GH¢1 Heritage Series…",
+      "categories": [
+        "National",
+        "News",
+        "GH¢1 note",
+        "Kofi Arko Nokoe",
+        "Zimbabwean"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Greater regional competitiveness key to Ghana’s beach soccer development – Yaw Ampofo Ankrah",
       "link": "https://www.myjoyonline.com/greater-regional-competitiveness-key-to-ghanas-beach-soccer-development-yaw-ampofo-ankrah/",
@@ -118,20 +133,6 @@ window.GDC_PAPERS = {
         "BoG probe",
         "GH¢5 note spelling error",
         "Kofi Arko Nokoe"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "HeFRA shuts down Aphrodite Aesthetic Clinic over unlicensed liposuction procedure",
-      "link": "https://www.myjoyonline.com/hefra-shuts-down-aphrodite-aesthetic-clinic-over-unlicensed-liposuction-procedure/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T18:56:06.000Z",
-      "summary": "The Health Facilities Regulatory Agency (HeFRA) has shut down Aphrodite Aesthetic Clinic at Okpoi-Gonno, a suburb of Accra, after discovering that an unqualified individual was performing a…",
-      "categories": [
-        "Health",
-        "National",
-        "Aphrodite Aesthetic Clinic",
-        "Health Facilities Regulatory Agency (HEFRA)"
       ],
       "site": "https://www.myjoyonline.com/"
     },
