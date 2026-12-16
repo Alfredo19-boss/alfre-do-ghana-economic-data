@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-16T05:47:02.982Z",
+  "updated": "2026-12-16T05:57:03.797Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -48,6 +48,32 @@ window.GDC_PAPERS = {
         "Law",
         "LGBTQ+",
         "parliamenrt"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Fatality rate in Congo’s Ebola outbreak reaches 50%",
+      "link": "https://www.myjoyonline.com/fatality-rate-in-congos-ebola-outbreak-reaches-50/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T05:02:00.000Z",
+      "summary": "Half of all confirmed Ebola patients in Democratic Republic of Congo's ongoing outbreak have ​died, government figures showed, with the proportion rising ‌steadily since the epidemic began…",
+      "categories": [
+        "Africa",
+        "DR Congo",
+        "Ebola"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "New York Times signs expanded AI content deal with Google",
+      "link": "https://www.myjoyonline.com/new-york-times-signs-expanded-ai-content-deal-with-google/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T04:53:00.000Z",
+      "summary": "The New York Times said on Tuesday it would allow Google to use its content ​in the tech company's AI products and services ‌under an expanded licensing agreement, the latest in a series of…",
+      "categories": [
+        "Technology",
+        "Google",
+        "New York Times"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -104,32 +130,6 @@ window.GDC_PAPERS = {
         "NDC",
         "Opong -Fosu",
         "Politics"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "US airlines seek higher subsidies for small-town flights as fuel costs soar",
-      "link": "https://www.myjoyonline.com/us-airlines-seek-higher-subsidies-for-small-town-flights-as-fuel-costs-soar/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T04:05:00.000Z",
-      "summary": "At least two US airlines serving small communities are seeking additional federal subsidies to cover soaring fuel costs, pressuring Washington to spend more to preserve rural air links even…",
-      "categories": [
-        "International",
-        "high fuel cost",
-        "US local airline"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Nvidia CEO Huang acknowledged more affairs with foreigners, sources say",
-      "link": "https://www.myjoyonline.com/nvidia-ceo-huang-acknowledged-more-affairs-with-foreigners-sources-say/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T03:56:00.000Z",
-      "summary": "Nvidia CEO Jensen Huang admitted to having multiple affairs with foreign nationals during a classified congressional hearing last week, two sources familiar with his testimony told Reuters.",
-      "categories": [
-        "International",
-        "Jensen Huang",
-        "Nvidia"
       ],
       "site": "https://www.myjoyonline.com/"
     },
