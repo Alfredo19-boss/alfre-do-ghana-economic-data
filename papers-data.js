@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-16T16:28:09.638Z",
+  "updated": "2026-12-16T16:38:09.730Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,43 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "AMA to sensitise public on extreme heat ahead of Christmas",
+      "link": "https://ghanaiantimes.com.gh/ama-to-sensitise-public-on-extreme-heat-ahead-of-christmas/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-16T16:32:32.000Z",
+      "summary": "The Accra Metropolitan Assembly (AMA) is set to launch a public sensitisation campaign on extreme heat to educate residents on the health risks of rising temperatures and how to protect…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Israel PM condemns ‘racist’ attacks on Arabs at anti-government protest",
+      "link": "https://www.myjoyonline.com/israel-pm-condemns-racist-attacks-on-arabs-at-anti-government-protest/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T16:32:04.000Z",
+      "summary": "Israel's Prime Minister Gadi Eisenkot has pledged a crackdown on what he called \"severe and racist incidents\" by anti-government protesters, after police said people identified as Arabs…",
+      "categories": [
+        "International",
+        "Arabs",
+        "Gadi Eisenkot"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "GFA charges Kotoko, Coach Baah over attacks on Match Officials",
+      "link": "https://ghanaiantimes.com.gh/gfa-charges-kotoko-coach-baah-over-attacks-on-match-officials/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-16T16:30:11.000Z",
+      "summary": "Asante Kotoko SC have been charged with a breach of Article 16(2)(b) of the GFA Disciplinary Code, 2019, following their Ghana Premier League match against Dreams FC. Dreams FC secured…",
+      "categories": [
+        "Hot!",
+        "Sports"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
     {
       "title": "ORAL: Kofi Akpaloo dragged to court over GH¢3.16m COCOBOD road contract",
       "link": "https://ghanaiantimes.com.gh/oral-kofi-akpaloo-dragged-to-court-over-gh%c2%a23-16m-cocobod-road-contract/",
@@ -190,36 +227,11 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "NPP External Branches warn party leadership over alleged obstruction of Ghana dual citizenship amendment",
-      "link": "https://www.myjoyonline.com/npp-external-branches-warn-party-leadership-over-alleged-obstruction-of-ghana-dual-citizenship-amendment/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T16:08:18.000Z",
-      "summary": "The Chairpersons Caucus of the 30 External Branches of the New Patriotic Party (NPP) has warned that any attempt by the party’s leadership or Minority Caucus in Parliament to frustrate the…",
-      "categories": [
-        "National",
-        "Dual citizenship bill",
-        "NPP"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Iranian Foreign Minister pays courtesy call on National Chief Imam",
       "link": "https://ghanaiantimes.com.gh/iranian-foreign-minister-pays-courtesy-call-on-national-chief-imam/",
       "source": "Ghanaian Times",
       "published": "2026-12-16T16:07:54.000Z",
       "summary": "The Minister for Foreign Affairs, Samuel Okudzeto Ablakwa, together with the Iranian Foreign Minister, Dr. Seyyed Abbas Araghchi, paid a special courtesy call on Ghana’s globally renowned…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Forget ECO, use PAPSS, Mobile Money Interoperability – Dr. Bawumia to African leaders",
-      "link": "https://ghanaiantimes.com.gh/forget-eco-use-papss-mobile-money-interoperability-dr-bawumia-to-african-leaders/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-16T16:03:38.000Z",
-      "summary": "The flagbearer of the New Patriotic Party and former Vice-President, Dr. Mahamudu Bawumia, has called on African leaders to abandon the pursuit of a single currency, the ECO, and rather…",
       "categories": [
         "Hot!",
         "News"
@@ -302,17 +314,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "TCDA opens Upper West office to boost shea, cashew, mango industries",
-      "link": "https://ghanaiantimes.com.gh/tcda-opens-upper-west-office-to-boost-shea-cashew-mango-industries/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-16T07:26:29.000Z",
-      "summary": "THE Tree Crop Development Authority (TCDA) has inaugurated its Upper West Regional office to coordinate its programmes, including registration, licensing and technical support closer to…",
-      "categories": [
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
     }
   ]
 };
