@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-16T05:07:03.724Z",
+  "updated": "2026-12-16T05:17:03.166Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,35 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Anti-LGBTQ+ Bill: Most Rev. Gyamfi backs Bill’s objectives but raises questions over punishment",
+      "link": "https://www.myjoyonline.com/anti-lgbtq-bill-most-rev-gyamfi-backs-bills-objectives-but-raises-questions-over-punishment/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T05:10:07.000Z",
+      "summary": "President of the Ghana Catholic Bishops’ Conference, Most Rev. Matthew Kwasi Gyamfi, says the revised Human Sexual Rights and Family Values Bill, 2025, will have achieved its principal…",
+      "categories": [
+        "National",
+        "News",
+        "Family",
+        "Law",
+        "LGBTQ+",
+        "parliamenrt"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Anti-LGBT law will be difficult to implement – Prof. Gadzekpo",
+      "link": "https://www.myjoyonline.com/anti-lgbt-law-will-be-difficult-to-implement-prof-gadzekpo/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T04:32:00.000Z",
+      "summary": "Chairperson of the Ghana Centre for Democratic Development (CDD-Ghana) Board, Prof. Audrey Gadzekpo, has warned that the anti-LGBT legislation will be difficult to implement because it…",
+      "categories": [
+        "National",
+        "Anti-LGBT bill",
+        "Prof Audrey Gadzekpo"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Boeing board to meet families of 737 MAX crash victims on Wednesday",
       "link": "https://www.myjoyonline.com/boeing-board-to-meet-families-of-737-max-crash-victims-on-wednesday/",
@@ -95,35 +124,6 @@ window.GDC_PAPERS = {
       "categories": [
         "International",
         "Cuba"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Azumah Resources staff donate looms, uniforms and food items to St. Don Bosco Special School",
-      "link": "https://www.myjoyonline.com/azumah-resources-staff-donate-looms-uniforms-and-food-items-to-st-don-bosco-special-school/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T03:10:00.000Z",
-      "summary": "Staff of Azumah Resources Ghana Limited and their contractor partners have donated vocational equipment, clothing and festive provisions to St. Don Bosco Special School at Loho under an…",
-      "categories": [
-        "News",
-        "Azumah",
-        "Don Bosco",
-        "donate",
-        "looms",
-        "School"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Kourtney Kardashian Barker’s Lemme supplement brand sold in reported $1bn deal",
-      "link": "https://www.myjoyonline.com/kourtney-kardashian-barkers-lemme-supplement-brand-sold-in-reported-1bn-deal/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T03:05:00.000Z",
-      "summary": "Kourtney Kardashian Barker's Lemme vitamin and supplement brand is being bought by German rival the Quality Group (TQG).",
-      "categories": [
-        "International",
-        "Barker's Lemme",
-        "Kourtney Kardashian"
       ],
       "site": "https://www.myjoyonline.com/"
     },

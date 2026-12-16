@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-16T05:06:33.009Z",
+  "updated": "2026-12-16T05:16:36.436Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -34,6 +34,13 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-16T05:03:00.000Z",
       "summary": "Unreliable electricity supply compounds operational difficulties for entertainment centres during one of the busiest periods of the year."
+    },
+    {
+      "title": "Services May Be Ghana’s Largest Sector, but Industry Could Hold the Key to Faster Growth",
+      "link": "https://thehighstreetjournal.com/services-may-be-ghanas-largest-sector-but-industry-could-hold-the-key-to-faster-growth/",
+      "source": "The High Street Journal",
+      "published": "2026-12-16T05:02:00.000Z",
+      "summary": "Ghana’s recent economic performance suggests stronger industrial growth could accelerate economic expansion, create wider business opportunities and help more Ghanaians benefit from a…"
     },
     {
       "title": "Minimizing Real Estate Risks: Sector Disconnect with Insurers, Bankers Fueling Losses After Accident",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-12T09:05:20.000Z",
       "summary": "Ghana and Burkina Faso signed major bilateral deals on rail, inland ports, aviation, power exports, gold governance, agriculture, and security to boost trade."
-    },
-    {
-      "title": "Rivers, rights and the cost of gold: Mining in Ghana on Human Rights Day",
-      "link": "https://www.ghanabusinessnews.com/2026/12/12/rivers-rights-and-the-cost-of-gold-mining-in-ghana-on-human-rights-day/",
-      "source": "Ghana Business News",
-      "published": "2026-12-12T08:59:47.000Z",
-      "summary": "In a farming community in Ghana's mining belt, a farmer who once cultivated all year round now plants only in the rainy season, because the river/stream that fed his land has been destroyed."
     }
   ]
 };
