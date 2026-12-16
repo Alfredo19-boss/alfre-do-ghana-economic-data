@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-16T05:57:03.797Z",
+  "updated": "2026-12-16T06:07:03.262Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -31,6 +31,32 @@ window.GDC_PAPERS = {
         "Appointees",
         "governmwnt",
         "Mahama"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "South Africa’s top court strikes down rape law loophole over consent",
+      "link": "https://www.myjoyonline.com/south-africas-top-court-strikes-down-rape-law-loophole-over-consent/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T05:23:00.000Z",
+      "summary": "South Africa’s Constitutional Court ruled on Tuesday that parts of the country’s rape law were ​unconstitutional because they let perpetrators avoid conviction based ‌on a belief a victim…",
+      "categories": [
+        "Africa",
+        "Rape",
+        "South Africa"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Mahama announces expansion of performance-based pay programme to 100 public institutions by 2027",
+      "link": "https://www.myjoyonline.com/mahama-announces-expansion-of-performance-based-pay-programme-to-100-public-institutions-by-2027/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T05:15:00.000Z",
+      "summary": "President John Mahama has announced plans to expand the government’s Linking Pay to Performance and Productivity (LPPP) initiative from 22 to 100 public institutions by 2027.",
+      "categories": [
+        "National",
+        "Performance-based pay",
+        "President John Mahama"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -101,35 +127,6 @@ window.GDC_PAPERS = {
         "National",
         "Anti-LGBT bill",
         "Prof Audrey Gadzekpo"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Boeing board to meet families of 737 MAX crash victims on Wednesday",
-      "link": "https://www.myjoyonline.com/boeing-board-to-meet-families-of-737-max-crash-victims-on-wednesday/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T04:13:00.000Z",
-      "summary": "Boeing CEO Kelly Ortberg will meet on Wednesday with families who lost loved ones in two 737 MAX crashes that ​killed a combined 346 people as part of a 2025 US ‌government deal that…",
-      "categories": [
-        "International",
-        "737 Max",
-        "boeing"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ashanti NDC rejects claims of bloc support for Opong-Fosu",
-      "link": "https://www.myjoyonline.com/ashanti-ndc-rejects-claims-of-bloc-support-for-opong-fosu/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T04:11:00.000Z",
-      "summary": "The Ashanti Regional leadership of the National Democratic Congress (NDC) has distanced itself from claims that delegates from the region have agreed to throw their collective support…",
-      "categories": [
-        "HP News 3",
-        "News",
-        "Ashanti",
-        "NDC",
-        "Opong -Fosu",
-        "Politics"
       ],
       "site": "https://www.myjoyonline.com/"
     },
