@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-16T15:58:09.334Z",
+  "updated": "2026-12-16T16:08:10.338Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,80 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Iranian Foreign Minister pays courtesy call on National Chief Imam",
+      "link": "https://ghanaiantimes.com.gh/iranian-foreign-minister-pays-courtesy-call-on-national-chief-imam/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-16T16:07:54.000Z",
+      "summary": "The Minister for Foreign Affairs, Samuel Okudzeto Ablakwa, together with the Iranian Foreign Minister, Dr. Seyyed Abbas Araghchi, paid a special courtesy call on Ghana’s globally renowned…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "2030 FIFA World Cup: Six hosts automatically qualify for tournament as qualification slots confirmed",
+      "link": "https://www.myjoyonline.com/2030-fifa-world-cup-six-hosts-automatically-qualify-for-tournament-as-qualification-slots-confirmed/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T16:03:56.000Z",
+      "summary": "All six countries hosting the 2030 FIFA World Cup will automatically qualify for the tournament, FIFA has confirmed. Morocco, Portugal and Spain will host the main competition, while…",
+      "categories": [
+        "News"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Forget ECO, use PAPSS, Mobile Money Interoperability – Dr. Bawumia to African leaders",
+      "link": "https://ghanaiantimes.com.gh/forget-eco-use-papss-mobile-money-interoperability-dr-bawumia-to-african-leaders/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-16T16:03:38.000Z",
+      "summary": "The flagbearer of the New Patriotic Party and former Vice-President, Dr. Mahamudu Bawumia, has called on African leaders to abandon the pursuit of a single currency, the ECO, and rather…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "NACOC urges churches to use platforms to protect youth from substance abuse",
+      "link": "https://www.myjoyonline.com/nacoc-urges-churches-to-use-platforms-to-protect-youth-from-substance-abuse/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T16:00:42.000Z",
+      "summary": "The Director-General of the Narcotics Control Commission (NACOC), Major General Maxwell Obuba Mantey, has urged the Church of Pentecost and other religious bodies to use their platforms to…",
+      "categories": [
+        "National",
+        "Major General Maxwell Obuba Mantey",
+        "NACOC",
+        "Substance abuse"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Former Ohio missionary jailed for 33 years for child sexual abuse in Haiti",
+      "link": "https://www.myjoyonline.com/former-ohio-missionary-jailed-for-33-years-for-child-sexual-abuse-in-haiti/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T16:00:27.000Z",
+      "summary": "A former missionary from the US state of Ohio has been sentenced to 33 years in prison for sexually abusing children in Haiti while working there.",
+      "categories": [
+        "International",
+        "Haiti",
+        "Ohio",
+        "US"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "10 things we learnt from the BoG's appearance before Parliament over Heritage Series banknotes",
+      "link": "https://www.graphic.com.gh/news/general-news/10-things-we-learnt-from-the-bogs-appearance-before-parliament-over-heritage-series-banknotes.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-16T15:58:10.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Aer Lingus staff strike planned for 23 December",
       "link": "https://www.myjoyonline.com/aer-lingus-staff-strike-planned-for-23-december/",
@@ -92,20 +166,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "‘We want to fix cybersecurity issues first’ – Johnson Asiama on cash-lite agenda",
-      "link": "https://www.myjoyonline.com/we-want-to-fix-cybersecurity-issues-first-johnson-asiama-on-cash-lite-agenda/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T15:21:40.000Z",
-      "summary": "Bank of Ghana Governor, Dr Johnson Pandit Asiama, says the Central Bank wants to address cybersecurity vulnerabilities before advancing key elements of Ghana's cash-lite agenda.",
-      "categories": [
-        "National",
-        "Cash-lite",
-        "Cybersecurity",
-        "Johnson Asiama"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "GH¢28.4m GWCL scandal: How a private company \"closely resembled\" state agency BNC, according to new charges",
       "link": "https://www.graphic.com.gh/news/general-news/ghc28-4m-gwcl-scandal-how-a-private-company-closely-resembled-state-agency-bnc-according-to-new-charges.html",
       "source": "Daily Graphic",
@@ -115,36 +175,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Fashion, glamour and creative excellence: Inside the REFFA 2026 red carpet experience",
-      "link": "https://www.myjoyonline.com/fashion-glamour-and-creative-excellence-inside-the-reffa-2026-red-carpet-experience/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T15:02:30.000Z",
-      "summary": "One place where fashion, glamour and African creativity came together in spectacular fashion was the red carpet of the 2026 Regal Film Festival and Awards (REFFA).",
-      "categories": [
-        "Art & Design",
-        "Arts and Culture",
-        "Events",
-        "Fashion",
-        "2026 Regal Film Festival and Awards (REFFA)"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Education Ministry to strengthen learning teams to improve foundational education",
-      "link": "https://www.myjoyonline.com/education-ministry-to-strengthen-learning-teams-to-improve-foundational-education/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T14:58:15.000Z",
-      "summary": "The Ministry of Education is set to strengthen collaboration among schools, communities and public institutions to improve foundational learning outcomes, with a focus on ensuring that…",
-      "categories": [
-        "Education",
-        "National",
-        "Dr Clement Abas Apaak",
-        "foundational education",
-        "Ministry of Education"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Former GWCL manager charged over GH¢2.525m in diverted internet services funds",
@@ -206,17 +236,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/national-security-gpha-simulate-major-emergency-at-tema-port.html",
       "source": "Daily Graphic",
       "published": "2026-12-16T12:22:50.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Fire outbreak at 'Chinese warehouse' at Abinkyi in Kumasi",
-      "link": "https://www.graphic.com.gh/news/general-news/fire-outbreak-at-chinese-warehouse-at-abinkyi-in-kumasi.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-16T12:14:57.000Z",
       "summary": "",
       "categories": [
         "General News"
@@ -286,28 +305,6 @@ window.GDC_PAPERS = {
       "summary": "Boxing promoter, Frank Warren, believes referee Howard Foster must take some of the blame for the long-awaited clash between Anthony Joshua and Tyson Fury failing to live up to…",
       "categories": [
         "Foriegn"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "EU sanctions on Russian athletes deepen crisis in international sport",
-      "link": "https://ghanaiantimes.com.gh/eu-sanctions-on-russian-athletes-deepen-crisis-in-international-sport/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-16T07:14:09.000Z",
-      "summary": "The EU countries’ package of sanctions against Russia agreed to on Monday, which also bans Russian athletes from competing under the country’s flag in the bloc further deepens the crisis in…",
-      "categories": [
-        "Foriegn"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "When football passion turns violent: Who protects Ghana’s referees?",
-      "link": "https://ghanaiantimes.com.gh/when-football-passion-turns-violent-who-protects-ghanas-referees/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-16T07:12:13.000Z",
-      "summary": "ONE moment, a referee is making a decision on the pitch. The next, he is being escorted by police officers as angry supporters throw objects in his direction. That was the disturbing scene…",
-      "categories": [
-        "Sports"
       ],
       "site": "https://ghanaiantimes.com.gh/"
     }
