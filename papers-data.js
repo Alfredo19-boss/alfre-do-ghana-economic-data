@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-16T08:17:04.318Z",
+  "updated": "2026-12-16T08:37:03.444Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,61 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "ghana news GSA launches 24-hour services to boost industrial productivity",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-gsa-launches-24-hour-services-to-boost-industrial-productivity.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-16T08:31:13.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "GSA launches 24-hour services, commissions 264 trading standards inspectors",
+      "link": "https://www.myjoyonline.com/gsa-launches-24-hour-services-commissions-264-trading-standards-inspectors/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T08:27:25.000Z",
+      "summary": "The Minister for Trade, Agribusiness and Industry, Elizabeth Ofosu-Adjare, has launched the Ghana Standards Authority’s (GSA) 24-hour services and commissioned 264 Trading Standards…",
+      "categories": [
+        "National",
+        "24hr economy",
+        "GSA"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "I am here for the full Ghanaian experience – Errol Spence Jnr.",
+      "link": "https://www.myjoyonline.com/i-am-here-for-the-full-ghanaian-experience-errol-spence-jnr/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T08:23:57.000Z",
+      "summary": "Former unified welterweight world champion Errol Spence Jr. has expressed eagerness to explore Ghana’s rich culture after landing in the country. Spence, who arrived in Accra on Thursday…",
+      "categories": [
+        "Boxing",
+        "Comp. Sports",
+        "HP Sports 1",
+        "Sports",
+        "Errol Spence Jnr.",
+        "Ghana"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Businessman Afoko wants to take Union Uppers from Division Two to Ghana Premier League",
+      "link": "https://www.myjoyonline.com/businessman-afoko-wants-to-take-union-uppers-from-division-two-to-ghana-premier-league/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T08:23:55.000Z",
+      "summary": "There is a long way between the Upper East Division Two League and the Ghana Premier League. Awentami Paul Afoko knows that. But when he talks about Union Uppers, he is already thinking…",
+      "categories": [
+        "Football",
+        "Sports",
+        "Awentami Paul Afoko",
+        "Division Two",
+        "Ghana Premier League"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "ghana news NPP backs passage of anti-LGBTQ+ Bill",
       "link": "https://www.graphic.com.gh/news/politics/ghana-news-npp-backs-passage-of-anti-lgbtq-bill.html",
@@ -125,46 +180,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Oil rebounds on US inventory draw, shipping tensions",
-      "link": "https://www.myjoyonline.com/oil-rebounds-on-us-inventory-draw-shipping-tensions/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T05:33:00.000Z",
-      "summary": "Oil prices turned higher on Wednesday, bouncing off four-month lows after data showed ​an unexpected decline in US oil stockpiles and Middle East supply disruptions persisted, ‌though…",
-      "categories": [
-        "International",
-        "Oil prices",
-        "US-Iran war"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Mahama warns underperforming boards, CEOs of dissolution, termination of appointments",
-      "link": "https://www.myjoyonline.com/mahama-warns-underperforming-boards-ceos-of-dissolution-termination-of-appointments/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T05:31:10.000Z",
-      "summary": "President John Mahama has warned that he will not hesitate to dissolve governing boards and terminate appointments of public officials who persistently underperform or fail to deliver on…",
-      "categories": [
-        "News",
-        "Appointees",
-        "governmwnt",
-        "Mahama"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "South Africa’s top court strikes down rape law loophole over consent",
-      "link": "https://www.myjoyonline.com/south-africas-top-court-strikes-down-rape-law-loophole-over-consent/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T05:23:00.000Z",
-      "summary": "South Africa’s Constitutional Court ruled on Tuesday that parts of the country’s rape law were ​unconstitutional because they let perpetrators avoid conviction based ‌on a belief a victim…",
-      "categories": [
-        "Africa",
-        "Rape",
-        "South Africa"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Former Goldman Sachs banker Asante Berko sentenced to 10 years in jail, $50,000 fine and $2.5 million in forfeiture for bribing Ghanaian officials",
       "link": "https://www.graphic.com.gh/news/general-news/former-goldman-sachs-banker-asante-berko-sentenced-to-10-years-in-jail-for-bribing-ghanaian-officials.html",
       "source": "Daily Graphic",
@@ -202,17 +217,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/tax-compliance-gra-reopens-home-ur-factory-invites-two-firms-over-tax-breaches.html",
       "source": "Daily Graphic",
       "published": "2026-12-15T19:15:08.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Caesar Abagali assumes office as GNA General Manager",
-      "link": "https://www.graphic.com.gh/news/general-news/caesar-abagali-assumes-office-as-gna-general-manager.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-15T17:44:20.000Z",
       "summary": "",
       "categories": [
         "General News"
