@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-16T04:17:03.343Z",
+  "updated": "2026-12-16T04:32:03.133Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,32 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Prince William criticises football finance regulations",
+      "link": "https://www.myjoyonline.com/prince-william-criticises-football-finance-regulations/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T02:49:00.000Z",
+      "summary": "The Prince of Wales has criticised football's financial regulations, saying they are \"not fit for purpose\" for all clubs.",
+      "categories": [
+        "Football",
+        "Financial regulation",
+        "Prince William"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Cherki’s perfect response serves as reminder of magical talent",
+      "link": "https://www.myjoyonline.com/cherkis-perfect-response-serves-as-reminder-of-magical-talent/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T02:40:00.000Z",
+      "summary": "Rayan Cherki has been more accustomed to warming the bench than gracing the pitch in recent weeks but the mercurial Frenchman served a timely reminder of his undoubted talent on Tuesday…",
+      "categories": [
+        "Football",
+        "Man City",
+        "Ryan Cherki"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Morocco’s King Mohammed VI condemns healthcare failures, demands urgent reforms",
       "link": "https://www.myjoyonline.com/moroccos-king-mohammed-vi-condemns-healthcare-failures-demands-urgent-reforms/",
@@ -102,35 +128,6 @@ window.GDC_PAPERS = {
         "Alex Pretti",
         "Immigration",
         "US"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Former Goldman Sachs banker Asante Berko jailed 10 years in US over Ghana bribery scheme",
-      "link": "https://www.myjoyonline.com/former-goldman-sachs-banker-asante-berko-jailed-10-years-in-us-over-ghana-bribery-scheme/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T00:30:05.000Z",
-      "summary": "Former Goldman Sachs investment banker and ex-Managing Director of the Tema Oil Refinery (TOR), Asante Kwaku Berko, has been sentenced to 10 years in prison in the United States for his…",
-      "categories": [
-        "News",
-        "Top Story",
-        "Bank",
-        "Goldman Sachs",
-        "Police"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Parliament must not hide behind contempt laws to escape criticism – Prof. Gadzekpo",
-      "link": "https://www.myjoyonline.com/parliament-must-not-hide-behind-contempt-laws-to-escape-criticism-prof-gadzekpo/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T00:24:00.000Z",
-      "summary": "Chairperson of the Board of the Ghana Centre for Democratic Development (CDD-Ghana), Prof. Audrey Gadzekpo, has cautioned Parliament against using its contempt powers to shield itself from…",
-      "categories": [
-        "National",
-        "Parliament",
-        "Prof Audrey Gadzekpo",
-        "Prof H Kwasi Prempeh"
       ],
       "site": "https://www.myjoyonline.com/"
     },
