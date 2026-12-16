@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-16T20:27:39.635Z",
+  "updated": "2026-12-16T20:37:40.531Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Mahama Breaks Ground for $2.2-Kilometre Upper East Regional Airport",
+      "link": "https://thehighstreetjournal.com/2-2-kilometre-upper-eastregional-airport/",
+      "source": "The High Street Journal",
+      "published": "2026-12-16T20:35:51.000Z",
+      "summary": "The airport is expected to be completed within 24 months and will feature a 2.2-kilometre runway, according to details announced at the sod-cutting ceremony"
+    },
     {
       "title": "Obuasi Abuse Case: UNOWAS Group Demands Full Disclosure of GES Investigations",
       "link": "https://thehighstreetjournal.com/obuasi-abuse-case-unowas-group-demands-full-disclosure-of-ges-investigations/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-13T11:15:52.000Z",
       "summary": "Ghana's free meter testing programme seeks to improve electricity billing accuracy, reduce disputes and strengthen business confidence through nationwide verification infrastructure…"
-    },
-    {
-      "title": "Extinguishing ownership by monopsony: The unconstitutional displacement of Ghana’s cocoa farmers’ property rights",
-      "link": "https://www.myjoyonline.com/extinguishing-ownership-by-monopsony-the-unconstitutional-displacement-of-ghanas-cocoa-farmers-property-rights/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-13T10:55:00.000Z",
-      "summary": "Ghana’s nearly one million cocoa farmers sustain a vital industry. As the world’s second-largest producer after Côte d’Ivoire, Ghana’s cocoa sector supports over a million farm households…"
     }
   ]
 };
