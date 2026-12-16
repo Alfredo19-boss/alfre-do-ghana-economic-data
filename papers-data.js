@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-16T08:57:04.363Z",
+  "updated": "2026-12-16T09:17:03.461Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Mahama announces $46m investment in vaccines for children in 2027",
+      "link": "https://www.myjoyonline.com/mahama-announces-46m-investment-in-vaccines-for-children-in-2027/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T09:03:27.000Z",
+      "summary": "President John Mahama says Ghana will invest approximately 46 million dollars next year to acquire vaccines for children, as the country strengthens its capacity to independently finance…",
+      "categories": [
+        "Health",
+        "National",
+        "Immunisation",
+        "Mahama",
+        "Vaccines"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Ethiopia FA denies withdrawing bid to host AFCON 2028",
       "link": "https://www.myjoyonline.com/ethiopia-fa-denies-withdrawing-bid-to-host-afcon-2028/",
@@ -162,20 +177,6 @@ window.GDC_PAPERS = {
         "National",
         "Media soiree",
         "Telecel Ghana"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Provident Insurance unveils refreshed corporate identity, reaffirms commitment to customers",
-      "link": "https://www.myjoyonline.com/provident-insurance-unveils-refreshed-corporate-identity-reaffirms-commitment-to-customers/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T05:53:00.000Z",
-      "summary": "Provident Insurance has officially unveiled its refreshed corporate identity, marking a significant milestone in the company’s journey and reaffirming its commitment to excellence…",
-      "categories": [
-        "Economy",
-        "HP Business 2",
-        "National",
-        "Provident Insurance"
       ],
       "site": "https://www.myjoyonline.com/"
     },
