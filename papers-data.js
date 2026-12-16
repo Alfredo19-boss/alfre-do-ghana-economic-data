@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-16T17:28:09.277Z",
+  "updated": "2026-12-16T17:38:09.988Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,52 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Fire destroys Chinese-owned home appliances warehouse at Abenkyi, properties worth millions of Cedis lost",
+      "link": "https://www.myjoyonline.com/fire-destroys-chinese-owned-home-appliances-warehouse-at-abenkyi-properties-worth-millions-of-cedis-lost/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T17:33:20.000Z",
+      "summary": "A devastating fire has destroyed a Chinese-owned home appliances warehouse at Abenkyi in Kumasi, with properties estimated to be worth millions of cedis lost.",
+      "categories": [
+        "HP News 10",
+        "News",
+        "Regional",
+        "Abenkyi",
+        "Fire",
+        "home appliances warehouse"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Gender Ministry convenes national male conference to promote positive masculinity and improve maternal health",
+      "link": "https://www.myjoyonline.com/gender-ministry-convenes-national-male-conference-to-promote-positive-masculinity-and-improve-maternal-health/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T17:28:13.000Z",
+      "summary": "The Ministry of Gender, Children and Social Protection (MoGCSP), with support from the United Nations Population Fund (UNFPA) Ghana, has convened a National Male Conference on Positive…",
+      "categories": [
+        "National",
+        "Maternal health",
+        "national male conference",
+        "positive masculinity"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "GPHA reshuffle: Tanye-Kulono moved to Defence, Zumah named Acting D-G, Quayson takes Tema Port",
+      "link": "https://www.myjoyonline.com/gpha-reshuffle-tanye-kulono-moved-to-defence-zumah-named-acting-d-g-quayson-takes-tema-port/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T17:27:26.000Z",
+      "summary": "The Director-General of the Ghana Ports and Harbours Authority (GPHA), Major General Paul Seidu Tanye-Kulono, has been reassigned to the Ministry of Defence as part of changes to the…",
+      "categories": [
+        "HP News 4",
+        "National",
+        "Captain James R. Quayson",
+        "GPHA reshuffle",
+        "Major General Paul Seidu Tanye-Kulono",
+        "Tebon Zumah"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Two US air traffic controllers fired for leaving early before deadly LaGuardia crash",
       "link": "https://www.myjoyonline.com/two-us-air-traffic-controllers-fired-for-leaving-early-before-deadly-laguardia-crash/",
@@ -105,33 +151,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Oppong Nkrumah grills BoG Governor over spelling error on new GH¢5 note",
-      "link": "https://www.myjoyonline.com/oppong-nkrumah-grills-bog-governor-over-spelling-error-on-new-gh%c2%a25-note/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T17:06:30.000Z",
-      "summary": "Member of Parliament for Ofoase-Ayirebi, Kojo Oppong Nkrumah, has questioned Bank of Ghana Governor, Dr Johnson Pandit Asiama, over the spelling error on the newly introduced GH¢5 banknote…",
-      "categories": [
-        "National",
-        "Bank of Ghana",
-        "Kojo Oppong Nkrumah",
-        "Pandit Asiama"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Rooms, belongings destroyed in fire at Wa compound house",
-      "link": "https://www.myjoyonline.com/rooms-belongings-destroyed-in-fire-at-wa-compound-house/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T17:06:12.000Z",
-      "summary": "A domestic fire has destroyed some rooms and personal belongings at a compound house belonging to Mr Rashid at Napogbakole in the Wa Municipality of the Upper West Region.",
-      "categories": [
-        "Regional",
-        "Fire",
-        "Wa"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Shake-up at Ghana Ports and Harbours Authority; Director-General Tanye-Kulono reassigned as Zumah takes over",
       "link": "https://www.graphic.com.gh/news/general-news/ghana-ports-and-harbours-authority-boss-fired.html",
       "source": "Daily Graphic",
@@ -141,20 +160,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Two UN peacekeepers killed by Israeli artillery fire in southern Syria, Guterres says",
-      "link": "https://www.myjoyonline.com/two-un-peacekeepers-killed-by-israeli-artillery-fire-in-southern-syria-guterres-says/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T17:02:25.000Z",
-      "summary": "Two UN peacekeepers from Nepal were killed when their position in the Golan Heights in southern Syria was struck by Israeli artillery fire, the UN's secretary general says.",
-      "categories": [
-        "International",
-        "Israeli",
-        "Syria",
-        "UN"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "AMA to sensitise public on extreme heat ahead of Christmas",
