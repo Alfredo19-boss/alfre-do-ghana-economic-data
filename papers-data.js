@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-16T05:27:02.906Z",
+  "updated": "2026-12-16T05:37:04.505Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,12 +21,27 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Mahama warns underperforming boards, CEOs of dissolution, termination of appointments",
+      "link": "https://www.myjoyonline.com/mahama-warns-underperforming-boards-ceos-of-dissolution-termination-of-appointments/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T05:31:10.000Z",
+      "summary": "President John Mahama has warned that he will not hesitate to dissolve governing boards and terminate appointments of public officials who persistently underperform or fail to deliver on…",
+      "categories": [
+        "News",
+        "Appointees",
+        "governmwnt",
+        "Mahama"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Anti-LGBTQ+ Bill: Most Rev. Gyamfi backs Bill’s objectives but raises questions over punishment",
       "link": "https://www.myjoyonline.com/anti-lgbtq-bill-most-rev-gyamfi-backs-bills-objectives-but-raises-questions-over-punishment/",
       "source": "MyJoyOnline",
       "published": "2026-12-16T05:10:07.000Z",
       "summary": "President of the Ghana Catholic Bishops’ Conference, Most Rev. Matthew Kwasi Gyamfi, says the revised Human Sexual Rights and Family Values Bill, 2025, will have achieved its principal…",
       "categories": [
+        "HP News 2",
         "National",
         "News",
         "Family",
@@ -43,6 +58,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-16T04:32:00.000Z",
       "summary": "Chairperson of the Ghana Centre for Democratic Development (CDD-Ghana) Board, Prof. Audrey Gadzekpo, has warned that the anti-LGBT legislation will be difficult to implement because it…",
       "categories": [
+        "HP News 1",
         "National",
         "Anti-LGBT bill",
         "Prof Audrey Gadzekpo"
@@ -69,6 +85,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-16T04:11:00.000Z",
       "summary": "The Ashanti Regional leadership of the National Democratic Congress (NDC) has distanced itself from claims that delegates from the region have agreed to throw their collective support…",
       "categories": [
+        "HP News 3",
         "News",
         "Ashanti",
         "NDC",
@@ -110,22 +127,10 @@ window.GDC_PAPERS = {
       "published": "2026-12-16T03:48:00.000Z",
       "summary": "Chairperson of the CDD-Ghana Board, Prof. Audrey Gadzekpo, has urged Parliament to prioritise protecting children from exposure to pornography instead of criminalising LGBTQ people.",
       "categories": [
+        "HP News 4",
         "National",
         "Anti-LGBT bill",
         "Pornography",
-        "Prof Audrey Gadzekpo"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Prof Gadzekpo questions cost of passing anti-LGBT Bill three times",
-      "link": "https://www.myjoyonline.com/prof-gadzekpo-questions-cost-of-passing-anti-lgbt-bill-three-times/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T03:31:00.000Z",
-      "summary": "Chairperson of the Board of the Ghana Centre for Democratic Development (CDD-Ghana), Prof. Audrey Gadzekpo, has questioned Parliament's repeated expenditure of time and resources on the…",
-      "categories": [
-        "National",
-        "Anti-LGBT bill",
         "Prof Audrey Gadzekpo"
       ],
       "site": "https://www.myjoyonline.com/"
