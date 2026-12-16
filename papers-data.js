@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-16T16:38:09.730Z",
+  "updated": "2026-12-16T16:48:09.683Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,32 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "US soldier denies using secret information to win huge bet on Maduro operation",
+      "link": "https://www.myjoyonline.com/us-soldier-denies-using-secret-information-to-win-huge-bet-on-maduro-operation/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T16:38:16.000Z",
+      "summary": "A US special forces soldier on trial for allegations he used military secrets to win money on a prediction market testified on Tuesday that he did not believe his bets on a US operation to…",
+      "categories": [
+        "International",
+        "BET",
+        "US"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "US Supreme Court agrees to hear Trump’s appeal in E Jean Carroll case",
+      "link": "https://www.myjoyonline.com/us-supreme-court-agrees-to-hear-trumps-appeal-in-e-jean-carroll-case/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T16:35:22.000Z",
+      "summary": "The US Supreme Court has agreed to hear US President Donald Trump’s appeal of an $83m (£65m) defamation judgement won by writer E Jean Carroll. The court said on Wednesday that it will…",
+      "categories": [
+        "International",
+        "E Jean Carroll",
+        "US Supreme Court"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "AMA to sensitise public on extreme heat ahead of Christmas",
       "link": "https://ghanaiantimes.com.gh/ama-to-sensitise-public-on-extreme-heat-ahead-of-christmas/",
@@ -196,35 +222,6 @@ window.GDC_PAPERS = {
         "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Ex-GWCL technology manager faces five charges in GH¢28.4m contract case",
-      "link": "https://www.myjoyonline.com/ex-gwcl-technology-manager-faces-five-charges-in-gh%c2%a228-4m-contract-case/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T16:09:45.000Z",
-      "summary": "A former Chief Manager of Technology and Innovation of the Ghana Water Company Limited (GWCL), Richard Appiah Otoo, has been charged with five offences over his alleged involvement in the…",
-      "categories": [
-        "National",
-        "GWCL",
-        "Internet",
-        "Richard Appiah Otoo"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Some leaders are born; others emerge, CAF 2028 – The Case for Dr Cassiel Ato Forson",
-      "link": "https://www.myjoyonline.com/some-leaders-are-born-others-emerge-caf-2028-the-case-for-dr-cassiel-ato-forson/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T16:09:31.000Z",
-      "summary": "In a little over two years, the tenure of His Excellency John Dramani Mahama as President of the Republic of Ghana will come to an end. It will mark another illustrious chapter in the…",
-      "categories": [
-        "HP Opinion 1",
-        "National",
-        "Opinion",
-        "2028",
-        "Ato Forson"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Iranian Foreign Minister pays courtesy call on National Chief Imam",
