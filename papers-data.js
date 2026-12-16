@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-16T17:08:10.246Z",
+  "updated": "2026-12-16T17:18:09.419Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,76 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "The Economics of Illusion: The curious arithmetic of phantom billions",
+      "link": "https://www.myjoyonline.com/the-economics-of-illusion-the-curious-arithmetic-of-phantom-billions/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T17:11:25.000Z",
+      "summary": "For a man once advertised as Ghana’s economic messiah, Dr Mahamudu Bawumia’s latest debt comparison raises a rather elementary question: when did currency conversion become borrowing? He…",
+      "categories": [
+        "HP Opinion 2",
+        "Opinion",
+        "Bawumia",
+        "Economics",
+        "Kay Codjoe"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Church in Lashibi allegedly turned into counterfeiting centre – BoG Governor reveals",
+      "link": "https://www.myjoyonline.com/church-in-lashibi-allegedly-turned-into-counterfeiting-centre-bog-governor-reveals/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T17:10:47.000Z",
+      "summary": "The Governor of the Bank of Ghana, Dr. Johnson Pandit Asiama, has revealed that a church in Lashibi, near Accra, was allegedly used to produce counterfeit currency.",
+      "categories": [
+        "National",
+        "News",
+        "Church",
+        "counterfeiting centre",
+        "Lashibi"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Stigma kills more sexual abuse victims than abuse itself – PTA General Secretary",
+      "link": "https://www.myjoyonline.com/stigma-kills-more-sexual-abuse-victims-than-abuse-itself-pta-general-secretary/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T17:06:44.000Z",
+      "summary": "The General Secretary of the National Council of Parent-Teacher Associations (NCPTA), Gapson Kofi Raphael, says the stigma associated with sexual abuse remains a major reason many students…",
+      "categories": [
+        "National",
+        "sexual abuse victims",
+        "Stigma kills"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Oppong Nkrumah grills BoG Governor over spelling error on new GH¢5 note",
+      "link": "https://www.myjoyonline.com/oppong-nkrumah-grills-bog-governor-over-spelling-error-on-new-gh%c2%a25-note/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T17:06:30.000Z",
+      "summary": "Member of Parliament for Ofoase-Ayirebi, Kojo Oppong Nkrumah, has questioned Bank of Ghana Governor, Dr Johnson Pandit Asiama, over the spelling error on the newly introduced GH¢5 banknote…",
+      "categories": [
+        "National",
+        "Bank of Ghana",
+        "Kojo Oppong Nkrumah",
+        "Pandit Asiama"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Rooms, belongings destroyed in fire at Wa compound house",
+      "link": "https://www.myjoyonline.com/rooms-belongings-destroyed-in-fire-at-wa-compound-house/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T17:06:12.000Z",
+      "summary": "A domestic fire has destroyed some rooms and personal belongings at a compound house belonging to Mr Rashid at Napogbakole in the Wa Municipality of the Upper West Region.",
+      "categories": [
+        "Regional",
+        "Fire",
+        "Wa"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Two UN peacekeepers killed by Israeli artillery fire in southern Syria, Guterres says",
       "link": "https://www.myjoyonline.com/two-un-peacekeepers-killed-by-israeli-artillery-fire-in-southern-syria-guterres-says/",
@@ -63,32 +133,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "US soldier denies using secret information to win huge bet on Maduro operation",
-      "link": "https://www.myjoyonline.com/us-soldier-denies-using-secret-information-to-win-huge-bet-on-maduro-operation/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T16:38:16.000Z",
-      "summary": "A US special forces soldier on trial for allegations he used military secrets to win money on a prediction market testified on Tuesday that he did not believe his bets on a US operation to…",
-      "categories": [
-        "International",
-        "BET",
-        "US"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "US Supreme Court agrees to hear Trump’s appeal in E Jean Carroll case",
-      "link": "https://www.myjoyonline.com/us-supreme-court-agrees-to-hear-trumps-appeal-in-e-jean-carroll-case/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T16:35:22.000Z",
-      "summary": "The US Supreme Court has agreed to hear US President Donald Trump’s appeal of an $83m (£65m) defamation judgement won by writer E Jean Carroll. The court said on Wednesday that it will…",
-      "categories": [
-        "International",
-        "E Jean Carroll",
-        "US Supreme Court"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "AMA to sensitise public on extreme heat ahead of Christmas",
       "link": "https://ghanaiantimes.com.gh/ama-to-sensitise-public-on-extreme-heat-ahead-of-christmas/",
       "source": "Ghanaian Times",
@@ -99,19 +143,6 @@ window.GDC_PAPERS = {
         "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Israel PM condemns ‘racist’ attacks on Arabs at anti-government protest",
-      "link": "https://www.myjoyonline.com/israel-pm-condemns-racist-attacks-on-arabs-at-anti-government-protest/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T16:32:04.000Z",
-      "summary": "Israel's Prime Minister Gadi Eisenkot has pledged a crackdown on what he called \"severe and racist incidents\" by anti-government protesters, after police said people identified as Arabs…",
-      "categories": [
-        "International",
-        "Arabs",
-        "Gadi Eisenkot"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "GFA charges Kotoko, Coach Baah over attacks on Match Officials",
@@ -159,35 +190,6 @@ window.GDC_PAPERS = {
         "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Supreme Court grants Sino Africa title to portions of Borteyman, Nungua Farmlands",
-      "link": "https://www.myjoyonline.com/supreme-court-grants-sino-africa-title-to-portions-of-borteyman-nungua-farmlands/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T16:21:45.000Z",
-      "summary": "The Supreme Court has dismissed an application by Royal Bell Investments Limited and other defendants seeking a review of its earlier judgment in a protracted land dispute involving Sino…",
-      "categories": [
-        "National",
-        "Borteyman",
-        "Nungua Farmlands",
-        "Sino Africa",
-        "Supreme Court"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "‘We’re sorry this happened’ – BoG Governor apologises over Heritage Series note errors",
-      "link": "https://www.myjoyonline.com/were-sorry-this-happened-bog-governor-apologises-over-heritage-series-note-errors/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T16:18:25.000Z",
-      "summary": "Governor of the Bank of Ghana (BoG), Dr Johnson Asiama, has apologised to Ghanaians over errors identified on the newly introduced Heritage Series cedi notes.",
-      "categories": [
-        "HP News 1",
-        "National",
-        "BoG",
-        "Heritage Series"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "GNFS safely relocates swarm of bees at Palm Front Hotel",
