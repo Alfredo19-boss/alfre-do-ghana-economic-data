@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-16T17:38:09.988Z",
+  "updated": "2026-12-16T17:48:09.823Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,32 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Victoria Joana Kyerematen",
+      "link": "https://www.myjoyonline.com/victoria-joana-kyerematen/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T17:43:35.000Z",
+      "summary": "The Kyerematen, Welsing and allied families wish to announce with deep sorrow and gratitude to God the passing of our beloved and cherished matriarch,",
+      "categories": [
+        "Obituary",
+        "Victoria Joana Kyerematen"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Review of Baffour Agyeman-Duah’s My Ghanaian Odyssey: A Journey Of Life, Second Edition (Digibooks, 2026)",
+      "link": "https://www.myjoyonline.com/review-of-baffour-agyeman-duahs-my-ghanaian-odyssey-a-journey-of-life-second-edition-digibooks-2026/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T17:39:47.000Z",
+      "summary": "My Ghanaian Odyssey is the extraordinary story of a boy born into a farming family in rural Ghana, in modest circumstances and with little opportunity, who grows into an internationally…",
+      "categories": [
+        "Books",
+        "book",
+        "My Ghanaian Odyssey",
+        "Review"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Fire destroys Chinese-owned home appliances warehouse at Abenkyi, properties worth millions of Cedis lost",
       "link": "https://www.myjoyonline.com/fire-destroys-chinese-owned-home-appliances-warehouse-at-abenkyi-properties-worth-millions-of-cedis-lost/",
       "source": "MyJoyOnline",
@@ -35,6 +61,17 @@ window.GDC_PAPERS = {
         "home appliances warehouse"
       ],
       "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "BoG says it changed cedi notes to heritage series because of 'massive counterfeit' with nine cases already in court",
+      "link": "https://www.graphic.com.gh/news/general-news/bog-says-it-changed-cedi-notes-to-heritage-series-because-of-massive-counterfeit-with-nine-cases-already-in-court.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-16T17:32:49.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "Gender Ministry convenes national male conference to promote positive masculinity and improve maternal health",
@@ -119,34 +156,6 @@ window.GDC_PAPERS = {
         "Bawumia",
         "Economics",
         "Kay Codjoe"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Church in Lashibi allegedly turned into counterfeiting centre – BoG Governor reveals",
-      "link": "https://www.myjoyonline.com/church-in-lashibi-allegedly-turned-into-counterfeiting-centre-bog-governor-reveals/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T17:10:47.000Z",
-      "summary": "The Governor of the Bank of Ghana, Dr. Johnson Pandit Asiama, has revealed that a church in Lashibi, near Accra, was allegedly used to produce counterfeit currency.",
-      "categories": [
-        "National",
-        "News",
-        "Church",
-        "counterfeiting centre",
-        "Lashibi"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Stigma kills more sexual abuse victims than abuse itself – PTA General Secretary",
-      "link": "https://www.myjoyonline.com/stigma-kills-more-sexual-abuse-victims-than-abuse-itself-pta-general-secretary/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T17:06:44.000Z",
-      "summary": "The General Secretary of the National Council of Parent-Teacher Associations (NCPTA), Gapson Kofi Raphael, says the stigma associated with sexual abuse remains a major reason many students…",
-      "categories": [
-        "National",
-        "sexual abuse victims",
-        "Stigma kills"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -309,17 +318,6 @@ window.GDC_PAPERS = {
       "summary": "",
       "categories": [
         "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "200,000 Ghanaian children can't see clearly — GES, GHS move to fix it with new eye health guidelines",
-      "link": "https://www.graphic.com.gh/news/education/200-000-ghanaian-children-cant-see-clearly-ges-ghs-move-to-fix-it-with-new-eye-health-guidelines.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-16T13:08:59.000Z",
-      "summary": "",
-      "categories": [
-        "Education"
       ],
       "site": "https://www.graphic.com.gh/"
     }
