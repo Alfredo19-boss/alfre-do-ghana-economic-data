@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-16T08:37:03.444Z",
+  "updated": "2026-12-16T08:57:04.363Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ethiopia FA denies withdrawing bid to host AFCON 2028",
+      "link": "https://www.myjoyonline.com/ethiopia-fa-denies-withdrawing-bid-to-host-afcon-2028/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T08:47:46.000Z",
+      "summary": "Ethiopia’s football federation said on Tuesday 15 December that its AFCON 2028 bid remains in place, denying reports that the country was withdrawing from the race to host the tournament…",
+      "categories": [
+        "Football",
+        "Sports",
+        "Afcon 2028",
+        "Black Stars",
+        "Ethiopia’"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "ghana news GSA launches 24-hour services to boost industrial productivity",
       "link": "https://www.graphic.com.gh/news/general-news/ghana-news-gsa-launches-24-hour-services-to-boost-industrial-productivity.html",
@@ -161,21 +176,6 @@ window.GDC_PAPERS = {
         "HP Business 2",
         "National",
         "Provident Insurance"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "When art becomes food: How Chef Awo reimagined Ghanaian ingredients through Kwame Akpokavi’s Elements collection",
-      "link": "https://www.myjoyonline.com/when-art-becomes-food-how-chef-awo-reimagined-ghanaian-ingredients-through-kwame-akpokavis-elements-collection/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T05:45:00.000Z",
-      "summary": "What happens when visual art meets culinary creativity? That is the idea behind ELEMENTS, a five-course dining experience curated by Ghanaian American Chef Awo Amenumey and multimedia…",
-      "categories": [
-        "Food",
-        "National",
-        "Chef Awo",
-        "Elements",
-        "Kwame Akpokavi"
       ],
       "site": "https://www.myjoyonline.com/"
     },
