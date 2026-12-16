@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-16T17:58:10.341Z",
+  "updated": "2026-12-16T18:18:10.093Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Media coverage of illicit financial flows growing, but depth lacking – MFWA study",
+      "link": "https://www.myjoyonline.com/media-coverage-of-illicit-financial-flows-growing-but-depth-lacking-mfwa-study/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T18:13:17.000Z",
+      "summary": "Media coverage of illicit financial flows (IFFs) and tax justice in Ghana has increased sharply in the last two years, but the quality, depth and independence of reporting remain weak, a…",
+      "categories": [
+        "National",
+        "illicit financial flows",
+        "Media"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "President Mahama praises Fisheries Minister Emelia Arthur over improved premix fuel supply",
       "link": "https://www.myjoyonline.com/president-mahama-praises-fisheries-minister-emelia-arthur-over-improved-premix-fuel-supply/",
@@ -128,22 +141,6 @@ window.GDC_PAPERS = {
         "LaGuardia",
         "traffic controllers",
         "US"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "The Economics of Confusion: When MoMo becomes monetary policy",
-      "link": "https://www.myjoyonline.com/the-economics-of-confusion-when-momo-becomes-monetary-policy/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T17:23:04.000Z",
-      "summary": "The Economic Messiah has returned. This time, with a mobile phone to dismantle monetary economics. Dr Mahamudu Bawumia wants West Africa to abandon its pursuit of a common currency because…",
-      "categories": [
-        "HP Opinion 2",
-        "National",
-        "Opinion",
-        "Economics",
-        "MoMo",
-        "Monetary Policy"
       ],
       "site": "https://www.myjoyonline.com/"
     },
