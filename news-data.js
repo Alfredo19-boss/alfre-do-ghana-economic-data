@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-16T06:16:33.486Z",
+  "updated": "2026-12-16T06:26:33.296Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Provident Insurance unveils refreshed corporate identity, reaffirms commitment to customers",
+      "link": "https://www.myjoyonline.com/provident-insurance-unveils-refreshed-corporate-identity-reaffirms-commitment-to-customers/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T05:53:00.000Z",
+      "summary": "Provident Insurance has officially unveiled its refreshed corporate identity, marking a significant milestone in the company’s journey and reaffirming its commitment to excellence…"
+    },
     {
       "title": "Tse Addo Car Dealers Take Over Pavements, Leaving Pedestrians to Walk on Gutters",
       "link": "https://thehighstreetjournal.com/tse-addo-car-dealers-take-over-pavements-leaving-pedestrians-to-walk-on-gutters/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-12T10:00:12.000Z",
       "summary": "The 2014–2016 downturn resulted in nearly $1 trillion in oil industry investments being frozen or discontinued"
-    },
-    {
-      "title": "Ghana and Burkina Faso Sign Sweeping Trade, Rail, Energy, and Gold Deals to Unlock $1bn+ Corridor",
-      "link": "https://thehighstreetjournal.com/ghana-and-burkina-faso-sign-sweeping-trade-rail-energy-and-gold-deals-to-unlock-1bn-corridor/",
-      "source": "The High Street Journal",
-      "published": "2026-12-12T09:05:20.000Z",
-      "summary": "Ghana and Burkina Faso signed major bilateral deals on rail, inland ports, aviation, power exports, gold governance, agriculture, and security to boost trade."
     }
   ]
 };

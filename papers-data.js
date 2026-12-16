@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-16T06:17:04.406Z",
+  "updated": "2026-12-16T06:27:03.527Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,34 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Provident Insurance unveils refreshed corporate identity, reaffirms commitment to customers",
+      "link": "https://www.myjoyonline.com/provident-insurance-unveils-refreshed-corporate-identity-reaffirms-commitment-to-customers/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T05:53:00.000Z",
+      "summary": "Provident Insurance has officially unveiled its refreshed corporate identity, marking a significant milestone in the company’s journey and reaffirming its commitment to excellence…",
+      "categories": [
+        "Economy",
+        "National",
+        "Provident Insurance"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "When art becomes food: How Chef Awo reimagined Ghanaian ingredients through Kwame Akpokavi’s Elements collection",
+      "link": "https://www.myjoyonline.com/when-art-becomes-food-how-chef-awo-reimagined-ghanaian-ingredients-through-kwame-akpokavis-elements-collection/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T05:45:00.000Z",
+      "summary": "What happens when visual art meets culinary creativity? That is the idea behind ELEMENTS, a five-course dining experience curated by Ghanaian American Chef Awo Amenumey and multimedia…",
+      "categories": [
+        "Food",
+        "National",
+        "Chef Awo",
+        "Elements",
+        "Kwame Akpokavi"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Oil rebounds on US inventory draw, shipping tensions",
       "link": "https://www.myjoyonline.com/oil-rebounds-on-us-inventory-draw-shipping-tensions/",
@@ -104,33 +132,7 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "New York Times signs expanded AI content deal with Google",
-      "link": "https://www.myjoyonline.com/new-york-times-signs-expanded-ai-content-deal-with-google/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T04:53:00.000Z",
-      "summary": "The New York Times said on Tuesday it would allow Google to use its content ​in the tech company's AI products and services ‌under an expanded licensing agreement, the latest in a series of…",
-      "categories": [
-        "Technology",
-        "Google",
-        "New York Times"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Michigan sues Meta over allegedly profiting from scam advertisements",
-      "link": "https://www.myjoyonline.com/michigan-sues-meta-over-allegedly-profiting-from-scam-advertisements/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T04:43:00.000Z",
-      "summary": "Michigan sued Meta Platforms in a state court, accusing the social media company of knowingly profiting from fraudulent advertisements ​on Facebook and Instagram, while misleading users…",
-      "categories": [
-        "Technology",
-        "Meta",
-        "Michigan"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Former Goldman Sachs banker Asante Berko sentenced to 10 years in jail for bribing Ghanaian officials, $50,000 fine and $2.5 million in forfeiture",
+      "title": "Former Goldman Sachs banker Asante Berko sentenced to 10 years in jail, $50,000 fine and $2.5 million in forfeiture for bribing Ghanaian officials",
       "link": "https://www.graphic.com.gh/news/general-news/former-goldman-sachs-banker-asante-berko-sentenced-to-10-years-in-jail-for-bribing-ghanaian-officials.html",
       "source": "Daily Graphic",
       "published": "2026-12-15T23:18:38.000Z",
