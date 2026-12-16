@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-15T14:02:34.166Z",
+  "updated": "2026-12-16T04:06:32.724Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -14,13 +14,111 @@ window.GDC_NEWS = {
   ],
   "log": [
     "MyJoyOnline: 50/50 stories",
-    "Citi Newsroom: failed (HTTP 415)",
+    "Citi Newsroom: failed (not an RSS/Atom feed)",
     "The High Street Journal: 10/10 stories",
     "Ghana Business News: 5/10 stories",
-    "Ghana News Agency: failed (HTTP 415)",
+    "Ghana News Agency: 1/1 stories",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Republic Bank and Atlantic Meridian EV partner to advance sustainable finance and electric mobility in Ghana",
+      "link": "https://www.myjoyonline.com/republic-bank-and-atlantic-meridian-ev-partner-to-advance-sustainable-finance-and-electric-mobility-in-ghana/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T01:16:56.000Z",
+      "summary": "Republic Bank (Ghana) PLC has signed a Memorandum of Understanding (MoU) with Atlantic Meridian EV (AMEV) to support electric mobility in Ghana, reinforcing the Bank’s commitment to…"
+    },
+    {
+      "title": "Total value of secured credit increased by 92% to GH¢37.8bn in quarter 3, 2026 – BoG",
+      "link": "https://www.myjoyonline.com/total-value-of-secured-credit-increased-by-92-to-gh%c2%a237-8bn-in-quarter-3-2026-bog/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T21:56:12.000Z",
+      "summary": "The total value of secured credit advanced and registered in the 3rd quarter of 2026 amounted to GH¢37.8 billion, according to the 3rd Quarter 2026 Collateral Registry Quarterly Brief. This…"
+    },
+    {
+      "title": "Total number of security registrations declines by 18% to 106,314 in quarter 3, 2026 – BoG",
+      "link": "https://www.myjoyonline.com/total-number-of-security-registrations-declines-by-18-to-106314-in-quarter-3-2026-bog/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T21:20:59.000Z",
+      "summary": "The total number of security registrations declined by 18.4%, from 130,269 in the third quarter of 2025 to 106,314 in the third quarter of 2026, according to the 3rd Quarter 2026 Collateral…"
+    },
+    {
+      "title": "TCDA announces GH¢12.00 per kilogramme as minimum producer price for raw cashew nuts",
+      "link": "https://www.myjoyonline.com/tcda-announces-gh%c2%a212-00-per-kilogramme-as-minimum-producer-price-for-raw-cashew-nuts/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T21:03:53.000Z",
+      "summary": "The Tree Crops Development Authority (TCDA) has announced a minimum producer price of GH¢12.00 per kilogram for raw cashew nuts (RCN) for the 2026/2027 crop season."
+    },
+    {
+      "title": "Ghana’s 100,000-hectare Oil Palm Drive Opens Investment Opportunities Across Industrial Value Chains",
+      "link": "https://thehighstreetjournal.com/ghanas-100000-hectare-oil-palm-drive-opens-investment-opportunities-across-industrial-value-chains/",
+      "source": "The High Street Journal",
+      "published": "2026-12-15T19:25:09.000Z",
+      "summary": "Ghana’s 100,000-hectare oil palm expansion could unlock investment in plantations, processing, logistics and manufacturing, targeting a 150,000-tonne supply deficit and positioning local…"
+    },
+    {
+      "title": "GLICO Life marks 40 years with renewed commitment to claims payment, digital innovation",
+      "link": "https://www.myjoyonline.com/glico-life-marks-40-years-with-renewed-commitment-to-claims-payment-digital-innovation/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T19:22:00.000Z",
+      "summary": "GLICO Life Insurance Limited has launched its 40th anniversary celebrations, marking four decades of providing financial protection to Ghanaian families and reinforcing its commitment to…"
+    },
+    {
+      "title": "GhIE urges newly inducted engineers to put public interest above financial gain",
+      "link": "https://www.myjoyonline.com/ghie-urges-newly-inducted-engineers-to-put-public-interest-above-financial-gain/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T19:15:18.000Z",
+      "summary": "President of the Ghana Institution of Engineering (GhIE), Ing. Ludwig Annang Hesse, has urged newly inducted engineers to prioritise public welfare, professional responsibility and ethical…"
+    },
+    {
+      "title": "The Real Risk of Doing Business in Africa May Be Misunderstanding Africa Itself",
+      "link": "https://thehighstreetjournal.com/the-real-risk-of-doing-business-in-africa-may-be-misunderstanding-africa-itself/",
+      "source": "The High Street Journal",
+      "published": "2026-12-15T17:47:59.000Z",
+      "summary": "Ebenezer Twum Asante challenges businesses to rethink Africa’s investment risks, recognise opportunities within its challenges and develop business models that reflect the realities of…"
+    },
+    {
+      "title": "AFRICA: THE RISK OF GETTING IT WRONG",
+      "link": "https://thehighstreetjournal.com/africa-the-risk-of-getting-it-wrong/",
+      "source": "The High Street Journal",
+      "published": "2026-12-15T17:04:31.000Z",
+      "summary": "The greatest risk in investing in Africa may not be the market itself, but our failure to understand its realities, recognise opportunities and adapt accordingly."
+    },
+    {
+      "title": "Cedi depreciation expected to push petrol and LPG prices up despite lower global prices – COMAC",
+      "link": "https://www.myjoyonline.com/cedi-depreciation-expected-to-push-petrol-and-lpg-prices-up-despite-lower-global-prices-comac/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T17:00:00.000Z",
+      "summary": "The Chamber of Oil Marketing Companies (COMAC) has revealed the projected increase in price Petrol and LPG were largely influenced by the cedi’s depreciation against the dollar over the…"
+    },
+    {
+      "title": "Sam Jonah warns youth unemployment threatens national security, calls for urgent public service reforms",
+      "link": "https://www.myjoyonline.com/sam-jonah-warns-youth-unemployment-threatens-national-security-calls-for-urgent-public-service-reforms/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T16:50:41.000Z",
+      "summary": "Business leader Sir Sam Jonah has warned that Ghana’s national security could be at risk if urgent action is not taken to create jobs, particularly for the country’s growing youth…"
+    },
+    {
+      "title": "Sam Jonah says policy implementation gap is holding back Ghanaian businesses",
+      "link": "https://www.myjoyonline.com/sam-jonah-says-policy-implementation-gap-is-holding-back-ghanaian-businesses/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T16:39:52.000Z",
+      "summary": "Business leader Sir Sam Jonah says the gap between policy decisions and their implementation is a major challenge for businesses in Ghana, citing findings from a survey conducted by the…"
+    },
+    {
+      "title": "Raw Cashew Nut Producer Price Set At GH¢12 Per Kilogram For 2026/2027 Season",
+      "link": "https://thehighstreetjournal.com/raw-cashew-nut-producer-price-set-at-gh%c2%a212-per-kilogram-for-2026-2027-season/",
+      "source": "The High Street Journal",
+      "published": "2026-12-15T16:30:25.000Z",
+      "summary": "Ghana has fixed the 2026/2027 minimum raw cashew nut producer price at GH¢12 per kilogram, with implications for farmer incomes, processing costs and industry competitiveness."
+    },
+    {
+      "title": "ACEACRES 2026: Why Real Estate Sector’s ‘High Output’ is Not Solving Africa’s Housing Problem",
+      "link": "https://thehighstreetjournal.com/aceacres-2026-why-real-estate-sectors-high-output-is-not-solving-africas-housing-problem/",
+      "source": "The High Street Journal",
+      "published": "2026-12-15T15:16:31.000Z",
+      "summary": "Real estate developers across Africa frequently boast about constructing thousands of housing units. Summit convener Daniel Kontie warns that many remain uninhabitable, urging a shift…"
+    },
     {
       "title": "Trade Ministry, World Bank and UNDP Propose Six-Month Pilot to Boost Ghana’s Industrialisation",
       "link": "https://thehighstreetjournal.com/trade-ministry-world-bank-and-undp-propose-six-month-pilot-to-boost-ghanas-industrialisation/",
@@ -85,6 +183,13 @@ window.GDC_NEWS = {
       "summary": "The government is pursuing an ambitious oil palm expansion programme to position Ghana as a competitive producer capable of meeting domestic demand and supplying the wider West African…"
     },
     {
+      "title": "Ghanaian quantity surveyor Kofi Obeng-Ayirebi becomes Global Chair of International Cost Engineering Council",
+      "link": "https://www.myjoyonline.com/ghanaian-quantity-surveyor-kofi-obeng-ayirebi-becomes-global-chair-of-international-cost-engineering-council/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T10:36:00.000Z",
+      "summary": "Ghanaian quantity surveyor Kofi Obeng-Ayirebi has assumed the position of Global Chair of the International Cost Engineering Council (ICEC), placing him at the helm of an international…"
+    },
+    {
       "title": "Telecom Chamber says lack of notice from road contractors is exposing fibre-optic cables to damage",
       "link": "https://www.myjoyonline.com/telecom-chamber-says-lack-of-notice-from-road-contractors-is-exposing-fibre-optic-cables-to-damage/",
       "source": "MyJoyOnline",
@@ -118,6 +223,13 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-15T07:50:00.000Z",
       "summary": "Republic Bank's Head of Mortgage Banking, Dan Adjetey Morhenu, says the bank is making home financing more accessible through reduced borrowing costs, encouraging prospective homeowners to…"
+    },
+    {
+      "title": "Promasidor launches Cowbell Vitarich Adepa W) Fie promo to reward loyal customers",
+      "link": "https://www.myjoyonline.com/promasidor-launches-cowbell-vitarich-adepa-w-fie-promo-to-reward-loyal-customers/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T06:32:00.000Z",
+      "summary": "Promasidor Ghana has launched the Cowbell Vitarich Adepa W) Fie promotion, a three-month initiative aimed at rewarding loyal customers with exciting prizes, including educational support…"
     },
     {
       "title": "Cedi maintains relative stability in 2026 despite reversal of last year’s gains",
@@ -958,118 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-12T05:02:00.000Z",
       "summary": "ACCA’s 2026 summit will examine how AI and automation are reshaping accounting jobs, business decision-making and the skills required of future finance professionals."
-    },
-    {
-      "title": "CSA Assures Public of Security of Ghana’s New E-Visa Platform After Hackers Expose Flaws in Old System",
-      "link": "https://thehighstreetjournal.com/csa-assures-public-of-security-of-ghanas-new-e-visa-platform-after-hackers-expose-flaws-in-old-system/",
-      "source": "The High Street Journal",
-      "published": "2026-12-12T05:01:00.000Z",
-      "summary": "The Cyber Security Authority says vulnerabilities identified in the former visa processing system have been addressed following its replacement with a new e-Visa platform in May 2026. The…"
-    },
-    {
-      "title": "ICAG reviews foreign accountancy qualifications, says membership and practice rights not automatic",
-      "link": "https://www.myjoyonline.com/icag-reviews-foreign-accountancy-qualifications-says-membership-and-practice-rights-not-automatic/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-11T21:27:53.000Z",
-      "summary": "The Institute of Chartered Accountants, Ghana (ICAG) is undertaking a comprehensive review of its recognition and exemption arrangements for foreign professional accountancy qualifications…"
-    },
-    {
-      "title": "NCA Compels MTN Ghana to Compensate Customers Over Network Failure",
-      "link": "https://thehighstreetjournal.com/nca-compels-mtn-ghana-to-compensate-customers-over-network-failure/",
-      "source": "The High Street Journal",
-      "published": "2026-12-11T19:42:54.000Z",
-      "summary": "The regulator has ordered automatic compensation for affected customers and demanded an incident report from MTN Ghana, warning of possible sanctions over the network outage."
-    },
-    {
-      "title": "Societe Generale announces postponement of EGM until further notice",
-      "link": "https://www.myjoyonline.com/societe-generale-announces-postponement-of-egm-until-further-notice/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-11T18:51:45.000Z",
-      "summary": "Societe Generale Bank has announced to all shareholders that the Extraordinary General Meeting (EGM)scheduled for Monday, 14th December 2026, has been postponed until further notice. This…"
-    },
-    {
-      "title": "Republic Bank–JoyNews Habitat Fair Day One ends with massive patronage; public urged to seize remaining opportunities",
-      "link": "https://www.myjoyonline.com/republic-bankjoynews-habitat-fair-day-one-ends-with-massive-patronage-public-urged-to-seize-remaining-opportunities/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-11T18:38:37.000Z",
-      "summary": "The first day of the 2026 Republic Bank–JoyNews Habitat Fair has ended successfully, recording massive patronage as prospective homeowners, property investors and members of the public…"
-    },
-    {
-      "title": "Chai Energy extends IPO to December 17, 2026",
-      "link": "https://www.myjoyonline.com/chai-energy-extends-ipo-to-december-17-2026/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-11T18:19:31.000Z",
-      "summary": "According to a circular to the investing public, the extension provides prospective investors with additional time to participate in the offering and secure their investment."
-    },
-    {
-      "title": "Abagona Legacy Holdings launches Lattice Energy to enter Ghana’s petroleum supply chain",
-      "link": "https://www.myjoyonline.com/abagona-legacy-holdings-launches-lattice-energy-to-enter-ghanas-petroleum-supply-chain/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-11T18:15:29.000Z",
-      "summary": "Abagona Legacy Holdings has launched a new subsidiary, Lattice Energy Limited, to enter Ghana’s bulk petroleum importation, distribution and export sector, with plans to serve businesses…"
-    },
-    {
-      "title": "Stanbic Bank Ghana appoints Tara Squire as Head of Personal and Private Banking",
-      "link": "https://www.myjoyonline.com/stanbic-bank-ghana-appoints-tara-squire-as-head-of-personal-and-private-banking/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-11T18:08:18.000Z",
-      "summary": "Stanbic Bank Ghana has appointed Tara Squire as Head of Personal and Private Banking to lead the bank’s Personal and Private Banking business, bringing more than 25 years of leadership…"
-    },
-    {
-      "title": "Increased short-term debt has a tendency to increase rollover and refinancing risks – BoG",
-      "link": "https://www.myjoyonline.com/increased-short-term-debt-has-a-tendency-to-increase-rollover-and-refinancing-risks-bog/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-11T17:59:40.000Z",
-      "summary": "In its November 2026 Monetary Policy report, the Central Bank said the domestic debt profile was dominated by short-term instruments mainly reflecting an increase in 364-day bills, at the…"
-    },
-    {
-      "title": "Republic Bank–JoyNews Habitat Fair opens with call for stronger housing partnerships",
-      "link": "https://www.myjoyonline.com/republic-bank-joynews-habitat-fair-opens-with-call-for-stronger-housing-partnerships/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-11T17:40:47.000Z",
-      "summary": "The 2026 Republic Bank–JoyNews Habitat Fair has officially opened at the forecourt of the State House in Accra, bringing together more than 85 exhibitors across Ghana’s housing and…"
-    },
-    {
-      "title": "Republic Bank–JoyNews Habitat Fair: Deputy Works and Housing Minister urges stronger partnerships to address Ghana’s housing deficit",
-      "link": "https://www.myjoyonline.com/republic-bank-joynews-habitat-fair-deputy-works-and-housing-minister-urges-stronger-partnerships-to-address-ghanas-housing-deficit/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-11T17:28:58.000Z",
-      "summary": "Deputy Minister for Works and Housing, Gizella Tetteh-Agbotui, has called for stronger collaboration between government, financial institutions and private developers to address Ghana’s…"
-    },
-    {
-      "title": "Minority urges COCOBOD to settle GH¢2b indebtedness to LBCs for 2025/2026 cocoa season",
-      "link": "https://www.ghanabusinessnews.com/2026/12/11/minority-urges-cocobod-to-settle-gh%c2%a22b-indebtedness-to-lbcs-for-2025-2026-cocoa-season/",
-      "source": "Ghana Business News",
-      "published": "2026-12-11T16:09:39.000Z",
-      "summary": "Mr Akwasi Gyamfi Onyina-Acheampong, the New Patriotic Party (NPP) Member of Parliament for Kwabre East, has described the Ghana Cocoa Board's (COCOBOD) refusal to pay outstanding debts owed…"
-    },
-    {
-      "title": "GSE records over 63,000 transactions, 17 losers in November 2026, but annual return stood at 56%",
-      "link": "https://www.myjoyonline.com/gse-records-over-63000-transactions-17-losers-in-november-2026-but-annual-return-stood-at-56/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-11T16:00:37.000Z",
-      "summary": "According to the summary of the November 2026 Market Activities, the equity market extended its positive performance into the close of November 2026."
-    },
-    {
-      "title": "Faulty cooling system at MTN data centre caused network disruption in Accra – Sam George",
-      "link": "https://www.myjoyonline.com/faulty-cooling-system-at-mtn-data-centre-caused-network-disruption-in-accra-sam-george/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-11T15:14:58.000Z",
-      "summary": "A switch room at one of MTN Ghana’s data centres in Accra recorded temperatures above 60 degrees Celsius before a manual shutdown of network equipment disrupted services for approximately…"
-    },
-    {
-      "title": "Want to Beat Accra’s Christmas Traffic? An Aayalolo Bus May Be Nearby",
-      "link": "https://thehighstreetjournal.com/want-to-beat-accras-christmas-traffic-an-aayalolo-bus-may-be-nearby/",
-      "source": "The High Street Journal",
-      "published": "2026-12-11T15:00:00.000Z",
-      "summary": "Ministry deploys 102 Aayalolo buses and extends operating hours to ease festive-season commuting pressure across three major Accra corridors."
-    },
-    {
-      "title": "Obuasi Abuse Case: Gender Justice Network Calls for Overhaul of School Protection System",
-      "link": "https://thehighstreetjournal.com/obuasi-abuse-case-gender-justice-network-calls-for-overhaul-of-school-protection-system/",
-      "source": "The High Street Journal",
-      "published": "2026-12-11T14:31:36.000Z",
-      "summary": "Gender Justice Network is demanding stronger school protection systems, independent abuse-reporting channels and investigations into alleged failures by officials in the Obuasi sexual abuse…"
     }
   ]
 };

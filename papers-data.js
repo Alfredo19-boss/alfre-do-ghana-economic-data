@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-15T14:02:35.723Z",
+  "updated": "2026-12-16T04:07:03.966Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,124 +21,125 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
-      "title": "Christian leaders support National Cathedral project at Ridge, call for financial and legal concerns to be resolved",
-      "link": "https://www.myjoyonline.com/christian-leaders-support-national-cathedral-project-at-ridge-call-for-financial-and-legal-concerns-to-be-resolved/",
+      "title": "Prof. Gadzekpo urges Parliament to drop contempt proceedings against H. Kwasi Prempeh",
+      "link": "https://www.myjoyonline.com/prof-gadzekpo-urges-parliament-to-drop-contempt-proceedings-against-h-kwasi-prempeh/",
       "source": "MyJoyOnline",
-      "published": "2026-12-15T13:46:30.000Z",
-      "summary": "Christian ecumenical bodies have backed the continuation of Ghana's controversial National Cathedral project at its existing site at Ridge in Accra but insist that construction must not…",
+      "published": "2026-12-16T02:06:00.000Z",
+      "summary": "Chairperson of CDD-Ghana, Prof. Audrey Gadzekpo, has urged Parliament to drop contempt proceedings against Prof. H. Kwasi Prempeh, warning against using parliamentary privileges to stifle…",
       "categories": [
         "National",
-        "Christian leaders",
-        "national cathedral"
+        "CDD-Ghana",
+        "Prof Audrey Gadzekpo",
+        "Prof H. Kwasi Prempeh"
       ],
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "State closes case against Gifty Oware-Mensah; court sets February 1 for ruling on submission of no case",
-      "link": "https://www.myjoyonline.com/state-closes-case-against-gifty-oware-mensah-court-sets-february-1-for-ruling-on-submission-of-no-case/",
+      "title": "‘Liability’ Fernandes among those who should not be at Man Utd – Rooney",
+      "link": "https://www.myjoyonline.com/liability-fernandes-among-those-who-should-not-be-at-man-utd-rooney/",
       "source": "MyJoyOnline",
-      "published": "2026-12-15T13:45:48.000Z",
-      "summary": "The Attorney-General has closed its case against former Deputy Executive Director of the National Service Authority (NSA), Gifty Oware-Mensah, following the conclusion of cross-examination…",
+      "published": "2026-12-16T01:47:00.000Z",
+      "summary": "Manchester United's record goalscorer Wayne Rooney says captain Bruno Fernandes, Marcus Rashford, Luke Shaw and Harry Maguire should not still be at the club.",
       "categories": [
-        "National",
-        "court",
-        "Gifty Oware-Mensah"
+        "Football",
+        "Bruno Fernandes",
+        "Man United",
+        "Wayne Rooney"
       ],
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Sam Jonah calls for Presidential Transition Act review and reforms to state-owned enterprises",
-      "link": "https://www.myjoyonline.com/sam-jonah-calls-for-presidential-transition-act-review-and-reforms-to-state-owned-enterprises/",
+      "title": "Republic Bank and Atlantic Meridian EV partner to advance sustainable finance and electric mobility in Ghana",
+      "link": "https://www.myjoyonline.com/republic-bank-and-atlantic-meridian-ev-partner-to-advance-sustainable-finance-and-electric-mobility-in-ghana/",
       "source": "MyJoyOnline",
-      "published": "2026-12-15T13:34:25.000Z",
-      "summary": "Business leader Sir Sam Jonah has called for a review of the Presidential Transition Act, arguing that frequent changes to boards of state-owned enterprises are exposing the institutions to…",
+      "published": "2026-12-16T01:16:56.000Z",
+      "summary": "Republic Bank (Ghana) PLC has signed a Memorandum of Understanding (MoU) with Atlantic Meridian EV (AMEV) to support electric mobility in Ghana, reinforcing the Bank’s commitment to…",
       "categories": [
+        "Banking and Finance",
         "Business",
-        "National",
-        "Presidential Transition",
-        "Reforms",
-        "Sir Sam Jonah",
-        "State Owned Enterprises"
+        "Atlantic Meridian",
+        "Dr. Benjamin Dzoboku",
+        "Nana Kojo Asante",
+        "Republic Bank"
       ],
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Sky Train trial: Solomon Asamoah re-engages former lawyer, files fresh application to halt testimony",
-      "link": "https://www.myjoyonline.com/sky-train-trial-solomon-asamoah-re-engages-former-lawyer-files-fresh-application-to-halt-testimony/",
+      "title": "US immigration agent charged with murder over Alex Pretti shooting",
+      "link": "https://www.myjoyonline.com/us-immigration-agent-charged-with-murder-over-alex-pretti-shooting/",
       "source": "MyJoyOnline",
-      "published": "2026-12-15T13:31:23.000Z",
-      "summary": "Former Chief Executive Officer of the Ghana Infrastructure Investment Fund (GIIF), Solomon Asamoah, has re-engaged his former lawyer, Victoria Barth, and filed another application seeking…",
+      "published": "2026-12-16T01:03:57.000Z",
+      "summary": "A US immigration agent has been charged with murder over the killing of Alex Pretti, a US citizen, whose death in Minneapolis triggered nationwide protests earlier this year. Minnesota…",
       "categories": [
-        "HP News 2",
-        "National",
-        "Sky train",
-        "Solomon Asamoah"
+        "International",
+        "Alex Pretti",
+        "Immigration",
+        "US"
       ],
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Abetifi Presbyterian College moves to accelerate digital transformation as Principal unveils technology agenda",
-      "link": "https://www.myjoyonline.com/abetifi-presbyterian-college-moves-to-accelerate-digital-transformation-as-principal-unveils-technology-agenda/",
+      "title": "Former Goldman Sachs banker Asante Berko jailed 10 years in US over Ghana bribery scheme",
+      "link": "https://www.myjoyonline.com/former-goldman-sachs-banker-asante-berko-jailed-10-years-in-us-over-ghana-bribery-scheme/",
       "source": "MyJoyOnline",
-      "published": "2026-12-15T13:30:24.000Z",
-      "summary": "Abetifi Presbyterian College of Education is stepping up efforts to integrate technology into teaching, learning and institutional administration, with its new Principal, Professor Richard…",
+      "published": "2026-12-16T00:30:05.000Z",
+      "summary": "Former Goldman Sachs investment banker and ex-Managing Director of the Tema Oil Refinery (TOR), Asante Kwaku Berko, has been sentenced to 10 years in prison in the United States for his…",
       "categories": [
-        "Education",
-        "National",
-        "Abetifi Presbyterian College"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Fix land administration and court delays to attract investment – Sam Jonah",
-      "link": "https://www.myjoyonline.com/fix-land-administration-and-court-delays-to-attract-investment-sam-jonah/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T13:22:28.000Z",
-      "summary": "Business leader and mining executive Sam Jonah has identified weaknesses in Ghana’s land administration system and delays in the judiciary as major obstacles to private sector investment…",
-      "categories": [
-        "Mining",
-        "National",
-        "court delays",
-        "Investment",
-        "Land administration"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "GMWU Chairman urges unity and stronger leadership to protect miners’ welfare",
-      "link": "https://www.myjoyonline.com/gmwu-chairman-urges-unity-and-stronger-leadership-to-protect-miners-welfare/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T13:15:21.000Z",
-      "summary": "The Chairman of the Ghana Mineworkers’ Union (GMWU), Peter Baako Wilson, has urged union leaders to remain united and strengthen their commitment to protecting workers’ rights and improving…",
-      "categories": [
-        "National",
         "News",
-        "GMWU",
-        "protect miners’ welfare",
-        "unity and stronger leadership"
+        "Top Story",
+        "Bank",
+        "Goldman Sachs",
+        "Police"
       ],
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Ghana should expect diplomatic and economic pressure over Anti-LGBTQ Bill – Analyst",
-      "link": "https://www.myjoyonline.com/ghana-should-expect-diplomatic-and-economic-pressure-over-anti-lgbtq-bill-analyst/",
+      "title": "Parliament must not hide behind contempt laws to escape criticism – Prof. Gadzekpo",
+      "link": "https://www.myjoyonline.com/parliament-must-not-hide-behind-contempt-laws-to-escape-criticism-prof-gadzekpo/",
       "source": "MyJoyOnline",
-      "published": "2026-12-15T13:13:45.000Z",
-      "summary": "International relations analyst Dr Ishmael Hlovor says Ghana should expect diplomatic and economic pressure from some of its key international partners following Parliament’s latest passage…",
+      "published": "2026-12-16T00:24:00.000Z",
+      "summary": "Chairperson of the Board of the Ghana Centre for Democratic Development (CDD-Ghana), Prof. Audrey Gadzekpo, has cautioned Parliament against using its contempt powers to shield itself from…",
       "categories": [
         "National",
-        "News",
-        "Anti-LGBTQ Bill",
-        "Ghana",
-        "Ishmael Hlovor"
+        "Parliament",
+        "Prof Audrey Gadzekpo",
+        "Prof H Kwasi Prempeh"
       ],
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "'Not on Mahama's watch': Ablakwa rules out foreign military bases in Ghana",
-      "link": "https://www.graphic.com.gh/news/general-news/not-on-mahamas-watch-ablakwa-rules-out-foreign-military-bases-in-ghana.html",
+      "title": "No version of anti-LGBT Bill is acceptable – Prof. Gadzekpo",
+      "link": "https://www.myjoyonline.com/no-version-of-anti-lgbt-bill-is-acceptable-prof-gadzekpo/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T00:08:00.000Z",
+      "summary": "Chairperson of the Board of the Ghana Centre for Democratic Development (CDD-Ghana), Prof. Audrey Gadzekpo, has rejected the latest version of the anti-LGBT Bill.",
+      "categories": [
+        "National",
+        "Anti-LGBT bill",
+        "CDD-Ghana",
+        "Prof Audrey Gadzekpo"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Criminalising sexual orientation undermines democratic rights – Gadzekpo",
+      "link": "https://www.myjoyonline.com/criminalising-sexual-orientation-undermines-democratic-rights-gadzekpo/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-15T23:48:00.000Z",
+      "summary": "Chairperson of the Ghana Centre for Democratic Development (CDD-Ghana) Board, Prof Audrey Gadzekpo, has rejected Parliament’s passage of the anti-LGBT Bill, arguing that criminalising…",
+      "categories": [
+        "National",
+        "Anti-LGBT bill",
+        "CDD-Ghana",
+        "Prof Audrey Gadzekpo"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Former Goldman Sachs banker Asante Berko sentenced to 10 years in jail for bribing Ghanaian officials, $50,000 fine and $2.5 million in forfeiture",
+      "link": "https://www.graphic.com.gh/news/general-news/former-goldman-sachs-banker-asante-berko-sentenced-to-10-years-in-jail-for-bribing-ghanaian-officials.html",
       "source": "Daily Graphic",
-      "published": "2026-12-15T13:04:07.000Z",
+      "published": "2026-12-15T23:18:38.000Z",
       "summary": "",
       "categories": [
         "General News"
@@ -146,10 +147,10 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Iran will reopen Strait of Hormuz in 2 days if US honours Islamabad deal – Araghchi",
-      "link": "https://www.graphic.com.gh/news/general-news/iran-will-reopen-strait-of-hormuz-in-2-days-if-us-honours-islamabad-deal-araghchi.html",
+      "title": "Police arrest suspected arms dealer supplying guns to robbery gangs",
+      "link": "https://www.graphic.com.gh/news/general-news/police-arrest-suspected-arms-dealer-supplying-guns-to-robbery-gangs.html",
       "source": "Daily Graphic",
-      "published": "2026-12-15T12:46:15.000Z",
+      "published": "2026-12-15T22:01:20.000Z",
       "summary": "",
       "categories": [
         "General News"
@@ -157,10 +158,10 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "VIDEO: Intoxicated man found asleep on train tracks at Tulaku",
-      "link": "https://www.graphic.com.gh/news/general-news/video-intoxicated-man-found-asleep-on-train-tracks-at-tulaku.html",
+      "title": "Create seats in Parliament for diaspora Ghanaians – DREC",
+      "link": "https://www.graphic.com.gh/news/general-news/create-seats-in-parliament-for-diaspora-ghanaians-drec.html",
       "source": "Daily Graphic",
-      "published": "2026-12-15T11:58:50.000Z",
+      "published": "2026-12-15T20:56:24.000Z",
       "summary": "",
       "categories": [
         "General News"
@@ -168,10 +169,10 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Iranian Foreign Minister Abbas Araghchi arrives in Accra for bilateral talks",
-      "link": "https://www.graphic.com.gh/news/general-news/iranian-foreign-minister-abbas-araghchi-arrives-in-accra-for-bilateral-talks.html",
+      "title": "Tax compliance: GRA reopens Home UR factory, invites two firms over tax breaches",
+      "link": "https://www.graphic.com.gh/news/general-news/tax-compliance-gra-reopens-home-ur-factory-invites-two-firms-over-tax-breaches.html",
       "source": "Daily Graphic",
-      "published": "2026-12-15T09:52:38.000Z",
+      "published": "2026-12-15T19:15:08.000Z",
       "summary": "",
       "categories": [
         "General News"
@@ -179,10 +180,10 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "'Never made any comment': Assemblies of God clarifies Rev. Wengam's position on presidential term limits",
-      "link": "https://www.graphic.com.gh/news/general-news/never-made-any-comment-assemblies-of-god-clarifies-rev-wengams-position-on-presidential-term-limits.html",
+      "title": "Caesar Abagali assumes office as GNA General Manager",
+      "link": "https://www.graphic.com.gh/news/general-news/caesar-abagali-assumes-office-as-gna-general-manager.html",
       "source": "Daily Graphic",
-      "published": "2026-12-15T09:29:09.000Z",
+      "published": "2026-12-15T17:44:20.000Z",
       "summary": "",
       "categories": [
         "General News"
@@ -190,10 +191,10 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Baba Sadiq assumes duty as Ghana’s High Commissioner to Nigeria",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-baba-sadiq-assumes-duty-as-ghanas-high-commissioner-to-nigeria.html",
+      "title": "Prosecution closes case in Gifty Oware Mensah trial",
+      "link": "https://www.graphic.com.gh/news/general-news/prosecution-closes-case-in-gifty-oware-mensah-trial.html",
       "source": "Daily Graphic",
-      "published": "2026-12-15T09:06:48.000Z",
+      "published": "2026-12-15T17:23:57.000Z",
       "summary": "",
       "categories": [
         "General News"
@@ -201,10 +202,10 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Jospong Group to deepen collaboration with MMDAs for improved services",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-jospong-group-to-deepen-collaboration-with-mmdas-for-improved-services.html",
+      "title": "Speaker Bagbin refers CDD-Ghana's Prof. Prempeh to Privileges Committee over comments",
+      "link": "https://www.graphic.com.gh/news/general-news/speaker-bagbin-refers-cdd-ghanas-prof-prempeh-to-privileges-committee-over-comments.html",
       "source": "Daily Graphic",
-      "published": "2026-12-15T09:03:56.000Z",
+      "published": "2026-12-15T17:04:41.000Z",
       "summary": "",
       "categories": [
         "General News"
@@ -212,10 +213,10 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Resolutions must improve lives of people - Speaker to ECOWAS Parliament",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-resolutions-must-improve-lives-of-people-speaker-to-ecowas-parliament.html",
+      "title": "Knight Piésold takes Schools Initiative Programme to Fiaseman SHS",
+      "link": "https://www.graphic.com.gh/news/general-news/knight-piesold-takes-schools-initiative-programme-to-fiaseman-shs.html",
       "source": "Daily Graphic",
-      "published": "2026-12-15T09:00:51.000Z",
+      "published": "2026-12-15T16:56:19.000Z",
       "summary": "",
       "categories": [
         "General News"
