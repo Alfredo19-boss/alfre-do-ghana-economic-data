@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-16T05:02:03.563Z",
+  "updated": "2026-12-16T05:07:03.724Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,32 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Boeing board to meet families of 737 MAX crash victims on Wednesday",
+      "link": "https://www.myjoyonline.com/boeing-board-to-meet-families-of-737-max-crash-victims-on-wednesday/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T04:13:00.000Z",
+      "summary": "Boeing CEO Kelly Ortberg will meet on Wednesday with families who lost loved ones in two 737 MAX crashes that ​killed a combined 346 people as part of a 2025 US ‌government deal that…",
+      "categories": [
+        "International",
+        "737 Max",
+        "boeing"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "US airlines seek higher subsidies for small-town flights as fuel costs soar",
+      "link": "https://www.myjoyonline.com/us-airlines-seek-higher-subsidies-for-small-town-flights-as-fuel-costs-soar/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T04:05:00.000Z",
+      "summary": "At least two US airlines serving small communities are seeking additional federal subsidies to cover soaring fuel costs, pressuring Washington to spend more to preserve rural air links even…",
+      "categories": [
+        "International",
+        "high fuel cost",
+        "US local airline"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Nvidia CEO Huang acknowledged more affairs with foreigners, sources say",
       "link": "https://www.myjoyonline.com/nvidia-ceo-huang-acknowledged-more-affairs-with-foreigners-sources-say/",
@@ -98,34 +124,6 @@ window.GDC_PAPERS = {
         "International",
         "Barker's Lemme",
         "Kourtney Kardashian"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-      "link": "https://www.myjoyonline.com/trump-closes-g20-summit-saying-putin-wants-a-deal-but-zelensky-does-not/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T02:58:00.000Z",
-      "summary": "US President Donald Trump has defended his relationship with Russia’s Vladimir Putin as a positive, as he wrapped up the G20 summit marked by sharp divisions between Washington and its…",
-      "categories": [
-        "International",
-        "Donald Trump",
-        "G20 summit",
-        "Vladimir Putin",
-        "Zelensky"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Prince William criticises football finance regulations",
-      "link": "https://www.myjoyonline.com/prince-william-criticises-football-finance-regulations/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T02:49:00.000Z",
-      "summary": "The Prince of Wales has criticised football's financial regulations, saying they are \"not fit for purpose\" for all clubs.",
-      "categories": [
-        "Football",
-        "Financial regulation",
-        "Prince William"
       ],
       "site": "https://www.myjoyonline.com/"
     },
