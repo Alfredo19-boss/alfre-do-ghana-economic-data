@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-16T23:33:35.488Z",
+  "updated": "2026-12-16T23:43:36.077Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,18 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Meta launches changes for teens in US following $18bn settlement",
+      "link": "https://www.myjoyonline.com/meta-launches-changes-for-teens-in-us-following-18bn-settlement/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T23:24:00.000Z",
+      "summary": "Teens will be prompted to take screen breaks on Instagram and Facebook, and parents will be able to partially control their feeds, in new settings Meta introduced in the US on Wednesday.",
+      "categories": [
+        "Technology",
+        "Meta"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Google to pay record $1bn over ‘pushing’ AI tools on children and schools",
       "link": "https://www.myjoyonline.com/google-to-pay-record-1bn-over-pushing-ai-tools-on-children-and-schools/",
@@ -109,19 +121,6 @@ window.GDC_PAPERS = {
       "categories": [
         "Crime",
         "Western Central Regional Command"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Six arrested over GH¢350,000 gold robbery at Nyankumase",
-      "link": "https://www.myjoyonline.com/six-arrested-over-gh%c2%a2350000-gold-robbery-at-nyankumase/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T21:33:00.000Z",
-      "summary": "The Ashanti South Police Command has arrested six suspected armed robbers, who kidnapped and robbed a miner of 30 pounds of gold, valued at GHS 350,000, at Nyankumasi, near Obuasi in the…",
-      "categories": [
-        "Crime",
-        "Gold robbery",
-        "Nyankumase"
       ],
       "site": "https://www.myjoyonline.com/"
     },

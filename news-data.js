@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-16T23:33:32.680Z",
+  "updated": "2026-12-16T23:43:33.357Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Meta launches changes for teens in US following $18bn settlement",
+      "link": "https://www.myjoyonline.com/meta-launches-changes-for-teens-in-us-following-18bn-settlement/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T23:24:00.000Z",
+      "summary": "Teens will be prompted to take screen breaks on Instagram and Facebook, and parents will be able to partially control their feeds, in new settings Meta introduced in the US on Wednesday."
+    },
     {
       "title": "Google to pay record $1bn over ‘pushing’ AI tools on children and schools",
       "link": "https://www.myjoyonline.com/google-to-pay-record-1bn-over-pushing-ai-tools-on-children-and-schools/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-13T12:00:45.000Z",
       "summary": "Ghana will build a fifth deep-water berth at Tema Port and a Paga container terminal to ease cargo congestion and speed Burkina Faso transit."
-    },
-    {
-      "title": "Ghana This Week: Ei, What a Country!",
-      "link": "https://thehighstreetjournal.com/ghana-this-week-ei-what-a-country/",
-      "source": "The High Street Journal",
-      "published": "2026-12-13T12:00:00.000Z",
-      "summary": "Ghana's economy is growing, politicians are jostling for power, businesses face tax checks, electricity remains a concern, and ordinary citizens keep navigating life's daily struggles."
     }
   ]
 };
