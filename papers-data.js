@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-16T20:47:43.166Z",
+  "updated": "2026-12-16T21:27:43.959Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,18 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Police arrest five over suspected narcotic-laced drinks, unregistered drugs",
+      "link": "https://www.myjoyonline.com/police-arrest-five-over-suspected-narcotic-laced-drinks-unregistered-drugs/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T21:12:00.000Z",
+      "summary": "The Special Operations Team (SOT) of the Ghana Police Service has arrested five persons for allegedly possessing drinks laced with suspected narcotics and unregistered drugs in Accra.",
+      "categories": [
+        "News",
+        "narcotic-laced drinks"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Early detection can save lives – Dr Dodzi-Antwi intensifies Hepatitis awareness campaign",
       "link": "https://www.myjoyonline.com/early-detection-can-save-lives-dr-dodzi-antwi-intensifies-hepatitis-awareness-campaign/",
@@ -119,19 +131,6 @@ window.GDC_PAPERS = {
         "Sports",
         "National Sports Authority",
         "yaw ampofo ankrah"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "EKGS Culinary Institute holds 48th graduation",
-      "link": "https://www.myjoyonline.com/ekgs-culinary-institute-holds-48th-graduation/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T19:40:41.000Z",
-      "summary": "The EKGS Culinary Institute has held its 48th graduation ceremony, celebrating a new class of culinary professionals trained to compete on the global stage. The ceremony was held on the…",
-      "categories": [
-        "Photo Story",
-        "EKGS Culinary Institute",
-        "Graduation"
       ],
       "site": "https://www.myjoyonline.com/"
     },
