@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-16T04:47:03.494Z",
+  "updated": "2026-12-16T04:52:03.181Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Protect children from pornography instead of criminalising LGBTQ people – Prof Gadzekpo",
+      "link": "https://www.myjoyonline.com/protect-children-from-pornography-instead-of-criminalising-lgbtq-people-prof-gadzekpo/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T03:48:00.000Z",
+      "summary": "Chairperson of the CDD-Ghana Board, Prof. Audrey Gadzekpo, has urged Parliament to prioritise protecting children from exposure to pornography instead of criminalising LGBTQ people.",
+      "categories": [
+        "National",
+        "Anti-LGBT bill",
+        "Pornography",
+        "Prof Audrey Gadzekpo"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Prof Gadzekpo questions cost of passing anti-LGBT Bill three times",
       "link": "https://www.myjoyonline.com/prof-gadzekpo-questions-cost-of-passing-anti-lgbt-bill-three-times/",
@@ -110,21 +124,6 @@ window.GDC_PAPERS = {
         "Healthcare",
         "King Mohammed VI",
         "Morocco"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "‘He has gone too far’ — Bedzrah on Prof. Prempeh’s ‘stupid law’ comment over anti-LGBTQ Bill",
-      "link": "https://www.myjoyonline.com/he-has-gone-too-far-bedzrah-on-prof-prempehs-stupid-law-comment-over-anti-lgbtq-bill/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T02:24:00.000Z",
-      "summary": "The Member of Parliament for Ho West, Emmanuel Kwasi Bedzrah, has defended Parliament’s decision to refer Professor H. Kwasi Prempeh to its Committee of Privileges and Immunities, insisting…",
-      "categories": [
-        "National",
-        "News",
-        "Law",
-        "LGBTQ",
-        "Prempeh"
       ],
       "site": "https://www.myjoyonline.com/"
     },
