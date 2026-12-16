@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-16T04:07:03.966Z",
+  "updated": "2026-12-16T04:12:03.602Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Parliament must tolerate harsh criticism – Prof. Gadzekpo",
+      "link": "https://www.myjoyonline.com/parliament-must-tolerate-harsh-criticism-prof-gadzekpo/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T02:22:00.000Z",
+      "summary": "She argued that robust public debate is essential to democracy and that Parliament must be prepared to accommodate dissent, even when expressed in strong or uncomfortable language.",
+      "categories": [
+        "National",
+        "Parliament",
+        "Prof Audrey Gadzekpo"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Prof. Gadzekpo urges Parliament to drop contempt proceedings against H. Kwasi Prempeh",
       "link": "https://www.myjoyonline.com/prof-gadzekpo-urges-parliament-to-drop-contempt-proceedings-against-h-kwasi-prempeh/",
@@ -113,20 +126,6 @@ window.GDC_PAPERS = {
       "source": "MyJoyOnline",
       "published": "2026-12-16T00:08:00.000Z",
       "summary": "Chairperson of the Board of the Ghana Centre for Democratic Development (CDD-Ghana), Prof. Audrey Gadzekpo, has rejected the latest version of the anti-LGBT Bill.",
-      "categories": [
-        "National",
-        "Anti-LGBT bill",
-        "CDD-Ghana",
-        "Prof Audrey Gadzekpo"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Criminalising sexual orientation undermines democratic rights – Gadzekpo",
-      "link": "https://www.myjoyonline.com/criminalising-sexual-orientation-undermines-democratic-rights-gadzekpo/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T23:48:00.000Z",
-      "summary": "Chairperson of the Ghana Centre for Democratic Development (CDD-Ghana) Board, Prof Audrey Gadzekpo, has rejected Parliament’s passage of the anti-LGBT Bill, arguing that criminalising…",
       "categories": [
         "National",
         "Anti-LGBT bill",
