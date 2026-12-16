@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-16T23:23:33.695Z",
+  "updated": "2026-12-16T23:33:32.680Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Google to pay record $1bn over ‘pushing’ AI tools on children and schools",
+      "link": "https://www.myjoyonline.com/google-to-pay-record-1bn-over-pushing-ai-tools-on-children-and-schools/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T23:15:00.000Z",
+      "summary": "Google will pay a record $1bn (£784m) to the US Federal Trade Commission (FTC) to settle a case alleging it forced children to use its artificial intelligence tools without parental consent."
+    },
     {
       "title": "A-Plus secures GH¢1bn Absa financing for Gomoa Special Economic Zone",
       "link": "https://www.myjoyonline.com/a-plus-secures-gh%c2%a21bn-absa-financing-for-gomoa-special-economic-zone/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-13T12:00:00.000Z",
       "summary": "Ghana's economy is growing, politicians are jostling for power, businesses face tax checks, electricity remains a concern, and ordinary citizens keep navigating life's daily struggles."
-    },
-    {
-      "title": "Republic Bank–JoyNews Habitat Fair opens for final day, exhibitors ready to welcome last-minute patrons",
-      "link": "https://www.myjoyonline.com/republic-bank-joynews-habitat-fair-opens-for-final-day-exhibitors-ready-to-welcome-last-minute-patrons/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-13T11:27:13.000Z",
-      "summary": "The 2026 Republic Bank–JoyNews Habitat Fair is officially open for its final day today, Sunday, December 13, with prospective homeowners, property investors, vendors and members of the…"
     }
   ]
 };

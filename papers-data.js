@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-16T23:23:37.034Z",
+  "updated": "2026-12-16T23:33:35.488Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,32 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Google to pay record $1bn over ‘pushing’ AI tools on children and schools",
+      "link": "https://www.myjoyonline.com/google-to-pay-record-1bn-over-pushing-ai-tools-on-children-and-schools/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T23:15:00.000Z",
+      "summary": "Google will pay a record $1bn (£784m) to the US Federal Trade Commission (FTC) to settle a case alleging it forced children to use its artificial intelligence tools without parental consent.",
+      "categories": [
+        "Technology",
+        "AI tools",
+        "Google"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Nvidia boss Huang admitted more sexual encounters with foreigners during closed hearing",
+      "link": "https://www.myjoyonline.com/nvidia-boss-huang-admitted-more-sexual-encounters-with-foreigners-during-closed-hearing/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T23:06:00.000Z",
+      "summary": "Nvidia boss Jensen Huang admitted during a classified congressional hearing last week to sexual relations with more foreign nationals than previously acknowledged, the BBC understands.",
+      "categories": [
+        "International",
+        "Jensen Huang",
+        "Nvidia"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "‘NDC made Mahama who is’ – Joseph Yammin on sacrificing appointees",
       "link": "https://www.myjoyonline.com/ndc-made-mahama-who-is-joseph-yammin-on-sacrificing-appointees/",
@@ -96,37 +122,6 @@ window.GDC_PAPERS = {
         "Crime",
         "Gold robbery",
         "Nyankumase"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "A-Plus secures GH¢1bn Absa financing for Gomoa Special Economic Zone",
-      "link": "https://www.myjoyonline.com/a-plus-secures-gh%c2%a21bn-absa-financing-for-gomoa-special-economic-zone/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T21:30:27.000Z",
-      "summary": "The Member of Parliament for Gomoa Central, Kwame Asare Obeng, popularly known as A-Plus, says he has secured a GH¢1 billion financing agreement with Absa Bank to support infrastructure…",
-      "categories": [
-        "Banking and Finance",
-        "Business",
-        "HP Business 2",
-        "A-Plus",
-        "Absa",
-        "Gomoa Eco Park",
-        "SEZ"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "A/R: Department of Gender engages transport operators to tackle abuse and child trafficking",
-      "link": "https://www.myjoyonline.com/a-r-department-of-gender-engages-transport-operators-to-tackle-abuse-and-child-trafficking/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T21:21:00.000Z",
-      "summary": "The Department of Gender has engaged transport operators in the Ashanti Region on their role in preventing gender-based violence, child trafficking and the abuse of women and children…",
-      "categories": [
-        "National",
-        "Ashanti Region",
-        "Child Trafficking",
-        "Department of Gender"
       ],
       "site": "https://www.myjoyonline.com/"
     },
