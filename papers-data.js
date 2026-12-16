@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-16T09:17:03.461Z",
+  "updated": "2026-12-16T09:37:04.489Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,35 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "AMA kills over 1,700 rats in Makola, Agbogbloshie and other Accra markets ahead of Christmas",
+      "link": "https://www.myjoyonline.com/ama-kills-over-1700-rats-in-makola-agbogbloshie-and-other-accra-markets-ahead-of-christmas/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T09:31:55.000Z",
+      "summary": "The Accra Metropolitan Assembly (AMA) has killed more than 1,700 rats in a targeted deratting exercise across major markets in Accra as part of efforts to protect public health and improve…",
+      "categories": [
+        "Regional",
+        "Accra markets",
+        "cra Metropolitan Assembly (AMA)",
+        "Rats"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Focus on care and rehabilitation of abused students, not only sanctions – Bright Appiah",
+      "link": "https://www.myjoyonline.com/focus-on-care-and-rehabilitation-of-abused-students-not-only-sanctions-bright-appiah/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T09:28:27.000Z",
+      "summary": "The Executive Director of Child Rights International, Bright Appiah, has called for greater attention to the care and rehabilitation of students who suffer sexual abuse in schools, arguing…",
+      "categories": [
+        "National",
+        "Abuse",
+        "CARE",
+        "Rehabilitation",
+        "Sanctions"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Mahama announces $46m investment in vaccines for children in 2027",
       "link": "https://www.myjoyonline.com/mahama-announces-46m-investment-in-vaccines-for-children-in-2027/",
@@ -152,33 +181,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Supreme Court strikes out A-G’s application to appeal suspension of Hanan’s trial",
-      "link": "https://www.myjoyonline.com/supreme-court-strikes-out-a-gs-application-to-appeal-suspension-of-hanans-trial/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T06:32:00.000Z",
-      "summary": "The Supreme Court has unanimously struck out an application by the Attorney-General seeking special leave to appeal against a Court of Appeal decision suspending the criminal trial of…",
-      "categories": [
-        "HP News 3",
-        "National",
-        "Abdul-Wahab Hanan",
-        "Supreme Court"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Telecel Ghana thanks media at end-of-year media soirée",
-      "link": "https://www.myjoyonline.com/telecel-ghana-thanks-media-at-end-of-year-media-soiree/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T06:05:00.000Z",
-      "summary": "Telecel Ghana hosted its 2026 End-of-Year Media Soirée to thank senior editors and journalists for their support and partnership throughout the year. The event took place at Labadi Beach…",
-      "categories": [
-        "National",
-        "Media soiree",
-        "Telecel Ghana"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Former Goldman Sachs banker Asante Berko sentenced to 10 years in jail, $50,000 fine and $2.5 million in forfeiture for bribing Ghanaian officials",
