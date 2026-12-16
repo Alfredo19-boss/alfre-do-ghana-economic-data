@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-16T05:37:04.505Z",
+  "updated": "2026-12-16T05:47:02.982Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -48,6 +48,19 @@ window.GDC_PAPERS = {
         "Law",
         "LGBTQ+",
         "parliamenrt"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Michigan sues Meta over allegedly profiting from scam advertisements",
+      "link": "https://www.myjoyonline.com/michigan-sues-meta-over-allegedly-profiting-from-scam-advertisements/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T04:43:00.000Z",
+      "summary": "Michigan sued Meta Platforms in a state court, accusing the social media company of knowingly profiting from fraudulent advertisements ​on Facebook and Instagram, while misleading users…",
+      "categories": [
+        "Technology",
+        "Meta",
+        "Michigan"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -117,21 +130,6 @@ window.GDC_PAPERS = {
         "International",
         "Jensen Huang",
         "Nvidia"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Protect children from pornography instead of criminalising LGBTQ people – Prof Gadzekpo",
-      "link": "https://www.myjoyonline.com/protect-children-from-pornography-instead-of-criminalising-lgbtq-people-prof-gadzekpo/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T03:48:00.000Z",
-      "summary": "Chairperson of the CDD-Ghana Board, Prof. Audrey Gadzekpo, has urged Parliament to prioritise protecting children from exposure to pornography instead of criminalising LGBTQ people.",
-      "categories": [
-        "HP News 4",
-        "National",
-        "Anti-LGBT bill",
-        "Pornography",
-        "Prof Audrey Gadzekpo"
       ],
       "site": "https://www.myjoyonline.com/"
     },
