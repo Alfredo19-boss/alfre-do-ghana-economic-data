@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-16T09:47:04.082Z",
+  "updated": "2026-12-16T15:48:10.576Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,114 +21,137 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
-      "title": "Child Rights International calls for independent institutions to take on some GES child-protection duties",
-      "link": "https://www.myjoyonline.com/child-rights-international-calls-for-independent-institutions-to-take-on-some-ges-child-protection-duties/",
+      "title": "Florida couple charged after pet raccoon kills baby at nursery",
+      "link": "https://www.myjoyonline.com/florida-couple-charged-after-pet-raccoon-kills-baby-at-nursery/",
       "source": "MyJoyOnline",
-      "published": "2026-12-16T09:42:43.000Z",
-      "summary": "The Executive Director of Child Rights International, Bright Appiah, has called for some child-protection responsibilities currently handled by the Ghana Education Service (GES) to be…",
+      "published": "2026-12-16T15:41:54.000Z",
+      "summary": "A couple in Florida has been charged after their pet raccoon killed a four-month-old baby at a nursery they ran at their home.",
+      "categories": [
+        "International",
+        "Baby",
+        "Florida"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+      "link": "https://www.myjoyonline.com/us-envoys-kushner-and-witkoff-attend-largest-ukraine-russia-prisoner-swap/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T15:34:48.000Z",
+      "summary": "The second day of a prisoner-of-war swap between Russia and Ukraine is under way in Belarus in the presence of American special envoys Steve Witkoff and Jared Kushner.",
+      "categories": [
+        "International",
+        "Kushner",
+        "Ukraine-Russia",
+        "US",
+        "Witkoff"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "BoG to strengthen systems after currency spelling error – BoG Governor",
+      "link": "https://www.myjoyonline.com/bog-to-strengthen-systems-after-currency-spelling-error-bog-governor/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T15:22:07.000Z",
+      "summary": "Bank of Ghana (BoG) Governor Dr Johnson Asiama says the central bank will improve its internal systems after identifying spelling errors on some newly designed Heritage series notes. The…",
       "categories": [
         "National",
-        "Child protection duties",
-        "Child Rights International",
-        "GES"
+        "News",
+        "BoG",
+        "currency spelling errors",
+        "Dr Johnson Asiama"
       ],
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "‘Playing against Barcelona is not easy’ – Ghanaian midfielder Yussif Saidu",
-      "link": "https://www.myjoyonline.com/playing-against-barcelona-is-not-easy-ghanaian-midfielder-yussif-saidu/",
+      "title": "The Church of Pentecost partners NACOC to establish drug rehabilitation support centre in Madina",
+      "link": "https://www.myjoyonline.com/the-church-of-pentecost-partners-nacoc-to-establish-drug-rehabilitation-support-centre-in-madina/",
       "source": "MyJoyOnline",
-      "published": "2026-12-16T09:37:41.000Z",
-      "summary": "The 21-year-old played all minutes available for Real Zaragoza as they suffered a 3-0 loss to Barcelona in the Round of 32 of the cup competition.",
-      "categories": [
-        "Football",
-        "Barcelona",
-        "Copa del Rey",
-        "Real Zaragoza",
-        "Yussif Saidu"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Child abuse rehabilitation can cost up to GH¢99m and take 15 years – Bright Appiah",
-      "link": "https://www.myjoyonline.com/child-abuse-rehabilitation-can-cost-up-to-gh%c2%a299m-and-take-15-years-bright-appiah/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T09:36:54.000Z",
-      "summary": "The Executive Director of Child Rights International, Bright Appiah, says rehabilitating a child who has suffered abuse can take between 2 and 15 years and cost approximately GH¢99 million.",
+      "published": "2026-12-16T15:21:48.000Z",
+      "summary": "The Church of Pentecost (COP) has partnered with the Narcotics Control Commission (NACOC) to establish a Drop-In Centre in Madina to provide support for people living with Substance Use…",
       "categories": [
         "National",
-        "Bright Appiah",
-        "Child abuse",
-        "Child Rights International",
-        "Sexual abuse"
+        "Madina",
+        "NACOC",
+        "Substance Use Disorders",
+        "The Church of Pentecost (COP)"
       ],
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "AMA kills over 1,700 rats in Makola, Agbogbloshie and other Accra markets ahead of Christmas",
-      "link": "https://www.myjoyonline.com/ama-kills-over-1700-rats-in-makola-agbogbloshie-and-other-accra-markets-ahead-of-christmas/",
+      "title": "‘We want to fix cybersecurity issues first’ – Johnson Asiama on cash-lite agenda",
+      "link": "https://www.myjoyonline.com/we-want-to-fix-cybersecurity-issues-first-johnson-asiama-on-cash-lite-agenda/",
       "source": "MyJoyOnline",
-      "published": "2026-12-16T09:31:55.000Z",
-      "summary": "The Accra Metropolitan Assembly (AMA) has killed more than 1,700 rats in a targeted deratting exercise across major markets in Accra as part of efforts to protect public health and improve…",
+      "published": "2026-12-16T15:21:40.000Z",
+      "summary": "Bank of Ghana Governor, Dr Johnson Pandit Asiama, says the Central Bank wants to address cybersecurity vulnerabilities before advancing key elements of Ghana's cash-lite agenda.",
       "categories": [
+        "National",
+        "Cash-lite",
+        "Cybersecurity",
+        "Johnson Asiama"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "GH¢28.4m GWCL scandal: How a private company \"closely resembled\" state agency BNC, according to new charges",
+      "link": "https://www.graphic.com.gh/news/general-news/ghc28-4m-gwcl-scandal-how-a-private-company-closely-resembled-state-agency-bnc-according-to-new-charges.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-16T15:12:34.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Fashion, glamour and creative excellence: Inside the REFFA 2026 red carpet experience",
+      "link": "https://www.myjoyonline.com/fashion-glamour-and-creative-excellence-inside-the-reffa-2026-red-carpet-experience/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T15:02:30.000Z",
+      "summary": "One place where fashion, glamour and African creativity came together in spectacular fashion was the red carpet of the 2026 Regal Film Festival and Awards (REFFA).",
+      "categories": [
+        "Art & Design",
+        "Arts and Culture",
+        "Events",
+        "Fashion",
+        "2026 Regal Film Festival and Awards (REFFA)"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Education Ministry to strengthen learning teams to improve foundational education",
+      "link": "https://www.myjoyonline.com/education-ministry-to-strengthen-learning-teams-to-improve-foundational-education/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T14:58:15.000Z",
+      "summary": "The Ministry of Education is set to strengthen collaboration among schools, communities and public institutions to improve foundational learning outcomes, with a focus on ensuring that…",
+      "categories": [
+        "Education",
+        "National",
+        "Dr Clement Abas Apaak",
+        "foundational education",
+        "Ministry of Education"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Learning in Golgotha: Nerebehi Technical Institute students learn under trees, eat on bare ground and sleep in overcrowded dormitories",
+      "link": "https://www.myjoyonline.com/learning-in-golgotha-nerebehi-technical-institute-students-learn-under-trees-eat-on-bare-ground-and-sleep-in-overcrowded-dormitories/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T14:57:42.000Z",
+      "summary": "From afar, it looks like a haven for teaching and learning, with its lush greenery and brightly painted classroom walls.",
+      "categories": [
+        "Education",
         "Regional",
-        "Accra markets",
-        "cra Metropolitan Assembly (AMA)",
-        "Rats"
+        "Nerebehi Technical Institute",
+        "overcrowded dormitories"
       ],
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Focus on care and rehabilitation of abused students, not only sanctions – Bright Appiah",
-      "link": "https://www.myjoyonline.com/focus-on-care-and-rehabilitation-of-abused-students-not-only-sanctions-bright-appiah/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T09:28:27.000Z",
-      "summary": "The Executive Director of Child Rights International, Bright Appiah, has called for greater attention to the care and rehabilitation of students who suffer sexual abuse in schools, arguing…",
-      "categories": [
-        "National",
-        "Abuse",
-        "CARE",
-        "Rehabilitation",
-        "Sanctions"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Mahama announces $46m investment in vaccines for children in 2027",
-      "link": "https://www.myjoyonline.com/mahama-announces-46m-investment-in-vaccines-for-children-in-2027/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T09:03:27.000Z",
-      "summary": "President John Mahama says Ghana will invest approximately 46 million dollars next year to acquire vaccines for children, as the country strengthens its capacity to independently finance…",
-      "categories": [
-        "Health",
-        "National",
-        "Top Story",
-        "Immunisation",
-        "Mahama",
-        "Vaccines"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ethiopia FA denies withdrawing bid to host AFCON 2028",
-      "link": "https://www.myjoyonline.com/ethiopia-fa-denies-withdrawing-bid-to-host-afcon-2028/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T08:47:46.000Z",
-      "summary": "Ethiopia’s football federation said on Tuesday 15 December that its AFCON 2028 bid remains in place, denying reports that the country was withdrawing from the race to host the tournament…",
-      "categories": [
-        "Football",
-        "Sports",
-        "Afcon 2028",
-        "Black Stars",
-        "Ethiopia’"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "ghana news GSA launches 24-hour services to boost industrial productivity",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-gsa-launches-24-hour-services-to-boost-industrial-productivity.html",
+      "title": "Former GWCL manager charged over GH¢2.525m in diverted internet services funds",
+      "link": "https://www.graphic.com.gh/news/general-news/former-gwcl-manager-charged-over-ghc2-525m-in-diverted-internet-services-funds.html",
       "source": "Daily Graphic",
-      "published": "2026-12-16T08:31:13.000Z",
+      "published": "2026-12-16T14:54:32.000Z",
       "summary": "",
       "categories": [
         "General News"
@@ -136,45 +159,10 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "GSA launches 24-hour services, commissions 264 trading standards inspectors",
-      "link": "https://www.myjoyonline.com/gsa-launches-24-hour-services-commissions-264-trading-standards-inspectors/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T08:27:25.000Z",
-      "summary": "The Minister for Trade, Agribusiness and Industry, Elizabeth Ofosu-Adjare, has launched the Ghana Standards Authority’s (GSA) 24-hour services and commissioned 264 Trading Standards…",
-      "categories": [
-        "National",
-        "24hr economy",
-        "GSA"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "ghana news NPP backs passage of anti-LGBTQ+ Bill",
-      "link": "https://www.graphic.com.gh/news/politics/ghana-news-npp-backs-passage-of-anti-lgbtq-bill.html",
+      "title": "Justice Nii Amaa Ollenu Memorial Basic School marks Christmas with Nine Lessons and Carols",
+      "link": "https://www.graphic.com.gh/news/general-news/justice-nii-amaa-ollenu-memorial-school-marks-christmas-with-nine-lessons-and-carols.html",
       "source": "Daily Graphic",
-      "published": "2026-12-16T07:49:57.000Z",
-      "summary": "",
-      "categories": [
-        "Politics"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Why Yellow Fever vaccination certificate should not be removed as requirement for ECOWAS travel - Dr Nsiah-Asare",
-      "link": "https://www.graphic.com.gh/news/health/why-yellow-fever-vaccination-certificate-should-not-be-removed-as-requirement-for-ecowas-travel-dr-nsiah-asare.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-16T07:29:03.000Z",
-      "summary": "",
-      "categories": [
-        "Health"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Supreme Court grants Sino-Africa title to portions of Borteyman, Nungua Farmlands",
-      "link": "https://www.graphic.com.gh/news/general-news/supreme-court-grants-sino-africa-title-to-portions-of-borteyman-nungua-farmlands.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-16T06:59:35.000Z",
+      "published": "2026-12-16T14:22:33.000Z",
       "summary": "",
       "categories": [
         "General News"
@@ -182,10 +170,21 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Former Goldman Sachs banker Asante Berko sentenced to 10 years in jail, $50,000 fine and $2.5 million in forfeiture for bribing Ghanaian officials",
-      "link": "https://www.graphic.com.gh/news/general-news/former-goldman-sachs-banker-asante-berko-sentenced-to-10-years-in-jail-for-bribing-ghanaian-officials.html",
+      "title": "200,000 Ghanaian children can't see clearly — GES, GHS move to fix it with new eye health guidelines",
+      "link": "https://www.graphic.com.gh/news/education/200-000-ghanaian-children-cant-see-clearly-ges-ghs-move-to-fix-it-with-new-eye-health-guidelines.html",
       "source": "Daily Graphic",
-      "published": "2026-12-15T23:18:38.000Z",
+      "published": "2026-12-16T13:08:59.000Z",
+      "summary": "",
+      "categories": [
+        "Education"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Retired police officer lauds IGP's fight against crime, says Ghanaians are safe under him",
+      "link": "https://www.graphic.com.gh/news/general-news/retired-police-officer-lauds-igps-fight-against-crime-says-ghanaians-are-safe-under-him.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-16T12:49:15.000Z",
       "summary": "",
       "categories": [
         "General News"
@@ -193,10 +192,10 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Police arrest suspected arms dealer supplying guns to robbery gangs",
-      "link": "https://www.graphic.com.gh/news/general-news/police-arrest-suspected-arms-dealer-supplying-guns-to-robbery-gangs.html",
+      "title": "HeFRA halts cosmetic fat removal medical procedure at clinic in Accra which was being livestreamed on Tiktok, shuts down clinic",
+      "link": "https://www.graphic.com.gh/news/general-news/hefra-halts-cosmetic-fat-removal-medical-procedure-at-clinic-in-accra-which-was-being-livestreamed-on-tiktok.html",
       "source": "Daily Graphic",
-      "published": "2026-12-15T22:01:20.000Z",
+      "published": "2026-12-16T12:41:55.000Z",
       "summary": "",
       "categories": [
         "General News"
@@ -204,10 +203,10 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Create seats in Parliament for diaspora Ghanaians – DREC",
-      "link": "https://www.graphic.com.gh/news/general-news/create-seats-in-parliament-for-diaspora-ghanaians-drec.html",
+      "title": "National Security, GPHA simulate major emergency at Tema Port",
+      "link": "https://www.graphic.com.gh/news/general-news/national-security-gpha-simulate-major-emergency-at-tema-port.html",
       "source": "Daily Graphic",
-      "published": "2026-12-15T20:56:24.000Z",
+      "published": "2026-12-16T12:22:50.000Z",
       "summary": "",
       "categories": [
         "General News"
@@ -215,10 +214,10 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Tax compliance: GRA reopens Home UR factory, invites two firms over tax breaches",
-      "link": "https://www.graphic.com.gh/news/general-news/tax-compliance-gra-reopens-home-ur-factory-invites-two-firms-over-tax-breaches.html",
+      "title": "Fire outbreak at 'Chinese warehouse' at Abinkyi in Kumasi",
+      "link": "https://www.graphic.com.gh/news/general-news/fire-outbreak-at-chinese-warehouse-at-abinkyi-in-kumasi.html",
       "source": "Daily Graphic",
-      "published": "2026-12-15T19:15:08.000Z",
+      "published": "2026-12-16T12:14:57.000Z",
       "summary": "",
       "categories": [
         "General News"
@@ -226,90 +225,90 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Ampem Darkoa thrash Prisons Ladies",
-      "link": "https://ghanaiantimes.com.gh/ampem-darkoa-thrash-prisons-ladies/",
+      "title": "TCDA opens Upper West office to boost shea, cashew, mango industries",
+      "link": "https://ghanaiantimes.com.gh/tcda-opens-upper-west-office-to-boost-shea-cashew-mango-industries/",
       "source": "Ghanaian Times",
-      "published": "2026-12-15T08:56:27.000Z",
-      "summary": "The Northern Derby between FC Savannah and Tamale Super Ladies ended in a 1-1 draw at the Gusheigu Astro Turf, while defending champions, Ampem Darkoa Ladies, recorded a convincing 3-0 win…",
+      "published": "2026-12-16T07:26:29.000Z",
+      "summary": "THE Tree Crop Development Authority (TCDA) has inaugurated its Upper West Regional office to coordinate its programmes, including registration, licensing and technical support closer to…",
+      "categories": [
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Govt pays GH¢46.6m for Odaw River dredging works",
+      "link": "https://ghanaiantimes.com.gh/govt-pays-gh%c2%a246-6m-for-odaw-river-dredging-works/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-16T07:24:43.000Z",
+      "summary": "GOVERNMENT has paid GH¢46.6 million, representing 41 per cent of the GH¢114 million contract sum for the dredging of the Odaw River and selected tributaries under the Greater Accra…",
       "categories": [
         "Sports"
       ],
       "site": "https://ghanaiantimes.com.gh/"
     },
     {
-      "title": "Legacy Rise Promotions, Kofi Abbrey headline 51st SWAG Awards honours",
-      "link": "https://ghanaiantimes.com.gh/legacy-rise-promotions-kofi-abbrey-headline-51st-swag-awards-honours/",
+      "title": "Black Wonders back home, secure World Cup qualification",
+      "link": "https://ghanaiantimes.com.gh/black-wonders-back-home-secure-world-cup-qualification/",
       "source": "Ghanaian Times",
-      "published": "2026-12-15T08:55:06.000Z",
-      "summary": "Boxing syndicate, Legacy Rise Promotions, and a former Black Stars winger, Winsor Kofi Abbrey, would be among the new faces to mount the podium to receive special awards at Friday’s 51st…",
+      "published": "2026-12-16T07:22:58.000Z",
+      "summary": "THE Ghana deaf football team, Black Wonders, on Monday returned home from Ethiopia, where they took part in the 2026 Deaf African Cup of Nations (DAFCON) competition. The Black Wonders…",
       "categories": [
         "Sports"
       ],
       "site": "https://ghanaiantimes.com.gh/"
     },
     {
-      "title": "Pochettino: United ‘good enough’ to avoid relegation",
-      "link": "https://ghanaiantimes.com.gh/pochettino-united-good-enough-to-avoid-relegation/",
+      "title": "Kotoko lament poor officiating after defeat to Dreams FC",
+      "link": "https://ghanaiantimes.com.gh/kotoko-lament-poor-officiating-after-defeat-to-dreams-fc/",
       "source": "Ghanaian Times",
-      "published": "2026-12-15T08:46:38.000Z",
-      "summary": "Manchester United Head Coach, Mauricio Pochettino, insisted his squad are “good enough” to avoid relegation despite now being level on points with bottom-of-the-table Crystal Palace after…",
-      "categories": [
-        "Foriegn"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Itauma to fight Makhmudov in February in London",
-      "link": "https://ghanaiantimes.com.gh/itauma-to-fight-makhmudov-in-february-in-london/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-15T08:41:13.000Z",
-      "summary": "British heavyweight, Moses Itauma, will return to the ring against Arslanbek Makhmudov on Saturday, February 6, at the O2 Arena in London. Itauma was stunned by Croatia’s Filip Hrgovic in a…",
-      "categories": [
-        "Foriegn"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Man City lawyer Pannick confident as appeal begins",
-      "link": "https://ghanaiantimes.com.gh/man-city-lawyer-pannick-confident-as-appeal-begins/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-15T08:38:34.000Z",
-      "summary": "Manchester City lawyer, Lord Pannick KC, said he was feeling “confident” when he arrived for the start of the club’s appeal against an independent commission’s verdict that they breached…",
-      "categories": [
-        "Foriegn"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Dreams FC stun Kotoko, Medeama end Chelsea’s 21-game home unbeaten run",
-      "link": "https://ghanaiantimes.com.gh/dreams-fc-stun-kotoko-medeama-end-chelseas-21-game-home-unbeaten-run/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-15T08:30:25.000Z",
-      "summary": "Dreams FC claimed a priceless 1-0 victory over Asante Kotoko, while defending champions, Medeama SC, reinforced their title credentials with a 2-0 away triumph over Berekum Chelsea as…",
+      "published": "2026-12-16T07:20:39.000Z",
+      "summary": "ASANTE Kotoko have criticised the standard of officiating in the Ghana Premier League (GPL) following their 1-0 defeat to Dreams FC, describing the penalty awarded against them as…",
       "categories": [
         "Sports"
       ],
       "site": "https://ghanaiantimes.com.gh/"
     },
     {
-      "title": "Petrosol wins 3 awards at Ghana Oil, Gas Awards",
-      "link": "https://ghanaiantimes.com.gh/petrosol-wins-3-awards-at-ghana-oil-gas-awards/",
+      "title": "AFCON 2027 to feature separate opening ceremonies",
+      "link": "https://ghanaiantimes.com.gh/afcon-2027-to-feature-separate-opening-ceremonies/",
       "source": "Ghanaian Times",
-      "published": "2026-12-15T08:24:35.000Z",
-      "summary": "PETROSOL Platinum Energy PLC has received three prestigious awards at the 13th edition of the Ghana Oil and Gas Awards held in Accra, in recognition of its contribution to Ghana’s energy…",
+      "published": "2026-12-16T07:17:47.000Z",
+      "summary": "The Confédération Africaine de Football (CAF) has announced that Kenya, Tanzania and Uganda will each host an Official Opening Ceremony for the TotalEnergies CAF Africa Cup of Nations…",
       "categories": [
-        "Business"
+        "Foriegn"
       ],
       "site": "https://ghanaiantimes.com.gh/"
     },
     {
-      "title": "Ga Community Bank PLC crosses GH¢200 million in assets",
-      "link": "https://ghanaiantimes.com.gh/ga-community-bank-plc-crosses-gh%c2%a2200-million-in-assets/",
+      "title": "Blame referee for ‘awful’ Joshua-Fury display -Promoter",
+      "link": "https://ghanaiantimes.com.gh/blame-referee-for-awful-joshua-fury-display-promoter/",
       "source": "Ghanaian Times",
-      "published": "2026-12-15T08:21:03.000Z",
-      "summary": "The Ga Community Bank PLC has crossed the GH¢200 million mark in total assets for the first time, recording GH¢206.44 million in 2025, up from GH¢173.35 million the previous year. The…",
+      "published": "2026-12-16T07:16:12.000Z",
+      "summary": "Boxing promoter, Frank Warren, believes referee Howard Foster must take some of the blame for the long-awaited clash between Anthony Joshua and Tyson Fury failing to live up to…",
       "categories": [
-        "Business"
+        "Foriegn"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "EU sanctions on Russian athletes deepen crisis in international sport",
+      "link": "https://ghanaiantimes.com.gh/eu-sanctions-on-russian-athletes-deepen-crisis-in-international-sport/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-16T07:14:09.000Z",
+      "summary": "The EU countries’ package of sanctions against Russia agreed to on Monday, which also bans Russian athletes from competing under the country’s flag in the bloc further deepens the crisis in…",
+      "categories": [
+        "Foriegn"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "When football passion turns violent: Who protects Ghana’s referees?",
+      "link": "https://ghanaiantimes.com.gh/when-football-passion-turns-violent-who-protects-ghanas-referees/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-16T07:12:13.000Z",
+      "summary": "ONE moment, a referee is making a decision on the pitch. The next, he is being escorted by police officers as angry supporters throw objects in his direction. That was the disturbing scene…",
+      "categories": [
+        "Sports"
       ],
       "site": "https://ghanaiantimes.com.gh/"
     }

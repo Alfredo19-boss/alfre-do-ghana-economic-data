@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-16T09:46:35.349Z",
+  "updated": "2026-12-16T15:47:43.211Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,104 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "The Glass Window Craze: How Blind Lifting of Western Building Technologies Is Straining Africa’s Power",
+      "link": "https://thehighstreetjournal.com/the-glass-window-craze-how-blind-lifting-of-western-building-technologies-is-straining-africas-power/",
+      "source": "The High Street Journal",
+      "published": "2026-12-16T15:30:00.000Z",
+      "summary": "Replacing traditional louvre blades with imported glass windows restricts natural airflow in tropical homes, forcing artificial cooling and straining national power grids. Kontie calls for…"
+    },
+    {
+      "title": "US Extends $20m to Loinette Capital to Help African Businesses Acquire Machinery from US Companies",
+      "link": "https://thehighstreetjournal.com/us-extends-20m-to-loinette-capital-to-help-african-businesses-acquire-machinery-from-us-companies/",
+      "source": "The High Street Journal",
+      "published": "2026-12-16T14:44:49.000Z",
+      "summary": "The US has extended a $20 million financing facility to Loinette Capital to help businesses in Ghana and seven other African countries acquire machinery from American suppliers."
+    },
+    {
+      "title": "ACBEEA 2026: 61 Companies & Associations Honoured for Excellence in Ghana’s Built Environment",
+      "link": "https://thehighstreetjournal.com/acbeea-2026-61-companies-associations-honoured-for-excellence-in-ghanas-built-environment/",
+      "source": "The High Street Journal",
+      "published": "2026-12-16T14:39:07.000Z",
+      "summary": "At ACEACRES 2026, organisers presented 61 awards to 44 companies and 17 institutions. The honors celebrated excellence, innovation, and professional integrity across real estate…"
+    },
+    {
+      "title": "Producer price inflation eases to 4.9% in November 2026",
+      "link": "https://www.myjoyonline.com/producer-price-inflation-eases-to-4-9-in-november-2026/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T14:09:59.000Z",
+      "summary": "Producer Price Inflation (PPI) eased to 4.9% in November 2026, down 0.3 percentage points from October 2026. According to data from the Ghana Statistical Service, the month-on-month…"
+    },
+    {
+      "title": "Producer Inflation Eases to 4.9% as Factory-Gate Prices Fall in November",
+      "link": "https://thehighstreetjournal.com/producer-inflation-eases-to-4-9-as-factory-gate-prices-fall-in-november/",
+      "source": "The High Street Journal",
+      "published": "2026-12-16T13:34:18.000Z",
+      "summary": "Producer inflation eases in November as mining prices fall, despite rising prices in electricity and gas."
+    },
+    {
+      "title": "Finance Minister announces plans to revitalise castles, forts and Kakum National Park to boost tourism",
+      "link": "https://www.myjoyonline.com/finance-minister-announces-plans-to-revitalise-castles-forts-and-kakum-national-park-to-boost-tourism/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T13:20:25.000Z",
+      "summary": "Finance Minister Dr. Cassiel Ato Forson has announced plans by the government to revitalise major tourist attractions in the Central Region. This is part of a broader strategy to transform…"
+    },
+    {
+      "title": "Navigating Ghana’s Multi-Layered Indirect Tax Landscape: Deloitte’s Strategic Advice for Businesses",
+      "link": "https://thehighstreetjournal.com/navigating-ghanas-multi-layered-indirect-tax-landscape-deloittes-strategic-advice-for-businesses/",
+      "source": "The High Street Journal",
+      "published": "2026-12-16T13:15:00.000Z",
+      "summary": "Deloitte Ghana’s 2026 tax guide advises businesses to look beyond standard VAT by factoring in GETFund and NHIL levies, managing specialized charges like CST, and accounting for 7% VAT…"
+    },
+    {
+      "title": "GNCCI, GHATEX seal partnership to boost tourism, trade and investment",
+      "link": "https://www.myjoyonline.com/gncci-ghatex-seal-partnership-to-boost-tourism-trade-and-investment/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T12:52:32.000Z",
+      "summary": "The Ghana National Chamber of Commerce and Industry (GNCCI), Accra Regional Chapter, has partnered GHATEX Tourism and Trade Expo to promote tourism, trade, investment and business…"
+    },
+    {
+      "title": "Ghana’s Private Sector Is Borrowing Again — What Comes Next?",
+      "link": "https://thehighstreetjournal.com/ghanas-private-sector-is-borrowing-again-what-comes-next/",
+      "source": "The High Street Journal",
+      "published": "2026-12-16T11:20:00.000Z",
+      "summary": "Falling borrowing costs and rising private sector credit offer Ghanaian businesses an opportunity to expand, but challenges remain in financing key productive sectors and industries."
+    },
+    {
+      "title": "If You Own Aluworks Shares, Can You Still Sell Them?",
+      "link": "https://thehighstreetjournal.com/if-you-own-aluworks-shares-can-you-still-sell-them/",
+      "source": "The High Street Journal",
+      "published": "2026-12-16T10:34:00.000Z",
+      "summary": "Aluworks shareholders still own their shares after delisting, but the exchange’s notice gives them no new way to sell and promises no payment for them"
+    },
+    {
+      "title": "OMCs commence fuel price review at pumps, Star Oil drops petrol to GH¢12.77 and diesel at GH¢16.97…..",
+      "link": "https://www.myjoyonline.com/omcs-commence-fuel-price-review-at-pumps-star-oil-drops-petrol-to-gh%c2%a212-77-and-diesel-at-gh%c2%a216-97/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T10:06:57.000Z",
+      "summary": "Some Oil Marketing Companies (OMCs) have started reducing prices of petroleum products at the pumps."
+    },
+    {
+      "title": "IMF Says Weak Monetary Policy Transmission Prolonged Inflation Across Sub-Saharan Africa",
+      "link": "https://thehighstreetjournal.com/monetary-policy-prolonged-inflation/",
+      "source": "The High Street Journal",
+      "published": "2026-12-16T10:01:00.000Z",
+      "summary": "Central bank independence, banking competition and fiscal discipline are critical to improving inflation control, the fund says"
+    },
+    {
+      "title": "MTN Ghana CEO visits Shiashie Data Centre to assess network resilience ahead of festive season",
+      "link": "https://www.myjoyonline.com/mtn-ghana-ceo-visits-shiashie-data-centre-to-assess-network-resilience-ahead-of-festive-season-2/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T09:58:55.000Z",
+      "summary": "MTN Ghana Chief Executive Officer Stephen Blewett visited the company’s Data Centre at Shiashie in Accra to engage technical teams on network performance and resilience ahead of the festive…"
+    },
+    {
+      "title": "MobileMoney Fintech Ltd to honour fintech partners at 2026 stakeholder awards",
+      "link": "https://www.myjoyonline.com/mobilemoney-fintech-ltd-to-honour-fintech-partners-at-2026-stakeholder-awards/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T09:51:35.000Z",
+      "summary": "MobileMoney Fintech Ltd (MMFL), the mobile financial services subsidiary of MTN Ghana, will host key players in Ghana’s financial technology (fintech) industry on Thursday, December 17, to…"
+    },
     {
       "title": "Ghana Wants Schools to Buy Local Rice, Can It Get the Orders Right?",
       "link": "https://thehighstreetjournal.com/ghana-wants-schools-to-buy-local-rice-can-it-get-the-orders-right/",
@@ -484,7 +582,7 @@ window.GDC_NEWS = {
       "summary": "Belleson Homes Company Limited has obtained a licence from the Real Estate Agency Council (REAC), joining a group of 22 licensed real estate firms operating in Ghana. The company’s Founder…"
     },
     {
-      "title": "State Housing Company Fidelity Bank sign public sector mortgage deal",
+      "title": "State Housing Company, Fidelity Bank sign public sector mortgage deal",
       "link": "https://www.myjoyonline.com/state-housing-company-fidelity-bank-sign-public-sector-mortgage-deal/",
       "source": "MyJoyOnline",
       "published": "2026-12-14T17:33:37.000Z",
@@ -972,104 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-13T09:30:17.000Z",
       "summary": "As artificial intelligence becomes increasingly embedded in everyday activities, its growing use in sophisticated cyberattacks is raising fresh questions about the risks industry leaders…"
-    },
-    {
-      "title": "Guarding Ghana’s Cyberspace: Advocacy Begins for Creation of a Cyber Czar with Emergency Freezing Powers",
-      "link": "https://thehighstreetjournal.com/guarding-ghanas-cyberspace-advocacy-begins-for-creation-of-a-cyber-czar-with-emergency-freezing-powers/",
-      "source": "The High Street Journal",
-      "published": "2026-12-13T08:00:06.000Z",
-      "summary": "Following a major cyberattack on Ghana's digital payment systems, analyst Senyo Hosi proposes a statutory Cyber Czar with emergency asset freezing powers to halt illicit transaction flows…"
-    },
-    {
-      "title": "Mahama Invites Diaspora to Tap Into Phase Two of ‘Nkoko Nkitinkiti’ and Northern Guinea Fowl Outgrower Scheme",
-      "link": "https://thehighstreetjournal.com/mahama-invites-diaspora-to-tap-into-phase-two-of-nkoko-nkitinkiti-and-northern-guinea-fowl-outgrower-scheme/",
-      "source": "The High Street Journal",
-      "published": "2026-12-13T05:05:00.000Z",
-      "summary": "President Mahama announced major port, rail, and STC fleet expansions alongside new poultry and guinea fowl investment opportunities for the diaspora."
-    },
-    {
-      "title": "GH¢209.7M LOST TO CYBERCRIME IN NINE MONTHS: GHANA’S DIGITAL ECONOMY FACES A GROWING TRUST CRISIS",
-      "link": "https://thehighstreetjournal.com/gh%c2%a2209-7-million-lost-to-cybercrime-in-nine-months-ghanas-digital-economy-faces-a-growing-trust-crisis/",
-      "source": "The High Street Journal",
-      "published": "2026-12-13T05:04:00.000Z",
-      "summary": "Ghana's digital economy is expanding, but rising cybercrime losses are threatening consumer confidence, financial security and the future of digital transactions."
-    },
-    {
-      "title": "HOLLYWOOD’S AFRICAN OPPORTUNITY: CAN THE CONTINENT TURN GLOBAL FILM PRODUCTIONS INTO BILLIONS IN ECONOMIC VALUE?",
-      "link": "https://thehighstreetjournal.com/hollywoods-african-opportunity-can-the-continent-turn-global-film-productions-into-billions-in-economic-value/",
-      "source": "The High Street Journal",
-      "published": "2026-12-13T05:03:00.000Z",
-      "summary": "Hollywood's growing interest in African stories presents a major economic opportunity, but can the continent turn global film productions into lasting investment, jobs and business growth?"
-    },
-    {
-      "title": "AFRICAN MUSIC IS GOING GLOBAL, BUT WHO IS MAKING THE MONEY? THE ECONOMICS BEHIND THE CONTINENT’S MUSICAL EXPANSION",
-      "link": "https://thehighstreetjournal.com/african-music-is-going-global-but-who-is-making-the-money-the-economics-behind-the-continents-musical-expansion/",
-      "source": "The High Street Journal",
-      "published": "2026-12-13T05:01:00.000Z",
-      "summary": "African music is winning international recognition, but the real economic test is whether global popularity can translate into sustainable revenue, stronger music businesses and greater…"
-    },
-    {
-      "title": "BEYOND FAME: HOW CELEBRITY IMAGE IS SHAPING GHANA’S MULTI-MILLION-DOLLAR ADVERTISING BUSINESS",
-      "link": "https://thehighstreetjournal.com/beyond-fame-how-celebrity-image-is-shaping-ghanas-multi-million-dollar-advertising-business/",
-      "source": "The High Street Journal",
-      "published": "2026-12-13T05:00:00.000Z",
-      "summary": "As celebrity endorsements become big business, questions are emerging about how public image, personal identity and brand reputation influence commercial opportunities in Ghana."
-    },
-    {
-      "title": "Republic Bank–JoyNews Habitat Fair records massive turnout, strong sales on Day 2",
-      "link": "https://www.myjoyonline.com/republic-bank-joynews-habitat-fair-records-massive-turnout-strong-sales-on-day-2/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-12T19:03:37.000Z",
-      "summary": "The second day of the Republic Bank–JOYNEWS Habitat Fair has ended with massive patronage and impressive sales, as more members of the public thronged the State House forecourt in Accra to…"
-    },
-    {
-      "title": "Mahama Tours Burkina Faso Textile, Shea Processing Plants as Ghana Seeks Industrial Ties",
-      "link": "https://thehighstreetjournal.com/mahama-tours-burkina-faso-textile-factory/",
-      "source": "The High Street Journal",
-      "published": "2026-12-12T18:03:47.000Z",
-      "summary": "TexForce, inaugurated in September 2026, manufactures uniforms for Burkina Faso’s defence and security forces, Volunteers for the Defence of the Homeland and the civilian market"
-    },
-    {
-      "title": "‘Guinea fowls flew to Burkina Faso’ claim: “It was a wicked lie to tarnish my image” — Mahama hits back",
-      "link": "https://www.myjoyonline.com/guinea-fowls-flew-to-burkina-faso-claim-it-was-a-wicked-lie-to-tarnish-my-image-mahama-hits-back/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-12T16:25:00.000Z",
-      "summary": "President John Dramani Mahama has revisited the controversy surrounding the Savannah Accelerated Development Authority (SADA) guinea fowl project, describing claims that the birds flew from…"
-    },
-    {
-      "title": "Atlantic Lithium takeover vote delayed as Lands Ministry consent remains outstanding",
-      "link": "https://www.myjoyonline.com/atlantic-lithium-takeover-vote-delayed-as-lands-ministry-consent-remains-outstanding/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-12T15:44:21.000Z",
-      "summary": "Shareholders were due to vote on Monday on a US$210 million Chinese takeover of the company behind Ghana's first lithium mine. The vote is now off until next year, and one of the approvals…"
-    },
-    {
-      "title": "MTN showcases home broadband solutions at Republic Bank–JOYNEWS Habitat Fair",
-      "link": "https://www.myjoyonline.com/mtn-showcases-home-broadband-solutions-at-republic-bank-joynews-habitat-fair/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-12T15:33:01.000Z",
-      "summary": "MTN Ghana is using the Republic Bank–JOYNEWS Habitat Fair to showcase its home broadband solutions, highlighting the growing importance of reliable internet connectivity in modern homes."
-    },
-    {
-      "title": "Republic Bank–JOYNEWS Habitat Fair Day 2: Patrons grab unbeatable deals on homes and building materials",
-      "link": "https://www.myjoyonline.com/republic-bank-joynews-habitat-fair-day-2-patrons-grab-unbeatable-deals-on-homes-building-materials/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-12T15:01:24.000Z",
-      "summary": "The second day of the 2026 Republic Bank–JOYNEWS Habitat Fair is underway at the State House forecourt in Accra, with prospective homeowners, property investors, builders and members of the…"
-    },
-    {
-      "title": "Ghanaian Diaspora Remittances Reach $7.8 Billion, Surpassing Cocoa Earnings, Mahama Says",
-      "link": "https://thehighstreetjournal.com/ghanaian-diaspora-remittances-reach-7-8b/",
-      "source": "The High Street Journal",
-      "published": "2026-12-12T15:00:22.000Z",
-      "summary": "The inflows, which support household spending, property development and business investment, highlight the growing importance of the diaspora to Ghana’s external earnings"
-    },
-    {
-      "title": "Gomashie Urges Young Africans to Build Leadership Skills for Continent’s Growth",
-      "link": "https://thehighstreetjournal.com/young-africans-tobuild-leadership-skills/",
-      "source": "The High Street Journal",
-      "published": "2026-12-12T14:00:10.000Z",
-      "summary": "Tourism Minister Abla Dzifa Gomashie and AUDA-NEPAD’s CEO urged young Africans at ISWA 2026 to build leadership skills and seize opportunities for continental transformation."
     }
   ]
 };
