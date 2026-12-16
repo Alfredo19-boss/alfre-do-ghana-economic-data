@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-16T17:48:09.823Z",
+  "updated": "2026-12-16T17:58:10.341Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "President Mahama praises Fisheries Minister Emelia Arthur over improved premix fuel supply",
+      "link": "https://www.myjoyonline.com/president-mahama-praises-fisheries-minister-emelia-arthur-over-improved-premix-fuel-supply/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T17:44:55.000Z",
+      "summary": "President John Dramani Mahama has praised the Minister for Fisheries and Aquaculture, Hon. Emelia Arthur, for improvements in the availability of premix fuel to fishing communities…",
+      "categories": [
+        "National",
+        "Emelia Arthur",
+        "Fisheries Minister",
+        "Premix Fuel"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Victoria Joana Kyerematen",
       "link": "https://www.myjoyonline.com/victoria-joana-kyerematen/",
@@ -143,21 +157,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "The Economics of Illusion: The curious arithmetic of phantom billions",
-      "link": "https://www.myjoyonline.com/the-economics-of-illusion-the-curious-arithmetic-of-phantom-billions/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T17:11:25.000Z",
-      "summary": "For a man once advertised as Ghana’s economic messiah, Dr Mahamudu Bawumia’s latest debt comparison raises a rather elementary question: when did currency conversion become borrowing? He…",
-      "categories": [
-        "HP Opinion 2",
-        "Opinion",
-        "Bawumia",
-        "Economics",
-        "Kay Codjoe"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Shake-up at Ghana Ports and Harbours Authority; Director-General Tanye-Kulono reassigned as Zumah takes over",
