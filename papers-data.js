@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T05:35:54.787Z",
+  "updated": "2026-12-17T05:45:54.246Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,32 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "SkyTrain Trial: Solomon Asamoah seeks variation of testimony order",
+      "link": "https://www.myjoyonline.com/skytrain-trial-solomon-asamoah-seeks-variation-of-testimony-order/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T05:34:00.000Z",
+      "summary": "An Accra High Court hearing the Skytrain case has scheduled Thursday, December 17, to hear an application by former counsel for Solomon Asamoah to vary an order directing him to testify.",
+      "categories": [
+        "National",
+        "Skytrain trial",
+        "Testimony"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "‘My company refunded GH¢7.2m to Assibey Antwi’ — witness",
+      "link": "https://www.myjoyonline.com/my-company-refunded-gh%c2%a27-2m-to-assibey-antwi-witness/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T05:29:00.000Z",
+      "summary": "Benjamin Adu-Owusu, a former Chief Executive Officer of Direct Savings and Loans Limited (DSL), has told an Accra High Court that the company refunded GH¢7,248,100.00 in cash to Mr Osei…",
+      "categories": [
+        "National",
+        "Assibey Antwi",
+        "Witness"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Protecting Ghana’s banking system against cyber attacks",
       "link": "https://ghanaiantimes.com.gh/protecting-ghanas-banking-system-against-cyber-attacks/",
       "source": "Ghanaian Times",
@@ -30,6 +56,32 @@ window.GDC_PAPERS = {
         "Features"
       ],
       "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Mahama pledges $1m to Western Africa CDC Centre",
+      "link": "https://www.myjoyonline.com/mahama-pledges-1m-to-western-africa-cdc-centre/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T05:24:00.000Z",
+      "summary": "President John Dramani Mahama has announced a $1 million contribution from Ghana to ease the financing constraints of the Western Africa Regional Coordinating Centre of the Africa Centre…",
+      "categories": [
+        "National",
+        "CDC Centre",
+        "Mahama"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Mahama holds bilateral talks with Iranian Foreign Minister",
+      "link": "https://www.myjoyonline.com/mahama-holds-bilateral-talks-with-iranian-foreign-minister/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T05:18:00.000Z",
+      "summary": "President John Dramani Mahama has held bilateral talks with Dr Seyyed Abbas Araghchi, the Iranian Foreign Minister, in Accra.",
+      "categories": [
+        "National",
+        "Foreign Minister",
+        "Mahama"
+      ],
+      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "‘You cannot ask for GH¢4bn and fail to spend it’ – Amin Adam challenges Finance Ministry",
@@ -85,59 +137,6 @@ window.GDC_PAPERS = {
         "ABC",
         "Disney",
         "Jimmy Kimmel"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Trump vetoes legislation requiring release of Epstein files",
-      "link": "https://www.myjoyonline.com/trump-vetoes-legislation-requiring-release-of-epstein-files/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T04:02:00.000Z",
-      "summary": "US President ​Donald Trump has ‌vetoed legislation that ​would ​require the Justice ⁠Department ​to force ​the release of more records ​related ​to convicted sex ‌offender ⁠Jeffrey Epstein…",
-      "categories": [
-        "International",
-        "Epstein files",
-        "Jeffrey Epstein"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "UG, KNUST hail AGRA for investments in Ghana’s agricultural human capacity development",
-      "link": "https://www.myjoyonline.com/ug-knust-hail-agra-for-investments-in-ghanas-agricultural-human-capacity-development/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T03:52:00.000Z",
-      "summary": "Officials of the University of Ghana and Kwame Nkrumah University of Science and Technology (KNUST) have hailed AGRA for its significant contributions to Ghana’s agricultural human capacity…",
-      "categories": [
-        "National",
-        "AGRA",
-        "KNUST",
-        "University of Ghana"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "‘In Ghana, developments don’t vote’ – Yammin makes case for stronger NDC grassroots",
-      "link": "https://www.myjoyonline.com/in-ghana-developments-dont-vote-yammin-makes-case-for-stronger-ndc-grassroots/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T03:40:00.000Z",
-      "summary": "NDC National Organiser aspirant Joseph Yammin has warned that the government’s development achievements alone will not guarantee the party's victory in the 2028 general election.",
-      "categories": [
-        "Politics",
-        "Joseph Yammin",
-        "NDC grassroots"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Some Mahama appointees have abandoned NDC grassroots – Yammin",
-      "link": "https://www.myjoyonline.com/some-mahama-appointees-have-abandoned-ndc-grassroots-yammin/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T03:27:00.000Z",
-      "summary": "National Democratic Congress (NDC) National Organiser aspirant Joseph Yammin has accused some appointees of President John Mahama of abandoning the party’s grassroots after assuming public…",
-      "categories": [
-        "Politics",
-        "Joseph Yammin",
-        "NDC grassroots"
       ],
       "site": "https://www.myjoyonline.com/"
     },
