@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T16:27:30.162Z",
+  "updated": "2026-12-17T16:37:31.805Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,46 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "SkyTrain trial: Court adjourns Asamoah's application to vary defence order to December 22",
+      "link": "https://www.graphic.com.gh/news/general-news/skytrain-trial-court-adjourns-asamoahs-application-to-vary-defence-order-to-december-22.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-17T16:31:54.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Merit, not political loyalty, should guide public appointments – Baffour Agyeman-Duah",
+      "link": "https://www.myjoyonline.com/merit-not-political-loyalty-should-guide-public-appointments-baffour-agyeman-duah/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T16:28:24.000Z",
+      "summary": "Governance expert and diplomat, Professor Baffour Agyeman-Duah, has warned that nepotism in political appointments poses a serious threat to Ghana’s democratic consolidation.",
+      "categories": [
+        "News",
+        "merit-based",
+        "Professor Baffour Agyeman-Duah",
+        "public appointments"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Africa: The risk of getting it wrong",
+      "link": "https://www.myjoyonline.com/africa-the-risk-of-getting-it-wrong/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T16:28:00.000Z",
+      "summary": "Good afternoon and thank you for inviting me. I am particularly glad that this is a fireside conversation rather than a lecture. Quite a number of people in this room know African business…",
+      "categories": [
+        "HP Opinion 1",
+        "National",
+        "Opinion",
+        "Risk",
+        "Wrong"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Maxbuy Ghana working with authorities to establish cause of Circle store fire",
       "link": "https://www.myjoyonline.com/maxbuy-ghana-working-with-authorities-to-establish-cause-of-circle-store-fire/",
@@ -117,37 +157,6 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Over 4,000 people join Woso Woho health walk in Kumasi",
-      "link": "https://www.myjoyonline.com/over-4000-people-join-woso-woho-health-walk-in-kumasi/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T14:53:00.000Z",
-      "summary": "The streets of Kumasi came alive with movement, music and community spirit as the Woso Woho Health Walk brought together approximately 4,150 participants on December 4. Supported by 1xBet…",
-      "categories": [
-        "Events",
-        "Health Walk",
-        "Kumasi",
-        "woho woho"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Media Coalition Against Galamsey demands action on Yammin allegations",
-      "link": "https://www.myjoyonline.com/media-coalition-against-galamsey-demands-action-on-yammin-allegations/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T14:51:31.000Z",
-      "summary": "Convenor of the Media Coalition Against Illegal Mining, Dr Kenneth Ashigbey, has expressed disappointment over the delay in investigations into allegations linking NDC National Organiser…",
-      "categories": [
-        "HP News 2",
-        "National",
-        "News",
-        "Dr Kenneth Ashigbey",
-        "EOCO",
-        "Galamsey",
-        "Yammin"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Parliament approves €140m deal for two Navy offshore patrol vessels",
       "link": "https://www.graphic.com.gh/news/general-news/parliament-approves-eur140m-deal-for-two-navy-offshore-patrol-vessels.html",
       "source": "Daily Graphic",
@@ -207,17 +216,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/meet-staff-sergeant-charles-ix-the-white-ram-in-ghana-armys-2-infantry-battalion.html",
       "source": "Daily Graphic",
       "published": "2026-12-17T11:23:44.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Empower youth to navigate dangers of technology - Justice Pwamang",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-empower-youth-to-navigate-dangers-of-technology-justice-pwamang.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-17T09:45:16.000Z",
       "summary": "",
       "categories": [
         "General News"
