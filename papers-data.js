@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T09:59:05.614Z",
+  "updated": "2026-12-17T10:09:05.331Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Young Africans hired to play video games for Chinese players",
+      "link": "https://www.myjoyonline.com/young-africans-hired-to-play-video-games-for-chinese-players/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T10:02:54.000Z",
+      "summary": "Online gaming has exploded in popularity across Africa in recent years - and it is now proving to be a way of earning money.",
+      "categories": [
+        "Africa",
+        "African",
+        "Chinese",
+        "Games"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Canada’s PM Carney fined $100 for not disclosing close friendship with CEO",
       "link": "https://www.myjoyonline.com/canadas-pm-carney-fined-100-for-not-disclosing-close-friendship-with-ceo/",
@@ -131,19 +145,6 @@ window.GDC_PAPERS = {
         "International",
         "Australia",
         "Sam Wood"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Trump remark that Ukraine doesn’t want peace deal ‘nonsense’, Zelensky says",
-      "link": "https://www.myjoyonline.com/trump-remark-that-ukraine-doesnt-want-peace-deal-nonsense-zelensky-says/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T09:39:32.000Z",
-      "summary": "Ukrainian President Volodymyr Zelensky has said Donald Trump's suggestion that he doesn't want an end to the war with Russia is \"nonsense\".",
-      "categories": [
-        "International",
-        "Ukraine",
-        "Volodymyr Zelensky"
       ],
       "site": "https://www.myjoyonline.com/"
     },
