@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T08:25:53.928Z",
+  "updated": "2026-12-17T08:35:54.245Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,18 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "‘Swag Big Do’ tomorrow • As top athletes, administrators vie for top awards",
+      "link": "https://ghanaiantimes.com.gh/swag-big-do-tomorrow-as-top-athletes-administrators-vie-for-top-awards/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-17T08:33:54.000Z",
+      "summary": "GHANA’S sporting heroes are set for tomorrow’s celebration of sports excellence powered by the Sports Writers Association of Ghana (SWAG). The evening, often referred to as the ‘Swag Big…",
+      "categories": [
+        "Hot!",
+        "Sports"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
       "title": "Rooney wants Fernandes, Rashford out of Man Utd",
       "link": "https://ghanaiantimes.com.gh/rooney-wants-fernandes-rashford-out-of-man-utd/",
       "source": "Ghanaian Times",
@@ -30,6 +42,22 @@ window.GDC_PAPERS = {
         "Foriegn"
       ],
       "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Dag Heward-Mills asks court for the third time to jail Manasseh",
+      "link": "https://www.myjoyonline.com/dag-heward-mills-asks-court-for-the-third-time-to-jail-manasseh/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T08:22:00.000Z",
+      "summary": "Bishop Dag Heward-Mills’ church, Lighthouse Chapel International (LCI), is for the third time asking the High Court to jail Manasseh Azure Awuni for contempt. The latest suit arises from an…",
+      "categories": [
+        "HP News 8",
+        "National",
+        "court",
+        "Dag Heward-Mills",
+        "Jail",
+        "Manasseh"
+      ],
+      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Messi claims 3rd MLS MVP award",
@@ -140,17 +168,6 @@ window.GDC_PAPERS = {
       "site": "https://ghanaiantimes.com.gh/"
     },
     {
-      "title": "Producer Price Inflation drops to 4.9% in November",
-      "link": "https://ghanaiantimes.com.gh/producer-price-inflation-drops-to-4-9-in-november/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-17T08:11:14.000Z",
-      "summary": "THE country’s year-on-year Producer Price Inflation (PPI) declined to 4.9 per cent in November 2026, down from 5.2 per cent in October 2026, largely driven by a decline in producer prices…",
-      "categories": [
-        "Business"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
       "title": "NDC to set up 36 voting centres for over 9,000 delegates at December 19 congress",
       "link": "https://www.myjoyonline.com/ndc-to-set-up-36-voting-centres-for-over-9000-delegates-at-december-19-congress/",
       "source": "MyJoyOnline",
@@ -206,20 +223,6 @@ window.GDC_PAPERS = {
         "Amin Adam",
         "Ghana",
         "Tullow"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Nigeria hit by nationwide blackout after power grid collapse",
-      "link": "https://www.myjoyonline.com/nigeria-hit-by-nationwide-blackout-after-power-grid-collapse/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T07:54:18.000Z",
-      "summary": "Nigeria has been hit by a nationwide blackout after the country's national electricity grid collapsed, the Nigerian Independent System Operator (NISO) says.",
-      "categories": [
-        "Africa",
-        "HP News 10",
-        "Nigeria",
-        "Power Outage"
       ],
       "site": "https://www.myjoyonline.com/"
     },
