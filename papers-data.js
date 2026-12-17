@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T18:57:30.749Z",
+  "updated": "2026-12-17T19:07:33.356Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,12 +21,40 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Hope for abandoned regional hospitals • Govt allocates GH¢1bn for completion",
+      "link": "https://ghanaiantimes.com.gh/hope-for-abandoned-regional-hospitals-govt-allocates-gh%c2%a21bn-for-completion/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-17T19:01:31.000Z",
+      "summary": "AN amount of GH¢1 billion has been allocated in the 2027 Budget towards the completion of the abandoned Eastern and Western regional hospitals, the Eastern Regional Minister, Mrs Rita…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Parliament urged to pass Consumer Protection Bill in honour of Kofi Kapito",
+      "link": "https://www.myjoyonline.com/parliament-urged-to-pass-consumer-protection-bill-in-honour-of-kofi-kapito/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T18:54:11.000Z",
+      "summary": "Members of Parliament have renewed calls for the passage of a comprehensive Consumer Protection Act to safeguard consumers, following the death of renowned consumer rights advocate Mr Kofi…",
+      "categories": [
+        "HP News 2",
+        "National",
+        "News",
+        "Consumer Protection Bill",
+        "Kofi Kapito"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Court to rule on Chairman Wontumi’s no-case submission in forest reserve mining trial on January 20",
       "link": "https://www.myjoyonline.com/court-to-rule-on-chairman-wontumis-no-case-submission-in-forest-reserve-mining-trial-on-january-20/",
       "source": "MyJoyOnline",
       "published": "2026-12-17T18:51:40.000Z",
       "summary": "The Accra High Court has adjourned to January 20, 2027, to deliver its ruling in the Tano Nimiri Forest Reserve illegal mining case involving the convicted former Ashanti Regional Chairman…",
       "categories": [
+        "HP News 1",
         "National",
         "Chairman Wontumi",
         "court",
@@ -112,20 +140,6 @@ window.GDC_PAPERS = {
         "2026",
         "Kumasi Metropolitan Assembly (KMA)",
         "Sanitation offenders"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana, UNDP sign MoU to support country’s 2027 AU chairmanship",
-      "link": "https://www.myjoyonline.com/ghana-undp-sign-mou-to-support-countrys-2027-au-chairmanship/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T18:23:42.000Z",
-      "summary": "Ghana has signed a Memorandum of Understanding (MoU) with the United Nations Development Programme (UNDP) to strengthen the country's capacity ahead of its assumption of the African Union…",
-      "categories": [
-        "National",
-        "2027 AU chairmanship",
-        "Ghana",
-        "UNDP"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -299,17 +313,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Bolgatanga communities get education, health facilities",
-      "link": "https://ghanaiantimes.com.gh/bolgatanga-communities-get-education-health-facilities/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-17T08:51:25.000Z",
-      "summary": "THREE communities in the Bolgatanga Municipality have benefited from new educational and health infrastructure projects provided by the Municipal Assembly to improve access to quality…",
-      "categories": [
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
     }
   ]
 };
