@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T11:09:06.035Z",
+  "updated": "2026-12-17T11:19:05.496Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Women of Valour returns to Accra for 5th anniversary",
+      "link": "https://www.myjoyonline.com/women-of-valour-returns-to-accra-for-5th-anniversary/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T11:17:00.000Z",
+      "summary": "Women of Valour (WOV), the conference founded by broadcaster and media entrepreneur Nana Aba Anamoah, will return to Accra for its fifth anniversary edition on Sunday, 7th March 2027, as…",
+      "categories": [
+        "Events",
+        "HP Entertainment 1",
+        "2027",
+        "Accra",
+        "Women of Valour"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "African parliaments must demand funding for national AI strategies – Bandim",
       "link": "https://www.myjoyonline.com/african-parliaments-must-demand-funding-for-national-ai-strategies-bandim/",
@@ -114,21 +129,6 @@ window.GDC_PAPERS = {
         "Dunkwa",
         "Gideon Mensah",
         "Nana Ama Agyemang"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "South Africa criticises Nigeria and Kenya over silence at G20 exclusion",
-      "link": "https://www.myjoyonline.com/south-africa-criticises-nigeria-and-kenya-over-silence-at-g20-exclusion/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T09:51:04.000Z",
-      "summary": "South Africa's Foreign Minister Ronald Lamola has criticised Nigeria and Kenya for failing to speak out against his country's exclusion from the G20 summit hosted by the United States…",
-      "categories": [
-        "Africa",
-        "G20",
-        "Kenya",
-        "Nigeria",
-        "South Africa"
       ],
       "site": "https://www.myjoyonline.com/"
     },
