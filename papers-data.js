@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T06:25:55.222Z",
+  "updated": "2026-12-17T06:35:54.260Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,29 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "ghana news Cameras are watching cities. Who is watching the highways?",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-cameras-are-watching-cities-who-is-watching-the-highways.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-17T06:35:12.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Presidency launches Gov’t Digital Presence Framework • To streamline govt communication",
+      "link": "https://ghanaiantimes.com.gh/presidency-launches-govt-digital-presence-framework-to-streamline-govt-communication/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-17T06:33:02.000Z",
+      "summary": "THE Presidency has launched the Government Digital Presence Governance Framework to streamline government communication systems across websites and social media platforms. To be implemented…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
     {
       "title": "UniMAC publishes scholarly book examining media and communication in Ghana’s electoral democracy",
       "link": "https://www.myjoyonline.com/unimac-publishes-scholarly-book-examining-media-and-communication-in-ghanas-electoral-democracy/",
@@ -259,18 +282,6 @@ window.GDC_PAPERS = {
       "site": "https://ghanaiantimes.com.gh/"
     },
     {
-      "title": "262 suspects arrested in special Christmas operations in Western Central",
-      "link": "https://ghanaiantimes.com.gh/262-suspects-arrested-in-special-christmas-operations-in-western-central/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-16T16:12:55.000Z",
-      "summary": "The Police have arrested 262 suspects during intelligence-led swoops in the Western Central Region as part of Special Christmas Operations. The operations were carried out at Pensanom…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
       "title": "10 things we learnt from the BoG's appearance before Parliament over Heritage Series banknotes",
       "link": "https://www.graphic.com.gh/news/general-news/10-things-we-learnt-from-the-bogs-appearance-before-parliament-over-heritage-series-banknotes.html",
       "source": "Daily Graphic",
@@ -297,17 +308,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/former-gwcl-manager-charged-over-ghc2-525m-in-diverted-internet-services-funds.html",
       "source": "Daily Graphic",
       "published": "2026-12-16T14:54:32.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Justice Nii Amaa Ollenu Memorial Basic School marks Christmas with Nine Lessons and Carols",
-      "link": "https://www.graphic.com.gh/news/general-news/justice-nii-amaa-ollenu-memorial-school-marks-christmas-with-nine-lessons-and-carols.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-16T14:22:33.000Z",
       "summary": "",
       "categories": [
         "General News"
