@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T10:39:05.361Z",
+  "updated": "2026-12-17T11:09:06.035Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "African parliaments must demand funding for national AI strategies – Bandim",
+      "link": "https://www.myjoyonline.com/african-parliaments-must-demand-funding-for-national-ai-strategies-bandim/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T11:01:46.000Z",
+      "summary": "Chairperson of Parliament’s Select Committee on Information and Communications, Dr Abed-Nego Lamangin Bandim, has challenged African parliaments to move beyond endorsing national artificial…",
+      "categories": [
+        "National",
+        "Technology",
+        "Abed-nego bandim",
+        "AI strategies",
+        "AI technology"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "The Second Epidemic: What COVID-19 never told us about recovery",
       "link": "https://www.myjoyonline.com/the-second-epidemic-what-covid-19-never-told-us-about-recovery/",
@@ -114,20 +129,6 @@ window.GDC_PAPERS = {
         "Kenya",
         "Nigeria",
         "South Africa"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Government launches framework to regulate digital presence of public institutions",
-      "link": "https://www.myjoyonline.com/government-launches-framework-to-regulate-digital-presence-of-public-institutions/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T09:48:45.000Z",
-      "summary": "The government has launched a Digital Presence Governance Framework to establish common standards for the management, security and accountability of official websites and social media…",
-      "categories": [
-        "HP News 4",
-        "National",
-        "Digital Presence Governance Framework",
-        "Public institutions"
       ],
       "site": "https://www.myjoyonline.com/"
     },
