@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T13:19:05.791Z",
+  "updated": "2026-12-17T13:29:06.042Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Meet Nana Kofi Asihene, REFFA’s 2026 Film Director of the Year",
+      "link": "https://www.myjoyonline.com/meet-nana-kofi-asihene-reffas-2026-film-director-of-the-year/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T13:20:16.000Z",
+      "summary": "The second edition of the Regal Film Festival and Awards (REFFA) which was held on 12th December, 2026 at the Palms Convention Centre in Accra has generated a lot of conversations in the…",
+      "categories": [
+        "HP Entertainment 2",
+        "Movies",
+        "Nana Kofi Asihene",
+        "REFFA"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "22-year-old apprentice found dead tied to electricity pole in Asaago",
       "link": "https://www.myjoyonline.com/22-year-old-apprentice-found-dead-tied-to-electricity-pole-in-asaago/",
@@ -116,20 +130,6 @@ window.GDC_PAPERS = {
         "National",
         "Galamsey investigations",
         "not delays"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "West African journalists, researchers call for stronger collaboration to bring science to the public",
-      "link": "https://www.myjoyonline.com/west-african-journalists-researchers-call-for-stronger-collaboration-to-bring-science-to-the-public/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T12:45:36.000Z",
-      "summary": "Researchers and journalists from across West Africa have called for stronger collaboration between universities and media organisations to improve public access to scientific research and…",
-      "categories": [
-        "National",
-        "Danida Fellowship Centre",
-        "Journalists",
-        "Researchers"
       ],
       "site": "https://www.myjoyonline.com/"
     },
