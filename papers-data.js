@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T12:29:08.044Z",
+  "updated": "2026-12-17T12:39:07.835Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,51 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Women benefit more from marriage than men – Alex King Nartey",
+      "link": "https://www.myjoyonline.com/women-benefit-more-from-marriage-than-men-alex-king-nartey/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T12:32:12.000Z",
+      "summary": "Health and Safety Practitioner Alex King Nartey has argued that women often benefit more from marriage than men, attributing the pressure to marry to societal expectations.",
+      "categories": [
+        "HP Entertainment 3",
+        "Radio & TV",
+        "Relationships",
+        "alex king nartey",
+        "Marriage",
+        "Women"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Elvis ‘Soldier Boxer’ Ahorgah faces off with Jonathan ‘Worldwide’ Tetteh ahead of Sunday’s The Showdown II",
+      "link": "https://www.myjoyonline.com/elvis-soldier-boxer-ahorgah-faces-off-with-jonathan-worldwide-tetteh-ahead-of-sundays-the-showdown-ii/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T12:28:54.000Z",
+      "summary": "Ahead of Sunday’s The Showdown II boxing event, which is organised by Legacy Rise Sports and Matchroom, the boxers involved were engaged in a face-off. Jonathan ‘Worldwide’ Tetteh and Elvis…",
+      "categories": [
+        "Boxing",
+        "Elvis 'Soldier Boxer' Ahorgah",
+        "Jonathan 'Worldwide' Tetteh",
+        "The Showdown II"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Marriage should be about mutual gain, not societal expectations – Alex King Nartey",
+      "link": "https://www.myjoyonline.com/marriage-should-be-about-mutual-gain-not-societal-expectations-alex-king-nartey/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T12:28:38.000Z",
+      "summary": "Health and Safety Practitioner Alex King Nartey has argued that marriage should be based on mutual benefits rather than societal expectations, questioning the pressure often placed on men…",
+      "categories": [
+        "Radio & TV",
+        "Relationships",
+        "alex king nartey",
+        "Marriage",
+        "mutual gain"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Africa: The risk of getting it wrong",
       "link": "https://www.myjoyonline.com/africa-the-risk-of-getting-it-wrong/",
@@ -110,49 +155,6 @@ window.GDC_PAPERS = {
         "News",
         "Djibouti",
         "Seven"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "TikTok fined €1.9bn and told to stop ‘addictive features’",
-      "link": "https://www.myjoyonline.com/tiktok-fined-e1-9bn-and-told-to-stop-addictive-features/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T11:44:00.000Z",
-      "summary": "TikTok has been fined €1.91bn (£1.6bn) and told to remove \"addictive features\" such as infinite scroll on its platform in the European Union (EU).",
-      "categories": [
-        "News",
-        "addictive features",
-        "TikTok"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
-      "link": "https://www.myjoyonline.com/vulnerable-girls-groomed-by-russia-to-poison-soldiers-in-ukraine/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T11:41:08.000Z",
-      "summary": "When a Ukrainian soldier named Serhiy was found strangled in a rented flat earlier this year, the murder inquiry led investigators to uncover a macabre campaign involving Russian secret…",
-      "categories": [
-        "International",
-        "Girls",
-        "Russia",
-        "Soldiers",
-        "Ukraine"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "‘Manasseh made no prejudicial statement’ – Samson Anyenini challenges Lighthouse Chapel’s contempt claims",
-      "link": "https://www.myjoyonline.com/manasseh-made-no-prejudicial-statement-samson-anyenini-challenges-lighthouse-chapels-contempt-claims/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T11:37:08.000Z",
-      "summary": "Lawyer for investigative journalist Manasseh Azure Awuni, Samson Lardy Anyenini, has challenged the basis of Lighthouse Chapel International’s latest application to have his client…",
-      "categories": [
-        "National",
-        "Top Story",
-        "contempt claims",
-        "cross examination",
-        "Lighthouse Chapel"
       ],
       "site": "https://www.myjoyonline.com/"
     },

@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-17T12:28:40.198Z",
+  "updated": "2026-12-17T12:38:35.421Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -15,7 +15,7 @@ window.GDC_NEWS = {
   "log": [
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (not an RSS/Atom feed)",
-    "The High Street Journal: 10/10 stories",
+    "The High Street Journal: failed (HTTP 403)",
     "Ghana Business News: 3/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: 0/0 stories"
@@ -34,6 +34,13 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-17T11:17:34.000Z",
       "summary": "The co-founders of the Ghana Property & Lifestyle Expo, Anna Agyekum and Victoria Agyekum, have revealed that the lack of reliable guidance for Ghanaians seeking to invest in the country’s…"
+    },
+    {
+      "title": "Paper Merchant launches media credibility index, storytelling awards",
+      "link": "https://www.myjoyonline.com/paper-merchant-launches-media-credibility-index-storytelling-awards/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T10:14:00.000Z",
+      "summary": "Paper Merchant Global Communications has introduced two initiatives aimed at strengthening public trust in Ghana's media and promoting emerging storytelling talent. The initiatives, dubbed…"
     },
     {
       "title": "Prof. Agyeman-Duah’s Memoir Offers Lessons on Raising Responsible Adults in a Challenging Society",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-14T04:33:00.000Z",
       "summary": "General Secretary of the Coalition, Mikiel Nyarku, warned that the policy risks undermining the growth of an industry that had become increasingly attractive to investors from other sectors…"
-    },
-    {
-      "title": "Rubber export ban driving away investors – CONRAG",
-      "link": "https://www.myjoyonline.com/rubber-export-ban-driving-away-investors-conrag/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T04:11:00.000Z",
-      "summary": "The Coalition of Natural Rubber Actors of Ghana (CONRAG) has warned that the government's ban on raw rubber exports is discouraging prospective investors and undermining the growth of the…"
     }
   ]
 };
