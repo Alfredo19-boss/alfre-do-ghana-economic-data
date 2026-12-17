@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T17:37:32.941Z",
+  "updated": "2026-12-17T17:57:32.069Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "NACSA calls for stronger community involvement to combat illicit firearms trafficking",
+      "link": "https://www.myjoyonline.com/nacsa-calls-for-stronger-community-involvement-to-combat-illicit-firearms-trafficking/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T17:48:15.000Z",
+      "summary": "The National Commission on Small Arms and Light Weapons (NACSA) has called for stronger collaboration among government institutions, civil society organisations, traditional authorities and…",
+      "categories": [
+        "National",
+        "illicit firearms",
+        "NACSA"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Learning in Golgotha: GNUTS raises alarm over poor conditions at Nerebehi Technical Institute",
       "link": "https://www.myjoyonline.com/learning-in-golgotha-gnuts-raises-alarm-over-poor-conditions-at-nerebehi-technical-institute/",
@@ -206,20 +219,6 @@ window.GDC_PAPERS = {
         "Korle Bu Teaching Hospital",
         "Patients",
         "Water crisis"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "New ATOM innovation offers hope in Ghana’s fight against fuel explosions",
-      "link": "https://www.myjoyonline.com/new-atom-innovation-offers-hope-in-ghanas-fight-against-fuel-explosions/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T16:48:02.000Z",
-      "summary": "Ghana is intensifying efforts to reduce the threat of fire outbreaks and fuel-related explosions, with a new technological innovation offering hope for improved safety. The introduction of…",
-      "categories": [
-        "National",
-        "ATOM Explosion Prevention System (AEPS)",
-        "Fire Outbreak",
-        "fuel explosions"
       ],
       "site": "https://www.myjoyonline.com/"
     },
