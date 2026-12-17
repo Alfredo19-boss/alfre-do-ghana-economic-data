@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T09:54:06.125Z",
+  "updated": "2026-12-17T09:59:05.614Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Canada’s PM Carney fined $100 for not disclosing close friendship with CEO",
+      "link": "https://www.myjoyonline.com/canadas-pm-carney-fined-100-for-not-disclosing-close-friendship-with-ceo/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T09:56:15.000Z",
+      "summary": "Canadian Prime Minister Mark Carney has been fined $100 (£54.15) for not disclosing a friendship with the chief executive of the country's largest satellite operator.",
+      "categories": [
+        "International",
+        "Canada",
+        "Mark Carney"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Eight teams set for 2026 Denkyiraman Gideon Mensah Cup in Dunkwa",
       "link": "https://www.myjoyonline.com/eight-teams-set-for-2026-denkyiraman-gideon-mensah-cup-in-dunkwa/",
@@ -87,6 +100,7 @@ window.GDC_PAPERS = {
       "summary": "The former Arsenal midfielder came off the bench before producing a crucial moment in the closing stages, scoring in the 85th minute to give Al-Shabab a 3-2 lead.",
       "categories": [
         "Football",
+        "HP Sports 1",
         "Sports",
         "Al-Ittihad",
         "Black Stars",
@@ -95,6 +109,17 @@ window.GDC_PAPERS = {
         "Thomas Partey"
       ],
       "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Executive influence threatens Parliament's independence — Afenyo-Markin warns",
+      "link": "https://www.graphic.com.gh/news/politics/executive-influence-threatens-parliaments-independence-afenyo-markin-warns.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-17T09:43:30.000Z",
+      "summary": "",
+      "categories": [
+        "Politics"
+      ],
+      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "Former Bachelor Australia star pleads guilty to strangling wife",
@@ -119,19 +144,6 @@ window.GDC_PAPERS = {
         "International",
         "Ukraine",
         "Volodymyr Zelensky"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Trump vetoes Epstein files bill minutes before deadline",
-      "link": "https://www.myjoyonline.com/trump-vetoes-epstein-files-bill-minutes-before-deadline/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T09:28:22.000Z",
-      "summary": "US President Donald Trump has vetoed a bill that would have forced his administration to release more files connected to the late convicted sex offender Jeffrey Epstein.",
-      "categories": [
-        "International",
-        "Epstein files",
-        "Trump"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -295,17 +307,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/bog-says-it-changed-cedi-notes-to-heritage-series-because-of-massive-counterfeit-with-nine-cases-already-in-court.html",
       "source": "Daily Graphic",
       "published": "2026-12-16T17:32:49.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Ghana Standards Authority warns consumers against fake products ahead of Christmas",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-standards-authority-warns-consumers-against-fake-products-ahead-of-christmas.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-16T17:17:40.000Z",
       "summary": "",
       "categories": [
         "General News"
