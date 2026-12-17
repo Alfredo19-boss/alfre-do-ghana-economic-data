@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T20:07:30.984Z",
+  "updated": "2026-12-17T20:17:31.176Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "ECOWAS free movement undermined by border extortion, business fronting – GII",
+      "link": "https://www.myjoyonline.com/ecowas-free-movement-undermined-by-border-extortion-business-fronting-gii/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T20:06:34.000Z",
+      "summary": "The Ghana Integrity Initiative (GII) has raised concerns over alleged extortion and other practices at border posts across West Africa, warning that they are undermining the ECOWAS free…",
+      "categories": [
+        "National",
+        "border extortion",
+        "ECOWAS",
+        "Free movement",
+        "GII"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "First Lady consoles families of Jema gas tanker explosion victims",
       "link": "https://www.myjoyonline.com/first-lady-consoles-families-of-jema-gas-tanker-explosion-victims/",
@@ -128,20 +143,6 @@ window.GDC_PAPERS = {
         "Opinion",
         "Independence",
         "State-owned media"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "NPP’s Kojo Bamba visits Jema explosion victims, donates to affected families",
-      "link": "https://www.myjoyonline.com/npps-kojo-bamba-visits-jema-explosion-victims-donates-to-affected-families/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T18:33:28.000Z",
-      "summary": "The 1st National Vice Chairman of the New Patriotic Party (NPP), Hon. Kojo Bamba, has visited victims of the Jema gas tanker explosion at the Kintampo South District Hospital, donating…",
-      "categories": [
-        "National",
-        "Jema explosion",
-        "Kojo Bamba",
-        "Victims"
       ],
       "site": "https://www.myjoyonline.com/"
     },
