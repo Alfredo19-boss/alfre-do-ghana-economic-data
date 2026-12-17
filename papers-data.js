@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T17:17:31.200Z",
+  "updated": "2026-12-17T17:27:31.570Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,29 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Allow Arms of Government to operate freely – Afenyo-Markin",
+      "link": "https://ghanaiantimes.com.gh/allow-arms-of-government-to-operate-freely-afenyo-markin/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-17T17:23:13.000Z",
+      "summary": "Minority Leader, Alexander Afenyo-Markin, has called for the protection and deepening of the coexistence of the three arms of government without subduing the powers of one another. “We must…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Codetrain Africa develops SpeakGa to promote learning and preservation of Ga language",
+      "link": "https://ghanaiantimes.com.gh/codetrain-africa-develops-speakga-to-promote-learning-and-preservation-of-ga-language/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-17T17:19:22.000Z",
+      "summary": "Ghanaian technology company Codetrain Africa has developed SpeakGa, an artificial intelligence (AI) research and innovation initiative aimed at promoting the learning and preservation of…",
+      "categories": [
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
       "title": "A-Plus signs GH¢1 billion deal with Absa Bank for Gomoa Special Economic Zone",
       "link": "https://ghanaiantimes.com.gh/a-plus-signs-gh%c2%a21-billion-deal-with-absa-bank-for-gomoa-special-economic-zone/",
       "source": "Ghanaian Times",
@@ -31,6 +54,19 @@ window.GDC_PAPERS = {
         "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "FDA cautions consumers against suspiciously cheap products during festive season",
+      "link": "https://www.myjoyonline.com/fda-cautions-consumers-against-suspiciously-cheap-products-during-festive-season/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T17:14:54.000Z",
+      "summary": "The Food and Drugs Authority (FDA) in the Ashanti Region has commemorated the International Day of Food Safety with an inter-school quiz competition, urging residents to exercise caution…",
+      "categories": [
+        "Regional",
+        "cheap products",
+        "Food and Drugs Authority (FDA"
+      ],
+      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Making Ghana A Regional Aviation Hub",
@@ -124,6 +160,24 @@ window.GDC_PAPERS = {
       "site": "https://ghanaiantimes.com.gh/"
     },
     {
+      "title": "Korle Bu dialysis services disrupted by water shortage at Urology and Nephrology Centre",
+      "link": "https://www.myjoyonline.com/korle-bu-dialysis-services-disrupted-by-water-shortage-at-urology-and-nephrology-centre/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T16:51:52.000Z",
+      "summary": "Patients seeking dialysis treatment at the Urology and Nephrology Centre of the Korle Bu Teaching Hospital have been left stranded following a water shortage that has disrupted services at…",
+      "categories": [
+        "Health",
+        "National",
+        "News",
+        "Top Story",
+        "Korle Bu Teaching Hospital",
+        "Nephrology Centre",
+        "Patients",
+        "Water crisis"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Water crisis disrupts dialysis services at Korle Bu Teaching Hospital as patients left waiting for hours",
       "link": "https://www.myjoyonline.com/water-crisis-disrupts-dialysis-services-at-korle-bu-teaching-hospital-as-patients-left-waiting-for-hours/",
       "source": "MyJoyOnline",
@@ -168,20 +222,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Four Points by Sheraton celebrates one year of operations",
-      "link": "https://www.myjoyonline.com/four-points-by-sheraton-celebrates-one-year-of-operations/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T16:40:01.000Z",
-      "summary": "Four Points by Sheraton Accra Airport Hotel has marked its first anniversary with the attainment of significant milestones, renewed ambition and a bold commitment to set new benchmarks for…",
-      "categories": [
-        "Art & Design",
-        "National",
-        "Four Points by Sheraton",
-        "One year anniversary"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Court to rule January 20 in Chairman Wontumi Tano Nimiri illegal mining case",
       "link": "https://www.graphic.com.gh/news/general-news/court-to-rule-january-20-in-chairman-wontumi-tano-nimiri-illegal-mining-case.html",
       "source": "Daily Graphic",
@@ -191,22 +231,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Korle Bu moves to ease ‘no-bed’ crisis with 80 new beds for Emergency and Medical Block",
-      "link": "https://www.myjoyonline.com/korle-bu-moves-to-ease-no-bed-crisis-with-80-new-beds-for-emergency-and-medical-block/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T16:33:57.000Z",
-      "summary": "The Korle Bu Teaching Hospital says it is stepping up efforts to manage its persistent no-bed syndrome, with 80 additional beds acquired for its Accident and Emergency Department and…",
-      "categories": [
-        "Health",
-        "HP News 1",
-        "National",
-        "'no-bed' crisis",
-        "80 new beds",
-        "Korle Bu Teaching Hospital"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "SkyTrain trial: Court adjourns Asamoah's application to vary defence order to December 22",
@@ -293,29 +317,6 @@ window.GDC_PAPERS = {
       "summary": "THREE communities in the Bolgatanga Municipality have benefited from new educational and health infrastructure projects provided by the Municipal Assembly to improve access to quality…",
       "categories": [
         "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Gt. Accra Regional Minister inaugurates Planning C’ttee to promote coordinated urban devt",
-      "link": "https://ghanaiantimes.com.gh/gt-accra-regional-minister-inaugurates-planning-cttee-to-promote-coordinated-urban-devt/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-17T08:49:05.000Z",
-      "summary": "THE Greater Accra Regional Minister, Linda Ocloo, has inaugurated the District Spatial Planning Committee to oversee orderly physical development control and promote coordinated urban…",
-      "categories": [
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "‘Swag Big Do’ tomorrow • As top athletes, administrators vie for top awards",
-      "link": "https://ghanaiantimes.com.gh/swag-big-do-tomorrow-as-top-athletes-administrators-vie-for-top-awards/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-17T08:33:54.000Z",
-      "summary": "GHANA’S sporting heroes are set for tomorrow’s celebration of sports excellence powered by the Sports Writers Association of Ghana (SWAG). The evening, often referred to as the ‘Swag Big…",
-      "categories": [
-        "Hot!",
-        "Sports"
       ],
       "site": "https://ghanaiantimes.com.gh/"
     }
