@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T08:15:53.576Z",
+  "updated": "2026-12-17T08:25:53.928Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,89 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Rooney wants Fernandes, Rashford out of Man Utd",
+      "link": "https://ghanaiantimes.com.gh/rooney-wants-fernandes-rashford-out-of-man-utd/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-17T08:23:49.000Z",
+      "summary": "WAYNE Rooney said Bruno Fernandes, Marcus Rashford, Harry Maguire and Luke Shaw should not be at relegation-threatened Manchester United as he labelled the club’s underperforming players as…",
+      "categories": [
+        "Foriegn"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Messi claims 3rd MLS MVP award",
+      "link": "https://ghanaiantimes.com.gh/messi-claims-3rd-mls-mvp-award/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-17T08:21:23.000Z",
+      "summary": "INTER Miami’s Lionel Messi claimed Major League Soccer’s MVP prize on Tuesday, becoming the first player to win the award three times after taking the title for the third season in a row…",
+      "categories": [
+        "Foriegn"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Diallo outlines demands ahead of FIFA presidential election",
+      "link": "https://ghanaiantimes.com.gh/diallo-outlines-demands-ahead-of-fifa-presidential-election/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-17T08:19:13.000Z",
+      "summary": "FRANCE’S Philippe Diallo, who will challenge Gianni Infantino for the FIFA presidency next year, has written to the world football body outlining a series of demands for the election, a…",
+      "categories": [
+        "Foriegn"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "After 23 years of postponements, Bawumia urges ECOWAS to drop elusive ECO for digital payment system",
+      "link": "https://www.myjoyonline.com/after-23-years-of-postponements-bawumia-urges-ecowas-to-drop-elusive-eco-for-digital-payment-system-2/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T08:17:27.000Z",
+      "summary": "After more than two decades of missed deadlines, Dr Mahamudu Bawumia says it is time for ECOWAS to abandon the pursuit of a single regional currency, the ECO. The 2028 NPP flagbearer made…",
+      "categories": [
+        "Economy",
+        "Bawumia",
+        "ECO",
+        "ECOWAS"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Newcastle plan new stadium to replace St James’ Park",
+      "link": "https://ghanaiantimes.com.gh/newcastle-plan-new-stadium-to-replace-st-james-park/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-17T08:17:12.000Z",
+      "summary": "Newcastle have announced plans to build a new stadium to replace St James’ Park. The club’s board have approved the idea to explore a development in the proposed St James’ Quarter, land…",
+      "categories": [
+        "Foriegn"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Commonwealth Games add 5 more sports to 2030 programme",
+      "link": "https://ghanaiantimes.com.gh/commonwealth-games-add-5-more-sports-to-2030-programme/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-17T08:16:01.000Z",
+      "summary": "Commonwealth Sport has added archery, badminton, shooting, squash and wrestling to the programme for the 2030 Centenary Games ‌in Ahmedabad, taking the number of confirmed sports to 13. The…",
+      "categories": [
+        "Foriegn"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Mahama plans cargo facility at Bolgatanga Airport to support agricultural trade",
+      "link": "https://www.myjoyonline.com/mahama-plans-cargo-facility-at-bolgatanga-airport-to-support-agricultural-trade/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T08:15:26.000Z",
+      "summary": "President John Mahama says plans are underway to add a cargo facility to the new Bolgatanga Airport to support the transportation of agricultural produce from the Upper East Region to…",
+      "categories": [
+        "Politics",
+        "agricultural trade",
+        "Bolgatanga airport",
+        "Mahama"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Wilder reluctant to retire after crushing defeat",
       "link": "https://ghanaiantimes.com.gh/wilder-reluctant-to-retire-after-crushing-defeat/",
       "source": "Ghanaian Times",
@@ -30,6 +113,20 @@ window.GDC_PAPERS = {
         "Foriegn"
       ],
       "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "BoG Governor addresses Heritage Series concerns and outlines corrective measures",
+      "link": "https://www.myjoyonline.com/bog-governor-addresses-heritage-series-concerns-and-outlines-corrective-measures/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T08:13:19.000Z",
+      "summary": "The Governor of the Bank of Ghana (BoG), Dr Johnson Pandit Asiama, has addressed concerns surrounding the Heritage Series during his parliamentary engagement. He explained the circumstances…",
+      "categories": [
+        "Banking and Finance",
+        "News",
+        "BoG",
+        "Johnson Pandit Asiama"
+      ],
+      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "MTN Ghana CEO visits Shiashie Data Centre to assess network resilience",
@@ -60,56 +157,13 @@ window.GDC_PAPERS = {
       "published": "2026-12-17T08:10:59.000Z",
       "summary": "The National Democratic Congress (NDC) says it will establish about 36 voting centres at the Accra Sports Stadium to facilitate voting by more than 9,000 delegates in its national executive…",
       "categories": [
+        "HP News 3",
         "Politics",
         "delegates",
         "NDC",
         "Voting centres"
       ],
       "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "National Theatre holds maiden “Echoes of Heritage Under the Open Skies”",
-      "link": "https://ghanaiantimes.com.gh/national-theatre-holds-maiden-echoes-of-heritage-under-the-open-skies/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-17T08:09:27.000Z",
-      "summary": "THE National Theatre has successfully organised the maiden edition of “Echoes of Heritage Under the Open Skies” in Accra, with a performance by the National Symphony Orchestra. Dubbed…",
-      "categories": [
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Govt to prioritise technical expertise of AESL",
-      "link": "https://ghanaiantimes.com.gh/govt-to-prioritise-technical-expertise-of-aesl/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-17T08:08:16.000Z",
-      "summary": "THE Minister of Works, Housing and Water Resources, Mr Ahmed Ibrahim, has pledged to prioritise the technical expertise of the Architectural and Engineering Services Limited (AESL) in…",
-      "categories": [
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "State agencies test disaster response readiness at Tema Port",
-      "link": "https://ghanaiantimes.com.gh/state-agencies-test-disaster-response-readiness-at-tema-port/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-17T08:06:02.000Z",
-      "summary": "STATE agencies responsible for national security, emergency response and port operations have tested their preparedness to manage major disasters at critical national infrastructure during…",
-      "categories": [
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Replace ‘Year of Return’ campaign with ‘Decade of Repatriation’ • To encourage diasporans to settle — Prof. Obenfo Kambon",
-      "link": "https://ghanaiantimes.com.gh/replace-year-of-return-campaign-with-decade-of-repatriation-to-encourage-diasporans-to-settle-prof-obenfo-kambon/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-17T08:04:51.000Z",
-      "summary": "A professor at the University of Ghana’s Institute of African Studies, Obenfo Obadele Bakari Kambon, has said Ghana needs to replace its Year of Return campaign with a Decade of…",
-      "categories": [
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
     },
     {
       "title": "Don’t Leave Our Young People on the Sidelines: Why Ghana needs its global generation",
@@ -141,17 +195,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Teshie District ECG targets model status by 2028",
-      "link": "https://ghanaiantimes.com.gh/teshie-district-ecg-targets-model-status-by-2028/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-17T08:02:24.000Z",
-      "summary": "THE Teshie District of the Electricity Company of Ghana (ECG) is targeting model district status by 2028, following its consistent ranking among the company’s top three districts in revenue…",
-      "categories": [
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
       "title": "‘Why settle when Ghana could win arbitration?’ – Amin Adam challenges Tullow deal",
       "link": "https://www.myjoyonline.com/why-settle-when-ghana-could-win-arbitration-amin-adam-challenges-tullow-deal/",
       "source": "MyJoyOnline",
@@ -177,48 +220,6 @@ window.GDC_PAPERS = {
         "HP News 10",
         "Nigeria",
         "Power Outage"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Security, functionality and national heritage inform Ghana’s new banknote designs – BoG Governor",
-      "link": "https://www.myjoyonline.com/security-functionality-and-national-heritage-inform-ghanas-new-banknote-designs/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T07:47:23.000Z",
-      "summary": "The Governor of the Bank of Ghana (BoG), Dr. Johnson Asiama has said Ghana’s Heritage Series banknotes bring together currency security, practical functionality and the recognition of…",
-      "categories": [
-        "News"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "We Are Still Ghanaians: Why opening our doors to the diaspora just makes sense",
-      "link": "https://www.myjoyonline.com/we-are-still-ghanaians-why-opening-our-doors-to-the-diaspora-just-makes-sense/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T07:41:03.000Z",
-      "summary": "For anyone who has ever packed a suitcase, hugged their family goodbye at Kotoka, and moved abroad to build a life, this week felt personal.",
-      "categories": [
-        "Opinion",
-        "Diaspora",
-        "Diplomacy",
-        "Former Chairman",
-        "NPP",
-        "NPP – Milton Keynes",
-        "Richmond Mensah"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Amin Adam warns Ghana risks losing Tullow payments under proposed settlement",
-      "link": "https://www.myjoyonline.com/amin-adam-warns-ghana-risks-losing-tullow-payments-under-proposed-settlement/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T07:30:00.000Z",
-      "summary": "The Ranking Member on Parliament’s Finance Committee, Dr Mohammed Amin Adam, has warned that Ghana could struggle to recover payments due under a proposed settlement with Tullow Oil because…",
-      "categories": [
-        "National",
-        "Amin Adam",
-        "Ghana",
-        "Tullow"
       ],
       "site": "https://www.myjoyonline.com/"
     },

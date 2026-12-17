@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-17T08:15:22.891Z",
+  "updated": "2026-12-17T08:25:22.977Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -16,17 +16,52 @@ window.GDC_NEWS = {
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (not an RSS/Atom feed)",
     "The High Street Journal: 10/10 stories",
-    "Ghana Business News: 2/10 stories",
+    "Ghana Business News: 3/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "BOG HEARING: Order in the Room Is Order in the Record",
+      "link": "https://thehighstreetjournal.com/bog-hearing-order-in-the-room-is-order-in-the-record/",
+      "source": "The High Street Journal",
+      "published": "2026-12-17T08:19:24.000Z",
+      "summary": "Parliamentary accountability depends not only on the questions asked and answers given, but also on an orderly hearing that allows the public to follow proceedings."
+    },
+    {
+      "title": "Over half of loans to agriculture, forestry and fishing sectors non-performing – BoG",
+      "link": "https://www.ghanabusinessnews.com/2026/12/17/over-half-of-loans-to-agriculture-forestry-and-fishing-sectors-non-performing-bog/",
+      "source": "Ghana Business News",
+      "published": "2026-12-17T08:17:54.000Z",
+      "summary": "More than half of loans extended by Ghanaian banks to the agriculture, forestry and fishing sectors have become non-performing, raising concerns about credit risks and the sustainability of…"
+    },
+    {
+      "title": "After 23 years of postponements, Bawumia urges ECOWAS to drop elusive ECO for digital payment system",
+      "link": "https://www.myjoyonline.com/after-23-years-of-postponements-bawumia-urges-ecowas-to-drop-elusive-eco-for-digital-payment-system-2/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T08:17:27.000Z",
+      "summary": "After more than two decades of missed deadlines, Dr Mahamudu Bawumia says it is time for ECOWAS to abandon the pursuit of a single regional currency, the ECO. The 2028 NPP flagbearer made…"
+    },
+    {
+      "title": "BoG Governor addresses Heritage Series concerns and outlines corrective measures",
+      "link": "https://www.myjoyonline.com/bog-governor-addresses-heritage-series-concerns-and-outlines-corrective-measures/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T08:13:19.000Z",
+      "summary": "The Governor of the Bank of Ghana (BoG), Dr Johnson Pandit Asiama, has addressed concerns surrounding the Heritage Series during his parliamentary engagement. He explained the circumstances…"
+    },
     {
       "title": "AG Charges LPG Leader Kofi Akpaloo Over Gh¢3.1 Million COCOBOD Road Contract",
       "link": "https://thehighstreetjournal.com/ag-charges-lpg-leader-kofi-akpaloo-over-gh%c2%a23-1-million-cocobod-road-contract/",
       "source": "The High Street Journal",
       "published": "2026-12-17T07:59:33.000Z",
       "summary": "The case, which forms part of investigations under the Operation Recover All Loots (ORAL) initiative, is expected to be known as the “Apaloo COCOBOD Road Contract Case"
+    },
+    {
+      "title": "Security, functionality and national heritage inform Ghana’s new banknote designs – BoG Governor",
+      "link": "https://www.myjoyonline.com/security-functionality-and-national-heritage-inform-ghanas-new-banknote-designs/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T07:47:23.000Z",
+      "summary": "The Governor of the Bank of Ghana (BoG), Dr. Johnson Asiama has said Ghana’s Heritage Series banknotes bring together currency security, practical functionality and the recognition of…"
     },
     {
       "title": "Lower Volta dredgers seek government support to create 7,000 jobs, tackle galamsey",
@@ -1035,41 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-14T01:22:08.000Z",
       "summary": "Credit conditions in the banking sector improved in October 2026 relative to the previous year, supported by improved macroeconomic conditions. According to the Bank of Ghana, the expansion…"
-    },
-    {
-      "title": "Money supply grows 20% in 10 months of 2026",
-      "link": "https://www.myjoyonline.com/money-supply-grows-20-in-10-months-of-2026/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T01:06:58.000Z",
-      "summary": "The annual growth in broad money supply (M2+) increased to 20.5% in October 2026 from 8.2% in October 2025. This signalled more money in circulation. According to the November 2026 Monetary…"
-    },
-    {
-      "title": "Local rubber processors cannot absorb all domestic production – Traders Association",
-      "link": "https://www.myjoyonline.com/local-rubber-processors-cannot-absorb-all-domestic-production-traders-association/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-13T23:54:00.000Z",
-      "summary": "General Secretary of the Traders Association, Solomon Donkor, has challenged claims that local rubber processors have the capacity to absorb all domestic rubber production, citing financial…"
-    },
-    {
-      "title": "Eurobond repayments of US$590m, US$580m due on January 2 and July 2, 2027",
-      "link": "https://www.myjoyonline.com/eurobond-repayments-of-us590m-us580m-due-on-january-2-and-july-2-2027/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-13T23:51:09.000Z",
-      "summary": "Eurobond repayments of US$590 million and US$580 million are due on January 2, 2027, and July 2, 2027, respectively. According to the Bank of Ghana, the government intends to pre-finance…"
-    },
-    {
-      "title": "T-bills: Government fails to meet target again; yields on 91-day and one-year bills surge",
-      "link": "https://www.myjoyonline.com/t-bills-government-fails-to-meet-target-again-yields-on-91-day-and-one-year-bills-surge/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-13T23:22:26.000Z",
-      "summary": "The government failed to meet its treasury bills target again as investor interest continued to fall short of expectations. According to the latest Bank of Ghana auction results, the…"
-    },
-    {
-      "title": "Traders challenge basis for rubber export ban, push for quota system",
-      "link": "https://www.myjoyonline.com/traders-challenge-basis-for-rubber-export-ban-push-for-quota-system/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-13T22:50:00.000Z",
-      "summary": "The Traders Association has challenged the government's decision to ban rubber exports, questioning the data used to justify the policy and calling for a quota system instead."
     }
   ]
 };
