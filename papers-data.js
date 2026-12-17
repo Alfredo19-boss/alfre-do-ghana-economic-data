@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T09:44:06.001Z",
+  "updated": "2026-12-17T09:54:06.125Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,95 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Eight teams set for 2026 Denkyiraman Gideon Mensah Cup in Dunkwa",
+      "link": "https://www.myjoyonline.com/eight-teams-set-for-2026-denkyiraman-gideon-mensah-cup-in-dunkwa/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T09:51:30.000Z",
+      "summary": "The competition is aimed at promoting grassroots football and creating opportunities for young players to showcase their talents.",
+      "categories": [
+        "Football",
+        "Sports",
+        "2026 Denkyiraman",
+        "Dunkwa",
+        "Gideon Mensah",
+        "Nana Ama Agyemang"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "South Africa criticises Nigeria and Kenya over silence at G20 exclusion",
+      "link": "https://www.myjoyonline.com/south-africa-criticises-nigeria-and-kenya-over-silence-at-g20-exclusion/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T09:51:04.000Z",
+      "summary": "South Africa's Foreign Minister Ronald Lamola has criticised Nigeria and Kenya for failing to speak out against his country's exclusion from the G20 summit hosted by the United States…",
+      "categories": [
+        "Africa",
+        "G20",
+        "Kenya",
+        "Nigeria",
+        "South Africa"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Government launches framework to regulate digital presence of public institutions",
+      "link": "https://www.myjoyonline.com/government-launches-framework-to-regulate-digital-presence-of-public-institutions/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T09:48:45.000Z",
+      "summary": "The government has launched a Digital Presence Governance Framework to establish common standards for the management, security and accountability of official websites and social media…",
+      "categories": [
+        "HP News 4",
+        "National",
+        "Digital Presence Governance Framework",
+        "Public institutions"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Former fighter pilot extradited from Australia to face charges in US",
+      "link": "https://www.myjoyonline.com/former-fighter-pilot-extradited-from-australia-to-face-charges-in-us/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T09:46:57.000Z",
+      "summary": "A former US Marine has been extradited from Australia to the US, his wife says, over allegations he illegally trained Chinese fighter pilots.",
+      "categories": [
+        "International",
+        "Australia",
+        "fighter pilot",
+        "US"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Partey breaks Al-Shabab goal duck with stunning strike against Neom",
+      "link": "https://www.myjoyonline.com/partey-breaks-al-shabab-goal-duck-with-stunning-strike-against-neom/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T09:46:28.000Z",
+      "summary": "The former Arsenal midfielder came off the bench before producing a crucial moment in the closing stages, scoring in the 85th minute to give Al-Shabab a 3-2 lead.",
+      "categories": [
+        "Football",
+        "Sports",
+        "Al-Ittihad",
+        "Black Stars",
+        "Haruna Mubarak",
+        "Neom",
+        "Thomas Partey"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Former Bachelor Australia star pleads guilty to strangling wife",
+      "link": "https://www.myjoyonline.com/former-bachelor-australia-star-pleads-guilty-to-strangling-wife/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T09:42:25.000Z",
+      "summary": "Former Bachelor Australia star and fitness coach Sam Wood has pleaded guilty to assaulting and strangling his wife during a family holiday in October.",
+      "categories": [
+        "International",
+        "Australia",
+        "Sam Wood"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Trump remark that Ukraine doesn’t want peace deal ‘nonsense’, Zelensky says",
       "link": "https://www.myjoyonline.com/trump-remark-that-ukraine-doesnt-want-peace-deal-nonsense-zelensky-says/",
@@ -69,48 +158,6 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "10 feared dead after cattle truck plunges into valley on Oterkpolu–Odumase road",
-      "link": "https://www.myjoyonline.com/10-feared-dead-after-cattle-truck-plunges-into-valley-on-oterkpolu-odumase-road/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T09:19:21.000Z",
-      "summary": "About 10 people are feared dead after a Rhino truck transporting cattle and passengers from Akateng plunged into a valley along the Oterkpolu–Odumase road in the Lower Manya Krobo…",
-      "categories": [
-        "Regional",
-        "Cattle truck",
-        "Odumase road",
-        "Oterkpolu"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "The Price of Telling the Truth: Ghana cannot fight corruption while abandoning those who expose it",
-      "link": "https://www.myjoyonline.com/the-price-of-telling-the-truth-ghana-cannot-fight-corruption-while-abandoning-those-who-expose-it/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T09:03:12.000Z",
-      "summary": "Corruption robs nations and their citizens of opportunities, resources and the development they rightfully deserve. It undermines public trust, weakens institutions and perpetuates…",
-      "categories": [
-        "Features",
-        "News",
-        "Corruption",
-        "Fight against corruption"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Electroland appoints Fancy Gadam as brand influencer for Northern Region",
-      "link": "https://www.myjoyonline.com/electroland-appoints-fancy-gadam-as-brand-influencer-for-northern-region/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T08:58:31.000Z",
-      "summary": "Electroland Ghana Limited (EGL) has unveiled Tamale-based musician Fancy Gadam as its official brand influencer for the Northern Region, in a move to strengthen its engagement with…",
-      "categories": [
-        "Events",
-        "Brand Influencer",
-        "Electroland",
-        "Fancy Gadam"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Bolgatanga communities get education, health facilities",
       "link": "https://ghanaiantimes.com.gh/bolgatanga-communities-get-education-health-facilities/",
       "source": "Ghanaian Times",
@@ -131,33 +178,6 @@ window.GDC_PAPERS = {
         "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Nii Ayitey Anumle Oyanka urges President to intervene over Energy Ministry’s alleged handling of oil fields proposal",
-      "link": "https://www.myjoyonline.com/nii-ayitey-anumle-oyanka-urges-president-to-intervene-over-energy-ministrys-alleged-handling-of-oil-fields-proposal/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T08:37:46.000Z",
-      "summary": "The Chief of Oblieman Traditional Area in the Ga West, HRM Nii Ayitey Anumle Oyanka I has called on President John Dramani Mahama to intervene in what he describes as administrative…",
-      "categories": [
-        "Regional",
-        "Energy Ministry",
-        "Nii Ayitey Anumle Oyanka",
-        "Oil and Gas"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Todays Front pages: Thursday, December 17, 2026",
-      "link": "https://www.myjoyonline.com/todays-front-pages-thursday-december-17-2026/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T08:35:33.000Z",
-      "summary": "Myjoyonline.com brings you the front pages of the various newspapers across the country.",
-      "categories": [
-        "In Focus",
-        "National",
-        "Newspaper Front pages"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "‘Swag Big Do’ tomorrow • As top athletes, administrators vie for top awards",
@@ -181,22 +201,6 @@ window.GDC_PAPERS = {
         "Foriegn"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Dag Heward-Mills’ Lighthouse Chapel asks court for the third time to jail Manasseh",
-      "link": "https://www.myjoyonline.com/dag-heward-mills-lighthouse-chapel-asks-court-for-the-third-time-to-jail-manasseh/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T08:22:00.000Z",
-      "summary": "Bishop Dag Heward-Mills’ church, Lighthouse Chapel International (LCI), is for the third time asking the High Court to jail Manasseh Azure Awuni for contempt. The latest suit arises from an…",
-      "categories": [
-        "HP News 8",
-        "National",
-        "court",
-        "Dag Heward-Mills",
-        "Jail",
-        "Manasseh"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Messi claims 3rd MLS MVP award",
