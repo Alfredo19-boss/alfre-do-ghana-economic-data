@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T01:23:37.599Z",
+  "updated": "2026-12-17T04:35:25.624Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,33 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Newcastle United announce plan to build new stadium",
+      "link": "https://www.myjoyonline.com/newcastle-united-announce-plan-to-build-new-stadium/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T02:16:00.000Z",
+      "summary": "Newcastle United have announced that building a new stadium is the club's \"preferred direction\" for the future.",
+      "categories": [
+        "Football",
+        "New stadium",
+        "Newcastle United"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Fifa to revamp Peace Prize after Trump controversy",
+      "link": "https://www.myjoyonline.com/fifa-to-revamp-peace-prize-after-trump-controversy/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T02:05:00.000Z",
+      "summary": "The FIFA Peace Prize will not be awarded this year, and it is to be reimagined after being controversially given to US President Donald Trump 12 months ago.",
+      "categories": [
+        "Football",
+        "Donald Trump",
+        "FIFA",
+        "Peace Prize"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Project Vacancy: Inside the alleged GTA car theft network that sent stolen luxury vehicles toward Ghana and Togo",
       "link": "https://www.myjoyonline.com/project-vacancy-inside-the-alleged-gta-car-theft-network-that-sent-stolen-luxury-vehicles-toward-ghana-and-togo/",
@@ -97,33 +124,6 @@ window.GDC_PAPERS = {
         "Amputee",
         "Champion",
         "Sports"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Project Domino: How an alleged $9.3 million government subsidy fraud scheme led to 12 criminal charges",
-      "link": "https://www.myjoyonline.com/project-domino-how-an-alleged-9-3-million-government-subsidy-fraud-scheme-led-to-12-criminal-charges/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T00:11:39.000Z",
-      "summary": "A major criminal investigation into the alleged fraudulent exploitation of Canada’s emergency pandemic support programme has resulted in criminal charges against 12 individuals, following…",
-      "categories": [
-        "International",
-        "Canada",
-        "Fraud"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Galamsey allegations: Yammin threatens to sue his own government",
-      "link": "https://www.myjoyonline.com/galamsey-allegations-yammin-threatens-to-sue-his-own-government/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T00:11:00.000Z",
-      "summary": "NDC National Organiser aspirant Joseph Yammin has threatened to sue his own government over its failure to investigate allegations linking him to illegal mining, popularly known as galamsey.",
-      "categories": [
-        "Politics",
-        "Galamsey",
-        "Joseph Yammin",
-        "NDC National Organiser"
       ],
       "site": "https://www.myjoyonline.com/"
     },
