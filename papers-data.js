@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-16T23:43:36.077Z",
+  "updated": "2026-12-16T23:53:35.742Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,49 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "NDC government contracted over $600m in eight days despite no-new-loans pledge – Gideon Boako",
+      "link": "https://www.myjoyonline.com/ndc-government-contracted-over-600m-in-eight-days-despite-no-new-loans-pledge-gideon-boako/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T23:49:50.000Z",
+      "summary": "The Member of Parliament for Tano North, Dr Gideon Boako, has questioned the government’s borrowing commitments after alleging that it entered into more than US$600 million in external…",
+      "categories": [
+        "National",
+        "Politics",
+        "financing agreements",
+        "Gideon Boako"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "A-Plus announces GH¢1 billion Absa financing agreement for Gomoa Special Economic Zone",
+      "link": "https://www.myjoyonline.com/a-plus-announces-gh%c2%a21-billion-absa-financing-agreement-for-gomoa-special-economic-zone/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T23:41:43.000Z",
+      "summary": "Member of Parliament for Gomoa Central, Kwame Asare Obeng, popularly known as A-Plus, says he has secured a GH¢1 billion financing agreement with Absa Bank to support infrastructure…",
+      "categories": [
+        "Investments",
+        "Regional",
+        "A Plus",
+        "Absa",
+        "Gomoa special economic zone"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "US states sue OpenAI, Anthropic and Google to stop ‘ultrahazardous’ AI",
+      "link": "https://www.myjoyonline.com/us-states-sue-openai-anthropic-and-google-to-stop-ultrahazardous-ai-2/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T23:38:00.000Z",
+      "summary": "Four US states have filed a joint federal complaint seeking to block major firms from developing what they call \"ultrahazardous\" AI, which could hurt humans.",
+      "categories": [
+        "Technology",
+        "Anthropic",
+        "Google",
+        "OpenAI"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Meta launches changes for teens in US following $18bn settlement",
       "link": "https://www.myjoyonline.com/meta-launches-changes-for-teens-in-us-following-18bn-settlement/",
@@ -83,44 +126,6 @@ window.GDC_PAPERS = {
         "Politics",
         "Angry NDC supporters",
         "Joseph Yammin"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Mahama will have no choice but to sack appointees who neglect grassroots – Yammin",
-      "link": "https://www.myjoyonline.com/mahama-will-have-no-choice-but-to-sack-appointees-who-neglect-grassroots-yammin/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T22:19:00.000Z",
-      "summary": "NDC National Organiser aspirant Joseph Yammin has warned that President John Mahama will have no choice but to sack government appointees whose conduct threatens the party’s chances of…",
-      "categories": [
-        "Politics",
-        "Top Story",
-        "Joseph Yammin",
-        "President John Mahama"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Police arrest suspected arms trafficker, recover AK47 and G3 rifles",
-      "link": "https://www.myjoyonline.com/police-arrest-suspected-arms-trafficker-recover-ak47-and-g3-rifles/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T21:54:15.000Z",
-      "summary": "The Special Operations Assistant to the Inspector-General of Police (SOA) has arrested Sumarni Issahaku, an alleged arms trafficker and recovered two assault rifles during an…",
-      "categories": [
-        "Crime",
-        "arms trafficker"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Over 200 nabbed by Western Central Regional Command ahead of Yuletide",
-      "link": "https://www.myjoyonline.com/over-200-nabbed-by-western-central-regional-command-ahead-of-yuletide/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T21:42:00.000Z",
-      "summary": "A total of 250 suspects, comprising males and females aged 18 to 52, have been nabbed by the Western Central Regional Police Command in an intelligence-led swoop ahead of Yuletide.",
-      "categories": [
-        "Crime",
-        "Western Central Regional Command"
       ],
       "site": "https://www.myjoyonline.com/"
     },

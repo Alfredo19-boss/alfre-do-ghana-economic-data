@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-16T23:43:33.357Z",
+  "updated": "2026-12-16T23:53:33.157Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "A-Plus announces GH¢1 billion Absa financing agreement for Gomoa Special Economic Zone",
+      "link": "https://www.myjoyonline.com/a-plus-announces-gh%c2%a21-billion-absa-financing-agreement-for-gomoa-special-economic-zone/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T23:41:43.000Z",
+      "summary": "Member of Parliament for Gomoa Central, Kwame Asare Obeng, popularly known as A-Plus, says he has secured a GH¢1 billion financing agreement with Absa Bank to support infrastructure…"
+    },
     {
       "title": "Meta launches changes for teens in US following $18bn settlement",
       "link": "https://www.myjoyonline.com/meta-launches-changes-for-teens-in-us-following-18bn-settlement/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-13T13:00:55.000Z",
       "summary": "Persistent network disruptions, mobile money fraud and connectivity gaps raise concerns about the telecommunications sector’s readiness for 5G expansion."
-    },
-    {
-      "title": "Tema Needs a 5th Berth as Its Attractiveness Triggers Surge in Cargo and Congestion- Mahama",
-      "link": "https://thehighstreetjournal.com/tema-needs-a-5th-berth-as-its-attractiveness-triggers-surge-in-cargo-and-congestion-mahama/",
-      "source": "The High Street Journal",
-      "published": "2026-12-13T12:00:45.000Z",
-      "summary": "Ghana will build a fifth deep-water berth at Tema Port and a Paga container terminal to ease cargo congestion and speed Burkina Faso transit."
     }
   ]
 };
