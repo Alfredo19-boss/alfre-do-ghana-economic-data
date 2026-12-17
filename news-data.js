@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-17T12:38:35.421Z",
+  "updated": "2026-12-17T12:48:35.567Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -15,12 +15,19 @@ window.GDC_NEWS = {
   "log": [
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (not an RSS/Atom feed)",
-    "The High Street Journal: failed (HTTP 403)",
+    "The High Street Journal: 10/10 stories",
     "Ghana Business News: 3/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "African Banks Raise Lending Rates Faster Than Deposit Rates, IMF Says",
+      "link": "https://thehighstreetjournal.com/african-banks-raise-lending-rates-faster/",
+      "source": "The High Street Journal",
+      "published": "2026-12-17T12:38:00.000Z",
+      "summary": "Lenders pass on 95% of central bank rate increases to borrowers, compared with 25% for depositors, highlighting weak banking competition across the region"
+    },
     {
       "title": "Artisans on TikTok vs. ‘Broke’ Professionals: Outdated Ethical Codes Threatening Certified Experts",
       "link": "https://thehighstreetjournal.com/artisans-on-tiktok-vs-broke-professionals-outdated-ethical-codes-threatening-certified-experts/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-14T04:42:00.000Z",
       "summary": "Businessman and Chairman of Engineers and Planners (E&P), Ibrahim Mahama, has unveiled an ambitious vision to transform the Damang Gold Mine into one of the most valuable mining assets in…"
-    },
-    {
-      "title": "Rubber export ban: 3 prospective investors pull out – CONRAG",
-      "link": "https://www.myjoyonline.com/rubber-export-ban-3-prospective-investors-pull-out-conrag/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T04:33:00.000Z",
-      "summary": "General Secretary of the Coalition, Mikiel Nyarku, warned that the policy risks undermining the growth of an industry that had become increasingly attractive to investors from other sectors…"
     }
   ]
 };

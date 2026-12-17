@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T12:39:07.835Z",
+  "updated": "2026-12-17T12:49:06.261Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,34 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "West African journalists, researchers call for stronger collaboration to bring science to the public",
+      "link": "https://www.myjoyonline.com/west-african-journalists-researchers-call-for-stronger-collaboration-to-bring-science-to-the-public/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T12:45:36.000Z",
+      "summary": "Researchers and journalists from across West Africa have called for stronger collaboration between universities and media organisations to improve public access to scientific research and…",
+      "categories": [
+        "National",
+        "Danida Fellowship Centre",
+        "Journalists",
+        "Researchers"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Philippine Vice President Sara Duterte is impeached and barred from running for president",
+      "link": "https://www.myjoyonline.com/philippine-vice-president-sara-duterte-is-impeached-and-barred-from-running-for-president/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T12:42:57.000Z",
+      "summary": "Philippine Vice President Sara Duterte was impeached and removed from office in a Senate vote on Thursday, dealing a double blow to her future presidential ambitions as well as her family’s…",
+      "categories": [
+        "International",
+        "Impeached",
+        "Philippine Vice President",
+        "Sara Duterte"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Women benefit more from marriage than men – Alex King Nartey",
       "link": "https://www.myjoyonline.com/women-benefit-more-from-marriage-than-men-alex-king-nartey/",
@@ -79,6 +107,21 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "Take Bawumia’s advice and prioritise PAPSS over ECO – Amin Adam urges ECOWAS",
+      "link": "https://www.myjoyonline.com/take-bawumias-advice-and-prioritise-papss-over-eco-amin-adam-urges-ecowas/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T12:22:00.000Z",
+      "summary": "Former Finance Minister and Ranking Member of Parliament’s Finance Committee, Dr Mohammed Amin Adam, has urged the Economic Community of West African States (ECOWAS) to prioritise the…",
+      "categories": [
+        "National",
+        "Amin Adam",
+        "ECO",
+        "ECOWAS",
+        "PAPSS"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Affordability of spectacles threatens learning opportunities for Ghanaian children – New study",
       "link": "https://www.myjoyonline.com/affordability-of-spectacles-threatens-learning-opportunities-for-ghanaian-children-new-study/",
       "source": "MyJoyOnline",
@@ -106,35 +149,6 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "‘Hopefully all the bouts deliver’ – Sharaf Mahama on expectations for The Showdown II",
-      "link": "https://www.myjoyonline.com/hopefully-all-the-bouts-deliver-sharaf-mahama-on-expectations-for-the-showdown-ii/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T12:05:23.000Z",
-      "summary": "Dubbed 'The Showdown II', the boxing event is headlined by heavyweight contenders Jarrell \"Big Baby\" Miller and Tony Yoka at the State House Forecourt.",
-      "categories": [
-        "Boxing",
-        "National",
-        "Legacy Rise Sports",
-        "Matchroom Boxing",
-        "Sharaf Mahama",
-        "The Showdown II"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Zimbabwe brings home remains of 12 ancestors from UK",
-      "link": "https://www.myjoyonline.com/zimbabwe-brings-home-remains-of-12-ancestors-from-uk-2/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T11:53:40.000Z",
-      "summary": "Zimbabwe has recovered the human remains of 12 of its ancestors from the UK, but authorities say they have yet to establish their identities or where they came from.",
-      "categories": [
-        "Africa",
-        "UK",
-        "Zimbabwe"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Businessman Hoahi remanded over alleged false, abusive publications against Agradaa",
       "link": "https://www.graphic.com.gh/news/general-news/businessman-hoahi-remanded-over-alleged-false-abusive-publications-against-agradaa.html",
       "source": "Daily Graphic",
@@ -144,19 +158,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Seven missing after fire breaks out on tanker off Djibouti’s coast",
-      "link": "https://www.myjoyonline.com/seven-missing-after-fire-breaks-out-on-tanker-off-djiboutis-coast/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T11:48:15.000Z",
-      "summary": "Seven people are missing and 19 others have been rescued after a fire broke out on board a Saudi-linked tanker off Djibouti, its finance minister says.",
-      "categories": [
-        "News",
-        "Djibouti",
-        "Seven"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Meet Staff Sergeant Charles IX: The white ram in Ghana Army's 2 Infantry Battalion",
