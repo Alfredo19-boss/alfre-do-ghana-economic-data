@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T11:39:06.199Z",
+  "updated": "2026-12-17T11:49:06.862Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,49 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "TikTok fined €1.9bn and told to stop ‘addictive features’",
+      "link": "https://www.myjoyonline.com/tiktok-fined-e1-9bn-and-told-to-stop-addictive-features/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T11:44:00.000Z",
+      "summary": "TikTok has been fined €1.91bn (£1.6bn) and told to remove \"addictive features\" such as infinite scroll on its platform in the European Union (EU).",
+      "categories": [
+        "News",
+        "addictive features",
+        "TikTok"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
+      "link": "https://www.myjoyonline.com/vulnerable-girls-groomed-by-russia-to-poison-soldiers-in-ukraine/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T11:41:08.000Z",
+      "summary": "When a Ukrainian soldier named Serhiy was found strangled in a rented flat earlier this year, the murder inquiry led investigators to uncover a macabre campaign involving Russian secret…",
+      "categories": [
+        "International",
+        "Girls",
+        "Russia",
+        "Soldiers",
+        "Ukraine"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "‘Manasseh made no prejudicial statement’ – Samson Anyenini challenges Lighthouse Chapel’s contempt claims",
+      "link": "https://www.myjoyonline.com/manasseh-made-no-prejudicial-statement-samson-anyenini-challenges-lighthouse-chapels-contempt-claims/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T11:37:08.000Z",
+      "summary": "Lawyer for investigative journalist Manasseh Azure Awuni, Samson Lardy Anyenini, has challenged the basis of Lighthouse Chapel International’s latest application to have his client…",
+      "categories": [
+        "National",
+        "Top Story",
+        "contempt claims",
+        "cross examination",
+        "Lighthouse Chapel"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Manasseh Azure’s lawyer challenges Lighthouse Chapel’s contempt claims ahead of cross-examination",
       "link": "https://www.myjoyonline.com/manasseh-azures-lawyer-challenges-lighthouse-chapels-contempt-claims-ahead-of-cross-examination/",
@@ -56,6 +99,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-17T11:27:16.000Z",
       "summary": "The General Jurisdiction Division of the Accra High Court has ordered the Crusade Director of Lighthouse Chapel International, Bishop Marcel Aboagye, to appear in court on January 13 for…",
       "categories": [
+        "HP News 1",
         "National",
         "Contempt case",
         "Lighthouse Chapel",
@@ -103,46 +147,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "IMG Academy Discovery Open: Boateng, Agbeko, Kyeremeh and Coleman secure U-12 final spots",
-      "link": "https://www.myjoyonline.com/img-academy-discovery-open-boateng-agbeko-kyeremeh-and-coleman-secure-u-12-final-spots/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T11:18:16.000Z",
-      "summary": "The U-12 parings are officially set for the IMG Academy Discovery Open, with finals scheduled for Thursday, December 17, 2026, at the National Tennis Centre, Accra Sports Stadium. In the…",
-      "categories": [
-        "Sports",
-        "Tennis",
-        "IMG Academy Discovery Open",
-        "Ruth Akoto-Donkor"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Lack of trusted investment guidance inspired Ghana Property & Lifestyle Expo – Co-founders",
-      "link": "https://www.myjoyonline.com/lack-of-trusted-investment-guidance-inspired-ghana-property-lifestyle-expo-co-founders/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T11:17:34.000Z",
-      "summary": "The co-founders of the Ghana Property & Lifestyle Expo, Anna Agyekum and Victoria Agyekum, have revealed that the lack of reliable guidance for Ghanaians seeking to invest in the country’s…",
-      "categories": [
-        "News"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Women of Valour returns to Accra for 5th anniversary",
-      "link": "https://www.myjoyonline.com/women-of-valour-returns-to-accra-for-5th-anniversary/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T11:17:00.000Z",
-      "summary": "Women of Valour (WOV), the conference founded by broadcaster and media entrepreneur Nana Aba Anamoah, will return to Accra for its fifth anniversary edition on Sunday, 7th March 2027, as…",
-      "categories": [
-        "Events",
-        "HP Entertainment 1",
-        "2027",
-        "Accra",
-        "Women of Valour"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Empower youth to navigate dangers of technology - Justice Pwamang",
