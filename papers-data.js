@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T07:35:53.540Z",
+  "updated": "2026-12-17T07:45:54.069Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,46 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "262 suspects arrested in special Christmas operations",
+      "link": "https://ghanaiantimes.com.gh/262-suspects-arrested-in-special-christmas-operations/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-17T07:42:43.000Z",
+      "summary": "THE Ghana Police Service has arrested 262 suspects during intelligence-led swoops across several communities in the Western Central Region as part of its special Christmas operations. The…",
+      "categories": [
+        "Crime"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "We Are Still Ghanaians: Why opening our doors to the diaspora just makes sense",
+      "link": "https://www.myjoyonline.com/we-are-still-ghanaians-why-opening-our-doors-to-the-diaspora-just-makes-sense/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T07:41:03.000Z",
+      "summary": "For anyone who has ever packed a suitcase, hugged their family goodbye at Kotoka, and moved abroad to build a life, this week felt personal.",
+      "categories": [
+        "Opinion",
+        "Diaspora",
+        "Diplomacy",
+        "Former Chairman",
+        "NPP",
+        "NPP – Milton Keynes",
+        "Richmond Mensah"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "GES interdicts 10 teachers over alleged sexual harassment",
+      "link": "https://ghanaiantimes.com.gh/ges-interdicts-10-teachers-over-alleged-sexual-harassment/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-17T07:36:13.000Z",
+      "summary": "THE Ghana Education Service (GES) has interdicted 10 teachers from six senior high schools and two basic schools across the country over alleged sexual harassment involving learners. The…",
+      "categories": [
+        "Crime",
+        "Hot!"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
     {
       "title": "Adu-Boahene, wife charged over GH¢28.4m GWCL funds",
       "link": "https://ghanaiantimes.com.gh/adu-boahene-wife-charged-over-gh%c2%a228-4m-gwcl-funds/",
@@ -130,28 +170,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Be the best you",
-      "link": "https://ghanaiantimes.com.gh/be-the-best-you/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-17T07:06:49.000Z",
-      "summary": "WARREN Buffet once observed, “There will never be a better you than you.” There will never be a better me than me. And there will never be a better you than you. Some might try to copy the…",
-      "categories": [
-        "Features"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Festive drinking: Your choices could cost you your health",
-      "link": "https://ghanaiantimes.com.gh/festive-drinking-your-choices-could-cost-you-your-health/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-17T07:05:41.000Z",
-      "summary": "CHRISTMAS and New Year celebrations are often marked with parties, family gatherings and social outings, where alcoholic drinks, soft drinks and energy drinks are increasingly consumed. But…",
-      "categories": [
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
       "title": "GoldBod reforms linked to decline in gold smuggling indicators – CLGB cites SWISSAID report",
       "link": "https://www.myjoyonline.com/goldbod-reforms-linked-to-decline-in-gold-smuggling-indicators-clgb-cites-swissaid-report/",
       "source": "MyJoyOnline",
@@ -229,20 +247,6 @@ window.GDC_PAPERS = {
         "National",
         "Ato Forson",
         "Boako",
-        "Mahama"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Mahama government contracts over $600m in external loans in eight days – Gideon Boako",
-      "link": "https://www.myjoyonline.com/mahama-government-contracts-over-600m-in-external-loans-in-eight-days-gideon-boako/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T05:57:00.000Z",
-      "summary": "Tano North Member of Parliament, Dr Gideon Boako, has alleged that the Mahama government has contracted more than US$600 million in fresh external financing within eight days, raising…",
-      "categories": [
-        "National",
-        "Gideon Boako",
-        "Government",
         "Mahama"
       ],
       "site": "https://www.myjoyonline.com/"
