@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T06:45:54.583Z",
+  "updated": "2026-12-17T06:55:53.603Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,28 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Chiefs, residents picket over abandoned Abetifi District Hospital project",
+      "link": "https://ghanaiantimes.com.gh/chiefs-residents-picket-over-abandoned-abetifi-district-hospital-project/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-17T06:55:08.000Z",
+      "summary": "THE traditional authorities and residents of Kwahu in the Eastern Region on Monday picketed at the abandoned Abetifi District Hospital project site, demanding the immediate completion of…",
+      "categories": [
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Give to Eat School marks 7 years, targets SHS expansion",
+      "link": "https://ghanaiantimes.com.gh/give-to-eat-school-marks-7-years-targets-shs-expansion/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-17T06:53:33.000Z",
+      "summary": "THE Give to Eat International School at Agona Nkum in the Central Region is set to expand from kindergarten to Senior High School (SHS) to continue providing free education to more…",
+      "categories": [
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
     {
       "title": "HFFG calls for increased domestic financing of health interventions",
       "link": "https://ghanaiantimes.com.gh/hffg-calls-for-increased-domestic-financing-of-health-interventions/",
@@ -239,30 +261,6 @@ window.GDC_PAPERS = {
       "source": "Ghanaian Times",
       "published": "2026-12-16T16:32:32.000Z",
       "summary": "The Accra Metropolitan Assembly (AMA) is set to launch a public sensitisation campaign on extreme heat to educate residents on the health risks of rising temperatures and how to protect…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "GFA charges Kotoko, Coach Baah over attacks on Match Officials",
-      "link": "https://ghanaiantimes.com.gh/gfa-charges-kotoko-coach-baah-over-attacks-on-match-officials/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-16T16:30:11.000Z",
-      "summary": "Asante Kotoko SC have been charged with a breach of Article 16(2)(b) of the GFA Disciplinary Code, 2019, following their Ghana Premier League match against Dreams FC. Dreams FC secured…",
-      "categories": [
-        "Hot!",
-        "Sports"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "ORAL: Kofi Akpaloo dragged to court over GH¢3.16m COCOBOD road contract",
-      "link": "https://ghanaiantimes.com.gh/oral-kofi-akpaloo-dragged-to-court-over-gh%c2%a23-16m-cocobod-road-contract/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-16T16:25:08.000Z",
-      "summary": "In what is now known as the “Apaloo COCOBOD Road Contract Case” on the ORAL Register of Cases, the Attorney General has charged the Founder and leader of the Liberal Party of Ghana (LPG)…",
       "categories": [
         "Hot!",
         "News"
