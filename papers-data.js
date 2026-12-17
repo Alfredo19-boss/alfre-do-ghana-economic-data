@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T07:45:54.069Z",
+  "updated": "2026-12-17T07:55:53.953Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,41 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Black Star Experience takes Christmas to Chorkor",
+      "link": "https://ghanaiantimes.com.gh/black-star-experience-takes-christmas-to-chorkor/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-17T07:48:31.000Z",
+      "summary": "THE Black Star Experience has launched Christmas in Chorkor, an initiative aimed at promoting Ghana’s cultural heritage, supporting local creative talents and positioning the fishing…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Security, functionality and national heritage inform Ghana’s new banknote designs",
+      "link": "https://www.myjoyonline.com/security-functionality-and-national-heritage-inform-ghanas-new-banknote-designs/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T07:47:23.000Z",
+      "summary": "Ghana’s Heritage Series banknotes bring together currency security, practical functionality and the recognition of national figures whose contributions span different areas of the country’s…",
+      "categories": [
+        "News"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "70% of Ghanaians now active NHIS members – Prof. Opoku-Agyemang",
+      "link": "https://ghanaiantimes.com.gh/70-of-ghanaians-now-active-nhis-members-prof-opoku-agyemang/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-17T07:46:10.000Z",
+      "summary": "SEVENTY per cent of Ghana’s population of more than 34 million are now active members of the National Health Insurance Scheme (NHIS), representing an increase of nearly 14 percentage points…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
     {
       "title": "262 suspects arrested in special Christmas operations",
       "link": "https://ghanaiantimes.com.gh/262-suspects-arrested-in-special-christmas-operations/",
@@ -84,6 +119,20 @@ window.GDC_PAPERS = {
       "site": "https://ghanaiantimes.com.gh/"
     },
     {
+      "title": "Amin Adam warns Ghana risks losing Tullow payments under proposed settlement",
+      "link": "https://www.myjoyonline.com/amin-adam-warns-ghana-risks-losing-tullow-payments-under-proposed-settlement/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T07:30:00.000Z",
+      "summary": "The Ranking Member on Parliament’s Finance Committee, Dr Mohammed Amin Adam, has warned that Ghana could struggle to recover payments due under a proposed settlement with Tullow Oil because…",
+      "categories": [
+        "National",
+        "Amin Adam",
+        "Ghana",
+        "Tullow"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "ghana news Farrakhan pledges jobs for NDC foot soldiers",
       "link": "https://www.graphic.com.gh/news/politics/ghana-news-farrakhan-pledges-jobs-for-ndc-foot-soldiers.html",
       "source": "Daily Graphic",
@@ -118,17 +167,6 @@ window.GDC_PAPERS = {
       "site": "https://ghanaiantimes.com.gh/"
     },
     {
-      "title": "5 dead after eating anthrax-infected hippo meat in Kenya",
-      "link": "https://ghanaiantimes.com.gh/5-dead-after-eating-anthrax-infected-hippo-meat-in-kenya/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-17T07:17:45.000Z",
-      "summary": "FIVE people, including a 12-year-old girl, have died and more than 20 others are in hospital in coastal Kenya after eating meat from a hippo infected with anthrax, local officials say. The…",
-      "categories": [
-        "World"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
       "title": "Money ready for Pwalugu Dam construction next year – Mahama",
       "link": "https://www.myjoyonline.com/money-ready-for-pwalugu-dam-construction-next-year-mahama/",
       "source": "MyJoyOnline",
@@ -143,17 +181,6 @@ window.GDC_PAPERS = {
         "Pwalugu Dam"
       ],
       "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Iran ready to reopen Strait of Hormuz, resume negotiations if…—Foreign Minister",
-      "link": "https://ghanaiantimes.com.gh/iran-ready-to-reopen-strait-of-hormuz-resume-negotiations-if-foreign-minister/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-17T07:12:34.000Z",
-      "summary": "IRAN is ready to reopen the strategic Strait of Hormuz and resume negotiations with the United States of America if Washington honours its commitments under the Islamabad Memorandum of…",
-      "categories": [
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
     },
     {
       "title": "The Police must not have a benefactor",
@@ -220,34 +247,6 @@ window.GDC_PAPERS = {
         "National",
         "Democracy",
         "UNIMAC"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Galamsey probe: EOCO yet to invite me after 17 months – Yammin",
-      "link": "https://www.myjoyonline.com/galamsey-probe-eoco-yet-to-invite-me-after-17-months-yammin/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T06:10:40.000Z",
-      "summary": "NDC National Organiser aspirant Joseph Yammin says the Economic and Organised Crime Office (EOCO) has neither invited nor questioned him 17 months after the Attorney-General directed the…",
-      "categories": [
-        "Politics",
-        "EOCO",
-        "Galamsey",
-        "Joseph Yammin"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Gideon Boako challenges Ato Forson over fresh borrowing despite $10bn no-loan pledge",
-      "link": "https://www.myjoyonline.com/gideon-boako-challenges-ato-forson-over-fresh-borrowing-despite-10bn-no-loan-pledge/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T06:04:00.000Z",
-      "summary": "Tano North Member of Parliament, Dr Gideon Boako, has challenged Finance Minister Dr Cassiel Ato Forson over the government’s continued contracting of external loans, questioning its…",
-      "categories": [
-        "National",
-        "Ato Forson",
-        "Boako",
-        "Mahama"
       ],
       "site": "https://www.myjoyonline.com/"
     },
