@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T17:07:31.445Z",
+  "updated": "2026-12-17T17:17:31.200Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,44 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "A-Plus signs GH¢1 billion deal with Absa Bank for Gomoa Special Economic Zone",
+      "link": "https://ghanaiantimes.com.gh/a-plus-signs-gh%c2%a21-billion-deal-with-absa-bank-for-gomoa-special-economic-zone/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-17T17:16:50.000Z",
+      "summary": "Member of Parliament for Gomoa Central, Kwame Asare Obeng, popularly known as A-Plus, on Wednesday signed a GH¢1 billion financing agreement with Absa Bank to support businesses and…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Making Ghana A Regional Aviation Hub",
+      "link": "https://ghanaiantimes.com.gh/making-ghana-a-regional-aviation-hub/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-17T17:13:23.000Z",
+      "summary": "Ghana’s ambition to become a regional aviation hub is not new. It is, in fact, one of the few national ambitions that has endured across successive governments over the last two decades. As…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "From cable cuts to quantum encryption: Why connectivity must become Africa’s next basic utility",
+      "link": "https://www.myjoyonline.com/from-cable-cuts-to-quantum-encryption-why-connectivity-must-become-africas-next-basic-utility/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T17:08:34.000Z",
+      "summary": "Few events have demonstrated the vulnerability of modern West African commerce quite like the subsea cable disruptions earlier this year. When key undersea lines severed off the coast of…",
+      "categories": [
+        "Opinion",
+        "Africa",
+        "cable cuts",
+        "connectivity"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Parliament approves GH¢4.06 billion budget for Finance Ministry",
       "link": "https://ghanaiantimes.com.gh/parliament-approves-gh%c2%a24-06-billion-budget-for-finance-ministry/",
@@ -182,20 +220,6 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Merit, not political loyalty, should guide public appointments – Baffour Agyeman-Duah",
-      "link": "https://www.myjoyonline.com/merit-not-political-loyalty-should-guide-public-appointments-baffour-agyeman-duah/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T16:28:24.000Z",
-      "summary": "Governance expert and diplomat, Professor Baffour Agyeman-Duah, has warned that nepotism in political appointments poses a serious threat to Ghana’s democratic consolidation.",
-      "categories": [
-        "News",
-        "merit-based",
-        "Professor Baffour Agyeman-Duah",
-        "public appointments"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "President Mahama outlines six priorities for Ghana's AU chairship",
       "link": "https://www.graphic.com.gh/news/general-news/president-mahama-outlines-six-priorities-for-ghanas-au-chairship.html",
       "source": "Daily Graphic",
@@ -292,28 +316,6 @@ window.GDC_PAPERS = {
       "categories": [
         "Hot!",
         "Sports"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Rooney wants Fernandes, Rashford out of Man Utd",
-      "link": "https://ghanaiantimes.com.gh/rooney-wants-fernandes-rashford-out-of-man-utd/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-17T08:23:49.000Z",
-      "summary": "WAYNE Rooney said Bruno Fernandes, Marcus Rashford, Harry Maguire and Luke Shaw should not be at relegation-threatened Manchester United as he labelled the club’s underperforming players as…",
-      "categories": [
-        "Foriegn"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Messi claims 3rd MLS MVP award",
-      "link": "https://ghanaiantimes.com.gh/messi-claims-3rd-mls-mvp-award/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-17T08:21:23.000Z",
-      "summary": "INTER Miami’s Lionel Messi claimed Major League Soccer’s MVP prize on Tuesday, becoming the first player to win the award three times after taking the title for the third season in a row…",
-      "categories": [
-        "Foriegn"
       ],
       "site": "https://ghanaiantimes.com.gh/"
     }
