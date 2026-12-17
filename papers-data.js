@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T18:27:30.654Z",
+  "updated": "2026-12-17T18:37:30.749Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,75 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "NPP’s Kojo Bamba visits Jema explosion victims, donates to affected families",
+      "link": "https://www.myjoyonline.com/npps-kojo-bamba-visits-jema-explosion-victims-donates-to-affected-families/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T18:33:28.000Z",
+      "summary": "The 1st National Vice Chairman of the New Patriotic Party (NPP), Hon. Kojo Bamba, has visited victims of the Jema gas tanker explosion at the Kintampo South District Hospital, donating…",
+      "categories": [
+        "National",
+        "Jema explosion",
+        "Kojo Bamba",
+        "Victims"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Simon Essilfie takes the helm at GNPC Explorco as Voltaian Basin drilling nears",
+      "link": "https://www.myjoyonline.com/simon-essilfie-takes-the-helm-at-gnpc-explorco-as-voltaian-basin-drilling-nears/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T18:33:02.000Z",
+      "summary": "Ghana's drive to find oil in new places has a new leader. Simon Essilfie has assumed office as acting Managing Director of GNPC Exploration and Production Limited Company (Explorco), just…",
+      "categories": [
+        "National",
+        "GNPC",
+        "Voltaian basin"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Court adjourns Asamoah’s application to vary defence order in SkyTrain trial to December 22",
+      "link": "https://www.myjoyonline.com/court-adjourns-asamoahs-application-to-vary-defence-order-in-skytrain-trial-to-december-22/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T18:31:35.000Z",
+      "summary": "The Accra High Court has adjourned to December 22, 2026, an application by the first accused in the ongoing SkyTrain trial, Solomon Asamoah, seeking to vary an earlier order directing him…",
+      "categories": [
+        "National",
+        "court",
+        "Skytrain trial",
+        "Solomon Asamoah"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "KMA arrests 144 people for sanitation offences under Nsamansaman programme",
+      "link": "https://www.myjoyonline.com/kma-arrests-144-people-for-sanitation-offences-under-nsamansaman-programme/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T18:28:02.000Z",
+      "summary": "The Kumasi Metropolitan Assembly (KMA) has arrested 144 people for breaching sanitation regulations since the third quarter of 2026 under its ‘Nsamansaman’ programme.",
+      "categories": [
+        "Regional",
+        "2026",
+        "Kumasi Metropolitan Assembly (KMA)",
+        "Sanitation offenders"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ghana, UNDP sign MoU to support country’s 2027 AU chairmanship",
+      "link": "https://www.myjoyonline.com/ghana-undp-sign-mou-to-support-countrys-2027-au-chairmanship/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T18:23:42.000Z",
+      "summary": "Ghana has signed a Memorandum of Understanding (MoU) with the United Nations Development Programme (UNDP) to strengthen the country's capacity ahead of its assumption of the African Union…",
+      "categories": [
+        "National",
+        "2027 AU chairmanship",
+        "Ghana",
+        "UNDP"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "NDPC Chairman cautions against erasing Big Six from Ghana’s history amid cedi controversy",
       "link": "https://www.myjoyonline.com/ndpc-chairman-cautions-against-erasing-big-six-from-ghanas-history-amid-cedi-controversy/",
@@ -58,72 +127,6 @@ window.GDC_PAPERS = {
         "International",
         "five",
         "UN"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Pilots were warned of bad weather before fatal Florida jet crash",
-      "link": "https://www.myjoyonline.com/pilots-were-warned-of-bad-weather-before-fatal-florida-jet-crash/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T18:02:32.000Z",
-      "summary": "Air traffic controllers warned the pilots of a private jet they were heading for bad weather before their jet nosedived into a Florida highway and exploded.",
-      "categories": [
-        "International",
-        "Florida",
-        "Pilots"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Israel’s new government condemned for advancing plans for 3,000 settler homes",
-      "link": "https://www.myjoyonline.com/israels-new-government-condemned-for-advancing-plans-for-3000-settler-homes/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T17:58:42.000Z",
-      "summary": "Palestinians and Israeli peace groups have condemned Israel's new government for allowing the advancement of construction plans for more than 3,000 new settler homes in the occupied West…",
-      "categories": [
-        "International",
-        "Homes",
-        "Isreal"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "UNODC warns Ghana against complacency over illicit firearms trafficking",
-      "link": "https://www.myjoyonline.com/unodc-warns-ghana-against-complacency-over-illicit-firearms-trafficking/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T17:57:09.000Z",
-      "summary": "The United Nations Office on Drugs and Crime (UNODC) has warned Ghana against becoming complacent in the fight against illicit firearms trafficking, cautioning that emerging security…",
-      "categories": [
-        "National",
-        "Firearms",
-        "Ghana",
-        "UNODC"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "US population grows at lowest rate since records began, as more people leave than enter",
-      "link": "https://www.myjoyonline.com/us-population-grows-at-lowest-rate-since-records-began-as-more-people-leave-than-enter/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T17:54:23.000Z",
-      "summary": "The US population has grown at its lowest rate in recorded history, as more people left the country than entered it.",
-      "categories": [
-        "International",
-        "lowest rate",
-        "US"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "NACSA calls for stronger community involvement to combat illicit firearms trafficking",
-      "link": "https://www.myjoyonline.com/nacsa-calls-for-stronger-community-involvement-to-combat-illicit-firearms-trafficking/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T17:48:15.000Z",
-      "summary": "The National Commission on Small Arms and Light Weapons (NACSA) has called for stronger collaboration among government institutions, civil society organisations, traditional authorities and…",
-      "categories": [
-        "National",
-        "illicit firearms",
-        "NACSA"
       ],
       "site": "https://www.myjoyonline.com/"
     },
