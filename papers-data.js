@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T13:09:06.125Z",
+  "updated": "2026-12-17T13:19:05.791Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,33 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "22-year-old apprentice found dead tied to electricity pole in Asaago",
+      "link": "https://www.myjoyonline.com/22-year-old-apprentice-found-dead-tied-to-electricity-pole-in-asaago/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T13:12:13.000Z",
+      "summary": "Residents of Asaago in the Atwima Kwanwoma Municipality of the Ashanti Region woke up to a shocking and horrifying scene on Thursday morning, when a 22-year-old man was found dead, tied to…",
+      "categories": [
+        "HP News 4",
+        "Regional",
+        "Asaago",
+        "electricity pole"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "‘Twenty-three years of postponement’ – Amin Adam questions ECO currency plan",
+      "link": "https://www.myjoyonline.com/twenty-three-years-of-postponement-amin-adam-questions-eco-currency-plan/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T13:08:17.000Z",
+      "summary": "Former Finance Minister Dr Mohammed Amin Adam has questioned the prospects of the proposed ECOWAS single currency, the ECO, citing more than two decades of missed implementation deadlines…",
+      "categories": [
+        "National",
+        "Amin Adam",
+        "ECO"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Local Government Ministry transfers 32 staff in major reshuffle of Traditional Councils",
       "link": "https://www.myjoyonline.com/local-government-ministry-transfers-32-staff-in-major-reshuffle-of-traditional-councils/",
@@ -55,6 +82,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-17T12:53:47.000Z",
       "summary": "The Accra Metropolitan Assembly (AMA) has arrested one of its taskforce members, Odametey Quarcoopome, to assist investigations into the unauthorised distribution of Christmas fundraising…",
       "categories": [
+        "HP News 1",
         "National",
         "AMA",
         "Christmas",
@@ -102,37 +130,6 @@ window.GDC_PAPERS = {
         "Danida Fellowship Centre",
         "Journalists",
         "Researchers"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Philippine Vice President Sara Duterte is impeached and barred from running for president",
-      "link": "https://www.myjoyonline.com/philippine-vice-president-sara-duterte-is-impeached-and-barred-from-running-for-president/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T12:42:57.000Z",
-      "summary": "Philippine Vice President Sara Duterte was impeached and removed from office in a Senate vote on Thursday, dealing a double blow to her future presidential ambitions as well as her family’s…",
-      "categories": [
-        "HP News 9",
-        "International",
-        "Impeached",
-        "Philippine Vice President",
-        "Sara Duterte"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Women benefit more from marriage than men – Alex King Nartey",
-      "link": "https://www.myjoyonline.com/women-benefit-more-from-marriage-than-men-alex-king-nartey/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T12:32:12.000Z",
-      "summary": "Health and Safety Practitioner Alex King Nartey has argued that women often benefit more from marriage than men, attributing the pressure to marry to societal expectations.",
-      "categories": [
-        "HP Entertainment 3",
-        "Radio & TV",
-        "Relationships",
-        "alex king nartey",
-        "Marriage",
-        "Women"
       ],
       "site": "https://www.myjoyonline.com/"
     },
