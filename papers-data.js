@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T07:55:53.953Z",
+  "updated": "2026-12-17T08:05:53.835Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,66 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Replace ‘Year of Return’ campaign with ‘Decade of Repatriation’ • To encourage diasporans to settle — Prof. Obenfo Kambon",
+      "link": "https://ghanaiantimes.com.gh/replace-year-of-return-campaign-with-decade-of-repatriation-to-encourage-diasporans-to-settle-prof-obenfo-kambon/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-17T08:04:51.000Z",
+      "summary": "A professor at the University of Ghana’s Institute of African Studies, Obenfo Obadele Bakari Kambon, has said Ghana needs to replace its Year of Return campaign with a Decade of…",
+      "categories": [
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Teshie District ECG targets model status by 2028",
+      "link": "https://ghanaiantimes.com.gh/teshie-district-ecg-targets-model-status-by-2028/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-17T08:02:24.000Z",
+      "summary": "THE Teshie District of the Electricity Company of Ghana (ECG) is targeting model district status by 2028, following its consistent ranking among the company’s top three districts in revenue…",
+      "categories": [
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "‘Why settle when Ghana could win arbitration?’ – Amin Adam challenges Tullow deal",
+      "link": "https://www.myjoyonline.com/why-settle-when-ghana-could-win-arbitration-amin-adam-challenges-tullow-deal/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T08:00:45.000Z",
+      "summary": "The Ranking Member on Parliament’s Finance Committee, Dr Mohammed Amin Adam, has questioned the government's decision to pursue a settlement with Tullow Oil, arguing that Ghana should…",
+      "categories": [
+        "National",
+        "Amin Adam",
+        "Ghana",
+        "Tullow"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Okyenhene to play critical role in centenary anniversary of Achimota School",
+      "link": "https://ghanaiantimes.com.gh/okyenhene-to-play-critical-role-in-centenary-anniversary-of-achimota-school/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-17T08:00:44.000Z",
+      "summary": "THE Okyenhene, Osagyefuo Amoatia Ofori Panin, has accepted the invitation to play a role in Achimota School’s centenary celebrations in recognition of his predecessor’s contribution to the…",
+      "categories": [
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Nigeria hit by nationwide blackout after power grid collapse",
+      "link": "https://www.myjoyonline.com/nigeria-hit-by-nationwide-blackout-after-power-grid-collapse/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T07:54:18.000Z",
+      "summary": "Nigeria has been hit by a nationwide blackout after the country's national electricity grid collapsed, the Nigerian Independent System Operator (NISO) says.",
+      "categories": [
+        "Africa",
+        "Nigeria",
+        "Power Outage"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Black Star Experience takes Christmas to Chorkor",
       "link": "https://ghanaiantimes.com.gh/black-star-experience-takes-christmas-to-chorkor/",
@@ -108,17 +168,6 @@ window.GDC_PAPERS = {
       "site": "https://ghanaiantimes.com.gh/"
     },
     {
-      "title": "No-Fee-Stress Policy must deliver on its promise",
-      "link": "https://ghanaiantimes.com.gh/no-fee-stress-policy-must-deliver-on-its-promise/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-17T07:30:24.000Z",
-      "summary": "THE government’s disclosure that GH¢900 million has been disbursed to 320,000 students under the No-Fee-Stress Policy is welcome news and represents a significant intervention in efforts to…",
-      "categories": [
-        "Editorial"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
       "title": "Amin Adam warns Ghana risks losing Tullow payments under proposed settlement",
       "link": "https://www.myjoyonline.com/amin-adam-warns-ghana-risks-losing-tullow-payments-under-proposed-settlement/",
       "source": "MyJoyOnline",
@@ -142,29 +191,6 @@ window.GDC_PAPERS = {
         "Politics"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Bagbin warns ministers against obstructing Parliament’s summons",
-      "link": "https://ghanaiantimes.com.gh/bagbin-warns-ministers-against-obstructing-parliaments-summons/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-17T07:23:47.000Z",
-      "summary": "THE Speaker of Parliament, Mr Alban Sumana Kingsford Bagbin, has cautioned ministers of state against preventing agencies and departments under their supervision from appearing before…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Aid group criticises G20 for ignoring conflict proliferation",
-      "link": "https://ghanaiantimes.com.gh/aid-group-criticises-g20-for-ignoring-conflict-proliferation/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-17T07:19:55.000Z",
-      "summary": "THE head of an international humanitarian organisation has criticised G20 leaders meeting this week in Florida for not putting the proliferation of armed conflicts on their agenda, saying…",
-      "categories": [
-        "World"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
     },
     {
       "title": "Money ready for Pwalugu Dam construction next year – Mahama",
@@ -222,33 +248,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Florida Learjet crash: Pilots reported icing and turbulence before jet plunged at over 50,000ft per minute – NTSB report",
-      "link": "https://www.myjoyonline.com/florida-learjet-crash-pilots-reported-icing-and-turbulence-before-jet-plunged-at-over-50000ft-per-minute-ntsb-report/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T06:31:45.000Z",
-      "summary": "Pilots aboard a Learjet 60 that crashed in Florida, killing all nine people on board, reported icing, moderate turbulence and significant altitude deviations shortly before the aircraft…",
-      "categories": [
-        "International",
-        "Florida Learjet crash",
-        "Pilots"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "UniMAC publishes scholarly book examining media and communication in Ghana’s electoral democracy",
-      "link": "https://www.myjoyonline.com/unimac-publishes-scholarly-book-examining-media-and-communication-in-ghanas-electoral-democracy/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T06:18:37.000Z",
-      "summary": "The University of Media, Arts and Communication (UniMAC) has published a new book examining the role of media and communication in Ghana's electoral democracy, bringing together research…",
-      "categories": [
-        "Books",
-        "National",
-        "Democracy",
-        "UNIMAC"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "BoG says it changed cedi notes to heritage series because of 'massive counterfeit' with nine cases already in court",

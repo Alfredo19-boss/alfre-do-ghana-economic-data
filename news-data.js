@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-17T07:55:23.316Z",
+  "updated": "2026-12-17T08:05:23.911Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "AG Charges LPG Leader Kofi Akpaloo Over Gh¢3.1 Million COCOBOD Road Contract",
+      "link": "https://thehighstreetjournal.com/ag-charges-lpg-leader-kofi-akpaloo-over-gh%c2%a23-1-million-cocobod-road-contract/",
+      "source": "The High Street Journal",
+      "published": "2026-12-17T07:59:33.000Z",
+      "summary": "The case, which forms part of investigations under the Operation Recover All Loots (ORAL) initiative, is expected to be known as the “Apaloo COCOBOD Road Contract Case"
+    },
     {
       "title": "Lower Volta dredgers seek government support to create 7,000 jobs, tackle galamsey",
       "link": "https://www.ghanabusinessnews.com/2026/12/17/lower-volta-dredgers-seek-government-support-to-create-7000-jobs-tackle-galamsey/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-13T22:50:00.000Z",
       "summary": "The Traders Association has challenged the government's decision to ban rubber exports, questioning the data used to justify the policy and calling for a quota system instead."
-    },
-    {
-      "title": "PETROSOL wins three awards at 2026 Ghana Oil & Gas Awards",
-      "link": "https://www.myjoyonline.com/petrosol-wins-three-awards-at-2026-ghana-oil-gas-awards/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-13T22:44:28.000Z",
-      "summary": "PETROSOL Platinum Energy PLC has picked up three awards at the 13th Ghana Oil & Gas Awards, adding to the company's growing profile in Ghana's downstream petroleum industry. The awards…"
     }
   ]
 };
