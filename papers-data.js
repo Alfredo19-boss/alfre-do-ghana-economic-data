@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T14:09:06.117Z",
+  "updated": "2026-12-17T16:17:31.142Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,120 +21,159 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
-      "title": "DAOOP, UNESCO partner for Diaspora Homecoming 2026 on Sunday",
-      "link": "https://www.myjoyonline.com/daoop-unesco-partner-for-diaspora-homecoming-2026-on-sunday/",
+      "title": "NDC bars proxy voting, sets out rules for national congress",
+      "link": "https://www.myjoyonline.com/ndc-bars-proxy-voting-sets-out-rules-for-national-congress/",
       "source": "MyJoyOnline",
-      "published": "2026-12-17T14:03:59.000Z",
-      "summary": "The Diaspora Affairs Office at the Office of the President (DAOOP) has partnered with UNESCO Ghana for Diaspora Homecoming 2026, scheduled for Sunday, 20 December, at Black Star Square in…",
-      "categories": [
-        "Events",
-        "Diaspora Affairs",
-        "Diaspora Homecoming"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "PFAG to Convene Annual Congress on December 21",
-      "link": "https://www.myjoyonline.com/pfag-to-convene-annual-congress-on-december-21/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T14:02:38.000Z",
-      "summary": "The Professional Footballers Association of Ghana (PFAG) will hold its Annual Congress on Monday, December 21, 2026, at 11:00 a.m. at the Alisa Hotel in Accra. The event which will bring…",
-      "categories": [
-        "Football",
-        "Sports",
-        "Convene Annual Congress",
-        "PFAG"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Court remands businessman over alleged abusive publications against Agradaa",
-      "link": "https://www.myjoyonline.com/court-remands-businessman-over-alleged-abusive-publications-against-agradaa/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T13:52:58.000Z",
-      "summary": "An Adenta Circuit Court has remanded Michael Osei Bonsu, also known as Hoahi, a businessman, into police custody for allegedly publishing false information and making abusive statements…",
-      "categories": [
-        "Crime",
-        "Agradaa",
-        "Hoahi"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "NDC Youth Organiser begins nationwide distribution of 828 motorbikes",
-      "link": "https://www.myjoyonline.com/ndc-youth-organiser-begins-nationwide-distribution-of-828-motorbikes/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T13:51:20.000Z",
-      "summary": "Newly elected National Democratic Congress (NDC) National Youth Organiser, Basiera Saankara, has commenced efforts to resource the grassroots, with a focus on securing the logistics needed…",
+      "published": "2026-12-17T16:10:15.000Z",
+      "summary": "The National Democratic Congress (NDC) has ruled out proxy voting in its upcoming national executive elections, insisting that all eligible delegates must be physically present to cast…",
       "categories": [
         "National",
-        "Politics",
-        "828 motorbikes",
-        "NDC Youth Organiser"
+        "Top Story",
+        "National Congress",
+        "NDC",
+        "Voting"
       ],
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "CIKOD empowers women and youth in Techiman to lead agroecological transition",
-      "link": "https://www.myjoyonline.com/cikod-empowers-women-and-youth-in-techiman-to-lead-agroecological-transition/",
+      "title": "Kwasi Prempeh’s ‘stupid bill’ comment not an attack on Parliament – Kwame Owusu Darko",
+      "link": "https://www.myjoyonline.com/kwasi-prempehs-stupid-bill-comment-not-an-attack-on-parliament-kwame-owusu-darko/",
       "source": "MyJoyOnline",
-      "published": "2026-12-17T13:50:11.000Z",
-      "summary": "In five farming communities across the Techiman Municipality, a quiet but powerful shift is underway. Smallholder farmers, long squeezed by the rising cost of synthetic inputs, declining…",
+      "published": "2026-12-17T16:06:05.000Z",
+      "summary": "Law lecturer and Executive Chairman of Lands and Mines Watch GH, Kwame Owusu Darko, has questioned Parliament’s decision to refer Professor Henry Kwasi Prempeh to its Committee on…",
       "categories": [
-        "Regional",
-        "agroecological transition",
-        "CIKOD"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Simon Essilfie assumes leadership of Explorco ahead of Voltaian Basin exploration well",
-      "link": "https://www.myjoyonline.com/simon-essilfie-assumes-leadership-of-explorco-ahead-of-voltaian-basin-exploration-well/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T13:49:26.000Z",
-      "summary": "Simon Essilfie has assumed office as acting Managing Director of GNPC Exploration and Production Limited (Explorco), the upstream subsidiary of the Ghana National Petroleum Corporation…",
-      "categories": [
-        "Energy",
         "National",
-        "Explorco",
-        "Simon Essilfie",
-        "Voltain Basin"
+        "Kwasi Prempeh",
+        "Parliament",
+        "stupid bill"
       ],
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Is the Sports Ministry colluding with the GB-IMC?",
-      "link": "https://www.myjoyonline.com/is-the-sports-ministry-colluding-with-the-gb-imc/",
+      "title": "Teacher fined for taping children’s mouths in Swedish preschool class",
+      "link": "https://www.myjoyonline.com/teacher-fined-for-taping-childrens-mouths-in-swedish-preschool-class/",
       "source": "MyJoyOnline",
-      "published": "2026-12-17T13:48:14.000Z",
-      "summary": "In a few hours, the courts will not be able to stop the Interim Management Committee of the Ghana Boxing Authority (GBA) from holding its elective congress. That is because the interim…",
+      "published": "2026-12-17T15:54:27.000Z",
+      "summary": "A teacher has been convicted of harassment for taping the mouths of several five- and six-year-old pupils in an attempt to keep control of her pre-school class.",
       "categories": [
-        "Boxing",
-        "Comp. Opinion",
-        "Comp. Sports",
-        "HP Opinion 1",
-        "HP Sports 2",
-        "Sports",
-        "GBA",
-        "Ghana",
-        "IMC",
-        "Kofi Adams"
+        "International",
+        "Children",
+        "Teacher"
       ],
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "20 dead, 15 injured in Oterkpolu–Odumase truck accident",
-      "link": "https://www.myjoyonline.com/20-dead-15-injured-in-oterkpolu-odumase-truck-accident/",
+      "title": "Brake failure, overloading caused Oterkpolu–Odumase crash – MCE",
+      "link": "https://www.myjoyonline.com/brake-failure-overloading-caused-oterkpolu-odumase-crash-mce/",
       "source": "MyJoyOnline",
-      "published": "2026-12-17T13:46:29.000Z",
-      "summary": "The death toll from a truck accident along the Oterkpolu–Odumase road in the Lower Manya Krobo Municipality of the Eastern Region has risen to 20, with 15 others injured.",
+      "published": "2026-12-17T15:51:38.000Z",
+      "summary": "The Municipal Chief Executive (MCE) for Lower Manya Krobo, John Atteh Matey, says preliminary findings into the fatal truck accident on the Oterkpolu–Odumase road point to brake failure and…",
       "categories": [
-        "HP News 1",
         "National",
         "News",
-        "Oterkpolu–Odumase road crash"
+        "brake failure",
+        "Lower Manya Krobo MCE",
+        "Oterkpolu–Odumase truck crash",
+        "overloading"
       ],
       "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Police arrest 34-year-old mason over alleged murder of girlfriend at Kubekro",
+      "link": "https://www.myjoyonline.com/police-arrest-34-year-old-mason-over-alleged-murder-of-girlfriend-at-kubekro/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T15:40:41.000Z",
+      "summary": "The Ghana Police Service has arrested a 34-year-old mason, Joseph Adzika, alias Joe, over the alleged murder of his girlfriend at Kubekro No. 2, near Ashaiman in the Greater Accra Region.",
+      "categories": [
+        "Crime",
+        "Regional",
+        "Joseph Adzika",
+        "Kubekro No. 2"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "President Mahama outlines six priorities for Ghana's AU chairship",
+      "link": "https://www.graphic.com.gh/news/general-news/president-mahama-outlines-six-priorities-for-ghanas-au-chairship.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-17T14:59:40.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Over 4,000 people join Woso Woho health walk in Kumasi",
+      "link": "https://www.myjoyonline.com/over-4000-people-join-woso-woho-health-walk-in-kumasi/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T14:53:00.000Z",
+      "summary": "The streets of Kumasi came alive with movement, music and community spirit as the Woso Woho Health Walk brought together approximately 4,150 participants on December 4. Supported by 1xBet…",
+      "categories": [
+        "Events",
+        "Health Walk",
+        "Kumasi",
+        "woho woho"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Media Coalition Against Galamsey demands action on Yammin allegations",
+      "link": "https://www.myjoyonline.com/media-coalition-against-galamsey-demands-action-on-yammin-allegations/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T14:51:31.000Z",
+      "summary": "Convenor of the Media Coalition Against Illegal Mining, Dr Kenneth Ashigbey, has expressed disappointment over the delay in investigations into allegations linking NDC National Organiser…",
+      "categories": [
+        "HP News 2",
+        "National",
+        "News",
+        "Dr Kenneth Ashigbey",
+        "EOCO",
+        "Galamsey",
+        "Yammin"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Parliament’s Lands Committee to summon AG, EOCO over 17-month delay in Yammin galamsey probe",
+      "link": "https://www.myjoyonline.com/parliaments-lands-committee-to-summon-ag-eoco-over-17-month-delay-in-yammin-galamsey-probe/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T14:48:57.000Z",
+      "summary": "The Deputy Ranking Member on Parliament’s Lands and Natural Resources Committee, Akwasi Konadu, says the committee will summon the Attorney General, Dr Dominic Ayine, and the Economic and…",
+      "categories": [
+        "HP News 4",
+        "National",
+        "News",
+        "AG",
+        "Akwasi Konadu",
+        "EOCO",
+        "Galamsey",
+        "lands committee",
+        "Yammin"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Parliament approves €140m deal for two Navy offshore patrol vessels",
+      "link": "https://www.graphic.com.gh/news/general-news/parliament-approves-eur140m-deal-for-two-navy-offshore-patrol-vessels.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-17T14:41:07.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Communications Committee Chair warns AI could widen Africa's rural-urban digital divide",
+      "link": "https://www.graphic.com.gh/news/politics/communications-committee-chair-warns-ai-could-widen-africas-rural-urban-digital-divide.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-17T14:27:52.000Z",
+      "summary": "",
+      "categories": [
+        "Politics"
+      ],
+      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "AMA arrests taskforce member over unauthorised Christmas fundraising envelopes",
@@ -185,39 +224,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/ghana-news-empower-youth-to-navigate-dangers-of-technology-justice-pwamang.html",
       "source": "Daily Graphic",
       "published": "2026-12-17T09:45:16.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Executive influence threatens Parliament's independence — Afenyo-Markin warns",
-      "link": "https://www.graphic.com.gh/news/politics/executive-influence-threatens-parliaments-independence-afenyo-markin-warns.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-17T09:43:30.000Z",
-      "summary": "",
-      "categories": [
-        "Politics"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Ghana, Japan sign deal for Volivo bridge",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-ghana-japan-sign-deal-for-volivo-bridge.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-17T09:41:16.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Vice-President commissions 821 Police Officers",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-vice-president-commissions-821-police-officers.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-17T09:38:17.000Z",
       "summary": "",
       "categories": [
         "General News"

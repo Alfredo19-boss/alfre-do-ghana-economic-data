@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-17T14:08:36.067Z",
+  "updated": "2026-12-17T16:17:00.984Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,34 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "When Can Hire Purchase Goods Be Reclaimed: The Law on Protected Goods in Ghana",
+      "link": "https://thehighstreetjournal.com/when-can-hire-purchase-goods-be-reclaimed-the-law-on-protected-goods-in-ghana/",
+      "source": "The High Street Journal",
+      "published": "2026-12-17T16:15:38.000Z",
+      "summary": "Under the Hire Purchase Act, once a hirer pays half the agreed price, the owner can no longer reclaim the goods without a court order and risks losing the entire sum already paid if they try"
+    },
+    {
+      "title": "Mitigating the Impact of El Nino: CAG Pushes for the Setup of Agric Emergency Fund & Taskforce",
+      "link": "https://thehighstreetjournal.com/mitigating-the-impact-of-el-nino-cag-pushes-for-the-setup-of-agric-emergency-fund-taskforce/",
+      "source": "The High Street Journal",
+      "published": "2026-12-17T15:30:00.000Z",
+      "summary": "The Chamber of Agribusiness Ghana (CAG) has issued an urgent call to the government and key agribusiness stakeholders to prepare immediately for a severe El Niño climate event threatening…"
+    },
+    {
+      "title": "Ghana Must Fix Governance, Spending Inefficiencies to Avoid 18th IMF Bailout – Bokpin",
+      "link": "https://thehighstreetjournal.com/ghana-must-fix-governance-spending-inefficiencies-to-avoid-18th-imf-bailout-bokpin/",
+      "source": "The High Street Journal",
+      "published": "2026-12-17T14:47:08.000Z",
+      "summary": "Prof. Godfred Bokpin urges Ghana to address inefficient public spending, policy inconsistency and weak accountability, while TUC calls for home-grown solutions to end repeated IMF…"
+    },
+    {
+      "title": "Mahama’s New City Project envisioned as global economic and financial hub – Dr. Ato Forson",
+      "link": "https://www.myjoyonline.com/mahamas-new-city-project-envisioned-as-global-economic-and-financial-hub-dr-ato-forson/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T14:13:35.000Z",
+      "summary": "Finance Minister Dr. Cassiel Ato Forson has held a meeting with David Ofosu-Dorte, Founder, Senior Partner and Executive Chairman of AB & David Africa, and the team working on President…"
+    },
     {
       "title": "Simon Essilfie assumes leadership of Explorco ahead of Voltaian Basin exploration well",
       "link": "https://www.myjoyonline.com/simon-essilfie-assumes-leadership-of-explorco-ahead-of-voltaian-basin-exploration-well/",
@@ -1042,34 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-14T05:02:00.000Z",
       "summary": "Senyo Hosi explains how coordinated AI-powered programmes could infiltrate systems, manipulate payment instructions and initiate fraudulent transactions, exposing weaknesses in Ghana’s…"
-    },
-    {
-      "title": "China’s Clean Energy Crown: The World’s Green Future Is Being Made in China",
-      "link": "https://thehighstreetjournal.com/chinas-clean-energy-crown-the-worlds-green-future-is-being-made-in-china/",
-      "source": "The High Street Journal",
-      "published": "2026-12-14T05:01:00.000Z",
-      "summary": "China dominates global clean-energy manufacturing, accounting for 89% of solar panels, 83% of batteries, 70% of wind turbines and 75% of electric vehicles, highlighting its central role in…"
-    },
-    {
-      "title": "Petrosol Makes Capital Market History, Sweeps Three Oil Industry Awards",
-      "link": "https://thehighstreetjournal.com/petrosol-makes-capital-market-history-sweeps-three-oil-industry-awards/",
-      "source": "The High Street Journal",
-      "published": "2026-12-14T05:00:00.000Z",
-      "summary": "PETROSOL's three awards show indigenous participation in Ghana's capital market, entrepreneurial leadership and corporate social responsibility, including its pioneering corporate bond…"
-    },
-    {
-      "title": "Thinking of Buying Shares? What to Read in a Prospectus",
-      "link": "https://thehighstreetjournal.com/thinking-of-buying-shares-what-to-read-in-a-prospectus/",
-      "source": "The High Street Journal",
-      "published": "2026-12-14T05:00:00.000Z",
-      "summary": "A prospectus helps investors assess a public securities offer by examining its terms, financial performance, risks, use of funds, shareholder rights and legal protections against misleading…"
-    },
-    {
-      "title": "Fuel prices set to drop again as petrol could hit GH¢11 per litre from Dec. 16",
-      "link": "https://www.myjoyonline.com/fuel-prices-set-to-drop-again-as-petrol-could-hit-gh%c2%a211-per-litre-from-dec-16/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T04:54:00.000Z",
-      "summary": "Prices of petroleum products are projected to decline significantly at the pumps from Wednesday, December 16, 2026, with petrol expected to sell at around GH¢11 per litre."
     }
   ]
 };
