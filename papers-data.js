@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T09:24:05.976Z",
+  "updated": "2026-12-17T09:34:05.920Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,41 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Trump vetoes Epstein files bill minutes before deadline",
+      "link": "https://www.myjoyonline.com/trump-vetoes-epstein-files-bill-minutes-before-deadline/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T09:28:22.000Z",
+      "summary": "US President Donald Trump has vetoed a bill that would have forced his administration to release more files connected to the late convicted sex offender Jeffrey Epstein.",
+      "categories": [
+        "International",
+        "Epstein files",
+        "Trump"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "ghana news President Mahama cuts sod for Bolga Airport project",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-president-mahama-cuts-sod-for-bolga-airport-project.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-17T09:24:16.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "President Mahama will make irreversible strides as AU Chair — Ambassador Quartey",
+      "link": "https://www.graphic.com.gh/news/general-news/president-mahama-will-make-irreversible-strides-as-au-chair-ambassador-quartey.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-17T09:23:12.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "10 feared dead after cattle truck plunges into valley on Oterkpolu–Odumase road",
       "link": "https://www.myjoyonline.com/10-feared-dead-after-cattle-truck-plunges-into-valley-on-oterkpolu-odumase-road/",
@@ -189,20 +224,6 @@ window.GDC_PAPERS = {
       "site": "https://ghanaiantimes.com.gh/"
     },
     {
-      "title": "After 23 years of postponements, Bawumia urges ECOWAS to drop elusive ECO for digital payment system",
-      "link": "https://www.myjoyonline.com/after-23-years-of-postponements-bawumia-urges-ecowas-to-drop-elusive-eco-for-digital-payment-system-2/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T08:17:27.000Z",
-      "summary": "After more than two decades of missed deadlines, Dr Mahamudu Bawumia says it is time for ECOWAS to abandon the pursuit of a single regional currency, the ECO. The 2028 NPP flagbearer made…",
-      "categories": [
-        "Economy",
-        "Bawumia",
-        "ECO",
-        "ECOWAS"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Newcastle plan new stadium to replace St James’ Park",
       "link": "https://ghanaiantimes.com.gh/newcastle-plan-new-stadium-to-replace-st-james-park/",
       "source": "Ghanaian Times",
@@ -284,28 +305,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/ghana-standards-authority-warns-consumers-against-fake-products-ahead-of-christmas.html",
       "source": "Daily Graphic",
       "published": "2026-12-16T17:17:40.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Shake-up at Ghana Ports and Harbours Authority; Director-General Tanye-Kulono reassigned as Zumah takes over",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-ports-and-harbours-authority-boss-fired.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-16T17:05:35.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "How POMAA became POMAAH: LPG's Akpaloo accused of diverting COCOBOD cheques through lookalike company",
-      "link": "https://www.graphic.com.gh/news/general-news/how-pomaa-became-pomaah-lpgs-akpaloo-accused-of-diverting-cocobod-cheques-through-lookalike-company.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-16T16:23:44.000Z",
       "summary": "",
       "categories": [
         "General News"
