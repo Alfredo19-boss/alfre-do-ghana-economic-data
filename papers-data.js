@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T18:07:47.050Z",
+  "updated": "2026-12-17T18:17:31.205Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,13 +21,42 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "51 Ho Technical University graduates equipped with digital skills",
+      "link": "https://www.myjoyonline.com/51-ho-technical-university-graduates-equipped-with-digital-skills/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T18:09:20.000Z",
+      "summary": "Fifty-one students of Ho Technical University (HTU) have graduated from a 12-week digital skills training programme, with organisers seeking to connect promising innovations developed by…",
+      "categories": [
+        "Education",
+        "National",
+        "Digital Skills",
+        "Ho Technical University"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Five countries to receive first ever payouts from UN climate fund",
+      "link": "https://www.myjoyonline.com/five-countries-to-receive-first-ever-payouts-from-un-climate-fund/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T18:07:02.000Z",
+      "summary": "Five countries have become the first to receive money to mitigate loss and damage related to climate change.",
+      "categories": [
+        "International",
+        "five",
+        "UN"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Pilots were warned of bad weather before fatal Florida jet crash",
       "link": "https://www.myjoyonline.com/pilots-were-warned-of-bad-weather-before-fatal-florida-jet-crash/",
       "source": "MyJoyOnline",
       "published": "2026-12-17T18:02:32.000Z",
       "summary": "Air traffic controllers warned the pilots of a private jet they were heading for bad weather before their jet nosedived into a Florida highway and exploded.",
       "categories": [
-        "News"
+        "International",
+        "Florida",
+        "Pilots"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -134,20 +163,6 @@ window.GDC_PAPERS = {
       "site": "https://ghanaiantimes.com.gh/"
     },
     {
-      "title": "FDA cautions consumers against suspiciously cheap products during festive season",
-      "link": "https://www.myjoyonline.com/fda-cautions-consumers-against-suspiciously-cheap-products-during-festive-season/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T17:14:54.000Z",
-      "summary": "The Food and Drugs Authority (FDA) in the Ashanti Region has commemorated the International Day of Food Safety with an inter-school quiz competition, urging residents to exercise caution…",
-      "categories": [
-        "HP News 3",
-        "Regional",
-        "cheap products",
-        "Food and Drugs Authority (FDA"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Making Ghana A Regional Aviation Hub",
       "link": "https://ghanaiantimes.com.gh/making-ghana-a-regional-aviation-hub/",
       "source": "Ghanaian Times",
@@ -158,20 +173,6 @@ window.GDC_PAPERS = {
         "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "From cable cuts to quantum encryption: Why connectivity must become Africa’s next basic utility",
-      "link": "https://www.myjoyonline.com/from-cable-cuts-to-quantum-encryption-why-connectivity-must-become-africas-next-basic-utility/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T17:08:34.000Z",
-      "summary": "Few events have demonstrated the vulnerability of modern West African commerce quite like the subsea cable disruptions earlier this year. When key undersea lines severed off the coast of…",
-      "categories": [
-        "Opinion",
-        "Africa",
-        "cable cuts",
-        "connectivity"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Parliament approves GH¢4.06 billion budget for Finance Ministry",
