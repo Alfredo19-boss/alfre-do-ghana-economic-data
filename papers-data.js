@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T21:07:39.370Z",
+  "updated": "2026-12-17T21:17:38.732Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Vote for me and NDC will have a health fund for elderly faithful, says NEC aspirant Dr Okpolu",
+      "link": "https://www.myjoyonline.com/vote-for-me-and-ndc-will-have-a-health-fund-for-elderly-faithful-says-nec-aspirant-dr-okpolu/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T21:10:17.000Z",
+      "summary": "A National Executive Committee (NEC) aspirant of the National Democratic Congress (NDC), Dr Okpolu William Kwasi Ahamazie, has outlined plans to push for the creation of new departments and…",
+      "categories": [
+        "National",
+        "Dr Okpolu William Kwasi Ahamazie",
+        "National Democratic Congress",
+        "National Executive Committee (NEC) aspirant"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Christian Health Association calls for review of NHIS tariffs amid illegal top-up controversy",
       "link": "https://www.myjoyonline.com/christian-health-association-calls-for-review-of-nhis-tariffs-amid-illegal-top-up-controversy/",
@@ -114,20 +128,6 @@ window.GDC_PAPERS = {
         "Top Story",
         "channel fees",
         "Digital Terrestrial Television"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Janet Amponsah rallies alumni to revive second-cycle school sports as she donates to alma mater",
-      "link": "https://www.myjoyonline.com/janet-amponsah-rallies-alumni-to-revive-second-cycle-school-sports-as-she-donates-to-alma-mater/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T20:30:26.000Z",
-      "summary": "Ghanaian international sprinter Janet Amponsah has urged alumni of senior high schools across the country to take an active interest in sports development in their alma maters.",
-      "categories": [
-        "Regional",
-        "Janet Amponsah",
-        "Kumasi Girls SHS",
-        "second-cycle school sports"
       ],
       "site": "https://www.myjoyonline.com/"
     },
