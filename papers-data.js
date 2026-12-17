@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T04:45:25.886Z",
+  "updated": "2026-12-17T04:55:26.519Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,33 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Some Mahama appointees have abandoned NDC grassroots – Yammin",
+      "link": "https://www.myjoyonline.com/some-mahama-appointees-have-abandoned-ndc-grassroots-yammin/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T03:27:00.000Z",
+      "summary": "National Democratic Congress (NDC) National Organiser aspirant Joseph Yammin has accused some appointees of President John Mahama of abandoning the party’s grassroots after assuming public…",
+      "categories": [
+        "Politics",
+        "Joseph Yammin",
+        "NDC grassroots"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "AGRA partners commend 20 years of collaboration, highlight impact on Ghana’s food systems transformation",
+      "link": "https://www.myjoyonline.com/agra-partners-commend-20-years-of-collaboration-highlight-impact-on-ghanas-food-systems-transformation/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T03:09:00.000Z",
+      "summary": "AGRA partners have commended the institution for advancing Ghana’s efforts to transform its food systems.",
+      "categories": [
+        "National",
+        "AGRA",
+        "Food security",
+        "Food Systems"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "NDC to demand greater accountability from appointees after Dec. 19 Congress – Yammin",
       "link": "https://www.myjoyonline.com/ndc-to-demand-greater-accountability-from-appointees-after-dec-19-congress-yammin/",
@@ -98,34 +125,6 @@ window.GDC_PAPERS = {
       "categories": [
         "Africa",
         "International"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
-      "link": "https://www.myjoyonline.com/us-supreme-court-to-review-e-jean-carroll-judgement-against-trump/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T01:03:00.000Z",
-      "summary": "The US Supreme Court has agreed to review an $83m (£65m) defamation judgement against US President Donald Trump won by writer E Jean Carroll.",
-      "categories": [
-        "International",
-        "Donald Trump",
-        "E Jean Carroll"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Investigate me, or I will sue you – Yammin to Attorney General over galamsey allegations",
-      "link": "https://www.myjoyonline.com/investigate-me-or-i-will-sue-you-yammin-to-attorney-general-over-galamsey-allegations/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T00:55:06.000Z",
-      "summary": "NDC National Organiser aspirant Joseph Yammin has threatened to sue his own government over allegations linking him to illegal mining, demanding that the Attorney General’s directive to…",
-      "categories": [
-        "HP News 1",
-        "Politics",
-        "Attorney General Dr Dominic Ayine",
-        "Galamsey",
-        "Joseph Yammin"
       ],
       "site": "https://www.myjoyonline.com/"
     },
