@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T09:34:05.920Z",
+  "updated": "2026-12-17T09:44:06.001Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Trump remark that Ukraine doesn’t want peace deal ‘nonsense’, Zelensky says",
+      "link": "https://www.myjoyonline.com/trump-remark-that-ukraine-doesnt-want-peace-deal-nonsense-zelensky-says/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T09:39:32.000Z",
+      "summary": "Ukrainian President Volodymyr Zelensky has said Donald Trump's suggestion that he doesn't want an end to the war with Russia is \"nonsense\".",
+      "categories": [
+        "International",
+        "Ukraine",
+        "Volodymyr Zelensky"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Trump vetoes Epstein files bill minutes before deadline",
       "link": "https://www.myjoyonline.com/trump-vetoes-epstein-files-bill-minutes-before-deadline/",
@@ -172,22 +185,6 @@ window.GDC_PAPERS = {
     {
       "title": "Dag Heward-Mills’ Lighthouse Chapel asks court for the third time to jail Manasseh",
       "link": "https://www.myjoyonline.com/dag-heward-mills-lighthouse-chapel-asks-court-for-the-third-time-to-jail-manasseh/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T08:22:00.000Z",
-      "summary": "Bishop Dag Heward-Mills’ church, Lighthouse Chapel International (LCI), is for the third time asking the High Court to jail Manasseh Azure Awuni for contempt. The latest suit arises from an…",
-      "categories": [
-        "HP News 8",
-        "National",
-        "court",
-        "Dag Heward-Mills",
-        "Jail",
-        "Manasseh"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Dag Heward-Mills asks court for the third time to jail Manasseh",
-      "link": "https://www.myjoyonline.com/dag-heward-mills-asks-court-for-the-third-time-to-jail-manasseh/",
       "source": "MyJoyOnline",
       "published": "2026-12-17T08:22:00.000Z",
       "summary": "Bishop Dag Heward-Mills’ church, Lighthouse Chapel International (LCI), is for the third time asking the High Court to jail Manasseh Azure Awuni for contempt. The latest suit arises from an…",
