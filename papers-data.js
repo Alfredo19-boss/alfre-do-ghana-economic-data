@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T19:27:31.457Z",
+  "updated": "2026-12-17T19:37:31.110Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Deputy Chief of Staff for Administration urges SIGA, Civil Service to include digital governance framework in KPIs",
+      "link": "https://www.myjoyonline.com/deputy-chief-of-staff-for-administration-urges-siga-civil-service-to-include-digital-governance-framework-in-kpis/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T19:32:14.000Z",
+      "summary": "Deputy Chief of Staff in charge of administration, Nana Oye Bampoe-Addo, has urged the State Interests and Governance Authority (SIGA) and the Civil Service to make implementation of the…",
+      "categories": [
+        "National",
+        "Civil Service",
+        "SIGA"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "El Niño threatens Ghana’s farms, water supply and food prices – Chamber of Agribusiness warns",
       "link": "https://www.myjoyonline.com/el-nino-threatens-ghanas-farms-water-supply-and-food-prices-chamber-of-agribusiness-warns/",
@@ -128,20 +141,6 @@ window.GDC_PAPERS = {
         "National",
         "GNPC",
         "Voltaian basin"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Court adjourns Asamoah’s application to vary defence order in SkyTrain trial to December 22",
-      "link": "https://www.myjoyonline.com/court-adjourns-asamoahs-application-to-vary-defence-order-in-skytrain-trial-to-december-22/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T18:31:35.000Z",
-      "summary": "The Accra High Court has adjourned to December 22, 2026, an application by the first accused in the ongoing SkyTrain trial, Solomon Asamoah, seeking to vary an earlier order directing him…",
-      "categories": [
-        "National",
-        "court",
-        "Skytrain trial",
-        "Solomon Asamoah"
       ],
       "site": "https://www.myjoyonline.com/"
     },
