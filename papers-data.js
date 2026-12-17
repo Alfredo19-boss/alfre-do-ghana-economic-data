@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T05:45:54.246Z",
+  "updated": "2026-12-17T05:55:53.520Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "TCDA defers raw cashew nut exports to prioritise local processors",
+      "link": "https://www.myjoyonline.com/tcda-defers-raw-cashew-nut-exports-to-prioritise-local-processors/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T05:39:00.000Z",
+      "summary": "The Tree Crops Development Authority (TCDA) has deferred the export of raw cashew nuts for the first 90 days of the 2026/2027 season to ensure adequate supplies for local processors.",
+      "categories": [
+        "National",
+        "Cashew",
+        "Export",
+        "TCDA"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "SkyTrain Trial: Solomon Asamoah seeks variation of testimony order",
       "link": "https://www.myjoyonline.com/skytrain-trial-solomon-asamoah-seeks-variation-of-testimony-order/",
@@ -122,21 +136,6 @@ window.GDC_PAPERS = {
         "Amin Adam",
         "Government",
         "Women’s Development Bank"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Disney’s ABC extends Jimmy Kimmel’s late-night run through May 2028",
-      "link": "https://www.myjoyonline.com/disneys-abc-extends-jimmy-kimmels-late-night-run-through-may-2028/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T04:09:00.000Z",
-      "summary": "Disney's ABC television network is extending the run of its late-night talk show “Jimmy Kimmel Live!” ​until May 2028",
-      "categories": [
-        "International",
-        "Radio & TV",
-        "ABC",
-        "Disney",
-        "Jimmy Kimmel"
       ],
       "site": "https://www.myjoyonline.com/"
     },
