@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T11:19:05.496Z",
+  "updated": "2026-12-17T11:29:05.685Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,83 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Court orders Lighthouse Chapel director to testify in Manasseh Azure contempt case",
+      "link": "https://www.myjoyonline.com/court-orders-lighthouse-chapel-director-to-testify-in-manasseh-azure-contempt-case/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T11:27:16.000Z",
+      "summary": "The General Jurisdiction Division of the Accra High Court has ordered the Crusade Director of Lighthouse Chapel International, Bishop Marcel Aboagye, to appear in court on January 13 for…",
+      "categories": [
+        "National"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "IMG Academy Discovery Open: Tetteh, Sarkodie , Ampah and Antwi ready for U-16 final",
+      "link": "https://www.myjoyonline.com/img-academy-discovery-open-tetteh-sarkodie-ampah-and-antwi-ready-for-u-16-final/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T11:26:35.000Z",
+      "summary": "Joseph Tetteh and Ernest Sarkodie have booked their tickets for the boys’ Under-16 final of the IMG Academy Discovery Open, scheduled for Thursday, December 17, 2026, at the National Tennis…",
+      "categories": [
+        "Sports",
+        "Tennis",
+        "Ernest Sarkodie",
+        "Ruel Ansah",
+        "Ruth Akoto-Donkor"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "IMG Academy Discovery Open: Sewornu, Dowuona, Adjei and Andriukevicius book U-14 final slots",
+      "link": "https://www.myjoyonline.com/img-academy-discovery-open-sewornu-dowuona-adjei-and-andriukevicius-book-u-14-final-slots/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T11:24:00.000Z",
+      "summary": "Sewornu dominated the opening set with unmatched intensity and court coverage.",
+      "categories": [
+        "Sports",
+        "Tennis",
+        "IMG Academy Discovery Open",
+        "Ruth Akoto-Donkor",
+        "Solomon Dowuona"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Meet Staff Sergeant Charles IX: The white ram in Ghana Army's 2 Infantry Battalion",
+      "link": "https://www.graphic.com.gh/news/general-news/meet-staff-sergeant-charles-ix-the-white-ram-in-ghana-armys-2-infantry-battalion.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-17T11:23:44.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "IMG Academy Discovery Open: Boateng, Agbeko, Kyeremeh and Coleman secure U-12 final spots",
+      "link": "https://www.myjoyonline.com/img-academy-discovery-open-boateng-agbeko-kyeremeh-and-coleman-secure-u-12-final-spots/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T11:18:16.000Z",
+      "summary": "The U-12 parings are officially set for the IMG Academy Discovery Open, with finals scheduled for Thursday, December 17, 2026, at the National Tennis Centre, Accra Sports Stadium. In the…",
+      "categories": [
+        "Sports",
+        "Tennis",
+        "IMG Academy Discovery Open",
+        "Ruth Akoto-Donkor"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Lack of trusted investment guidance inspired Ghana Property & Lifestyle Expo – Co-founders",
+      "link": "https://www.myjoyonline.com/lack-of-trusted-investment-guidance-inspired-ghana-property-lifestyle-expo-co-founders/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T11:17:34.000Z",
+      "summary": "The co-founders of the Ghana Property & Lifestyle Expo, Anna Agyekum and Victoria Agyekum, have revealed that the lack of reliable guidance for Ghanaians seeking to invest in the country’s…",
+      "categories": [
+        "News"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Women of Valour returns to Accra for 5th anniversary",
       "link": "https://www.myjoyonline.com/women-of-valour-returns-to-accra-for-5th-anniversary/",
@@ -59,76 +136,6 @@ window.GDC_PAPERS = {
       "categories": [
         "Opinion",
         "Covid-19"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "US plans to end deportation protections for Sudanese nationals",
-      "link": "https://www.myjoyonline.com/us-plans-to-end-deportation-protections-for-sudanese-nationals/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T10:10:30.000Z",
-      "summary": "The Trump administration has announced plans to end deportation protections for more than 2,000 Sudanese nationals living in the United States.",
-      "categories": [
-        "Africa",
-        "deport",
-        "Sudan",
-        "US"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "New Zealand mayor to undergo conflict resolution training after threat to kill journalist",
-      "link": "https://www.myjoyonline.com/new-zealand-mayor-to-undergo-conflict-resolution-training-after-threat-to-kill-journalist/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T10:07:39.000Z",
-      "summary": "The mayor of New Zealand's largest city says he will undergo conflict resolution training after threatening to kill a journalist who questioned him about a trip he had made to China.",
-      "categories": [
-        "International",
-        "Journalist",
-        "New Zealand"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Young Africans hired to play video games for Chinese players",
-      "link": "https://www.myjoyonline.com/young-africans-hired-to-play-video-games-for-chinese-players/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T10:02:54.000Z",
-      "summary": "Online gaming has exploded in popularity across Africa in recent years - and it is now proving to be a way of earning money.",
-      "categories": [
-        "Africa",
-        "African",
-        "Chinese",
-        "Games"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Canada’s PM Carney fined $100 for not disclosing close friendship with CEO",
-      "link": "https://www.myjoyonline.com/canadas-pm-carney-fined-100-for-not-disclosing-close-friendship-with-ceo/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T09:56:15.000Z",
-      "summary": "Canadian Prime Minister Mark Carney has been fined $100 (£54.15) for not disclosing a friendship with the chief executive of the country's largest satellite operator.",
-      "categories": [
-        "International",
-        "Canada",
-        "Mark Carney"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Eight teams set for 2026 Denkyiraman Gideon Mensah Cup in Dunkwa",
-      "link": "https://www.myjoyonline.com/eight-teams-set-for-2026-denkyiraman-gideon-mensah-cup-in-dunkwa/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T09:51:30.000Z",
-      "summary": "The competition is aimed at promoting grassroots football and creating opportunities for young players to showcase their talents.",
-      "categories": [
-        "Football",
-        "Sports",
-        "2026 Denkyiraman",
-        "Dunkwa",
-        "Gideon Mensah",
-        "Nana Ama Agyemang"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -203,17 +210,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/president-mahama-will-make-irreversible-strides-as-au-chair-ambassador-quartey.html",
       "source": "Daily Graphic",
       "published": "2026-12-17T09:23:12.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "NRSA launches road safety campaign ahead of Christmas festivities",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-nrsa-launches-road-safety-campaign-ahead-of-christmas-festivities.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-17T09:19:14.000Z",
       "summary": "",
       "categories": [
         "General News"
