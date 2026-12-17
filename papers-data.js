@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T00:33:36.588Z",
+  "updated": "2026-12-17T00:43:36.456Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -44,6 +44,20 @@ window.GDC_PAPERS = {
         "International",
         "Canada",
         "Fraud"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Galamsey allegations: Yammin threatens to sue his own government",
+      "link": "https://www.myjoyonline.com/galamsey-allegations-yammin-threatens-to-sue-his-own-government/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T00:11:00.000Z",
+      "summary": "NDC National Organiser aspirant Joseph Yammin has threatened to sue his own government over its failure to investigate allegations linking him to illegal mining, popularly known as galamsey.",
+      "categories": [
+        "Politics",
+        "Galamsey",
+        "Joseph Yammin",
+        "NDC National Organiser"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -114,18 +128,6 @@ window.GDC_PAPERS = {
         "Anthropic",
         "Google",
         "OpenAI"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Meta launches changes for teens in US following $18bn settlement",
-      "link": "https://www.myjoyonline.com/meta-launches-changes-for-teens-in-us-following-18bn-settlement/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T23:24:00.000Z",
-      "summary": "Teens will be prompted to take screen breaks on Instagram and Facebook, and parents will be able to partially control their feeds, in new settings Meta introduced in the US on Wednesday.",
-      "categories": [
-        "Technology",
-        "Meta"
       ],
       "site": "https://www.myjoyonline.com/"
     },
