@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T08:45:53.906Z",
+  "updated": "2026-12-17T09:24:05.976Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,70 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "10 feared dead after cattle truck plunges into valley on Oterkpolu–Odumase road",
+      "link": "https://www.myjoyonline.com/10-feared-dead-after-cattle-truck-plunges-into-valley-on-oterkpolu-odumase-road/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T09:19:21.000Z",
+      "summary": "About 10 people are feared dead after a Rhino truck transporting cattle and passengers from Akateng plunged into a valley along the Oterkpolu–Odumase road in the Lower Manya Krobo…",
+      "categories": [
+        "Regional",
+        "Cattle truck",
+        "Odumase road",
+        "Oterkpolu"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "The Price of Telling the Truth: Ghana cannot fight corruption while abandoning those who expose it",
+      "link": "https://www.myjoyonline.com/the-price-of-telling-the-truth-ghana-cannot-fight-corruption-while-abandoning-those-who-expose-it/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T09:03:12.000Z",
+      "summary": "Corruption robs nations and their citizens of opportunities, resources and the development they rightfully deserve. It undermines public trust, weakens institutions and perpetuates…",
+      "categories": [
+        "Features",
+        "News",
+        "Corruption",
+        "Fight against corruption"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Electroland appoints Fancy Gadam as brand influencer for Northern Region",
+      "link": "https://www.myjoyonline.com/electroland-appoints-fancy-gadam-as-brand-influencer-for-northern-region/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T08:58:31.000Z",
+      "summary": "Electroland Ghana Limited (EGL) has unveiled Tamale-based musician Fancy Gadam as its official brand influencer for the Northern Region, in a move to strengthen its engagement with…",
+      "categories": [
+        "Events",
+        "Brand Influencer",
+        "Electroland",
+        "Fancy Gadam"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Bolgatanga communities get education, health facilities",
+      "link": "https://ghanaiantimes.com.gh/bolgatanga-communities-get-education-health-facilities/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-17T08:51:25.000Z",
+      "summary": "THREE communities in the Bolgatanga Municipality have benefited from new educational and health infrastructure projects provided by the Municipal Assembly to improve access to quality…",
+      "categories": [
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Gt. Accra Regional Minister inaugurates Planning C’ttee to promote coordinated urban devt",
+      "link": "https://ghanaiantimes.com.gh/gt-accra-regional-minister-inaugurates-planning-cttee-to-promote-coordinated-urban-devt/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-17T08:49:05.000Z",
+      "summary": "THE Greater Accra Regional Minister, Linda Ocloo, has inaugurated the District Spatial Planning Committee to oversee orderly physical development control and promote coordinated urban…",
+      "categories": [
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
     {
       "title": "Nii Ayitey Anumle Oyanka urges President to intervene over Energy Ministry’s alleged handling of oil fields proposal",
       "link": "https://www.myjoyonline.com/nii-ayitey-anumle-oyanka-urges-president-to-intervene-over-energy-ministrys-alleged-handling-of-oil-fields-proposal/",
@@ -69,6 +133,22 @@ window.GDC_PAPERS = {
         "Foriegn"
       ],
       "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Dag Heward-Mills’ Lighthouse Chapel asks court for the third time to jail Manasseh",
+      "link": "https://www.myjoyonline.com/dag-heward-mills-lighthouse-chapel-asks-court-for-the-third-time-to-jail-manasseh/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T08:22:00.000Z",
+      "summary": "Bishop Dag Heward-Mills’ church, Lighthouse Chapel International (LCI), is for the third time asking the High Court to jail Manasseh Azure Awuni for contempt. The latest suit arises from an…",
+      "categories": [
+        "HP News 8",
+        "National",
+        "court",
+        "Dag Heward-Mills",
+        "Jail",
+        "Manasseh"
+      ],
+      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Dag Heward-Mills asks court for the third time to jail Manasseh",
@@ -145,84 +225,26 @@ window.GDC_PAPERS = {
       "site": "https://ghanaiantimes.com.gh/"
     },
     {
-      "title": "Mahama plans cargo facility at Bolgatanga Airport to support agricultural trade",
-      "link": "https://www.myjoyonline.com/mahama-plans-cargo-facility-at-bolgatanga-airport-to-support-agricultural-trade/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T08:15:26.000Z",
-      "summary": "President John Mahama says plans are underway to add a cargo facility to the new Bolgatanga Airport to support the transportation of agricultural produce from the Upper East Region to…",
+      "title": "CDD-Ghana urges President to reject anti-LGBT bill",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-cdd-ghana-urges-president-to-reject-anti-lgbt-bill.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-17T07:47:19.000Z",
+      "summary": "",
       "categories": [
-        "Politics",
-        "agricultural trade",
-        "Bolgatanga airport",
-        "Mahama"
+        "General News"
       ],
-      "site": "https://www.myjoyonline.com/"
+      "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Wilder reluctant to retire after crushing defeat",
-      "link": "https://ghanaiantimes.com.gh/wilder-reluctant-to-retire-after-crushing-defeat/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-17T08:13:51.000Z",
-      "summary": "Deontay Wilder has suggested he will continue his boxing career despite a crushing loss to Martin Bakole in Cardiff. Wilder, a former WBC heavyweight world champion, faced Bakole in the…",
+      "title": "Haruna Iddrisu: An institution in political leadership, strategy and emotional intelligence",
+      "link": "https://www.graphic.com.gh/news/politics/ghana-news-haruna-iddrisu-an-institution-in-political-leadership-strategy-and-emotional-intelligence.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-17T07:39:05.000Z",
+      "summary": "",
       "categories": [
-        "Foriegn"
+        "Politics"
       ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "BoG Governor addresses Heritage Series concerns and outlines corrective measures",
-      "link": "https://www.myjoyonline.com/bog-governor-addresses-heritage-series-concerns-and-outlines-corrective-measures/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T08:13:19.000Z",
-      "summary": "The Governor of the Bank of Ghana (BoG), Dr Johnson Pandit Asiama, has addressed concerns surrounding the Heritage Series during his parliamentary engagement. He explained the circumstances…",
-      "categories": [
-        "Banking and Finance",
-        "News",
-        "BoG",
-        "Johnson Pandit Asiama"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "MTN Ghana CEO visits Shiashie Data Centre to assess network resilience",
-      "link": "https://ghanaiantimes.com.gh/mtn-ghana-ceo-visits-shiashie-data-centre-to-assess-network-resilience/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-17T08:12:13.000Z",
-      "summary": "MTN Ghana’s Chief Executive Officer (CEO), Stephen Blewett, has paid a visit to the company’s Data Centre at Shiashie in Accra to engage technical teams on network performance and…",
-      "categories": [
-        "Business"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "NDC to set up 36 voting centres for over 9,000 delegates at December 19 congress",
-      "link": "https://www.myjoyonline.com/ndc-to-set-up-36-voting-centres-for-over-9000-delegates-at-december-19-congress/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T08:10:59.000Z",
-      "summary": "The National Democratic Congress (NDC) says it will establish about 36 voting centres at the Accra Sports Stadium to facilitate voting by more than 9,000 delegates in its national executive…",
-      "categories": [
-        "HP News 3",
-        "Politics",
-        "delegates",
-        "NDC",
-        "Voting centres"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Don’t Leave Our Young People on the Sidelines: Why Ghana needs its global generation",
-      "link": "https://www.myjoyonline.com/dont-leave-our-young-people-on-the-sidelines-why-ghana-needs-its-global-generation/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T08:04:22.000Z",
-      "summary": "Every time I sit down with young Ghanaians living abroad whether they are finishing a degree in London, trying to get a startup off the ground in Toronto, working a night shift at a…",
-      "categories": [
-        "Opinion",
-        "Ghana",
-        "Karen Nyuiemedi Kemetse",
-        "NPP Loyal Ladies",
-        "Youth"
-      ],
-      "site": "https://www.myjoyonline.com/"
+      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "ghana news Farrakhan pledges jobs for NDC foot soldiers",
@@ -284,28 +306,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/how-pomaa-became-pomaah-lpgs-akpaloo-accused-of-diverting-cocobod-cheques-through-lookalike-company.html",
       "source": "Daily Graphic",
       "published": "2026-12-16T16:23:44.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "10 things we learnt from the BoG's appearance before Parliament over Heritage Series banknotes",
-      "link": "https://www.graphic.com.gh/news/general-news/10-things-we-learnt-from-the-bogs-appearance-before-parliament-over-heritage-series-banknotes.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-16T15:58:10.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "GH¢28.4m GWCL scandal: How a private company \"closely resembled\" state agency BNC, according to new charges",
-      "link": "https://www.graphic.com.gh/news/general-news/ghc28-4m-gwcl-scandal-how-a-private-company-closely-resembled-state-agency-bnc-according-to-new-charges.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-16T15:12:34.000Z",
       "summary": "",
       "categories": [
         "General News"
