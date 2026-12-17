@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T12:19:12.279Z",
+  "updated": "2026-12-17T12:29:08.044Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,35 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Africa: The risk of getting it wrong",
+      "link": "https://www.myjoyonline.com/africa-the-risk-of-getting-it-wrong/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T12:22:28.000Z",
+      "summary": "Good afternoon and thank you for inviting me. I am particularly glad that this is a fireside conversation rather than a lecture. Quite a number of people in this room know African business…",
+      "categories": [
+        "Opinion",
+        "Risk",
+        "Wrong"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Affordability of spectacles threatens learning opportunities for Ghanaian children – New study",
+      "link": "https://www.myjoyonline.com/affordability-of-spectacles-threatens-learning-opportunities-for-ghanaian-children-new-study/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T12:17:45.000Z",
+      "summary": "A new study published in the international journal Optometry and Vision Science, the official journal of the American Academy of Optometry, has highlighted the financial barriers preventing…",
+      "categories": [
+        "News",
+        "Chidren",
+        "eyes",
+        "School",
+        "Sight",
+        "vision"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "20 people confirmed dead in Asitey road crash",
       "link": "https://www.graphic.com.gh/news/general-news/20-people-confirmed-dead-in-asitey-road-crash-3-injured.html",
@@ -124,35 +153,6 @@ window.GDC_PAPERS = {
         "contempt claims",
         "cross examination",
         "Lighthouse Chapel"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Manasseh Azure’s lawyer challenges Lighthouse Chapel’s contempt claims ahead of cross-examination",
-      "link": "https://www.myjoyonline.com/manasseh-azures-lawyer-challenges-lighthouse-chapels-contempt-claims-ahead-of-cross-examination/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T11:37:08.000Z",
-      "summary": "Lawyer for investigative journalist Manasseh Azure Awuni, Samson Lardy Anyenini, has challenged the basis of Lighthouse Chapel International’s latest application to have his client…",
-      "categories": [
-        "National",
-        "contempt claims",
-        "cross examination",
-        "Lighthouse Chapel"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana’s beach soccer development is built on indigenous talent – Yaw Ampofo Ankrah",
-      "link": "https://www.myjoyonline.com/ghanas-beach-soccer-development-is-built-on-indigenous-talent-yaw-ampofo-ankrah/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T11:28:45.000Z",
-      "summary": "According to the former Acting Director-General of the National Sports Authority, Ghana has consistently resisted the option of recruiting professional footballers to represent the country…",
-      "categories": [
-        "Football",
-        "Sports",
-        "Adom TV’s Fire for Fire",
-        "Alex Kobina Stonne",
-        "yaw ampofo ankrah"
       ],
       "site": "https://www.myjoyonline.com/"
     },
