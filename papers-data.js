@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T04:35:25.624Z",
+  "updated": "2026-12-17T04:45:25.886Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,48 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "NDC to demand greater accountability from appointees after Dec. 19 Congress – Yammin",
+      "link": "https://www.myjoyonline.com/ndc-to-demand-greater-accountability-from-appointees-after-dec-19-congress-yammin/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T02:58:00.000Z",
+      "summary": "National Democratic Congress (NDC) National Organiser aspirant Joseph Yammin has warned that government appointees who neglect the party’s grassroots will face greater scrutiny after its…",
+      "categories": [
+        "Politics",
+        "Joseph Yammin",
+        "NDC",
+        "NDC National Delegates Congress"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "70% of NDC secretariat personnel have moved into government – Yammin",
+      "link": "https://www.myjoyonline.com/70-of-ndc-secretariat-personnel-have-moved-into-government-yammin/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T02:40:00.000Z",
+      "summary": "NDC National Organiser aspirant Joseph Yammin has revealed that 70% of the party’s secretariat personnel have moved into government, leaving the party struggling to address the concerns of…",
+      "categories": [
+        "Politics",
+        "Joseph Yammin",
+        "NDC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "‘Injustice’ and safety behind Senegal’s Afcon final walk-off – Thiaw",
+      "link": "https://www.myjoyonline.com/injustice-and-safety-behind-senegals-afcon-final-walk-off-thiaw/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T02:28:00.000Z",
+      "summary": "Pape Thiaw says he took his Senegal side off the pitch during the 2025 Africa Cup of Nations (Afcon) final because of both \"injustice\" and the need to protect his players from crowd trouble…",
+      "categories": [
+        "Africa",
+        "Football",
+        "AFCON",
+        "Pape Thiaw",
+        "Senegal"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Newcastle United announce plan to build new stadium",
       "link": "https://www.myjoyonline.com/newcastle-united-announce-plan-to-build-new-stadium/",
@@ -84,46 +126,6 @@ window.GDC_PAPERS = {
         "Attorney General Dr Dominic Ayine",
         "Galamsey",
         "Joseph Yammin"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana secures historic membership of International Real Estate Federation",
-      "link": "https://www.myjoyonline.com/ghana-secures-historic-membership-of-international-real-estate-federation/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T00:50:07.000Z",
-      "summary": "Ghana has officially joined the International Real Estate Federation (FIABCI) after its national chapter was unanimously ratified at the federation’s 45th Global Leadership Summit in…",
-      "categories": [
-        "News",
-        "Real Estate"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Rapper Doechii responds to Gotye’s lawsuit over Anxiety sample",
-      "link": "https://www.myjoyonline.com/rapper-doechii-responds-to-gotyes-lawsuit-over-anxiety-sample/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T00:25:00.000Z",
-      "summary": "Rapper Doechii has responded to a $10m (£7.8m) copyright infringement lawsuit that accuses her of using a sample without paying for it on her mega-hit Anxiety.",
-      "categories": [
-        "International",
-        "Music",
-        "Doechii",
-        "Gotye"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "World champions without a home ground: The decision waiting at the Sports Ministry",
-      "link": "https://www.myjoyonline.com/world-champions-without-a-home-ground-the-decision-waiting-at-the-sports-ministry/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T00:20:53.000Z",
-      "summary": "The Presidency has passed the Borteyman Stadium request to the Ministry of Sports and Recreation. Kofi Iddie Adams has spoken up for it in public, and a written decision from him in the…",
-      "categories": [
-        "News",
-        "Amputee",
-        "Champion",
-        "Sports"
       ],
       "site": "https://www.myjoyonline.com/"
     },
