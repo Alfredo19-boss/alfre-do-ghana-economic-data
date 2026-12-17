@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T20:47:31.107Z",
+  "updated": "2026-12-17T20:57:40.079Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,34 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Vice President calls for accountability in healthcare spending to benefit Ghanaians",
+      "link": "https://www.myjoyonline.com/vice-president-calls-for-accountability-in-healthcare-spending-to-benefit-ghanaians/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T20:53:00.000Z",
+      "summary": "Vice President Professor Naana Jane Opoku-Agyemang has called for greater accountability in healthcare financing, insisting that increased government investment must translate into tangible…",
+      "categories": [
+        "National",
+        "healthcare spending",
+        "Professor Naana Jane Opoku-Agyemang"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Supreme Court Justice Adjei Frimpong sworn in as Achirensua Chief, adopts “Agyewodin” as stool name",
+      "link": "https://www.myjoyonline.com/supreme-court-justice-adjei-frimpong-sworn-in-as-achirensua-chief-adopts-agyewodin-as-stool-name/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T20:43:55.000Z",
+      "summary": "The newly enstooled Chief of Achirensua in the Ashanti Region, His Lordship Justice Richard Adjei Frimpong, has officially adopted Agyewodin Adjei Frimpong as his traditional stool name.",
+      "categories": [
+        "National",
+        "Regional",
+        "\"Agyewodin\"",
+        "Achirensua Chief",
+        "Justice Adjei-Frimpong"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "New Acherensua Paramount Chief urged to lead with humility and integrity",
       "link": "https://www.myjoyonline.com/new-acherensua-paramount-chief-urged-to-lead-with-humility-and-integrity/",
@@ -101,36 +129,6 @@ window.GDC_PAPERS = {
         "News",
         "Dr Nana Yaw Akwada",
         "Oterkpolu–Odumase crash"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Mahama outlines Africa’s economic emancipation agenda for Ghana’s 2027 AU chairmanship",
-      "link": "https://www.myjoyonline.com/mahama-outlines-africas-economic-emancipation-agenda-for-ghanas-2027-au-chairmanship/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T20:24:39.000Z",
-      "summary": "President John Dramani Mahama says Ghana will use its 2027 African Union (AU) chairmanship to push for Africa’s economic emancipation, stronger continental integration and accelerated…",
-      "categories": [
-        "HP News 6",
-        "National",
-        "News",
-        "2027 AU chairmanship",
-        "Africa’s economic emancipation",
-        "Mahama"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Afenyo-Markin calls for protection of independence of three arms of government",
-      "link": "https://www.myjoyonline.com/afenyo-markin-calls-for-protection-of-independence-of-three-arms-of-government/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T20:22:50.000Z",
-      "summary": "Minority Leader Alexander Afenyo-Markin has called for stronger protection of the independence and constitutional responsibilities of the three arms of government to ensure effective…",
-      "categories": [
-        "National",
-        "News",
-        "Minority leader Alexander Afenyo-Markin",
-        "three arms of government"
       ],
       "site": "https://www.myjoyonline.com/"
     },
