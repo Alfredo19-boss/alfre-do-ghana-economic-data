@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T08:05:53.835Z",
+  "updated": "2026-12-17T08:15:53.576Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,86 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Wilder reluctant to retire after crushing defeat",
+      "link": "https://ghanaiantimes.com.gh/wilder-reluctant-to-retire-after-crushing-defeat/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-17T08:13:51.000Z",
+      "summary": "Deontay Wilder has suggested he will continue his boxing career despite a crushing loss to Martin Bakole in Cardiff. Wilder, a former WBC heavyweight world champion, faced Bakole in the…",
+      "categories": [
+        "Foriegn"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "MTN Ghana CEO visits Shiashie Data Centre to assess network resilience",
+      "link": "https://ghanaiantimes.com.gh/mtn-ghana-ceo-visits-shiashie-data-centre-to-assess-network-resilience/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-17T08:12:13.000Z",
+      "summary": "MTN Ghana’s Chief Executive Officer (CEO), Stephen Blewett, has paid a visit to the company’s Data Centre at Shiashie in Accra to engage technical teams on network performance and…",
+      "categories": [
+        "Business"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Producer Price Inflation drops to 4.9% in November",
+      "link": "https://ghanaiantimes.com.gh/producer-price-inflation-drops-to-4-9-in-november/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-17T08:11:14.000Z",
+      "summary": "THE country’s year-on-year Producer Price Inflation (PPI) declined to 4.9 per cent in November 2026, down from 5.2 per cent in October 2026, largely driven by a decline in producer prices…",
+      "categories": [
+        "Business"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "NDC to set up 36 voting centres for over 9,000 delegates at December 19 congress",
+      "link": "https://www.myjoyonline.com/ndc-to-set-up-36-voting-centres-for-over-9000-delegates-at-december-19-congress/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T08:10:59.000Z",
+      "summary": "The National Democratic Congress (NDC) says it will establish about 36 voting centres at the Accra Sports Stadium to facilitate voting by more than 9,000 delegates in its national executive…",
+      "categories": [
+        "Politics",
+        "delegates",
+        "NDC",
+        "Voting centres"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "National Theatre holds maiden “Echoes of Heritage Under the Open Skies”",
+      "link": "https://ghanaiantimes.com.gh/national-theatre-holds-maiden-echoes-of-heritage-under-the-open-skies/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-17T08:09:27.000Z",
+      "summary": "THE National Theatre has successfully organised the maiden edition of “Echoes of Heritage Under the Open Skies” in Accra, with a performance by the National Symphony Orchestra. Dubbed…",
+      "categories": [
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Govt to prioritise technical expertise of AESL",
+      "link": "https://ghanaiantimes.com.gh/govt-to-prioritise-technical-expertise-of-aesl/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-17T08:08:16.000Z",
+      "summary": "THE Minister of Works, Housing and Water Resources, Mr Ahmed Ibrahim, has pledged to prioritise the technical expertise of the Architectural and Engineering Services Limited (AESL) in…",
+      "categories": [
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "State agencies test disaster response readiness at Tema Port",
+      "link": "https://ghanaiantimes.com.gh/state-agencies-test-disaster-response-readiness-at-tema-port/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-17T08:06:02.000Z",
+      "summary": "STATE agencies responsible for national security, emergency response and port operations have tested their preparedness to manage major disasters at critical national infrastructure during…",
+      "categories": [
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
       "title": "Replace ‘Year of Return’ campaign with ‘Decade of Repatriation’ • To encourage diasporans to settle — Prof. Obenfo Kambon",
       "link": "https://ghanaiantimes.com.gh/replace-year-of-return-campaign-with-decade-of-repatriation-to-encourage-diasporans-to-settle-prof-obenfo-kambon/",
       "source": "Ghanaian Times",
@@ -30,6 +110,35 @@ window.GDC_PAPERS = {
         "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Don’t Leave Our Young People on the Sidelines: Why Ghana needs its global generation",
+      "link": "https://www.myjoyonline.com/dont-leave-our-young-people-on-the-sidelines-why-ghana-needs-its-global-generation/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T08:04:22.000Z",
+      "summary": "Every time I sit down with young Ghanaians living abroad whether they are finishing a degree in London, trying to get a startup off the ground in Toronto, working a night shift at a…",
+      "categories": [
+        "Opinion",
+        "Ghana",
+        "Karen Nyuiemedi Kemetse",
+        "NPP Loyal Ladies",
+        "Youth"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Bolgatanga Airport will boost tourism, transform Upper East Region – Mahama",
+      "link": "https://www.myjoyonline.com/bolgatanga-airport-will-boost-tourism-transform-upper-east-region-mahama/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T08:03:18.000Z",
+      "summary": "President John Mahama says the construction of the Bolgatanga Airport will open up the Upper East Region to tourism and business opportunities, transforming the region’s economy. He says…",
+      "categories": [
+        "National",
+        "Travel and Tourism",
+        "Bolgatanga airport",
+        "Tourism"
+      ],
+      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Teshie District ECG targets model status by 2028",
@@ -49,23 +158,13 @@ window.GDC_PAPERS = {
       "published": "2026-12-17T08:00:45.000Z",
       "summary": "The Ranking Member on Parliament’s Finance Committee, Dr Mohammed Amin Adam, has questioned the government's decision to pursue a settlement with Tullow Oil, arguing that Ghana should…",
       "categories": [
+        "HP News 1",
         "National",
         "Amin Adam",
         "Ghana",
         "Tullow"
       ],
       "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Okyenhene to play critical role in centenary anniversary of Achimota School",
-      "link": "https://ghanaiantimes.com.gh/okyenhene-to-play-critical-role-in-centenary-anniversary-of-achimota-school/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-17T08:00:44.000Z",
-      "summary": "THE Okyenhene, Osagyefuo Amoatia Ofori Panin, has accepted the invitation to play a role in Achimota School’s centenary celebrations in recognition of his predecessor’s contribution to the…",
-      "categories": [
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
     },
     {
       "title": "Nigeria hit by nationwide blackout after power grid collapse",
@@ -75,56 +174,22 @@ window.GDC_PAPERS = {
       "summary": "Nigeria has been hit by a nationwide blackout after the country's national electricity grid collapsed, the Nigerian Independent System Operator (NISO) says.",
       "categories": [
         "Africa",
+        "HP News 10",
         "Nigeria",
         "Power Outage"
       ],
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Black Star Experience takes Christmas to Chorkor",
-      "link": "https://ghanaiantimes.com.gh/black-star-experience-takes-christmas-to-chorkor/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-17T07:48:31.000Z",
-      "summary": "THE Black Star Experience has launched Christmas in Chorkor, an initiative aimed at promoting Ghana’s cultural heritage, supporting local creative talents and positioning the fishing…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Security, functionality and national heritage inform Ghana’s new banknote designs",
+      "title": "Security, functionality and national heritage inform Ghana’s new banknote designs – BoG Governor",
       "link": "https://www.myjoyonline.com/security-functionality-and-national-heritage-inform-ghanas-new-banknote-designs/",
       "source": "MyJoyOnline",
       "published": "2026-12-17T07:47:23.000Z",
-      "summary": "Ghana’s Heritage Series banknotes bring together currency security, practical functionality and the recognition of national figures whose contributions span different areas of the country’s…",
+      "summary": "The Governor of the Bank of Ghana (BoG), Dr. Johnson Asiama has said Ghana’s Heritage Series banknotes bring together currency security, practical functionality and the recognition of…",
       "categories": [
         "News"
       ],
       "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "70% of Ghanaians now active NHIS members – Prof. Opoku-Agyemang",
-      "link": "https://ghanaiantimes.com.gh/70-of-ghanaians-now-active-nhis-members-prof-opoku-agyemang/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-17T07:46:10.000Z",
-      "summary": "SEVENTY per cent of Ghana’s population of more than 34 million are now active members of the National Health Insurance Scheme (NHIS), representing an increase of nearly 14 percentage points…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "262 suspects arrested in special Christmas operations",
-      "link": "https://ghanaiantimes.com.gh/262-suspects-arrested-in-special-christmas-operations/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-17T07:42:43.000Z",
-      "summary": "THE Ghana Police Service has arrested 262 suspects during intelligence-led swoops across several communities in the Western Central Region as part of its special Christmas operations. The…",
-      "categories": [
-        "Crime"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
     },
     {
       "title": "We Are Still Ghanaians: Why opening our doors to the diaspora just makes sense",
@@ -142,30 +207,6 @@ window.GDC_PAPERS = {
         "Richmond Mensah"
       ],
       "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "GES interdicts 10 teachers over alleged sexual harassment",
-      "link": "https://ghanaiantimes.com.gh/ges-interdicts-10-teachers-over-alleged-sexual-harassment/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-17T07:36:13.000Z",
-      "summary": "THE Ghana Education Service (GES) has interdicted 10 teachers from six senior high schools and two basic schools across the country over alleged sexual harassment involving learners. The…",
-      "categories": [
-        "Crime",
-        "Hot!"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Adu-Boahene, wife charged over GH¢28.4m GWCL funds",
-      "link": "https://ghanaiantimes.com.gh/adu-boahene-wife-charged-over-gh%c2%a228-4m-gwcl-funds/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-17T07:33:26.000Z",
-      "summary": "THE former Director-General of the National Signals Bureau (NSB), Mr Kwabena Adu-Boahene, and his wife, Angela Adjei-Boateng, have been charged with allegedly stealing GH¢28.4 million…",
-      "categories": [
-        "Crime",
-        "Hot!"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
     },
     {
       "title": "Amin Adam warns Ghana risks losing Tullow payments under proposed settlement",
@@ -191,52 +232,6 @@ window.GDC_PAPERS = {
         "Politics"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Money ready for Pwalugu Dam construction next year – Mahama",
-      "link": "https://www.myjoyonline.com/money-ready-for-pwalugu-dam-construction-next-year-mahama/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T07:16:59.000Z",
-      "summary": "President John Mahama says construction of the Pwalugu Dam will begin next year, assuring residents of the Upper East Region that funding for the project is available and a contractor is…",
-      "categories": [
-        "Energy",
-        "National",
-        "News",
-        "Mahama",
-        "Money",
-        "Pwalugu Dam"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "The Police must not have a benefactor",
-      "link": "https://www.myjoyonline.com/the-police-must-not-have-a-benefactor/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T07:11:15.000Z",
-      "summary": "In Ghana, wealth is treated as proof of virtue, and so when someone is wealthy, it is as though the person is above accountability and everything the person does is right. That is not how…",
-      "categories": [
-        "Opinion",
-        "benefactor",
-        "Police",
-        "Wealth"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "GoldBod reforms linked to decline in gold smuggling indicators – CLGB cites SWISSAID report",
-      "link": "https://www.myjoyonline.com/goldbod-reforms-linked-to-decline-in-gold-smuggling-indicators-clgb-cites-swissaid-report/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T07:04:55.000Z",
-      "summary": "The Chamber of Licensed Gold Buyers (CLGB) has commended the Ghana Gold Board (GoldBod) for its role in strengthening the formalisation of Ghana’s artisanal and small-scale mining (ASM)…",
-      "categories": [
-        "Business",
-        "Economy",
-        "Mining",
-        "ASM",
-        "Chamber of Licensed Gold Buyers",
-        "Goldbod"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "ghana news Cameras are watching cities. Who is watching the highways?",
