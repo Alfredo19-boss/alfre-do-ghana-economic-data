@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T07:15:54.207Z",
+  "updated": "2026-12-17T07:25:54.454Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,67 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "ghana news Farrakhan pledges jobs for NDC foot soldiers",
+      "link": "https://www.graphic.com.gh/news/politics/ghana-news-farrakhan-pledges-jobs-for-ndc-foot-soldiers.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-17T07:24:17.000Z",
+      "summary": "",
+      "categories": [
+        "Politics"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Bagbin warns ministers against obstructing Parliament’s summons",
+      "link": "https://ghanaiantimes.com.gh/bagbin-warns-ministers-against-obstructing-parliaments-summons/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-17T07:23:47.000Z",
+      "summary": "THE Speaker of Parliament, Mr Alban Sumana Kingsford Bagbin, has cautioned ministers of state against preventing agencies and departments under their supervision from appearing before…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Aid group criticises G20 for ignoring conflict proliferation",
+      "link": "https://ghanaiantimes.com.gh/aid-group-criticises-g20-for-ignoring-conflict-proliferation/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-17T07:19:55.000Z",
+      "summary": "THE head of an international humanitarian organisation has criticised G20 leaders meeting this week in Florida for not putting the proliferation of armed conflicts on their agenda, saying…",
+      "categories": [
+        "World"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "5 dead after eating anthrax-infected hippo meat in Kenya",
+      "link": "https://ghanaiantimes.com.gh/5-dead-after-eating-anthrax-infected-hippo-meat-in-kenya/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-17T07:17:45.000Z",
+      "summary": "FIVE people, including a 12-year-old girl, have died and more than 20 others are in hospital in coastal Kenya after eating meat from a hippo infected with anthrax, local officials say. The…",
+      "categories": [
+        "World"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Money ready for Pwalugu Dam construction next year – Mahama",
+      "link": "https://www.myjoyonline.com/money-ready-for-pwalugu-dam-construction-next-year-mahama/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T07:16:59.000Z",
+      "summary": "President John Mahama says construction of the Pwalugu Dam will begin next year, assuring residents of the Upper East Region that funding for the project is available and a contractor is…",
+      "categories": [
+        "Energy",
+        "National",
+        "News",
+        "Mahama",
+        "Money",
+        "Pwalugu Dam"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Iran ready to reopen Strait of Hormuz, resume negotiations if…—Foreign Minister",
       "link": "https://ghanaiantimes.com.gh/iran-ready-to-reopen-strait-of-hormuz-resume-negotiations-if-foreign-minister/",
@@ -106,39 +167,6 @@ window.GDC_PAPERS = {
       "site": "https://ghanaiantimes.com.gh/"
     },
     {
-      "title": "47 graduate from Kofi Annan International Peacekeeping Training Centre",
-      "link": "https://ghanaiantimes.com.gh/47-graduate-from-kofi-annan-international-peacekeeping-training-centre/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-17T06:56:27.000Z",
-      "summary": "THE Kofi Annan International Peacekeeping Training Centre (KAIPTC) has graduated 47 students, including 46 Master’s degree students and one PhD candidate. They completed programmes in…",
-      "categories": [
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Chiefs, residents picket over abandoned Abetifi District Hospital project",
-      "link": "https://ghanaiantimes.com.gh/chiefs-residents-picket-over-abandoned-abetifi-district-hospital-project/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-17T06:55:08.000Z",
-      "summary": "THE traditional authorities and residents of Kwahu in the Eastern Region on Monday picketed at the abandoned Abetifi District Hospital project site, demanding the immediate completion of…",
-      "categories": [
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Give to Eat School marks 7 years, targets SHS expansion",
-      "link": "https://ghanaiantimes.com.gh/give-to-eat-school-marks-7-years-targets-shs-expansion/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-17T06:53:33.000Z",
-      "summary": "THE Give to Eat International School at Agona Nkum in the Central Region is set to expand from kindergarten to Senior High School (SHS) to continue providing free education to more…",
-      "categories": [
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
       "title": "ghana news Cameras are watching cities. Who is watching the highways?",
       "link": "https://www.graphic.com.gh/news/general-news/ghana-news-cameras-are-watching-cities-who-is-watching-the-highways.html",
       "source": "Daily Graphic",
@@ -219,19 +247,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Vice President calls for end to unauthorised NHIS charges",
-      "link": "https://www.myjoyonline.com/vice-president-calls-for-end-to-unauthorised-nhis-charges/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T05:50:00.000Z",
-      "summary": "Vice President Professor Jane Naana Opoku-Agyemang has called for the elimination of unauthorised charges under the National Health Insurance Scheme (NHIS) following increased government…",
-      "categories": [
-        "National",
-        "NHIS",
-        "Vice President"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "BoG says it changed cedi notes to heritage series because of 'massive counterfeit' with nine cases already in court",
       "link": "https://www.graphic.com.gh/news/general-news/bog-says-it-changed-cedi-notes-to-heritage-series-because-of-massive-counterfeit-with-nine-cases-already-in-court.html",
       "source": "Daily Graphic",
@@ -291,17 +306,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/ghc28-4m-gwcl-scandal-how-a-private-company-closely-resembled-state-agency-bnc-according-to-new-charges.html",
       "source": "Daily Graphic",
       "published": "2026-12-16T15:12:34.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Former GWCL manager charged over GH¢2.525m in diverted internet services funds",
-      "link": "https://www.graphic.com.gh/news/general-news/former-gwcl-manager-charged-over-ghc2-525m-in-diverted-internet-services-funds.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-16T14:54:32.000Z",
       "summary": "",
       "categories": [
         "General News"

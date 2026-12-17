@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-17T07:15:23.341Z",
+  "updated": "2026-12-17T07:25:24.231Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -16,11 +16,25 @@ window.GDC_NEWS = {
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (not an RSS/Atom feed)",
     "The High Street Journal: 10/10 stories",
-    "Ghana Business News: 3/10 stories",
+    "Ghana Business News: 4/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Lower Volta dredgers seek government support to create 7,000 jobs, tackle galamsey",
+      "link": "https://www.ghanabusinessnews.com/2026/12/17/lower-volta-dredgers-seek-government-support-to-create-7000-jobs-tackle-galamsey/",
+      "source": "Ghana Business News",
+      "published": "2026-12-17T07:24:25.000Z",
+      "summary": "The Lower Volta Association of Small Scale Miners and Farmers has appealed to the government to allocate portions of the Lower Volta for regulated sand dredging and other economic…"
+    },
+    {
+      "title": "Money ready for Pwalugu Dam construction next year – Mahama",
+      "link": "https://www.myjoyonline.com/money-ready-for-pwalugu-dam-construction-next-year-mahama/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T07:16:59.000Z",
+      "summary": "President John Mahama says construction of the Pwalugu Dam will begin next year, assuring residents of the Upper East Region that funding for the project is available and a contractor is…"
+    },
     {
       "title": "GoldBod reforms linked to decline in gold smuggling indicators – CLGB cites SWISSAID report",
       "link": "https://www.myjoyonline.com/goldbod-reforms-linked-to-decline-in-gold-smuggling-indicators-clgb-cites-swissaid-report/",
@@ -1056,20 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-13T22:44:28.000Z",
       "summary": "PETROSOL Platinum Energy PLC has picked up three awards at the 13th Ghana Oil & Gas Awards, adding to the company's growing profile in Ghana's downstream petroleum industry. The awards…"
-    },
-    {
-      "title": "ECOWAS biometric ID card to become valid travel document across West Africa from January 2027",
-      "link": "https://www.myjoyonline.com/ecowas-biometric-id-card-to-become-valid-travel-document-across-west-africa-from-january-2027/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-13T22:30:00.000Z",
-      "summary": "Travelling across West Africa could become easier from January 2027, with ECOWAS member states set to recognise the bloc's biometric identity card as a valid travel document at official…"
-    },
-    {
-      "title": "Rubber export ban: Government failed to consult traders – Solomon Donkor",
-      "link": "https://www.myjoyonline.com/rubber-export-ban-government-failed-to-consult-traders-solomon-donkor/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-13T22:27:00.000Z",
-      "summary": "General Secretary of the Traders Association, Solomon Donkor, has accused the government of failing to consult traders before imposing the ban on rubber exports, warning that the decision…"
     }
   ]
 };
