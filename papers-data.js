@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T20:37:30.407Z",
+  "updated": "2026-12-17T20:47:31.107Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,62 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "New Acherensua Paramount Chief urged to lead with humility and integrity",
+      "link": "https://www.myjoyonline.com/new-acherensua-paramount-chief-urged-to-lead-with-humility-and-integrity/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T20:43:32.000Z",
+      "summary": "The newly enstooled Paramount Chief of Acherensua, Agyewodin Adjei Frimpong, has been urged to serve his people with humility, respect, and integrity. The admonition was delivered by the…",
+      "categories": [
+        "National",
+        "News",
+        "Humility",
+        "Omanhene of Acherensua",
+        "Respect"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ambassador Victor Smith honoured with 2026 Diplomatic Excellence Award",
+      "link": "https://www.myjoyonline.com/ambassador-victor-smith-honoured-with-2026-diplomatic-excellence-award/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T20:42:09.000Z",
+      "summary": "Ghana’s Ambassador to the United States, Victor Emmanuel Smith, has received the 2026 Diplomatic Excellence Award from the Gatsby Showcase Foundation in recognition of his diplomatic…",
+      "categories": [
+        "National",
+        "News",
+        "2026 Diplomatic Excellence Award",
+        "Ambassador Victor Smith"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Coconut Grove Hotels reaffirms hospitality commitment in Accra, Elmina, Obuasi and Monrovia",
+      "link": "https://www.myjoyonline.com/coconut-grove-hotels-reaffirms-hospitality-commitment-in-accra-elmina-obuasi-and-monrovia/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T20:41:40.000Z",
+      "summary": "The Sales Manager of Coconut Grove Hotels, Faith Boateng, has reaffirmed the group's commitment to providing warm hospitality across its four destinations in 2027, while expressing…",
+      "categories": [
+        "National",
+        "Coconut Grove Hotels"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Government approves new digital terrestrial television framework, sets monthly channel fees at US$4,200 from 2027",
+      "link": "https://www.myjoyonline.com/government-approves-new-digital-terrestrial-television-framework-sets-monthly-channel-fees-at-us4200-from-2027/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T20:37:31.000Z",
+      "summary": "The Government has accepted all nine recommendations of the Special Digital Terrestrial Television (DTT) Pricing Committee, paving the way for a new operational and financial framework for…",
+      "categories": [
+        "National",
+        "Radio & TV",
+        "Top Story",
+        "channel fees",
+        "Digital Terrestrial Television"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Janet Amponsah rallies alumni to revive second-cycle school sports as she donates to alma mater",
       "link": "https://www.myjoyonline.com/janet-amponsah-rallies-alumni-to-revive-second-cycle-school-sports-as-she-donates-to-alma-mater/",
@@ -55,6 +111,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-17T20:24:39.000Z",
       "summary": "President John Dramani Mahama says Ghana will use its 2027 African Union (AU) chairmanship to push for Africa’s economic emancipation, stronger continental integration and accelerated…",
       "categories": [
+        "HP News 6",
         "National",
         "News",
         "2027 AU chairmanship",
@@ -74,65 +131,6 @@ window.GDC_PAPERS = {
         "News",
         "Minority leader Alexander Afenyo-Markin",
         "three arms of government"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "NEIP trains 2,200 Ashanti youth in entrepreneurship under Adwumawura Programme",
-      "link": "https://www.myjoyonline.com/neip-trains-2200-ashanti-youth-in-entrepreneurship-under-adwumawura-programme/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T20:20:20.000Z",
-      "summary": "The National Entrepreneurship and Innovation Programme (NEIP) has exposed over 2,200 young people in the Ashanti region to a five-week entrepreneurial training under the government's…",
-      "categories": [
-        "National",
-        "News",
-        "Adwumawura Programme",
-        "Ashanti youth",
-        "NEIP"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Health facilities risk sanctions over illegal NHIS charges to subscribers – Health Minister",
-      "link": "https://www.myjoyonline.com/health-facilities-risk-sanctions-over-illegal-nhis-charges-to-subscribers-health-minister/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T20:14:54.000Z",
-      "summary": "Health facilities that demand additional payments from National Health Insurance Scheme (NHIS) subscribers for services covered by the scheme risk financial penalties, suspension and…",
-      "categories": [
-        "Health",
-        "National",
-        "Health facilities",
-        "Kwabena Mintah Akandoh",
-        "NHIS subscribers"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "ECOWAS free movement undermined by border extortion, business fronting – GII",
-      "link": "https://www.myjoyonline.com/ecowas-free-movement-undermined-by-border-extortion-business-fronting-gii/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T20:06:34.000Z",
-      "summary": "The Ghana Integrity Initiative (GII) has raised concerns over alleged extortion and other practices at border posts across West Africa, warning that they are undermining the ECOWAS free…",
-      "categories": [
-        "National",
-        "border extortion",
-        "ECOWAS",
-        "Free movement",
-        "GII"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "First Lady consoles families of Jema gas tanker explosion victims",
-      "link": "https://www.myjoyonline.com/first-lady-consoles-families-of-jema-gas-tanker-explosion-victims/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T20:01:55.000Z",
-      "summary": "The First Lady, Lordina Mahama, has expressed condolences to the families of victims of the gas tanker explosion at Jema, near Kintampo in the Bono East Region, following the death of a…",
-      "categories": [
-        "National",
-        "First lady",
-        "Jema gas tanker explosion",
-        "Lordina Mahama"
       ],
       "site": "https://www.myjoyonline.com/"
     },
