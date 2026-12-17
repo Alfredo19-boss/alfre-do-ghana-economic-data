@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T17:57:32.069Z",
+  "updated": "2026-12-17T18:07:47.050Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,57 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Pilots were warned of bad weather before fatal Florida jet crash",
+      "link": "https://www.myjoyonline.com/pilots-were-warned-of-bad-weather-before-fatal-florida-jet-crash/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T18:02:32.000Z",
+      "summary": "Air traffic controllers warned the pilots of a private jet they were heading for bad weather before their jet nosedived into a Florida highway and exploded.",
+      "categories": [
+        "News"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Israel’s new government condemned for advancing plans for 3,000 settler homes",
+      "link": "https://www.myjoyonline.com/israels-new-government-condemned-for-advancing-plans-for-3000-settler-homes/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T17:58:42.000Z",
+      "summary": "Palestinians and Israeli peace groups have condemned Israel's new government for allowing the advancement of construction plans for more than 3,000 new settler homes in the occupied West…",
+      "categories": [
+        "International",
+        "Homes",
+        "Isreal"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "UNODC warns Ghana against complacency over illicit firearms trafficking",
+      "link": "https://www.myjoyonline.com/unodc-warns-ghana-against-complacency-over-illicit-firearms-trafficking/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T17:57:09.000Z",
+      "summary": "The United Nations Office on Drugs and Crime (UNODC) has warned Ghana against becoming complacent in the fight against illicit firearms trafficking, cautioning that emerging security…",
+      "categories": [
+        "National",
+        "Firearms",
+        "Ghana",
+        "UNODC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "US population grows at lowest rate since records began, as more people leave than enter",
+      "link": "https://www.myjoyonline.com/us-population-grows-at-lowest-rate-since-records-began-as-more-people-leave-than-enter/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T17:54:23.000Z",
+      "summary": "The US population has grown at its lowest rate in recorded history, as more people left the country than entered it.",
+      "categories": [
+        "International",
+        "lowest rate",
+        "US"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "NACSA calls for stronger community involvement to combat illicit firearms trafficking",
       "link": "https://www.myjoyonline.com/nacsa-calls-for-stronger-community-involvement-to-combat-illicit-firearms-trafficking/",
@@ -147,36 +198,6 @@ window.GDC_PAPERS = {
       "site": "https://ghanaiantimes.com.gh/"
     },
     {
-      "title": "Ghana Prisons Service declares Lance Corporal Samuel Addy wanted",
-      "link": "https://www.myjoyonline.com/ghana-prisons-service-declares-lance-corporal-samuel-addy-wanted/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T16:58:37.000Z",
-      "summary": "The Ghana Prisons Service has issued a wanted notice for one of its officers, Lance Corporal Samuel Addy, following his disappearance after being granted a sports release at the Prisons…",
-      "categories": [
-        "National",
-        "Ghana Prisons Service",
-        "Lance Corporal Samuel Addy"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "5 Banks tighten grip on lending as GCB surges",
-      "link": "https://www.myjoyonline.com/5-banks-tighten-grip-on-lending-as-gcb-surges/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T16:54:19.000Z",
-      "summary": "Ghana's five biggest lenders tightened their grip on bank credit in the year by September, driven largely by a surge at GCB Bank, a PwC Ghana report showed, as the industry stepped up…",
-      "categories": [
-        "Business",
-        "HP News 5",
-        "In Focus",
-        "National",
-        "Banks",
-        "GCB",
-        "grip"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "NPP Youth Organiser congratulates newly elected NDC youth leaders",
       "link": "https://ghanaiantimes.com.gh/npp-youth-organiser-congratulates-newly-elected-ndc-youth-leaders/",
       "source": "Ghanaian Times",
@@ -187,40 +208,6 @@ window.GDC_PAPERS = {
         "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Korle Bu dialysis services disrupted by water shortage at Urology and Nephrology Centre",
-      "link": "https://www.myjoyonline.com/korle-bu-dialysis-services-disrupted-by-water-shortage-at-urology-and-nephrology-centre/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T16:51:52.000Z",
-      "summary": "Patients seeking dialysis treatment at the Urology and Nephrology Centre of the Korle Bu Teaching Hospital have been left stranded following a water shortage that has disrupted services at…",
-      "categories": [
-        "Health",
-        "National",
-        "News",
-        "Top Story",
-        "Korle Bu Teaching Hospital",
-        "Nephrology Centre",
-        "Patients",
-        "Water crisis"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Water crisis disrupts dialysis services at Korle Bu Teaching Hospital as patients left waiting for hours",
-      "link": "https://www.myjoyonline.com/water-crisis-disrupts-dialysis-services-at-korle-bu-teaching-hospital-as-patients-left-waiting-for-hours/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T16:51:52.000Z",
-      "summary": "Patients seeking dialysis treatment at the Urology and Nephrology Centre of the Korle Bu Teaching Hospital have been left stranded following a water shortage that has disrupted services at…",
-      "categories": [
-        "Health",
-        "National",
-        "News",
-        "Korle Bu Teaching Hospital",
-        "Patients",
-        "Water crisis"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Court to rule January 20 in Chairman Wontumi Tano Nimiri illegal mining case",

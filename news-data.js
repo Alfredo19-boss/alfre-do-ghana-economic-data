@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-17T17:57:00.594Z",
+  "updated": "2026-12-17T18:07:09.328Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "SEC Sandbox Paves Way for Ghana’s Virtual Asset Regulation",
+      "link": "https://thehighstreetjournal.com/sec-sandbox-paves-way-for-ghanas-virtual-asset-regulation/",
+      "source": "The High Street Journal",
+      "published": "2026-12-17T18:00:00.000Z",
+      "summary": "Yellow Card says Ghana’s SEC regulatory sandbox is strengthening virtual asset policymaking by exposing regulators to industry operations, supporting innovation, improving consumer…"
+    },
     {
       "title": "5 Banks tighten grip on lending as GCB surges",
       "link": "https://www.myjoyonline.com/5-banks-tighten-grip-on-lending-as-gcb-surges/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-14T05:22:00.000Z",
       "summary": "Provident Insurance Managing Director Kenneth Doh says changing customer demographics and the rise of a younger generation of insurance consumers are behind the company’s decision to…"
-    },
-    {
-      "title": "Harmattan disrupts visibility as domestic airlines warn of flight delays, cancellations",
-      "link": "https://www.myjoyonline.com/harmattan-disrupts-visibility-as-domestic-airlines-warn-of-flight-delays-cancellations/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T05:08:00.000Z",
-      "summary": "Domestic airlines have cautioned passengers to brace for possible flight delays, rescheduling and cancellations as the prevailing harmattan conditions reduce visibility across the country."
     }
   ]
 };
