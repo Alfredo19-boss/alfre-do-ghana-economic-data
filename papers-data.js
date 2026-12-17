@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T06:05:54.865Z",
+  "updated": "2026-12-17T06:15:54.797Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Galamsey probe: EOCO yet to invite me after 17 months – Yammin",
+      "link": "https://www.myjoyonline.com/galamsey-probe-eoco-yet-to-invite-me-after-17-months-yammin/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T06:10:40.000Z",
+      "summary": "NDC National Organiser aspirant Joseph Yammin says the Economic and Organised Crime Office (EOCO) has neither invited nor questioned him 17 months after the Attorney-General directed the…",
+      "categories": [
+        "Politics",
+        "EOCO",
+        "Galamsey",
+        "Joseph Yammin"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Vice President calls for end to unauthorised NHIS charges",
       "link": "https://www.myjoyonline.com/vice-president-calls-for-end-to-unauthorised-nhis-charges/",
@@ -120,21 +134,6 @@ window.GDC_PAPERS = {
         "National",
         "Foreign Minister",
         "Mahama"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "‘You cannot ask for GH¢4bn and fail to spend it’ – Amin Adam challenges Finance Ministry",
-      "link": "https://www.myjoyonline.com/you-cannot-ask-for-gh%c2%a24bn-and-fail-to-spend-it-amin-adam-challenges-finance-ministry/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T05:12:00.000Z",
-      "summary": "Former Finance Minister Dr Mohammed Amin Adam has questioned the basis for the Ministry of Finance's proposed GH¢4 billion budget allocation, arguing that its recent spending record does…",
-      "categories": [
-        "Banking and Finance",
-        "News",
-        "Politics",
-        "Dr Mohammed Amin Adam",
-        "Finance Ministry"
       ],
       "site": "https://www.myjoyonline.com/"
     },
