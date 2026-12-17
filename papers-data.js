@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T05:05:29.771Z",
+  "updated": "2026-12-17T05:15:25.829Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,33 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "‘You pay workers but deny them tools to work’ – Amin Adam faults Finance Ministry",
+      "link": "https://www.myjoyonline.com/you-pay-workers-but-deny-them-tools-to-work-amin-adam-faults-finance-ministry/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T05:02:00.000Z",
+      "summary": "Former Finance Minister Dr Mohammed Amin Adam has blamed the failure to release and spend approved budgetary allocations for poor productivity in Ghana's public sector, accusing the…",
+      "categories": [
+        "National",
+        "Amin Adam",
+        "Finance Ministry"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "‘Two years gone, not even GH¢1 lent to a woman’ – Amin Adam demands answers on Women’s Development Bank",
+      "link": "https://www.myjoyonline.com/two-years-gone-not-even-gh%c2%a21-lent-to-a-woman-amin-adam-demands-answers-on-womens-development-bank/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T04:55:00.000Z",
+      "summary": "Ranking Member of Parliament's Finance Committee, Dr Mohammed Amin Adam, has questioned the government's commitment to establishing the Women's Development Bank, saying the GH¢400 million…",
+      "categories": [
+        "National",
+        "Amin Adam",
+        "Government",
+        "Women’s Development Bank"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "UG, KNUST hail AGRA for investments in Ghana’s agricultural human capacity development",
       "link": "https://www.myjoyonline.com/ug-knust-hail-agra-for-investments-in-ghanas-agricultural-human-capacity-development/",
@@ -98,34 +125,6 @@ window.GDC_PAPERS = {
         "Politics",
         "Joseph Yammin",
         "NDC"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "‘Injustice’ and safety behind Senegal’s Afcon final walk-off – Thiaw",
-      "link": "https://www.myjoyonline.com/injustice-and-safety-behind-senegals-afcon-final-walk-off-thiaw/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T02:28:00.000Z",
-      "summary": "Pape Thiaw says he took his Senegal side off the pitch during the 2025 Africa Cup of Nations (Afcon) final because of both \"injustice\" and the need to protect his players from crowd trouble…",
-      "categories": [
-        "Africa",
-        "Football",
-        "AFCON",
-        "Pape Thiaw",
-        "Senegal"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Newcastle United announce plan to build new stadium",
-      "link": "https://www.myjoyonline.com/newcastle-united-announce-plan-to-build-new-stadium/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T02:16:00.000Z",
-      "summary": "Newcastle United have announced that building a new stadium is the club's \"preferred direction\" for the future.",
-      "categories": [
-        "Football",
-        "New stadium",
-        "Newcastle United"
       ],
       "site": "https://www.myjoyonline.com/"
     },
