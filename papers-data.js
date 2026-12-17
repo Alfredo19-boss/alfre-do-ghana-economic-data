@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T01:13:37.421Z",
+  "updated": "2026-12-17T01:23:37.599Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,18 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Project Vacancy: Inside the alleged GTA car theft network that sent stolen luxury vehicles toward Ghana and Togo",
+      "link": "https://www.myjoyonline.com/project-vacancy-inside-the-alleged-gta-car-theft-network-that-sent-stolen-luxury-vehicles-toward-ghana-and-togo/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T01:10:58.000Z",
+      "summary": "They were parked in hotel lots and residential driveways, seemingly safe from criminal hands. Yet investigators say an alleged organised auto theft network was targeting high-end vehicles…",
+      "categories": [
+        "Africa",
+        "International"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
       "link": "https://www.myjoyonline.com/us-supreme-court-to-review-e-jean-carroll-judgement-against-trump/",
@@ -112,20 +124,6 @@ window.GDC_PAPERS = {
         "Galamsey",
         "Joseph Yammin",
         "NDC National Organiser"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Greater Accra Regional Minister directs MMDCEs to tackle perennial flooding",
-      "link": "https://www.myjoyonline.com/greater-accra-regional-minister-directs-mmdces-to-tackle-perennial-flooding/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T00:06:35.000Z",
-      "summary": "Greater Accra Regional Minister Linda Ocloo has directed Metropolitan, Municipal and District Chief Executives (MMDCEs) to urgently implement measures to mitigate perennial flooding across…",
-      "categories": [
-        "News",
-        "Flooding",
-        "MMDCE",
-        "perennial flooding"
       ],
       "site": "https://www.myjoyonline.com/"
     },
