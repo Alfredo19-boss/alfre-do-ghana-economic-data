@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T10:19:06.330Z",
+  "updated": "2026-12-17T10:39:05.361Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,18 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "The Second Epidemic: What COVID-19 never told us about recovery",
+      "link": "https://www.myjoyonline.com/the-second-epidemic-what-covid-19-never-told-us-about-recovery/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T10:35:32.000Z",
+      "summary": "When the World Health Organisation declared COVID-19 a pandemic in March 2020, the world prepared for a respiratory crisis. What few anticipated was that the measures taken to save lives…",
+      "categories": [
+        "Opinion",
+        "Covid-19"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "US plans to end deportation protections for Sudanese nationals",
       "link": "https://www.myjoyonline.com/us-plans-to-end-deportation-protections-for-sudanese-nationals/",
@@ -116,20 +128,6 @@ window.GDC_PAPERS = {
         "National",
         "Digital Presence Governance Framework",
         "Public institutions"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Former fighter pilot extradited from Australia to face charges in US",
-      "link": "https://www.myjoyonline.com/former-fighter-pilot-extradited-from-australia-to-face-charges-in-us/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T09:46:57.000Z",
-      "summary": "A former US Marine has been extradited from Australia to the US, his wife says, over allegations he illegally trained Chinese fighter pilots.",
-      "categories": [
-        "International",
-        "Australia",
-        "fighter pilot",
-        "US"
       ],
       "site": "https://www.myjoyonline.com/"
     },
