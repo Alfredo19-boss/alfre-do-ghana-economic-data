@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T06:55:53.603Z",
+  "updated": "2026-12-17T07:05:53.733Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,50 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Festive drinking: Your choices could cost you your health",
+      "link": "https://ghanaiantimes.com.gh/festive-drinking-your-choices-could-cost-you-your-health/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-17T07:05:41.000Z",
+      "summary": "CHRISTMAS and New Year celebrations are often marked with parties, family gatherings and social outings, where alcoholic drinks, soft drinks and energy drinks are increasingly consumed. But…",
+      "categories": [
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Release 0.5% DACF for HIV programmes – GAC",
+      "link": "https://ghanaiantimes.com.gh/release-0-5-dacf-for-hiv-programmes-gac/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-17T06:59:52.000Z",
+      "summary": "METROPOLITAN, Municipal and District Assemblies (MMDAs) have been urged to release and utilise the 0.5 per cent of the District Assemblies Common Fund (DACF) allocated to HIV interventions…",
+      "categories": [
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "2027 Health Budget: ARHR cautions low allocation for medical supplies threatens care",
+      "link": "https://ghanaiantimes.com.gh/2027-health-budget-arhr-cautions-low-allocation-for-medical-supplies-threatens-care/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-17T06:58:16.000Z",
+      "summary": "THE proposed GH¢40.3 billion allocation to Ghana’s health sector in the 2027 Budget risks failing to translate into improved healthcare delivery unless more funds are committed to…",
+      "categories": [
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "47 graduate from Kofi Annan International Peacekeeping Training Centre",
+      "link": "https://ghanaiantimes.com.gh/47-graduate-from-kofi-annan-international-peacekeeping-training-centre/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-17T06:56:27.000Z",
+      "summary": "THE Kofi Annan International Peacekeeping Training Centre (KAIPTC) has graduated 47 students, including 46 Master’s degree students and one PhD candidate. They completed programmes in…",
+      "categories": [
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
     {
       "title": "Chiefs, residents picket over abandoned Abetifi District Hospital project",
       "link": "https://ghanaiantimes.com.gh/chiefs-residents-picket-over-abandoned-abetifi-district-hospital-project/",
@@ -78,18 +122,6 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Presidency launches Gov’t Digital Presence Framework • To streamline govt communication",
-      "link": "https://ghanaiantimes.com.gh/presidency-launches-govt-digital-presence-framework-to-streamline-govt-communication/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-17T06:33:02.000Z",
-      "summary": "THE Presidency has launched the Government Digital Presence Governance Framework to streamline government communication systems across websites and social media platforms. To be implemented…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
       "title": "Florida Learjet crash: Pilots reported icing and turbulence before jet plunged at over 50,000ft per minute – NTSB report",
       "link": "https://www.myjoyonline.com/florida-learjet-crash-pilots-reported-icing-and-turbulence-before-jet-plunged-at-over-50000ft-per-minute-ntsb-report/",
       "source": "MyJoyOnline",
@@ -115,18 +147,6 @@ window.GDC_PAPERS = {
         "UNIMAC"
       ],
       "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "NDC Chairmanship race: Nii Lantey Vanderpuye opens wide lead • Opong-Fosu trails with 24% – Survey",
-      "link": "https://ghanaiantimes.com.gh/ndc-chairmanship-race-nii-lantey-vanderpuye-opens-wide-lead-opong-fosu-trails-with-24-survey/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-17T06:16:55.000Z",
-      "summary": "Former Minister of Youth and Sports, Edwin Nii Lantey Vanderpuye, has emerged as a strong favourite to win the National Chairmanship position of the National Democratic Congress (NDC) as…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
     },
     {
       "title": "Galamsey probe: EOCO yet to invite me after 17 months – Yammin",
@@ -212,17 +232,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Protecting Ghana’s banking system against cyber attacks",
-      "link": "https://ghanaiantimes.com.gh/protecting-ghanas-banking-system-against-cyber-attacks/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-17T05:27:00.000Z",
-      "summary": "TECHNOLOGY remains one of the greatest tools for human advancement, transforming communication, commerce, banking and almost every aspect of modern life. However, unscrupulous individuals…",
-      "categories": [
-        "Features"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
       "title": "BoG says it changed cedi notes to heritage series because of 'massive counterfeit' with nine cases already in court",
       "link": "https://www.graphic.com.gh/news/general-news/bog-says-it-changed-cedi-notes-to-heritage-series-because-of-massive-counterfeit-with-nine-cases-already-in-court.html",
       "source": "Daily Graphic",
@@ -254,18 +263,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "AMA to sensitise public on extreme heat ahead of Christmas",
-      "link": "https://ghanaiantimes.com.gh/ama-to-sensitise-public-on-extreme-heat-ahead-of-christmas/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-16T16:32:32.000Z",
-      "summary": "The Accra Metropolitan Assembly (AMA) is set to launch a public sensitisation campaign on extreme heat to educate residents on the health risks of rising temperatures and how to protect…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
     },
     {
       "title": "How POMAA became POMAAH: LPG's Akpaloo accused of diverting COCOBOD cheques through lookalike company",

@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-17T06:55:23.110Z",
+  "updated": "2026-12-17T07:05:23.571Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Architecture is key to Ghana’s tourism and urban development",
+      "link": "https://www.ghanabusinessnews.com/2026/12/17/architecture-is-key-to-ghanas-tourism-and-urban-development/",
+      "source": "Ghana Business News",
+      "published": "2026-12-17T07:03:01.000Z",
+      "summary": "Architecture plays a critical role in shaping the identity of cities and enhancing tourism development, yet Ghana must improve infrastructure and spatial planning to unlock the full…"
+    },
     {
       "title": "‘You cannot ask for GH¢4bn and fail to spend it’ – Amin Adam challenges Finance Ministry",
       "link": "https://www.myjoyonline.com/you-cannot-ask-for-gh%c2%a24bn-and-fail-to-spend-it-amin-adam-challenges-finance-ministry/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-13T20:00:00.000Z",
       "summary": "Ghana is seeking to strengthen its position as a trade gateway for landlocked Burkina Faso through a proposed inland container terminal at Paga, a project President John Dramani Mahama says…"
-    },
-    {
-      "title": "Republic Bank–JoyNews Habitat Fair closes after 3 days of massive patronage, strong sales and business deals",
-      "link": "https://www.myjoyonline.com/republic-bank-joynews-habitat-fair-closes-after-3-days-of-massive-patronage-strong-sales-and-business-deals/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-13T18:29:37.000Z",
-      "summary": "The 2026 Republic Bank–JoyNews Habitat Fair has ended successfully after three days of massive patronage, strong sales and fruitful business engagements, bringing together exhibitors and…"
     }
   ]
 };
