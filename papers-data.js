@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T00:53:36.185Z",
+  "updated": "2026-12-17T01:03:39.082Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,21 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Investigate me, or I will sue you – Yammin to Attorney General over galamsey allegations",
+      "link": "https://www.myjoyonline.com/investigate-me-or-i-will-sue-you-yammin-to-attorney-general-over-galamsey-allegations/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T00:55:06.000Z",
+      "summary": "NDC National Organiser aspirant Joseph Yammin has threatened to sue his own government over allegations linking him to illegal mining, demanding that the Attorney General’s directive to…",
+      "categories": [
+        "HP News 1",
+        "Politics",
+        "Attorney General Dr Dominic Ayine",
+        "Galamsey",
+        "Joseph Yammin"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Ghana secures historic membership of International Real Estate Federation",
       "link": "https://www.myjoyonline.com/ghana-secures-historic-membership-of-international-real-estate-federation/",
       "source": "MyJoyOnline",
@@ -29,6 +44,20 @@ window.GDC_PAPERS = {
       "categories": [
         "News",
         "Real Estate"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Rapper Doechii responds to Gotye’s lawsuit over Anxiety sample",
+      "link": "https://www.myjoyonline.com/rapper-doechii-responds-to-gotyes-lawsuit-over-anxiety-sample/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T00:25:00.000Z",
+      "summary": "Rapper Doechii has responded to a $10m (£7.8m) copyright infringement lawsuit that accuses her of using a sample without paying for it on her mega-hit Anxiety.",
+      "categories": [
+        "International",
+        "Music",
+        "Doechii",
+        "Gotye"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -98,34 +127,6 @@ window.GDC_PAPERS = {
         "Politics",
         "financing agreements",
         "Gideon Boako"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Australian retail giant Woolworths says hacked websites will be down until next year",
-      "link": "https://www.myjoyonline.com/australian-retail-giant-woolworths-says-hacked-websites-will-be-down-until-next-year-2/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T23:49:00.000Z",
-      "summary": "Australian retail giant Woolworths says its online services won't be restored until the new year, after being hit by a \"criminal cyber-attack\" last week.",
-      "categories": [
-        "International",
-        "Australia",
-        "Woolworths"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "A-Plus announces GH¢1 billion Absa financing agreement for Gomoa Special Economic Zone",
-      "link": "https://www.myjoyonline.com/a-plus-announces-gh%c2%a21-billion-absa-financing-agreement-for-gomoa-special-economic-zone/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T23:41:43.000Z",
-      "summary": "Member of Parliament for Gomoa Central, Kwame Asare Obeng, popularly known as A-Plus, says he has secured a GH¢1 billion financing agreement with Absa Bank to support infrastructure…",
-      "categories": [
-        "Investments",
-        "Regional",
-        "A Plus",
-        "Absa",
-        "Gomoa special economic zone"
       ],
       "site": "https://www.myjoyonline.com/"
     },
