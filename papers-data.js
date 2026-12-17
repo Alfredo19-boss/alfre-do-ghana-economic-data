@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T13:39:06.247Z",
+  "updated": "2026-12-17T13:49:06.156Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,63 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "20 dead, 15 injured in Oterkpolu–Odumase truck accident",
+      "link": "https://www.myjoyonline.com/20-dead-15-injured-in-oterkpolu-odumase-truck-accident/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T13:46:29.000Z",
+      "summary": "The death toll from a truck accident along the Oterkpolu–Odumase road in the Lower Manya Krobo Municipality of the Eastern Region has risen to 20, with 15 others injured.",
+      "categories": [
+        "HP News 1",
+        "National",
+        "News",
+        "Oterkpolu–Odumase road crash"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Police warn against overloading after 20 die in Eastern Region truck crash",
+      "link": "https://www.myjoyonline.com/police-warn-against-overloading-after-20-die-in-eastern-region-truck-crash/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T13:43:37.000Z",
+      "summary": "The Eastern Regional Police Command has cautioned motorists against overloading after 20 people died in a truck accident along the Oterkpolu–Odumase road in the Lower Manya Krobo…",
+      "categories": [
+        "HP News 8",
+        "National",
+        "News",
+        "Oterkpolu–Odumase road crash",
+        "overloading",
+        "Police"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Trade Minister launches GSA 24-hour services, commissions 264 Trading Standards Inspectors",
+      "link": "https://www.myjoyonline.com/trade-minister-launches-gsa-24-hour-services-commissions-264-trading-standards-inspectors/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T13:41:05.000Z",
+      "summary": "The Ghana Standards Authority (GSA) has launched its 24-hour services and commissioned 264 Trading Standards Inspectors to strengthen quality assurance, consumer protection and Ghana's…",
+      "categories": [
+        "National",
+        "264 Trading Standards Inspectors",
+        "GSA 24-hour services",
+        "Trade Minister"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "2027 Budget designed to rely heavily on borrowing to survive – Gideon Boako",
+      "link": "https://www.myjoyonline.com/2027-budget-designed-to-rely-heavily-on-borrowing-to-survive-gideon-boako/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T13:40:49.000Z",
+      "summary": "The Member of Parliament for Tano North, Dr Gideon Boako, has accused the government of designing its 2027 Budget to rely heavily on borrowing, questioning claims by Finance Minister Dr…",
+      "categories": [
+        "National",
+        "2027 Budget",
+        "Gideon Boako"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Ghana pledges $1m to strengthen regional health security",
       "link": "https://www.myjoyonline.com/ghana-pledges-1m-to-strengthen-regional-health-security/",
@@ -72,65 +129,6 @@ window.GDC_PAPERS = {
         "National",
         "Amin Adam",
         "ECO"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Local Government Ministry transfers 32 staff in major reshuffle of Traditional Councils",
-      "link": "https://www.myjoyonline.com/local-government-ministry-transfers-32-staff-in-major-reshuffle-of-traditional-councils/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T13:02:02.000Z",
-      "summary": "The Ministry of Local Government, Chieftaincy and Religious Affairs has transferred 32 officers serving at various Regional Houses of Chiefs and Traditional Councils in a nationwide…",
-      "categories": [
-        "National",
-        "Local Government Ministry",
-        "Mahama Ayariga",
-        "Staff"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Jema gas tanker explosion death toll rises to three as 27 patients remain admitted",
-      "link": "https://www.myjoyonline.com/jema-gas-tanker-explosion-death-toll-rises-to-three-as-27-patients-remain-admitted/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T12:57:00.000Z",
-      "summary": "The death toll from Saturday's devastating gas tanker explosion at Jema in the Kintampo South District has risen to three, following the death of one of the survivors at the Komfo Anokye…",
-      "categories": [
-        "National",
-        "Top Story",
-        "Death toll",
-        "Jema explosion"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "AMA arrests taskforce member over unauthorised Christmas fundraising envelopes",
-      "link": "https://www.myjoyonline.com/ama-arrests-taskforce-member-over-unauthorised-christmas-fundraising-envelopes/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T12:53:47.000Z",
-      "summary": "The Accra Metropolitan Assembly (AMA) has arrested one of its taskforce members, Odametey Quarcoopome, to assist investigations into the unauthorised distribution of Christmas fundraising…",
-      "categories": [
-        "HP News 1",
-        "National",
-        "AMA",
-        "Christmas",
-        "fundraising envelopes"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana’s Oduma Agyei and Crabbe Mann set personal bests at Salnikov Cup",
-      "link": "https://www.myjoyonline.com/ghanas-oduma-agyei-and-crabbe-mann-set-personal-bests-at-salnikov-cup/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T12:49:27.000Z",
-      "summary": "Ghanaian swimmers Oduma Agyei and Michael Crabbe Mann recorded personal best performances on the opening day of the 2026 Vladimir Salnikov Cup in St Petersburg, Russia. Both athletes…",
-      "categories": [
-        "Other Sports",
-        "Sports",
-        "Crabbe Mann",
-        "Haruna Mubarak",
-        "Oduma Agyei",
-        "Vladimir Salnikov Cup"
       ],
       "site": "https://www.myjoyonline.com/"
     },
