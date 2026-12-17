@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T05:55:53.520Z",
+  "updated": "2026-12-17T06:05:54.865Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,32 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Vice President calls for end to unauthorised NHIS charges",
+      "link": "https://www.myjoyonline.com/vice-president-calls-for-end-to-unauthorised-nhis-charges/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T05:50:00.000Z",
+      "summary": "Vice President Professor Jane Naana Opoku-Agyemang has called for the elimination of unauthorised charges under the National Health Insurance Scheme (NHIS) following increased government…",
+      "categories": [
+        "National",
+        "NHIS",
+        "Vice President"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Parliamentary Committees do not need ministers’ permission to summon agencies – Bagbin declares",
+      "link": "https://www.myjoyonline.com/parliamentary-committees-do-not-need-ministers-permission-to-summon-agencies-bagbin-declares/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T05:44:00.000Z",
+      "summary": "The Speaker of Parliament, Alban Sumana Kingsford Bagbin, said Parliamentary Committees do not need ministers' permission or clearance before summoning agencies or employees of their…",
+      "categories": [
+        "National",
+        "Bagbin",
+        "Sam George"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "TCDA defers raw cashew nut exports to prioritise local processors",
       "link": "https://www.myjoyonline.com/tcda-defers-raw-cashew-nut-exports-to-prioritise-local-processors/",
@@ -109,33 +135,6 @@ window.GDC_PAPERS = {
         "Politics",
         "Dr Mohammed Amin Adam",
         "Finance Ministry"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "‘You pay workers but deny them tools to work’ – Amin Adam faults Finance Ministry",
-      "link": "https://www.myjoyonline.com/you-pay-workers-but-deny-them-tools-to-work-amin-adam-faults-finance-ministry/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T05:02:00.000Z",
-      "summary": "Former Finance Minister Dr Mohammed Amin Adam has blamed the failure to release and spend approved budgetary allocations for poor productivity in Ghana's public sector, accusing the…",
-      "categories": [
-        "National",
-        "Amin Adam",
-        "Finance Ministry"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "‘Two years gone, not even GH¢1 lent to a woman’ – Amin Adam demands answers on Women’s Development Bank",
-      "link": "https://www.myjoyonline.com/two-years-gone-not-even-gh%c2%a21-lent-to-a-woman-amin-adam-demands-answers-on-womens-development-bank/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T04:55:00.000Z",
-      "summary": "Ranking Member of Parliament's Finance Committee, Dr Mohammed Amin Adam, has questioned the government's commitment to establishing the Women's Development Bank, saying the GH¢400 million…",
-      "categories": [
-        "National",
-        "Amin Adam",
-        "Government",
-        "Women’s Development Bank"
       ],
       "site": "https://www.myjoyonline.com/"
     },
