@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-17T19:07:03.291Z",
+  "updated": "2026-12-17T19:27:00.755Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -15,12 +15,19 @@ window.GDC_NEWS = {
   "log": [
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (not an RSS/Atom feed)",
-    "The High Street Journal: failed (HTTP 403)",
+    "The High Street Journal: 10/10 stories",
     "Ghana Business News: 2/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "El Niño threatens Ghana’s farms, water supply and food prices – Chamber of Agribusiness warns",
+      "link": "https://www.myjoyonline.com/el-nino-threatens-ghanas-farms-water-supply-and-food-prices-chamber-of-agribusiness-warns/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T19:20:20.000Z",
+      "summary": "The Chamber of Agribusiness is warning that the anticipated effects of El Niño could threaten agricultural production, water resources and food prices in Ghana between November 2026 and…"
+    },
     {
       "title": "SEC Sandbox Paves Way for Ghana’s Virtual Asset Regulation",
       "link": "https://thehighstreetjournal.com/sec-sandbox-paves-way-for-ghanas-virtual-asset-regulation/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-14T05:52:00.000Z",
       "summary": "Provident Insurance has unveiled a new corporate logo as part of a strategic rebranding exercise to attract a younger generation of customers and respond to changing market demographics."
-    },
-    {
-      "title": "‘Our customers are now younger’ – Provident Insurance MD explains relaunching logo",
-      "link": "https://www.myjoyonline.com/our-customers-are-now-younger-provident-insurance-md-explains-relaunching-logo/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T05:22:00.000Z",
-      "summary": "Provident Insurance Managing Director Kenneth Doh says changing customer demographics and the rise of a younger generation of insurance consumers are behind the company’s decision to…"
     }
   ]
 };

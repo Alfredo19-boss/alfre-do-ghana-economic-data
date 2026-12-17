@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T19:07:33.356Z",
+  "updated": "2026-12-17T19:27:31.457Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,22 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "El Niño threatens Ghana’s farms, water supply and food prices – Chamber of Agribusiness warns",
+      "link": "https://www.myjoyonline.com/el-nino-threatens-ghanas-farms-water-supply-and-food-prices-chamber-of-agribusiness-warns/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T19:20:20.000Z",
+      "summary": "The Chamber of Agribusiness is warning that the anticipated effects of El Niño could threaten agricultural production, water resources and food prices in Ghana between November 2026 and…",
+      "categories": [
+        "Agribusiness",
+        "National",
+        "Chamber of Agribusiness",
+        "El Nino",
+        "Food Prices",
+        "water supply"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Hope for abandoned regional hospitals • Govt allocates GH¢1bn for completion",
       "link": "https://ghanaiantimes.com.gh/hope-for-abandoned-regional-hospitals-govt-allocates-gh%c2%a21bn-for-completion/",
@@ -126,20 +142,6 @@ window.GDC_PAPERS = {
         "court",
         "Skytrain trial",
         "Solomon Asamoah"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "KMA arrests 144 people for sanitation offences under Nsamansaman programme",
-      "link": "https://www.myjoyonline.com/kma-arrests-144-people-for-sanitation-offences-under-nsamansaman-programme/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T18:28:02.000Z",
-      "summary": "The Kumasi Metropolitan Assembly (KMA) has arrested 144 people for breaching sanitation regulations since the third quarter of 2026 under its ‘Nsamansaman’ programme.",
-      "categories": [
-        "Regional",
-        "2026",
-        "Kumasi Metropolitan Assembly (KMA)",
-        "Sanitation offenders"
       ],
       "site": "https://www.myjoyonline.com/"
     },
