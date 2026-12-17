@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T00:13:36.403Z",
+  "updated": "2026-12-17T00:23:36.634Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Project Domino: How an alleged $9.3 million government subsidy fraud scheme led to 12 criminal charges",
+      "link": "https://www.myjoyonline.com/project-domino-how-an-alleged-9-3-million-government-subsidy-fraud-scheme-led-to-12-criminal-charges/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T00:11:39.000Z",
+      "summary": "A major criminal investigation into the alleged fraudulent exploitation of Canada’s emergency pandemic support programme has resulted in criminal charges against 12 individuals, following…",
+      "categories": [
+        "International",
+        "Canada",
+        "Fraud"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Greater Accra Regional Minister directs MMDCEs to tackle perennial flooding",
       "link": "https://www.myjoyonline.com/greater-accra-regional-minister-directs-mmdces-to-tackle-perennial-flooding/",
@@ -112,21 +125,6 @@ window.GDC_PAPERS = {
         "International",
         "Jensen Huang",
         "Nvidia"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "‘NDC made Mahama who is’ – Joseph Yammin on sacrificing appointees",
-      "link": "https://www.myjoyonline.com/ndc-made-mahama-who-is-joseph-yammin-on-sacrificing-appointees/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T22:58:00.000Z",
-      "summary": "National Democratic Congress (NDC) National Organiser aspirant Joseph Yammin has asserted the supremacy of the party over the government, warning that presidential appointees who neglect…",
-      "categories": [
-        "HP News 3",
-        "Politics",
-        "Joseph Yammin",
-        "NDC grassroots",
-        "President John Mahama"
       ],
       "site": "https://www.myjoyonline.com/"
     },
