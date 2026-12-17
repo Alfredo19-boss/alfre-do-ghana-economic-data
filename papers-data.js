@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T13:29:06.042Z",
+  "updated": "2026-12-17T13:39:06.247Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ghana pledges $1m to strengthen regional health security",
+      "link": "https://www.myjoyonline.com/ghana-pledges-1m-to-strengthen-regional-health-security/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T13:33:10.000Z",
+      "summary": "Ghana has pledged US$1 million towards strengthening the operations of the Africa Centres for Disease Control and Prevention (Africa CDC) Western Africa Regional Coordinating Centre, as…",
+      "categories": [
+        "Health",
+        "National",
+        "Ghana",
+        "regional health security"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Meet Nana Kofi Asihene, REFFA’s 2026 Film Director of the Year",
       "link": "https://www.myjoyonline.com/meet-nana-kofi-asihene-reffas-2026-film-director-of-the-year/",
@@ -117,19 +131,6 @@ window.GDC_PAPERS = {
         "Haruna Mubarak",
         "Oduma Agyei",
         "Vladimir Salnikov Cup"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Galamsey probe against Yammin must be completed – Ken Ashigbey",
-      "link": "https://www.myjoyonline.com/galamsey-probe-against-yammin-must-be-completed-ken-ashigbey/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T12:47:32.000Z",
-      "summary": "The Chief Executive Officer of the Ghana Chamber of Mines, Ing Dr Kenneth Ashigbey, has called for action on the stalled investigation into National Democratic Congress (NDC) National…",
-      "categories": [
-        "National",
-        "Galamsey investigations",
-        "not delays"
       ],
       "site": "https://www.myjoyonline.com/"
     },
