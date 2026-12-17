@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T06:15:54.797Z",
+  "updated": "2026-12-17T06:25:55.222Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,32 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "UniMAC publishes scholarly book examining media and communication in Ghana’s electoral democracy",
+      "link": "https://www.myjoyonline.com/unimac-publishes-scholarly-book-examining-media-and-communication-in-ghanas-electoral-democracy/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T06:18:37.000Z",
+      "summary": "The University of Media, Arts and Communication (UniMAC) has published a new book examining the role of media and communication in Ghana's electoral democracy, bringing together research…",
+      "categories": [
+        "Books",
+        "National",
+        "Democracy",
+        "UNIMAC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "NDC Chairmanship race: Nii Lantey Vanderpuye opens wide lead • Opong-Fosu trails with 24% – Survey",
+      "link": "https://ghanaiantimes.com.gh/ndc-chairmanship-race-nii-lantey-vanderpuye-opens-wide-lead-opong-fosu-trails-with-24-survey/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-17T06:16:55.000Z",
+      "summary": "Former Minister of Youth and Sports, Edwin Nii Lantey Vanderpuye, has emerged as a strong favourite to win the National Chairmanship position of the National Democratic Congress (NDC) as…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
       "title": "Galamsey probe: EOCO yet to invite me after 17 months – Yammin",
       "link": "https://www.myjoyonline.com/galamsey-probe-eoco-yet-to-invite-me-after-17-months-yammin/",
       "source": "MyJoyOnline",
@@ -31,6 +57,34 @@ window.GDC_PAPERS = {
         "EOCO",
         "Galamsey",
         "Joseph Yammin"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Gideon Boako challenges Ato Forson over fresh borrowing despite $10bn no-loan pledge",
+      "link": "https://www.myjoyonline.com/gideon-boako-challenges-ato-forson-over-fresh-borrowing-despite-10bn-no-loan-pledge/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T06:04:00.000Z",
+      "summary": "Tano North Member of Parliament, Dr Gideon Boako, has challenged Finance Minister Dr Cassiel Ato Forson over the government’s continued contracting of external loans, questioning its…",
+      "categories": [
+        "National",
+        "Ato Forson",
+        "Boako",
+        "Mahama"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Mahama government contracts over $600m in external loans in eight days – Gideon Boako",
+      "link": "https://www.myjoyonline.com/mahama-government-contracts-over-600m-in-external-loans-in-eight-days-gideon-boako/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T05:57:00.000Z",
+      "summary": "Tano North Member of Parliament, Dr Gideon Boako, has alleged that the Mahama government has contracted more than US$600 million in fresh external financing within eight days, raising…",
+      "categories": [
+        "National",
+        "Gideon Boako",
+        "Government",
+        "Mahama"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -61,6 +115,21 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "‘You can say nepotism, we don’t care’ – Yammin on prioritising NDC grassroots",
+      "link": "https://www.myjoyonline.com/you-can-say-nepotism-we-dont-care-yammin-on-prioritising-ndc-grassroots/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T05:41:00.000Z",
+      "summary": "NDC National Organiser aspirant Joseph Yammin has dismissed concerns that prioritising grassroots members of the governing party in the distribution of opportunities under the Mahama…",
+      "categories": [
+        "Politics",
+        "Grassroots",
+        "Joseph Yammin",
+        "NDC",
+        "Nepotism"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "TCDA defers raw cashew nut exports to prioritise local processors",
       "link": "https://www.myjoyonline.com/tcda-defers-raw-cashew-nut-exports-to-prioritise-local-processors/",
       "source": "MyJoyOnline",
@@ -75,32 +144,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "SkyTrain Trial: Solomon Asamoah seeks variation of testimony order",
-      "link": "https://www.myjoyonline.com/skytrain-trial-solomon-asamoah-seeks-variation-of-testimony-order/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T05:34:00.000Z",
-      "summary": "An Accra High Court hearing the Skytrain case has scheduled Thursday, December 17, to hear an application by former counsel for Solomon Asamoah to vary an order directing him to testify.",
-      "categories": [
-        "National",
-        "Skytrain trial",
-        "Testimony"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "‘My company refunded GH¢7.2m to Assibey Antwi’ — witness",
-      "link": "https://www.myjoyonline.com/my-company-refunded-gh%c2%a27-2m-to-assibey-antwi-witness/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T05:29:00.000Z",
-      "summary": "Benjamin Adu-Owusu, a former Chief Executive Officer of Direct Savings and Loans Limited (DSL), has told an Accra High Court that the company refunded GH¢7,248,100.00 in cash to Mr Osei…",
-      "categories": [
-        "National",
-        "Assibey Antwi",
-        "Witness"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Protecting Ghana’s banking system against cyber attacks",
       "link": "https://ghanaiantimes.com.gh/protecting-ghanas-banking-system-against-cyber-attacks/",
       "source": "Ghanaian Times",
@@ -110,32 +153,6 @@ window.GDC_PAPERS = {
         "Features"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Mahama pledges $1m to Western Africa CDC Centre",
-      "link": "https://www.myjoyonline.com/mahama-pledges-1m-to-western-africa-cdc-centre/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T05:24:00.000Z",
-      "summary": "President John Dramani Mahama has announced a $1 million contribution from Ghana to ease the financing constraints of the Western Africa Regional Coordinating Centre of the Africa Centre…",
-      "categories": [
-        "National",
-        "CDC Centre",
-        "Mahama"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Mahama holds bilateral talks with Iranian Foreign Minister",
-      "link": "https://www.myjoyonline.com/mahama-holds-bilateral-talks-with-iranian-foreign-minister/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T05:18:00.000Z",
-      "summary": "President John Dramani Mahama has held bilateral talks with Dr Seyyed Abbas Araghchi, the Iranian Foreign Minister, in Accra.",
-      "categories": [
-        "National",
-        "Foreign Minister",
-        "Mahama"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "BoG says it changed cedi notes to heritage series because of 'massive counterfeit' with nine cases already in court",
@@ -247,18 +264,6 @@ window.GDC_PAPERS = {
       "source": "Ghanaian Times",
       "published": "2026-12-16T16:12:55.000Z",
       "summary": "The Police have arrested 262 suspects during intelligence-led swoops in the Western Central Region as part of Special Christmas Operations. The operations were carried out at Pensanom…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Adu-Boahene, wife charged over GH¢28.4m Ghana Water Company deal",
-      "link": "https://ghanaiantimes.com.gh/adu-boahene-wife-charged-over-gh%c2%a228-4m-ghana-water-company-deal/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-16T16:10:43.000Z",
-      "summary": "The Attorney General has charged Kwabena Adu-Boahene, his wife Angela Adjei-Boateng, and Advantage Solutions with stealing, defrauding by false pretence and money laundering in connection…",
       "categories": [
         "Hot!",
         "News"
