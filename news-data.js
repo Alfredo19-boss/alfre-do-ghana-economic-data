@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-17T22:37:08.294Z",
+  "updated": "2026-12-17T23:42:09.899Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Sicily to offer €500 a month to stop young people leaving",
+      "link": "https://www.myjoyonline.com/sicily-to-offer-e500-a-month-to-stop-young-people-leaving/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T21:06:00.000Z",
+      "summary": "Sicily has passed a measure to issue €500 (£420; $535) monthly grants to young people who choose to stay and live on the island."
+    },
     {
       "title": "El Niño threatens Ghana’s farms, water supply and food prices – Chamber of Agribusiness warns",
       "link": "https://www.myjoyonline.com/el-nino-threatens-ghanas-farms-water-supply-and-food-prices-chamber-of-agribusiness-warns/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-14T06:23:52.000Z",
       "summary": "Vice President Prof. Jane Naana Opoku-Agyemang has commended AGRA for its efforts to transform Ghana’s food systems, particularly its support for youth and girls in the agricultural sector."
-    },
-    {
-      "title": "Provident Insurance relaunches logo to capture emerging generation of customers",
-      "link": "https://www.myjoyonline.com/provident-insurance-relaunches-logo-to-capture-emerging-generation-of-customers/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T05:52:00.000Z",
-      "summary": "Provident Insurance has unveiled a new corporate logo as part of a strategic rebranding exercise to attract a younger generation of customers and respond to changing market demographics."
     }
   ]
 };

@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T22:37:38.752Z",
+  "updated": "2026-12-17T23:42:39.730Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -48,6 +48,19 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "Five countries first to receive cash from UN loss and damage climate fund",
+      "link": "https://www.myjoyonline.com/five-countries-first-to-receive-cash-from-un-loss-and-damage-climate-fund/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T21:12:00.000Z",
+      "summary": "Five countries have become the first to receive money to mitigate loss and damage related to climate change.",
+      "categories": [
+        "International",
+        "Climate",
+        "UN"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Vote for me and NDC will have a health fund for elderly faithful, says NEC aspirant Dr Okpolu",
       "link": "https://www.myjoyonline.com/vote-for-me-and-ndc-will-have-a-health-fund-for-elderly-faithful-says-nec-aspirant-dr-okpolu/",
       "source": "MyJoyOnline",
@@ -58,6 +71,21 @@ window.GDC_PAPERS = {
         "Dr Okpolu William Kwasi Ahamazie",
         "National Democratic Congress",
         "National Executive Committee (NEC) aspirant"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Sicily to offer €500 a month to stop young people leaving",
+      "link": "https://www.myjoyonline.com/sicily-to-offer-e500-a-month-to-stop-young-people-leaving/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T21:06:00.000Z",
+      "summary": "Sicily has passed a measure to issue €500 (£420; $535) monthly grants to young people who choose to stay and live on the island.",
+      "categories": [
+        "Business",
+        "Economy",
+        "International",
+        "Italy",
+        "Sicily"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -99,35 +127,6 @@ window.GDC_PAPERS = {
         "\"Agyewodin\"",
         "Achirensua Chief",
         "Justice Adjei-Frimpong"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "New Acherensua Paramount Chief urged to lead with humility and integrity",
-      "link": "https://www.myjoyonline.com/new-acherensua-paramount-chief-urged-to-lead-with-humility-and-integrity/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T20:43:32.000Z",
-      "summary": "The newly enstooled Paramount Chief of Acherensua, Agyewodin Adjei Frimpong, has been urged to serve his people with humility, respect, and integrity. The admonition was delivered by the…",
-      "categories": [
-        "National",
-        "News",
-        "Humility",
-        "Omanhene of Acherensua",
-        "Respect"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ambassador Victor Smith honoured with 2026 Diplomatic Excellence Award",
-      "link": "https://www.myjoyonline.com/ambassador-victor-smith-honoured-with-2026-diplomatic-excellence-award/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T20:42:09.000Z",
-      "summary": "Ghana’s Ambassador to the United States, Victor Emmanuel Smith, has received the 2026 Diplomatic Excellence Award from the Gatsby Showcase Foundation in recognition of his diplomatic…",
-      "categories": [
-        "National",
-        "News",
-        "2026 Diplomatic Excellence Award",
-        "Ambassador Victor Smith"
       ],
       "site": "https://www.myjoyonline.com/"
     },
