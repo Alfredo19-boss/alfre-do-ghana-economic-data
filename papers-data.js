@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T16:57:30.774Z",
+  "updated": "2026-12-17T17:07:31.445Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,59 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Parliament approves GH¢4.06 billion budget for Finance Ministry",
+      "link": "https://ghanaiantimes.com.gh/parliament-approves-gh%c2%a24-06-billion-budget-for-finance-ministry/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-17T17:05:49.000Z",
+      "summary": "Parliament has approved a sum of GH¢4,064,805,324 for the implementation of programmes and activities of eight agencies under the Ministry of Finance for the 2027 financial year. The Deputy…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Salaga South MP calls for urgent action against menstrual restrictions along Offin River",
+      "link": "https://ghanaiantimes.com.gh/salaga-south-mp-calls-for-urgent-action-against-menstrual-restrictions-along-offin-river/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-17T17:00:12.000Z",
+      "summary": "Member of Parliament for Salaga South, Hon. Hajia Zuwera Mohammed Ibrahimah, has called on government to take urgent steps to end customary restrictions preventing women and girls from…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Ghana Prisons Service declares Lance Corporal Samuel Addy wanted",
+      "link": "https://www.myjoyonline.com/ghana-prisons-service-declares-lance-corporal-samuel-addy-wanted/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T16:58:37.000Z",
+      "summary": "The Ghana Prisons Service has issued a wanted notice for one of its officers, Lance Corporal Samuel Addy, following his disappearance after being granted a sports release at the Prisons…",
+      "categories": [
+        "National",
+        "Ghana Prisons Service",
+        "Lance Corporal Samuel Addy"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "5 Banks tighten grip on lending as GCB surges",
+      "link": "https://www.myjoyonline.com/5-banks-tighten-grip-on-lending-as-gcb-surges/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T16:54:19.000Z",
+      "summary": "Ghana's five biggest lenders tightened their grip on bank credit in the year by September, driven largely by a surge at GCB Bank, a PwC Ghana report showed, as the industry stepped up…",
+      "categories": [
+        "Business",
+        "In Focus",
+        "National",
+        "Banks",
+        "GCB",
+        "grip"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "NPP Youth Organiser congratulates newly elected NDC youth leaders",
       "link": "https://ghanaiantimes.com.gh/npp-youth-organiser-congratulates-newly-elected-ndc-youth-leaders/",
@@ -143,34 +196,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Africa: The risk of getting it wrong",
-      "link": "https://www.myjoyonline.com/africa-the-risk-of-getting-it-wrong/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T16:28:00.000Z",
-      "summary": "Good afternoon and thank you for inviting me. I am particularly glad that this is a fireside conversation rather than a lecture. Quite a number of people in this room know African business…",
-      "categories": [
-        "HP Opinion 1",
-        "National",
-        "Opinion",
-        "Risk",
-        "Wrong"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Maxbuy Ghana working with authorities to establish cause of Circle store fire",
-      "link": "https://www.myjoyonline.com/maxbuy-ghana-working-with-authorities-to-establish-cause-of-circle-store-fire/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T16:22:30.000Z",
-      "summary": "Maxbuy Ghana says it is assessing the circumstances surrounding a fire incident at its electronics store at Circle in Accra, following the blaze on Thursday, December 16, 2026.",
-      "categories": [
-        "National",
-        "Circle store fire",
-        "Maxbuy Ghana"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "President Mahama outlines six priorities for Ghana's AU chairship",
       "link": "https://www.graphic.com.gh/news/general-news/president-mahama-outlines-six-priorities-for-ghanas-au-chairship.html",
       "source": "Daily Graphic",
@@ -287,28 +312,6 @@ window.GDC_PAPERS = {
       "source": "Ghanaian Times",
       "published": "2026-12-17T08:21:23.000Z",
       "summary": "INTER Miami’s Lionel Messi claimed Major League Soccer’s MVP prize on Tuesday, becoming the first player to win the award three times after taking the title for the third season in a row…",
-      "categories": [
-        "Foriegn"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Diallo outlines demands ahead of FIFA presidential election",
-      "link": "https://ghanaiantimes.com.gh/diallo-outlines-demands-ahead-of-fifa-presidential-election/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-17T08:19:13.000Z",
-      "summary": "FRANCE’S Philippe Diallo, who will challenge Gianni Infantino for the FIFA presidency next year, has written to the world football body outlining a series of demands for the election, a…",
-      "categories": [
-        "Foriegn"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Newcastle plan new stadium to replace St James’ Park",
-      "link": "https://ghanaiantimes.com.gh/newcastle-plan-new-stadium-to-replace-st-james-park/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-17T08:17:12.000Z",
-      "summary": "Newcastle have announced plans to build a new stadium to replace St James’ Park. The club’s board have approved the idea to explore a development in the proposed St James’ Quarter, land…",
       "categories": [
         "Foriegn"
       ],
