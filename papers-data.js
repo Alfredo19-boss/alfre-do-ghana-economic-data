@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T21:27:40.078Z",
+  "updated": "2026-12-17T22:37:38.752Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Independence of state-owned media under threat – Kofi Yeboah writes",
+      "link": "https://www.myjoyonline.com/independence-of-state-owned-media-under-threat-kofi-yeboah-writes/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T22:05:00.000Z",
+      "summary": "Government’s intention to amend the 1992 Constitution to allow it to appoint the chairpersons and members of the governing bodies of the state-owned media will kill their independence and…",
+      "categories": [
+        "News",
+        "Broadcast",
+        "Media"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Two For Good Foundation partners Ghana National Association of the Deaf to empower persons with disabilities",
       "link": "https://www.myjoyonline.com/two-for-good-foundation-partners-ghana-national-association-of-the-deaf-to-empower-persons-with-disabilities/",
@@ -115,18 +128,6 @@ window.GDC_PAPERS = {
         "News",
         "2026 Diplomatic Excellence Award",
         "Ambassador Victor Smith"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Coconut Grove Hotels reaffirms hospitality commitment in Accra, Elmina, Obuasi and Monrovia",
-      "link": "https://www.myjoyonline.com/coconut-grove-hotels-reaffirms-hospitality-commitment-in-accra-elmina-obuasi-and-monrovia/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T20:41:40.000Z",
-      "summary": "The Sales Manager of Coconut Grove Hotels, Faith Boateng, has reaffirmed the group's commitment to providing warm hospitality across its four destinations in 2027, while expressing…",
-      "categories": [
-        "National",
-        "Coconut Grove Hotels"
       ],
       "site": "https://www.myjoyonline.com/"
     },
