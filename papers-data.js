@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T18:37:30.749Z",
+  "updated": "2026-12-17T18:47:31.188Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,32 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Social Welfare, Techiman South Assembly support 199 PWDs with relief items worth over GH₵643,000",
+      "link": "https://www.myjoyonline.com/social-welfare-techiman-south-assembly-support-199-pwds-with-relief-items-worth-over-gh%e2%82%b5643000/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T18:43:02.000Z",
+      "summary": "Social Welfare, in collaboration with the Techiman South Assembly, has distributed relief items to 199 Persons Living With Disabilities (PWDs) in the Techiman South Municipality, in a move…",
+      "categories": [
+        "Regional",
+        "PWDs",
+        "Techiman SOUTH"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Independence of state-owned media under threat",
+      "link": "https://www.myjoyonline.com/independence-of-state-owned-media-under-threat/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T18:40:26.000Z",
+      "summary": "Government’s intension to amend the 1992 Constitution to allow it to appoint the chairmen and members of the governing bodies of the state-owned media will kill their independence and…",
+      "categories": [
+        "Opinion",
+        "Independence",
+        "State-owned media"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "NPP’s Kojo Bamba visits Jema explosion victims, donates to affected families",
       "link": "https://www.myjoyonline.com/npps-kojo-bamba-visits-jema-explosion-victims-donates-to-affected-families/",
@@ -100,33 +126,6 @@ window.GDC_PAPERS = {
         "Big Six",
         "Ghana's history",
         "NDPC"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "51 Ho Technical University graduates equipped with digital skills",
-      "link": "https://www.myjoyonline.com/51-ho-technical-university-graduates-equipped-with-digital-skills/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T18:09:20.000Z",
-      "summary": "Fifty-one students of Ho Technical University (HTU) have graduated from a 12-week digital skills training programme, with organisers seeking to connect promising innovations developed by…",
-      "categories": [
-        "Education",
-        "National",
-        "Digital Skills",
-        "Ho Technical University"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Five countries to receive first ever payouts from UN climate fund",
-      "link": "https://www.myjoyonline.com/five-countries-to-receive-first-ever-payouts-from-un-climate-fund/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T18:07:02.000Z",
-      "summary": "Five countries have become the first to receive money to mitigate loss and damage related to climate change.",
-      "categories": [
-        "International",
-        "five",
-        "UN"
       ],
       "site": "https://www.myjoyonline.com/"
     },
