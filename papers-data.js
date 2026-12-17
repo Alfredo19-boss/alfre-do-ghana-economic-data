@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T20:27:30.603Z",
+  "updated": "2026-12-17T20:37:30.407Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,49 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Janet Amponsah rallies alumni to revive second-cycle school sports as she donates to alma mater",
+      "link": "https://www.myjoyonline.com/janet-amponsah-rallies-alumni-to-revive-second-cycle-school-sports-as-she-donates-to-alma-mater/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T20:30:26.000Z",
+      "summary": "Ghanaian international sprinter Janet Amponsah has urged alumni of senior high schools across the country to take an active interest in sports development in their alma maters.",
+      "categories": [
+        "Regional",
+        "Janet Amponsah",
+        "Kumasi Girls SHS",
+        "second-cycle school sports"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Road safety officials must answer for failures preceding Oterkpolu crash – Bureau of Public Safety",
+      "link": "https://www.myjoyonline.com/road-safety-officials-must-answer-for-failures-preceding-oterkpolu-crash-bureau-of-public-safety/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T20:29:25.000Z",
+      "summary": "The Executive Director of the Bureau of Public Safety, Dr Nana Yaw Akwada, is demanding accountability from officials responsible for enforcing road safety regulations following the fatal…",
+      "categories": [
+        "National",
+        "News",
+        "Dr Nana Yaw Akwada",
+        "Oterkpolu–Odumase crash"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Mahama outlines Africa’s economic emancipation agenda for Ghana’s 2027 AU chairmanship",
+      "link": "https://www.myjoyonline.com/mahama-outlines-africas-economic-emancipation-agenda-for-ghanas-2027-au-chairmanship/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T20:24:39.000Z",
+      "summary": "President John Dramani Mahama says Ghana will use its 2027 African Union (AU) chairmanship to push for Africa’s economic emancipation, stronger continental integration and accelerated…",
+      "categories": [
+        "National",
+        "News",
+        "2027 AU chairmanship",
+        "Africa’s economic emancipation",
+        "Mahama"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Afenyo-Markin calls for protection of independence of three arms of government",
       "link": "https://www.myjoyonline.com/afenyo-markin-calls-for-protection-of-independence-of-three-arms-of-government/",
@@ -94,35 +137,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Deputy Chief of Staff for Administration urges SIGA, Civil Service to include digital governance framework in KPIs",
-      "link": "https://www.myjoyonline.com/deputy-chief-of-staff-for-administration-urges-siga-civil-service-to-include-digital-governance-framework-in-kpis/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T19:32:14.000Z",
-      "summary": "Deputy Chief of Staff in charge of administration, Nana Oye Bampoe-Addo, has urged the State Interests and Governance Authority (SIGA) and the Civil Service to make implementation of the…",
-      "categories": [
-        "National",
-        "Civil Service",
-        "SIGA"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "El Niño threatens Ghana’s farms, water supply and food prices – Chamber of Agribusiness warns",
-      "link": "https://www.myjoyonline.com/el-nino-threatens-ghanas-farms-water-supply-and-food-prices-chamber-of-agribusiness-warns/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T19:20:20.000Z",
-      "summary": "The Chamber of Agribusiness is warning that the anticipated effects of El Niño could threaten agricultural production, water resources and food prices in Ghana between November 2026 and…",
-      "categories": [
-        "Agribusiness",
-        "National",
-        "Chamber of Agribusiness",
-        "El Nino",
-        "Food Prices",
-        "water supply"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Hope for abandoned regional hospitals • Govt allocates GH¢1bn for completion",
       "link": "https://ghanaiantimes.com.gh/hope-for-abandoned-regional-hospitals-govt-allocates-gh%c2%a21bn-for-completion/",
       "source": "Ghanaian Times",
@@ -133,21 +147,6 @@ window.GDC_PAPERS = {
         "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Parliament urged to pass Consumer Protection Bill in honour of Kofi Kapito",
-      "link": "https://www.myjoyonline.com/parliament-urged-to-pass-consumer-protection-bill-in-honour-of-kofi-kapito/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T18:54:11.000Z",
-      "summary": "Members of Parliament have renewed calls for the passage of a comprehensive Consumer Protection Act to safeguard consumers, following the death of renowned consumer rights advocate Mr Kofi…",
-      "categories": [
-        "HP News 2",
-        "National",
-        "News",
-        "Consumer Protection Bill",
-        "Kofi Kapito"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Allow Arms of Government to operate freely – Afenyo-Markin",
