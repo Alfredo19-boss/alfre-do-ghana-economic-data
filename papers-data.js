@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-16T23:53:35.742Z",
+  "updated": "2026-12-17T00:13:36.403Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Greater Accra Regional Minister directs MMDCEs to tackle perennial flooding",
+      "link": "https://www.myjoyonline.com/greater-accra-regional-minister-directs-mmdces-to-tackle-perennial-flooding/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T00:06:35.000Z",
+      "summary": "Greater Accra Regional Minister Linda Ocloo has directed Metropolitan, Municipal and District Chief Executives (MMDCEs) to urgently implement measures to mitigate perennial flooding across…",
+      "categories": [
+        "News",
+        "Flooding",
+        "MMDCE",
+        "perennial flooding"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "NDC government contracted over $600m in eight days despite no-new-loans pledge – Gideon Boako",
       "link": "https://www.myjoyonline.com/ndc-government-contracted-over-600m-in-eight-days-despite-no-new-loans-pledge-gideon-boako/",
@@ -113,19 +127,6 @@ window.GDC_PAPERS = {
         "Joseph Yammin",
         "NDC grassroots",
         "President John Mahama"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "NDC will push Mahama to sacrifice appointees who threaten 2028 victory – Yammin",
-      "link": "https://www.myjoyonline.com/ndc-will-push-mahama-to-sacrifice-appointees-who-threaten-2028-victory-yammin/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T22:40:51.000Z",
-      "summary": "NDC National Organiser aspirant Joseph Yammin has warned that the party will push President John Mahama to remove government appointees whose conduct threatens its chances of retaining…",
-      "categories": [
-        "Politics",
-        "Angry NDC supporters",
-        "Joseph Yammin"
       ],
       "site": "https://www.myjoyonline.com/"
     },
