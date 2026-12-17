@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-17T05:15:23.327Z",
+  "updated": "2026-12-17T05:35:23.857Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "‘You cannot ask for GH¢4bn and fail to spend it’ – Amin Adam challenges Finance Ministry",
+      "link": "https://www.myjoyonline.com/you-cannot-ask-for-gh%c2%a24bn-and-fail-to-spend-it-amin-adam-challenges-finance-ministry/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T05:12:00.000Z",
+      "summary": "Former Finance Minister Dr Mohammed Amin Adam has questioned the basis for the Ministry of Finance's proposed GH¢4 billion budget allocation, arguing that its recent spending record does…"
+    },
     {
       "title": "Ghana’s 24-Hour Economy Markets Must Think Like Malls: Convenience, Parking & Cleanliness Matter",
       "link": "https://thehighstreetjournal.com/ghanas-24-hour-economy-markets-must-think-like-malls-convenience-parking-cleanliness-matter/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-13T18:29:37.000Z",
       "summary": "The 2026 Republic Bank–JoyNews Habitat Fair has ended successfully after three days of massive patronage, strong sales and fruitful business engagements, bringing together exhibitors and…"
-    },
-    {
-      "title": "FAO Director-General visits cocoa, fisheries facilities in Ghana, pays tribute to country’s first president",
-      "link": "https://www.myjoyonline.com/fao-director-general-visits-cocoa-fisheries-facilities-in-ghana-pays-tribute-to-countrys-first-president/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-13T18:24:02.000Z",
-      "summary": "The Food and Agriculture Organization (FAO) Director-General Qu Dongyu on Thursday wrapped up a four-day visit to Ghana during which he made chocolate, met with several ministers, visited a…"
     }
   ]
 };

@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T05:15:25.829Z",
+  "updated": "2026-12-17T05:35:54.787Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,32 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Protecting Ghana’s banking system against cyber attacks",
+      "link": "https://ghanaiantimes.com.gh/protecting-ghanas-banking-system-against-cyber-attacks/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-17T05:27:00.000Z",
+      "summary": "TECHNOLOGY remains one of the greatest tools for human advancement, transforming communication, commerce, banking and almost every aspect of modern life. However, unscrupulous individuals…",
+      "categories": [
+        "Features"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "‘You cannot ask for GH¢4bn and fail to spend it’ – Amin Adam challenges Finance Ministry",
+      "link": "https://www.myjoyonline.com/you-cannot-ask-for-gh%c2%a24bn-and-fail-to-spend-it-amin-adam-challenges-finance-ministry/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T05:12:00.000Z",
+      "summary": "Former Finance Minister Dr Mohammed Amin Adam has questioned the basis for the Ministry of Finance's proposed GH¢4 billion budget allocation, arguing that its recent spending record does…",
+      "categories": [
+        "Banking and Finance",
+        "News",
+        "Politics",
+        "Dr Mohammed Amin Adam",
+        "Finance Ministry"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "‘You pay workers but deny them tools to work’ – Amin Adam faults Finance Ministry",
       "link": "https://www.myjoyonline.com/you-pay-workers-but-deny-them-tools-to-work-amin-adam-faults-finance-ministry/",
@@ -44,6 +70,34 @@ window.GDC_PAPERS = {
         "Amin Adam",
         "Government",
         "Women’s Development Bank"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Disney’s ABC extends Jimmy Kimmel’s late-night run through May 2028",
+      "link": "https://www.myjoyonline.com/disneys-abc-extends-jimmy-kimmels-late-night-run-through-may-2028/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T04:09:00.000Z",
+      "summary": "Disney's ABC television network is extending the run of its late-night talk show “Jimmy Kimmel Live!” ​until May 2028",
+      "categories": [
+        "International",
+        "Radio & TV",
+        "ABC",
+        "Disney",
+        "Jimmy Kimmel"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Trump vetoes legislation requiring release of Epstein files",
+      "link": "https://www.myjoyonline.com/trump-vetoes-legislation-requiring-release-of-epstein-files/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T04:02:00.000Z",
+      "summary": "US President ​Donald Trump has ‌vetoed legislation that ​would ​require the Justice ⁠Department ​to force ​the release of more records ​related ​to convicted sex ‌offender ⁠Jeffrey Epstein…",
+      "categories": [
+        "International",
+        "Epstein files",
+        "Jeffrey Epstein"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -84,47 +138,6 @@ window.GDC_PAPERS = {
         "Politics",
         "Joseph Yammin",
         "NDC grassroots"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "AGRA partners commend 20 years of collaboration, highlight impact on Ghana’s food systems transformation",
-      "link": "https://www.myjoyonline.com/agra-partners-commend-20-years-of-collaboration-highlight-impact-on-ghanas-food-systems-transformation/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T03:09:00.000Z",
-      "summary": "AGRA partners have commended the institution for advancing Ghana’s efforts to transform its food systems.",
-      "categories": [
-        "National",
-        "AGRA",
-        "Food security",
-        "Food Systems"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "NDC to demand greater accountability from appointees after Dec. 19 Congress – Yammin",
-      "link": "https://www.myjoyonline.com/ndc-to-demand-greater-accountability-from-appointees-after-dec-19-congress-yammin/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T02:58:00.000Z",
-      "summary": "National Democratic Congress (NDC) National Organiser aspirant Joseph Yammin has warned that government appointees who neglect the party’s grassroots will face greater scrutiny after its…",
-      "categories": [
-        "Politics",
-        "Joseph Yammin",
-        "NDC",
-        "NDC National Delegates Congress"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "70% of NDC secretariat personnel have moved into government – Yammin",
-      "link": "https://www.myjoyonline.com/70-of-ndc-secretariat-personnel-have-moved-into-government-yammin/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T02:40:00.000Z",
-      "summary": "NDC National Organiser aspirant Joseph Yammin has revealed that 70% of the party’s secretariat personnel have moved into government, leaving the party struggling to address the concerns of…",
-      "categories": [
-        "Politics",
-        "Joseph Yammin",
-        "NDC"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -250,18 +263,6 @@ window.GDC_PAPERS = {
       "source": "Ghanaian Times",
       "published": "2026-12-16T16:10:43.000Z",
       "summary": "The Attorney General has charged Kwabena Adu-Boahene, his wife Angela Adjei-Boateng, and Advantage Solutions with stealing, defrauding by false pretence and money laundering in connection…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Iranian Foreign Minister pays courtesy call on National Chief Imam",
-      "link": "https://ghanaiantimes.com.gh/iranian-foreign-minister-pays-courtesy-call-on-national-chief-imam/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-16T16:07:54.000Z",
-      "summary": "The Minister for Foreign Affairs, Samuel Okudzeto Ablakwa, together with the Iranian Foreign Minister, Dr. Seyyed Abbas Araghchi, paid a special courtesy call on Ghana’s globally renowned…",
       "categories": [
         "Hot!",
         "News"
