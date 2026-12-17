@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T08:35:54.245Z",
+  "updated": "2026-12-17T08:45:53.906Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,33 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Nii Ayitey Anumle Oyanka urges President to intervene over Energy Ministry’s alleged handling of oil fields proposal",
+      "link": "https://www.myjoyonline.com/nii-ayitey-anumle-oyanka-urges-president-to-intervene-over-energy-ministrys-alleged-handling-of-oil-fields-proposal/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T08:37:46.000Z",
+      "summary": "The Chief of Oblieman Traditional Area in the Ga West, HRM Nii Ayitey Anumle Oyanka I has called on President John Dramani Mahama to intervene in what he describes as administrative…",
+      "categories": [
+        "Regional",
+        "Energy Ministry",
+        "Nii Ayitey Anumle Oyanka",
+        "Oil and Gas"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Todays Front pages: Thursday, December 17, 2026",
+      "link": "https://www.myjoyonline.com/todays-front-pages-thursday-december-17-2026/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T08:35:33.000Z",
+      "summary": "Myjoyonline.com brings you the front pages of the various newspapers across the country.",
+      "categories": [
+        "In Focus",
+        "National",
+        "Newspaper Front pages"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "‘Swag Big Do’ tomorrow • As top athletes, administrators vie for top awards",
       "link": "https://ghanaiantimes.com.gh/swag-big-do-tomorrow-as-top-athletes-administrators-vie-for-top-awards/",
@@ -194,35 +221,6 @@ window.GDC_PAPERS = {
         "Karen Nyuiemedi Kemetse",
         "NPP Loyal Ladies",
         "Youth"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Bolgatanga Airport will boost tourism, transform Upper East Region – Mahama",
-      "link": "https://www.myjoyonline.com/bolgatanga-airport-will-boost-tourism-transform-upper-east-region-mahama/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T08:03:18.000Z",
-      "summary": "President John Mahama says the construction of the Bolgatanga Airport will open up the Upper East Region to tourism and business opportunities, transforming the region’s economy. He says…",
-      "categories": [
-        "National",
-        "Travel and Tourism",
-        "Bolgatanga airport",
-        "Tourism"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "‘Why settle when Ghana could win arbitration?’ – Amin Adam challenges Tullow deal",
-      "link": "https://www.myjoyonline.com/why-settle-when-ghana-could-win-arbitration-amin-adam-challenges-tullow-deal/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T08:00:45.000Z",
-      "summary": "The Ranking Member on Parliament’s Finance Committee, Dr Mohammed Amin Adam, has questioned the government's decision to pursue a settlement with Tullow Oil, arguing that Ghana should…",
-      "categories": [
-        "HP News 1",
-        "National",
-        "Amin Adam",
-        "Ghana",
-        "Tullow"
       ],
       "site": "https://www.myjoyonline.com/"
     },
