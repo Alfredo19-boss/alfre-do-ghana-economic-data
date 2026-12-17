@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T11:49:06.862Z",
+  "updated": "2026-12-17T11:59:06.029Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,43 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Zimbabwe brings home remains of 12 ancestors from UK",
+      "link": "https://www.myjoyonline.com/zimbabwe-brings-home-remains-of-12-ancestors-from-uk-2/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T11:53:40.000Z",
+      "summary": "Zimbabwe has recovered the human remains of 12 of its ancestors from the UK, but authorities say they have yet to establish their identities or where they came from.",
+      "categories": [
+        "Africa",
+        "UK",
+        "Zimbabwe"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Businessman Hoahi remanded over alleged false, abusive publications against Agradaa",
+      "link": "https://www.graphic.com.gh/news/general-news/businessman-hoahi-remanded-over-alleged-false-abusive-publications-against-agradaa.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-17T11:52:38.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Seven missing after fire breaks out on tanker off Djibouti’s coast",
+      "link": "https://www.myjoyonline.com/seven-missing-after-fire-breaks-out-on-tanker-off-djiboutis-coast/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T11:48:15.000Z",
+      "summary": "Seven people are missing and 19 others have been rescued after a fire broke out on board a Saudi-linked tanker off Djibouti, its finance minister says.",
+      "categories": [
+        "News",
+        "Djibouti",
+        "Seven"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "TikTok fined €1.9bn and told to stop ‘addictive features’",
       "link": "https://www.myjoyonline.com/tiktok-fined-e1-9bn-and-told-to-stop-addictive-features/",
@@ -108,36 +145,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "IMG Academy Discovery Open: Tetteh, Sarkodie , Ampah and Antwi ready for U-16 final",
-      "link": "https://www.myjoyonline.com/img-academy-discovery-open-tetteh-sarkodie-ampah-and-antwi-ready-for-u-16-final/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T11:26:35.000Z",
-      "summary": "Joseph Tetteh and Ernest Sarkodie have booked their tickets for the boys’ Under-16 final of the IMG Academy Discovery Open, scheduled for Thursday, December 17, 2026, at the National Tennis…",
-      "categories": [
-        "Sports",
-        "Tennis",
-        "Ernest Sarkodie",
-        "Ruel Ansah",
-        "Ruth Akoto-Donkor"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "IMG Academy Discovery Open: Sewornu, Dowuona, Adjei and Andriukevicius book U-14 final slots",
-      "link": "https://www.myjoyonline.com/img-academy-discovery-open-sewornu-dowuona-adjei-and-andriukevicius-book-u-14-final-slots/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T11:24:00.000Z",
-      "summary": "Sewornu dominated the opening set with unmatched intensity and court coverage.",
-      "categories": [
-        "Sports",
-        "Tennis",
-        "IMG Academy Discovery Open",
-        "Ruth Akoto-Donkor",
-        "Solomon Dowuona"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Meet Staff Sergeant Charles IX: The white ram in Ghana Army's 2 Infantry Battalion",
       "link": "https://www.graphic.com.gh/news/general-news/meet-staff-sergeant-charles-ix-the-white-ram-in-ghana-armys-2-infantry-battalion.html",
       "source": "Daily Graphic",
@@ -208,17 +215,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/ghana-news-president-mahama-cuts-sod-for-bolga-airport-project.html",
       "source": "Daily Graphic",
       "published": "2026-12-17T09:24:16.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "President Mahama will make irreversible strides as AU Chair — Ambassador Quartey",
-      "link": "https://www.graphic.com.gh/news/general-news/president-mahama-will-make-irreversible-strides-as-au-chair-ambassador-quartey.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-17T09:23:12.000Z",
       "summary": "",
       "categories": [
         "General News"

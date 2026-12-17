@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-17T11:48:35.926Z",
+  "updated": "2026-12-17T11:58:35.692Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Lack of trusted investment guidance inspired Ghana Property & Lifestyle Expo – Co-founders",
+      "link": "https://www.myjoyonline.com/lack-of-trusted-investment-guidance-inspired-ghana-property-lifestyle-expo-co-founders/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T11:17:34.000Z",
+      "summary": "The co-founders of the Ghana Property & Lifestyle Expo, Anna Agyekum and Victoria Agyekum, have revealed that the lack of reliable guidance for Ghanaians seeking to invest in the country’s…"
+    },
     {
       "title": "Prof. Agyeman-Duah’s Memoir Offers Lessons on Raising Responsible Adults in a Challenging Society",
       "link": "https://thehighstreetjournal.com/prof-agyeman-duahs-memoir-offers-lessons-on-raising-responsible-adults-in-a-challenging-society/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-14T03:08:00.000Z",
       "summary": "The General Secretary of the Traders Association, Solomon Donkor, has urged the government to address the operational and financial challenges confronting local rubber processors before…"
-    },
-    {
-      "title": "Rubber export ban advocate’s factory shut for 9 months – Traders Association claims",
-      "link": "https://www.myjoyonline.com/rubber-export-ban-advocates-factory-shut-for-9-months-traders-association-claims/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T02:37:00.000Z",
-      "summary": "The General Secretary of the Traders Association, Solomon Donkor, says the factory of one of the leading advocates of Ghana’s rubber export ban has remained shut for about nine months…"
     }
   ]
 };
