@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T00:43:36.456Z",
+  "updated": "2026-12-17T00:53:36.185Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,18 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ghana secures historic membership of International Real Estate Federation",
+      "link": "https://www.myjoyonline.com/ghana-secures-historic-membership-of-international-real-estate-federation/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T00:50:07.000Z",
+      "summary": "Ghana has officially joined the International Real Estate Federation (FIABCI) after its national chapter was unanimously ratified at the federation’s 45th Global Leadership Summit in…",
+      "categories": [
+        "News",
+        "Real Estate"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "World champions without a home ground: The decision waiting at the Sports Ministry",
       "link": "https://www.myjoyonline.com/world-champions-without-a-home-ground-the-decision-waiting-at-the-sports-ministry/",
@@ -114,20 +126,6 @@ window.GDC_PAPERS = {
         "A Plus",
         "Absa",
         "Gomoa special economic zone"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "US states sue OpenAI, Anthropic and Google to stop ‘ultrahazardous’ AI",
-      "link": "https://www.myjoyonline.com/us-states-sue-openai-anthropic-and-google-to-stop-ultrahazardous-ai-2/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T23:38:00.000Z",
-      "summary": "Four US states have filed a joint federal complaint seeking to block major firms from developing what they call \"ultrahazardous\" AI, which could hurt humans.",
-      "categories": [
-        "Technology",
-        "Anthropic",
-        "Google",
-        "OpenAI"
       ],
       "site": "https://www.myjoyonline.com/"
     },
