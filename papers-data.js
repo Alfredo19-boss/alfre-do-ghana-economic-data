@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T13:49:06.156Z",
+  "updated": "2026-12-17T13:59:06.004Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,81 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Court remands businessman over alleged abusive publications against Agradaa",
+      "link": "https://www.myjoyonline.com/court-remands-businessman-over-alleged-abusive-publications-against-agradaa/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T13:52:58.000Z",
+      "summary": "An Adenta Circuit Court has remanded Michael Osei Bonsu, also known as Hoahi, a businessman, into police custody for allegedly publishing false information and making abusive statements…",
+      "categories": [
+        "Crime",
+        "Agradaa",
+        "Hoahi"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "NDC Youth Organiser begins nationwide distribution of 828 motorbikes",
+      "link": "https://www.myjoyonline.com/ndc-youth-organiser-begins-nationwide-distribution-of-828-motorbikes/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T13:51:20.000Z",
+      "summary": "Newly elected National Democratic Congress (NDC) National Youth Organiser, Basiera Saankara, has commenced efforts to resource the grassroots, with a focus on securing the logistics needed…",
+      "categories": [
+        "National",
+        "Politics",
+        "828 motorbikes",
+        "NDC Youth Organiser"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "CIKOD empowers women and youth in Techiman to lead agroecological transition",
+      "link": "https://www.myjoyonline.com/cikod-empowers-women-and-youth-in-techiman-to-lead-agroecological-transition/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T13:50:11.000Z",
+      "summary": "In five farming communities across the Techiman Municipality, a quiet but powerful shift is underway. Smallholder farmers, long squeezed by the rising cost of synthetic inputs, declining…",
+      "categories": [
+        "Regional",
+        "agroecological transition",
+        "CIKOD"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Simon Essilfie assumes leadership of Explorco ahead of Voltaian Basin exploration well",
+      "link": "https://www.myjoyonline.com/simon-essilfie-assumes-leadership-of-explorco-ahead-of-voltaian-basin-exploration-well/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T13:49:26.000Z",
+      "summary": "Simon Essilfie has assumed office as acting Managing Director of GNPC Exploration and Production Limited (Explorco), the upstream subsidiary of the Ghana National Petroleum Corporation…",
+      "categories": [
+        "Energy",
+        "National",
+        "Explorco",
+        "Simon Essilfie",
+        "Voltain Basin"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Is the Sports Ministry colluding with the GB-IMC?",
+      "link": "https://www.myjoyonline.com/is-the-sports-ministry-colluding-with-the-gb-imc/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T13:48:14.000Z",
+      "summary": "In a few hours, the courts will not be able to stop the Interim Management Committee of the Ghana Boxing Authority (GBA) from holding its elective congress. That is because the interim…",
+      "categories": [
+        "Boxing",
+        "Comp. Opinion",
+        "Comp. Sports",
+        "HP Opinion 1",
+        "HP Sports 2",
+        "Sports",
+        "GBA",
+        "Ghana",
+        "IMC",
+        "Kofi Adams"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "20 dead, 15 injured in Oterkpolu–Odumase truck accident",
       "link": "https://www.myjoyonline.com/20-dead-15-injured-in-oterkpolu-odumase-truck-accident/",
       "source": "MyJoyOnline",
@@ -33,6 +108,17 @@ window.GDC_PAPERS = {
         "Oterkpolu–Odumase road crash"
       ],
       "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "AMA arrests taskforce member over unauthorised Christmas fundraising envelopes",
+      "link": "https://www.graphic.com.gh/news/general-news/ama-arrests-taskforce-member-over-unauthorised-christmas-fundraising-envelopes-2.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-17T13:45:08.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "Police warn against overloading after 20 die in Eastern Region truck crash",
@@ -61,74 +147,6 @@ window.GDC_PAPERS = {
         "264 Trading Standards Inspectors",
         "GSA 24-hour services",
         "Trade Minister"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "2027 Budget designed to rely heavily on borrowing to survive – Gideon Boako",
-      "link": "https://www.myjoyonline.com/2027-budget-designed-to-rely-heavily-on-borrowing-to-survive-gideon-boako/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T13:40:49.000Z",
-      "summary": "The Member of Parliament for Tano North, Dr Gideon Boako, has accused the government of designing its 2027 Budget to rely heavily on borrowing, questioning claims by Finance Minister Dr…",
-      "categories": [
-        "National",
-        "2027 Budget",
-        "Gideon Boako"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana pledges $1m to strengthen regional health security",
-      "link": "https://www.myjoyonline.com/ghana-pledges-1m-to-strengthen-regional-health-security/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T13:33:10.000Z",
-      "summary": "Ghana has pledged US$1 million towards strengthening the operations of the Africa Centres for Disease Control and Prevention (Africa CDC) Western Africa Regional Coordinating Centre, as…",
-      "categories": [
-        "Health",
-        "National",
-        "Ghana",
-        "regional health security"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Meet Nana Kofi Asihene, REFFA’s 2026 Film Director of the Year",
-      "link": "https://www.myjoyonline.com/meet-nana-kofi-asihene-reffas-2026-film-director-of-the-year/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T13:20:16.000Z",
-      "summary": "The second edition of the Regal Film Festival and Awards (REFFA) which was held on 12th December, 2026 at the Palms Convention Centre in Accra has generated a lot of conversations in the…",
-      "categories": [
-        "HP Entertainment 2",
-        "Movies",
-        "Nana Kofi Asihene",
-        "REFFA"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "22-year-old apprentice found dead tied to electricity pole in Asaago",
-      "link": "https://www.myjoyonline.com/22-year-old-apprentice-found-dead-tied-to-electricity-pole-in-asaago/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T13:12:13.000Z",
-      "summary": "Residents of Asaago in the Atwima Kwanwoma Municipality of the Ashanti Region woke up to a shocking and horrifying scene on Thursday morning, when a 22-year-old man was found dead, tied to…",
-      "categories": [
-        "HP News 4",
-        "Regional",
-        "Asaago",
-        "electricity pole"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "‘Twenty-three years of postponement’ – Amin Adam questions ECO currency plan",
-      "link": "https://www.myjoyonline.com/twenty-three-years-of-postponement-amin-adam-questions-eco-currency-plan/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T13:08:17.000Z",
-      "summary": "Former Finance Minister Dr Mohammed Amin Adam has questioned the prospects of the proposed ECOWAS single currency, the ECO, citing more than two decades of missed implementation deadlines…",
-      "categories": [
-        "National",
-        "Amin Adam",
-        "ECO"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -203,17 +221,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/ghana-news-vice-president-commissions-821-police-officers.html",
       "source": "Daily Graphic",
       "published": "2026-12-17T09:38:17.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Don’t extort from citizens - President Mahama warns public institutions",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-dont-extort-from-citizens-president-mahama-warns-public-institutions.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-17T09:34:25.000Z",
       "summary": "",
       "categories": [
         "General News"

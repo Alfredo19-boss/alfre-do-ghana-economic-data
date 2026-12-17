@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-17T13:48:35.739Z",
+  "updated": "2026-12-17T13:58:35.495Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Simon Essilfie assumes leadership of Explorco ahead of Voltaian Basin exploration well",
+      "link": "https://www.myjoyonline.com/simon-essilfie-assumes-leadership-of-explorco-ahead-of-voltaian-basin-exploration-well/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T13:49:26.000Z",
+      "summary": "Simon Essilfie has assumed office as acting Managing Director of GNPC Exploration and Production Limited (Explorco), the upstream subsidiary of the Ghana National Petroleum Corporation…"
+    },
     {
       "title": "African Banks Raise Lending Rates Faster Than Deposit Rates, IMF Says",
       "link": "https://thehighstreetjournal.com/african-banks-raise-lending-rates-faster/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-14T04:54:00.000Z",
       "summary": "Prices of petroleum products are projected to decline significantly at the pumps from Wednesday, December 16, 2026, with petrol expected to sell at around GH¢11 per litre."
-    },
-    {
-      "title": "Ibrahim Mahama targets global mining prominence for Damang with over $1bn investment plan",
-      "link": "https://www.myjoyonline.com/ibrahim-mahama-targets-global-mining-prominence-for-damang-with-over-1bn-investment-plan/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T04:42:00.000Z",
-      "summary": "Businessman and Chairman of Engineers and Planners (E&P), Ibrahim Mahama, has unveiled an ambitious vision to transform the Damang Gold Mine into one of the most valuable mining assets in…"
     }
   ]
 };
