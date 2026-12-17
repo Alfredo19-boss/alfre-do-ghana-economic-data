@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T23:42:39.730Z",
+  "updated": "2026-12-17T23:52:38.645Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -30,6 +30,21 @@ window.GDC_PAPERS = {
         "News",
         "Broadcast",
         "Media"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "US lawmakers vote to ban Chinese vehicle sales until 2042",
+      "link": "https://www.myjoyonline.com/us-lawmakers-vote-to-ban-chinese-vehicle-sales-until-2042/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T21:40:05.000Z",
+      "summary": "US lawmakers have voted to ban Chinese vehicles from being sold in America until at least 2042, as Western carmakers come under increasing pressure from cheaper overseas brands. The bill…",
+      "categories": [
+        "News",
+        "Car",
+        "Chinese",
+        "US",
+        "Vehicle"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -112,21 +127,6 @@ window.GDC_PAPERS = {
         "National",
         "healthcare spending",
         "Professor Naana Jane Opoku-Agyemang"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Supreme Court Justice Adjei Frimpong sworn in as Achirensua Chief, adopts “Agyewodin” as stool name",
-      "link": "https://www.myjoyonline.com/supreme-court-justice-adjei-frimpong-sworn-in-as-achirensua-chief-adopts-agyewodin-as-stool-name/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T20:43:55.000Z",
-      "summary": "The newly enstooled Chief of Achirensua in the Ashanti Region, His Lordship Justice Richard Adjei Frimpong, has officially adopted Agyewodin Adjei Frimpong as his traditional stool name.",
-      "categories": [
-        "National",
-        "Regional",
-        "\"Agyewodin\"",
-        "Achirensua Chief",
-        "Justice Adjei-Frimpong"
       ],
       "site": "https://www.myjoyonline.com/"
     },
