@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-17T16:17:00.984Z",
+  "updated": "2026-12-17T16:26:59.863Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Amanda Clinton Calls for Stronger Conflict-of-Interest Safeguards in Dual Citizenship Reforms",
+      "link": "https://thehighstreetjournal.com/amanda-clinton-calls-for-stronger-conflict-of-interest-safeguards-in-dual-citizenship-reforms/",
+      "source": "The High Street Journal",
+      "published": "2026-12-17T16:26:24.000Z",
+      "summary": "Amanda Clinton welcomes dual citizenship reforms but urges Parliament to strengthen Article 284 to address potential conflicts of interest and safeguard Ghana’s broader national interests."
+    },
     {
       "title": "When Can Hire Purchase Goods Be Reclaimed: The Law on Protected Goods in Ghana",
       "link": "https://thehighstreetjournal.com/when-can-hire-purchase-goods-be-reclaimed-the-law-on-protected-goods-in-ghana/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-14T05:03:00.000Z",
       "summary": "Frequent and prolonged power outages, some approaching 24 hours, are disrupting households and businesses, raising fresh concerns about electricity reliability and Ghana’s growing digital…"
-    },
-    {
-      "title": "EXPLAINER: How ‘AI Agent Swarms’ Possibly Disrupted Ghana’s Financial Sector in the Cyberattack",
-      "link": "https://thehighstreetjournal.com/explainer-how-ai-agent-swarms-possibly-disrupted-ghanas-financial-sector-in-the-cyberattack/",
-      "source": "The High Street Journal",
-      "published": "2026-12-14T05:02:00.000Z",
-      "summary": "Senyo Hosi explains how coordinated AI-powered programmes could infiltrate systems, manipulate payment instructions and initiate fraudulent transactions, exposing weaknesses in Ghana’s…"
     }
   ]
 };

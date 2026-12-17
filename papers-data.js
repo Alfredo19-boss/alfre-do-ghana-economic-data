@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T16:17:31.142Z",
+  "updated": "2026-12-17T16:27:30.162Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Maxbuy Ghana working with authorities to establish cause of Circle store fire",
+      "link": "https://www.myjoyonline.com/maxbuy-ghana-working-with-authorities-to-establish-cause-of-circle-store-fire/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T16:22:30.000Z",
+      "summary": "Maxbuy Ghana says it is assessing the circumstances surrounding a fire incident at its electronics store at Circle in Accra, following the blaze on Thursday, December 16, 2026.",
+      "categories": [
+        "National",
+        "Circle store fire",
+        "Maxbuy Ghana"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "NDC bars proxy voting, sets out rules for national congress",
       "link": "https://www.myjoyonline.com/ndc-bars-proxy-voting-sets-out-rules-for-national-congress/",
@@ -130,25 +143,6 @@ window.GDC_PAPERS = {
         "Dr Kenneth Ashigbey",
         "EOCO",
         "Galamsey",
-        "Yammin"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Parliament’s Lands Committee to summon AG, EOCO over 17-month delay in Yammin galamsey probe",
-      "link": "https://www.myjoyonline.com/parliaments-lands-committee-to-summon-ag-eoco-over-17-month-delay-in-yammin-galamsey-probe/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T14:48:57.000Z",
-      "summary": "The Deputy Ranking Member on Parliament’s Lands and Natural Resources Committee, Akwasi Konadu, says the committee will summon the Attorney General, Dr Dominic Ayine, and the Economic and…",
-      "categories": [
-        "HP News 4",
-        "National",
-        "News",
-        "AG",
-        "Akwasi Konadu",
-        "EOCO",
-        "Galamsey",
-        "lands committee",
         "Yammin"
       ],
       "site": "https://www.myjoyonline.com/"
