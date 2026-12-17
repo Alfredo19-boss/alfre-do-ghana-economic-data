@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T12:59:05.857Z",
+  "updated": "2026-12-17T13:09:06.125Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Local Government Ministry transfers 32 staff in major reshuffle of Traditional Councils",
+      "link": "https://www.myjoyonline.com/local-government-ministry-transfers-32-staff-in-major-reshuffle-of-traditional-councils/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T13:02:02.000Z",
+      "summary": "The Ministry of Local Government, Chieftaincy and Religious Affairs has transferred 32 officers serving at various Regional Houses of Chiefs and Traditional Councils in a nationwide…",
+      "categories": [
+        "National",
+        "Local Government Ministry",
+        "Mahama Ayariga",
+        "Staff"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Jema gas tanker explosion death toll rises to three as 27 patients remain admitted",
       "link": "https://www.myjoyonline.com/jema-gas-tanker-explosion-death-toll-rises-to-three-as-27-patients-remain-admitted/",
@@ -119,20 +133,6 @@ window.GDC_PAPERS = {
         "alex king nartey",
         "Marriage",
         "Women"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Elvis ‘Soldier Boxer’ Ahorgah faces off with Jonathan ‘Worldwide’ Tetteh ahead of Sunday’s The Showdown II",
-      "link": "https://www.myjoyonline.com/elvis-soldier-boxer-ahorgah-faces-off-with-jonathan-worldwide-tetteh-ahead-of-sundays-the-showdown-ii/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T12:28:54.000Z",
-      "summary": "Ahead of Sunday’s The Showdown II boxing event, which is organised by Legacy Rise Sports and Matchroom, the boxers involved were engaged in a face-off. Jonathan ‘Worldwide’ Tetteh and Elvis…",
-      "categories": [
-        "Boxing",
-        "Elvis 'Soldier Boxer' Ahorgah",
-        "Jonathan 'Worldwide' Tetteh",
-        "The Showdown II"
       ],
       "site": "https://www.myjoyonline.com/"
     },
