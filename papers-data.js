@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T12:09:06.248Z",
+  "updated": "2026-12-17T12:19:12.279Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "20 people confirmed dead in Asitey road crash",
+      "link": "https://www.graphic.com.gh/news/general-news/20-people-confirmed-dead-in-asitey-road-crash-3-injured.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-17T12:07:26.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "‘Hopefully all the bouts deliver’ – Sharaf Mahama on expectations for The Showdown II",
       "link": "https://www.myjoyonline.com/hopefully-all-the-bouts-deliver-sharaf-mahama-on-expectations-for-the-showdown-ii/",
@@ -205,17 +216,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/ghana-news-dont-extort-from-citizens-president-mahama-warns-public-institutions.html",
       "source": "Daily Graphic",
       "published": "2026-12-17T09:34:25.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "President Mahama cuts sod for Bolga Airport project",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-president-mahama-cuts-sod-for-bolga-airport-project.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-17T09:24:16.000Z",
       "summary": "",
       "categories": [
         "General News"
