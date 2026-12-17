@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T18:47:31.188Z",
+  "updated": "2026-12-17T18:57:30.749Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Court to rule on Chairman Wontumi’s no-case submission in forest reserve mining trial on January 20",
+      "link": "https://www.myjoyonline.com/court-to-rule-on-chairman-wontumis-no-case-submission-in-forest-reserve-mining-trial-on-january-20/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T18:51:40.000Z",
+      "summary": "The Accra High Court has adjourned to January 20, 2027, to deliver its ruling in the Tano Nimiri Forest Reserve illegal mining case involving the convicted former Ashanti Regional Chairman…",
+      "categories": [
+        "National",
+        "Chairman Wontumi",
+        "court",
+        "Tano Nimiri"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Social Welfare, Techiman South Assembly support 199 PWDs with relief items worth over GH₵643,000",
       "link": "https://www.myjoyonline.com/social-welfare-techiman-south-assembly-support-199-pwds-with-relief-items-worth-over-gh%e2%82%b5643000/",
@@ -112,20 +126,6 @@ window.GDC_PAPERS = {
         "2027 AU chairmanship",
         "Ghana",
         "UNDP"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "NDPC Chairman cautions against erasing Big Six from Ghana’s history amid cedi controversy",
-      "link": "https://www.myjoyonline.com/ndpc-chairman-cautions-against-erasing-big-six-from-ghanas-history-amid-cedi-controversy/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T18:19:36.000Z",
-      "summary": "Chairman of the National Development Planning Commission (NDPC), Dr Nii Moi Thompson, has cautioned against attempts to erase the Big Six from Ghana's history, insisting that personal…",
-      "categories": [
-        "National",
-        "Big Six",
-        "Ghana's history",
-        "NDPC"
       ],
       "site": "https://www.myjoyonline.com/"
     },
