@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T20:57:40.079Z",
+  "updated": "2026-12-17T21:07:39.370Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Christian Health Association calls for review of NHIS tariffs amid illegal top-up controversy",
+      "link": "https://www.myjoyonline.com/christian-health-association-calls-for-review-of-nhis-tariffs-amid-illegal-top-up-controversy/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T21:01:01.000Z",
+      "summary": "The Christian Health Association of Ghana (CHAG) has raised concerns about the adequacy of National Health Insurance Scheme (NHIS) tariffs, arguing that current reimbursement rates do not…",
+      "categories": [
+        "National",
+        "Christian Health Association of Ghana",
+        "NHIS tariffs"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Vice President calls for accountability in healthcare spending to benefit Ghanaians",
       "link": "https://www.myjoyonline.com/vice-president-calls-for-accountability-in-healthcare-spending-to-benefit-ghanaians/",
@@ -115,20 +128,6 @@ window.GDC_PAPERS = {
         "Janet Amponsah",
         "Kumasi Girls SHS",
         "second-cycle school sports"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Road safety officials must answer for failures preceding Oterkpolu crash – Bureau of Public Safety",
-      "link": "https://www.myjoyonline.com/road-safety-officials-must-answer-for-failures-preceding-oterkpolu-crash-bureau-of-public-safety/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T20:29:25.000Z",
-      "summary": "The Executive Director of the Bureau of Public Safety, Dr Nana Yaw Akwada, is demanding accountability from officials responsible for enforcing road safety regulations following the fatal…",
-      "categories": [
-        "National",
-        "News",
-        "Dr Nana Yaw Akwada",
-        "Oterkpolu–Odumase crash"
       ],
       "site": "https://www.myjoyonline.com/"
     },
