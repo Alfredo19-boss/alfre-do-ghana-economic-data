@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T06:35:54.260Z",
+  "updated": "2026-12-17T06:45:54.583Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,30 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "HFFG calls for increased domestic financing of health interventions",
+      "link": "https://ghanaiantimes.com.gh/hffg-calls-for-increased-domestic-financing-of-health-interventions/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-17T06:43:25.000Z",
+      "summary": "THE Executive Director of Hope for Future Generations (HFFG), Mrs Cecilia Lodonu-Senoo, has called for increased domestic financing of health interventions to reduce Ghana’s dependence on…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Govt disburses GH¢900m under No-Fee-Stress Policy • 320,000 students benefit so far",
+      "link": "https://ghanaiantimes.com.gh/govt-disburses-gh%c2%a2900m-under-no-fee-stress-policy-320000-students-benefit-so-far/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-17T06:40:24.000Z",
+      "summary": "THE government has disbursed GH¢900 million to 320,000 students under its No-Fee-Stress Policy, the Minister of Education, Mr Haruna Iddrisu, has disclosed. He said the Ministry of Finance…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
     {
       "title": "ghana news Cameras are watching cities. Who is watching the highways?",
       "link": "https://www.graphic.com.gh/news/general-news/ghana-news-cameras-are-watching-cities-who-is-watching-the-highways.html",
@@ -42,6 +66,19 @@ window.GDC_PAPERS = {
         "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Florida Learjet crash: Pilots reported icing and turbulence before jet plunged at over 50,000ft per minute – NTSB report",
+      "link": "https://www.myjoyonline.com/florida-learjet-crash-pilots-reported-icing-and-turbulence-before-jet-plunged-at-over-50000ft-per-minute-ntsb-report/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T06:31:45.000Z",
+      "summary": "Pilots aboard a Learjet 60 that crashed in Florida, killing all nine people on board, reported icing, moderate turbulence and significant altitude deviations shortly before the aircraft…",
+      "categories": [
+        "International",
+        "Florida Learjet crash",
+        "Pilots"
+      ],
+      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "UniMAC publishes scholarly book examining media and communication in Ghana’s electoral democracy",
@@ -153,20 +190,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "TCDA defers raw cashew nut exports to prioritise local processors",
-      "link": "https://www.myjoyonline.com/tcda-defers-raw-cashew-nut-exports-to-prioritise-local-processors/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T05:39:00.000Z",
-      "summary": "The Tree Crops Development Authority (TCDA) has deferred the export of raw cashew nuts for the first 90 days of the 2026/2027 season to ensure adequate supplies for local processors.",
-      "categories": [
-        "National",
-        "Cashew",
-        "Export",
-        "TCDA"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Protecting Ghana’s banking system against cyber attacks",
       "link": "https://ghanaiantimes.com.gh/protecting-ghanas-banking-system-against-cyber-attacks/",
       "source": "Ghanaian Times",
@@ -256,30 +279,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "President Mahama holds talks with Iranian Foreign Minister, calls for peace",
-      "link": "https://ghanaiantimes.com.gh/president-mahama-holds-talks-with-iranian-foreign-minister-calls-for-peace/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-16T16:22:20.000Z",
-      "summary": "President John Dramani Mahama has held fruitful talks with the visiting Foreign Minister of Iran, Dr. Seyyed Abbas Araghchi. The bilateral engagement covered key sectors of cooperation…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "GNFS safely relocates swarm of bees at Palm Front Hotel",
-      "link": "https://ghanaiantimes.com.gh/gnfs-safely-relocates-swarm-of-bees-at-palm-front-hotel/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-16T16:17:20.000Z",
-      "summary": "The Suhum Municipal Fire Station of the Ghana National Fire Service (GNFS) has safely relocated a swarm of bees discovered in a tree within the premises of Palm Front Hotel in the Suhum…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
     },
     {
       "title": "10 things we learnt from the BoG's appearance before Parliament over Heritage Series banknotes",
