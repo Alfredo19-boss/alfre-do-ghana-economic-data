@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-17T11:58:35.692Z",
+  "updated": "2026-12-17T12:08:35.916Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Artisans on TikTok vs. ‘Broke’ Professionals: Outdated Ethical Codes Threatening Certified Experts",
+      "link": "https://thehighstreetjournal.com/artisans-on-tiktok-vs-broke-professionals-outdated-ethical-codes-threatening-certified-experts/",
+      "source": "The High Street Journal",
+      "published": "2026-12-17T12:00:00.000Z",
+      "summary": "Social media-savvy artisans secure lucrative contracts using raw job-site videos, while certified engineers and architects struggle under legacy professional codes banning self-promotion…"
+    },
     {
       "title": "Lack of trusted investment guidance inspired Ghana Property & Lifestyle Expo – Co-founders",
       "link": "https://www.myjoyonline.com/lack-of-trusted-investment-guidance-inspired-ghana-property-lifestyle-expo-co-founders/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-14T04:11:00.000Z",
       "summary": "The Coalition of Natural Rubber Actors of Ghana (CONRAG) has warned that the government's ban on raw rubber exports is discouraging prospective investors and undermining the growth of the…"
-    },
-    {
-      "title": "Resolve processing challenges before fully implementing rubber export ban – Traders Association",
-      "link": "https://www.myjoyonline.com/resolve-processing-challenges-before-fully-implementing-rubber-export-ban-traders-association/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T03:08:00.000Z",
-      "summary": "The General Secretary of the Traders Association, Solomon Donkor, has urged the government to address the operational and financial challenges confronting local rubber processors before…"
     }
   ]
 };

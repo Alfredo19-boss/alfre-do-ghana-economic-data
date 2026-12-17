@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T11:59:06.029Z",
+  "updated": "2026-12-17T12:09:06.248Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,22 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "‘Hopefully all the bouts deliver’ – Sharaf Mahama on expectations for The Showdown II",
+      "link": "https://www.myjoyonline.com/hopefully-all-the-bouts-deliver-sharaf-mahama-on-expectations-for-the-showdown-ii/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T12:05:23.000Z",
+      "summary": "Dubbed 'The Showdown II', the boxing event is headlined by heavyweight contenders Jarrell \"Big Baby\" Miller and Tony Yoka at the State House Forecourt.",
+      "categories": [
+        "Boxing",
+        "National",
+        "Legacy Rise Sports",
+        "Matchroom Boxing",
+        "Sharaf Mahama",
+        "The Showdown II"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Zimbabwe brings home remains of 12 ancestors from UK",
       "link": "https://www.myjoyonline.com/zimbabwe-brings-home-remains-of-12-ancestors-from-uk-2/",
@@ -126,21 +142,6 @@ window.GDC_PAPERS = {
         "Adom TV’s Fire for Fire",
         "Alex Kobina Stonne",
         "yaw ampofo ankrah"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Court orders Lighthouse Chapel director to testify in Manasseh Azure contempt case",
-      "link": "https://www.myjoyonline.com/court-orders-lighthouse-chapel-director-to-testify-in-manasseh-azure-contempt-case/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T11:27:16.000Z",
-      "summary": "The General Jurisdiction Division of the Accra High Court has ordered the Crusade Director of Lighthouse Chapel International, Bishop Marcel Aboagye, to appear in court on January 13 for…",
-      "categories": [
-        "HP News 1",
-        "National",
-        "Contempt case",
-        "Lighthouse Chapel",
-        "Manasseh Azure"
       ],
       "site": "https://www.myjoyonline.com/"
     },
