@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T07:05:53.733Z",
+  "updated": "2026-12-17T07:15:54.207Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,42 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Iran ready to reopen Strait of Hormuz, resume negotiations if…—Foreign Minister",
+      "link": "https://ghanaiantimes.com.gh/iran-ready-to-reopen-strait-of-hormuz-resume-negotiations-if-foreign-minister/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-17T07:12:34.000Z",
+      "summary": "IRAN is ready to reopen the strategic Strait of Hormuz and resume negotiations with the United States of America if Washington honours its commitments under the Islamabad Memorandum of…",
+      "categories": [
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "The Police must not have a benefactor",
+      "link": "https://www.myjoyonline.com/the-police-must-not-have-a-benefactor/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T07:11:15.000Z",
+      "summary": "In Ghana, wealth is treated as proof of virtue, and so when someone is wealthy, it is as though the person is above accountability and everything the person does is right. That is not how…",
+      "categories": [
+        "Opinion",
+        "benefactor",
+        "Police",
+        "Wealth"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Be the best you",
+      "link": "https://ghanaiantimes.com.gh/be-the-best-you/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-17T07:06:49.000Z",
+      "summary": "WARREN Buffet once observed, “There will never be a better you than you.” There will never be a better me than me. And there will never be a better you than you. Some might try to copy the…",
+      "categories": [
+        "Features"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
       "title": "Festive drinking: Your choices could cost you your health",
       "link": "https://ghanaiantimes.com.gh/festive-drinking-your-choices-could-cost-you-your-health/",
       "source": "Ghanaian Times",
@@ -30,6 +66,22 @@ window.GDC_PAPERS = {
         "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "GoldBod reforms linked to decline in gold smuggling indicators – CLGB cites SWISSAID report",
+      "link": "https://www.myjoyonline.com/goldbod-reforms-linked-to-decline-in-gold-smuggling-indicators-clgb-cites-swissaid-report/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T07:04:55.000Z",
+      "summary": "The Chamber of Licensed Gold Buyers (CLGB) has commended the Ghana Gold Board (GoldBod) for its role in strengthening the formalisation of Ghana’s artisanal and small-scale mining (ASM)…",
+      "categories": [
+        "Business",
+        "Economy",
+        "Mining",
+        "ASM",
+        "Chamber of Licensed Gold Buyers",
+        "Goldbod"
+      ],
+      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Release 0.5% DACF for HIV programmes – GAC",
@@ -82,30 +134,6 @@ window.GDC_PAPERS = {
       "published": "2026-12-17T06:53:33.000Z",
       "summary": "THE Give to Eat International School at Agona Nkum in the Central Region is set to expand from kindergarten to Senior High School (SHS) to continue providing free education to more…",
       "categories": [
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "HFFG calls for increased domestic financing of health interventions",
-      "link": "https://ghanaiantimes.com.gh/hffg-calls-for-increased-domestic-financing-of-health-interventions/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-17T06:43:25.000Z",
-      "summary": "THE Executive Director of Hope for Future Generations (HFFG), Mrs Cecilia Lodonu-Senoo, has called for increased domestic financing of health interventions to reduce Ghana’s dependence on…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Govt disburses GH¢900m under No-Fee-Stress Policy • 320,000 students benefit so far",
-      "link": "https://ghanaiantimes.com.gh/govt-disburses-gh%c2%a2900m-under-no-fee-stress-policy-320000-students-benefit-so-far/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-17T06:40:24.000Z",
-      "summary": "THE government has disbursed GH¢900 million to 320,000 students under its No-Fee-Stress Policy, the Minister of Education, Mr Haruna Iddrisu, has disclosed. He said the Ministry of Finance…",
-      "categories": [
-        "Hot!",
         "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
@@ -200,34 +228,6 @@ window.GDC_PAPERS = {
         "National",
         "NHIS",
         "Vice President"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Parliamentary Committees do not need ministers’ permission to summon agencies – Bagbin declares",
-      "link": "https://www.myjoyonline.com/parliamentary-committees-do-not-need-ministers-permission-to-summon-agencies-bagbin-declares/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T05:44:00.000Z",
-      "summary": "The Speaker of Parliament, Alban Sumana Kingsford Bagbin, said Parliamentary Committees do not need ministers' permission or clearance before summoning agencies or employees of their…",
-      "categories": [
-        "National",
-        "Bagbin",
-        "Sam George"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "‘You can say nepotism, we don’t care’ – Yammin on prioritising NDC grassroots",
-      "link": "https://www.myjoyonline.com/you-can-say-nepotism-we-dont-care-yammin-on-prioritising-ndc-grassroots/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T05:41:00.000Z",
-      "summary": "NDC National Organiser aspirant Joseph Yammin has dismissed concerns that prioritising grassroots members of the governing party in the distribution of opportunities under the Mahama…",
-      "categories": [
-        "Politics",
-        "Grassroots",
-        "Joseph Yammin",
-        "NDC",
-        "Nepotism"
       ],
       "site": "https://www.myjoyonline.com/"
     },

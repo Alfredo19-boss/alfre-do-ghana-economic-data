@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-17T07:05:23.571Z",
+  "updated": "2026-12-17T07:15:23.341Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -16,11 +16,18 @@ window.GDC_NEWS = {
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (not an RSS/Atom feed)",
     "The High Street Journal: 10/10 stories",
-    "Ghana Business News: 4/10 stories",
+    "Ghana Business News: 3/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "GoldBod reforms linked to decline in gold smuggling indicators – CLGB cites SWISSAID report",
+      "link": "https://www.myjoyonline.com/goldbod-reforms-linked-to-decline-in-gold-smuggling-indicators-clgb-cites-swissaid-report/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T07:04:55.000Z",
+      "summary": "The Chamber of Licensed Gold Buyers (CLGB) has commended the Ghana Gold Board (GoldBod) for its role in strengthening the formalisation of Ghana’s artisanal and small-scale mining (ASM)…"
+    },
     {
       "title": "Architecture is key to Ghana’s tourism and urban development",
       "link": "https://www.ghanabusinessnews.com/2026/12/17/architecture-is-key-to-ghanas-tourism-and-urban-development/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-13T22:27:00.000Z",
       "summary": "General Secretary of the Traders Association, Solomon Donkor, has accused the government of failing to consult traders before imposing the ban on rubber exports, warning that the decision…"
-    },
-    {
-      "title": "Ghana’s $1 Billion Burkina Faso Trade Drives Push for Faster Cargo Transit",
-      "link": "https://thehighstreetjournal.com/ghanas-1-billion-burkina-faso-trade/",
-      "source": "The High Street Journal",
-      "published": "2026-12-13T20:00:00.000Z",
-      "summary": "Ghana is seeking to strengthen its position as a trade gateway for landlocked Burkina Faso through a proposed inland container terminal at Paga, a project President John Dramani Mahama says…"
     }
   ]
 };
