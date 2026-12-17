@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T01:03:39.082Z",
+  "updated": "2026-12-17T01:13:37.421Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
+      "link": "https://www.myjoyonline.com/us-supreme-court-to-review-e-jean-carroll-judgement-against-trump/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T01:03:00.000Z",
+      "summary": "The US Supreme Court has agreed to review an $83m (£65m) defamation judgement against US President Donald Trump won by writer E Jean Carroll.",
+      "categories": [
+        "International",
+        "Donald Trump",
+        "E Jean Carroll"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Investigate me, or I will sue you – Yammin to Attorney General over galamsey allegations",
       "link": "https://www.myjoyonline.com/investigate-me-or-i-will-sue-you-yammin-to-attorney-general-over-galamsey-allegations/",
@@ -113,20 +126,6 @@ window.GDC_PAPERS = {
         "Flooding",
         "MMDCE",
         "perennial flooding"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "NDC government contracted over $600m in eight days despite no-new-loans pledge – Gideon Boako",
-      "link": "https://www.myjoyonline.com/ndc-government-contracted-over-600m-in-eight-days-despite-no-new-loans-pledge-gideon-boako/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T23:49:50.000Z",
-      "summary": "The Member of Parliament for Tano North, Dr Gideon Boako, has questioned the government’s borrowing commitments after alleging that it entered into more than US$600 million in external…",
-      "categories": [
-        "National",
-        "Politics",
-        "financing agreements",
-        "Gideon Boako"
       ],
       "site": "https://www.myjoyonline.com/"
     },
