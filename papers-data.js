@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T12:49:06.261Z",
+  "updated": "2026-12-17T12:59:05.857Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,63 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Jema gas tanker explosion death toll rises to three as 27 patients remain admitted",
+      "link": "https://www.myjoyonline.com/jema-gas-tanker-explosion-death-toll-rises-to-three-as-27-patients-remain-admitted/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T12:57:00.000Z",
+      "summary": "The death toll from Saturday's devastating gas tanker explosion at Jema in the Kintampo South District has risen to three, following the death of one of the survivors at the Komfo Anokye…",
+      "categories": [
+        "National",
+        "Top Story",
+        "Death toll",
+        "Jema explosion"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "AMA arrests taskforce member over unauthorised Christmas fundraising envelopes",
+      "link": "https://www.myjoyonline.com/ama-arrests-taskforce-member-over-unauthorised-christmas-fundraising-envelopes/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T12:53:47.000Z",
+      "summary": "The Accra Metropolitan Assembly (AMA) has arrested one of its taskforce members, Odametey Quarcoopome, to assist investigations into the unauthorised distribution of Christmas fundraising…",
+      "categories": [
+        "National",
+        "AMA",
+        "Christmas",
+        "fundraising envelopes"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ghana’s Oduma Agyei and Crabbe Mann set personal bests at Salnikov Cup",
+      "link": "https://www.myjoyonline.com/ghanas-oduma-agyei-and-crabbe-mann-set-personal-bests-at-salnikov-cup/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T12:49:27.000Z",
+      "summary": "Ghanaian swimmers Oduma Agyei and Michael Crabbe Mann recorded personal best performances on the opening day of the 2026 Vladimir Salnikov Cup in St Petersburg, Russia. Both athletes…",
+      "categories": [
+        "Other Sports",
+        "Sports",
+        "Crabbe Mann",
+        "Haruna Mubarak",
+        "Oduma Agyei",
+        "Vladimir Salnikov Cup"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Galamsey probe against Yammin must be completed – Ken Ashigbey",
+      "link": "https://www.myjoyonline.com/galamsey-probe-against-yammin-must-be-completed-ken-ashigbey/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T12:47:32.000Z",
+      "summary": "The Chief Executive Officer of the Ghana Chamber of Mines, Ing Dr Kenneth Ashigbey, has called for action on the stalled investigation into National Democratic Congress (NDC) National…",
+      "categories": [
+        "National",
+        "Galamsey investigations",
+        "not delays"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "West African journalists, researchers call for stronger collaboration to bring science to the public",
       "link": "https://www.myjoyonline.com/west-african-journalists-researchers-call-for-stronger-collaboration-to-bring-science-to-the-public/",
@@ -41,6 +98,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-17T12:42:57.000Z",
       "summary": "Philippine Vice President Sara Duterte was impeached and removed from office in a Senate vote on Thursday, dealing a double blow to her future presidential ambitions as well as her family’s…",
       "categories": [
+        "HP News 9",
         "International",
         "Impeached",
         "Philippine Vice President",
@@ -75,65 +133,6 @@ window.GDC_PAPERS = {
         "Elvis 'Soldier Boxer' Ahorgah",
         "Jonathan 'Worldwide' Tetteh",
         "The Showdown II"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Marriage should be about mutual gain, not societal expectations – Alex King Nartey",
-      "link": "https://www.myjoyonline.com/marriage-should-be-about-mutual-gain-not-societal-expectations-alex-king-nartey/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T12:28:38.000Z",
-      "summary": "Health and Safety Practitioner Alex King Nartey has argued that marriage should be based on mutual benefits rather than societal expectations, questioning the pressure often placed on men…",
-      "categories": [
-        "Radio & TV",
-        "Relationships",
-        "alex king nartey",
-        "Marriage",
-        "mutual gain"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Africa: The risk of getting it wrong",
-      "link": "https://www.myjoyonline.com/africa-the-risk-of-getting-it-wrong/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T12:22:28.000Z",
-      "summary": "Good afternoon and thank you for inviting me. I am particularly glad that this is a fireside conversation rather than a lecture. Quite a number of people in this room know African business…",
-      "categories": [
-        "Opinion",
-        "Risk",
-        "Wrong"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Take Bawumia’s advice and prioritise PAPSS over ECO – Amin Adam urges ECOWAS",
-      "link": "https://www.myjoyonline.com/take-bawumias-advice-and-prioritise-papss-over-eco-amin-adam-urges-ecowas/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T12:22:00.000Z",
-      "summary": "Former Finance Minister and Ranking Member of Parliament’s Finance Committee, Dr Mohammed Amin Adam, has urged the Economic Community of West African States (ECOWAS) to prioritise the…",
-      "categories": [
-        "National",
-        "Amin Adam",
-        "ECO",
-        "ECOWAS",
-        "PAPSS"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Affordability of spectacles threatens learning opportunities for Ghanaian children – New study",
-      "link": "https://www.myjoyonline.com/affordability-of-spectacles-threatens-learning-opportunities-for-ghanaian-children-new-study/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T12:17:45.000Z",
-      "summary": "A new study published in the international journal Optometry and Vision Science, the official journal of the American Academy of Optometry, has highlighted the financial barriers preventing…",
-      "categories": [
-        "News",
-        "Chidren",
-        "eyes",
-        "School",
-        "Sight",
-        "vision"
       ],
       "site": "https://www.myjoyonline.com/"
     },
