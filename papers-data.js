@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T19:37:31.110Z",
+  "updated": "2026-12-17T20:07:30.984Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "First Lady consoles families of Jema gas tanker explosion victims",
+      "link": "https://www.myjoyonline.com/first-lady-consoles-families-of-jema-gas-tanker-explosion-victims/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T20:01:55.000Z",
+      "summary": "The First Lady, Lordina Mahama, has expressed condolences to the families of victims of the gas tanker explosion at Jema, near Kintampo in the Bono East Region, following the death of a…",
+      "categories": [
+        "National",
+        "First lady",
+        "Jema gas tanker explosion",
+        "Lordina Mahama"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Deputy Chief of Staff for Administration urges SIGA, Civil Service to include digital governance framework in KPIs",
       "link": "https://www.myjoyonline.com/deputy-chief-of-staff-for-administration-urges-siga-civil-service-to-include-digital-governance-framework-in-kpis/",
@@ -128,19 +142,6 @@ window.GDC_PAPERS = {
         "Jema explosion",
         "Kojo Bamba",
         "Victims"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Simon Essilfie takes the helm at GNPC Explorco as Voltaian Basin drilling nears",
-      "link": "https://www.myjoyonline.com/simon-essilfie-takes-the-helm-at-gnpc-explorco-as-voltaian-basin-drilling-nears/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T18:33:02.000Z",
-      "summary": "Ghana's drive to find oil in new places has a new leader. Simon Essilfie has assumed office as acting Managing Director of GNPC Exploration and Production Limited Company (Explorco), just…",
-      "categories": [
-        "National",
-        "GNPC",
-        "Voltaian basin"
       ],
       "site": "https://www.myjoyonline.com/"
     },
