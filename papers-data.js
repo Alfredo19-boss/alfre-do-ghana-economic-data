@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T21:17:38.732Z",
+  "updated": "2026-12-17T21:27:40.078Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Two For Good Foundation partners Ghana National Association of the Deaf to empower persons with disabilities",
+      "link": "https://www.myjoyonline.com/two-for-good-foundation-partners-ghana-national-association-of-the-deaf-to-empower-persons-with-disabilities/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T21:15:37.000Z",
+      "summary": "Two For Good Foundation has partnered with the Ghana National Association of the Deaf to equip persons with hearing disabilities with vocational skills, including opportunities in the…",
+      "categories": [
+        "National",
+        "Ghana National Association of the Deaf",
+        "persons with hearing disabilities",
+        "Two For Good Foundation"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Vote for me and NDC will have a health fund for elderly faithful, says NEC aspirant Dr Okpolu",
       "link": "https://www.myjoyonline.com/vote-for-me-and-ndc-will-have-a-health-fund-for-elderly-faithful-says-nec-aspirant-dr-okpolu/",
@@ -113,21 +127,6 @@ window.GDC_PAPERS = {
       "categories": [
         "National",
         "Coconut Grove Hotels"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Government approves new digital terrestrial television framework, sets monthly channel fees at US$4,200 from 2027",
-      "link": "https://www.myjoyonline.com/government-approves-new-digital-terrestrial-television-framework-sets-monthly-channel-fees-at-us4200-from-2027/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T20:37:31.000Z",
-      "summary": "The Government has accepted all nine recommendations of the Special Digital Terrestrial Television (DTT) Pricing Committee, paving the way for a new operational and financial framework for…",
-      "categories": [
-        "National",
-        "Radio & TV",
-        "Top Story",
-        "channel fees",
-        "Digital Terrestrial Television"
       ],
       "site": "https://www.myjoyonline.com/"
     },
