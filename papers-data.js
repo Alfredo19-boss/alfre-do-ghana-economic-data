@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T07:25:54.454Z",
+  "updated": "2026-12-17T07:35:53.540Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,29 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Adu-Boahene, wife charged over GH¢28.4m GWCL funds",
+      "link": "https://ghanaiantimes.com.gh/adu-boahene-wife-charged-over-gh%c2%a228-4m-gwcl-funds/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-17T07:33:26.000Z",
+      "summary": "THE former Director-General of the National Signals Bureau (NSB), Mr Kwabena Adu-Boahene, and his wife, Angela Adjei-Boateng, have been charged with allegedly stealing GH¢28.4 million…",
+      "categories": [
+        "Crime",
+        "Hot!"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "No-Fee-Stress Policy must deliver on its promise",
+      "link": "https://ghanaiantimes.com.gh/no-fee-stress-policy-must-deliver-on-its-promise/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-17T07:30:24.000Z",
+      "summary": "THE government’s disclosure that GH¢900 million has been disbursed to 320,000 students under the No-Fee-Stress Policy is welcome news and represents a significant intervention in efforts to…",
+      "categories": [
+        "Editorial"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
     {
       "title": "ghana news Farrakhan pledges jobs for NDC foot soldiers",
       "link": "https://www.graphic.com.gh/news/politics/ghana-news-farrakhan-pledges-jobs-for-ndc-foot-soldiers.html",
@@ -143,28 +166,6 @@ window.GDC_PAPERS = {
         "Goldbod"
       ],
       "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Release 0.5% DACF for HIV programmes – GAC",
-      "link": "https://ghanaiantimes.com.gh/release-0-5-dacf-for-hiv-programmes-gac/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-17T06:59:52.000Z",
-      "summary": "METROPOLITAN, Municipal and District Assemblies (MMDAs) have been urged to release and utilise the 0.5 per cent of the District Assemblies Common Fund (DACF) allocated to HIV interventions…",
-      "categories": [
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "2027 Health Budget: ARHR cautions low allocation for medical supplies threatens care",
-      "link": "https://ghanaiantimes.com.gh/2027-health-budget-arhr-cautions-low-allocation-for-medical-supplies-threatens-care/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-17T06:58:16.000Z",
-      "summary": "THE proposed GH¢40.3 billion allocation to Ghana’s health sector in the 2027 Budget risks failing to translate into improved healthcare delivery unless more funds are committed to…",
-      "categories": [
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
     },
     {
       "title": "ghana news Cameras are watching cities. Who is watching the highways?",
