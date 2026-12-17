@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T17:27:31.570Z",
+  "updated": "2026-12-17T17:37:32.941Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Learning in Golgotha: GNUTS raises alarm over poor conditions at Nerebehi Technical Institute",
+      "link": "https://www.myjoyonline.com/learning-in-golgotha-gnuts-raises-alarm-over-poor-conditions-at-nerebehi-technical-institute/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T17:27:50.000Z",
+      "summary": "The Ghana National Union of Technical Students (GNUTS) is displeased over the disturbing learning conditions of students at Nerebehi Technical Institute in the Atwima Nwabiagya South…",
+      "categories": [
+        "Education",
+        "National",
+        "Ghana National Union of Technical Students (GNUTS)",
+        "Nerebehi Technical Institute"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Allow Arms of Government to operate freely – Afenyo-Markin",
       "link": "https://ghanaiantimes.com.gh/allow-arms-of-government-to-operate-freely-afenyo-markin/",
@@ -62,6 +76,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-17T17:14:54.000Z",
       "summary": "The Food and Drugs Authority (FDA) in the Ashanti Region has commemorated the International Day of Food Safety with an inter-school quiz competition, urging residents to exercise caution…",
       "categories": [
+        "HP News 3",
         "Regional",
         "cheap products",
         "Food and Drugs Authority (FDA"
@@ -139,6 +154,7 @@ window.GDC_PAPERS = {
       "summary": "Ghana's five biggest lenders tightened their grip on bank credit in the year by September, driven largely by a surge at GCB Bank, a PwC Ghana report showed, as the industry stepped up…",
       "categories": [
         "Business",
+        "HP News 5",
         "In Focus",
         "National",
         "Banks",
@@ -204,20 +220,6 @@ window.GDC_PAPERS = {
         "ATOM Explosion Prevention System (AEPS)",
         "Fire Outbreak",
         "fuel explosions"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Institute of Executive Studies opens registration for L.E.A.D Academy in Canada for students aged 14–18",
-      "link": "https://www.myjoyonline.com/institute-of-executive-studies-opens-registration-for-l-e-a-d-academy-in-canada-for-students-aged-14-18/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T16:40:35.000Z",
-      "summary": "The Institute of Executive Studies (IES) is inviting students aged 14–18 to register for its exciting two-week L.E.A.D Academy summer programme in Canada, focused on leadership…",
-      "categories": [
-        "Education",
-        "National",
-        "Institute of Executive Studies",
-        "L.E.A.D Academy"
       ],
       "site": "https://www.myjoyonline.com/"
     },
