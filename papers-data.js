@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T10:09:05.331Z",
+  "updated": "2026-12-17T10:19:06.330Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,33 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "US plans to end deportation protections for Sudanese nationals",
+      "link": "https://www.myjoyonline.com/us-plans-to-end-deportation-protections-for-sudanese-nationals/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T10:10:30.000Z",
+      "summary": "The Trump administration has announced plans to end deportation protections for more than 2,000 Sudanese nationals living in the United States.",
+      "categories": [
+        "Africa",
+        "deport",
+        "Sudan",
+        "US"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "New Zealand mayor to undergo conflict resolution training after threat to kill journalist",
+      "link": "https://www.myjoyonline.com/new-zealand-mayor-to-undergo-conflict-resolution-training-after-threat-to-kill-journalist/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T10:07:39.000Z",
+      "summary": "The mayor of New Zealand's largest city says he will undergo conflict resolution training after threatening to kill a journalist who questioned him about a trip he had made to China.",
+      "categories": [
+        "International",
+        "Journalist",
+        "New Zealand"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Young Africans hired to play video games for Chinese players",
       "link": "https://www.myjoyonline.com/young-africans-hired-to-play-video-games-for-chinese-players/",
@@ -107,22 +134,15 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Partey breaks Al-Shabab goal duck with stunning strike against Neom",
-      "link": "https://www.myjoyonline.com/partey-breaks-al-shabab-goal-duck-with-stunning-strike-against-neom/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T09:46:28.000Z",
-      "summary": "The former Arsenal midfielder came off the bench before producing a crucial moment in the closing stages, scoring in the 85th minute to give Al-Shabab a 3-2 lead.",
+      "title": "Empower youth to navigate dangers of technology - Justice Pwamang",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-empower-youth-to-navigate-dangers-of-technology-justice-pwamang.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-17T09:45:16.000Z",
+      "summary": "",
       "categories": [
-        "Football",
-        "HP Sports 1",
-        "Sports",
-        "Al-Ittihad",
-        "Black Stars",
-        "Haruna Mubarak",
-        "Neom",
-        "Thomas Partey"
+        "General News"
       ],
-      "site": "https://www.myjoyonline.com/"
+      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "Executive influence threatens Parliament's independence — Afenyo-Markin warns",
@@ -136,20 +156,40 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Former Bachelor Australia star pleads guilty to strangling wife",
-      "link": "https://www.myjoyonline.com/former-bachelor-australia-star-pleads-guilty-to-strangling-wife/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T09:42:25.000Z",
-      "summary": "Former Bachelor Australia star and fitness coach Sam Wood has pleaded guilty to assaulting and strangling his wife during a family holiday in October.",
+      "title": "Ghana, Japan sign deal for Volivo bridge",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-ghana-japan-sign-deal-for-volivo-bridge.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-17T09:41:16.000Z",
+      "summary": "",
       "categories": [
-        "International",
-        "Australia",
-        "Sam Wood"
+        "General News"
       ],
-      "site": "https://www.myjoyonline.com/"
+      "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "ghana news President Mahama cuts sod for Bolga Airport project",
+      "title": "Vice-President commissions 821 Police Officers",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-vice-president-commissions-821-police-officers.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-17T09:38:17.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Don’t extort from citizens - President Mahama warns public institutions",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-dont-extort-from-citizens-president-mahama-warns-public-institutions.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-17T09:34:25.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "President Mahama cuts sod for Bolga Airport project",
       "link": "https://www.graphic.com.gh/news/general-news/ghana-news-president-mahama-cuts-sod-for-bolga-airport-project.html",
       "source": "Daily Graphic",
       "published": "2026-12-17T09:24:16.000Z",
@@ -164,6 +204,17 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/president-mahama-will-make-irreversible-strides-as-au-chair-ambassador-quartey.html",
       "source": "Daily Graphic",
       "published": "2026-12-17T09:23:12.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "NRSA launches road safety campaign ahead of Christmas festivities",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-nrsa-launches-road-safety-campaign-ahead-of-christmas-festivities.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-17T09:19:14.000Z",
       "summary": "",
       "categories": [
         "General News"
@@ -258,61 +309,6 @@ window.GDC_PAPERS = {
         "Foriegn"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "CDD-Ghana urges President to reject anti-LGBT bill",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-cdd-ghana-urges-president-to-reject-anti-lgbt-bill.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-17T07:47:19.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Haruna Iddrisu: An institution in political leadership, strategy and emotional intelligence",
-      "link": "https://www.graphic.com.gh/news/politics/ghana-news-haruna-iddrisu-an-institution-in-political-leadership-strategy-and-emotional-intelligence.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-17T07:39:05.000Z",
-      "summary": "",
-      "categories": [
-        "Politics"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "ghana news Farrakhan pledges jobs for NDC foot soldiers",
-      "link": "https://www.graphic.com.gh/news/politics/ghana-news-farrakhan-pledges-jobs-for-ndc-foot-soldiers.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-17T07:24:17.000Z",
-      "summary": "",
-      "categories": [
-        "Politics"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "ghana news Cameras are watching cities. Who is watching the highways?",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-cameras-are-watching-cities-who-is-watching-the-highways.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-17T06:35:12.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "BoG says it changed cedi notes to heritage series because of 'massive counterfeit' with nine cases already in court",
-      "link": "https://www.graphic.com.gh/news/general-news/bog-says-it-changed-cedi-notes-to-heritage-series-because-of-massive-counterfeit-with-nine-cases-already-in-court.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-16T17:32:49.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
     }
   ]
 };

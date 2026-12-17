@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-17T10:08:35.437Z",
+  "updated": "2026-12-17T10:18:36.045Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Prof. Agyeman-Duah’s Memoir Offers Lessons on Raising Responsible Adults in a Challenging Society",
+      "link": "https://thehighstreetjournal.com/prof-agyeman-duahs-memoir-offers-lessons-on-raising-responsible-adults-in-a-challenging-society/",
+      "source": "The High Street Journal",
+      "published": "2026-12-17T10:10:54.000Z",
+      "summary": "From a modest upbringing in Bechem to international recognition, Agyeman-Duah’s journey offers lessons on raising children who can overcome limitations and contribute meaningfully to…"
+    },
     {
       "title": "BOG HEARING: Order in the Room Is Order in the Record",
       "link": "https://thehighstreetjournal.com/bog-hearing-order-in-the-room-is-order-in-the-record/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-14T02:37:00.000Z",
       "summary": "The General Secretary of the Traders Association, Solomon Donkor, says the factory of one of the leading advocates of Ghana’s rubber export ban has remained shut for about nine months…"
-    },
-    {
-      "title": "Credit to private sector increased by 37.2% year-on-year to GH¢135.70bn in October 2026",
-      "link": "https://www.myjoyonline.com/credit-conditions-increased-by-37-2-year-on-year-to-gh%c2%a2135-70bn-in-october-2026/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T01:22:08.000Z",
-      "summary": "Credit conditions in the banking sector improved in October 2026 relative to the previous year, supported by improved macroeconomic conditions. According to the Bank of Ghana, the expansion…"
     }
   ]
 };
