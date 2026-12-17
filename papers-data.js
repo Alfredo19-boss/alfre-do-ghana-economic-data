@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T11:29:05.685Z",
+  "updated": "2026-12-17T11:39:06.199Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,13 +21,45 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Manasseh Azure’s lawyer challenges Lighthouse Chapel’s contempt claims ahead of cross-examination",
+      "link": "https://www.myjoyonline.com/manasseh-azures-lawyer-challenges-lighthouse-chapels-contempt-claims-ahead-of-cross-examination/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T11:37:08.000Z",
+      "summary": "Lawyer for investigative journalist Manasseh Azure Awuni, Samson Lardy Anyenini, has challenged the basis of Lighthouse Chapel International’s latest application to have his client…",
+      "categories": [
+        "National",
+        "contempt claims",
+        "cross examination",
+        "Lighthouse Chapel"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ghana’s beach soccer development is built on indigenous talent – Yaw Ampofo Ankrah",
+      "link": "https://www.myjoyonline.com/ghanas-beach-soccer-development-is-built-on-indigenous-talent-yaw-ampofo-ankrah/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T11:28:45.000Z",
+      "summary": "According to the former Acting Director-General of the National Sports Authority, Ghana has consistently resisted the option of recruiting professional footballers to represent the country…",
+      "categories": [
+        "Football",
+        "Sports",
+        "Adom TV’s Fire for Fire",
+        "Alex Kobina Stonne",
+        "yaw ampofo ankrah"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Court orders Lighthouse Chapel director to testify in Manasseh Azure contempt case",
       "link": "https://www.myjoyonline.com/court-orders-lighthouse-chapel-director-to-testify-in-manasseh-azure-contempt-case/",
       "source": "MyJoyOnline",
       "published": "2026-12-17T11:27:16.000Z",
       "summary": "The General Jurisdiction Division of the Accra High Court has ordered the Crusade Director of Lighthouse Chapel International, Bishop Marcel Aboagye, to appear in court on January 13 for…",
       "categories": [
-        "National"
+        "National",
+        "Contempt case",
+        "Lighthouse Chapel",
+        "Manasseh Azure"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -109,33 +141,6 @@ window.GDC_PAPERS = {
         "2027",
         "Accra",
         "Women of Valour"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "African parliaments must demand funding for national AI strategies – Bandim",
-      "link": "https://www.myjoyonline.com/african-parliaments-must-demand-funding-for-national-ai-strategies-bandim/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T11:01:46.000Z",
-      "summary": "Chairperson of Parliament’s Select Committee on Information and Communications, Dr Abed-Nego Lamangin Bandim, has challenged African parliaments to move beyond endorsing national artificial…",
-      "categories": [
-        "National",
-        "Technology",
-        "Abed-nego bandim",
-        "AI strategies",
-        "AI technology"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "The Second Epidemic: What COVID-19 never told us about recovery",
-      "link": "https://www.myjoyonline.com/the-second-epidemic-what-covid-19-never-told-us-about-recovery/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T10:35:32.000Z",
-      "summary": "When the World Health Organisation declared COVID-19 a pandemic in March 2020, the world prepared for a respiratory crisis. What few anticipated was that the measures taken to save lives…",
-      "categories": [
-        "Opinion",
-        "Covid-19"
       ],
       "site": "https://www.myjoyonline.com/"
     },
