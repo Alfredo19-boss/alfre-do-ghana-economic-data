@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T18:17:31.205Z",
+  "updated": "2026-12-17T18:27:30.654Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "NDPC Chairman cautions against erasing Big Six from Ghana’s history amid cedi controversy",
+      "link": "https://www.myjoyonline.com/ndpc-chairman-cautions-against-erasing-big-six-from-ghanas-history-amid-cedi-controversy/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T18:19:36.000Z",
+      "summary": "Chairman of the National Development Planning Commission (NDPC), Dr Nii Moi Thompson, has cautioned against attempts to erase the Big Six from Ghana's history, insisting that personal…",
+      "categories": [
+        "National",
+        "Big Six",
+        "Ghana's history",
+        "NDPC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "51 Ho Technical University graduates equipped with digital skills",
       "link": "https://www.myjoyonline.com/51-ho-technical-university-graduates-equipped-with-digital-skills/",
@@ -110,20 +124,6 @@ window.GDC_PAPERS = {
         "National",
         "illicit firearms",
         "NACSA"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Learning in Golgotha: GNUTS raises alarm over poor conditions at Nerebehi Technical Institute",
-      "link": "https://www.myjoyonline.com/learning-in-golgotha-gnuts-raises-alarm-over-poor-conditions-at-nerebehi-technical-institute/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T17:27:50.000Z",
-      "summary": "The Ghana National Union of Technical Students (GNUTS) is displeased over the disturbing learning conditions of students at Nerebehi Technical Institute in the Atwima Nwabiagya South…",
-      "categories": [
-        "Education",
-        "National",
-        "Ghana National Union of Technical Students (GNUTS)",
-        "Nerebehi Technical Institute"
       ],
       "site": "https://www.myjoyonline.com/"
     },
