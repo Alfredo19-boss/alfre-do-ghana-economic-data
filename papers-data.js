@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T00:23:36.634Z",
+  "updated": "2026-12-17T00:33:36.588Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "World champions without a home ground: The decision waiting at the Sports Ministry",
+      "link": "https://www.myjoyonline.com/world-champions-without-a-home-ground-the-decision-waiting-at-the-sports-ministry/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T00:20:53.000Z",
+      "summary": "The Presidency has passed the Borteyman Stadium request to the Ministry of Sports and Recreation. Kofi Iddie Adams has spoken up for it in public, and a written decision from him in the…",
+      "categories": [
+        "News",
+        "Amputee",
+        "Champion",
+        "Sports"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Project Domino: How an alleged $9.3 million government subsidy fraud scheme led to 12 criminal charges",
       "link": "https://www.myjoyonline.com/project-domino-how-an-alleged-9-3-million-government-subsidy-fraud-scheme-led-to-12-criminal-charges/",
@@ -62,6 +76,19 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "Australian retail giant Woolworths says hacked websites will be down until next year",
+      "link": "https://www.myjoyonline.com/australian-retail-giant-woolworths-says-hacked-websites-will-be-down-until-next-year-2/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-16T23:49:00.000Z",
+      "summary": "Australian retail giant Woolworths says its online services won't be restored until the new year, after being hit by a \"criminal cyber-attack\" last week.",
+      "categories": [
+        "International",
+        "Australia",
+        "Woolworths"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "A-Plus announces GH¢1 billion Absa financing agreement for Gomoa Special Economic Zone",
       "link": "https://www.myjoyonline.com/a-plus-announces-gh%c2%a21-billion-absa-financing-agreement-for-gomoa-special-economic-zone/",
       "source": "MyJoyOnline",
@@ -99,32 +126,6 @@ window.GDC_PAPERS = {
       "categories": [
         "Technology",
         "Meta"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Google to pay record $1bn over ‘pushing’ AI tools on children and schools",
-      "link": "https://www.myjoyonline.com/google-to-pay-record-1bn-over-pushing-ai-tools-on-children-and-schools/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T23:15:00.000Z",
-      "summary": "Google will pay a record $1bn (£784m) to the US Federal Trade Commission (FTC) to settle a case alleging it forced children to use its artificial intelligence tools without parental consent.",
-      "categories": [
-        "Technology",
-        "AI tools",
-        "Google"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Nvidia boss Huang admitted more sexual encounters with foreigners during closed hearing",
-      "link": "https://www.myjoyonline.com/nvidia-boss-huang-admitted-more-sexual-encounters-with-foreigners-during-closed-hearing/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T23:06:00.000Z",
-      "summary": "Nvidia boss Jensen Huang admitted during a classified congressional hearing last week to sexual relations with more foreign nationals than previously acknowledged, the BBC understands.",
-      "categories": [
-        "International",
-        "Jensen Huang",
-        "Nvidia"
       ],
       "site": "https://www.myjoyonline.com/"
     },
