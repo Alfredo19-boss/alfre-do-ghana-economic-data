@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-17T04:55:23.853Z",
+  "updated": "2026-12-17T05:05:26.658Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,55 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Ghana’s 24-Hour Economy Markets Must Think Like Malls: Convenience, Parking & Cleanliness Matter",
+      "link": "https://thehighstreetjournal.com/ghanas-24-hour-economy-markets-must-think-like-malls-convenience-parking-cleanliness-matter/",
+      "source": "The High Street Journal",
+      "published": "2026-12-17T05:05:00.000Z",
+      "summary": "Ghana’s 24-Hour Economy Markets must emulate shopping malls by prioritising convenience, adequate parking, cleanliness, security and effective management, creating attractive commercial…"
+    },
+    {
+      "title": "Inequality Erodes 36.6% of Ghana’s Human Development Gains – UNDP",
+      "link": "https://thehighstreetjournal.com/inequality-erodes-36-6-of-ghanas-human-development-gains-undp/",
+      "source": "The High Street Journal",
+      "published": "2026-12-17T05:03:00.000Z",
+      "summary": "UNDP's 2026 Human Development Report finds that inequality reduces Ghana's HDI by 36.6 per cent, with nearly one in four people experiencing multidimensional poverty, despite improvements…"
+    },
+    {
+      "title": "Growth, Jobs and Prosperity: Are We Asking the Right Questions?",
+      "link": "https://thehighstreetjournal.com/growth-jobs-and-prosperity-are-we-asking-the-right-questions/",
+      "source": "The High Street Journal",
+      "published": "2026-12-17T05:02:00.000Z",
+      "summary": "The article argues that Ghana must look beyond job creation numbers when assessing economic performance, focusing instead on productivity, decent incomes and sustainable employment while…"
+    },
+    {
+      "title": "Baffour Agyeman-Duah’s Memoir Brings Ghana’s Political, Social and Economic History to a New Generation",
+      "link": "https://thehighstreetjournal.com/baffour-agyeman-duahs-memoir-brings-ghanas-political-social-and-economic-history-to-a-new-generation/",
+      "source": "The High Street Journal",
+      "published": "2026-12-17T05:01:00.000Z",
+      "summary": "Professor Baffour Agyeman-Duah's second-edition memoir traces his journey from rural Ghana to international public service, examining the country's social structures, economic independence…"
+    },
+    {
+      "title": "Mahama Pushes Public Sector To Convert Economic Stability Into Jobs And Business Growth",
+      "link": "https://thehighstreetjournal.com/mahama-pushes-public-sector-to-convert-economic-stability-into-jobs-and-business-growth/",
+      "source": "The High Street Journal",
+      "published": "2026-12-17T05:00:00.000Z",
+      "summary": "Mahama wants public-sector reforms to translate economic stability into business growth, investment and jobs, while performance-based pay and digital workforce management seek to improve…"
+    },
+    {
+      "title": "GSS Urges Businesses, Government To Use Producer Price Data To Guide Economic Decisions",
+      "link": "https://thehighstreetjournal.com/gss-urges-businesses-government-to-use-producer-price-data-to-guide-economic-decisions/",
+      "source": "The High Street Journal",
+      "published": "2026-12-17T05:00:00.000Z",
+      "summary": "GSS urges government, businesses, researchers and households to use producer price data in economic planning, contract negotiations, inflation monitoring and production decisions to…"
+    },
+    {
+      "title": "Two Decades on, Newmont Targets Bigger Gold Production in Ghana",
+      "link": "https://thehighstreetjournal.com/two-decades-on-newmont-targets-bigger-gold-production-in-ghana/",
+      "source": "The High Street Journal",
+      "published": "2026-12-17T05:00:00.000Z",
+      "summary": "Newmont is targeting annual gold production of nearly one million ounces from its two Ahafo mines within two to three years, building on two decades of investment, exploration and…"
+    },
     {
       "title": "A-Plus announces GH¢1 billion Absa financing agreement for Gomoa Special Economic Zone",
       "link": "https://www.myjoyonline.com/a-plus-announces-gh%c2%a21-billion-absa-financing-agreement-for-gomoa-special-economic-zone/",
@@ -1021,55 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-13T18:24:02.000Z",
       "summary": "The Food and Agriculture Organization (FAO) Director-General Qu Dongyu on Thursday wrapped up a four-day visit to Ghana during which he made chocolate, met with several ministers, visited a…"
-    },
-    {
-      "title": "SEC Moves To Make Capital Market Resilient Against Cyber Attacks",
-      "link": "https://thehighstreetjournal.com/sec-moves-to-make-capital-market-resilient-against-cyber-attacks/",
-      "source": "The High Street Journal",
-      "published": "2026-12-13T18:00:45.000Z",
-      "summary": "The SEC says it is stepping up efforts to strengthen cybersecurity across the capital market following recent attacks that affected market operators."
-    },
-    {
-      "title": "Ghana’s Palm Oil Expansion Faces Living Wage Challenge as 71% of Workers Earn Below Decent Income Threshold",
-      "link": "https://thehighstreetjournal.com/ghanas-palm-oil-expansion-faces-living-wage-challenge-as-71-of-workers-earn-below-decent-income-threshold/",
-      "source": "The High Street Journal",
-      "published": "2026-12-13T17:00:44.000Z",
-      "summary": "A new study exposes Ghana's oil palm industry's living wage gap, raising concerns about workforce welfare, productivity, employment security and the sustainability of agricultural expansion…"
-    },
-    {
-      "title": "Ghana Detects 645 Safety Deficiencies on 129 Vessels, Raising Maritime Trade Concerns",
-      "link": "https://thehighstreetjournal.com/ghana-detects-645-safety-deficiencies-on-129-vessels-raising-maritime-trade-concerns/",
-      "source": "The High Street Journal",
-      "published": "2026-12-13T16:00:17.000Z",
-      "summary": "Ghana detected 645 deficiencies on 129 vessels in 2025, highlighting maritime safety risks and the importance of stronger enforcement in protecting trade, port infrastructure and business…"
-    },
-    {
-      "title": "ECOWAS Summit Puts Single Currency, Trade Integration and Regional Financing in Focus",
-      "link": "https://thehighstreetjournal.com/ecowas-summit-puts-single-currency-trade-integration-and-regional-financing-in-focus/",
-      "source": "The High Street Journal",
-      "published": "2026-12-13T15:00:08.000Z",
-      "summary": "ECOWAS leaders are reviewing regional economic integration, the proposed ECO currency, institutional financing and trade relations, as President Mahama pushes dialogue to preserve…"
-    },
-    {
-      "title": "Kofi Adams visits Republic Bank-JoyNews Habitat Fair as exhibition opens to the public",
-      "link": "https://www.myjoyonline.com/kofi-adams-visits-republic-bank-joynews-habitat-fair-as-exhibition-opens-to-the-public/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-13T14:14:44.000Z",
-      "summary": "Sports and Recreation Minister Kofi Adams has been spotted at the 2026 Republic Bank–JoyNews Habitat Fair, as the three-day exhibition continues to attract attention from prospective…"
-    },
-    {
-      "title": "AGI Pushes Strategic Planning and Accountability as Key Drivers of SME Growth",
-      "link": "https://thehighstreetjournal.com/agi-pushes-strategic-planning-and-accountability-as-key-drivers-of-sme-growth/",
-      "source": "The High Street Journal",
-      "published": "2026-12-13T14:00:08.000Z",
-      "summary": "AGI is urging SMEs to strengthen strategic planning, goal setting and accountability, arguing that effective execution, workforce development and management systems are essential for…"
-    },
-    {
-      "title": "Ghana’s 5G Ambitions Face a Test as Network Challenges Persist",
-      "link": "https://thehighstreetjournal.com/ghanas-5g-ambitions-face-a-test-as-network-challenges-persist/",
-      "source": "The High Street Journal",
-      "published": "2026-12-13T13:00:55.000Z",
-      "summary": "Persistent network disruptions, mobile money fraud and connectivity gaps raise concerns about the telecommunications sector’s readiness for 5G expansion."
     }
   ]
 };

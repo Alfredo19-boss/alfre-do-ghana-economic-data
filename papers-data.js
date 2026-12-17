@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T04:55:26.519Z",
+  "updated": "2026-12-17T05:05:29.771Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,33 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "UG, KNUST hail AGRA for investments in Ghana’s agricultural human capacity development",
+      "link": "https://www.myjoyonline.com/ug-knust-hail-agra-for-investments-in-ghanas-agricultural-human-capacity-development/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T03:52:00.000Z",
+      "summary": "Officials of the University of Ghana and Kwame Nkrumah University of Science and Technology (KNUST) have hailed AGRA for its significant contributions to Ghana’s agricultural human capacity…",
+      "categories": [
+        "National",
+        "AGRA",
+        "KNUST",
+        "University of Ghana"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "‘In Ghana, developments don’t vote’ – Yammin makes case for stronger NDC grassroots",
+      "link": "https://www.myjoyonline.com/in-ghana-developments-dont-vote-yammin-makes-case-for-stronger-ndc-grassroots/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T03:40:00.000Z",
+      "summary": "NDC National Organiser aspirant Joseph Yammin has warned that the government’s development achievements alone will not guarantee the party's victory in the 2028 general election.",
+      "categories": [
+        "Politics",
+        "Joseph Yammin",
+        "NDC grassroots"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Some Mahama appointees have abandoned NDC grassroots – Yammin",
       "link": "https://www.myjoyonline.com/some-mahama-appointees-have-abandoned-ndc-grassroots-yammin/",
@@ -99,32 +126,6 @@ window.GDC_PAPERS = {
         "Football",
         "New stadium",
         "Newcastle United"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Fifa to revamp Peace Prize after Trump controversy",
-      "link": "https://www.myjoyonline.com/fifa-to-revamp-peace-prize-after-trump-controversy/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T02:05:00.000Z",
-      "summary": "The FIFA Peace Prize will not be awarded this year, and it is to be reimagined after being controversially given to US President Donald Trump 12 months ago.",
-      "categories": [
-        "Football",
-        "Donald Trump",
-        "FIFA",
-        "Peace Prize"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Project Vacancy: Inside the alleged GTA car theft network that sent stolen luxury vehicles toward Ghana and Togo",
-      "link": "https://www.myjoyonline.com/project-vacancy-inside-the-alleged-gta-car-theft-network-that-sent-stolen-luxury-vehicles-toward-ghana-and-togo/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T01:10:58.000Z",
-      "summary": "They were parked in hotel lots and residential driveways, seemingly safe from criminal hands. Yet investigators say an alleged organised auto theft network was targeting high-end vehicles…",
-      "categories": [
-        "Africa",
-        "International"
       ],
       "site": "https://www.myjoyonline.com/"
     },
