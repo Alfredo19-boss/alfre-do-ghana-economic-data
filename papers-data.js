@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T20:17:31.176Z",
+  "updated": "2026-12-17T20:27:30.603Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,50 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Afenyo-Markin calls for protection of independence of three arms of government",
+      "link": "https://www.myjoyonline.com/afenyo-markin-calls-for-protection-of-independence-of-three-arms-of-government/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T20:22:50.000Z",
+      "summary": "Minority Leader Alexander Afenyo-Markin has called for stronger protection of the independence and constitutional responsibilities of the three arms of government to ensure effective…",
+      "categories": [
+        "National",
+        "News",
+        "Minority leader Alexander Afenyo-Markin",
+        "three arms of government"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "NEIP trains 2,200 Ashanti youth in entrepreneurship under Adwumawura Programme",
+      "link": "https://www.myjoyonline.com/neip-trains-2200-ashanti-youth-in-entrepreneurship-under-adwumawura-programme/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T20:20:20.000Z",
+      "summary": "The National Entrepreneurship and Innovation Programme (NEIP) has exposed over 2,200 young people in the Ashanti region to a five-week entrepreneurial training under the government's…",
+      "categories": [
+        "National",
+        "News",
+        "Adwumawura Programme",
+        "Ashanti youth",
+        "NEIP"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Health facilities risk sanctions over illegal NHIS charges to subscribers – Health Minister",
+      "link": "https://www.myjoyonline.com/health-facilities-risk-sanctions-over-illegal-nhis-charges-to-subscribers-health-minister/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T20:14:54.000Z",
+      "summary": "Health facilities that demand additional payments from National Health Insurance Scheme (NHIS) subscribers for services covered by the scheme risk financial penalties, suspension and…",
+      "categories": [
+        "Health",
+        "National",
+        "Health facilities",
+        "Kwabena Mintah Akandoh",
+        "NHIS subscribers"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "ECOWAS free movement undermined by border extortion, business fronting – GII",
       "link": "https://www.myjoyonline.com/ecowas-free-movement-undermined-by-border-extortion-business-fronting-gii/",
@@ -102,47 +146,6 @@ window.GDC_PAPERS = {
         "News",
         "Consumer Protection Bill",
         "Kofi Kapito"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Court to rule on Chairman Wontumi’s no-case submission in forest reserve mining trial on January 20",
-      "link": "https://www.myjoyonline.com/court-to-rule-on-chairman-wontumis-no-case-submission-in-forest-reserve-mining-trial-on-january-20/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T18:51:40.000Z",
-      "summary": "The Accra High Court has adjourned to January 20, 2027, to deliver its ruling in the Tano Nimiri Forest Reserve illegal mining case involving the convicted former Ashanti Regional Chairman…",
-      "categories": [
-        "HP News 1",
-        "National",
-        "Chairman Wontumi",
-        "court",
-        "Tano Nimiri"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Social Welfare, Techiman South Assembly support 199 PWDs with relief items worth over GH₵643,000",
-      "link": "https://www.myjoyonline.com/social-welfare-techiman-south-assembly-support-199-pwds-with-relief-items-worth-over-gh%e2%82%b5643000/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T18:43:02.000Z",
-      "summary": "Social Welfare, in collaboration with the Techiman South Assembly, has distributed relief items to 199 Persons Living With Disabilities (PWDs) in the Techiman South Municipality, in a move…",
-      "categories": [
-        "Regional",
-        "PWDs",
-        "Techiman SOUTH"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Independence of state-owned media under threat",
-      "link": "https://www.myjoyonline.com/independence-of-state-owned-media-under-threat/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T18:40:26.000Z",
-      "summary": "Government’s intension to amend the 1992 Constitution to allow it to appoint the chairmen and members of the governing bodies of the state-owned media will kill their independence and…",
-      "categories": [
-        "Opinion",
-        "Independence",
-        "State-owned media"
       ],
       "site": "https://www.myjoyonline.com/"
     },
