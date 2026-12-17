@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-17T16:37:02.027Z",
+  "updated": "2026-12-17T16:47:01.373Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Ghana’s Dual-Citizenship Debate: The Difference Between Where You Are Born and Where Your Allegiance Lies",
+      "link": "https://thehighstreetjournal.com/ghanas-dual-citizenship-debate-the-difference-between-where-you-are-born-and-where-your-allegiance-lies/",
+      "source": "The High Street Journal",
+      "published": "2026-12-17T16:38:20.000Z",
+      "summary": "As Parliament considers a consequential constitutional amendment, a less understood question emerges: who may aspire to Ghana's highest offices, and what does citizenship by birth actually…"
+    },
     {
       "title": "Amanda Clinton Calls for Stronger Conflict-of-Interest Safeguards in Dual Citizenship Reforms",
       "link": "https://thehighstreetjournal.com/amanda-clinton-calls-for-stronger-conflict-of-interest-safeguards-in-dual-citizenship-reforms/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-14T05:05:05.000Z",
       "summary": "Prospective financiers are considering funding the Nyinahin–Hamile extension to establish a rail freight link between Ghana’s seaports and Burkina Faso."
-    },
-    {
-      "title": "Frequent and Prolonged Power Outages Renew Questions About Ghana’s Power Reliability",
-      "link": "https://thehighstreetjournal.com/frequent-and-prolonged-power-outages-renew-questions-about-ghanas-power-reliability/",
-      "source": "The High Street Journal",
-      "published": "2026-12-14T05:03:00.000Z",
-      "summary": "Frequent and prolonged power outages, some approaching 24 hours, are disrupting households and businesses, raising fresh concerns about electricity reliability and Ghana’s growing digital…"
     }
   ]
 };
