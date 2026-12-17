@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T13:59:06.004Z",
+  "updated": "2026-12-17T14:09:06.117Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,33 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "DAOOP, UNESCO partner for Diaspora Homecoming 2026 on Sunday",
+      "link": "https://www.myjoyonline.com/daoop-unesco-partner-for-diaspora-homecoming-2026-on-sunday/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T14:03:59.000Z",
+      "summary": "The Diaspora Affairs Office at the Office of the President (DAOOP) has partnered with UNESCO Ghana for Diaspora Homecoming 2026, scheduled for Sunday, 20 December, at Black Star Square in…",
+      "categories": [
+        "Events",
+        "Diaspora Affairs",
+        "Diaspora Homecoming"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "PFAG to Convene Annual Congress on December 21",
+      "link": "https://www.myjoyonline.com/pfag-to-convene-annual-congress-on-december-21/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T14:02:38.000Z",
+      "summary": "The Professional Footballers Association of Ghana (PFAG) will hold its Annual Congress on Monday, December 21, 2026, at 11:00 a.m. at the Alisa Hotel in Accra. The event which will bring…",
+      "categories": [
+        "Football",
+        "Sports",
+        "Convene Annual Congress",
+        "PFAG"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Court remands businessman over alleged abusive publications against Agradaa",
       "link": "https://www.myjoyonline.com/court-remands-businessman-over-alleged-abusive-publications-against-agradaa/",
@@ -119,36 +146,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Police warn against overloading after 20 die in Eastern Region truck crash",
-      "link": "https://www.myjoyonline.com/police-warn-against-overloading-after-20-die-in-eastern-region-truck-crash/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T13:43:37.000Z",
-      "summary": "The Eastern Regional Police Command has cautioned motorists against overloading after 20 people died in a truck accident along the Oterkpolu–Odumase road in the Lower Manya Krobo…",
-      "categories": [
-        "HP News 8",
-        "National",
-        "News",
-        "Oterkpolu–Odumase road crash",
-        "overloading",
-        "Police"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Trade Minister launches GSA 24-hour services, commissions 264 Trading Standards Inspectors",
-      "link": "https://www.myjoyonline.com/trade-minister-launches-gsa-24-hour-services-commissions-264-trading-standards-inspectors/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T13:41:05.000Z",
-      "summary": "The Ghana Standards Authority (GSA) has launched its 24-hour services and commissioned 264 Trading Standards Inspectors to strengthen quality assurance, consumer protection and Ghana's…",
-      "categories": [
-        "National",
-        "264 Trading Standards Inspectors",
-        "GSA 24-hour services",
-        "Trade Minister"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "20 people confirmed dead in Asitey road crash",
