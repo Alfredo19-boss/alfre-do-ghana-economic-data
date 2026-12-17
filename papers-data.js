@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T16:47:30.721Z",
+  "updated": "2026-12-17T16:57:30.774Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,48 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "NPP Youth Organiser congratulates newly elected NDC youth leaders",
+      "link": "https://ghanaiantimes.com.gh/npp-youth-organiser-congratulates-newly-elected-ndc-youth-leaders/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-17T16:53:26.000Z",
+      "summary": "The National Youth Organiser of the New Patriotic Party (NPP), Abanga Fusani Yakubu, has congratulated the newly elected National Youth Organiser of the National Democratic Congress (NDC)…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Water crisis disrupts dialysis services at Korle Bu Teaching Hospital as patients left waiting for hours",
+      "link": "https://www.myjoyonline.com/water-crisis-disrupts-dialysis-services-at-korle-bu-teaching-hospital-as-patients-left-waiting-for-hours/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T16:51:52.000Z",
+      "summary": "Patients seeking dialysis treatment at the Urology and Nephrology Centre of the Korle Bu Teaching Hospital have been left stranded following a water shortage that has disrupted services at…",
+      "categories": [
+        "Health",
+        "National",
+        "News",
+        "Korle Bu Teaching Hospital",
+        "Patients",
+        "Water crisis"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "New ATOM innovation offers hope in Ghana’s fight against fuel explosions",
+      "link": "https://www.myjoyonline.com/new-atom-innovation-offers-hope-in-ghanas-fight-against-fuel-explosions/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T16:48:02.000Z",
+      "summary": "Ghana is intensifying efforts to reduce the threat of fire outbreaks and fuel-related explosions, with a new technological innovation offering hope for improved safety. The introduction of…",
+      "categories": [
+        "National",
+        "ATOM Explosion Prevention System (AEPS)",
+        "Fire Outbreak",
+        "fuel explosions"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Institute of Executive Studies opens registration for L.E.A.D Academy in Canada for students aged 14–18",
       "link": "https://www.myjoyonline.com/institute-of-executive-studies-opens-registration-for-l-e-a-d-academy-in-canada-for-students-aged-14-18/",
@@ -125,35 +167,6 @@ window.GDC_PAPERS = {
         "National",
         "Circle store fire",
         "Maxbuy Ghana"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "NDC bars proxy voting, sets out rules for national congress",
-      "link": "https://www.myjoyonline.com/ndc-bars-proxy-voting-sets-out-rules-for-national-congress/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T16:10:15.000Z",
-      "summary": "The National Democratic Congress (NDC) has ruled out proxy voting in its upcoming national executive elections, insisting that all eligible delegates must be physically present to cast…",
-      "categories": [
-        "National",
-        "Top Story",
-        "National Congress",
-        "NDC",
-        "Voting"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Kwasi Prempeh’s ‘stupid bill’ comment not an attack on Parliament – Kwame Owusu Darko",
-      "link": "https://www.myjoyonline.com/kwasi-prempehs-stupid-bill-comment-not-an-attack-on-parliament-kwame-owusu-darko/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T16:06:05.000Z",
-      "summary": "Law lecturer and Executive Chairman of Lands and Mines Watch GH, Kwame Owusu Darko, has questioned Parliament’s decision to refer Professor Henry Kwasi Prempeh to its Committee on…",
-      "categories": [
-        "National",
-        "Kwasi Prempeh",
-        "Parliament",
-        "stupid bill"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -296,17 +309,6 @@ window.GDC_PAPERS = {
       "source": "Ghanaian Times",
       "published": "2026-12-17T08:17:12.000Z",
       "summary": "Newcastle have announced plans to build a new stadium to replace St James’ Park. The club’s board have approved the idea to explore a development in the proposed St James’ Quarter, land…",
-      "categories": [
-        "Foriegn"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Commonwealth Games add 5 more sports to 2030 programme",
-      "link": "https://ghanaiantimes.com.gh/commonwealth-games-add-5-more-sports-to-2030-programme/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-17T08:16:01.000Z",
-      "summary": "Commonwealth Sport has added archery, badminton, shooting, squash and wrestling to the programme for the 2030 Centenary Games ‌in Ahmedabad, taking the number of confirmed sports to 13. The…",
       "categories": [
         "Foriegn"
       ],

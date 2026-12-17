@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-17T16:47:01.373Z",
+  "updated": "2026-12-17T16:57:00.372Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "5 Banks tighten grip on lending as GCB surges",
+      "link": "https://www.myjoyonline.com/5-banks-tighten-grip-on-lending-as-gcb-surges/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T16:54:19.000Z",
+      "summary": "Ghana's five biggest lenders tightened their grip on bank credit in the year by September, driven largely by a surge at GCB Bank, a PwC Ghana report showed, as the industry stepped up…"
+    },
     {
       "title": "Ghana’s Dual-Citizenship Debate: The Difference Between Where You Are Born and Where Your Allegiance Lies",
       "link": "https://thehighstreetjournal.com/ghanas-dual-citizenship-debate-the-difference-between-where-you-are-born-and-where-your-allegiance-lies/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-14T05:08:00.000Z",
       "summary": "Domestic airlines have cautioned passengers to brace for possible flight delays, rescheduling and cancellations as the prevailing harmattan conditions reduce visibility across the country."
-    },
-    {
-      "title": "Financial Institutions Show Interest in Financing Ghana–Burkina Faso Railway Extension",
-      "link": "https://thehighstreetjournal.com/financial-institutions-show-interest-in-financing-ghana-burkina-faso-railway-extension/",
-      "source": "The High Street Journal",
-      "published": "2026-12-14T05:05:05.000Z",
-      "summary": "Prospective financiers are considering funding the Nyinahin–Hamile extension to establish a rail freight link between Ghana’s seaports and Burkina Faso."
     }
   ]
 };
