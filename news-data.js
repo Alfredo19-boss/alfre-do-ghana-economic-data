@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-18T22:58:32.256Z",
+  "updated": "2026-12-18T23:48:24.662Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Government to pay 14.45 %, 15.25% interest rate on re-opened 4-year bond, 7-year bond",
+      "link": "https://www.myjoyonline.com/government-to-pay-14-45-15-25-interest-rate-on-re-opened-4-year-bond-7-year-bond/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T23:39:16.000Z",
+      "summary": "The government is expected to pay between 13.95% and 14.45% as the yield on the re-opened 4-year bond (tap issuance) that was closed on Thursday, December 17, 2026. This was after it…"
+    },
     {
       "title": "Credit-to-GDP remains negative, macro-financial risks moderate – BoG",
       "link": "https://www.myjoyonline.com/credit-to-gdp-remains-negative-macro-financial-risks-moderate-bog/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-15T05:00:00.000Z",
       "summary": "As global powers and private technology companies expand their ambitions beyond Earth, questions over space sustainability, technological independence and Africa’s place in the emerging…"
-    },
-    {
-      "title": "Banks’ profit falls by 21% to GH¢9.9bn in 10 months of 2026",
-      "link": "https://www.myjoyonline.com/banks-profit-falls-by-21-to-gh%c2%a29-9bn-in-10-months-of-2026/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T02:04:51.000Z",
-      "summary": "The banking industry remained profitable at the end of October 2026, although profitability weakened. According to the November 2026 Monetary Policy Report (MPR), profit after tax (PAT)…"
     }
   ]
 };

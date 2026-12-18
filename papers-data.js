@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T22:58:53.885Z",
+  "updated": "2026-12-18T23:48:54.631Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,24 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Government to pay 14.45 %, 15.25% interest rate on re-opened 4-year bond, 7-year bond",
+      "link": "https://www.myjoyonline.com/government-to-pay-14-45-15-25-interest-rate-on-re-opened-4-year-bond-7-year-bond/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T23:39:16.000Z",
+      "summary": "The government is expected to pay between 13.95% and 14.45% as the yield on the re-opened 4-year bond (tap issuance) that was closed on Thursday, December 17, 2026. This was after it…",
+      "categories": [
+        "Business",
+        "Economy",
+        "BoG",
+        "Bond",
+        "GDP",
+        "Ministry of Finance",
+        "Tap issuance",
+        "yield"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Credit-to-GDP remains negative, macro-financial risks moderate – BoG",
       "link": "https://www.myjoyonline.com/credit-to-gdp-remains-negative-macro-financial-risks-moderate-bog/",
@@ -117,21 +135,6 @@ window.GDC_PAPERS = {
         "HP Opinion 2",
         "Technology",
         "Cyber attacks"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "UN experts urge Mahama to withhold assent to ‘discriminatory’ Anti-LGBTQ+ bill",
-      "link": "https://www.myjoyonline.com/un-experts-urge-mahama-to-withhold-assent-to-discriminatory-anti-lgbtq-bill/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T20:10:05.000Z",
-      "summary": "UN experts have urged President John Dramani Mahama to withhold assent to the amended Human Sexual Rights and Family Values Bill, passed by Parliament.",
-      "categories": [
-        "National",
-        "Top Story",
-        "Anti-LGBTQ+ bill",
-        "Mahama",
-        "UN"
       ],
       "site": "https://www.myjoyonline.com/"
     },
