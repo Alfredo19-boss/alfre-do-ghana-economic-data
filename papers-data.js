@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T10:14:52.742Z",
+  "updated": "2026-12-18T10:34:53.770Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,70 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Wiyaala announces 19 dates for her 2027 Village to Village UK Tour",
+      "link": "https://www.myjoyonline.com/wiyaala-announces-19-dates-for-her-2027-village-to-village-uk-tour/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T10:31:03.000Z",
+      "summary": "Ghanaian singer Wiyaala will take traditional songs and stories from her hometown of Funsi to 19 village halls across southern England in 2027. The singer, known as the Lioness of Africa…",
+      "categories": [
+        "HP Entertainment 2",
+        "Travel and Tourism",
+        "UK",
+        "Village Tour",
+        "Wiyaala"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "VRA, NEDCo workers stage nationwide protest against private sector participation plan",
+      "link": "https://www.myjoyonline.com/vra-nedco-workers-stage-nationwide-protest-against-private-sector-participation-plan/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T10:26:12.000Z",
+      "summary": "Workers of the Volta River Authority (VRA) and the Northern Electricity Distribution Company (NEDCo) are staging demonstrations across their operational areas to protest the government’s…",
+      "categories": [
+        "National",
+        "Top Story",
+        "NEDCO",
+        "private sector participation",
+        "Protest",
+        "VRA"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "783 New doctors, dentists inducted into profession",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-783-new-doctors-dentists-inducted-into-profession.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-18T10:23:32.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Policy to secure, standardise online platforms launched",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-policy-to-secure-standardise-online-platforms-launched.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-18T10:19:39.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "President Mahama outlines 6 priorities for AU chairmanship",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-president-mahama-outlines-6-priorities-for-au-chairmanship.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-18T10:14:52.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Four arrested over alleged plot to rob Wassa Akropong mining site",
       "link": "https://www.myjoyonline.com/four-arrested-over-alleged-plot-to-rob-wassa-akropong-mining-site/",
@@ -139,19 +203,6 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Coconut Grove Hotels celebrates customers, partners at Christmas carols service",
-      "link": "https://www.myjoyonline.com/coconut-grove-hotels-celebrates-customers-partners-at-christmas-carols-service/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T09:54:04.000Z",
-      "summary": "Coconut Grove Hotels has hosted a Christmas Carols Night Service to celebrate the birth of Christ and express appreciation to customers, business partners and employees for their support…",
-      "categories": [
-        "National",
-        "Christmas carols service",
-        "Coconut Grove Hotels"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "DTI graduates 406 skilled professionals to lead an AI-driven future",
       "link": "https://www.graphic.com.gh/news/general-news/dti-graduates-406-skilled-professionals-to-lead-an-ai-driven-future.html",
       "source": "Daily Graphic",
@@ -163,21 +214,6 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Deputy Education Minister urges social media restrictions for under-16s to protect learners",
-      "link": "https://www.myjoyonline.com/deputy-education-minister-urges-social-media-restrictions-for-under-16s-to-protect-learners/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T09:50:56.000Z",
-      "summary": "Deputy Minister of Education Dr Clement Apaak has urged the government to explore age restrictions on social media platforms, saying children below 16 need greater protection from online…",
-      "categories": [
-        "Education",
-        "HP News 1",
-        "National",
-        "Deputy Education Minister",
-        "learners"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Colonial policies deliberately stunted northern development - President Mahama",
       "link": "https://www.graphic.com.gh/news/education/ghana-news-colonial-policies-deliberately-stunted-northern-development-president-mahama.html",
       "source": "Daily Graphic",
@@ -185,39 +221,6 @@ window.GDC_PAPERS = {
       "summary": "",
       "categories": [
         "Education"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Ghana Library Authority launches 10-year strategic plan",
-      "link": "https://www.graphic.com.gh/news/education/ghana-news-ghana-library-authority-launches-10-year-strategic-plan.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-18T09:45:19.000Z",
-      "summary": "",
-      "categories": [
-        "Education"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Chaotic, messy Accra",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-chaotic-messy-accra.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-18T09:39:50.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "AESL must provide local construction skills, stronger project supervision - Works Minister",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-aesl-must-provide-local-construction-skills-stronger-project-supervision-works-minister.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-18T09:26:02.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
       ],
       "site": "https://www.graphic.com.gh/"
     },
