@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-18T14:38:52.358Z",
+  "updated": "2026-12-18T14:48:54.503Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Breaking Into Ghana’s Aviation Industry: An Expert’s Perspective on Challenges Facing Young Professionals",
+      "link": "https://thehighstreetjournal.com/breaking-into-ghanas-aviation-industry-an-experts-perspective-on-challenges-facing-young-professionals/",
+      "source": "The High Street Journal",
+      "published": "2026-12-18T14:40:43.000Z",
+      "summary": "Limited employment opportunities, intense competition and misconceptions about aviation careers are challenging aspiring professionals, but industry experience and alternative career…"
+    },
     {
       "title": "Pesa secures BoG approval as international money transfer operator",
       "link": "https://www.myjoyonline.com/pesa-secures-bog-approval-as-international-money-transfer-operator/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-14T17:33:37.000Z",
       "summary": "Public sector workers in Ghana are set to benefit from a new mortgage financing partnership between the State Housing Company (SHC) and Fidelity Bank Ghana aimed at expanding homeownership…"
-    },
-    {
-      "title": "‘Paper economy’ argument is real; government should explain why living conditions are worsening – Amin Adam",
-      "link": "https://www.myjoyonline.com/paper-economy-argument-is-real-government-should-explain-why-living-conditions-are-worsening-amin-adam/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T16:58:25.000Z",
-      "summary": "The former Finance Minister, Dr. Mohammed Amin Adam, has insisted that the “paper economy” argument is real, and has challenged the government to explain why stability is slipping away and…"
     }
   ]
 };

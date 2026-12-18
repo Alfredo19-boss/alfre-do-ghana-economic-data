@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T14:39:22.857Z",
+  "updated": "2026-12-18T14:49:25.563Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,59 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Swedru All Blacks appoint Christopher Akoto-Baffour as Head Coach",
+      "link": "https://ghanaiantimes.com.gh/swedru-all-blacks-appoint-christopher-akoto-baffour-as-head-coach/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-18T14:48:57.000Z",
+      "summary": "Swedru All Blacks United Football Club have announced the appointment of Christopher Akoto-Baffour as their new Head Coach on a two-year contract. The appointment marks a new chapter in the…",
+      "categories": [
+        "Hot!",
+        "Sports"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Ghana Tourism Authority boss enstooled as Asokwa Hene of Oguaa",
+      "link": "https://ghanaiantimes.com.gh/ghana-tourism-authority-boss-enstooled-as-asokwa-hene-of-oguaa/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-18T14:44:36.000Z",
+      "summary": "Chief Executive Officer of the Ghana Tourism Authority (GTA), Maame Efua Houadjeto, has been enstooled as the Asokwa Hene of the Oguaa Traditional Area. The enstoolment ceremony took place…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Police hunt four suspects over attack on man at Assin Awisam",
+      "link": "https://www.myjoyonline.com/police-hunt-four-suspects-over-attack-on-man-at-assin-awisam/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T14:42:48.000Z",
+      "summary": "The Ghana Police Service in the Central North Command has launched a search for four suspects who allegedly attacked and seriously injured a man in his 30s at Assin Awisam in the Assin Fosu…",
+      "categories": [
+        "Crime",
+        "Regional",
+        "Assin Awisam",
+        "Ghana Police Service",
+        "Robbery attack"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Unemployed man jailed 12 years for posing as a police officer",
+      "link": "https://www.myjoyonline.com/unemployed-man-jailed-12-years-for-posing-as-a-police-officer/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T14:40:42.000Z",
+      "summary": "A 27-year-old unemployed man, who posed as a police officer and succeeded in defrauding a mobile phone seller in Kumasi, has been sentenced to 12 years' imprisonment.",
+      "categories": [
+        "Crime",
+        "Regional",
+        "12years imprisonment",
+        "Unemployed man"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Four arrested over alleged plot to rob Wassa Akropong mining site",
       "link": "https://ghanaiantimes.com.gh/four-arrested-over-alleged-plot-to-rob-wassa-akropong-mining-site/",
       "source": "Ghanaian Times",
@@ -31,6 +84,20 @@ window.GDC_PAPERS = {
         "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Sammy Gyamfi pays tribute to late NDC founding General Secretary Hudu Yahaya",
+      "link": "https://www.myjoyonline.com/sammy-gyamfi-pays-tribute-to-late-ndc-founding-general-secretary-hudu-yahaya/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T14:37:15.000Z",
+      "summary": "GoldBod Chief Executive Officer, Sammy Gyamfi, has expressed deep sorrow over the death of Alhaji Hudu Yahaya, describing the late lawyer and statesman as a patriot whose passing is a major…",
+      "categories": [
+        "National",
+        "Hudu Yahaya",
+        "NDC",
+        "Sammy Gyamfi"
+      ],
+      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "'Ghana has lost a great patriot' — Tributes pour in for Alhaji Huudu Yahaya",
@@ -65,6 +132,7 @@ window.GDC_PAPERS = {
       "categories": [
         "Business",
         "HP Business 3",
+        "HP News 9",
         "National",
         "Bank of Ghana",
         "International Money Transfer",
@@ -123,47 +191,6 @@ window.GDC_PAPERS = {
         "Belarus",
         "Second World War",
         "victims of Nazi genocide"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "British heavyweight boxer Daniel Dubois in Ghana for Christmas holidays",
-      "link": "https://www.myjoyonline.com/british-heavyweight-boxer-daniel-dubois-in-ghana-for-christmas-holidays/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T13:36:14.000Z",
-      "summary": "Two-time heavyweight champion Daniel Dubois has landed in Ghana ahead of this weekend’s The Showdown II event. Dubois was met at the airport with traditional drumming and dancing, before…",
-      "categories": [
-        "Boxing",
-        "Comp. Sports",
-        "HP Sports 2",
-        "Sports"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "QNET vows crackdown on errant distributors, says dozens of cases are before courts",
-      "link": "https://www.myjoyonline.com/qnet-vows-crackdown-on-errant-distributors-says-dozens-of-cases-are-before-courts/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T13:34:25.000Z",
-      "summary": "QNET’s Head of Global Compliance, Naana Quartey, says the company is stepping up efforts to clamp down on independent distributors who engage in fraudulent activities and misuse its brand…",
-      "categories": [
-        "National",
-        "Crackdown",
-        "QNET"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "GMTF, WHO strengthen partnership to expand specialised healthcare in Ghana",
-      "link": "https://www.myjoyonline.com/gmtf-who-strengthen-partnership-to-expand-specialised-healthcare-in-ghana/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T13:31:02.000Z",
-      "summary": "The Ghana Medical Trust Fund (GMTF) is pursuing deeper collaboration with the World Health Organization (WHO) to accelerate the delivery of specialised healthcare, expand access to…",
-      "categories": [
-        "National",
-        "Adjoa Obuobia Darko-Opoku",
-        "GMTF",
-        "WHO"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -286,29 +313,6 @@ window.GDC_PAPERS = {
       "summary": "SOMETIMES, the smallest mistakes expose the biggest institutional weaknesses. The misspelling of Dr James Emman Kwegyir Aggrey’s name on Ghana’s new GH¢5 Heritage Series banknote may appear…",
       "categories": [
         "Features"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "7 missing after fire breaks out on tanker off Djibouti’s coast",
-      "link": "https://ghanaiantimes.com.gh/7-missing-after-fire-breaks-out-on-tanker-off-djiboutis-coast/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-18T06:21:00.000Z",
-      "summary": "SEVEN people are missing and 19 others have been rescued after a fire broke out on board a Saudi-linked tanker off Djibouti, its finance minister says. Ilyas Dawaleh said the…",
-      "categories": [
-        "World"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Pres Mahama tasks MDAs with AU leadership agenda",
-      "link": "https://ghanaiantimes.com.gh/pres-mahama-tasks-mdas-with-au-leadership-agenda/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-18T06:00:00.000Z",
-      "summary": "PRESIDENT John Dramani Mahama has directed all ministries, departments and agencies (MDAs) to align their programmes and policies with Ghana’s priorities ahead of the country’s forthcoming…",
-      "categories": [
-        "Hot!",
-        "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
     }
