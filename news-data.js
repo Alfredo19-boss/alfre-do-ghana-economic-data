@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-18T09:14:21.704Z",
+  "updated": "2026-12-18T09:24:22.588Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -41,6 +41,13 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-18T08:45:32.000Z",
       "summary": "Chief Business Officer of JP Trustees Limited, Joshua Larbi, has been named Young Professional of the Year at the 2026 Ghana Oil & Gas Awards. He received the honour at a ceremony held at…"
+    },
+    {
+      "title": "JP Boadi Service Station owner Jackson Prah named Petroleum Retailer of the Year at 2026 Ghana Oil and Gas Awards",
+      "link": "https://www.myjoyonline.com/jp-boadi-service-station-owner-jackson-prah-named-petroleum-retailer-of-the-year-at-2026-ghana-oil-and-gas-awards/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T08:45:32.000Z",
+      "summary": "Jackson Prah, owner of JP Boadi Service Station in Kumasi, has been named Petroleum Retailer of the Year at the 13th Ghana Oil and Gas Awards (GOGA) 2026. The award recognises his…"
     },
     {
       "title": "Access Bank and DBG partner on $100m green financing programme",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-14T13:34:50.000Z",
       "summary": "For five consecutive years, Ghana’s economy grew faster when oil and gas were excluded from the calculation of economic growth. In 2026, however, that trend is reversing, with the recovery…"
-    },
-    {
-      "title": "Oyster Agribusiness unveils borehole project at Dabaah in Bono East Region",
-      "link": "https://www.myjoyonline.com/oyster-agribusiness-unveils-borehole-project-at-dabaah-in-bono-east-region/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T12:52:00.000Z",
-      "summary": "Oyster Agribusiness has unveiled a borehole at Dabaah in the Bono East Region as part of its 2026 Corporate Social Responsibility (CSR) initiative aimed at improving livelihoods and…"
     }
   ]
 };

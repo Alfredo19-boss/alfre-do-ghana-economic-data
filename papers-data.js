@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T09:14:52.063Z",
+  "updated": "2026-12-18T09:24:52.194Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,32 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "ghana news Madina police, MISORNU Safety Centre sensitise traders to safety during Christmas",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-madina-police-misornu-safety-centre-sensitise-traders-to-safety-during-christmas.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-18T09:23:17.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Shipping lines kick against GHS720 Container Charge Cap, says matter is still before court",
+      "link": "https://www.myjoyonline.com/shipping-lines-kick-against-ghs720-container-charge-cap-says-matter-is-still-before-court/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T09:14:09.000Z",
+      "summary": "The Shipowners and Agents’ Association of Ghana (SOAAG) has responded to the Ghana Shippers’ Authority (GSA), insisting that the GHS 720 per TEU cap on the Container Administrative Charge…",
+      "categories": [
+        "Business",
+        "HP Business 7",
+        "Transport",
+        "Shipping",
+        "SOAAG"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "GRAWU commends Dr Hawawu Salifu over workplace reforms, anti-corruption drive",
       "link": "https://www.myjoyonline.com/grawu-commends-dr-hawawu-salifu-over-workplace-reforms-anti-corruption-drive/",
       "source": "MyJoyOnline",
@@ -30,6 +56,21 @@ window.GDC_PAPERS = {
         "National",
         "Dr Hawawu Salifu",
         "GRAWU"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "JP Boadi Service Station owner Jackson Prah named Petroleum Retailer of the Year at 2026 Ghana Oil and Gas Awards",
+      "link": "https://www.myjoyonline.com/jp-boadi-service-station-owner-jackson-prah-named-petroleum-retailer-of-the-year-at-2026-ghana-oil-and-gas-awards/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T08:45:32.000Z",
+      "summary": "Jackson Prah, owner of JP Boadi Service Station in Kumasi, has been named Petroleum Retailer of the Year at the 13th Ghana Oil and Gas Awards (GOGA) 2026. The award recognises his…",
+      "categories": [
+        "Business",
+        "National",
+        "Ghana Oil & Gas Awards",
+        "JP Boadi Service Station",
+        "JP Trustees Limited"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -62,11 +103,11 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Shipping lines push back against GSA GH¢720 container charge cap, insist on court ruling",
+      "title": "Shipping lines resist GH¢720 container charge cap as dispute with Shippers’ Authority deepens",
       "link": "https://www.myjoyonline.com/shipping-lines-push-back-against-gsa-gh%c2%a2720-container-charge-cap-insist-on-court-ruling/",
       "source": "MyJoyOnline",
       "published": "2026-12-18T08:02:00.000Z",
-      "summary": "The Shipowners and Agents’ Association of Ghana (SOAAG) has pushed back against the Ghana Shippers’ Authority’s (GSA) directive enforcing a GH¢720 cap on Container Administrative Charges…",
+      "summary": "Shipping lines operating in Ghana are resisting a directive by the Ghana Shippers’ Authority (GSA) to cap container administrative charges at GH¢720, insisting that the legality and…",
       "categories": [
         "Economy",
         "National",
@@ -125,34 +166,6 @@ window.GDC_PAPERS = {
         "Music",
         "Big Twins Africa",
         "King Ayisoba"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Today’s Front pages: Friday, December 18, 2026",
-      "link": "https://www.myjoyonline.com/todays-front-pages-friday-december-18-2026/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T06:41:21.000Z",
-      "summary": "Myjoyonline.com brings you the front pages of the various newspapers across the country.",
-      "categories": [
-        "In Focus",
-        "National",
-        "Newspaper Front pages"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Korle Bu steps up talks to avert allied health workers’ protest",
-      "link": "https://www.myjoyonline.com/korle-bu-steps-up-talks-to-avert-allied-health-workers-protest/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T06:36:56.000Z",
-      "summary": "The management of the Korle Bu Teaching Hospital is holding discussions with allied health professionals in an effort to resolve administrative disagreements that have raised the prospect…",
-      "categories": [
-        "National",
-        "News",
-        "Top Story",
-        "Health",
-        "Korle Bu"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -296,17 +309,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/ama-arrests-taskforce-member-over-unauthorised-christmas-fundraising-envelopes-2.html",
       "source": "Daily Graphic",
       "published": "2026-12-17T13:45:08.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "20 people confirmed dead in Asitey road crash",
-      "link": "https://www.graphic.com.gh/news/general-news/20-people-confirmed-dead-in-asitey-road-crash-3-injured.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-17T12:07:26.000Z",
       "summary": "",
       "categories": [
         "General News"
