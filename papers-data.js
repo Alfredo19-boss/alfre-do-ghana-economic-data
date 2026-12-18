@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T05:22:59.108Z",
+  "updated": "2026-12-18T05:32:59.141Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,55 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Opoku-Agyemang urges police to respect human rights",
+      "link": "https://www.myjoyonline.com/opoku-agyemang-urges-police-to-respect-human-rights/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T05:25:00.000Z",
+      "summary": "Vice President Professor Jane Naana Opoku-Agyemang has urged police officers to respect human rights and uphold the rule of law. She said officers must demonstrate professionalism, fairness…",
+      "categories": [
+        "National",
+        "Human rights",
+        "Opoku-Agyemang",
+        "Police"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "All 2030 World Cup hosts to qualify automatically – FIFA",
+      "link": "https://ghanaiantimes.com.gh/all-2030-world-cup-hosts-to-qualify-automatically-fifa/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-18T05:25:00.000Z",
+      "summary": "FIFA has confirmed that all six hosts will qualify automatically for the 2030 World Cup, including the three South American nations that are staging only one match each. The 2030 edition…",
+      "categories": [
+        "Foriegn"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "South Africa criticises Nigeria, Kenya over silence at G20 exclusion",
+      "link": "https://ghanaiantimes.com.gh/south-africa-criticises-nigeria-kenya-over-silence-at-g20-exclusion/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-18T05:18:00.000Z",
+      "summary": "SOUTH Africa’s Foreign Minister, Ronald Lamola, has criticised Nigeria and Kenya for failing to speak out against his country’s exclusion from the G20 summit hosted by the United States…",
+      "categories": [
+        "World"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Mahama to cut sod for Pwalugu Multipurpose Dam in 2027",
+      "link": "https://www.myjoyonline.com/mahama-to-cut-sod-for-pwalugu-multipurpose-dam-in-2027/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T05:17:00.000Z",
+      "summary": "President John Mahama has announced that construction of the long-delayed Pwalugu Multipurpose Dam will begin in 2027, saying funding and a contractor are already in place for the project.",
+      "categories": [
+        "National",
+        "Mahama",
+        "Pwalugu Multipurpose dam"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Cross the line, face the law – Serwaa Amihere",
       "link": "https://www.myjoyonline.com/cross-the-line-face-the-law-serwaa-amihere/",
@@ -44,6 +93,18 @@ window.GDC_PAPERS = {
         "Arrests"
       ],
       "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "GSA takes measures to reduce delays in product testing, inspection, certification",
+      "link": "https://ghanaiantimes.com.gh/gsa-takes-measures-to-reduce-delays-in-product-testing-inspection-certification/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-18T05:05:00.000Z",
+      "summary": "THE Ghana Standards Authority (GSA) has launched the 24-hour service and commissioned 264 Trading Standards Inspectors to strengthen quality assurance, improve market surveillance and…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
     },
     {
       "title": "Government accepts all nine recommendations on DTT pricing as broadcasters welcome reforms",
@@ -155,68 +216,6 @@ window.GDC_PAPERS = {
       "summary": "The Philippine Senate has voted to oust Vice-President Sara Duterte and ban her from holding public office as it found her guilty of amassing unexplained wealth. The decision of the Senate…",
       "categories": [
         "World"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Businessman remanded over alleged false publications, abusive statements against Agradaa",
-      "link": "https://www.myjoyonline.com/businessman-remanded-over-alleged-false-publications-abusive-statements-against-agradaa/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T04:14:00.000Z",
-      "summary": "An Adenta Circuit Court has remanded Michael Osei Bonsu, also known as Hoahi, a businessman, into police custody for allegedly publishing false information and making abusive statements…",
-      "categories": [
-        "Crime",
-        "Agradaa",
-        "False publication",
-        "Remanded"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "COMAC cautions against premature conclusions over Jema LPG tanker",
-      "link": "https://ghanaiantimes.com.gh/comac-cautions-against-premature-conclusions-over-jema-lpg-tanker/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-18T04:13:00.000Z",
-      "summary": "THE Chamber of Oil Marketing Companies (COMAC) has cautioned the media and the public against drawing premature conclusions over the LPG tanker explosion at Jema in the Kintampo South…",
-      "categories": [
-        "Business"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "NDC tightens voting rules ahead of tomorrow’s congress • 9,000 delegates to vote at 36 centres",
-      "link": "https://ghanaiantimes.com.gh/ndc-tightens-voting-rules-ahead-of-tomorrows-congress-9000-delegates-to-vote-at-36-centres/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-18T04:08:00.000Z",
-      "summary": "THE National Democratic Congress (NDC) is set to hold its national executive elections tomorrow, Saturday, December 19, with more than 9,000 delegates expected to vote at 36 polling centres…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Cybele Energy threatens legal action against Bright Simons over report",
-      "link": "https://www.myjoyonline.com/cybele-energy-threatens-legal-action-against-bright-simons-over-report/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T04:03:00.000Z",
-      "summary": "Cybele Energy has instructed its lawyers to initiate legal proceedings against Mr Bright Simons, Honorary Vice President of IMANI Africa, over a report concerning its operations in Guyana.",
-      "categories": [
-        "National",
-        "Bright Simons",
-        "Cybele Energy"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Bolt Ghana vows to deepen collaboration with NRSA",
-      "link": "https://ghanaiantimes.com.gh/bolt-ghana-vows-to-deepen-collaboration-with-nrsa/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-18T03:33:00.000Z",
-      "summary": "THE Operations Manager of Bolt Ghana, Mr Kofi Boateng, has said that the ride-hailing platform intends to deepen its collaboration with the National Road Safety Authority (NRSA) to organise…",
-      "categories": [
-        "Hot!",
-        "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
     },
