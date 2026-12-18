@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T04:32:58.768Z",
+  "updated": "2026-12-18T04:42:59.214Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,18 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Omanbapa calls for 3rd-party body to regulate vehicle conversion centres",
+      "link": "https://ghanaiantimes.com.gh/omanbapa-calls-for-3rd-party-body-to-regulate-vehicle-conversion-centres/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-18T04:39:00.000Z",
+      "summary": "OMANBAPA Auto and PVoC Limited have called on the government to appoint an accredited third-party inspection body with a Type A vehicle inspection licence to regulate vehicle conversion…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
     {
       "title": "Ghanaian family businesses struggle to survive beyond third generation — HTU Dean",
       "link": "https://ghanaiantimes.com.gh/ghanaian-family-businesses-struggle-to-survive-beyond-third-generation-htu-dean/",
@@ -149,17 +161,6 @@ window.GDC_PAPERS = {
       "source": "Ghanaian Times",
       "published": "2026-12-18T03:32:00.000Z",
       "summary": "Asante Kotoko have been charged by the Ghana Football Association (GFA) following alleged misconduct by their supporters and a member of the technical team during and after their Ghana…",
-      "categories": [
-        "Sports"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "GPL to continue through Christmas as first round heads for finish",
-      "link": "https://ghanaiantimes.com.gh/gpl-to-continue-through-christmas-as-first-round-heads-for-finish/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-18T03:31:00.000Z",
-      "summary": "The Ghana Premier League will be played through the Christmas period, with Matchweeks 15, 16 and 17 lined up to bring the first round to a close. According to an FA statement, supporters…",
       "categories": [
         "Sports"
       ],
