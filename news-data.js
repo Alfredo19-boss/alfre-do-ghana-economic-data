@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-18T10:04:21.670Z",
+  "updated": "2026-12-18T10:14:22.098Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "MyJoyOnline named Overall Best Online Media Partner at MoMo Fintech Stakeholder Awards",
+      "link": "https://www.myjoyonline.com/myjoyonline-named-overall-best-online-media-partner-at-momo-fintech-stakeholder-awards/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T09:59:51.000Z",
+      "summary": "MyJoyOnline has been adjudged the Overall Best Media Partner (Online) at the MobileMoney Fintech Limited (MMFL) Fintech Stakeholder Dinner and Awards Night, in recognition of its…"
+    },
     {
       "title": "Government working to revive defunct Ghana Airways – Mahama",
       "link": "https://www.ghanabusinessnews.com/2026/12/18/government-working-to-revive-defunct-ghana-airways-mahama/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-14T14:12:00.000Z",
       "summary": "KPMG projects technology and customer experience will redefine automotive competitiveness by 2035, with AI and software driving innovation, China strengthening its global position, and…"
-    },
-    {
-      "title": "Board Chairman of COMAC named ‘Oil & Gas Personality of the Year’",
-      "link": "https://www.myjoyonline.com/board-chairman-of-comac-named-oil-gas-personality-of-the-year/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T13:52:53.000Z",
-      "summary": "The Board Chairman of the Chamber of Oil Marketing Companies (COMAC), Gabriel Kumi, has been named Oil & Gas Personality of the Year (Downstream) at the 2026 Energy Awards. Mr. Kumi, who is…"
     }
   ]
 };

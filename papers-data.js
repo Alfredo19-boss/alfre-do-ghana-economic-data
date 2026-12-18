@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T10:04:52.289Z",
+  "updated": "2026-12-18T10:14:52.742Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,49 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Four arrested over alleged plot to rob Wassa Akropong mining site",
+      "link": "https://www.myjoyonline.com/four-arrested-over-alleged-plot-to-rob-wassa-akropong-mining-site/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T10:05:23.000Z",
+      "summary": "The Western Central Regional Police Command has arrested four people suspected of planning an armed robbery at the Adansi Mining Site at Wassa Akropong in the Western Region.",
+      "categories": [
+        "National",
+        "Mining site",
+        "planned robbery",
+        "Wassa Akropong"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Finding Love In Accra Episode 9: One more night",
+      "link": "https://www.myjoyonline.com/finding-love-in-accra-episode-9-one-more-night/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T10:03:24.000Z",
+      "summary": "Read Also: Finding Love In Accra Episode 8: Almost “One more day with you.” I looked at Nii across the breakfast table. “I’m still here today.” “I know.” He smiled. “I was hoping for one…",
+      "categories": [
+        "HP Lifestyle 1",
+        "In Focus",
+        "Lifestyle",
+        "National",
+        "Findin Love in Accra"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Korle Bu Teaching Hospital introduces QR code feedback system for patient complaints",
+      "link": "https://www.myjoyonline.com/korle-bu-teaching-hospital-introduces-qr-code-feedback-system-for-patient-complaints/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T10:03:02.000Z",
+      "summary": "Korle Bu Teaching Hospital (KBTH) has introduced a digital feedback system that will allow patients to report unsatisfactory services, including poor staff attitude and delays in accessing…",
+      "categories": [
+        "Health",
+        "HP News 3",
+        "Korle-Bu",
+        "QR code system"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "MyJoyOnline named Overall Best Online Media Partner at MoMo Fintech Stakeholder Awards",
       "link": "https://www.myjoyonline.com/myjoyonline-named-overall-best-online-media-partner-at-momo-fintech-stakeholder-awards/",
@@ -127,6 +170,7 @@ window.GDC_PAPERS = {
       "summary": "Deputy Minister of Education Dr Clement Apaak has urged the government to explore age restrictions on social media platforms, saying children below 16 need greater protection from online…",
       "categories": [
         "Education",
+        "HP News 1",
         "National",
         "Deputy Education Minister",
         "learners"
@@ -167,20 +211,6 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "The Economics of Conception: Goldbod and Gold purchasing; whose idea came first?",
-      "link": "https://www.myjoyonline.com/the-economics-of-conception-goldbod-and-gold-purchasing-whose-idea-came-first/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T09:27:03.000Z",
-      "summary": "Some of us were adults in 2020. We could read, we could hear, and, contrary to what Ghanaian politicians occasionally seem to believe, we could remember things. When Julius Anthony…",
-      "categories": [
-        "HP Opinion 1",
-        "Opinion",
-        "Gold purchasing",
-        "Goldbod"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "AESL must provide local construction skills, stronger project supervision - Works Minister",
       "link": "https://www.graphic.com.gh/news/general-news/ghana-news-aesl-must-provide-local-construction-skills-stronger-project-supervision-works-minister.html",
       "source": "Daily Graphic",
@@ -190,34 +220,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Shipping lines kick against GHS720 Container Charge Cap, says matter is still before court",
-      "link": "https://www.myjoyonline.com/shipping-lines-kick-against-ghs720-container-charge-cap-says-matter-is-still-before-court/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T09:14:09.000Z",
-      "summary": "The Shipowners and Agents’ Association of Ghana (SOAAG) has responded to the Ghana Shippers’ Authority (GSA), insisting that the GHS 720 per TEU cap on the Container Administrative Charge…",
-      "categories": [
-        "Business",
-        "HP Business 7",
-        "Transport",
-        "Shipping",
-        "SOAAG"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "GRAWU commends Dr Hawawu Salifu over workplace reforms, anti-corruption drive",
-      "link": "https://www.myjoyonline.com/grawu-commends-dr-hawawu-salifu-over-workplace-reforms-anti-corruption-drive/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T09:01:23.000Z",
-      "summary": "The Ghana Revenue Authority Workers’ Union (GRAWU) has commended the Commissioner in charge of the Large Taxpayer Office (LTO), Dr Hawawu Salifu, for restoring institutional discipline…",
-      "categories": [
-        "National",
-        "Dr Hawawu Salifu",
-        "GRAWU"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Accra traders lament slow Christmas sales despite drop in food prices",
