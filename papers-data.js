@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T03:43:00.014Z",
+  "updated": "2026-12-18T03:52:59.490Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -120,6 +120,19 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "Will Sheikh Mansour be forced to sell Man City?",
+      "link": "https://www.myjoyonline.com/will-sheikh-mansour-be-forced-to-sell-man-city/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T02:54:00.000Z",
+      "summary": "In the independent commission's 958-page report on Manchester City's financial wrong-doing, the so-called 'circle of trust' had one name conspicuous by its absence - that of owner Sheikh…",
+      "categories": [
+        "Football",
+        "Man City",
+        "Sheikh Mansour"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "The Church of Jesus Christ of Latter-day Saints, Ga Mantse Foundation provide sanitation facilities to 7 schools in Accra",
       "link": "https://ghanaiantimes.com.gh/the-church-of-jesus-christ-of-latter-day-saints-ga-mantse-foundation-provide-sanitation-facilities-to-7-schools-in-accra/",
       "source": "Ghanaian Times",
@@ -129,6 +142,34 @@ window.GDC_PAPERS = {
         "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Real Madrid beat semi-pro Avila to reach Copa del Rey last 16",
+      "link": "https://www.myjoyonline.com/real-madrid-beat-semi-pro-avila-to-reach-copa-del-rey-last-16/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T02:42:00.000Z",
+      "summary": "Real Madrid survived several early scares before beating semi-professional side Real Avila to reach the last 16 of the Copa del Rey.",
+      "categories": [
+        "Football",
+        "Avila",
+        "Real Madrid",
+        "Vinicius Jr"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Amazon versus Walmart – the race for faster delivery",
+      "link": "https://www.myjoyonline.com/amazon-versus-walmart-the-race-for-faster-delivery/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T02:33:00.000Z",
+      "summary": "I'm waiting for a delivery of novelty holiday socks. After comparing Amazon and Walmart's websites to see which could deliver it fastest, Amazon has come out ahead—largely because of where…",
+      "categories": [
+        "International",
+        "Amazon",
+        "Faster delivery",
+        "Walmart"
+      ],
+      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "GNPC Explorco completes land access requirements ahead of Voltaian Basin drilling",
@@ -184,50 +225,6 @@ window.GDC_PAPERS = {
         "International",
         "Netflix",
         "World Cup"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Petroleum price floor needs fresh review — COMAC chairman",
-      "link": "https://www.myjoyonline.com/petroleum-price-floor-needs-fresh-review-comac-chairman/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T02:12:00.000Z",
-      "summary": "The Board Chairman of the Chamber of Oil Marketing Companies (COMAC), Gabriel Kumi, has called for a fresh assessment of Ghana’s petroleum price floor, questioning whether the policy…",
-      "categories": [
-        "National",
-        "News",
-        "Fuel",
-        "Petroleum",
-        "price floor"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Crypto thefts soar past $9bn to new high, researchers say",
-      "link": "https://www.myjoyonline.com/crypto-thefts-soar-past-9bn-to-new-high-researchers-say/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T02:06:00.000Z",
-      "summary": "Cryptocurrency thefts more than doubled in 2026 to at least $9bn (£7bn), marking a record that has been fuelled by major heists, according to two major market intelligence firms. A part of…",
-      "categories": [
-        "International",
-        "Bitcoin",
-        "Crypto",
-        "cryptocurrency"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Competition in the fuel market makes it difficult for companies to cheat consumers— COMAC",
-      "link": "https://www.myjoyonline.com/competition-in-the-fuel-market-makes-it-difficult-for-companies-to-cheat-consumers-comac/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T01:03:00.000Z",
-      "summary": "The intense competition among oil marketing companies (OMCs) is preventing fuel retailers from charging consumers excessive prices, Board Chairman of the Chamber of Oil Marketing Companies…",
-      "categories": [
-        "Business",
-        "News",
-        "COMAC",
-        "Fuel",
-        "Oil"
       ],
       "site": "https://www.myjoyonline.com/"
     },
