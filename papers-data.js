@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T19:29:21.655Z",
+  "updated": "2026-12-18T19:49:21.663Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,22 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Destined for Madrid: Oscar Naasei’s remarkable journey to Real Madrid",
+      "link": "https://www.myjoyonline.com/destined-for-madrid-oscar-naaseis-remarkable-journey-to-real-madrid/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T19:40:09.000Z",
+      "summary": "In 2010, long before Real Madrid became a professional ambition, Oscar Naasei was already wearing the Los Blancos kit. A photograph from his childhood days at Angel Fighters, a colts…",
+      "categories": [
+        "Football",
+        "Sports",
+        "Copa del Rey",
+        "Oscar Naasei",
+        "Princeton Wiredu",
+        "Real Madrid"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Showdown II: Eddie Hearn arrives in Accra for MatchRoom’s second promotion in Ghana",
       "link": "https://www.myjoyonline.com/showdown-ii-eddie-hearn-arrives-in-accra-for-matchrooms-second-promotion-in-ghana/",
@@ -130,20 +146,6 @@ window.GDC_PAPERS = {
         "Economy",
         "GFZA",
         "Gomoa special economic zone"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Leadership not always the loudest voice in the room – NDC chairmanship aspirant Opong-Fosu",
-      "link": "https://www.myjoyonline.com/leadership-is-not-always-the-loudest-voice-in-the-room-ndc-chairmanship-aspirant-opong-fosu/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T18:09:57.000Z",
-      "summary": "National Democratic Congress (NDC) chairmanship aspirant Akwesi Opong-Fosu has called for calmness, consultation and consensus-building in party leadership, arguing that effective…",
-      "categories": [
-        "National",
-        "Top Story",
-        "Akwesi Opong-Fosu",
-        "National Democratic Congress (NDC)"
       ],
       "site": "https://www.myjoyonline.com/"
     },
