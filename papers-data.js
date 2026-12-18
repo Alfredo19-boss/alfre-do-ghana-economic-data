@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T10:34:53.770Z",
+  "updated": "2026-12-18T10:44:51.701Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,36 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Wendy Shay unveils a new chapter of self-expression with fifth studio album “Girl From Ghana”",
+      "link": "https://www.myjoyonline.com/wendy-shay-unveils-a-new-chapter-of-self-expression-with-fifth-studio-album-girl-from-ghana/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T10:36:46.000Z",
+      "summary": "Wendy Shay is opening a new chapter in her musical journey with the release of her fifth studio album, “Girl From Ghana”, a project that captures the many dimensions of her artistry…",
+      "categories": [
+        "Music",
+        "studio album",
+        "Wendy Shay"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "The Menopause Transition: How hormones silently upend the mid-life African marriage",
+      "link": "https://www.myjoyonline.com/the-menopause-transition-how-hormones-silently-upend-the-mid-life-african-marriage/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T10:31:10.000Z",
+      "summary": "In Ghana, menopause is treated as a woman’s private discomfort. In many homes it quietly becomes the most misunderstood season of the marriage. Fosuaa Kankam woke up wet again. The sheets…",
+      "categories": [
+        "HP Lifestyle 2",
+        "HP News 7",
+        "HP Opinion 2",
+        "National",
+        "Relationships",
+        "Menopause",
+        "pgsebastian"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Wiyaala announces 19 dates for her 2027 Village to Village UK Tour",
       "link": "https://www.myjoyonline.com/wiyaala-announces-19-dates-for-her-2027-village-to-village-uk-tour/",
@@ -144,19 +174,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Ghana’s AU leadership must advance Africa’s collective interests – Ablakwa",
-      "link": "https://www.myjoyonline.com/ghanas-au-leadership-must-advance-africas-collective-interests-ablakwa/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T09:59:30.000Z",
-      "summary": "Foreign Affairs Minister Samuel Okudzeto Ablakwa has called for stronger African unity and greater influence in global affairs as Ghana prepares to assume the rotating Chairship of the…",
-      "categories": [
-        "National",
-        "Ablakwa",
-        "global affairs"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "20 Dead, 14 injured in Asitey Junction accident",
       "link": "https://www.graphic.com.gh/news/general-news/ghana-news-20-dead-14-injured-in-asitey-junction-accident.html",
       "source": "Daily Graphic",
@@ -166,19 +183,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Anti-corruption stakeholders call for strict enforcement of ECOWAS free-movement protocols",
-      "link": "https://www.myjoyonline.com/anti-corruption-stakeholders-call-for-strict-enforcement-of-ecowas-free-movement-protocols/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T09:58:21.000Z",
-      "summary": "Anti-corruption stakeholders have called for stricter enforcement of ECOWAS free movement protocols to address cross-border restrictions, illegal payments and other practices undermining…",
-      "categories": [
-        "National",
-        "Anti-corruption",
-        "ECOWAS"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Work on Pwalugu Multipurpose Dam project to begin next year",
