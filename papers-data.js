@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T15:59:22.746Z",
+  "updated": "2026-12-18T16:09:23.279Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,22 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Through Zormelo’s lens: PSG conquer the world as Sundowns make African history in Qatar",
+      "link": "https://www.myjoyonline.com/through-zormelos-lens-psg-conquer-the-world-as-sundowns-make-african-history-in-qatar/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T16:03:37.000Z",
+      "summary": "The FIFA Intercontinental Cup 2026 ended with Paris Saint-Germain lifting the trophy for a second successive year, but the competition also produced a remarkable story of ambition, courage…",
+      "categories": [
+        "Football",
+        "HP Sports 5",
+        "FIFA Challenger Cup",
+        "FIFA Intercontinental Cup",
+        "Mamelodi sundowns",
+        "PSG"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Men are so busy providing they forget to live – Ike Assan",
       "link": "https://www.myjoyonline.com/men-are-so-busy-providing-they-forget-to-live-ike-assan/",
@@ -110,20 +126,6 @@ window.GDC_PAPERS = {
         "Opinion",
         "Mohammed Zakou",
         "MoMo"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Beverage Consumers and Bar Owners Association introduces DrinkingTech to regulate alcohol consumption this Christmas",
-      "link": "https://www.myjoyonline.com/beverage-consumers-and-bar-owners-association-introduces-drinkingtech-to-regulate-alcohol-consumption-this-christmas/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T15:08:38.000Z",
-      "summary": "The Beverage Consumers and Bar Owners of Ghana Association says it is introducing a technology-backed system to regulate alcohol consumption during the Christmas festivities, with possible…",
-      "categories": [
-        "National",
-        "alcohol consumption",
-        "beverage and consumers",
-        "Drumkards association"
       ],
       "site": "https://www.myjoyonline.com/"
     },
