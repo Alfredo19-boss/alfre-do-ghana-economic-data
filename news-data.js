@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-18T22:48:24.526Z",
+  "updated": "2026-12-18T22:58:32.256Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Credit-to-GDP remains negative, macro-financial risks moderate – BoG",
+      "link": "https://www.myjoyonline.com/credit-to-gdp-remains-negative-macro-financial-risks-moderate-bog/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T22:52:41.000Z",
+      "summary": "The credit-to-Gross Domestic Product (GDP) gap remained negative, indicating the economy is still in a low-risk credit environment, according to the November 2026 Monetary Policy Report…"
+    },
     {
       "title": "We have never seen this many cyber-attacks. This is why they’re happening",
       "link": "https://www.myjoyonline.com/we-have-never-seen-this-many-cyber-attacks-this-is-why-theyre-happening/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-15T02:04:51.000Z",
       "summary": "The banking industry remained profitable at the end of October 2026, although profitability weakened. According to the November 2026 Monetary Policy Report (MPR), profit after tax (PAT)…"
-    },
-    {
-      "title": "Growth in banks’ investment holdings slowed down considerably to 8.4% in 10 months of 2026",
-      "link": "https://www.myjoyonline.com/growth-in-banks-investment-holdings-slowed-down-considerably-to-8-4-in-10-months-of-2026/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T00:55:30.000Z",
-      "summary": "Growth in banks’ investment holdings slowed considerably to 8.4% year-on-year at the end of October 2026, from 54.1% a year earlier. According to the November 2026 Monetary Policy Report…"
     }
   ]
 };

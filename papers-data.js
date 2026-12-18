@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T22:48:54.596Z",
+  "updated": "2026-12-18T22:58:53.885Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,24 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Credit-to-GDP remains negative, macro-financial risks moderate – BoG",
+      "link": "https://www.myjoyonline.com/credit-to-gdp-remains-negative-macro-financial-risks-moderate-bog/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T22:52:41.000Z",
+      "summary": "The credit-to-Gross Domestic Product (GDP) gap remained negative, indicating the economy is still in a low-risk credit environment, according to the November 2026 Monetary Policy Report…",
+      "categories": [
+        "Banking and Finance",
+        "Business",
+        "BoG",
+        "credit",
+        "Exchange rate",
+        "GDP",
+        "lending",
+        "MPR"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Kofi Totobi Quakyi writes on Huudu Yahaya",
       "link": "https://www.myjoyonline.com/kofi-totobi-quakyi-writes-on-huudu-yahaya/",
@@ -114,18 +132,6 @@ window.GDC_PAPERS = {
         "Anti-LGBTQ+ bill",
         "Mahama",
         "UN"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "NovDec: How to check 2026 WASSCE Private Second Series results",
-      "link": "https://www.myjoyonline.com/novdec-how-to-check-2026-wassce-private-second-series-results/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T19:55:12.000Z",
-      "summary": "The West African Examinations Council has announced the release of provisional results for candidates who sat the 2026 West African Senior School Certificate Examination for Private…",
-      "categories": [
-        "Education",
-        "WASSCE"
       ],
       "site": "https://www.myjoyonline.com/"
     },
