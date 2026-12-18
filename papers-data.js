@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T17:49:23.800Z",
+  "updated": "2026-12-18T17:59:24.278Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,32 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "The Basel III Paradox: Safer banks, weaker economy",
+      "link": "https://www.myjoyonline.com/the-basel-iii-paradox-safer-banks-weaker-economy/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T17:51:38.000Z",
+      "summary": "Imagine a Ghanaian banking industry in which every bank is well-capitalised, highly liquid, profitable and fully compliant with regulatory requirements, yet manufacturers cannot obtain…",
+      "categories": [
+        "Economy",
+        "Opinion",
+        "Banking industry"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Next NDC chairman must remain neutral in flagbearer contest – Oppong Fosu",
+      "link": "https://www.myjoyonline.com/next-ndc-chairman-must-remain-neutral-in-flagbearer-contest-oppong-fosu/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T17:51:26.000Z",
+      "summary": "National Chairman hopeful of the National Democratic Congress (NDC), Dr Akwasi Oppong Fosu, says the next party chairman must remain neutral and avoid using the position to advance the…",
+      "categories": [
+        "Politics",
+        "Chairman",
+        "NDC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Suame MP proposes GH¢1 fuel levy to fund purchase of fire tenders",
       "link": "https://www.myjoyonline.com/suame-mp-proposes-gh%c2%a21-fuel-levy-to-fund-purchase-of-fire-tenders/",
@@ -110,36 +136,6 @@ window.GDC_PAPERS = {
         "Features",
         "National",
         "Ekua Zara Ghartey-Tsagli"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "DJ KBrown wins best DJ in Ashanti Region at Guinness Ghana DJ Awards 2026",
-      "link": "https://www.myjoyonline.com/dj-kbrown-wins-best-dj-in-ashanti-region-at-guinness-ghana-dj-awards-2026/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T16:16:42.000Z",
-      "summary": "Oduro Bernard Dickson, popularly known as DJ KBROWN, has been adjudged Best DJ (Ashanti Region) at the Guinness Ghana DJ Awards 2026. The award was presented at the ceremony held on Friday…",
-      "categories": [
-        "Music",
-        "Ashanti Region",
-        "DJ KBrown",
-        "Guinness Ghana DJ Awards"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Through Zormelo’s lens: PSG conquer the world as Sundowns make African history in Qatar",
-      "link": "https://www.myjoyonline.com/through-zormelos-lens-psg-conquer-the-world-as-sundowns-make-african-history-in-qatar/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T16:03:37.000Z",
-      "summary": "The FIFA Intercontinental Cup 2026 ended with Paris Saint-Germain lifting the trophy for a second successive year, but the competition also produced a remarkable story of ambition, courage…",
-      "categories": [
-        "Football",
-        "HP Sports 5",
-        "FIFA Challenger Cup",
-        "FIFA Intercontinental Cup",
-        "Mamelodi sundowns",
-        "PSG"
       ],
       "site": "https://www.myjoyonline.com/"
     },

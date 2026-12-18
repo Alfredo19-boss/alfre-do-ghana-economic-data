@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-18T17:48:54.878Z",
+  "updated": "2026-12-18T17:58:56.553Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "The Basel III Paradox: Safer banks, weaker economy",
+      "link": "https://www.myjoyonline.com/the-basel-iii-paradox-safer-banks-weaker-economy/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T17:51:38.000Z",
+      "summary": "Imagine a Ghanaian banking industry in which every bank is well-capitalised, highly liquid, profitable and fully compliant with regulatory requirements, yet manufacturers cannot obtain…"
+    },
     {
       "title": "EU’S €1.91 Bn TikTok Fine Could Reshape Global Digital Advertising Business",
       "link": "https://thehighstreetjournal.com/eus-e1-91-bn-tiktok-fine-could-reshape-global-digital-advertising-business/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-14T19:41:54.000Z",
       "summary": "One encouraging development in Ghana’s economic discourse is the growing attention to employment and other labour market outcomes. For a country where discussions of economic performance…"
-    },
-    {
-      "title": "Capemay Properties unveils VIYA Residences",
-      "link": "https://www.myjoyonline.com/capemay-properties-unveils-viya-residences/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T18:26:14.000Z",
-      "summary": "Capemay Properties Limited, a sister company of Kasapreko Company Limited and the developer behind The Signature Apartments, has officially unveiled VIYA Residences — The Space Between, a…"
     }
   ]
 };
