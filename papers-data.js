@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T03:22:58.597Z",
+  "updated": "2026-12-18T03:33:00.118Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,62 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Kotoko, goalkeeper’s coach charged over Dreams FC match",
+      "link": "https://ghanaiantimes.com.gh/kotoko-goalkeepers-coach-charged-over-dreams-fc-match/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-18T03:32:00.000Z",
+      "summary": "Asante Kotoko have been charged by the Ghana Football Association (GFA) following alleged misconduct by their supporters and a member of the technical team during and after their Ghana…",
+      "categories": [
+        "Sports"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "GPL to continue through Christmas as first round heads for finish",
+      "link": "https://ghanaiantimes.com.gh/gpl-to-continue-through-christmas-as-first-round-heads-for-finish/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-18T03:31:00.000Z",
+      "summary": "The Ghana Premier League will be played through the Christmas period, with Matchweeks 15, 16 and 17 lined up to bring the first round to a close. According to an FA statement, supporters…",
+      "categories": [
+        "Sports"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "PSG retain Intercontinental Cup after Sundowns victory",
+      "link": "https://ghanaiantimes.com.gh/psg-retain-intercontinental-cup-after-sundowns-victory/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-18T03:23:00.000Z",
+      "summary": "PARIS Saint-Germain beat South Africans Mamelodi Sundowns 2-0 on Wednesday to claim their second successive FIFA Intercontinental Cup. Ferran Torres’s 10th goal of the season since arriving…",
+      "categories": [
+        "Foriegn"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Ronaldo nears 1,000 career goals after Al Nassr brace",
+      "link": "https://ghanaiantimes.com.gh/ronaldo-nears-1000-career-goals-after-al-nassr-brace/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-18T03:18:00.000Z",
+      "summary": "CRISTIANO Ronaldo scored twice in Al Nassr’s 4-2 victory over Al Fayha on Wednesday to edge closer to a landmark 1,000 career goals. Goals from Mohamed Simakan and Samú Costa had Al Nassr…",
+      "categories": [
+        "Foriegn"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Big Six portraits removal from new cedi notes not political — Governor",
+      "link": "https://ghanaiantimes.com.gh/big-six-portraits-removal-from-new-cedi-notes-not-political-governor/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-18T03:14:00.000Z",
+      "summary": "THE Governor of the Bank of Ghana (BoG), Dr Johnson Pandit Asiama, has dismissed suggestions that the removal of the portraits of the Big Six from the new Heritage Series banknotes was…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
     {
       "title": "MyJoyOnline’s Caleb Ahinakwah takes New Media and overall best honours at 2026 IOM Ghana migration reporting competition",
       "link": "https://www.myjoyonline.com/myjoyonlines-caleb-ahinakwah-takes-new-media-and-overall-best-honours-at-2026-iom-ghana-migration-reporting-competition/",
@@ -118,51 +174,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Businessman remanded over alleged false publications, abusive statements against Agradaa",
-      "link": "https://ghanaiantimes.com.gh/businessman-remanded-over-alleged-false-publications-abusive-statements-against-agradaa/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-18T02:10:00.000Z",
-      "summary": "An Adenta Circuit Court has remanded Michael Osei Bonsu, also known as Hoahi, a businessman, into police custody for allegedly publishing false information and making abusive statements…",
-      "categories": [
-        "Crime"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "STACAN donates assorted food, clothing to Nyamedua Children’s Home",
-      "link": "https://ghanaiantimes.com.gh/stacan-donates-assorted-food-clothing-to-nyamedua-childrens-home/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-18T01:41:00.000Z",
-      "summary": "STANDING Together Against Child Abuse and Neglect (STACAN), a non-profit child advocacy organisation, has donated assorted food and clothing items to the Nyamedua Children’s Home to support…",
-      "categories": [
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Road safety must be everyone’s Christmas priority",
-      "link": "https://ghanaiantimes.com.gh/road-safety-must-be-everyones-christmas-priority/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-18T01:13:00.000Z",
-      "summary": "THE tragic accident at Asitey Mountain in the Lower Manya Krobo Municipality of the Eastern Region, which claimed 20 lives and left 13 others injured, is yet another painful reminder of the…",
-      "categories": [
-        "Editorial"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "105 suspects arrested in Christmas operations in Ashanti South",
-      "link": "https://ghanaiantimes.com.gh/105-suspects-arrested-in-christmas-operations-in-ashanti-south/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-18T01:08:00.000Z",
-      "summary": "THE Ghana Police Service has arrested 105 suspects as part of its special Christmas operations in 21 communities in the Ashanti South Region. The swoops led to the seizure of suspected…",
-      "categories": [
-        "Crime",
-        "Hot!"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
       "title": "Competition in the fuel market makes it difficult for companies to cheat consumers— COMAC",
       "link": "https://www.myjoyonline.com/competition-in-the-fuel-market-makes-it-difficult-for-companies-to-cheat-consumers-comac/",
       "source": "MyJoyOnline",
@@ -188,17 +199,6 @@ window.GDC_PAPERS = {
         "News"
       ],
       "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "GhLA targets 3m members, 10m annual library visitors",
-      "link": "https://ghanaiantimes.com.gh/ghla-targets-3m-members-10m-annual-library-visitors/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-18T00:36:00.000Z",
-      "summary": "THE Ghana Library Authority (GhLA) is targeting three million registered members and 10 million annual library visitors under a 10-year strategic plan aimed at transforming public libraries…",
-      "categories": [
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
     },
     {
       "title": "Fuel prices to fall further in 2027 — COMAC chairman",
