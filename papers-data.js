@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T05:42:59.531Z",
+  "updated": "2026-12-18T05:52:59.233Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Asitey curve crash: Driver knew truck had brake problems before fatal journey – GNFS",
+      "link": "https://www.myjoyonline.com/asitey-curve-crash-driver-knew-truck-had-brake-problems-before-fatal-journey-gnfs/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T05:46:00.000Z",
+      "summary": "The driver of the KIA Rhino truck involved in Wednesday’s fatal accident at Asitey Curve in the Eastern Region reportedly knew the vehicle had faulty brakes before setting off, the Ghana…",
+      "categories": [
+        "National",
+        "Accident",
+        "Asitey Curve crash",
+        "Driver",
+        "GNFS"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Mental Health Society calls for changes to Anti-LGBTQ Bill, wants provisions moved to Mental Health Act",
       "link": "https://www.myjoyonline.com/mental-health-society-calls-for-changes-to-anti-lgbtq-bill-wants-provisions-moved-to-mental-health-act/",
@@ -159,19 +174,6 @@ window.GDC_PAPERS = {
         "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Government accepts all nine recommendations on DTT pricing as broadcasters welcome reforms",
-      "link": "https://www.myjoyonline.com/government-accepts-all-nine-recommendations-on-dtt-pricing-as-broadcasters-welcome-reforms/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T04:54:00.000Z",
-      "summary": "Government has accepted all nine recommendations made by the Special Committee on Digital Terrestrial Television (DTT) Pricing, paving the way for a new framework to address longstanding…",
-      "categories": [
-        "National",
-        "DTT",
-        "Government"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Accra Psychiatric Hospital to strengthen partnership with Serene Insurance",
