@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-18T15:38:52.310Z",
+  "updated": "2026-12-18T15:48:52.460Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Pesa secures Bank of Ghana approval as International Money Transfer Operator",
+      "link": "https://gna.org.gh/2026/12/pesa-secures-bank-of-ghana-approval-as-international-money-transfer-operator/",
+      "source": "Ghana News Agency",
+      "published": "2026-12-18T15:41:06.000Z",
+      "summary": "Stay up-to-date on the latest news from Ghana and the world. Visit the Ghana News Agency (GNA) website now. GNA provides comprehensive coverage of Ghanaian politics, economy, business and…"
+    },
     {
       "title": "Upper East Airport: Ghana Must Turn Infrastructure Investment Into Regional Economic Growth",
       "link": "https://thehighstreetjournal.com/upper-east-airport-ghana-must-turn-infrastructure-investment-into-regional-economic-growth/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-14T17:43:02.000Z",
       "summary": "Government’s decision to reopen two cedi-denominated Treasury bonds maturing in 2030 and 2033 will test investor appetite for longer-term sovereign securities as authorities seek to extend…"
-    },
-    {
-      "title": "Belleson Homes officially outdoors licensed real estate operations",
-      "link": "https://www.myjoyonline.com/belleson-homes-officially-outdoors-licensed-real-estate-operations/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T17:41:09.000Z",
-      "summary": "Belleson Homes Company Limited has obtained a licence from the Real Estate Agency Council (REAC), joining a group of 22 licensed real estate firms operating in Ghana. The company’s Founder…"
     }
   ]
 };

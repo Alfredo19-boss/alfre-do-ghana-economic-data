@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T15:39:23.169Z",
+  "updated": "2026-12-18T15:49:22.829Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Adolf Tetteh Adjei elected Ghana Hockey Association president",
+      "link": "https://www.myjoyonline.com/adolf-tetteh-adjei-elected-ghana-hockey-association-president/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T15:44:15.000Z",
+      "summary": "The Ghana Hockey Association has elected Adolf Tetteh Adjei as its new president following elections at the Theodosia Okoh Hockey Stadium in Accra.",
+      "categories": [
+        "HP Sports 2",
+        "Other Sports",
+        "Adolf Tetteh Adjei",
+        "JoySports Invitational Tournament",
+        "Sapholda Ventures"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Mauvie the Motivator fetes William Willberforce students",
       "link": "https://www.myjoyonline.com/mauvie-the-motivator-fetes-william-willberforce-students/",
@@ -204,20 +219,6 @@ window.GDC_PAPERS = {
         "Assin Awisam",
         "Ghana Police Service",
         "Robbery attack"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Unemployed man jailed 12 years for posing as a police officer",
-      "link": "https://www.myjoyonline.com/unemployed-man-jailed-12-years-for-posing-as-a-police-officer/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T14:40:42.000Z",
-      "summary": "A 27-year-old unemployed man, who posed as a police officer and succeeded in defrauding a mobile phone seller in Kumasi, has been sentenced to 12 years' imprisonment.",
-      "categories": [
-        "Crime",
-        "Regional",
-        "12years imprisonment",
-        "Unemployed man"
       ],
       "site": "https://www.myjoyonline.com/"
     },
