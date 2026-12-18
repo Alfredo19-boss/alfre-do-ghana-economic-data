@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T17:29:22.931Z",
+  "updated": "2026-12-18T17:39:23.650Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,33 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "AYWF and MANHAT sign agreement to expand Young Water Innovators Programme across Africa",
+      "link": "https://www.myjoyonline.com/aywf-and-manhat-sign-agreement-to-expand-young-water-innovators-programme-across-africa/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T17:36:35.000Z",
+      "summary": "The African Youth Water Forum (AYWF) and MANHAT have signed a Memorandum of Understanding to promote youth water innovation and capacity development across Africa.",
+      "categories": [
+        "National",
+        "African Youth Water Forum",
+        "MANHAT",
+        "Young Water Innovators Programme"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "betPawa extends support for women’s football with equipment donation to Dreamz Ladies and Jonina Ladies",
+      "link": "https://www.myjoyonline.com/betpawa-extends-support-for-womens-football-with-equipment-donation-to-dreamz-ladies-and-jonina-ladies/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T17:32:14.000Z",
+      "summary": "BetPawa has renewed its support for women’s football in Ghana with another equipment donation, this time extending assistance to Dreamz Ladies and Jonina Ladies to strengthen their…",
+      "categories": [
+        "Football",
+        "BetPawa",
+        "Dreamz Ladies"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Techiman NEDCo, VRA workers petition Bono East RCC to halt proposed power distribution privatisation",
       "link": "https://www.myjoyonline.com/techiman-nedco-vra-workers-petition-bono-east-rcc-to-halt-proposed-power-distribution-privatisation/",
@@ -113,32 +140,6 @@ window.GDC_PAPERS = {
         "National",
         "Assin South",
         "Ntim Fordjour"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Men are so busy providing they forget to live – Ike Assan",
-      "link": "https://www.myjoyonline.com/men-are-so-busy-providing-they-forget-to-live-ike-assan/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T15:54:42.000Z",
-      "summary": "Media personality Ike Assan says men have become so consumed by providing for others that they often neglect their own happiness and personal fulfilment. Speaking on Brotherhood, hosted by…",
-      "categories": [
-        "Relationships"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Marriage does not make an irresponsible man responsible – Noeili E.A. Yehoussi",
-      "link": "https://www.myjoyonline.com/marriage-does-not-make-an-irresponsible-man-responsible-noeili-e-a-yehoussi/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T15:48:26.000Z",
-      "summary": "Entrepreneur Noeli E.A. Yehoussi has challenged the perception that marriage automatically makes a man responsible, arguing that marital status does not necessarily correct behavioural or…",
-      "categories": [
-        "Relationships",
-        "Husbands",
-        "Marriage",
-        "Men",
-        "responsible"
       ],
       "site": "https://www.myjoyonline.com/"
     },
