@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T04:52:59.533Z",
+  "updated": "2026-12-18T05:02:58.800Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -32,6 +32,17 @@ window.GDC_PAPERS = {
       "site": "https://ghanaiantimes.com.gh/"
     },
     {
+      "title": "Trader remanded over alleged GH¢33,170 robbery at Amasaman",
+      "link": "https://www.myjoyonline.com/trader-remanded-over-alleged-gh%c2%a233170-robbery-at-amasaman/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T04:40:00.000Z",
+      "summary": "The Amasaman Circuit Court has remanded a 27-year-old trader accused of robbing a fashion designer of cash and personal belongings valued at GH¢33,170.00.",
+      "categories": [
+        "News"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Omanbapa calls for 3rd-party body to regulate vehicle conversion centres",
       "link": "https://ghanaiantimes.com.gh/omanbapa-calls-for-3rd-party-body-to-regulate-vehicle-conversion-centres/",
       "source": "Ghanaian Times",
@@ -56,6 +67,21 @@ window.GDC_PAPERS = {
       "site": "https://ghanaiantimes.com.gh/"
     },
     {
+      "title": "Wontumi’s Tano Nnimre Case: High Court to rule on submission of no case on January 20",
+      "link": "https://www.myjoyonline.com/wontumis-tano-nnimre-case-high-court-to-rule-on-submission-of-no-case-on-january-20/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T04:31:00.000Z",
+      "summary": "The Accra High Court, hearing the Tano Nnimre illegal mining case involving Bernard Antwi Boasiako, popularly known as Chairman Wontumi, has set January 20, 2027, to rule on a no-case…",
+      "categories": [
+        "Crime",
+        "Chairman Wontumi",
+        "Galamsey",
+        "High Court",
+        "Tano Nnimre"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "DR Congo retaliates over Belgian probe into Tshisekedi family",
       "link": "https://ghanaiantimes.com.gh/dr-congo-retaliates-over-belgian-probe-into-tshisekedi-family/",
       "source": "Ghanaian Times",
@@ -65,6 +91,20 @@ window.GDC_PAPERS = {
         "Africa"
       ],
       "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Attorney General’s advice on murdered Immigration Officer’s case ready – Police",
+      "link": "https://www.myjoyonline.com/attorney-generals-advice-on-murdered-immigration-officers-case-ready-police/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T04:22:00.000Z",
+      "summary": "The Attorney General’s advice on the murdered Immigration officer’s case is ready.",
+      "categories": [
+        "Crime",
+        "Immigration officer",
+        "Murder",
+        "Stephen King Amoah"
+      ],
+      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Philippines vice-pres ousted over unexplained wealth",
@@ -169,19 +209,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "House of Lords to be scrapped in Burnham’s 10-year plan as Palace seeks assurances on details",
-      "link": "https://www.myjoyonline.com/house-of-lords-to-be-scrapped-in-burnhams-10-year-plan-as-palace-seeks-assurances-on-details/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T03:33:00.000Z",
-      "summary": "Andy Burnham has promised to abolish the House of Lords and replace it with a senate of nations and regions, as part of a wide-ranging 10-year plan he claims will \"turn Britain round\".",
-      "categories": [
-        "International",
-        "Andy Burnham",
-        "House of Lords"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Bolt Ghana vows to deepen collaboration with NRSA",
       "link": "https://ghanaiantimes.com.gh/bolt-ghana-vows-to-deepen-collaboration-with-nrsa/",
       "source": "Ghanaian Times",
@@ -192,33 +219,6 @@ window.GDC_PAPERS = {
         "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Anthropic unveils hundreds of potential biological AI discoveries",
-      "link": "https://www.myjoyonline.com/anthropic-unveils-hundreds-of-potential-biological-ai-discoveries/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T03:25:00.000Z",
-      "summary": "Anthropic has published hundreds of potential biological discoveries generated with the help of its artificial intelligence model Claude, inviting scientists to investigate the findings…",
-      "categories": [
-        "Technology",
-        "Anthropic",
-        "Biological AI"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
-      "link": "https://www.myjoyonline.com/board-of-peace-and-cairo-sign-deal-to-train-new-gaza-police-force-in-egypt/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T03:13:00.000Z",
-      "summary": "Egypt will train a new civilian police force for Gaza, under a new agreement with Donald Trump's Board of Peace and a US-backed Palestinian administration.",
-      "categories": [
-        "Africa",
-        "Board of Peace",
-        "Cairo",
-        "Gaza"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Court to rule January 20 in Chairman Wontumi Tano Nimiri illegal mining case",

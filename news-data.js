@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-18T04:52:29.398Z",
+  "updated": "2026-12-18T05:02:31.188Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,27 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Mines Chamber Calls for Support to Make Domestic Gold Refining Cost-Effective",
+      "link": "https://thehighstreetjournal.com/chamber-calls-for-support-to-make-domestic-gold-refining-cost-effective/",
+      "source": "The High Street Journal",
+      "published": "2026-12-18T05:02:00.000Z",
+      "summary": "Ghana’s gold refining ambitions face cost pressures as the Chamber of Mines seeks government incentives to improve refinery competitiveness, secure LBMA certification and attract regional…"
+    },
+    {
+      "title": "Afriwave Marks 10 Years in Ghana’s Telecom Interconnection Market",
+      "link": "https://thehighstreetjournal.com/afriwave-marks-10-years-in-ghanas-telecom-interconnection-market/",
+      "source": "The High Street Journal",
+      "published": "2026-12-18T05:01:00.000Z",
+      "summary": "Afriwave Telecom is targeting further growth in Ghana’s telecommunications market after 10 years as a licensed interconnection clearinghouse operator, with plans to strengthen its…"
+    },
+    {
+      "title": "African Businesses to Tackle Financing, Trade and Processing Barriers at 2027 Business Roundtable",
+      "link": "https://thehighstreetjournal.com/african-businesses-to-tackle-financing-trade-and-processing-barriers-at-2027-business-roundtable/",
+      "source": "The High Street Journal",
+      "published": "2026-12-18T05:00:00.000Z",
+      "summary": "The 2027 Business Roundtable will examine barriers to African business growth, including access to finance, local processing and export competitiveness, while introducing new initiatives to…"
+    },
     {
       "title": "GNPC Explorco completes land access requirements ahead of Voltaian Basin drilling",
       "link": "https://www.myjoyonline.com/gnpc-explorco-completes-land-access-requirements-ahead-of-voltaian-basin-drilling/",
@@ -1049,27 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-14T10:21:01.000Z",
       "summary": "Vaseline has expanded its lotion range with two new products, Even Tone and Nourishing Argan Oil, as the brand seeks to offer consumers more options to meet their skincare needs. The…"
-    },
-    {
-      "title": "Ghana Stands to Gain as ECOWAS Pushes Deeper Regional Economic Integration",
-      "link": "https://thehighstreetjournal.com/ghana-stands-to-gain-as-ecowas-pushes-deeper-regional-economic-integration/",
-      "source": "The High Street Journal",
-      "published": "2026-12-14T09:24:52.000Z",
-      "summary": "Ghana could benefit from lower trade costs, improved market access, cheaper regional travel and stronger investment opportunities as ECOWAS advances economic integration, provided member…"
-    },
-    {
-      "title": "EU Affirms Commitment to Fuel Ghana’s Coffee Sector Through Sustainable Growth & Strategic Partnerships",
-      "link": "https://thehighstreetjournal.com/eu-affirms-commitment-to-fuel-ghanas-coffee-sector-through-sustainable-growth-strategic-partnerships/",
-      "source": "The High Street Journal",
-      "published": "2026-12-14T08:49:09.000Z",
-      "summary": "The European Union has reaffirmed its strategic commitment to developing Ghana's coffee sector. Through the Global Gateway strategy and ACP programme, the EU focuses on local value…"
-    },
-    {
-      "title": "TOR’s comeback earns double honours as Edmond Kombat wins CEO of the Year",
-      "link": "https://www.myjoyonline.com/tors-comeback-earns-double-honours-as-edmond-kombat-wins-ceo-of-the-year/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T07:51:48.000Z",
-      "summary": "The Tema Oil Refinery (TOR) has secured two major honours at the 13th Ghana Oil and Gas Awards, marking another milestone in the refinery’s recovery and efforts to reposition itself within…"
     }
   ]
 };
