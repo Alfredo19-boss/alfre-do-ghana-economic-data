@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T04:22:58.184Z",
+  "updated": "2026-12-18T04:32:58.768Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,40 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ghanaian family businesses struggle to survive beyond third generation — HTU Dean",
+      "link": "https://ghanaiantimes.com.gh/ghanaian-family-businesses-struggle-to-survive-beyond-third-generation-htu-dean/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-18T04:32:00.000Z",
+      "summary": "Only 1.9 per cent of family businesses in Ghana have survived into the third generation, with none reaching the fourth, the Dean of the Business School of Ho Technical University (HTU)…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "DR Congo retaliates over Belgian probe into Tshisekedi family",
+      "link": "https://ghanaiantimes.com.gh/dr-congo-retaliates-over-belgian-probe-into-tshisekedi-family/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-18T04:24:00.000Z",
+      "summary": "The Democratic Republic of the Congo (DRC) has accused journalists, lawyers and networks allegedly working with Rwanda of spreading false information about a Belgian investigation involving…",
+      "categories": [
+        "Africa"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Philippines vice-pres ousted over unexplained wealth",
+      "link": "https://ghanaiantimes.com.gh/philippines-vice-pres-ousted-over-unexplained-wealth/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-18T04:20:00.000Z",
+      "summary": "The Philippine Senate has voted to oust Vice-President Sara Duterte and ban her from holding public office as it found her guilty of amassing unexplained wealth. The decision of the Senate…",
+      "categories": [
+        "World"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
     {
       "title": "COMAC cautions against premature conclusions over Jema LPG tanker",
       "link": "https://ghanaiantimes.com.gh/comac-cautions-against-premature-conclusions-over-jema-lpg-tanker/",
@@ -143,40 +177,6 @@ window.GDC_PAPERS = {
         "Biological AI"
       ],
       "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "PSG retain Intercontinental Cup after Sundowns victory",
-      "link": "https://ghanaiantimes.com.gh/psg-retain-intercontinental-cup-after-sundowns-victory/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-18T03:23:00.000Z",
-      "summary": "PARIS Saint-Germain beat South Africans Mamelodi Sundowns 2-0 on Wednesday to claim their second successive FIFA Intercontinental Cup. Ferran Torres’s 10th goal of the season since arriving…",
-      "categories": [
-        "Foriegn"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Ronaldo nears 1,000 career goals after Al Nassr brace",
-      "link": "https://ghanaiantimes.com.gh/ronaldo-nears-1000-career-goals-after-al-nassr-brace/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-18T03:18:00.000Z",
-      "summary": "CRISTIANO Ronaldo scored twice in Al Nassr’s 4-2 victory over Al Fayha on Wednesday to edge closer to a landmark 1,000 career goals. Goals from Mohamed Simakan and Samú Costa had Al Nassr…",
-      "categories": [
-        "Foriegn"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Big Six portraits removal from new cedi notes not political — Governor",
-      "link": "https://ghanaiantimes.com.gh/big-six-portraits-removal-from-new-cedi-notes-not-political-governor/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-18T03:14:00.000Z",
-      "summary": "THE Governor of the Bank of Ghana (BoG), Dr Johnson Pandit Asiama, has dismissed suggestions that the removal of the portraits of the Big Six from the new Heritage Series banknotes was…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
     },
     {
       "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
