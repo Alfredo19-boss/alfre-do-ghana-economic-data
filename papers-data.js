@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T18:19:24.846Z",
+  "updated": "2026-12-18T19:09:22.577Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,51 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Promoting green mobility, penalising green choices: The paradox of Ghana’s vehicle import duty regime",
+      "link": "https://www.myjoyonline.com/promoting-green-mobility-penalising-green-choices-the-paradox-of-ghanas-vehicle-import-duty-regime/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T19:03:59.000Z",
+      "summary": "In 2025, I decided to import a 2023 Toyota Highlander Hybrid with a 2.5-litre engine from the United States of America. As a Professor of Sustainable Development who has spent many years…",
+      "categories": [
+        "Opinion",
+        "duty regime",
+        "green choices",
+        "Green mobility",
+        "vehicle import"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Mahama leads high-level retreat on Ghana’s 2027 AU chairmanship preparations",
+      "link": "https://www.myjoyonline.com/mahama-leads-high-level-retreat-on-ghanas-2027-au-chairmanship-preparations/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T18:59:28.000Z",
+      "summary": "President John Mahama has led a high-level retreat convened by the Ministry of Foreign Affairs to coordinate Ghana’s preparations towards assuming the Chairship of the African Union (AU) in…",
+      "categories": [
+        "National",
+        "2027 AU chairmanship",
+        "high-level retreat",
+        "Ministry of Foreign Affairs",
+        "President John Mahama"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Karaga NPP accuses NDC supporters of attacking Assembly staff, demands police probe",
+      "link": "https://www.myjoyonline.com/karaga-npp-accuses-ndc-supporters-of-attacking-assembly-staff-demands-police-probe/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T18:58:09.000Z",
+      "summary": "The New Patriotic Party (NPP) in the Karaga Constituency has accused individuals allegedly affiliated with the National Democratic Congress (NDC) of repeatedly attacking and intimidating…",
+      "categories": [
+        "Politics",
+        "Regional",
+        "Karaga NPP",
+        "NDC",
+        "NPP"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "GFZA approves Gomoa Special Economic Zone as Free Zones Developer",
       "link": "https://www.myjoyonline.com/gfza-approves-gomoa-special-economic-zone-as-free-zones-developer/",
@@ -84,48 +129,6 @@ window.GDC_PAPERS = {
         "Economy",
         "Opinion",
         "Banking industry"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Next NDC chairman must remain neutral in flagbearer contest – Oppong Fosu",
-      "link": "https://www.myjoyonline.com/next-ndc-chairman-must-remain-neutral-in-flagbearer-contest-oppong-fosu/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T17:51:26.000Z",
-      "summary": "National Chairman hopeful of the National Democratic Congress (NDC), Dr Akwasi Oppong Fosu, says the next party chairman must remain neutral and avoid using the position to advance the…",
-      "categories": [
-        "HP News 1",
-        "Politics",
-        "Chairman",
-        "NDC"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Suame MP proposes GH¢1 fuel levy to fund purchase of fire tenders",
-      "link": "https://www.myjoyonline.com/suame-mp-proposes-gh%c2%a21-fuel-levy-to-fund-purchase-of-fire-tenders/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T17:39:53.000Z",
-      "summary": "The Member of Parliament for Suame, John Darko, has proposed the introduction of a GH¢1 levy on fuel consumption to raise funds for the procurement of fire tenders for the Ghana National…",
-      "categories": [
-        "HP News 4",
-        "National",
-        "Fuel",
-        "Suame MP"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "AYWF and MANHAT sign agreement to expand Young Water Innovators Programme across Africa",
-      "link": "https://www.myjoyonline.com/aywf-and-manhat-sign-agreement-to-expand-young-water-innovators-programme-across-africa/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T17:36:35.000Z",
-      "summary": "The African Youth Water Forum (AYWF) and MANHAT have signed a Memorandum of Understanding to promote youth water innovation and capacity development across Africa.",
-      "categories": [
-        "National",
-        "African Youth Water Forum",
-        "MANHAT",
-        "Young Water Innovators Programme"
       ],
       "site": "https://www.myjoyonline.com/"
     },
