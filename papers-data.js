@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T20:19:21.101Z",
+  "updated": "2026-12-18T20:29:22.879Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "VRA and NEDCo staff march in Wa against proposed January 2027 PSP rollout",
+      "link": "https://www.myjoyonline.com/vra-and-nedco-staff-march-in-wa-against-proposed-january-2027-psp-rollout/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T20:25:32.000Z",
+      "summary": "Staff of the Volta River Authority (VRA) and Northern Electricity Distribution Company (NEDCo) in Wa marched through the main streets of the regional capital on Friday, December 18, 2026…",
+      "categories": [
+        "Regional",
+        "Northern Electricity Distribution Company",
+        "Private Sector Participation (PSP)",
+        "Volta River Authority"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "We have never seen this many cyber-attacks. This is why they’re happening",
       "link": "https://www.myjoyonline.com/we-have-never-seen-this-many-cyber-attacks-this-is-why-theyre-happening/",
@@ -139,21 +153,6 @@ window.GDC_PAPERS = {
         "News",
         "MoMo",
         "Monetary Policy"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Promoting green mobility, penalising green choices: The paradox of Ghana’s vehicle import duty regime",
-      "link": "https://www.myjoyonline.com/promoting-green-mobility-penalising-green-choices-the-paradox-of-ghanas-vehicle-import-duty-regime/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T19:03:59.000Z",
-      "summary": "In 2025, I decided to import a 2023 Toyota Highlander Hybrid with a 2.5-litre engine from the United States of America. As a Professor of Sustainable Development who has spent many years…",
-      "categories": [
-        "Opinion",
-        "duty regime",
-        "green choices",
-        "Green mobility",
-        "vehicle import"
       ],
       "site": "https://www.myjoyonline.com/"
     },
