@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T06:54:52.854Z",
+  "updated": "2026-12-18T07:04:53.110Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,29 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Accra traders lament slow Christmas sales despite drop in food prices",
+      "link": "https://ghanaiantimes.com.gh/accra-traders-lament-slow-christmas-sales-despite-drop-in-food-prices/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-18T07:01:00.000Z",
+      "summary": "Traders in major markets across the Accra metropolis are recording slow sales ahead of Christmas, despite significant reductions in the prices of several foodstuffs, compared with the same…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "NCCE educates Central Region youth on witness protection",
+      "link": "https://ghanaiantimes.com.gh/ncce-educates-central-region-youth-on-witness-protection/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-18T06:47:00.000Z",
+      "summary": "FEAR of intimidation, threats and victimisation should no longer prevent Ghanaians from reporting corruption, the National Commission for Civic Education (NCCE) and the Ghana…",
+      "categories": [
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
     {
       "title": "Big Twins Africa joins forces with Grammy-nominated King Ayisoba on new single, ‘Fo Yete Makasoma’",
       "link": "https://www.myjoyonline.com/big-twins-africa-joins-forces-with-grammy-nominated-king-ayisoba-on-new-single-fo-yete-makasoma/",
@@ -201,28 +224,6 @@ window.GDC_PAPERS = {
       "categories": [
         "Hot!",
         "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "All 2030 World Cup hosts to qualify automatically – FIFA",
-      "link": "https://ghanaiantimes.com.gh/all-2030-world-cup-hosts-to-qualify-automatically-fifa/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-18T05:25:00.000Z",
-      "summary": "FIFA has confirmed that all six hosts will qualify automatically for the 2030 World Cup, including the three South American nations that are staging only one match each. The 2030 edition…",
-      "categories": [
-        "Foriegn"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "South Africa criticises Nigeria, Kenya over silence at G20 exclusion",
-      "link": "https://ghanaiantimes.com.gh/south-africa-criticises-nigeria-kenya-over-silence-at-g20-exclusion/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-18T05:18:00.000Z",
-      "summary": "SOUTH Africa’s Foreign Minister, Ronald Lamola, has criticised Nigeria and Kenya for failing to speak out against his country’s exclusion from the G20 summit hosted by the United States…",
-      "categories": [
-        "World"
       ],
       "site": "https://ghanaiantimes.com.gh/"
     },
