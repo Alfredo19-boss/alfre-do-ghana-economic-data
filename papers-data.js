@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T00:22:59.427Z",
+  "updated": "2026-12-18T00:32:59.199Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,39 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Abigail Quartey joins Bishop Boxing Promotions syndicate",
+      "link": "https://ghanaiantimes.com.gh/abigail-quartey-joins-bishop-boxing-promotions-syndicate/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-18T00:29:00.000Z",
+      "summary": "Ghana’s first female world boxing champion, Abigail Quartey, has joined the stables of Bishop Boxing Promotions (BBP) after appending her signature to a promotional deal offered by the…",
+      "categories": [
+        "Sports"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Algeria withdraws from hosting 2028 AFCON tournaments",
+      "link": "https://ghanaiantimes.com.gh/algeria-withdraws-from-hosting-2028-afcon-tournaments/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-18T00:27:00.000Z",
+      "summary": "Algeria has officially ruled out hosting the 2028 Africa Cup of Nations (AFCON), leaving the Confederation of African Football (CAF) without a confirmed host after its recent calendar…",
+      "categories": [
+        "Foriegn"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "CAS dismisses Morocco’s 2025 AFCON final challenge",
+      "link": "https://ghanaiantimes.com.gh/cas-dismisses-moroccos-2025-afcon-final-challenge/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-18T00:26:00.000Z",
+      "summary": "Morocco’s attempt to overturn a ruling that Senegal were the rightful winners of the 2025 African Cup of Nations has been thrown out by a Court of Arbitration for Sport (CAS) appeals panel…",
+      "categories": [
+        "Foriegn"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
     {
       "title": "Liverpool, Palace reach League Cup semi-finals",
       "link": "https://ghanaiantimes.com.gh/liverpool-palace-reach-league-cup-semi-finals/",
@@ -182,42 +215,6 @@ window.GDC_PAPERS = {
       "source": "Ghanaian Times",
       "published": "2026-12-17T17:16:50.000Z",
       "summary": "Member of Parliament for Gomoa Central, Kwame Asare Obeng, popularly known as A-Plus, on Wednesday signed a GH¢1 billion financing agreement with Absa Bank to support businesses and…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Making Ghana A Regional Aviation Hub",
-      "link": "https://ghanaiantimes.com.gh/making-ghana-a-regional-aviation-hub/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-17T17:13:23.000Z",
-      "summary": "Ghana’s ambition to become a regional aviation hub is not new. It is, in fact, one of the few national ambitions that has endured across successive governments over the last two decades. As…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Parliament approves GH¢4.06 billion budget for Finance Ministry",
-      "link": "https://ghanaiantimes.com.gh/parliament-approves-gh%c2%a24-06-billion-budget-for-finance-ministry/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-17T17:05:49.000Z",
-      "summary": "Parliament has approved a sum of GH¢4,064,805,324 for the implementation of programmes and activities of eight agencies under the Ministry of Finance for the 2027 financial year. The Deputy…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Salaga South MP calls for urgent action against menstrual restrictions along Offin River",
-      "link": "https://ghanaiantimes.com.gh/salaga-south-mp-calls-for-urgent-action-against-menstrual-restrictions-along-offin-river/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-17T17:00:12.000Z",
-      "summary": "Member of Parliament for Salaga South, Hon. Hajia Zuwera Mohammed Ibrahimah, has called on government to take urgent steps to end customary restrictions preventing women and girls from…",
       "categories": [
         "Hot!",
         "News"
