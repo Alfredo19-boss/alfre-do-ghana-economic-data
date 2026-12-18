@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T05:52:59.233Z",
+  "updated": "2026-12-18T06:14:51.432Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,12 +21,54 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Vibrant Village Foundation hands over four-bedroom teachers’ quarters in Sina to tackle absenteeism and retention",
+      "link": "https://www.myjoyonline.com/vibrant-village-foundation-hands-over-four-bedroom-teachers-quarters-in-sina-to-tackle-absenteeism-and-retention/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T06:09:48.000Z",
+      "summary": "The Vibrant Village Foundation (VVF) has commissioned and handed over a four-bedroom teachers’ accommodation facility to the Sina community and its public school in the Lambussie District…",
+      "categories": [
+        "News",
+        "Education",
+        "School",
+        "Teacher",
+        "Vibrant Village Foundation"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "NDC threatens sanctions over vote trading ahead of national executive elections",
+      "link": "https://www.myjoyonline.com/ndc-threatens-sanctions-over-vote-trading-ahead-of-national-executive-elections/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T05:50:00.000Z",
+      "summary": "The National Democratic Congress (NDC) has warned delegates and aspirants against engaging in vote trading ahead of its national executive elections, cautioning that anyone found culpable…",
+      "categories": [
+        "National",
+        "Fiifi Kwetey",
+        "NDC",
+        "Sanctions"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Deadly truck crash claims 20 lives• 13 others injured on Asitey Mountain",
+      "link": "https://ghanaiantimes.com.gh/deadly-truck-crash-claims-20-lives-13-others-injured-on-asitey-mountain/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-18T05:50:00.000Z",
+      "summary": "TWENTY people have been confirmed dead and 15 others injured after a truck transporting passengers and livestock plunged into a valley of the Asitey Mountain at Oterkpolu on the…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
       "title": "Asitey curve crash: Driver knew truck had brake problems before fatal journey – GNFS",
       "link": "https://www.myjoyonline.com/asitey-curve-crash-driver-knew-truck-had-brake-problems-before-fatal-journey-gnfs/",
       "source": "MyJoyOnline",
       "published": "2026-12-18T05:46:00.000Z",
       "summary": "The driver of the KIA Rhino truck involved in Wednesday’s fatal accident at Asitey Curve in the Eastern Region reportedly knew the vehicle had faulty brakes before setting off, the Ghana…",
       "categories": [
+        "HP News 1",
         "National",
         "Accident",
         "Asitey Curve crash",
@@ -56,6 +98,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-18T05:36:52.000Z",
       "summary": "Veteran Nollywood actress Ngozi Nwosu has said male directors and filmmakers are not always the initiators of sex-for-role transactions.",
       "categories": [
+        "HP Entertainment 1",
         "Movies",
         "Ngozi Nwosu",
         "Nollywood",
@@ -96,6 +139,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-18T05:25:00.000Z",
       "summary": "Vice President Professor Jane Naana Opoku-Agyemang has urged police officers to respect human rights and uphold the rule of law. She said officers must demonstrate professionalism, fairness…",
       "categories": [
+        "HP News 3",
         "National",
         "Human rights",
         "Opoku-Agyemang",
@@ -135,31 +179,6 @@ window.GDC_PAPERS = {
         "National",
         "Mahama",
         "Pwalugu Multipurpose dam"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Cross the line, face the law – Serwaa Amihere",
-      "link": "https://www.myjoyonline.com/cross-the-line-face-the-law-serwaa-amihere/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T05:13:32.000Z",
-      "summary": "Media personality and lawyer Serwaa Amihere has indicated that she will take legal action against individuals who make false or damaging claims about her and her brand on social media when…",
-      "categories": [
-        "Radio & TV",
-        "Serwaa Amihere"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "AMA arrests taskforce member over unauthorised distribution of envelopes to shop owners",
-      "link": "https://www.myjoyonline.com/ama-arrests-taskforce-member-over-unauthorised-distribution-of-envelopes-to-shop-owners/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T05:10:00.000Z",
-      "summary": "The Accra Metropolitan Assembly (AMA) has arrested a member of its taskforce, Odametey Quarcoopome, over allegations that he distributed Christmas fundraising envelopes to shop owners and…",
-      "categories": [
-        "National",
-        "AMA",
-        "Arrests"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -207,17 +226,6 @@ window.GDC_PAPERS = {
       "categories": [
         "Hot!",
         "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "DR Congo retaliates over Belgian probe into Tshisekedi family",
-      "link": "https://ghanaiantimes.com.gh/dr-congo-retaliates-over-belgian-probe-into-tshisekedi-family/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-18T04:24:00.000Z",
-      "summary": "The Democratic Republic of the Congo (DRC) has accused journalists, lawyers and networks allegedly working with Rwanda of spreading false information about a Belgian investigation involving…",
-      "categories": [
-        "Africa"
       ],
       "site": "https://ghanaiantimes.com.gh/"
     },
