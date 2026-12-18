@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T18:09:22.695Z",
+  "updated": "2026-12-18T18:19:24.846Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,33 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "GFZA approves Gomoa Special Economic Zone as Free Zones Developer",
+      "link": "https://www.myjoyonline.com/gfza-approves-gomoa-special-economic-zone-as-free-zones-developer/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T18:11:28.000Z",
+      "summary": "The Ghana Free Zones Authority (GFZA) has approved the application of Gomoa Special Economic Zone Limited to operate as a Free Zones Developer, paving the way for the development of the…",
+      "categories": [
+        "Economy",
+        "GFZA",
+        "Gomoa special economic zone"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Leadership not always the loudest voice in the room – NDC chairmanship aspirant Opong-Fosu",
+      "link": "https://www.myjoyonline.com/leadership-is-not-always-the-loudest-voice-in-the-room-ndc-chairmanship-aspirant-opong-fosu/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T18:09:57.000Z",
+      "summary": "National Democratic Congress (NDC) chairmanship aspirant Akwesi Opong-Fosu has called for calmness, consultation and consensus-building in party leadership, arguing that effective…",
+      "categories": [
+        "National",
+        "Top Story",
+        "Akwesi Opong-Fosu",
+        "National Democratic Congress (NDC)"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "The Sam Jonah I know",
       "link": "https://www.myjoyonline.com/the-sam-jonah-i-know-2/",
@@ -81,6 +108,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-18T17:39:53.000Z",
       "summary": "The Member of Parliament for Suame, John Darko, has proposed the introduction of a GH¢1 levy on fuel consumption to raise funds for the procurement of fire tenders for the Ghana National…",
       "categories": [
+        "HP News 4",
         "National",
         "Fuel",
         "Suame MP"
@@ -98,35 +126,6 @@ window.GDC_PAPERS = {
         "African Youth Water Forum",
         "MANHAT",
         "Young Water Innovators Programme"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "betPawa extends support for women’s football with equipment donation to Dreamz Ladies and Jonina Ladies",
-      "link": "https://www.myjoyonline.com/betpawa-extends-support-for-womens-football-with-equipment-donation-to-dreamz-ladies-and-jonina-ladies/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T17:32:14.000Z",
-      "summary": "BetPawa has renewed its support for women’s football in Ghana with another equipment donation, this time extending assistance to Dreamz Ladies and Jonina Ladies to strengthen their…",
-      "categories": [
-        "Football",
-        "BetPawa",
-        "Dreamz Ladies"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Techiman NEDCo, VRA workers petition Bono East RCC to halt proposed power distribution privatisation",
-      "link": "https://www.myjoyonline.com/techiman-nedco-vra-workers-petition-bono-east-rcc-to-halt-proposed-power-distribution-privatisation/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T17:18:42.000Z",
-      "summary": "The staff of the Northern Electricity Distribution Company (NEDCo) and the Volta River Authority (VRA) in Techiman have presented a formal petition to the Bono East Regional Coordinating…",
-      "categories": [
-        "HP News 2",
-        "Regional",
-        "NEDCO",
-        "power distribution privatisation",
-        "Techiman",
-        "VRA"
       ],
       "site": "https://www.myjoyonline.com/"
     },

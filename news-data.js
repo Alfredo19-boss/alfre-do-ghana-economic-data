@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-18T18:08:53.137Z",
+  "updated": "2026-12-18T18:18:51.901Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "GFZA approves Gomoa Special Economic Zone as Free Zones Developer",
+      "link": "https://www.myjoyonline.com/gfza-approves-gomoa-special-economic-zone-as-free-zones-developer/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T18:11:28.000Z",
+      "summary": "The Ghana Free Zones Authority (GFZA) has approved the application of Gomoa Special Economic Zone Limited to operate as a Free Zones Developer, paving the way for the development of the…"
+    },
     {
       "title": "MMFL Targets SME Financial Services Expansion As Fintech Looks Beyond Payments",
       "link": "https://thehighstreetjournal.com/mmfl-targets-sme-financial-services-expansion-as-fintech-looks-beyond-payments/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-14T21:04:00.000Z",
       "summary": "An outage affecting Meta platforms that saw Instagram, Facebook and WhatsApp go down in the early hours of Monday morning has been resolved."
-    },
-    {
-      "title": "Lower trade barriers, cheaper flights headline ECOWAS economic integration drive",
-      "link": "https://thehighstreetjournal.com/lower-trade-barriers-cheaper-flights-headline-ecowas-economic-integration-drive/",
-      "source": "The High Street Journal",
-      "published": "2026-12-14T19:45:24.000Z",
-      "summary": "ECOWAS reforms could reduce trading costs, improve regional connectivity and expand Ghanaian businesses' market access, with implementation critical to unlocking investment, industrial…"
     }
   ]
 };
