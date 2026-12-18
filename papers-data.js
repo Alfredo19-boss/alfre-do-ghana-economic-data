@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T04:12:58.951Z",
+  "updated": "2026-12-18T04:22:58.184Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,55 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "COMAC cautions against premature conclusions over Jema LPG tanker",
+      "link": "https://ghanaiantimes.com.gh/comac-cautions-against-premature-conclusions-over-jema-lpg-tanker/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-18T04:13:00.000Z",
+      "summary": "THE Chamber of Oil Marketing Companies (COMAC) has cautioned the media and the public against drawing premature conclusions over the LPG tanker explosion at Jema in the Kintampo South…",
+      "categories": [
+        "Business"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "NDC tightens voting rules ahead of tomorrow’s congress • 9,000 delegates to vote at 36 centres",
+      "link": "https://ghanaiantimes.com.gh/ndc-tightens-voting-rules-ahead-of-tomorrows-congress-9000-delegates-to-vote-at-36-centres/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-18T04:08:00.000Z",
+      "summary": "THE National Democratic Congress (NDC) is set to hold its national executive elections tomorrow, Saturday, December 19, with more than 9,000 delegates expected to vote at 36 polling centres…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Rwanda says it will be ready to receive first group of EU deportees by mid-2027",
+      "link": "https://www.myjoyonline.com/rwanda-says-it-will-be-ready-to-receive-first-group-of-eu-deportees-by-mid-2027/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T03:55:00.000Z",
+      "summary": "Rwanda expects to be ready to receive a first group of rejected asylum seekers deported from five ​European Union countries by mid-2027, its interior minister said ‌on Thursday, after the…",
+      "categories": [
+        "Africa",
+        "EU Deportees",
+        "Rwanda"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Oil slips but Middle East tanker attacks reboot risk premium",
+      "link": "https://www.myjoyonline.com/oil-slips-but-middle-east-tanker-attacks-reboot-risk-premium/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T03:49:00.000Z",
+      "summary": "Oil prices fell in early trade on Friday, but the main benchmarks were on track to rise 5% for the week as escalating attacks by ​Iran on tankers in the Middle East revived concerns about…",
+      "categories": [
+        "International",
+        "Middle East",
+        "Oil"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Shipping costs to stay elevated until Mideast conflict ends, Goldman Sachs says",
       "link": "https://www.myjoyonline.com/shipping-costs-to-stay-elevated-until-mideast-conflict-ends-goldman-sachs-says/",
@@ -47,6 +96,18 @@ window.GDC_PAPERS = {
         "House of Lords"
       ],
       "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Bolt Ghana vows to deepen collaboration with NRSA",
+      "link": "https://ghanaiantimes.com.gh/bolt-ghana-vows-to-deepen-collaboration-with-nrsa/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-18T03:33:00.000Z",
+      "summary": "THE Operations Manager of Bolt Ghana, Mr Kofi Boateng, has said that the ride-hailing platform intends to deepen its collaboration with the National Road Safety Authority (NRSA) to organise…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
     },
     {
       "title": "Kotoko, goalkeeper’s coach charged over Dreams FC match",
@@ -159,68 +220,6 @@ window.GDC_PAPERS = {
         "Conference League"
       ],
       "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Jema explosion: Some victims were taking photos, videos before blast — Police",
-      "link": "https://ghanaiantimes.com.gh/jema-explosion-some-victims-were-taking-photos-videos-before-blast-police/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-18T03:03:00.000Z",
-      "summary": "PRELIMINARY police investigations into the Jema gas tanker explosion have revealed that several of the victims at the scene were taking pictures and videos with their mobile phones when the…",
-      "categories": [
-        "Crime"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "COMAC accuses NPA of weak enforcement of petroleum price floors",
-      "link": "https://www.myjoyonline.com/comac-accuses-npa-of-weak-enforcement-of-petroleum-price-floors/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T02:54:53.000Z",
-      "summary": "The Chamber of Oil Marketing Companies (COMAC) has renewed pressure on the National Petroleum Authority (NPA) to strengthen enforcement of the minimum petroleum pricing regime, insisting…",
-      "categories": [
-        "National",
-        "News",
-        "COMAC",
-        "Fuel",
-        "NPA",
-        "Petroleum"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Will Sheikh Mansour be forced to sell Man City?",
-      "link": "https://www.myjoyonline.com/will-sheikh-mansour-be-forced-to-sell-man-city/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T02:54:00.000Z",
-      "summary": "In the independent commission's 958-page report on Manchester City's financial wrong-doing, the so-called 'circle of trust' had one name conspicuous by its absence - that of owner Sheikh…",
-      "categories": [
-        "Football",
-        "Man City",
-        "Sheikh Mansour"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "The Church of Jesus Christ of Latter-day Saints, Ga Mantse Foundation provide sanitation facilities to 7 schools in Accra",
-      "link": "https://ghanaiantimes.com.gh/the-church-of-jesus-christ-of-latter-day-saints-ga-mantse-foundation-provide-sanitation-facilities-to-7-schools-in-accra/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-18T02:43:00.000Z",
-      "summary": "The Church of Jesus Christ of Latter-day Saints, in partnership with the Ga Mantse Foundation, has provided newly constructed toilet facilities to seven schools across the Ga State as part…",
-      "categories": [
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Unbalanced air: Why Kumasi remains Ghana’s air quality blind spot",
-      "link": "https://ghanaiantimes.com.gh/unbalanced-air-why-kumasi-remains-ghanas-air-quality-blind-spot/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-18T02:27:00.000Z",
-      "summary": "DIESEL Dawn at Asafo at five in the morning, Kumasi awakens with the guttural roar of diesel engines. Haulage trucks, articulated lorries and commuter minibuses idle in tight rows, their…",
-      "categories": [
-        "Features"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
     },
     {
       "title": "Court to rule January 20 in Chairman Wontumi Tano Nimiri illegal mining case",
