@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-18T09:04:22.412Z",
+  "updated": "2026-12-18T09:14:21.704Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Shipping lines kick against GHS720 Container Charge Cap, says matter is still before court",
+      "link": "https://www.myjoyonline.com/shipping-lines-kick-against-ghs720-container-charge-cap-says-matter-is-still-before-court/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T09:14:09.000Z",
+      "summary": "The Shipowners and Agents’ Association of Ghana (SOAAG) has responded to the Ghana Shippers’ Authority (GSA), insisting that the GHS 720 per TEU cap on the Container Administrative Charge…"
+    },
     {
       "title": "Ghana targets medical tourism growth through new digital platform",
       "link": "https://www.ghanabusinessnews.com/2026/12/18/ghana-targets-medical-tourism-growth-through-new-digital-platform/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-14T12:52:00.000Z",
       "summary": "Oyster Agribusiness has unveiled a borehole at Dabaah in the Bono East Region as part of its 2026 Corporate Social Responsibility (CSR) initiative aimed at improving livelihoods and…"
-    },
-    {
-      "title": "Prudential Bank appoints Olalekan Balogun as Managing Director/CEO",
-      "link": "https://www.myjoyonline.com/prudential-bank-appoints-olalekan-balogun-as-managing-director-ceo/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T12:44:26.000Z",
-      "summary": "Prudential Bank LTD (PBL) has announced the appointment of Olalekan Balogun as its new Managing Director and Chief Executive Officer (MD/CEO), following formal approval by the Bank of Ghana."
     }
   ]
 };

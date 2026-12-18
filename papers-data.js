@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T09:04:52.499Z",
+  "updated": "2026-12-18T09:14:52.063Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "GRAWU commends Dr Hawawu Salifu over workplace reforms, anti-corruption drive",
+      "link": "https://www.myjoyonline.com/grawu-commends-dr-hawawu-salifu-over-workplace-reforms-anti-corruption-drive/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T09:01:23.000Z",
+      "summary": "The Ghana Revenue Authority Workers’ Union (GRAWU) has commended the Commissioner in charge of the Large Taxpayer Office (LTO), Dr Hawawu Salifu, for restoring institutional discipline…",
+      "categories": [
+        "National",
+        "Dr Hawawu Salifu",
+        "GRAWU"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "JP Trustees Limited’s Joshua Larbi named Young Professional of the Year at 2026 Ghana Oil & Gas Awards",
       "link": "https://www.myjoyonline.com/jp-trustees-limiteds-joshua-larbi-named-young-professional-of-the-year-at-2026-ghana-oil-gas-awards/",
@@ -140,19 +153,6 @@ window.GDC_PAPERS = {
         "Top Story",
         "Health",
         "Korle Bu"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "GTA launches training programme to secure 6,000 cruise ship jobs for Ghanaians by 2029",
-      "link": "https://www.myjoyonline.com/gta-launches-training-programme-to-secure-6000-cruise-ship-jobs-for-ghanaians-by-2029/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T06:36:43.000Z",
-      "summary": "The Ghana Tourism Authority (GTA) has launched a vocational training initiative aimed at preparing Ghanaians for more than 6,000 employment opportunities in the international cruise…",
-      "categories": [
-        "National",
-        "Ghanaians",
-        "GTA"
       ],
       "site": "https://www.myjoyonline.com/"
     },
