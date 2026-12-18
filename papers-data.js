@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T19:19:23.408Z",
+  "updated": "2026-12-18T19:29:21.655Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,34 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Showdown II: Eddie Hearn arrives in Accra for MatchRoom’s second promotion in Ghana",
+      "link": "https://www.myjoyonline.com/showdown-ii-eddie-hearn-arrives-in-accra-for-matchrooms-second-promotion-in-ghana/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T19:22:12.000Z",
+      "summary": "British boxing promoter Eddie Hearn has arrived in Ghana ahead of Sunday’s The Showdown II event at Forecourt of the State House in Accra. The event is o-promoted by Eddie Hearn’s Matchroom…",
+      "categories": [
+        "Boxing",
+        "Comp. Sports",
+        "HP Sports 1",
+        "Eddie Hearn",
+        "Ghana",
+        "Legacy Rise Sports Promotions",
+        "MatchRoom Boxing Promotions"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Codetrain Africa equips graduates with AI skills for local and global job markets",
+      "link": "https://ghanaiantimes.com.gh/codetrain-africa-equips-graduates-with-ai-skills-for-local-and-global-job-markets/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-18T19:21:59.000Z",
+      "summary": "Codetrain Africa, a Ghanaian technology education company, has reaffirmed its commitment to developing African technology professionals capable of building and implementing artificial…",
+      "categories": [
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
     {
       "title": "Deputy Foreign Affairs Minister, ICRC, discuss humanitarian cooperation and regional security",
       "link": "https://www.myjoyonline.com/deputy-foreign-affairs-minister-icrc-discuss-humanitarian-cooperation-and-regional-security/",
@@ -116,20 +144,6 @@ window.GDC_PAPERS = {
         "Top Story",
         "Akwesi Opong-Fosu",
         "National Democratic Congress (NDC)"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "The Sam Jonah I know",
-      "link": "https://www.myjoyonline.com/the-sam-jonah-i-know-2/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T18:04:47.000Z",
-      "summary": "The first time I came into propinquity with Mr Sam Esson Jonah, KBE, OSG, D.Sc. (honoris causa) was in or about the 2003/2004 academic year. On that day, Mr Fui Tsikata, the Natural…",
-      "categories": [
-        "HP Opinion 3",
-        "National",
-        "Robert Nii Arday Clegg",
-        "Sir Sam Jonah"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -303,17 +317,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Lattice Energy enters downstream petroleum market",
-      "link": "https://ghanaiantimes.com.gh/lattice-energy-enters-downstream-petroleum-market/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-18T07:16:00.000Z",
-      "summary": "A NEW petroleum company, Lattice Energy, has entered Ghana’s downstream petroleum market, promising to intensify competition in the sector and potentially drive down fuel prices for…",
-      "categories": [
-        "Business"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
     }
   ]
 };
