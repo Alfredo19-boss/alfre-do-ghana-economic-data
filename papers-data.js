@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T00:32:59.199Z",
+  "updated": "2026-12-18T00:42:57.916Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "GhLA targets 3m members, 10m annual library visitors",
+      "link": "https://ghanaiantimes.com.gh/ghla-targets-3m-members-10m-annual-library-visitors/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-18T00:36:00.000Z",
+      "summary": "THE Ghana Library Authority (GhLA) is targeting three million registered members and 10 million annual library visitors under a 10-year strategic plan aimed at transforming public libraries…",
+      "categories": [
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
     {
       "title": "Abigail Quartey joins Bishop Boxing Promotions syndicate",
       "link": "https://ghanaiantimes.com.gh/abigail-quartey-joins-bishop-boxing-promotions-syndicate/",
@@ -205,18 +216,6 @@ window.GDC_PAPERS = {
       "published": "2026-12-17T17:19:22.000Z",
       "summary": "Ghanaian technology company Codetrain Africa has developed SpeakGa, an artificial intelligence (AI) research and innovation initiative aimed at promoting the learning and preservation of…",
       "categories": [
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "A-Plus signs GH¢1 billion deal with Absa Bank for Gomoa Special Economic Zone",
-      "link": "https://ghanaiantimes.com.gh/a-plus-signs-gh%c2%a21-billion-deal-with-absa-bank-for-gomoa-special-economic-zone/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-17T17:16:50.000Z",
-      "summary": "Member of Parliament for Gomoa Central, Kwame Asare Obeng, popularly known as A-Plus, on Wednesday signed a GH¢1 billion financing agreement with Absa Bank to support businesses and…",
-      "categories": [
-        "Hot!",
         "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
