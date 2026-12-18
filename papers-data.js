@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T15:49:22.829Z",
+  "updated": "2026-12-18T15:59:22.746Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,32 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Men are so busy providing they forget to live – Ike Assan",
+      "link": "https://www.myjoyonline.com/men-are-so-busy-providing-they-forget-to-live-ike-assan/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T15:54:42.000Z",
+      "summary": "Media personality Ike Assan says men have become so consumed by providing for others that they often neglect their own happiness and personal fulfilment. Speaking on Brotherhood, hosted by…",
+      "categories": [
+        "Relationships"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Marriage does not make an irresponsible man responsible – Noeili E.A. Yehoussi",
+      "link": "https://www.myjoyonline.com/marriage-does-not-make-an-irresponsible-man-responsible-noeili-e-a-yehoussi/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T15:48:26.000Z",
+      "summary": "Entrepreneur Noeli E.A. Yehoussi has challenged the perception that marriage automatically makes a man responsible, arguing that marital status does not necessarily correct behavioural or…",
+      "categories": [
+        "Relationships",
+        "Husbands",
+        "Marriage",
+        "Men",
+        "responsible"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Adolf Tetteh Adjei elected Ghana Hockey Association president",
       "link": "https://www.myjoyonline.com/adolf-tetteh-adjei-elected-ghana-hockey-association-president/",
@@ -98,20 +124,6 @@ window.GDC_PAPERS = {
         "alcohol consumption",
         "beverage and consumers",
         "Drumkards association"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Barekese Water Treatment Plant to shut down for 12-hour maintenance on December 21",
-      "link": "https://www.myjoyonline.com/barekese-water-treatment-plant-to-shut-down-for-12-hour-maintenance-on-december-21/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T15:04:50.000Z",
-      "summary": "Ghana Water Limited (GWL) will temporarily shut down the Barekese Water Treatment Plant on Monday, December 21, 2026, to undertake scheduled maintenance works. The shutdown, scheduled from…",
-      "categories": [
-        "Regional",
-        "Top Story",
-        "Barekese Water Treatment Plant",
-        "Deceober 21"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -206,21 +218,6 @@ window.GDC_PAPERS = {
         "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Police hunt four suspects over attack on man at Assin Awisam",
-      "link": "https://www.myjoyonline.com/police-hunt-four-suspects-over-attack-on-man-at-assin-awisam/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T14:42:48.000Z",
-      "summary": "The Ghana Police Service in the Central North Command has launched a search for four suspects who allegedly attacked and seriously injured a man in his 30s at Assin Awisam in the Assin Fosu…",
-      "categories": [
-        "Crime",
-        "Regional",
-        "Assin Awisam",
-        "Ghana Police Service",
-        "Robbery attack"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Four arrested over alleged plot to rob Wassa Akropong mining site",
