@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-18T11:54:21.136Z",
+  "updated": "2026-12-18T13:38:54.374Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "NGGL offers employment opportunities to 11,000 people-Samuel Osei",
+      "link": "https://gna.org.gh/2026/12/nggl-offers-employment-opportunities-to-11000-people-samuel-osei/",
+      "source": "Ghana News Agency",
+      "published": "2026-12-18T12:09:04.000Z",
+      "summary": "Stay up-to-date on the latest news from Ghana and the world. Visit the Ghana News Agency (GNA) website now. GNA provides comprehensive coverage of Ghanaian politics, economy, business and…"
+    },
     {
       "title": "AfDB Approves $400 Mn Loan to Bring Power to 7.5 Million Nigerians",
       "link": "https://thehighstreetjournal.com/afdb-approves-400-mn-loan-to-bring-power-to-7-5-million-nigerians/",
@@ -279,6 +286,13 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-17T12:00:00.000Z",
       "summary": "Social media-savvy artisans secure lucrative contracts using raw job-site videos, while certified engineers and architects struggle under legacy professional codes banning self-promotion…"
+    },
+    {
+      "title": "Advans Ghana ranked among top 50 companies in 2026 Club 100",
+      "link": "https://www.myjoyonline.com/advans-ghana-ranked-among-top-50-companies-in-2026-club-100/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T11:46:00.000Z",
+      "summary": "Advans Ghana made a remarkable leap in the 22nd Ghana Club 100 rankings, moving from 93rd position in 2024 to 48th in 2026. The 45-place improvement secures the institution a place among…"
     },
     {
       "title": "Lack of trusted investment guidance inspired Ghana Property & Lifestyle Expo – Co-founders",
@@ -1056,20 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-14T16:16:00.000Z",
       "summary": "Ghana's detection of 645 vessel deficiencies highlights the economic importance of maritime enforcement in protecting trade, reducing shipping risks, safeguarding port investments and…"
-    },
-    {
-      "title": "TCDA announces 90-day delay on raw cashew nut exports for 2026/2027 season",
-      "link": "https://www.myjoyonline.com/tcda-announces-90-day-delay-on-raw-cashew-nut-exports-for-2026-2027-season/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T15:44:46.000Z",
-      "summary": "The Tree Crops Development Authority (TCDA) has announced a 90-day delay on the export of raw cashew nuts (RCN) for the 2026/2027 crop season as part of measures to prioritise local…"
-    },
-    {
-      "title": "POLICY | PENSIONS | DEMOGRAPHY, The Missing Five Years",
-      "link": "https://thehighstreetjournal.com/policy-pensions-demography/",
-      "source": "The High Street Journal",
-      "published": "2026-12-14T15:31:25.000Z",
-      "summary": "Ghana retires its public servants at 60. The world’s yardstick for old age begins at 65. Closing that gap, argues a statistician, calls for a phased, flexible and protective reform."
     }
   ]
 };

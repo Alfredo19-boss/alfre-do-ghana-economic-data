@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T11:54:51.872Z",
+  "updated": "2026-12-18T13:39:23.564Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,127 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "British heavyweight boxer Daniel Dubois in Ghana for Christmas holidays",
+      "link": "https://www.myjoyonline.com/british-heavyweight-boxer-daniel-dubois-in-ghana-for-christmas-holidays/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T13:36:14.000Z",
+      "summary": "Two-time heavyweight champion Daniel Dubois has landed in Ghana ahead of this weekend’s The Showdown II event. Dubois was met at the airport with traditional drumming and dancing, before…",
+      "categories": [
+        "Boxing",
+        "Comp. Sports",
+        "HP Sports 2",
+        "Sports"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "QNET vows crackdown on errant distributors, says dozens of cases are before courts",
+      "link": "https://www.myjoyonline.com/qnet-vows-crackdown-on-errant-distributors-says-dozens-of-cases-are-before-courts/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T13:34:25.000Z",
+      "summary": "QNET’s Head of Global Compliance, Naana Quartey, says the company is stepping up efforts to clamp down on independent distributors who engage in fraudulent activities and misuse its brand…",
+      "categories": [
+        "National",
+        "Crackdown",
+        "QNET"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "GMTF, WHO strengthen partnership to expand specialised healthcare in Ghana",
+      "link": "https://www.myjoyonline.com/gmtf-who-strengthen-partnership-to-expand-specialised-healthcare-in-ghana/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T13:31:02.000Z",
+      "summary": "The Ghana Medical Trust Fund (GMTF) is pursuing deeper collaboration with the World Health Organization (WHO) to accelerate the delivery of specialised healthcare, expand access to…",
+      "categories": [
+        "National",
+        "Adjoa Obuobia Darko-Opoku",
+        "GMTF",
+        "WHO"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "GMTF calls for stronger media education to improve access to specialised healthcare support",
+      "link": "https://www.myjoyonline.com/gmtf-calls-for-stronger-media-education-to-improve-access-to-specialised-healthcare-support/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T13:30:54.000Z",
+      "summary": "The Ghana Medical Trust Fund (GMTF) has called on media organisations to step up public education on its operations to help more Ghanaians access financial support for specialised medical…",
+      "categories": [
+        "Health",
+        "National",
+        "GMTF",
+        "Healthcare"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Israel, Ghana can manage differences through dialogue – Ambassador Roey Gilad",
+      "link": "https://www.myjoyonline.com/israel-ghana-can-manage-differences-through-dialogue-ambassador-roey-gilad/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T13:30:49.000Z",
+      "summary": "Israel's ambassador to Ghana, Liberia and Sierra Leone, Roey Gilad, has called for friendly engagement between Israel and Ghana, acknowledging differences over Gaza and the two-state…",
+      "categories": [
+        "National",
+        "Ambassador Roey Gilad",
+        "Ghana",
+        "Israel"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Why Achimota School is honouring the Okyenhene at its 100th anniversary",
+      "link": "https://www.graphic.com.gh/news/education/why-achimota-school-is-honouring-the-okyenhene-at-its-100th-anniversary.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-18T13:25:37.000Z",
+      "summary": "",
+      "categories": [
+        "Education"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "National House of Chiefs worried over deteriorating water bodies, calls for strengthened fight against galamsey",
+      "link": "https://www.myjoyonline.com/national-house-of-chiefs-worried-over-deteriorating-water-bodies-calls-for-strengthened-fight-against-galamsey/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T13:05:49.000Z",
+      "summary": "The President of the National House of Chiefs, Ogyeahoho Yaw Gyebi II, has called on the government to strengthen the fight against illegal mining to save water bodies under threat.",
+      "categories": [
+        "National",
+        "Galamsey",
+        "Water bodies"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Over 50 new Metro Mass buses to be deployed to ease pressure on Aayalolo services",
+      "link": "https://www.myjoyonline.com/over-50-new-metro-mass-buses-to-be-deployed-to-ease-pressure-on-aayalolo-services/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T12:59:13.000Z",
+      "summary": "The Minister for Transport, Joseph Bukari Nikpe, has announced plans to deploy more than 50 newly acquired Metro Mass Transit buses to augment Aayalolo's fleet and improve passenger…",
+      "categories": [
+        "National",
+        "Aayalolo",
+        "Metro Mass buses",
+        "Transport Minister"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Psychology expert calls for intentional family time amid rising living costs",
+      "link": "https://www.myjoyonline.com/psychology-expert-calls-for-intentional-family-time-amid-rising-living-costs/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T12:59:03.000Z",
+      "summary": "A Professor of Industrial and Organisational Psychology at the University of Ghana, Collins Badu Agyemang, has urged Ghanaian families to deliberately make time for bonding, despite rising…",
+      "categories": [
+        "Lifestyle",
+        "National",
+        "family time",
+        "Ghanaian families"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Ghana's Foreign Minister Ablakwa to visit Japan December 20–23",
       "link": "https://www.graphic.com.gh/news/general-news/ghanas-foreign-minister-ablakwa-to-visit-japan-december-20-23.html",
       "source": "Daily Graphic",
@@ -32,60 +153,15 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "CSOs scrutinise NPA’s post-audit implementation of recommendations",
-      "link": "https://www.myjoyonline.com/csos-scrutinise-npas-post-audit-implementation-of-recommendations/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T11:10:06.000Z",
-      "summary": "The Ghana Anti-Corruption Coalition (GACC), the Africa Centre for Energy Policy (ACEP) and Transparency International Ghana (TI Ghana) have called for sustained public scrutiny of the…",
+      "title": "Two security guards among four arrested over planned gold heist At Wassa Akropong",
+      "link": "https://www.graphic.com.gh/news/general-news/four-arrested-over-planned-robbery-at-wassa-akropong-mining-site.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-18T10:59:36.000Z",
+      "summary": "",
       "categories": [
-        "News",
-        "CSOs",
-        "NPA’s",
-        "post-audit"
+        "General News"
       ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "GIBA backs inclusive DTT pricing process but cautions over financial burden on broadcasters",
-      "link": "https://www.myjoyonline.com/giba-backs-inclusive-dtt-pricing-process-but-cautions-over-financial-burden-on-broadcasters/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T11:04:43.000Z",
-      "summary": "The Ghana Independent Broadcasters Association (GIBA) has commended the government for adopting what it describes as an inclusive, stakeholder-driven approach to determining pricing for…",
-      "categories": [
-        "National",
-        "broadcasters",
-        "DTT",
-        "GIBA"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "GNFS promotes three officers injured in Jema gas tanker explosion",
-      "link": "https://www.myjoyonline.com/gnfs-promotes-three-officers-injured-in-jema-gas-tanker-explosion/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T10:59:07.000Z",
-      "summary": "The Ghana National Fire Service (GNFS) has elevated three officers who were injured while carrying out firefighting and rescue operations following a gas tanker explosion at Jema in the…",
-      "categories": [
-        "HP News 2",
-        "National",
-        "GNFS",
-        "Jema gas explosion"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Gyakie announces January 29 release date for third EP, Dawn",
-      "link": "https://www.myjoyonline.com/gyakie-announces-january-29-release-date-for-third-ep-dawn/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T10:58:35.000Z",
-      "summary": "Ghanaian singer Gyakie has announced January 29, 2027, as the release date for her third EP, Dawn. The Songbird shared the announcement with fans, confirming that the project will arrive on…",
-      "categories": [
-        "HP Entertainment 1",
-        "Music",
-        "Dawn",
-        "Gyakie"
-      ],
-      "site": "https://www.myjoyonline.com/"
+      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "Ghana National Fire Service promotes three officers injured in Jema gas explosion",
@@ -97,64 +173,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "The Sam Jonah I know",
-      "link": "https://www.myjoyonline.com/the-sam-jonah-i-know/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T10:48:41.000Z",
-      "summary": "The first time I came into propinquity with Mr Sam Esson Jonah, KBE, OSG, D.Sc. (honoris causa) was in or about the 2003/2004 academic year. On that day, Mr Fui Tsikata, the Natural…",
-      "categories": [
-        "Opinion",
-        "I Know",
-        "Sam Jonah"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Wendy Shay unveils a new chapter of self-expression with fifth studio album “Girl From Ghana”",
-      "link": "https://www.myjoyonline.com/wendy-shay-unveils-a-new-chapter-of-self-expression-with-fifth-studio-album-girl-from-ghana/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T10:36:46.000Z",
-      "summary": "Wendy Shay is opening a new chapter in her musical journey with the release of her fifth studio album, “Girl From Ghana”, a project that captures the many dimensions of her artistry…",
-      "categories": [
-        "Music",
-        "studio album",
-        "Wendy Shay"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "The Menopause Transition: How hormones silently upend the mid-life African marriage",
-      "link": "https://www.myjoyonline.com/the-menopause-transition-how-hormones-silently-upend-the-mid-life-african-marriage/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T10:31:10.000Z",
-      "summary": "In Ghana, menopause is treated as a woman’s private discomfort. In many homes it quietly becomes the most misunderstood season of the marriage. Fosuaa Kankam woke up wet again. The sheets…",
-      "categories": [
-        "HP Lifestyle 2",
-        "HP News 7",
-        "HP Opinion 2",
-        "National",
-        "Relationships",
-        "Menopause",
-        "pgsebastian"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Wiyaala announces 19 dates for her 2027 Village to Village UK Tour",
-      "link": "https://www.myjoyonline.com/wiyaala-announces-19-dates-for-her-2027-village-to-village-uk-tour/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T10:31:03.000Z",
-      "summary": "Ghanaian singer Wiyaala will take traditional songs and stories from her hometown of Funsi to 19 village halls across southern England in 2027. The singer, known as the Lioness of Africa…",
-      "categories": [
-        "HP Entertainment 2",
-        "Travel and Tourism",
-        "UK",
-        "Village Tour",
-        "Wiyaala"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "783 New doctors, dentists inducted into profession",
@@ -190,10 +208,10 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "20 Dead, 14 injured in Asitey Junction accident",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-20-dead-14-injured-in-asitey-junction-accident.html",
+      "title": "NDC faces defining test - Delegates elect new leaders tomorrow",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-ndc-faces-defining-test-delegates-elect-new-leaders-tomorrow.html",
       "source": "Daily Graphic",
-      "published": "2026-12-18T09:59:06.000Z",
+      "published": "2026-12-18T10:06:50.000Z",
       "summary": "",
       "categories": [
         "General News"
@@ -201,26 +219,15 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Work on Pwalugu Multipurpose Dam project to begin next year",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-work-on-pwalugu-multipurpose-dam-project-to-begin-next-year.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-18T09:56:55.000Z",
-      "summary": "",
+      "title": "Lattice Energy enters downstream petroleum market",
+      "link": "https://ghanaiantimes.com.gh/lattice-energy-enters-downstream-petroleum-market/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-18T07:16:00.000Z",
+      "summary": "A NEW petroleum company, Lattice Energy, has entered Ghana’s downstream petroleum market, promising to intensify competition in the sector and potentially drive down fuel prices for…",
       "categories": [
-        "General News"
+        "Business"
       ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "628 interns graduate from Precision Quality Internship programme",
-      "link": "https://www.graphic.com.gh/news/general-news/628-interns-graduate-from-precision-quality-internship-programme.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-18T09:55:22.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
+      "site": "https://ghanaiantimes.com.gh/"
     },
     {
       "title": "Accra traders lament slow Christmas sales despite drop in food prices",
@@ -296,18 +303,6 @@ window.GDC_PAPERS = {
       "source": "Ghanaian Times",
       "published": "2026-12-18T05:50:00.000Z",
       "summary": "TWENTY people have been confirmed dead and 15 others injured after a truck transporting passengers and livestock plunged into a valley of the Asitey Mountain at Oterkpolu on the…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "CHRAJ alarmed at conditions under which Ghanaians work abroad",
-      "link": "https://ghanaiantimes.com.gh/chraj-alarmed-at-conditions-under-which-ghanaians-work-abroad/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-18T05:36:00.000Z",
-      "summary": "THE Commission on Human Rights and Administrative Justice (CHRAJ) is alarmed that Ghanaians working abroad still suffer physical abuse, discrimination and unsafe conditions, with little…",
       "categories": [
         "Hot!",
         "News"
