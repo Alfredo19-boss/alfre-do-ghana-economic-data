@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-18T08:24:22.272Z",
+  "updated": "2026-12-18T08:54:21.819Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "JP Trustees Limited’s Joshua Larbi named Young Professional of the Year at 2026 Ghana Oil & Gas Awards",
+      "link": "https://www.myjoyonline.com/jp-trustees-limiteds-joshua-larbi-named-young-professional-of-the-year-at-2026-ghana-oil-gas-awards/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T08:45:32.000Z",
+      "summary": "Chief Business Officer of JP Trustees Limited, Joshua Larbi, has been named Young Professional of the Year at the 2026 Ghana Oil & Gas Awards. He received the honour at a ceremony held at…"
+    },
     {
       "title": "Access Bank and DBG partner on $100m green financing programme",
       "link": "https://www.myjoyonline.com/access-bank-and-dbg-partner-on-100m-green-financing-programme/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-14T12:26:00.000Z",
       "summary": "MoMAG warns of nationwide strike as mobile money agents prepare to ration customer transactions from December 18 over reduced BoG limits."
-    },
-    {
-      "title": "Old Mutual Ghana donates free annual life insurance to Myra Immaculata Childhood School teachers",
-      "link": "https://www.myjoyonline.com/old-mutual-ghana-donates-free-annual-life-insurance-to-myra-immaculata-childhood-school-teachers/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T12:11:00.000Z",
-      "summary": "Old Mutual Ghana has extended complimentary group life insurance cover to teaching and non-teaching staff of Myra Immaculata Early Childhood Development School, reinforcing its commitment…"
     }
   ]
 };

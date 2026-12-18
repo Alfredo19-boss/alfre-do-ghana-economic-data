@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T08:24:52.844Z",
+  "updated": "2026-12-18T08:54:52.379Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "JP Trustees Limited’s Joshua Larbi named Young Professional of the Year at 2026 Ghana Oil & Gas Awards",
+      "link": "https://www.myjoyonline.com/jp-trustees-limiteds-joshua-larbi-named-young-professional-of-the-year-at-2026-ghana-oil-gas-awards/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T08:45:32.000Z",
+      "summary": "Chief Business Officer of JP Trustees Limited, Joshua Larbi, has been named Young Professional of the Year at the 2026 Ghana Oil & Gas Awards. He received the honour at a ceremony held at…",
+      "categories": [
+        "Business",
+        "National",
+        "Ghana Oil & Gas Awards",
+        "Joshua Larbi",
+        "JP Trustees Limited"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Access Bank and DBG partner on $100m green financing programme",
       "link": "https://www.myjoyonline.com/access-bank-and-dbg-partner-on-100m-green-financing-programme/",
@@ -151,22 +166,6 @@ window.GDC_PAPERS = {
         "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "I would like to work with Kuami Eugene, Black Sherif and Sarkodie – Mima Afrika",
-      "link": "https://www.myjoyonline.com/i-would-like-to-work-with-kuami-eugene-black-sherif-and-sarkodie-mima-afrika/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T06:31:25.000Z",
-      "summary": "Ghanaian singer and songwriter Mima Afrika has expressed interest in collaborating with some of the country’s leading musicians, including Kuami Eugene, Black Sherif, Sarkodie, Kelvyn Boy…",
-      "categories": [
-        "HP Entertainment 1",
-        "Music",
-        "Black Sherif",
-        "Kuami Eugene",
-        "Mima Afrika",
-        "Sarkodie"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Beyond the spelling error: Accountability must outlive the apology",
