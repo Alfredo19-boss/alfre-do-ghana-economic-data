@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-18T14:18:55.484Z",
+  "updated": "2026-12-18T14:28:53.469Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Pesa secures BoG approval as international money transfer operator",
+      "link": "https://www.myjoyonline.com/pesa-secures-bog-approval-as-international-money-transfer-operator/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T14:00:00.000Z",
+      "summary": "Pesa, a global financial platform, has secured approval from the Bank of Ghana (BoG) to operate as a registered International Money Transfer Operator (IMTO) in the country. The approval…"
+    },
     {
       "title": "NGGL offers employment opportunities to 11,000 people-Samuel Osei",
       "link": "https://gna.org.gh/2026/12/nggl-offers-employment-opportunities-to-11000-people-samuel-osei/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-14T16:58:25.000Z",
       "summary": "The former Finance Minister, Dr. Mohammed Amin Adam, has insisted that the “paper economy” argument is real, and has challenged the government to explain why stability is slipping away and…"
-    },
-    {
-      "title": "Ghana’s Maritime Safety Enforcement Emerges as Key to Protecting Trade, Port Investments",
-      "link": "https://thehighstreetjournal.com/ghanas-maritime-safety-enforcement-emerges-as-key-to-protecting-trade-port-investments/",
-      "source": "The High Street Journal",
-      "published": "2026-12-14T16:16:00.000Z",
-      "summary": "Ghana's detection of 645 vessel deficiencies highlights the economic importance of maritime enforcement in protecting trade, reducing shipping risks, safeguarding port investments and…"
     }
   ]
 };

@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T14:19:26.241Z",
+  "updated": "2026-12-18T14:29:23.559Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -30,6 +30,22 @@ window.GDC_PAPERS = {
         "National",
         "commercial cannabis",
         "NACOC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Pesa secures BoG approval as international money transfer operator",
+      "link": "https://www.myjoyonline.com/pesa-secures-bog-approval-as-international-money-transfer-operator/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T14:00:00.000Z",
+      "summary": "Pesa, a global financial platform, has secured approval from the Bank of Ghana (BoG) to operate as a registered International Money Transfer Operator (IMTO) in the country. The approval…",
+      "categories": [
+        "Business",
+        "HP Business 3",
+        "National",
+        "Bank of Ghana",
+        "International Money Transfer",
+        "Pesa"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -125,20 +141,6 @@ window.GDC_PAPERS = {
         "Adjoa Obuobia Darko-Opoku",
         "GMTF",
         "WHO"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "GMTF calls for stronger media education to improve access to specialised healthcare support",
-      "link": "https://www.myjoyonline.com/gmtf-calls-for-stronger-media-education-to-improve-access-to-specialised-healthcare-support/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T13:30:54.000Z",
-      "summary": "The Ghana Medical Trust Fund (GMTF) has called on media organisations to step up public education on its operations to help more Ghanaians access financial support for specialised medical…",
-      "categories": [
-        "Health",
-        "National",
-        "GMTF",
-        "Healthcare"
       ],
       "site": "https://www.myjoyonline.com/"
     },
