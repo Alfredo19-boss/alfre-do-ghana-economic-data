@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T02:03:00.004Z",
+  "updated": "2026-12-18T02:12:58.578Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Businessman remanded over alleged false publications, abusive statements against Agradaa",
+      "link": "https://ghanaiantimes.com.gh/businessman-remanded-over-alleged-false-publications-abusive-statements-against-agradaa/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-18T02:10:00.000Z",
+      "summary": "An Adenta Circuit Court has remanded Michael Osei Bonsu, also known as Hoahi, a businessman, into police custody for allegedly publishing false information and making abusive statements…",
+      "categories": [
+        "Crime"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
     {
       "title": "Tourism Minister calls for year-round domestic tourism to boost Ghana’s economy",
       "link": "https://www.myjoyonline.com/tourism-minister-calls-for-year-round-domestic-tourism-to-boost-ghanas-economy/",
@@ -65,6 +76,17 @@ window.GDC_PAPERS = {
         "Yammin"
       ],
       "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "STACAN donates assorted food, clothing to Nyamedua Children’s Home",
+      "link": "https://ghanaiantimes.com.gh/stacan-donates-assorted-food-clothing-to-nyamedua-childrens-home/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-18T01:41:00.000Z",
+      "summary": "STANDING Together Against Child Abuse and Neglect (STACAN), a non-profit child advocacy organisation, has donated assorted food and clothing items to the Nyamedua Children’s Home to support…",
+      "categories": [
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
     },
     {
       "title": "Road safety must be everyone’s Christmas priority",
@@ -134,15 +156,28 @@ window.GDC_PAPERS = {
       "site": "https://ghanaiantimes.com.gh/"
     },
     {
-      "title": "Liverpool, Palace reach League Cup semi-finals",
-      "link": "https://ghanaiantimes.com.gh/liverpool-palace-reach-league-cup-semi-finals/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-18T00:21:00.000Z",
-      "summary": "LIVERPOOL’S youngsters showed their misfiring senior teammates how it should be done on Wednesday, demonstrating a clinical edge to overcome Bournemouth 4-2 and join Manchester City in the…",
+      "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+      "link": "https://www.myjoyonline.com/new-epstein-files-bill-becomes-law-after-us-congress-overrides-trump-veto/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T23:23:11.000Z",
+      "summary": "The US Congress has overridden Donald Trump’s veto of a bill forcing the release of more files related to the late sex offender Jeffrey Epstein, in a rare bipartisan rebuke of the…",
       "categories": [
-        "Foriegn"
+        "International",
+        "Jeffrey Epstein",
+        "Trump"
       ],
-      "site": "https://ghanaiantimes.com.gh/"
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
+      "link": "https://www.myjoyonline.com/judge-orders-release-of-girl-15-arrested-after-fatal-new-york-subway-attack/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T23:09:00.000Z",
+      "summary": "The 15-year-old girl charged in connection with the deadly beating of Liang Jie Cai on a New York City subway will be released from custody, a judge ruled on Thursday. The teenager, from…",
+      "categories": [
+        "International"
+      ],
+      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
@@ -182,47 +217,6 @@ window.GDC_PAPERS = {
         "Media"
       ],
       "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "US lawmakers vote to ban Chinese vehicle sales until 2042",
-      "link": "https://www.myjoyonline.com/us-lawmakers-vote-to-ban-chinese-vehicle-sales-until-2042/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T21:40:05.000Z",
-      "summary": "US lawmakers have voted to ban Chinese vehicles from being sold in America until at least 2042, as Western carmakers come under increasing pressure from cheaper overseas brands. The bill…",
-      "categories": [
-        "News",
-        "Car",
-        "Chinese",
-        "US",
-        "Vehicle"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Two For Good Foundation partners Ghana National Association of the Deaf to empower persons with disabilities",
-      "link": "https://www.myjoyonline.com/two-for-good-foundation-partners-ghana-national-association-of-the-deaf-to-empower-persons-with-disabilities/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T21:15:37.000Z",
-      "summary": "Two For Good Foundation has partnered with the Ghana National Association of the Deaf to equip persons with hearing disabilities with vocational skills, including opportunities in the…",
-      "categories": [
-        "National",
-        "Ghana National Association of the Deaf",
-        "persons with hearing disabilities",
-        "Two For Good Foundation"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Hope for abandoned regional hospitals • Govt allocates GH¢1bn for completion",
-      "link": "https://ghanaiantimes.com.gh/hope-for-abandoned-regional-hospitals-govt-allocates-gh%c2%a21bn-for-completion/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-17T19:01:31.000Z",
-      "summary": "AN amount of GH¢1 billion has been allocated in the 2027 Budget towards the completion of the abandoned Eastern and Western regional hospitals, the Eastern Regional Minister, Mrs Rita…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
     },
     {
       "title": "Court to rule January 20 in Chairman Wontumi Tano Nimiri illegal mining case",
