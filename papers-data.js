@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T05:02:58.800Z",
+  "updated": "2026-12-18T05:12:59.488Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Government accepts all nine recommendations on DTT pricing as broadcasters welcome reforms",
+      "link": "https://www.myjoyonline.com/government-accepts-all-nine-recommendations-on-dtt-pricing-as-broadcasters-welcome-reforms/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T04:54:00.000Z",
+      "summary": "Government has accepted all nine recommendations made by the Special Committee on Digital Terrestrial Television (DTT) Pricing, paving the way for a new framework to address longstanding…",
+      "categories": [
+        "National",
+        "DTT",
+        "Government"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Accra Psychiatric Hospital to strengthen partnership with Serene Insurance",
       "link": "https://ghanaiantimes.com.gh/accra-psychiatric-hospital-to-strengthen-partnership-with-serene-insurance/",
@@ -38,7 +51,10 @@ window.GDC_PAPERS = {
       "published": "2026-12-18T04:40:00.000Z",
       "summary": "The Amasaman Circuit Court has remanded a 27-year-old trader accused of robbing a fashion designer of cash and personal belongings valued at GH¢33,170.00.",
       "categories": [
-        "News"
+        "Crime",
+        "Amasaman",
+        "Remanded",
+        "Robbery"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -190,21 +206,6 @@ window.GDC_PAPERS = {
         "International",
         "Middle East",
         "Oil"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Shipping costs to stay elevated until Mideast conflict ends, Goldman Sachs says",
-      "link": "https://www.myjoyonline.com/shipping-costs-to-stay-elevated-until-mideast-conflict-ends-goldman-sachs-says/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T03:40:00.000Z",
-      "summary": "Goldman Sachs said on Friday that elevated shipping costs would likely persist until the Middle East conflict is ​resolved, citing ship-to-ship transfers, a blockade of Iran's ‌tanker fleet…",
-      "categories": [
-        "International",
-        "Goldman Sachs",
-        "Shipping costs",
-        "Strait of Hormuz",
-        "US-Iran war"
       ],
       "site": "https://www.myjoyonline.com/"
     },

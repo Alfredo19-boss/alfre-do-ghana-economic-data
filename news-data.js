@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-18T05:02:31.188Z",
+  "updated": "2026-12-18T05:12:29.061Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,20 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Building Resilient Farms Amid El Niño Threat: CAG Outlines Survival Blueprint for Ghanaian Farmers",
+      "link": "https://thehighstreetjournal.com/building-resilient-farms-amid-el-nino-threat-cag-outlines-survival-blueprint-for-ghanaian-farmers/",
+      "source": "The High Street Journal",
+      "published": "2026-12-18T05:05:00.000Z",
+      "summary": "The Chamber of Agribusiness Ghana issued a resilience guide urging farmers to adopt drought resistant crops, soil conservation techniques, bushfire precautions, adequate livestock fodder…"
+    },
+    {
+      "title": "December Festivities Create Business Opportunities Through Cultural Tourism",
+      "link": "https://thehighstreetjournal.com/december-festivities-creating-business-opportunities-through-cultural-tourism/",
+      "source": "The High Street Journal",
+      "published": "2026-12-18T05:03:00.000Z",
+      "summary": "Tourism Minister Dzifa Gomashie is urging festive spending on Ghanaian crafts, fashion, food and cultural experiences to strengthen local businesses and maximise economic opportunities from…"
+    },
     {
       "title": "Mines Chamber Calls for Support to Make Domestic Gold Refining Cost-Effective",
       "link": "https://thehighstreetjournal.com/chamber-calls-for-support-to-make-domestic-gold-refining-cost-effective/",
@@ -1056,20 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-14T11:09:34.000Z",
       "summary": "Ghanaian indigenous oil marketing company, Star Oil, has reaffirmed its commitment to supporting initiatives that promote African integration and cross-border trade following its…"
-    },
-    {
-      "title": "Must an Accused Person Testify Before Calling His Defence Witnesses? The Supreme Court Clarifies the Law",
-      "link": "https://thehighstreetjournal.com/must-an-accused-person-testify-before-calling-his-defence-witnesses-the-supreme-court-clarifies-the-law/",
-      "source": "The High Street Journal",
-      "published": "2026-12-14T10:32:57.000Z",
-      "summary": "In a criminal trial, an accused person has considerable control over the substance of his defence. He determines the case he wishes to make, the witnesses he intends to call and whether he…"
-    },
-    {
-      "title": "Vaseline introduces two new lotion variants targeting uneven skin tone and dryness",
-      "link": "https://www.myjoyonline.com/vaseline-introduces-two-new-lotion-variants-targeting-uneven-skin-tone-and-dryness/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T10:21:01.000Z",
-      "summary": "Vaseline has expanded its lotion range with two new products, Even Tone and Nourishing Argan Oil, as the brand seeks to offer consumers more options to meet their skincare needs. The…"
     }
   ]
 };
