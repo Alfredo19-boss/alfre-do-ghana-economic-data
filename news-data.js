@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-18T19:58:50.951Z",
+  "updated": "2026-12-18T20:08:51.886Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "MMFL Identifies AI, Tokenisation And Cross-Border Payments As Next Fintech Frontier",
+      "link": "https://thehighstreetjournal.com/mmfl-identifies-ai-tokenisation-and-cross-border-payments-as-next-fintech-frontier/",
+      "source": "The High Street Journal",
+      "published": "2026-12-18T20:00:00.000Z",
+      "summary": "MMFL identifies artificial intelligence, tokenisation and cross-border payments as key fintech opportunities for 2027, while calling for stronger cybersecurity, interoperability and…"
+    },
     {
       "title": "GFZA approves Gomoa Special Economic Zone as Free Zones Developer",
       "link": "https://www.myjoyonline.com/gfza-approves-gomoa-special-economic-zone-as-free-zones-developer/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-15T00:06:26.000Z",
       "summary": "Market capitalization on the Ghana Stock Exchange (GSE) hit GH¢268.15 billion in October 2026, an increase of 61.0% from GH¢166.53 billion in October 2025. According to data from the Bank…"
-    },
-    {
-      "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
-      "link": "https://www.myjoyonline.com/meta-resolves-outage-after-instagram-facebook-and-whatsapp-go-down/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T21:04:00.000Z",
-      "summary": "An outage affecting Meta platforms that saw Instagram, Facebook and WhatsApp go down in the early hours of Monday morning has been resolved."
     }
   ]
 };
