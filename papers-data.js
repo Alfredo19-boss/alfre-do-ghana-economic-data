@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T20:29:22.879Z",
+  "updated": "2026-12-18T20:39:22.482Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -48,7 +48,7 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "UN experts urge Mahama to withhold assent to discriminatory Anti-LGBTQ+ bill",
+      "title": "UN experts urge Mahama to withhold assent to ‘discriminatory’ Anti-LGBTQ+ bill",
       "link": "https://www.myjoyonline.com/un-experts-urge-mahama-to-withhold-assent-to-discriminatory-anti-lgbtq-bill/",
       "source": "MyJoyOnline",
       "published": "2026-12-18T20:10:05.000Z",
