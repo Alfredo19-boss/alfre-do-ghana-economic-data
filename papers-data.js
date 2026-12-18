@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T15:09:23.118Z",
+  "updated": "2026-12-18T15:19:23.526Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,33 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Mohammed Zakou writes: The economics of confusion – when MoMo become monetary policy",
+      "link": "https://www.myjoyonline.com/mohammed-zakou-writes-the-economics-of-confusion-when-momo-become-monetary-policy/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T15:12:07.000Z",
+      "summary": "I have taken time to read the JoyNews publication titled “The Economics of Confusion: When MoMo Becomes Monetary Policy,” and I believe there is a need to put certain issues into their…",
+      "categories": [
+        "Opinion",
+        "Mohammed Zakou",
+        "MoMo"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Beverage Consumers and Bar Owners Association introduces DrinkingTech to regulate alcohol consumption this Christmas",
+      "link": "https://www.myjoyonline.com/beverage-consumers-and-bar-owners-association-introduces-drinkingtech-to-regulate-alcohol-consumption-this-christmas/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T15:08:38.000Z",
+      "summary": "The Beverage Consumers and Bar Owners of Ghana Association says it is introducing a technology-backed system to regulate alcohol consumption during the Christmas festivities, with possible…",
+      "categories": [
+        "National",
+        "alcohol consumption",
+        "beverage and consumers",
+        "Drumkards association"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Barekese Water Treatment Plant to shut down for 12-hour maintenance on December 21",
       "link": "https://www.myjoyonline.com/barekese-water-treatment-plant-to-shut-down-for-12-hour-maintenance-on-december-21/",
@@ -214,25 +241,10 @@ window.GDC_PAPERS = {
       "categories": [
         "Business",
         "HP Business 3",
-        "HP News 9",
         "National",
         "Bank of Ghana",
         "International Money Transfer",
         "Pesa"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Government targets 400,000 households under LEAP programme by 2027",
-      "link": "https://www.myjoyonline.com/government-targets-400000-households-under-leap-programme-by-2027/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T13:52:27.000Z",
-      "summary": "The government is targeting an expansion of the Livelihood Empowerment Against Poverty (LEAP) programme to 400,000 households by next year as part of efforts to extend social protection to…",
-      "categories": [
-        "National",
-        "2027",
-        "households",
-        "LEAP programme"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -246,20 +258,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Vice President commissions 821 cadet officers into Ghana Police Service",
-      "link": "https://www.myjoyonline.com/vice-president-commissions-821-cadet-officers-into-ghana-police-service/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T13:45:13.000Z",
-      "summary": "Vice President Professor Naana Jane Opoku-Agyemang has commissioned 821 cadet officers into the Senior Officer Corps of the Ghana Police Service.",
-      "categories": [
-        "National",
-        "Photo Story",
-        "821 cadet officers",
-        "Ghana Police Service"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Why Achimota School is honouring the Okyenhene at its 100th anniversary",
