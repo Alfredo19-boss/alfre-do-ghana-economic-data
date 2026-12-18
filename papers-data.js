@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T20:39:22.482Z",
+  "updated": "2026-12-18T20:49:21.923Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,36 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "I Can Explain: OB Amponsah returns to Bukom for third comedy special",
+      "link": "https://www.myjoyonline.com/i-can-explain-ob-amponsah-returns-to-bukom-for-third-comedy-special/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T20:42:15.000Z",
+      "summary": "Comedian OB Amponsah will return to the 4,000-capacity Bukom Boxing Arena on Saturday, 19 December 2026, for the third edition of his Comedy Special, titled I Can Explain. The show, powered…",
+      "categories": [
+        "Events",
+        "HP Entertainment 2",
+        "comedy special",
+        "I Can Explain",
+        "OB Amponsah"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ahafo and Bono VRA, NEDCo staff demand stakeholder consultation on government’s PSP plan",
+      "link": "https://www.myjoyonline.com/ahafo-and-bono-vra-nedco-staff-demand-stakeholder-consultation-on-governments-psp-plan/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T20:41:39.000Z",
+      "summary": "The leadership of the Volta River Authority (VRA) and Northern Electricity Distribution Company (NEDCo) staff groups has maintained strong opposition to the government's proposed Private…",
+      "categories": [
+        "Regional",
+        "Ahafo and Bono",
+        "Northern Electricity Distribution Company",
+        "private sector participation",
+        "Volta River Authority"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "VRA and NEDCo staff march in Wa against proposed January 2027 PSP rollout",
       "link": "https://www.myjoyonline.com/vra-and-nedco-staff-march-in-wa-against-proposed-january-2027-psp-rollout/",
@@ -86,6 +116,18 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
+      "title": "Kennedy Osei Nyarko denies being attacked during visit to Aduasa",
+      "link": "https://www.myjoyonline.com/kennedy-osei-nyarko-denies-being-attacked-during-visit-to-aduasa/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T19:41:00.000Z",
+      "summary": "The Member of Parliament for Akim Swedru, Kennedy Osei Nyarko, has dismissed reports that he and his team were attacked by residents of Aduasa during a recent visit to the community.",
+      "categories": [
+        "National",
+        "Kennedy Osei Nyarko"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Destined for Madrid: Oscar Naasei’s remarkable journey to Real Madrid",
       "link": "https://www.myjoyonline.com/destined-for-madrid-oscar-naaseis-remarkable-journey-to-real-madrid/",
       "source": "MyJoyOnline",
@@ -102,23 +144,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Showdown II: Eddie Hearn arrives in Accra for MatchRoom’s second promotion in Ghana",
-      "link": "https://www.myjoyonline.com/showdown-ii-eddie-hearn-arrives-in-accra-for-matchrooms-second-promotion-in-ghana/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T19:22:12.000Z",
-      "summary": "British boxing promoter Eddie Hearn has arrived in Ghana ahead of Sunday’s The Showdown II event at Forecourt of the State House in Accra. The event is o-promoted by Eddie Hearn’s Matchroom…",
-      "categories": [
-        "Boxing",
-        "Comp. Sports",
-        "HP Sports 1",
-        "Eddie Hearn",
-        "Ghana",
-        "Legacy Rise Sports Promotions",
-        "MatchRoom Boxing Promotions"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Codetrain Africa equips graduates with AI skills for local and global job markets",
       "link": "https://ghanaiantimes.com.gh/codetrain-africa-equips-graduates-with-ai-skills-for-local-and-global-job-markets/",
       "source": "Ghanaian Times",
@@ -128,33 +153,6 @@ window.GDC_PAPERS = {
         "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Deputy Foreign Affairs Minister, ICRC, discuss humanitarian cooperation and regional security",
-      "link": "https://www.myjoyonline.com/deputy-foreign-affairs-minister-icrc-discuss-humanitarian-cooperation-and-regional-security/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T19:17:03.000Z",
-      "summary": "Deputy Minister for Foreign Affairs James Gyakye Quayson has held discussions with a regional delegation of the International Committee of the Red Cross (ICRC) on strengthening humanitarian…",
-      "categories": [
-        "National",
-        "Deputy Foreign Affairs Minister",
-        "humanitarian cooperation",
-        "International Committee of the Red Cross (ICRC)"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Re: The Economics of confusion: When MoMo becomes monetary policy",
-      "link": "https://www.myjoyonline.com/re-the-economics-of-confusion-when-momo-becomes-monetary-policy/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T19:11:40.000Z",
-      "summary": "The flagbearer and leader of the NPP engaged our minds in the course of the week on the subject of the ECO, MoMo interoperability and PAPSS. He underscored the difficulties confronting…",
-      "categories": [
-        "News",
-        "MoMo",
-        "Monetary Policy"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Pesa secures Bank of Ghana’s approval as an international money transfer operator",
