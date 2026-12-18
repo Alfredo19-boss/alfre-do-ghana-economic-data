@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T03:02:59.145Z",
+  "updated": "2026-12-18T03:12:59.532Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,32 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "MyJoyOnline’s Caleb Ahinakwah takes New Media and overall best honours at 2026 IOM Ghana migration reporting competition",
+      "link": "https://www.myjoyonline.com/myjoyonlines-caleb-ahinakwah-takes-new-media-and-overall-best-honours-at-2026-iom-ghana-migration-reporting-competition/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T03:08:41.000Z",
+      "summary": "MyJoyOnline journalist Caleb Ahinakwah has won the overall best award at the 2026 International Organisation for Migration (IOM) Ghana Migration Reporting Awards, taking the top honour for…",
+      "categories": [
+        "National",
+        "Caleb Ahinakwah",
+        "IOM Ghana",
+        "migration reporting",
+        "Myjoyonline"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Jema explosion: Some victims were taking photos, videos before blast — Police",
+      "link": "https://ghanaiantimes.com.gh/jema-explosion-some-victims-were-taking-photos-videos-before-blast-police/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-18T03:03:00.000Z",
+      "summary": "PRELIMINARY police investigations into the Jema gas tanker explosion have revealed that several of the victims at the scene were taking pictures and videos with their mobile phones when the…",
+      "categories": [
+        "Crime"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
       "title": "COMAC accuses NPA of weak enforcement of petroleum price floors",
       "link": "https://www.myjoyonline.com/comac-accuses-npa-of-weak-enforcement-of-petroleum-price-floors/",
       "source": "MyJoyOnline",
@@ -35,6 +61,17 @@ window.GDC_PAPERS = {
         "Petroleum"
       ],
       "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "The Church of Jesus Christ of Latter-day Saints, Ga Mantse Foundation provide sanitation facilities to 7 schools in Accra",
+      "link": "https://ghanaiantimes.com.gh/the-church-of-jesus-christ-of-latter-day-saints-ga-mantse-foundation-provide-sanitation-facilities-to-7-schools-in-accra/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-18T02:43:00.000Z",
+      "summary": "The Church of Jesus Christ of Latter-day Saints, in partnership with the Ga Mantse Foundation, has provided newly constructed toilet facilities to seven schools across the Ga State as part…",
+      "categories": [
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
     },
     {
       "title": "GNPC Explorco completes land access requirements ahead of Voltaian Basin drilling",
@@ -163,28 +200,6 @@ window.GDC_PAPERS = {
       "site": "https://ghanaiantimes.com.gh/"
     },
     {
-      "title": "Abigail Quartey joins Bishop Boxing Promotions syndicate",
-      "link": "https://ghanaiantimes.com.gh/abigail-quartey-joins-bishop-boxing-promotions-syndicate/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-18T00:29:00.000Z",
-      "summary": "Ghana’s first female world boxing champion, Abigail Quartey, has joined the stables of Bishop Boxing Promotions (BBP) after appending her signature to a promotional deal offered by the…",
-      "categories": [
-        "Sports"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Algeria withdraws from hosting 2028 AFCON tournaments",
-      "link": "https://ghanaiantimes.com.gh/algeria-withdraws-from-hosting-2028-afcon-tournaments/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-18T00:27:00.000Z",
-      "summary": "Algeria has officially ruled out hosting the 2028 Africa Cup of Nations (AFCON), leaving the Confederation of African Football (CAF) without a confirmed host after its recent calendar…",
-      "categories": [
-        "Foriegn"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
       "title": "Fuel prices to fall further in 2027 — COMAC chairman",
       "link": "https://www.myjoyonline.com/fuel-prices-to-fall-further-in-2027-comac-chairman/",
       "source": "MyJoyOnline",
@@ -208,17 +223,6 @@ window.GDC_PAPERS = {
         "International",
         "Jeffrey Epstein",
         "Trump"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
-      "link": "https://www.myjoyonline.com/judge-orders-release-of-girl-15-arrested-after-fatal-new-york-subway-attack/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T23:09:00.000Z",
-      "summary": "The 15-year-old girl charged in connection with the deadly beating of Liang Jie Cai on a New York City subway will be released from custody, a judge ruled on Thursday. The teenager, from…",
-      "categories": [
-        "International"
       ],
       "site": "https://www.myjoyonline.com/"
     },
