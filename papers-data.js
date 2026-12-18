@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T10:44:51.701Z",
+  "updated": "2026-12-18T10:54:52.257Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "The Sam Jonah I know",
+      "link": "https://www.myjoyonline.com/the-sam-jonah-i-know/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T10:48:41.000Z",
+      "summary": "The first time I came into propinquity with Mr Sam Esson Jonah, KBE, OSG, D.Sc. (honoris causa) was in or about the 2003/2004 academic year. On that day, Mr Fui Tsikata, the Natural…",
+      "categories": [
+        "Opinion",
+        "I Know",
+        "Sam Jonah"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Wendy Shay unveils a new chapter of self-expression with fifth studio album “Girl From Ghana”",
       "link": "https://www.myjoyonline.com/wendy-shay-unveils-a-new-chapter-of-self-expression-with-fifth-studio-album-girl-from-ghana/",
@@ -154,22 +167,6 @@ window.GDC_PAPERS = {
         "HP News 3",
         "Korle-Bu",
         "QR code system"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "MyJoyOnline named Overall Best Online Media Partner at MoMo Fintech Stakeholder Awards",
-      "link": "https://www.myjoyonline.com/myjoyonline-named-overall-best-online-media-partner-at-momo-fintech-stakeholder-awards/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T09:59:51.000Z",
-      "summary": "MyJoyOnline has been adjudged the Overall Best Media Partner (Online) at the MobileMoney Fintech Limited (MMFL) Fintech Stakeholder Dinner and Awards Night, in recognition of its…",
-      "categories": [
-        "Business",
-        "HP Business 6",
-        "National",
-        "Telecom",
-        "MoMo Fintech Stakeholder Awards",
-        "Myjoyonline"
       ],
       "site": "https://www.myjoyonline.com/"
     },
