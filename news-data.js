@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-18T17:58:56.553Z",
+  "updated": "2026-12-18T18:08:53.137Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "MMFL Targets SME Financial Services Expansion As Fintech Looks Beyond Payments",
+      "link": "https://thehighstreetjournal.com/mmfl-targets-sme-financial-services-expansion-as-fintech-looks-beyond-payments/",
+      "source": "The High Street Journal",
+      "published": "2026-12-18T18:00:00.000Z",
+      "summary": "MMFL plans to deepen financial services for businesses and individuals in 2027, targeting SME digitisation, access to financing and sustainable growth across Ghana's expanding digital…"
+    },
     {
       "title": "The Basel III Paradox: Safer banks, weaker economy",
       "link": "https://www.myjoyonline.com/the-basel-iii-paradox-safer-banks-weaker-economy/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-14T19:45:24.000Z",
       "summary": "ECOWAS reforms could reduce trading costs, improve regional connectivity and expand Ghanaian businesses' market access, with implementation critical to unlocking investment, industrial…"
-    },
-    {
-      "title": "Growth, jobs and prosperity: are we asking the right questions?",
-      "link": "https://www.myjoyonline.com/growth-jobs-and-prosperity-are-we-asking-the-right-questions/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T19:41:54.000Z",
-      "summary": "One encouraging development in Ghana’s economic discourse is the growing attention to employment and other labour market outcomes. For a country where discussions of economic performance…"
     }
   ]
 };

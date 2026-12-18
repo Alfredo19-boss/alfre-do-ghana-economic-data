@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T17:59:24.278Z",
+  "updated": "2026-12-18T18:09:22.695Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,33 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "The Sam Jonah I know",
+      "link": "https://www.myjoyonline.com/the-sam-jonah-i-know-2/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T18:04:47.000Z",
+      "summary": "The first time I came into propinquity with Mr Sam Esson Jonah, KBE, OSG, D.Sc. (honoris causa) was in or about the 2003/2004 academic year. On that day, Mr Fui Tsikata, the Natural…",
+      "categories": [
+        "HP Opinion 3",
+        "National",
+        "Robert Nii Arday Clegg",
+        "Sir Sam Jonah"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Speed up prosecution and sanctioning of attacks on forestry personnel – GIF",
+      "link": "https://www.myjoyonline.com/speed-up-prosecution-and-sanctioning-of-attacks-on-forestry-personnel-gif/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T18:04:40.000Z",
+      "summary": "The Ghana Institute of Foresters is demanding expedited action in the prosecution and sanctioning of individuals who have attacked personnel of the Forestry Commission.",
+      "categories": [
+        "National",
+        "GIF",
+        "prosecution"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "The Basel III Paradox: Safer banks, weaker economy",
       "link": "https://www.myjoyonline.com/the-basel-iii-paradox-safer-banks-weaker-economy/",
@@ -40,6 +67,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-18T17:51:26.000Z",
       "summary": "National Chairman hopeful of the National Democratic Congress (NDC), Dr Akwasi Oppong Fosu, says the next party chairman must remain neutral and avoid using the position to advance the…",
       "categories": [
+        "HP News 1",
         "Politics",
         "Chairman",
         "NDC"
@@ -93,24 +121,12 @@ window.GDC_PAPERS = {
       "published": "2026-12-18T17:18:42.000Z",
       "summary": "The staff of the Northern Electricity Distribution Company (NEDCo) and the Volta River Authority (VRA) in Techiman have presented a formal petition to the Bono East Regional Coordinating…",
       "categories": [
+        "HP News 2",
         "Regional",
         "NEDCO",
         "power distribution privatisation",
         "Techiman",
         "VRA"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Motorists demand speed cameras, crash barriers on Asitey road after fatal accident",
-      "link": "https://www.myjoyonline.com/motorists-demand-speed-cameras-crash-barriers-on-asitey-road-after-fatal-accident/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T17:18:22.000Z",
-      "summary": "Motorists who regularly use the Asitey–Ayimersu–Oterkpolu–Odumase Krobo road are calling for urgent safety improvements following a fatal accident that claimed 20 lives along the route.",
-      "categories": [
-        "National",
-        "Asitey road",
-        "Motorists"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -125,19 +141,6 @@ window.GDC_PAPERS = {
         "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "From 1991 to continental acclaim: How Ekua Zara Ghartey-Tsagli helped define five-star hospitality in Ghana",
-      "link": "https://www.myjoyonline.com/from-1991-to-continental-acclaim-how-ekua-zara-ghartey-tsagli-helped-define-five-star-hospitality-in-ghana/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T16:17:47.000Z",
-      "summary": "In an industry often defined by rapid staff turnover and shifting trends, dedicating more than three decades to building a single flagship brand is a rare feat. Yet it is precisely that…",
-      "categories": [
-        "Features",
-        "National",
-        "Ekua Zara Ghartey-Tsagli"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "The Altar of Self-Mastery: Controlling five Ms for a purposeful future",
