@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T01:42:58.318Z",
+  "updated": "2026-12-18T01:52:59.520Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,52 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Tourism Minister calls for year-round domestic tourism to boost Ghana’s economy",
+      "link": "https://www.myjoyonline.com/tourism-minister-calls-for-year-round-domestic-tourism-to-boost-ghanas-economy/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T01:46:46.000Z",
+      "summary": "Minister for Tourism, Culture and Creative Arts, Abla Dzifa Gomashie, has urged Ghanaians to embrace domestic tourism throughout the year, arguing that increased local travel could generate…",
+      "categories": [
+        "National",
+        "Abla Dzifa Gomashie",
+        "Ghana",
+        "Tourism"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "EOCO can investigate Yammin without inviting him for questioning – Martin Kpebu",
+      "link": "https://www.myjoyonline.com/eoco-can-investigate-yammin-without-inviting-him-for-questioning-martin-kpebu/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T01:44:32.000Z",
+      "summary": "Private legal practitioner Martin Kpebu says the Economic and Organised Crime Office (EOCO) can conduct investigations into allegations against National Democratic Congress (NDC) National…",
+      "categories": [
+        "National",
+        "News",
+        "EOCO",
+        "Martin Kpebu",
+        "Yammin"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Yammin must tread cautiously with threat to sue government over galamsey probe – Martin Kpebu",
+      "link": "https://www.myjoyonline.com/yammin-must-tread-cautiously-with-threat-to-sue-government-over-galamsey-probe-martin-kpebu/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T01:44:15.000Z",
+      "summary": "Private legal practitioner Martin Kpebu has cautioned National Democratic Congress (NDC) National Organiser aspirant Joseph Yammin to be careful with his threat to sue the government over…",
+      "categories": [
+        "National",
+        "News",
+        "Galamsey",
+        "Government",
+        "Martin Kpebu",
+        "Sue",
+        "Yammin"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Road safety must be everyone’s Christmas priority",
       "link": "https://ghanaiantimes.com.gh/road-safety-must-be-everyones-christmas-priority/",
@@ -163,48 +209,6 @@ window.GDC_PAPERS = {
         "International",
         "Climate",
         "UN"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Vote for me and NDC will have a health fund for elderly faithful, says NEC aspirant Dr Okpolu",
-      "link": "https://www.myjoyonline.com/vote-for-me-and-ndc-will-have-a-health-fund-for-elderly-faithful-says-nec-aspirant-dr-okpolu/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T21:10:17.000Z",
-      "summary": "A National Executive Committee (NEC) aspirant of the National Democratic Congress (NDC), Dr Okpolu William Kwasi Ahamazie, has outlined plans to push for the creation of new departments and…",
-      "categories": [
-        "National",
-        "Dr Okpolu William Kwasi Ahamazie",
-        "National Democratic Congress",
-        "National Executive Committee (NEC) aspirant"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Sicily to offer €500 a month to stop young people leaving",
-      "link": "https://www.myjoyonline.com/sicily-to-offer-e500-a-month-to-stop-young-people-leaving/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T21:06:00.000Z",
-      "summary": "Sicily has passed a measure to issue €500 (£420; $535) monthly grants to young people who choose to stay and live on the island.",
-      "categories": [
-        "Business",
-        "Economy",
-        "International",
-        "Italy",
-        "Sicily"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "UAE UN Secretary-General candidate Lana Nusseibeh engages KAIPTC on Africa’s peace and security priorities",
-      "link": "https://www.myjoyonline.com/uae-un-secretary-general-candidate-lana-nusseibeh-engages-kaiptc-on-africas-peace-and-security-priorities/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T21:03:00.000Z",
-      "summary": "Candidate for the position of United Nations Secretary-General and former United Arab Emirates Minister of State for Foreign Affairs, Her Excellency Lana Nusseibeh, has engaged the Kofi…",
-      "categories": [
-        "National",
-        "KAIPTC",
-        "Lana Nusseibeh"
       ],
       "site": "https://www.myjoyonline.com/"
     },
