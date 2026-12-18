@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T04:42:59.214Z",
+  "updated": "2026-12-18T04:52:59.533Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Accra Psychiatric Hospital to strengthen partnership with Serene Insurance",
+      "link": "https://ghanaiantimes.com.gh/accra-psychiatric-hospital-to-strengthen-partnership-with-serene-insurance/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-18T04:45:00.000Z",
+      "summary": "THE Accra Psychiatric Hospital has pledged to strengthen its partnership with Serene Insurance in recognition of the company’s continued support towards improving healthcare delivery at the…",
+      "categories": [
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
     {
       "title": "Omanbapa calls for 3rd-party body to regulate vehicle conversion centres",
       "link": "https://ghanaiantimes.com.gh/omanbapa-calls-for-3rd-party-body-to-regulate-vehicle-conversion-centres/",
@@ -67,6 +78,20 @@ window.GDC_PAPERS = {
       "site": "https://ghanaiantimes.com.gh/"
     },
     {
+      "title": "Businessman remanded over alleged false publications, abusive statements against Agradaa",
+      "link": "https://www.myjoyonline.com/businessman-remanded-over-alleged-false-publications-abusive-statements-against-agradaa/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T04:14:00.000Z",
+      "summary": "An Adenta Circuit Court has remanded Michael Osei Bonsu, also known as Hoahi, a businessman, into police custody for allegedly publishing false information and making abusive statements…",
+      "categories": [
+        "Crime",
+        "Agradaa",
+        "False publication",
+        "Remanded"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "COMAC cautions against premature conclusions over Jema LPG tanker",
       "link": "https://ghanaiantimes.com.gh/comac-cautions-against-premature-conclusions-over-jema-lpg-tanker/",
       "source": "Ghanaian Times",
@@ -88,6 +113,19 @@ window.GDC_PAPERS = {
         "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Cybele Energy threatens legal action against Bright Simons over report",
+      "link": "https://www.myjoyonline.com/cybele-energy-threatens-legal-action-against-bright-simons-over-report/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T04:03:00.000Z",
+      "summary": "Cybele Energy has instructed its lawyers to initiate legal proceedings against Mr Bright Simons, Honorary Vice President of IMANI Africa, over a report concerning its operations in Guyana.",
+      "categories": [
+        "National",
+        "Bright Simons",
+        "Cybele Energy"
+      ],
+      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Rwanda says it will be ready to receive first group of EU deportees by mid-2027",
@@ -156,17 +194,6 @@ window.GDC_PAPERS = {
       "site": "https://ghanaiantimes.com.gh/"
     },
     {
-      "title": "Kotoko, goalkeeper’s coach charged over Dreams FC match",
-      "link": "https://ghanaiantimes.com.gh/kotoko-goalkeepers-coach-charged-over-dreams-fc-match/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-18T03:32:00.000Z",
-      "summary": "Asante Kotoko have been charged by the Ghana Football Association (GFA) following alleged misconduct by their supporters and a member of the technical team during and after their Ghana…",
-      "categories": [
-        "Sports"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
       "title": "Anthropic unveils hundreds of potential biological AI discoveries",
       "link": "https://www.myjoyonline.com/anthropic-unveils-hundreds-of-potential-biological-ai-discoveries/",
       "source": "MyJoyOnline",
@@ -190,35 +217,6 @@ window.GDC_PAPERS = {
         "Board of Peace",
         "Cairo",
         "Gaza"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "MyJoyOnline’s Caleb Ahinakwah takes New Media and overall best honours at 2026 IOM Ghana migration reporting competition",
-      "link": "https://www.myjoyonline.com/myjoyonlines-caleb-ahinakwah-takes-new-media-and-overall-best-honours-at-2026-iom-ghana-migration-reporting-competition/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T03:08:41.000Z",
-      "summary": "MyJoyOnline journalist Caleb Ahinakwah has won the overall best award at the 2026 International Organisation for Migration (IOM) Ghana Migration Reporting Awards, taking the top honour for…",
-      "categories": [
-        "HP News 4",
-        "National",
-        "Caleb Ahinakwah",
-        "IOM Ghana",
-        "migration reporting",
-        "Myjoyonline"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Brighton secure Conference League last 16 spot with Panathinaikos draw",
-      "link": "https://www.myjoyonline.com/brighton-secure-conference-league-last-16-spot-with-panathinaikos-draw/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T03:04:00.000Z",
-      "summary": "Brighton secured their place in the Conference League last 16 after a hard-fought draw against Panathinaikos in Greece proved enough to guarantee a top-eight finish in the league phase.",
-      "categories": [
-        "Football",
-        "Brighton",
-        "Conference League"
       ],
       "site": "https://www.myjoyonline.com/"
     },
