@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-18T06:44:21.928Z",
+  "updated": "2026-12-18T06:54:21.267Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -69,6 +69,13 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-18T02:31:33.000Z",
       "summary": "GNPC Explorco says it has completed all land access requirements for the Tua-1X exploratory well location at Chegu in the Mion District, a key step in preparations for drilling in the…"
+    },
+    {
+      "title": "Petroleum price floor needs fresh review — COMAC chairman",
+      "link": "https://www.myjoyonline.com/petroleum-price-floor-needs-fresh-review-comac-chairman/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T02:12:00.000Z",
+      "summary": "The Board Chairman of the Chamber of Oil Marketing Companies (COMAC), Gabriel Kumi, has called for a fresh assessment of Ghana’s petroleum price floor, questioning whether the policy…"
     },
     {
       "title": "Overcharge motorists and lose customers — COMAC chairman warns oil marketers",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-14T11:20:51.000Z",
       "summary": "K1–K2 transmission upgrade raises capacity from 364 MVA to nearly 1,000 MVA, strengthening electricity supply for Kumasi's growing industrial and commercial activities."
-    },
-    {
-      "title": "Stanbic Bank Ghana brings telecoms, banking expertise together with appointment of Tara Squire",
-      "link": "https://www.myjoyonline.com/stanbic-bank-ghana-brings-telecoms-banking-expertise-together-with-appointment-of-tara-squire/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T11:13:51.000Z",
-      "summary": "Stanbic Bank Ghana has appointed Tara Squire as Head of Personal and Private Banking. Squire, a financial services and telecoms executive with more than 25 years of experience, joins from…"
     }
   ]
 };

@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T06:44:52.635Z",
+  "updated": "2026-12-18T06:54:52.854Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,32 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Big Twins Africa joins forces with Grammy-nominated King Ayisoba on new single, ‘Fo Yete Makasoma’",
+      "link": "https://www.myjoyonline.com/big-twins-africa-joins-forces-with-grammy-nominated-king-ayisoba-on-new-single-fo-yete-makasoma/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T06:43:13.000Z",
+      "summary": "Traditional music group Big Twins Africa has teamed up with celebrated musician King Ayisoba to release a new single titled “Fo Yete Makasoma,” available worldwide from December 18.",
+      "categories": [
+        "Music",
+        "Big Twins Africa",
+        "King Ayisoba"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Today’s Front pages: Friday, December 18, 2026",
+      "link": "https://www.myjoyonline.com/todays-front-pages-friday-december-18-2026/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T06:41:21.000Z",
+      "summary": "Myjoyonline.com brings you the front pages of the various newspapers across the country.",
+      "categories": [
+        "In Focus",
+        "National",
+        "Newspaper Front pages"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Korle Bu steps up talks to avert allied health workers’ protest",
       "link": "https://www.myjoyonline.com/korle-bu-steps-up-talks-to-avert-allied-health-workers-protest/",
@@ -163,35 +189,6 @@ window.GDC_PAPERS = {
         "Asitey Curve crash",
         "Driver",
         "GNFS"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Mental Health Society calls for changes to Anti-LGBTQ Bill, wants provisions moved to Mental Health Act",
-      "link": "https://www.myjoyonline.com/mental-health-society-calls-for-changes-to-anti-lgbtq-bill-wants-provisions-moved-to-mental-health-act/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T05:38:52.000Z",
-      "summary": "The Central Regional branch of the Mental Health Society of Ghana has called on Parliament to amend the Human Sexual Rights and Family Values Bill, popularly known as the Anti-LGBTQ Bill…",
-      "categories": [
-        "National",
-        "Anti-LGBTQ Bill",
-        "Mental Health Act",
-        "Mental Health Society"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Lots of ladies offer their bodies for movie roles – Ngozi Nwosu",
-      "link": "https://www.myjoyonline.com/lots-of-ladies-offer-their-bodies-for-movie-roles-ngozi-nwosu/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T05:36:52.000Z",
-      "summary": "Veteran Nollywood actress Ngozi Nwosu has said male directors and filmmakers are not always the initiators of sex-for-role transactions.",
-      "categories": [
-        "HP Entertainment 1",
-        "Movies",
-        "Ngozi Nwosu",
-        "Nollywood",
-        "sex-for-role"
       ],
       "site": "https://www.myjoyonline.com/"
     },
