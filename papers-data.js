@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T20:09:22.044Z",
+  "updated": "2026-12-18T20:19:21.101Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,34 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "We have never seen this many cyber-attacks. This is why they’re happening",
+      "link": "https://www.myjoyonline.com/we-have-never-seen-this-many-cyber-attacks-this-is-why-theyre-happening/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T20:11:10.000Z",
+      "summary": "Take a look at the image above. Each logo is from an organisation that’s been affected by a cyber-attack since the start of November. It seems no sector is safe in what is an unprecedented…",
+      "categories": [
+        "HP Opinion 2",
+        "Technology",
+        "Cyber attacks"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "UN experts urge Mahama to withhold assent to discriminatory Anti-LGBTQ+ bill",
+      "link": "https://www.myjoyonline.com/un-experts-urge-mahama-to-withhold-assent-to-discriminatory-anti-lgbtq-bill/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T20:10:05.000Z",
+      "summary": "UN experts have urged President John Dramani Mahama to withhold assent to the amended Human Sexual Rights and Family Values Bill, passed by Parliament.",
+      "categories": [
+        "National",
+        "Top Story",
+        "Anti-LGBTQ+ bill",
+        "Mahama",
+        "UN"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "NovDec: How to check 2026 WASSCE Private Second Series results",
       "link": "https://www.myjoyonline.com/novdec-how-to-check-2026-wassce-private-second-series-results/",
@@ -126,36 +154,6 @@ window.GDC_PAPERS = {
         "green choices",
         "Green mobility",
         "vehicle import"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Mahama leads high-level retreat on Ghana’s 2027 AU chairmanship preparations",
-      "link": "https://www.myjoyonline.com/mahama-leads-high-level-retreat-on-ghanas-2027-au-chairmanship-preparations/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T18:59:28.000Z",
-      "summary": "President John Mahama has led a high-level retreat convened by the Ministry of Foreign Affairs to coordinate Ghana’s preparations towards assuming the Chairship of the African Union (AU) in…",
-      "categories": [
-        "National",
-        "2027 AU chairmanship",
-        "high-level retreat",
-        "Ministry of Foreign Affairs",
-        "President John Mahama"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Karaga NPP accuses NDC supporters of attacking Assembly staff, demands police probe",
-      "link": "https://www.myjoyonline.com/karaga-npp-accuses-ndc-supporters-of-attacking-assembly-staff-demands-police-probe/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T18:58:09.000Z",
-      "summary": "The New Patriotic Party (NPP) in the Karaga Constituency has accused individuals allegedly affiliated with the National Democratic Congress (NDC) of repeatedly attacking and intimidating…",
-      "categories": [
-        "Politics",
-        "Regional",
-        "Karaga NPP",
-        "NDC",
-        "NPP"
       ],
       "site": "https://www.myjoyonline.com/"
     },

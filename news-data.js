@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-18T20:08:51.886Z",
+  "updated": "2026-12-18T20:18:50.732Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "We have never seen this many cyber-attacks. This is why they’re happening",
+      "link": "https://www.myjoyonline.com/we-have-never-seen-this-many-cyber-attacks-this-is-why-theyre-happening/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T20:11:10.000Z",
+      "summary": "Take a look at the image above. Each logo is from an organisation that’s been affected by a cyber-attack since the start of November. It seems no sector is safe in what is an unprecedented…"
+    },
     {
       "title": "MMFL Identifies AI, Tokenisation And Cross-Border Payments As Next Fintech Frontier",
       "link": "https://thehighstreetjournal.com/mmfl-identifies-ai-tokenisation-and-cross-border-payments-as-next-fintech-frontier/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-15T00:55:30.000Z",
       "summary": "Growth in banks’ investment holdings slowed considerably to 8.4% year-on-year at the end of October 2026, from 54.1% a year earlier. According to the November 2026 Monetary Policy Report…"
-    },
-    {
-      "title": "GSE market capitalization grew by 61% year-on-year to GH¢268.15bn in October 2026",
-      "link": "https://www.myjoyonline.com/gse-market-capitalization-grew-by-61-year-on-year-to-gh%c2%a2268-15bn-in-october-2026/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T00:06:26.000Z",
-      "summary": "Market capitalization on the Ghana Stock Exchange (GSE) hit GH¢268.15 billion in October 2026, an increase of 61.0% from GH¢166.53 billion in October 2025. According to data from the Bank…"
     }
   ]
 };
