@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T07:04:53.110Z",
+  "updated": "2026-12-18T07:14:51.914Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,23 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Plot Enterprise turns cocoa processing into jobs, skills and greater local value with Afreximbank’s backing",
+      "link": "https://www.myjoyonline.com/plot-enterprise-turns-cocoa-processing-into-jobs-skills-and-greater-local-value-with-afreximbanks-backing/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T07:07:50.000Z",
+      "summary": "The hum of machinery at Plot Enterprise – a wholly Ghanaian-owned cocoa-processing company– in Eshiem, in the Sekondi-Takoradi Metropolis of the Western Region, tells a story that goes…",
+      "categories": [
+        "Agribusiness",
+        "Business",
+        "Economy",
+        "HP Business 5",
+        "Afreximbank",
+        "Michael Arhin",
+        "Plot Enterprise"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Accra traders lament slow Christmas sales despite drop in food prices",
       "link": "https://ghanaiantimes.com.gh/accra-traders-lament-slow-christmas-sales-despite-drop-in-food-prices/",
@@ -196,22 +213,6 @@ window.GDC_PAPERS = {
         "School",
         "Teacher",
         "Vibrant Village Foundation"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Asitey curve crash: Driver knew truck had brake problems before fatal journey – GNFS",
-      "link": "https://www.myjoyonline.com/asitey-curve-crash-driver-knew-truck-had-brake-problems-before-fatal-journey-gnfs/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T05:46:00.000Z",
-      "summary": "The driver of the KIA Rhino truck involved in Wednesday’s fatal accident at Asitey Curve in the Eastern Region reportedly knew the vehicle had faulty brakes before setting off, the Ghana…",
-      "categories": [
-        "HP News 1",
-        "National",
-        "Accident",
-        "Asitey Curve crash",
-        "Driver",
-        "GNFS"
       ],
       "site": "https://www.myjoyonline.com/"
     },

@@ -3,7 +3,7 @@
  * Do not edit by hand; the next scheduled run overwrites this file.
  */
 window.GDC_AUTO = {
-  "updated": "2026-12-18T06:21:34.910Z",
+  "updated": "2026-12-18T07:21:34.664Z",
   "values": {
     "fx.usd": {
       "value": 11.93,
@@ -1078,6 +1078,14 @@ window.GDC_AUTO = {
   },
   "log": [
     {
+      "at": "2026-12-18T07:21:34.664Z",
+      "messages": [
+        "BoG FX: fx.usd, fx.gbp, fx.eur; table 18 currencies",
+        "currency-api: fx.usd, fx.gbp, fx.eur, gold.usdPerOz; table 25 currencies",
+        "cocoa: ok"
+      ]
+    },
+    {
       "at": "2026-12-18T06:21:34.910Z",
       "messages": [
         "BoG FX: fx.usd, fx.gbp, fx.eur; table 18 currencies",
@@ -1175,15 +1183,6 @@ window.GDC_AUTO = {
     },
     {
       "at": "2026-12-17T19:24:16.106Z",
-      "messages": [
-        "BoG FX: fx.usd, fx.gbp, fx.eur; table 18 currencies",
-        "currency-api: fx.usd, fx.gbp, fx.eur, gold.usdPerOz; table 25 currencies",
-        "cocoa: ok",
-        "kept newer gold.usdPerOz from 2026-12-17"
-      ]
-    },
-    {
-      "at": "2026-12-17T18:24:14.610Z",
       "messages": [
         "BoG FX: fx.usd, fx.gbp, fx.eur; table 18 currencies",
         "currency-api: fx.usd, fx.gbp, fx.eur, gold.usdPerOz; table 25 currencies",

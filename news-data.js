@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-18T07:04:22.243Z",
+  "updated": "2026-12-18T07:14:21.607Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Plot Enterprise turns cocoa processing into jobs, skills and greater local value with Afreximbank’s backing",
+      "link": "https://www.myjoyonline.com/plot-enterprise-turns-cocoa-processing-into-jobs-skills-and-greater-local-value-with-afreximbanks-backing/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T07:07:50.000Z",
+      "summary": "The hum of machinery at Plot Enterprise – a wholly Ghanaian-owned cocoa-processing company– in Eshiem, in the Sekondi-Takoradi Metropolis of the Western Region, tells a story that goes…"
+    },
     {
       "title": "Healthcare Costs Force Millions to Sacrifice Basic Needs, WHO warns",
       "link": "https://thehighstreetjournal.com/healthcare-costs-force-millions-to-sacrifice-basic-needs-who-warns/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-14T12:00:00.000Z",
       "summary": "Ghana’s expanding coffee industry aligns with national development initiatives to boost exports and diversify the economy. Facilitated by international trade partnerships, Ghanaian Robusta…"
-    },
-    {
-      "title": "Ghana’s Second-Largest City Gets Electricity Boost as Kumasi Transmission Upgrade Is Completed",
-      "link": "https://thehighstreetjournal.com/ghanas-second-largest-city-gets-electricity-boost-as-kumasi-transmission-upgrade-is-completed/",
-      "source": "The High Street Journal",
-      "published": "2026-12-14T11:20:51.000Z",
-      "summary": "K1–K2 transmission upgrade raises capacity from 364 MVA to nearly 1,000 MVA, strengthening electricity supply for Kumasi's growing industrial and commercial activities."
     }
   ]
 };
