@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T13:49:24.538Z",
+  "updated": "2026-12-18T13:59:26.385Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Government targets 400,000 households under LEAP programme by 2027",
+      "link": "https://www.myjoyonline.com/government-targets-400000-households-under-leap-programme-by-2027/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T13:52:27.000Z",
+      "summary": "The government is targeting an expansion of the Livelihood Empowerment Against Poverty (LEAP) programme to 400,000 households by next year as part of efforts to extend social protection to…",
+      "categories": [
+        "National",
+        "2027",
+        "households",
+        "LEAP programme"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Multi-stakeholder platform launched to promote transparency in fisheries sector",
       "link": "https://www.graphic.com.gh/news/general-news/multi-stakeholder-platform-launched-to-promote-transparency-in-fisheries-sector.html",
@@ -139,19 +153,6 @@ window.GDC_PAPERS = {
         "Education"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "National House of Chiefs worried over deteriorating water bodies, calls for strengthened fight against galamsey",
-      "link": "https://www.myjoyonline.com/national-house-of-chiefs-worried-over-deteriorating-water-bodies-calls-for-strengthened-fight-against-galamsey/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T13:05:49.000Z",
-      "summary": "The President of the National House of Chiefs, Ogyeahoho Yaw Gyebi II, has called on the government to strengthen the fight against illegal mining to save water bodies under threat.",
-      "categories": [
-        "National",
-        "Galamsey",
-        "Water bodies"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Ghana's Foreign Minister Ablakwa to visit Japan December 20–23",
