@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T13:59:26.385Z",
+  "updated": "2026-12-18T14:19:26.241Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "NACOC grants second batch of medicinal cannabis and industrial hemp licences to six companies",
+      "link": "https://www.myjoyonline.com/nacoc-grants-second-batch-of-medicinal-cannabis-and-industrial-hemp-licences-to-six-companies/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T14:07:38.000Z",
+      "summary": "The Narcotics Control Commission (NACOC) has distributed the second batch of commercial cannabis cultivation and management licences to six companies to undertake various activities in…",
+      "categories": [
+        "National",
+        "commercial cannabis",
+        "NACOC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Government targets 400,000 households under LEAP programme by 2027",
       "link": "https://www.myjoyonline.com/government-targets-400000-households-under-leap-programme-by-2027/",
@@ -126,20 +139,6 @@ window.GDC_PAPERS = {
         "National",
         "GMTF",
         "Healthcare"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Israel, Ghana can manage differences through dialogue – Ambassador Roey Gilad",
-      "link": "https://www.myjoyonline.com/israel-ghana-can-manage-differences-through-dialogue-ambassador-roey-gilad/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T13:30:49.000Z",
-      "summary": "Israel's ambassador to Ghana, Liberia and Sierra Leone, Roey Gilad, has called for friendly engagement between Israel and Ghana, acknowledging differences over Gaza and the two-state…",
-      "categories": [
-        "National",
-        "Ambassador Roey Gilad",
-        "Ghana",
-        "Israel"
       ],
       "site": "https://www.myjoyonline.com/"
     },
