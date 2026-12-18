@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T14:49:25.563Z",
+  "updated": "2026-12-18T14:59:24.403Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,52 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Beyond partisan politics; Common sense and Ghana’s constitution",
+      "link": "https://ghanaiantimes.com.gh/beyond-partisan-politics-common-sense-and-ghanas-constitution/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-18T14:58:21.000Z",
+      "summary": "Ghana is once again at a pivotal crossroads of constitutional and political discourse. Across our airwaves, social media platforms, and public squares, a vigorous debate has emerged…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Alhaji Hudu Yahaya passes on",
+      "link": "https://ghanaiantimes.com.gh/alhaji-hudu-yahaya-passes-on/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-18T14:53:54.000Z",
+      "summary": "Former General Secretary of the National Democratic Congress (NDC), Alhaji Hudu Yahaya, has passed on. The distinguished lawyer and senior statesman was the first General Secretary of the…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "ECG, NEDCo workers petition President Mahama over private sector participation in retail end of electricity",
+      "link": "https://www.graphic.com.gh/news/general-news/ecg-nedco-workers-petition-president-mahama-over-private-sector-participation-in-retail-end-of-electricity.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-18T14:52:30.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "NACOC grants second batch of cannabis licences to six companies",
+      "link": "https://www.graphic.com.gh/news/general-news/nacoc-grants-second-batch-of-cannabis-licences-to-six-companies.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-18T14:50:45.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
       "title": "Swedru All Blacks appoint Christopher Akoto-Baffour as Head Coach",
       "link": "https://ghanaiantimes.com.gh/swedru-all-blacks-appoint-christopher-akoto-baffour-as-head-coach/",
       "source": "Ghanaian Times",
@@ -31,6 +77,17 @@ window.GDC_PAPERS = {
         "Sports"
       ],
       "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Ghana urged to copy Australia's under-16 social media ban",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-urged-to-copy-australias-under-16-social-media-ban.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-18T14:45:57.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "Ghana Tourism Authority boss enstooled as Asokwa Hene of Oguaa",
@@ -228,39 +285,6 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Ghana National Fire Service promotes three officers injured in Jema gas explosion",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-national-fire-service-promotes-three-officers-injured-in-jema-gas-explosion.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-18T10:51:57.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "783 New doctors, dentists inducted into profession",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-783-new-doctors-dentists-inducted-into-profession.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-18T10:23:32.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Policy to secure, standardise online platforms launched",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-policy-to-secure-standardise-online-platforms-launched.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-18T10:19:39.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
       "title": "Lattice Energy enters downstream petroleum market",
       "link": "https://ghanaiantimes.com.gh/lattice-energy-enters-downstream-petroleum-market/",
       "source": "Ghanaian Times",
@@ -291,28 +315,6 @@ window.GDC_PAPERS = {
       "summary": "FEAR of intimidation, threats and victimisation should no longer prevent Ghanaians from reporting corruption, the National Commission for Civic Education (NCCE) and the Ghana…",
       "categories": [
         "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "CEDECOM trains hoteliers in service marketing, first aid",
-      "link": "https://ghanaiantimes.com.gh/cedecom-trains-hoteliers-in-service-marketing-first-aid/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-18T06:33:00.000Z",
-      "summary": "THE Central Region Development Commission (CEDECOM) has begun a capacity-building programme for players in the hospitality industry to improve service delivery, customer experience and…",
-      "categories": [
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Beyond the spelling error: Accountability must outlive the apology",
-      "link": "https://ghanaiantimes.com.gh/beyond-the-spelling-error-accountability-must-outlive-the-apology/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-18T06:26:00.000Z",
-      "summary": "SOMETIMES, the smallest mistakes expose the biggest institutional weaknesses. The misspelling of Dr James Emman Kwegyir Aggrey’s name on Ghana’s new GH¢5 Heritage Series banknote may appear…",
-      "categories": [
-        "Features"
       ],
       "site": "https://ghanaiantimes.com.gh/"
     }
