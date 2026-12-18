@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T03:52:59.490Z",
+  "updated": "2026-12-18T04:02:58.604Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -43,6 +43,19 @@ window.GDC_PAPERS = {
       "site": "https://ghanaiantimes.com.gh/"
     },
     {
+      "title": "Anthropic unveils hundreds of potential biological AI discoveries",
+      "link": "https://www.myjoyonline.com/anthropic-unveils-hundreds-of-potential-biological-ai-discoveries/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T03:25:00.000Z",
+      "summary": "Anthropic has published hundreds of potential biological discoveries generated with the help of its artificial intelligence model Claude, inviting scientists to investigate the findings…",
+      "categories": [
+        "Technology",
+        "Anthropic",
+        "Biological AI"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "PSG retain Intercontinental Cup after Sundowns victory",
       "link": "https://ghanaiantimes.com.gh/psg-retain-intercontinental-cup-after-sundowns-victory/",
       "source": "Ghanaian Times",
@@ -77,6 +90,20 @@ window.GDC_PAPERS = {
       "site": "https://ghanaiantimes.com.gh/"
     },
     {
+      "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+      "link": "https://www.myjoyonline.com/board-of-peace-and-cairo-sign-deal-to-train-new-gaza-police-force-in-egypt/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T03:13:00.000Z",
+      "summary": "Egypt will train a new civilian police force for Gaza, under a new agreement with Donald Trump's Board of Peace and a US-backed Palestinian administration.",
+      "categories": [
+        "Africa",
+        "Board of Peace",
+        "Cairo",
+        "Gaza"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "MyJoyOnline’s Caleb Ahinakwah takes New Media and overall best honours at 2026 IOM Ghana migration reporting competition",
       "link": "https://www.myjoyonline.com/myjoyonlines-caleb-ahinakwah-takes-new-media-and-overall-best-honours-at-2026-iom-ghana-migration-reporting-competition/",
       "source": "MyJoyOnline",
@@ -89,6 +116,19 @@ window.GDC_PAPERS = {
         "IOM Ghana",
         "migration reporting",
         "Myjoyonline"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Brighton secure Conference League last 16 spot with Panathinaikos draw",
+      "link": "https://www.myjoyonline.com/brighton-secure-conference-league-last-16-spot-with-panathinaikos-draw/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T03:04:00.000Z",
+      "summary": "Brighton secured their place in the Conference League last 16 after a hard-fought draw against Panathinaikos in Greece proved enough to guarantee a top-eight finish in the league phase.",
+      "categories": [
+        "Football",
+        "Brighton",
+        "Conference League"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -172,23 +212,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "GNPC Explorco completes land access requirements ahead of Voltaian Basin drilling",
-      "link": "https://www.myjoyonline.com/gnpc-explorco-completes-land-access-requirements-ahead-of-voltaian-basin-drilling/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T02:31:33.000Z",
-      "summary": "GNPC Explorco says it has completed all land access requirements for the Tua-1X exploratory well location at Chegu in the Mion District, a key step in preparations for drilling in the…",
-      "categories": [
-        "Energy",
-        "National",
-        "Regional",
-        "drilling",
-        "GNPC Explorco",
-        "land access",
-        "Voltaian basin"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Unbalanced air: Why Kumasi remains Ghana’s air quality blind spot",
       "link": "https://ghanaiantimes.com.gh/unbalanced-air-why-kumasi-remains-ghanas-air-quality-blind-spot/",
       "source": "Ghanaian Times",
@@ -198,35 +221,6 @@ window.GDC_PAPERS = {
         "Features"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Belgian FA considers legal action against Fifa over Balogun",
-      "link": "https://www.myjoyonline.com/belgian-fa-considers-legal-action-against-fifa-over-balogun/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T02:24:00.000Z",
-      "summary": "The Belgian FA says it will \"seek external legal expertise\" after failing to receive answers over the suspended ban for United States striker Folarin Balogun at the World Cup.",
-      "categories": [
-        "Football",
-        "Belgian FA",
-        "FIFA",
-        "Folarin Balogun",
-        "World Cup"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Netflix wins US rights for 2030 & 2034 World Cups",
-      "link": "https://www.myjoyonline.com/netflix-wins-us-rights-for-2030-2034-world-cups/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T02:15:00.000Z",
-      "summary": "Netflix has won the rights to show the 2030 and 2034 men's World Cups in the United States.",
-      "categories": [
-        "Football",
-        "International",
-        "Netflix",
-        "World Cup"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Court to rule January 20 in Chairman Wontumi Tano Nimiri illegal mining case",
