@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T10:54:52.257Z",
+  "updated": "2026-12-18T11:04:51.938Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,45 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "GNFS promotes three officers injured in Jema gas tanker explosion",
+      "link": "https://www.myjoyonline.com/gnfs-promotes-three-officers-injured-in-jema-gas-tanker-explosion/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T10:59:07.000Z",
+      "summary": "The Ghana National Fire Service (GNFS) has elevated three officers who were injured while carrying out firefighting and rescue operations following a gas tanker explosion at Jema in the…",
+      "categories": [
+        "HP News 2",
+        "National",
+        "GNFS",
+        "Jema gas explosion"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Gyakie announces January 29 release date for third EP, Dawn",
+      "link": "https://www.myjoyonline.com/gyakie-announces-january-29-release-date-for-third-ep-dawn/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T10:58:35.000Z",
+      "summary": "Ghanaian singer Gyakie has announced January 29, 2027, as the release date for her third EP, Dawn. The Songbird shared the announcement with fans, confirming that the project will arrive on…",
+      "categories": [
+        "HP Entertainment 1",
+        "Music",
+        "Dawn",
+        "Gyakie"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ghana National Fire Service promotes three officers injured in Jema gas explosion",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-national-fire-service-promotes-three-officers-injured-in-jema-gas-explosion.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-18T10:51:57.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "The Sam Jonah I know",
       "link": "https://www.myjoyonline.com/the-sam-jonah-i-know/",
@@ -142,35 +181,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Finding Love In Accra Episode 9: One more night",
-      "link": "https://www.myjoyonline.com/finding-love-in-accra-episode-9-one-more-night/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T10:03:24.000Z",
-      "summary": "Read Also: Finding Love In Accra Episode 8: Almost “One more day with you.” I looked at Nii across the breakfast table. “I’m still here today.” “I know.” He smiled. “I was hoping for one…",
-      "categories": [
-        "HP Lifestyle 1",
-        "In Focus",
-        "Lifestyle",
-        "National",
-        "Findin Love in Accra"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Korle Bu Teaching Hospital introduces QR code feedback system for patient complaints",
-      "link": "https://www.myjoyonline.com/korle-bu-teaching-hospital-introduces-qr-code-feedback-system-for-patient-complaints/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T10:03:02.000Z",
-      "summary": "Korle Bu Teaching Hospital (KBTH) has introduced a digital feedback system that will allow patients to report unsatisfactory services, including poor staff attitude and delays in accessing…",
-      "categories": [
-        "Health",
-        "HP News 3",
-        "Korle-Bu",
-        "QR code system"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "20 Dead, 14 injured in Asitey Junction accident",
       "link": "https://www.graphic.com.gh/news/general-news/ghana-news-20-dead-14-injured-in-asitey-junction-accident.html",
       "source": "Daily Graphic",
@@ -211,17 +221,6 @@ window.GDC_PAPERS = {
       "summary": "",
       "categories": [
         "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Colonial policies deliberately stunted northern development - President Mahama",
-      "link": "https://www.graphic.com.gh/news/education/ghana-news-colonial-policies-deliberately-stunted-northern-development-president-mahama.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-18T09:48:39.000Z",
-      "summary": "",
-      "categories": [
-        "Education"
       ],
       "site": "https://www.graphic.com.gh/"
     },
