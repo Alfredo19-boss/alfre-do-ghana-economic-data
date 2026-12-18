@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T17:39:23.650Z",
+  "updated": "2026-12-18T17:49:23.800Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Suame MP proposes GH¢1 fuel levy to fund purchase of fire tenders",
+      "link": "https://www.myjoyonline.com/suame-mp-proposes-gh%c2%a21-fuel-levy-to-fund-purchase-of-fire-tenders/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T17:39:53.000Z",
+      "summary": "The Member of Parliament for Suame, John Darko, has proposed the introduction of a GH¢1 levy on fuel consumption to raise funds for the procurement of fire tenders for the Ghana National…",
+      "categories": [
+        "National",
+        "Fuel",
+        "Suame MP"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "AYWF and MANHAT sign agreement to expand Young Water Innovators Programme across Africa",
       "link": "https://www.myjoyonline.com/aywf-and-manhat-sign-agreement-to-expand-young-water-innovators-programme-across-africa/",
@@ -127,19 +140,6 @@ window.GDC_PAPERS = {
         "FIFA Intercontinental Cup",
         "Mamelodi sundowns",
         "PSG"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ntim Fordjour celebrates two Assin South beneficiaries who graduate as medical doctors",
-      "link": "https://www.myjoyonline.com/ntim-fordjour-celebrates-two-assin-south-beneficiaries-who-graduate-as-medical-doctors/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T16:00:00.000Z",
-      "summary": "Two young men from the Assin South constituency have graduated as medical doctors after completing their studies in Cuba, earning commendation from their Member of Parliament, Rev. John…",
-      "categories": [
-        "National",
-        "Assin South",
-        "Ntim Fordjour"
       ],
       "site": "https://www.myjoyonline.com/"
     },
