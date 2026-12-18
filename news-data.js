@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-18T16:18:56.055Z",
+  "updated": "2026-12-18T16:28:59.056Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "EU’S €1.91 Bn TikTok Fine Could Reshape Global Digital Advertising Business",
+      "link": "https://thehighstreetjournal.com/eus-e1-91-bn-tiktok-fine-could-reshape-global-digital-advertising-business/",
+      "source": "The High Street Journal",
+      "published": "2026-12-18T16:20:00.000Z",
+      "summary": "The European Commission's decision challenges the commercial use of engagement-driven platform design and could have implications for advertisers, creators and digital businesses worldwide."
+    },
     {
       "title": "Pesa secures Bank of Ghana approval as International Money Transfer Operator",
       "link": "https://gna.org.gh/2026/12/pesa-secures-bank-of-ghana-approval-as-international-money-transfer-operator/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-14T18:26:14.000Z",
       "summary": "Capemay Properties Limited, a sister company of Kasapreko Company Limited and the developer behind The Signature Apartments, has officially unveiled VIYA Residences — The Space Between, a…"
-    },
-    {
-      "title": "Bond reopening to test investor appetite amid domestic financing pressures",
-      "link": "https://www.myjoyonline.com/bond-reopening-to-test-investor-appetite-amid-domestic-financing-pressures/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T17:43:02.000Z",
-      "summary": "Government’s decision to reopen two cedi-denominated Treasury bonds maturing in 2030 and 2033 will test investor appetite for longer-term sovereign securities as authorities seek to extend…"
     }
   ]
 };

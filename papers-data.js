@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T16:19:22.948Z",
+  "updated": "2026-12-18T16:29:25.832Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,31 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Pesa secures Bank of Ghana’s approval as an international money transfer operator",
+      "link": "https://ghanaiantimes.com.gh/pesa-secures-bank-of-ghanas-approval-as-an-international-money-transfer-operator/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-18T16:22:47.000Z",
+      "summary": "Pesa, the global financial platform, today announced that it has been approved by the Bank of Ghana (BoG) as a registered International Money Transfer Operator (IMTO) under the Guidelines…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "From 1991 to continental acclaim: How Ekua Zara Ghartey-Tsagli helped define five-star hospitality in Ghana",
+      "link": "https://www.myjoyonline.com/from-1991-to-continental-acclaim-how-ekua-zara-ghartey-tsagli-helped-define-five-star-hospitality-in-ghana/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T16:17:47.000Z",
+      "summary": "In an industry often defined by rapid staff turnover and shifting trends, dedicating more than three decades to building a single flagship brand is a rare feat. Yet it is precisely that…",
+      "categories": [
+        "Features",
+        "National",
+        "Ekua Zara Ghartey-Tsagli"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "DJ KBrown wins best DJ in Ashanti Region at Guinness Ghana DJ Awards 2026",
       "link": "https://www.myjoyonline.com/dj-kbrown-wins-best-dj-in-ashanti-region-at-guinness-ghana-dj-awards-2026/",
@@ -114,19 +139,6 @@ window.GDC_PAPERS = {
         "National",
         "Haruna Iddrisu",
         "Hudu Yahaya"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Suhuyini recounts personal bond with late Hudu Yahaya, recalls support during father’s death",
-      "link": "https://www.myjoyonline.com/suhuyini-recounts-personal-bond-with-late-hudu-yahaya-recalls-support-during-fathers-death/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T15:19:21.000Z",
-      "summary": "Tamale North MP and Deputy Minister of Roads and Highways, Alhassan Suhuyini, has paid an emotional tribute to the late Alhaji Hudu Yahaya, recalling the guidance, support and personal role…",
-      "categories": [
-        "National",
-        "Hudu Yahaya",
-        "Suhuyini"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -297,18 +309,6 @@ window.GDC_PAPERS = {
       "summary": "A NEW petroleum company, Lattice Energy, has entered Ghana’s downstream petroleum market, promising to intensify competition in the sector and potentially drive down fuel prices for…",
       "categories": [
         "Business"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Accra traders lament slow Christmas sales despite drop in food prices",
-      "link": "https://ghanaiantimes.com.gh/accra-traders-lament-slow-christmas-sales-despite-drop-in-food-prices/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-18T07:01:00.000Z",
-      "summary": "Traders in major markets across the Accra metropolis are recording slow sales ahead of Christmas, despite significant reductions in the prices of several foodstuffs, compared with the same…",
-      "categories": [
-        "Hot!",
-        "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
     }
