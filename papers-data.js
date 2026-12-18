@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T02:12:58.578Z",
+  "updated": "2026-12-18T02:32:59.049Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,17 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Unbalanced air: Why Kumasi remains Ghana’s air quality blind spot",
+      "link": "https://ghanaiantimes.com.gh/unbalanced-air-why-kumasi-remains-ghanas-air-quality-blind-spot/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-18T02:27:00.000Z",
+      "summary": "DIESEL Dawn at Asafo at five in the morning, Kumasi awakens with the guttural roar of diesel engines. Haulage trucks, articulated lorries and commuter minibuses idle in tight rows, their…",
+      "categories": [
+        "Features"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
       "title": "Businessman remanded over alleged false publications, abusive statements against Agradaa",
       "link": "https://ghanaiantimes.com.gh/businessman-remanded-over-alleged-false-publications-abusive-statements-against-agradaa/",
       "source": "Ghanaian Times",
@@ -30,52 +41,6 @@ window.GDC_PAPERS = {
         "Crime"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Tourism Minister calls for year-round domestic tourism to boost Ghana’s economy",
-      "link": "https://www.myjoyonline.com/tourism-minister-calls-for-year-round-domestic-tourism-to-boost-ghanas-economy/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T01:46:46.000Z",
-      "summary": "Minister for Tourism, Culture and Creative Arts, Abla Dzifa Gomashie, has urged Ghanaians to embrace domestic tourism throughout the year, arguing that increased local travel could generate…",
-      "categories": [
-        "National",
-        "Abla Dzifa Gomashie",
-        "Ghana",
-        "Tourism"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "EOCO can investigate Yammin without inviting him for questioning – Martin Kpebu",
-      "link": "https://www.myjoyonline.com/eoco-can-investigate-yammin-without-inviting-him-for-questioning-martin-kpebu/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T01:44:32.000Z",
-      "summary": "Private legal practitioner Martin Kpebu says the Economic and Organised Crime Office (EOCO) can conduct investigations into allegations against National Democratic Congress (NDC) National…",
-      "categories": [
-        "National",
-        "News",
-        "EOCO",
-        "Martin Kpebu",
-        "Yammin"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Yammin must tread cautiously with threat to sue government over galamsey probe – Martin Kpebu",
-      "link": "https://www.myjoyonline.com/yammin-must-tread-cautiously-with-threat-to-sue-government-over-galamsey-probe-martin-kpebu/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T01:44:15.000Z",
-      "summary": "Private legal practitioner Martin Kpebu has cautioned National Democratic Congress (NDC) National Organiser aspirant Joseph Yammin to be careful with his threat to sue the government over…",
-      "categories": [
-        "National",
-        "News",
-        "Galamsey",
-        "Government",
-        "Martin Kpebu",
-        "Sue",
-        "Yammin"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "STACAN donates assorted food, clothing to Nyamedua Children’s Home",
@@ -145,15 +110,18 @@ window.GDC_PAPERS = {
       "site": "https://ghanaiantimes.com.gh/"
     },
     {
-      "title": "CAS dismisses Morocco’s 2025 AFCON final challenge",
-      "link": "https://ghanaiantimes.com.gh/cas-dismisses-moroccos-2025-afcon-final-challenge/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-18T00:26:00.000Z",
-      "summary": "Morocco’s attempt to overturn a ruling that Senegal were the rightful winners of the 2025 African Cup of Nations has been thrown out by a Court of Arbitration for Sport (CAS) appeals panel…",
+      "title": "Fuel prices to fall further in 2027 — COMAC chairman",
+      "link": "https://www.myjoyonline.com/fuel-prices-to-fall-further-in-2027-comac-chairman/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T00:10:34.000Z",
+      "summary": "Further fuel price cuts could be on the horizon in the new year, with the Board Chairman of the Chamber of Oil Marketing Companies (COMAC), Gabriel Kumi, expressing optimism that petroleum…",
       "categories": [
-        "Foriegn"
+        "News",
+        "Cedi",
+        "Fuel",
+        "Oil"
       ],
-      "site": "https://ghanaiantimes.com.gh/"
+      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
@@ -215,6 +183,35 @@ window.GDC_PAPERS = {
         "News",
         "Broadcast",
         "Media"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "US lawmakers vote to ban Chinese vehicle sales until 2042",
+      "link": "https://www.myjoyonline.com/us-lawmakers-vote-to-ban-chinese-vehicle-sales-until-2042/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T21:40:05.000Z",
+      "summary": "US lawmakers have voted to ban Chinese vehicles from being sold in America until at least 2042, as Western carmakers come under increasing pressure from cheaper overseas brands. The bill…",
+      "categories": [
+        "News",
+        "Car",
+        "Chinese",
+        "US",
+        "Vehicle"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Two For Good Foundation partners Ghana National Association of the Deaf to empower persons with disabilities",
+      "link": "https://www.myjoyonline.com/two-for-good-foundation-partners-ghana-national-association-of-the-deaf-to-empower-persons-with-disabilities/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T21:15:37.000Z",
+      "summary": "Two For Good Foundation has partnered with the Ghana National Association of the Deaf to equip persons with hearing disabilities with vocational skills, including opportunities in the…",
+      "categories": [
+        "National",
+        "Ghana National Association of the Deaf",
+        "persons with hearing disabilities",
+        "Two For Good Foundation"
       ],
       "site": "https://www.myjoyonline.com/"
     },
