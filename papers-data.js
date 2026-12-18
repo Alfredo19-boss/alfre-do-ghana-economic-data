@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T14:29:23.559Z",
+  "updated": "2026-12-18T14:39:22.857Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,29 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Four arrested over alleged plot to rob Wassa Akropong mining site",
+      "link": "https://ghanaiantimes.com.gh/four-arrested-over-alleged-plot-to-rob-wassa-akropong-mining-site/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-18T14:38:30.000Z",
+      "summary": "The Western Central Regional Police Command has arrested four persons for allegedly planning to rob the Adansi Mining Site at Wassa Akropong in the Western Region. The suspects, identified…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "'Ghana has lost a great patriot' — Tributes pour in for Alhaji Huudu Yahaya",
+      "link": "https://www.graphic.com.gh/news/politics/ghana-has-lost-a-great-patriot-tributes-pour-in-for-alhaji-huudu-yahaya.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-18T14:28:36.000Z",
+      "summary": "",
+      "categories": [
+        "Politics"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "NACOC grants second batch of medicinal cannabis and industrial hemp licences to six companies",
       "link": "https://www.myjoyonline.com/nacoc-grants-second-batch-of-medicinal-cannabis-and-industrial-hemp-licences-to-six-companies/",
@@ -211,17 +234,6 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "President Mahama outlines 6 priorities for AU chairmanship",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-president-mahama-outlines-6-priorities-for-au-chairmanship.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-18T10:14:52.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
       "title": "Lattice Energy enters downstream petroleum market",
       "link": "https://ghanaiantimes.com.gh/lattice-energy-enters-downstream-petroleum-market/",
       "source": "Ghanaian Times",
@@ -294,18 +306,6 @@ window.GDC_PAPERS = {
       "source": "Ghanaian Times",
       "published": "2026-12-18T06:00:00.000Z",
       "summary": "PRESIDENT John Dramani Mahama has directed all ministries, departments and agencies (MDAs) to align their programmes and policies with Ghana’s priorities ahead of the country’s forthcoming…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Deadly truck crash claims 20 lives• 13 others injured on Asitey Mountain",
-      "link": "https://ghanaiantimes.com.gh/deadly-truck-crash-claims-20-lives-13-others-injured-on-asitey-mountain/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-18T05:50:00.000Z",
-      "summary": "TWENTY people have been confirmed dead and 15 others injured after a truck transporting passengers and livestock plunged into a valley of the Asitey Mountain at Oterkpolu on the…",
       "categories": [
         "Hot!",
         "News"
