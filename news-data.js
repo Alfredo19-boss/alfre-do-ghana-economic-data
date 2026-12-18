@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-18T07:14:21.607Z",
+  "updated": "2026-12-18T07:54:22.635Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Ghana joins global real estate federation",
+      "link": "https://www.ghanabusinessnews.com/2026/12/18/ghana-joins-global-real-estate-federation/",
+      "source": "Ghana Business News",
+      "published": "2026-12-18T07:51:07.000Z",
+      "summary": "Ghana has officially joined the International Real Estate Federation (FIABCI) following the unanimous ratification of its national chapter at the federation's 45th Global Leadership Summit…"
+    },
     {
       "title": "Plot Enterprise turns cocoa processing into jobs, skills and greater local value with Afreximbank’s backing",
       "link": "https://www.myjoyonline.com/plot-enterprise-turns-cocoa-processing-into-jobs-skills-and-greater-local-value-with-afreximbanks-backing/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-14T12:04:05.000Z",
       "summary": "President announces medical bill coverage, support for bereaved families and reconstruction assistance, while directing the NPA to tighten tanker inspections and enforce safety standards."
-    },
-    {
-      "title": "Brewing Progress: How Ghana’s Coffee Industry is Driving National Export Goals & Economic Diversification",
-      "link": "https://thehighstreetjournal.com/brewing-progress-how-ghanas-coffee-industry-is-driving-national-export-goals-economic-diversification/",
-      "source": "The High Street Journal",
-      "published": "2026-12-14T12:00:00.000Z",
-      "summary": "Ghana’s expanding coffee industry aligns with national development initiatives to boost exports and diversify the economy. Facilitated by international trade partnerships, Ghanaian Robusta…"
     }
   ]
 };
