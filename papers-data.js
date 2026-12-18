@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T14:59:24.403Z",
+  "updated": "2026-12-18T15:09:23.118Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,31 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Barekese Water Treatment Plant to shut down for 12-hour maintenance on December 21",
+      "link": "https://www.myjoyonline.com/barekese-water-treatment-plant-to-shut-down-for-12-hour-maintenance-on-december-21/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T15:04:50.000Z",
+      "summary": "Ghana Water Limited (GWL) will temporarily shut down the Barekese Water Treatment Plant on Monday, December 21, 2026, to undertake scheduled maintenance works. The shutdown, scheduled from…",
+      "categories": [
+        "Regional",
+        "Top Story",
+        "Barekese Water Treatment Plant",
+        "Deceober 21"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "The Altar of Self-Mastery: Controlling five Ms for a purposeful future",
+      "link": "https://ghanaiantimes.com.gh/the-altar-of-self-mastery-controlling-five-ms-for-a-purposeful-future/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-18T15:04:13.000Z",
+      "summary": "Across our communities, nations, and the wider human family, the true measure of a young person’s future is not found in loud slogans or fleeting popularity. It is built quietly on the…",
+      "categories": [
+        "Features"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
     {
       "title": "Beyond partisan politics; Common sense and Ghana’s constitution",
       "link": "https://ghanaiantimes.com.gh/beyond-partisan-politics-common-sense-and-ghanas-constitution/",
@@ -237,21 +262,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Chief Justice leads Ghanaian delegation to Belarus for World War II commemoration",
-      "link": "https://www.myjoyonline.com/chief-justice-leads-ghanaian-delegation-to-belarus-for-world-war-ii-commemoration/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T13:44:20.000Z",
-      "summary": "Chief Justice of Ghana, Justice Paul Baffoe-Bonnie, has led a high-level Ghanaian delegation to Minsk, Belarus, for a conference commemorating victims of Nazi genocide and atrocities…",
-      "categories": [
-        "National",
-        "Acting Chief Justice Paul Baffoe-Bonnie",
-        "Belarus",
-        "Second World War",
-        "victims of Nazi genocide"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Why Achimota School is honouring the Okyenhene at its 100th anniversary",
       "link": "https://www.graphic.com.gh/news/education/why-achimota-school-is-honouring-the-okyenhene-at-its-100th-anniversary.html",
       "source": "Daily Graphic",
@@ -303,17 +313,6 @@ window.GDC_PAPERS = {
       "summary": "Traders in major markets across the Accra metropolis are recording slow sales ahead of Christmas, despite significant reductions in the prices of several foodstuffs, compared with the same…",
       "categories": [
         "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "NCCE educates Central Region youth on witness protection",
-      "link": "https://ghanaiantimes.com.gh/ncce-educates-central-region-youth-on-witness-protection/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-18T06:47:00.000Z",
-      "summary": "FEAR of intimidation, threats and victimisation should no longer prevent Ghanaians from reporting corruption, the National Commission for Civic Education (NCCE) and the Ghana…",
-      "categories": [
         "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"

@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-18T14:58:53.059Z",
+  "updated": "2026-12-18T15:08:53.117Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Upper East Airport: Ghana Must Turn Infrastructure Investment Into Regional Economic Growth",
+      "link": "https://thehighstreetjournal.com/upper-east-airport-ghana-must-turn-infrastructure-investment-into-regional-economic-growth/",
+      "source": "The High Street Journal",
+      "published": "2026-12-18T15:00:00.000Z",
+      "summary": "The proposed airport presents an opportunity to expand northern Ghana's commercial reach, but its economic success will depend on airline demand, supporting infrastructure and effective…"
+    },
     {
       "title": "Breaking Into Ghana’s Aviation Industry: An Expert’s Perspective on Challenges Facing Young Professionals",
       "link": "https://thehighstreetjournal.com/breaking-into-ghanas-aviation-industry-an-experts-perspective-on-challenges-facing-young-professionals/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-14T17:41:09.000Z",
       "summary": "Belleson Homes Company Limited has obtained a licence from the Real Estate Agency Council (REAC), joining a group of 22 licensed real estate firms operating in Ghana. The company’s Founder…"
-    },
-    {
-      "title": "State Housing Company, Fidelity Bank sign public sector mortgage deal",
-      "link": "https://www.myjoyonline.com/state-housing-company-fidelity-bank-sign-public-sector-mortgage-deal/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T17:33:37.000Z",
-      "summary": "Public sector workers in Ghana are set to benefit from a new mortgage financing partnership between the State Housing Company (SHC) and Fidelity Bank Ghana aimed at expanding homeownership…"
     }
   ]
 };
