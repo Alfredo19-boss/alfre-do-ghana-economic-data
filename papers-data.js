@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T04:02:58.604Z",
+  "updated": "2026-12-18T04:12:58.951Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,34 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Shipping costs to stay elevated until Mideast conflict ends, Goldman Sachs says",
+      "link": "https://www.myjoyonline.com/shipping-costs-to-stay-elevated-until-mideast-conflict-ends-goldman-sachs-says/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T03:40:00.000Z",
+      "summary": "Goldman Sachs said on Friday that elevated shipping costs would likely persist until the Middle East conflict is ​resolved, citing ship-to-ship transfers, a blockade of Iran's ‌tanker fleet…",
+      "categories": [
+        "International",
+        "Goldman Sachs",
+        "Shipping costs",
+        "Strait of Hormuz",
+        "US-Iran war"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "House of Lords to be scrapped in Burnham’s 10-year plan as Palace seeks assurances on details",
+      "link": "https://www.myjoyonline.com/house-of-lords-to-be-scrapped-in-burnhams-10-year-plan-as-palace-seeks-assurances-on-details/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T03:33:00.000Z",
+      "summary": "Andy Burnham has promised to abolish the House of Lords and replace it with a senate of nations and regions, as part of a wide-ranging 10-year plan he claims will \"turn Britain round\".",
+      "categories": [
+        "International",
+        "Andy Burnham",
+        "House of Lords"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Kotoko, goalkeeper’s coach charged over Dreams FC match",
       "link": "https://ghanaiantimes.com.gh/kotoko-goalkeepers-coach-charged-over-dreams-fc-match/",
@@ -182,34 +210,6 @@ window.GDC_PAPERS = {
         "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Real Madrid beat semi-pro Avila to reach Copa del Rey last 16",
-      "link": "https://www.myjoyonline.com/real-madrid-beat-semi-pro-avila-to-reach-copa-del-rey-last-16/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T02:42:00.000Z",
-      "summary": "Real Madrid survived several early scares before beating semi-professional side Real Avila to reach the last 16 of the Copa del Rey.",
-      "categories": [
-        "Football",
-        "Avila",
-        "Real Madrid",
-        "Vinicius Jr"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Amazon versus Walmart – the race for faster delivery",
-      "link": "https://www.myjoyonline.com/amazon-versus-walmart-the-race-for-faster-delivery/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T02:33:00.000Z",
-      "summary": "I'm waiting for a delivery of novelty holiday socks. After comparing Amazon and Walmart's websites to see which could deliver it fastest, Amazon has come out ahead—largely because of where…",
-      "categories": [
-        "International",
-        "Amazon",
-        "Faster delivery",
-        "Walmart"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Unbalanced air: Why Kumasi remains Ghana’s air quality blind spot",
