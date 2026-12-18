@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-18T11:04:21.479Z",
+  "updated": "2026-12-18T11:14:22.312Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "AfDB Approves $400 Mn Loan to Bring Power to 7.5 Million Nigerians",
+      "link": "https://thehighstreetjournal.com/afdb-approves-400-mn-loan-to-bring-power-to-7-5-million-nigerians/",
+      "source": "The High Street Journal",
+      "published": "2026-12-18T11:13:03.000Z",
+      "summary": "Nearly 86 ​million Nigerians lack electricity access, while many more ‌contend ⁠with unreliable supply, the bank said"
+    },
     {
       "title": "MyJoyOnline named Overall Best Online Media Partner at MoMo Fintech Stakeholder Awards",
       "link": "https://www.myjoyonline.com/myjoyonline-named-overall-best-online-media-partner-at-momo-fintech-stakeholder-awards/",
@@ -83,6 +90,13 @@ window.GDC_NEWS = {
       "source": "Ghana Business News",
       "published": "2026-12-18T07:51:07.000Z",
       "summary": "Ghana has officially joined the International Real Estate Federation (FIABCI) following the unanimous ratification of its national chapter at the federation's 45th Global Leadership Summit…"
+    },
+    {
+      "title": "Joe Mettle, Harmonious Chorale headline The Palms by Eagles Christmas carol service",
+      "link": "https://www.myjoyonline.com/joe-mettle-harmonious-chorale-headline-the-palms-by-eagles-christmas-carol-service/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T07:38:00.000Z",
+      "summary": "Award-winning gospel musician Joe Mettle and acclaimed choral group Harmonious Chorale brought the Christmas spirit alive at The Palms by Eagles' annual Christmas Carol Service in Accra…"
     },
     {
       "title": "Plot Enterprise turns cocoa processing into jobs, skills and greater local value with Afreximbank’s backing",
@@ -1056,20 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-14T14:48:47.000Z",
       "summary": "Ghana’s ambition to modernise its road infrastructure must be matched by an equally strong commitment to lawful land acquisition, fair compensation and the protection of livelihoods. The…"
-    },
-    {
-      "title": "Gov’t Targets US$500m Investment to Cut Palm Oil Imports",
-      "link": "https://thehighstreetjournal.com/govt-targets-us500m-investment-to-cut-palm-oil-imports/",
-      "source": "The High Street Journal",
-      "published": "2026-12-14T14:26:41.000Z",
-      "summary": "Ghana's proposed US$500 million oil palm programme targets 100,000 hectares, 250,000 jobs and lower import dependence, offering opportunities for agricultural industrialisation, foreign…"
-    },
-    {
-      "title": "Technology, Customer Experience to Reshape Global Auto Industry Competitiveness by 2035 – KPMG",
-      "link": "https://thehighstreetjournal.com/technology-customer-experience-to-reshape-global-auto-industry-competitiveness-by-2035-kpmg/",
-      "source": "The High Street Journal",
-      "published": "2026-12-14T14:12:00.000Z",
-      "summary": "KPMG projects technology and customer experience will redefine automotive competitiveness by 2035, with AI and software driving innovation, China strengthening its global position, and…"
     }
   ]
 };

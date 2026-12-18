@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T11:04:51.938Z",
+  "updated": "2026-12-18T11:14:53.003Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,35 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "CSOs scrutinise NPA’s post-audit implementation of recommendations",
+      "link": "https://www.myjoyonline.com/csos-scrutinise-npas-post-audit-implementation-of-recommendations/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T11:10:06.000Z",
+      "summary": "The Ghana Anti-Corruption Coalition (GACC), the Africa Centre for Energy Policy (ACEP) and Transparency International Ghana (TI Ghana) have called for sustained public scrutiny of the…",
+      "categories": [
+        "News",
+        "CSOs",
+        "NPA’s",
+        "post-audit"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "GIBA backs inclusive DTT pricing process but cautions over financial burden on broadcasters",
+      "link": "https://www.myjoyonline.com/giba-backs-inclusive-dtt-pricing-process-but-cautions-over-financial-burden-on-broadcasters/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T11:04:43.000Z",
+      "summary": "The Ghana Independent Broadcasters Association (GIBA) has commended the government for adopting what it describes as an inclusive, stakeholder-driven approach to determining pricing for…",
+      "categories": [
+        "HP News 5",
+        "National",
+        "broadcasters",
+        "DTT",
+        "GIBA"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "GNFS promotes three officers injured in Jema gas tanker explosion",
       "link": "https://www.myjoyonline.com/gnfs-promotes-three-officers-injured-in-jema-gas-tanker-explosion/",
@@ -118,22 +147,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "VRA, NEDCo workers stage nationwide protest against private sector participation plan",
-      "link": "https://www.myjoyonline.com/vra-nedco-workers-stage-nationwide-protest-against-private-sector-participation-plan/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T10:26:12.000Z",
-      "summary": "Workers of the Volta River Authority (VRA) and the Northern Electricity Distribution Company (NEDCo) are staging demonstrations across their operational areas to protest the government’s…",
-      "categories": [
-        "National",
-        "Top Story",
-        "NEDCO",
-        "private sector participation",
-        "Protest",
-        "VRA"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "783 New doctors, dentists inducted into profession",
       "link": "https://www.graphic.com.gh/news/general-news/ghana-news-783-new-doctors-dentists-inducted-into-profession.html",
       "source": "Daily Graphic",
@@ -165,20 +178,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Four arrested over alleged plot to rob Wassa Akropong mining site",
-      "link": "https://www.myjoyonline.com/four-arrested-over-alleged-plot-to-rob-wassa-akropong-mining-site/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T10:05:23.000Z",
-      "summary": "The Western Central Regional Police Command has arrested four people suspected of planning an armed robbery at the Adansi Mining Site at Wassa Akropong in the Western Region.",
-      "categories": [
-        "National",
-        "Mining site",
-        "planned robbery",
-        "Wassa Akropong"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "20 Dead, 14 injured in Asitey Junction accident",
