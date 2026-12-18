@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T01:52:59.520Z",
+  "updated": "2026-12-18T02:03:00.004Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -145,6 +145,19 @@ window.GDC_PAPERS = {
       "site": "https://ghanaiantimes.com.gh/"
     },
     {
+      "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+      "link": "https://www.myjoyonline.com/lutnick-faces-calls-to-quit-as-he-rejects-blame-for-nvidia-chip-smuggling-in-fiery-hearing/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T22:36:08.000Z",
+      "summary": "US Commerce Secretary Howard Lutnick has rejected blame for the smuggling of advanced AI chips to China and denied being weak on national security during a fiery congressional hearing in…",
+      "categories": [
+        "International",
+        "Lutnik",
+        "Nvidia"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "US population grows at lowest rate since records began, as more people leave than enter",
       "link": "https://www.myjoyonline.com/us-population-grows-at-lowest-rate-since-records-began-as-more-people-leave-than-enter-2/",
       "source": "MyJoyOnline",
@@ -196,19 +209,6 @@ window.GDC_PAPERS = {
         "Ghana National Association of the Deaf",
         "persons with hearing disabilities",
         "Two For Good Foundation"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Five countries first to receive cash from UN loss and damage climate fund",
-      "link": "https://www.myjoyonline.com/five-countries-first-to-receive-cash-from-un-loss-and-damage-climate-fund/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T21:12:00.000Z",
-      "summary": "Five countries have become the first to receive money to mitigate loss and damage related to climate change.",
-      "categories": [
-        "International",
-        "Climate",
-        "UN"
       ],
       "site": "https://www.myjoyonline.com/"
     },
