@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T02:52:58.565Z",
+  "updated": "2026-12-18T03:02:59.145Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,22 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "COMAC accuses NPA of weak enforcement of petroleum price floors",
+      "link": "https://www.myjoyonline.com/comac-accuses-npa-of-weak-enforcement-of-petroleum-price-floors/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T02:54:53.000Z",
+      "summary": "The Chamber of Oil Marketing Companies (COMAC) has renewed pressure on the National Petroleum Authority (NPA) to strengthen enforcement of the minimum petroleum pricing regime, insisting…",
+      "categories": [
+        "National",
+        "News",
+        "COMAC",
+        "Fuel",
+        "NPA",
+        "Petroleum"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "GNPC Explorco completes land access requirements ahead of Voltaian Basin drilling",
       "link": "https://www.myjoyonline.com/gnpc-explorco-completes-land-access-requirements-ahead-of-voltaian-basin-drilling/",
@@ -203,19 +219,6 @@ window.GDC_PAPERS = {
       "summary": "The 15-year-old girl charged in connection with the deadly beating of Liang Jie Cai on a New York City subway will be released from custody, a judge ruled on Thursday. The teenager, from…",
       "categories": [
         "International"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-      "link": "https://www.myjoyonline.com/lutnick-faces-calls-to-quit-as-he-rejects-blame-for-nvidia-chip-smuggling-in-fiery-hearing/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T22:36:08.000Z",
-      "summary": "US Commerce Secretary Howard Lutnick has rejected blame for the smuggling of advanced AI chips to China and denied being weak on national security during a fiery congressional hearing in…",
-      "categories": [
-        "International",
-        "Lutnik",
-        "Nvidia"
       ],
       "site": "https://www.myjoyonline.com/"
     },
