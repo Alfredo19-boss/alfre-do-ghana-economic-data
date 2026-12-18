@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T13:39:23.564Z",
+  "updated": "2026-12-18T13:49:24.538Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,46 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Multi-stakeholder platform launched to promote transparency in fisheries sector",
+      "link": "https://www.graphic.com.gh/news/general-news/multi-stakeholder-platform-launched-to-promote-transparency-in-fisheries-sector.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-18T13:48:25.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Vice President commissions 821 cadet officers into Ghana Police Service",
+      "link": "https://www.myjoyonline.com/vice-president-commissions-821-cadet-officers-into-ghana-police-service/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T13:45:13.000Z",
+      "summary": "Vice President Professor Naana Jane Opoku-Agyemang has commissioned 821 cadet officers into the Senior Officer Corps of the Ghana Police Service.",
+      "categories": [
+        "National",
+        "Photo Story",
+        "821 cadet officers",
+        "Ghana Police Service"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Chief Justice leads Ghanaian delegation to Belarus for World War II commemoration",
+      "link": "https://www.myjoyonline.com/chief-justice-leads-ghanaian-delegation-to-belarus-for-world-war-ii-commemoration/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T13:44:20.000Z",
+      "summary": "Chief Justice of Ghana, Justice Paul Baffoe-Bonnie, has led a high-level Ghanaian delegation to Minsk, Belarus, for a conference commemorating victims of Nazi genocide and atrocities…",
+      "categories": [
+        "National",
+        "Acting Chief Justice Paul Baffoe-Bonnie",
+        "Belarus",
+        "Second World War",
+        "victims of Nazi genocide"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "British heavyweight boxer Daniel Dubois in Ghana for Christmas holidays",
       "link": "https://www.myjoyonline.com/british-heavyweight-boxer-daniel-dubois-in-ghana-for-christmas-holidays/",
@@ -114,34 +154,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Over 50 new Metro Mass buses to be deployed to ease pressure on Aayalolo services",
-      "link": "https://www.myjoyonline.com/over-50-new-metro-mass-buses-to-be-deployed-to-ease-pressure-on-aayalolo-services/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T12:59:13.000Z",
-      "summary": "The Minister for Transport, Joseph Bukari Nikpe, has announced plans to deploy more than 50 newly acquired Metro Mass Transit buses to augment Aayalolo's fleet and improve passenger…",
-      "categories": [
-        "National",
-        "Aayalolo",
-        "Metro Mass buses",
-        "Transport Minister"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Psychology expert calls for intentional family time amid rising living costs",
-      "link": "https://www.myjoyonline.com/psychology-expert-calls-for-intentional-family-time-amid-rising-living-costs/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T12:59:03.000Z",
-      "summary": "A Professor of Industrial and Organisational Psychology at the University of Ghana, Collins Badu Agyemang, has urged Ghanaian families to deliberately make time for bonding, despite rising…",
-      "categories": [
-        "Lifestyle",
-        "National",
-        "family time",
-        "Ghanaian families"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Ghana's Foreign Minister Ablakwa to visit Japan December 20–23",
       "link": "https://www.graphic.com.gh/news/general-news/ghanas-foreign-minister-ablakwa-to-visit-japan-december-20-23.html",
       "source": "Daily Graphic",
@@ -201,17 +213,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/ghana-news-president-mahama-outlines-6-priorities-for-au-chairmanship.html",
       "source": "Daily Graphic",
       "published": "2026-12-18T10:14:52.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "NDC faces defining test - Delegates elect new leaders tomorrow",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-ndc-faces-defining-test-delegates-elect-new-leaders-tomorrow.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-18T10:06:50.000Z",
       "summary": "",
       "categories": [
         "General News"
