@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T09:34:51.763Z",
+  "updated": "2026-12-18T09:54:52.287Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Deputy Education Minister urges social media restrictions for under-16s to protect learners",
+      "link": "https://www.myjoyonline.com/deputy-education-minister-urges-social-media-restrictions-for-under-16s-to-protect-learners/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T09:50:56.000Z",
+      "summary": "Deputy Minister of Education Dr Clement Apaak has urged the government to explore age restrictions on social media platforms, saying children below 16 need greater protection from online…",
+      "categories": [
+        "Education",
+        "National",
+        "Deputy Education Minister",
+        "learners"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "The Economics of Conception: Goldbod and Gold purchasing; whose idea came first?",
       "link": "https://www.myjoyonline.com/the-economics-of-conception-goldbod-and-gold-purchasing-whose-idea-came-first/",
@@ -127,23 +141,6 @@ window.GDC_PAPERS = {
         "National",
         "Ghana Shippers’ Authority (GSA)",
         "Shipowners and Agents’ Association of Ghana (SOAAG)"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Plot Enterprise turns cocoa processing into jobs, skills and greater local value with Afreximbank’s backing",
-      "link": "https://www.myjoyonline.com/plot-enterprise-turns-cocoa-processing-into-jobs-skills-and-greater-local-value-with-afreximbanks-backing/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T07:07:50.000Z",
-      "summary": "The hum of machinery at Plot Enterprise – a wholly Ghanaian-owned cocoa-processing company– in Eshiem, in the Sekondi-Takoradi Metropolis of the Western Region, tells a story that goes…",
-      "categories": [
-        "Agribusiness",
-        "Business",
-        "Economy",
-        "HP Business 5",
-        "Afreximbank",
-        "Michael Arhin",
-        "Plot Enterprise"
       ],
       "site": "https://www.myjoyonline.com/"
     },
