@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T03:12:59.532Z",
+  "updated": "2026-12-18T03:22:58.597Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -27,6 +27,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-18T03:08:41.000Z",
       "summary": "MyJoyOnline journalist Caleb Ahinakwah has won the overall best award at the 2026 International Organisation for Migration (IOM) Ghana Migration Reporting Awards, taking the top honour for…",
       "categories": [
+        "HP News 4",
         "National",
         "Caleb Ahinakwah",
         "IOM Ghana",
