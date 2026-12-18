@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T20:49:21.923Z",
+  "updated": "2026-12-18T20:59:22.280Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "This Saturday on Newsfile: Anti-LGBTQ+ Bill, Jema tanker explosion and MTN outage",
+      "link": "https://www.myjoyonline.com/this-saturday-on-newsfile-anti-lgbtq-bill-jema-tanker-explosion-and-mtn-outage/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T20:54:42.000Z",
+      "summary": "Ghana is facing critical questions about human rights, public safety and accountability following three major developments that have dominated national conversations.",
+      "categories": [
+        "HP News 6",
+        "National",
+        "Newsfile"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "I Can Explain: OB Amponsah returns to Bukom for third comedy special",
       "link": "https://www.myjoyonline.com/i-can-explain-ob-amponsah-returns-to-bukom-for-third-comedy-special/",
@@ -124,22 +137,6 @@ window.GDC_PAPERS = {
       "categories": [
         "National",
         "Kennedy Osei Nyarko"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Destined for Madrid: Oscar Naasei’s remarkable journey to Real Madrid",
-      "link": "https://www.myjoyonline.com/destined-for-madrid-oscar-naaseis-remarkable-journey-to-real-madrid/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T19:40:09.000Z",
-      "summary": "In 2010, long before Real Madrid became a professional ambition, Oscar Naasei was already wearing the Los Blancos kit. A photograph from his childhood days at Angel Fighters, a colts…",
-      "categories": [
-        "Football",
-        "Sports",
-        "Copa del Rey",
-        "Oscar Naasei",
-        "Princeton Wiredu",
-        "Real Madrid"
       ],
       "site": "https://www.myjoyonline.com/"
     },
