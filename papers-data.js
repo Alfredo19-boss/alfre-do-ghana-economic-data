@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T06:34:51.997Z",
+  "updated": "2026-12-18T06:44:52.635Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,34 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Korle Bu steps up talks to avert allied health workers’ protest",
+      "link": "https://www.myjoyonline.com/korle-bu-steps-up-talks-to-avert-allied-health-workers-protest/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T06:36:56.000Z",
+      "summary": "The management of the Korle Bu Teaching Hospital is holding discussions with allied health professionals in an effort to resolve administrative disagreements that have raised the prospect…",
+      "categories": [
+        "National",
+        "News",
+        "Top Story",
+        "Health",
+        "Korle Bu"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "GTA launches training programme to secure 6,000 cruise ship jobs for Ghanaians by 2029",
+      "link": "https://www.myjoyonline.com/gta-launches-training-programme-to-secure-6000-cruise-ship-jobs-for-ghanaians-by-2029/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T06:36:43.000Z",
+      "summary": "The Ghana Tourism Authority (GTA) has launched a vocational training initiative aimed at preparing Ghanaians for more than 6,000 employment opportunities in the international cruise…",
+      "categories": [
+        "National",
+        "Ghanaians",
+        "GTA"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "CEDECOM trains hoteliers in service marketing, first aid",
       "link": "https://ghanaiantimes.com.gh/cedecom-trains-hoteliers-in-service-marketing-first-aid/",
       "source": "Ghanaian Times",
@@ -30,6 +58,22 @@ window.GDC_PAPERS = {
         "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "I would like to work with Kuami Eugene, Black Sherif and Sarkodie – Mima Afrika",
+      "link": "https://www.myjoyonline.com/i-would-like-to-work-with-kuami-eugene-black-sherif-and-sarkodie-mima-afrika/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T06:31:25.000Z",
+      "summary": "Ghanaian singer and songwriter Mima Afrika has expressed interest in collaborating with some of the country’s leading musicians, including Kuami Eugene, Black Sherif, Sarkodie, Kelvyn Boy…",
+      "categories": [
+        "HP Entertainment 1",
+        "Music",
+        "Black Sherif",
+        "Kuami Eugene",
+        "Mima Afrika",
+        "Sarkodie"
+      ],
+      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Beyond the spelling error: Accountability must outlive the apology",
@@ -164,35 +208,6 @@ window.GDC_PAPERS = {
       "site": "https://ghanaiantimes.com.gh/"
     },
     {
-      "title": "Parliament approves ratification of International Organisation for Mediation Convention",
-      "link": "https://www.myjoyonline.com/parliament-approves-ratification-of-international-organisation-for-mediation-convention/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T05:31:00.000Z",
-      "summary": "Parliament has adopted a resolution to ratify the Convention establishing the International Organisation for Mediation (IOMed), aimed at strengthening Ghana’s participation in peaceful…",
-      "categories": [
-        "National",
-        "Ablakwa",
-        "Convention",
-        "Parliament"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Opoku-Agyemang urges police to respect human rights",
-      "link": "https://www.myjoyonline.com/opoku-agyemang-urges-police-to-respect-human-rights/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T05:25:00.000Z",
-      "summary": "Vice President Professor Jane Naana Opoku-Agyemang has urged police officers to respect human rights and uphold the rule of law. She said officers must demonstrate professionalism, fairness…",
-      "categories": [
-        "HP News 3",
-        "National",
-        "Human rights",
-        "Opoku-Agyemang",
-        "Police"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "All 2030 World Cup hosts to qualify automatically – FIFA",
       "link": "https://ghanaiantimes.com.gh/all-2030-world-cup-hosts-to-qualify-automatically-fifa/",
       "source": "Ghanaian Times",
@@ -213,19 +228,6 @@ window.GDC_PAPERS = {
         "World"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Mahama to cut sod for Pwalugu Multipurpose Dam in 2027",
-      "link": "https://www.myjoyonline.com/mahama-to-cut-sod-for-pwalugu-multipurpose-dam-in-2027/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T05:17:00.000Z",
-      "summary": "President John Mahama has announced that construction of the long-delayed Pwalugu Multipurpose Dam will begin in 2027, saying funding and a contractor are already in place for the project.",
-      "categories": [
-        "National",
-        "Mahama",
-        "Pwalugu Multipurpose dam"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Vote me and NDC will have a health fund for its elderly faithful, says NEC aspirant Dr Okpolu",
