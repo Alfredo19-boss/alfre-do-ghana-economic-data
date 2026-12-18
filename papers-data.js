@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T19:49:21.663Z",
+  "updated": "2026-12-18T19:59:21.705Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,29 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "NovDec: How to check 2026 WASSCE Private Second Series results",
+      "link": "https://www.myjoyonline.com/novdec-how-to-check-2026-wassce-private-second-series-results/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T19:55:12.000Z",
+      "summary": "The West African Examinations Council has announced the release of provisional results for candidates who sat the 2026 West African Senior School Certificate Examination for Private…",
+      "categories": [
+        "Education",
+        "WASSCE"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "WAEC releases 2026 WASSCE Private Candidates results; hundreds cancelled for malpractice",
+      "link": "https://www.graphic.com.gh/news/education/waec-releases-2026-wassce-private-candidates-results-hundreds-cancelled-for-malpractice.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-18T19:51:43.000Z",
+      "summary": "",
+      "categories": [
+        "Education"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Destined for Madrid: Oscar Naasei’s remarkable journey to Real Madrid",
       "link": "https://www.myjoyonline.com/destined-for-madrid-oscar-naaseis-remarkable-journey-to-real-madrid/",
@@ -133,19 +156,6 @@ window.GDC_PAPERS = {
         "Karaga NPP",
         "NDC",
         "NPP"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "GFZA approves Gomoa Special Economic Zone as Free Zones Developer",
-      "link": "https://www.myjoyonline.com/gfza-approves-gomoa-special-economic-zone-as-free-zones-developer/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T18:11:28.000Z",
-      "summary": "The Ghana Free Zones Authority (GFZA) has approved the application of Gomoa Special Economic Zone Limited to operate as a Free Zones Developer, paving the way for the development of the…",
-      "categories": [
-        "Economy",
-        "GFZA",
-        "Gomoa special economic zone"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -303,17 +313,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/ghanas-foreign-minister-ablakwa-to-visit-japan-december-20-23.html",
       "source": "Daily Graphic",
       "published": "2026-12-18T11:23:43.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Two security guards among four arrested over planned gold heist At Wassa Akropong",
-      "link": "https://www.graphic.com.gh/news/general-news/four-arrested-over-planned-robbery-at-wassa-akropong-mining-site.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-18T10:59:36.000Z",
       "summary": "",
       "categories": [
         "General News"
