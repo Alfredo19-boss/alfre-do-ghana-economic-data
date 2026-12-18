@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T06:14:51.432Z",
+  "updated": "2026-12-18T06:24:52.358Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,19 +21,27 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
-      "title": "Vibrant Village Foundation hands over four-bedroom teachers’ quarters in Sina to tackle absenteeism and retention",
-      "link": "https://www.myjoyonline.com/vibrant-village-foundation-hands-over-four-bedroom-teachers-quarters-in-sina-to-tackle-absenteeism-and-retention/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T06:09:48.000Z",
-      "summary": "The Vibrant Village Foundation (VVF) has commissioned and handed over a four-bedroom teachers’ accommodation facility to the Sina community and its public school in the Lambussie District…",
+      "title": "7 missing after fire breaks out on tanker off Djibouti’s coast",
+      "link": "https://ghanaiantimes.com.gh/7-missing-after-fire-breaks-out-on-tanker-off-djiboutis-coast/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-18T06:21:00.000Z",
+      "summary": "SEVEN people are missing and 19 others have been rescued after a fire broke out on board a Saudi-linked tanker off Djibouti, its finance minister says. Ilyas Dawaleh said the…",
       "categories": [
-        "News",
-        "Education",
-        "School",
-        "Teacher",
-        "Vibrant Village Foundation"
+        "World"
       ],
-      "site": "https://www.myjoyonline.com/"
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Pres Mahama tasks MDAs with AU leadership agenda",
+      "link": "https://ghanaiantimes.com.gh/pres-mahama-tasks-mdas-with-au-leadership-agenda/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-18T06:00:00.000Z",
+      "summary": "PRESIDENT John Dramani Mahama has directed all ministries, departments and agencies (MDAs) to align their programmes and policies with Ghana’s priorities ahead of the country’s forthcoming…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
     },
     {
       "title": "NDC threatens sanctions over vote trading ahead of national executive elections",
@@ -60,6 +68,21 @@ window.GDC_PAPERS = {
         "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Vibrant Village Foundation hands over four-bedroom teachers’ quarters in Sina to tackle absenteeism and retention",
+      "link": "https://www.myjoyonline.com/vibrant-village-foundation-hands-over-four-bedroom-teachers-quarters-in-sina-to-tackle-absenteeism-and-retention/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T05:48:48.000Z",
+      "summary": "The Vibrant Village Foundation (VVF) has commissioned and handed over a four-bedroom teachers’ accommodation facility to the Sina community and its public school in the Lambussie District…",
+      "categories": [
+        "News",
+        "Education",
+        "School",
+        "Teacher",
+        "Vibrant Village Foundation"
+      ],
+      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Asitey curve crash: Driver knew truck had brake problems before fatal journey – GNFS",
@@ -201,30 +224,6 @@ window.GDC_PAPERS = {
       "published": "2026-12-18T04:45:00.000Z",
       "summary": "THE Accra Psychiatric Hospital has pledged to strengthen its partnership with Serene Insurance in recognition of the company’s continued support towards improving healthcare delivery at the…",
       "categories": [
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Omanbapa calls for 3rd-party body to regulate vehicle conversion centres",
-      "link": "https://ghanaiantimes.com.gh/omanbapa-calls-for-3rd-party-body-to-regulate-vehicle-conversion-centres/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-18T04:39:00.000Z",
-      "summary": "OMANBAPA Auto and PVoC Limited have called on the government to appoint an accredited third-party inspection body with a Type A vehicle inspection licence to regulate vehicle conversion…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Ghanaian family businesses struggle to survive beyond third generation — HTU Dean",
-      "link": "https://ghanaiantimes.com.gh/ghanaian-family-businesses-struggle-to-survive-beyond-third-generation-htu-dean/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-18T04:32:00.000Z",
-      "summary": "Only 1.9 per cent of family businesses in Ghana have survived into the third generation, with none reaching the fourth, the Dean of the Business School of Ho Technical University (HTU)…",
-      "categories": [
-        "Hot!",
         "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
