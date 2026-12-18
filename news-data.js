@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-18T02:42:28.626Z",
+  "updated": "2026-12-18T02:52:28.544Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -31,6 +31,13 @@ window.GDC_NEWS = {
     {
       "title": "Overcharge motorists and lose customers — COMAC chairman warns oil marketers",
       "link": "https://www.myjoyonline.com/overcharge-motorists-and-lose-customers-comac-chairman-warns-oil-marketers/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T01:03:00.000Z",
+      "summary": "The intense competition among oil marketing companies (OMCs) is preventing fuel retailers from charging consumers excessive prices, Board Chairman of the Chamber of Oil Marketing Companies…"
+    },
+    {
+      "title": "Competition in the fuel market makes it difficult for companies to cheat consumers— COMAC",
+      "link": "https://www.myjoyonline.com/competition-in-the-fuel-market-makes-it-difficult-for-companies-to-cheat-consumers-comac/",
       "source": "MyJoyOnline",
       "published": "2026-12-18T01:03:00.000Z",
       "summary": "The intense competition among oil marketing companies (OMCs) is preventing fuel retailers from charging consumers excessive prices, Board Chairman of the Chamber of Oil Marketing Companies…"
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-14T07:51:48.000Z",
       "summary": "The Tema Oil Refinery (TOR) has secured two major honours at the 13th Ghana Oil and Gas Awards, marking another milestone in the refinery’s recovery and efforts to reposition itself within…"
-    },
-    {
-      "title": "Minister announces proposed 1,450MW power plant for Central Region",
-      "link": "https://www.ghanabusinessnews.com/2026/12/14/minister-announces-proposed-1450mw-power-plant-for-central-region/",
-      "source": "Ghana Business News",
-      "published": "2026-12-14T07:02:58.000Z",
-      "summary": "Dr Cassiel Ato Baah Forson, Minister of Finance, has described the government’s proposed 1,450-megawatt (MW) power plant at Kafodzidzi-Abrobeano in the Central Region as a major investment…"
     }
   ]
 };

@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T02:42:58.949Z",
+  "updated": "2026-12-18T02:52:58.565Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -49,6 +49,21 @@ window.GDC_PAPERS = {
       "site": "https://ghanaiantimes.com.gh/"
     },
     {
+      "title": "Petroleum price floor needs fresh review — COMAC chairman",
+      "link": "https://www.myjoyonline.com/petroleum-price-floor-needs-fresh-review-comac-chairman/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T02:12:00.000Z",
+      "summary": "The Board Chairman of the Chamber of Oil Marketing Companies (COMAC), Gabriel Kumi, has called for a fresh assessment of Ghana’s petroleum price floor, questioning whether the policy…",
+      "categories": [
+        "National",
+        "News",
+        "Fuel",
+        "Petroleum",
+        "price floor"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Businessman remanded over alleged false publications, abusive statements against Agradaa",
       "link": "https://ghanaiantimes.com.gh/businessman-remanded-over-alleged-false-publications-abusive-statements-against-agradaa/",
       "source": "Ghanaian Times",
@@ -92,6 +107,21 @@ window.GDC_PAPERS = {
         "Hot!"
       ],
       "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Competition in the fuel market makes it difficult for companies to cheat consumers— COMAC",
+      "link": "https://www.myjoyonline.com/competition-in-the-fuel-market-makes-it-difficult-for-companies-to-cheat-consumers-comac/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T01:03:00.000Z",
+      "summary": "The intense competition among oil marketing companies (OMCs) is preventing fuel retailers from charging consumers excessive prices, Board Chairman of the Chamber of Oil Marketing Companies…",
+      "categories": [
+        "Business",
+        "News",
+        "COMAC",
+        "Fuel",
+        "Oil"
+      ],
+      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Overcharge motorists and lose customers — COMAC chairman warns oil marketers",
@@ -186,32 +216,6 @@ window.GDC_PAPERS = {
         "International",
         "Lutnik",
         "Nvidia"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "US population grows at lowest rate since records began, as more people leave than enter",
-      "link": "https://www.myjoyonline.com/us-population-grows-at-lowest-rate-since-records-began-as-more-people-leave-than-enter-2/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T22:10:41.000Z",
-      "summary": "The US population has grown at its lowest rate in recorded history, as more people left the country than entered it. It grew by a relatively low number of about 507,000 people between July…",
-      "categories": [
-        "International",
-        "Population",
-        "US"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Independence of state-owned media under threat – Kofi Yeboah writes",
-      "link": "https://www.myjoyonline.com/independence-of-state-owned-media-under-threat-kofi-yeboah-writes/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T22:05:00.000Z",
-      "summary": "Government’s intention to amend the 1992 Constitution to allow it to appoint the chairpersons and members of the governing bodies of the state-owned media will kill their independence and…",
-      "categories": [
-        "News",
-        "Broadcast",
-        "Media"
       ],
       "site": "https://www.myjoyonline.com/"
     },
