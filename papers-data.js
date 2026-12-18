@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T16:09:23.279Z",
+  "updated": "2026-12-18T16:19:22.948Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "DJ KBrown wins best DJ in Ashanti Region at Guinness Ghana DJ Awards 2026",
+      "link": "https://www.myjoyonline.com/dj-kbrown-wins-best-dj-in-ashanti-region-at-guinness-ghana-dj-awards-2026/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T16:16:42.000Z",
+      "summary": "Oduro Bernard Dickson, popularly known as DJ KBROWN, has been adjudged Best DJ (Ashanti Region) at the Guinness Ghana DJ Awards 2026. The award was presented at the ceremony held on Friday…",
+      "categories": [
+        "Music",
+        "Ashanti Region",
+        "DJ KBrown",
+        "Guinness Ghana DJ Awards"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Through Zormelo’s lens: PSG conquer the world as Sundowns make African history in Qatar",
       "link": "https://www.myjoyonline.com/through-zormelos-lens-psg-conquer-the-world-as-sundowns-make-african-history-in-qatar/",
@@ -113,19 +127,6 @@ window.GDC_PAPERS = {
         "National",
         "Hudu Yahaya",
         "Suhuyini"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Mohammed Zakou writes: The economics of confusion – when MoMo become monetary policy",
-      "link": "https://www.myjoyonline.com/mohammed-zakou-writes-the-economics-of-confusion-when-momo-become-monetary-policy/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T15:12:07.000Z",
-      "summary": "I have taken time to read the JoyNews publication titled “The Economics of Confusion: When MoMo Becomes Monetary Policy,” and I believe there is a need to put certain issues into their…",
-      "categories": [
-        "Opinion",
-        "Mohammed Zakou",
-        "MoMo"
       ],
       "site": "https://www.myjoyonline.com/"
     },
