@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T15:19:23.526Z",
+  "updated": "2026-12-18T15:29:24.695Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Suhuyini recounts personal bond with late Hudu Yahaya, recalls support during father’s death",
+      "link": "https://www.myjoyonline.com/suhuyini-recounts-personal-bond-with-late-hudu-yahaya-recalls-support-during-fathers-death/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T15:19:21.000Z",
+      "summary": "Tamale North MP and Deputy Minister of Roads and Highways, Alhassan Suhuyini, has paid an emotional tribute to the late Alhaji Hudu Yahaya, recalling the guidance, support and personal role…",
+      "categories": [
+        "National",
+        "Hudu Yahaya",
+        "Suhuyini"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Mohammed Zakou writes: The economics of confusion – when MoMo become monetary policy",
       "link": "https://www.myjoyonline.com/mohammed-zakou-writes-the-economics-of-confusion-when-momo-become-monetary-policy/",
@@ -229,22 +242,6 @@ window.GDC_PAPERS = {
         "National",
         "commercial cannabis",
         "NACOC"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Pesa secures BoG approval as international money transfer operator",
-      "link": "https://www.myjoyonline.com/pesa-secures-bog-approval-as-international-money-transfer-operator/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T14:00:00.000Z",
-      "summary": "Pesa, a global financial platform, has secured approval from the Bank of Ghana (BoG) to operate as a registered International Money Transfer Operator (IMTO) in the country. The approval…",
-      "categories": [
-        "Business",
-        "HP Business 3",
-        "National",
-        "Bank of Ghana",
-        "International Money Transfer",
-        "Pesa"
       ],
       "site": "https://www.myjoyonline.com/"
     },
