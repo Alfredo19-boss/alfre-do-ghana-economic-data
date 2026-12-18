@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T07:54:53.561Z",
+  "updated": "2026-12-18T08:14:52.164Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Access Bank and DBG partner on $100m green financing programme",
+      "link": "https://www.myjoyonline.com/access-bank-and-dbg-partner-on-100m-green-financing-programme/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T08:09:50.000Z",
+      "summary": "Access Bank (Ghana) PLC, in strategic partnership with Development Bank Ghana LTD (DBG), has inaugurated a landmark US$100 million green financing programme, supported by long-term…",
+      "categories": [
+        "Banking and Finance",
+        "Access Bank",
+        "DBG"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Plot Enterprise turns cocoa processing into jobs, skills and greater local value with Afreximbank’s backing",
       "link": "https://www.myjoyonline.com/plot-enterprise-turns-cocoa-processing-into-jobs-skills-and-greater-local-value-with-afreximbanks-backing/",
@@ -200,21 +213,6 @@ window.GDC_PAPERS = {
         "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Vibrant Village Foundation hands over four-bedroom teachers’ quarters in Sina to tackle absenteeism and retention",
-      "link": "https://www.myjoyonline.com/vibrant-village-foundation-hands-over-four-bedroom-teachers-quarters-in-sina-to-tackle-absenteeism-and-retention/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T05:48:48.000Z",
-      "summary": "The Vibrant Village Foundation (VVF) has commissioned and handed over a four-bedroom teachers’ accommodation facility to the Sina community and its public school in the Lambussie District…",
-      "categories": [
-        "News",
-        "Education",
-        "School",
-        "Teacher",
-        "Vibrant Village Foundation"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "CHRAJ alarmed at conditions under which Ghanaians work abroad",

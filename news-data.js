@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-18T07:54:22.635Z",
+  "updated": "2026-12-18T08:14:22.006Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Access Bank and DBG partner on $100m green financing programme",
+      "link": "https://www.myjoyonline.com/access-bank-and-dbg-partner-on-100m-green-financing-programme/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T08:09:50.000Z",
+      "summary": "Access Bank (Ghana) PLC, in strategic partnership with Development Bank Ghana LTD (DBG), has inaugurated a landmark US$100 million green financing programme, supported by long-term…"
+    },
     {
       "title": "Ghana joins global real estate federation",
       "link": "https://www.ghanabusinessnews.com/2026/12/18/ghana-joins-global-real-estate-federation/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-14T12:04:52.000Z",
       "summary": "Star Oil Ghana has welcomed the Wanderlust Ghana expedition team back to Accra after a 7,800-kilometre overland journey across eight African countries, using the occasion to highlight the…"
-    },
-    {
-      "title": "Mahama Pledges GH¢1m Relief Package for Jema Gas Explosion Victims",
-      "link": "https://thehighstreetjournal.com/mahama-pledges-gh%c2%a21m-relief-package-for-jema-gas-explosion-victims/",
-      "source": "The High Street Journal",
-      "published": "2026-12-14T12:04:05.000Z",
-      "summary": "President announces medical bill coverage, support for bereaved families and reconstruction assistance, while directing the NPA to tighten tanker inspections and enforce safety standards."
     }
   ]
 };
