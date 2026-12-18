@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T09:24:52.194Z",
+  "updated": "2026-12-18T09:34:51.763Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "The Economics of Conception: Goldbod and Gold purchasing; whose idea came first?",
+      "link": "https://www.myjoyonline.com/the-economics-of-conception-goldbod-and-gold-purchasing-whose-idea-came-first/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T09:27:03.000Z",
+      "summary": "Some of us were adults in 2020. We could read, we could hear, and, contrary to what Ghanaian politicians occasionally seem to believe, we could remember things. When Julius Anthony…",
+      "categories": [
+        "HP Opinion 1",
+        "Opinion",
+        "Gold purchasing",
+        "Goldbod"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "ghana news Madina police, MISORNU Safety Centre sensitise traders to safety during Christmas",
       "link": "https://www.graphic.com.gh/news/general-news/ghana-news-madina-police-misornu-safety-centre-sensitise-traders-to-safety-during-christmas.html",
@@ -157,19 +171,6 @@ window.GDC_PAPERS = {
       "site": "https://ghanaiantimes.com.gh/"
     },
     {
-      "title": "Big Twins Africa joins forces with Grammy-nominated King Ayisoba on new single, ‘Fo Yete Makasoma’",
-      "link": "https://www.myjoyonline.com/big-twins-africa-joins-forces-with-grammy-nominated-king-ayisoba-on-new-single-fo-yete-makasoma/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T06:43:13.000Z",
-      "summary": "Traditional music group Big Twins Africa has teamed up with celebrated musician King Ayisoba to release a new single titled “Fo Yete Makasoma,” available worldwide from December 18.",
-      "categories": [
-        "Music",
-        "Big Twins Africa",
-        "King Ayisoba"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "CEDECOM trains hoteliers in service marketing, first aid",
       "link": "https://ghanaiantimes.com.gh/cedecom-trains-hoteliers-in-service-marketing-first-aid/",
       "source": "Ghanaian Times",
@@ -250,6 +251,17 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
+      "title": "Israel, Ghana can manage differences through dialogue – Ambassador Roey Gilad",
+      "link": "https://www.graphic.com.gh/news/general-news/israel-ghana-can-manage-differences-through-dialogue-ambassador-roey-gilad.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-17T17:18:48.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
       "title": "Court to rule January 20 in Chairman Wontumi Tano Nimiri illegal mining case",
       "link": "https://www.graphic.com.gh/news/general-news/court-to-rule-january-20-in-chairman-wontumi-tano-nimiri-illegal-mining-case.html",
       "source": "Daily Graphic",
@@ -301,17 +313,6 @@ window.GDC_PAPERS = {
       "summary": "",
       "categories": [
         "Politics"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "AMA arrests taskforce member over unauthorised Christmas fundraising envelopes",
-      "link": "https://www.graphic.com.gh/news/general-news/ama-arrests-taskforce-member-over-unauthorised-christmas-fundraising-envelopes-2.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-17T13:45:08.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
       ],
       "site": "https://www.graphic.com.gh/"
     }

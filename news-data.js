@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-18T09:24:22.588Z",
+  "updated": "2026-12-18T09:34:21.605Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Government working to revive defunct Ghana Airways – Mahama",
+      "link": "https://www.ghanabusinessnews.com/2026/12/18/government-working-to-revive-defunct-ghana-airways-mahama/",
+      "source": "Ghana Business News",
+      "published": "2026-12-18T09:24:55.000Z",
+      "summary": "President John Dramani Mahama has announced that the government is working to revive the defunct national carrier, Ghana Airways."
+    },
     {
       "title": "Shipping lines kick against GHS720 Container Charge Cap, says matter is still before court",
       "link": "https://www.myjoyonline.com/shipping-lines-kick-against-ghs720-container-charge-cap-says-matter-is-still-before-court/",
@@ -57,11 +64,11 @@ window.GDC_NEWS = {
       "summary": "Access Bank (Ghana) PLC, in strategic partnership with Development Bank Ghana LTD (DBG), has inaugurated a landmark US$100 million green financing programme, supported by long-term…"
     },
     {
-      "title": "Shipping lines push back against GSA GH¢720 container charge cap, insist on court ruling",
+      "title": "Shipping lines resist GH¢720 container charge cap as dispute with Shippers’ Authority deepens",
       "link": "https://www.myjoyonline.com/shipping-lines-push-back-against-gsa-gh%c2%a2720-container-charge-cap-insist-on-court-ruling/",
       "source": "MyJoyOnline",
       "published": "2026-12-18T08:02:00.000Z",
-      "summary": "The Shipowners and Agents’ Association of Ghana (SOAAG) has pushed back against the Ghana Shippers’ Authority’s (GSA) directive enforcing a GH¢720 cap on Container Administrative Charges…"
+      "summary": "Shipping lines operating in Ghana are resisting a directive by the Ghana Shippers’ Authority (GSA) to cap container administrative charges at GH¢720, insisting that the legality and…"
     },
     {
       "title": "Ghana joins global real estate federation",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-14T13:52:53.000Z",
       "summary": "The Board Chairman of the Chamber of Oil Marketing Companies (COMAC), Gabriel Kumi, has been named Oil & Gas Personality of the Year (Downstream) at the 2026 Energy Awards. Mr. Kumi, who is…"
-    },
-    {
-      "title": "Oil and Gas Comeback Lifting Ghana’s Economic Growth After Years of Drag",
-      "link": "https://thehighstreetjournal.com/oil-and-gas-comeback-lifting-ghanas-economic-growth-after-years-of-drag/",
-      "source": "The High Street Journal",
-      "published": "2026-12-14T13:34:50.000Z",
-      "summary": "For five consecutive years, Ghana’s economy grew faster when oil and gas were excluded from the calculation of economic growth. In 2026, however, that trend is reversing, with the recovery…"
     }
   ]
 };
