@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T06:24:52.358Z",
+  "updated": "2026-12-18T06:34:51.997Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,28 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "CEDECOM trains hoteliers in service marketing, first aid",
+      "link": "https://ghanaiantimes.com.gh/cedecom-trains-hoteliers-in-service-marketing-first-aid/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-18T06:33:00.000Z",
+      "summary": "THE Central Region Development Commission (CEDECOM) has begun a capacity-building programme for players in the hospitality industry to improve service delivery, customer experience and…",
+      "categories": [
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Beyond the spelling error: Accountability must outlive the apology",
+      "link": "https://ghanaiantimes.com.gh/beyond-the-spelling-error-accountability-must-outlive-the-apology/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-18T06:26:00.000Z",
+      "summary": "SOMETIMES, the smallest mistakes expose the biggest institutional weaknesses. The misspelling of Dr James Emman Kwegyir Aggrey’s name on Ghana’s new GH¢5 Heritage Series banknote may appear…",
+      "categories": [
+        "Features"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
     {
       "title": "7 missing after fire breaks out on tanker off Djibouti’s coast",
       "link": "https://ghanaiantimes.com.gh/7-missing-after-fire-breaks-out-on-tanker-off-djiboutis-coast/",
@@ -206,27 +228,15 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "GSA takes measures to reduce delays in product testing, inspection, certification",
-      "link": "https://ghanaiantimes.com.gh/gsa-takes-measures-to-reduce-delays-in-product-testing-inspection-certification/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-18T05:05:00.000Z",
-      "summary": "THE Ghana Standards Authority (GSA) has launched the 24-hour service and commissioned 264 Trading Standards Inspectors to strengthen quality assurance, improve market surveillance and…",
+      "title": "Vote me and NDC will have a health fund for its elderly faithful, says NEC aspirant Dr Okpolu",
+      "link": "https://www.graphic.com.gh/news/general-news/vote-me-and-ndc-will-have-a-health-fund-for-its-elderly-faithful-says-nec-aspirant-dr-okpolu.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-17T21:11:21.000Z",
+      "summary": "",
       "categories": [
-        "Hot!",
-        "News"
+        "General News"
       ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Accra Psychiatric Hospital to strengthen partnership with Serene Insurance",
-      "link": "https://ghanaiantimes.com.gh/accra-psychiatric-hospital-to-strengthen-partnership-with-serene-insurance/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-18T04:45:00.000Z",
-      "summary": "THE Accra Psychiatric Hospital has pledged to strengthen its partnership with Serene Insurance in recognition of the company’s continued support towards improving healthcare delivery at the…",
-      "categories": [
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
+      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "Court to rule January 20 in Chairman Wontumi Tano Nimiri illegal mining case",
@@ -299,17 +309,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/20-people-confirmed-dead-in-asitey-road-crash-3-injured.html",
       "source": "Daily Graphic",
       "published": "2026-12-17T12:07:26.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Businessman Hoahi remanded over alleged false, abusive publications against Agradaa",
-      "link": "https://www.graphic.com.gh/news/general-news/businessman-hoahi-remanded-over-alleged-false-abusive-publications-against-agradaa.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-17T11:52:38.000Z",
       "summary": "",
       "categories": [
         "General News"
