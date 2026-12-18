@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T05:12:59.488Z",
+  "updated": "2026-12-18T05:22:59.108Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,31 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Cross the line, face the law – Serwaa Amihere",
+      "link": "https://www.myjoyonline.com/cross-the-line-face-the-law-serwaa-amihere/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T05:13:32.000Z",
+      "summary": "Media personality and lawyer Serwaa Amihere has indicated that she will take legal action against individuals who make false or damaging claims about her and her brand on social media when…",
+      "categories": [
+        "Radio & TV",
+        "Serwaa Amihere"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "AMA arrests taskforce member over unauthorised distribution of envelopes to shop owners",
+      "link": "https://www.myjoyonline.com/ama-arrests-taskforce-member-over-unauthorised-distribution-of-envelopes-to-shop-owners/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T05:10:00.000Z",
+      "summary": "The Accra Metropolitan Assembly (AMA) has arrested a member of its taskforce, Odametey Quarcoopome, over allegations that he distributed Christmas fundraising envelopes to shop owners and…",
+      "categories": [
+        "National",
+        "AMA",
+        "Arrests"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Government accepts all nine recommendations on DTT pricing as broadcasters welcome reforms",
       "link": "https://www.myjoyonline.com/government-accepts-all-nine-recommendations-on-dtt-pricing-as-broadcasters-welcome-reforms/",
@@ -180,32 +205,6 @@ window.GDC_PAPERS = {
         "National",
         "Bright Simons",
         "Cybele Energy"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Rwanda says it will be ready to receive first group of EU deportees by mid-2027",
-      "link": "https://www.myjoyonline.com/rwanda-says-it-will-be-ready-to-receive-first-group-of-eu-deportees-by-mid-2027/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T03:55:00.000Z",
-      "summary": "Rwanda expects to be ready to receive a first group of rejected asylum seekers deported from five ​European Union countries by mid-2027, its interior minister said ‌on Thursday, after the…",
-      "categories": [
-        "Africa",
-        "EU Deportees",
-        "Rwanda"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Oil slips but Middle East tanker attacks reboot risk premium",
-      "link": "https://www.myjoyonline.com/oil-slips-but-middle-east-tanker-attacks-reboot-risk-premium/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T03:49:00.000Z",
-      "summary": "Oil prices fell in early trade on Friday, but the main benchmarks were on track to rise 5% for the week as escalating attacks by ​Iran on tankers in the Middle East revived concerns about…",
-      "categories": [
-        "International",
-        "Middle East",
-        "Oil"
       ],
       "site": "https://www.myjoyonline.com/"
     },
