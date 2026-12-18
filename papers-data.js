@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T01:22:58.809Z",
+  "updated": "2026-12-18T01:42:58.318Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -196,15 +196,15 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Christian Health Association calls for review of NHIS tariffs amid illegal top-up controversy",
-      "link": "https://www.myjoyonline.com/christian-health-association-calls-for-review-of-nhis-tariffs-amid-illegal-top-up-controversy/",
+      "title": "UAE UN Secretary-General candidate Lana Nusseibeh engages KAIPTC on Africa’s peace and security priorities",
+      "link": "https://www.myjoyonline.com/uae-un-secretary-general-candidate-lana-nusseibeh-engages-kaiptc-on-africas-peace-and-security-priorities/",
       "source": "MyJoyOnline",
-      "published": "2026-12-17T21:01:01.000Z",
-      "summary": "The Christian Health Association of Ghana (CHAG) has raised concerns about the adequacy of National Health Insurance Scheme (NHIS) tariffs, arguing that current reimbursement rates do not…",
+      "published": "2026-12-17T21:03:00.000Z",
+      "summary": "Candidate for the position of United Nations Secretary-General and former United Arab Emirates Minister of State for Foreign Affairs, Her Excellency Lana Nusseibeh, has engaged the Kofi…",
       "categories": [
         "National",
-        "Christian Health Association of Ghana",
-        "NHIS tariffs"
+        "KAIPTC",
+        "Lana Nusseibeh"
       ],
       "site": "https://www.myjoyonline.com/"
     },
