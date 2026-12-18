@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-18T11:44:22.798Z",
+  "updated": "2026-12-18T11:54:21.136Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -97,6 +97,13 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-18T07:38:00.000Z",
       "summary": "Award-winning gospel musician Joe Mettle and acclaimed choral group Harmonious Chorale brought the Christmas spirit alive at The Palms by Eagles' annual Christmas Carol Service in Accra…"
+    },
+    {
+      "title": "EV360 expands Ghana’s electric mobility drive with new Kwabenya showroom",
+      "link": "https://www.myjoyonline.com/ev360-expands-ghanas-electric-mobility-drive-with-new-kwabenya-showroom/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T07:36:00.000Z",
+      "summary": "EV360 Ghana has unveiled its new showroom at Kwabenya, Accra, strengthening its commitment to making electric and hybrid mobility more accessible through an integrated offering that…"
     },
     {
       "title": "Plot Enterprise turns cocoa processing into jobs, skills and greater local value with Afreximbank’s backing",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-14T15:31:25.000Z",
       "summary": "Ghana retires its public servants at 60. The world’s yardstick for old age begins at 65. Closing that gap, argues a statistician, calls for a phased, flexible and protective reform."
-    },
-    {
-      "title": "From Compliance to Opportunity: Ghana’s Coffee Sector Set to Lead in Eco-Conscious Global Markets",
-      "link": "https://thehighstreetjournal.com/from-compliance-to-opportunity-ghanas-coffee-sector-set-to-lead-in-eco-conscious-global-markets/",
-      "source": "The High Street Journal",
-      "published": "2026-12-14T15:04:00.000Z",
-      "summary": "Ghana’s growing coffee sector is turning strict EU Deforestation Regulations into a strategic market opportunity. By embedding supply chain traceability, farm data, and sustainable…"
     }
   ]
 };
