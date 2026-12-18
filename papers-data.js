@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T19:09:22.577Z",
+  "updated": "2026-12-18T19:19:23.408Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,33 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Deputy Foreign Affairs Minister, ICRC, discuss humanitarian cooperation and regional security",
+      "link": "https://www.myjoyonline.com/deputy-foreign-affairs-minister-icrc-discuss-humanitarian-cooperation-and-regional-security/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T19:17:03.000Z",
+      "summary": "Deputy Minister for Foreign Affairs James Gyakye Quayson has held discussions with a regional delegation of the International Committee of the Red Cross (ICRC) on strengthening humanitarian…",
+      "categories": [
+        "National",
+        "Deputy Foreign Affairs Minister",
+        "humanitarian cooperation",
+        "International Committee of the Red Cross (ICRC)"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Re: The Economics of confusion: When MoMo becomes monetary policy",
+      "link": "https://www.myjoyonline.com/re-the-economics-of-confusion-when-momo-becomes-monetary-policy/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T19:11:40.000Z",
+      "summary": "The flagbearer and leader of the NPP engaged our minds in the course of the week on the subject of the ECO, MoMo interoperability and PAPSS. He underscored the difficulties confronting…",
+      "categories": [
+        "News",
+        "MoMo",
+        "Monetary Policy"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Promoting green mobility, penalising green choices: The paradox of Ghana’s vehicle import duty regime",
       "link": "https://www.myjoyonline.com/promoting-green-mobility-penalising-green-choices-the-paradox-of-ghanas-vehicle-import-duty-regime/",
@@ -103,32 +130,6 @@ window.GDC_PAPERS = {
         "National",
         "Robert Nii Arday Clegg",
         "Sir Sam Jonah"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Speed up prosecution and sanctioning of attacks on forestry personnel – GIF",
-      "link": "https://www.myjoyonline.com/speed-up-prosecution-and-sanctioning-of-attacks-on-forestry-personnel-gif/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T18:04:40.000Z",
-      "summary": "The Ghana Institute of Foresters is demanding expedited action in the prosecution and sanctioning of individuals who have attacked personnel of the Forestry Commission.",
-      "categories": [
-        "National",
-        "GIF",
-        "prosecution"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "The Basel III Paradox: Safer banks, weaker economy",
-      "link": "https://www.myjoyonline.com/the-basel-iii-paradox-safer-banks-weaker-economy/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T17:51:38.000Z",
-      "summary": "Imagine a Ghanaian banking industry in which every bank is well-capitalised, highly liquid, profitable and fully compliant with regulatory requirements, yet manufacturers cannot obtain…",
-      "categories": [
-        "Economy",
-        "Opinion",
-        "Banking industry"
       ],
       "site": "https://www.myjoyonline.com/"
     },
