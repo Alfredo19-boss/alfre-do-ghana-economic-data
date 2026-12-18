@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T15:29:24.695Z",
+  "updated": "2026-12-18T15:39:23.169Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,32 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Mauvie the Motivator fetes William Willberforce students",
+      "link": "https://www.myjoyonline.com/mauvie-the-motivator-fetes-william-willberforce-students/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T15:36:56.000Z",
+      "summary": "Joy Prime’s Fresh Juice host, Mauvie the Motivator, has presented gifts to students and teachers of William Willberforce International School in Maamobi following a special visit to the…",
+      "categories": [
+        "Radio & TV",
+        "Mauvie",
+        "William Wilberforce"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Haruna Iddrisu mourns Hudu Yahaya, credits him for rise of NDC leaders from North",
+      "link": "https://www.myjoyonline.com/haruna-iddrisu-mourns-hudu-yahaya-credits-him-for-rise-of-ndc-leaders-from-north/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T15:29:09.000Z",
+      "summary": "Education Minister and Tamale South MP, Haruna Iddrisu, has paid tribute to the late Alhaji Huudu Yahaya, describing him as a towering figure whose contribution to the National Democratic…",
+      "categories": [
+        "National",
+        "Haruna Iddrisu",
+        "Hudu Yahaya"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Suhuyini recounts personal bond with late Hudu Yahaya, recalls support during father’s death",
       "link": "https://www.myjoyonline.com/suhuyini-recounts-personal-bond-with-late-hudu-yahaya-recalls-support-during-fathers-death/",
@@ -208,20 +234,6 @@ window.GDC_PAPERS = {
       "site": "https://ghanaiantimes.com.gh/"
     },
     {
-      "title": "Sammy Gyamfi pays tribute to late NDC founding General Secretary Hudu Yahaya",
-      "link": "https://www.myjoyonline.com/sammy-gyamfi-pays-tribute-to-late-ndc-founding-general-secretary-hudu-yahaya/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T14:37:15.000Z",
-      "summary": "GoldBod Chief Executive Officer, Sammy Gyamfi, has expressed deep sorrow over the death of Alhaji Hudu Yahaya, describing the late lawyer and statesman as a patriot whose passing is a major…",
-      "categories": [
-        "National",
-        "Hudu Yahaya",
-        "NDC",
-        "Sammy Gyamfi"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "'Ghana has lost a great patriot' — Tributes pour in for Alhaji Huudu Yahaya",
       "link": "https://www.graphic.com.gh/news/politics/ghana-has-lost-a-great-patriot-tributes-pour-in-for-alhaji-huudu-yahaya.html",
       "source": "Daily Graphic",
@@ -231,19 +243,6 @@ window.GDC_PAPERS = {
         "Politics"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "NACOC grants second batch of medicinal cannabis and industrial hemp licences to six companies",
-      "link": "https://www.myjoyonline.com/nacoc-grants-second-batch-of-medicinal-cannabis-and-industrial-hemp-licences-to-six-companies/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T14:07:38.000Z",
-      "summary": "The Narcotics Control Commission (NACOC) has distributed the second batch of commercial cannabis cultivation and management licences to six companies to undertake various activities in…",
-      "categories": [
-        "National",
-        "commercial cannabis",
-        "NACOC"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Multi-stakeholder platform launched to promote transparency in fisheries sector",
