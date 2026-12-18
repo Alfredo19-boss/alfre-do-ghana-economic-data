@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-18T02:32:28.659Z",
+  "updated": "2026-12-18T02:42:28.626Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,20 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "GNPC Explorco completes land access requirements ahead of Voltaian Basin drilling",
+      "link": "https://www.myjoyonline.com/gnpc-explorco-completes-land-access-requirements-ahead-of-voltaian-basin-drilling/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T02:31:33.000Z",
+      "summary": "GNPC Explorco says it has completed all land access requirements for the Tua-1X exploratory well location at Chegu in the Mion District, a key step in preparations for drilling in the…"
+    },
+    {
+      "title": "Overcharge motorists and lose customers — COMAC chairman warns oil marketers",
+      "link": "https://www.myjoyonline.com/overcharge-motorists-and-lose-customers-comac-chairman-warns-oil-marketers/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T01:03:00.000Z",
+      "summary": "The intense competition among oil marketing companies (OMCs) is preventing fuel retailers from charging consumers excessive prices, Board Chairman of the Chamber of Oil Marketing Companies…"
+    },
     {
       "title": "Sicily to offer €500 a month to stop young people leaving",
       "link": "https://www.myjoyonline.com/sicily-to-offer-e500-a-month-to-stop-young-people-leaving/",
@@ -1056,20 +1070,6 @@ window.GDC_NEWS = {
       "source": "Ghana Business News",
       "published": "2026-12-14T07:02:58.000Z",
       "summary": "Dr Cassiel Ato Baah Forson, Minister of Finance, has described the government’s proposed 1,450-megawatt (MW) power plant at Kafodzidzi-Abrobeano in the Central Region as a major investment…"
-    },
-    {
-      "title": "Three confirmed dead, 100 injured in Jema gas tanker explosion",
-      "link": "https://www.ghanabusinessnews.com/2026/12/14/three-confirmed-dead-100-injured-in-jema-gas-tanker-explosion/",
-      "source": "Ghana Business News",
-      "published": "2026-12-14T06:47:18.000Z",
-      "summary": "The Ghana National Fire Service (GNFS) has confirmed that three people died and about 100 others sustained injuries in a gas tanker explosion at Jema in the Kintampo South District on…"
-    },
-    {
-      "title": "Vice President commends AGRA’s efforts to transform Africa’s food systems and empower youth",
-      "link": "https://www.myjoyonline.com/vice-president-commends-agras-efforts-to-transform-africas-food-systems-and-empower-youth/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T06:23:52.000Z",
-      "summary": "Vice President Prof. Jane Naana Opoku-Agyemang has commended AGRA for its efforts to transform Ghana’s food systems, particularly its support for youth and girls in the agricultural sector."
     }
   ]
 };

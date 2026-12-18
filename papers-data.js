@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T02:32:59.049Z",
+  "updated": "2026-12-18T02:42:58.949Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,23 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "GNPC Explorco completes land access requirements ahead of Voltaian Basin drilling",
+      "link": "https://www.myjoyonline.com/gnpc-explorco-completes-land-access-requirements-ahead-of-voltaian-basin-drilling/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T02:31:33.000Z",
+      "summary": "GNPC Explorco says it has completed all land access requirements for the Tua-1X exploratory well location at Chegu in the Mion District, a key step in preparations for drilling in the…",
+      "categories": [
+        "Energy",
+        "National",
+        "Regional",
+        "drilling",
+        "GNPC Explorco",
+        "land access",
+        "Voltaian basin"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Unbalanced air: Why Kumasi remains Ghana’s air quality blind spot",
       "link": "https://ghanaiantimes.com.gh/unbalanced-air-why-kumasi-remains-ghanas-air-quality-blind-spot/",
@@ -75,6 +92,18 @@ window.GDC_PAPERS = {
         "Hot!"
       ],
       "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Overcharge motorists and lose customers — COMAC chairman warns oil marketers",
+      "link": "https://www.myjoyonline.com/overcharge-motorists-and-lose-customers-comac-chairman-warns-oil-marketers/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T01:03:00.000Z",
+      "summary": "The intense competition among oil marketing companies (OMCs) is preventing fuel retailers from charging consumers excessive prices, Board Chairman of the Chamber of Oil Marketing Companies…",
+      "categories": [
+        "Business",
+        "News"
+      ],
+      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "GhLA targets 3m members, 10m annual library visitors",
@@ -183,35 +212,6 @@ window.GDC_PAPERS = {
         "News",
         "Broadcast",
         "Media"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "US lawmakers vote to ban Chinese vehicle sales until 2042",
-      "link": "https://www.myjoyonline.com/us-lawmakers-vote-to-ban-chinese-vehicle-sales-until-2042/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T21:40:05.000Z",
-      "summary": "US lawmakers have voted to ban Chinese vehicles from being sold in America until at least 2042, as Western carmakers come under increasing pressure from cheaper overseas brands. The bill…",
-      "categories": [
-        "News",
-        "Car",
-        "Chinese",
-        "US",
-        "Vehicle"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Two For Good Foundation partners Ghana National Association of the Deaf to empower persons with disabilities",
-      "link": "https://www.myjoyonline.com/two-for-good-foundation-partners-ghana-national-association-of-the-deaf-to-empower-persons-with-disabilities/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T21:15:37.000Z",
-      "summary": "Two For Good Foundation has partnered with the Ghana National Association of the Deaf to equip persons with hearing disabilities with vocational skills, including opportunities in the…",
-      "categories": [
-        "National",
-        "Ghana National Association of the Deaf",
-        "persons with hearing disabilities",
-        "Two For Good Foundation"
       ],
       "site": "https://www.myjoyonline.com/"
     },
