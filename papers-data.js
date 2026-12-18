@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T17:19:23.044Z",
+  "updated": "2026-12-18T17:29:22.931Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,34 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Techiman NEDCo, VRA workers petition Bono East RCC to halt proposed power distribution privatisation",
+      "link": "https://www.myjoyonline.com/techiman-nedco-vra-workers-petition-bono-east-rcc-to-halt-proposed-power-distribution-privatisation/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T17:18:42.000Z",
+      "summary": "The staff of the Northern Electricity Distribution Company (NEDCo) and the Volta River Authority (VRA) in Techiman have presented a formal petition to the Bono East Regional Coordinating…",
+      "categories": [
+        "Regional",
+        "NEDCO",
+        "power distribution privatisation",
+        "Techiman",
+        "VRA"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Motorists demand speed cameras, crash barriers on Asitey road after fatal accident",
+      "link": "https://www.myjoyonline.com/motorists-demand-speed-cameras-crash-barriers-on-asitey-road-after-fatal-accident/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T17:18:22.000Z",
+      "summary": "Motorists who regularly use the Asitey–Ayimersu–Oterkpolu–Odumase Krobo road are calling for urgent safety improvements following a fatal accident that claimed 20 lives along the route.",
+      "categories": [
+        "National",
+        "Asitey road",
+        "Motorists"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Pesa secures Bank of Ghana’s approval as an international money transfer operator",
       "link": "https://ghanaiantimes.com.gh/pesa-secures-bank-of-ghanas-approval-as-an-international-money-transfer-operator/",
@@ -111,34 +139,6 @@ window.GDC_PAPERS = {
         "Marriage",
         "Men",
         "responsible"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Adolf Tetteh Adjei elected Ghana Hockey Association president",
-      "link": "https://www.myjoyonline.com/adolf-tetteh-adjei-elected-ghana-hockey-association-president/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T15:44:15.000Z",
-      "summary": "The Ghana Hockey Association has elected Adolf Tetteh Adjei as its new president following elections at the Theodosia Okoh Hockey Stadium in Accra.",
-      "categories": [
-        "HP Sports 2",
-        "Other Sports",
-        "Adolf Tetteh Adjei",
-        "JoySports Invitational Tournament",
-        "Sapholda Ventures"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Mauvie the Motivator fetes William Willberforce students",
-      "link": "https://www.myjoyonline.com/mauvie-the-motivator-fetes-william-willberforce-students/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T15:36:56.000Z",
-      "summary": "Joy Prime’s Fresh Juice host, Mauvie the Motivator, has presented gifts to students and teachers of William Willberforce International School in Maamobi following a special visit to the…",
-      "categories": [
-        "Radio & TV",
-        "Mauvie",
-        "William Wilberforce"
       ],
       "site": "https://www.myjoyonline.com/"
     },
