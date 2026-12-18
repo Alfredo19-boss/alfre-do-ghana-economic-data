@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T00:42:57.916Z",
+  "updated": "2026-12-18T01:12:59.180Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,18 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "105 suspects arrested in Christmas operations in Ashanti South",
+      "link": "https://ghanaiantimes.com.gh/105-suspects-arrested-in-christmas-operations-in-ashanti-south/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-18T01:08:00.000Z",
+      "summary": "THE Ghana Police Service has arrested 105 suspects as part of its special Christmas operations in 21 communities in the Ashanti South Region. The swoops led to the seizure of suspected…",
+      "categories": [
+        "Crime",
+        "Hot!"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
     {
       "title": "GhLA targets 3m members, 10m annual library visitors",
       "link": "https://ghanaiantimes.com.gh/ghla-targets-3m-members-10m-annual-library-visitors/",
@@ -205,17 +217,6 @@ window.GDC_PAPERS = {
       "summary": "Minority Leader, Alexander Afenyo-Markin, has called for the protection and deepening of the coexistence of the three arms of government without subduing the powers of one another. “We must…",
       "categories": [
         "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Codetrain Africa develops SpeakGa to promote learning and preservation of Ga language",
-      "link": "https://ghanaiantimes.com.gh/codetrain-africa-develops-speakga-to-promote-learning-and-preservation-of-ga-language/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-17T17:19:22.000Z",
-      "summary": "Ghanaian technology company Codetrain Africa has developed SpeakGa, an artificial intelligence (AI) research and innovation initiative aimed at promoting the learning and preservation of…",
-      "categories": [
         "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
