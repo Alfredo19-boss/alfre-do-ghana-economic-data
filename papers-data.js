@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T20:59:22.280Z",
+  "updated": "2026-12-18T22:48:54.596Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,18 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Kofi Totobi Quakyi writes on Huudu Yahaya",
+      "link": "https://www.myjoyonline.com/kofi-totobi-quakyi-writes-on-huudu-yahaya/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T22:01:00.000Z",
+      "summary": "Most men live their lives on the quiet and merely endure the current of history. A rare few have the courage and character to shape its course. My friend and compatriot, Huudu Yahaya was…",
+      "categories": [
+        "Opinion",
+        "Kofi Totobi Quakyi"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "This Saturday on Newsfile: Anti-LGBTQ+ Bill, Jema tanker explosion and MTN outage",
       "link": "https://www.myjoyonline.com/this-saturday-on-newsfile-anti-lgbtq-bill-jema-tanker-explosion-and-mtn-outage/",
@@ -127,18 +139,6 @@ window.GDC_PAPERS = {
         "Education"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Kennedy Osei Nyarko denies being attacked during visit to Aduasa",
-      "link": "https://www.myjoyonline.com/kennedy-osei-nyarko-denies-being-attacked-during-visit-to-aduasa/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T19:41:00.000Z",
-      "summary": "The Member of Parliament for Akim Swedru, Kennedy Osei Nyarko, has dismissed reports that he and his team were attacked by residents of Aduasa during a recent visit to the community.",
-      "categories": [
-        "National",
-        "Kennedy Osei Nyarko"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Codetrain Africa equips graduates with AI skills for local and global job markets",
