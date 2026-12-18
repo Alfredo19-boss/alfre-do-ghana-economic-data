@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T08:14:52.164Z",
+  "updated": "2026-12-18T08:24:52.844Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -30,6 +30,20 @@ window.GDC_PAPERS = {
         "Banking and Finance",
         "Access Bank",
         "DBG"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Shipping lines push back against GSA GH¢720 container charge cap, insist on court ruling",
+      "link": "https://www.myjoyonline.com/shipping-lines-push-back-against-gsa-gh%c2%a2720-container-charge-cap-insist-on-court-ruling/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T08:02:00.000Z",
+      "summary": "The Shipowners and Agents’ Association of Ghana (SOAAG) has pushed back against the Ghana Shippers’ Authority’s (GSA) directive enforcing a GH¢720 cap on Container Administrative Charges…",
+      "categories": [
+        "Economy",
+        "National",
+        "Ghana Shippers’ Authority (GSA)",
+        "Shipowners and Agents’ Association of Ghana (SOAAG)"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -187,20 +201,6 @@ window.GDC_PAPERS = {
         "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "NDC threatens sanctions over vote trading ahead of national executive elections",
-      "link": "https://www.myjoyonline.com/ndc-threatens-sanctions-over-vote-trading-ahead-of-national-executive-elections/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T05:50:00.000Z",
-      "summary": "The National Democratic Congress (NDC) has warned delegates and aspirants against engaging in vote trading ahead of its national executive elections, cautioning that anyone found culpable…",
-      "categories": [
-        "National",
-        "Fiifi Kwetey",
-        "NDC",
-        "Sanctions"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Deadly truck crash claims 20 lives• 13 others injured on Asitey Mountain",

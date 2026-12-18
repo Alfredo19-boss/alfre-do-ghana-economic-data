@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-18T08:14:22.006Z",
+  "updated": "2026-12-18T08:24:22.272Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -27,6 +27,13 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-18T08:09:50.000Z",
       "summary": "Access Bank (Ghana) PLC, in strategic partnership with Development Bank Ghana LTD (DBG), has inaugurated a landmark US$100 million green financing programme, supported by long-term…"
+    },
+    {
+      "title": "Shipping lines push back against GSA GH¢720 container charge cap, insist on court ruling",
+      "link": "https://www.myjoyonline.com/shipping-lines-push-back-against-gsa-gh%c2%a2720-container-charge-cap-insist-on-court-ruling/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T08:02:00.000Z",
+      "summary": "The Shipowners and Agents’ Association of Ghana (SOAAG) has pushed back against the Ghana Shippers’ Authority’s (GSA) directive enforcing a GH¢720 cap on Container Administrative Charges…"
     },
     {
       "title": "Ghana joins global real estate federation",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-14T12:11:00.000Z",
       "summary": "Old Mutual Ghana has extended complimentary group life insurance cover to teaching and non-teaching staff of Myra Immaculata Early Childhood Development School, reinforcing its commitment…"
-    },
-    {
-      "title": "Star Oil welcomes Wanderlust Ghana team after 7,800km African expedition",
-      "link": "https://www.myjoyonline.com/star-oil-welcomes-wanderlust-ghana-team-after-7800km-african-expedition/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T12:04:52.000Z",
-      "summary": "Star Oil Ghana has welcomed the Wanderlust Ghana expedition team back to Accra after a 7,800-kilometre overland journey across eight African countries, using the occasion to highlight the…"
     }
   ]
 };
