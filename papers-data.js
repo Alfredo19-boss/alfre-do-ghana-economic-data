@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T11:14:53.003Z",
+  "updated": "2026-12-18T11:24:52.417Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ghana's Foreign Minister Ablakwa to visit Japan December 20–23",
+      "link": "https://www.graphic.com.gh/news/general-news/ghanas-foreign-minister-ablakwa-to-visit-japan-december-20-23.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-18T11:23:43.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "CSOs scrutinise NPA’s post-audit implementation of recommendations",
       "link": "https://www.myjoyonline.com/csos-scrutinise-npas-post-audit-implementation-of-recommendations/",
@@ -206,17 +217,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/628-interns-graduate-from-precision-quality-internship-programme.html",
       "source": "Daily Graphic",
       "published": "2026-12-18T09:55:22.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "DTI graduates 406 skilled professionals to lead an AI-driven future",
-      "link": "https://www.graphic.com.gh/news/general-news/dti-graduates-406-skilled-professionals-to-lead-an-ai-driven-future.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-18T09:52:44.000Z",
       "summary": "",
       "categories": [
         "General News"
