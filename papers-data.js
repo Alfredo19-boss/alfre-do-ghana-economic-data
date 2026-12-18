@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T05:32:59.141Z",
+  "updated": "2026-12-18T05:42:59.531Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,60 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Mental Health Society calls for changes to Anti-LGBTQ Bill, wants provisions moved to Mental Health Act",
+      "link": "https://www.myjoyonline.com/mental-health-society-calls-for-changes-to-anti-lgbtq-bill-wants-provisions-moved-to-mental-health-act/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T05:38:52.000Z",
+      "summary": "The Central Regional branch of the Mental Health Society of Ghana has called on Parliament to amend the Human Sexual Rights and Family Values Bill, popularly known as the Anti-LGBTQ Bill…",
+      "categories": [
+        "National",
+        "Anti-LGBTQ Bill",
+        "Mental Health Act",
+        "Mental Health Society"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Lots of ladies offer their bodies for movie roles – Ngozi Nwosu",
+      "link": "https://www.myjoyonline.com/lots-of-ladies-offer-their-bodies-for-movie-roles-ngozi-nwosu/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T05:36:52.000Z",
+      "summary": "Veteran Nollywood actress Ngozi Nwosu has said male directors and filmmakers are not always the initiators of sex-for-role transactions.",
+      "categories": [
+        "Movies",
+        "Ngozi Nwosu",
+        "Nollywood",
+        "sex-for-role"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "CHRAJ alarmed at conditions under which Ghanaians work abroad",
+      "link": "https://ghanaiantimes.com.gh/chraj-alarmed-at-conditions-under-which-ghanaians-work-abroad/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-18T05:36:00.000Z",
+      "summary": "THE Commission on Human Rights and Administrative Justice (CHRAJ) is alarmed that Ghanaians working abroad still suffer physical abuse, discrimination and unsafe conditions, with little…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Parliament approves ratification of International Organisation for Mediation Convention",
+      "link": "https://www.myjoyonline.com/parliament-approves-ratification-of-international-organisation-for-mediation-convention/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T05:31:00.000Z",
+      "summary": "Parliament has adopted a resolution to ratify the Convention establishing the International Organisation for Mediation (IOMed), aimed at strengthening Ghana’s participation in peaceful…",
+      "categories": [
+        "National",
+        "Ablakwa",
+        "Convention",
+        "Parliament"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Opoku-Agyemang urges police to respect human rights",
       "link": "https://www.myjoyonline.com/opoku-agyemang-urges-police-to-respect-human-rights/",
@@ -131,20 +185,6 @@ window.GDC_PAPERS = {
       "site": "https://ghanaiantimes.com.gh/"
     },
     {
-      "title": "Trader remanded over alleged GH¢33,170 robbery at Amasaman",
-      "link": "https://www.myjoyonline.com/trader-remanded-over-alleged-gh%c2%a233170-robbery-at-amasaman/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T04:40:00.000Z",
-      "summary": "The Amasaman Circuit Court has remanded a 27-year-old trader accused of robbing a fashion designer of cash and personal belongings valued at GH¢33,170.00.",
-      "categories": [
-        "Crime",
-        "Amasaman",
-        "Remanded",
-        "Robbery"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Omanbapa calls for 3rd-party body to regulate vehicle conversion centres",
       "link": "https://ghanaiantimes.com.gh/omanbapa-calls-for-3rd-party-body-to-regulate-vehicle-conversion-centres/",
       "source": "Ghanaian Times",
@@ -169,21 +209,6 @@ window.GDC_PAPERS = {
       "site": "https://ghanaiantimes.com.gh/"
     },
     {
-      "title": "Wontumi’s Tano Nnimre Case: High Court to rule on submission of no case on January 20",
-      "link": "https://www.myjoyonline.com/wontumis-tano-nnimre-case-high-court-to-rule-on-submission-of-no-case-on-january-20/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T04:31:00.000Z",
-      "summary": "The Accra High Court, hearing the Tano Nnimre illegal mining case involving Bernard Antwi Boasiako, popularly known as Chairman Wontumi, has set January 20, 2027, to rule on a no-case…",
-      "categories": [
-        "Crime",
-        "Chairman Wontumi",
-        "Galamsey",
-        "High Court",
-        "Tano Nnimre"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "DR Congo retaliates over Belgian probe into Tshisekedi family",
       "link": "https://ghanaiantimes.com.gh/dr-congo-retaliates-over-belgian-probe-into-tshisekedi-family/",
       "source": "Ghanaian Times",
@@ -191,31 +216,6 @@ window.GDC_PAPERS = {
       "summary": "The Democratic Republic of the Congo (DRC) has accused journalists, lawyers and networks allegedly working with Rwanda of spreading false information about a Belgian investigation involving…",
       "categories": [
         "Africa"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Attorney General’s advice on murdered Immigration Officer’s case ready – Police",
-      "link": "https://www.myjoyonline.com/attorney-generals-advice-on-murdered-immigration-officers-case-ready-police/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T04:22:00.000Z",
-      "summary": "The Attorney General’s advice on the murdered Immigration officer’s case is ready.",
-      "categories": [
-        "Crime",
-        "Immigration officer",
-        "Murder",
-        "Stephen King Amoah"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Philippines vice-pres ousted over unexplained wealth",
-      "link": "https://ghanaiantimes.com.gh/philippines-vice-pres-ousted-over-unexplained-wealth/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-18T04:20:00.000Z",
-      "summary": "The Philippine Senate has voted to oust Vice-President Sara Duterte and ban her from holding public office as it found her guilty of amassing unexplained wealth. The decision of the Senate…",
-      "categories": [
-        "World"
       ],
       "site": "https://ghanaiantimes.com.gh/"
     },

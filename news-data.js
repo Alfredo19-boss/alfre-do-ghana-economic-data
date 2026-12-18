@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-18T05:32:28.798Z",
+  "updated": "2026-12-18T05:42:32.147Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Healthcare Costs Force Millions to Sacrifice Basic Needs, WHO warns",
+      "link": "https://thehighstreetjournal.com/healthcare-costs-force-millions-to-sacrifice-basic-needs-who-warns/",
+      "source": "The High Street Journal",
+      "published": "2026-12-18T05:41:54.000Z",
+      "summary": "High healthcare costs and shortages of medical professionals are undermining universal health coverage in the Eastern Mediterranean Region, with millions facing financial hardship to access…"
+    },
     {
       "title": "Building Resilient Farms Amid El Niño Threat: CAG Outlines Survival Blueprint for Ghanaian Farmers",
       "link": "https://thehighstreetjournal.com/building-resilient-farms-amid-el-nino-threat-cag-outlines-survival-blueprint-for-ghanaian-farmers/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-14T11:13:51.000Z",
       "summary": "Stanbic Bank Ghana has appointed Tara Squire as Head of Personal and Private Banking. Squire, a financial services and telecoms executive with more than 25 years of experience, joins from…"
-    },
-    {
-      "title": "Star Oil backs Wanderlust Ghana’s 7,800km Namibia-Ghana World Cup expedition",
-      "link": "https://www.myjoyonline.com/star-oil-backs-wanderlust-ghanas-7800km-namibia-ghana-world-cup-expedition/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T11:09:34.000Z",
-      "summary": "Ghanaian indigenous oil marketing company, Star Oil, has reaffirmed its commitment to supporting initiatives that promote African integration and cross-border trade following its…"
     }
   ]
 };
