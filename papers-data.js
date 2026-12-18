@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T01:12:59.180Z",
+  "updated": "2026-12-18T01:22:58.809Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Road safety must be everyone’s Christmas priority",
+      "link": "https://ghanaiantimes.com.gh/road-safety-must-be-everyones-christmas-priority/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-18T01:13:00.000Z",
+      "summary": "THE tragic accident at Asitey Mountain in the Lower Manya Krobo Municipality of the Eastern Region, which claimed 20 lives and left 13 others injured, is yet another painful reminder of the…",
+      "categories": [
+        "Editorial"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
     {
       "title": "105 suspects arrested in Christmas operations in Ashanti South",
       "link": "https://ghanaiantimes.com.gh/105-suspects-arrested-in-christmas-operations-in-ashanti-south/",
@@ -203,18 +214,6 @@ window.GDC_PAPERS = {
       "source": "Ghanaian Times",
       "published": "2026-12-17T19:01:31.000Z",
       "summary": "AN amount of GH¢1 billion has been allocated in the 2027 Budget towards the completion of the abandoned Eastern and Western regional hospitals, the Eastern Regional Minister, Mrs Rita…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Allow Arms of Government to operate freely – Afenyo-Markin",
-      "link": "https://ghanaiantimes.com.gh/allow-arms-of-government-to-operate-freely-afenyo-markin/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-17T17:23:13.000Z",
-      "summary": "Minority Leader, Alexander Afenyo-Markin, has called for the protection and deepening of the coexistence of the three arms of government without subduing the powers of one another. “We must…",
       "categories": [
         "Hot!",
         "News"
