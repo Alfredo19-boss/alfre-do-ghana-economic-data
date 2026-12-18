@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-18T08:54:21.819Z",
+  "updated": "2026-12-18T09:04:22.412Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -16,11 +16,18 @@ window.GDC_NEWS = {
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (not an RSS/Atom feed)",
     "The High Street Journal: 10/10 stories",
-    "Ghana Business News: 2/10 stories",
+    "Ghana Business News: 3/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Ghana targets medical tourism growth through new digital platform",
+      "link": "https://www.ghanabusinessnews.com/2026/12/18/ghana-targets-medical-tourism-growth-through-new-digital-platform/",
+      "source": "Ghana Business News",
+      "published": "2026-12-18T08:59:20.000Z",
+      "summary": "Ghana is positioning itself as a leading medical tourism destination in Africa through the launch of an integrated digital platform to connect international patients to accredited…"
+    },
     {
       "title": "JP Trustees Limited’s Joshua Larbi named Young Professional of the Year at 2026 Ghana Oil & Gas Awards",
       "link": "https://www.myjoyonline.com/jp-trustees-limiteds-joshua-larbi-named-young-professional-of-the-year-at-2026-ghana-oil-gas-awards/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-14T12:44:26.000Z",
       "summary": "Prudential Bank LTD (PBL) has announced the appointment of Olalekan Balogun as its new Managing Director and Chief Executive Officer (MD/CEO), following formal approval by the Bank of Ghana."
-    },
-    {
-      "title": "MoMAG Threatens Nationwide Strike Over Reduced Mobile Money Transaction Limits",
-      "link": "https://thehighstreetjournal.com/momag-threatens-nationwide-strike-over-reduced-mobile-money-transaction-limits/",
-      "source": "The High Street Journal",
-      "published": "2026-12-14T12:26:00.000Z",
-      "summary": "MoMAG warns of nationwide strike as mobile money agents prepare to ration customer transactions from December 18 over reduced BoG limits."
     }
   ]
 };
