@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T03:33:00.118Z",
+  "updated": "2026-12-18T03:43:00.014Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -159,6 +159,35 @@ window.GDC_PAPERS = {
       "site": "https://ghanaiantimes.com.gh/"
     },
     {
+      "title": "Belgian FA considers legal action against Fifa over Balogun",
+      "link": "https://www.myjoyonline.com/belgian-fa-considers-legal-action-against-fifa-over-balogun/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T02:24:00.000Z",
+      "summary": "The Belgian FA says it will \"seek external legal expertise\" after failing to receive answers over the suspended ban for United States striker Folarin Balogun at the World Cup.",
+      "categories": [
+        "Football",
+        "Belgian FA",
+        "FIFA",
+        "Folarin Balogun",
+        "World Cup"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Netflix wins US rights for 2030 & 2034 World Cups",
+      "link": "https://www.myjoyonline.com/netflix-wins-us-rights-for-2030-2034-world-cups/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T02:15:00.000Z",
+      "summary": "Netflix has won the rights to show the 2030 and 2034 men's World Cups in the United States.",
+      "categories": [
+        "Football",
+        "International",
+        "Netflix",
+        "World Cup"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Petroleum price floor needs fresh review — COMAC chairman",
       "link": "https://www.myjoyonline.com/petroleum-price-floor-needs-fresh-review-comac-chairman/",
       "source": "MyJoyOnline",
@@ -174,6 +203,20 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "Crypto thefts soar past $9bn to new high, researchers say",
+      "link": "https://www.myjoyonline.com/crypto-thefts-soar-past-9bn-to-new-high-researchers-say/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T02:06:00.000Z",
+      "summary": "Cryptocurrency thefts more than doubled in 2026 to at least $9bn (£7bn), marking a record that has been fuelled by major heists, according to two major market intelligence firms. A part of…",
+      "categories": [
+        "International",
+        "Bitcoin",
+        "Crypto",
+        "cryptocurrency"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Competition in the fuel market makes it difficult for companies to cheat consumers— COMAC",
       "link": "https://www.myjoyonline.com/competition-in-the-fuel-market-makes-it-difficult-for-companies-to-cheat-consumers-comac/",
       "source": "MyJoyOnline",
@@ -185,45 +228,6 @@ window.GDC_PAPERS = {
         "COMAC",
         "Fuel",
         "Oil"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Overcharge motorists and lose customers — COMAC chairman warns oil marketers",
-      "link": "https://www.myjoyonline.com/overcharge-motorists-and-lose-customers-comac-chairman-warns-oil-marketers/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T01:03:00.000Z",
-      "summary": "The intense competition among oil marketing companies (OMCs) is preventing fuel retailers from charging consumers excessive prices, Board Chairman of the Chamber of Oil Marketing Companies…",
-      "categories": [
-        "Business",
-        "News"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Fuel prices to fall further in 2027 — COMAC chairman",
-      "link": "https://www.myjoyonline.com/fuel-prices-to-fall-further-in-2027-comac-chairman/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T00:10:34.000Z",
-      "summary": "Further fuel price cuts could be on the horizon in the new year, with the Board Chairman of the Chamber of Oil Marketing Companies (COMAC), Gabriel Kumi, expressing optimism that petroleum…",
-      "categories": [
-        "News",
-        "Cedi",
-        "Fuel",
-        "Oil"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
-      "link": "https://www.myjoyonline.com/new-epstein-files-bill-becomes-law-after-us-congress-overrides-trump-veto/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T23:23:11.000Z",
-      "summary": "The US Congress has overridden Donald Trump’s veto of a bill forcing the release of more files related to the late sex offender Jeffrey Epstein, in a rare bipartisan rebuke of the…",
-      "categories": [
-        "International",
-        "Jeffrey Epstein",
-        "Trump"
       ],
       "site": "https://www.myjoyonline.com/"
     },
