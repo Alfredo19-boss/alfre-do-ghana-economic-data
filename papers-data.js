@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T09:54:52.287Z",
+  "updated": "2026-12-18T10:04:52.289Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,105 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "MyJoyOnline named Overall Best Online Media Partner at MoMo Fintech Stakeholder Awards",
+      "link": "https://www.myjoyonline.com/myjoyonline-named-overall-best-online-media-partner-at-momo-fintech-stakeholder-awards/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T09:59:51.000Z",
+      "summary": "MyJoyOnline has been adjudged the Overall Best Media Partner (Online) at the MobileMoney Fintech Limited (MMFL) Fintech Stakeholder Dinner and Awards Night, in recognition of its…",
+      "categories": [
+        "Business",
+        "HP Business 6",
+        "National",
+        "Telecom",
+        "MoMo Fintech Stakeholder Awards",
+        "Myjoyonline"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ghana’s AU leadership must advance Africa’s collective interests – Ablakwa",
+      "link": "https://www.myjoyonline.com/ghanas-au-leadership-must-advance-africas-collective-interests-ablakwa/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T09:59:30.000Z",
+      "summary": "Foreign Affairs Minister Samuel Okudzeto Ablakwa has called for stronger African unity and greater influence in global affairs as Ghana prepares to assume the rotating Chairship of the…",
+      "categories": [
+        "National",
+        "Ablakwa",
+        "global affairs"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "20 Dead, 14 injured in Asitey Junction accident",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-20-dead-14-injured-in-asitey-junction-accident.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-18T09:59:06.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Anti-corruption stakeholders call for strict enforcement of ECOWAS free-movement protocols",
+      "link": "https://www.myjoyonline.com/anti-corruption-stakeholders-call-for-strict-enforcement-of-ecowas-free-movement-protocols/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T09:58:21.000Z",
+      "summary": "Anti-corruption stakeholders have called for stricter enforcement of ECOWAS free movement protocols to address cross-border restrictions, illegal payments and other practices undermining…",
+      "categories": [
+        "National",
+        "Anti-corruption",
+        "ECOWAS"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Work on Pwalugu Multipurpose Dam project to begin next year",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-work-on-pwalugu-multipurpose-dam-project-to-begin-next-year.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-18T09:56:55.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "628 interns graduate from Precision Quality Internship programme",
+      "link": "https://www.graphic.com.gh/news/general-news/628-interns-graduate-from-precision-quality-internship-programme.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-18T09:55:22.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Coconut Grove Hotels celebrates customers, partners at Christmas carols service",
+      "link": "https://www.myjoyonline.com/coconut-grove-hotels-celebrates-customers-partners-at-christmas-carols-service/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T09:54:04.000Z",
+      "summary": "Coconut Grove Hotels has hosted a Christmas Carols Night Service to celebrate the birth of Christ and express appreciation to customers, business partners and employees for their support…",
+      "categories": [
+        "National",
+        "Christmas carols service",
+        "Coconut Grove Hotels"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "DTI graduates 406 skilled professionals to lead an AI-driven future",
+      "link": "https://www.graphic.com.gh/news/general-news/dti-graduates-406-skilled-professionals-to-lead-an-ai-driven-future.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-18T09:52:44.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
       "title": "Deputy Education Minister urges social media restrictions for under-16s to protect learners",
       "link": "https://www.myjoyonline.com/deputy-education-minister-urges-social-media-restrictions-for-under-16s-to-protect-learners/",
       "source": "MyJoyOnline",
@@ -33,6 +132,39 @@ window.GDC_PAPERS = {
         "learners"
       ],
       "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Colonial policies deliberately stunted northern development - President Mahama",
+      "link": "https://www.graphic.com.gh/news/education/ghana-news-colonial-policies-deliberately-stunted-northern-development-president-mahama.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-18T09:48:39.000Z",
+      "summary": "",
+      "categories": [
+        "Education"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Ghana Library Authority launches 10-year strategic plan",
+      "link": "https://www.graphic.com.gh/news/education/ghana-news-ghana-library-authority-launches-10-year-strategic-plan.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-18T09:45:19.000Z",
+      "summary": "",
+      "categories": [
+        "Education"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Chaotic, messy Accra",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-chaotic-messy-accra.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-18T09:39:50.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "The Economics of Conception: Goldbod and Gold purchasing; whose idea came first?",
@@ -49,10 +181,10 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "ghana news Madina police, MISORNU Safety Centre sensitise traders to safety during Christmas",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-madina-police-misornu-safety-centre-sensitise-traders-to-safety-during-christmas.html",
+      "title": "AESL must provide local construction skills, stronger project supervision - Works Minister",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-aesl-must-provide-local-construction-skills-stronger-project-supervision-works-minister.html",
       "source": "Daily Graphic",
-      "published": "2026-12-18T09:23:17.000Z",
+      "published": "2026-12-18T09:26:02.000Z",
       "summary": "",
       "categories": [
         "General News"
@@ -84,63 +216,6 @@ window.GDC_PAPERS = {
         "National",
         "Dr Hawawu Salifu",
         "GRAWU"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "JP Boadi Service Station owner Jackson Prah named Petroleum Retailer of the Year at 2026 Ghana Oil and Gas Awards",
-      "link": "https://www.myjoyonline.com/jp-boadi-service-station-owner-jackson-prah-named-petroleum-retailer-of-the-year-at-2026-ghana-oil-and-gas-awards/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T08:45:32.000Z",
-      "summary": "Jackson Prah, owner of JP Boadi Service Station in Kumasi, has been named Petroleum Retailer of the Year at the 13th Ghana Oil and Gas Awards (GOGA) 2026. The award recognises his…",
-      "categories": [
-        "Business",
-        "National",
-        "Ghana Oil & Gas Awards",
-        "JP Boadi Service Station",
-        "JP Trustees Limited"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "JP Trustees Limited’s Joshua Larbi named Young Professional of the Year at 2026 Ghana Oil & Gas Awards",
-      "link": "https://www.myjoyonline.com/jp-trustees-limiteds-joshua-larbi-named-young-professional-of-the-year-at-2026-ghana-oil-gas-awards/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T08:45:32.000Z",
-      "summary": "Chief Business Officer of JP Trustees Limited, Joshua Larbi, has been named Young Professional of the Year at the 2026 Ghana Oil & Gas Awards. He received the honour at a ceremony held at…",
-      "categories": [
-        "Business",
-        "National",
-        "Ghana Oil & Gas Awards",
-        "Joshua Larbi",
-        "JP Trustees Limited"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Access Bank and DBG partner on $100m green financing programme",
-      "link": "https://www.myjoyonline.com/access-bank-and-dbg-partner-on-100m-green-financing-programme/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T08:09:50.000Z",
-      "summary": "Access Bank (Ghana) PLC, in strategic partnership with Development Bank Ghana LTD (DBG), has inaugurated a landmark US$100 million green financing programme, supported by long-term…",
-      "categories": [
-        "Banking and Finance",
-        "Access Bank",
-        "DBG"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Shipping lines resist GH¢720 container charge cap as dispute with Shippers’ Authority deepens",
-      "link": "https://www.myjoyonline.com/shipping-lines-push-back-against-gsa-gh%c2%a2720-container-charge-cap-insist-on-court-ruling/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T08:02:00.000Z",
-      "summary": "Shipping lines operating in Ghana are resisting a directive by the Ghana Shippers’ Authority (GSA) to cap container administrative charges at GH¢720, insisting that the legality and…",
-      "categories": [
-        "Economy",
-        "National",
-        "Ghana Shippers’ Authority (GSA)",
-        "Shipowners and Agents’ Association of Ghana (SOAAG)"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -235,83 +310,6 @@ window.GDC_PAPERS = {
         "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Vote me and NDC will have a health fund for its elderly faithful, says NEC aspirant Dr Okpolu",
-      "link": "https://www.graphic.com.gh/news/general-news/vote-me-and-ndc-will-have-a-health-fund-for-its-elderly-faithful-says-nec-aspirant-dr-okpolu.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-17T21:11:21.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Israel, Ghana can manage differences through dialogue – Ambassador Roey Gilad",
-      "link": "https://www.graphic.com.gh/news/general-news/israel-ghana-can-manage-differences-through-dialogue-ambassador-roey-gilad.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-17T17:18:48.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Court to rule January 20 in Chairman Wontumi Tano Nimiri illegal mining case",
-      "link": "https://www.graphic.com.gh/news/general-news/court-to-rule-january-20-in-chairman-wontumi-tano-nimiri-illegal-mining-case.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-17T16:38:30.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "SkyTrain trial: Court adjourns Asamoah's application to vary defence order to December 22",
-      "link": "https://www.graphic.com.gh/news/general-news/skytrain-trial-court-adjourns-asamoahs-application-to-vary-defence-order-to-december-22.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-17T16:31:54.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "President Mahama outlines six priorities for Ghana's AU chairship",
-      "link": "https://www.graphic.com.gh/news/general-news/president-mahama-outlines-six-priorities-for-ghanas-au-chairship.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-17T14:59:40.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Parliament approves €140m deal for two Navy offshore patrol vessels",
-      "link": "https://www.graphic.com.gh/news/general-news/parliament-approves-eur140m-deal-for-two-navy-offshore-patrol-vessels.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-17T14:41:07.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Communications Committee Chair warns AI could widen Africa's rural-urban digital divide",
-      "link": "https://www.graphic.com.gh/news/politics/communications-committee-chair-warns-ai-could-widen-africas-rural-urban-digital-divide.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-17T14:27:52.000Z",
-      "summary": "",
-      "categories": [
-        "Politics"
-      ],
-      "site": "https://www.graphic.com.gh/"
     }
   ]
 };
