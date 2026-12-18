@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-18T11:34:22.461Z",
+  "updated": "2026-12-18T11:44:22.798Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -104,6 +104,13 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-18T07:07:50.000Z",
       "summary": "The hum of machinery at Plot Enterprise – a wholly Ghanaian-owned cocoa-processing company– in Eshiem, in the Sekondi-Takoradi Metropolis of the Western Region, tells a story that goes…"
+    },
+    {
+      "title": "Zenith Bank Ghana partners No Limit Foundation to provide financial literacy to persons with disabilities",
+      "link": "https://www.myjoyonline.com/zenith-bank-ghana-partners-no-limit-foundation-to-provide-financial-literacy-to-persons-with-disabilities/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T06:25:00.000Z",
+      "summary": "Zenith Bank Ghana has partnered with No Limit Foundation to provide financial literacy and business development training for entrepreneurs with disabilities as part of efforts to promote…"
     },
     {
       "title": "Healthcare Costs Force Millions to Sacrifice Basic Needs, WHO warns",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-14T15:04:00.000Z",
       "summary": "Ghana’s growing coffee sector is turning strict EU Deforestation Regulations into a strategic market opportunity. By embedding supply chain traceability, farm data, and sustainable…"
-    },
-    {
-      "title": "Accra – Kumasi Expressway: When infrastructure development meets property rights",
-      "link": "https://www.myjoyonline.com/accra-kumasi-expressway-when-infrastructure-development-meets-property-rights/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-14T14:48:47.000Z",
-      "summary": "Ghana’s ambition to modernise its road infrastructure must be matched by an equally strong commitment to lawful land acquisition, fair compensation and the protection of livelihoods. The…"
     }
   ]
 };
