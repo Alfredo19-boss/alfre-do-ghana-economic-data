@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-17T23:52:38.645Z",
+  "updated": "2026-12-18T00:02:38.852Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "US population grows at lowest rate since records began, as more people leave than enter",
+      "link": "https://www.myjoyonline.com/us-population-grows-at-lowest-rate-since-records-began-as-more-people-leave-than-enter-2/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-17T22:10:41.000Z",
+      "summary": "The US population has grown at its lowest rate in recorded history, as more people left the country than entered it. It grew by a relatively low number of about 507,000 people between July…",
+      "categories": [
+        "International",
+        "Population",
+        "US"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Independence of state-owned media under threat – Kofi Yeboah writes",
       "link": "https://www.myjoyonline.com/independence-of-state-owned-media-under-threat-kofi-yeboah-writes/",
@@ -114,19 +127,6 @@ window.GDC_PAPERS = {
         "National",
         "Christian Health Association of Ghana",
         "NHIS tariffs"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Vice President calls for accountability in healthcare spending to benefit Ghanaians",
-      "link": "https://www.myjoyonline.com/vice-president-calls-for-accountability-in-healthcare-spending-to-benefit-ghanaians/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T20:53:00.000Z",
-      "summary": "Vice President Professor Naana Jane Opoku-Agyemang has called for greater accountability in healthcare financing, insisting that increased government investment must translate into tangible…",
-      "categories": [
-        "National",
-        "healthcare spending",
-        "Professor Naana Jane Opoku-Agyemang"
       ],
       "site": "https://www.myjoyonline.com/"
     },
