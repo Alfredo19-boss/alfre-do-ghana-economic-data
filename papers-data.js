@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T00:02:38.852Z",
+  "updated": "2026-12-18T00:22:59.427Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Liverpool, Palace reach League Cup semi-finals",
+      "link": "https://ghanaiantimes.com.gh/liverpool-palace-reach-league-cup-semi-finals/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-18T00:21:00.000Z",
+      "summary": "LIVERPOOL’S youngsters showed their misfiring senior teammates how it should be done on Wednesday, demonstrating a clinical edge to overcome Bournemouth 4-2 and join Manchester City in the…",
+      "categories": [
+        "Foriegn"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
     {
       "title": "US population grows at lowest rate since records began, as more people leave than enter",
       "link": "https://www.myjoyonline.com/us-population-grows-at-lowest-rate-since-records-began-as-more-people-leave-than-enter-2/",
@@ -207,18 +218,6 @@ window.GDC_PAPERS = {
       "source": "Ghanaian Times",
       "published": "2026-12-17T17:00:12.000Z",
       "summary": "Member of Parliament for Salaga South, Hon. Hajia Zuwera Mohammed Ibrahimah, has called on government to take urgent steps to end customary restrictions preventing women and girls from…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "NPP Youth Organiser congratulates newly elected NDC youth leaders",
-      "link": "https://ghanaiantimes.com.gh/npp-youth-organiser-congratulates-newly-elected-ndc-youth-leaders/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-17T16:53:26.000Z",
-      "summary": "The National Youth Organiser of the New Patriotic Party (NPP), Abanga Fusani Yakubu, has congratulated the newly elected National Youth Organiser of the National Democratic Congress (NDC)…",
       "categories": [
         "Hot!",
         "News"
