@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T16:29:25.832Z",
+  "updated": "2026-12-18T17:19:23.044Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -76,6 +76,19 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "Ntim Fordjour celebrates two Assin South beneficiaries who graduate as medical doctors",
+      "link": "https://www.myjoyonline.com/ntim-fordjour-celebrates-two-assin-south-beneficiaries-who-graduate-as-medical-doctors/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T16:00:00.000Z",
+      "summary": "Two young men from the Assin South constituency have graduated as medical doctors after completing their studies in Cuba, earning commendation from their Member of Parliament, Rev. John…",
+      "categories": [
+        "National",
+        "Assin South",
+        "Ntim Fordjour"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Men are so busy providing they forget to live – Ike Assan",
       "link": "https://www.myjoyonline.com/men-are-so-busy-providing-they-forget-to-live-ike-assan/",
       "source": "MyJoyOnline",
@@ -126,19 +139,6 @@ window.GDC_PAPERS = {
         "Radio & TV",
         "Mauvie",
         "William Wilberforce"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Haruna Iddrisu mourns Hudu Yahaya, credits him for rise of NDC leaders from North",
-      "link": "https://www.myjoyonline.com/haruna-iddrisu-mourns-hudu-yahaya-credits-him-for-rise-of-ndc-leaders-from-north/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T15:29:09.000Z",
-      "summary": "Education Minister and Tamale South MP, Haruna Iddrisu, has paid tribute to the late Alhaji Huudu Yahaya, describing him as a towering figure whose contribution to the National Democratic…",
-      "categories": [
-        "National",
-        "Haruna Iddrisu",
-        "Hudu Yahaya"
       ],
       "site": "https://www.myjoyonline.com/"
     },
