@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T15:41:51.198Z",
+  "updated": "2026-12-19T15:51:52.248Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -27,7 +27,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-19T15:31:51.000Z",
       "summary": "The outgoing National Chairman of the National Democratic Congress (NDC), Johnson Asiedu Nketiah, has asked party members to forgive him for any mistakes or personal offences he may have…",
       "categories": [
-        "HP News 2",
+        "HP News 3",
         "National",
         "Politics",
         "Asiedu Nketiah",
@@ -83,7 +83,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-19T15:22:05.000Z",
       "summary": "National Democratic Congress (NDC) has adopted the proposed standing orders to guide proceedings at the party's National Delegates Congress.",
       "categories": [
-        "HP News 1",
+        "HP News 2",
         "National",
         "National Delegates Congress",
         "NDC",
@@ -98,7 +98,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-19T15:02:34.000Z",
       "summary": "Outgoing National Chairman of the National Democratic Congress (NDC), Johnson Asiedu Nketia, has reflected on his 21-year journey in the party’s national leadership, saying he has no…",
       "categories": [
-        "HP News 3",
+        "HP News 1",
         "News",
         "Politics",
         "Asiedu Nketia",
@@ -124,7 +124,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-19T14:56:12.000Z",
       "summary": "A pure water seller identified as Sister Adwoa has died, while five other people have sustained injuries after an articulated truck crashed into traders at Big Apple, a suburb of Gomoa…",
       "categories": [
-        "HP News 9",
+        "HP News 8",
         "News",
         "Regional",
         "Articulated truck",
