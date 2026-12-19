@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T05:49:23.389Z",
+  "updated": "2026-12-19T05:54:23.842Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,25 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Brave Heart II: Freezy MacBones secures unanimous win over Stehen Ackon to secure UBO Inter-Continental and Ghana National Cruiserweight titles",
+      "link": "https://www.myjoyonline.com/brave-heart-ii-freezy-macbones-secures-unanimous-win-over-stephen-ackon-to-secure-ubo-inter-continental-and-ghana-national-cruiserweight-titles/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T05:47:54.000Z",
+      "summary": "Seth “Freezy MacBones” Gyimah defeated Stephen “Steven Strong” Ackon by unanimous decision on Friday, December 18, 2026, at Laboma Beach Resort in Accra to win the UBO Inter-Continental and…",
+      "categories": [
+        "Boxing",
+        "Comp. Sports",
+        "HP Sports 1",
+        "Sports",
+        "Box Office Sports Promotions",
+        "Freezy MacBones",
+        "Ghana",
+        "Seth Gyimah",
+        "Stephen Ackon"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro’s ouster",
       "link": "https://www.myjoyonline.com/us-soldier-found-guilty-of-wire-fraud-in-400000-bet-on-maduros-ouster/",
@@ -115,21 +134,6 @@ window.GDC_PAPERS = {
         "News",
         "Baby",
         "traffick"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Why Ghana’s internet keeps asking if you are a robot",
-      "link": "https://www.myjoyonline.com/why-ghanas-internet-keeps-asking-if-you-are-a-robot/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T00:48:00.000Z",
-      "summary": "​You tap a link, and a grid of grainy traffic lights blocks your screen. You click three crosswalks, get locked out of a banking portal, or watch a video call freeze. ​Most Internet unsers…",
-      "categories": [
-        "News",
-        "Connection",
-        "connectivity",
-        "Ghana",
-        "Internet"
       ],
       "site": "https://www.myjoyonline.com/"
     },
