@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T12:18:58.328Z",
+  "updated": "2026-12-19T12:28:57.787Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -210,10 +210,10 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Ghana’s MICE ambitions: The concrete is coming, now let the strategy arrive first",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-ghanas-mice-ambitions-the-concrete-is-coming-now-let-the-strategy-arrive-first.html",
+      "title": "Galamsey wreaks havoc in Okroase - Livelihoods in limbo",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-galamsey-wreaks-havoc-in-okroase-livelihoods-in-limbo.html",
       "source": "Daily Graphic",
-      "published": "2026-12-19T10:06:41.000Z",
+      "published": "2026-12-19T10:14:54.000Z",
       "summary": "",
       "categories": [
         "General News"
@@ -221,10 +221,10 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Police arrest 119 suspects in Christmas swoops across Ashanti Region",
-      "link": "https://www.graphic.com.gh/news/general-news/police-arrest-119-suspects-in-christmas-swoops-across-ashanti-region.html",
+      "title": "Ghana’s MICE ambitions: The concrete is coming, now let the strategy arrive first",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-ghanas-mice-ambitions-the-concrete-is-coming-now-let-the-strategy-arrive-first.html",
       "source": "Daily Graphic",
-      "published": "2026-12-19T09:56:53.000Z",
+      "published": "2026-12-19T10:06:41.000Z",
       "summary": "",
       "categories": [
         "General News"
