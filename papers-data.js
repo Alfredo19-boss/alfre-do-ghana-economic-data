@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T06:19:23.526Z",
+  "updated": "2026-12-19T06:24:23.667Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "TPMC arrests Chinese massage operators for defying closure orders",
+      "link": "https://www.myjoyonline.com/tpmc-arrests-chinese-massage-operators-for-defying-closure-orders/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T06:18:27.000Z",
+      "summary": "Operators of some Chinese massage facilities in the Ashanti Region have been arrested for allegedly flouting closure orders and resuming business without the necessary licences. The arrests…",
+      "categories": [
+        "News",
+        "Chinese",
+        "massage"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Parliament approves GH¢421bn spending for 2027",
       "link": "https://www.myjoyonline.com/parliament-approves-gh%c2%a2421bn-spending-for-2027/",
@@ -120,20 +133,6 @@ window.GDC_PAPERS = {
         "Politics",
         "Comgress",
         "NDC"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-      "link": "https://www.myjoyonline.com/ukraine-strikes-russian-bridge-to-crimea-russia-says/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T02:13:00.000Z",
-      "summary": "Ukraine has attacked a key bridge connecting Russia to occupied Crimea, the Russian-installed head of the region has said. Sergei Aksyonov said train services had been halted after the…",
-      "categories": [
-        "News",
-        "Crimea",
-        "Russia",
-        "Ukraine"
       ],
       "site": "https://www.myjoyonline.com/"
     },
