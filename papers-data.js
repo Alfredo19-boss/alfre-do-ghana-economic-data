@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T20:17:01.612Z",
+  "updated": "2026-12-19T20:27:01.850Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,35 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "We’ll miss Asiedu Nketiah, but a new ‘General’ will emerge – Majority Leader",
+      "link": "https://www.myjoyonline.com/well-miss-asiedu-nketiah-but-a-new-general-will-emerge-majority-leader/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T20:19:36.000Z",
+      "summary": "Majority Leader James Agalga has expressed confidence that the National Democratic Congress (NDC) will find a capable successor to its outgoing National Chairman, Johnson Asiedu Nketiah…",
+      "categories": [
+        "National",
+        "Asiedu Nketiah",
+        "James Agalga",
+        "National Chairman"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Losing is not the end of your political career – Mahama tells NDC aspirants",
+      "link": "https://www.myjoyonline.com/losing-is-not-the-end-of-your-political-career-mahama-tells-ndc-aspirants/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T20:17:21.000Z",
+      "summary": "President John Dramani Mahama has told aspirants in the NDC’s national executive elections that losing is not the end of a political career, and urged those who lose to congratulate the…",
+      "categories": [
+        "National",
+        "News",
+        "Politics",
+        "Mahama",
+        "NDC aspirants"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "NDC approves 9 constitutional changes, creates special national conference",
       "link": "https://www.graphic.com.gh/news/politics/ndc-approves-9-constitutional-changes-creates-special-national-conference.html",
@@ -114,40 +143,6 @@ window.GDC_PAPERS = {
         "human thinking",
         "Rev. Dr Joyce Rosalind Aryee",
         "TAF AI Centre launch"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "ECG, GRIDCo undertake major network upgrades to improve power supply in Volta and Oti Regions",
-      "link": "https://www.myjoyonline.com/ecg-gridco-undertake-major-network-upgrades-to-improve-power-supply-in-volta-and-oti-regions/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T18:48:46.000Z",
-      "summary": "The Electricity Company of Ghana (ECG) and the Ghana Grid Company Limited (GRIDCo) are undertaking major upgrades to transmission and distribution infrastructure in the Volta and Oti…",
-      "categories": [
-        "Regional",
-        "ECG",
-        "GRIDCo",
-        "network upgrades"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "APL poll puts Vanderpuye ahead in NDC chairmanship race; Kwetey, Gunn and Yammin lead retention polls",
-      "link": "https://www.myjoyonline.com/apl-poll-puts-vanderpuye-ahead-in-ndc-chairmanship-race-kwetey-gunn-and-yammin-lead-retention-polls/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T18:40:20.000Z",
-      "summary": "Former Minister and Member of Parliament for Odododiodio, Edwin Nii Lantey Vanderpuye, has opened up a commanding lead in the race for National Chairman of the National Democratic Congress…",
-      "categories": [
-        "HP News 10",
-        "National",
-        "News",
-        "Survey",
-        "APL poll",
-        "Edwin Nii Lantey Vanderpuye",
-        "Gunn",
-        "Kwetey",
-        "NDC chairmanship race",
-        "Yammin"
       ],
       "site": "https://www.myjoyonline.com/"
     },
