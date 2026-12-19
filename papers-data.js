@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T18:07:01.884Z",
+  "updated": "2026-12-19T18:12:01.332Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Position is not permanent; support party activists or risk reshuffle – Mahama cautions DCEs",
+      "link": "https://www.myjoyonline.com/position-is-not-permanent-support-party-activists-or-risk-reshuffle-mahama-cautions-dces/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T18:09:20.000Z",
+      "summary": "President John Dramani Mahama has warned District Chief Executives (DCEs) who neglect NDC party executives and grassroots activists that they could face reshuffling, insisting that their…",
+      "categories": [
+        "National",
+        "News",
+        "DCEs",
+        "Mahama"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Switch on your phones and stay accessible to party supporters – Mahama tells appointees",
       "link": "https://www.myjoyonline.com/switch-on-your-phones-and-stay-accessible-to-party-supporters-mahama-tells-appointees/",
@@ -156,22 +170,6 @@ window.GDC_PAPERS = {
         "Politics"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Celebrate victory with humility and accept outcomes with maturity – Agalga urges aspirants",
-      "link": "https://www.myjoyonline.com/celebrate-victory-with-humility-and-accept-outcomes-with-maturity-agalga-urges-aspirants/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T16:19:45.000Z",
-      "summary": "Majority Leader in Parliament, James Agalga, has urged aspirants in the National Democratic Congress (NDC) national executive elections to accept the outcome of the contest in good faith…",
-      "categories": [
-        "HP News 5",
-        "National",
-        "Politics",
-        "Aspirants",
-        "James Agalga",
-        "NDC"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Why I contested NDC Chairmanship in 2022 — Asiedu Nketia bows out after 21 years",
