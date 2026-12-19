@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T12:48:58.536Z",
+  "updated": "2026-12-19T13:08:58.212Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,22 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Livestream: NDC National Delegates Conference underway at Accra Sports Stadium",
+      "link": "https://www.myjoyonline.com/livestream-ndc-national-delegates-conference-underway-at-accra-sports-stadium/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T12:55:52.000Z",
+      "summary": "The National Democratic Congress (NDC) National Delegates Conference is underway at the Accra Sports Stadium, with delegates from across the country gathered to elect new national…",
+      "categories": [
+        "HP News 1",
+        "National",
+        "News",
+        "Politics",
+        "Accra Sports Stadium",
+        "NDC National Delegates Conference"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "How a fake 'Lance Corporal' got 12 years after defrauding phone dealer of 2 iPhones and a Samsung Fold",
       "link": "https://www.graphic.com.gh/news/general-news/how-a-fake-lance-corporal-got-12-years-after-defrauding-phone-dealer-of-2-iphones-and-a-samsung-fold.html",
@@ -125,22 +141,6 @@ window.GDC_PAPERS = {
         "National",
         "Huudu Yahaya",
         "NPA"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Beyond Politics: Reflecting on Asiedu Nketiah’s communication and leadership legacy",
-      "link": "https://www.myjoyonline.com/beyond-politics-reflecting-on-asiedu-nketiahs-communication-and-leadership-legacy/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T11:42:38.000Z",
-      "summary": "As the National Democratic Congress (NDC) goes to the polls to elect its national executives, perhaps one conversation that has not received enough attention is the leadership legacy of its…",
-      "categories": [
-        "HP Opinion 1",
-        "National",
-        "Opinion",
-        "Asiedu Nketiah",
-        "Leadership",
-        "NDC"
       ],
       "site": "https://www.myjoyonline.com/"
     },
