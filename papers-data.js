@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T17:21:51.289Z",
+  "updated": "2026-12-19T17:41:52.760Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,22 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Mahama urges NDC members to counter misinformation ahead of 2028 elections",
+      "link": "https://www.myjoyonline.com/mahama-urges-ndc-members-to-counter-misinformation-ahead-of-2028-elections/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T17:39:45.000Z",
+      "summary": "President John Dramani Mahama has urged members of the National Democratic Congress (NDC) to actively defend the government's record against misinformation and attempts to distort its…",
+      "categories": [
+        "News",
+        "Politics",
+        "2028 elections",
+        "Mahama",
+        "Misinformation",
+        "NDC members"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Quit politics of ‘deception and petty mindedness’ – Fifi Kwetey tells NPP",
       "link": "https://www.myjoyonline.com/quit-politics-of-deception-and-petty-mindedness-fifi-kwetey-tells-npp/",
@@ -158,19 +174,6 @@ window.GDC_PAPERS = {
         "Politics"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "St. Sebastian SHS students appeal for more beds as MCE urges girls to speak out against sexual abuse",
-      "link": "https://www.myjoyonline.com/st-sebastian-shs-students-appeal-for-more-beds-as-mce-urges-girls-to-speak-out-against-sexual-abuse/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T16:08:09.000Z",
-      "summary": "Management of the St. Sebastian Senior High School at Adumasa in the Juaben Municipality is appealing for more support to address the school’s inadequate boarding facilities, particularly…",
-      "categories": [
-        "Regional",
-        "Beds",
-        "St. Sebastian SHS"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "NPP will not be obliterated, will win 2028 — Nana Akomea tells NDC Congress",

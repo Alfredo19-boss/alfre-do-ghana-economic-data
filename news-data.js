@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-19T17:21:29.356Z",
+  "updated": "2026-12-19T17:41:21.730Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Investigative Journalism Drives Public Accountability and Service Delivery Across West Africa",
+      "link": "https://thehighstreetjournal.com/investigative-journalism-drives-public-accountability-and-service-delivery-across-west-africa/",
+      "source": "The High Street Journal",
+      "published": "2026-12-19T17:37:33.000Z",
+      "summary": "MFWA says investigative journalism has helped improve public services, expose procurement concerns and drive institutional reforms in Ghana and across West Africa, while strengthening media…"
+    },
     {
       "title": "FDA Warns Retailers And Consumers Against Sale Of Expired Food Products",
       "link": "https://thehighstreetjournal.com/fda-warns-retailers-and-consumers-against-sale-of-expired-food-products/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-15T10:59:55.000Z",
       "summary": "The Volta Economic Corridor could unlock private investment in logistics, agriculture, fisheries and tourism, positioning Asuogyaman as a regional economic hub through improved…"
-    },
-    {
-      "title": "Freight Forwarders support directive to decouple shipping line release from cargo clearance",
-      "link": "https://www.myjoyonline.com/freight-forwarders-support-directive-to-decouple-shipping-line-release-from-cargo-clearance/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T10:57:08.000Z",
-      "summary": "The Council of Freight Forwarder Associations (CoFFA) has thrown its weight behind the Ministry of Finance’s directive to decouple shipping line release from cargo clearance processes at…"
     }
   ]
 };
