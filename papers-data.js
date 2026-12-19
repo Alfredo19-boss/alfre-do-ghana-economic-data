@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T01:54:23.701Z",
+  "updated": "2026-12-19T01:59:23.835Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -71,7 +71,9 @@ window.GDC_PAPERS = {
       "published": "2026-12-18T23:47:00.000Z",
       "summary": "A ship’s captain, a young cadet and a Kumasi trader may never meet, yet each of them depends on the same institution. As Tema grows into West Africa’s leading port, strengthening the Ghana…",
       "categories": [
-        "Opinion"
+        "Opinion",
+        "Ghana",
+        "Maritime"
       ],
       "site": "https://www.myjoyonline.com/"
     },
