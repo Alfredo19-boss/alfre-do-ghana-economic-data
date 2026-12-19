@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T11:28:58.014Z",
+  "updated": "2026-12-19T11:38:58.820Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "H. Kwasi Prempeh unlikely to apologise to Parliament over ‘stupid law’ comment – Prof Audrey Gadzekpo",
+      "link": "https://www.myjoyonline.com/h-kwasi-prempeh-unlikely-to-apologise-to-parliament-over-stupid-law-comment-prof-audrey-gadzekpo/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T11:26:51.000Z",
+      "summary": "Professor Audrey Gadzekpo of the University of Ghana’s Department of Communication Studies says she does not expect Professor H. Kwasi Prempeh to apologise to Parliament over his…",
+      "categories": [
+        "National",
+        "Audrey Gadzekpo",
+        "Kwasi Prempeh",
+        "Parliament"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Parliament cannot use contempt powers to suppress freedom of expression – Senyo Hosi",
       "link": "https://www.myjoyonline.com/parliament-cannot-use-contempt-powers-to-suppress-freedom-of-expression-senyo-hosi/",
@@ -178,19 +192,6 @@ window.GDC_PAPERS = {
         "News",
         "Heavy security",
         "NDC National elections"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "No one has the right to prosecute anyone because of their sexuality – Kofi Bentil",
-      "link": "https://www.myjoyonline.com/no-one-has-the-right-to-prosecute-anyone-because-of-their-sexuality-kofi-bentil/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T10:35:18.000Z",
-      "summary": "Lawyer and Senior Vice-President of IMANI Africa, Kofi Bentil, has criticised the passage of the revised Human Sexual Rights and Family Values Bill, 2025, popularly known as the Anti-LGBTQ+…",
-      "categories": [
-        "National",
-        "Anti-LGBTQ Bill",
-        "Kofi Bentil"
       ],
       "site": "https://www.myjoyonline.com/"
     },
