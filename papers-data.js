@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T10:08:55.471Z",
+  "updated": "2026-12-19T10:28:57.851Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ghana’s MICE ambitions: The concrete is coming, now let the strategy arrive first",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-ghanas-mice-ambitions-the-concrete-is-coming-now-let-the-strategy-arrive-first.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-19T10:06:41.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Tuobodom Omanhene urges investors to tap into available lands as Customary Land Secretariat is launched",
       "link": "https://www.myjoyonline.com/tuobodom-omanhene-urges-investors-to-tap-into-available-lands-as-customary-land-secretariat-is-launched/",
@@ -184,17 +195,6 @@ window.GDC_PAPERS = {
         "Mahama"
       ],
       "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Balawa bone-setting centre seeks support",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-balawa-bone-setting-centre-seeks-support.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-19T09:17:33.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "‘If it’s family values, deal with marital infidelity’ – Senyo Hosi on Anti-LGBTQ+ Bill",
