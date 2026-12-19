@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T16:41:53.417Z",
+  "updated": "2026-12-19T16:46:51.959Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -68,6 +68,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-19T16:19:45.000Z",
       "summary": "Majority Leader in Parliament, James Agalga, has urged aspirants in the National Democratic Congress (NDC) national executive elections to accept the outcome of the contest in good faith…",
       "categories": [
+        "HP News 5",
         "National",
         "Politics",
         "Aspirants",
