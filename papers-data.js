@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T08:48:56.739Z",
+  "updated": "2026-12-19T08:58:57.001Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,34 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Anti-LGBTQ+ Bill will undermine family values – Prof Audrey Gadzekpo",
+      "link": "https://www.myjoyonline.com/anti-lgbtq-bill-will-undermine-family-values-prof-audrey-gadzekpo/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T08:50:35.000Z",
+      "summary": "Professor at the University of Ghana’s Department of Communication Studies, Audrey Gadzekpo, has urged President John Dramani Mahama to withhold assent to the Human Sexual Rights and Family…",
+      "categories": [
+        "HP News 1",
+        "National",
+        "Anti-LGBTQ+ bill",
+        "Prof Audrey Gadzekpo"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "NIA prepares to register children aged 0–5 for Ghana Card PINs in 2027",
+      "link": "https://www.myjoyonline.com/nia-prepares-to-register-children-aged-0-5-for-ghana-card-pins-in-2027/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T08:47:10.000Z",
+      "summary": "The National Identification Authority (NIA) is preparing to begin the registration of children aged zero to five for Ghana Card Personal Identification Numbers (PINs) in 2027 as part of…",
+      "categories": [
+        "National",
+        "News",
+        "Ghana Card",
+        "NIA"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Israel says conditions for two-state solution with Palestinians do not yet exist",
       "link": "https://www.myjoyonline.com/israel-says-conditions-for-two-state-solution-with-palestinians-do-not-yet-exist/",
@@ -110,33 +138,6 @@ window.GDC_PAPERS = {
         "IMG Academy Discovery Open",
         "Jefter Dowuona",
         "Ruth Akoto-Donkor"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "IMG Academy Discovery Open: Stephen Boateng and Akua Dankyi Kyeremeh claim U-12 titles",
-      "link": "https://www.myjoyonline.com/img-academy-discovery-open-stephen-boateng-and-akua-dankyi-kyeremeh-claim-u-12-titles/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T07:03:53.000Z",
-      "summary": "In the boys’ U-12 singles final, Stephen Boateng delivered a show-stopping performance, losing to Nathaniel Agbeko in straight sets, 6-3, 6-4. Stephen had earned his spot in the final after…",
-      "categories": [
-        "Sports",
-        "Tennis",
-        "Akua Dankyi Kyeremeh",
-        "IMG Academy Discovery Open",
-        "Ruth Akoto-Donkor",
-        "Stephen Boateng"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana’s health data in the age of artificial intelligence",
-      "link": "https://www.myjoyonline.com/ghanas-health-data-in-the-age-of-artificial-intelligence/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T06:56:28.000Z",
-      "summary": "One of the most significant issues in integrating AI into healthcare is data ownership and data sovereignty. AI systems learn from data. The more reliable, diverse, and representative the…",
-      "categories": [
-        "Opinion"
       ],
       "site": "https://www.myjoyonline.com/"
     },
