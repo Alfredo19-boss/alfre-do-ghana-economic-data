@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T16:31:51.435Z",
+  "updated": "2026-12-19T16:36:51.173Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,22 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "‘NDC stands today because men like Hudu Yahaya stood firm’ – Agalga mourns founding General Secretary",
+      "link": "https://www.myjoyonline.com/ndc-stands-today-because-men-like-hudu-yahaya-stood-firm-agalga-mourns-founding-general-secretary/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T16:34:45.000Z",
+      "summary": "Majority Leader James Agalga has paid tribute to the late Alhaji Hudu Yahaya, the founding General Secretary of the National Democratic Congress (NDC), describing him as one of the key…",
+      "categories": [
+        "National",
+        "News",
+        "founding General Secretary",
+        "Hudu Yahaya",
+        "James Agalga",
+        "NDC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Economic indicators not fixing unemployment — PNC's Mornah warns at NDC Congress",
       "link": "https://www.graphic.com.gh/news/politics/economic-indicators-not-fixing-unemployment-pncs-mornah-warns-at-ndc-congress.html",
@@ -132,21 +148,6 @@ window.GDC_PAPERS = {
     {
       "title": "Asiedu Nketiah names ‘co-conspirators’ who urged him to contest NDC General Secretary position",
       "link": "https://www.myjoyonline.com/asiedu-nketiah-names-co-conspirators-who-urged-him-to-contest-ndc-general-secretary-position/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T15:31:39.000Z",
-      "summary": "Outgoing National Chairman of the National Democratic Congress (NDC), Johnson Asiedu Nketia, has named President John Dramani Mahama, Alban Bagbin and five other senior party figures as the…",
-      "categories": [
-        "National",
-        "News",
-        "Politics",
-        "Asiedu Nketia",
-        "NDC General Secretary"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Asiedu Nketia names ‘co-conspirators’ who urged him to contest NDC General Secretary position",
-      "link": "https://www.myjoyonline.com/asiedu-nketia-names-co-conspirators-who-urged-him-to-contest-ndc-general-secretary-position/",
       "source": "MyJoyOnline",
       "published": "2026-12-19T15:31:39.000Z",
       "summary": "Outgoing National Chairman of the National Democratic Congress (NDC), Johnson Asiedu Nketia, has named President John Dramani Mahama, Alban Bagbin and five other senior party figures as the…",
