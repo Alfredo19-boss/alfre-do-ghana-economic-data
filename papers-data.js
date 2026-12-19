@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T01:18:54.792Z",
+  "updated": "2026-12-19T01:28:54.184Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -56,6 +56,20 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "From rejecting galamsey bribe to giving back: Lance Corporal Asare donates peacekeeping earnings to GAF charity",
+      "link": "https://www.myjoyonline.com/from-rejecting-galamsey-bribe-to-giving-back-lance-corporal-asare-donates-peacekeeping-earnings-to-gaf-charity/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T23:11:31.000Z",
+      "summary": "Lance Corporal Teye-Tsu Solomon Asare, the young soldier promoted by the Ghana Armed Forces (GAF) and rewarded with an international peacekeeping deployment in July 2025 for rejecting a…",
+      "categories": [
+        "News",
+        "Army",
+        "GAF",
+        "Soldier"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "GLADNET honours HR leaders, launches five committees to advance workplace learning",
       "link": "https://www.myjoyonline.com/gladnet-honours-hr-leaders-launches-five-committees-to-advance-workplace-learning/",
       "source": "MyJoyOnline",
@@ -63,7 +77,9 @@ window.GDC_PAPERS = {
       "summary": "The Ghana Learning and Development Network (GLADNET) has honoured leading Human Resource and Learning and Development professionals for their contributions to workplace learning and people…",
       "categories": [
         "Events",
-        "News"
+        "News",
+        "GLADNET",
+        "HR"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -123,21 +139,6 @@ window.GDC_PAPERS = {
         "comedy special",
         "I Can Explain",
         "OB Amponsah"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ahafo and Bono VRA, NEDCo staff demand stakeholder consultation on government’s PSP plan",
-      "link": "https://www.myjoyonline.com/ahafo-and-bono-vra-nedco-staff-demand-stakeholder-consultation-on-governments-psp-plan/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T20:41:39.000Z",
-      "summary": "The leadership of the Volta River Authority (VRA) and Northern Electricity Distribution Company (NEDCo) staff groups has maintained strong opposition to the government's proposed Private…",
-      "categories": [
-        "Regional",
-        "Ahafo and Bono",
-        "Northern Electricity Distribution Company",
-        "private sector participation",
-        "Volta River Authority"
       ],
       "site": "https://www.myjoyonline.com/"
     },
