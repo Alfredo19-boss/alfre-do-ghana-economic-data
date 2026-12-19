@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T02:39:23.921Z",
+  "updated": "2026-12-19T02:44:23.665Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+      "link": "https://www.myjoyonline.com/ukraine-strikes-russian-bridge-to-crimea-russia-says/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T02:11:00.000Z",
+      "summary": "Ukraine has attacked a key bridge connecting Russia to occupied Crimea, the Russian-installed head of the region has said. Sergei Aksyonov said train services had been halted after the…",
+      "categories": [
+        "News",
+        "Crimea",
+        "Russia",
+        "Ukraine"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "‘No baby was trafficked at Ridge Hospital’ – Management",
       "link": "https://www.myjoyonline.com/no-baby-was-trafficked-at-ridge-hospital-management/",
@@ -121,20 +135,6 @@ window.GDC_PAPERS = {
         "Army",
         "GAF",
         "Soldier"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "GLADNET honours HR leaders, launches five committees to advance workplace learning",
-      "link": "https://www.myjoyonline.com/gladnet-honours-hr-leaders-launches-five-committees-to-advance-workplace-learning/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T23:02:00.000Z",
-      "summary": "The Ghana Learning and Development Network (GLADNET) has honoured leading Human Resource and Learning and Development professionals for their contributions to workplace learning and people…",
-      "categories": [
-        "Events",
-        "News",
-        "GLADNET",
-        "HR"
       ],
       "site": "https://www.myjoyonline.com/"
     },
