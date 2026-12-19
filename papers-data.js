@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T19:22:02.031Z",
+  "updated": "2026-12-19T19:42:01.330Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Standing Orders of Parliament: Punishment of a stranger in contempt or breach",
+      "link": "https://www.myjoyonline.com/standing-orders-of-parliament-punishment-of-a-stranger-in-contempt-or-breach/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T19:39:46.000Z",
+      "summary": "(1) A stranger who is guilty of contempt of Parliament or in breach of parliamentary privilege is liable to a fine not exceeding two hundred and fifty penalty units or a term of…",
+      "categories": [
+        "Opinion",
+        "Standing Orders of Parliament",
+        "Stranger"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Dr Bawumia urges ECOWAS to prioritise PAPSS and mobile money interoperability over ECO",
       "link": "https://www.myjoyonline.com/dr-bawumia-urges-ecowas-to-prioritise-papss-and-mobile-money-interoperability-over-eco/",
@@ -89,7 +102,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-19T18:27:37.000Z",
       "summary": "President John Dramani Mahama has urged delegates of the National Democratic Congress (NDC) to vote for candidates based on their track records and ability to serve the party, rather than…",
       "categories": [
-        "HP News 4",
+        "HP News 1",
         "National",
         "inducements",
         "President John Mahama"
@@ -104,6 +117,7 @@ window.GDC_PAPERS = {
       "summary": "President John Dramani Mahama has warned District Chief Executives (DCEs) who neglect NDC party executives and grassroots activists that they could face reshuffling, insisting that their…",
       "categories": [
         "HP News 10",
+        "HP News 4",
         "National",
         "News",
         "DCEs",
@@ -123,22 +137,6 @@ window.GDC_PAPERS = {
         "Appointees",
         "Party supporters",
         "President John Mahama"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Mahama urges NDC members to counter misinformation ahead of 2028 elections",
-      "link": "https://www.myjoyonline.com/mahama-urges-ndc-members-to-counter-misinformation-ahead-of-2028-elections/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T17:39:45.000Z",
-      "summary": "President John Dramani Mahama has urged members of the National Democratic Congress (NDC) to actively defend the government's record against misinformation and attempts to distort its…",
-      "categories": [
-        "News",
-        "Politics",
-        "2028 elections",
-        "Mahama",
-        "Misinformation",
-        "NDC members"
       ],
       "site": "https://www.myjoyonline.com/"
     },
