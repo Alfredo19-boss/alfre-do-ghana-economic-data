@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T16:06:50.438Z",
+  "updated": "2026-12-19T16:11:50.135Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,30 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Why I contested NDC Chairmanship in 2022 — Asiedu Nketia bows out after 21 years",
+      "link": "https://www.graphic.com.gh/news/politics/why-i-contested-ndc-chairmanship-in-2022-asiedu-nketia-bows-out-after-21-years.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-19T16:09:27.000Z",
+      "summary": "",
+      "categories": [
+        "Politics"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "St. Sebastian SHS students appeal for more beds as MCE urges girls to speak out against sexual abuse",
+      "link": "https://www.myjoyonline.com/st-sebastian-shs-students-appeal-for-more-beds-as-mce-urges-girls-to-speak-out-against-sexual-abuse/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T16:08:09.000Z",
+      "summary": "Management of the St. Sebastian Senior High School at Adumasa in the Juaben Municipality is appealing for more support to address the school’s inadequate boarding facilities, particularly…",
+      "categories": [
+        "Regional",
+        "Beds",
+        "St. Sebastian SHS"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Learning in Golgotha: GNUTS launches fundraising campaign to student accommodation and learning at Nerebehi Technical Institute",
       "link": "https://www.myjoyonline.com/learning-in-golgotha-gnuts-launches-fundraising-campaign-to-student-accommodation-and-learning-at-nerebehi-technical-institute/",
@@ -135,21 +159,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "I have no regrets after 21 years in NDC national leadership – Asiedu Nketiah",
-      "link": "https://www.myjoyonline.com/i-have-no-regrets-after-21-years-in-ndc-national-leadership-asiedu-nketia/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T15:02:34.000Z",
-      "summary": "The outgoing National Chairman of the National Democratic Congress (NDC), Johnson Asiedu Nketiah, has reflected on his 21-year journey in the party’s national leadership, saying he has no…",
-      "categories": [
-        "HP News 1",
-        "News",
-        "Politics",
-        "Asiedu Nketia",
-        "NDC national leadership"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "NDC Congress Live: 9,300 Delegates decide as Vanderpuye, Opong-Fosu, Azorka and Ashietey battle for Chairman",
       "link": "https://www.graphic.com.gh/news/politics/ndc-congress-live-9-300-delegates-decide-as-vanderpuye-opong-fosu-azorka-and-ashietey-battle-for-chairman.html",
       "source": "Daily Graphic",
@@ -209,17 +218,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/ghana-news-8-hour-referral-journey-revives-calls-for-kpassa-agenda-111-hospital-completion.html",
       "source": "Daily Graphic",
       "published": "2026-12-19T10:47:35.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "National House of Chiefs cautions citizens against bushfires",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-national-house-of-chiefs-cautions-citizens-against-bushfires.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-19T10:40:45.000Z",
       "summary": "",
       "categories": [
         "General News"
