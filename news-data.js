@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-19T03:19:22.437Z",
+  "updated": "2026-12-19T05:04:26.888Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,41 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Payment Disruptions Put Ghana’s Digital Commerce Growth At Risk",
+      "link": "https://thehighstreetjournal.com/payment-disruptions-put-ghanas-digital-commerce-growth-at-risk/",
+      "source": "The High Street Journal",
+      "published": "2026-12-19T05:03:00.000Z",
+      "summary": "Ghana's growing reliance on digital payments is exposing businesses to infrastructure disruptions, fraud and cybersecurity risks, prompting fintech leaders to demand stronger resilience and…"
+    },
+    {
+      "title": "Volunteerism: Why Young Ghanaians Must Learn to Give Before They Expect to Gain",
+      "link": "https://thehighstreetjournal.com/volunteerism-why-young-ghanaians-must-learn-to-give-before-they-expect-to-gain/",
+      "source": "The High Street Journal",
+      "published": "2026-12-19T05:02:00.000Z",
+      "summary": "As competition for jobs intensifies, volunteering offers young people an opportunity to develop practical skills, gain workplace experience and contribute to the communities they serve."
+    },
+    {
+      "title": "Economic Shocks and Restrictive Migration Policies Expose Migrants to Greater risks, UN Warns",
+      "link": "https://thehighstreetjournal.com/economic-shocks-and-restrictive-migration-policies-expose-migrants-to-greater-risks-un-warns/",
+      "source": "The High Street Journal",
+      "published": "2026-12-19T05:01:00.000Z",
+      "summary": "The UN is urging stronger international cooperation and safer migration routes as economic hardship and tighter immigration policies expose more migrants to dangerous journeys, exploitation…"
+    },
+    {
+      "title": "Serene Insurance Brings X’mas Cheer to Accra Psychiatric Hospital Inmates",
+      "link": "https://thehighstreetjournal.com/serene-insurance-brings-xmas-cheer-to-accra-psychiatric-hospital-inmates/",
+      "source": "The High Street Journal",
+      "published": "2026-12-19T05:00:00.000Z",
+      "summary": "Serene Insurance has donated food, toiletries and other essentials to Accra Psychiatric Hospital, extending a partnership that has supported patient welfare since 2023."
+    },
+    {
+      "title": "Israel, Ghana Target Stronger Economic And Security Ties In 2027",
+      "link": "https://thehighstreetjournal.com/israel-ghana-target-stronger-economic-and-security-ties-in-2027/",
+      "source": "The High Street Journal",
+      "published": "2026-12-19T05:00:00.000Z",
+      "summary": "Agriculture, fintech and cybersecurity top areas of proposed cooperation as both countries seek to deepen bilateral relations."
+    },
     {
       "title": "Ghana’s sovereign risk spreads relatively stable",
       "link": "https://www.myjoyonline.com/ghanas-sovereign-risk-spreads-relatively-stable/",
@@ -1035,41 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-15T05:05:21.000Z",
       "summary": "ACEACRES 2026 opens today in Accra, bringing together Africa’s built-environment leaders to explore infrastructure investment, technological innovation, sustainable construction and…"
-    },
-    {
-      "title": "The Tax By Location: Maybe Your Factory is Paying More Tax Because It’s Located in Accra or Tema",
-      "link": "https://thehighstreetjournal.com/the-tax-by-location-maybe-your-factory-is-paying-more-tax-because-its-located-in-accra-or-tema/",
-      "source": "The High Street Journal",
-      "published": "2026-12-15T05:05:00.000Z",
-      "summary": "Ghana’s location-based tax incentives reward manufacturers outside Accra and Tema with lower corporate tax rates, including significant concessions in northern regions, to encourage…"
-    },
-    {
-      "title": "When AI Heals and Hackers Strike: The New Risks to Healthcare",
-      "link": "https://thehighstreetjournal.com/when-ai-heals-and-hackers-strike-the-new-risks-to-healthcare/",
-      "source": "The High Street Journal",
-      "published": "2026-12-15T05:03:01.000Z",
-      "summary": "AI is transforming healthcare and food supply chains, but growing cyber threats expose critical systems to data breaches, service disruptions and risks to public safety."
-    },
-    {
-      "title": "Ghana’s Tax Burden: Heavy on Extractive, Banking Sectors, But Gentle on ‘Priority’ Economic Sectors",
-      "link": "https://thehighstreetjournal.com/ghanas-tax-burden-heavy-on-extractive-banking-sectors-but-gentle-on-priority-economic-sectors/",
-      "source": "The High Street Journal",
-      "published": "2026-12-15T05:03:00.000Z",
-      "summary": "Ghana’s 2026 tax framework places heavier burdens on mining, petroleum and financial sectors while offering significant concessions to waste management, rural banking and affordable housing…"
-    },
-    {
-      "title": "Finnish President Warns of Potential AI Catastrophe Within Six Months",
-      "link": "https://thehighstreetjournal.com/finnish-president-warns-of-ai-catastrophe/",
-      "source": "The High Street Journal",
-      "published": "2026-12-15T05:02:00.000Z",
-      "summary": "Stubb made the prediction during the G20 summit in Miami, where world leaders are engaging with senior artificial intelligence executives over the risks and opportunities"
-    },
-    {
-      "title": "World Bank Mobilises New Water Investments to Protect Livelihoods and Create Jobs",
-      "link": "https://thehighstreetjournal.com/world-bank-mobilises-new-water-investments-to-protect-livelihoods-and-create-jobs/",
-      "source": "The High Street Journal",
-      "published": "2026-12-15T05:01:00.000Z",
-      "summary": "The World Bank Group is mobilising new public and private investment in water infrastructure, targeting 100 million people with safe water and sanitation while strengthening agriculture…"
     }
   ]
 };
