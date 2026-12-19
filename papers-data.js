@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T18:12:01.332Z",
+  "updated": "2026-12-19T18:32:02.020Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Accept inducements but vote for competent candidates – Mahama to NDC delegates",
+      "link": "https://www.myjoyonline.com/accept-inducements-but-vote-for-competent-candidates-mahama-to-ndc-delegates/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T18:27:37.000Z",
+      "summary": "President John Dramani Mahama has urged delegates of the National Democratic Congress (NDC) to vote for candidates based on their track records and ability to serve the party, rather than…",
+      "categories": [
+        "National",
+        "inducements",
+        "President John Mahama"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Position is not permanent; support party activists or risk reshuffle – Mahama cautions DCEs",
       "link": "https://www.myjoyonline.com/position-is-not-permanent-support-party-activists-or-risk-reshuffle-mahama-cautions-dces/",
@@ -141,22 +154,6 @@ window.GDC_PAPERS = {
         "National",
         "Nana Akomea",
         "NPP"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "‘NDC stands today because men like Hudu Yahaya stood firm’ – Agalga mourns founding General Secretary",
-      "link": "https://www.myjoyonline.com/ndc-stands-today-because-men-like-hudu-yahaya-stood-firm-agalga-mourns-founding-general-secretary/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T16:34:45.000Z",
-      "summary": "Majority Leader James Agalga has paid tribute to the late Alhaji Hudu Yahaya, the founding General Secretary of the National Democratic Congress (NDC), describing him as one of the key…",
-      "categories": [
-        "National",
-        "News",
-        "founding General Secretary",
-        "Hudu Yahaya",
-        "James Agalga",
-        "NDC"
       ],
       "site": "https://www.myjoyonline.com/"
     },
