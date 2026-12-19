@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-18T23:48:24.662Z",
+  "updated": "2026-12-18T23:58:27.170Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Ghana’s sovereign risk spreads relatively stable",
+      "link": "https://www.myjoyonline.com/ghanas-sovereign-risk-spreads-relatively-stable/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T23:53:20.000Z",
+      "summary": "Ghana’s sovereign risk spreads have been relatively stable since the last Monetary Policy Committee (MPC) meeting. This is compared favourably with peer economies in the sub-Saharan Africa…"
+    },
     {
       "title": "Government to pay 14.45 %, 15.25% interest rate on re-opened 4-year bond, 7-year bond",
       "link": "https://www.myjoyonline.com/government-to-pay-14-45-15-25-interest-rate-on-re-opened-4-year-bond-7-year-bond/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-15T05:01:00.000Z",
       "summary": "The World Bank Group is mobilising new public and private investment in water infrastructure, targeting 100 million people with safe water and sanitation while strengthening agriculture…"
-    },
-    {
-      "title": "The New Race for Space: Why Africa Cannot Afford to Lag Behind",
-      "link": "https://thehighstreetjournal.com/the-new-race-for-space-why-africa-cannot-afford-to-lag-behind/",
-      "source": "The High Street Journal",
-      "published": "2026-12-15T05:00:00.000Z",
-      "summary": "As global powers and private technology companies expand their ambitions beyond Earth, questions over space sustainability, technological independence and Africa’s place in the emerging…"
     }
   ]
 };

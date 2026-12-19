@@ -1,12 +1,13 @@
 window.GDC_MARKETS = {
-  "updated": "2026-12-18T23:48:21.662Z",
+  "updated": "2026-12-18T23:58:24.233Z",
   "note": "Market prices as last traded, from Yahoo Finance, with the cedi pairs on a daily mid-market rate. Exchanges close overnight and at weekends, so a price carries the moment it was quoted.",
   "source": "Yahoo Finance, with daily mid-market rates for the cedi",
   "log": [
     "cedi mid-rates: 6 pairs from https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@latest/v1/currencies/usd.json",
     "exchange table: 49 currencies, 2026-12-18",
     "indices: 9/9 fresh, 9 held",
-    "commodities: 10/10 fresh, 10 held",
+    "CC=F: HTTP 404",
+    "commodities: 9/10 fresh, 10 held",
     "crypto: 2/2 fresh, 2 held",
     "currencies: 8/8 fresh, 8 held"
   ],
@@ -5792,11 +5793,11 @@ window.GDC_MARKETS = {
         "name": "Bitcoin",
         "unit": "US$",
         "dec": 0,
-        "value": 45755.49,
+        "value": 45723.59,
         "prev": 45696.64,
-        "change": 58.85,
-        "pct": 0.13,
-        "at": "2026-12-18T23:48:07.000Z",
+        "change": 26.95,
+        "pct": 0.06,
+        "at": "2026-12-18T23:58:19.000Z",
         "history": [
           {
             "date": "2026-09-16",
@@ -6172,7 +6173,7 @@ window.GDC_MARKETS = {
           },
           {
             "date": "2026-12-18",
-            "value": 45755.49
+            "value": 45723.59
           }
         ]
       },
@@ -6181,11 +6182,11 @@ window.GDC_MARKETS = {
         "name": "Ethereum",
         "unit": "US$",
         "dec": 0,
-        "value": 1515.54,
+        "value": 1515.78,
         "prev": 1383.4368,
-        "change": 132.103,
-        "pct": 9.55,
-        "at": "2026-12-18T23:48:15.000Z",
+        "change": 132.343,
+        "pct": 9.57,
+        "at": "2026-12-18T23:58:18.000Z",
         "history": [
           {
             "date": "2026-09-16",
@@ -6561,7 +6562,7 @@ window.GDC_MARKETS = {
           },
           {
             "date": "2026-12-18",
-            "value": 1515.54
+            "value": 1515.78
           }
         ]
       }

@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T23:48:54.631Z",
+  "updated": "2026-12-18T23:58:57.469Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,22 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Ghana’s sovereign risk spreads relatively stable",
+      "link": "https://www.myjoyonline.com/ghanas-sovereign-risk-spreads-relatively-stable/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T23:53:20.000Z",
+      "summary": "Ghana’s sovereign risk spreads have been relatively stable since the last Monetary Policy Committee (MPC) meeting. This is compared favourably with peer economies in the sub-Saharan Africa…",
+      "categories": [
+        "Business",
+        "Economy",
+        "BoG",
+        "debt market",
+        "MPC",
+        "sovereign risks"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Government to pay 14.45 %, 15.25% interest rate on re-opened 4-year bond, 7-year bond",
       "link": "https://www.myjoyonline.com/government-to-pay-14-45-15-25-interest-rate-on-re-opened-4-year-bond-7-year-bond/",
       "source": "MyJoyOnline",
@@ -29,6 +45,7 @@ window.GDC_PAPERS = {
       "categories": [
         "Business",
         "Economy",
+        "HP Business 2",
         "BoG",
         "Bond",
         "GDP",
@@ -47,6 +64,7 @@ window.GDC_PAPERS = {
       "categories": [
         "Banking and Finance",
         "Business",
+        "HP Business 3",
         "BoG",
         "credit",
         "Exchange rate",
@@ -122,19 +140,6 @@ window.GDC_PAPERS = {
         "Northern Electricity Distribution Company",
         "Private Sector Participation (PSP)",
         "Volta River Authority"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "We have never seen this many cyber-attacks. This is why they’re happening",
-      "link": "https://www.myjoyonline.com/we-have-never-seen-this-many-cyber-attacks-this-is-why-theyre-happening/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T20:11:10.000Z",
-      "summary": "Take a look at the image above. Each logo is from an organisation that’s been affected by a cyber-attack since the start of November. It seems no sector is safe in what is an unprecedented…",
-      "categories": [
-        "HP Opinion 2",
-        "Technology",
-        "Cyber attacks"
       ],
       "site": "https://www.myjoyonline.com/"
     },
