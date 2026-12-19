@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T05:39:22.966Z",
+  "updated": "2026-12-19T05:49:23.389Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,32 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro’s ouster",
+      "link": "https://www.myjoyonline.com/us-soldier-found-guilty-of-wire-fraud-in-400000-bet-on-maduros-ouster/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T05:44:00.000Z",
+      "summary": "A US special forces soldier has been found guilty of wire fraud, but was acquitted of other charges after pocketing more than $400,000 (£304,000) in bets on the ousting of former Venezuelan…",
+      "categories": [
+        "International",
+        "Maduro",
+        "US",
+        "US soldier"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "NDC elects new leaders today as four battle to succeed Asiedu Nketiah",
+      "link": "https://www.myjoyonline.com/ndc-elects-new-leaders-today-as-four-battle-to-succeed-asiedu-nketiah/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T05:41:35.000Z",
+      "summary": "The National Democratic Congress (NDC) goes into a defining leadership contest today, Saturday, December 19, as about 9,500 delegates gather at the Accra Sports Stadium to elect national…",
+      "categories": [
+        "Politics",
+        "Top Story"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
       "link": "https://www.myjoyonline.com/luigi-mangione-sentenced-to-more-than-35-years-in-prison-for-killing-healthcare-ceo/",
@@ -104,35 +130,6 @@ window.GDC_PAPERS = {
         "connectivity",
         "Ghana",
         "Internet"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Bawumia vs Bawumia and Bawumia",
-      "link": "https://www.myjoyonline.com/bawumia-vs-bawumia-and-bawumia/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T00:14:00.000Z",
-      "summary": "“You could at least have left me my reputation.” Nobody responds. The room has three chairs. Sitting in them are three versions of Dr Mahamudu Bawumia: the Economic Messiah, the Vice…",
-      "categories": [
-        "News",
-        "Bawumia",
-        "Economy"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana’s sovereign risk spreads relatively stable",
-      "link": "https://www.myjoyonline.com/ghanas-sovereign-risk-spreads-relatively-stable/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T23:53:20.000Z",
-      "summary": "Ghana’s sovereign risk spreads have been relatively stable since the last Monetary Policy Committee (MPC) meeting. This is compared favourably with peer economies in the sub-Saharan Africa…",
-      "categories": [
-        "Business",
-        "Economy",
-        "BoG",
-        "debt market",
-        "MPC",
-        "sovereign risks"
       ],
       "site": "https://www.myjoyonline.com/"
     },
