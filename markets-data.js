@@ -1,5 +1,5 @@
 window.GDC_MARKETS = {
-  "updated": "2026-12-19T17:31:18.474Z",
+  "updated": "2026-12-19T17:36:17.853Z",
   "note": "Market prices as last traded, from Yahoo Finance, with the cedi pairs on a daily mid-market rate. Exchanges close overnight and at weekends, so a price carries the moment it was quoted.",
   "source": "Yahoo Finance, with daily mid-market rates for the cedi",
   "log": [
@@ -5796,7 +5796,7 @@ window.GDC_MARKETS = {
         "prev": 44234.395,
         "change": 2925.6,
         "pct": 6.61,
-        "at": "2026-12-19T17:31:04.000Z",
+        "at": "2026-12-19T17:36:04.000Z",
         "history": [
           {
             "date": "2026-09-16",
@@ -6189,7 +6189,7 @@ window.GDC_MARKETS = {
         "prev": 1379.5851,
         "change": 181.555,
         "pct": 13.16,
-        "at": "2026-12-19T17:31:03.000Z",
+        "at": "2026-12-19T17:36:03.000Z",
         "history": [
           {
             "date": "2026-09-16",
