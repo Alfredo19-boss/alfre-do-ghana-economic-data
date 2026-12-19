@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T20:37:01.676Z",
+  "updated": "2026-12-19T20:42:01.305Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -29,7 +29,8 @@ window.GDC_PAPERS = {
       "categories": [
         "National",
         "Elvis Afriyie Ankrah",
-        "Johnson Asiedu Nketiah"
+        "Johnson Asiedu Nketiah",
+        "President John Dramani Mahama"
       ],
       "site": "https://www.myjoyonline.com/"
     },
