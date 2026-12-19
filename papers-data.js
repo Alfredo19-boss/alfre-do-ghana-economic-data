@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T07:19:24.692Z",
+  "updated": "2026-12-19T07:38:56.540Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "NPP questions status of Agenda 111 project, demands accountability from Adaklu Assembly",
+      "link": "https://www.myjoyonline.com/npp-questions-status-of-agenda-111-project-demands-accountability-from-adaklu-assembly/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T07:29:30.000Z",
+      "summary": "The New Patriotic Party (NPP) has questioned the government’s commitment to completing the Agenda 111 hospital project in the Adaklu District of the Volta Region, while demanding…",
+      "categories": [
+        "News",
+        "Agenda111",
+        "Hospital",
+        "NPP"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "IMG Academy Discovery Open: Joseph Tettehfio Tetteh and Nhyira Antwi crowned U-16 champions",
       "link": "https://www.myjoyonline.com/img-academy-discovery-open-joseph-tettehfio-tetteh-and-nhyira-antwi-crowned-u-16-champions/",
@@ -118,25 +132,6 @@ window.GDC_PAPERS = {
         "Expenditure",
         "finance",
         "Parliament"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Brave Heart II: Freezy MacBones secures unanimous win over Stehen Ackon to secure UBO Inter-Continental and Ghana National Cruiserweight titles",
-      "link": "https://www.myjoyonline.com/brave-heart-ii-freezy-macbones-secures-unanimous-win-over-stephen-ackon-to-secure-ubo-inter-continental-and-ghana-national-cruiserweight-titles/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T05:47:54.000Z",
-      "summary": "Seth “Freezy MacBones” Gyimah defeated Stephen “Steven Strong” Ackon by unanimous decision on Friday, December 18, 2026, at Laboma Beach Resort in Accra to win the UBO Inter-Continental and…",
-      "categories": [
-        "Boxing",
-        "Comp. Sports",
-        "HP Sports 1",
-        "Sports",
-        "Box Office Sports Promotions",
-        "Freezy MacBones",
-        "Ghana",
-        "Seth Gyimah",
-        "Stephen Ackon"
       ],
       "site": "https://www.myjoyonline.com/"
     },
