@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T17:41:52.760Z",
+  "updated": "2026-12-19T17:46:52.517Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -35,6 +35,17 @@ window.GDC_PAPERS = {
         "NDC members"
       ],
       "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "I harbour no bitterness – Asiedu Nketiah asks forgiveness as he exits",
+      "link": "https://www.graphic.com.gh/news/politics/i-harbour-no-bitterness-asiedu-nketiah-asks-forgiveness-as-he-exits.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-19T17:33:56.000Z",
+      "summary": "",
+      "categories": [
+        "Politics"
+      ],
+      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "Quit politics of ‘deception and petty mindedness’ – Fifi Kwetey tells NPP",
@@ -213,17 +224,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/how-a-fake-lance-corporal-got-12-years-after-defrauding-phone-dealer-of-2-iphones-and-a-samsung-fold.html",
       "source": "Daily Graphic",
       "published": "2026-12-19T12:42:14.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Big dreams under trees: Zabzugu learners yearn for classrooms",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-big-dreams-under-trees-zabzugu-learners-yearn-for-classrooms.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-19T10:54:15.000Z",
       "summary": "",
       "categories": [
         "General News"
