@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-19T09:38:25.740Z",
+  "updated": "2026-12-19T10:08:25.534Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,20 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Ghana’s Reopened Four- and Seven-Year Bonds Attract Nearly GH¢8 billion in Bids",
+      "link": "https://thehighstreetjournal.com/ghanas-reopened-four-and-seven-year-bonds-attract-nearly-gh%c2%a28-billion-in-bids/",
+      "source": "The High Street Journal",
+      "published": "2026-12-19T10:00:00.000Z",
+      "summary": "Ghana’s reopened four-year and seven-year bonds attracted nearly GH¢8 billion in bids as government seeks to reduce dependence on short-term borrowing and manage refinancing risks."
+    },
+    {
+      "title": "UNU Institute Sharpens Focus on Keeping More Value from Africa’s Natural Resources at Home",
+      "link": "https://thehighstreetjournal.com/unu-institute-sharpens-focus-on-keeping-more-value-from-africas-natural-resources-at-home/",
+      "source": "The High Street Journal",
+      "published": "2026-12-19T10:00:00.000Z",
+      "summary": "The United Nations University research institute in Accra has adopted a new identity, reaffirming its focus on helping African countries generate more jobs, businesses and economic benefits…"
+    },
     {
       "title": "Ghana Parliament approves over GH¢421b Appropriation Bill for 2027 financial year",
       "link": "https://www.ghanabusinessnews.com/2026/12/19/ghana-parliament-approves-over-gh%c2%a2421b-appropriation-bill-for-2027-financial-year/",
@@ -1056,20 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-15T09:58:46.000Z",
       "summary": "A Rocha Ghana warns that inadequate budgetary allocations could undermine Ghana's climate commitments and 2030 biodiversity conservation targets."
-    },
-    {
-      "title": "Kwadwo Poku accuses government of overlooking previous administration’s role in Kumasi power upgrade",
-      "link": "https://www.myjoyonline.com/kwadwo-poku-accuses-government-of-overlooking-previous-administrations-role-in-kumasi-power-upgrade/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T09:28:11.000Z",
-      "summary": "Energy analyst and Executive Director of the Institute for Energy Policies and Research (IEPR), Kwadwo Nsafoah Poku A former government appointee, has challenged Government Communications…"
-    },
-    {
-      "title": "Republic Bank offers single-digit mortgage rates to make homeownership more accessible",
-      "link": "https://www.myjoyonline.com/republic-bank-offers-single-digit-mortgage-rates-to-make-homeownership-more-accessible/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T07:50:00.000Z",
-      "summary": "Republic Bank's Head of Mortgage Banking, Dan Adjetey Morhenu, says the bank is making home financing more accessible through reduced borrowing costs, encouraging prospective homeowners to…"
     }
   ]
 };

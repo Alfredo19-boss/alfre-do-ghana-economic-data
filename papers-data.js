@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T09:38:55.536Z",
+  "updated": "2026-12-19T10:08:55.471Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,126 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Tuobodom Omanhene urges investors to tap into available lands as Customary Land Secretariat is launched",
+      "link": "https://www.myjoyonline.com/tuobodom-omanhene-urges-investors-to-tap-into-available-lands-as-customary-land-secretariat-is-launched/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T10:03:12.000Z",
+      "summary": "The Omanhene of the Tuobodom Traditional Council in the Techiman North District, Nana Agyei Koko Takyifri Beyeeman I, has issued a passionate call to investors to take advantage of…",
+      "categories": [
+        "News",
+        "Regional",
+        "Customary Land Secretariat",
+        "lands",
+        "Tuobodom Omanhene"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Two-year-old recovers after rare oesophageal reconstruction surgery at Upper East Regional Hospital",
+      "link": "https://www.myjoyonline.com/two-year-old-recovers-after-rare-oesophageal-reconstruction-surgery-at-upper-east-regional-hospital/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T10:02:53.000Z",
+      "summary": "A two-year-old boy who underwent a complex oesophageal reconstruction surgery at the Upper East Regional Hospital (UERH) in Bolgatanga has been discharged after making encouraging progress…",
+      "categories": [
+        "Health",
+        "News",
+        "rare oesophageal reconstruction surgery",
+        "Upper East Regional hospital"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "LGBTQ+ activities will continue despite law – Miracles Aboagye",
+      "link": "https://www.myjoyonline.com/lgbtq-activities-will-continue-despite-law-miracles-aboagye/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T10:00:47.000Z",
+      "summary": "Director of Communications of the New Patriotic Party (NPP), Miracles Aboagye, says people will continue to engage in same-sex relationships despite the passage of the revised Anti-LGBTQ+…",
+      "categories": [
+        "National",
+        "News",
+        "LGBTQ+",
+        "Miracles Aboagye"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Odaw River dredging 46% complete",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-odaw-river-dredging-46-complete.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-19T09:52:17.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "GRA seizes 31 vehicles in VAT crackdown",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-gra-seizes-31-vehicles-in-vat-crackdown.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-19T09:49:07.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "ICGC New Wine Temple marks 20th anniversary",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-icgc-new-wine-temple-marks-20th-anniversary.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-19T09:45:37.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Anona Abusua of Charvne enstools new Abusuapanyin",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-anona-abusua-of-charvne-enstools-new-abusuapanyin.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-19T09:42:04.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Thoughtful at Christmas",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-thoughtful-at-christmas.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-19T09:38:52.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Accra Mall targets family shoppers with Christmas activities",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-accra-mall-targets-family-shoppers-with-christmas-activities.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-19T09:35:00.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "NGO coalition calls for stronger partnership to improve health outcomes",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-ngo-coalition-calls-for-stronger-partnership-to-improve-health-outcomes.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-19T09:24:14.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Parliament spent taxpayer time and money passing unworkable Anti-LGBTQ+ Bill – Prof. Gadzekpo",
       "link": "https://www.myjoyonline.com/parliament-spent-taxpayer-time-and-money-passing-unworkable-anti-lgbtq-bill-prof-gadzekpo/",
@@ -66,6 +186,17 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "Balawa bone-setting centre seeks support",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-balawa-bone-setting-centre-seeks-support.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-19T09:17:33.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
       "title": "‘If it’s family values, deal with marital infidelity’ – Senyo Hosi on Anti-LGBTQ+ Bill",
       "link": "https://www.myjoyonline.com/if-its-family-values-deal-with-marital-infidelity-senyo-hosi-on-anti-lgbtq-bill/",
       "source": "MyJoyOnline",
@@ -92,62 +223,6 @@ window.GDC_PAPERS = {
         "Prof Audrey Gadzekpo"
       ],
       "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "NIA prepares to register children aged 0–5 for Ghana Card PINs in 2027",
-      "link": "https://www.myjoyonline.com/nia-prepares-to-register-children-aged-0-5-for-ghana-card-pins-in-2027/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T08:47:10.000Z",
-      "summary": "The National Identification Authority (NIA) is preparing to begin the registration of children aged zero to five for Ghana Card Personal Identification Numbers (PINs) in 2027 as part of…",
-      "categories": [
-        "National",
-        "News",
-        "Ghana Card",
-        "NIA"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Israel says conditions for two-state solution with Palestinians do not yet exist",
-      "link": "https://www.myjoyonline.com/israel-says-conditions-for-two-state-solution-with-palestinians-do-not-yet-exist/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T08:35:05.000Z",
-      "summary": "Israel does not oppose peace, but the conditions for a two-state solution do not yet exist, the Israeli Ambassador to Ghana, Sierra Leone and Liberia, Roey Gilad, has said.",
-      "categories": [
-        "National",
-        "Israel",
-        "Palestinian Authority",
-        "Two-State Solution"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Less theft, fewer teenage pregnancies, more hope: How P.A. Agro Farms is rewriting the story of Nkoranza South’s youth",
-      "link": "https://www.myjoyonline.com/less-theft-fewer-teenage-pregnancies-more-hope-how-p-a-agro-farms-is-rewriting-the-story-of-nkoranza-souths-youth/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T08:33:15.000Z",
-      "summary": "The cheers echoing across the football pitch in Nyinase tell only part of the story. The real celebration in this farming community is happening in homes, market stalls, and poultry sheds —…",
-      "categories": [
-        "News",
-        "Regional",
-        "Nkoranza South",
-        "P.A. Agro Farms",
-        "teenage pregnancies",
-        "Theft",
-        "Youth"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "WAEC releases 2026 WASSCE Private Candidates results; hundreds cancelled for malpractice",
-      "link": "https://www.graphic.com.gh/news/education/waec-releases-2026-wassce-private-candidates-results-hundreds-cancelled-for-malpractice.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-18T19:51:43.000Z",
-      "summary": "",
-      "categories": [
-        "Education"
-      ],
-      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "Codetrain Africa equips graduates with AI skills for local and global job markets",
@@ -208,28 +283,6 @@ window.GDC_PAPERS = {
       "site": "https://ghanaiantimes.com.gh/"
     },
     {
-      "title": "ECG, NEDCo workers petition President Mahama over private sector participation in retail end of electricity",
-      "link": "https://www.graphic.com.gh/news/general-news/ecg-nedco-workers-petition-president-mahama-over-private-sector-participation-in-retail-end-of-electricity.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-18T14:52:30.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "NACOC grants second batch of cannabis licences to six companies",
-      "link": "https://www.graphic.com.gh/news/general-news/nacoc-grants-second-batch-of-cannabis-licences-to-six-companies.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-18T14:50:45.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
       "title": "Swedru All Blacks appoint Christopher Akoto-Baffour as Head Coach",
       "link": "https://ghanaiantimes.com.gh/swedru-all-blacks-appoint-christopher-akoto-baffour-as-head-coach/",
       "source": "Ghanaian Times",
@@ -240,17 +293,6 @@ window.GDC_PAPERS = {
         "Sports"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Ghana urged to copy Australia's under-16 social media ban",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-urged-to-copy-australias-under-16-social-media-ban.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-18T14:45:57.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "Ghana Tourism Authority boss enstooled as Asokwa Hene of Oguaa",
@@ -275,50 +317,6 @@ window.GDC_PAPERS = {
         "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "'Ghana has lost a great patriot' — Tributes pour in for Alhaji Huudu Yahaya",
-      "link": "https://www.graphic.com.gh/news/politics/ghana-has-lost-a-great-patriot-tributes-pour-in-for-alhaji-huudu-yahaya.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-18T14:28:36.000Z",
-      "summary": "",
-      "categories": [
-        "Politics"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Multi-stakeholder platform launched to promote transparency in fisheries sector",
-      "link": "https://www.graphic.com.gh/news/general-news/multi-stakeholder-platform-launched-to-promote-transparency-in-fisheries-sector.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-18T13:48:25.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Why Achimota School is honouring the Okyenhene at its 100th anniversary",
-      "link": "https://www.graphic.com.gh/news/education/why-achimota-school-is-honouring-the-okyenhene-at-its-100th-anniversary.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-18T13:25:37.000Z",
-      "summary": "",
-      "categories": [
-        "Education"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Ghana's Foreign Minister Ablakwa to visit Japan December 20–23",
-      "link": "https://www.graphic.com.gh/news/general-news/ghanas-foreign-minister-ablakwa-to-visit-japan-december-20-23.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-18T11:23:43.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
     }
   ]
 };
