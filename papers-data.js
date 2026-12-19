@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T07:14:24.247Z",
+  "updated": "2026-12-19T07:19:24.692Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "IMG Academy Discovery Open: Joseph Tettehfio Tetteh and Nhyira Antwi crowned U-16 champions",
+      "link": "https://www.myjoyonline.com/img-academy-discovery-open-joseph-tettehfio-tetteh-and-nhyira-antwi-crowned-u-16-champions/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T07:10:55.000Z",
+      "summary": "Organised in partnership with the Tennis Foundation, an accredited official partner of IMG Academy, the competition brought together top junior players from across Ghana in the Under-12…",
+      "categories": [
+        "Sports",
+        "Tennis",
+        "IMG Academy Discovery Open",
+        "Joseph Tettehfio Tetteh",
+        "Ruth Akoto-Donkor"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "IMG Academy Discovery Open: Jefter Dowuona and Ausra Andriukevicius clinch U-14 titles",
       "link": "https://www.myjoyonline.com/img-academy-discovery-open-jefter-dowuona-and-ausra-andriukevicius-clinch-u-14-titles/",
@@ -122,20 +137,6 @@ window.GDC_PAPERS = {
         "Ghana",
         "Seth Gyimah",
         "Stephen Ackon"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro’s ouster",
-      "link": "https://www.myjoyonline.com/us-soldier-found-guilty-of-wire-fraud-in-400000-bet-on-maduros-ouster/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T05:44:00.000Z",
-      "summary": "A US special forces soldier has been found guilty of wire fraud, but was acquitted of other charges after pocketing more than $400,000 (£304,000) in bets on the ousting of former Venezuelan…",
-      "categories": [
-        "International",
-        "Maduro",
-        "US",
-        "US soldier"
       ],
       "site": "https://www.myjoyonline.com/"
     },
