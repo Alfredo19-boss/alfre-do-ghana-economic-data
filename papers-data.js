@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T15:01:50.304Z",
+  "updated": "2026-12-19T15:11:50.758Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "I have no regrets after 21 years in NDC national leadership – Asiedu Nketia",
+      "link": "https://www.myjoyonline.com/i-have-no-regrets-after-21-years-in-ndc-national-leadership-asiedu-nketia/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T15:02:34.000Z",
+      "summary": "Outgoing National Chairman of the National Democratic Congress (NDC), Johnson Asiedu Nketia, has reflected on his 21-year journey in the party’s national leadership, saying he has no…",
+      "categories": [
+        "News",
+        "Politics",
+        "Asiedu Nketia",
+        "NDC national leadership"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "NDC Congress Live: 9,300 Delegates decide as Vanderpuye, Opong-Fosu, Azorka and Ashietey battle for Chairman",
       "link": "https://www.graphic.com.gh/news/politics/ndc-congress-live-9-300-delegates-decide-as-vanderpuye-opong-fosu-azorka-and-ashietey-battle-for-chairman.html",
@@ -124,6 +138,7 @@ window.GDC_PAPERS = {
       "summary": "Ghana's High Commissioner to the United Kingdom, Sabah Zita Benson, says the government's 24-hour economy policy is making progress, although its impact may not yet be visible to many…",
       "categories": [
         "National",
+        "Top Story",
         "24-hour economy",
         "NDC"
       ],
@@ -143,20 +158,6 @@ window.GDC_PAPERS = {
         "Opposition",
         "tested leaders",
         "Zita Benson"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "How a fake ‘Lance Corporal’ got 12 years after defrauding phone dealer of 2 iPhones and a Samsung Fold",
-      "link": "https://www.myjoyonline.com/how-a-fake-lance-corporal-got-12-years-after-defrauding-phone-dealer-of-2-iphones-and-a-samsung-fold/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T13:33:46.000Z",
-      "summary": "A 27-year-old unemployed man who posed as a police officer and succeeded in defrauding a mobile phone dealer in Kumasi has been sentenced to 12 years' imprisonment.",
-      "categories": [
-        "Crime",
-        "Regional",
-        "Defrauding",
-        "Fake police officer"
       ],
       "site": "https://www.myjoyonline.com/"
     },
