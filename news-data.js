@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-19T09:18:27.416Z",
+  "updated": "2026-12-19T09:28:28.841Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -16,11 +16,32 @@ window.GDC_NEWS = {
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (not an RSS/Atom feed)",
     "The High Street Journal: 10/10 stories",
-    "Ghana Business News: 4/10 stories",
+    "Ghana Business News: 5/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Ghana Parliament approves over GH¢421b Appropriation Bill for 2027 financial year",
+      "link": "https://www.ghanabusinessnews.com/2026/12/19/ghana-parliament-approves-over-gh%c2%a2421b-appropriation-bill-for-2027-financial-year/",
+      "source": "Ghana Business News",
+      "published": "2026-12-19T09:27:01.000Z",
+      "summary": "Parliament on Friday approved the Appropriation Bill, 2026, authorising the withdrawal of GH¢421,177,508,984 to finance government operations for the 2027 financial year, ending December…"
+    },
+    {
+      "title": "Tina Turner’s What’s Love Got to Do with It?",
+      "link": "https://thehighstreetjournal.com/tina-turners-whats-love-got-to-do-with-it/",
+      "source": "The High Street Journal",
+      "published": "2026-12-19T09:24:54.000Z",
+      "summary": "When the body says “Come closer” but the brain says “Remember what happened last time!” Ohhh Tina Turner! The woman with the magnificent hair, a pair of legs that were famously insured for…"
+    },
+    {
+      "title": "CLOGSAG calls for implementation of new salary structure in 2027",
+      "link": "https://www.ghanabusinessnews.com/2026/12/19/clogsag-calls-for-implementation-of-new-salary-structure-in-2027/",
+      "source": "Ghana Business News",
+      "published": "2026-12-19T09:22:12.000Z",
+      "summary": "The Civil and Local Government Staff Association of Ghana (CLOGSAG) has urged the Government to implement its unique salary structure and improved conditions of service in 2027."
+    },
     {
       "title": "How Deutsche Bank financed Cameroon surveillance machine",
       "link": "https://www.ghanabusinessnews.com/2026/12/19/how-deutsche-bank-financed-cameroon-surveillance-machine/",
@@ -1049,27 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-15T07:50:00.000Z",
       "summary": "Republic Bank's Head of Mortgage Banking, Dan Adjetey Morhenu, says the bank is making home financing more accessible through reduced borrowing costs, encouraging prospective homeowners to…"
-    },
-    {
-      "title": "Promasidor launches Cowbell Vitarich Adepa W) Fie promo to reward loyal customers",
-      "link": "https://www.myjoyonline.com/promasidor-launches-cowbell-vitarich-adepa-w-fie-promo-to-reward-loyal-customers/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T06:32:00.000Z",
-      "summary": "Promasidor Ghana has launched the Cowbell Vitarich Adepa W) Fie promotion, a three-month initiative aimed at rewarding loyal customers with exciting prizes, including educational support…"
-    },
-    {
-      "title": "Cedi maintains relative stability in 2026 despite reversal of last year’s gains",
-      "link": "https://www.ghanabusinessnews.com/2026/12/15/cedi-maintains-relative-stability-in-2026-despite-reversal-of-last-years-gains/",
-      "source": "Ghana Business News",
-      "published": "2026-12-15T06:18:58.000Z",
-      "summary": "The Ghana cedi has maintained relative stability in the foreign exchange market in 2026 despite reversing the substantial gains recorded against major international currencies in 2025, the…"
-    },
-    {
-      "title": "TCDA commissions Upper West office, hires 13 local youth for shea, cashew and mango production",
-      "link": "https://www.myjoyonline.com/tcda-commissions-upper-west-office-hires-13-local-youth-for-shea-cashew-and-mango-production/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T06:17:27.000Z",
-      "summary": "The Tree Crops Development Authority (TCDA) has officially commissioned its Upper West Regional Office in Wa to decentralise agricultural governance, enforce sector regulations and…"
     }
   ]
 };

@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T09:18:57.198Z",
+  "updated": "2026-12-19T09:28:56.807Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,51 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Parliament spent taxpayer time and money passing unworkable Anti-LGBTQ+ Bill – Prof. Gadzekpo",
+      "link": "https://www.myjoyonline.com/parliament-spent-taxpayer-time-and-money-passing-unworkable-anti-lgbtq-bill-prof-gadzekpo/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T09:22:22.000Z",
+      "summary": "Professor Audrey Gadzekpo of the University of Ghana’s Department of Communication Studies has criticised Parliament for devoting significant time and public resources to passing the…",
+      "categories": [
+        "HP News 4",
+        "National",
+        "News",
+        "Anti-LGBTQ+ bill",
+        "Parliament",
+        "Professor Audrey Gadzekpo"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ghanaian student who died in China laid to rest today in New Akyem Tafo",
+      "link": "https://www.myjoyonline.com/ghanaian-student-who-died-in-china-laid-to-rest-today-in-new-akyem-tafo/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T09:21:33.000Z",
+      "summary": "Twenty-four-year-old Ghanaian student Mercy Yaba Bredu will be laid to rest today, Saturday, December 19, 2026, at New Akyem Tafo in the Eastern Region, bringing to a close a painful…",
+      "categories": [
+        "National",
+        "China",
+        "Mercy Yaba Bredu"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "‘Mahama will not think twice about assenting to Anti-LGBTQ+ Bill’ – NDC Communications Team member",
+      "link": "https://www.myjoyonline.com/mahama-will-not-think-twice-about-assenting-to-anti-lgbtq-bill-ndc-communications-team-member/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T09:17:55.000Z",
+      "summary": "A member of the National Democratic Congress (NDC) Communication Team, Theophilus Dzimega Jnr, says he expects President John Dramani Mahama to assent to the Human Sexual Rights and Family…",
+      "categories": [
+        "HP News 3",
+        "National",
+        "anti-LGBTQ+",
+        "Assent",
+        "Bill",
+        "Mahama"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "‘If it’s family values, deal with marital infidelity’ – Senyo Hosi on Anti-LGBTQ+ Bill",
       "link": "https://www.myjoyonline.com/if-its-family-values-deal-with-marital-infidelity-senyo-hosi-on-anti-lgbtq-bill/",
@@ -90,52 +135,6 @@ window.GDC_PAPERS = {
         "teenage pregnancies",
         "Theft",
         "Youth"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Livestream: Newsfile discusses Anti-LGBTQ+ Bill, Jema tanker explosion and MTN outage",
-      "link": "https://www.myjoyonline.com/livestream-newsfile-discusses-anti-lgbtq-bill-jema-tanker-explosion-and-mtn-outage/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T08:11:24.000Z",
-      "summary": "This week’s edition of Newsfile, hosted by Samson Lardy Anyenini, will examine three major issues shaping national discourse: Parliament’s passage of the revised Anti-LGBTQ+ Bill, the…",
-      "categories": [
-        "National",
-        "News",
-        "Top Story",
-        "Anti-LGBTQ+ bill",
-        "Jema tanker explosion",
-        "MTN outage",
-        "Newsfile"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "NPP questions status of Agenda 111 project, demands accountability from Adaklu Assembly",
-      "link": "https://www.myjoyonline.com/npp-questions-status-of-agenda-111-project-demands-accountability-from-adaklu-assembly/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T07:29:30.000Z",
-      "summary": "The New Patriotic Party (NPP) has questioned the government’s commitment to completing the Agenda 111 hospital project in the Adaklu District of the Volta Region, while demanding…",
-      "categories": [
-        "News",
-        "Agenda111",
-        "Hospital",
-        "NPP"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "IMG Academy Discovery Open: Joseph Tettehfio Tetteh and Nhyira Antwi crowned U-16 champions",
-      "link": "https://www.myjoyonline.com/img-academy-discovery-open-joseph-tettehfio-tetteh-and-nhyira-antwi-crowned-u-16-champions/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T07:10:55.000Z",
-      "summary": "Organised in partnership with the Tennis Foundation, an accredited official partner of IMG Academy, the competition brought together top junior players from across Ghana in the Under-12…",
-      "categories": [
-        "Sports",
-        "Tennis",
-        "IMG Academy Discovery Open",
-        "Joseph Tettehfio Tetteh",
-        "Ruth Akoto-Donkor"
       ],
       "site": "https://www.myjoyonline.com/"
     },
