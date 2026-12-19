@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T15:51:52.248Z",
+  "updated": "2026-12-19T15:56:52.305Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -92,11 +92,11 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "I have no regrets after 21 years in NDC national leadership – Asiedu Nketia",
+      "title": "I have no regrets after 21 years in NDC national leadership – Asiedu Nketiah",
       "link": "https://www.myjoyonline.com/i-have-no-regrets-after-21-years-in-ndc-national-leadership-asiedu-nketia/",
       "source": "MyJoyOnline",
       "published": "2026-12-19T15:02:34.000Z",
-      "summary": "Outgoing National Chairman of the National Democratic Congress (NDC), Johnson Asiedu Nketia, has reflected on his 21-year journey in the party’s national leadership, saying he has no…",
+      "summary": "The outgoing National Chairman of the National Democratic Congress (NDC), Johnson Asiedu Nketiah, has reflected on his 21-year journey in the party’s national leadership, saying he has no…",
       "categories": [
         "HP News 1",
         "News",
