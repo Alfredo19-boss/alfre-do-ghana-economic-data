@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T01:28:54.184Z",
+  "updated": "2026-12-19T01:54:23.701Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,34 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Why Ghana’s internet keeps asking if you are a robot",
+      "link": "https://www.myjoyonline.com/why-ghanas-internet-keeps-asking-if-you-are-a-robot/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T00:48:00.000Z",
+      "summary": "​You tap a link, and a grid of grainy traffic lights blocks your screen. You click three crosswalks, get locked out of a banking portal, or watch a video call freeze. ​Most Internet unsers…",
+      "categories": [
+        "News",
+        "Connection",
+        "connectivity",
+        "Ghana",
+        "Internet"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Bawumia vs Bawumia and Bawumia",
+      "link": "https://www.myjoyonline.com/bawumia-vs-bawumia-and-bawumia/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T00:14:00.000Z",
+      "summary": "“You could at least have left me my reputation.” Nobody responds. The room has three chairs. Sitting in them are three versions of Dr Mahamudu Bawumia: the Economic Messiah, the Vice…",
+      "categories": [
+        "News",
+        "Bawumia",
+        "Economy"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Ghana’s sovereign risk spreads relatively stable",
       "link": "https://www.myjoyonline.com/ghanas-sovereign-risk-spreads-relatively-stable/",
       "source": "MyJoyOnline",
@@ -33,6 +61,17 @@ window.GDC_PAPERS = {
         "debt market",
         "MPC",
         "sovereign risks"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "The captain, the cadet and the trader: Why Ghana must empower its maritime regulator",
+      "link": "https://www.myjoyonline.com/the-captain-the-cadet-and-the-trader-why-ghana-must-empower-its-maritime-regulator/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T23:47:00.000Z",
+      "summary": "A ship’s captain, a young cadet and a Kumasi trader may never meet, yet each of them depends on the same institution. As Tema grows into West Africa’s leading port, strengthening the Ghana…",
+      "categories": [
+        "Opinion"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -99,46 +138,6 @@ window.GDC_PAPERS = {
         "GDP",
         "lending",
         "MPR"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Kofi Totobi Quakyi writes on Huudu Yahaya",
-      "link": "https://www.myjoyonline.com/kofi-totobi-quakyi-writes-on-huudu-yahaya/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T22:01:00.000Z",
-      "summary": "Most men live their lives on the quiet and merely endure the current of history. A rare few have the courage and character to shape its course. My friend and compatriot, Huudu Yahaya was…",
-      "categories": [
-        "Opinion",
-        "Kofi Totobi Quakyi"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "This Saturday on Newsfile: Anti-LGBTQ+ Bill, Jema tanker explosion and MTN outage",
-      "link": "https://www.myjoyonline.com/this-saturday-on-newsfile-anti-lgbtq-bill-jema-tanker-explosion-and-mtn-outage/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T20:54:42.000Z",
-      "summary": "Ghana is facing critical questions about human rights, public safety and accountability following three major developments that have dominated national conversations.",
-      "categories": [
-        "HP News 6",
-        "National",
-        "Newsfile"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "I Can Explain: OB Amponsah returns to Bukom for third comedy special",
-      "link": "https://www.myjoyonline.com/i-can-explain-ob-amponsah-returns-to-bukom-for-third-comedy-special/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T20:42:15.000Z",
-      "summary": "Comedian OB Amponsah will return to the 4,000-capacity Bukom Boxing Arena on Saturday, 19 December 2026, for the third edition of his Comedy Special, titled I Can Explain. The show, powered…",
-      "categories": [
-        "Events",
-        "HP Entertainment 2",
-        "comedy special",
-        "I Can Explain",
-        "OB Amponsah"
       ],
       "site": "https://www.myjoyonline.com/"
     },
