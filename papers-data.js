@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T16:21:52.038Z",
+  "updated": "2026-12-19T16:31:51.435Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Economic indicators not fixing unemployment — PNC's Mornah warns at NDC Congress",
+      "link": "https://www.graphic.com.gh/news/politics/economic-indicators-not-fixing-unemployment-pncs-mornah-warns-at-ndc-congress.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-19T16:28:51.000Z",
+      "summary": "",
+      "categories": [
+        "Politics"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Celebrate victory with humility and accept outcomes with maturity – Agalga urges aspirants",
       "link": "https://www.myjoyonline.com/celebrate-victory-with-humility-and-accept-outcomes-with-maturity-agalga-urges-aspirants/",
@@ -208,17 +219,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/ghana-immigration-service-warns-travellers-against-fake-evisa-websites.html",
       "source": "Daily Graphic",
       "published": "2026-12-19T10:53:10.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "8-Hour referral journey revives calls for Kpassa Agenda 111 hospital completion",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-8-hour-referral-journey-revives-calls-for-kpassa-agenda-111-hospital-completion.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-19T10:47:35.000Z",
       "summary": "",
       "categories": [
         "General News"
