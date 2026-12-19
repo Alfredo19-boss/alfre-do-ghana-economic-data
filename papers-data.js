@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T02:19:23.583Z",
+  "updated": "2026-12-19T02:39:23.921Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -24,7 +24,7 @@ window.GDC_PAPERS = {
       "title": "‘No baby was trafficked at Ridge Hospital’ – Management",
       "link": "https://www.myjoyonline.com/no-baby-was-trafficked-at-ridge-hospital-management/",
       "source": "MyJoyOnline",
-      "published": "2026-12-19T01:37:00.000Z",
+      "published": "2026-12-19T01:47:00.000Z",
       "summary": "The Greater Accra Regional Hospital (GARH) has denied any involvement in a baby-trafficking operation for which a medical doctor and two other persons have been convicted, demanding a…",
       "categories": [
         "Health",
