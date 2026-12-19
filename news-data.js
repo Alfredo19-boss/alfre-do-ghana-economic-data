@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-19T07:38:26.499Z",
+  "updated": "2026-12-19T08:08:25.571Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -16,11 +16,18 @@ window.GDC_NEWS = {
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (not an RSS/Atom feed)",
     "The High Street Journal: 10/10 stories",
-    "Ghana Business News: 3/10 stories",
+    "Ghana Business News: 4/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "German trade with Canada up 12.6% as Ottawa seeks new alliances",
+      "link": "https://www.ghanabusinessnews.com/2026/12/19/german-trade-with-canada-up-12-6-as-ottawa-seeks-new-alliances/",
+      "source": "Ghana Business News",
+      "published": "2026-12-19T07:59:43.000Z",
+      "summary": "German trade with Canada has grown strongly in the first 10 months of the year, Germany's statistical office reported on Friday, as Ottawa seeks to reduce its dependence on the US."
+    },
     {
       "title": "Emirates Skywards Surpasses 40 million Members as Rewards Extend Beyond Air Travel",
       "link": "https://thehighstreetjournal.com/emirates-skywards-surpasses-40-million-members-as-rewards-extend-beyond-air-travel/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-15T06:00:00.000Z",
       "summary": "He walked past us as though we were not there."
-    },
-    {
-      "title": "Galamsey’s impact: Deadly mining pits, dying farms",
-      "link": "https://www.ghanabusinessnews.com/2026/12/15/galamseys-impact-deadly-mining-pits-dying-farms/",
-      "source": "Ghana Business News",
-      "published": "2026-12-15T05:59:40.000Z",
-      "summary": "Okroase was once known for its lush greenery and fertile farmlands. Today, deep, gaping pits scar its landscape."
     }
   ]
 };
