@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T07:04:24.089Z",
+  "updated": "2026-12-19T07:09:24.107Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,22 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "IMG Academy Discovery Open: Stephen Boateng and Akua Dankyi Kyeremeh claim U-12 titles",
+      "link": "https://www.myjoyonline.com/img-academy-discovery-open-stephen-boateng-and-akua-dankyi-kyeremeh-claim-u-12-titles/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T07:03:53.000Z",
+      "summary": "In the boys’ U-12 singles final, Stephen Boateng delivered a show-stopping performance, losing to Nathaniel Agbeko in straight sets, 6-3, 6-4. Stephen had earned his spot in the final after…",
+      "categories": [
+        "Sports",
+        "Tennis",
+        "Akua Dankyi Kyeremeh",
+        "IMG Academy Discovery Open",
+        "Ruth Akoto-Donkor",
+        "Stephen Boateng"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Ghana’s health data in the age of artificial intelligence",
       "link": "https://www.myjoyonline.com/ghanas-health-data-in-the-age-of-artificial-intelligence/",
@@ -119,19 +135,6 @@ window.GDC_PAPERS = {
         "Congress",
         "NDC",
         "Polls"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-      "link": "https://www.myjoyonline.com/luigi-mangione-sentenced-to-more-than-35-years-in-prison-for-killing-healthcare-ceo/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T05:29:41.000Z",
-      "summary": "Luigi Mangione has been sentenced to more than 35 years in federal prison in the stalking and killing of UnitedHealthcare executive Brian Thompson. The sentence in New York ended an…",
-      "categories": [
-        "International",
-        "Luigi",
-        "Luigi Mangione"
       ],
       "site": "https://www.myjoyonline.com/"
     },
