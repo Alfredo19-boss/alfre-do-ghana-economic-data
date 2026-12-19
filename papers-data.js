@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T02:44:23.665Z",
+  "updated": "2026-12-19T02:49:23.822Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+      "link": "https://www.myjoyonline.com/luigi-mangione-sentenced-to-more-than-35-years-in-prison-for-killing-healthcare-ceo/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T02:45:41.000Z",
+      "summary": "Luigi Mangione has been sentenced to more than 35 years in federal prison in the stalking and killing of UnitedHealthcare executive Brian Thompson. The sentence in New York ended an…",
+      "categories": [
+        "International",
+        "Luigi",
+        "Luigi Mangione"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
       "link": "https://www.myjoyonline.com/ukraine-strikes-russian-bridge-to-crimea-russia-says/",
@@ -121,20 +134,6 @@ window.GDC_PAPERS = {
         "Ministry of Finance",
         "Tap issuance",
         "yield"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "From rejecting galamsey bribe to giving back: Lance Corporal Asare donates peacekeeping earnings to GAF charity",
-      "link": "https://www.myjoyonline.com/from-rejecting-galamsey-bribe-to-giving-back-lance-corporal-asare-donates-peacekeeping-earnings-to-gaf-charity/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T23:11:31.000Z",
-      "summary": "Lance Corporal Teye-Tsu Solomon Asare, the young soldier promoted by the Ghana Armed Forces (GAF) and rewarded with an international peacekeeping deployment in July 2025 for rejecting a…",
-      "categories": [
-        "News",
-        "Army",
-        "GAF",
-        "Soldier"
       ],
       "site": "https://www.myjoyonline.com/"
     },
