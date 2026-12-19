@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-19T11:48:28.481Z",
+  "updated": "2026-12-19T12:08:28.081Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "ECG and NEDCo to Remain State-Owned Under Private Sector Participation Plan – Energy Ministry",
+      "link": "https://thehighstreetjournal.com/ecg-and-nedco-to-remain-state-owned-under-private-sector-participation-plan-energy-ministry/",
+      "source": "The High Street Journal",
+      "published": "2026-12-19T12:00:00.000Z",
+      "summary": "Government maintains that ECG and NEDCo will remain state-owned, with proposed private sector participation intended to improve operational efficiency, revenue collection and financial…"
+    },
     {
       "title": "Israel Prioritises Trade Corridors and Diplomatic Ties Under Eisenkot",
       "link": "https://thehighstreetjournal.com/israel-prioritises-trade-corridors-and-diplomatic-ties-under-eisenkot/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-15T10:14:07.000Z",
       "summary": "The Ghana Digital and Telecoms Chamber says some road contractors begin mobilisation and construction activities without notifying telecommunications operators and other utility providers…"
-    },
-    {
-      "title": "Road construction, fibre cuts contributing to poor call and data services – Telecom Chamber",
-      "link": "https://www.myjoyonline.com/road-construction-fibre-cuts-contributing-to-poor-call-and-data-services-telecom-chamber/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T10:02:26.000Z",
-      "summary": "The Ghana Digital and Telecoms Chamber has identified damage to fibre-optic infrastructure during road construction as one of the major factors contributing to disruptions in call and data…"
     }
   ]
 };

@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T11:48:58.641Z",
+  "updated": "2026-12-19T12:08:58.399Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -44,6 +44,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-19T11:26:51.000Z",
       "summary": "Professor Audrey Gadzekpo of the University of Ghana’s Department of Communication Studies says she does not expect Professor H. Kwasi Prempeh to apologise to Parliament over his…",
       "categories": [
+        "HP News 8",
         "National",
         "Audrey Gadzekpo",
         "Kwasi Prempeh",
