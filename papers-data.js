@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T03:04:23.118Z",
+  "updated": "2026-12-19T03:09:25.721Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -25,7 +25,7 @@ window.GDC_PAPERS = {
       "link": "https://www.myjoyonline.com/look-beyond-candidates-ndc-needs-strong-leadership-for-2028-naa-momo-tells-delegates/",
       "source": "MyJoyOnline",
       "published": "2026-12-19T03:02:26.000Z",
-      "summary": "The Minister for Gender, Children and Social Protection, Dr Agnes Naa Momo Lartey, has urged delegates attending the National Democratic Congress (NDC) National Delegates Congress to put…",
+      "summary": "Executive member of the National Democratic Congress (NDC) Election Committee, Dr Agnes Naa Momo Lartey, has urged delegates attending the NDC National Delegates Congress to put the party’s…",
       "categories": [
         "News",
         "Politics",
