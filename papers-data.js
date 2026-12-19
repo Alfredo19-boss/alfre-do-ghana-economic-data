@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T20:42:01.305Z",
+  "updated": "2026-12-19T20:57:01.408Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ghana's 5G rollout begins: Minister directs NCA to start live test ahead of full launch",
+      "link": "https://www.graphic.com.gh/news/general-news/ghanas-5g-rollout-begins-minister-directs-nca-to-start-live-test-ahead-of-full-launch.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-19T20:55:05.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "New NDC leaders must build on Asiedu Nketiah’s experience and Mahama’s legacy – Afriyie Ankrah",
       "link": "https://www.myjoyonline.com/new-ndc-leaders-must-build-on-asiedu-nketiahs-experience-and-mahamas-legacy-afriyie-ankrah/",
@@ -204,17 +215,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/politics/npp-will-not-be-obliterated-will-win-2028-nana-akomea-tells-ndc-congress.html",
       "source": "Daily Graphic",
       "published": "2026-12-19T15:25:09.000Z",
-      "summary": "",
-      "categories": [
-        "Politics"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "NDC Congress Live: 9,300 Delegates decide as Vanderpuye, Opong-Fosu, Azorka and Ashietey battle for Chairman",
-      "link": "https://www.graphic.com.gh/news/politics/ndc-congress-live-9-300-delegates-decide-as-vanderpuye-opong-fosu-azorka-and-ashietey-battle-for-chairman.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-19T14:57:51.000Z",
       "summary": "",
       "categories": [
         "Politics"
