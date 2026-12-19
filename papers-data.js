@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T08:28:56.350Z",
+  "updated": "2026-12-19T08:38:56.851Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,23 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Less theft, fewer teenage pregnancies, more hope: How P.A. Agro Farms is rewriting the story of Nkoranza South’s youth",
+      "link": "https://www.myjoyonline.com/less-theft-fewer-teenage-pregnancies-more-hope-how-p-a-agro-farms-is-rewriting-the-story-of-nkoranza-souths-youth/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T08:33:15.000Z",
+      "summary": "The cheers echoing across the football pitch in Nyinase tell only part of the story. The real celebration in this farming community is happening in homes, market stalls, and poultry sheds —…",
+      "categories": [
+        "News",
+        "Regional",
+        "Nkoranza South",
+        "P.A. Agro Farms",
+        "teenage pregnancies",
+        "Theft",
+        "Youth"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Livestream: Newsfile discusses Anti-LGBTQ+ Bill, Jema tanker explosion and MTN outage",
       "link": "https://www.myjoyonline.com/livestream-newsfile-discusses-anti-lgbtq-bill-jema-tanker-explosion-and-mtn-outage/",
       "source": "MyJoyOnline",
@@ -29,6 +46,7 @@ window.GDC_PAPERS = {
       "categories": [
         "National",
         "News",
+        "Top Story",
         "Anti-LGBTQ+ bill",
         "Jema tanker explosion",
         "MTN outage",
@@ -120,19 +138,6 @@ window.GDC_PAPERS = {
         "Politics",
         "Congress",
         "NDC"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "TPMC arrests Chinese massage operators for defying closure orders",
-      "link": "https://www.myjoyonline.com/tpmc-arrests-chinese-massage-operators-for-defying-closure-orders/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T06:18:27.000Z",
-      "summary": "Operators of some Chinese massage facilities in the Ashanti Region have been arrested for allegedly flouting closure orders and resuming business without the necessary licences. The arrests…",
-      "categories": [
-        "News",
-        "Chinese",
-        "massage"
       ],
       "site": "https://www.myjoyonline.com/"
     },
