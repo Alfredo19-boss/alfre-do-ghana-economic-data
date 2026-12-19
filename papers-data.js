@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T19:42:01.330Z",
+  "updated": "2026-12-19T19:47:01.192Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Labadi Beach Hotel named Ghana’s Five-Star Hotel of the Year 2026 at Ghana Tourism Authority Awards",
+      "link": "https://www.myjoyonline.com/labadi-beach-hotel-named-ghanas-five-star-hotel-of-the-year-2026-at-ghana-tourism-authority-awards/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T19:44:31.000Z",
+      "summary": "Labadi Beach Hotel has been named Ghana’s Five-Star Hotel of the Year 2026 by the Ghana Tourism Authority (GTA), as the hotel marks 35 years of operations. The recognition comes as the…",
+      "categories": [
+        "National",
+        "Ghana Tourism Authority Awards",
+        "Labadi Beach Hotel"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Standing Orders of Parliament: Punishment of a stranger in contempt or breach",
       "link": "https://www.myjoyonline.com/standing-orders-of-parliament-punishment-of-a-stranger-in-contempt-or-breach/",
@@ -122,21 +135,6 @@ window.GDC_PAPERS = {
         "News",
         "DCEs",
         "Mahama"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Switch on your phones and stay accessible to party supporters – Mahama tells appointees",
-      "link": "https://www.myjoyonline.com/switch-on-your-phones-and-stay-accessible-to-party-supporters-mahama-tells-appointees/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T18:02:36.000Z",
-      "summary": "President John Dramani Mahama has urged government appointees to remain accessible to National Democratic Congress (NDC) executives and grassroots supporters, warning that they risk losing…",
-      "categories": [
-        "HP News 8",
-        "National",
-        "Appointees",
-        "Party supporters",
-        "President John Mahama"
       ],
       "site": "https://www.myjoyonline.com/"
     },
