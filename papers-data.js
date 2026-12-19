@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T15:11:50.758Z",
+  "updated": "2026-12-19T15:31:50.515Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,46 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Nii Lante Vanderpuye has experience to lead NDC from grassroots to national level – Okoe Vanderpuye",
+      "link": "https://www.myjoyonline.com/nii-lante-vanderpuye-has-experience-to-lead-ndc-from-grassroots-to-national-level-okoe-vanderpuye/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T15:26:39.000Z",
+      "summary": "The Member of Parliament for Ablekuma South, Alfred Okoe Vanderpuye, has endorsed former Odododiodio MP Nii Lante Vanderpuye for the position of National Chairman of the National Democratic…",
+      "categories": [
+        "National",
+        "NDC National Delegates Congress",
+        "Nii Lante Vanderpuye",
+        "Okoe Vanderpuye"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "NPP will not be obliterated, will win 2028 — Nana Akomea tells NDC Congress",
+      "link": "https://www.graphic.com.gh/news/politics/npp-will-not-be-obliterated-will-win-2028-nana-akomea-tells-ndc-congress.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-19T15:25:09.000Z",
+      "summary": "",
+      "categories": [
+        "Politics"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "NDC adopts standing orders for National Delegates Congress",
+      "link": "https://www.myjoyonline.com/ndc-adopts-standing-orders-for-national-delegates-congress/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T15:22:05.000Z",
+      "summary": "National Democratic Congress (NDC) has adopted the proposed standing orders to guide proceedings at the party's National Delegates Congress.",
+      "categories": [
+        "HP News 1",
+        "National",
+        "National Delegates Congress",
+        "NDC",
+        "Standing Orders"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "I have no regrets after 21 years in NDC national leadership – Asiedu Nketia",
       "link": "https://www.myjoyonline.com/i-have-no-regrets-after-21-years-in-ndc-national-leadership-asiedu-nketia/",
@@ -131,37 +171,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "You may not see it, but the 24-hour economy is happening – Zita Benson",
-      "link": "https://www.myjoyonline.com/you-may-not-see-it-but-the-24-hour-economy-is-happening-zita-benson/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T13:51:50.000Z",
-      "summary": "Ghana's High Commissioner to the United Kingdom, Sabah Zita Benson, says the government's 24-hour economy policy is making progress, although its impact may not yet be visible to many…",
-      "categories": [
-        "National",
-        "Top Story",
-        "24-hour economy",
-        "NDC"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Vote for tested leaders who can face opposition in 2028 – Zita Benson urges delegates",
-      "link": "https://www.myjoyonline.com/vote-for-tested-leaders-who-can-face-opposition-in-2028-zita-benson-urges-delegates/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T13:38:39.000Z",
-      "summary": "Ghana’s High Commissioner to the United Kingdom, Sabah Zita Benson, has urged delegates of the National Democratic Congress (NDC) to elect experienced and tested executives capable of…",
-      "categories": [
-        "National",
-        "News",
-        "Politics",
-        "delegates",
-        "Opposition",
-        "tested leaders",
-        "Zita Benson"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "How a fake 'Lance Corporal' got 12 years after defrauding phone dealer of 2 iPhones and a Samsung Fold",
       "link": "https://www.graphic.com.gh/news/general-news/how-a-fake-lance-corporal-got-12-years-after-defrauding-phone-dealer-of-2-iphones-and-a-samsung-fold.html",
       "source": "Daily Graphic",
@@ -210,17 +219,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/ghana-news-national-house-of-chiefs-cautions-citizens-against-bushfires.html",
       "source": "Daily Graphic",
       "published": "2026-12-19T10:40:45.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "NACOC grants 6 additional cannabis cultivation licences",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-nacoc-grants-6-additional-cannabis-cultivation-licences.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-19T10:37:16.000Z",
       "summary": "",
       "categories": [
         "General News"
