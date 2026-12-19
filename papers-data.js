@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T16:11:50.135Z",
+  "updated": "2026-12-19T16:21:52.038Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,37 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Celebrate victory with humility and accept outcomes with maturity – Agalga urges aspirants",
+      "link": "https://www.myjoyonline.com/celebrate-victory-with-humility-and-accept-outcomes-with-maturity-agalga-urges-aspirants/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T16:19:45.000Z",
+      "summary": "Majority Leader in Parliament, James Agalga, has urged aspirants in the National Democratic Congress (NDC) national executive elections to accept the outcome of the contest in good faith…",
+      "categories": [
+        "National",
+        "Politics",
+        "Aspirants",
+        "James Agalga",
+        "NDC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "NDC must close ranks after congress to prepare for 2028 elections – Agalga",
+      "link": "https://www.myjoyonline.com/ndc-must-close-ranks-after-congress-to-prepare-for-2028-elections-agalga/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T16:16:23.000Z",
+      "summary": "Majority Leader James Agalga has urged members of the National Democratic Congress (NDC) to unite after the party’s National Delegates Conference, warning that internal divisions could…",
+      "categories": [
+        "National",
+        "News",
+        "Politics",
+        "2028 elections",
+        "James Agalga",
+        "NDC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Why I contested NDC Chairmanship in 2022 — Asiedu Nketia bows out after 21 years",
       "link": "https://www.graphic.com.gh/news/politics/why-i-contested-ndc-chairmanship-in-2022-asiedu-nketia-bows-out-after-21-years.html",
@@ -118,21 +149,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Nii Lante Vanderpuye has experience to lead NDC from grassroots to national level – Okoe Vanderpuye",
-      "link": "https://www.myjoyonline.com/nii-lante-vanderpuye-has-experience-to-lead-ndc-from-grassroots-to-national-level-okoe-vanderpuye/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T15:26:39.000Z",
-      "summary": "The Member of Parliament for Ablekuma South, Alfred Okoe Vanderpuye, has endorsed former Odododiodio MP Nii Lante Vanderpuye for the position of National Chairman of the National Democratic…",
-      "categories": [
-        "HP News 4",
-        "National",
-        "NDC National Delegates Congress",
-        "Nii Lante Vanderpuye",
-        "Okoe Vanderpuye"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "NPP will not be obliterated, will win 2028 — Nana Akomea tells NDC Congress",
       "link": "https://www.graphic.com.gh/news/politics/npp-will-not-be-obliterated-will-win-2028-nana-akomea-tells-ndc-congress.html",
       "source": "Daily Graphic",
@@ -142,21 +158,6 @@ window.GDC_PAPERS = {
         "Politics"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "NDC adopts standing orders for National Delegates Congress",
-      "link": "https://www.myjoyonline.com/ndc-adopts-standing-orders-for-national-delegates-congress/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T15:22:05.000Z",
-      "summary": "National Democratic Congress (NDC) has adopted the proposed standing orders to guide proceedings at the party's National Delegates Congress.",
-      "categories": [
-        "HP News 2",
-        "National",
-        "National Delegates Congress",
-        "NDC",
-        "Standing Orders"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "NDC Congress Live: 9,300 Delegates decide as Vanderpuye, Opong-Fosu, Azorka and Ashietey battle for Chairman",
