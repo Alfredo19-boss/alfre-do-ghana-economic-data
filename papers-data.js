@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T05:54:23.842Z",
+  "updated": "2026-12-19T06:19:23.526Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Parliament approves GH¢421bn spending for 2027",
+      "link": "https://www.myjoyonline.com/parliament-approves-gh%c2%a2421bn-spending-for-2027/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T06:09:50.000Z",
+      "summary": "Parliament has cleared the government to spend GH¢421 billion in the 2027 financial year, following the passage of the Appropriation Bill, 2026, providing the legal authority for…",
+      "categories": [
+        "HP News 9",
+        "News",
+        "Expenditure",
+        "finance",
+        "Parliament"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Brave Heart II: Freezy MacBones secures unanimous win over Stehen Ackon to secure UBO Inter-Continental and Ghana National Cruiserweight titles",
       "link": "https://www.myjoyonline.com/brave-heart-ii-freezy-macbones-secures-unanimous-win-over-stephen-ackon-to-secure-ubo-inter-continental-and-ghana-national-cruiserweight-titles/",
@@ -100,7 +115,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-19T03:02:26.000Z",
       "summary": "Executive member of the National Democratic Congress (NDC) Election Committee, Dr Agnes Naa Momo Lartey, has urged delegates attending the NDC National Delegates Congress to put the party’s…",
       "categories": [
-        "HP News 5",
+        "HP News 1",
         "News",
         "Politics",
         "Comgress",
@@ -119,21 +134,6 @@ window.GDC_PAPERS = {
         "Crimea",
         "Russia",
         "Ukraine"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "‘No baby was trafficked at Ridge Hospital’ – Management",
-      "link": "https://www.myjoyonline.com/no-baby-was-trafficked-at-ridge-hospital-management/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T01:47:00.000Z",
-      "summary": "The Greater Accra Regional Hospital (GARH) has denied any involvement in a baby-trafficking operation for which a medical doctor and two other persons have been convicted, demanding a…",
-      "categories": [
-        "Health",
-        "HP News 3",
-        "News",
-        "Baby",
-        "traffick"
       ],
       "site": "https://www.myjoyonline.com/"
     },
