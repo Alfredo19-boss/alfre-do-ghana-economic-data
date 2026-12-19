@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T20:57:01.408Z",
+  "updated": "2026-12-19T21:02:02.110Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -30,6 +30,19 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Asiedu Nketiah’s exit will create a huge gap; NDC must elect an experienced successor – Baba Jamal",
+      "link": "https://www.myjoyonline.com/asiedu-nketiahs-exit-will-create-a-huge-gap-ndc-must-elect-an-experienced-successor-baba-jamal/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T20:54:50.000Z",
+      "summary": "The Member of Parliament for Ayawaso East, Mohammed Baba Jamal Ahmed, says the National Democratic Congress (NDC) must elect a successor to outgoing National Chairman Johnson Asiedu Nketiah…",
+      "categories": [
+        "National",
+        "Baba Jamal",
+        "Johnson Asiedu Nketiah"
+      ],
+      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "New NDC leaders must build on Asiedu Nketiah’s experience and Mahama’s legacy – Afriyie Ankrah",
@@ -139,19 +152,6 @@ window.GDC_PAPERS = {
         "Opinion",
         "Standing Orders of Parliament",
         "Stranger"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Dr Bawumia urges ECOWAS to prioritise PAPSS and mobile money interoperability over ECO",
-      "link": "https://www.myjoyonline.com/dr-bawumia-urges-ecowas-to-prioritise-papss-and-mobile-money-interoperability-over-eco/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T19:19:16.000Z",
-      "summary": "The introduction of the proposed single currency for the Economic Community of West African States (ECOWAS), the ECO, has been postponed several times since it was first expected to be…",
-      "categories": [
-        "National",
-        "Dr Mahamudu Bawumia",
-        "ECOWAS"
       ],
       "site": "https://www.myjoyonline.com/"
     },
