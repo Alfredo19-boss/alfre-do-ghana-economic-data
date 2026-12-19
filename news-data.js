@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-19T14:51:19.470Z",
+  "updated": "2026-12-19T15:01:20.075Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Energy Price Pressures Mount for Businesses Despite Easing Producer Inflation",
+      "link": "https://thehighstreetjournal.com/energy-price-pressures-mount-for-businesses-despite-easing-producer-inflation/",
+      "source": "The High Street Journal",
+      "published": "2026-12-19T15:00:00.000Z",
+      "summary": "Electricity and gas producer inflation reached 12.7% in November despite easing national producer inflation, raising concerns over business operating expenses and potential costs for…"
+    },
     {
       "title": "Bokpin Challenges Government Over Job Creation Claims, Demands Industry-Level Evidence",
       "link": "https://thehighstreetjournal.com/bokpin-challenges-government-over-job-creation-claims-demands-industry-level-evidence/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-15T10:40:13.000Z",
       "summary": "The government is pursuing an ambitious oil palm expansion programme to position Ghana as a competitive producer capable of meeting domestic demand and supplying the wider West African…"
-    },
-    {
-      "title": "Ghanaian quantity surveyor Kofi Obeng-Ayirebi becomes Global Chair of International Cost Engineering Council",
-      "link": "https://www.myjoyonline.com/ghanaian-quantity-surveyor-kofi-obeng-ayirebi-becomes-global-chair-of-international-cost-engineering-council/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T10:36:00.000Z",
-      "summary": "Ghanaian quantity surveyor Kofi Obeng-Ayirebi has assumed the position of Global Chair of the International Cost Engineering Council (ICEC), placing him at the helm of an international…"
     }
   ]
 };

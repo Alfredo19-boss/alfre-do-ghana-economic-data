@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T14:51:50.384Z",
+  "updated": "2026-12-19T15:01:50.304Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,32 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "NDC Congress Live: 9,300 Delegates decide as Vanderpuye, Opong-Fosu, Azorka and Ashietey battle for Chairman",
+      "link": "https://www.graphic.com.gh/news/politics/ndc-congress-live-9-300-delegates-decide-as-vanderpuye-opong-fosu-azorka-and-ashietey-battle-for-chairman.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-19T14:57:51.000Z",
+      "summary": "",
+      "categories": [
+        "Politics"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "One dead, five injured as articulated truck crashes into traders at Gomoa Buduburam",
+      "link": "https://www.myjoyonline.com/one-dead-five-injured-as-articulated-truck-crashes-into-traders-at-gomoa-buduburam/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T14:56:12.000Z",
+      "summary": "A pure water seller identified as Sister Adwoa has died, while five other people have sustained injuries after an articulated truck crashed into traders at Big Apple, a suburb of Gomoa…",
+      "categories": [
+        "News",
+        "Regional",
+        "Articulated truck",
+        "Gomoa Buduburam",
+        "Traders"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Opare-Addo urges NDC delegates to elect selfless, committed leaders",
       "link": "https://www.myjoyonline.com/opare-addo-urges-ndc-delegates-to-elect-selfless-committed-leaders/",
@@ -135,21 +161,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "New NDC flagbearer will continue Mahama’s development agenda – Zita Benson",
-      "link": "https://www.myjoyonline.com/new-ndc-flagbearer-will-continue-mahamas-development-agenda-zita-benson/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T13:31:20.000Z",
-      "summary": "Ghana's High Commissioner to the United Kingdom, Zita Benson, says whoever emerges as the next flagbearer of the National Democratic Congress (NDC) will be expected to continue President…",
-      "categories": [
-        "HP News 3",
-        "National",
-        "Flagbearer",
-        "NDC",
-        "President John Mahama"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "How a fake 'Lance Corporal' got 12 years after defrauding phone dealer of 2 iPhones and a Samsung Fold",
       "link": "https://www.graphic.com.gh/news/general-news/how-a-fake-lance-corporal-got-12-years-after-defrauding-phone-dealer-of-2-iphones-and-a-samsung-fold.html",
       "source": "Daily Graphic",
@@ -209,17 +220,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/ghana-news-nacoc-grants-6-additional-cannabis-cultivation-licences.html",
       "source": "Daily Graphic",
       "published": "2026-12-19T10:37:16.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Expedite action on revival of Ghana Airways - President to task force",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-expedite-action-on-revival-of-ghana-airways-president-to-task-force.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-19T10:32:23.000Z",
       "summary": "",
       "categories": [
         "General News"
