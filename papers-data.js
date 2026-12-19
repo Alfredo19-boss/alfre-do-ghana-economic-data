@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T17:01:52.171Z",
+  "updated": "2026-12-19T17:16:51.784Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,35 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Quit politics of ‘deception and petty mindedness’ – Fifi Kwetey tells NPP",
+      "link": "https://www.myjoyonline.com/quit-politics-of-deception-and-petty-mindedness-fifi-kwetey-tells-npp/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T17:13:25.000Z",
+      "summary": "The General Secretary of the National Democratic Congress (NDC), Fifi Fiavi Kwetey, has urged the New Patriotic Party (NPP) to abandon what he described as the politics of deception and…",
+      "categories": [
+        "National",
+        "Politics",
+        "'deception and petty mindedness'",
+        "NPP"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "MMDAs are receiving more resources than ever – Mahama",
+      "link": "https://www.myjoyonline.com/mmdas-are-receiving-more-resources-than-ever-mahama/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T17:11:34.000Z",
+      "summary": "President John Dramani Mahama says Metropolitan, Municipal and District Assemblies (MMDAs) are receiving more financial resources than at any point in Ghana’s history to support local…",
+      "categories": [
+        "National",
+        "News",
+        "MMDAs",
+        "President John Dramani Mahama",
+        "Resources"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Economic stability must create jobs for young people — President Mahama tells NDC Congress",
       "link": "https://www.graphic.com.gh/news/politics/economic-stability-must-create-jobs-for-young-people-president-mahama-tells-ndc-congress.html",
@@ -139,34 +168,6 @@ window.GDC_PAPERS = {
         "Regional",
         "Beds",
         "St. Sebastian SHS"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Learning in Golgotha: GNUTS launches fundraising campaign to student accommodation and learning at Nerebehi Technical Institute",
-      "link": "https://www.myjoyonline.com/learning-in-golgotha-gnuts-launches-fundraising-campaign-to-student-accommodation-and-learning-at-nerebehi-technical-institute/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T16:04:02.000Z",
-      "summary": "The Ghana National Union of Technical Students (GNUTS) has launched a fundraising campaign to support efforts to improve the deplorable accommodation and learning conditions facing students…",
-      "categories": [
-        "Education",
-        "National",
-        "Fundraising Campaign",
-        "Nerebehi Technical Institute"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "We’re happy with the way the country is moving – United Party tells NDC, Mahama",
-      "link": "https://www.myjoyonline.com/were-happy-with-the-way-the-country-is-moving-united-party-tells-ndc-mahama/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T16:01:31.000Z",
-      "summary": "Director of Operations of the United Party, Hopeson Adorye, says his party is pleased with the direction in which Ghana is heading under the John Mahama-led government.",
-      "categories": [
-        "National",
-        "Politics",
-        "NDC Government",
-        "united party"
       ],
       "site": "https://www.myjoyonline.com/"
     },
