@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T12:08:58.399Z",
+  "updated": "2026-12-19T12:18:58.328Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -78,6 +78,19 @@ window.GDC_PAPERS = {
         "Anti-LGBTQ Bill",
         "Kofi Bentil",
         "Parliament"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Gomoa West MP targets GH¢1m fund for maiden teachers’ awards",
+      "link": "https://www.myjoyonline.com/gomoa-west-mp-targets-gh%c2%a21m-fund-for-maiden-teachers-awards/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T11:06:00.000Z",
+      "summary": "Gomoa West MP and Deputy Minister for Energy and Green Transition, Richard Gyan-Mensah, has set a GH¢1 million target for the establishment of a teachers’ awards scheme in the constituency…",
+      "categories": [
+        "National",
+        "Gomoa West MP",
+        "Richard Gyan-Mensah"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -184,20 +197,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Our culture respects homosexuals; our concern is with the promotion of homosexuality – Kofi Bentil",
-      "link": "https://www.myjoyonline.com/our-culture-respects-homosexuals-our-concern-is-with-the-promotion-of-homosexuality-kofi-bentil/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T10:36:19.000Z",
-      "summary": "Lawyer and Senior Vice-President of IMANI Africa, Kofi Bentil, says Ghanaian culture does not reject homosexuals, arguing that the concern should instead be about the promotion of…",
-      "categories": [
-        "National",
-        "Anti-LGBTQ Bill",
-        "Homosexuals",
-        "Kofi Bentil"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Expedite action on revival of Ghana Airways - President to task force",
