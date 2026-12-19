@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T18:32:02.020Z",
+  "updated": "2026-12-19T18:37:01.103Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,7 +21,7 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
-      "title": "Accept inducements but vote for competent candidates – Mahama to NDC delegates",
+      "title": "Accept gifts but vote for competent candidates – Mahama to NDC delegates",
       "link": "https://www.myjoyonline.com/accept-inducements-but-vote-for-competent-candidates-mahama-to-ndc-delegates/",
       "source": "MyJoyOnline",
       "published": "2026-12-19T18:27:37.000Z",
