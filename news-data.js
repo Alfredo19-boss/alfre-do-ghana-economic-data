@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-19T08:18:26.293Z",
+  "updated": "2026-12-19T08:28:26.176Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -16,11 +16,18 @@ window.GDC_NEWS = {
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (not an RSS/Atom feed)",
     "The High Street Journal: 10/10 stories",
-    "Ghana Business News: 4/10 stories",
+    "Ghana Business News: 5/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "How Deutsche Bank financed Cameroon surveillance machine",
+      "link": "https://www.ghanabusinessnews.com/2026/12/19/how-deutsche-bank-financed-cameroon-surveillance-machine/",
+      "source": "Ghana Business News",
+      "published": "2026-12-19T08:22:35.000Z",
+      "summary": "Deutsche Bank so valued its lucrative relationship with Chinese technology giant Huawei it co-financed an $83.5 million loan to the authoritarian government of Cameroon to buy the company’s…"
+    },
     {
       "title": "Ghana to Spend GH¢421 Billion in 2027 Following Parliamentary Approval",
       "link": "https://thehighstreetjournal.com/ghana-to-spend-gh%c2%a2421-billion-in-2027-following-parliamentary-approval/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-15T06:17:27.000Z",
       "summary": "The Tree Crops Development Authority (TCDA) has officially commissioned its Upper West Regional Office in Wa to decentralise agricultural governance, enforce sector regulations and…"
-    },
-    {
-      "title": "Ghana’s direct tax revenue outpaces VAT growth in 2026 raking in GH¢79.76b",
-      "link": "https://www.ghanabusinessnews.com/2026/12/15/ghanas-direct-tax-revenue-outpaces-vat-growth-in-2026-raking-in-gh%c2%a279-76b/",
-      "source": "Ghana Business News",
-      "published": "2026-12-15T06:16:32.000Z",
-      "summary": "Ghana’s direct tax revenue grew by 26.9 per cent in the first nine months of 2026, outpacing the 18.1 per cent growth in domestic Value Added Tax (VAT) collections, according to the Bank of…"
     }
   ]
 };
