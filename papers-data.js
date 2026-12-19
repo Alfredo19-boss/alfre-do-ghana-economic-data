@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T16:51:52.230Z",
+  "updated": "2026-12-19T17:01:52.171Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Economic stability must create jobs for young people — President Mahama tells NDC Congress",
+      "link": "https://www.graphic.com.gh/news/politics/economic-stability-must-create-jobs-for-young-people-president-mahama-tells-ndc-congress.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-19T16:55:04.000Z",
+      "summary": "",
+      "categories": [
+        "Politics"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "NDC and NPP need each other to sustain Ghana’s democracy – Nana Akomea",
       "link": "https://www.myjoyonline.com/ndc-and-npp-need-each-other-to-sustain-ghanas-democracy-nana-akomea/",
@@ -208,17 +219,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/ghana-news-big-dreams-under-trees-zabzugu-learners-yearn-for-classrooms.html",
       "source": "Daily Graphic",
       "published": "2026-12-19T10:54:15.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Ghana Immigration Service warns travellers against fake eVisa websites",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-immigration-service-warns-travellers-against-fake-evisa-websites.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-19T10:53:10.000Z",
       "summary": "",
       "categories": [
         "General News"
