@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T16:36:51.173Z",
+  "updated": "2026-12-19T16:41:53.417Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "NPP will not be obliterated; we’ll go from strength to strength to win 2028 elections – Nana Akomea",
+      "link": "https://www.myjoyonline.com/npp-will-not-be-obliterated-well-go-from-strength-to-strength-to-win-2028-elections-nana-akomea/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T16:37:19.000Z",
+      "summary": "The Third National Vice Chairman of the New Patriotic Party (NPP), Nana Akomea, has dismissed suggestions that the party could be wiped out following its defeat in the 2024 general…",
+      "categories": [
+        "HP News 2",
+        "National",
+        "Nana Akomea",
+        "NPP"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "‘NDC stands today because men like Hudu Yahaya stood firm’ – Agalga mourns founding General Secretary",
       "link": "https://www.myjoyonline.com/ndc-stands-today-because-men-like-hudu-yahaya-stood-firm-agalga-mourns-founding-general-secretary/",
@@ -142,21 +156,6 @@ window.GDC_PAPERS = {
         "Politics",
         "Asiedu Nketiah",
         "NDC"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Asiedu Nketiah names ‘co-conspirators’ who urged him to contest NDC General Secretary position",
-      "link": "https://www.myjoyonline.com/asiedu-nketiah-names-co-conspirators-who-urged-him-to-contest-ndc-general-secretary-position/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T15:31:39.000Z",
-      "summary": "Outgoing National Chairman of the National Democratic Congress (NDC), Johnson Asiedu Nketia, has named President John Dramani Mahama, Alban Bagbin and five other senior party figures as the…",
-      "categories": [
-        "National",
-        "News",
-        "Politics",
-        "Asiedu Nketia",
-        "NDC General Secretary"
       ],
       "site": "https://www.myjoyonline.com/"
     },
