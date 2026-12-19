@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T05:24:22.904Z",
+  "updated": "2026-12-19T05:39:22.966Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+      "link": "https://www.myjoyonline.com/luigi-mangione-sentenced-to-more-than-35-years-in-prison-for-killing-healthcare-ceo/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T05:29:41.000Z",
+      "summary": "Luigi Mangione has been sentenced to more than 35 years in federal prison in the stalking and killing of UnitedHealthcare executive Brian Thompson. The sentence in New York ended an…",
+      "categories": [
+        "International",
+        "Luigi",
+        "Luigi Mangione"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "NDC has contingency plans to start, end congress on time – Agnes Naa Momo Lartey",
       "link": "https://www.myjoyonline.com/ndc-has-contingency-plans-to-start-end-congress-on-time-agnes-naa-momo-lartey/",
@@ -47,19 +60,6 @@ window.GDC_PAPERS = {
         "Politics",
         "Comgress",
         "NDC"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-      "link": "https://www.myjoyonline.com/luigi-mangione-sentenced-to-more-than-35-years-in-prison-for-killing-healthcare-ceo/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T02:45:41.000Z",
-      "summary": "Luigi Mangione has been sentenced to more than 35 years in federal prison in the stalking and killing of UnitedHealthcare executive Brian Thompson. The sentence in New York ended an…",
-      "categories": [
-        "International",
-        "Luigi",
-        "Luigi Mangione"
       ],
       "site": "https://www.myjoyonline.com/"
     },
