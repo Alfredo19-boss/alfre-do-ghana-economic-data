@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T06:39:24.660Z",
+  "updated": "2026-12-19T07:04:24.089Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ghana’s health data in the age of artificial intelligence",
+      "link": "https://www.myjoyonline.com/ghanas-health-data-in-the-age-of-artificial-intelligence/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T06:56:28.000Z",
+      "summary": "One of the most significant issues in integrating AI into healthcare is data ownership and data sovereignty. AI systems learn from data. The more reliable, diverse, and representative the…",
+      "categories": [
+        "Opinion"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "NDC polls: Ashietey rejects Mussa Dankwa’s 1% projection, insists he will win NDC chairmanship",
       "link": "https://www.myjoyonline.com/ndc-polls-ashietey-rejects-mussa-dankwas-1-projection-insists-he-will-win-ndc-chairmanship/",
@@ -121,21 +132,6 @@ window.GDC_PAPERS = {
         "International",
         "Luigi",
         "Luigi Mangione"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "NDC has contingency plans to start, end congress on time – Agnes Naa Momo Lartey",
-      "link": "https://www.myjoyonline.com/ndc-has-contingency-plans-to-start-end-congress-on-time-agnes-naa-momo-lartey/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T03:16:12.000Z",
-      "summary": "The National Democratic Congress (NDC) Election Committee says it has put contingency measures in place to prevent delays at its National Delegates Congress, with organisers working to…",
-      "categories": [
-        "HP News 4",
-        "News",
-        "Politics",
-        "NDC",
-        "NDC Congress"
       ],
       "site": "https://www.myjoyonline.com/"
     },
