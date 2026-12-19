@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T03:09:25.721Z",
+  "updated": "2026-12-19T03:19:23.544Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,12 +21,28 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "NDC has contingency plans to start, end congress on time – Agnes Naa Momo Lartey",
+      "link": "https://www.myjoyonline.com/ndc-has-contingency-plans-to-start-end-congress-on-time-agnes-naa-momo-lartey/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T03:16:12.000Z",
+      "summary": "The National Democratic Congress (NDC) Election Committee says it has put contingency measures in place to prevent delays at its National Delegates Congress, with organisers working to…",
+      "categories": [
+        "HP News 4",
+        "News",
+        "Politics",
+        "NDC",
+        "NDC Congress"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "‘Look beyond candidates; NDC needs strong leadership for 2028’ – Naa Momo tells delegates",
       "link": "https://www.myjoyonline.com/look-beyond-candidates-ndc-needs-strong-leadership-for-2028-naa-momo-tells-delegates/",
       "source": "MyJoyOnline",
       "published": "2026-12-19T03:02:26.000Z",
       "summary": "Executive member of the National Democratic Congress (NDC) Election Committee, Dr Agnes Naa Momo Lartey, has urged delegates attending the NDC National Delegates Congress to put the party’s…",
       "categories": [
+        "HP News 5",
         "News",
         "Politics",
         "Comgress",
@@ -69,6 +85,7 @@ window.GDC_PAPERS = {
       "summary": "The Greater Accra Regional Hospital (GARH) has denied any involvement in a baby-trafficking operation for which a medical doctor and two other persons have been convicted, demanding a…",
       "categories": [
         "Health",
+        "HP News 3",
         "News",
         "Baby",
         "traffick"
@@ -116,19 +133,6 @@ window.GDC_PAPERS = {
         "debt market",
         "MPC",
         "sovereign risks"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "The captain, the cadet and the trader: Why Ghana must empower its maritime regulator",
-      "link": "https://www.myjoyonline.com/the-captain-the-cadet-and-the-trader-why-ghana-must-empower-its-maritime-regulator/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T23:47:00.000Z",
-      "summary": "A ship’s captain, a young cadet and a Kumasi trader may never meet, yet each of them depends on the same institution. As Tema grows into West Africa’s leading port, strengthening the Ghana…",
-      "categories": [
-        "Opinion",
-        "Ghana",
-        "Maritime"
       ],
       "site": "https://www.myjoyonline.com/"
     },
