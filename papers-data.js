@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T19:47:01.192Z",
+  "updated": "2026-12-19T19:57:01.700Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Erastus Asare Donkor sues Manso Adubia NDC chairman, 4 others over galamsey bribery claims",
+      "link": "https://www.myjoyonline.com/erastus-asare-donkor-sues-manso-adubia-ndc-chairman-4-others-over-galamsey-bribery-claims/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T19:49:51.000Z",
+      "summary": "Luv FM journalist Erastus Asare Donkor has sued the NDC Constituency Chairman for Manso Adubia, Kwadwo Addo, and four others over allegations that he takes bribes to suppress or prevent the…",
+      "categories": [
+        "National",
+        "News",
+        "Erastus Asare Donkor",
+        "Galamsey",
+        "NDC Manso Adubia chairman"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Labadi Beach Hotel named Ghana’s Five-Star Hotel of the Year 2026 at Ghana Tourism Authority Awards",
       "link": "https://www.myjoyonline.com/labadi-beach-hotel-named-ghanas-five-star-hotel-of-the-year-2026-at-ghana-tourism-authority-awards/",
@@ -119,22 +134,6 @@ window.GDC_PAPERS = {
         "National",
         "inducements",
         "President John Mahama"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Position is not permanent; support party activists or risk reshuffle – Mahama cautions DCEs",
-      "link": "https://www.myjoyonline.com/position-is-not-permanent-support-party-activists-or-risk-reshuffle-mahama-cautions-dces/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T18:09:20.000Z",
-      "summary": "President John Dramani Mahama has warned District Chief Executives (DCEs) who neglect NDC party executives and grassroots activists that they could face reshuffling, insisting that their…",
-      "categories": [
-        "HP News 10",
-        "HP News 4",
-        "National",
-        "News",
-        "DCEs",
-        "Mahama"
       ],
       "site": "https://www.myjoyonline.com/"
     },
