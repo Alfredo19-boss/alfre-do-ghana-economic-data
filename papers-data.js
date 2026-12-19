@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T10:28:57.851Z",
+  "updated": "2026-12-19T10:38:58.544Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Expedite action on revival of Ghana Airways - President to task force",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-expedite-action-on-revival-of-ghana-airways-president-to-task-force.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-19T10:32:23.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Ghana’s MICE ambitions: The concrete is coming, now let the strategy arrive first",
       "link": "https://www.graphic.com.gh/news/general-news/ghana-news-ghanas-mice-ambitions-the-concrete-is-coming-now-let-the-strategy-arrive-first.html",
@@ -134,17 +145,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/ghana-news-accra-mall-targets-family-shoppers-with-christmas-activities.html",
       "source": "Daily Graphic",
       "published": "2026-12-19T09:35:00.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "NGO coalition calls for stronger partnership to improve health outcomes",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-ngo-coalition-calls-for-stronger-partnership-to-improve-health-outcomes.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-19T09:24:14.000Z",
       "summary": "",
       "categories": [
         "General News"
