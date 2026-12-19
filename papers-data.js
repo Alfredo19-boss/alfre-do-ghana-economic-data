@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T12:28:57.787Z",
+  "updated": "2026-12-19T12:38:58.329Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,88 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "ADB Ghana Medical Systems, Philips discuss partnership to support healthcare modernisation in Ghana",
+      "link": "https://www.myjoyonline.com/adb-ghana-medical-systems-philips-discuss-partnership-to-support-healthcare-modernisation-in-ghana/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T12:35:34.000Z",
+      "summary": "A delegation from ADB Ghana Medical Systems Group, led by its Chief Executive Officer and Executive Chairman, Benjamin Diaz Adann, has visited Philips’ Customer Experience Center in Best…",
+      "categories": [
+        "Health",
+        "Adb Ghana Medical Systems",
+        "Philips"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Inside the Jema gas tanker explosion: Warnings, devastation and the search for accountability",
+      "link": "https://www.myjoyonline.com/inside-the-jema-gas-tanker-explosion-warnings-devastation-and-the-search-for-accountability/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T12:30:49.000Z",
+      "summary": "Three people have died, more than 100 have been injured and over 602 people have been affected by the LPG tanker disaster at Jema in the Bono East Region, according to figures from the…",
+      "categories": [
+        "National",
+        "Bono East",
+        "Jema gas explosion"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Even if Anti-LGBTQ+ Bill is ‘stupid’, it must be obeyed – NDC Communications Team member",
+      "link": "https://www.myjoyonline.com/even-if-anti-lgbtq-bill-is-stupid-it-must-be-obeyed-ndc-communications-team-member/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T12:30:01.000Z",
+      "summary": "A member of the NDC National Communications Team, Theophilus Dzimega Jnr, says the revised Human Sexual Rights and Family Values Bill must be obeyed even if some people consider it “stupid”.",
+      "categories": [
+        "National",
+        "News",
+        "Anti-LGBTQ+ bill",
+        "NDC Communications Team member",
+        "Theophilus Dzimega Jnr"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Teachers in deprived communities deserve tangible recognition – Atwima Nwabiagya North MP",
+      "link": "https://www.myjoyonline.com/teachers-in-deprived-communities-deserve-tangible-recognition-atwima-nwabiagya-north-mp/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T12:27:36.000Z",
+      "summary": "Teaching in deprived communities comes with several challenges, including inadequate teaching and learning materials and difficult working conditions, which can affect the quality of…",
+      "categories": [
+        "Regional",
+        "deprived communities",
+        "Teachers"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "First Sky Group announces Health Entrepreneurship Pitch Programme for UHAS students",
+      "link": "https://www.myjoyonline.com/first-sky-group-announces-health-entrepreneurship-pitch-programme-for-uhas-students/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T12:27:22.000Z",
+      "summary": "The First Sky Group Limited has announced a GH₵20 million seed capital initiative to support a Health Entrepreneurship Pitch Programme for students of the University of Health and Allied…",
+      "categories": [
+        "Education",
+        "Regional",
+        "First Sky Group",
+        "Health Entrepreneurship Pitch Programme",
+        "School of Hygiene demands the release of the lecture halls infrastructure by UHAS"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "NPA mourns Board Chairman Huudu Yahaya",
+      "link": "https://www.myjoyonline.com/npa-mourns-board-chairman-huudu-yahaya/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T12:26:22.000Z",
+      "summary": "The National Petroleum Authority (NPA) is mourning the death of its Board Chairman, Hon. Alhaji Huudu Yahaya Iddrisu, who passed away on Friday, December 18, 2026.",
+      "categories": [
+        "National",
+        "Huudu Yahaya",
+        "NPA"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Beyond Politics: Reflecting on Asiedu Nketiah’s communication and leadership legacy",
       "link": "https://www.myjoyonline.com/beyond-politics-reflecting-on-asiedu-nketiahs-communication-and-leadership-legacy/",
@@ -49,81 +131,6 @@ window.GDC_PAPERS = {
         "Audrey Gadzekpo",
         "Kwasi Prempeh",
         "Parliament"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Parliament cannot use contempt powers to suppress freedom of expression – Senyo Hosi",
-      "link": "https://www.myjoyonline.com/parliament-cannot-use-contempt-powers-to-suppress-freedom-of-expression-senyo-hosi/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T11:08:23.000Z",
-      "summary": "Convenor of the One Ghana Movement, Senyo Hosi, has cautioned Parliament against using its contempt powers to suppress freedom of expression, arguing that criticism of legislation does not…",
-      "categories": [
-        "National",
-        "News",
-        "freedom of expression",
-        "Parliament",
-        "Senyo Hosi"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Kofi Bentil: Parliament should focus on its failures, not Prempeh’s ‘stupid law’ comment",
-      "link": "https://www.myjoyonline.com/kofi-bentil-parliament-should-focus-on-its-failures-not-prempehs-stupid-law-comment/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T11:08:05.000Z",
-      "summary": "Lawyer and Senior Vice-President of IMANI Africa, Kofi Bentil, has urged Parliament to focus on its own shortcomings rather than pursue contempt proceedings against Centre for Democratic…",
-      "categories": [
-        "National",
-        "Anti-LGBTQ Bill",
-        "Kofi Bentil",
-        "Parliament"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Gomoa West MP targets GH¢1m fund for maiden teachers’ awards",
-      "link": "https://www.myjoyonline.com/gomoa-west-mp-targets-gh%c2%a21m-fund-for-maiden-teachers-awards/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T11:06:00.000Z",
-      "summary": "Gomoa West MP and Deputy Minister for Energy and Green Transition, Richard Gyan-Mensah, has set a GH¢1 million target for the establishment of a teachers’ awards scheme in the constituency…",
-      "categories": [
-        "National",
-        "Gomoa West MP",
-        "Richard Gyan-Mensah"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Calling Anti-LGBTQ+ Bill ‘stupid’ does not amount to contempt of Parliament – Senyo Hosi",
-      "link": "https://www.myjoyonline.com/calling-anti-lgbtq-bill-stupid-does-not-amount-to-contempt-of-parliament-senyo-hosi/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T11:03:13.000Z",
-      "summary": "Convenor of the One Ghana Movement, Senyo Hosi has defended Professor H. Kwesi Prempeh’s description of the Human Sexual Rights and Family Values Bill as a “stupid law”, arguing that the…",
-      "categories": [
-        "HP News 6",
-        "National",
-        "News",
-        "Anti-LGBTQ+ bill",
-        "Parliament",
-        "Senyo Hosi"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Police arrest 119 suspects in Christmas special operations across Ashanti Region",
-      "link": "https://www.myjoyonline.com/police-arrest-119-suspects-in-christmas-special-operations-across-ashanti-region/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T10:56:04.000Z",
-      "summary": "The Ghana Police Service has arrested 119 suspects during a series of swoop operations across several communities in the Ashanti Region as part of its Christmas special security operations.",
-      "categories": [
-        "Crime",
-        "HP News 7",
-        "Regional",
-        "119 suspects",
-        "Ashanti Region",
-        "Christmas Special Operations",
-        "Ghana Police Service"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -170,22 +177,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "WAEC releases 2026 WASSCE Private Candidates results; hundreds cancelled for malpractice",
-      "link": "https://www.myjoyonline.com/waec-releases-2026-wassce-private-candidates-results-hundreds-cancelled-for-malpractice/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T10:40:23.000Z",
-      "summary": "The West African Examinations Council (WAEC) has released the provisional results of candidates who sat the West African Senior School Certificate Examination (WASSCE) for Private…",
-      "categories": [
-        "Education",
-        "National",
-        "News",
-        "2026 WASSCE Private Candidates results",
-        "Malpractice",
-        "WAEC"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "NACOC grants 6 additional cannabis cultivation licences",
