@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T11:38:58.820Z",
+  "updated": "2026-12-19T11:48:58.641Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,23 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Beyond Politics: Reflecting on Asiedu Nketiah’s communication and leadership legacy",
+      "link": "https://www.myjoyonline.com/beyond-politics-reflecting-on-asiedu-nketiahs-communication-and-leadership-legacy/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T11:42:38.000Z",
+      "summary": "As the National Democratic Congress (NDC) goes to the polls to elect its national executives, perhaps one conversation that has not received enough attention is the leadership legacy of its…",
+      "categories": [
+        "HP Opinion 1",
+        "In Focus",
+        "National",
+        "Opinion",
+        "Asiedu Nketiah",
+        "Leadership",
+        "NDC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "H. Kwasi Prempeh unlikely to apologise to Parliament over ‘stupid law’ comment – Prof Audrey Gadzekpo",
       "link": "https://www.myjoyonline.com/h-kwasi-prempeh-unlikely-to-apologise-to-parliament-over-stupid-law-comment-prof-audrey-gadzekpo/",
@@ -178,20 +195,6 @@ window.GDC_PAPERS = {
         "Anti-LGBTQ Bill",
         "Homosexuals",
         "Kofi Bentil"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Stage set for NDC National elections amid heavy security",
-      "link": "https://www.myjoyonline.com/stage-set-for-ndc-national-elections-amid-heavy-security/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T10:35:31.000Z",
-      "summary": "The stage is set for the National Democratic Congress (NDC) national elections, with heavy security presence at the Accra Sports Stadium as delegates prepare to elect new national…",
-      "categories": [
-        "National",
-        "News",
-        "Heavy security",
-        "NDC National elections"
       ],
       "site": "https://www.myjoyonline.com/"
     },
