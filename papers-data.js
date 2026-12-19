@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T18:52:01.902Z",
+  "updated": "2026-12-19T19:22:02.031Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Dr Bawumia urges ECOWAS to prioritise PAPSS and mobile money interoperability over ECO",
+      "link": "https://www.myjoyonline.com/dr-bawumia-urges-ecowas-to-prioritise-papss-and-mobile-money-interoperability-over-eco/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T19:19:16.000Z",
+      "summary": "The introduction of the proposed single currency for the Economic Community of West African States (ECOWAS), the ECO, has been postponed several times since it was first expected to be…",
+      "categories": [
+        "National",
+        "Dr Mahamudu Bawumia",
+        "ECOWAS"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Speakers at TAF AI Centre launch caution against allowing AI to replace human thinking",
       "link": "https://www.myjoyonline.com/speakers-at-taf-ai-centre-launch-caution-against-allowing-ai-to-replace-human-thinking/",
@@ -139,21 +152,6 @@ window.GDC_PAPERS = {
         "Politics"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Quit politics of ‘deception and petty-mindedness’ – Fifi Kwetey tells NPP",
-      "link": "https://www.myjoyonline.com/quit-politics-of-deception-and-petty-mindedness-fifi-kwetey-tells-npp/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T17:13:25.000Z",
-      "summary": "The General Secretary of the National Democratic Congress (NDC), Fifi Fiavi Kwetey, has urged the New Patriotic Party (NPP) to abandon what he described as the politics of deception and…",
-      "categories": [
-        "HP News 6",
-        "National",
-        "Politics",
-        "'deception and petty mindedness'",
-        "NPP"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Economic stability must create jobs for young people — President Mahama tells NDC Congress",
