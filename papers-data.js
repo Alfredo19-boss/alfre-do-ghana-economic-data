@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T09:28:56.807Z",
+  "updated": "2026-12-19T09:38:55.536Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -37,7 +37,7 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Ghanaian student who died in China laid to rest today in New Akyem Tafo",
+      "title": "Ghanaian student who died in China laid to rest today at New Akyem Tafo",
       "link": "https://www.myjoyonline.com/ghanaian-student-who-died-in-china-laid-to-rest-today-in-new-akyem-tafo/",
       "source": "MyJoyOnline",
       "published": "2026-12-19T09:21:33.000Z",
