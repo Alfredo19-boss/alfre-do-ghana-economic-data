@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T21:02:02.110Z",
+  "updated": "2026-12-19T21:27:00.936Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "NCA to begin one-month live test of 5G services across networks – Sam George",
+      "link": "https://www.myjoyonline.com/nca-to-begin-one-month-live-test-of-5g-services-across-networks-sam-george/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T21:17:21.000Z",
+      "summary": "Minister of Communications, Digital Technology and Innovations of Ghana, Samuel Nartey George, says the National Communications Authority (NCA) will commence a one-month live test of 5G…",
+      "categories": [
+        "HP News 3",
+        "News",
+        "5G services",
+        "NCA",
+        "Sam George"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Ghana's 5G rollout begins: Minister directs NCA to start live test ahead of full launch",
       "link": "https://www.graphic.com.gh/news/general-news/ghanas-5g-rollout-begins-minister-directs-nca-to-start-live-test-ahead-of-full-launch.html",
@@ -139,19 +154,6 @@ window.GDC_PAPERS = {
         "National",
         "Ghana Tourism Authority Awards",
         "Labadi Beach Hotel"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Standing Orders of Parliament: Punishment of a stranger in contempt or breach",
-      "link": "https://www.myjoyonline.com/standing-orders-of-parliament-punishment-of-a-stranger-in-contempt-or-breach/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T19:39:46.000Z",
-      "summary": "(1) A stranger who is guilty of contempt of Parliament or in breach of parliamentary privilege is liable to a fine not exceeding two hundred and fifty penalty units or a term of…",
-      "categories": [
-        "Opinion",
-        "Standing Orders of Parliament",
-        "Stranger"
       ],
       "site": "https://www.myjoyonline.com/"
     },
