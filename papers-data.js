@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T20:07:00.903Z",
+  "updated": "2026-12-19T20:17:01.612Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "NDC approves 9 constitutional changes, creates special national conference",
+      "link": "https://www.graphic.com.gh/news/politics/ndc-approves-9-constitutional-changes-creates-special-national-conference.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-19T20:11:44.000Z",
+      "summary": "",
+      "categories": [
+        "Politics"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "National Delegates Congress: NDC adopts seven constitutional amendments, introduces Special National Conference",
       "link": "https://www.myjoyonline.com/national-delegates-congress-ndc-adopts-seven-constitutional-amendments-introduces-special-national-conference/",
@@ -211,17 +222,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/politics/ndc-congress-live-9-300-delegates-decide-as-vanderpuye-opong-fosu-azorka-and-ashietey-battle-for-chairman.html",
       "source": "Daily Graphic",
       "published": "2026-12-19T14:57:51.000Z",
-      "summary": "",
-      "categories": [
-        "Politics"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "NDC will have its best leadership from tomorrow — NLA boss Mohammed Abdul-Salam",
-      "link": "https://www.graphic.com.gh/news/politics/ndc-will-have-its-best-leadership-from-tomorrow-nla-boss-mohammed-abdul-salam.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-19T14:38:27.000Z",
       "summary": "",
       "categories": [
         "Politics"
