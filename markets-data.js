@@ -1,5 +1,5 @@
 window.GDC_MARKETS = {
-  "updated": "2026-12-19T05:04:21.847Z",
+  "updated": "2026-12-19T05:09:21.322Z",
   "note": "Market prices as last traded, from Yahoo Finance, with the cedi pairs on a daily mid-market rate. Exchanges close overnight and at weekends, so a price carries the moment it was quoted.",
   "source": "Yahoo Finance, with daily mid-market rates for the cedi",
   "log": [
@@ -5792,11 +5792,11 @@ window.GDC_MARKETS = {
         "name": "Bitcoin",
         "unit": "US$",
         "dec": 0,
-        "value": 46857.22,
+        "value": 46883.4,
         "prev": 44234.395,
-        "change": 2622.83,
-        "pct": 5.93,
-        "at": "2026-12-19T05:04:01.000Z",
+        "change": 2649.01,
+        "pct": 5.99,
+        "at": "2026-12-19T05:09:17.000Z",
         "history": [
           {
             "date": "2026-09-16",
@@ -6176,7 +6176,7 @@ window.GDC_MARKETS = {
           },
           {
             "date": "2026-12-19",
-            "value": 46857.22
+            "value": 46883.4
           }
         ]
       },
@@ -6185,11 +6185,11 @@ window.GDC_MARKETS = {
         "name": "Ethereum",
         "unit": "US$",
         "dec": 0,
-        "value": 1557.28,
+        "value": 1556.32,
         "prev": 1379.5851,
-        "change": 177.695,
-        "pct": 12.88,
-        "at": "2026-12-19T05:04:01.000Z",
+        "change": 176.735,
+        "pct": 12.81,
+        "at": "2026-12-19T05:09:17.000Z",
         "history": [
           {
             "date": "2026-09-16",
@@ -6569,7 +6569,7 @@ window.GDC_MARKETS = {
           },
           {
             "date": "2026-12-19",
-            "value": 1557.28
+            "value": 1556.32
           }
         ]
       }
@@ -9127,11 +9127,11 @@ window.GDC_MARKETS = {
         "name": "Pound in dollars",
         "unit": "US$",
         "dec": 4,
-        "value": 1.277,
+        "value": 1.2772,
         "prev": 1.2917,
-        "change": -0.0147,
-        "pct": -1.14,
-        "at": "2026-12-18T22:29:45.000Z",
+        "change": -0.0145,
+        "pct": -1.12,
+        "at": "2026-12-19T05:08:42.000Z",
         "history": [
           {
             "date": "2026-09-16",
@@ -9488,6 +9488,10 @@ window.GDC_MARKETS = {
           {
             "date": "2026-12-18",
             "value": 1.277
+          },
+          {
+            "date": "2026-12-19",
+            "value": 1.2772
           }
         ]
       },

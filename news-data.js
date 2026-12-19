@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-19T05:04:26.888Z",
+  "updated": "2026-12-19T05:09:22.116Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "High Feed Costs Threaten Poultry Farms As Farmers Struggle With Mounting Debts",
+      "link": "https://thehighstreetjournal.com/high-feed-costs-threaten-poultry-farms-as-farmers-struggle-with-mounting-debts/",
+      "source": "The High Street Journal",
+      "published": "2026-12-19T05:05:00.000Z",
+      "summary": "High feed costs and weak egg prices are squeezing Ghana’s poultry farmers, with mounting debts threatening farm operations, employment and investment, prompting calls for government…"
+    },
     {
       "title": "Payment Disruptions Put Ghana’s Digital Commerce Growth At Risk",
       "link": "https://thehighstreetjournal.com/payment-disruptions-put-ghanas-digital-commerce-growth-at-risk/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-15T05:55:43.000Z",
       "summary": "The Human Resources Director of Telecel Ghana, Rachael Appenteng, has called on young professionals to take deliberate ownership of their career growth through continuous learning and…"
-    },
-    {
-      "title": "ACEACRES 2026 Opens Today as Africa’s Infrastructure Future Takes Centre Stage in Accra",
-      "link": "https://thehighstreetjournal.com/aceacres-2026-opens-today-as-africas-infrastructure-future-takes-centre-stage-in-accra/",
-      "source": "The High Street Journal",
-      "published": "2026-12-15T05:05:21.000Z",
-      "summary": "ACEACRES 2026 opens today in Accra, bringing together Africa’s built-environment leaders to explore infrastructure investment, technological innovation, sustainable construction and…"
     }
   ]
 };
