@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T01:59:23.835Z",
+  "updated": "2026-12-19T02:19:23.583Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "‘No baby was trafficked at Ridge Hospital’ – Management",
+      "link": "https://www.myjoyonline.com/no-baby-was-trafficked-at-ridge-hospital-management/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T01:37:00.000Z",
+      "summary": "The Greater Accra Regional Hospital (GARH) has denied any involvement in a baby-trafficking operation for which a medical doctor and two other persons have been convicted, demanding a…",
+      "categories": [
+        "Health",
+        "News",
+        "Baby",
+        "traffick"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Why Ghana’s internet keeps asking if you are a robot",
       "link": "https://www.myjoyonline.com/why-ghanas-internet-keeps-asking-if-you-are-a-robot/",
@@ -121,25 +135,6 @@ window.GDC_PAPERS = {
         "News",
         "GLADNET",
         "HR"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Credit-to-GDP remains negative, macro-financial risks moderate – BoG",
-      "link": "https://www.myjoyonline.com/credit-to-gdp-remains-negative-macro-financial-risks-moderate-bog/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T22:52:41.000Z",
-      "summary": "The credit-to-Gross Domestic Product (GDP) gap remained negative, indicating the economy is still in a low-risk credit environment, according to the November 2026 Monetary Policy Report…",
-      "categories": [
-        "Banking and Finance",
-        "Business",
-        "HP Business 3",
-        "BoG",
-        "credit",
-        "Exchange rate",
-        "GDP",
-        "lending",
-        "MPR"
       ],
       "site": "https://www.myjoyonline.com/"
     },
