@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T09:08:56.159Z",
+  "updated": "2026-12-19T09:18:57.198Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -27,6 +27,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-19T09:01:09.000Z",
       "summary": "Convenor of the One Ghana Movement, Senyo Hosi, has questioned the focus of Ghana’s reviewed Human Sexual Rights and Family Values Bill, arguing that marital infidelity poses a greater…",
       "categories": [
+        "HP News 2",
         "National",
         "Anti-LGBTQ Bill",
         "Senyo Hosi"
