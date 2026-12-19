@@ -3,7 +3,7 @@
  * Fetched by .github/workflows/history.yml. Do not edit by hand.
  */
 window.GDC_HISTORY = {
-  "updated": "2026-12-18T13:35:21.207Z",
+  "updated": "2026-12-19T12:43:43.258Z",
   "from": 1993,
   "source": "World Bank, World Development Indicators",
   "sourceUrl": "https://data.worldbank.org/country/ghana",
@@ -2890,7 +2890,7 @@ window.GDC_HISTORY = {
         },
         {
           "date": "2026",
-          "value": 3670.2
+          "value": 3677.8999
         }
       ]
     },
@@ -2979,7 +2979,7 @@ window.GDC_HISTORY = {
         },
         {
           "date": "2019",
-          "value": 2617
+          "value": 2554
         },
         {
           "date": "2020",
@@ -2999,7 +2999,7 @@ window.GDC_HISTORY = {
         },
         {
           "date": "2024",
-          "value": 9220
+          "value": 9666
         },
         {
           "date": "2025",
@@ -3007,7 +3007,7 @@ window.GDC_HISTORY = {
         },
         {
           "date": "2026",
-          "value": 5557
+          "value": 5658
         }
       ]
     }
