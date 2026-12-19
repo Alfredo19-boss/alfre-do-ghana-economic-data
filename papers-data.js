@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T18:37:01.103Z",
+  "updated": "2026-12-19T18:42:01.668Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,12 +21,32 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "APL poll puts Vanderpuye ahead in NDC chairmanship race; Kwetey, Gunn and Yammin lead retention polls",
+      "link": "https://www.myjoyonline.com/apl-poll-puts-vanderpuye-ahead-in-ndc-chairmanship-race-kwetey-gunn-and-yammin-lead-retention-polls/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T18:40:20.000Z",
+      "summary": "Former Minister and Member of Parliament for Odododiodio, Edwin Nii Lantey Vanderpuye, has opened up a commanding lead in the race for National Chairman of the National Democratic Congress…",
+      "categories": [
+        "National",
+        "News",
+        "Survey",
+        "APL poll",
+        "Edwin Nii Lantey Vanderpuye",
+        "Gunn",
+        "Kwetey",
+        "NDC chairmanship race",
+        "Yammin"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Accept gifts but vote for competent candidates – Mahama to NDC delegates",
       "link": "https://www.myjoyonline.com/accept-inducements-but-vote-for-competent-candidates-mahama-to-ndc-delegates/",
       "source": "MyJoyOnline",
       "published": "2026-12-19T18:27:37.000Z",
       "summary": "President John Dramani Mahama has urged delegates of the National Democratic Congress (NDC) to vote for candidates based on their track records and ability to serve the party, rather than…",
       "categories": [
+        "HP News 4",
         "National",
         "inducements",
         "President John Mahama"
@@ -40,6 +60,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-19T18:09:20.000Z",
       "summary": "President John Dramani Mahama has warned District Chief Executives (DCEs) who neglect NDC party executives and grassroots activists that they could face reshuffling, insisting that their…",
       "categories": [
+        "HP News 10",
         "National",
         "News",
         "DCEs",
@@ -54,6 +75,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-19T18:02:36.000Z",
       "summary": "President John Dramani Mahama has urged government appointees to remain accessible to National Democratic Congress (NDC) executives and grassroots supporters, warning that they risk losing…",
       "categories": [
+        "HP News 8",
         "National",
         "Appointees",
         "Party supporters",
@@ -136,23 +158,10 @@ window.GDC_PAPERS = {
       "published": "2026-12-19T16:48:19.000Z",
       "summary": "The Third National Vice Chairman of the New Patriotic Party (NPP), Nana Akomea, says the governing National Democratic Congress (NDC) and the opposition NPP need each other to sustain…",
       "categories": [
+        "HP News 9",
         "National",
         "Nana Akomea",
         "NDC",
-        "NPP"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "NPP will not be obliterated; we’ll go from strength to strength to win 2028 elections – Nana Akomea",
-      "link": "https://www.myjoyonline.com/npp-will-not-be-obliterated-well-go-from-strength-to-strength-to-win-2028-elections-nana-akomea/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T16:37:19.000Z",
-      "summary": "The Third National Vice Chairman of the New Patriotic Party (NPP), Nana Akomea, has dismissed suggestions that the party could be wiped out following its defeat in the 2024 general…",
-      "categories": [
-        "HP News 2",
-        "National",
-        "Nana Akomea",
         "NPP"
       ],
       "site": "https://www.myjoyonline.com/"
