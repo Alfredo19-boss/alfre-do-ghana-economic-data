@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T16:46:51.959Z",
+  "updated": "2026-12-19T16:51:52.230Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "NDC and NPP need each other to sustain Ghana’s democracy – Nana Akomea",
+      "link": "https://www.myjoyonline.com/ndc-and-npp-need-each-other-to-sustain-ghanas-democracy-nana-akomea/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T16:48:19.000Z",
+      "summary": "The Third National Vice Chairman of the New Patriotic Party (NPP), Nana Akomea, says the governing National Democratic Congress (NDC) and the opposition NPP need each other to sustain…",
+      "categories": [
+        "National",
+        "Nana Akomea",
+        "NDC",
+        "NPP"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "NPP will not be obliterated; we’ll go from strength to strength to win 2028 elections – Nana Akomea",
       "link": "https://www.myjoyonline.com/npp-will-not-be-obliterated-well-go-from-strength-to-strength-to-win-2028-elections-nana-akomea/",
@@ -142,21 +156,6 @@ window.GDC_PAPERS = {
         "Politics",
         "NDC Government",
         "united party"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "‘Nobody is infallible’ – Asiedu Nketiah asks for forgiveness as he bows out",
-      "link": "https://www.myjoyonline.com/nobody-is-infallible-asiedu-nketia-asks-for-forgiveness-as-he-bows-out/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T15:31:51.000Z",
-      "summary": "The outgoing National Chairman of the National Democratic Congress (NDC), Johnson Asiedu Nketiah, has asked party members to forgive him for any mistakes or personal offences he may have…",
-      "categories": [
-        "HP News 3",
-        "National",
-        "Politics",
-        "Asiedu Nketiah",
-        "NDC"
       ],
       "site": "https://www.myjoyonline.com/"
     },
