@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T08:58:57.001Z",
+  "updated": "2026-12-19T09:08:56.159Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "‘If it’s family values, deal with marital infidelity’ – Senyo Hosi on Anti-LGBTQ+ Bill",
+      "link": "https://www.myjoyonline.com/if-its-family-values-deal-with-marital-infidelity-senyo-hosi-on-anti-lgbtq-bill/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T09:01:09.000Z",
+      "summary": "Convenor of the One Ghana Movement, Senyo Hosi, has questioned the focus of Ghana’s reviewed Human Sexual Rights and Family Values Bill, arguing that marital infidelity poses a greater…",
+      "categories": [
+        "National",
+        "Anti-LGBTQ Bill",
+        "Senyo Hosi"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Anti-LGBTQ+ Bill will undermine family values – Prof Audrey Gadzekpo",
       "link": "https://www.myjoyonline.com/anti-lgbtq-bill-will-undermine-family-values-prof-audrey-gadzekpo/",
@@ -121,22 +134,6 @@ window.GDC_PAPERS = {
         "Tennis",
         "IMG Academy Discovery Open",
         "Joseph Tettehfio Tetteh",
-        "Ruth Akoto-Donkor"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "IMG Academy Discovery Open: Jefter Dowuona and Ausra Andriukevicius clinch U-14 titles",
-      "link": "https://www.myjoyonline.com/img-academy-discovery-open-jefter-dowuona-and-ausra-andriukevicius-clinch-u-14-titles/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T07:06:36.000Z",
-      "summary": "Organised in partnership with the Tennis Foundation, an accredited official partner of IMG Academy, the competition brought together top junior players from across Ghana in the Under-12…",
-      "categories": [
-        "Sports",
-        "Tennis",
-        "Ausra Andriukevicius",
-        "IMG Academy Discovery Open",
-        "Jefter Dowuona",
         "Ruth Akoto-Donkor"
       ],
       "site": "https://www.myjoyonline.com/"
