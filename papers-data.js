@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T08:08:56.127Z",
+  "updated": "2026-12-19T08:18:56.490Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,22 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Livestream: Newsfile discusses Anti-LGBTQ+ Bill, Jema tanker explosion and MTN outage",
+      "link": "https://www.myjoyonline.com/livestream-newsfile-discusses-anti-lgbtq-bill-jema-tanker-explosion-and-mtn-outage/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T08:11:24.000Z",
+      "summary": "This week’s edition of Newsfile, hosted by Samson Lardy Anyenini, will examine three major issues shaping national discourse: Parliament’s passage of the revised Anti-LGBTQ+ Bill, the…",
+      "categories": [
+        "National",
+        "News",
+        "Anti-LGBTQ+ bill",
+        "Jema tanker explosion",
+        "MTN outage",
+        "Newsfile"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "NPP questions status of Agenda 111 project, demands accountability from Adaklu Assembly",
       "link": "https://www.myjoyonline.com/npp-questions-status-of-agenda-111-project-demands-accountability-from-adaklu-assembly/",
@@ -99,7 +115,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-19T06:31:28.000Z",
       "summary": "National Chairmanship aspirant of the National Democratic Congress (NDC), Nii Armah Ashietey, has brushed aside a poll that places him at the bottom of the contest, insisting that he…",
       "categories": [
-        "HP News 2",
+        "HP News 6",
         "News",
         "Politics",
         "Congress",
@@ -117,21 +133,6 @@ window.GDC_PAPERS = {
         "News",
         "Chinese",
         "massage"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Parliament approves GH¢421bn spending for 2027",
-      "link": "https://www.myjoyonline.com/parliament-approves-gh%c2%a2421bn-spending-for-2027/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T06:09:50.000Z",
-      "summary": "Parliament has cleared the government to spend GH¢421 billion in the 2027 financial year, following the passage of the Appropriation Bill, 2026, providing the legal authority for…",
-      "categories": [
-        "HP News 9",
-        "News",
-        "Expenditure",
-        "finance",
-        "Parliament"
       ],
       "site": "https://www.myjoyonline.com/"
     },

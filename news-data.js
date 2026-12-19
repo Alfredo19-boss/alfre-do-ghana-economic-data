@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-19T08:08:25.571Z",
+  "updated": "2026-12-19T08:18:26.293Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Ghana to Spend GH¢421 Billion in 2027 Following Parliamentary Approval",
+      "link": "https://thehighstreetjournal.com/ghana-to-spend-gh%c2%a2421-billion-in-2027-following-parliamentary-approval/",
+      "source": "The High Street Journal",
+      "published": "2026-12-19T08:08:48.000Z",
+      "summary": "Parliament approves Ghana’s GH¢421.2 billion spending plan for 2027, covering government operations, infrastructure development, public services and debt obligations, with projected…"
+    },
     {
       "title": "German trade with Canada up 12.6% as Ottawa seeks new alliances",
       "link": "https://www.ghanabusinessnews.com/2026/12/19/german-trade-with-canada-up-12-6-as-ottawa-seeks-new-alliances/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "Ghana Business News",
       "published": "2026-12-15T06:16:32.000Z",
       "summary": "Ghana’s direct tax revenue grew by 26.9 per cent in the first nine months of 2026, outpacing the 18.1 per cent growth in domestic Value Added Tax (VAT) collections, according to the Bank of…"
-    },
-    {
-      "title": "In Okroase, galamsey is recruiting its own victims",
-      "link": "https://www.myjoyonline.com/in-okroase-galamsey-is-recruiting-its-own-victims/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T06:00:00.000Z",
-      "summary": "He walked past us as though we were not there."
     }
   ]
 };
