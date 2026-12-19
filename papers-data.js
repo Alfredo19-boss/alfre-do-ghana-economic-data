@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T21:27:00.936Z",
+  "updated": "2026-12-19T21:37:01.211Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Baba Sadiq praises Asiedu Nketiah’s leadership, calls for effective NDC leadership ahead of 2028",
+      "link": "https://www.myjoyonline.com/baba-sadiq-praises-asiedu-nketiahs-leadership-calls-for-effective-ndc-leadership-ahead-of-2028/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T21:29:42.000Z",
+      "summary": "Ghana’s High Commissioner to Nigeria, Baba Sadiq Abdulai Abu, has praised the outgoing National Democratic Congress (NDC) National Chairman Johnson Asiedu Nketiah for his leadership…",
+      "categories": [
+        "National",
+        "Baba Sadiq",
+        "Johnson Asiedu Nketiah",
+        "NDC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "NCA to begin one-month live test of 5G services across networks – Sam George",
       "link": "https://www.myjoyonline.com/nca-to-begin-one-month-live-test-of-5g-services-across-networks-sam-george/",
@@ -80,6 +94,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-19T20:19:36.000Z",
       "summary": "Majority Leader James Agalga has expressed confidence that the National Democratic Congress (NDC) will find a capable successor to its outgoing National Chairman, Johnson Asiedu Nketiah…",
       "categories": [
+        "HP News 5",
         "National",
         "Asiedu Nketiah",
         "James Agalga",
@@ -141,19 +156,6 @@ window.GDC_PAPERS = {
         "Erastus Asare Donkor",
         "Galamsey",
         "NDC Manso Adubia chairman"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Labadi Beach Hotel named Ghana’s Five-Star Hotel of the Year 2026 at Ghana Tourism Authority Awards",
-      "link": "https://www.myjoyonline.com/labadi-beach-hotel-named-ghanas-five-star-hotel-of-the-year-2026-at-ghana-tourism-authority-awards/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T19:44:31.000Z",
-      "summary": "Labadi Beach Hotel has been named Ghana’s Five-Star Hotel of the Year 2026 by the Ghana Tourism Authority (GTA), as the hotel marks 35 years of operations. The recognition comes as the…",
-      "categories": [
-        "National",
-        "Ghana Tourism Authority Awards",
-        "Labadi Beach Hotel"
       ],
       "site": "https://www.myjoyonline.com/"
     },
