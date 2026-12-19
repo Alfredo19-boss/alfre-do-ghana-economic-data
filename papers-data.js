@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T20:02:02.263Z",
+  "updated": "2026-12-19T20:07:00.903Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -27,7 +27,8 @@ window.GDC_PAPERS = {
       "published": "2026-12-19T19:53:13.000Z",
       "summary": "The National Democratic Congress (NDC) has approved seven amendments to its constitution, including changes to its constituency and regional structures, voting rights for some national…",
       "categories": [
-        "News",
+        "HP News 4",
+        "National",
         "constitutional amendments",
         "National Delegates Congress",
         "NDC"
@@ -41,6 +42,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-19T19:49:51.000Z",
       "summary": "Luv FM journalist Erastus Asare Donkor has sued the NDC Constituency Chairman for Manso Adubia, Kwadwo Addo, and four others over allegations that he takes bribes to suppress or prevent the…",
       "categories": [
+        "HP News 6",
         "National",
         "News",
         "Erastus Asare Donkor",
@@ -125,6 +127,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-19T18:40:20.000Z",
       "summary": "Former Minister and Member of Parliament for Odododiodio, Edwin Nii Lantey Vanderpuye, has opened up a commanding lead in the race for National Chairman of the National Democratic Congress…",
       "categories": [
+        "HP News 10",
         "National",
         "News",
         "Survey",
