@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T21:37:01.211Z",
+  "updated": "2026-12-19T21:54:20.488Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Chairman Wontumi, NPP executives donate food and medical supplies to Sekondi Central Prison",
+      "link": "https://www.myjoyonline.com/chairman-wontumi-npp-executives-donate-food-and-medical-supplies-to-sekondi-central-prison/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T21:47:42.000Z",
+      "summary": "Former Ashanti Regional Chairman of the New Patriotic Party (NPP), Bernard Antwi Boasiako, popularly known as Chairman Wontumi, joined the Western Regional Chairman of the party, Ignatius…",
+      "categories": [
+        "Regional",
+        "Chairman Wontumi",
+        "food and medical supplies donation",
+        "Sekondi Central Prison"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Baba Sadiq praises Asiedu Nketiah’s leadership, calls for effective NDC leadership ahead of 2028",
       "link": "https://www.myjoyonline.com/baba-sadiq-praises-asiedu-nketiahs-leadership-calls-for-effective-ndc-leadership-ahead-of-2028/",
@@ -140,22 +154,6 @@ window.GDC_PAPERS = {
         "constitutional amendments",
         "National Delegates Congress",
         "NDC"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Erastus Asare Donkor sues Manso Adubia NDC chairman, 4 others over galamsey bribery claims",
-      "link": "https://www.myjoyonline.com/erastus-asare-donkor-sues-manso-adubia-ndc-chairman-4-others-over-galamsey-bribery-claims/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T19:49:51.000Z",
-      "summary": "Luv FM journalist Erastus Asare Donkor has sued the NDC Constituency Chairman for Manso Adubia, Kwadwo Addo, and four others over allegations that he takes bribes to suppress or prevent the…",
-      "categories": [
-        "HP News 6",
-        "National",
-        "News",
-        "Erastus Asare Donkor",
-        "Galamsey",
-        "NDC Manso Adubia chairman"
       ],
       "site": "https://www.myjoyonline.com/"
     },
