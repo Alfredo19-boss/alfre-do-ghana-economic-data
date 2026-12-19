@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-19T11:08:28.363Z",
+  "updated": "2026-12-19T11:18:27.535Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -15,12 +15,19 @@ window.GDC_NEWS = {
   "log": [
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (not an RSS/Atom feed)",
-    "The High Street Journal: failed (HTTP 403)",
+    "The High Street Journal: 10/10 stories",
     "Ghana Business News: 5/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Israel Prioritises Trade Corridors and Diplomatic Ties Under Eisenkot",
+      "link": "https://thehighstreetjournal.com/israel-prioritises-trade-corridors-and-diplomatic-ties-under-eisenkot/",
+      "source": "The High Street Journal",
+      "published": "2026-12-19T10:58:20.000Z",
+      "summary": "Eisenkot administration seeks to strengthen regional trade partnerships, protect national security and rebuild Israel’s international standing."
+    },
     {
       "title": "Ghana’s Reopened Four- and Seven-Year Bonds Attract Nearly GH¢8 billion in Bids",
       "link": "https://thehighstreetjournal.com/ghanas-reopened-four-and-seven-year-bonds-attract-nearly-gh%c2%a28-billion-in-bids/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-15T10:02:26.000Z",
       "summary": "The Ghana Digital and Telecoms Chamber has identified damage to fibre-optic infrastructure during road construction as one of the major factors contributing to disruptions in call and data…"
-    },
-    {
-      "title": "2027 Budget Falls Short on Forest and Watershed Protection – A Rocha Ghana",
-      "link": "https://thehighstreetjournal.com/2027-budget-falls-short-on-forest-and-watershed-protection-a-rocha-ghana/",
-      "source": "The High Street Journal",
-      "published": "2026-12-15T09:58:46.000Z",
-      "summary": "A Rocha Ghana warns that inadequate budgetary allocations could undermine Ghana's climate commitments and 2030 biodiversity conservation targets."
     }
   ]
 };

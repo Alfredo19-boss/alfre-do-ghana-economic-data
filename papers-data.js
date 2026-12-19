@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T11:08:59.076Z",
+  "updated": "2026-12-19T11:18:57.840Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,35 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Parliament cannot use contempt powers to suppress freedom of expression – Senyo Hosi",
+      "link": "https://www.myjoyonline.com/parliament-cannot-use-contempt-powers-to-suppress-freedom-of-expression-senyo-hosi/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T11:08:23.000Z",
+      "summary": "Convenor of the One Ghana Movement, Senyo Hosi, has cautioned Parliament against using its contempt powers to suppress freedom of expression, arguing that criticism of legislation does not…",
+      "categories": [
+        "National",
+        "News",
+        "freedom of expression",
+        "Parliament",
+        "Senyo Hosi"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Kofi Bentil: Parliament should focus on its failures, not Prempeh’s ‘stupid law’ comment",
+      "link": "https://www.myjoyonline.com/kofi-bentil-parliament-should-focus-on-its-failures-not-prempehs-stupid-law-comment/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T11:08:05.000Z",
+      "summary": "Lawyer and Senior Vice-President of IMANI Africa, Kofi Bentil, has urged Parliament to focus on its own shortcomings rather than pursue contempt proceedings against Centre for Democratic…",
+      "categories": [
+        "National",
+        "Anti-LGBTQ Bill",
+        "Kofi Bentil",
+        "Parliament"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Calling Anti-LGBTQ+ Bill ‘stupid’ does not amount to contempt of Parliament – Senyo Hosi",
       "link": "https://www.myjoyonline.com/calling-anti-lgbtq-bill-stupid-does-not-amount-to-contempt-of-parliament-senyo-hosi/",
@@ -186,35 +215,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Tuobodom Omanhene urges investors to tap into available lands as Customary Land Secretariat is launched",
-      "link": "https://www.myjoyonline.com/tuobodom-omanhene-urges-investors-to-tap-into-available-lands-as-customary-land-secretariat-is-launched/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T10:03:12.000Z",
-      "summary": "The Omanhene of the Tuobodom Traditional Council in the Techiman North District, Nana Agyei Koko Takyifri Beyeeman I, has issued a passionate call to investors to take advantage of…",
-      "categories": [
-        "News",
-        "Regional",
-        "Customary Land Secretariat",
-        "lands",
-        "Tuobodom Omanhene"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Two-year-old recovers after rare oesophageal reconstruction surgery at Upper East Regional Hospital",
-      "link": "https://www.myjoyonline.com/two-year-old-recovers-after-rare-oesophageal-reconstruction-surgery-at-upper-east-regional-hospital/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T10:02:53.000Z",
-      "summary": "A two-year-old boy who underwent a complex oesophageal reconstruction surgery at the Upper East Regional Hospital (UERH) in Bolgatanga has been discharged after making encouraging progress…",
-      "categories": [
-        "Health",
-        "News",
-        "rare oesophageal reconstruction surgery",
-        "Upper East Regional hospital"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Odaw River dredging 46% complete",
