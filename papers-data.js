@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T15:56:52.305Z",
+  "updated": "2026-12-19T16:06:50.438Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,34 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Learning in Golgotha: GNUTS launches fundraising campaign to student accommodation and learning at Nerebehi Technical Institute",
+      "link": "https://www.myjoyonline.com/learning-in-golgotha-gnuts-launches-fundraising-campaign-to-student-accommodation-and-learning-at-nerebehi-technical-institute/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T16:04:02.000Z",
+      "summary": "The Ghana National Union of Technical Students (GNUTS) has launched a fundraising campaign to support efforts to improve the deplorable accommodation and learning conditions facing students…",
+      "categories": [
+        "Education",
+        "National",
+        "Fundraising Campaign",
+        "Nerebehi Technical Institute"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "We’re happy with the way the country is moving – United Party tells NDC, Mahama",
+      "link": "https://www.myjoyonline.com/were-happy-with-the-way-the-country-is-moving-united-party-tells-ndc-mahama/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T16:01:31.000Z",
+      "summary": "Director of Operations of the United Party, Hopeson Adorye, says his party is pleased with the direction in which Ghana is heading under the John Mahama-led government.",
+      "categories": [
+        "National",
+        "Politics",
+        "NDC Government",
+        "united party"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "‘Nobody is infallible’ – Asiedu Nketiah asks for forgiveness as he bows out",
       "link": "https://www.myjoyonline.com/nobody-is-infallible-asiedu-nketia-asks-for-forgiveness-as-he-bows-out/",
       "source": "MyJoyOnline",
@@ -32,6 +60,21 @@ window.GDC_PAPERS = {
         "Politics",
         "Asiedu Nketiah",
         "NDC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Asiedu Nketiah names ‘co-conspirators’ who urged him to contest NDC General Secretary position",
+      "link": "https://www.myjoyonline.com/asiedu-nketiah-names-co-conspirators-who-urged-him-to-contest-ndc-general-secretary-position/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T15:31:39.000Z",
+      "summary": "Outgoing National Chairman of the National Democratic Congress (NDC), Johnson Asiedu Nketia, has named President John Dramani Mahama, Alban Bagbin and five other senior party figures as the…",
+      "categories": [
+        "National",
+        "News",
+        "Politics",
+        "Asiedu Nketia",
+        "NDC General Secretary"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -116,52 +159,6 @@ window.GDC_PAPERS = {
         "Politics"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "One dead, five injured as articulated truck crashes into traders at Gomoa Buduburam",
-      "link": "https://www.myjoyonline.com/one-dead-five-injured-as-articulated-truck-crashes-into-traders-at-gomoa-buduburam/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T14:56:12.000Z",
-      "summary": "A pure water seller identified as Sister Adwoa has died, while five other people have sustained injuries after an articulated truck crashed into traders at Big Apple, a suburb of Gomoa…",
-      "categories": [
-        "HP News 8",
-        "News",
-        "Regional",
-        "Articulated truck",
-        "Gomoa Buduburam",
-        "Traders"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Opare-Addo urges NDC delegates to elect selfless, committed leaders",
-      "link": "https://www.myjoyonline.com/opare-addo-urges-ndc-delegates-to-elect-selfless-committed-leaders/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T14:49:43.000Z",
-      "summary": "The Minister for Youth Development and Empowerment, George Opare-Addo, has urged delegates of the National Democratic Congress (NDC) to elect selfless leaders, committed and dedicated to…",
-      "categories": [
-        "HP News 6",
-        "National",
-        "Politics",
-        "delegates",
-        "NDC"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "NPP holds ‘Mega Unity Walk’ in Techiman South to rally support for MP Adjei-Mensah Korsah",
-      "link": "https://www.myjoyonline.com/npp-holds-mega-unity-walk-in-techiman-south-to-rally-support-for-adjei-mensah-korsah/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T14:43:54.000Z",
-      "summary": "As executives of the ruling National Democratic Congress (NDC) gathered at the Accra Sports Stadium to elect their national leaders, the opposition New Patriotic Party (NPP) in Techiman…",
-      "categories": [
-        "Politics",
-        "Regional",
-        "National Executive Election Day",
-        "NDC",
-        "NPP"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "NDC will have its best leadership from tomorrow — NLA boss Mohammed Abdul-Salam",
