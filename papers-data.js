@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T19:57:01.700Z",
+  "updated": "2026-12-19T20:02:02.263Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "National Delegates Congress: NDC adopts seven constitutional amendments, introduces Special National Conference",
+      "link": "https://www.myjoyonline.com/national-delegates-congress-ndc-adopts-seven-constitutional-amendments-introduces-special-national-conference/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T19:53:13.000Z",
+      "summary": "The National Democratic Congress (NDC) has approved seven amendments to its constitution, including changes to its constituency and regional structures, voting rights for some national…",
+      "categories": [
+        "News",
+        "constitutional amendments",
+        "National Delegates Congress",
+        "NDC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Erastus Asare Donkor sues Manso Adubia NDC chairman, 4 others over galamsey bribery claims",
       "link": "https://www.myjoyonline.com/erastus-asare-donkor-sues-manso-adubia-ndc-chairman-4-others-over-galamsey-bribery-claims/",
@@ -124,18 +138,15 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Accept gifts but vote for competent candidates – Mahama to NDC delegates",
-      "link": "https://www.myjoyonline.com/accept-inducements-but-vote-for-competent-candidates-mahama-to-ndc-delegates/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T18:27:37.000Z",
-      "summary": "President John Dramani Mahama has urged delegates of the National Democratic Congress (NDC) to vote for candidates based on their track records and ability to serve the party, rather than…",
+      "title": "“I beg you, switch on your phone again” – Mahama to appointees who changed their numbers over welfare of NDC foot soldiers",
+      "link": "https://www.graphic.com.gh/news/general-news/i-beg-you-switch-on-your-phone-again-mahama-to-appointees-who-changed-their-numbers-over-welfare-of-ndc-foot-soldiers.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-19T17:52:24.000Z",
+      "summary": "",
       "categories": [
-        "HP News 1",
-        "National",
-        "inducements",
-        "President John Mahama"
+        "General News"
       ],
-      "site": "https://www.myjoyonline.com/"
+      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "I harbour no bitterness – Asiedu Nketiah asks forgiveness as he exits",
@@ -211,17 +222,6 @@ window.GDC_PAPERS = {
       "summary": "",
       "categories": [
         "Politics"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "How a fake 'Lance Corporal' got 12 years after defrauding phone dealer of 2 iPhones and a Samsung Fold",
-      "link": "https://www.graphic.com.gh/news/general-news/how-a-fake-lance-corporal-got-12-years-after-defrauding-phone-dealer-of-2-iphones-and-a-samsung-fold.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-19T12:42:14.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
       ],
       "site": "https://www.graphic.com.gh/"
     },
