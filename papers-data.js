@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T20:27:01.850Z",
+  "updated": "2026-12-19T20:37:01.676Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "New NDC leaders must build on Asiedu Nketiah’s experience and Mahama’s legacy – Afriyie Ankrah",
+      "link": "https://www.myjoyonline.com/new-ndc-leaders-must-build-on-asiedu-nketiahs-experience-and-mahamas-legacy-afriyie-ankrah/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T20:30:53.000Z",
+      "summary": "Former Youth and Sports Minister Elvis Afriyie Ankrah has urged the incoming leadership of the National Democratic Congress (NDC) to draw on the experience of outgoing National Chairman…",
+      "categories": [
+        "National",
+        "Elvis Afriyie Ankrah",
+        "Johnson Asiedu Nketiah"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "We’ll miss Asiedu Nketiah, but a new ‘General’ will emerge – Majority Leader",
       "link": "https://www.myjoyonline.com/well-miss-asiedu-nketiah-but-a-new-general-will-emerge-majority-leader/",
@@ -127,22 +140,6 @@ window.GDC_PAPERS = {
         "National",
         "Dr Mahamudu Bawumia",
         "ECOWAS"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Speakers at TAF AI Centre launch caution against allowing AI to replace human thinking",
-      "link": "https://www.myjoyonline.com/speakers-at-taf-ai-centre-launch-caution-against-allowing-ai-to-replace-human-thinking/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T18:51:05.000Z",
-      "summary": "A former Minister of Information and Education, Rev. Dr Joyce Rosalind Aryee, has cautioned that Artificial Intelligence (AI) must never be perceived as a substitute for critical thinking…",
-      "categories": [
-        "National",
-        "News",
-        "AI",
-        "human thinking",
-        "Rev. Dr Joyce Rosalind Aryee",
-        "TAF AI Centre launch"
       ],
       "site": "https://www.myjoyonline.com/"
     },
