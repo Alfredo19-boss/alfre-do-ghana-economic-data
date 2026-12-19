@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T18:42:01.668Z",
+  "updated": "2026-12-19T18:52:01.902Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,36 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Speakers at TAF AI Centre launch caution against allowing AI to replace human thinking",
+      "link": "https://www.myjoyonline.com/speakers-at-taf-ai-centre-launch-caution-against-allowing-ai-to-replace-human-thinking/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T18:51:05.000Z",
+      "summary": "A former Minister of Information and Education, Rev. Dr Joyce Rosalind Aryee, has cautioned that Artificial Intelligence (AI) must never be perceived as a substitute for critical thinking…",
+      "categories": [
+        "National",
+        "News",
+        "AI",
+        "human thinking",
+        "Rev. Dr Joyce Rosalind Aryee",
+        "TAF AI Centre launch"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "ECG, GRIDCo undertake major network upgrades to improve power supply in Volta and Oti Regions",
+      "link": "https://www.myjoyonline.com/ecg-gridco-undertake-major-network-upgrades-to-improve-power-supply-in-volta-and-oti-regions/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T18:48:46.000Z",
+      "summary": "The Electricity Company of Ghana (ECG) and the Ghana Grid Company Limited (GRIDCo) are undertaking major upgrades to transmission and distribution infrastructure in the Volta and Oti…",
+      "categories": [
+        "Regional",
+        "ECG",
+        "GRIDCo",
+        "network upgrades"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "APL poll puts Vanderpuye ahead in NDC chairmanship race; Kwetey, Gunn and Yammin lead retention polls",
       "link": "https://www.myjoyonline.com/apl-poll-puts-vanderpuye-ahead-in-ndc-chairmanship-race-kwetey-gunn-and-yammin-lead-retention-polls/",
@@ -126,21 +156,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "MMDAs are receiving more resources than ever – Mahama",
-      "link": "https://www.myjoyonline.com/mmdas-are-receiving-more-resources-than-ever-mahama/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T17:11:34.000Z",
-      "summary": "President John Dramani Mahama says Metropolitan, Municipal and District Assemblies (MMDAs) are receiving more financial resources than at any point in Ghana’s history to support local…",
-      "categories": [
-        "National",
-        "News",
-        "MMDAs",
-        "President John Dramani Mahama",
-        "Resources"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Economic stability must create jobs for young people — President Mahama tells NDC Congress",
       "link": "https://www.graphic.com.gh/news/politics/economic-stability-must-create-jobs-for-young-people-president-mahama-tells-ndc-congress.html",
       "source": "Daily Graphic",
@@ -150,21 +165,6 @@ window.GDC_PAPERS = {
         "Politics"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "NDC and NPP need each other to sustain Ghana’s democracy – Nana Akomea",
-      "link": "https://www.myjoyonline.com/ndc-and-npp-need-each-other-to-sustain-ghanas-democracy-nana-akomea/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T16:48:19.000Z",
-      "summary": "The Third National Vice Chairman of the New Patriotic Party (NPP), Nana Akomea, says the governing National Democratic Congress (NDC) and the opposition NPP need each other to sustain…",
-      "categories": [
-        "HP News 9",
-        "National",
-        "Nana Akomea",
-        "NDC",
-        "NPP"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Economic indicators not fixing unemployment — PNC's Mornah warns at NDC Congress",
