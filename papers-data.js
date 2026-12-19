@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T11:18:57.840Z",
+  "updated": "2026-12-19T11:28:58.014Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -217,10 +217,10 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Odaw River dredging 46% complete",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-odaw-river-dredging-46-complete.html",
+      "title": "Police arrest 119 suspects in Christmas swoops across Ashanti Region",
+      "link": "https://www.graphic.com.gh/news/general-news/police-arrest-119-suspects-in-christmas-swoops-across-ashanti-region.html",
       "source": "Daily Graphic",
-      "published": "2026-12-19T09:52:17.000Z",
+      "published": "2026-12-19T09:56:53.000Z",
       "summary": "",
       "categories": [
         "General News"
