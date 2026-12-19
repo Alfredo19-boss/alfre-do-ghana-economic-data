@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T13:08:58.212Z",
+  "updated": "2026-12-19T13:51:50.597Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,93 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Vote for tested leaders who can face opposition in 2028 – Zita Benson urges delegates",
+      "link": "https://www.myjoyonline.com/vote-for-tested-leaders-who-can-face-opposition-in-2028-zita-benson-urges-delegates/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T13:38:39.000Z",
+      "summary": "Ghana’s High Commissioner to the United Kingdom, Sabah Zita Benson, has urged delegates of the National Democratic Congress (NDC) to elect experienced and tested executives capable of…",
+      "categories": [
+        "National",
+        "News",
+        "Politics",
+        "delegates",
+        "Opposition",
+        "tested leaders",
+        "Zita Benson"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "How a fake ‘Lance Corporal’ got 12 years after defrauding phone dealer of 2 iPhones and a Samsung Fold",
+      "link": "https://www.myjoyonline.com/how-a-fake-lance-corporal-got-12-years-after-defrauding-phone-dealer-of-2-iphones-and-a-samsung-fold/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T13:33:46.000Z",
+      "summary": "A 27-year-old unemployed man who posed as a police officer and succeeded in defrauding a mobile phone dealer in Kumasi has been sentenced to 12 years' imprisonment.",
+      "categories": [
+        "Crime",
+        "Regional",
+        "Defrauding",
+        "Fake police officer"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "New NDC flagbearer will continue Mahama’s development agenda – Zita Benson",
+      "link": "https://www.myjoyonline.com/new-ndc-flagbearer-will-continue-mahamas-development-agenda-zita-benson/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T13:31:20.000Z",
+      "summary": "Ghana's High Commissioner to the United Kingdom, Zita Benson, says whoever emerges as the next flagbearer of the National Democratic Congress (NDC) will be expected to continue President…",
+      "categories": [
+        "HP News 3",
+        "National",
+        "Flagbearer",
+        "NDC",
+        "President John Mahama"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "I have no sympathy for H. Kwasi Prempeh – Miracles Aboagye",
+      "link": "https://www.myjoyonline.com/i-have-no-sympathy-for-h-kwasi-prempeh-miracles-aboagye/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T13:28:31.000Z",
+      "summary": "The New Patriotic Party (NPP) Director of Communications, Dennis Miracles Aboagye, says he has no sympathy for Professor H. Kwasi Prempeh following Parliament’s move to cite him for…",
+      "categories": [
+        "National",
+        "Dennis Miracles Aboagye",
+        "H. Kwasi Prempeh"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "How Prof. Friday Okonofua is advancing women’s health and African science",
+      "link": "https://www.myjoyonline.com/how-prof-friday-okonofua-is-advancing-womens-health-and-african-science/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T13:15:35.000Z",
+      "summary": "For more than four decades, Professor Friday Ebhodaghe Okonofua has dedicated his career to improving women’s health in Africa and strengthening the continent’s capacity to generate…",
+      "categories": [
+        "Features",
+        "African science",
+        "Prof. Friday Okonofua",
+        "women’s health"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Photos: NDC delegates gather at Accra Sports Stadium for national congress",
+      "link": "https://www.myjoyonline.com/photos-ndc-delegates-gather-at-accra-sports-stadium-for-national-congress/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T13:14:07.000Z",
+      "summary": "The Accra Sports Stadium has become a hive of political activity as delegates, party supporters and leading members of the National Democratic Congress (NDC) gather for the party’s 11th…",
+      "categories": [
+        "National",
+        "Photo Story",
+        "National Delegates Congress",
+        "NDC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Livestream: NDC National Delegates Conference underway at Accra Sports Stadium",
       "link": "https://www.myjoyonline.com/livestream-ndc-national-delegates-conference-underway-at-accra-sports-stadium/",
@@ -59,88 +146,6 @@ window.GDC_PAPERS = {
         "Ghana",
         "Jema tanker explosion",
         "Kofi Bentil"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "ADB Ghana Medical Systems, Philips discuss partnership to support healthcare modernisation in Ghana",
-      "link": "https://www.myjoyonline.com/adb-ghana-medical-systems-philips-discuss-partnership-to-support-healthcare-modernisation-in-ghana/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T12:35:34.000Z",
-      "summary": "A delegation from ADB Ghana Medical Systems Group, led by its Chief Executive Officer and Executive Chairman, Benjamin Diaz Adann, has visited Philips’ Customer Experience Center in Best…",
-      "categories": [
-        "Health",
-        "Adb Ghana Medical Systems",
-        "Philips"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Inside the Jema gas tanker explosion: Warnings, devastation and the search for accountability",
-      "link": "https://www.myjoyonline.com/inside-the-jema-gas-tanker-explosion-warnings-devastation-and-the-search-for-accountability/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T12:30:49.000Z",
-      "summary": "Three people have died, more than 100 have been injured and over 602 people have been affected by the LPG tanker disaster at Jema in the Bono East Region, according to figures from the…",
-      "categories": [
-        "National",
-        "Bono East",
-        "Jema gas explosion"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Even if Anti-LGBTQ+ Bill is ‘stupid’, it must be obeyed – NDC Communications Team member",
-      "link": "https://www.myjoyonline.com/even-if-anti-lgbtq-bill-is-stupid-it-must-be-obeyed-ndc-communications-team-member/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T12:30:01.000Z",
-      "summary": "A member of the NDC National Communications Team, Theophilus Dzimega Jnr, says the revised Human Sexual Rights and Family Values Bill must be obeyed even if some people consider it “stupid”.",
-      "categories": [
-        "National",
-        "News",
-        "Anti-LGBTQ+ bill",
-        "NDC Communications Team member",
-        "Theophilus Dzimega Jnr"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Teachers in deprived communities deserve tangible recognition – Atwima Nwabiagya North MP",
-      "link": "https://www.myjoyonline.com/teachers-in-deprived-communities-deserve-tangible-recognition-atwima-nwabiagya-north-mp/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T12:27:36.000Z",
-      "summary": "Teaching in deprived communities comes with several challenges, including inadequate teaching and learning materials and difficult working conditions, which can affect the quality of…",
-      "categories": [
-        "Regional",
-        "deprived communities",
-        "Teachers"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "First Sky Group announces Health Entrepreneurship Pitch Programme for UHAS students",
-      "link": "https://www.myjoyonline.com/first-sky-group-announces-health-entrepreneurship-pitch-programme-for-uhas-students/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T12:27:22.000Z",
-      "summary": "The First Sky Group Limited has announced a GH₵20 million seed capital initiative to support a Health Entrepreneurship Pitch Programme for students of the University of Health and Allied…",
-      "categories": [
-        "Education",
-        "Regional",
-        "First Sky Group",
-        "Health Entrepreneurship Pitch Programme",
-        "School of Hygiene demands the release of the lecture halls infrastructure by UHAS"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "NPA mourns Board Chairman Huudu Yahaya",
-      "link": "https://www.myjoyonline.com/npa-mourns-board-chairman-huudu-yahaya/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T12:26:22.000Z",
-      "summary": "The National Petroleum Authority (NPA) is mourning the death of its Board Chairman, Hon. Alhaji Huudu Yahaya Iddrisu, who passed away on Friday, December 18, 2026.",
-      "categories": [
-        "National",
-        "Huudu Yahaya",
-        "NPA"
       ],
       "site": "https://www.myjoyonline.com/"
     },
