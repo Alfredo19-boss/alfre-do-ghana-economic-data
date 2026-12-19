@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-19T05:09:22.116Z",
+  "updated": "2026-12-19T05:24:21.960Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Emirates Skywards Surpasses 40 million Members as Rewards Extend Beyond Air Travel",
+      "link": "https://thehighstreetjournal.com/emirates-skywards-surpasses-40-million-members-as-rewards-extend-beyond-air-travel/",
+      "source": "The High Street Journal",
+      "published": "2026-12-19T05:22:10.000Z",
+      "summary": "Emirates Skywards has surpassed 40 million members, expanding its rewards network to include rail travel, hotels, shopping, dining and lifestyle experiences across global markets."
+    },
     {
       "title": "High Feed Costs Threaten Poultry Farms As Farmers Struggle With Mounting Debts",
       "link": "https://thehighstreetjournal.com/high-feed-costs-threaten-poultry-farms-as-farmers-struggle-with-mounting-debts/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "Ghana Business News",
       "published": "2026-12-15T05:59:40.000Z",
       "summary": "Okroase was once known for its lush greenery and fertile farmlands. Today, deep, gaping pits scar its landscape."
-    },
-    {
-      "title": "Telecel HR Director calls for intentional career growth among young professionals",
-      "link": "https://www.myjoyonline.com/telecel-hr-director-calls-for-intentional-career-growth-among-young-professionals/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T05:55:43.000Z",
-      "summary": "The Human Resources Director of Telecel Ghana, Rachael Appenteng, has called on young professionals to take deliberate ownership of their career growth through continuous learning and…"
     }
   ]
 };
