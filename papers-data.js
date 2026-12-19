@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T10:58:58.517Z",
+  "updated": "2026-12-19T11:08:59.076Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,10 +21,54 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Calling Anti-LGBTQ+ Bill ‘stupid’ does not amount to contempt of Parliament – Senyo Hosi",
+      "link": "https://www.myjoyonline.com/calling-anti-lgbtq-bill-stupid-does-not-amount-to-contempt-of-parliament-senyo-hosi/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T11:03:13.000Z",
+      "summary": "Convenor of the One Ghana Movement, Senyo Hosi has defended Professor H. Kwesi Prempeh’s description of the Human Sexual Rights and Family Values Bill as a “stupid law”, arguing that the…",
+      "categories": [
+        "HP News 6",
+        "National",
+        "News",
+        "Anti-LGBTQ+ bill",
+        "Parliament",
+        "Senyo Hosi"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Police arrest 119 suspects in Christmas special operations across Ashanti Region",
+      "link": "https://www.myjoyonline.com/police-arrest-119-suspects-in-christmas-special-operations-across-ashanti-region/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T10:56:04.000Z",
+      "summary": "The Ghana Police Service has arrested 119 suspects during a series of swoop operations across several communities in the Ashanti Region as part of its Christmas special security operations.",
+      "categories": [
+        "Crime",
+        "HP News 7",
+        "Regional",
+        "119 suspects",
+        "Ashanti Region",
+        "Christmas Special Operations",
+        "Ghana Police Service"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Big dreams under trees: Zabzugu learners yearn for classrooms",
       "link": "https://www.graphic.com.gh/news/general-news/ghana-news-big-dreams-under-trees-zabzugu-learners-yearn-for-classrooms.html",
       "source": "Daily Graphic",
       "published": "2026-12-19T10:54:15.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Ghana Immigration Service warns travellers against fake eVisa websites",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-immigration-service-warns-travellers-against-fake-evisa-websites.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-19T10:53:10.000Z",
       "summary": "",
       "categories": [
         "General News"
@@ -173,20 +217,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "LGBTQ+ activities will continue despite law – Miracles Aboagye",
-      "link": "https://www.myjoyonline.com/lgbtq-activities-will-continue-despite-law-miracles-aboagye/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T10:00:47.000Z",
-      "summary": "Director of Communications of the New Patriotic Party (NPP), Miracles Aboagye, says people will continue to engage in same-sex relationships despite the passage of the revised Anti-LGBTQ+…",
-      "categories": [
-        "National",
-        "News",
-        "LGBTQ+",
-        "Miracles Aboagye"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Odaw River dredging 46% complete",
       "link": "https://www.graphic.com.gh/news/general-news/ghana-news-odaw-river-dredging-46-complete.html",
       "source": "Daily Graphic",
@@ -196,33 +226,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "GRA seizes 31 vehicles in VAT crackdown",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-gra-seizes-31-vehicles-in-vat-crackdown.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-19T09:49:07.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Parliament spent taxpayer time and money passing unworkable Anti-LGBTQ+ Bill – Prof. Gadzekpo",
-      "link": "https://www.myjoyonline.com/parliament-spent-taxpayer-time-and-money-passing-unworkable-anti-lgbtq-bill-prof-gadzekpo/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T09:22:22.000Z",
-      "summary": "Professor Audrey Gadzekpo of the University of Ghana’s Department of Communication Studies has criticised Parliament for devoting significant time and public resources to passing the…",
-      "categories": [
-        "HP News 4",
-        "National",
-        "News",
-        "Anti-LGBTQ+ bill",
-        "Parliament",
-        "Professor Audrey Gadzekpo"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Codetrain Africa equips graduates with AI skills for local and global job markets",
