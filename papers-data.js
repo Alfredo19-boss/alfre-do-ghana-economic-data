@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T12:38:58.329Z",
+  "updated": "2026-12-19T12:48:58.536Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,32 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "How a fake 'Lance Corporal' got 12 years after defrauding phone dealer of 2 iPhones and a Samsung Fold",
+      "link": "https://www.graphic.com.gh/news/general-news/how-a-fake-lance-corporal-got-12-years-after-defrauding-phone-dealer-of-2-iphones-and-a-samsung-fold.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-19T12:42:14.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Jema tanker explosion: We don’t take safety seriously in Ghana and pay a heavy price for it – Kofi Bentil",
+      "link": "https://www.myjoyonline.com/jema-tanker-explosion-we-dont-take-safety-seriously-in-ghana-and-pay-a-heavy-price-for-it-kofi-bentil/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T12:40:59.000Z",
+      "summary": "Vice-President of IMANI Africa, Kofi Bentil, has criticised what he describes as Ghana’s poor attitude towards safety, saying repeated disasters show that the country continues to pay a…",
+      "categories": [
+        "National",
+        "News",
+        "Ghana",
+        "Jema tanker explosion",
+        "Kofi Bentil"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "ADB Ghana Medical Systems, Philips discuss partnership to support healthcare modernisation in Ghana",
       "link": "https://www.myjoyonline.com/adb-ghana-medical-systems-philips-discuss-partnership-to-support-healthcare-modernisation-in-ghana/",
@@ -110,27 +136,11 @@ window.GDC_PAPERS = {
       "summary": "As the National Democratic Congress (NDC) goes to the polls to elect its national executives, perhaps one conversation that has not received enough attention is the leadership legacy of its…",
       "categories": [
         "HP Opinion 1",
-        "In Focus",
         "National",
         "Opinion",
         "Asiedu Nketiah",
         "Leadership",
         "NDC"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "H. Kwasi Prempeh unlikely to apologise to Parliament over ‘stupid law’ comment – Prof Audrey Gadzekpo",
-      "link": "https://www.myjoyonline.com/h-kwasi-prempeh-unlikely-to-apologise-to-parliament-over-stupid-law-comment-prof-audrey-gadzekpo/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T11:26:51.000Z",
-      "summary": "Professor Audrey Gadzekpo of the University of Ghana’s Department of Communication Studies says she does not expect Professor H. Kwasi Prempeh to apologise to Parliament over his…",
-      "categories": [
-        "HP News 8",
-        "National",
-        "Audrey Gadzekpo",
-        "Kwasi Prempeh",
-        "Parliament"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -205,17 +215,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/ghana-news-galamsey-wreaks-havoc-in-okroase-livelihoods-in-limbo.html",
       "source": "Daily Graphic",
       "published": "2026-12-19T10:14:54.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Ghana’s MICE ambitions: The concrete is coming, now let the strategy arrive first",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-ghanas-mice-ambitions-the-concrete-is-coming-now-let-the-strategy-arrive-first.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-19T10:06:41.000Z",
       "summary": "",
       "categories": [
         "General News"
