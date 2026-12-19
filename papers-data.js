@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T06:29:23.256Z",
+  "updated": "2026-12-19T06:39:24.660Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "NDC polls: Ashietey rejects Mussa Dankwa’s 1% projection, insists he will win NDC chairmanship",
+      "link": "https://www.myjoyonline.com/ndc-polls-ashietey-rejects-mussa-dankwas-1-projection-insists-he-will-win-ndc-chairmanship/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T06:31:28.000Z",
+      "summary": "National Chairmanship aspirant of the National Democratic Congress (NDC), Nii Armah Ashietey, has brushed aside a poll that places him at the bottom of the contest, insisting that he…",
+      "categories": [
+        "HP News 2",
+        "News",
+        "Politics",
+        "Congress",
+        "NDC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "TPMC arrests Chinese massage operators for defying closure orders",
       "link": "https://www.myjoyonline.com/tpmc-arrests-chinese-massage-operators-for-defying-closure-orders/",
@@ -121,21 +136,6 @@ window.GDC_PAPERS = {
         "Politics",
         "NDC",
         "NDC Congress"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "‘Look beyond candidates; NDC needs strong leadership for 2028’ – Naa Momo tells delegates",
-      "link": "https://www.myjoyonline.com/look-beyond-candidates-ndc-needs-strong-leadership-for-2028-naa-momo-tells-delegates/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T03:02:26.000Z",
-      "summary": "Executive member of the National Democratic Congress (NDC) Election Committee, Dr Agnes Naa Momo Lartey, has urged delegates attending the NDC National Delegates Congress to put the party’s…",
-      "categories": [
-        "HP News 1",
-        "News",
-        "Politics",
-        "Comgress",
-        "NDC"
       ],
       "site": "https://www.myjoyonline.com/"
     },
