@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T15:31:50.515Z",
+  "updated": "2026-12-19T15:36:50.347Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,12 +21,43 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "‘Nobody is infallible’ – Asiedu Nketiah asks for forgiveness as he bows out",
+      "link": "https://www.myjoyonline.com/nobody-is-infallible-asiedu-nketia-asks-for-forgiveness-as-he-bows-out/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T15:31:51.000Z",
+      "summary": "The outgoing National Chairman of the National Democratic Congress (NDC), Johnson Asiedu Nketiah, has asked party members to forgive him for any mistakes or personal offences he may have…",
+      "categories": [
+        "HP News 2",
+        "National",
+        "Politics",
+        "Asiedu Nketiah",
+        "NDC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Asiedu Nketia names ‘co-conspirators’ who urged him to contest NDC General Secretary position",
+      "link": "https://www.myjoyonline.com/asiedu-nketia-names-co-conspirators-who-urged-him-to-contest-ndc-general-secretary-position/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T15:31:39.000Z",
+      "summary": "Outgoing National Chairman of the National Democratic Congress (NDC), Johnson Asiedu Nketia, has named President John Dramani Mahama, Alban Bagbin and five other senior party figures as the…",
+      "categories": [
+        "National",
+        "News",
+        "Politics",
+        "Asiedu Nketia",
+        "NDC General Secretary"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Nii Lante Vanderpuye has experience to lead NDC from grassroots to national level – Okoe Vanderpuye",
       "link": "https://www.myjoyonline.com/nii-lante-vanderpuye-has-experience-to-lead-ndc-from-grassroots-to-national-level-okoe-vanderpuye/",
       "source": "MyJoyOnline",
       "published": "2026-12-19T15:26:39.000Z",
       "summary": "The Member of Parliament for Ablekuma South, Alfred Okoe Vanderpuye, has endorsed former Odododiodio MP Nii Lante Vanderpuye for the position of National Chairman of the National Democratic…",
       "categories": [
+        "HP News 4",
         "National",
         "NDC National Delegates Congress",
         "Nii Lante Vanderpuye",
@@ -69,6 +100,7 @@ window.GDC_PAPERS = {
       "categories": [
         "News",
         "Politics",
+        "Top Story",
         "Asiedu Nketia",
         "NDC national leadership"
       ],
@@ -139,36 +171,6 @@ window.GDC_PAPERS = {
         "Politics"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "NDC needs united leadership to manage post-Mahama succession – Lom Nuku Alijah",
-      "link": "https://www.myjoyonline.com/ndc-needs-united-leadership-to-manage-post-mahama-succession-lom-nuku-alijah/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T14:36:14.000Z",
-      "summary": "Lawyer and National Democratic Congress (NDC) member, Lom Nuku Alijah, says the party needs united and committed leadership to manage the transition to a new flagbearer and prepare for the…",
-      "categories": [
-        "News",
-        "Politics",
-        "Lom Nuku Alijah",
-        "NDC"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "We are close to resolving outstanding scholarship debts – Ghana High Commissioner to UK",
-      "link": "https://www.myjoyonline.com/we-are-close-to-resolving-outstanding-scholarship-debts-ghana-high-commissioner-to-uk/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T13:57:30.000Z",
-      "summary": "Ghana’s High Commissioner to the United Kingdom, Sabah Zita Benson, says efforts to settle outstanding scholarship debts owed to Ghanaian students in the UK are nearing completion.",
-      "categories": [
-        "HP News 5",
-        "National",
-        "News",
-        "Ghana High Commissioner to UK",
-        "Sabah Zita Benson",
-        "scholarship debts"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "How a fake 'Lance Corporal' got 12 years after defrauding phone dealer of 2 iPhones and a Samsung Fold",
