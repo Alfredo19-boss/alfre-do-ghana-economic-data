@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T21:54:20.488Z",
+  "updated": "2026-12-19T23:39:20.907Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -27,6 +27,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-19T21:47:42.000Z",
       "summary": "Former Ashanti Regional Chairman of the New Patriotic Party (NPP), Bernard Antwi Boasiako, popularly known as Chairman Wontumi, joined the Western Regional Chairman of the party, Ignatius…",
       "categories": [
+        "National",
         "Regional",
         "Chairman Wontumi",
         "food and medical supplies donation",
