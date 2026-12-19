@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T10:38:58.544Z",
+  "updated": "2026-12-19T10:48:58.975Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,96 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "8-Hour referral journey revives calls for Kpassa Agenda 111 hospital completion",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-8-hour-referral-journey-revives-calls-for-kpassa-agenda-111-hospital-completion.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-19T10:47:35.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "National House of Chiefs cautions citizens against bushfires",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-national-house-of-chiefs-cautions-citizens-against-bushfires.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-19T10:40:45.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "WAEC releases 2026 WASSCE Private Candidates results; hundreds cancelled for malpractice",
+      "link": "https://www.myjoyonline.com/waec-releases-2026-wassce-private-candidates-results-hundreds-cancelled-for-malpractice/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T10:40:23.000Z",
+      "summary": "The West African Examinations Council (WAEC) has released the provisional results of candidates who sat the West African Senior School Certificate Examination (WASSCE) for Private…",
+      "categories": [
+        "Education",
+        "National",
+        "News",
+        "2026 WASSCE Private Candidates results",
+        "Malpractice",
+        "WAEC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "NACOC grants 6 additional cannabis cultivation licences",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-nacoc-grants-6-additional-cannabis-cultivation-licences.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-19T10:37:16.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Our culture respects homosexuals; our concern is with the promotion of homosexuality – Kofi Bentil",
+      "link": "https://www.myjoyonline.com/our-culture-respects-homosexuals-our-concern-is-with-the-promotion-of-homosexuality-kofi-bentil/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T10:36:19.000Z",
+      "summary": "Lawyer and Senior Vice-President of IMANI Africa, Kofi Bentil, says Ghanaian culture does not reject homosexuals, arguing that the concern should instead be about the promotion of…",
+      "categories": [
+        "National",
+        "Anti-LGBTQ Bill",
+        "Homosexuals",
+        "Kofi Bentil"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Stage set for NDC National elections amid heavy security",
+      "link": "https://www.myjoyonline.com/stage-set-for-ndc-national-elections-amid-heavy-security/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T10:35:31.000Z",
+      "summary": "The stage is set for the National Democratic Congress (NDC) national elections, with heavy security presence at the Accra Sports Stadium as delegates prepare to elect new national…",
+      "categories": [
+        "National",
+        "News",
+        "Heavy security",
+        "NDC National elections"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "No one has the right to prosecute anyone because of their sexuality – Kofi Bentil",
+      "link": "https://www.myjoyonline.com/no-one-has-the-right-to-prosecute-anyone-because-of-their-sexuality-kofi-bentil/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T10:35:18.000Z",
+      "summary": "Lawyer and Senior Vice-President of IMANI Africa, Kofi Bentil, has criticised the passage of the revised Human Sexual Rights and Family Values Bill, 2025, popularly known as the Anti-LGBTQ+…",
+      "categories": [
+        "National",
+        "Anti-LGBTQ Bill",
+        "Kofi Bentil"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Expedite action on revival of Ghana Airways - President to task force",
       "link": "https://www.graphic.com.gh/news/general-news/ghana-news-expedite-action-on-revival-of-ghana-airways-president-to-task-force.html",
@@ -119,39 +209,6 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Anona Abusua of Charvne enstools new Abusuapanyin",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-anona-abusua-of-charvne-enstools-new-abusuapanyin.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-19T09:42:04.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Thoughtful at Christmas",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-thoughtful-at-christmas.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-19T09:38:52.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Accra Mall targets family shoppers with Christmas activities",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-accra-mall-targets-family-shoppers-with-christmas-activities.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-19T09:35:00.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
       "title": "Parliament spent taxpayer time and money passing unworkable Anti-LGBTQ+ Bill – Prof. Gadzekpo",
       "link": "https://www.myjoyonline.com/parliament-spent-taxpayer-time-and-money-passing-unworkable-anti-lgbtq-bill-prof-gadzekpo/",
       "source": "MyJoyOnline",
@@ -164,63 +221,6 @@ window.GDC_PAPERS = {
         "Anti-LGBTQ+ bill",
         "Parliament",
         "Professor Audrey Gadzekpo"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghanaian student who died in China laid to rest today at New Akyem Tafo",
-      "link": "https://www.myjoyonline.com/ghanaian-student-who-died-in-china-laid-to-rest-today-in-new-akyem-tafo/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T09:21:33.000Z",
-      "summary": "Twenty-four-year-old Ghanaian student Mercy Yaba Bredu will be laid to rest today, Saturday, December 19, 2026, at New Akyem Tafo in the Eastern Region, bringing to a close a painful…",
-      "categories": [
-        "National",
-        "China",
-        "Mercy Yaba Bredu"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "‘Mahama will not think twice about assenting to Anti-LGBTQ+ Bill’ – NDC Communications Team member",
-      "link": "https://www.myjoyonline.com/mahama-will-not-think-twice-about-assenting-to-anti-lgbtq-bill-ndc-communications-team-member/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T09:17:55.000Z",
-      "summary": "A member of the National Democratic Congress (NDC) Communication Team, Theophilus Dzimega Jnr, says he expects President John Dramani Mahama to assent to the Human Sexual Rights and Family…",
-      "categories": [
-        "HP News 3",
-        "National",
-        "anti-LGBTQ+",
-        "Assent",
-        "Bill",
-        "Mahama"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "‘If it’s family values, deal with marital infidelity’ – Senyo Hosi on Anti-LGBTQ+ Bill",
-      "link": "https://www.myjoyonline.com/if-its-family-values-deal-with-marital-infidelity-senyo-hosi-on-anti-lgbtq-bill/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T09:01:09.000Z",
-      "summary": "Convenor of the One Ghana Movement, Senyo Hosi, has questioned the focus of Ghana’s reviewed Human Sexual Rights and Family Values Bill, arguing that marital infidelity poses a greater…",
-      "categories": [
-        "HP News 2",
-        "National",
-        "Anti-LGBTQ Bill",
-        "Senyo Hosi"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Anti-LGBTQ+ Bill will undermine family values – Prof Audrey Gadzekpo",
-      "link": "https://www.myjoyonline.com/anti-lgbtq-bill-will-undermine-family-values-prof-audrey-gadzekpo/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T08:50:35.000Z",
-      "summary": "Professor at the University of Ghana’s Department of Communication Studies, Audrey Gadzekpo, has urged President John Dramani Mahama to withhold assent to the Human Sexual Rights and Family…",
-      "categories": [
-        "HP News 1",
-        "National",
-        "Anti-LGBTQ+ bill",
-        "Prof Audrey Gadzekpo"
       ],
       "site": "https://www.myjoyonline.com/"
     },
