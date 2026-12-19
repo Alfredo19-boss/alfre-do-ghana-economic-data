@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T14:21:51.130Z",
+  "updated": "2026-12-19T14:41:50.833Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,31 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "NDC will have its best leadership from tomorrow — NLA boss Mohammed Abdul-Salam",
+      "link": "https://www.graphic.com.gh/news/politics/ndc-will-have-its-best-leadership-from-tomorrow-nla-boss-mohammed-abdul-salam.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-19T14:38:27.000Z",
+      "summary": "",
+      "categories": [
+        "Politics"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "NDC needs united leadership to manage post-Mahama succession – Lom Nuku Alijah",
+      "link": "https://www.myjoyonline.com/ndc-needs-united-leadership-to-manage-post-mahama-succession-lom-nuku-alijah/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T14:36:14.000Z",
+      "summary": "Lawyer and National Democratic Congress (NDC) member, Lom Nuku Alijah, says the party needs united and committed leadership to manage the transition to a new flagbearer and prepare for the…",
+      "categories": [
+        "News",
+        "Politics",
+        "Lom Nuku Alijah",
+        "NDC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "We are close to resolving outstanding scholarship debts – Ghana High Commissioner to UK",
       "link": "https://www.myjoyonline.com/we-are-close-to-resolving-outstanding-scholarship-debts-ghana-high-commissioner-to-uk/",
@@ -123,20 +148,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Photos: NDC delegates gather at Accra Sports Stadium for national congress",
-      "link": "https://www.myjoyonline.com/photos-ndc-delegates-gather-at-accra-sports-stadium-for-national-congress/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T13:14:07.000Z",
-      "summary": "The Accra Sports Stadium has become a hive of political activity as delegates, party supporters and leading members of the National Democratic Congress (NDC) gather for the party’s 11th…",
-      "categories": [
-        "National",
-        "Photo Story",
-        "National Delegates Congress",
-        "NDC"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "How a fake 'Lance Corporal' got 12 years after defrauding phone dealer of 2 iPhones and a Samsung Fold",
       "link": "https://www.graphic.com.gh/news/general-news/how-a-fake-lance-corporal-got-12-years-after-defrauding-phone-dealer-of-2-iphones-and-a-samsung-fold.html",
       "source": "Daily Graphic",
@@ -207,17 +218,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/ghana-news-expedite-action-on-revival-of-ghana-airways-president-to-task-force.html",
       "source": "Daily Graphic",
       "published": "2026-12-19T10:32:23.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Galamsey wreaks havoc in Okroase - Livelihoods in limbo",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-galamsey-wreaks-havoc-in-okroase-livelihoods-in-limbo.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-19T10:14:54.000Z",
       "summary": "",
       "categories": [
         "General News"
