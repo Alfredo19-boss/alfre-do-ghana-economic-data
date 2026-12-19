@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T14:41:50.833Z",
+  "updated": "2026-12-19T14:51:50.384Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,35 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Opare-Addo urges NDC delegates to elect selfless, committed leaders",
+      "link": "https://www.myjoyonline.com/opare-addo-urges-ndc-delegates-to-elect-selfless-committed-leaders/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T14:49:43.000Z",
+      "summary": "The Minister for Youth Development and Empowerment, George Opare-Addo, has urged delegates of the National Democratic Congress (NDC) to elect selfless leaders, committed and dedicated to…",
+      "categories": [
+        "National",
+        "Politics",
+        "delegates",
+        "NDC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "NPP holds ‘Mega Unity Walk’ in Techiman South to rally support for MP Adjei-Mensah Korsah",
+      "link": "https://www.myjoyonline.com/npp-holds-mega-unity-walk-in-techiman-south-to-rally-support-for-adjei-mensah-korsah/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T14:43:54.000Z",
+      "summary": "As executives of the ruling National Democratic Congress (NDC) gathered at the Accra Sports Stadium to elect their national leaders, the opposition New Patriotic Party (NPP) in Techiman…",
+      "categories": [
+        "Politics",
+        "Regional",
+        "National Executive Election Day",
+        "NDC",
+        "NPP"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "NDC will have its best leadership from tomorrow — NLA boss Mohammed Abdul-Salam",
       "link": "https://www.graphic.com.gh/news/politics/ndc-will-have-its-best-leadership-from-tomorrow-nla-boss-mohammed-abdul-salam.html",
@@ -117,33 +146,6 @@ window.GDC_PAPERS = {
         "Flagbearer",
         "NDC",
         "President John Mahama"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "I have no sympathy for H. Kwasi Prempeh – Miracles Aboagye",
-      "link": "https://www.myjoyonline.com/i-have-no-sympathy-for-h-kwasi-prempeh-miracles-aboagye/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T13:28:31.000Z",
-      "summary": "The New Patriotic Party (NPP) Director of Communications, Dennis Miracles Aboagye, says he has no sympathy for Professor H. Kwasi Prempeh following Parliament’s move to cite him for…",
-      "categories": [
-        "National",
-        "Dennis Miracles Aboagye",
-        "H. Kwasi Prempeh"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "How Prof. Friday Okonofua is advancing women’s health and African science",
-      "link": "https://www.myjoyonline.com/how-prof-friday-okonofua-is-advancing-womens-health-and-african-science/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T13:15:35.000Z",
-      "summary": "For more than four decades, Professor Friday Ebhodaghe Okonofua has dedicated his career to improving women’s health in Africa and strengthening the continent’s capacity to generate…",
-      "categories": [
-        "Features",
-        "African science",
-        "Prof. Friday Okonofua",
-        "women’s health"
       ],
       "site": "https://www.myjoyonline.com/"
     },
