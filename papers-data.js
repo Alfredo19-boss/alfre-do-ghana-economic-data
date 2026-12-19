@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T17:46:52.517Z",
+  "updated": "2026-12-19T18:07:01.884Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Switch on your phones and stay accessible to party supporters – Mahama tells appointees",
+      "link": "https://www.myjoyonline.com/switch-on-your-phones-and-stay-accessible-to-party-supporters-mahama-tells-appointees/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T18:02:36.000Z",
+      "summary": "President John Dramani Mahama has urged government appointees to remain accessible to National Democratic Congress (NDC) executives and grassroots supporters, warning that they risk losing…",
+      "categories": [
+        "National",
+        "Appointees",
+        "Party supporters",
+        "President John Mahama"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Mahama urges NDC members to counter misinformation ahead of 2028 elections",
       "link": "https://www.myjoyonline.com/mahama-urges-ndc-members-to-counter-misinformation-ahead-of-2028-elections/",
@@ -48,7 +62,7 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Quit politics of ‘deception and petty mindedness’ – Fifi Kwetey tells NPP",
+      "title": "Quit politics of ‘deception and petty-mindedness’ – Fifi Kwetey tells NPP",
       "link": "https://www.myjoyonline.com/quit-politics-of-deception-and-petty-mindedness-fifi-kwetey-tells-npp/",
       "source": "MyJoyOnline",
       "published": "2026-12-19T17:13:25.000Z",
@@ -154,22 +168,6 @@ window.GDC_PAPERS = {
         "National",
         "Politics",
         "Aspirants",
-        "James Agalga",
-        "NDC"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "NDC must close ranks after congress to prepare for 2028 elections – Agalga",
-      "link": "https://www.myjoyonline.com/ndc-must-close-ranks-after-congress-to-prepare-for-2028-elections-agalga/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T16:16:23.000Z",
-      "summary": "Majority Leader James Agalga has urged members of the National Democratic Congress (NDC) to unite after the party’s National Delegates Conference, warning that internal divisions could…",
-      "categories": [
-        "National",
-        "News",
-        "Politics",
-        "2028 elections",
         "James Agalga",
         "NDC"
       ],
