@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T17:16:51.784Z",
+  "updated": "2026-12-19T17:21:51.289Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -27,6 +27,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-19T17:13:25.000Z",
       "summary": "The General Secretary of the National Democratic Congress (NDC), Fifi Fiavi Kwetey, has urged the New Patriotic Party (NPP) to abandon what he described as the politics of deception and…",
       "categories": [
+        "HP News 6",
         "National",
         "Politics",
         "'deception and petty mindedness'",

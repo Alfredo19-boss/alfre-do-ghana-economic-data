@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-19T17:16:20.768Z",
+  "updated": "2026-12-19T17:21:29.356Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "FDA Warns Retailers And Consumers Against Sale Of Expired Food Products",
+      "link": "https://thehighstreetjournal.com/fda-warns-retailers-and-consumers-against-sale-of-expired-food-products/",
+      "source": "The High Street Journal",
+      "published": "2026-12-19T17:19:59.000Z",
+      "summary": "The FDA has warned consumers against purchasing expired food products, urging greater vigilance over festive season promotions, product labelling, packaging integrity and storage conditions…"
+    },
     {
       "title": "Energy Price Pressures Mount for Businesses Despite Easing Producer Inflation",
       "link": "https://thehighstreetjournal.com/energy-price-pressures-mount-for-businesses-despite-easing-producer-inflation/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-15T10:57:08.000Z",
       "summary": "The Council of Freight Forwarder Associations (CoFFA) has thrown its weight behind the Ministry of Finance’s directive to decouple shipping line release from cargo clearance processes at…"
-    },
-    {
-      "title": "Ghana’s oil palm expansion policy targets 100,000 hectares and 250,000 jobs by 2032",
-      "link": "https://www.myjoyonline.com/ghanas-oil-palm-expansion-policy-targets-100000-hectares-and-250000-jobs-by-2032/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T10:40:13.000Z",
-      "summary": "The government is pursuing an ambitious oil palm expansion programme to position Ghana as a competitive producer capable of meeting domestic demand and supplying the wider West African…"
     }
   ]
 };
