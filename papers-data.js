@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T08:38:56.851Z",
+  "updated": "2026-12-19T08:48:56.739Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Israel says conditions for two-state solution with Palestinians do not yet exist",
+      "link": "https://www.myjoyonline.com/israel-says-conditions-for-two-state-solution-with-palestinians-do-not-yet-exist/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T08:35:05.000Z",
+      "summary": "Israel does not oppose peace, but the conditions for a two-state solution do not yet exist, the Israeli Ambassador to Ghana, Sierra Leone and Liberia, Roey Gilad, has said.",
+      "categories": [
+        "National",
+        "Israel",
+        "Palestinian Authority",
+        "Two-State Solution"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Less theft, fewer teenage pregnancies, more hope: How P.A. Agro Farms is rewriting the story of Nkoranza South’s youth",
       "link": "https://www.myjoyonline.com/less-theft-fewer-teenage-pregnancies-more-hope-how-p-a-agro-farms-is-rewriting-the-story-of-nkoranza-souths-youth/",
@@ -123,21 +137,6 @@ window.GDC_PAPERS = {
       "summary": "One of the most significant issues in integrating AI into healthcare is data ownership and data sovereignty. AI systems learn from data. The more reliable, diverse, and representative the…",
       "categories": [
         "Opinion"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "NDC polls: Ashietey rejects Mussa Dankwa’s 1% projection, insists he will win NDC chairmanship",
-      "link": "https://www.myjoyonline.com/ndc-polls-ashietey-rejects-mussa-dankwas-1-projection-insists-he-will-win-ndc-chairmanship/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T06:31:28.000Z",
-      "summary": "National Chairmanship aspirant of the National Democratic Congress (NDC), Nii Armah Ashietey, has brushed aside a poll that places him at the bottom of the contest, insisting that he…",
-      "categories": [
-        "HP News 6",
-        "News",
-        "Politics",
-        "Congress",
-        "NDC"
       ],
       "site": "https://www.myjoyonline.com/"
     },
