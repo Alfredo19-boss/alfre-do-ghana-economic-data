@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T06:24:23.667Z",
+  "updated": "2026-12-19T06:29:23.256Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -89,7 +89,10 @@ window.GDC_PAPERS = {
       "summary": "The National Democratic Congress (NDC) goes into a defining leadership contest today, Saturday, December 19, as about 9,500 delegates gather at the Accra Sports Stadium to elect national…",
       "categories": [
         "Politics",
-        "Top Story"
+        "Top Story",
+        "Congress",
+        "NDC",
+        "Polls"
       ],
       "site": "https://www.myjoyonline.com/"
     },
