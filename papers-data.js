@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T15:36:50.347Z",
+  "updated": "2026-12-19T15:41:51.198Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -98,9 +98,9 @@ window.GDC_PAPERS = {
       "published": "2026-12-19T15:02:34.000Z",
       "summary": "Outgoing National Chairman of the National Democratic Congress (NDC), Johnson Asiedu Nketia, has reflected on his 21-year journey in the party’s national leadership, saying he has no…",
       "categories": [
+        "HP News 3",
         "News",
         "Politics",
-        "Top Story",
         "Asiedu Nketia",
         "NDC national leadership"
       ],
@@ -124,6 +124,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-19T14:56:12.000Z",
       "summary": "A pure water seller identified as Sister Adwoa has died, while five other people have sustained injuries after an articulated truck crashed into traders at Big Apple, a suburb of Gomoa…",
       "categories": [
+        "HP News 9",
         "News",
         "Regional",
         "Articulated truck",
@@ -139,6 +140,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-19T14:49:43.000Z",
       "summary": "The Minister for Youth Development and Empowerment, George Opare-Addo, has urged delegates of the National Democratic Congress (NDC) to elect selfless leaders, committed and dedicated to…",
       "categories": [
+        "HP News 6",
         "National",
         "Politics",
         "delegates",
