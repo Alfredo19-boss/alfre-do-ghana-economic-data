@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-18T23:58:57.469Z",
+  "updated": "2026-12-19T01:18:54.792Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -52,6 +52,18 @@ window.GDC_PAPERS = {
         "Ministry of Finance",
         "Tap issuance",
         "yield"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "GLADNET honours HR leaders, launches five committees to advance workplace learning",
+      "link": "https://www.myjoyonline.com/gladnet-honours-hr-leaders-launches-five-committees-to-advance-workplace-learning/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-18T23:02:00.000Z",
+      "summary": "The Ghana Learning and Development Network (GLADNET) has honoured leading Human Resource and Learning and Development professionals for their contributions to workplace learning and people…",
+      "categories": [
+        "Events",
+        "News"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -125,20 +137,6 @@ window.GDC_PAPERS = {
         "Ahafo and Bono",
         "Northern Electricity Distribution Company",
         "private sector participation",
-        "Volta River Authority"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "VRA and NEDCo staff march in Wa against proposed January 2027 PSP rollout",
-      "link": "https://www.myjoyonline.com/vra-and-nedco-staff-march-in-wa-against-proposed-january-2027-psp-rollout/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T20:25:32.000Z",
-      "summary": "Staff of the Volta River Authority (VRA) and Northern Electricity Distribution Company (NEDCo) in Wa marched through the main streets of the regional capital on Friday, December 18, 2026…",
-      "categories": [
-        "Regional",
-        "Northern Electricity Distribution Company",
-        "Private Sector Participation (PSP)",
         "Volta River Authority"
       ],
       "site": "https://www.myjoyonline.com/"
