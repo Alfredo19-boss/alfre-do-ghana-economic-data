@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-19T13:51:20.424Z",
+  "updated": "2026-12-19T14:01:20.097Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Bokpin Challenges Government Over Job Creation Claims, Demands Industry-Level Evidence",
+      "link": "https://thehighstreetjournal.com/bokpin-challenges-government-over-job-creation-claims-demands-industry-level-evidence/",
+      "source": "The High Street Journal",
+      "published": "2026-12-19T14:00:00.000Z",
+      "summary": "Prof. Bokpin wants organised labour to demand evidence behind government job creation claims, insisting that employment figures must identify the industries, companies and businesses…"
+    },
     {
       "title": "ECG and NEDCo to Remain State-Owned Under Private Sector Participation Plan – Energy Ministry",
       "link": "https://thehighstreetjournal.com/ecg-and-nedco-to-remain-state-owned-under-private-sector-participation-plan-energy-ministry/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-15T10:36:00.000Z",
       "summary": "Ghanaian quantity surveyor Kofi Obeng-Ayirebi has assumed the position of Global Chair of the International Cost Engineering Council (ICEC), placing him at the helm of an international…"
-    },
-    {
-      "title": "Telecom Chamber says lack of notice from road contractors is exposing fibre-optic cables to damage",
-      "link": "https://www.myjoyonline.com/telecom-chamber-says-lack-of-notice-from-road-contractors-is-exposing-fibre-optic-cables-to-damage/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T10:14:07.000Z",
-      "summary": "The Ghana Digital and Telecoms Chamber says some road contractors begin mobilisation and construction activities without notifying telecommunications operators and other utility providers…"
     }
   ]
 };

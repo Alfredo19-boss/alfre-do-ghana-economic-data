@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T13:51:50.597Z",
+  "updated": "2026-12-19T14:01:50.530Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,34 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "We are close to resolving outstanding scholarship debts – Ghana High Commissioner to UK",
+      "link": "https://www.myjoyonline.com/we-are-close-to-resolving-outstanding-scholarship-debts-ghana-high-commissioner-to-uk/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T13:57:30.000Z",
+      "summary": "Ghana’s High Commissioner to the United Kingdom, Sabah Zita Benson, says efforts to settle outstanding scholarship debts owed to Ghanaian students in the UK are nearing completion.",
+      "categories": [
+        "National",
+        "News",
+        "Ghana High Commissioner to UK",
+        "Sabah Zita Benson",
+        "scholarship debts"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "You may not see it, but the 24-hour economy is happening – Zita Benson",
+      "link": "https://www.myjoyonline.com/you-may-not-see-it-but-the-24-hour-economy-is-happening-zita-benson/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T13:51:50.000Z",
+      "summary": "Ghana's High Commissioner to the United Kingdom, Sabah Zita Benson, says the government's 24-hour economy policy is making progress, although its impact may not yet be visible to many…",
+      "categories": [
+        "National",
+        "24-hour economy",
+        "NDC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Vote for tested leaders who can face opposition in 2028 – Zita Benson urges delegates",
       "link": "https://www.myjoyonline.com/vote-for-tested-leaders-who-can-face-opposition-in-2028-zita-benson-urges-delegates/",
@@ -108,22 +136,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Livestream: NDC National Delegates Conference underway at Accra Sports Stadium",
-      "link": "https://www.myjoyonline.com/livestream-ndc-national-delegates-conference-underway-at-accra-sports-stadium/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T12:55:52.000Z",
-      "summary": "The National Democratic Congress (NDC) National Delegates Conference is underway at the Accra Sports Stadium, with delegates from across the country gathered to elect new national…",
-      "categories": [
-        "HP News 1",
-        "National",
-        "News",
-        "Politics",
-        "Accra Sports Stadium",
-        "NDC National Delegates Conference"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "How a fake 'Lance Corporal' got 12 years after defrauding phone dealer of 2 iPhones and a Samsung Fold",
       "link": "https://www.graphic.com.gh/news/general-news/how-a-fake-lance-corporal-got-12-years-after-defrauding-phone-dealer-of-2-iphones-and-a-samsung-fold.html",
       "source": "Daily Graphic",
@@ -133,21 +145,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Jema tanker explosion: We don’t take safety seriously in Ghana and pay a heavy price for it – Kofi Bentil",
-      "link": "https://www.myjoyonline.com/jema-tanker-explosion-we-dont-take-safety-seriously-in-ghana-and-pay-a-heavy-price-for-it-kofi-bentil/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T12:40:59.000Z",
-      "summary": "Vice-President of IMANI Africa, Kofi Bentil, has criticised what he describes as Ghana’s poor attitude towards safety, saying repeated disasters show that the country continues to pay a…",
-      "categories": [
-        "National",
-        "News",
-        "Ghana",
-        "Jema tanker explosion",
-        "Kofi Bentil"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Big dreams under trees: Zabzugu learners yearn for classrooms",
