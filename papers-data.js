@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T10:48:58.975Z",
+  "updated": "2026-12-19T10:58:58.517Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Big dreams under trees: Zabzugu learners yearn for classrooms",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-big-dreams-under-trees-zabzugu-learners-yearn-for-classrooms.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-19T10:54:15.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "8-Hour referral journey revives calls for Kpassa Agenda 111 hospital completion",
       "link": "https://www.graphic.com.gh/news/general-news/ghana-news-8-hour-referral-journey-revives-calls-for-kpassa-agenda-111-hospital-completion.html",
@@ -191,17 +202,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/ghana-news-gra-seizes-31-vehicles-in-vat-crackdown.html",
       "source": "Daily Graphic",
       "published": "2026-12-19T09:49:07.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "ICGC New Wine Temple marks 20th anniversary",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-icgc-new-wine-temple-marks-20th-anniversary.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-19T09:45:37.000Z",
       "summary": "",
       "categories": [
         "General News"
