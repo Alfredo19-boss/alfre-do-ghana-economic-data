@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T02:49:23.822Z",
+  "updated": "2026-12-19T03:04:23.118Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,20 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "‘Look beyond candidates; NDC needs strong leadership for 2028’ – Naa Momo tells delegates",
+      "link": "https://www.myjoyonline.com/look-beyond-candidates-ndc-needs-strong-leadership-for-2028-naa-momo-tells-delegates/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-19T03:02:26.000Z",
+      "summary": "The Minister for Gender, Children and Social Protection, Dr Agnes Naa Momo Lartey, has urged delegates attending the National Democratic Congress (NDC) National Delegates Congress to put…",
+      "categories": [
+        "News",
+        "Politics",
+        "Comgress",
+        "NDC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
       "link": "https://www.myjoyonline.com/luigi-mangione-sentenced-to-more-than-35-years-in-prison-for-killing-healthcare-ceo/",
       "source": "MyJoyOnline",
@@ -37,7 +51,7 @@ window.GDC_PAPERS = {
       "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
       "link": "https://www.myjoyonline.com/ukraine-strikes-russian-bridge-to-crimea-russia-says/",
       "source": "MyJoyOnline",
-      "published": "2026-12-19T02:11:00.000Z",
+      "published": "2026-12-19T02:13:00.000Z",
       "summary": "Ukraine has attacked a key bridge connecting Russia to occupied Crimea, the Russian-installed head of the region has said. Sergei Aksyonov said train services had been halted after the…",
       "categories": [
         "News",
@@ -115,25 +129,6 @@ window.GDC_PAPERS = {
         "Opinion",
         "Ghana",
         "Maritime"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Government to pay 14.45 %, 15.25% interest rate on re-opened 4-year bond, 7-year bond",
-      "link": "https://www.myjoyonline.com/government-to-pay-14-45-15-25-interest-rate-on-re-opened-4-year-bond-7-year-bond/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T23:39:16.000Z",
-      "summary": "The government is expected to pay between 13.95% and 14.45% as the yield on the re-opened 4-year bond (tap issuance) that was closed on Thursday, December 17, 2026. This was after it…",
-      "categories": [
-        "Business",
-        "Economy",
-        "HP Business 2",
-        "BoG",
-        "Bond",
-        "GDP",
-        "Ministry of Finance",
-        "Tap issuance",
-        "yield"
       ],
       "site": "https://www.myjoyonline.com/"
     },
