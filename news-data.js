@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-20T07:14:18.345Z",
+  "updated": "2026-12-20T07:29:18.570Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,20 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "MobileMoney Fintech Limited’s Afua Asafo-Adjei named CEO’s Most Valuable Employee for 2026",
+      "link": "https://www.myjoyonline.com/mobilemoney-fintech-limiteds-afua-asafo-adjei-named-ceos-most-valuable-employee-for-2026/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-20T07:24:33.000Z",
+      "summary": "Afua Asafo-Adjei, Manager, Communications and Stakeholder Management at MobileMoney Fintech Limited (MMFL), has been named the company's 2026 CEO Most Valuable Employee."
+    },
+    {
+      "title": "Parliament passes Companies Amendment Bill, 2026 to allow ORC to use IGF for staff related expenses",
+      "link": "https://www.myjoyonline.com/parliament-passes-companies-amendment-bill-2026-to-allow-orc-to-use-igf-for-staff-related-expenses/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-20T07:23:58.000Z",
+      "summary": "Parliament has passed the Companies (Amendment) Bill, 2026, to allow the Office of the Registrar of Companies (ORC) to use its internally generated funds to finance salaries, statutory…"
+    },
     {
       "title": "GHANA’S USED-CAR MARKET FACES FRESH SCRUTINY AS CANADIAN POLICE UNCOVER EXPORT THEFT NETWORK",
       "link": "https://thehighstreetjournal.com/ghanas-used-car-market-faces-fresh-scrutiny-as-canadian-police-uncover-export-theft-network/",
@@ -1056,20 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-15T16:30:25.000Z",
       "summary": "Ghana has fixed the 2026/2027 minimum raw cashew nut producer price at GH¢12 per kilogram, with implications for farmer incomes, processing costs and industry competitiveness."
-    },
-    {
-      "title": "ACEACRES 2026: Why Real Estate Sector’s ‘High Output’ is Not Solving Africa’s Housing Problem",
-      "link": "https://thehighstreetjournal.com/aceacres-2026-why-real-estate-sectors-high-output-is-not-solving-africas-housing-problem/",
-      "source": "The High Street Journal",
-      "published": "2026-12-15T15:16:31.000Z",
-      "summary": "Real estate developers across Africa frequently boast about constructing thousands of housing units. Summit convener Daniel Kontie warns that many remain uninhabitable, urging a shift…"
-    },
-    {
-      "title": "Trade Ministry, World Bank and UNDP Propose Six-Month Pilot to Boost Ghana’s Industrialisation",
-      "link": "https://thehighstreetjournal.com/trade-ministry-world-bank-and-undp-propose-six-month-pilot-to-boost-ghanas-industrialisation/",
-      "source": "The High Street Journal",
-      "published": "2026-12-15T14:01:23.000Z",
-      "summary": "MOTAI, World Bank and UNDP explore six-month partnership to strengthen investment, expand market access and improve financing for businesses"
     }
   ]
 };

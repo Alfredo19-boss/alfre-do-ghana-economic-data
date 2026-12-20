@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-20T07:14:48.716Z",
+  "updated": "2026-12-20T07:29:49.665Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,42 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "MobileMoney Fintech Limited’s Afua Asafo-Adjei named CEO’s Most Valuable Employee for 2026",
+      "link": "https://www.myjoyonline.com/mobilemoney-fintech-limiteds-afua-asafo-adjei-named-ceos-most-valuable-employee-for-2026/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-20T07:24:33.000Z",
+      "summary": "Afua Asafo-Adjei, Manager, Communications and Stakeholder Management at MobileMoney Fintech Limited (MMFL), has been named the company's 2026 CEO Most Valuable Employee.",
+      "categories": [
+        "National",
+        "Telecom",
+        "Afua Asafo-Adjei",
+        "MobileMoney Fintech Limited",
+        "Most Valuable Employee"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Parliament passes Companies Amendment Bill, 2026 to allow ORC to use IGF for staff related expenses",
+      "link": "https://www.myjoyonline.com/parliament-passes-companies-amendment-bill-2026-to-allow-orc-to-use-igf-for-staff-related-expenses/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-20T07:23:58.000Z",
+      "summary": "Parliament has passed the Companies (Amendment) Bill, 2026, to allow the Office of the Registrar of Companies (ORC) to use its internally generated funds to finance salaries, statutory…",
+      "categories": [
+        "Business",
+        "Comp. Business",
+        "Economy",
+        "HP Business 1",
+        "HP News 5",
+        "Investments",
+        "National",
+        "Attorney-General and Minister for Justice",
+        "Companies Amendment Bill",
+        "Dr Dominic Akuritinga Ayine",
+        "Office of Registrar of Companies"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Ghana's rail revival: Third British diesel locomotive arrives early next year",
       "link": "https://www.graphic.com.gh/news/general-news/ghanas-rail-revival-third-british-diesel-locomotive-arrives-early-next-year.html",
@@ -139,41 +175,6 @@ window.GDC_PAPERS = {
         "Executives",
         "Mahama",
         "ndc candidates"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Accra Mayor David Selassie, Anthony Nukpenu win NDC Deputy National Organiser positions",
-      "link": "https://www.myjoyonline.com/accra-mayor-david-selassie-anthony-nukpenu-win-ndc-deputy-national-organiser-positions/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-20T05:20:31.000Z",
-      "summary": "The Accra Mayor, David Selassie Anthony, and Presidential Staffer for Political Affairs, Anthony Kwame Mensah Nukpenu, have emerged as winners in the contest for the two Deputy National…",
-      "categories": [
-        "HP News 4",
-        "National",
-        "News",
-        "Politics",
-        "Anthony Nukpenu",
-        "David Selassie",
-        "Deputy National Organiser",
-        "NDC"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Mustapha Gbande, Felicia Dzifa Tegah elected NDC Deputy General Secretaries",
-      "link": "https://www.myjoyonline.com/mustapha-gbande-felicia-dzifa-tegah-elected-ndc-deputy-general-secretaries/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-20T05:16:00.000Z",
-      "summary": "Mustapha Gbande and Felicia Dzifa Tegah have been elected Deputy General Secretaries of the National Democratic Congress (NDC) at the party’s 11th National Delegates Congress. The two…",
-      "categories": [
-        "HP News 10",
-        "National",
-        "News",
-        "Politics",
-        "Felicia Dzifa Tegah",
-        "Mustapha Gbande",
-        "NDC Deputy General Secretary"
       ],
       "site": "https://www.myjoyonline.com/"
     },
