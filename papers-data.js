@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-20T00:39:18.444Z",
+  "updated": "2026-12-20T02:04:18.078Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,11 +21,11 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
-      "title": "Delegates will punish you if they feel you’re not right for the job — Hamza Suhuyini",
+      "title": "Delegates will punish you if they feel you’re not right for the job — Alhassan Suhuyini",
       "link": "https://www.myjoyonline.com/delegates-will-punish-you-if-they-feel-youre-not-right-for-the-job-hamza-suhuyini/",
       "source": "MyJoyOnline",
       "published": "2026-12-20T00:35:27.000Z",
-      "summary": "A member of the National Democratic Congress (NDC) communications team, Hamza Suhuyini, has cautioned party leaders aspiring to become the NDC's flagbearer that their past contributions and…",
+      "summary": "The Member of Parliament for Tamale North, Alhassan Sayibu Suhuyini, has cautioned National Democratic Congress (NDC) leaders seeking to become the party’s next flagbearer against relying…",
       "categories": [
         "Politics",
         "delegates",
