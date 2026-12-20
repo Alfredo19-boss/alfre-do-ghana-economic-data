@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-20T06:14:48.738Z",
+  "updated": "2026-12-20T06:19:48.909Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Palgrave Boakye-Danquah questions alleged galamsey at Wontumi’s Samreboi concession",
+      "link": "https://www.myjoyonline.com/palgrave-boakye-danquah-questions-alleged-galamsey-at-wontumis-samreboi-concession/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-20T06:13:46.000Z",
+      "summary": "The spokesperson for former New Patriotic Party (NPP) Ashanti Regional Chairman Bernard Antwi Boasiako, popularly known as Chairman Wontumi, has challenged the government to explain why…",
+      "categories": [
+        "National",
+        "Galamsey",
+        "Palgrave Boakye-Danquah",
+        "Samabour",
+        "Wontumi"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Ablakwa backs new NDC executives, confident of 2028 election victory",
       "link": "https://www.myjoyonline.com/ablakwa-backs-new-ndc-executives-confident-of-2028-election-victory/",
@@ -162,23 +177,6 @@ window.GDC_PAPERS = {
         "Politics"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Ewura Karim Adams, Dr Sammy Ayeh emerge as NDC Deputy National Communications Officers",
-      "link": "https://www.myjoyonline.com/ewura-karim-adams-dr-sammy-ayeh-emerge-as-ndc-deputy-national-communications-officers/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-20T04:56:18.000Z",
-      "summary": "Ewura Karim Adams and Dr Sammy Ayeh have emerged as winners of the National Democratic Congress (NDC) Deputy National Communications Officer positions, according to provisional results from…",
-      "categories": [
-        "In Focus",
-        "National",
-        "News",
-        "Politics",
-        "Deputy National Communications Officer",
-        "Ewura Karim Adams",
-        "NDC"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Nii Lante Vanderpuye elected NDC national chairman beating Oppong Fosu",
