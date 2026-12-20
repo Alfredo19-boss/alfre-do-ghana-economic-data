@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-20T21:38:22.299Z",
+  "updated": "2026-12-20T21:48:20.978Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "'Speak out against injustice' — Afenyo-Markin urges churches to hold public officials accountable",
+      "link": "https://www.graphic.com.gh/news/politics/speak-out-against-injustice-afenyo-markin-urges-churches-to-hold-public-officials-accountable.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-20T21:46:51.000Z",
+      "summary": "",
+      "categories": [
+        "Politics"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "The Sam Jonah I know",
       "link": "https://www.myjoyonline.com/the-sam-jonah-i-know-3/",
@@ -201,17 +212,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/chairman-wontumi-npp-executives-donate-food-and-medical-supplies-to-sekondi-central-prison.html",
       "source": "Daily Graphic",
       "published": "2026-12-20T12:08:23.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "The Church of Jesus Christ of Latter-day Saints extend Christmas outreach to seven institutions",
-      "link": "https://www.graphic.com.gh/news/general-news/the-church-of-jesus-christ-of-latter-day-saints-extend-christmas-outreach-to-seven-institutions.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-20T10:26:08.000Z",
       "summary": "",
       "categories": [
         "General News"
