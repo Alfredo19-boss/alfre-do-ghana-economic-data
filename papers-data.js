@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-20T18:20:38.300Z",
+  "updated": "2026-12-20T18:30:37.196Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,24 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "GPL: Richmond Opoku’s strike sinks Hearts at Young Apostles",
+      "link": "https://www.myjoyonline.com/gpl-richmond-opokus-strike-sinks-hearts-at-young-apostles/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-20T18:25:26.000Z",
+      "summary": "Hearts of Oak’s title ambitions suffered another setback after a 1-0 defeat to Young Apostles. Richmond Opoku scored the decisive goal from the penalty spot after twenty-seven minutes to…",
+      "categories": [
+        "Comp. Sports",
+        "Football",
+        "HP Sports 1",
+        "Sports",
+        "Ghana",
+        "Ghana Premier League",
+        "Hearts of Oak",
+        "Young Apostles"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "GPL 2026/27: Samartex beat Holy Stars in local derby",
       "link": "https://www.myjoyonline.com/gpl-2026-27-samartex-beat-holy-stars-in-local-derby/",
@@ -148,20 +166,6 @@ window.GDC_PAPERS = {
         "electoral outcomes",
         "Polls",
         "statistics"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "“Make use of Mussa Dankwah’s polls” – NPA boss tells political actors",
-      "link": "https://www.myjoyonline.com/make-use-of-mussa-dankwahs-polls-npa-boss-tells-political-actors/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-20T16:11:00.000Z",
-      "summary": "The Chief Executive Officer of the National Petroleum Authority (NPA), Godwin Edudzi Tamakloe, has urged political actors to take opinion polls conducted by Global InfoAnalytics seriously…",
-      "categories": [
-        "National",
-        "Mussa Dankwah",
-        "NPA",
-        "Political actors"
       ],
       "site": "https://www.myjoyonline.com/"
     },
