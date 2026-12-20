@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-20T10:34:19.884Z",
+  "updated": "2026-12-20T10:39:20.062Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Brightness International opens AfriMall in Afienya, announces over 30,000 jobs",
+      "link": "https://www.myjoyonline.com/brightness-international-opens-afrimall-in-afienya-announces-over-30000-jobs/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-20T10:29:17.000Z",
+      "summary": "China’s Greenhouse Group, now rebranded as Brightness International Group (BIG), has officially opened its Grand African Trade Center AfriMall at Afienya in the Greater Accra Region…"
+    },
     {
       "title": "Trade Minister urges Ghanaians to patronise Made-in-Ghana products at AfriMall opening",
       "link": "https://www.myjoyonline.com/trade-minister-urges-ghanaians-to-patronise-made-in-ghana-products-at-afrimall-opening/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-15T19:22:00.000Z",
       "summary": "GLICO Life Insurance Limited has launched its 40th anniversary celebrations, marking four decades of providing financial protection to Ghanaian families and reinforcing its commitment to…"
-    },
-    {
-      "title": "GhIE urges newly inducted engineers to put public interest above financial gain",
-      "link": "https://www.myjoyonline.com/ghie-urges-newly-inducted-engineers-to-put-public-interest-above-financial-gain/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T19:15:18.000Z",
-      "summary": "President of the Ghana Institution of Engineering (GhIE), Ing. Ludwig Annang Hesse, has urged newly inducted engineers to prioritise public welfare, professional responsibility and ethical…"
     }
   ]
 };
