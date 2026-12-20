@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-20T18:50:37.451Z",
+  "updated": "2026-12-20T19:00:37.645Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "National House of Chiefs wants economic recovery reflected in living conditions",
+      "link": "https://www.myjoyonline.com/national-house-of-chiefs-wants-economic-recovery-reflected-in-living-conditions/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-20T18:48:00.000Z",
+      "summary": "The National House of Chiefs wants the government to ensure that the country's economic progress brings real improvements to the lives of citizens, rather than being measured only by…",
+      "categories": [
+        "HP News 4",
+        "National",
+        "economic recovery",
+        "National House of Chiefs"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Elvis Aaron Amenyitor, earns PhD in Accounting",
       "link": "https://www.graphic.com.gh/news/education/elvis-aaron-amenyitor-earns-phd-in-accounting.html",
@@ -142,21 +156,6 @@ window.GDC_PAPERS = {
         "Photo Story",
         "MobileMoney Fintech LTD",
         "Shaibu Haruna"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Opong-Fosu accepts NDC delegates’ verdict, pledges support for new executives",
-      "link": "https://www.myjoyonline.com/opong-fosu-accepts-ndc-delegates-verdict-pledges-support-for-new-executives/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-20T17:22:00.000Z",
-      "summary": "Former Local Government Minister Dr Akwasi Oppong-Fosu has accepted the outcome of the National Democratic Congress (NDC) chairmanship election, congratulating Edwin Nii Lantey Vanderpuye…",
-      "categories": [
-        "HP News 7",
-        "National",
-        "Politics",
-        "NDC Chairmanship",
-        "Oppong-Fosu"
       ],
       "site": "https://www.myjoyonline.com/"
     },
