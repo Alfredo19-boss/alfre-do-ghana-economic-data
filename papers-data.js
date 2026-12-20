@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-20T07:34:48.517Z",
+  "updated": "2026-12-20T07:39:49.466Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Malaria drug resistance in Ghana: The silent threat we must confront before our medicines fail",
+      "link": "https://www.myjoyonline.com/malaria-drug-resistance-in-ghana-the-silent-threat-we-must-confront-before-our-medicines-fail/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-20T07:35:42.000Z",
+      "summary": "Malaria remains one of Ghana's most persistent public health challenges. Despite decades of investment in prevention, diagnosis, treatment and vector control, the disease continues to place…",
+      "categories": [
+        "Opinion",
+        "Dr Sheikh Ibrahim Ibn Saana",
+        "Malaria"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "MobileMoney Fintech Limited’s Afua Asafo-Adjei named CEO’s Most Valuable Employee for 2026",
       "link": "https://www.myjoyonline.com/mobilemoney-fintech-limiteds-afua-asafo-adjei-named-ceos-most-valuable-employee-for-2026/",
@@ -157,21 +170,6 @@ window.GDC_PAPERS = {
         "Politics"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "NDC 11th National Delegates Congress results: Full list of elected national executives",
-      "link": "https://www.myjoyonline.com/ndc-11th-national-delegates-congress-results-full-list-of-elected-national-executives/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-20T05:45:35.000Z",
-      "summary": "Edwin Nii Lantey Vanderpuye has been elected National Chairman of the National Democratic Congress (NDC), emerging victorious in the party’s 11th National Delegates Congress held at the…",
-      "categories": [
-        "HP News 2",
-        "National",
-        "Delegates congress",
-        "National executives",
-        "NDC"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "This is what Nii Lantey Vanderpuye said after being elected NDC Chairman",
