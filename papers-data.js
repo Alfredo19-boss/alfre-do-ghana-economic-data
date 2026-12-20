@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-20T05:14:18.271Z",
+  "updated": "2026-12-20T05:19:17.310Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,7 +21,39 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
-      "title": "NDC Congress Results: Vanderpuye takes NDC Chairmanship With 61% as Gbande, Tegah, Karim win party posts",
+      "title": "Mustapha Gbande, Felicia Dzifa Tegah elected NDC Deputy General Secretaries",
+      "link": "https://www.myjoyonline.com/mustapha-gbande-felicia-dzifa-tegah-elected-ndc-deputy-general-secretaries/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-20T05:16:00.000Z",
+      "summary": "Mustapha Gbande and Felicia Dzifa Tegah have been elected Deputy General Secretaries of the National Democratic Congress (NDC) at the party’s 11th National Delegates Congress. The two…",
+      "categories": [
+        "HP News 1",
+        "National",
+        "News",
+        "Politics",
+        "Felicia Dzifa Tegah",
+        "Mustapha Gbande",
+        "NDC Deputy General Secretary"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "‘Let’s get to work’ – New NDC chairman Vanderpuye rallies party for rebuilding",
+      "link": "https://www.myjoyonline.com/lets-get-to-work-new-ndc-chairman-vanderpuye-rallies-party-for-rebuilding/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-20T05:15:24.000Z",
+      "summary": "The newly elected National Chairman of the National Democratic Congress (NDC), Edwin Nii Lantey Vanderpuye, has pledged to rebuild the party, strengthen its grassroots structures and lead…",
+      "categories": [
+        "National",
+        "Politics",
+        "NDC Chairman",
+        "Rebuilding",
+        "Vanderpuye"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "NDC 11th Congress Results: Vanderpuye takes Chairmanship With 61% as Gbande, Tegah, Karim win party posts",
       "link": "https://www.graphic.com.gh/news/politics/ndc-congress-results-vanderpuye-takes-ndc-chairmanship-with-61-as-gbande-tegah-karim-win-party-posts.html",
       "source": "Daily Graphic",
       "published": "2026-12-20T05:04:44.000Z",
@@ -49,23 +81,7 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Mustapha Gbande, Felicia Dzifa Tegah elected NDC Deputy General Secretaries",
-      "link": "https://www.myjoyonline.com/mustapha-gbande-felicia-dzifa-tegah-elected-ndc-deputy-general-secretaries/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-20T04:46:06.000Z",
-      "summary": "Mustapha Gbande and Felicia Dzifa Tegah have been elected Deputy General Secretaries of the National Democratic Congress (NDC) at the party’s 11th National Delegates Congress. The two…",
-      "categories": [
-        "National",
-        "News",
-        "Politics",
-        "Felicia Dzifa Tegah",
-        "Mustapha Gbande",
-        "NDC Deputy General Secretary"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Nii Lante Vanderpuye elected NDC national chairman with 5,418 votes",
+      "title": "Nii Lante Vanderpuye elected NDC national chairman beating Oppong Fosu",
       "link": "https://www.graphic.com.gh/news/politics/nii-lante-vanderpuye-elected-national-chairman-of-ndc.html",
       "source": "Daily Graphic",
       "published": "2026-12-20T04:40:00.000Z",
@@ -113,7 +129,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-20T00:35:27.000Z",
       "summary": "The Member of Parliament for Tamale North, Alhassan Sayibu Suhuyini, has cautioned National Democratic Congress (NDC) leaders seeking to become the party’s next flagbearer against relying…",
       "categories": [
-        "HP News 1",
+        "HP News 3",
         "National",
         "News",
         "Politics",
@@ -143,20 +159,6 @@ window.GDC_PAPERS = {
     {
       "title": "Asiedu Nketiah’s long service to NDC not a guarantee of 2028 flagbearer victory – Suhuyini",
       "link": "https://www.myjoyonline.com/asiedu-nketiahs-long-service-to-ndc-not-a-guarantee-of-2028-flagbearer-victory-suhuyini/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-20T00:35:27.000Z",
-      "summary": "The Member of Parliament for Tamale North, Alhassan Sayibu Suhuyini, has cautioned National Democratic Congress (NDC) leaders seeking to become the party’s next flagbearer against relying…",
-      "categories": [
-        "Politics",
-        "delegates",
-        "Elections",
-        "party leaders"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Delegates will punish you if they feel you’re not right for the job — Alhassan Suhuyini",
-      "link": "https://www.myjoyonline.com/delegates-will-punish-you-if-they-feel-youre-not-right-for-the-job-hamza-suhuyini/",
       "source": "MyJoyOnline",
       "published": "2026-12-20T00:35:27.000Z",
       "summary": "The Member of Parliament for Tamale North, Alhassan Sayibu Suhuyini, has cautioned National Democratic Congress (NDC) leaders seeking to become the party’s next flagbearer against relying…",
