@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-20T15:08:42.505Z",
+  "updated": "2026-12-20T16:08:42.249Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Shielding the Supply Chain Against El Niño: CAG Proposes Guidelines to Agribusinesses & Finance Sector",
+      "link": "https://thehighstreetjournal.com/shielding-the-supply-chain-against-el-nino-cag-proposes-guidelines-to-agribusinesses-finance-sector/",
+      "source": "The High Street Journal",
+      "published": "2026-12-20T16:00:28.000Z",
+      "summary": "The Chamber of Agribusiness Ghana urges businesses and financial institutions to prepare for El Niño by securing drought-resistant inputs, strengthening storage, building food reserves…"
+    },
     {
       "title": "Festive Season Travel Creates New Revenue Opportunities for Ghana’s Ride-Hailing Operators",
       "link": "https://thehighstreetjournal.com/festive-season-travel-creates-new-revenue-opportunities-for-ghanas-ride-hailing-operators/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-16T05:03:00.000Z",
       "summary": "Unreliable electricity supply compounds operational difficulties for entertainment centres during one of the busiest periods of the year."
-    },
-    {
-      "title": "Services May Be Ghana’s Largest Sector, but Industry Could Hold the Key to Faster Growth",
-      "link": "https://thehighstreetjournal.com/services-may-be-ghanas-largest-sector-but-industry-could-hold-the-key-to-faster-growth/",
-      "source": "The High Street Journal",
-      "published": "2026-12-16T05:02:00.000Z",
-      "summary": "Ghana’s recent economic performance suggests stronger industrial growth could accelerate economic expansion, create wider business opportunities and help more Ghanaians benefit from a…"
     }
   ]
 };

@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-20T15:09:12.845Z",
+  "updated": "2026-12-20T16:09:12.648Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,38 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Sogbordjor, Amezado emerge winners of Danny List Junior Golf Tournament at Achimota",
+      "link": "https://www.myjoyonline.com/sogbordjor-amezado-emerge-winners-of-danny-list-junior-golf-tournament-at-achimota/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-20T16:02:31.000Z",
+      "summary": "Charles Amartey Sogbordjor and Achimota-based young golfer Ellen Amezado emerged winners of the Danny List Junior Golf Tournament held at the Achimota Golf Club, following impressive…",
+      "categories": [
+        "Golf",
+        "Sports",
+        "Achimota Golf Club",
+        "Charles Amartey Sogbordjor",
+        "Danny List Junior Golf Tournament",
+        "Ellen Amezado"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Celebrity Golf Club honours late Fiifi Brandful with leukaemia fundraising tournament",
+      "link": "https://www.myjoyonline.com/celebrity-golf-club-honours-late-fiifi-brandful-with-leukaemia-fundraising-tournament/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-20T15:57:55.000Z",
+      "summary": "The tournament, held on Saturday, December 19, brought together golfers to celebrate the life and legacy of Brandful while raising funds to support people living with leukaemia and other…",
+      "categories": [
+        "Golf",
+        "Sports",
+        "Celebrity Golf Club",
+        "Joseph Ayinga-Walter",
+        "Leukemia Project Foundation",
+        "William Brandful"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "NDC v NPP: Full list of elected leaders and key battles ahead of 2028 elections",
       "link": "https://www.myjoyonline.com/ndc-v-npp-full-list-of-elected-leaders-and-key-battles-ahead-of-2028-elections/",
@@ -131,35 +163,6 @@ window.GDC_PAPERS = {
         "Accident",
         "Crash",
         "Oyarifa"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Police arrest one, hunt three others after attack on Jukwa youth chief",
-      "link": "https://www.myjoyonline.com/police-arrest-one-hunt-three-others-after-attack-on-jukwa-youth-chief/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-20T12:49:52.000Z",
-      "summary": "The Youth Chief of Jukwa Frami in the Twifo Hemang Lower Denkyira District of the Central Region, Nana Kwaneng, has narrowly survived a suspected assassination attempt outside his…",
-      "categories": [
-        "HP News 2",
-        "News",
-        "Jukwa",
-        "Police",
-        "youth chief"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "ARB Apex Bank projects stronger community banks, resilient microfinance sector in 2027",
-      "link": "https://www.myjoyonline.com/arb-apex-bank-projects-stronger-community-banks-resilient-microfinance-sector-in-2027/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-20T12:23:28.000Z",
-      "summary": "The Acting Managing Director of ARB Apex Bank, Curtis William Brantuo, says ongoing reforms in the microfinance sector will position community banks and other financial institutions to…",
-      "categories": [
-        "Banking and Finance",
-        "Business",
-        "HP Business 5",
-        "ARB Apex"
       ],
       "site": "https://www.myjoyonline.com/"
     },
