@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-20T05:39:17.061Z",
+  "updated": "2026-12-20T05:54:49.321Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "NDC 11th National Delegates Congress results: Full list of elected national executives",
+      "link": "https://www.myjoyonline.com/ndc-11th-national-delegates-congress-results-full-list-of-elected-national-executives/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-20T05:45:35.000Z",
+      "summary": "Edwin Nii Lantey Vanderpuye has been elected National Chairman of the National Democratic Congress (NDC), emerging victorious in the party’s 11th National Delegates Congress held at the…",
+      "categories": [
+        "HP News 2",
+        "National",
+        "Delegates congress",
+        "National executives",
+        "NDC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "This is what Nii Lantey Vanderpuye said after being elected NDC Chairman",
       "link": "https://www.graphic.com.gh/news/politics/this-is-what-nii-lantey-vanderpuye-said-after-being-elected-ndc-chairman.html",
@@ -38,6 +53,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-20T05:29:55.000Z",
       "summary": "President John Dramani Mahama has urged candidates who lost in the National Democratic Congress (NDC) National Delegates Congress to accept the outcome and support those elected to lead the…",
       "categories": [
+        "HP News 1",
         "National",
         "Executives",
         "Mahama",
@@ -70,7 +86,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-20T05:16:00.000Z",
       "summary": "Mustapha Gbande and Felicia Dzifa Tegah have been elected Deputy General Secretaries of the National Democratic Congress (NDC) at the party’s 11th National Delegates Congress. The two…",
       "categories": [
-        "HP News 1",
+        "HP News 10",
         "National",
         "News",
         "Politics",
@@ -114,7 +130,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-20T04:56:18.000Z",
       "summary": "Ewura Karim Adams and Dr Sammy Ayeh have emerged as winners of the National Democratic Congress (NDC) Deputy National Communications Officer positions, according to provisional results from…",
       "categories": [
-        "HP News 2",
+        "In Focus",
         "National",
         "News",
         "Politics",
@@ -163,23 +179,6 @@ window.GDC_PAPERS = {
         "Asiedu Nketiah",
         "NDC",
         "risk taker"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Long service alone not a guarantee of 2028 flagbearer victory – Suhuyini on Asiedu Nketiah’s potential bid",
-      "link": "https://www.myjoyonline.com/long-service-alone-not-a-guarantee-of-2028-flagbearer-victory-suhuyini-on-asiedu-nketiahs-potential-bid/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-20T00:35:27.000Z",
-      "summary": "The Member of Parliament for Tamale North, Alhassan Sayibu Suhuyini, has cautioned National Democratic Congress (NDC) leaders seeking to become the party’s next flagbearer against relying…",
-      "categories": [
-        "HP News 3",
-        "National",
-        "News",
-        "Politics",
-        "delegates",
-        "Elections",
-        "party leaders"
       ],
       "site": "https://www.myjoyonline.com/"
     },
