@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-20T10:39:50.870Z",
+  "updated": "2026-12-20T10:44:49.876Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ban social media for under-18s, not just under-16s – Child Rights International",
+      "link": "https://www.myjoyonline.com/ban-social-media-for-under-18s-not-just-under-16s-child-rights-international/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-20T10:40:23.000Z",
+      "summary": "Child Rights International is proposing a ban on social media use by persons under 18, arguing that restrictions should cover a wider age group than the under-16 limit suggested by Deputy…",
+      "categories": [
+        "HP News 6",
+        "National",
+        "Child Rights International",
+        "Social Media"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Brightness International opens AfriMall in Afienya, announces over 30,000 jobs",
       "link": "https://www.myjoyonline.com/brightness-international-opens-afrimall-in-afienya-announces-over-30000-jobs/",
@@ -118,27 +132,6 @@ window.GDC_PAPERS = {
     {
       "title": "Parliament passes Bill to allow Registrar of Companies to use internally generated funds for staff expenses",
       "link": "https://www.myjoyonline.com/parliament-passes-bill-to-allow-registrar-of-companies-to-use-internally-generated-funds-for-staff-expenses/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-20T07:23:58.000Z",
-      "summary": "Parliament has passed the Companies (Amendment) Bill, 2026, to allow the Office of the Registrar of Companies (ORC) to use its internally generated funds to finance salaries, statutory…",
-      "categories": [
-        "Business",
-        "Comp. Business",
-        "Economy",
-        "HP Business 1",
-        "HP News 5",
-        "Investments",
-        "National",
-        "Attorney-General and Minister for Justice",
-        "Companies Amendment Bill",
-        "Dr Dominic Akuritinga Ayine",
-        "Office of Registrar of Companies"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Parliament passes Companies Amendment Bill, 2026 to allow ORC to use IGF for staff related expenses",
-      "link": "https://www.myjoyonline.com/parliament-passes-companies-amendment-bill-2026-to-allow-orc-to-use-igf-for-staff-related-expenses/",
       "source": "MyJoyOnline",
       "published": "2026-12-20T07:23:58.000Z",
       "summary": "Parliament has passed the Companies (Amendment) Bill, 2026, to allow the Office of the Registrar of Companies (ORC) to use its internally generated funds to finance salaries, statutory…",
