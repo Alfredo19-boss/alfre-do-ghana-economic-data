@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-20T12:58:45.356Z",
+  "updated": "2026-12-20T13:08:42.323Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -16,11 +16,18 @@ window.GDC_NEWS = {
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (not an RSS/Atom feed)",
     "The High Street Journal: 10/10 stories",
-    "Ghana Business News: 4/10 stories",
+    "Ghana Business News: 2/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "ILO Urges Stronger Labour Protections For Migrant Workers",
+      "link": "https://thehighstreetjournal.com/ilo-urges-stronger-labour-protections-for-migrant-workers/",
+      "source": "The High Street Journal",
+      "published": "2026-12-20T13:00:44.000Z",
+      "summary": "Global labour agency calls for fair recruitment practices and stronger international cooperation to address discrimination, exploitation and barriers to social protection."
+    },
     {
       "title": "ARB Apex Bank projects stronger community banks, resilient microfinance sector in 2027",
       "link": "https://www.myjoyonline.com/arb-apex-bank-projects-stronger-community-banks-resilient-microfinance-sector-in-2027/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-16T01:16:56.000Z",
       "summary": "Republic Bank (Ghana) PLC has signed a Memorandum of Understanding (MoU) with Atlantic Meridian EV (AMEV) to support electric mobility in Ghana, reinforcing the Bank’s commitment to…"
-    },
-    {
-      "title": "Total value of secured credit increased by 92% to GH¢37.8bn in quarter 3, 2026 – BoG",
-      "link": "https://www.myjoyonline.com/total-value-of-secured-credit-increased-by-92-to-gh%c2%a237-8bn-in-quarter-3-2026-bog/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T21:56:12.000Z",
-      "summary": "The total value of secured credit advanced and registered in the 3rd quarter of 2026 amounted to GH¢37.8 billion, according to the 3rd Quarter 2026 Collateral Registry Quarterly Brief. This…"
     }
   ]
 };
