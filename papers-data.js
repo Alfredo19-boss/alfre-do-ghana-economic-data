@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-20T02:04:18.078Z",
+  "updated": "2026-12-20T02:14:17.838Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Asiedu Nketiah’s long service to NDC not a guarantee of 2028 flagbearer victory – Suhuyini",
+      "link": "https://www.myjoyonline.com/asiedu-nketiahs-long-service-to-ndc-not-a-guarantee-of-2028-flagbearer-victory-suhuyini/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-20T00:35:27.000Z",
+      "summary": "The Member of Parliament for Tamale North, Alhassan Sayibu Suhuyini, has cautioned National Democratic Congress (NDC) leaders seeking to become the party’s next flagbearer against relying…",
+      "categories": [
+        "Politics",
+        "delegates",
+        "Elections",
+        "party leaders"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Delegates will punish you if they feel you’re not right for the job — Alhassan Suhuyini",
       "link": "https://www.myjoyonline.com/delegates-will-punish-you-if-they-feel-youre-not-right-for-the-job-hamza-suhuyini/",
@@ -128,21 +142,6 @@ window.GDC_PAPERS = {
         "Asiedu Nketiah",
         "James Agalga",
         "National Chairman"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Losing is not the end of your political career – Mahama tells NDC aspirants",
-      "link": "https://www.myjoyonline.com/losing-is-not-the-end-of-your-political-career-mahama-tells-ndc-aspirants/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T20:17:21.000Z",
-      "summary": "President John Dramani Mahama has told aspirants in the NDC’s national executive elections that losing is not the end of a political career, and urged those who lose to congratulate the…",
-      "categories": [
-        "National",
-        "News",
-        "Politics",
-        "Mahama",
-        "NDC aspirants"
       ],
       "site": "https://www.myjoyonline.com/"
     },
