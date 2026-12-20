@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-20T13:59:12.544Z",
+  "updated": "2026-12-20T14:09:12.666Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "4,844 graduate as TTU calls for investment in technical education",
+      "link": "https://www.myjoyonline.com/4844-graduate-as-ttu-calls-for-investment-in-technical-education/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-20T13:55:23.000Z",
+      "summary": "A total of 4,844 students have graduated from the Takoradi Technical University (TTU), with the Chairman of the University’s Governing Council calling for increased investment in technical…",
+      "categories": [
+        "Education",
+        "News",
+        "Takoradi Technical University",
+        "University"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Make unity count after NDC congress – Julius Debrah tells new executives",
       "link": "https://www.myjoyonline.com/make-unity-count-after-ndc-congress-julius-debrah-tells-new-executives/",
@@ -73,7 +87,6 @@ window.GDC_PAPERS = {
       "published": "2026-12-20T13:30:53.000Z",
       "summary": "Thirteen structures were destroyed when fire swept through parts of the Adabraka Workers College in Accra on Saturday, leaving behind damaged property and a vehicle. The blaze consumed nine…",
       "categories": [
-        "International",
         "News",
         "Adabraka",
         "Fire"
@@ -147,19 +160,6 @@ window.GDC_PAPERS = {
         "2028 Election",
         "NDC",
         "NPP"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana Property Expo @10: Diaspora urged to prioritise due diligence in property investments",
-      "link": "https://www.myjoyonline.com/ghana-property-expo-10-diaspora-urged-to-prioritise-due-diligence-in-property-investments/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-20T12:19:57.000Z",
-      "summary": "The co-founders of the Ghana Property & Lifestyle Expo (GPLE), Anna Agyekum and Victoria Agyekum, have urged members of the Ghanaian diaspora to prioritise due diligence and seek…",
-      "categories": [
-        "HP Business 7",
-        "Real Estate",
-        "Ghana Property Expo"
       ],
       "site": "https://www.myjoyonline.com/"
     },

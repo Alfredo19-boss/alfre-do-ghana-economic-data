@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-20T13:58:42.172Z",
+  "updated": "2026-12-20T14:08:42.066Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -16,11 +16,18 @@ window.GDC_NEWS = {
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (not an RSS/Atom feed)",
     "The High Street Journal: 10/10 stories",
-    "Ghana Business News: 3/10 stories",
+    "Ghana Business News: 1/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Afreximbank, Elsewedy Train 145 Young Africans as Clean-Tech Programme Attracts 882 Students",
+      "link": "https://thehighstreetjournal.com/afreximbank-elsewedy-train-145-africans/",
+      "source": "The High Street Journal",
+      "published": "2026-12-20T14:00:32.000Z",
+      "summary": "The partnership has placed 95 interns in industrial workplaces and trained another 50 graduates and students, while its 2026 clean-energy innovation competition attracted 260 teams from 15…"
+    },
     {
       "title": "Ghana Tourism Authority considers animal welfare policy",
       "link": "https://www.ghanabusinessnews.com/2026/12/20/ghana-tourism-authority-considers-animal-welfare-policy/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-16T05:00:00.000Z",
       "summary": "Oyster Agribusiness has provided a borehole in Dabaah, Bono East Region, to improve access to safe drinking water, ease household burdens and support better living conditions."
-    },
-    {
-      "title": "Oil Comeback Lifts Ghana’s Economic Growth After Years of Drag",
-      "link": "https://thehighstreetjournal.com/oil-comeback-lifts-ghanas-economic-growth-after-years-of-drag/",
-      "source": "The High Street Journal",
-      "published": "2026-12-16T05:00:00.000Z",
-      "summary": "After five years of weighing on Ghana’s economic growth, oil and gas are driving stronger overall growth in 2026 despite slowing momentum in the non-oil economy"
     }
   ]
 };
