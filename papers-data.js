@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-20T04:19:17.802Z",
+  "updated": "2026-12-20T04:24:18.666Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,22 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Nii Lante Vanderpuye defeats Opong-Fosu, Azorka and Ashietey to become NDC National Chairman",
+      "link": "https://www.myjoyonline.com/nii-lante-vanderpuye-defeats-opong-fosu-azorka-and-ashietey-to-become-ndc-national-chairman/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-20T04:21:02.000Z",
+      "summary": "Former Odododiodio Member of Parliament Edwin Nii Lante Vanderpuye has won the National Chairmanship of the National Democratic Congress (NDC), emerging victorious in a four-way contest at…",
+      "categories": [
+        "National",
+        "News",
+        "Top Story",
+        "NDC",
+        "NDC National Chairman",
+        "Vanderpuye"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Asiedu Nketiah is a fearless risk-taker who gets results – Alhassan Suhuyini",
       "link": "https://www.myjoyonline.com/asiedu-nketiah-is-a-fearless-risk-taker-who-gets-results-alhassan-suhuyini/",
@@ -125,21 +141,6 @@ window.GDC_PAPERS = {
         "Baba Sadiq",
         "Johnson Asiedu Nketiah",
         "NDC"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "NCA to begin one-month live test of 5G services across networks – Sam George",
-      "link": "https://www.myjoyonline.com/nca-to-begin-one-month-live-test-of-5g-services-across-networks-sam-george/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T21:17:21.000Z",
-      "summary": "Minister of Communications, Digital Technology and Innovations of Ghana, Samuel Nartey George, says the National Communications Authority (NCA) will commence a one-month live test of 5G…",
-      "categories": [
-        "HP News 3",
-        "News",
-        "5G services",
-        "NCA",
-        "Sam George"
       ],
       "site": "https://www.myjoyonline.com/"
     },
