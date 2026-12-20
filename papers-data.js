@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-20T12:09:12.580Z",
+  "updated": "2026-12-20T12:19:13.181Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Chairman Wontumi, NPP executives donate food and medical supplies to Sekondi Central Prison",
+      "link": "https://www.graphic.com.gh/news/general-news/chairman-wontumi-npp-executives-donate-food-and-medical-supplies-to-sekondi-central-prison.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-20T12:08:23.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Ban social media for under-18s – Child Rights International",
       "link": "https://www.myjoyonline.com/ban-social-media-for-under-18s-child-rights-international/",
@@ -206,17 +217,6 @@ window.GDC_PAPERS = {
       "summary": "",
       "categories": [
         "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "NDC approves 9 constitutional changes, creates special national conference",
-      "link": "https://www.graphic.com.gh/news/politics/ndc-approves-9-constitutional-changes-creates-special-national-conference.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-19T20:11:44.000Z",
-      "summary": "",
-      "categories": [
-        "Politics"
       ],
       "site": "https://www.graphic.com.gh/"
     },
