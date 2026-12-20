@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-20T10:24:50.992Z",
+  "updated": "2026-12-20T10:29:50.490Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,13 +21,52 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Brightness International opens AfriMall in Afienya, announces over 30,000 jobs",
+      "link": "https://www.myjoyonline.com/brightness-international-opens-afrimall-in-afienya-announces-over-30000-jobs/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-20T10:29:17.000Z",
+      "summary": "China’s Greenhouse Group, now rebranded as Brightness International Group (BIG), has officially opened its Grand African Trade Center AfriMall at Afienya in the Greater Accra Region…",
+      "categories": [
+        "Business",
+        "Investments",
+        "AfriMall",
+        "Brightness International Group (BIG)"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Trade Minister urges Ghanaians to patronise Made-in-Ghana products at AfriMall opening",
+      "link": "https://www.myjoyonline.com/trade-minister-urges-ghanaians-to-patronise-made-in-ghana-products-at-afrimall-opening/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-20T10:26:57.000Z",
+      "summary": "The Minister of Trade, Agribusiness and Industry, Elizabeth Ofosu-Adjare, has called for increased patronage of Made-in-Ghana products and stronger partnerships between local manufacturers…",
+      "categories": [
+        "Business",
+        "Investments",
+        "AfriMall",
+        "Elizabeth Ofosu-Adjare"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "The Church of Jesus Christ of Latter-day Saints extend Christmas outreach to seven institutions",
+      "link": "https://www.graphic.com.gh/news/general-news/the-church-of-jesus-christ-of-latter-day-saints-extend-christmas-outreach-to-seven-institutions.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-20T10:26:08.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
       "title": "Ghana Free Zones Authority CEO hails Bright International Group for boosting industrialisation",
       "link": "https://www.myjoyonline.com/ghana-free-zones-authority-ceo-hails-bright-international-group-for-boosting-industrialisation/",
       "source": "MyJoyOnline",
       "published": "2026-12-20T08:45:00.000Z",
       "summary": "The Chief Executive Officer of the Ghana Free Zones Authority (GFZA), Dr Mary Mawusi, has commended Bright International Ghana Group for its contribution to Ghana’s industrialisation drive…",
       "categories": [
-        "National",
+        "Business",
         "Bright International Group",
         "Dr Mary Mawusi",
         "Industrialisation"
@@ -132,36 +171,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Ablakwa backs new NDC executives, confident of 2028 election victory",
-      "link": "https://www.myjoyonline.com/ablakwa-backs-new-ndc-executives-confident-of-2028-election-victory/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-20T06:05:41.000Z",
-      "summary": "Foreign Affairs Minister Samuel Okudzeto Ablakwa has thrown his support behind the newly elected leadership of the National Democratic Congress (NDC), describing the team as formidable and…",
-      "categories": [
-        "National",
-        "Ablakwa",
-        "NDC"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Alfred Woyome fails in NDC Vice-Chairmanship bid after securing 149 votes",
-      "link": "https://www.myjoyonline.com/alfred-woyome-fails-in-ndc-vice-chairmanship-bid-after-securing-149-votes/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-20T06:01:02.000Z",
-      "summary": "Businessman Alfred Agbesi Woyome has failed in his bid to become a National Vice-Chairman of the National Democratic Congress (NDC), finishing outside the three successful candidates in the…",
-      "categories": [
-        "HP News 7",
-        "National",
-        "News",
-        "Politics",
-        "Alfred Woyome",
-        "NDC",
-        "Vice Chairman"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "'Be gracious losers' — President Mahama tells NDC after congress",
       "link": "https://www.graphic.com.gh/news/politics/be-gracious-losers-president-mahama-tells-ndc-after-congress.html",
       "source": "Daily Graphic",
@@ -224,17 +233,6 @@ window.GDC_PAPERS = {
       "summary": "",
       "categories": [
         "Politics"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "“I beg you, switch on your phone again” – Mahama to appointees who changed their numbers over welfare of NDC foot soldiers",
-      "link": "https://www.graphic.com.gh/news/general-news/i-beg-you-switch-on-your-phone-again-mahama-to-appointees-who-changed-their-numbers-over-welfare-of-ndc-foot-soldiers.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-19T17:52:24.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
       ],
       "site": "https://www.graphic.com.gh/"
     },

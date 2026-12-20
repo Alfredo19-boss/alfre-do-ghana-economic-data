@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-20T10:24:20.326Z",
+  "updated": "2026-12-20T10:29:19.305Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -22,6 +22,13 @@ window.GDC_NEWS = {
   ],
   "items": [
     {
+      "title": "Trade Minister urges Ghanaians to patronise Made-in-Ghana products at AfriMall opening",
+      "link": "https://www.myjoyonline.com/trade-minister-urges-ghanaians-to-patronise-made-in-ghana-products-at-afrimall-opening/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-20T10:26:57.000Z",
+      "summary": "The Minister of Trade, Agribusiness and Industry, Elizabeth Ofosu-Adjare, has called for increased patronage of Made-in-Ghana products and stronger partnerships between local manufacturers…"
+    },
+    {
       "title": "Debt Interest Payments Reach 12% of Revenue in Median Sub-Saharan African Economy",
       "link": "https://thehighstreetjournal.com/debt-interest-payments-reach-12-revenue/",
       "source": "The High Street Journal",
@@ -34,6 +41,13 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-20T09:00:55.000Z",
       "summary": "Sam George directs NCA to assess network performance and address technical challenges ahead of next year's rollout."
+    },
+    {
+      "title": "Ghana Free Zones Authority CEO hails Bright International Group for boosting industrialisation",
+      "link": "https://www.myjoyonline.com/ghana-free-zones-authority-ceo-hails-bright-international-group-for-boosting-industrialisation/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-20T08:45:00.000Z",
+      "summary": "The Chief Executive Officer of the Ghana Free Zones Authority (GFZA), Dr Mary Mawusi, has commended Bright International Ghana Group for its contribution to Ghana’s industrialisation drive…"
     },
     {
       "title": "Regional Airport Expansion Poised to Spark General Aviation Boom in Ghana—Advocates Push for Legal Reforms",
@@ -1056,20 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-15T19:15:18.000Z",
       "summary": "President of the Ghana Institution of Engineering (GhIE), Ing. Ludwig Annang Hesse, has urged newly inducted engineers to prioritise public welfare, professional responsibility and ethical…"
-    },
-    {
-      "title": "The Real Risk of Doing Business in Africa May Be Misunderstanding Africa Itself",
-      "link": "https://thehighstreetjournal.com/the-real-risk-of-doing-business-in-africa-may-be-misunderstanding-africa-itself/",
-      "source": "The High Street Journal",
-      "published": "2026-12-15T17:47:59.000Z",
-      "summary": "Ebenezer Twum Asante challenges businesses to rethink Africa’s investment risks, recognise opportunities within its challenges and develop business models that reflect the realities of…"
-    },
-    {
-      "title": "AFRICA: THE RISK OF GETTING IT WRONG",
-      "link": "https://thehighstreetjournal.com/africa-the-risk-of-getting-it-wrong/",
-      "source": "The High Street Journal",
-      "published": "2026-12-15T17:04:31.000Z",
-      "summary": "The greatest risk in investing in Africa may not be the market itself, but our failure to understand its realities, recognise opportunities and adapt accordingly."
     }
   ]
 };
