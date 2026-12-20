@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-20T19:00:37.645Z",
+  "updated": "2026-12-20T19:10:36.931Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,32 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "The contest is over; the real work begins’ — Ashietey urges NDC unity",
+      "link": "https://www.myjoyonline.com/the-contest-is-over-the-real-work-begins-ashietey-urges-ndc-unity/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-20T18:58:05.000Z",
+      "summary": "Former contestants and their supporters must set aside their differences and rally behind the newly elected leadership of the National Democratic Congress (NDC), former Greater Accra…",
+      "categories": [
+        "Politics",
+        "Top Story"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "GPL 2026/27: Charwatey scores the lone goal as Swedru All Blacks shut Dreams",
+      "link": "https://www.myjoyonline.com/gpl-2026-27-charwatey-scores-the-lone-goal-as-swedru-all-blacks-shut-dreams/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-20T18:56:30.000Z",
+      "summary": "All Blacks got back to winning ways in the Ghana Premier League as they came out as victors with a narrow 1-0 win over Dreams FC.",
+      "categories": [
+        "Football",
+        "Dreams Fc",
+        "Ghana Premier League",
+        "Swedru All Blacks"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "National House of Chiefs wants economic recovery reflected in living conditions",
       "link": "https://www.myjoyonline.com/national-house-of-chiefs-wants-economic-recovery-reflected-in-living-conditions/",
@@ -122,40 +148,6 @@ window.GDC_PAPERS = {
         "Bibiani Gold Stars",
         "Medeama SC",
         "Nana Ama Agyemang"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "GPL 2026/27: Asante Kotoko cruise to 3-0 victory over Port City in Kumasi",
-      "link": "https://www.myjoyonline.com/gpl-2026-27-asante-kotoko-cruise-to-3-0-victory-over-port-city-in-kumasi/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-20T17:27:29.000Z",
-      "summary": "Kotoko went into the Matchday 15 encounter looking to revive their campaign after managing just one win in their previous five league matches.",
-      "categories": [
-        "Football",
-        "HP Sports 1",
-        "National",
-        "Sports",
-        "Asante Kotoko",
-        "Eric Gbetta",
-        "Ghana Premier League",
-        "Haruna Mubarak",
-        "Port City FC",
-        "Seth Kwadwo"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "MobileMoney Fintech LTD rewards 26 fintech partners",
-      "link": "https://www.myjoyonline.com/mobilemoney-fintech-ltd-rewards-26-fintech-partners/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-20T17:24:18.000Z",
-      "summary": "MobileMoney Fintech LTD, Ghana's biggest digital transaction platform, has organised its end-of-year dinner and awards ceremony at the Kempinski Hotel in Accra.",
-      "categories": [
-        "National",
-        "Photo Story",
-        "MobileMoney Fintech LTD",
-        "Shaibu Haruna"
       ],
       "site": "https://www.myjoyonline.com/"
     },
