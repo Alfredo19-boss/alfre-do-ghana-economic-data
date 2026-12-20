@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-20T12:19:13.181Z",
+  "updated": "2026-12-20T12:29:12.604Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,49 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "ARB Apex Bank projects stronger community banks, resilient microfinance sector in 2027",
+      "link": "https://www.myjoyonline.com/arb-apex-bank-projects-stronger-community-banks-resilient-microfinance-sector-in-2027/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-20T12:23:28.000Z",
+      "summary": "The Acting Managing Director of ARB Apex Bank, Curtis William Brantuo, says ongoing reforms in the microfinance sector will position community banks and other financial institutions to…",
+      "categories": [
+        "Banking and Finance",
+        "Business",
+        "HP Business 5",
+        "ARB Apex"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "NDC v NPP: Full list of elected leaders and key battles ahead of 2028 elections",
+      "link": "https://www.myjoyonline.com/ndc-v-npp-full-list-of-elected-leaders-and-key-battles-ahead-of-2028-elections/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-20T12:22:23.000Z",
+      "summary": "The opposition New Patriotic Party (NPP) and the governing National Democratic Congress (NDC) have chosen the teams that will steer their affairs over the next four years, with John Boadu…",
+      "categories": [
+        "HP News 1",
+        "News",
+        "Politics",
+        "2028 Election",
+        "NDC",
+        "NPP"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ghana Property Expo @10: Diaspora urged to prioritise due diligence in property investments",
+      "link": "https://www.myjoyonline.com/ghana-property-expo-10-diaspora-urged-to-prioritise-due-diligence-in-property-investments/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-20T12:19:57.000Z",
+      "summary": "The co-founders of the Ghana Property & Lifestyle Expo (GPLE), Anna Agyekum and Victoria Agyekum, have urged members of the Ghanaian diaspora to prioritise due diligence and seek…",
+      "categories": [
+        "HP Business 7",
+        "Real Estate",
+        "Ghana Property Expo"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Chairman Wontumi, NPP executives donate food and medical supplies to Sekondi Central Prison",
       "link": "https://www.graphic.com.gh/news/general-news/chairman-wontumi-npp-executives-donate-food-and-medical-supplies-to-sekondi-central-prison.html",
@@ -109,48 +152,6 @@ window.GDC_PAPERS = {
         "Ghana",
         "NDC",
         "President Mahama"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana Free Zones Authority CEO hails Bright International Group for boosting industrialisation",
-      "link": "https://www.myjoyonline.com/ghana-free-zones-authority-ceo-hails-bright-international-group-for-boosting-industrialisation/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-20T08:45:00.000Z",
-      "summary": "The Chief Executive Officer of the Ghana Free Zones Authority (GFZA), Dr Mary Mawusi, has commended Bright International Ghana Group for its contribution to Ghana’s industrialisation drive…",
-      "categories": [
-        "Business",
-        "Bright International Group",
-        "Dr Mary Mawusi",
-        "Industrialisation"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Malaria drug resistance in Ghana: The silent threat we must confront before our medicines fail",
-      "link": "https://www.myjoyonline.com/malaria-drug-resistance-in-ghana-the-silent-threat-we-must-confront-before-our-medicines-fail/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-20T07:35:42.000Z",
-      "summary": "Malaria remains one of Ghana's most persistent public health challenges. Despite decades of investment in prevention, diagnosis, treatment and vector control, the disease continues to place…",
-      "categories": [
-        "Opinion",
-        "Dr Sheikh Ibrahim Ibn Saana",
-        "Malaria"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "MobileMoney Fintech Limited’s Afua Asafo-Adjei named CEO’s Most Valuable Employee for 2026",
-      "link": "https://www.myjoyonline.com/mobilemoney-fintech-limiteds-afua-asafo-adjei-named-ceos-most-valuable-employee-for-2026/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-20T07:24:33.000Z",
-      "summary": "Afua Asafo-Adjei, Manager, Communications and Stakeholder Management at MobileMoney Fintech Limited (MMFL), has been named the company's 2026 CEO Most Valuable Employee.",
-      "categories": [
-        "National",
-        "Telecom",
-        "Afua Asafo-Adjei",
-        "MobileMoney Fintech Limited",
-        "Most Valuable Employee"
       ],
       "site": "https://www.myjoyonline.com/"
     },

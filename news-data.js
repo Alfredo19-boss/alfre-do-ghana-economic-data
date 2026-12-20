@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-20T12:18:42.513Z",
+  "updated": "2026-12-20T12:28:41.942Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,20 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "ARB Apex Bank projects stronger community banks, resilient microfinance sector in 2027",
+      "link": "https://www.myjoyonline.com/arb-apex-bank-projects-stronger-community-banks-resilient-microfinance-sector-in-2027/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-20T12:23:28.000Z",
+      "summary": "The Acting Managing Director of ARB Apex Bank, Curtis William Brantuo, says ongoing reforms in the microfinance sector will position community banks and other financial institutions to…"
+    },
+    {
+      "title": "Ghana Property Expo @10: Diaspora urged to prioritise due diligence in property investments",
+      "link": "https://www.myjoyonline.com/ghana-property-expo-10-diaspora-urged-to-prioritise-due-diligence-in-property-investments/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-20T12:19:57.000Z",
+      "summary": "The co-founders of the Ghana Property & Lifestyle Expo (GPLE), Anna Agyekum and Victoria Agyekum, have urged members of the Ghanaian diaspora to prioritise due diligence and seek…"
+    },
     {
       "title": "Bank of Ghana Sets Five-Point 2027 Agenda Around Crypto Rules, AI and Resilience",
       "link": "https://thehighstreetjournal.com/bank-of-ghana-sets-five-point-2027-agenda-around-crypto-rules-ai-and-resilience/",
@@ -1056,20 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-15T21:56:12.000Z",
       "summary": "The total value of secured credit advanced and registered in the 3rd quarter of 2026 amounted to GH¢37.8 billion, according to the 3rd Quarter 2026 Collateral Registry Quarterly Brief. This…"
-    },
-    {
-      "title": "Total number of security registrations declines by 18% to 106,314 in quarter 3, 2026 – BoG",
-      "link": "https://www.myjoyonline.com/total-number-of-security-registrations-declines-by-18-to-106314-in-quarter-3-2026-bog/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T21:20:59.000Z",
-      "summary": "The total number of security registrations declined by 18.4%, from 130,269 in the third quarter of 2025 to 106,314 in the third quarter of 2026, according to the 3rd Quarter 2026 Collateral…"
-    },
-    {
-      "title": "TCDA announces GH¢12.00 per kilogramme as minimum producer price for raw cashew nuts",
-      "link": "https://www.myjoyonline.com/tcda-announces-gh%c2%a212-00-per-kilogramme-as-minimum-producer-price-for-raw-cashew-nuts/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T21:03:53.000Z",
-      "summary": "The Tree Crops Development Authority (TCDA) has announced a minimum producer price of GH¢12.00 per kilogram for raw cashew nuts (RCN) for the 2026/2027 crop season."
     }
   ]
 };
