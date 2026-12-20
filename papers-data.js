@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-20T22:48:21.036Z",
+  "updated": "2026-12-20T23:08:20.865Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Akim Aduasa chief apologises to MP after youth attack on campaign truck",
+      "link": "https://www.myjoyonline.com/akim-aduasa-chief-apologises-to-mp-after-youth-attack-on-campaign-truck/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-20T22:57:53.000Z",
+      "summary": "The Chief of Akim Aduasa in the Eastern Region has apologised to the Akim Swedru MP, Kennedy Osei Nyarko, following a violent confrontation involving some youth of the community that…",
+      "categories": [
+        "HP News 9",
+        "Politics",
+        "Akim Aduasa chief",
+        "Akim Swedru MP",
+        "Kennedy Osei Nyarko"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Kylie Minogue on her new track: ‘I’m not expecting a Christmas number one’",
       "link": "https://www.myjoyonline.com/kylie-minogue-on-her-new-track-im-not-expecting-a-christmas-number-one/",
@@ -77,6 +92,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-20T22:04:00.000Z",
       "summary": "The High Court has dismissed a legal challenge from Meta over how much Ofcom can fine tech firms for non-compliance with the Online Safety Act (OSA).",
       "categories": [
+        "HP News 10",
         "Technology",
         "Meta",
         "Ofcom",
@@ -123,18 +139,6 @@ window.GDC_PAPERS = {
         "Politics"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Unemployed man jailed 12 years for posing as a police officer",
-      "link": "https://www.myjoyonline.com/unemployed-man-jailed-12-years-for-posing-as-a-police-officer-2/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-20T21:42:00.000Z",
-      "summary": "A 27-year-old unemployed man, who posed as a police officer and succeeded in defrauding a mobile phone seller in Kumasi, has been sentenced to 12 years’ imprisonment.",
-      "categories": [
-        "Crime",
-        "Police Officer"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Professor Eugene Kofuor Maafo Darteh appointed Pro Vice-Chancellor of UCC effective Jan 1, 2027",
