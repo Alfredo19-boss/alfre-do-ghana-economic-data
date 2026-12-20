@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-20T04:59:17.826Z",
+  "updated": "2026-12-20T05:04:17.783Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -28,6 +28,7 @@ window.GDC_PAPERS = {
       "summary": "Ewura Karim Adams and Dr Sammy Ayeh have emerged as winners of the National Democratic Congress (NDC) Deputy National Communications Officer positions, according to provisional results from…",
       "categories": [
         "HP News 2",
+        "National",
         "News",
         "Politics",
         "Deputy National Communications Officer",
@@ -53,7 +54,7 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Nii Lante Vanderpuye elected National Chairman of NDC",
+      "title": "Nii Lante Vanderpuye elected NDC national chairman with 5,418 votes",
       "link": "https://www.graphic.com.gh/news/politics/nii-lante-vanderpuye-elected-national-chairman-of-ndc.html",
       "source": "Daily Graphic",
       "published": "2026-12-20T04:40:00.000Z",

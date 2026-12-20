@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-20T04:58:47.609Z",
+  "updated": "2026-12-20T05:03:53.805Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,41 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Seed Council Approves 19 New Crop Varieties To Boost Yields And Climate Resilience",
+      "link": "https://thehighstreetjournal.com/seed-council-approves-19-new-crop-varieties-to-boost-yields-and-climate-resilience/",
+      "source": "The High Street Journal",
+      "published": "2026-12-20T05:03:00.000Z",
+      "summary": "The National Seed Council has approved 19 new crop varieties, seeking to improve agricultural productivity, strengthen climate resilience, expand commercial opportunities and increase…"
+    },
+    {
+      "title": "Businesses Need More than Number-Crunchers as AI Reshapes Accounting",
+      "link": "https://thehighstreetjournal.com/businesses-need-more-than-number-crunchers-as-ai-reshapes-accounting/",
+      "source": "The High Street Journal",
+      "published": "2026-12-20T05:02:00.000Z",
+      "summary": "AI and automation are reshaping accounting jobs, increasing demand for professionals with digital, analytical and advisory skills as businesses move beyond routine financial reporting."
+    },
+    {
+      "title": "GTA Challenges Hospitality Operators to Raise Service Standards",
+      "link": "https://thehighstreetjournal.com/gta-challenges-hospitality-operators-to-raise-service-standards/",
+      "source": "The High Street Journal",
+      "published": "2026-12-20T05:01:00.000Z",
+      "summary": "The GTA is urging hospitality businesses in the Western Region to improve service delivery as more than 34 cultural events seek to attract Christmas visitors and stimulate tourism-related…"
+    },
+    {
+      "title": "CLOGSAG Salary Reform Could Shape Public Sector Productivity And Local Governance In 2027",
+      "link": "https://thehighstreetjournal.com/clogsag-salary-reform-could-shape-public-sector-productivity-and-local-governance-in-2027/",
+      "source": "The High Street Journal",
+      "published": "2026-12-20T05:00:00.000Z",
+      "summary": "CLOGSAG wants government to implement its new salary structure in 2027, arguing improved remuneration could strengthen public sector productivity, workforce retention and local government…"
+    },
+    {
+      "title": "BURKINA FASO’S 57 BILLION CFA FRANC CANCER CENTRE RAISES QUESTIONS ABOUT AFRICA’S HEALTHCARE DEPENDENCE",
+      "link": "https://thehighstreetjournal.com/burkina-fasos-57-billion-cfa-franc-cancer-centre-raises-questions-about-africas-healthcare-dependence/",
+      "source": "The High Street Journal",
+      "published": "2026-12-20T05:00:00.000Z",
+      "summary": "The new facility represents a major investment in domestic medical capacity, but its long-term value will depend on affordability, skilled personnel and reliable equipment maintenance."
+    },
     {
       "title": "Investigative Journalism Drives Public Accountability and Service Delivery Across West Africa",
       "link": "https://thehighstreetjournal.com/investigative-journalism-drives-public-accountability-and-service-delivery-across-west-africa/",
@@ -1035,41 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-15T13:34:25.000Z",
       "summary": "Business leader Sir Sam Jonah has called for a review of the Presidential Transition Act, arguing that frequent changes to boards of state-owned enterprises are exposing the institutions to…"
-    },
-    {
-      "title": "Fix land administration and court delays to attract investment – Sam Jonah",
-      "link": "https://www.myjoyonline.com/fix-land-administration-and-court-delays-to-attract-investment-sam-jonah/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T13:22:28.000Z",
-      "summary": "Business leader and mining executive Sam Jonah has identified weaknesses in Ghana’s land administration system and delays in the judiciary as major obstacles to private sector investment…"
-    },
-    {
-      "title": "Business confidence improving in Ghana – UKGCC 2026 Business Environment & Competitiveness Survey points out",
-      "link": "https://www.myjoyonline.com/business-confidence-improving-in-ghana-ukgcc-2026-business-environment-competitiveness-survey-points-out/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T13:13:11.000Z",
-      "summary": "The UK-Ghana Chamber of Commerce’s (UKGCC) eighth edition of its annual Business Environment & Competitiveness Survey (BECS) for 2026 has revealed that business confidence improved in the…"
-    },
-    {
-      "title": "NPA raises petrol and LPG price floors, cuts diesel to GH¢15.97",
-      "link": "https://www.myjoyonline.com/npa-raises-petrol-and-lpg-price-floors-cuts-diesel-to-gh%c2%a215-97/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T13:04:07.000Z",
-      "summary": "The National Petroleum Authority (NPA) has increased the price floors for petrol and Liquefied Petroleum Gas (LPG) for the second pricing window of December 2026, effective Wednesday…"
-    },
-    {
-      "title": "Fresh Twist in Skytrain Trial as Victoria Barth Returns to Represent Asamoah; New Application Delays Testimony",
-      "link": "https://thehighstreetjournal.com/fresh-twist-in-skytrain-trial-as-victoria-barth-returns-to-represent-asamoah-new-application-delays-testimony/",
-      "source": "The High Street Journal",
-      "published": "2026-12-15T12:28:28.000Z",
-      "summary": "Mrs Barth’s return comes after Asamoah engaged a new lawyer, Kwabena Adu Kusi Esq., who appeared in court on December 8 and secured an adjournment to enable him to take instructions and…"
-    },
-    {
-      "title": "Volta Economic Corridor Positions Akosombo as Investment Hub for Logistics, Agriculture and Tourism",
-      "link": "https://thehighstreetjournal.com/volta-economic-corridor-positions-akosombo-as-investment-hub-for-logistics-agriculture-and-tourism/",
-      "source": "The High Street Journal",
-      "published": "2026-12-15T10:59:55.000Z",
-      "summary": "The Volta Economic Corridor could unlock private investment in logistics, agriculture, fisheries and tourism, positioning Asuogyaman as a regional economic hub through improved…"
     }
   ]
 };
