@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-20T16:09:12.648Z",
+  "updated": "2026-12-20T16:19:12.517Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,24 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Samson Deen presents national disability sports stadium proposal to Sports Minister",
+      "link": "https://www.myjoyonline.com/samson-deen-presents-national-disability-sports-stadium-proposal-to-sports-minister/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-20T16:06:15.000Z",
+      "summary": "The presentation, held on December 17, 2026, outlined plans for a 3,000-seat stadium and a national training centre designed to improve facilities and support the development of athletes…",
+      "categories": [
+        "Football",
+        "Other Sports",
+        "Sports",
+        "Borteyman Sports Complex",
+        "Kofi Adams",
+        "national disability sports stadium",
+        "National Paralympic Committee",
+        "Sports Minister"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Sogbordjor, Amezado emerge winners of Danny List Junior Golf Tournament at Achimota",
       "link": "https://www.myjoyonline.com/sogbordjor-amezado-emerge-winners-of-danny-list-junior-golf-tournament-at-achimota/",
@@ -151,20 +169,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Oyarifa-Madina accident: One dead, another battles for life",
-      "link": "https://www.myjoyonline.com/oyarifa-madina-accident-one-dead-another-battles-for-life/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-20T13:19:39.000Z",
-      "summary": "A woman has reportedly died, and a man sustained serious injuries after a Hyundai Elantra crashed into a tree on the Oyarifa-Madina road in Accra. The crash, which occurred on Saturday…",
-      "categories": [
-        "HP News 3",
-        "Accident",
-        "Crash",
-        "Oyarifa"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Chairman Wontumi, NPP executives donate food and medical supplies to Sekondi Central Prison",
