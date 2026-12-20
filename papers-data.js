@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-20T10:29:50.490Z",
+  "updated": "2026-12-20T10:34:49.627Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -58,6 +58,20 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Ghana’s global image has improved under NDC Gov’t – President Mahama",
+      "link": "https://www.myjoyonline.com/ghanas-global-image-has-improved-under-ndc-govt-president-mahama/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-20T08:49:00.000Z",
+      "summary": "President John Dramani Mahama says Ghana’s international image has improved significantly, attributing the development to the Government’s strong foreign policy, Pan-Africanist stance, and…",
+      "categories": [
+        "National",
+        "Ghana",
+        "NDC",
+        "President Mahama"
+      ],
+      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Ghana Free Zones Authority CEO hails Bright International Group for boosting industrialisation",
@@ -153,22 +167,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Palgrave Boakye-Danquah questions alleged galamsey at Wontumi’s Samreboi concession",
-      "link": "https://www.myjoyonline.com/palgrave-boakye-danquah-questions-alleged-galamsey-at-wontumis-samreboi-concession/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-20T06:13:46.000Z",
-      "summary": "The spokesperson for former New Patriotic Party (NPP) Ashanti Regional Chairman Bernard Antwi Boasiako, popularly known as Chairman Wontumi, has challenged the government to explain why…",
-      "categories": [
-        "HP News 9",
-        "National",
-        "Galamsey",
-        "Palgrave Boakye-Danquah",
-        "Samabour",
-        "Wontumi"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "'Be gracious losers' — President Mahama tells NDC after congress",
