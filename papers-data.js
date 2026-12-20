@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-20T02:34:17.936Z",
+  "updated": "2026-12-20T02:44:18.220Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,23 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Long service alone not a guarantee of 2028 flagbearer victory – Suhuyini on Asiedu Nketiah’s potential bid",
+      "link": "https://www.myjoyonline.com/long-service-alone-not-a-guarantee-of-2028-flagbearer-victory-suhuyini-on-asiedu-nketiahs-potential-bid/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-20T00:35:27.000Z",
+      "summary": "The Member of Parliament for Tamale North, Alhassan Sayibu Suhuyini, has cautioned National Democratic Congress (NDC) leaders seeking to become the party’s next flagbearer against relying…",
+      "categories": [
+        "HP News 1",
+        "National",
+        "News",
+        "Politics",
+        "delegates",
+        "Elections",
+        "party leaders"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Long service to NDC not a guarantee of 2028 flagbearer victory – Suhuyini on Asiedu Nketiah’s potential bid",
       "link": "https://www.myjoyonline.com/long-service-to-ndc-not-a-guarantee-of-2028-flagbearer-victory-suhuyini-on-asiedu-nketiahs-potential-bid/",
@@ -132,20 +149,6 @@ window.GDC_PAPERS = {
         "National",
         "Baba Jamal",
         "Johnson Asiedu Nketiah"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "New NDC leaders must build on Asiedu Nketiah’s experience and Mahama’s legacy – Afriyie Ankrah",
-      "link": "https://www.myjoyonline.com/new-ndc-leaders-must-build-on-asiedu-nketiahs-experience-and-mahamas-legacy-afriyie-ankrah/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T20:30:53.000Z",
-      "summary": "Former Youth and Sports Minister Elvis Afriyie Ankrah has urged the incoming leadership of the National Democratic Congress (NDC) to draw on the experience of outgoing National Chairman…",
-      "categories": [
-        "National",
-        "Elvis Afriyie Ankrah",
-        "Johnson Asiedu Nketiah",
-        "President John Dramani Mahama"
       ],
       "site": "https://www.myjoyonline.com/"
     },
