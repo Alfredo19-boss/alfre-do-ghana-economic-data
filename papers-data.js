@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-20T22:28:20.958Z",
+  "updated": "2026-12-20T22:38:21.565Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "‘Dunesday’ helps smash US box office record with $465m weekend",
+      "link": "https://www.myjoyonline.com/dunesday-helps-smash-us-box-office-record-with-465m-weekend-2/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-20T22:23:00.000Z",
+      "summary": "Avengers: Doomsday and Dune: Part Three have driven the biggest total box office weekend in North American history - a monster $465m (£364m) in ticket sales across all movies.",
+      "categories": [
+        "International",
+        "Movies",
+        "Dunesday",
+        "US box office"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Huge demand for Grand Theft Auto VI drives up shop sales",
       "link": "https://www.myjoyonline.com/huge-demand-for-grand-theft-auto-vi-drives-up-shop-sales/",
@@ -120,19 +134,6 @@ window.GDC_PAPERS = {
       "categories": [
         "Opinion",
         "Sam Jonah"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ipswich sack manager O’Neil after just six months",
-      "link": "https://www.myjoyonline.com/ipswich-sack-manager-oneil-after-just-six-months/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-20T21:24:00.000Z",
-      "summary": "Ipswich Town have sacked head coach Gary O'Neil after just six months in charge, with the club winless in their past 10 Premier League matches.",
-      "categories": [
-        "Football",
-        "Gary O'Neil",
-        "Ipswich"
       ],
       "site": "https://www.myjoyonline.com/"
     },
