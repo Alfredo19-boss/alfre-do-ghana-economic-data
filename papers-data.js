@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-20T06:24:49.842Z",
+  "updated": "2026-12-20T06:39:49.515Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ghana's rail revival: Third British diesel locomotive arrives early next year",
+      "link": "https://www.graphic.com.gh/news/general-news/ghanas-rail-revival-third-british-diesel-locomotive-arrives-early-next-year.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-20T06:34:48.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Palgrave Boakye-Danquah questions alleged galamsey at Wontumi’s Samreboi concession",
       "link": "https://www.myjoyonline.com/palgrave-boakye-danquah-questions-alleged-galamsey-at-wontumis-samreboi-concession/",
@@ -221,17 +232,6 @@ window.GDC_PAPERS = {
       "summary": "",
       "categories": [
         "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "I harbour no bitterness – Asiedu Nketiah asks forgiveness as he exits",
-      "link": "https://www.graphic.com.gh/news/politics/i-harbour-no-bitterness-asiedu-nketiah-asks-forgiveness-as-he-exits.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-19T17:33:56.000Z",
-      "summary": "",
-      "categories": [
-        "Politics"
       ],
       "site": "https://www.graphic.com.gh/"
     },
