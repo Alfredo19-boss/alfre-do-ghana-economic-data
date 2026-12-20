@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-20T22:08:20.473Z",
+  "updated": "2026-12-20T22:18:21.859Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -32,6 +32,20 @@ window.GDC_PAPERS = {
         "News",
         "Canada",
         "stolen goods"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Iran bans sale of GTA 6 over violence and nudity",
+      "link": "https://www.myjoyonline.com/iran-bans-sale-of-gta-6-over-violence-and-nudity/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-20T21:55:00.000Z",
+      "summary": "Iran has banned the sale and distribution of Grand Theft Auto VI (GTA 6) over content including violence and nudity, the country's gaming regulator has said.",
+      "categories": [
+        "International",
+        "Technology",
+        "Grand Theft Auto VI (GTA 6)",
+        "Iran"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -119,20 +133,6 @@ window.GDC_PAPERS = {
         "International",
         "Hezbollah",
         "Shia"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Arsenal restore six-point lead at top and leave Man Utd bottom",
-      "link": "https://www.myjoyonline.com/arsenal-restore-six-point-lead-at-top-and-leave-man-utd-bottom/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-20T20:58:10.000Z",
-      "summary": "Manchester United will be bottom of the Premier League at Christmas for the first time in 90 years after losing at Arsenal – despite a wavering performance from the league leaders. Of the…",
-      "categories": [
-        "Football",
-        "Sports",
-        "Aresnal",
-        "Manchester"
       ],
       "site": "https://www.myjoyonline.com/"
     },
