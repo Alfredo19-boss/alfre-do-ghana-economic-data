@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-20T13:39:12.136Z",
+  "updated": "2026-12-20T13:49:12.928Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,41 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Make unity count after NDC congress – Julius Debrah tells new executives",
+      "link": "https://www.myjoyonline.com/make-unity-count-after-ndc-congress-julius-debrah-tells-new-executives/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-20T13:41:05.000Z",
+      "summary": "Chief of Staff Julius Debrah has called on the newly elected national executives of the National Democratic Congress (NDC) to bring all factions of the party together and work towards a…",
+      "categories": [
+        "HP News 5",
+        "News",
+        "Politics",
+        "Congress",
+        "Election",
+        "NDC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Samson Deen wins Sports Personality of the Year award – See full list of winners at 51st SWAG Awards gala",
+      "link": "https://www.myjoyonline.com/samson-deen-wins-sports-personality-of-the-year-award-see-full-list-of-winners-at-51st-swag-awards-gala/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-20T13:38:29.000Z",
+      "summary": "Deen claimed the award, beating off competition from Antoine Semenyo and Portia Boakye who were named Male and Female Footballers of the Year.",
+      "categories": [
+        "Athletics",
+        "Boxing",
+        "Football",
+        "Golf",
+        "Other Sports",
+        "Sports",
+        "Tennis",
+        "Samson Deen",
+        "SWAG Awards 2026"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "President Mahama urges NCA, telcos to extend 5G benefits to underserved communities",
       "link": "https://www.graphic.com.gh/news/general-news/president-mahama-urges-nca-telcos-to-extend-5g-benefits-to-underserved-communities.html",
@@ -138,34 +173,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Ban social media for under-18s – Child Rights International",
-      "link": "https://www.myjoyonline.com/ban-social-media-for-under-18s-child-rights-international/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-20T10:40:23.000Z",
-      "summary": "Child Rights International is proposing a ban on social media use by persons under 18, arguing that restrictions should cover a wider age group than the under-16 limit suggested by Deputy…",
-      "categories": [
-        "HP News 6",
-        "National",
-        "Child Rights International",
-        "Social Media"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ban social media for under-18s, not just under-16s – Child Rights International",
-      "link": "https://www.myjoyonline.com/ban-social-media-for-under-18s-not-just-under-16s-child-rights-international/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-20T10:40:23.000Z",
-      "summary": "Child Rights International is proposing a ban on social media use by persons under 18, arguing that restrictions should cover a wider age group than the under-16 limit suggested by Deputy…",
-      "categories": [
-        "HP News 6",
-        "National",
-        "Child Rights International",
-        "Social Media"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "The Church of Jesus Christ of Latter-day Saints extend Christmas outreach to seven institutions",
