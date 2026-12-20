@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-20T22:38:21.565Z",
+  "updated": "2026-12-20T22:48:21.036Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,30 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Kylie Minogue on her new track: ‘I’m not expecting a Christmas number one’",
+      "link": "https://www.myjoyonline.com/kylie-minogue-on-her-new-track-im-not-expecting-a-christmas-number-one/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-20T22:40:00.000Z",
+      "summary": "She's already conquered the Christmas charts. Now, a year after securing her first festive number one, Kylie Minogue has joined forces with a group of young singers to bring a little extra…",
+      "categories": [
+        "Music",
+        "Kylie Minogue"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "William drags Christmas tree as family laugh in festive photos",
+      "link": "https://www.myjoyonline.com/william-drags-christmas-tree-as-family-laugh-in-festive-photos/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-20T22:23:00.000Z",
+      "summary": "A picture of Prince William dragging a Christmas tree as his family laugh behind him is among six festive photographs released by the Prince and Princess of Wales ahead of the holidays.",
+      "categories": [
+        "International",
+        "Prince William"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "‘Dunesday’ helps smash US box office record with $465m weekend",
       "link": "https://www.myjoyonline.com/dunesday-helps-smash-us-box-office-record-with-465m-weekend-2/",
@@ -109,31 +133,6 @@ window.GDC_PAPERS = {
       "categories": [
         "Crime",
         "Police Officer"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Police hunt four suspects over an attack at Assin Awisam",
-      "link": "https://www.myjoyonline.com/police-hunt-four-suspects-over-an-attack-at-assin-awisam/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-20T21:33:00.000Z",
-      "summary": "Police in the Central North Command have launched a search for four suspects who allegedly attacked and seriously injured a man in his 30s at Assin Awisam in the Assin Fosu Municipality of…",
-      "categories": [
-        "Crime",
-        "Assin Awisam",
-        "Police"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "The Sam Jonah I know",
-      "link": "https://www.myjoyonline.com/the-sam-jonah-i-know-3/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-20T21:32:55.000Z",
-      "summary": "The first time I came into propinquity with Mr. Sam Esson Jonah, KBE, OSG, D.Sc. (honoris causa) was in or about the 2003/2004 academic year. On that day, Mr. Fui Tsikata, the Natural…",
-      "categories": [
-        "Opinion",
-        "Sam Jonah"
       ],
       "site": "https://www.myjoyonline.com/"
     },
