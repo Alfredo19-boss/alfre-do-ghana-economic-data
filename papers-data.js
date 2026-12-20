@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-20T10:04:50.234Z",
+  "updated": "2026-12-20T10:24:50.992Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ghana Free Zones Authority CEO hails Bright International Group for boosting industrialisation",
+      "link": "https://www.myjoyonline.com/ghana-free-zones-authority-ceo-hails-bright-international-group-for-boosting-industrialisation/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-20T08:45:00.000Z",
+      "summary": "The Chief Executive Officer of the Ghana Free Zones Authority (GFZA), Dr Mary Mawusi, has commended Bright International Ghana Group for its contribution to Ghana’s industrialisation drive…",
+      "categories": [
+        "National",
+        "Bright International Group",
+        "Dr Mary Mawusi",
+        "Industrialisation"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Malaria drug resistance in Ghana: The silent threat we must confront before our medicines fail",
       "link": "https://www.myjoyonline.com/malaria-drug-resistance-in-ghana-the-silent-threat-we-must-confront-before-our-medicines-fail/",
@@ -144,19 +158,6 @@ window.GDC_PAPERS = {
         "Alfred Woyome",
         "NDC",
         "Vice Chairman"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "The Mitch Brothers mark their birthday by gifting a mother of five a new home and fresh start through Smile4mation",
-      "link": "https://www.myjoyonline.com/the-mitch-brothers-mark-their-birthday-by-gifting-a-mother-of-five-a-new-home-and-fresh-start-through-smile4mation/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-20T06:00:00.000Z",
-      "summary": "For the Mitch Brothers, birthdays have become an opportunity to celebrate something beyond personal milestones. Through their philanthropic initiative, Smile4mation, Nana Mitch and Schardo…",
-      "categories": [
-        "Lifestyle",
-        "Mitch brothers",
-        "Smile4mation"
       ],
       "site": "https://www.myjoyonline.com/"
     },
