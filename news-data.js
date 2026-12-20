@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-20T14:08:42.066Z",
+  "updated": "2026-12-20T14:18:42.380Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -16,11 +16,25 @@ window.GDC_NEWS = {
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (not an RSS/Atom feed)",
     "The High Street Journal: 10/10 stories",
-    "Ghana Business News: 1/10 stories",
+    "Ghana Business News: 3/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Promoting green mobility, penalising green choices: A citizen’s experience of Ghana import regime",
+      "link": "https://www.ghanabusinessnews.com/2026/12/20/promoting-green-mobility-penalising-green-choices-a-citizens-experience-of-ghana-import-regime/",
+      "source": "Ghana Business News",
+      "published": "2026-12-20T14:13:09.000Z",
+      "summary": "In 2025, I decided to import a 2023 Toyota Highlander Hybrid with a 2.5-litre engine from the United States of America."
+    },
+    {
+      "title": "Credit union disburses GH¢2.28m in loans to members in 2025",
+      "link": "https://www.ghanabusinessnews.com/2026/12/20/credit-union-disburses-gh%c2%a22-28m-in-loans-to-members-in-2025/",
+      "source": "Ghana Business News",
+      "published": "2026-12-20T14:10:16.000Z",
+      "summary": "The GNCCI Co-operative Credit Union Limited disbursed GH¢2.28 million in loans to its members in 2025, representing a significant increase over the GH¢1.34 million recorded in 2024."
+    },
     {
       "title": "Afreximbank, Elsewedy Train 145 Young Africans as Clean-Tech Programme Attracts 882 Students",
       "link": "https://thehighstreetjournal.com/afreximbank-elsewedy-train-145-africans/",
@@ -1056,20 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-16T05:01:00.000Z",
       "summary": "Excluding financial institutions and insurers during early project planning creates unmitigated risk factors and sky-high premiums . Consequently, uninsured property owners face total ruin…"
-    },
-    {
-      "title": "Africa’s Economic Sovereignty at Stake as Kwesi Pratt Challenges Global Financial Order",
-      "link": "https://thehighstreetjournal.com/africas-economic-sovereignty-at-stake-as-kwesi-pratt-challenges-global-financial-order/",
-      "source": "The High Street Journal",
-      "published": "2026-12-16T05:00:00.000Z",
-      "summary": "Kwesi Pratt Jnr says Africa's reparations campaign must address global financial governance, debt dependence, resource ownership and digital sovereignty, arguing for a more equitable…"
-    },
-    {
-      "title": "Oyster Agribusiness Invests in Water Access for Bono East Farming Community",
-      "link": "https://thehighstreetjournal.com/oyster-agribusiness-invests-in-water-access-for-bono-east-farming-community/",
-      "source": "The High Street Journal",
-      "published": "2026-12-16T05:00:00.000Z",
-      "summary": "Oyster Agribusiness has provided a borehole in Dabaah, Bono East Region, to improve access to safe drinking water, ease household burdens and support better living conditions."
     }
   ]
 };
