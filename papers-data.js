@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-20T05:54:49.321Z",
+  "updated": "2026-12-20T06:04:48.582Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,33 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Alfred Woyome fails in NDC Vice-Chairmanship bid after securing 149 votes",
+      "link": "https://www.myjoyonline.com/alfred-woyome-fails-in-ndc-vice-chairmanship-bid-after-securing-149-votes/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-20T06:01:02.000Z",
+      "summary": "Businessman Alfred Agbesi Woyome has failed in his bid to become a National Vice-Chairman of the National Democratic Congress (NDC), finishing outside the three successful candidates in the…",
+      "categories": [
+        "National",
+        "News",
+        "Politics",
+        "Alfred Woyome",
+        "NDC",
+        "Vice Chairman"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "'Be gracious losers' — President Mahama tells NDC after congress",
+      "link": "https://www.graphic.com.gh/news/politics/be-gracious-losers-president-mahama-tells-ndc-after-congress.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-20T05:54:23.000Z",
+      "summary": "",
+      "categories": [
+        "Politics"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "NDC 11th National Delegates Congress results: Full list of elected national executives",
       "link": "https://www.myjoyonline.com/ndc-11th-national-delegates-congress-results-full-list-of-elected-national-executives/",
@@ -168,21 +195,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Asiedu Nketiah is a fearless risk-taker who gets results – Alhassan Suhuyini",
-      "link": "https://www.myjoyonline.com/asiedu-nketiah-is-a-fearless-risk-taker-who-gets-results-alhassan-suhuyini/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-20T04:10:02.000Z",
-      "summary": "Outgoing National Democratic Congress (NDC) National Chairman Johnson Asiedu Nketiah is a fearless risk-taker who is willing to make difficult decisions to achieve results, Tamale North MP…",
-      "categories": [
-        "HP News 6",
-        "Politics",
-        "Asiedu Nketiah",
-        "NDC",
-        "risk taker"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Ghana's 5G rollout begins: Minister directs NCA to start live test ahead of full launch",
       "link": "https://www.graphic.com.gh/news/general-news/ghanas-5g-rollout-begins-minister-directs-nca-to-start-live-test-ahead-of-full-launch.html",
       "source": "Daily Graphic",
@@ -220,17 +232,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/politics/i-harbour-no-bitterness-asiedu-nketiah-asks-forgiveness-as-he-exits.html",
       "source": "Daily Graphic",
       "published": "2026-12-19T17:33:56.000Z",
-      "summary": "",
-      "categories": [
-        "Politics"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Economic stability must create jobs for young people — President Mahama tells NDC Congress",
-      "link": "https://www.graphic.com.gh/news/politics/economic-stability-must-create-jobs-for-young-people-president-mahama-tells-ndc-congress.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-19T16:55:04.000Z",
       "summary": "",
       "categories": [
         "Politics"
