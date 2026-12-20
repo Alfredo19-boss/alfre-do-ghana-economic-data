@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-20T20:48:20.377Z",
+  "updated": "2026-12-20T20:58:21.135Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -30,6 +30,19 @@ window.GDC_PAPERS = {
         "Education"
       ],
       "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "link": "https://www.myjoyonline.com/tens-of-thousands-of-hezbollah-supporters-stage-mass-protest-in-central-beirut/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-20T20:05:00.000Z",
+      "summary": "Tens of thousands of supporters of the Lebanese Shia armed group Hezbollah have joined a protest in central Beirut, as a stand-off with the government intensifies. The crowds waved the…",
+      "categories": [
+        "International",
+        "Hezbollah",
+        "Shia"
+      ],
+      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "GPL 2026/27: Vision FC beat Aduana FC in 1–0 away win",
@@ -142,21 +155,6 @@ window.GDC_PAPERS = {
         "Education"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "GPL 2026/27: Heart of Lions come from behind to beat Debibi United",
-      "link": "https://www.myjoyonline.com/gpl-2026-27-heart-of-lions-come-from-behind-to-beat-debibi-united/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-20T18:26:45.000Z",
-      "summary": "Lions came from a goal down to win 2-1 at home on matchday 15 of the Ghana Premier League to move to the 11th position on the league table.",
-      "categories": [
-        "Football",
-        "HP Sports 6",
-        "Debibi United",
-        "Ghana Premier League",
-        "Heart of Lions"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "NDC Chairmanship: Opong-Fosu accepts defeat, pledges support for new executives",
