@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-20T16:19:12.517Z",
+  "updated": "2026-12-20T16:29:12.861Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,32 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "NDC Regional Chairmen pledge support for Nii Lantey Vanderpuye and new executives",
+      "link": "https://www.graphic.com.gh/news/politics/ndc-regional-chairmen-pledge-support-for-nii-lantey-vanderpuye-and-new-executives.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-20T16:26:04.000Z",
+      "summary": "",
+      "categories": [
+        "Politics"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Why polls matter, what the statistics mean, and how political actors can use them to change electoral outcomes",
+      "link": "https://www.myjoyonline.com/why-polls-matter-what-the-statistics-mean-and-how-political-actors-can-use-them-to-change-electoral-outcomes/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-20T16:23:05.000Z",
+      "summary": "One of the recurring misunderstandings in contemporary political discourse, particularly within Ghana’s political environment, is the tendency to interpret opinion polls as definitive…",
+      "categories": [
+        "Opinion",
+        "Politics",
+        "electoral outcomes",
+        "Polls",
+        "statistics"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Samson Deen presents national disability sports stadium proposal to Sports Minister",
       "link": "https://www.myjoyonline.com/samson-deen-presents-national-disability-sports-stadium-proposal-to-sports-minister/",
@@ -147,19 +173,6 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Fire destroys 13 structures at Adabraka Workers College",
-      "link": "https://www.myjoyonline.com/fire-destroys-13-structures-at-adabraka-workers-college/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-20T13:30:53.000Z",
-      "summary": "Thirteen structures were destroyed when fire swept through parts of the Adabraka Workers College in Accra on Saturday, leaving behind damaged property and a vehicle. The blaze consumed nine…",
-      "categories": [
-        "News",
-        "Adabraka",
-        "Fire"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Duffuor Foundation supports 2,560 vulnerable people in Sekyere Afram Plains communities",
       "link": "https://www.graphic.com.gh/news/general-news/duffuor-foundation-supports-2-560-vulnerable-people-in-sekyere-afram-plains-communities.html",
       "source": "Daily Graphic",
@@ -219,17 +232,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/politics/this-is-what-nii-lantey-vanderpuye-said-after-being-elected-ndc-chairman.html",
       "source": "Daily Graphic",
       "published": "2026-12-20T05:36:15.000Z",
-      "summary": "",
-      "categories": [
-        "Politics"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "NDC 11th Congress Results: Vanderpuye takes Chairmanship With 61% as Gbande, Tegah, Karim win party posts",
-      "link": "https://www.graphic.com.gh/news/politics/ndc-congress-results-vanderpuye-takes-ndc-chairmanship-with-61-as-gbande-tegah-karim-win-party-posts.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-20T05:04:44.000Z",
       "summary": "",
       "categories": [
         "Politics"
