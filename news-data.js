@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-20T13:48:41.909Z",
+  "updated": "2026-12-20T13:58:42.172Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -16,11 +16,18 @@ window.GDC_NEWS = {
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (not an RSS/Atom feed)",
     "The High Street Journal: 10/10 stories",
-    "Ghana Business News: 2/10 stories",
+    "Ghana Business News: 3/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Ghana Tourism Authority considers animal welfare policy",
+      "link": "https://www.ghanabusinessnews.com/2026/12/20/ghana-tourism-authority-considers-animal-welfare-policy/",
+      "source": "Ghana Business News",
+      "published": "2026-12-20T13:58:31.000Z",
+      "summary": "The Ghana Tourism Authority (GTA) is considering an animal welfare policy to regulate tourism facilities and enterprises that keep animals or use animal products, as part of efforts to…"
+    },
     {
       "title": "ILO Urges Stronger Labour Protections For Migrant Workers",
       "link": "https://thehighstreetjournal.com/ilo-urges-stronger-labour-protections-for-migrant-workers/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-16T05:00:00.000Z",
       "summary": "After five years of weighing on Ghana’s economic growth, oil and gas are driving stronger overall growth in 2026 despite slowing momentum in the non-oil economy"
-    },
-    {
-      "title": "Republic Bank and Atlantic Meridian EV partner to advance sustainable finance and electric mobility in Ghana",
-      "link": "https://www.myjoyonline.com/republic-bank-and-atlantic-meridian-ev-partner-to-advance-sustainable-finance-and-electric-mobility-in-ghana/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T01:16:56.000Z",
-      "summary": "Republic Bank (Ghana) PLC has signed a Memorandum of Understanding (MoU) with Atlantic Meridian EV (AMEV) to support electric mobility in Ghana, reinforcing the Bank’s commitment to…"
     }
   ]
 };
