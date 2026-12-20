@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-20T14:38:42.216Z",
+  "updated": "2026-12-20T15:08:42.505Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Festive Season Travel Creates New Revenue Opportunities for Ghana’s Ride-Hailing Operators",
+      "link": "https://thehighstreetjournal.com/festive-season-travel-creates-new-revenue-opportunities-for-ghanas-ride-hailing-operators/",
+      "source": "The High Street Journal",
+      "published": "2026-12-20T15:00:47.000Z",
+      "summary": "Increased visitor arrivals, social outings and heavy traffic are creating additional earning opportunities for drivers on platforms such as Bolt, Uber and Yango."
+    },
     {
       "title": "Promoting green mobility, penalising green choices: A citizen’s experience of Ghana import regime",
       "link": "https://www.ghanabusinessnews.com/2026/12/20/promoting-green-mobility-penalising-green-choices-a-citizens-experience-of-ghana-import-regime/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-16T05:02:00.000Z",
       "summary": "Ghana’s recent economic performance suggests stronger industrial growth could accelerate economic expansion, create wider business opportunities and help more Ghanaians benefit from a…"
-    },
-    {
-      "title": "Minimizing Real Estate Risks: Sector Disconnect with Insurers, Bankers Fueling Losses After Accident",
-      "link": "https://thehighstreetjournal.com/minimizing-real-estate-risks-sector-disconnect-with-insurers-bankers-fueling-losses-after-accident/",
-      "source": "The High Street Journal",
-      "published": "2026-12-16T05:01:00.000Z",
-      "summary": "Excluding financial institutions and insurers during early project planning creates unmitigated risk factors and sky-high premiums . Consequently, uninsured property owners face total ruin…"
     }
   ]
 };
