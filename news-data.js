@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-20T10:44:19.615Z",
+  "updated": "2026-12-20T11:04:19.992Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "GPHA Pressed to Clarify Keta Port Investor Selection",
+      "link": "https://thehighstreetjournal.com/gphapressedon-keta-port-investorselection/",
+      "source": "The High Street Journal",
+      "published": "2026-12-20T11:00:36.000Z",
+      "summary": "The proposed Keta Port project is facing renewed calls for transparency after conflicting public statements about the number of companies shortlisted to invest in the facility"
+    },
     {
       "title": "Brightness International opens AfriMall in Afienya, announces over 30,000 jobs",
       "link": "https://www.myjoyonline.com/brightness-international-opens-afrimall-in-afienya-announces-over-30000-jobs/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-15T19:25:09.000Z",
       "summary": "Ghana’s 100,000-hectare oil palm expansion could unlock investment in plantations, processing, logistics and manufacturing, targeting a 150,000-tonne supply deficit and positioning local…"
-    },
-    {
-      "title": "GLICO Life marks 40 years with renewed commitment to claims payment, digital innovation",
-      "link": "https://www.myjoyonline.com/glico-life-marks-40-years-with-renewed-commitment-to-claims-payment-digital-innovation/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T19:22:00.000Z",
-      "summary": "GLICO Life Insurance Limited has launched its 40th anniversary celebrations, marking four decades of providing financial protection to Ghanaian families and reinforcing its commitment to…"
     }
   ]
 };
