@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-20T18:40:38.145Z",
+  "updated": "2026-12-20T18:50:37.451Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -39,6 +39,7 @@ window.GDC_PAPERS = {
       "summary": "Lions came from a goal down to win 2-1 at home on matchday 15 of the Ghana Premier League to move to the 11th position on the league table.",
       "categories": [
         "Football",
+        "HP Sports 6",
         "Debibi United",
         "Ghana Premier League",
         "Heart of Lions"
@@ -54,7 +55,7 @@ window.GDC_PAPERS = {
       "categories": [
         "Comp. Sports",
         "Football",
-        "HP Sports 1",
+        "HP Sports 3",
         "Sports",
         "Ghana",
         "Ghana Premier League",
@@ -71,6 +72,7 @@ window.GDC_PAPERS = {
       "summary": "The Timber Giants recorded a 2-0 victory at the Nsenkyire Arena on matchday 15 of the Ghana Premier League (GPL) to move up the league table.",
       "categories": [
         "Football",
+        "HP Sports 5",
         "Basake Holy Stars",
         "Ghana Premier League",
         "Samartex"
@@ -101,7 +103,7 @@ window.GDC_PAPERS = {
       "summary": "Gold Stars had an early opportunity to take the lead in the 5th minute after being awarded a penalty, but Monged Salman came to Medeama’s rescue with a fine save.",
       "categories": [
         "Football",
-        "HP Sports 3",
+        "HP Sports 4",
         "Sports",
         "Bibiani Gold Stars",
         "Medeama SC",
@@ -150,6 +152,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-20T17:22:00.000Z",
       "summary": "Former Local Government Minister Dr Akwasi Oppong-Fosu has accepted the outcome of the National Democratic Congress (NDC) chairmanship election, congratulating Edwin Nii Lantey Vanderpuye…",
       "categories": [
+        "HP News 7",
         "National",
         "Politics",
         "NDC Chairmanship",
