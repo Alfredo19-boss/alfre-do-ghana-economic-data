@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-20T13:09:12.673Z",
+  "updated": "2026-12-20T13:24:14.212Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,31 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Duffuor Foundation supports 2,560 vulnerable people in Sekyere Afram Plains communities",
+      "link": "https://www.graphic.com.gh/news/general-news/duffuor-foundation-supports-2-560-vulnerable-people-in-sekyere-afram-plains-communities.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-20T13:20:35.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Oyarifa-Madina accident: One dead, another battles for life",
+      "link": "https://www.myjoyonline.com/oyarifa-madina-accident-one-dead-another-battles-for-life/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-20T13:19:39.000Z",
+      "summary": "A woman has reportedly died, and a man sustained serious injuries after a Hyundai Elantra crashed into a tree on the Oyarifa-Madina road in Accra. The crash, which occurred on Saturday…",
+      "categories": [
+        "HP News 3",
+        "Accident",
+        "Crash",
+        "Oyarifa"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Police arrest one, hunt three others after attack on Jukwa youth chief",
       "link": "https://www.myjoyonline.com/police-arrest-one-hunt-three-others-after-attack-on-jukwa-youth-chief/",
@@ -56,9 +81,9 @@ window.GDC_PAPERS = {
       "published": "2026-12-20T12:22:23.000Z",
       "summary": "The opposition New Patriotic Party (NPP) and the governing National Democratic Congress (NDC) have chosen the teams that will steer their affairs over the next four years, with John Boadu…",
       "categories": [
-        "HP News 1",
         "News",
         "Politics",
+        "Top Story",
         "2028 Election",
         "NDC",
         "NPP"
@@ -132,20 +157,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Trade Minister urges Ghanaians to patronise Made-in-Ghana products at AfriMall opening",
-      "link": "https://www.myjoyonline.com/trade-minister-urges-ghanaians-to-patronise-made-in-ghana-products-at-afrimall-opening/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-20T10:26:57.000Z",
-      "summary": "The Minister of Trade, Agribusiness and Industry, Elizabeth Ofosu-Adjare, has called for increased patronage of Made-in-Ghana products and stronger partnerships between local manufacturers…",
-      "categories": [
-        "Business",
-        "Investments",
-        "AfriMall",
-        "Elizabeth Ofosu-Adjare"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "The Church of Jesus Christ of Latter-day Saints extend Christmas outreach to seven institutions",
       "link": "https://www.graphic.com.gh/news/general-news/the-church-of-jesus-christ-of-latter-day-saints-extend-christmas-outreach-to-seven-institutions.html",
       "source": "Daily Graphic",
@@ -208,17 +219,6 @@ window.GDC_PAPERS = {
       "summary": "",
       "categories": [
         "Politics"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Ghana's 5G rollout begins: Minister directs NCA to start live test ahead of full launch",
-      "link": "https://www.graphic.com.gh/news/general-news/ghanas-5g-rollout-begins-minister-directs-nca-to-start-live-test-ahead-of-full-launch.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-19T20:55:05.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
       ],
       "site": "https://www.graphic.com.gh/"
     },
