@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-20T23:18:20.888Z",
+  "updated": "2026-12-20T23:38:20.399Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,23 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "The Showdown II: Theophilus Allotey retains WBO Super-Flyweight with 10 round stoppage of Charlie Edwards",
+      "link": "https://www.myjoyonline.com/the-showdown-ii-theophilus-allotey-retains-wbo-super-flyweight-with-10-round-stoppage-of-charlie-edwards/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-20T23:34:42.000Z",
+      "summary": "The World Boxing Organisation’s (WBO) Global Super-Flyweight champion, Theophilus Nii Kpakpo Allotey retained his title with an impressive tenth round knockout win over Charlie Edwards…",
+      "categories": [
+        "Boxing",
+        "Comp. Sports",
+        "HP Sports 2",
+        "Sports",
+        "Ghana",
+        "Match Room",
+        "Theophilus Kpakpo Allotey"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "The Showdown II: Miller beats Yoka via 4th round stoppage",
       "link": "https://www.myjoyonline.com/the-showdown-ii-miller-beats-yoka-via-4th-round-stoppage/",
@@ -117,21 +134,6 @@ window.GDC_PAPERS = {
         "Meta",
         "Ofcom",
         "Online Safety Act"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghanaian among two charged in alleged $200,000 stolen-goods trafficking operation in Canada; another wanted",
-      "link": "https://www.myjoyonline.com/ghanaian-among-two-charged-in-alleged-200000-stolen-goods-trafficking-operation-in-canada-another-wanted/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-20T21:56:36.000Z",
-      "summary": "A Ghanaian man has been charged alongside another individual in connection with an alleged stolen-goods trafficking operation in Mississauga, Canada, following a police investigation that…",
-      "categories": [
-        "HP News 5",
-        "National",
-        "News",
-        "Canada",
-        "stolen goods"
       ],
       "site": "https://www.myjoyonline.com/"
     },
