@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-20T21:58:21.468Z",
+  "updated": "2026-12-20T22:08:20.473Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,21 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Ghanaian among two charged in alleged $200,000 stolen-goods trafficking operation in Canada; another wanted",
+      "link": "https://www.myjoyonline.com/ghanaian-among-two-charged-in-alleged-200000-stolen-goods-trafficking-operation-in-canada-another-wanted/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-20T21:56:36.000Z",
+      "summary": "A Ghanaian man has been charged alongside another individual in connection with an alleged stolen-goods trafficking operation in Mississauga, Canada, following a police investigation that…",
+      "categories": [
+        "HP News 5",
+        "National",
+        "News",
+        "Canada",
+        "stolen goods"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "'Speak out against injustice' — Afenyo-Markin urges churches to hold public officials accountable",
       "link": "https://www.graphic.com.gh/news/politics/speak-out-against-injustice-afenyo-markin-urges-churches-to-hold-public-officials-accountable.html",
       "source": "Daily Graphic",
@@ -30,6 +45,31 @@ window.GDC_PAPERS = {
         "Politics"
       ],
       "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Unemployed man jailed 12 years for posing as a police officer",
+      "link": "https://www.myjoyonline.com/unemployed-man-jailed-12-years-for-posing-as-a-police-officer-2/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-20T21:42:00.000Z",
+      "summary": "A 27-year-old unemployed man, who posed as a police officer and succeeded in defrauding a mobile phone seller in Kumasi, has been sentenced to 12 years’ imprisonment.",
+      "categories": [
+        "Crime",
+        "Police Officer"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Police hunt four suspects over an attack at Assin Awisam",
+      "link": "https://www.myjoyonline.com/police-hunt-four-suspects-over-an-attack-at-assin-awisam/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-20T21:33:00.000Z",
+      "summary": "Police in the Central North Command have launched a search for four suspects who allegedly attacked and seriously injured a man in his 30s at Assin Awisam in the Assin Fosu Municipality of…",
+      "categories": [
+        "Crime",
+        "Assin Awisam",
+        "Police"
+      ],
+      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "The Sam Jonah I know",
@@ -97,21 +137,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "‘Dunesday’ helps smash US box office record with $465m weekend",
-      "link": "https://www.myjoyonline.com/dunesday-helps-smash-us-box-office-record-with-465m-weekend/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-20T20:37:00.000Z",
-      "summary": "Avengers: Doomsday and Dune: Part Three have driven the biggest total box office weekend in North American history – a monster $465m (£364m) in ticket sales across all movies. Combined, the…",
-      "categories": [
-        "HP Entertainment 1",
-        "International",
-        "Movies",
-        "Avengers: Doomsday",
-        "Dune: Part Three"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Professor Eugene Kofuor Maafo Darteh appointed Pro Vice-Chancellor of UCC effective Jan 1, 2027",
       "link": "https://www.graphic.com.gh/news/education/professor-eugene-kofuor-maafo-darteh-appointed-pro-vice-chancellor-of-ucc-effective-jan-1-2027.html",
       "source": "Daily Graphic",
@@ -121,35 +146,6 @@ window.GDC_PAPERS = {
         "Education"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "GPL 2026/27: Vision FC beat Aduana FC in 1–0 away win",
-      "link": "https://www.myjoyonline.com/gpl-2026-27-vision-fc-beat-aduana-fc-in-1-0-away-win/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-20T20:00:06.000Z",
-      "summary": "Matchday 15 saw both teams ready to secure all three points. Aduana Stars lost to Port City at the Daasebre Boamah Darko II Park in their previous match and were hoping to return to winning…",
-      "categories": [
-        "Football",
-        "Sports",
-        "Aduana FC",
-        "Ruth Akoto-Donkor",
-        "Vision FC"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "A seven-layer forensic diagnostic of Ghana’s telecommunications sector and performance governance",
-      "link": "https://www.myjoyonline.com/a-seven-layer-forensic-diagnostic-of-ghanas-telecommunications-sector-and-performance-governance/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-20T19:56:43.000Z",
-      "summary": "Ghana’s telecommunications sector is a critical pillar of the country’s digital economy, supporting financial transactions, public services, business operations and everyday communication…",
-      "categories": [
-        "News",
-        "Communication",
-        "Ghana",
-        "Telecom"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Elvis Aaron Amenyitor, earns PhD in Accounting",
