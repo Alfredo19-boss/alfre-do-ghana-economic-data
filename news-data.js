@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-20T07:29:18.570Z",
+  "updated": "2026-12-20T07:34:18.049Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -31,6 +31,13 @@ window.GDC_NEWS = {
     {
       "title": "Parliament passes Companies Amendment Bill, 2026 to allow ORC to use IGF for staff related expenses",
       "link": "https://www.myjoyonline.com/parliament-passes-companies-amendment-bill-2026-to-allow-orc-to-use-igf-for-staff-related-expenses/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-20T07:23:58.000Z",
+      "summary": "Parliament has passed the Companies (Amendment) Bill, 2026, to allow the Office of the Registrar of Companies (ORC) to use its internally generated funds to finance salaries, statutory…"
+    },
+    {
+      "title": "Parliament passes Bill to allow Registrar of Companies to use internally generated funds for staff expenses",
+      "link": "https://www.myjoyonline.com/parliament-passes-bill-to-allow-registrar-of-companies-to-use-internally-generated-funds-for-staff-expenses/",
       "source": "MyJoyOnline",
       "published": "2026-12-20T07:23:58.000Z",
       "summary": "Parliament has passed the Companies (Amendment) Bill, 2026, to allow the Office of the Registrar of Companies (ORC) to use its internally generated funds to finance salaries, statutory…"
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-15T16:39:52.000Z",
       "summary": "Business leader Sir Sam Jonah says the gap between policy decisions and their implementation is a major challenge for businesses in Ghana, citing findings from a survey conducted by the…"
-    },
-    {
-      "title": "Raw Cashew Nut Producer Price Set At GH¢12 Per Kilogram For 2026/2027 Season",
-      "link": "https://thehighstreetjournal.com/raw-cashew-nut-producer-price-set-at-gh%c2%a212-per-kilogram-for-2026-2027-season/",
-      "source": "The High Street Journal",
-      "published": "2026-12-15T16:30:25.000Z",
-      "summary": "Ghana has fixed the 2026/2027 minimum raw cashew nut producer price at GH¢12 per kilogram, with implications for farmer incomes, processing costs and industry competitiveness."
     }
   ]
 };

@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-20T07:29:49.665Z",
+  "updated": "2026-12-20T07:34:48.517Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -32,6 +32,27 @@ window.GDC_PAPERS = {
         "Afua Asafo-Adjei",
         "MobileMoney Fintech Limited",
         "Most Valuable Employee"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Parliament passes Bill to allow Registrar of Companies to use internally generated funds for staff expenses",
+      "link": "https://www.myjoyonline.com/parliament-passes-bill-to-allow-registrar-of-companies-to-use-internally-generated-funds-for-staff-expenses/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-20T07:23:58.000Z",
+      "summary": "Parliament has passed the Companies (Amendment) Bill, 2026, to allow the Office of the Registrar of Companies (ORC) to use its internally generated funds to finance salaries, statutory…",
+      "categories": [
+        "Business",
+        "Comp. Business",
+        "Economy",
+        "HP Business 1",
+        "HP News 5",
+        "Investments",
+        "National",
+        "Attorney-General and Minister for Justice",
+        "Companies Amendment Bill",
+        "Dr Dominic Akuritinga Ayine",
+        "Office of Registrar of Companies"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -162,21 +183,6 @@ window.GDC_PAPERS = {
         "Politics"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Mahama urges defeated NDC candidates to support newly elected executives",
-      "link": "https://www.myjoyonline.com/mahama-urges-defeated-ndc-candidates-to-support-newly-elected-executives/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-20T05:29:55.000Z",
-      "summary": "President John Dramani Mahama has urged candidates who lost in the National Democratic Congress (NDC) National Delegates Congress to accept the outcome and support those elected to lead the…",
-      "categories": [
-        "HP News 1",
-        "National",
-        "Executives",
-        "Mahama",
-        "ndc candidates"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "NDC 11th Congress Results: Vanderpuye takes Chairmanship With 61% as Gbande, Tegah, Karim win party posts",
