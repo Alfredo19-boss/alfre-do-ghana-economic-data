@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-20T19:50:36.829Z",
+  "updated": "2026-12-20T20:10:38.551Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,35 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "GPL 2026/27: Vision FC beat Aduana FC in 1–0 away win",
+      "link": "https://www.myjoyonline.com/gpl-2026-27-vision-fc-beat-aduana-fc-in-1-0-away-win/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-20T20:00:06.000Z",
+      "summary": "Matchday 15 saw both teams ready to secure all three points. Aduana Stars lost to Port City at the Daasebre Boamah Darko II Park in their previous match and were hoping to return to winning…",
+      "categories": [
+        "Football",
+        "Sports",
+        "Aduana FC",
+        "Ruth Akoto-Donkor",
+        "Vision FC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "A seven-layer forensic diagnostic of Ghana’s telecommunications sector and performance governance",
+      "link": "https://www.myjoyonline.com/a-seven-layer-forensic-diagnostic-of-ghanas-telecommunications-sector-and-performance-governance/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-20T19:56:43.000Z",
+      "summary": "Ghana’s telecommunications sector is a critical pillar of the country’s digital economy, supporting financial transactions, public services, business operations and everyday communication…",
+      "categories": [
+        "News",
+        "Communication",
+        "Ghana",
+        "Telecom"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Ghana Army beat Nigeria Customs 3-1 to retain Super Volleyball Championship title",
       "link": "https://www.myjoyonline.com/ghana-army-beat-nigeria-customs-3-1-to-retain-super-volleyball-championship-title/",
@@ -115,39 +144,6 @@ window.GDC_PAPERS = {
         "Debibi United",
         "Ghana Premier League",
         "Heart of Lions"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "GPL: Richmond Opoku’s strike sinks Hearts at Young Apostles",
-      "link": "https://www.myjoyonline.com/gpl-richmond-opokus-strike-sinks-hearts-at-young-apostles/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-20T18:25:26.000Z",
-      "summary": "Hearts of Oak’s title ambitions suffered another setback after a 1-0 defeat to Young Apostles. Richmond Opoku scored the decisive goal from the penalty spot after twenty-seven minutes to…",
-      "categories": [
-        "Comp. Sports",
-        "Football",
-        "HP Sports 3",
-        "Sports",
-        "Ghana",
-        "Ghana Premier League",
-        "Hearts of Oak",
-        "Young Apostles"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "GPL 2026/27: Samartex beat Holy Stars in local derby",
-      "link": "https://www.myjoyonline.com/gpl-2026-27-samartex-beat-holy-stars-in-local-derby/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-20T17:55:22.000Z",
-      "summary": "The Timber Giants recorded a 2-0 victory at the Nsenkyire Arena on matchday 15 of the Ghana Premier League (GPL) to move up the league table.",
-      "categories": [
-        "Football",
-        "HP Sports 5",
-        "Basake Holy Stars",
-        "Ghana Premier League",
-        "Samartex"
       ],
       "site": "https://www.myjoyonline.com/"
     },
