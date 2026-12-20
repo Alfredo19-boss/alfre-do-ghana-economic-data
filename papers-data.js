@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-19T23:39:20.907Z",
+  "updated": "2026-12-20T00:39:18.444Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Delegates will punish you if they feel you’re not right for the job — Hamza Suhuyini",
+      "link": "https://www.myjoyonline.com/delegates-will-punish-you-if-they-feel-youre-not-right-for-the-job-hamza-suhuyini/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-20T00:35:27.000Z",
+      "summary": "A member of the National Democratic Congress (NDC) communications team, Hamza Suhuyini, has cautioned party leaders aspiring to become the NDC's flagbearer that their past contributions and…",
+      "categories": [
+        "Politics",
+        "delegates",
+        "Elections",
+        "party leaders"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Chairman Wontumi, NPP executives donate food and medical supplies to Sekondi Central Prison",
       "link": "https://www.myjoyonline.com/chairman-wontumi-npp-executives-donate-food-and-medical-supplies-to-sekondi-central-prison/",
@@ -142,21 +156,6 @@ window.GDC_PAPERS = {
         "Politics"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "National Delegates Congress: NDC adopts seven constitutional amendments, introduces Special National Conference",
-      "link": "https://www.myjoyonline.com/national-delegates-congress-ndc-adopts-seven-constitutional-amendments-introduces-special-national-conference/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T19:53:13.000Z",
-      "summary": "The National Democratic Congress (NDC) has approved seven amendments to its constitution, including changes to its constituency and regional structures, voting rights for some national…",
-      "categories": [
-        "HP News 4",
-        "National",
-        "constitutional amendments",
-        "National Delegates Congress",
-        "NDC"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "“I beg you, switch on your phone again” – Mahama to appointees who changed their numbers over welfare of NDC foot soldiers",
