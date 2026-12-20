@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-20T16:50:38.069Z",
+  "updated": "2026-12-20T17:30:36.758Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "MobileMoney Fintech LTD rewards 26 fintech partners",
+      "link": "https://www.myjoyonline.com/mobilemoney-fintech-ltd-rewards-26-fintech-partners/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-20T17:24:18.000Z",
+      "summary": "MobileMoney Fintech LTD, Ghana's biggest digital transaction platform, has organised its end-of-year dinner and awards ceremony at the Kempinski Hotel in Accra.",
+      "categories": [
+        "National",
+        "Photo Story",
+        "MobileMoney Fintech LTD",
+        "Shaibu Haruna"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "NDC Chairmanship: Opong-Fosu accepts defeat, pledges support for new executives",
       "link": "https://www.graphic.com.gh/news/politics/ndc-chairmanship-opong-fosu-accepts-defeat-pledges-support-for-new-executives.html",
@@ -150,25 +164,6 @@ window.GDC_PAPERS = {
         "Congress",
         "Election",
         "NDC"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Samson Deen wins Sports Personality of the Year award – See full list of winners at 51st SWAG Awards gala",
-      "link": "https://www.myjoyonline.com/samson-deen-wins-sports-personality-of-the-year-award-see-full-list-of-winners-at-51st-swag-awards-gala/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-20T13:38:29.000Z",
-      "summary": "Deen claimed the award, beating off competition from Antoine Semenyo and Portia Boakye who were named Male and Female Footballers of the Year.",
-      "categories": [
-        "Athletics",
-        "Boxing",
-        "Football",
-        "Golf",
-        "Other Sports",
-        "Sports",
-        "Tennis",
-        "Samson Deen",
-        "SWAG Awards 2026"
       ],
       "site": "https://www.myjoyonline.com/"
     },
