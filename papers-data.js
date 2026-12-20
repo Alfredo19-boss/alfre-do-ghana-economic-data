@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-20T20:58:21.135Z",
+  "updated": "2026-12-20T21:08:21.223Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,7 +21,49 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
-      "title": "Professor Eugene Kofuor Maafo Darteh appointed Pro Vice Chancellor of UCC effective Jan 1, 2027",
+      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "link": "https://www.myjoyonline.com/tens-of-thousands-of-hezbollah-supporters-stage-mass-protest-in-central-beirut/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-20T21:02:00.000Z",
+      "summary": "Tens of thousands of supporters of the Lebanese Shia armed group Hezbollah have joined a protest in central Beirut, as a stand-off with the government intensifies. The crowds waved the…",
+      "categories": [
+        "International",
+        "Hezbollah",
+        "Shia"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Arsenal restore six-point lead at top and leave Man Utd bottom",
+      "link": "https://www.myjoyonline.com/arsenal-restore-six-point-lead-at-top-and-leave-man-utd-bottom/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-20T20:58:10.000Z",
+      "summary": "Manchester United will be bottom of the Premier League at Christmas for the first time in 90 years after losing at Arsenal – despite a wavering performance from the league leaders. Of the…",
+      "categories": [
+        "Football",
+        "Sports",
+        "Aresnal",
+        "Manchester"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "‘Dunesday’ helps smash US box office record with $465m weekend",
+      "link": "https://www.myjoyonline.com/dunesday-helps-smash-us-box-office-record-with-465m-weekend/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-20T20:37:00.000Z",
+      "summary": "Avengers: Doomsday and Dune: Part Three have driven the biggest total box office weekend in North American history – a monster $465m (£364m) in ticket sales across all movies. Combined, the…",
+      "categories": [
+        "HP Entertainment 1",
+        "International",
+        "Movies",
+        "Avengers: Doomsday",
+        "Dune: Part Three"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Professor Eugene Kofuor Maafo Darteh appointed Pro Vice-Chancellor of UCC effective Jan 1, 2027",
       "link": "https://www.graphic.com.gh/news/education/professor-eugene-kofuor-maafo-darteh-appointed-pro-vice-chancellor-of-ucc-effective-jan-1-2027.html",
       "source": "Daily Graphic",
       "published": "2026-12-20T20:34:26.000Z",
@@ -30,19 +72,6 @@ window.GDC_PAPERS = {
         "Education"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-      "link": "https://www.myjoyonline.com/tens-of-thousands-of-hezbollah-supporters-stage-mass-protest-in-central-beirut/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-20T20:05:00.000Z",
-      "summary": "Tens of thousands of supporters of the Lebanese Shia armed group Hezbollah have joined a protest in central Beirut, as a stand-off with the government intensifies. The crowds waved the…",
-      "categories": [
-        "International",
-        "Hezbollah",
-        "Shia"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "GPL 2026/27: Vision FC beat Aduana FC in 1–0 away win",
@@ -114,34 +143,6 @@ window.GDC_PAPERS = {
         "Top Story",
         "Election",
         "NDC"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "GPL 2026/27: Charwatey scores the lone goal as Swedru All Blacks shut Dreams",
-      "link": "https://www.myjoyonline.com/gpl-2026-27-charwatey-scores-the-lone-goal-as-swedru-all-blacks-shut-dreams/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-20T18:56:30.000Z",
-      "summary": "All Blacks got back to winning ways in the Ghana Premier League as they came out as victors with a narrow 1-0 win over Dreams FC.",
-      "categories": [
-        "Football",
-        "Dreams Fc",
-        "Ghana Premier League",
-        "Swedru All Blacks"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "National House of Chiefs wants economic recovery reflected in living conditions",
-      "link": "https://www.myjoyonline.com/national-house-of-chiefs-wants-economic-recovery-reflected-in-living-conditions/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-20T18:48:00.000Z",
-      "summary": "The National House of Chiefs wants the government to ensure that the country's economic progress brings real improvements to the lives of citizens, rather than being measured only by…",
-      "categories": [
-        "HP News 4",
-        "National",
-        "economic recovery",
-        "National House of Chiefs"
       ],
       "site": "https://www.myjoyonline.com/"
     },
