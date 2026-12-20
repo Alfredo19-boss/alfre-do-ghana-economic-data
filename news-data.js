@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-20T07:39:19.016Z",
+  "updated": "2026-12-20T08:14:20.277Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Regional Airport Expansion Poised to Spark General Aviation Boom in Ghana—Advocates Push for Legal Reforms",
+      "link": "https://thehighstreetjournal.com/regional-airport-expansion-poised-to-spark-general-aviation-boom-in-ghana-advocates-push-for-legal-reforms/",
+      "source": "The High Street Journal",
+      "published": "2026-12-20T08:08:23.000Z",
+      "summary": "New regional airports in Bolgatanga, Wa, and Sunyani could boost Ghana’s General Aviation, aiding tourism, farming, and healthcare if legal reforms pass."
+    },
     {
       "title": "MobileMoney Fintech Limited’s Afua Asafo-Adjei named CEO’s Most Valuable Employee for 2026",
       "link": "https://www.myjoyonline.com/mobilemoney-fintech-limiteds-afua-asafo-adjei-named-ceos-most-valuable-employee-for-2026/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-15T16:50:41.000Z",
       "summary": "Business leader Sir Sam Jonah has warned that Ghana’s national security could be at risk if urgent action is not taken to create jobs, particularly for the country’s growing youth…"
-    },
-    {
-      "title": "Sam Jonah says policy implementation gap is holding back Ghanaian businesses",
-      "link": "https://www.myjoyonline.com/sam-jonah-says-policy-implementation-gap-is-holding-back-ghanaian-businesses/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T16:39:52.000Z",
-      "summary": "Business leader Sir Sam Jonah says the gap between policy decisions and their implementation is a major challenge for businesses in Ghana, citing findings from a survey conducted by the…"
     }
   ]
 };
