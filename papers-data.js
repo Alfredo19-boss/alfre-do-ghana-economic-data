@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-20T16:29:12.861Z",
+  "updated": "2026-12-20T16:50:38.069Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "NDC Chairmanship: Opong-Fosu accepts defeat, pledges support for new executives",
+      "link": "https://www.graphic.com.gh/news/politics/ndc-chairmanship-opong-fosu-accepts-defeat-pledges-support-for-new-executives.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-20T16:44:41.000Z",
+      "summary": "",
+      "categories": [
+        "Politics"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "NDC Regional Chairmen pledge support for Nii Lantey Vanderpuye and new executives",
       "link": "https://www.graphic.com.gh/news/politics/ndc-regional-chairmen-pledge-support-for-nii-lantey-vanderpuye-and-new-executives.html",
@@ -221,17 +232,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/politics/be-gracious-losers-president-mahama-tells-ndc-after-congress.html",
       "source": "Daily Graphic",
       "published": "2026-12-20T05:54:23.000Z",
-      "summary": "",
-      "categories": [
-        "Politics"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "This is what Nii Lantey Vanderpuye said after being elected NDC Chairman",
-      "link": "https://www.graphic.com.gh/news/politics/this-is-what-nii-lantey-vanderpuye-said-after-being-elected-ndc-chairman.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-20T05:36:15.000Z",
       "summary": "",
       "categories": [
         "Politics"
