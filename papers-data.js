@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-20T18:10:37.595Z",
+  "updated": "2026-12-20T18:20:38.300Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -101,6 +101,20 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "Opong-Fosu accepts NDC delegates’ verdict, pledges support for new executives",
+      "link": "https://www.myjoyonline.com/opong-fosu-accepts-ndc-delegates-verdict-pledges-support-for-new-executives/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-20T17:22:00.000Z",
+      "summary": "Former Local Government Minister Dr Akwasi Oppong-Fosu has accepted the outcome of the National Democratic Congress (NDC) chairmanship election, congratulating Edwin Nii Lantey Vanderpuye…",
+      "categories": [
+        "National",
+        "Politics",
+        "NDC Chairmanship",
+        "Oppong-Fosu"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "NDC Chairmanship: Opong-Fosu accepts defeat, pledges support for new executives",
       "link": "https://www.graphic.com.gh/news/politics/ndc-chairmanship-opong-fosu-accepts-defeat-pledges-support-for-new-executives.html",
       "source": "Daily Graphic",
@@ -138,38 +152,16 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Samson Deen presents national disability sports stadium proposal to Sports Minister",
-      "link": "https://www.myjoyonline.com/samson-deen-presents-national-disability-sports-stadium-proposal-to-sports-minister/",
+      "title": "“Make use of Mussa Dankwah’s polls” – NPA boss tells political actors",
+      "link": "https://www.myjoyonline.com/make-use-of-mussa-dankwahs-polls-npa-boss-tells-political-actors/",
       "source": "MyJoyOnline",
-      "published": "2026-12-20T16:06:15.000Z",
-      "summary": "The presentation, held on December 17, 2026, outlined plans for a 3,000-seat stadium and a national training centre designed to improve facilities and support the development of athletes…",
+      "published": "2026-12-20T16:11:00.000Z",
+      "summary": "The Chief Executive Officer of the National Petroleum Authority (NPA), Godwin Edudzi Tamakloe, has urged political actors to take opinion polls conducted by Global InfoAnalytics seriously…",
       "categories": [
-        "Football",
-        "HP Sports 2",
-        "Other Sports",
-        "Sports",
-        "Borteyman Sports Complex",
-        "Kofi Adams",
-        "national disability sports stadium",
-        "National Paralympic Committee",
-        "Sports Minister"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Sogbordjor, Amezado emerge winners of Danny List Junior Golf Tournament at Achimota",
-      "link": "https://www.myjoyonline.com/sogbordjor-amezado-emerge-winners-of-danny-list-junior-golf-tournament-at-achimota/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-20T16:02:31.000Z",
-      "summary": "Charles Amartey Sogbordjor and Achimota-based young golfer Ellen Amezado emerged winners of the Danny List Junior Golf Tournament held at the Achimota Golf Club, following impressive…",
-      "categories": [
-        "Golf",
-        "HP Sports 4",
-        "Sports",
-        "Achimota Golf Club",
-        "Charles Amartey Sogbordjor",
-        "Danny List Junior Golf Tournament",
-        "Ellen Amezado"
+        "National",
+        "Mussa Dankwah",
+        "NPA",
+        "Political actors"
       ],
       "site": "https://www.myjoyonline.com/"
     },
