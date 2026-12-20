@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-20T06:19:48.909Z",
+  "updated": "2026-12-20T06:24:49.842Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -27,6 +27,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-20T06:13:46.000Z",
       "summary": "The spokesperson for former New Patriotic Party (NPP) Ashanti Regional Chairman Bernard Antwi Boasiako, popularly known as Chairman Wontumi, has challenged the government to explain why…",
       "categories": [
+        "HP News 9",
         "National",
         "Galamsey",
         "Palgrave Boakye-Danquah",
@@ -55,6 +56,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-20T06:01:02.000Z",
       "summary": "Businessman Alfred Agbesi Woyome has failed in his bid to become a National Vice-Chairman of the National Democratic Congress (NDC), finishing outside the three successful candidates in the…",
       "categories": [
+        "HP News 7",
         "National",
         "News",
         "Politics",
