@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-20T05:34:18.964Z",
+  "updated": "2026-12-20T05:39:17.061Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "This is what Nii Lantey Vanderpuye said after being elected NDC Chairman",
+      "link": "https://www.graphic.com.gh/news/politics/this-is-what-nii-lantey-vanderpuye-said-after-being-elected-ndc-chairman.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-20T05:36:15.000Z",
+      "summary": "",
+      "categories": [
+        "Politics"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Mahama urges defeated NDC candidates to support newly elected executives",
       "link": "https://www.myjoyonline.com/mahama-urges-defeated-ndc-candidates-to-support-newly-elected-executives/",
@@ -76,6 +87,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-20T05:15:24.000Z",
       "summary": "The newly elected National Chairman of the National Democratic Congress (NDC), Edwin Nii Lantey Vanderpuye, has pledged to rebuild the party, strengthen its grassroots structures and lead…",
       "categories": [
+        "HP News 5",
         "National",
         "Politics",
         "NDC Chairman",
@@ -220,17 +232,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/politics/economic-stability-must-create-jobs-for-young-people-president-mahama-tells-ndc-congress.html",
       "source": "Daily Graphic",
       "published": "2026-12-19T16:55:04.000Z",
-      "summary": "",
-      "categories": [
-        "Politics"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Economic indicators not fixing unemployment — PNC's Mornah warns at NDC Congress",
-      "link": "https://www.graphic.com.gh/news/politics/economic-indicators-not-fixing-unemployment-pncs-mornah-warns-at-ndc-congress.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-19T16:28:51.000Z",
       "summary": "",
       "categories": [
         "Politics"
