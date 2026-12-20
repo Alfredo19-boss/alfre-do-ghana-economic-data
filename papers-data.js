@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-20T12:29:12.604Z",
+  "updated": "2026-12-20T12:59:13.045Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Police arrest one, hunt three others after attack on Jukwa youth chief",
+      "link": "https://www.myjoyonline.com/police-arrest-one-hunt-three-others-after-attack-on-jukwa-youth-chief/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-20T12:49:52.000Z",
+      "summary": "The Youth Chief of Jukwa Frami in the Twifo Hemang Lower Denkyira District of the Central Region, Nana Kwaneng, has narrowly survived a suspected assassination attempt outside his…",
+      "categories": [
+        "HP News 2",
+        "News",
+        "Jukwa",
+        "Police",
+        "youth chief"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "ARB Apex Bank projects stronger community banks, resilient microfinance sector in 2027",
       "link": "https://www.myjoyonline.com/arb-apex-bank-projects-stronger-community-banks-resilient-microfinance-sector-in-2027/",
@@ -140,20 +155,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Ghana’s global image has improved under NDC Gov’t – President Mahama",
-      "link": "https://www.myjoyonline.com/ghanas-global-image-has-improved-under-ndc-govt-president-mahama/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-20T08:49:00.000Z",
-      "summary": "President John Dramani Mahama says Ghana’s international image has improved significantly, attributing the development to the Government’s strong foreign policy, Pan-Africanist stance, and…",
-      "categories": [
-        "National",
-        "Ghana",
-        "NDC",
-        "President Mahama"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Ghana's rail revival: Third British diesel locomotive arrives early next year",
