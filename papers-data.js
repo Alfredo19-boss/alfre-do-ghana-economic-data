@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-20T21:08:21.223Z",
+  "updated": "2026-12-20T21:38:22.299Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,31 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "The Sam Jonah I know",
+      "link": "https://www.myjoyonline.com/the-sam-jonah-i-know-3/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-20T21:32:55.000Z",
+      "summary": "The first time I came into propinquity with Mr. Sam Esson Jonah, KBE, OSG, D.Sc. (honoris causa) was in or about the 2003/2004 academic year. On that day, Mr. Fui Tsikata, the Natural…",
+      "categories": [
+        "Opinion",
+        "Sam Jonah"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "First Lady Melania Trump calls Republican’s Epstein allegations ‘lies’",
+      "link": "https://www.myjoyonline.com/first-lady-melania-trump-calls-republicans-epstein-allegations-lies/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-20T21:12:18.000Z",
+      "summary": "First Lady Melania Trump has said a Republican congressman who speculated without evidence that the Epstein files contain embarrassing information about her is spreading “baseless lies”. In…",
+      "categories": [
+        "International",
+        "Epstein",
+        "Melania Trump"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
       "link": "https://www.myjoyonline.com/tens-of-thousands-of-hezbollah-supporters-stage-mass-protest-in-central-beirut/",
@@ -113,36 +138,6 @@ window.GDC_PAPERS = {
         "2026 Super Volleyball Championship",
         "Ghana Army",
         "Nigeria Customs"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "There are two affordability crises",
-      "link": "https://www.myjoyonline.com/there-are-two-affordability-crises/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-20T19:08:12.000Z",
-      "summary": "Politics everywhere is being upended by the affordability crisis. The US midterms are just one recent example of voters expressing their frustration about the cost of living. But the…",
-      "categories": [
-        "HP Opinion 1",
-        "Opinion",
-        "Africa",
-        "Economy",
-        "Europe",
-        "Middle East"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "‘The contest is over; the real work begins’ — Ashietey urges NDC unity",
-      "link": "https://www.myjoyonline.com/the-contest-is-over-the-real-work-begins-ashietey-urges-ndc-unity/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-20T18:58:05.000Z",
-      "summary": "Former contestants and their supporters must set aside their differences and rally behind the newly elected leadership of the National Democratic Congress (NDC), former Greater Accra…",
-      "categories": [
-        "Politics",
-        "Top Story",
-        "Election",
-        "NDC"
       ],
       "site": "https://www.myjoyonline.com/"
     },
