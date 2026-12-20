@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-20T04:24:18.666Z",
+  "updated": "2026-12-20T04:49:18.677Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,33 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Mustapha Gbande, Felicia Dzifa Tegah elected NDC Deputy General Secretaries",
+      "link": "https://www.myjoyonline.com/mustapha-gbande-felicia-dzifa-tegah-elected-ndc-deputy-general-secretaries/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-20T04:46:06.000Z",
+      "summary": "Mustapha Gbande and Felicia Dzifa Tegah have been elected Deputy General Secretaries of the National Democratic Congress (NDC) at the party’s 11th National Delegates Congress. The two…",
+      "categories": [
+        "National",
+        "News",
+        "Politics",
+        "Felicia Dzifa Tegah",
+        "Mustapha Gbande",
+        "NDC Deputy General Secretary"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Nii Lante Vanderpuye elected National Chairman of NDC",
+      "link": "https://www.graphic.com.gh/news/politics/nii-lante-vanderpuye-elected-national-chairman-of-ndc.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-20T04:40:00.000Z",
+      "summary": "",
+      "categories": [
+        "Politics"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Nii Lante Vanderpuye defeats Opong-Fosu, Azorka and Ashietey to become NDC National Chairman",
       "link": "https://www.myjoyonline.com/nii-lante-vanderpuye-defeats-opong-fosu-azorka-and-ashietey-to-become-ndc-national-chairman/",
@@ -130,21 +157,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Baba Sadiq praises Asiedu Nketiah’s leadership, calls for effective NDC leadership ahead of 2028",
-      "link": "https://www.myjoyonline.com/baba-sadiq-praises-asiedu-nketiahs-leadership-calls-for-effective-ndc-leadership-ahead-of-2028/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T21:29:42.000Z",
-      "summary": "Ghana’s High Commissioner to Nigeria, Baba Sadiq Abdulai Abu, has praised the outgoing National Democratic Congress (NDC) National Chairman Johnson Asiedu Nketiah for his leadership…",
-      "categories": [
-        "HP News 10",
-        "National",
-        "Baba Sadiq",
-        "Johnson Asiedu Nketiah",
-        "NDC"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Ghana's 5G rollout begins: Minister directs NCA to start live test ahead of full launch",
       "link": "https://www.graphic.com.gh/news/general-news/ghanas-5g-rollout-begins-minister-directs-nca-to-start-live-test-ahead-of-full-launch.html",
       "source": "Daily Graphic",
@@ -215,17 +227,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/politics/why-i-contested-ndc-chairmanship-in-2022-asiedu-nketia-bows-out-after-21-years.html",
       "source": "Daily Graphic",
       "published": "2026-12-19T16:09:27.000Z",
-      "summary": "",
-      "categories": [
-        "Politics"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "NPP will not be obliterated, will win 2028 — Nana Akomea tells NDC Congress",
-      "link": "https://www.graphic.com.gh/news/politics/npp-will-not-be-obliterated-will-win-2028-nana-akomea-tells-ndc-congress.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-19T15:25:09.000Z",
       "summary": "",
       "categories": [
         "Politics"
