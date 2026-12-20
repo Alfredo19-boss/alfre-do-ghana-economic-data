@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-20T18:00:37.884Z",
+  "updated": "2026-12-20T18:10:37.595Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -25,7 +25,7 @@ window.GDC_PAPERS = {
       "link": "https://www.myjoyonline.com/gpl-2026-27-samartex-beat-holy-stars-in-local-derby/",
       "source": "MyJoyOnline",
       "published": "2026-12-20T17:55:22.000Z",
-      "summary": "FC Samartex had the last laugh in their regional derby clash with Basake Holy Stars on Sunday, December 20. The Timber Giants recorded a 2-0 victory at the Nsenkyire Arena on matchday 16 of…",
+      "summary": "The Timber Giants recorded a 2-0 victory at the Nsenkyire Arena on matchday 15 of the Ghana Premier League (GPL) to move up the league table.",
       "categories": [
         "Football",
         "Basake Holy Stars",
