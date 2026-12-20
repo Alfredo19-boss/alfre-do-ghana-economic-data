@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-20T14:19:12.832Z",
+  "updated": "2026-12-20T14:39:12.936Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,22 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "NDC v NPP: Full list of elected leaders and key battles ahead of 2028 elections",
+      "link": "https://www.myjoyonline.com/ndc-v-npp-full-list-of-elected-leaders-and-key-battles-ahead-of-2028-elections/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-20T14:22:23.000Z",
+      "summary": "The opposition New Patriotic Party (NPP) and the governing National Democratic Congress (NDC) have chosen the teams that will steer their affairs over the next four years, with John Boadu…",
+      "categories": [
+        "News",
+        "Politics",
+        "Top Story",
+        "2028 Election",
+        "NDC",
+        "NPP"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "4,844 graduate as TTU calls for investment in technical education",
       "link": "https://www.myjoyonline.com/4844-graduate-as-ttu-calls-for-investment-in-technical-education/",
@@ -144,22 +160,6 @@ window.GDC_PAPERS = {
         "Business",
         "HP Business 5",
         "ARB Apex"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "NDC v NPP: Full list of elected leaders and key battles ahead of 2028 elections",
-      "link": "https://www.myjoyonline.com/ndc-v-npp-full-list-of-elected-leaders-and-key-battles-ahead-of-2028-elections/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-20T12:22:23.000Z",
-      "summary": "The opposition New Patriotic Party (NPP) and the governing National Democratic Congress (NDC) have chosen the teams that will steer their affairs over the next four years, with John Boadu…",
-      "categories": [
-        "News",
-        "Politics",
-        "Top Story",
-        "2028 Election",
-        "NDC",
-        "NPP"
       ],
       "site": "https://www.myjoyonline.com/"
     },
