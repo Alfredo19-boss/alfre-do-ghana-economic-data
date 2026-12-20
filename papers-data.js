@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-20T19:20:38.212Z",
+  "updated": "2026-12-20T19:50:36.829Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,13 +21,28 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Ghana Army beat Nigeria Customs 3-1 to retain Super Volleyball Championship title",
+      "link": "https://www.myjoyonline.com/ghana-army-beat-nigeria-customs-3-1-to-retain-super-volleyball-championship-title/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-20T19:46:02.000Z",
+      "summary": "The Ghanaians claimed a 3-1 win in the final of the men's category on Sunday, December 20, to retain the title.",
+      "categories": [
+        "Other Sports",
+        "2026 Super Volleyball Championship",
+        "Ghana Army",
+        "Nigeria Customs"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "There are two affordability crises",
       "link": "https://www.myjoyonline.com/there-are-two-affordability-crises/",
       "source": "MyJoyOnline",
       "published": "2026-12-20T19:08:12.000Z",
       "summary": "Politics everywhere is being upended by the affordability crisis. The US midterms are just one recent example of voters expressing their frustration about the cost of living. But the…",
       "categories": [
-        "News",
+        "HP Opinion 1",
+        "Opinion",
         "Africa",
         "Economy",
         "Europe",
@@ -133,22 +148,6 @@ window.GDC_PAPERS = {
         "Basake Holy Stars",
         "Ghana Premier League",
         "Samartex"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "GPL 2026/2027:AshantiGold O4 held by Bechem United in 1-1 draw at Len Clay Stadium",
-      "link": "https://www.myjoyonline.com/gpl-2026-2027ashantigold-o4-held-by-bechem-united-in-1-1-draw-at-len-clay-stadium/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-20T17:36:28.000Z",
-      "summary": "Edmond Amakye put the Miners ahead in the 60th minute, converting from the penalty spot to give the home side the lead.",
-      "categories": [
-        "Football",
-        "HP Sports 7",
-        "Sports",
-        "Bechem United",
-        "FC AshantiGold O4",
-        "Joseph Ayinga-Walter"
       ],
       "site": "https://www.myjoyonline.com/"
     },
