@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-20T20:10:38.551Z",
+  "updated": "2026-12-20T20:48:20.377Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Professor Eugene Kofuor Maafo Darteh appointed Pro Vice Chancellor of UCC effective Jan 1, 2027",
+      "link": "https://www.graphic.com.gh/news/education/professor-eugene-kofuor-maafo-darteh-appointed-pro-vice-chancellor-of-ucc-effective-jan-1-2027.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-20T20:34:26.000Z",
+      "summary": "",
+      "categories": [
+        "Education"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "GPL 2026/27: Vision FC beat Aduana FC in 1–0 away win",
       "link": "https://www.myjoyonline.com/gpl-2026-27-vision-fc-beat-aduana-fc-in-1-0-away-win/",
@@ -207,17 +218,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/the-church-of-jesus-christ-of-latter-day-saints-extend-christmas-outreach-to-seven-institutions.html",
       "source": "Daily Graphic",
       "published": "2026-12-20T10:26:08.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Ghana's rail revival: Third British diesel locomotive arrives early next year",
-      "link": "https://www.graphic.com.gh/news/general-news/ghanas-rail-revival-third-british-diesel-locomotive-arrives-early-next-year.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-20T06:34:48.000Z",
       "summary": "",
       "categories": [
         "General News"
