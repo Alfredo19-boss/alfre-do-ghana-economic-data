@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-20T17:30:36.758Z",
+  "updated": "2026-12-20T17:40:38.381Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,40 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "GPL 2026/27: Medeama edge Gold Stars to maintain top spot",
+      "link": "https://www.myjoyonline.com/gpl-2026-27-medeama-edge-gold-stars-to-maintain-top-spot/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-20T17:32:28.000Z",
+      "summary": "Gold Stars had an early opportunity to take the lead in the 5th minute after being awarded a penalty, but Monged Salman came to Medeama’s rescue with a fine save.",
+      "categories": [
+        "Football",
+        "Sports",
+        "Bibiani Gold Stars",
+        "Medeama SC",
+        "Nana Ama Agyemang"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "GPL 2026/27: Asante Kotoko cruise to 3-0 victory over Port City in Kumasi",
+      "link": "https://www.myjoyonline.com/gpl-2026-27-asante-kotoko-cruise-to-3-0-victory-over-port-city-in-kumasi/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-20T17:27:29.000Z",
+      "summary": "Kotoko went into the Matchday 15 encounter looking to revive their campaign after managing just one win in their previous five league matches.",
+      "categories": [
+        "Football",
+        "National",
+        "Sports",
+        "Asante Kotoko",
+        "Eric Gbetta",
+        "Ghana Premier League",
+        "Haruna Mubarak",
+        "Port City FC",
+        "Seth Kwadwo"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "MobileMoney Fintech LTD rewards 26 fintech partners",
       "link": "https://www.myjoyonline.com/mobilemoney-fintech-ltd-rewards-26-fintech-partners/",
@@ -134,36 +168,6 @@ window.GDC_PAPERS = {
         "2028 Election",
         "NDC",
         "NPP"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "4,844 graduate as TTU calls for investment in technical education",
-      "link": "https://www.myjoyonline.com/4844-graduate-as-ttu-calls-for-investment-in-technical-education/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-20T13:55:23.000Z",
-      "summary": "A total of 4,844 students have graduated from the Takoradi Technical University (TTU), with the Chairman of the University’s Governing Council calling for increased investment in technical…",
-      "categories": [
-        "Education",
-        "News",
-        "Takoradi Technical University",
-        "University"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Make unity count after NDC congress – Julius Debrah tells new executives",
-      "link": "https://www.myjoyonline.com/make-unity-count-after-ndc-congress-julius-debrah-tells-new-executives/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-20T13:41:05.000Z",
-      "summary": "Chief of Staff Julius Debrah has called on the newly elected national executives of the National Democratic Congress (NDC) to bring all factions of the party together and work towards a…",
-      "categories": [
-        "HP News 5",
-        "News",
-        "Politics",
-        "Congress",
-        "Election",
-        "NDC"
       ],
       "site": "https://www.myjoyonline.com/"
     },
