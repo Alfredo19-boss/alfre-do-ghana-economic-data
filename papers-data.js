@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-20T18:30:37.196Z",
+  "updated": "2026-12-20T18:40:38.145Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,31 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Elvis Aaron Amenyitor, earns PhD in Accounting",
+      "link": "https://www.graphic.com.gh/news/education/elvis-aaron-amenyitor-earns-phd-in-accounting.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-20T18:38:44.000Z",
+      "summary": "",
+      "categories": [
+        "Education"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "GPL 2026/27: Heart of Lions come from behind to beat Debibi United",
+      "link": "https://www.myjoyonline.com/gpl-2026-27-heart-of-lions-come-from-behind-to-beat-debibi-united/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-20T18:26:45.000Z",
+      "summary": "Lions came from a goal down to win 2-1 at home on matchday 15 of the Ghana Premier League to move to the 11th position on the league table.",
+      "categories": [
+        "Football",
+        "Debibi United",
+        "Ghana Premier League",
+        "Heart of Lions"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "GPL: Richmond Opoku’s strike sinks Hearts at Young Apostles",
       "link": "https://www.myjoyonline.com/gpl-richmond-opokus-strike-sinks-hearts-at-young-apostles/",
@@ -155,21 +180,6 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Why polls matter, what the statistics mean, and how political actors can use them to change electoral outcomes",
-      "link": "https://www.myjoyonline.com/why-polls-matter-what-the-statistics-mean-and-how-political-actors-can-use-them-to-change-electoral-outcomes/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-20T16:23:05.000Z",
-      "summary": "One of the recurring misunderstandings in contemporary political discourse, particularly within Ghana’s political environment, is the tendency to interpret opinion polls as definitive…",
-      "categories": [
-        "Opinion",
-        "Politics",
-        "electoral outcomes",
-        "Polls",
-        "statistics"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "President Mahama urges NCA, telcos to extend 5G benefits to underserved communities",
       "link": "https://www.graphic.com.gh/news/general-news/president-mahama-urges-nca-telcos-to-extend-5g-benefits-to-underserved-communities.html",
       "source": "Daily Graphic",
@@ -221,17 +231,6 @@ window.GDC_PAPERS = {
       "summary": "",
       "categories": [
         "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "'Be gracious losers' — President Mahama tells NDC after congress",
-      "link": "https://www.graphic.com.gh/news/politics/be-gracious-losers-president-mahama-tells-ndc-after-congress.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-20T05:54:23.000Z",
-      "summary": "",
-      "categories": [
-        "Politics"
       ],
       "site": "https://www.graphic.com.gh/"
     },
