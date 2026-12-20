@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-20T06:39:49.515Z",
+  "updated": "2026-12-20T07:14:48.716Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -74,6 +74,19 @@ window.GDC_PAPERS = {
         "Alfred Woyome",
         "NDC",
         "Vice Chairman"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "The Mitch Brothers mark their birthday by gifting a mother of five a new home and fresh start through Smile4mation",
+      "link": "https://www.myjoyonline.com/the-mitch-brothers-mark-their-birthday-by-gifting-a-mother-of-five-a-new-home-and-fresh-start-through-smile4mation/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-20T06:00:00.000Z",
+      "summary": "For the Mitch Brothers, birthdays have become an opportunity to celebrate something beyond personal milestones. Through their philanthropic initiative, Smile4mation, Nana Mitch and Schardo…",
+      "categories": [
+        "Lifestyle",
+        "Mitch brothers",
+        "Smile4mation"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -161,22 +174,6 @@ window.GDC_PAPERS = {
         "Felicia Dzifa Tegah",
         "Mustapha Gbande",
         "NDC Deputy General Secretary"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "‘Let’s get to work’ – New NDC chairman Vanderpuye rallies party for rebuilding",
-      "link": "https://www.myjoyonline.com/lets-get-to-work-new-ndc-chairman-vanderpuye-rallies-party-for-rebuilding/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-20T05:15:24.000Z",
-      "summary": "The newly elected National Chairman of the National Democratic Congress (NDC), Edwin Nii Lantey Vanderpuye, has pledged to rebuild the party, strengthen its grassroots structures and lead…",
-      "categories": [
-        "HP News 5",
-        "National",
-        "Politics",
-        "NDC Chairman",
-        "Rebuilding",
-        "Vanderpuye"
       ],
       "site": "https://www.myjoyonline.com/"
     },
