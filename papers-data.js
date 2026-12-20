@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-20T04:49:18.677Z",
+  "updated": "2026-12-20T04:59:17.826Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,22 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ewura Karim Adams, Dr Sammy Ayeh emerge as NDC Deputy National Communications Officers",
+      "link": "https://www.myjoyonline.com/ewura-karim-adams-dr-sammy-ayeh-emerge-as-ndc-deputy-national-communications-officers/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-20T04:56:18.000Z",
+      "summary": "Ewura Karim Adams and Dr Sammy Ayeh have emerged as winners of the National Democratic Congress (NDC) Deputy National Communications Officer positions, according to provisional results from…",
+      "categories": [
+        "HP News 2",
+        "News",
+        "Politics",
+        "Deputy National Communications Officer",
+        "Ewura Karim Adams",
+        "NDC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Mustapha Gbande, Felicia Dzifa Tegah elected NDC Deputy General Secretaries",
       "link": "https://www.myjoyonline.com/mustapha-gbande-felicia-dzifa-tegah-elected-ndc-deputy-general-secretaries/",
@@ -70,7 +86,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-20T04:10:02.000Z",
       "summary": "Outgoing National Democratic Congress (NDC) National Chairman Johnson Asiedu Nketiah is a fearless risk-taker who is willing to make difficult decisions to achieve results, Tamale North MP…",
       "categories": [
-        "HP News 2",
+        "HP News 4",
         "Politics",
         "Asiedu Nketiah",
         "NDC",
@@ -137,22 +153,6 @@ window.GDC_PAPERS = {
         "delegates",
         "Elections",
         "party leaders"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Chairman Wontumi, NPP executives donate food and medical supplies to Sekondi Central Prison",
-      "link": "https://www.myjoyonline.com/chairman-wontumi-npp-executives-donate-food-and-medical-supplies-to-sekondi-central-prison/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T21:47:42.000Z",
-      "summary": "Former Ashanti Regional Chairman of the New Patriotic Party (NPP), Bernard Antwi Boasiako, popularly known as Chairman Wontumi, joined the Western Regional Chairman of the party, Ignatius…",
-      "categories": [
-        "HP News 9",
-        "National",
-        "Regional",
-        "Chairman Wontumi",
-        "food and medical supplies donation",
-        "Sekondi Central Prison"
       ],
       "site": "https://www.myjoyonline.com/"
     },
