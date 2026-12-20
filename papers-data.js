@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-20T05:19:17.310Z",
+  "updated": "2026-12-20T05:24:17.647Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,23 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Accra Mayor David Selassie, Anthony Nukpenu win NDC Deputy National Organiser positions",
+      "link": "https://www.myjoyonline.com/accra-mayor-david-selassie-anthony-nukpenu-win-ndc-deputy-national-organiser-positions/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-20T05:20:31.000Z",
+      "summary": "The Accra Mayor, David Selassie Anthony, and Presidential Staffer for Political Affairs, Anthony Kwame Mensah Nukpenu, have emerged as winners in the contest for the two Deputy National…",
+      "categories": [
+        "National",
+        "News",
+        "Politics",
+        "Anthony Nukpenu",
+        "David Selassie",
+        "Deputy National Organiser",
+        "NDC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Mustapha Gbande, Felicia Dzifa Tegah elected NDC Deputy General Secretaries",
       "link": "https://www.myjoyonline.com/mustapha-gbande-felicia-dzifa-tegah-elected-ndc-deputy-general-secretaries/",
@@ -149,20 +166,6 @@ window.GDC_PAPERS = {
         "HP News 1",
         "National",
         "News",
-        "Politics",
-        "delegates",
-        "Elections",
-        "party leaders"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Asiedu Nketiah’s long service to NDC not a guarantee of 2028 flagbearer victory – Suhuyini",
-      "link": "https://www.myjoyonline.com/asiedu-nketiahs-long-service-to-ndc-not-a-guarantee-of-2028-flagbearer-victory-suhuyini/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-20T00:35:27.000Z",
-      "summary": "The Member of Parliament for Tamale North, Alhassan Sayibu Suhuyini, has cautioned National Democratic Congress (NDC) leaders seeking to become the party’s next flagbearer against relying…",
-      "categories": [
         "Politics",
         "delegates",
         "Elections",
