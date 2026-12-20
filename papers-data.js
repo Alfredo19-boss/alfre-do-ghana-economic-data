@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-20T02:14:17.838Z",
+  "updated": "2026-12-20T02:19:18.013Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Long service to NDC not a guarantee of 2028 flagbearer victory – Suhuyini on Asiedu Nketiah’s potential bid",
+      "link": "https://www.myjoyonline.com/long-service-to-ndc-not-a-guarantee-of-2028-flagbearer-victory-suhuyini-on-asiedu-nketiahs-potential-bid/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-20T00:35:27.000Z",
+      "summary": "The Member of Parliament for Tamale North, Alhassan Sayibu Suhuyini, has cautioned National Democratic Congress (NDC) leaders seeking to become the party’s next flagbearer against relying…",
+      "categories": [
+        "Politics",
+        "delegates",
+        "Elections",
+        "party leaders"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Asiedu Nketiah’s long service to NDC not a guarantee of 2028 flagbearer victory – Suhuyini",
       "link": "https://www.myjoyonline.com/asiedu-nketiahs-long-service-to-ndc-not-a-guarantee-of-2028-flagbearer-victory-suhuyini/",
@@ -127,21 +141,6 @@ window.GDC_PAPERS = {
         "Elvis Afriyie Ankrah",
         "Johnson Asiedu Nketiah",
         "President John Dramani Mahama"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "We’ll miss Asiedu Nketiah, but a new ‘General’ will emerge – Majority Leader",
-      "link": "https://www.myjoyonline.com/well-miss-asiedu-nketiah-but-a-new-general-will-emerge-majority-leader/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T20:19:36.000Z",
-      "summary": "Majority Leader James Agalga has expressed confidence that the National Democratic Congress (NDC) will find a capable successor to its outgoing National Chairman, Johnson Asiedu Nketiah…",
-      "categories": [
-        "HP News 5",
-        "National",
-        "Asiedu Nketiah",
-        "James Agalga",
-        "National Chairman"
       ],
       "site": "https://www.myjoyonline.com/"
     },
