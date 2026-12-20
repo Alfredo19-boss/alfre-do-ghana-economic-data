@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-20T23:08:20.865Z",
+  "updated": "2026-12-20T23:18:20.888Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,26 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "The Showdown II: Miller beats Yoka via 4th round stoppage",
+      "link": "https://www.myjoyonline.com/the-showdown-ii-miller-beats-yoka-via-4th-round-stoppage/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-20T23:12:26.000Z",
+      "summary": "Jarell Miller recovered from a first round knockdown to secured a fourth round stoppage win over Tony Yoka on Sunday night in a heavyweight contest. Miller dropped to his knees in the first…",
+      "categories": [
+        "Boxing",
+        "Comp. Sports",
+        "HP Sports 1",
+        "News",
+        "Ghana",
+        "Heavyweight boxing",
+        "Jarell Miller",
+        "Legacy Rise Sports",
+        "MatchRoom Sports",
+        "Tony Yoka"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Akim Aduasa chief apologises to MP after youth attack on campaign truck",
       "link": "https://www.myjoyonline.com/akim-aduasa-chief-apologises-to-mp-after-youth-attack-on-campaign-truck/",
@@ -112,20 +132,6 @@ window.GDC_PAPERS = {
         "News",
         "Canada",
         "stolen goods"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Iran bans sale of GTA 6 over violence and nudity",
-      "link": "https://www.myjoyonline.com/iran-bans-sale-of-gta-6-over-violence-and-nudity/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-20T21:55:00.000Z",
-      "summary": "Iran has banned the sale and distribution of Grand Theft Auto VI (GTA 6) over content including violence and nudity, the country's gaming regulator has said.",
-      "categories": [
-        "International",
-        "Technology",
-        "Grand Theft Auto VI (GTA 6)",
-        "Iran"
       ],
       "site": "https://www.myjoyonline.com/"
     },
