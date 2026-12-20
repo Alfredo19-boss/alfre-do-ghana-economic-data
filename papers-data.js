@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-20T13:24:14.212Z",
+  "updated": "2026-12-20T13:39:12.136Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,31 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "President Mahama urges NCA, telcos to extend 5G benefits to underserved communities",
+      "link": "https://www.graphic.com.gh/news/general-news/president-mahama-urges-nca-telcos-to-extend-5g-benefits-to-underserved-communities.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-20T13:37:30.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Fire destroys 13 structures at Adabraka Workers College",
+      "link": "https://www.myjoyonline.com/fire-destroys-13-structures-at-adabraka-workers-college/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-20T13:30:53.000Z",
+      "summary": "Thirteen structures were destroyed when fire swept through parts of the Adabraka Workers College in Accra on Saturday, leaving behind damaged property and a vehicle. The blaze consumed nine…",
+      "categories": [
+        "International",
+        "News",
+        "Adabraka",
+        "Fire"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Duffuor Foundation supports 2,560 vulnerable people in Sekyere Afram Plains communities",
       "link": "https://www.graphic.com.gh/news/general-news/duffuor-foundation-supports-2-560-vulnerable-people-in-sekyere-afram-plains-communities.html",
@@ -143,20 +168,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Brightness International opens AfriMall in Afienya, announces over 30,000 jobs",
-      "link": "https://www.myjoyonline.com/brightness-international-opens-afrimall-in-afienya-announces-over-30000-jobs/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-20T10:29:17.000Z",
-      "summary": "China’s Greenhouse Group, now rebranded as Brightness International Group (BIG), has officially opened its Grand African Trade Center AfriMall at Afienya in the Greater Accra Region…",
-      "categories": [
-        "Business",
-        "Investments",
-        "AfriMall",
-        "Brightness International Group (BIG)"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "The Church of Jesus Christ of Latter-day Saints extend Christmas outreach to seven institutions",
       "link": "https://www.graphic.com.gh/news/general-news/the-church-of-jesus-christ-of-latter-day-saints-extend-christmas-outreach-to-seven-institutions.html",
       "source": "Daily Graphic",
@@ -205,17 +216,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/politics/ndc-congress-results-vanderpuye-takes-ndc-chairmanship-with-61-as-gbande-tegah-karim-win-party-posts.html",
       "source": "Daily Graphic",
       "published": "2026-12-20T05:04:44.000Z",
-      "summary": "",
-      "categories": [
-        "Politics"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Nii Lante Vanderpuye elected NDC national chairman beating Oppong Fosu",
-      "link": "https://www.graphic.com.gh/news/politics/nii-lante-vanderpuye-elected-national-chairman-of-ndc.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-20T04:40:00.000Z",
       "summary": "",
       "categories": [
         "Politics"
