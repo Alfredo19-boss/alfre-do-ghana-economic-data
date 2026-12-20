@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-20T02:44:18.220Z",
+  "updated": "2026-12-20T04:14:18.878Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Asiedu Nketiah is a fearless risk-taker who gets results – Alhassan Suhuyini",
+      "link": "https://www.myjoyonline.com/asiedu-nketiah-is-a-fearless-risk-taker-who-gets-results-alhassan-suhuyini/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-20T04:10:02.000Z",
+      "summary": "Outgoing National Democratic Congress (NDC) National Chairman Johnson Asiedu Nketiah is a fearless risk-taker who is willing to make difficult decisions to achieve results, Tamale North MP…",
+      "categories": [
+        "Politics",
+        "Asiedu Nketiah",
+        "NDC",
+        "risk taker"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Long service alone not a guarantee of 2028 flagbearer victory – Suhuyini on Asiedu Nketiah’s potential bid",
       "link": "https://www.myjoyonline.com/long-service-alone-not-a-guarantee-of-2028-flagbearer-victory-suhuyini-on-asiedu-nketiahs-potential-bid/",
@@ -138,19 +152,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Asiedu Nketiah’s exit will create a huge gap; NDC must elect an experienced successor – Baba Jamal",
-      "link": "https://www.myjoyonline.com/asiedu-nketiahs-exit-will-create-a-huge-gap-ndc-must-elect-an-experienced-successor-baba-jamal/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-19T20:54:50.000Z",
-      "summary": "The Member of Parliament for Ayawaso East, Mohammed Baba Jamal Ahmed, says the National Democratic Congress (NDC) must elect a successor to outgoing National Chairman Johnson Asiedu Nketiah…",
-      "categories": [
-        "National",
-        "Baba Jamal",
-        "Johnson Asiedu Nketiah"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "NDC approves 9 constitutional changes, creates special national conference",
