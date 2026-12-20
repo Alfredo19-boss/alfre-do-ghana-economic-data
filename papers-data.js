@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-20T22:18:21.859Z",
+  "updated": "2026-12-20T22:28:20.958Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,32 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Huge demand for Grand Theft Auto VI drives up shop sales",
+      "link": "https://www.myjoyonline.com/huge-demand-for-grand-theft-auto-vi-drives-up-shop-sales/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-20T22:13:00.000Z",
+      "summary": "The release of Grand Theft Auto VI (GTA) last month helped to drive British retail sales higher last month, according to the latest official figures.",
+      "categories": [
+        "Technology",
+        "Grand Theft Auto 6"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Meta loses legal challenge against Ofcom’s Online Safety Act fines",
+      "link": "https://www.myjoyonline.com/meta-loses-legal-challenge-against-ofcoms-online-safety-act-fines/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-20T22:04:00.000Z",
+      "summary": "The High Court has dismissed a legal challenge from Meta over how much Ofcom can fine tech firms for non-compliance with the Online Safety Act (OSA).",
+      "categories": [
+        "Technology",
+        "Meta",
+        "Ofcom",
+        "Online Safety Act"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Ghanaian among two charged in alleged $200,000 stolen-goods trafficking operation in Canada; another wanted",
       "link": "https://www.myjoyonline.com/ghanaian-among-two-charged-in-alleged-200000-stolen-goods-trafficking-operation-in-canada-another-wanted/",
@@ -107,32 +133,6 @@ window.GDC_PAPERS = {
         "Football",
         "Gary O'Neil",
         "Ipswich"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "First Lady Melania Trump calls Republican’s Epstein allegations ‘lies’",
-      "link": "https://www.myjoyonline.com/first-lady-melania-trump-calls-republicans-epstein-allegations-lies/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-20T21:12:18.000Z",
-      "summary": "First Lady Melania Trump has said a Republican congressman who speculated without evidence that the Epstein files contain embarrassing information about her is spreading “baseless lies”. In…",
-      "categories": [
-        "International",
-        "Epstein",
-        "Melania Trump"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-      "link": "https://www.myjoyonline.com/tens-of-thousands-of-hezbollah-supporters-stage-mass-protest-in-central-beirut/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-20T21:02:00.000Z",
-      "summary": "Tens of thousands of supporters of the Lebanese Shia armed group Hezbollah have joined a protest in central Beirut, as a stand-off with the government intensifies. The crowds waved the…",
-      "categories": [
-        "International",
-        "Hezbollah",
-        "Shia"
       ],
       "site": "https://www.myjoyonline.com/"
     },
