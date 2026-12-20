@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-20T17:50:37.617Z",
+  "updated": "2026-12-20T18:00:37.884Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "GPL 2026/27: Samartex beat Holy Stars in local derby",
+      "link": "https://www.myjoyonline.com/gpl-2026-27-samartex-beat-holy-stars-in-local-derby/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-20T17:55:22.000Z",
+      "summary": "FC Samartex had the last laugh in their regional derby clash with Basake Holy Stars on Sunday, December 20. The Timber Giants recorded a 2-0 victory at the Nsenkyire Arena on matchday 16 of…",
+      "categories": [
+        "Football",
+        "Basake Holy Stars",
+        "Ghana Premier League",
+        "Samartex"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "GPL 2026/2027:AshantiGold O4 held by Bechem United in 1-1 draw at Len Clay Stadium",
       "link": "https://www.myjoyonline.com/gpl-2026-2027ashantigold-o4-held-by-bechem-united-in-1-1-draw-at-len-clay-stadium/",
@@ -156,22 +170,6 @@ window.GDC_PAPERS = {
         "Charles Amartey Sogbordjor",
         "Danny List Junior Golf Tournament",
         "Ellen Amezado"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Celebrity Golf Club honours late Fiifi Brandful with leukaemia fundraising tournament",
-      "link": "https://www.myjoyonline.com/celebrity-golf-club-honours-late-fiifi-brandful-with-leukaemia-fundraising-tournament/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-20T15:57:55.000Z",
-      "summary": "The tournament, held on Saturday, December 19, brought together golfers to celebrate the life and legacy of Brandful while raising funds to support people living with leukaemia and other…",
-      "categories": [
-        "Golf",
-        "Sports",
-        "Celebrity Golf Club",
-        "Joseph Ayinga-Walter",
-        "Leukemia Project Foundation",
-        "William Brandful"
       ],
       "site": "https://www.myjoyonline.com/"
     },

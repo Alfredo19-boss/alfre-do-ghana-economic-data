@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-20T17:50:07.336Z",
+  "updated": "2026-12-20T18:00:07.630Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "MMFL celebrates outstanding business partners as agent network hits 596,000",
+      "link": "https://gna.org.gh/2026/12/mmfl-celebrates-outstanding-business-partners-as-agent-network-hits-596000/",
+      "source": "Ghana News Agency",
+      "published": "2026-12-20T17:50:11.000Z",
+      "summary": "Stay up-to-date on the latest news from Ghana and the world. Visit the Ghana News Agency (GNA) website now. GNA provides comprehensive coverage of Ghanaian politics, economy, business and…"
+    },
     {
       "title": "Shielding the Supply Chain Against El Niño: CAG Proposes Guidelines to Agribusinesses & Finance Sector",
       "link": "https://thehighstreetjournal.com/shielding-the-supply-chain-against-el-nino-cag-proposes-guidelines-to-agribusinesses-finance-sector/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-16T05:05:00.000Z",
       "summary": "If a woman selling tomatoes can be chased off a pavement, why should a car dealer be allowed to park an entire fleet on one?"
-    },
-    {
-      "title": "Dumsor Threatens Daily Bread of Entertainment Centres During Festive Season",
-      "link": "https://thehighstreetjournal.com/dumsor-threatens-daily-bread-of-entertainment-centres-during-festive-season/",
-      "source": "The High Street Journal",
-      "published": "2026-12-16T05:03:00.000Z",
-      "summary": "Unreliable electricity supply compounds operational difficulties for entertainment centres during one of the busiest periods of the year."
     }
   ]
 };
