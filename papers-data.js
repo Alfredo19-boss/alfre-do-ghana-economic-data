@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-20T06:04:48.582Z",
+  "updated": "2026-12-20T06:14:48.738Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ablakwa backs new NDC executives, confident of 2028 election victory",
+      "link": "https://www.myjoyonline.com/ablakwa-backs-new-ndc-executives-confident-of-2028-election-victory/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-20T06:05:41.000Z",
+      "summary": "Foreign Affairs Minister Samuel Okudzeto Ablakwa has thrown his support behind the newly elected leadership of the National Democratic Congress (NDC), describing the team as formidable and…",
+      "categories": [
+        "National",
+        "Ablakwa",
+        "NDC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Alfred Woyome fails in NDC Vice-Chairmanship bid after securing 149 votes",
       "link": "https://www.myjoyonline.com/alfred-woyome-fails-in-ndc-vice-chairmanship-bid-after-securing-149-votes/",
@@ -177,22 +190,6 @@ window.GDC_PAPERS = {
         "Politics"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Nii Lante Vanderpuye defeats Opong-Fosu, Azorka and Ashietey to become NDC National Chairman",
-      "link": "https://www.myjoyonline.com/nii-lante-vanderpuye-defeats-opong-fosu-azorka-and-ashietey-to-become-ndc-national-chairman/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-20T04:21:02.000Z",
-      "summary": "Former Odododiodio Member of Parliament Edwin Nii Lante Vanderpuye has won the National Chairmanship of the National Democratic Congress (NDC), emerging victorious in a four-way contest at…",
-      "categories": [
-        "National",
-        "News",
-        "Top Story",
-        "NDC",
-        "NDC National Chairman",
-        "Vanderpuye"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Ghana's 5G rollout begins: Minister directs NCA to start live test ahead of full launch",
