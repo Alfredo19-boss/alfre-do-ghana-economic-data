@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-20T05:24:17.647Z",
+  "updated": "2026-12-20T05:34:18.964Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,12 +21,27 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Mahama urges defeated NDC candidates to support newly elected executives",
+      "link": "https://www.myjoyonline.com/mahama-urges-defeated-ndc-candidates-to-support-newly-elected-executives/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-20T05:29:55.000Z",
+      "summary": "President John Dramani Mahama has urged candidates who lost in the National Democratic Congress (NDC) National Delegates Congress to accept the outcome and support those elected to lead the…",
+      "categories": [
+        "National",
+        "Executives",
+        "Mahama",
+        "ndc candidates"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Accra Mayor David Selassie, Anthony Nukpenu win NDC Deputy National Organiser positions",
       "link": "https://www.myjoyonline.com/accra-mayor-david-selassie-anthony-nukpenu-win-ndc-deputy-national-organiser-positions/",
       "source": "MyJoyOnline",
       "published": "2026-12-20T05:20:31.000Z",
       "summary": "The Accra Mayor, David Selassie Anthony, and Presidential Staffer for Political Affairs, Anthony Kwame Mensah Nukpenu, have emerged as winners in the contest for the two Deputy National…",
       "categories": [
+        "HP News 4",
         "National",
         "News",
         "Politics",
@@ -131,7 +146,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-20T04:10:02.000Z",
       "summary": "Outgoing National Democratic Congress (NDC) National Chairman Johnson Asiedu Nketiah is a fearless risk-taker who is willing to make difficult decisions to achieve results, Tamale North MP…",
       "categories": [
-        "HP News 4",
+        "HP News 6",
         "Politics",
         "Asiedu Nketiah",
         "NDC",
@@ -147,23 +162,6 @@ window.GDC_PAPERS = {
       "summary": "The Member of Parliament for Tamale North, Alhassan Sayibu Suhuyini, has cautioned National Democratic Congress (NDC) leaders seeking to become the party’s next flagbearer against relying…",
       "categories": [
         "HP News 3",
-        "National",
-        "News",
-        "Politics",
-        "delegates",
-        "Elections",
-        "party leaders"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Long service to NDC not a guarantee of 2028 flagbearer victory – Suhuyini on Asiedu Nketiah’s potential bid",
-      "link": "https://www.myjoyonline.com/long-service-to-ndc-not-a-guarantee-of-2028-flagbearer-victory-suhuyini-on-asiedu-nketiahs-potential-bid/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-20T00:35:27.000Z",
-      "summary": "The Member of Parliament for Tamale North, Alhassan Sayibu Suhuyini, has cautioned National Democratic Congress (NDC) leaders seeking to become the party’s next flagbearer against relying…",
-      "categories": [
-        "HP News 1",
         "National",
         "News",
         "Politics",
