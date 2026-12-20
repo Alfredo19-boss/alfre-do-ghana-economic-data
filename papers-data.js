@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-20T19:10:36.931Z",
+  "updated": "2026-12-20T19:20:38.212Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,14 +21,31 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
-      "title": "The contest is over; the real work begins’ — Ashietey urges NDC unity",
+      "title": "There are two affordability crises",
+      "link": "https://www.myjoyonline.com/there-are-two-affordability-crises/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-20T19:08:12.000Z",
+      "summary": "Politics everywhere is being upended by the affordability crisis. The US midterms are just one recent example of voters expressing their frustration about the cost of living. But the…",
+      "categories": [
+        "News",
+        "Africa",
+        "Economy",
+        "Europe",
+        "Middle East"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "‘The contest is over; the real work begins’ — Ashietey urges NDC unity",
       "link": "https://www.myjoyonline.com/the-contest-is-over-the-real-work-begins-ashietey-urges-ndc-unity/",
       "source": "MyJoyOnline",
       "published": "2026-12-20T18:58:05.000Z",
       "summary": "Former contestants and their supporters must set aside their differences and rally behind the newly elected leadership of the National Democratic Congress (NDC), former Greater Accra…",
       "categories": [
         "Politics",
-        "Top Story"
+        "Top Story",
+        "Election",
+        "NDC"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -132,22 +149,6 @@ window.GDC_PAPERS = {
         "Bechem United",
         "FC AshantiGold O4",
         "Joseph Ayinga-Walter"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "GPL 2026/27: Medeama edge Gold Stars to maintain top spot",
-      "link": "https://www.myjoyonline.com/gpl-2026-27-medeama-edge-gold-stars-to-maintain-top-spot/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-20T17:32:28.000Z",
-      "summary": "Gold Stars had an early opportunity to take the lead in the 5th minute after being awarded a penalty, but Monged Salman came to Medeama’s rescue with a fine save.",
-      "categories": [
-        "Football",
-        "HP Sports 4",
-        "Sports",
-        "Bibiani Gold Stars",
-        "Medeama SC",
-        "Nana Ama Agyemang"
       ],
       "site": "https://www.myjoyonline.com/"
     },
