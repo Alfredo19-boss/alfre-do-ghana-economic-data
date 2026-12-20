@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-20T05:04:17.783Z",
+  "updated": "2026-12-20T05:14:18.271Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "NDC Congress Results: Vanderpuye takes NDC Chairmanship With 61% as Gbande, Tegah, Karim win party posts",
+      "link": "https://www.graphic.com.gh/news/politics/ndc-congress-results-vanderpuye-takes-ndc-chairmanship-with-61-as-gbande-tegah-karim-win-party-posts.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-20T05:04:44.000Z",
+      "summary": "",
+      "categories": [
+        "Politics"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Ewura Karim Adams, Dr Sammy Ayeh emerge as NDC Deputy National Communications Officers",
       "link": "https://www.myjoyonline.com/ewura-karim-adams-dr-sammy-ayeh-emerge-as-ndc-deputy-national-communications-officers/",
@@ -217,17 +228,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/politics/economic-indicators-not-fixing-unemployment-pncs-mornah-warns-at-ndc-congress.html",
       "source": "Daily Graphic",
       "published": "2026-12-19T16:28:51.000Z",
-      "summary": "",
-      "categories": [
-        "Politics"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Why I contested NDC Chairmanship in 2022 — Asiedu Nketia bows out after 21 years",
-      "link": "https://www.graphic.com.gh/news/politics/why-i-contested-ndc-chairmanship-in-2022-asiedu-nketia-bows-out-after-21-years.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-19T16:09:27.000Z",
       "summary": "",
       "categories": [
         "Politics"

@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-20T05:03:53.805Z",
+  "updated": "2026-12-20T05:13:47.899Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "GHANA’S USED-CAR MARKET FACES FRESH SCRUTINY AS CANADIAN POLICE UNCOVER EXPORT THEFT NETWORK",
+      "link": "https://thehighstreetjournal.com/ghanas-used-car-market-faces-fresh-scrutiny-as-canadian-police-uncover-export-theft-network/",
+      "source": "The High Street Journal",
+      "published": "2026-12-20T05:05:00.000Z",
+      "summary": "An international vehicle theft investigation has raised questions about import controls, consumer protection and the need to strengthen due diligence in Ghana's automobile trade."
+    },
     {
       "title": "Seed Council Approves 19 New Crop Varieties To Boost Yields And Climate Resilience",
       "link": "https://thehighstreetjournal.com/seed-council-approves-19-new-crop-varieties-to-boost-yields-and-climate-resilience/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-15T14:01:23.000Z",
       "summary": "MOTAI, World Bank and UNDP explore six-month partnership to strengthen investment, expand market access and improve financing for businesses"
-    },
-    {
-      "title": "Sam Jonah calls for Presidential Transition Act review and reforms to state-owned enterprises",
-      "link": "https://www.myjoyonline.com/sam-jonah-calls-for-presidential-transition-act-review-and-reforms-to-state-owned-enterprises/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T13:34:25.000Z",
-      "summary": "Business leader Sir Sam Jonah has called for a review of the Presidential Transition Act, arguing that frequent changes to boards of state-owned enterprises are exposing the institutions to…"
     }
   ]
 };
