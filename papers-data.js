@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-20T04:14:18.878Z",
+  "updated": "2026-12-20T04:19:17.802Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -27,6 +27,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-20T04:10:02.000Z",
       "summary": "Outgoing National Democratic Congress (NDC) National Chairman Johnson Asiedu Nketiah is a fearless risk-taker who is willing to make difficult decisions to achieve results, Tamale North MP…",
       "categories": [
+        "HP News 2",
         "Politics",
         "Asiedu Nketiah",
         "NDC",
