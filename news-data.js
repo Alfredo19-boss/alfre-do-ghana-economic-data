@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-20T08:14:20.277Z",
+  "updated": "2026-12-20T09:04:18.953Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "NCA Commences Nationwide 5G Network Testing Ahead of 2027 Launch",
+      "link": "https://thehighstreetjournal.com/nca-commences-nationwide-5g-network-testing-ahead-of-2027-launch/",
+      "source": "The High Street Journal",
+      "published": "2026-12-20T09:00:55.000Z",
+      "summary": "Sam George directs NCA to assess network performance and address technical challenges ahead of next year's rollout."
+    },
     {
       "title": "Regional Airport Expansion Poised to Spark General Aviation Boom in Ghana—Advocates Push for Legal Reforms",
       "link": "https://thehighstreetjournal.com/regional-airport-expansion-poised-to-spark-general-aviation-boom-in-ghana-advocates-push-for-legal-reforms/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-15T17:00:00.000Z",
       "summary": "The Chamber of Oil Marketing Companies (COMAC) has revealed the projected increase in price Petrol and LPG were largely influenced by the cedi’s depreciation against the dollar over the…"
-    },
-    {
-      "title": "Sam Jonah warns youth unemployment threatens national security, calls for urgent public service reforms",
-      "link": "https://www.myjoyonline.com/sam-jonah-warns-youth-unemployment-threatens-national-security-calls-for-urgent-public-service-reforms/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T16:50:41.000Z",
-      "summary": "Business leader Sir Sam Jonah has warned that Ghana’s national security could be at risk if urgent action is not taken to create jobs, particularly for the country’s growing youth…"
     }
   ]
 };
