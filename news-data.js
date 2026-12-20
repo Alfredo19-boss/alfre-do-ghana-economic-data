@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-20T11:04:19.992Z",
+  "updated": "2026-12-20T12:08:42.098Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Bank of Ghana Sets Five-Point 2027 Agenda Around Crypto Rules, AI and Resilience",
+      "link": "https://thehighstreetjournal.com/bank-of-ghana-sets-five-point-2027-agenda-around-crypto-rules-ai-and-resilience/",
+      "source": "The High Street Journal",
+      "published": "2026-12-20T12:00:18.000Z",
+      "summary": "The Bank of Ghana’s 2027 agenda prioritizes macroeconomic stability, tighter bank supervision, crypto regulation, AI and data investments, and stronger internal governance."
+    },
     {
       "title": "GPHA Pressed to Clarify Keta Port Investor Selection",
       "link": "https://thehighstreetjournal.com/gphapressedon-keta-port-investorselection/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-15T21:03:53.000Z",
       "summary": "The Tree Crops Development Authority (TCDA) has announced a minimum producer price of GH¢12.00 per kilogram for raw cashew nuts (RCN) for the 2026/2027 crop season."
-    },
-    {
-      "title": "Ghana’s 100,000-hectare Oil Palm Drive Opens Investment Opportunities Across Industrial Value Chains",
-      "link": "https://thehighstreetjournal.com/ghanas-100000-hectare-oil-palm-drive-opens-investment-opportunities-across-industrial-value-chains/",
-      "source": "The High Street Journal",
-      "published": "2026-12-15T19:25:09.000Z",
-      "summary": "Ghana’s 100,000-hectare oil palm expansion could unlock investment in plantations, processing, logistics and manufacturing, targeting a 150,000-tonne supply deficit and positioning local…"
     }
   ]
 };
