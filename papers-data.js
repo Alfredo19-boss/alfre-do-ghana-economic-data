@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-20T02:19:18.013Z",
+  "updated": "2026-12-20T02:34:17.936Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -27,6 +27,9 @@ window.GDC_PAPERS = {
       "published": "2026-12-20T00:35:27.000Z",
       "summary": "The Member of Parliament for Tamale North, Alhassan Sayibu Suhuyini, has cautioned National Democratic Congress (NDC) leaders seeking to become the party’s next flagbearer against relying…",
       "categories": [
+        "HP News 1",
+        "National",
+        "News",
         "Politics",
         "delegates",
         "Elections",
@@ -69,6 +72,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-19T21:47:42.000Z",
       "summary": "Former Ashanti Regional Chairman of the New Patriotic Party (NPP), Bernard Antwi Boasiako, popularly known as Chairman Wontumi, joined the Western Regional Chairman of the party, Ignatius…",
       "categories": [
+        "HP News 9",
         "National",
         "Regional",
         "Chairman Wontumi",
@@ -84,6 +88,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-19T21:29:42.000Z",
       "summary": "Ghana’s High Commissioner to Nigeria, Baba Sadiq Abdulai Abu, has praised the outgoing National Democratic Congress (NDC) National Chairman Johnson Asiedu Nketiah for his leadership…",
       "categories": [
+        "HP News 10",
         "National",
         "Baba Sadiq",
         "Johnson Asiedu Nketiah",
