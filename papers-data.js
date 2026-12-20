@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-20T17:40:38.381Z",
+  "updated": "2026-12-20T17:50:37.617Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,22 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "GPL 2026/2027:AshantiGold O4 held by Bechem United in 1-1 draw at Len Clay Stadium",
+      "link": "https://www.myjoyonline.com/gpl-2026-2027ashantigold-o4-held-by-bechem-united-in-1-1-draw-at-len-clay-stadium/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-20T17:36:28.000Z",
+      "summary": "Edmond Amakye put the Miners ahead in the 60th minute, converting from the penalty spot to give the home side the lead.",
+      "categories": [
+        "Football",
+        "HP Sports 7",
+        "Sports",
+        "Bechem United",
+        "FC AshantiGold O4",
+        "Joseph Ayinga-Walter"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "GPL 2026/27: Medeama edge Gold Stars to maintain top spot",
       "link": "https://www.myjoyonline.com/gpl-2026-27-medeama-edge-gold-stars-to-maintain-top-spot/",
       "source": "MyJoyOnline",
@@ -28,6 +44,7 @@ window.GDC_PAPERS = {
       "summary": "Gold Stars had an early opportunity to take the lead in the 5th minute after being awarded a penalty, but Monged Salman came to Medeama’s rescue with a fine save.",
       "categories": [
         "Football",
+        "HP Sports 3",
         "Sports",
         "Bibiani Gold Stars",
         "Medeama SC",
@@ -43,6 +60,7 @@ window.GDC_PAPERS = {
       "summary": "Kotoko went into the Matchday 15 encounter looking to revive their campaign after managing just one win in their previous five league matches.",
       "categories": [
         "Football",
+        "HP Sports 1",
         "National",
         "Sports",
         "Asante Kotoko",
@@ -113,6 +131,7 @@ window.GDC_PAPERS = {
       "summary": "The presentation, held on December 17, 2026, outlined plans for a 3,000-seat stadium and a national training centre designed to improve facilities and support the development of athletes…",
       "categories": [
         "Football",
+        "HP Sports 2",
         "Other Sports",
         "Sports",
         "Borteyman Sports Complex",
@@ -131,6 +150,7 @@ window.GDC_PAPERS = {
       "summary": "Charles Amartey Sogbordjor and Achimota-based young golfer Ellen Amezado emerged winners of the Danny List Junior Golf Tournament held at the Achimota Golf Club, following impressive…",
       "categories": [
         "Golf",
+        "HP Sports 4",
         "Sports",
         "Achimota Golf Club",
         "Charles Amartey Sogbordjor",
@@ -152,22 +172,6 @@ window.GDC_PAPERS = {
         "Joseph Ayinga-Walter",
         "Leukemia Project Foundation",
         "William Brandful"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "NDC v NPP: Full list of elected leaders and key battles ahead of 2028 elections",
-      "link": "https://www.myjoyonline.com/ndc-v-npp-full-list-of-elected-leaders-and-key-battles-ahead-of-2028-elections/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-20T14:22:23.000Z",
-      "summary": "The opposition New Patriotic Party (NPP) and the governing National Democratic Congress (NDC) have chosen the teams that will steer their affairs over the next four years, with John Boadu…",
-      "categories": [
-        "News",
-        "Politics",
-        "Top Story",
-        "2028 Election",
-        "NDC",
-        "NPP"
       ],
       "site": "https://www.myjoyonline.com/"
     },
