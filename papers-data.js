@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-20T21:48:20.978Z",
+  "updated": "2026-12-20T21:58:21.468Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -40,6 +40,19 @@ window.GDC_PAPERS = {
       "categories": [
         "Opinion",
         "Sam Jonah"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ipswich sack manager O’Neil after just six months",
+      "link": "https://www.myjoyonline.com/ipswich-sack-manager-oneil-after-just-six-months/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-20T21:24:00.000Z",
+      "summary": "Ipswich Town have sacked head coach Gary O'Neil after just six months in charge, with the club winless in their past 10 Premier League matches.",
+      "categories": [
+        "Football",
+        "Gary O'Neil",
+        "Ipswich"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -135,20 +148,6 @@ window.GDC_PAPERS = {
         "Communication",
         "Ghana",
         "Telecom"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana Army beat Nigeria Customs 3-1 to retain Super Volleyball Championship title",
-      "link": "https://www.myjoyonline.com/ghana-army-beat-nigeria-customs-3-1-to-retain-super-volleyball-championship-title/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-20T19:46:02.000Z",
-      "summary": "The Ghanaians claimed a 3-1 win in the final of the men's category on Sunday, December 20, to retain the title.",
-      "categories": [
-        "Other Sports",
-        "2026 Super Volleyball Championship",
-        "Ghana Army",
-        "Nigeria Customs"
       ],
       "site": "https://www.myjoyonline.com/"
     },
