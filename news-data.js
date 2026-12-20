@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-20T09:04:18.953Z",
+  "updated": "2026-12-20T10:04:20.059Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Debt Interest Payments Reach 12% of Revenue in Median Sub-Saharan African Economy",
+      "link": "https://thehighstreetjournal.com/debt-interest-payments-reach-12-revenue/",
+      "source": "The High Street Journal",
+      "published": "2026-12-20T10:00:37.000Z",
+      "summary": "IMF says rising borrowing costs and accumulated debt are squeezing government finances, limiting the region’s ability to respond to economic shocks"
+    },
     {
       "title": "NCA Commences Nationwide 5G Network Testing Ahead of 2027 Launch",
       "link": "https://thehighstreetjournal.com/nca-commences-nationwide-5g-network-testing-ahead-of-2027-launch/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-15T17:04:31.000Z",
       "summary": "The greatest risk in investing in Africa may not be the market itself, but our failure to understand its realities, recognise opportunities and adapt accordingly."
-    },
-    {
-      "title": "Cedi depreciation expected to push petrol and LPG prices up despite lower global prices – COMAC",
-      "link": "https://www.myjoyonline.com/cedi-depreciation-expected-to-push-petrol-and-lpg-prices-up-despite-lower-global-prices-comac/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-15T17:00:00.000Z",
-      "summary": "The Chamber of Oil Marketing Companies (COMAC) has revealed the projected increase in price Petrol and LPG were largely influenced by the cedi’s depreciation against the dollar over the…"
     }
   ]
 };
