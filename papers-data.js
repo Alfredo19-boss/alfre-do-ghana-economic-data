@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-21T22:13:40.879Z",
+  "updated": "2026-12-21T22:23:40.507Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,45 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Arsenal eye winger Nusa as Arteta bids to boost attack",
+      "link": "https://www.myjoyonline.com/arsenal-eye-winger-nusa-as-arteta-bids-to-boost-attack/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T22:09:00.000Z",
+      "summary": "RB Leipzig winger Antonio Nusa is on Mikel Arteta’s January wishlist as the Arsenal manager seeks improvement despite their six-point Premier League lead. Sunday’s nervy 3-2 win against…",
+      "categories": [
+        "Football",
+        "Antonio Nusa",
+        "Arsenal FC",
+        "Mikel Arteta"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Tottenham agree to sell Richarlison to Trabzonspor",
+      "link": "https://www.myjoyonline.com/tottenham-agree-to-sell-richarlison-to-trabzonspor/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T22:00:00.000Z",
+      "summary": "Tottenham have agreed to sell Brazil forward Richarlison to Turkish side Trabzonspor in a deal worth about £10m.",
+      "categories": [
+        "Football",
+        "Richarlison",
+        "Tottenham Hotspur",
+        "Trabzonspor"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Martinez confirmed as new USA manager",
+      "link": "https://www.myjoyonline.com/martinez-confirmed-as-new-usa-manager/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T21:51:00.000Z",
+      "summary": "Former Portugal boss Roberto Martinez has been confirmed as the new USA national team manager.",
+      "categories": [
+        "News"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Ghana pursues labour mobility agreements with Czech Republic, Romania and Poland",
       "link": "https://www.myjoyonline.com/ghana-pursues-labour-mobility-agreements-with-czech-republic-romania-and-poland-2/",
@@ -82,49 +121,6 @@ window.GDC_PAPERS = {
       "categories": [
         "Football",
         "Manchester City"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Microsoft boss calls out ‘ever-increasing tax’ created by new AI models",
-      "link": "https://www.myjoyonline.com/microsoft-boss-calls-out-ever-increasing-tax-created-by-new-ai-models/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T21:22:00.000Z",
-      "summary": "Satya Nadella has criticised the way companies developing the most advanced artificial intelligence (AI) models are creating problems and costs for various businesses.",
-      "categories": [
-        "News",
-        "Artificial Intelligence (AI)",
-        "Microsoft"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Fire destroys nearly 90% of Sene East District Assembly Office at Kajaji",
-      "link": "https://www.myjoyonline.com/fire-destroys-nearly-90-of-sene-east-district-assembly-office-at-kajaji/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T20:53:09.000Z",
-      "summary": "A severe fire has gutted the Sene East District Assembly office block at Kajaji, destroying an estimated 90% of the building and its contents.",
-      "categories": [
-        "HP News 2",
-        "Regional",
-        "Fire",
-        "Sene East District Assembly Office"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Zaama Disco 2026: A night of musical artistry, energy and Black Sherif magic",
-      "link": "https://www.myjoyonline.com/zaama-disco-2026-a-night-of-musical-artistry-energy-and-black-sherif-magic/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T20:32:10.000Z",
-      "summary": "Music star, Black Sherif gave fans an unforgettable experience at the 2026 edition of Zaama Disco, delivering a night of captivating performances, impressive stage artistry and surprise…",
-      "categories": [
-        "Arts and Culture",
-        "HP News 8",
-        "Music",
-        "National",
-        "Black Sherif",
-        "Zaama Disco 2026"
       ],
       "site": "https://www.myjoyonline.com/"
     },
