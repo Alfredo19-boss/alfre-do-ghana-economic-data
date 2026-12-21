@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-21T10:07:40.313Z",
+  "updated": "2026-12-21T10:12:40.774Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,30 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Justice Adjei-Frimpong ascends Acherensua stool as Agyewodin Adjei Frimpong",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-justice-adjei-frimpong-ascends-acherensua-stool-as-agyewodin-adjei-frimpong.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-21T10:09:55.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "JM Mobility launches Yuchai-powered Foton trucks to boost Ghana’s transport and construction sectors",
+      "link": "https://www.myjoyonline.com/jm-mobility-launches-yuchai-powered-foton-trucks-to-boost-ghanas-transport-and-construction-sectors/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T10:08:51.000Z",
+      "summary": "Japan Motors, now JM Mobility, has launched a new range of Yuchai-powered Foton trucks in Ghana, offering businesses an alternative engine technology designed to improve fuel efficiency…",
+      "categories": [
+        "Cars",
+        "Economy",
+        "JM Mobility"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Okyenhene to play key roles in Achimota School centenary celebration",
       "link": "https://www.graphic.com.gh/news/general-news/ghana-news-okyenhene-to-play-key-roles-in-achimota-school-centenary-celebration.html",
@@ -38,6 +62,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-21T10:02:59.000Z",
       "summary": "Third National Vice-Chairman of the New Patriotic Party (NPP), Nana Akomea, has disagreed with President John Mahama's advice to delegates to accept gifts offered during internal elections…",
       "categories": [
+        "HP News 1",
         "National",
         "President John Mahama",
         "Vote-buying"
@@ -45,7 +70,7 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Information Services honours govt communicators at excellence awards - Fafa Michelle, Dake-Abrahams, Maame Efua Cann pick topmost awards",
+      "title": "Information Services Department honours goverment communicators at excellence awards",
       "link": "https://www.graphic.com.gh/news/general-news/ghana-news-information-services-honours-govt-communicators-at-excellence-awards-fafa-michelle-dake-abrahams-maame-efua-cann-pick-topmost-awards.html",
       "source": "Daily Graphic",
       "published": "2026-12-21T10:00:47.000Z",
@@ -124,17 +149,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "A Rocha demands more ring-fenced funds for environmental protection",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-a-rocha-demands-more-ring-fenced-funds-for-environmental-protection.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-21T09:30:37.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
       "title": "Business Roundtable expands to three African cities in 2027",
       "link": "https://www.myjoyonline.com/business-roundtable-expands-to-three-african-cities-in-2027/",
       "source": "MyJoyOnline",
@@ -208,19 +222,6 @@ window.GDC_PAPERS = {
         "Top Story",
         "Abeka Lapaz",
         "Alibiiri Shopping Mall"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "House of Chiefs urges government to turn economic gains into improved living conditions",
-      "link": "https://www.myjoyonline.com/house-of-chiefs-urges-government-to-turn-economic-gains-into-improved-living-conditions/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T06:45:00.000Z",
-      "summary": "The National House of Chiefs (NHC) has called on the government to ensure that the country’s improving economic indicators translate into tangible relief and better living conditions for…",
-      "categories": [
-        "National",
-        "Government",
-        "House of Chiefs"
       ],
       "site": "https://www.myjoyonline.com/"
     },
