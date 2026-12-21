@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-21T20:38:40.888Z",
+  "updated": "2026-12-21T20:58:40.691Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,11 +21,24 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Fire destroys nearly 90% of Sene East District Assembly Office at Kajaji",
+      "link": "https://www.myjoyonline.com/fire-destroys-nearly-90-of-sene-east-district-assembly-office-at-kajaji/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T20:53:09.000Z",
+      "summary": "A severe fire has gutted the Sene East District Assembly office block at Kajaji, destroying an estimated 90% of the building and its contents.",
+      "categories": [
+        "Regional",
+        "Fire",
+        "Sene East District Assembly Office"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Zaama Disco 2026: A night of musical artistry, energy and Black Sherif magic",
       "link": "https://www.myjoyonline.com/zaama-disco-2026-a-night-of-musical-artistry-energy-and-black-sherif-magic/",
       "source": "MyJoyOnline",
       "published": "2026-12-21T20:32:10.000Z",
-      "summary": "Black Sherif gave fans an unforgettable experience at the 2026 edition of Zaama Disco, delivering a night of captivating performances, impressive stage artistry and surprise guest…",
+      "summary": "Music star, Black Sherif gave fans an unforgettable experience at the 2026 edition of Zaama Disco, delivering a night of captivating performances, impressive stage artistry and surprise…",
       "categories": [
         "Arts and Culture",
         "Music",
@@ -122,19 +135,6 @@ window.GDC_PAPERS = {
         "De Accra Mayor",
         "Deputy National Organiser",
         "NDC"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "The inconvenient truth: We have the genius to reach the stars, but not yet the conscience to feed our neighbours",
-      "link": "https://www.myjoyonline.com/the-inconvenient-truth-we-have-the-genius-to-reach-the-stars-but-not-yet-the-conscience-to-feed-our-neighbours/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T19:24:01.000Z",
-      "summary": "Much of the suffering of 2026 was not sent by fate but made by our own choices, which means that, with a little more wisdom, we can still unmake it.",
-      "categories": [
-        "Opinion",
-        "2026",
-        "Human"
       ],
       "site": "https://www.myjoyonline.com/"
     },
