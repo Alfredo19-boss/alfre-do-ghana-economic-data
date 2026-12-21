@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-21T11:37:41.379Z",
+  "updated": "2026-12-21T11:47:41.736Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Galamsey on Pra River threatens Sekyere Hemang Water Treatment Plant",
+      "link": "https://www.myjoyonline.com/galamsey-on-pra-river-threatens-sekyere-hemang-water-treatment-plant/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T11:40:11.000Z",
+      "summary": "Changfan operators have taken over the Pra River at the intake point of the Sekyere Hemang Water Treatment Plant in the Central Region, threatening the provision of quality water. A JoyNews…",
+      "categories": [
+        "National",
+        "Mining",
+        "Pollution",
+        "Pra River",
+        "Sekyere Hemang"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Waylead begins construction of 1.3-million-litre reservoir at Alphabet City",
       "link": "https://www.myjoyonline.com/waylead-begins-construction-of-1-3-million-litre-reservoir-at-alphabet-city/",
@@ -125,19 +140,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Fellow Ghanaians, agriculture is visibly failing as an engine of economic growth",
-      "link": "https://www.myjoyonline.com/fellow-ghanaians-agriculture-is-visibly-failing-as-an-engine-of-economic-growth/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T10:53:19.000Z",
-      "summary": "Fellow Ghanaians, the government’s attempts to accelerate agricultural growth in the country have been weighed in the balance and found wanting.",
-      "categories": [
-        "Opinion",
-        "Agriculture",
-        "Economic Growth"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Justice Adjei-Frimpong ascends Acherensua stool as Agyewodin Adjei Frimpong",
