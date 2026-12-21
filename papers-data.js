@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-21T04:47:07.756Z",
+  "updated": "2026-12-21T04:52:07.590Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Tanko Computer recalls Vanderpuye’s role in NDC’s historic 2008 election victory",
+      "link": "https://www.myjoyonline.com/tanko-computer-recalls-vanderpuyes-role-in-ndcs-historic-2008-election-victory/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T03:16:00.000Z",
+      "summary": "Deputy Director of Elections and IT of the National Democratic Congress (NDC), Rashid Tanko Computer, has recounted the instrumental role newly elected National Chairman Nii Lante…",
+      "categories": [
+        "Politics",
+        "NDC",
+        "Nii Lante Vanderpuye",
+        "Rashid Tanko Computer"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "‘NPP are in big trouble’ – Tanko Computer on Vanderpuye’s election as NDC Chairman",
       "link": "https://www.myjoyonline.com/npp-are-in-big-trouble-tanko-computer-on-vanderpuyes-election-as-ndc-chairman/",
@@ -117,26 +131,6 @@ window.GDC_PAPERS = {
         "BoG",
         "NPL",
         "provision"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Average banking industry CAR to reduce to 16.1% – BoG",
-      "link": "https://www.myjoyonline.com/average-banking-industry-car-to-reduce-to-16-1-bog/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T00:46:58.000Z",
-      "summary": "A stress test by the Bank of Ghana indicates that the average banking industry Capital Adequacy Ratio (CAR) is projected to reduce by 2.8 percentage points, from 18.9% to 16.1%, by end the…",
-      "categories": [
-        "Banking and Finance",
-        "Business",
-        "HP Business 4",
-        "BoG",
-        "BSSI",
-        "Car",
-        "liquidity",
-        "NPL",
-        "Profitability",
-        "Stress Test"
       ],
       "site": "https://www.myjoyonline.com/"
     },
