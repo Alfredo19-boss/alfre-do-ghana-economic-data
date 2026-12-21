@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-21T21:43:43.017Z",
+  "updated": "2026-12-21T21:53:41.112Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ghana pursues labour mobility agreements with Czech Republic, Romania and Poland",
+      "link": "https://www.myjoyonline.com/ghana-pursues-labour-mobility-agreements-with-czech-republic-romania-and-poland-2/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T21:44:36.000Z",
+      "summary": "Ghana is pursuing labour mobility agreements with the Czech Republic, Romania and Poland to create employment opportunities for trained Ghanaian professionals seeking work abroad. The…",
+      "categories": [
+        "International",
+        "National",
+        "Ghana",
+        "Poland",
+        "Romania"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "TCDA sets GH¢3 minimum price for fresh coconuts, GH¢3.50 for dry",
       "link": "https://www.myjoyonline.com/tcda-sets-gh%c2%a23-minimum-price-for-fresh-coconuts-gh%c2%a23-50-for-dry/",
@@ -118,20 +133,6 @@ window.GDC_PAPERS = {
         "France",
         "Ghana",
         "Reparatory justice"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "PRESEC Legon alumni dominate top three teams at 2026 National Bible Quiz",
-      "link": "https://www.myjoyonline.com/presec-legon-alumni-dominate-top-three-teams-at-2026-national-bible-quiz/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T19:45:09.000Z",
-      "summary": "Presbyterian Boys’ Secondary School (PRESEC Legon) has reinforced its reputation for excellence in academic competitions, with its alumni making a strong showing at the 2026 National Bible…",
-      "categories": [
-        "Education",
-        "National",
-        "National Bible Quiz",
-        "Presec Legon"
       ],
       "site": "https://www.myjoyonline.com/"
     },

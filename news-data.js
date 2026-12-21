@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-21T21:43:10.636Z",
+  "updated": "2026-12-21T21:53:10.845Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "TCDA sets GH¢3 minimum price for fresh coconuts, GH¢3.50 for dry",
+      "link": "https://www.myjoyonline.com/tcda-sets-gh%c2%a23-minimum-price-for-fresh-coconuts-gh%c2%a23-50-for-dry/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T21:38:59.000Z",
+      "summary": "The Tree Crops Development Authority (TCDA) has set minimum farm-gate prices of GH¢3 for fresh coconuts and GH¢3.50 for dry coconuts under a new pricing mechanism aimed at improving…"
+    },
     {
       "title": "Nescafé Promo Rewards Over 390 Consumers, Supports Small Businesses",
       "link": "https://thehighstreetjournal.com/nescafe-promo-rewards-over-390-consumers-supports-small-businesses/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-17T08:17:27.000Z",
       "summary": "After more than two decades of missed deadlines, Dr Mahamudu Bawumia says it is time for ECOWAS to abandon the pursuit of a single regional currency, the ECO. The 2028 NPP flagbearer made…"
-    },
-    {
-      "title": "BoG Governor addresses Heritage Series concerns and outlines corrective measures",
-      "link": "https://www.myjoyonline.com/bog-governor-addresses-heritage-series-concerns-and-outlines-corrective-measures/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T08:13:19.000Z",
-      "summary": "The Governor of the Bank of Ghana (BoG), Dr Johnson Pandit Asiama, has addressed concerns surrounding the Heritage Series during his parliamentary engagement. He explained the circumstances…"
     }
   ]
 };
