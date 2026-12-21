@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-21T22:03:41.610Z",
+  "updated": "2026-12-21T22:13:40.879Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -36,6 +36,19 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "I block critics on social media – Kerkez",
+      "link": "https://www.myjoyonline.com/i-block-critics-on-social-media-kerkez/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T21:44:00.000Z",
+      "summary": "In an era when the vast majority of footballers are on social media, Milos Kerkez's response to seeing any criticism directed towards him online is simple.",
+      "categories": [
+        "News",
+        "Milos Kerkez",
+        "Social Media"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "TCDA sets GH¢3 minimum price for fresh coconuts, GH¢3.50 for dry",
       "link": "https://www.myjoyonline.com/tcda-sets-gh%c2%a23-minimum-price-for-fresh-coconuts-gh%c2%a23-50-for-dry/",
       "source": "MyJoyOnline",
@@ -45,6 +58,18 @@ window.GDC_PAPERS = {
         "Agribusiness",
         "coconuts",
         "TCDA"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "US to host Billie Jean King Cup Finals from 2027",
+      "link": "https://www.myjoyonline.com/us-to-host-billie-jean-king-cup-finals-from-2027/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T21:35:00.000Z",
+      "summary": "The Billie Jean King Cup Finals will move to the United States from 2027, World Tennis announced on Monday.",
+      "categories": [
+        "Tennis",
+        "Billie Jean King Cup Finals"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -100,36 +125,6 @@ window.GDC_PAPERS = {
         "National",
         "Black Sherif",
         "Zaama Disco 2026"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Bisa Kdei’s maiden ‘The Convention’ unites music generations in celebration of Ghanaian heritage",
-      "link": "https://www.myjoyonline.com/bisa-kdeis-maiden-the-convention-unites-music-generations-in-celebration-of-ghanaian-heritage/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T20:27:10.000Z",
-      "summary": "Ghanaian Highlife musician Bisa Kdei has brought together musicians from different generations for the maiden edition of his concert, The Convention, with veteran artistes calling for…",
-      "categories": [
-        "Arts and Culture",
-        "Events",
-        "Lifestyle",
-        "Music",
-        "Bisa Kdei",
-        "Heritage",
-        "The conevntion"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Esther Agyapong’s flood data story earns her a place among Ghana’s top migration reporters",
-      "link": "https://www.myjoyonline.com/esther-agyapongs-flood-data-story-earns-her-a-place-among-ghanas-top-migration-reporters/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T20:18:51.000Z",
-      "summary": "Freelance journalist, Esther Agyapong has been named second runner-up at the ATUU Migration Reporting Awards 2026 for a data story on how flooding affects human mobility and migration. The…",
-      "categories": [
-        "Events",
-        "ESther Agyapong",
-        "Migration reporter"
       ],
       "site": "https://www.myjoyonline.com/"
     },
