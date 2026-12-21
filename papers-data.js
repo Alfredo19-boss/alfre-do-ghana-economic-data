@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-21T12:32:40.938Z",
+  "updated": "2026-12-21T12:37:41.427Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "GWL assures customers of operational readiness for Christmas festivities",
+      "link": "https://www.myjoyonline.com/gwl-assures-customers-of-operational-readiness-for-christmas-festivities/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T12:29:25.000Z",
+      "summary": "Ghana Water Ltd (GWL) has assured customers of its preparedness to maintain water production and distribution throughout the Christmas and New Year festivities, despite acknowledging…",
+      "categories": [
+        "National",
+        "News",
+        "Christmas festivities",
+        "GWL"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Accra Christmas Village brings festive magic and Ghanaian culture to Legon",
       "link": "https://www.myjoyonline.com/accra-christmas-village-brings-festive-magic-and-ghanaian-culture-to-legon/",
@@ -120,20 +134,6 @@ window.GDC_PAPERS = {
         "alphabet city",
         "reservoir",
         "waylead construction"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Veteran journalist and former GJA President Ransford Tetteh dies",
-      "link": "https://www.myjoyonline.com/veteran-journalist-and-former-gja-president-ransford-tetteh-dies/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T11:23:47.000Z",
-      "summary": "The Ghanaian media fraternity has been thrown into mourning following the reported death of veteran journalist and former President of the Ghana Journalists Association (GJA), Ransford…",
-      "categories": [
-        "HP News 2",
-        "National",
-        "GJA",
-        "Ransford Tetteh"
       ],
       "site": "https://www.myjoyonline.com/"
     },
