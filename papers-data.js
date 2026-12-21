@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-21T04:32:07.291Z",
+  "updated": "2026-12-21T04:42:08.123Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Drowned infants wash ashore as 15 migrants die off Lampedusa",
+      "link": "https://www.myjoyonline.com/drowned-infants-wash-ashore-as-15-migrants-die-off-lampedusa/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T02:35:00.000Z",
+      "summary": "Fifteen African migrants, including seven children ‌and eight women, died when their rubber dinghy struck rocks off the Italian island of Lampedusa overnight, officials said on Friday.",
+      "categories": [
+        "Africa",
+        "Lampedusa",
+        "Migrants"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "IMF unlocks $755 million for Congo as Ebola outbreak spreads",
       "link": "https://www.myjoyonline.com/imf-unlocks-755-million-for-congo-as-ebola-outbreak-spreads/",
@@ -127,20 +140,6 @@ window.GDC_PAPERS = {
         "Interest rates",
         "Ministry of Finance",
         "T-Bills"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Hopeson Adorye calls for youth inclusion in peace talks after receiving ambassadorial honour",
-      "link": "https://www.myjoyonline.com/hopeson-adorye-calls-for-youth-inclusion-in-peace-talks-after-receiving-ambassadorial-honour/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T00:21:36.000Z",
-      "summary": "Global Board Chairman of the International Youth Network for UN Security Council Resolution 2250, Hopeson Adorye, has received the title of His Excellency in recognition of his contribution…",
-      "categories": [
-        "National",
-        "ambassador",
-        "Hopeson Adorye",
-        "youth inclusion"
       ],
       "site": "https://www.myjoyonline.com/"
     },
