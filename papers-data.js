@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-21T20:08:41.805Z",
+  "updated": "2026-12-21T20:18:40.265Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -27,7 +27,8 @@ window.GDC_PAPERS = {
       "published": "2026-12-21T19:57:28.000Z",
       "summary": "OpenAI has halted an experiment after agents it created engaged in unexpected behaviours including building a virtual world for a group wedding and inviting a real-world employee. The…",
       "categories": [
-        "News",
+        "HP News 9",
+        "International",
         "OpenAI",
         "wedding"
       ],
