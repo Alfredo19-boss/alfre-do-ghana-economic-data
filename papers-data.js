@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-21T12:12:41.355Z",
+  "updated": "2026-12-21T12:17:40.851Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -27,6 +27,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-21T12:06:14.000Z",
       "summary": "Fire has gutted the newly opened Alibiiri Shopping Mall at Abeka Lapaz, near Famous Hotel, opposite Abrantie in Accra.",
       "categories": [
+        "HP News 4",
         "National",
         "Photo Story",
         "Abeka Lapaz",
@@ -58,6 +59,7 @@ window.GDC_PAPERS = {
       "summary": "Changfan operators have taken over the Pra River at the intake point of the Sekyere Hemang Water Treatment Plant in the Central Region, threatening the provision of quality water. A JoyNews…",
       "categories": [
         "National",
+        "Top Story",
         "Mining",
         "Pollution",
         "Pra River",
