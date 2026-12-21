@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-21T11:47:41.736Z",
+  "updated": "2026-12-21T11:52:40.667Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -32,6 +32,21 @@ window.GDC_PAPERS = {
         "Pollution",
         "Pra River",
         "Sekyere Hemang"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Fidelity Bank attracts GH¢1.64bn in Ghana’s biggest IPO in 8 years",
+      "link": "https://www.myjoyonline.com/fidelity-bank-attracts-gh%c2%a21-64bn-in-ghanas-biggest-ipo-in-8-years/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T11:40:00.000Z",
+      "summary": "Fidelity Bank has attracted GH¢1.64 billion in applications through its initial public offering (IPO), marking the biggest public share offer on the Ghana Stock Exchange (GSE) in eight…",
+      "categories": [
+        "Banking and Finance",
+        "HP Business 1",
+        "National",
+        "Fidelity Bank",
+        "IPO"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -115,18 +130,6 @@ window.GDC_PAPERS = {
         "HP News 1",
         "National",
         "NACOC"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "ACCA Ghana Summit 2026 calls for a future-ready accountancy profession",
-      "link": "https://www.myjoyonline.com/acca-ghana-summit-2026-calls-for-a-future-ready-accountancy-profession/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T11:01:13.000Z",
-      "summary": "The Association of Chartered Certified Accountants (ACCA) has reiterated its commitment to advancing the accountancy profession through the development of future-ready finance professionals…",
-      "categories": [
-        "Business",
-        "Investments"
       ],
       "site": "https://www.myjoyonline.com/"
     },

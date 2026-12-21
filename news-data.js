@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-21T11:47:39.386Z",
+  "updated": "2026-12-21T11:52:39.300Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Fidelity Bank attracts GH¢1.64bn in Ghana’s biggest IPO in 8 years",
+      "link": "https://www.myjoyonline.com/fidelity-bank-attracts-gh%c2%a21-64bn-in-ghanas-biggest-ipo-in-8-years/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T11:40:00.000Z",
+      "summary": "Fidelity Bank has attracted GH¢1.64 billion in applications through its initial public offering (IPO), marking the biggest public share offer on the Ghana Stock Exchange (GSE) in eight…"
+    },
     {
       "title": "Waylead begins construction of 1.3-million-litre reservoir at Alphabet City",
       "link": "https://www.myjoyonline.com/waylead-begins-construction-of-1-3-million-litre-reservoir-at-alphabet-city/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-16T14:44:49.000Z",
       "summary": "The US has extended a $20 million financing facility to Loinette Capital to help businesses in Ghana and seven other African countries acquire machinery from American suppliers."
-    },
-    {
-      "title": "ACBEEA 2026: 61 Companies & Associations Honoured for Excellence in Ghana’s Built Environment",
-      "link": "https://thehighstreetjournal.com/acbeea-2026-61-companies-associations-honoured-for-excellence-in-ghanas-built-environment/",
-      "source": "The High Street Journal",
-      "published": "2026-12-16T14:39:07.000Z",
-      "summary": "At ACEACRES 2026, organisers presented 61 awards to 44 companies and 17 institutions. The honors celebrated excellence, innovation, and professional integrity across real estate…"
     }
   ]
 };
