@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-21T04:57:06.247Z",
+  "updated": "2026-12-21T05:02:09.479Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,27 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Beyond the Audit: ACEP, Anti-Corruption Coalitions Push NPA to Address Outstanding Infractions",
+      "link": "https://thehighstreetjournal.com/beyond-the-audit-acep-anti-corruption-coalitions-push-npa-to-address-outstanding-infractions/",
+      "source": "The High Street Journal",
+      "published": "2026-12-21T05:02:00.000Z",
+      "summary": "ACEP, TI-Ghana and GACC are demanding stronger NPA accountability following audit findings, highlighting unresolved faulty tank gauging systems, petroleum margin surpluses and diversion…"
+    },
+    {
+      "title": "Improving Ghana’s Built Environment: Why the Sector Must Draw a Line Between Marketing & Advertizing",
+      "link": "https://thehighstreetjournal.com/improving-ghanas-built-environment-why-the-sector-must-draw-a-line-between-marketing-advertizing/",
+      "source": "The High Street Journal",
+      "published": "2026-12-21T05:01:00.000Z",
+      "summary": "ACECN Chairman Daniel Kontie urges built-environment professionals to distinguish ethical, educational marketing from misleading advertising, advocating business and communication training…"
+    },
+    {
+      "title": "Central Banks Face Growing Pressure as Debt and Inflation Complicate Monetary Policy",
+      "link": "https://thehighstreetjournal.com/central-banks-face-growing-debt-pressure/",
+      "source": "The High Street Journal",
+      "published": "2026-12-21T05:00:00.000Z",
+      "summary": "IMF Finance & Development editor says rising government debt, geopolitical shocks and uncertainty are testing central banks' independence, credibility and ability to control inflation"
+    },
     {
       "title": "Banks wrote off GH¢2.5bn as bad debt in 10 months of 2026",
       "link": "https://www.myjoyonline.com/banks-wrote-off-gh%c2%a22-5bn-as-bad-debt-in-10-months-of-2026/",
@@ -1049,27 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-16T08:00:00.000Z",
       "summary": "The Luckiest Draw has extended its Season 4 corporate social responsibility programme beyond prize winnings, equipping three security agencies with operational and ICT tools to support…"
-    },
-    {
-      "title": "Proposed vehicle import ban could hurt Ghana’s economy – Transport unions",
-      "link": "https://www.ghanabusinessnews.com/2026/12/16/proposed-vehicle-import-ban-could-hurt-ghanas-economy-transport-unions/",
-      "source": "Ghana Business News",
-      "published": "2026-12-16T07:58:01.000Z",
-      "summary": "Transport operators have warned that the proposed ban on the importation of converted right-hand-drive vehicles could have far-reaching economic consequences, including job losses and…"
-    },
-    {
-      "title": "SEC to Host Investor Education Webinar on Digital Investment Risks",
-      "link": "https://thehighstreetjournal.com/sec-to-host-investor-education-webinar/",
-      "source": "The High Street Journal",
-      "published": "2026-12-16T07:55:59.000Z",
-      "summary": "The webinar, scheduled for 8:30 a.m. on December 16, 2026, will be held under the theme “Invest Smart, Stay Safe: Investing Wisely, Building Wealth and Protecting Yourself in a Digital…"
-    },
-    {
-      "title": "Six arrested over GH¢350,000 gold robbery at Nyankumase",
-      "link": "https://www.ghanabusinessnews.com/2026/12/16/six-arrested-over-gh%c2%a2350000-gold-robbery-at-nyankumase/",
-      "source": "Ghana Business News",
-      "published": "2026-12-16T07:43:00.000Z",
-      "summary": "The Ashanti South Police Command, has arrested six suspected armed robbers, who kidnapped and robbed a miner of 30 pounds of gold, valued at GH¢350,000, at Nyankumasi, near Obuasi in the…"
     }
   ]
 };

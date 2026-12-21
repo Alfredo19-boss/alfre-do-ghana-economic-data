@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-21T04:57:07.633Z",
+  "updated": "2026-12-21T05:02:10.920Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Pay Odo Broni GH¢10,000 – Court orders Akosua Serwaa",
+      "link": "https://www.myjoyonline.com/pay-odo-broni-gh%c2%a210000-court-orders-akosua-serwaa/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T03:51:00.000Z",
+      "summary": "A Court of Appeal in Kumasi has struck out written submissions and amended grounds of appeal filed by Akosua Serwaa in her ongoing legal dispute with Priscilla Ofori, popularly known as Odo…",
+      "categories": [
+        "Music",
+        "Akosua Serwaa",
+        "Daddy Lumba",
+        "Odo Broni"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Allow us to enjoy our journey – Hajia4Real",
       "link": "https://www.myjoyonline.com/allow-us-to-enjoy-our-journey-hajia4real/",
@@ -115,20 +129,6 @@ window.GDC_PAPERS = {
         "Africa",
         "Cyberattack",
         "Libya"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "NDC’s stability depends on members respecting party rules – Political scientist",
-      "link": "https://www.myjoyonline.com/ndcs-stability-depends-on-members-respecting-party-rules-political-scientist/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T02:13:00.000Z",
-      "summary": "He believes the NDC’s new leadership must prioritise institutional strengthening rather than rebuilding the party.",
-      "categories": [
-        "HP News 6",
-        "Politics",
-        "NDC",
-        "Nii Lante Vanderpuye"
       ],
       "site": "https://www.myjoyonline.com/"
     },
