@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-21T07:32:41.014Z",
+  "updated": "2026-12-21T07:52:40.333Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "President rules out 3rd-term bid three times",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-president-rules-out-3rd-term-bid-three-times.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-21T07:37:19.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "House of Chiefs urges government to turn economic gains into improved living conditions",
       "link": "https://www.myjoyonline.com/house-of-chiefs-urges-government-to-turn-economic-gains-into-improved-living-conditions/",
@@ -195,17 +206,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/duffuor-foundation-supports-2-560-vulnerable-people-in-sekyere-afram-plains-communities.html",
       "source": "Daily Graphic",
       "published": "2026-12-20T13:20:35.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Chairman Wontumi, NPP executives donate food and medical supplies to Sekondi Central Prison",
-      "link": "https://www.graphic.com.gh/news/general-news/chairman-wontumi-npp-executives-donate-food-and-medical-supplies-to-sekondi-central-prison.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-20T12:08:23.000Z",
       "summary": "",
       "categories": [
         "General News"
