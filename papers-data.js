@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-21T17:18:41.232Z",
+  "updated": "2026-12-21T17:28:40.017Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,42 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Afenyo-Markin appeals to Mahama to pardon jailed mother of three before Christmas",
+      "link": "https://ghanaiantimes.com.gh/afenyo-markin-appeals-to-mahama-to-pardon-jailed-mother-of-three-before-christmas/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-21T17:28:04.000Z",
+      "summary": "The Minority Leader in Parliament, Alexander Afenyo-Markin, has appealed to President John Dramani Mahama to grant presidential pardon to Camila Alhassan, a mother of three serving a…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Nii Lantey Vanderpuye pledges inclusive and united leadership as NDC Chairman",
+      "link": "https://ghanaiantimes.com.gh/nii-lantey-vanderpuye-pledges-inclusive-and-united-leadership-as-ndc-chairman/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-21T17:25:57.000Z",
+      "summary": "The newly elected National Chairman of the National Democratic Congress (NDC), Mr Edwin Nii Lantey Vanderpuye, has pledged to lead an inclusive, fair and united party following his victory…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Minority caucus calls for urgent action to ease Accra-Kumasi Highway gridlock",
+      "link": "https://ghanaiantimes.com.gh/minority-caucus-calls-for-urgent-action-to-ease-accra-kumasi-highway-gridlock/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-21T17:23:25.000Z",
+      "summary": "The Minority Caucus in Parliament has called on the government to take immediate temporary measures to ease the heavy traffic congestion on the Accra-Kumasi Highway, which has left…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
     {
       "title": "Interior Ministry declares December 25 and 28 public holidays",
       "link": "https://www.myjoyonline.com/interior-ministry-declares-december-25-and-28-public-holidays/",
@@ -54,6 +90,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-21T16:42:34.000Z",
       "summary": "President John Mahama has cut the sod for the construction of a new, modern regional airport at Guli/Nyagli in the Upper West Region, ending a wait of more than three decades for a…",
       "categories": [
+        "HP News 8",
         "National",
         "President John Mahama",
         "Wa Regional Airport"
@@ -273,41 +310,6 @@ window.GDC_PAPERS = {
       "summary": "THE Ghana Stock Exchange (GSE) ended last week on a positive note, with both the GSE Composite Index (GSE-CI) and the GSE Financial Stocks Index (GSE-FSI) recording gains, driven by price…",
       "categories": [
         "Business"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Introduce stronger cybersecurity measures to protect digital financial ecosystem",
-      "link": "https://ghanaiantimes.com.gh/introduce-stronger-cybersecurity-measures-to-protect-digital-financial-ecosystem/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-21T07:22:27.000Z",
-      "summary": "THE Chief Executive Officer (CEO) of MobileMoney Fintech Limited (MMFL), Mr Shaibu Haruna, has called on industry stakeholders to strengthen fraud prevention systems and cybersecurity…",
-      "categories": [
-        "Business"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "ECG moves to tackle power challenges in Western Region",
-      "link": "https://ghanaiantimes.com.gh/ecg-moves-to-tackle-power-challenges-in-western-region/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-21T07:13:29.000Z",
-      "summary": "RAPID urbanisation, population growth and expanding economic activities have been identified as factors exerting pressure on critical power infrastructure in the Western Region…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "President Mahama urges party unity after congress",
-      "link": "https://ghanaiantimes.com.gh/president-mahama-urges-party-unity-after-congress/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-21T07:06:40.000Z",
-      "summary": "PRESIDENT John Dramani Mahama has congratulated the newly elected national executives of the National Democratic Congress (NDC) and urged defeated aspirants to rally behind them to…",
-      "categories": [
-        "Hot!",
-        "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
     }
