@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-21T22:23:40.507Z",
+  "updated": "2026-12-21T23:28:03.803Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,32 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Greenland’s PM says plan made in case he was seized by US",
+      "link": "https://www.myjoyonline.com/greenlands-pm-says-plan-made-in-case-he-was-seized-by-us/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T22:29:00.000Z",
+      "summary": "Greenland's prime minister has revealed that preparations were made in case he was seized by US military forces during a dispute over the island.",
+      "categories": [
+        "International",
+        "Greenland"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "link": "https://www.myjoyonline.com/us-congress-passes-ai-chip-export-restrictions-in-wake-of-nvidia-scandal/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T22:25:07.000Z",
+      "summary": "The US Congress has passed export legislation imposing controls on countries building equipment with American-made AI chips, and requiring firms to track semiconductors to prevent smuggling…",
+      "categories": [
+        "Technology",
+        "AI Chip",
+        "Nvidia",
+        "US Congress"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Arsenal eye winger Nusa as Arteta bids to boost attack",
       "link": "https://www.myjoyonline.com/arsenal-eye-winger-nusa-as-arteta-bids-to-boost-attack/",
@@ -97,30 +123,6 @@ window.GDC_PAPERS = {
         "Agribusiness",
         "coconuts",
         "TCDA"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "US to host Billie Jean King Cup Finals from 2027",
-      "link": "https://www.myjoyonline.com/us-to-host-billie-jean-king-cup-finals-from-2027/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T21:35:00.000Z",
-      "summary": "The Billie Jean King Cup Finals will move to the United States from 2027, World Tennis announced on Monday.",
-      "categories": [
-        "Tennis",
-        "Billie Jean King Cup Finals"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Man City appeal hearing concludes with outcome expected in January",
-      "link": "https://www.myjoyonline.com/man-city-appeal-hearing-concludes-with-outcome-expected-in-january/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T21:28:00.000Z",
-      "summary": "Manchester City's appeal hearing against an independent commission's verdict that they breached Premier League financial rules has concluded, with the outcome expected to be confirmed by…",
-      "categories": [
-        "Football",
-        "Manchester City"
       ],
       "site": "https://www.myjoyonline.com/"
     },
