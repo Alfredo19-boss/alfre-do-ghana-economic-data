@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-21T09:02:39.515Z",
+  "updated": "2026-12-21T09:07:39.778Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Business Roundtable expands to three African cities in 2027",
+      "link": "https://www.myjoyonline.com/business-roundtable-expands-to-three-african-cities-in-2027/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T09:02:34.000Z",
+      "summary": "The Ishmael Yamson Foundation has unveiled plans for a year-long Business Roundtable (BRT) programme spanning Accra, Kigali and Lagos. The 13th edition will feature six events and two new…"
+    },
     {
       "title": "Perseus Mining awards scholarship to 180 tertiary students for 26/27 academic year",
       "link": "https://www.ghanabusinessnews.com/2026/12/21/perseus-mining-awards-scholarship-to-180-tertiary-students-for-26-27-academic-year/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-16T13:15:00.000Z",
       "summary": "Deloitte Ghana’s 2026 tax guide advises businesses to look beyond standard VAT by factoring in GETFund and NHIL levies, managing specialized charges like CST, and accounting for 7% VAT…"
-    },
-    {
-      "title": "GNCCI, GHATEX seal partnership to boost tourism, trade and investment",
-      "link": "https://www.myjoyonline.com/gncci-ghatex-seal-partnership-to-boost-tourism-trade-and-investment/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T12:52:32.000Z",
-      "summary": "The Ghana National Chamber of Commerce and Industry (GNCCI), Accra Regional Chapter, has partnered GHATEX Tourism and Trade Expo to promote tourism, trade, investment and business…"
     }
   ]
 };

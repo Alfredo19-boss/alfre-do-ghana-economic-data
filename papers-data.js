@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-21T09:02:40.812Z",
+  "updated": "2026-12-21T09:07:41.310Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Business Roundtable expands to three African cities in 2027",
+      "link": "https://www.myjoyonline.com/business-roundtable-expands-to-three-african-cities-in-2027/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T09:02:34.000Z",
+      "summary": "The Ishmael Yamson Foundation has unveiled plans for a year-long Business Roundtable (BRT) programme spanning Accra, Kigali and Lagos. The 13th edition will feature six events and two new…",
+      "categories": [
+        "Business",
+        "Economy",
+        "HP Business 6",
+        "Business Roundtable",
+        "Ishmael Yamson Foundation"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "NPP Loyal Ladies in Ho Central Constituency mobilise for 2028 election victory",
       "link": "https://www.myjoyonline.com/npp-loyal-ladies-in-ho-central-constituency-mobilise-for-2028-election-victory/",
@@ -152,19 +167,6 @@ window.GDC_PAPERS = {
         "Fire",
         "Passengers",
         "Tema-Aflao Highway"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Thousands of NPP supporters participate in “Big Walk’ in Sunyani",
-      "link": "https://www.myjoyonline.com/thousands-of-npp-supporters-participate-in-big-walk-in-sunyani/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T06:26:29.000Z",
-      "summary": "The principal streets of Sunyani, the Bono Regional capital, were decked with the party paraphernalia in the early hours of Sunday, as thousands of supporters and members of the New…",
-      "categories": [
-        "National",
-        "NPP",
-        "Sunyani"
       ],
       "site": "https://www.myjoyonline.com/"
     },
