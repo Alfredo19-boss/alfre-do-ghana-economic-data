@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-21T06:52:39.873Z",
+  "updated": "2026-12-21T06:57:38.776Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -16,11 +16,18 @@ window.GDC_NEWS = {
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (HTTP 415)",
     "The High Street Journal: 10/10 stories",
-    "Ghana Business News: 3/10 stories",
+    "Ghana Business News: 4/10 stories",
     "Ghana News Agency: failed (HTTP 415)",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Trade minister urges Ghanaians to patronise made-in-Ghana products",
+      "link": "https://www.ghanabusinessnews.com/2026/12/21/trade-minister-urges-ghanaians-to-patronise-made-in-ghana-products/",
+      "source": "Ghana Business News",
+      "published": "2026-12-21T06:54:13.000Z",
+      "summary": "Mrs Elizabeth Ofosu-Adjare, the Minister of Trade, Agribusiness and Industry, has urged Ghanaians to increase patronage of locally manufactured products to support industrialisation, create…"
+    },
     {
       "title": "GEPA Has Been Busy — Here Is How Its Export Strategy Is Working",
       "link": "https://thehighstreetjournal.com/gepa-has-been-busy-here-is-how-its-export-strategy-is-working/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-16T09:58:55.000Z",
       "summary": "MTN Ghana Chief Executive Officer Stephen Blewett visited the company’s Data Centre at Shiashie in Accra to engage technical teams on network performance and resilience ahead of the festive…"
-    },
-    {
-      "title": "MobileMoney Fintech Ltd to honour fintech partners at 2026 stakeholder awards",
-      "link": "https://www.myjoyonline.com/mobilemoney-fintech-ltd-to-honour-fintech-partners-at-2026-stakeholder-awards/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T09:51:35.000Z",
-      "summary": "MobileMoney Fintech Ltd (MMFL), the mobile financial services subsidiary of MTN Ghana, will host key players in Ghana’s financial technology (fintech) industry on Thursday, December 17, to…"
     }
   ]
 };
