@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-21T19:58:41.934Z",
+  "updated": "2026-12-21T20:08:41.805Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "OpenAI shuts down AI model after it created virtual world for ‘wedding’",
+      "link": "https://www.myjoyonline.com/openai-shuts-down-ai-model-after-it-created-virtual-world-for-wedding/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T19:57:28.000Z",
+      "summary": "OpenAI has halted an experiment after agents it created engaged in unexpected behaviours including building a virtual world for a group wedding and inviting a real-world employee. The…",
+      "categories": [
+        "News",
+        "OpenAI",
+        "wedding"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Ghana and France deepen cooperation on reparatory justice",
       "link": "https://www.myjoyonline.com/ghana-and-france-deepen-cooperation-on-reparatory-justice/",
@@ -116,20 +129,6 @@ window.GDC_PAPERS = {
         "Regional",
         "Alibiiri Mall",
         "Okaikwei North Assembly"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "The African descent and its whirlwinds – The dilemma in Ghana’s local governance architecture",
-      "link": "https://www.myjoyonline.com/the-african-descent-and-its-whirlwinds-the-dilemma-in-ghanas-local-governance-architecture/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T19:13:03.000Z",
-      "summary": "The Cost of Duplication in Ghana’s Governance Architecture Executive Director, Ignite Incept Africa LBG Ghana does not suffer from a lack of institutions. It suffers from an architecture…",
-      "categories": [
-        "HP Opinion 4",
-        "Opinion",
-        "Ghana",
-        "Local governance"
       ],
       "site": "https://www.myjoyonline.com/"
     },
