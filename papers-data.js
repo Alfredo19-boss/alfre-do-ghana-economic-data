@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-21T20:28:41.304Z",
+  "updated": "2026-12-21T20:38:40.888Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,38 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Zaama Disco 2026: A night of musical artistry, energy and Black Sherif magic",
+      "link": "https://www.myjoyonline.com/zaama-disco-2026-a-night-of-musical-artistry-energy-and-black-sherif-magic/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T20:32:10.000Z",
+      "summary": "Black Sherif gave fans an unforgettable experience at the 2026 edition of Zaama Disco, delivering a night of captivating performances, impressive stage artistry and surprise guest…",
+      "categories": [
+        "Arts and Culture",
+        "Music",
+        "National",
+        "Black Sherif",
+        "Zaama Disco 2026"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Bisa Kdei’s maiden ‘The Convention’ unites music generations in celebration of Ghanaian heritage",
+      "link": "https://www.myjoyonline.com/bisa-kdeis-maiden-the-convention-unites-music-generations-in-celebration-of-ghanaian-heritage/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T20:27:10.000Z",
+      "summary": "Ghanaian Highlife musician Bisa Kdei has brought together musicians from different generations for the maiden edition of his concert, The Convention, with veteran artistes calling for…",
+      "categories": [
+        "Arts and Culture",
+        "Events",
+        "Lifestyle",
+        "Music",
+        "Bisa Kdei",
+        "Heritage",
+        "The conevntion"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Esther Agyapong’s flood data story earns her a place among Ghana’s top migration reporters",
       "link": "https://www.myjoyonline.com/esther-agyapongs-flood-data-story-earns-her-a-place-among-ghanas-top-migration-reporters/",
@@ -103,33 +135,6 @@ window.GDC_PAPERS = {
         "Opinion",
         "2026",
         "Human"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Jema explosion death toll rises to 4 as tanker driver confirmed dead, relief trucks arrive from Accra",
-      "link": "https://www.myjoyonline.com/jema-explosion-death-toll-rises-to-4-as-tanker-driver-confirmed-dead-relief-trucks-arrive-from-accra/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T19:22:25.000Z",
-      "summary": "The death toll from the Jema gas tanker explosion has risen to four, with the driver of the ill-fated tanker confirmed as the latest victim. The Bono East Regional Minister, Francis Owusu…",
-      "categories": [
-        "Regional",
-        "Death toll",
-        "Jema explosion",
-        "tanker driver"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana’s cocoa board pledges more support as seedling supply hits 55m",
-      "link": "https://www.myjoyonline.com/ghanas-cocoa-board-pledges-more-support-as-seedling-supply-hits-55m/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T19:20:58.000Z",
-      "summary": "The Ghana Cocoa Board (Cocobod) has promised to expand its support for farmers across the entire value chain, announcing it has distributed 55 million free cocoa seedlings this season…",
-      "categories": [
-        "Agribusiness",
-        "Cocoa board",
-        "seedling suppy"
       ],
       "site": "https://www.myjoyonline.com/"
     },
