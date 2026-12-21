@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-21T21:08:42.479Z",
+  "updated": "2026-12-21T21:43:43.017Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "TCDA sets GH¢3 minimum price for fresh coconuts, GH¢3.50 for dry",
+      "link": "https://www.myjoyonline.com/tcda-sets-gh%c2%a23-minimum-price-for-fresh-coconuts-gh%c2%a23-50-for-dry/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T21:38:59.000Z",
+      "summary": "The Tree Crops Development Authority (TCDA) has set minimum farm-gate prices of GH¢3 for fresh coconuts and GH¢3.50 for dry coconuts under a new pricing mechanism aimed at improving…",
+      "categories": [
+        "Agribusiness",
+        "coconuts",
+        "TCDA"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Fire destroys nearly 90% of Sene East District Assembly Office at Kajaji",
       "link": "https://www.myjoyonline.com/fire-destroys-nearly-90-of-sene-east-district-assembly-office-at-kajaji/",
@@ -119,24 +132,6 @@ window.GDC_PAPERS = {
         "National",
         "National Bible Quiz",
         "Presec Legon"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "David Selassie Anthony: How ‘De Accra Mayor’ built grassroots support to become NDC Deputy National Organiser",
-      "link": "https://www.myjoyonline.com/david-selassie-anthony-how-de-accra-mayor-built-grassroots-support-to-become-ndc-deputy-national-organiser/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T19:29:06.000Z",
-      "summary": "When the final results were announced at the Accra Sports Stadium in the early hours of Sunday, David Selassie Anthony emerged at the top of the ballot, securing 1,947 votes in a fiercely…",
-      "categories": [
-        "HP Opinion 2",
-        "In Focus",
-        "National",
-        "Opinion",
-        "Politics",
-        "De Accra Mayor",
-        "Deputy National Organiser",
-        "NDC"
       ],
       "site": "https://www.myjoyonline.com/"
     },
