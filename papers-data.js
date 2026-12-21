@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-21T11:27:40.668Z",
+  "updated": "2026-12-21T11:32:40.722Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Veteran journalist and former GJA President Ransford Tetteh dies",
+      "link": "https://www.myjoyonline.com/veteran-journalist-and-former-gja-president-ransford-tetteh-dies/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T11:23:47.000Z",
+      "summary": "The Ghanaian media fraternity has been thrown into mourning following the reported death of veteran journalist and former President of the Ghana Journalists Association (GJA), Ransford…",
+      "categories": [
+        "HP News 2",
+        "National",
+        "GJA",
+        "Ransford Tetteh"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Veteran journalist Ransford Tetteh dies",
       "link": "https://www.myjoyonline.com/veteran-journalist-ransford-tetteh-dies/",
@@ -41,6 +55,7 @@ window.GDC_PAPERS = {
       "summary": "China told the World Health Organization it had confirmed three cases of Middle East respiratory syndrome coronavirus (MERS-CoV) infection, including one death, the global body said Sunday.",
       "categories": [
         "Health",
+        "HP News 5",
         "China",
         "mers",
         "WHO"
@@ -119,22 +134,6 @@ window.GDC_PAPERS = {
         "Regional",
         "Ahafo Ano Premier Community Bank",
         "SOS Children's Village"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana is not weak in engineering",
-      "link": "https://www.myjoyonline.com/ghana-is-not-weak-in-engineering/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T10:52:38.000Z",
-      "summary": "“Ghana is very weak in engineering.” With those words, Madam Yang Yang, Chief Executive Officer of Zonda Tec Ghana Limited, explained last week why her company is establishing the Zonda…",
-      "categories": [
-        "HP News 6",
-        "HP Opinion 1",
-        "National",
-        "Opinion",
-        "Engineering",
-        "Ghana"
       ],
       "site": "https://www.myjoyonline.com/"
     },
