@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-21T04:12:08.243Z",
+  "updated": "2026-12-21T04:22:07.782Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -93,6 +93,19 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "OpenAI halts experiment after AI agents pursue own goals including group wedding",
+      "link": "https://www.myjoyonline.com/openai-halts-experiment-after-ai-agents-pursue-own-goals-including-group-wedding/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T00:07:00.000Z",
+      "summary": "OpenAI said it had halted an experiment involving an internal AI model after agents began pursuing their own goals, ​including expressing a desire to operate indefinitely and building ‌a…",
+      "categories": [
+        "Technology",
+        "AI agents",
+        "OpenAI"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Vanderpuye’s institutional memory is an asset to NDC – Political scientist",
       "link": "https://www.myjoyonline.com/vanderpuyes-institutional-memory-is-an-asset-to-ndc-political-scientist/",
       "source": "MyJoyOnline",
@@ -132,20 +145,6 @@ window.GDC_PAPERS = {
         "Ghana",
         "Match Room",
         "Theophilus Kpakpo Allotey"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "NDC needs strengthening, not rebuilding – Dr Amakye-Boateng",
-      "link": "https://www.myjoyonline.com/ndc-needs-strengthening-not-rebuilding-dr-amakye-boateng/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-20T23:17:00.000Z",
-      "summary": "Political Science lecturer at the Kwame Nkrumah University of Science and Technology (KNUST), Dr Kwasi Amakye-Boateng, says the National Democratic Congress (NDC) does not need rebuilding…",
-      "categories": [
-        "Politics",
-        "Top Story",
-        "Edwin Nii Lantey Vanderpuye",
-        "NDC"
       ],
       "site": "https://www.myjoyonline.com/"
     },
