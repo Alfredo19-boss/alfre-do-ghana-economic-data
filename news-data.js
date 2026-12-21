@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-21T07:17:39.109Z",
+  "updated": "2026-12-21T07:32:39.661Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Perseus Mining awards scholarship to 180 tertiary students for 26/27 academic year",
+      "link": "https://www.ghanabusinessnews.com/2026/12/21/perseus-mining-awards-scholarship-to-180-tertiary-students-for-26-27-academic-year/",
+      "source": "Ghana Business News",
+      "published": "2026-12-21T07:29:33.000Z",
+      "summary": "Perseus Mining Ghana Limited (PMGL) has awarded scholarships to 180 brilliant but needy tertiary students from its host and catchment communities for the 2026/2027 academic year."
+    },
     {
       "title": "When ministerial power overrides accountability: The ILGS Governing Council and the unfinished quest for justice",
       "link": "https://www.ghanabusinessnews.com/2026/12/21/when-ministerial-power-overrides-accountability-the-ilgs-governing-council-and-the-unfinished-quest-for-justice/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-16T12:52:32.000Z",
       "summary": "The Ghana National Chamber of Commerce and Industry (GNCCI), Accra Regional Chapter, has partnered GHATEX Tourism and Trade Expo to promote tourism, trade, investment and business…"
-    },
-    {
-      "title": "Ghana’s Private Sector Is Borrowing Again — What Comes Next?",
-      "link": "https://thehighstreetjournal.com/ghanas-private-sector-is-borrowing-again-what-comes-next/",
-      "source": "The High Street Journal",
-      "published": "2026-12-16T11:20:00.000Z",
-      "summary": "Falling borrowing costs and rising private sector credit offer Ghanaian businesses an opportunity to expand, but challenges remain in financing key productive sectors and industries."
     }
   ]
 };
