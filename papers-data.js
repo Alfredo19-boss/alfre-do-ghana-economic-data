@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-21T07:57:40.887Z",
+  "updated": "2026-12-21T08:57:40.651Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,39 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ghana ready to host Anthony Joshua or Canelo Alvarez – Sharaf Mahama",
+      "link": "https://www.myjoyonline.com/ghana-ready-to-host-anthony-joshua-or-canelo-alvarez-sharaf-mahama/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T08:53:30.000Z",
+      "summary": "Mahama made this known while speaking about the growing ambitions of Legacy Rise Sports and its commitment to positioning Ghana as a major destination for international boxing.",
+      "categories": [
+        "Boxing",
+        "National",
+        "Sports",
+        "Anthony Joshua",
+        "Canelo Alvarez",
+        "Ghana",
+        "Nana Ama Agyemang",
+        "Sharaf Mahama"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ghanaian arrested in Canada over alleged $200,000 stolen-goods trafficking operation",
+      "link": "https://www.myjoyonline.com/ghanaian-arrested-in-canada-over-alleged-200000-stolen-goods-trafficking-operation/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T08:49:43.000Z",
+      "summary": "A 69-year-old Ghanaian man has been arrested in Canada over an alleged stolen-goods trafficking operation involving goods valued at more than $200,000, while another Ghanaian has been…",
+      "categories": [
+        "National",
+        "Canada",
+        "Ghanaian",
+        "goods",
+        "Trafficking"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "ghana news AWLN calls for improved access to justice for GBV survivors",
       "link": "https://www.graphic.com.gh/news/general-news/ghana-news-awln-calls-for-improved-access-to-justice-for-gbv-survivors.html",
@@ -129,32 +162,6 @@ window.GDC_PAPERS = {
       "categories": [
         "International",
         "Snow storm"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Cape Coast traders lament low sales barely days to Christmas",
-      "link": "https://www.myjoyonline.com/cape-coast-traders-lament-low-sales-barely-days-to-christmas/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T06:20:00.000Z",
-      "summary": "Some traders at the Kotokuraba Central Business District in Cape Coast have lamented low sales barely five days to Christmas. They said the festive rush they had waited for all year was yet…",
-      "categories": [
-        "National",
-        "Cape Coast",
-        "Christmas"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Thousands of revellers join Adom TV Festival of Nine Lessons and Carols in Kumasi",
-      "link": "https://www.myjoyonline.com/thousands-of-revellers-join-adom-tv-festival-of-nine-lessons-and-carols-in-kumasi/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T06:20:00.000Z",
-      "summary": "Thousands of revellers gathered at the Rattray Park in Kumasi for the Adom TV Festival of Nine Lessons and Carols, celebrating the birth of Jesus Christ through scripture readings, musical…",
-      "categories": [
-        "Regional",
-        "Adom TV",
-        "Festival of Nine Lessons and Carols"
       ],
       "site": "https://www.myjoyonline.com/"
     },
