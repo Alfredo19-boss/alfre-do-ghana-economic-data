@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-21T04:22:07.782Z",
+  "updated": "2026-12-21T04:27:07.489Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,32 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "NDC’s stability depends on members respecting party rules – Political scientist",
+      "link": "https://www.myjoyonline.com/ndcs-stability-depends-on-members-respecting-party-rules-political-scientist/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T02:13:00.000Z",
+      "summary": "He believes the NDC’s new leadership must prioritise institutional strengthening rather than rebuilding the party.",
+      "categories": [
+        "Politics",
+        "NDC",
+        "Nii Lante Vanderpuye"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Oil prices rise on supply worries stoked by Middle East attacks",
+      "link": "https://www.myjoyonline.com/oil-prices-rise-on-supply-worries-stoked-by-middle-east-attacks/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T01:53:00.000Z",
+      "summary": "Oil prices rose in early trade on Monday on persistent concerns about attacks on oil and gas facilities and tankers ​by Iran and Yemen’s Iran-aligned Houthis.",
+      "categories": [
+        "International",
+        "Oil prices",
+        "US-Iran war"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Banks wrote off GH¢2.5bn as bad debt in 10 months of 2026",
       "link": "https://www.myjoyonline.com/banks-wrote-off-gh%c2%a22-5bn-as-bad-debt-in-10-months-of-2026/",
@@ -115,36 +141,6 @@ window.GDC_PAPERS = {
         "Politics",
         "Edwin Nii Lante Vanderpuye",
         "NDC"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Nii Lantey Vanderpuye has what it takes to lead NDC – Amakye-Boateng",
-      "link": "https://www.myjoyonline.com/nii-lantey-vanderpuye-has-what-it-takes-to-lead-ndc-amakye-boateng/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-20T23:39:00.000Z",
-      "summary": "Political Science lecturer at the Kwame Nkrumah University of Science and Technology (KNUST), Dr Kwasi Amakye-Boateng, has expressed confidence in the ability of Nii Lantey Vanderpuye to…",
-      "categories": [
-        "Politics",
-        "Edwin Nii Lantey Vanderpuye",
-        "NDC"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "The Showdown II: Theophilus Allotey retains WBO Super-Flyweight with 10 round stoppage of Charlie Edwards",
-      "link": "https://www.myjoyonline.com/the-showdown-ii-theophilus-allotey-retains-wbo-super-flyweight-with-10-round-stoppage-of-charlie-edwards/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-20T23:34:42.000Z",
-      "summary": "The World Boxing Organisation’s (WBO) Global Super-Flyweight champion, Theophilus Nii Kpakpo Allotey retained his title with an impressive tenth round knockout win over Charlie Edwards…",
-      "categories": [
-        "Boxing",
-        "Comp. Sports",
-        "HP Sports 2",
-        "Sports",
-        "Ghana",
-        "Match Room",
-        "Theophilus Kpakpo Allotey"
       ],
       "site": "https://www.myjoyonline.com/"
     },
