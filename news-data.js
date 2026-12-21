@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-21T12:37:39.827Z",
+  "updated": "2026-12-21T16:38:09.401Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -14,13 +14,104 @@ window.GDC_NEWS = {
   ],
   "log": [
     "MyJoyOnline: 50/50 stories",
-    "Citi Newsroom: failed (HTTP 415)",
+    "Citi Newsroom: failed (not an RSS/Atom feed)",
     "The High Street Journal: 10/10 stories",
     "Ghana Business News: 8/10 stories",
-    "Ghana News Agency: failed (HTTP 415)",
+    "Ghana News Agency: 1/1 stories",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "How cashew value addition can power jobs, businesses and national growth",
+      "link": "https://www.myjoyonline.com/how-cashew-value-addition-can-power-jobs-businesses-and-national-growth/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T16:18:20.000Z",
+      "summary": "An Editorial by the Association of Cashew Processors Ghana (ACPG) Ghana’s cashew industry should be judged not only by the volume of nuts harvested or the revenue earned from exports, but…"
+    },
+    {
+      "title": "Fintech Innovation Could Cut Cross-Border Payment Costs To 2%, Boosting African Trade",
+      "link": "https://thehighstreetjournal.com/fintech-innovation-could-cut-cross-border-payment-costs-to-2-boosting-african-trade/",
+      "source": "The High Street Journal",
+      "published": "2026-12-21T16:17:00.000Z",
+      "summary": "Fintech innovations could reduce cross-border payment costs from 12% to 2%, improving business cash flow and trade competitiveness, but stronger interoperability, regulation and…"
+    },
+    {
+      "title": "Ghana Must Look to Rwanda, Zimbabwe to End Land Ownership Disputes & Multiple Sales – Lawyer",
+      "link": "https://thehighstreetjournal.com/ghana-must-look-to-rwanda-zimbabwe-to-end-land-ownership-disputes-multiple-sales-lawyer/",
+      "source": "The High Street Journal",
+      "published": "2026-12-21T15:03:00.000Z",
+      "summary": "Land lawyer Pauline Anaman urges Ghana to adopt Rwanda's digital land registry, Zimbabwe's controlled database access and land trusts to strengthen ownership verification, curb multiple…"
+    },
+    {
+      "title": "COCOBOD raises free cocoa seedling distribution to 55 million",
+      "link": "https://www.myjoyonline.com/cocobod-raises-free-cocoa-seedling-distribution-to-55-million/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T14:50:32.000Z",
+      "summary": "The Ghana Cocoa Board (COCOBOD) has increased its free cocoa seedling distribution from 46 million in 2025 to 55 million this season as part of efforts to expand the country’s cocoa…"
+    },
+    {
+      "title": "ACEACRES 2026: How Due Diligence in Land Acquisition Could Reduce Ghana’s High Housing Cost",
+      "link": "https://thehighstreetjournal.com/aceacres-2026-how-due-diligence-in-land-acquisition-could-reduce-ghanas-high-housing-cost/",
+      "source": "The High Street Journal",
+      "published": "2026-12-21T14:05:00.000Z",
+      "summary": "Lands Commission Deputy Executive Secretary Raphael Hokey says proper due diligence in land acquisition can reduce multiple land purchases, ownership disputes, litigation expenses and…"
+    },
+    {
+      "title": "BoG outlines five key priorities to shape Ghana’s financial and economic agenda in 2027",
+      "link": "https://www.myjoyonline.com/bog-outlines-five-key-priorities-to-shape-ghanas-financial-and-economic-agenda-in-2027/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T13:53:02.000Z",
+      "summary": "The Bank of Ghana (BoG) has outlined five strategic priorities for 2027, with plans to sustain macroeconomic stability, strengthen financial sector supervision and tighten regulation of…"
+    },
+    {
+      "title": "Fidelity Bank IPO Oversubscribed by 32% as Shares Debut on GSE",
+      "link": "https://thehighstreetjournal.com/fidelity-bank-ipo-oversubscribed-by-32-as-shares-debut-on-gse/",
+      "source": "The High Street Journal",
+      "published": "2026-12-21T13:42:30.000Z",
+      "summary": "Fidelity Bank attracted GH¢1.64 billion in applications as domestic investors backed its transition into a publicly listed institution."
+    },
+    {
+      "title": "NCA@30: Kwasi Twum, Multimedia Group honoured for pioneering private commercial radio in Ghana",
+      "link": "https://www.myjoyonline.com/nca30-kwasi-twum-multimedia-group-honoured-for-pioneering-private-commercial-radio-in-ghana/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T13:35:28.000Z",
+      "summary": "The National Communications Authority (NCA) has honoured media entrepreneur Kwasi Twum and Multimedia Group Limited for their pioneering contributions to Ghana’s broadcasting industry. The…"
+    },
+    {
+      "title": "Finance Minister unveils plan to transform Ghana’s textile and garment industry",
+      "link": "https://www.myjoyonline.com/finance-minister-unveils-plan-to-transform-ghanas-textile-and-garment-industry/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T13:21:39.000Z",
+      "summary": "Finance Minister Dr. Cassiel Ato Forson has outlined plans by the Mahama administration to transform Ghana’s textile and garment industry into a major source of employment, industrial…"
+    },
+    {
+      "title": "NCA to officially launch Ghana’s 5G network this festive season – Sam George",
+      "link": "https://www.myjoyonline.com/nca-to-officially-launch-ghanas-5g-network-this-festive-season-sam-george/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T13:16:59.000Z",
+      "summary": "The National Communications Authority (NCA) is expected to launch Ghana’s fifth-generation (5G) mobile network this festive season, marking a major milestone in the country’s…"
+    },
+    {
+      "title": "NCA@30: Ghana’s telecom growth is a national achievement – Sam George",
+      "link": "https://www.myjoyonline.com/nca30-ghanas-telecom-growth-is-a-national-achievement-sam-george/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T13:03:32.000Z",
+      "summary": "The Minister of Communications, Digital Technology and Innovation, Samuel Nartey George, has described Ghana’s telecommunications transformation over the past three decades as a national…"
+    },
+    {
+      "title": "GSE Targets 100 Listed Companies As It Plans 2027 Market Expansion",
+      "link": "https://thehighstreetjournal.com/gse-targets-100-listed-companies-as-it-plans-2027-market-expansion/",
+      "source": "The High Street Journal",
+      "published": "2026-12-21T13:00:00.000Z",
+      "summary": "Abena Amoah says the Exchange will pursue more private sector listings, introduce new investment products and launch an academy to help SMEs access capital."
+    },
+    {
+      "title": "ORC Targets Corporate Compliance To Strengthen Ghana’s Business Environment In 2027",
+      "link": "https://thehighstreetjournal.com/orc-targets-corporate-compliance-to-strengthen-ghanas-business-environment-in-2027/",
+      "source": "The High Street Journal",
+      "published": "2026-12-21T12:40:46.000Z",
+      "summary": "The ORC will strengthen corporate compliance, insolvency education and youth entrepreneurship awareness in 2027, seeking to improve regulatory accountability, formalise businesses and build…"
+    },
     {
       "title": "Ghana, Nigeria Seek Common Ground Over Foreign Participation in Retail Trade",
       "link": "https://thehighstreetjournal.com/ghana-nigeria-seek-common-ground-over-foreign-participation-in-retail-trade/",
@@ -979,97 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-17T05:12:00.000Z",
       "summary": "Former Finance Minister Dr Mohammed Amin Adam has questioned the basis for the Ministry of Finance's proposed GH¢4 billion budget allocation, arguing that its recent spending record does…"
-    },
-    {
-      "title": "Ghana’s 24-Hour Economy Markets Must Think Like Malls: Convenience, Parking & Cleanliness Matter",
-      "link": "https://thehighstreetjournal.com/ghanas-24-hour-economy-markets-must-think-like-malls-convenience-parking-cleanliness-matter/",
-      "source": "The High Street Journal",
-      "published": "2026-12-17T05:05:00.000Z",
-      "summary": "Ghana’s 24-Hour Economy Markets must emulate shopping malls by prioritising convenience, adequate parking, cleanliness, security and effective management, creating attractive commercial…"
-    },
-    {
-      "title": "Inequality Erodes 36.6% of Ghana’s Human Development Gains – UNDP",
-      "link": "https://thehighstreetjournal.com/inequality-erodes-36-6-of-ghanas-human-development-gains-undp/",
-      "source": "The High Street Journal",
-      "published": "2026-12-17T05:03:00.000Z",
-      "summary": "UNDP's 2026 Human Development Report finds that inequality reduces Ghana's HDI by 36.6 per cent, with nearly one in four people experiencing multidimensional poverty, despite improvements…"
-    },
-    {
-      "title": "Growth, Jobs and Prosperity: Are We Asking the Right Questions?",
-      "link": "https://thehighstreetjournal.com/growth-jobs-and-prosperity-are-we-asking-the-right-questions/",
-      "source": "The High Street Journal",
-      "published": "2026-12-17T05:02:00.000Z",
-      "summary": "The article argues that Ghana must look beyond job creation numbers when assessing economic performance, focusing instead on productivity, decent incomes and sustainable employment while…"
-    },
-    {
-      "title": "Baffour Agyeman-Duah’s Memoir Brings Ghana’s Political, Social and Economic History to a New Generation",
-      "link": "https://thehighstreetjournal.com/baffour-agyeman-duahs-memoir-brings-ghanas-political-social-and-economic-history-to-a-new-generation/",
-      "source": "The High Street Journal",
-      "published": "2026-12-17T05:01:00.000Z",
-      "summary": "Professor Baffour Agyeman-Duah's second-edition memoir traces his journey from rural Ghana to international public service, examining the country's social structures, economic independence…"
-    },
-    {
-      "title": "Mahama Pushes Public Sector To Convert Economic Stability Into Jobs And Business Growth",
-      "link": "https://thehighstreetjournal.com/mahama-pushes-public-sector-to-convert-economic-stability-into-jobs-and-business-growth/",
-      "source": "The High Street Journal",
-      "published": "2026-12-17T05:00:00.000Z",
-      "summary": "Mahama wants public-sector reforms to translate economic stability into business growth, investment and jobs, while performance-based pay and digital workforce management seek to improve…"
-    },
-    {
-      "title": "GSS Urges Businesses, Government To Use Producer Price Data To Guide Economic Decisions",
-      "link": "https://thehighstreetjournal.com/gss-urges-businesses-government-to-use-producer-price-data-to-guide-economic-decisions/",
-      "source": "The High Street Journal",
-      "published": "2026-12-17T05:00:00.000Z",
-      "summary": "GSS urges government, businesses, researchers and households to use producer price data in economic planning, contract negotiations, inflation monitoring and production decisions to…"
-    },
-    {
-      "title": "Two Decades on, Newmont Targets Bigger Gold Production in Ghana",
-      "link": "https://thehighstreetjournal.com/two-decades-on-newmont-targets-bigger-gold-production-in-ghana/",
-      "source": "The High Street Journal",
-      "published": "2026-12-17T05:00:00.000Z",
-      "summary": "Newmont is targeting annual gold production of nearly one million ounces from its two Ahafo mines within two to three years, building on two decades of investment, exploration and…"
-    },
-    {
-      "title": "A-Plus announces GH¢1 billion Absa financing agreement for Gomoa Special Economic Zone",
-      "link": "https://www.myjoyonline.com/a-plus-announces-gh%c2%a21-billion-absa-financing-agreement-for-gomoa-special-economic-zone/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T23:41:43.000Z",
-      "summary": "Member of Parliament for Gomoa Central, Kwame Asare Obeng, popularly known as A-Plus, says he has secured a GH¢1 billion financing agreement with Absa Bank to support infrastructure…"
-    },
-    {
-      "title": "Meta launches changes for teens in US following $18bn settlement",
-      "link": "https://www.myjoyonline.com/meta-launches-changes-for-teens-in-us-following-18bn-settlement/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T23:24:00.000Z",
-      "summary": "Teens will be prompted to take screen breaks on Instagram and Facebook, and parents will be able to partially control their feeds, in new settings Meta introduced in the US on Wednesday."
-    },
-    {
-      "title": "Google to pay record $1bn over ‘pushing’ AI tools on children and schools",
-      "link": "https://www.myjoyonline.com/google-to-pay-record-1bn-over-pushing-ai-tools-on-children-and-schools/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T23:15:00.000Z",
-      "summary": "Google will pay a record $1bn (£784m) to the US Federal Trade Commission (FTC) to settle a case alleging it forced children to use its artificial intelligence tools without parental consent."
-    },
-    {
-      "title": "A-Plus secures GH¢1bn Absa financing for Gomoa Special Economic Zone",
-      "link": "https://www.myjoyonline.com/a-plus-secures-gh%c2%a21bn-absa-financing-for-gomoa-special-economic-zone/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T21:30:27.000Z",
-      "summary": "The Member of Parliament for Gomoa Central, Kwame Asare Obeng, popularly known as A-Plus, says he has secured a GH¢1 billion financing agreement with Absa Bank to support infrastructure…"
-    },
-    {
-      "title": "Mahama Breaks Ground for $2.2-Kilometre Upper East Regional Airport",
-      "link": "https://thehighstreetjournal.com/2-2-kilometre-upper-eastregional-airport/",
-      "source": "The High Street Journal",
-      "published": "2026-12-16T20:35:51.000Z",
-      "summary": "The airport is expected to be completed within 24 months and will feature a 2.2-kilometre runway, according to details announced at the sod-cutting ceremony"
-    },
-    {
-      "title": "Obuasi Abuse Case: UNOWAS Group Demands Full Disclosure of GES Investigations",
-      "link": "https://thehighstreetjournal.com/obuasi-abuse-case-unowas-group-demands-full-disclosure-of-ges-investigations/",
-      "source": "The High Street Journal",
-      "published": "2026-12-16T20:02:00.000Z",
-      "summary": "The UNOWAS Working Group on Women, Youth, Peace and Security has urged GES to publish its full investigation findings into the Obuasi school abuse case and strengthen safeguarding systems…"
     }
   ]
 };

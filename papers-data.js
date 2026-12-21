@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-21T12:37:41.427Z",
+  "updated": "2026-12-21T16:38:39.969Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,121 +21,173 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
-      "title": "GWL assures customers of operational readiness for Christmas festivities",
-      "link": "https://www.myjoyonline.com/gwl-assures-customers-of-operational-readiness-for-christmas-festivities/",
+      "title": "How cashew value addition can power jobs, businesses and national growth",
+      "link": "https://www.myjoyonline.com/how-cashew-value-addition-can-power-jobs-businesses-and-national-growth/",
       "source": "MyJoyOnline",
-      "published": "2026-12-21T12:29:25.000Z",
-      "summary": "Ghana Water Ltd (GWL) has assured customers of its preparedness to maintain water production and distribution throughout the Christmas and New Year festivities, despite acknowledging…",
+      "published": "2026-12-21T16:18:20.000Z",
+      "summary": "An Editorial by the Association of Cashew Processors Ghana (ACPG) Ghana’s cashew industry should be judged not only by the volume of nuts harvested or the revenue earned from exports, but…",
+      "categories": [
+        "Agribusiness",
+        "HP Opinion 3",
+        "National",
+        "Opinion",
+        "Cashew",
+        "Value addition"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ghana-Russia agreement: Job creation must not mean breaking promises by enabling Ghanaians to enter a war economy",
+      "link": "https://www.myjoyonline.com/ghana-russia-agreement-job-creation-must-not-mean-breaking-promises-by-enabling-ghanaians-to-enter-a-war-economy/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T16:12:48.000Z",
+      "summary": "In view of the Ghanaian government’s previous concerns about the recruitment of Ghanaians to fight in Russia’s war against Ukraine, the government must exercise caution over its recent…",
+      "categories": [
+        "HP Opinion 2",
+        "National",
+        "Opinion",
+        "Ghana",
+        "job agreement",
+        "Russia"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Afriyie-Ankrah opens Memorial ICT Centre, calls for Greater Investment In Digital Education",
+      "link": "https://www.graphic.com.gh/news/general-news/afriyie-ankrah-opens-memorial-ict-centre-calls-for-greater-investment-in-digital-education.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-21T16:10:06.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "128 months behind bars: Ghanaian artist Louis Lamis stages interactive courtroom inquiry at Kumasi Central Prison",
+      "link": "https://www.myjoyonline.com/128-months-behind-bars-ghanaian-artist-louis-lamis-stages-interactive-courtroom-inquiry-at-kumasi-central-prison/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T15:51:47.000Z",
+      "summary": "In an unprecedented convergence of fine art, theatrical inquiry, and legal reform, Ghanaian artist Louis Lamis presented The Court of Inquiry: Case 001, 128 Months (COI-2026-001) inside…",
+      "categories": [
+        "Regional",
+        "Kumasi Central Prison",
+        "Louis Lamis"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Eastern Region: 2 dead, 3 injured in Akrumsu road crash",
+      "link": "https://www.myjoyonline.com/eastern-region-2-dead-3-injured-in-akrumsu-road-crash/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T15:48:31.000Z",
+      "summary": "Two persons have died and three others sustained injuries following a collision between a Kia Morning taxi and a Howo tipper truck at Akrumsu on the Osiem-Begoro Road in the Eastern Region.",
+      "categories": [
+        "HP News 1",
+        "National",
+        "Akrumsu road crash",
+        "Eastern Region"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Health authorities adopt self-testing among men to reduce HIV infections",
+      "link": "https://www.myjoyonline.com/health-authorities-adopt-self-testing-among-men-to-reduce-hiv-infections/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T15:48:22.000Z",
+      "summary": "Health authorities in the Ashanti Region are sounding the alarm over a widening HIV testing and treatment gap, particularly among men.",
+      "categories": [
+        "Health",
+        "HIV",
+        "self-testing"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Police arrest 99 in Christmas special operations across Central Region",
+      "link": "https://www.myjoyonline.com/police-arrest-99-in-christmas-special-operations-across-central-region/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T15:48:09.000Z",
+      "summary": "The Ghana Police Service has arrested 99 suspects during a series of swoops at several locations across the Central Region as part of its Christmas special operations.",
+      "categories": [
+        "Crime",
+        "Regional",
+        "Central Region",
+        "Christmas Special Operations",
+        "Ghana Police Service"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Mahama raises concern over Accra Sports Stadium floodlights",
+      "link": "https://www.myjoyonline.com/mahama-raises-concern-over-accra-sports-stadium-floodlights/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T15:43:47.000Z",
+      "summary": "According to the Minister for Sports and Recreation, the President reached out to seek an update on the condition of the facility, particularly its damaged lighting system.",
+      "categories": [
+        "Football",
+        "Accra Sports Stadium",
+        "John Dramani Mahama",
+        "Kofi Adams"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "ECG announces PowerApp update; see how to resolve error messages",
+      "link": "https://www.myjoyonline.com/ecg-announces-powerapp-update-see-how-to-resolve-error-messages/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T15:35:31.000Z",
+      "summary": "The Electricity Company of Ghana (ECG) has announced an update to the ECG PowerApp to enhance its effectiveness, noting that some customers may receive an error message during the purchase…",
       "categories": [
         "National",
-        "News",
-        "Christmas festivities",
-        "GWL"
+        "ECG",
+        "Powerapp"
       ],
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Accra Christmas Village brings festive magic and Ghanaian culture to Legon",
-      "link": "https://www.myjoyonline.com/accra-christmas-village-brings-festive-magic-and-ghanaian-culture-to-legon/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T12:26:56.000Z",
-      "summary": "The maiden edition of the Accra Christmas Village has been launched at the University of Ghana, Legon, as organisers seek to create a family-friendly festive destination while promoting…",
+      "title": "Ghana's Awura Abena Agyeman showcases Republic of Africa at British Council's Creative DNA in London",
+      "link": "https://www.graphic.com.gh/news/general-news/ghanas-awura-abena-agyeman-showcases-republic-of-africa-at-british-councils-creative-dna-in-london.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-21T15:14:31.000Z",
+      "summary": "",
       "categories": [
-        "National",
-        "Accra Christmas Village",
-        "Ghana Tourism Development Company (GTDC)"
+        "General News"
       ],
-      "site": "https://www.myjoyonline.com/"
+      "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Sheikh Abdulai Maikano Educational Complex receives ₵70K donation from businessman",
-      "link": "https://www.myjoyonline.com/sheikh-abdulai-maikano-educational-complex-receives-%e2%82%b570k-donation-from-businessman/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T12:24:54.000Z",
-      "summary": "Ghanaian businessman Abdul Hadi Mahmud has donated GH₵70,000 towards the construction of the Sheikh Abdulai Maikano Educational Complex at Prang in the Bono East Region, citing his family's…",
+      "title": "NACOC heightens vigilance against drug trafficking along coastline",
+      "link": "https://www.graphic.com.gh/news/general-news/nacoc-heightens-vigilance-against-drug-trafficking-along-coastline.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-21T12:03:55.000Z",
+      "summary": "",
       "categories": [
-        "Education",
-        "News",
-        "Sheikh Abdulai Maikano Educational Complex"
+        "General News"
       ],
-      "site": "https://www.myjoyonline.com/"
+      "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Fire guts Alibiiri Shopping Mall at Abeka Lapaz",
-      "link": "https://www.myjoyonline.com/fire-guts-alibiiri-shopping-mall-at-abeka-lapaz-2/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T12:06:14.000Z",
-      "summary": "Fire has gutted the newly opened Alibiiri Shopping Mall at Abeka Lapaz, near Famous Hotel, opposite Abrantie in Accra.",
+      "title": "Fire guts parts of Alibiiri Mall at Lapaz",
+      "link": "https://www.graphic.com.gh/news/general-news/fire-guts-parts-of-alibiiri-mall-at-lapaz.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-21T11:45:42.000Z",
+      "summary": "",
       "categories": [
-        "HP News 4",
-        "National",
-        "Photo Story",
-        "Abeka Lapaz",
-        "Fire Outbreak",
-        "Ghana National Fire Service"
+        "General News"
       ],
-      "site": "https://www.myjoyonline.com/"
+      "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Fidelity Bank to invest part of IPO proceeds in cybersecurity after industry attacks",
-      "link": "https://www.myjoyonline.com/fidelity-bank-to-invest-part-of-ipo-proceeds-in-cybersecurity-after-industry-attacks/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T11:52:30.000Z",
-      "summary": "Fidelity Bank has announced plans to invest part of the proceeds from its Initial Public Offering (IPO) in strengthening its cybersecurity infrastructure following recent attacks on Ghana’s…",
+      "title": "CSA warns of critical Microsoft flaw as hackers exploit vulnerability",
+      "link": "https://www.graphic.com.gh/news/general-news/csa-warns-of-critical-microsoft-flaw-as-hackers-exploit-vulnerability.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-21T11:08:41.000Z",
+      "summary": "",
       "categories": [
-        "Banking and Finance",
-        "National",
-        "Cybersecurity",
-        "Fidelity Bank",
-        "IPO"
+        "General News"
       ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Galamsey on Pra River threatens Sekyere Hemang Water Treatment Plant",
-      "link": "https://www.myjoyonline.com/galamsey-on-pra-river-threatens-sekyere-hemang-water-treatment-plant/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T11:40:11.000Z",
-      "summary": "Changfan operators have taken over the Pra River at the intake point of the Sekyere Hemang Water Treatment Plant in the Central Region, threatening the provision of quality water. A JoyNews…",
-      "categories": [
-        "National",
-        "Top Story",
-        "Mining",
-        "Pollution",
-        "Pra River",
-        "Sekyere Hemang"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Fidelity Bank attracts GH¢1.64bn in Ghana’s biggest IPO in 8 years",
-      "link": "https://www.myjoyonline.com/fidelity-bank-attracts-gh%c2%a21-64bn-in-ghanas-biggest-ipo-in-8-years/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T11:40:00.000Z",
-      "summary": "Fidelity Bank has attracted GH¢1.64 billion in applications through its initial public offering (IPO), marking the biggest public share offer on the Ghana Stock Exchange (GSE) in eight…",
-      "categories": [
-        "Banking and Finance",
-        "HP Business 1",
-        "National",
-        "Fidelity Bank",
-        "IPO"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Waylead begins construction of 1.3-million-litre reservoir at Alphabet City",
-      "link": "https://www.myjoyonline.com/waylead-begins-construction-of-1-3-million-litre-reservoir-at-alphabet-city/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T11:29:53.000Z",
-      "summary": "Real estate developer Waylead Company Ghana Limited has commenced construction of a 1.3-million-litre underground water reservoir at its Alphabet City residential development in…",
-      "categories": [
-        "Business",
-        "Real Estate",
-        "alphabet city",
-        "reservoir",
-        "waylead construction"
-      ],
-      "site": "https://www.myjoyonline.com/"
+      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "GJA mourns Ransford Tetteh, its former President and Daily Graphic Editor",
@@ -171,136 +223,77 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Information Services Department honours goverment communicators at excellence awards",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-information-services-honours-govt-communicators-at-excellence-awards-fafa-michelle-dake-abrahams-maame-efua-cann-pick-topmost-awards.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-21T10:00:47.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "ECG announces PowerApp update; See how to resolve error messages",
-      "link": "https://www.graphic.com.gh/news/general-news/ecg-announces-powerapp-update-issues-steps-to-resolve-error-messages.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-21T09:57:05.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "NCCE honours 29 retirees for over 30 years of service",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-ncce-honours-29-retirees-for-over-30-years-of-service.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-21T09:51:25.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Osu Eben-Ezer Presbyterian Church holds purification service for traditional families",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-osu-eben-ezer-presbyterian-church-holds-purification-service-for-traditional-families.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-21T09:48:16.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Allocate part of tourism levy to Regional GTA offices for development - Hoteliers to government",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-allocate-part-of-tourism-levy-to-regional-gta-offices-for-development-hoteliers-to-government.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-21T09:43:24.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Codetrain Africa equips graduates with AI skills for local and global job markets",
-      "link": "https://ghanaiantimes.com.gh/codetrain-africa-equips-graduates-with-ai-skills-for-local-and-global-job-markets/",
+      "title": "Tamale Technical University inaugurates modern ceramics workshop",
+      "link": "https://ghanaiantimes.com.gh/tamale-technical-university-inaugurates-modern-ceramics-workshop/",
       "source": "Ghanaian Times",
-      "published": "2026-12-18T19:21:59.000Z",
-      "summary": "Codetrain Africa, a Ghanaian technology education company, has reaffirmed its commitment to developing African technology professionals capable of building and implementing artificial…",
+      "published": "2026-12-21T07:37:56.000Z",
+      "summary": "THE Tamale Technical University (TaTU) has inaugurated a modern ceramics workshop equipped with cleaner energy technologies to promote sustainable ceramic production, research and…",
       "categories": [
         "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
     },
     {
-      "title": "Pesa secures Bank of Ghana’s approval as an international money transfer operator",
-      "link": "https://ghanaiantimes.com.gh/pesa-secures-bank-of-ghanas-approval-as-an-international-money-transfer-operator/",
+      "title": "Ghana records 19% growth in tourist arrivals",
+      "link": "https://ghanaiantimes.com.gh/ghana-records-19-growth-in-tourist-arrivals/",
       "source": "Ghanaian Times",
-      "published": "2026-12-18T16:22:47.000Z",
-      "summary": "Pesa, the global financial platform, today announced that it has been approved by the Bank of Ghana (BoG) as a registered International Money Transfer Operator (IMTO) under the Guidelines…",
+      "published": "2026-12-21T07:36:05.000Z",
+      "summary": "GHANA recorded a 19 per cent increase in international tourist arrivals between January and September 2026, welcoming 1,117,120 visitors, the Chief Executive Officer of the Ghana Tourism…",
       "categories": [
-        "Hot!",
         "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
     },
     {
-      "title": "The Altar of Self-Mastery: Controlling five Ms for a purposeful future",
-      "link": "https://ghanaiantimes.com.gh/the-altar-of-self-mastery-controlling-five-ms-for-a-purposeful-future/",
+      "title": "Sogbordjor, Amezado excel at Danny List Junior Golf Tournament",
+      "link": "https://ghanaiantimes.com.gh/sogbordjor-amezado-excel-at-danny-list-junior-golf-tournament/",
       "source": "Ghanaian Times",
-      "published": "2026-12-18T15:04:13.000Z",
-      "summary": "Across our communities, nations, and the wider human family, the true measure of a young person’s future is not found in loud slogans or fleeting popularity. It is built quietly on the…",
+      "published": "2026-12-21T07:32:03.000Z",
+      "summary": "CHARLES Amartey Sogbordjor and Achimota-based young golfer, Ellen Amezado, emerged winners of the Danny List Junior Golf Tournament held at the Achimota Golf Club. Sogbordjor, one of…",
       "categories": [
-        "Features"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Beyond partisan politics; Common sense and Ghana’s constitution",
-      "link": "https://ghanaiantimes.com.gh/beyond-partisan-politics-common-sense-and-ghanas-constitution/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-18T14:58:21.000Z",
-      "summary": "Ghana is once again at a pivotal crossroads of constitutional and political discourse. Across our airwaves, social media platforms, and public squares, a vigorous debate has emerged…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Alhaji Hudu Yahaya passes on",
-      "link": "https://ghanaiantimes.com.gh/alhaji-hudu-yahaya-passes-on/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-18T14:53:54.000Z",
-      "summary": "Former General Secretary of the National Democratic Congress (NDC), Alhaji Hudu Yahaya, has passed on. The distinguished lawyer and senior statesman was the first General Secretary of the…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Swedru All Blacks appoint Christopher Akoto-Baffour as Head Coach",
-      "link": "https://ghanaiantimes.com.gh/swedru-all-blacks-appoint-christopher-akoto-baffour-as-head-coach/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-18T14:48:57.000Z",
-      "summary": "Swedru All Blacks United Football Club have announced the appointment of Christopher Akoto-Baffour as their new Head Coach on a two-year contract. The appointment marks a new chapter in the…",
-      "categories": [
-        "Hot!",
         "Sports"
       ],
       "site": "https://ghanaiantimes.com.gh/"
     },
     {
-      "title": "Ghana Tourism Authority boss enstooled as Asokwa Hene of Oguaa",
-      "link": "https://ghanaiantimes.com.gh/ghana-tourism-authority-boss-enstooled-as-asokwa-hene-of-oguaa/",
+      "title": "51st SWAG Awards: Samson Deen adjudged 2026 Sports Personality of the Year",
+      "link": "https://ghanaiantimes.com.gh/51st-swag-awards-samson-deen-adjudged-2026-sports-personality-of-the-year/",
       "source": "Ghanaian Times",
-      "published": "2026-12-18T14:44:36.000Z",
-      "summary": "Chief Executive Officer of the Ghana Tourism Authority (GTA), Maame Efua Houadjeto, has been enstooled as the Asokwa Hene of the Oguaa Traditional Area. The enstoolment ceremony took place…",
+      "published": "2026-12-21T07:27:13.000Z",
+      "summary": "PRESIDENT of the National Paralympic Committee of Ghana (NPC Ghana), Mr Samson Deen, has been crowned the 2026 Sports Personality of the Year at the 51st Sports Writers Association of Ghana…",
+      "categories": [
+        "Sports"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "GSE records bullish performance as key indices advance",
+      "link": "https://ghanaiantimes.com.gh/gse-records-bullish-performance-as-key-indices-advance/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-21T07:24:04.000Z",
+      "summary": "THE Ghana Stock Exchange (GSE) ended last week on a positive note, with both the GSE Composite Index (GSE-CI) and the GSE Financial Stocks Index (GSE-FSI) recording gains, driven by price…",
+      "categories": [
+        "Business"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Introduce stronger cybersecurity measures to protect digital financial ecosystem",
+      "link": "https://ghanaiantimes.com.gh/introduce-stronger-cybersecurity-measures-to-protect-digital-financial-ecosystem/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-21T07:22:27.000Z",
+      "summary": "THE Chief Executive Officer (CEO) of MobileMoney Fintech Limited (MMFL), Mr Shaibu Haruna, has called on industry stakeholders to strengthen fraud prevention systems and cybersecurity…",
+      "categories": [
+        "Business"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "ECG moves to tackle power challenges in Western Region",
+      "link": "https://ghanaiantimes.com.gh/ecg-moves-to-tackle-power-challenges-in-western-region/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-21T07:13:29.000Z",
+      "summary": "RAPID urbanisation, population growth and expanding economic activities have been identified as factors exerting pressure on critical power infrastructure in the Western Region…",
       "categories": [
         "Hot!",
         "News"
@@ -308,11 +301,11 @@ window.GDC_PAPERS = {
       "site": "https://ghanaiantimes.com.gh/"
     },
     {
-      "title": "Four arrested over alleged plot to rob Wassa Akropong mining site",
-      "link": "https://ghanaiantimes.com.gh/four-arrested-over-alleged-plot-to-rob-wassa-akropong-mining-site/",
+      "title": "President Mahama urges party unity after congress",
+      "link": "https://ghanaiantimes.com.gh/president-mahama-urges-party-unity-after-congress/",
       "source": "Ghanaian Times",
-      "published": "2026-12-18T14:38:30.000Z",
-      "summary": "The Western Central Regional Police Command has arrested four persons for allegedly planning to rob the Adansi Mining Site at Wassa Akropong in the Western Region. The suspects, identified…",
+      "published": "2026-12-21T07:06:40.000Z",
+      "summary": "PRESIDENT John Dramani Mahama has congratulated the newly elected national executives of the National Democratic Congress (NDC) and urged defeated aspirants to rally behind them to…",
       "categories": [
         "Hot!",
         "News"
