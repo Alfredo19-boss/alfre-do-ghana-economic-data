@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-21T05:47:07.709Z",
+  "updated": "2026-12-21T05:52:08.021Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Tanko Computer questions John Boadu’s strategic credentials as NPP chairman",
+      "link": "https://www.myjoyonline.com/tanko-computer-questions-john-boadus-strategic-credentials-as-npp-chairman/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T05:07:00.000Z",
+      "summary": "Deputy Director of Elections and IT of the National Democratic Congress (NDC), Rashid Tanko Computer, has questioned the strategic competence of New Patriotic Party (NPP) National Chairman…",
+      "categories": [
+        "Politics",
+        "John Boadu",
+        "NPP",
+        "Tanko Computer"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "‘There’s no comparison here’ – Tanko Computer on Vanderpuye and John Boadu",
       "link": "https://www.myjoyonline.com/theres-no-comparison-here-tanko-computer-on-vanderpuye-and-john-boadu/",
@@ -114,20 +128,6 @@ window.GDC_PAPERS = {
         "National",
         "Hajia4Real",
         "Richard Nii Armah Quaye (RNAQ)"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Tanko Computer reveals Vanderpuye’s strategic role behind NDC’s electoral operations",
-      "link": "https://www.myjoyonline.com/tanko-computer-reveals-vanderpuyes-strategic-role-behind-ndcs-electoral-operations/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T03:33:00.000Z",
-      "summary": "Deputy Director of Elections and IT of the National Democratic Congress (NDC), Rashid Tanko Computer, has revealed the significant behind-the-scenes role newly elected National Chairman Nii…",
-      "categories": [
-        "Politics",
-        "Edwin Nii Lante Vanderpuye",
-        "NDC",
-        "Rashid Tanko Computer"
       ],
       "site": "https://www.myjoyonline.com/"
     },
