@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-21T19:18:43.833Z",
+  "updated": "2026-12-21T19:28:41.346Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,46 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "The inconvenient truth: We have the genius to reach the stars, but not yet the conscience to feed our neighbours",
+      "link": "https://www.myjoyonline.com/the-inconvenient-truth-we-have-the-genius-to-reach-the-stars-but-not-yet-the-conscience-to-feed-our-neighbours/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T19:24:01.000Z",
+      "summary": "Much of the suffering of 2026 was not sent by fate but made by our own choices, which means that, with a little more wisdom, we can still unmake it.",
+      "categories": [
+        "Opinion",
+        "2026",
+        "Human"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Jema explosion death toll rises to 4 as tanker driver confirmed dead, relief trucks arrive from Accra",
+      "link": "https://www.myjoyonline.com/jema-explosion-death-toll-rises-to-4-as-tanker-driver-confirmed-dead-relief-trucks-arrive-from-accra/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T19:22:25.000Z",
+      "summary": "The death toll from the Jema gas tanker explosion has risen to four, with the driver of the ill-fated tanker confirmed as the latest victim. The Bono East Regional Minister, Francis Owusu…",
+      "categories": [
+        "Regional",
+        "Death toll",
+        "Jema explosion",
+        "tanker driver"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ghana’s cocoa board pledges more support as seedling supply hits 55m",
+      "link": "https://www.myjoyonline.com/ghanas-cocoa-board-pledges-more-support-as-seedling-supply-hits-55m/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T19:20:58.000Z",
+      "summary": "The Ghana Cocoa Board (Cocobod) has promised to expand its support for farmers across the entire value chain, announcing it has distributed 55 million free cocoa seedlings this season…",
+      "categories": [
+        "Agribusiness",
+        "Cocoa board",
+        "seedling suppy"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Alibiiri Mall fire: Assembly to consider demolition after structural assessment – MCE",
       "link": "https://www.myjoyonline.com/alibiiri-mall-fire-assembly-to-consider-demolition-after-structural-assessment-mce/",
@@ -102,46 +142,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "We’ve cleared all illegal miners from the forest; but 8,900 hectares of land destroyed – Lands Minister",
-      "link": "https://www.myjoyonline.com/weve-cleared-all-illegal-miners-from-the-forest-but-8900-hectares-of-land-destroyed-lands-minister/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T18:50:39.000Z",
-      "summary": "The Minister for Lands and Natural Resources, Emmanuel Armah-Kofi Buah, says the government has cleared illegal miners from forest reserves across the country, although an estimated 8,900…",
-      "categories": [
-        "National",
-        "Emmanuel Armah-Kofi Buah",
-        "forest",
-        "ILLEGAL MINERS"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Tony Asare: When politics pays more",
-      "link": "https://www.myjoyonline.com/tony-asare-when-politics-pays-more/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T18:48:43.000Z",
-      "summary": "Yesterday, my wife and I went to Attadeka, a suburb of Ashaiman, for the christening of a fourth baby boy. Attadeka is a depressed settlement. The roads are poor, and the drive through the…",
-      "categories": [
-        "Opinion",
-        "pay",
-        "Politics"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Disability organizations decry delay in re-enacting Persons with Disability Act after 20 years",
-      "link": "https://www.myjoyonline.com/disability-organizations-decry-delay-in-re-enacting-persons-with-disability-act-after-20-years/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T18:43:00.000Z",
-      "summary": "Persons with disabilities in the Ashanti Region have renewed calls on the government to expedite the re-enactment of the Persons with Disability Act, expressing disappointment over what…",
-      "categories": [
-        "National",
-        "Disability organizations",
-        "persons with disability Act"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "December 28 declared public holiday as Christmas and Boxing Day fall on Friday and Saturday",

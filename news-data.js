@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-21T19:18:12.989Z",
+  "updated": "2026-12-21T19:28:10.798Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,20 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Nescafé Promo Rewards Over 390 Consumers, Supports Small Businesses",
+      "link": "https://thehighstreetjournal.com/nescafe-promo-rewards-over-390-consumers-supports-small-businesses/",
+      "source": "The High Street Journal",
+      "published": "2026-12-21T19:22:33.000Z",
+      "summary": "Nescafé’s Real Vibes promotion attracted over 200,000 entries, rewarding more than 390 consumers with prizes supporting businesses, education and livelihoods across Ghana."
+    },
+    {
+      "title": "Ghana’s cocoa board pledges more support as seedling supply hits 55m",
+      "link": "https://www.myjoyonline.com/ghanas-cocoa-board-pledges-more-support-as-seedling-supply-hits-55m/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T19:20:58.000Z",
+      "summary": "The Ghana Cocoa Board (Cocobod) has promised to expand its support for farmers across the entire value chain, announcing it has distributed 55 million free cocoa seedlings this season…"
+    },
     {
       "title": "Governor Hails 2026 Growth and Lower Lending Rates, Admits Heritage Note and Cyber Lapses",
       "link": "https://thehighstreetjournal.com/governor-hails-2026-growth-and-lower-lending-rates-admits-heritage-note-and-cyber-lapses/",
@@ -1056,20 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-17T08:13:19.000Z",
       "summary": "The Governor of the Bank of Ghana (BoG), Dr Johnson Pandit Asiama, has addressed concerns surrounding the Heritage Series during his parliamentary engagement. He explained the circumstances…"
-    },
-    {
-      "title": "AG Charges LPG Leader Kofi Akpaloo Over Gh¢3.1 Million COCOBOD Road Contract",
-      "link": "https://thehighstreetjournal.com/ag-charges-lpg-leader-kofi-akpaloo-over-gh%c2%a23-1-million-cocobod-road-contract/",
-      "source": "The High Street Journal",
-      "published": "2026-12-17T07:59:33.000Z",
-      "summary": "The case, which forms part of investigations under the Operation Recover All Loots (ORAL) initiative, is expected to be known as the “Apaloo COCOBOD Road Contract Case"
-    },
-    {
-      "title": "Security, functionality and national heritage inform Ghana’s new banknote designs – BoG Governor",
-      "link": "https://www.myjoyonline.com/security-functionality-and-national-heritage-inform-ghanas-new-banknote-designs/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T07:47:23.000Z",
-      "summary": "The Governor of the Bank of Ghana (BoG), Dr. Johnson Asiama has said Ghana’s Heritage Series banknotes bring together currency security, practical functionality and the recognition of…"
     }
   ]
 };
