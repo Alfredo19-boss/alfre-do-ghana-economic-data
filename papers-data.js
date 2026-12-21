@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-20T23:38:20.399Z",
+  "updated": "2026-12-21T00:22:07.715Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Hopeson Adorye calls for youth inclusion in peace talks after receiving ambassadorial honour",
+      "link": "https://www.myjoyonline.com/hopeson-adorye-calls-for-youth-inclusion-in-peace-talks-after-receiving-ambassadorial-honour/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T00:21:36.000Z",
+      "summary": "Global Board Chairman of the International Youth Network for UN Security Council Resolution 2250, Hopeson Adorye, has received the title of His Excellency in recognition of his contribution…",
+      "categories": [
+        "National",
+        "ambassador",
+        "Hopeson Adorye",
+        "youth inclusion"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "The Showdown II: Theophilus Allotey retains WBO Super-Flyweight with 10 round stoppage of Charlie Edwards",
       "link": "https://www.myjoyonline.com/the-showdown-ii-theophilus-allotey-retains-wbo-super-flyweight-with-10-round-stoppage-of-charlie-edwards/",
@@ -119,21 +133,6 @@ window.GDC_PAPERS = {
       "categories": [
         "Technology",
         "Grand Theft Auto 6"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Meta loses legal challenge against Ofcom’s Online Safety Act fines",
-      "link": "https://www.myjoyonline.com/meta-loses-legal-challenge-against-ofcoms-online-safety-act-fines/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-20T22:04:00.000Z",
-      "summary": "The High Court has dismissed a legal challenge from Meta over how much Ofcom can fine tech firms for non-compliance with the Online Safety Act (OSA).",
-      "categories": [
-        "HP News 10",
-        "Technology",
-        "Meta",
-        "Ofcom",
-        "Online Safety Act"
       ],
       "site": "https://www.myjoyonline.com/"
     },
