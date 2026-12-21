@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-21T10:22:39.486Z",
+  "updated": "2026-12-21T10:47:40.950Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Trade Minister Urges Ghanaians to Patronise Made-in-Ghana Products",
+      "link": "https://thehighstreetjournal.com/trade-minister-urges-ghanaians-to-patronise-made-in-ghana-products/",
+      "source": "The High Street Journal",
+      "published": "2026-12-21T10:43:40.000Z",
+      "summary": "The Trade Minister has urged Ghanaians to patronise locally manufactured products, while encouraging international investors to partner local businesses to strengthen industrialisation…"
+    },
     {
       "title": "JM Mobility launches Yuchai-powered Foton trucks to boost Ghana’s transport and construction sectors",
       "link": "https://www.myjoyonline.com/jm-mobility-launches-yuchai-powered-foton-trucks-to-boost-ghanas-transport-and-construction-sectors/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-16T13:34:18.000Z",
       "summary": "Producer inflation eases in November as mining prices fall, despite rising prices in electricity and gas."
-    },
-    {
-      "title": "Finance Minister announces plans to revitalise castles, forts and Kakum National Park to boost tourism",
-      "link": "https://www.myjoyonline.com/finance-minister-announces-plans-to-revitalise-castles-forts-and-kakum-national-park-to-boost-tourism/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T13:20:25.000Z",
-      "summary": "Finance Minister Dr. Cassiel Ato Forson has announced plans by the government to revitalise major tourist attractions in the Central Region. This is part of a broader strategy to transform…"
     }
   ]
 };
