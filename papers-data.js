@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-21T04:42:08.123Z",
+  "updated": "2026-12-21T04:47:07.756Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,22 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "‘NPP are in big trouble’ – Tanko Computer on Vanderpuye’s election as NDC Chairman",
+      "link": "https://www.myjoyonline.com/npp-are-in-big-trouble-tanko-computer-on-vanderpuyes-election-as-ndc-chairman/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T02:53:00.000Z",
+      "summary": "Deputy Director of Elections and IT of the National Democratic Congress (NDC), Rashid Tanko Computer, says the election of Nii Lante Vanderpuye as the party’s National Chairman spells…",
+      "categories": [
+        "HP News 3",
+        "Politics",
+        "Edwin Nii Lante Vanderpuye",
+        "NDC",
+        "NPP",
+        "Tanko Computer"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Drowned infants wash ashore as 15 migrants die off Lampedusa",
       "link": "https://www.myjoyonline.com/drowned-infants-wash-ashore-as-15-migrants-die-off-lampedusa/",
@@ -66,6 +82,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-21T02:13:00.000Z",
       "summary": "He believes the NDC’s new leadership must prioritise institutional strengthening rather than rebuilding the party.",
       "categories": [
+        "HP News 6",
         "Politics",
         "NDC",
         "Nii Lante Vanderpuye"
@@ -120,26 +137,6 @@ window.GDC_PAPERS = {
         "NPL",
         "Profitability",
         "Stress Test"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "T-bills auction: Government records 27% undersubscription; yield on 91-day increases",
-      "link": "https://www.myjoyonline.com/t-bills-auction-government-records-27-undersubscription-yield-on-91-day-increases/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T00:32:50.000Z",
-      "summary": "Demand for treasury bills continues to fall as investors shift toward higher-yielding financial instruments to secure adequate returns. According to the latest Bank of Ghana auction…",
-      "categories": [
-        "Business",
-        "Economy",
-        "HP Business 3",
-        "182-day",
-        "364-day",
-        "91-day",
-        "BoG",
-        "Interest rates",
-        "Ministry of Finance",
-        "T-Bills"
       ],
       "site": "https://www.myjoyonline.com/"
     },
