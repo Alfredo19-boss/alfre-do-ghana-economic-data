@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-21T08:57:40.651Z",
+  "updated": "2026-12-21T09:02:40.812Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,20 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "NPP Loyal Ladies in Ho Central Constituency mobilise for 2028 election victory",
+      "link": "https://www.myjoyonline.com/npp-loyal-ladies-in-ho-central-constituency-mobilise-for-2028-election-victory/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T08:55:16.000Z",
+      "summary": "The New Patriotic Party (NPP) Loyal Ladies in the Ho Central Constituency have begun a reorganisation and mobilisation exercise aimed at strengthening the party’s support base ahead of the…",
+      "categories": [
+        "Politics",
+        "Regional",
+        "2028 Election",
+        "NPP Loyal Ladies"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Ghana ready to host Anthony Joshua or Canelo Alvarez – Sharaf Mahama",
       "link": "https://www.myjoyonline.com/ghana-ready-to-host-anthony-joshua-or-canelo-alvarez-sharaf-mahama/",
       "source": "MyJoyOnline",
@@ -28,6 +42,7 @@ window.GDC_PAPERS = {
       "summary": "Mahama made this known while speaking about the growing ambitions of Legacy Rise Sports and its commitment to positioning Ghana as a major destination for international boxing.",
       "categories": [
         "Boxing",
+        "HP Sports 1",
         "National",
         "Sports",
         "Anthony Joshua",
@@ -150,18 +165,6 @@ window.GDC_PAPERS = {
         "National",
         "NPP",
         "Sunyani"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "US braces for storm that could bring Christmas travel disruption",
-      "link": "https://www.myjoyonline.com/us-braces-for-storm-that-could-bring-christmas-travel-disruption/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T06:22:44.000Z",
-      "summary": "People in the US travelling over the Christmas holidays could face disruption from a powerful winter storm on the horizon, forecasters warn.",
-      "categories": [
-        "International",
-        "Snow storm"
       ],
       "site": "https://www.myjoyonline.com/"
     },
