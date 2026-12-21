@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-21T11:52:39.300Z",
+  "updated": "2026-12-21T11:57:39.221Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Fidelity Bank to invest part of IPO proceeds in cybersecurity after industry attacks",
+      "link": "https://www.myjoyonline.com/fidelity-bank-to-invest-part-of-ipo-proceeds-in-cybersecurity-after-industry-attacks/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T11:52:30.000Z",
+      "summary": "Fidelity Bank has announced plans to invest part of the proceeds from its Initial Public Offering (IPO) in strengthening its cybersecurity infrastructure following recent attacks on Ghana’s…"
+    },
     {
       "title": "Fidelity Bank attracts GH¢1.64bn in Ghana’s biggest IPO in 8 years",
       "link": "https://www.myjoyonline.com/fidelity-bank-attracts-gh%c2%a21-64bn-in-ghanas-biggest-ipo-in-8-years/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-16T15:30:00.000Z",
       "summary": "Replacing traditional louvre blades with imported glass windows restricts natural airflow in tropical homes, forcing artificial cooling and straining national power grids. Kontie calls for…"
-    },
-    {
-      "title": "US Extends $20m to Loinette Capital to Help African Businesses Acquire Machinery from US Companies",
-      "link": "https://thehighstreetjournal.com/us-extends-20m-to-loinette-capital-to-help-african-businesses-acquire-machinery-from-us-companies/",
-      "source": "The High Street Journal",
-      "published": "2026-12-16T14:44:49.000Z",
-      "summary": "The US has extended a $20 million financing facility to Loinette Capital to help businesses in Ghana and seven other African countries acquire machinery from American suppliers."
     }
   ]
 };

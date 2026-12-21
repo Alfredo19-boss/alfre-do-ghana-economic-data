@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-21T11:52:40.667Z",
+  "updated": "2026-12-21T11:57:40.685Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Fidelity Bank to invest part of IPO proceeds in cybersecurity after industry attacks",
+      "link": "https://www.myjoyonline.com/fidelity-bank-to-invest-part-of-ipo-proceeds-in-cybersecurity-after-industry-attacks/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T11:52:30.000Z",
+      "summary": "Fidelity Bank has announced plans to invest part of the proceeds from its Initial Public Offering (IPO) in strengthening its cybersecurity infrastructure following recent attacks on Ghana’s…",
+      "categories": [
+        "Banking and Finance",
+        "National",
+        "Cybersecurity",
+        "Fidelity Bank",
+        "IPO"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Galamsey on Pra River threatens Sekyere Hemang Water Treatment Plant",
       "link": "https://www.myjoyonline.com/galamsey-on-pra-river-threatens-sekyere-hemang-water-treatment-plant/",
@@ -117,19 +132,6 @@ window.GDC_PAPERS = {
         "Education",
         "Cambridge teacher",
         "Rural communities"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "NACOC heightens vigilance against emerging drug trafficking threats along Ghana’s coastline",
-      "link": "https://www.myjoyonline.com/nacoc-heightens-vigilance-against-emerging-drug-trafficking-threats-along-ghanas-coastline/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T11:15:31.000Z",
-      "summary": "The Narcotics Control Commission (NACOC) says emerging intelligence points to attempts by drug trafficking networks to exploit Ghana’s fish landing beaches and other locations along the…",
-      "categories": [
-        "HP News 1",
-        "National",
-        "NACOC"
       ],
       "site": "https://www.myjoyonline.com/"
     },
