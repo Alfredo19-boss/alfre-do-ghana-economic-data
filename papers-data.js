@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-21T05:52:08.021Z",
+  "updated": "2026-12-21T06:52:41.811Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,113 +21,106 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
-      "title": "Tanko Computer questions John Boadu’s strategic credentials as NPP chairman",
-      "link": "https://www.myjoyonline.com/tanko-computer-questions-john-boadus-strategic-credentials-as-npp-chairman/",
+      "title": "Thousands of NPP supporters participate in “Big Walk’ in Sunyani",
+      "link": "https://www.myjoyonline.com/thousands-of-npp-supporters-participate-in-big-walk-in-sunyani/",
       "source": "MyJoyOnline",
-      "published": "2026-12-21T05:07:00.000Z",
-      "summary": "Deputy Director of Elections and IT of the National Democratic Congress (NDC), Rashid Tanko Computer, has questioned the strategic competence of New Patriotic Party (NPP) National Chairman…",
+      "published": "2026-12-21T06:26:29.000Z",
+      "summary": "The principal streets of Sunyani, the Bono Regional capital, were decked with the party paraphernalia in the early hours of Sunday, as thousands of supporters and members of the New…",
       "categories": [
-        "Politics",
-        "John Boadu",
+        "National",
         "NPP",
-        "Tanko Computer"
+        "Sunyani"
       ],
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "‘There’s no comparison here’ – Tanko Computer on Vanderpuye and John Boadu",
-      "link": "https://www.myjoyonline.com/theres-no-comparison-here-tanko-computer-on-vanderpuye-and-john-boadu/",
+      "title": "US braces for storm that could bring Christmas travel disruption",
+      "link": "https://www.myjoyonline.com/us-braces-for-storm-that-could-bring-christmas-travel-disruption/",
       "source": "MyJoyOnline",
-      "published": "2026-12-21T04:48:00.000Z",
-      "summary": "Tanko Computer insists Vanderpuye is better equipped to lead a political party into a major election, citing his experience in electoral strategy, governance and party operations.",
+      "published": "2026-12-21T06:22:44.000Z",
+      "summary": "People in the US travelling over the Christmas holidays could face disruption from a powerful winter storm on the horizon, forecasters warn.",
+      "categories": [
+        "International",
+        "Snow storm"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Cape Coast traders lament low sales barely days to Christmas",
+      "link": "https://www.myjoyonline.com/cape-coast-traders-lament-low-sales-barely-days-to-christmas/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T06:20:00.000Z",
+      "summary": "Some traders at the Kotokuraba Central Business District in Cape Coast have lamented low sales barely five days to Christmas. They said the festive rush they had waited for all year was yet…",
+      "categories": [
+        "National",
+        "Cape Coast",
+        "Christmas"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Thousands of revellers join Adom TV Festival of Nine Lessons and Carols in Kumasi",
+      "link": "https://www.myjoyonline.com/thousands-of-revellers-join-adom-tv-festival-of-nine-lessons-and-carols-in-kumasi/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T06:20:00.000Z",
+      "summary": "Thousands of revellers gathered at the Rattray Park in Kumasi for the Adom TV Festival of Nine Lessons and Carols, celebrating the birth of Jesus Christ through scripture readings, musical…",
+      "categories": [
+        "Regional",
+        "Adom TV",
+        "Festival of Nine Lessons and Carols"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Trade Minister urges Ghanaians to patronise made-in-Ghana products",
+      "link": "https://www.myjoyonline.com/trade-minister-urges-ghanaians-to-patronise-made-in-ghana-products/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T06:12:00.000Z",
+      "summary": "Elizabeth Ofosu-Adjare, the Minister of Trade, Agribusiness and Industry, has urged Ghanaians to increase patronage of locally manufactured products to support industrialisation, create…",
+      "categories": [
+        "National",
+        "Ghanaians",
+        "Trade Minister"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "National House of Chiefs cautions Ghanaians against bushfires",
+      "link": "https://www.myjoyonline.com/national-house-of-chiefs-cautions-ghanaians-against-bushfires/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T06:06:00.000Z",
+      "summary": "The National House of Chiefs (NHC) has cautioned Ghanaians against the indiscriminate use of fire as the harmattan season approaches.",
+      "categories": [
+        "National",
+        "Bushfires",
+        "House of Chiefs"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Party leadership changes will not determine Ghana’s next election – Miracles Aboagye",
+      "link": "https://www.myjoyonline.com/party-leadership-changes-will-not-determine-ghanas-next-election-miracles-aboagye/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T06:03:00.000Z",
+      "summary": "Director of Communications of the New Patriotic Party (NPP), Dennis Miracles Aboagye, has dismissed suggestions that changes in the national leadership of political parties will determine…",
       "categories": [
         "Politics",
-        "John Boadu",
+        "election 2028",
+        "Miracles Aboagye",
         "NDC",
-        "Nii Lante Vanderpuye",
         "NPP"
       ],
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "‘I ran out of life’ – Emeka Ike recounts sabbatical from acting after domestic violence allegations",
-      "link": "https://www.myjoyonline.com/i-ran-out-of-life-emeka-ike-recounts-sabbatical-from-acting-after-domestic-violence-allegations/",
+      "title": "We must preserve NDC’s founding values – Asiedu Nketiah to members",
+      "link": "https://www.myjoyonline.com/we-must-preserve-ndcs-founding-values-asiedu-nketiah-to-members/",
       "source": "MyJoyOnline",
-      "published": "2026-12-21T04:30:00.000Z",
-      "summary": "Veteran Nollywood actor Emeka Ike has recounted how domestic violence allegations against him by his estranged wife, Suzanne Emma, forced him into a sabbatical.",
+      "published": "2026-12-21T06:02:00.000Z",
+      "summary": "Johnson Asiedu Nketiah, the former National Chairman of the National Democratic Congress (NDC), has urged members to preserve the party’s founding values and governance principles to…",
       "categories": [
-        "Movies",
-        "Emeka Ike",
-        "Nollywood"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Police recover taser gun from Burna Boy after Lagos altercation",
-      "link": "https://www.myjoyonline.com/police-recover-taser-gun-from-burna-boy-after-lagos-altercation/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T04:21:00.000Z",
-      "summary": "The Lagos State Police Command has recovered a taser gun from Nigerian singer Damini Ogulu, popularly known as Burna Boy, following his appearance before investigators at the State Criminal…",
-      "categories": [
-        "Music",
-        "Burna Boy"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "I won’t be ‘mumu’ for love – Fella on Medikal split",
-      "link": "https://www.myjoyonline.com/i-wont-be-mumu-for-love-fella-on-medikal-split/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T04:13:00.000Z",
-      "summary": "Actress and social media sensation Fella Makafui has set social media ablaze after declaring she is single, peaceful, and done doing “crazy things for love.”",
-      "categories": [
-        "Movies",
-        "Music",
-        "Fella Makafui",
-        "Medikal"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Shatta Wale slams Stonebwoy over Wode Maya comment",
-      "link": "https://www.myjoyonline.com/shatta-wale-slams-stonebwoy-over-wode-maya-comment/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T04:02:00.000Z",
-      "summary": "Dancehall musician Shatta Wale has launched a verbal attack on his rival, Stonebwoy, following the latter’s criticism of content creator Wode Maya over a photograph with President John…",
-      "categories": [
-        "Music",
-        "Shatta Wale",
-        "Stonebwoy",
-        "Wode Maya"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Pay Odo Broni GH¢10,000 – Court orders Akosua Serwaa",
-      "link": "https://www.myjoyonline.com/pay-odo-broni-gh%c2%a210000-court-orders-akosua-serwaa/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T03:51:00.000Z",
-      "summary": "A Court of Appeal in Kumasi has struck out written submissions and amended grounds of appeal filed by Akosua Serwaa in her ongoing legal dispute with Priscilla Ofori, popularly known as Odo…",
-      "categories": [
-        "Music",
-        "Akosua Serwaa",
-        "Daddy Lumba",
-        "Odo Broni"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Allow us to enjoy our journey – Hajia4Real",
-      "link": "https://www.myjoyonline.com/allow-us-to-enjoy-our-journey-hajia4real/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T03:40:00.000Z",
-      "summary": "Socialite Hajia4Real, born Mona Faiz Montrage, has fired back at social media commentators who have deliberately flooded her comment section to spread hate comments against her and her…",
-      "categories": [
-        "HP News 9",
-        "Music",
         "National",
-        "Hajia4Real",
-        "Richard Nii Armah Quaye (RNAQ)"
+        "NDC"
       ],
       "site": "https://www.myjoyonline.com/"
     },
