@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-21T05:07:07.827Z",
+  "updated": "2026-12-21T05:12:08.089Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,18 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Police recover taser gun from Burna Boy after Lagos altercation",
+      "link": "https://www.myjoyonline.com/police-recover-taser-gun-from-burna-boy-after-lagos-altercation/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T04:21:00.000Z",
+      "summary": "The Lagos State Police Command has recovered a taser gun from Nigerian singer Damini Ogulu, popularly known as Burna Boy, following his appearance before investigators at the State Criminal…",
+      "categories": [
+        "Music",
+        "Burna Boy"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "I won’t be ‘mumu’ for love – Fella on Medikal split",
       "link": "https://www.myjoyonline.com/i-wont-be-mumu-for-love-fella-on-medikal-split/",
       "source": "MyJoyOnline",
@@ -31,6 +43,20 @@ window.GDC_PAPERS = {
         "Music",
         "Fella Makafui",
         "Medikal"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Shatta Wale slams Stonebwoy over Wode Maya comment",
+      "link": "https://www.myjoyonline.com/shatta-wale-slams-stonebwoy-over-wode-maya-comment/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T04:02:00.000Z",
+      "summary": "Dancehall musician Shatta Wale has launched a verbal attack on his rival, Stonebwoy, following the latter’s criticism of content creator Wode Maya over a photograph with President John…",
+      "categories": [
+        "Music",
+        "Shatta Wale",
+        "Stonebwoy",
+        "Wode Maya"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -104,32 +130,6 @@ window.GDC_PAPERS = {
         "NDC",
         "NPP",
         "Tanko Computer"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Drowned infants wash ashore as 15 migrants die off Lampedusa",
-      "link": "https://www.myjoyonline.com/drowned-infants-wash-ashore-as-15-migrants-die-off-lampedusa/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T02:35:00.000Z",
-      "summary": "Fifteen African migrants, including seven children ‌and eight women, died when their rubber dinghy struck rocks off the Italian island of Lampedusa overnight, officials said on Friday.",
-      "categories": [
-        "Africa",
-        "Lampedusa",
-        "Migrants"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "IMF unlocks $755 million for Congo as Ebola outbreak spreads",
-      "link": "https://www.myjoyonline.com/imf-unlocks-755-million-for-congo-as-ebola-outbreak-spreads/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T02:26:00.000Z",
-      "summary": "The International Monetary Fund said on Friday it had unlocked about $755 ​million in financing for the Democratic Republic ‌of Congo, while approving additional support to help the country…",
-      "categories": [
-        "Africa",
-        "DR Congo",
-        "Ebola"
       ],
       "site": "https://www.myjoyonline.com/"
     },
