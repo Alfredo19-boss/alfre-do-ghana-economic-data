@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-21T11:22:40.699Z",
+  "updated": "2026-12-21T11:27:40.668Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,33 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Veteran journalist Ransford Tetteh dies",
+      "link": "https://www.myjoyonline.com/veteran-journalist-ransford-tetteh-dies/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T11:23:47.000Z",
+      "summary": "The Ghanaian media fraternity has been thrown into mourning following the reported death of veteran journalist and former President of the Ghana Journalists Association (GJA), Ransford…",
+      "categories": [
+        "National",
+        "GJA",
+        "Ransford Tetteh"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "China tells WHO of first MERS cases since 2015, including death",
+      "link": "https://www.myjoyonline.com/china-tells-who-of-first-mers-cases-since-2015-including-death/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T11:21:29.000Z",
+      "summary": "China told the World Health Organization it had confirmed three cases of Middle East respiratory syndrome coronavirus (MERS-CoV) infection, including one death, the global body said Sunday.",
+      "categories": [
+        "Health",
+        "China",
+        "mers",
+        "WHO"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Cambridge teacher award winner highlights education’s role in transforming rural communities",
       "link": "https://www.myjoyonline.com/cambridge-teacher-award-winner-highlights-educations-role-in-transforming-rural-communities/",
@@ -40,6 +67,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-21T11:15:31.000Z",
       "summary": "The Narcotics Control Commission (NACOC) says emerging intelligence points to attempts by drug trafficking networks to exploit Ghana’s fish landing beaches and other locations along the…",
       "categories": [
+        "HP News 1",
         "National",
         "NACOC"
       ],
@@ -111,20 +139,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Nkaseim community installs safety measures and infrastructure, calls on Lands Minister to inaugurate mining site",
-      "link": "https://www.myjoyonline.com/nkaseim-community-installs-safety-measures-and-infrastructure-calls-on-lands-minister-to-inaugurate-mining-site/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T10:17:27.000Z",
-      "summary": "The Nkaseim community in the Asutifi South District of the Ahafo region says it has put in place all necessary safety measures and infrastructure at its mining site.",
-      "categories": [
-        "Regional",
-        "Illegal mining",
-        "Lands Minnister",
-        "Nkaseim community"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Justice Adjei-Frimpong ascends Acherensua stool as Agyewodin Adjei Frimpong",
       "link": "https://www.graphic.com.gh/news/general-news/ghana-news-justice-adjei-frimpong-ascends-acherensua-stool-as-agyewodin-adjei-frimpong.html",
       "source": "Daily Graphic",
@@ -134,19 +148,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "JM Mobility launches Yuchai-powered Foton trucks to boost Ghana’s transport and construction sectors",
-      "link": "https://www.myjoyonline.com/jm-mobility-launches-yuchai-powered-foton-trucks-to-boost-ghanas-transport-and-construction-sectors/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T10:08:51.000Z",
-      "summary": "Japan Motors, now JM Mobility, has launched a new range of Yuchai-powered Foton trucks in Ghana, offering businesses an alternative engine technology designed to improve fuel efficiency…",
-      "categories": [
-        "Cars",
-        "Economy",
-        "JM Mobility"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Okyenhene to play key roles in Achimota School centenary celebration",
