@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-21T12:22:40.897Z",
+  "updated": "2026-12-21T12:32:40.938Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,32 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Accra Christmas Village brings festive magic and Ghanaian culture to Legon",
+      "link": "https://www.myjoyonline.com/accra-christmas-village-brings-festive-magic-and-ghanaian-culture-to-legon/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T12:26:56.000Z",
+      "summary": "The maiden edition of the Accra Christmas Village has been launched at the University of Ghana, Legon, as organisers seek to create a family-friendly festive destination while promoting…",
+      "categories": [
+        "National",
+        "Accra Christmas Village",
+        "Ghana Tourism Development Company (GTDC)"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Sheikh Abdulai Maikano Educational Complex receives ₵70K donation from businessman",
+      "link": "https://www.myjoyonline.com/sheikh-abdulai-maikano-educational-complex-receives-%e2%82%b570k-donation-from-businessman/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T12:24:54.000Z",
+      "summary": "Ghanaian businessman Abdul Hadi Mahmud has donated GH₵70,000 towards the construction of the Sheikh Abdulai Maikano Educational Complex at Prang in the Bono East Region, citing his family's…",
+      "categories": [
+        "Education",
+        "News",
+        "Sheikh Abdulai Maikano Educational Complex"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Fire guts Alibiiri Shopping Mall at Abeka Lapaz",
       "link": "https://www.myjoyonline.com/fire-guts-alibiiri-shopping-mall-at-abeka-lapaz-2/",
@@ -108,34 +134,6 @@ window.GDC_PAPERS = {
         "National",
         "GJA",
         "Ransford Tetteh"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Veteran journalist Ransford Tetteh dies",
-      "link": "https://www.myjoyonline.com/veteran-journalist-ransford-tetteh-dies/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T11:23:47.000Z",
-      "summary": "The Ghanaian media fraternity has been thrown into mourning following the reported death of veteran journalist and former President of the Ghana Journalists Association (GJA), Ransford…",
-      "categories": [
-        "National",
-        "GJA",
-        "Ransford Tetteh"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "China tells WHO of first MERS cases since 2015, including death",
-      "link": "https://www.myjoyonline.com/china-tells-who-of-first-mers-cases-since-2015-including-death/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T11:21:29.000Z",
-      "summary": "China told the World Health Organization it had confirmed three cases of Middle East respiratory syndrome coronavirus (MERS-CoV) infection, including one death, the global body said Sunday.",
-      "categories": [
-        "Health",
-        "HP News 5",
-        "China",
-        "mers",
-        "WHO"
       ],
       "site": "https://www.myjoyonline.com/"
     },
