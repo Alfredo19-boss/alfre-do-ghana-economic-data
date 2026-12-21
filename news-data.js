@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-21T01:02:06.381Z",
+  "updated": "2026-12-21T01:07:05.891Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Banks wrote off GH¢2.5bn as bad debt in 10 months of 2026",
+      "link": "https://www.myjoyonline.com/banks-wrote-off-gh%c2%a22-5bn-as-bad-debt-in-10-months-of-2026/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T01:01:52.000Z",
+      "summary": "Banks in Ghana wrote off GH¢2.5 billion as bad debt in the first 10 months of 2026. This was a 56.7% year-on-year increase over the GH¢1.3 billion recorded in October 2025. According to the…"
+    },
     {
       "title": "Average banking industry CAR to reduce to 16.1% – BoG",
       "link": "https://www.myjoyonline.com/average-banking-industry-car-to-reduce-to-16-1-bog/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "Ghana Business News",
       "published": "2026-12-16T07:43:00.000Z",
       "summary": "The Ashanti South Police Command, has arrested six suspected armed robbers, who kidnapped and robbed a miner of 30 pounds of gold, valued at GH¢350,000, at Nyankumasi, near Obuasi in the…"
-    },
-    {
-      "title": "EV360 Opens Kwabenya Showroom, Targets Growth in Electric Vehicle Market",
-      "link": "https://thehighstreetjournal.com/ev360-opens-kwabenya-showroom-targets-growth-in-electric-vehicle-market/",
-      "source": "The High Street Journal",
-      "published": "2026-12-16T07:30:49.000Z",
-      "summary": "EV360 Ghana has opened a new showroom in Kwabenya, combining electric and hybrid vehicle sales with financing of up to seven years, charging solutions and after-sales support, while…"
     }
   ]
 };

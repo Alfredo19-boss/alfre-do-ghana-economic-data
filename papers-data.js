@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-21T01:02:07.852Z",
+  "updated": "2026-12-21T01:07:07.306Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -29,6 +29,7 @@ window.GDC_PAPERS = {
       "categories": [
         "Banking and Finance",
         "Business",
+        "HP Business 2",
         "asset quality",
         "Bad debt",
         "BoG",
@@ -65,6 +66,7 @@ window.GDC_PAPERS = {
       "categories": [
         "Business",
         "Economy",
+        "HP Business 3",
         "182-day",
         "364-day",
         "91-day",
