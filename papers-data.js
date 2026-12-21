@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-21T18:38:41.085Z",
+  "updated": "2026-12-21T18:48:42.579Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,56 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Disability organizations decry delay in re-enacting Persons with Disability Act after 20 years",
+      "link": "https://www.myjoyonline.com/disability-organizations-decry-delay-in-re-enacting-persons-with-disability-act-after-20-years/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T18:43:00.000Z",
+      "summary": "Persons with disabilities in the Ashanti Region have renewed calls on the government to expedite the re-enactment of the Persons with Disability Act, expressing disappointment over what…",
+      "categories": [
+        "National",
+        "Disability organizations",
+        "persons with disability Act"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Asantehene urges public to remain peaceful, law-abiding during Christmas festivities",
+      "link": "https://www.myjoyonline.com/asantehene-urges-public-to-remain-peaceful-law-abiding-during-christmas-festivities/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T18:40:44.000Z",
+      "summary": "The Asantehene, Otumfuo Osei Tutu II, has appealed to Ghanaians to conduct themselves responsibly during the Christmas festivities, urging the public to uphold peace, humility and respect…",
+      "categories": [
+        "National",
+        "Asantehene",
+        "Christmas festivities"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "December 28 declared public holiday as Christmas and Boxing Day fall on Friday and Saturday",
+      "link": "https://www.graphic.com.gh/news/general-news/december-28-declared-public-holiday-as-christmas-and-boxing-day-fall-on-friday-and-saturday.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-21T18:39:52.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "ORC to intensify business insolvency education, compliance drive in 2027",
+      "link": "https://www.myjoyonline.com/orc-to-intensify-business-insolvency-education-compliance-drive-in-2027/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T18:36:06.000Z",
+      "summary": "The Office of the Registrar of Companies (ORC) says it will intensify public education on Ghana’s business insolvency regime in 2027 as part of efforts to strengthen corporate governance…",
+      "categories": [
+        "Business",
+        "Economy",
+        "ORC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Virtual Security Africa indicates it navigated business uncertainties to sustain operations in 2026",
       "link": "https://www.myjoyonline.com/virtual-security-africa-indicates-it-navigated-business-uncertainties-to-sustain-operations-in-2026/",
@@ -168,50 +218,15 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Mahama cuts sod for new 100,000-Passenger Wa Regional Airport",
-      "link": "https://www.myjoyonline.com/mahama-cuts-sod-for-new-100000-passenger-wa-regional-airport/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T16:42:34.000Z",
-      "summary": "President John Mahama has cut the sod for the construction of a new, modern regional airport at Guli/Nyagli in the Upper West Region, ending a wait of more than three decades for a…",
+      "title": "Ghana Water assures uninterrupted supply for festive season",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-water-assures-uninterrupted-supply-for-festive-season.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-21T16:28:18.000Z",
+      "summary": "",
       "categories": [
-        "HP News 8",
-        "National",
-        "President John Mahama",
-        "Wa Regional Airport"
+        "General News"
       ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "How cashew value addition can power jobs, businesses and national growth",
-      "link": "https://www.myjoyonline.com/how-cashew-value-addition-can-power-jobs-businesses-and-national-growth/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T16:18:20.000Z",
-      "summary": "An Editorial by the Association of Cashew Processors Ghana (ACPG) Ghana’s cashew industry should be judged not only by the volume of nuts harvested or the revenue earned from exports, but…",
-      "categories": [
-        "Agribusiness",
-        "HP Opinion 3",
-        "National",
-        "Opinion",
-        "Cashew",
-        "Value addition"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana-Russia agreement: Job creation must not mean breaking promises by enabling Ghanaians to enter a war economy",
-      "link": "https://www.myjoyonline.com/ghana-russia-agreement-job-creation-must-not-mean-breaking-promises-by-enabling-ghanaians-to-enter-a-war-economy/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T16:12:48.000Z",
-      "summary": "In view of the Ghanaian government’s previous concerns about the recruitment of Ghanaians to fight in Russia’s war against Ukraine, the government must exercise caution over its recent…",
-      "categories": [
-        "HP Opinion 2",
-        "National",
-        "Opinion",
-        "Ghana",
-        "job agreement",
-        "Russia"
-      ],
-      "site": "https://www.myjoyonline.com/"
+      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "Afriyie-Ankrah opens Memorial ICT Centre, calls for Greater Investment In Digital Education",
@@ -273,28 +288,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/gja-mourns-ransford-tetteh-its-former-president-and-daily-graphic-editor.html",
       "source": "Daily Graphic",
       "published": "2026-12-21T10:56:03.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Justice Adjei-Frimpong ascends Acherensua stool as Agyewodin Adjei Frimpong",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-justice-adjei-frimpong-ascends-acherensua-stool-as-agyewodin-adjei-frimpong.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-21T10:09:55.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Okyenhene to play key roles in Achimota School centenary celebration",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-okyenhene-to-play-key-roles-in-achimota-school-centenary-celebration.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-21T10:04:19.000Z",
       "summary": "",
       "categories": [
         "General News"

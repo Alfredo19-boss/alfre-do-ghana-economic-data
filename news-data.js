@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-21T18:38:11.684Z",
+  "updated": "2026-12-21T18:48:11.500Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "ORC to intensify business insolvency education, compliance drive in 2027",
+      "link": "https://www.myjoyonline.com/orc-to-intensify-business-insolvency-education-compliance-drive-in-2027/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T18:36:06.000Z",
+      "summary": "The Office of the Registrar of Companies (ORC) says it will intensify public education on Ghana’s business insolvency regime in 2027 as part of efforts to strengthen corporate governance…"
+    },
     {
       "title": "Virtual Security Africa indicates it navigated business uncertainties to sustain operations in 2026",
       "link": "https://www.myjoyonline.com/virtual-security-africa-indicates-it-navigated-business-uncertainties-to-sustain-operations-in-2026/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-17T07:16:59.000Z",
       "summary": "President John Mahama says construction of the Pwalugu Dam will begin next year, assuring residents of the Upper East Region that funding for the project is available and a contractor is…"
-    },
-    {
-      "title": "GoldBod reforms linked to decline in gold smuggling indicators – CLGB cites SWISSAID report",
-      "link": "https://www.myjoyonline.com/goldbod-reforms-linked-to-decline-in-gold-smuggling-indicators-clgb-cites-swissaid-report/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T07:04:55.000Z",
-      "summary": "The Chamber of Licensed Gold Buyers (CLGB) has commended the Ghana Gold Board (GoldBod) for its role in strengthening the formalisation of Ghana’s artisanal and small-scale mining (ASM)…"
     }
   ]
 };
