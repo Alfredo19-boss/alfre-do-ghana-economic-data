@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-21T06:57:38.776Z",
+  "updated": "2026-12-21T07:07:39.105Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -16,11 +16,18 @@ window.GDC_NEWS = {
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (HTTP 415)",
     "The High Street Journal: 10/10 stories",
-    "Ghana Business News: 4/10 stories",
+    "Ghana Business News: 5/10 stories",
     "Ghana News Agency: failed (HTTP 415)",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Fintech innovations said to reduce cost, delays in cross-border payments",
+      "link": "https://www.ghanabusinessnews.com/2026/12/21/fintech-innovations-said-to-reduce-cost-delays-in-cross-border-payments/",
+      "source": "Ghana Business News",
+      "published": "2026-12-21T07:06:06.000Z",
+      "summary": "Two speakers participating in a discussion on the evolution of cross-border payments and international trade have said the future of the sector would depend on improving interoperability…"
+    },
     {
       "title": "Trade minister urges Ghanaians to patronise made-in-Ghana products",
       "link": "https://www.ghanabusinessnews.com/2026/12/21/trade-minister-urges-ghanaians-to-patronise-made-in-ghana-products/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-16T10:01:00.000Z",
       "summary": "Central bank independence, banking competition and fiscal discipline are critical to improving inflation control, the fund says"
-    },
-    {
-      "title": "MTN Ghana CEO visits Shiashie Data Centre to assess network resilience ahead of festive season",
-      "link": "https://www.myjoyonline.com/mtn-ghana-ceo-visits-shiashie-data-centre-to-assess-network-resilience-ahead-of-festive-season-2/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T09:58:55.000Z",
-      "summary": "MTN Ghana Chief Executive Officer Stephen Blewett visited the company’s Data Centre at Shiashie in Accra to engage technical teams on network performance and resilience ahead of the festive…"
     }
   ]
 };
