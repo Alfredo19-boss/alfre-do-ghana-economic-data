@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-21T11:32:39.425Z",
+  "updated": "2026-12-21T11:37:39.812Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Waylead begins construction of 1.3-million-litre reservoir at Alphabet City",
+      "link": "https://www.myjoyonline.com/waylead-begins-construction-of-1-3-million-litre-reservoir-at-alphabet-city/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T11:29:53.000Z",
+      "summary": "Real estate developer Waylead Company Ghana Limited has commenced construction of a 1.3-million-litre underground water reservoir at its Alphabet City residential development in…"
+    },
     {
       "title": "ACCA Ghana Summit 2026 calls for a future-ready accountancy profession",
       "link": "https://www.myjoyonline.com/acca-ghana-summit-2026-calls-for-a-future-ready-accountancy-profession/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-16T14:39:07.000Z",
       "summary": "At ACEACRES 2026, organisers presented 61 awards to 44 companies and 17 institutions. The honors celebrated excellence, innovation, and professional integrity across real estate…"
-    },
-    {
-      "title": "Producer price inflation eases to 4.9% in November 2026",
-      "link": "https://www.myjoyonline.com/producer-price-inflation-eases-to-4-9-in-november-2026/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T14:09:59.000Z",
-      "summary": "Producer Price Inflation (PPI) eased to 4.9% in November 2026, down 0.3 percentage points from October 2026. According to data from the Ghana Statistical Service, the month-on-month…"
     }
   ]
 };

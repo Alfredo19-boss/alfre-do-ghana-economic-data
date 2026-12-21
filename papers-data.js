@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-21T11:32:40.722Z",
+  "updated": "2026-12-21T11:37:41.379Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Waylead begins construction of 1.3-million-litre reservoir at Alphabet City",
+      "link": "https://www.myjoyonline.com/waylead-begins-construction-of-1-3-million-litre-reservoir-at-alphabet-city/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T11:29:53.000Z",
+      "summary": "Real estate developer Waylead Company Ghana Limited has commenced construction of a 1.3-million-litre underground water reservoir at its Alphabet City residential development in…",
+      "categories": [
+        "Business",
+        "Real Estate",
+        "alphabet city",
+        "reservoir",
+        "waylead construction"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Veteran journalist and former GJA President Ransford Tetteh dies",
       "link": "https://www.myjoyonline.com/veteran-journalist-and-former-gja-president-ransford-tetteh-dies/",
@@ -121,19 +136,6 @@ window.GDC_PAPERS = {
         "Opinion",
         "Agriculture",
         "Economic Growth"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ahafo Ano Premier Community Bank pays tuition fees for 35 SOS Children’s Village students",
-      "link": "https://www.myjoyonline.com/ahafo-ano-premier-community-bank-pays-tuition-fees-for-35-sos-childrens-village-students/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T10:53:10.000Z",
-      "summary": "Ahafo Ano Premier Community Bank PLC has provided financial support to pay up the tuition fees of thirty-five (35) students at SOS Children's Village as part of its annual corporate social…",
-      "categories": [
-        "Regional",
-        "Ahafo Ano Premier Community Bank",
-        "SOS Children's Village"
       ],
       "site": "https://www.myjoyonline.com/"
     },
