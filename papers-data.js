@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-21T09:17:40.575Z",
+  "updated": "2026-12-21T09:32:41.042Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -112,8 +112,8 @@ window.GDC_PAPERS = {
       "published": "2026-12-21T07:40:00.000Z",
       "summary": "A fire outbreak has gutted the Alibiiri Shopping Mall at Abeka Lapaz in Accra on Monday morning, December 21, raising concerns over potential losses to businesses operating at the facility.",
       "categories": [
-        "HP News 2",
         "Regional",
+        "Top Story",
         "Abeka Lapaz",
         "Alibiiri Shopping Mall"
       ],
