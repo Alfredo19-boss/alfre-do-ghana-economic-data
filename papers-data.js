@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-21T16:38:39.969Z",
+  "updated": "2026-12-21T16:48:41.963Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,44 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Interior Ministry declares December 25 and 28 public holidays",
+      "link": "https://www.myjoyonline.com/interior-ministry-declares-december-25-and-28-public-holidays/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T16:45:00.000Z",
+      "summary": "The Ministry of the Interior has declared Friday, December 25, and Monday, December 28, as public holidays to mark Christmas Day and Boxing Day.",
+      "categories": [
+        "News",
+        "Interior Ministry"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Koforidua Local Prison officers stage show of force ahead of Christmas",
+      "link": "https://www.myjoyonline.com/koforidua-local-prison-officers-stage-show-of-force-ahead-of-christmas/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T16:43:06.000Z",
+      "summary": "More than 100 officers of the Koforidua Local Prison have staged a show of force exercise through the principal streets of Koforidua to demonstrate their operational readiness ahead of the…",
+      "categories": [
+        "Regional",
+        "Koforidua Local Prison",
+        "show of force"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Mahama cuts sod for new 100,000-Passenger Wa Regional Airport",
+      "link": "https://www.myjoyonline.com/mahama-cuts-sod-for-new-100000-passenger-wa-regional-airport/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T16:42:34.000Z",
+      "summary": "President John Mahama has cut the sod for the construction of a new, modern regional airport at Guli/Nyagli in the Upper West Region, ending a wait of more than three decades for a…",
+      "categories": [
+        "National",
+        "President John Mahama",
+        "Wa Regional Airport"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "How cashew value addition can power jobs, businesses and national growth",
       "link": "https://www.myjoyonline.com/how-cashew-value-addition-can-power-jobs-businesses-and-national-growth/",
@@ -100,48 +138,6 @@ window.GDC_PAPERS = {
         "Health",
         "HIV",
         "self-testing"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Police arrest 99 in Christmas special operations across Central Region",
-      "link": "https://www.myjoyonline.com/police-arrest-99-in-christmas-special-operations-across-central-region/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T15:48:09.000Z",
-      "summary": "The Ghana Police Service has arrested 99 suspects during a series of swoops at several locations across the Central Region as part of its Christmas special operations.",
-      "categories": [
-        "Crime",
-        "Regional",
-        "Central Region",
-        "Christmas Special Operations",
-        "Ghana Police Service"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Mahama raises concern over Accra Sports Stadium floodlights",
-      "link": "https://www.myjoyonline.com/mahama-raises-concern-over-accra-sports-stadium-floodlights/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T15:43:47.000Z",
-      "summary": "According to the Minister for Sports and Recreation, the President reached out to seek an update on the condition of the facility, particularly its damaged lighting system.",
-      "categories": [
-        "Football",
-        "Accra Sports Stadium",
-        "John Dramani Mahama",
-        "Kofi Adams"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "ECG announces PowerApp update; see how to resolve error messages",
-      "link": "https://www.myjoyonline.com/ecg-announces-powerapp-update-see-how-to-resolve-error-messages/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T15:35:31.000Z",
-      "summary": "The Electricity Company of Ghana (ECG) has announced an update to the ECG PowerApp to enhance its effectiveness, noting that some customers may receive an error message during the purchase…",
-      "categories": [
-        "National",
-        "ECG",
-        "Powerapp"
       ],
       "site": "https://www.myjoyonline.com/"
     },
