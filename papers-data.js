@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-21T09:32:41.042Z",
+  "updated": "2026-12-21T09:37:40.956Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Tourism competitiveness depends on visitor quality experience – Minister",
+      "link": "https://www.myjoyonline.com/tourism-competitiveness-depends-on-visitor-quality-experience-minister/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T09:31:11.000Z",
+      "summary": "Minister for Tourism, Culture and Creative Arts, Abla Dzifa Gomashie, has stressed that the country’s global competitiveness depends on the quality of experience offered to visitors, urging…",
+      "categories": [
+        "National",
+        "Competitiveness",
+        "Tourism"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Business Roundtable expands to three African cities in 2027",
       "link": "https://www.myjoyonline.com/business-roundtable-expands-to-three-african-cities-in-2027/",
@@ -153,21 +166,6 @@ window.GDC_PAPERS = {
         "National",
         "NDC",
         "Nii Armah Ashietey"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Passengers flee as KIA bus goes up in flames on Tema-Aflao Highway",
-      "link": "https://www.myjoyonline.com/passengers-flee-as-kia-bus-goes-up-in-flames-on-tema-aflao-highway/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T06:31:00.000Z",
-      "summary": "More than 20 passengers escaped without injuries after a Kia Grand Bird bus travelling from Takoradi to Aflao caught fire at Matsekorpe Junction on the Tema-Aflao Highway on Sunday…",
-      "categories": [
-        "HP News 2",
-        "National",
-        "Fire",
-        "Passengers",
-        "Tema-Aflao Highway"
       ],
       "site": "https://www.myjoyonline.com/"
     },
