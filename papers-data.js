@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-21T10:17:41.075Z",
+  "updated": "2026-12-21T10:22:40.878Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Nkaseim community installs safety measures and infrastructure, calls on Lands Minister to inaugurate mining site",
+      "link": "https://www.myjoyonline.com/nkaseim-community-installs-safety-measures-and-infrastructure-calls-on-lands-minister-to-inaugurate-mining-site/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T10:17:27.000Z",
+      "summary": "The Nkaseim community in the Asutifi South District of the Ahafo region says it has put in place all necessary safety measures and infrastructure at its mining site.",
+      "categories": [
+        "Regional",
+        "Illegal mining",
+        "Lands Minnister",
+        "Nkaseim community"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Justice Adjei-Frimpong ascends Acherensua stool as Agyewodin Adjei Frimpong",
       "link": "https://www.graphic.com.gh/news/general-news/ghana-news-justice-adjei-frimpong-ascends-acherensua-stool-as-agyewodin-adjei-frimpong.html",
@@ -208,20 +222,6 @@ window.GDC_PAPERS = {
         "Ghanaian",
         "goods",
         "Trafficking"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Fire guts Alibiiri Shopping Mall at Abeka Lapaz",
-      "link": "https://www.myjoyonline.com/fire-guts-alibiiri-shopping-mall-at-abeka-lapaz/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T07:40:00.000Z",
-      "summary": "Fire has gutted the newly opened Alibiiri Shopping Mall at Abeka Lapaz in Accra, disrupting business activities and causing heavy traffic congestion along the N1 Highway.",
-      "categories": [
-        "Regional",
-        "Top Story",
-        "Abeka Lapaz",
-        "Alibiiri Shopping Mall"
       ],
       "site": "https://www.myjoyonline.com/"
     },
