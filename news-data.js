@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-21T11:57:39.221Z",
+  "updated": "2026-12-21T12:02:39.795Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Men Capture 61.1% of Secured Credit Value As Women Dominate Loan Registrations",
+      "link": "https://thehighstreetjournal.com/men-capture-61-1-of-secured-credit-value-as-women-dominate-loan-registrations/",
+      "source": "The High Street Journal",
+      "published": "2026-12-21T12:01:32.000Z",
+      "summary": "Men secured 61.1% of Ghana’s secured credit value in Q3 2026, while women dominated registrations, exposing a significant disparity in financing volumes and business expansion opportunities."
+    },
     {
       "title": "Fidelity Bank to invest part of IPO proceeds in cybersecurity after industry attacks",
       "link": "https://www.myjoyonline.com/fidelity-bank-to-invest-part-of-ipo-proceeds-in-cybersecurity-after-industry-attacks/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-16T18:22:50.000Z",
       "summary": "The SEC has urged investors to research companies, assess financial fundamentals, use licensed brokers and monitor portfolios, warning that stock market returns are uncertain and never…"
-    },
-    {
-      "title": "The Glass Window Craze: How Blind Lifting of Western Building Technologies Is Straining Africa’s Power",
-      "link": "https://thehighstreetjournal.com/the-glass-window-craze-how-blind-lifting-of-western-building-technologies-is-straining-africas-power/",
-      "source": "The High Street Journal",
-      "published": "2026-12-16T15:30:00.000Z",
-      "summary": "Replacing traditional louvre blades with imported glass windows restricts natural airflow in tropical homes, forcing artificial cooling and straining national power grids. Kontie calls for…"
     }
   ]
 };
