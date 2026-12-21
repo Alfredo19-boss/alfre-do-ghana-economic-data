@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-21T10:47:42.469Z",
+  "updated": "2026-12-21T10:57:40.875Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,56 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "GJA mourns Ransford Tetteh, its former President and Daily Graphic Editor",
+      "link": "https://www.graphic.com.gh/news/general-news/gja-mourns-ransford-tetteh-its-former-president-and-daily-graphic-editor.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-21T10:56:03.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Fellow Ghanaians, agriculture is visibly failing as an engine of economic growth",
+      "link": "https://www.myjoyonline.com/fellow-ghanaians-agriculture-is-visibly-failing-as-an-engine-of-economic-growth/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T10:53:19.000Z",
+      "summary": "Fellow Ghanaians, the government’s attempts to accelerate agricultural growth in the country have been weighed in the balance and found wanting.",
+      "categories": [
+        "Opinion",
+        "Agriculture",
+        "Economic Growth"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ahafo Ano Premier Community Bank pays tuition fees for 35 SOS Children’s Village students",
+      "link": "https://www.myjoyonline.com/ahafo-ano-premier-community-bank-pays-tuition-fees-for-35-sos-childrens-village-students/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T10:53:10.000Z",
+      "summary": "Ahafo Ano Premier Community Bank PLC has provided financial support to pay up the tuition fees of thirty-five (35) students at SOS Children's Village as part of its annual corporate social…",
+      "categories": [
+        "Regional",
+        "Ahafo Ano Premier Community Bank",
+        "SOS Children's Village"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ghana is not weak in engineering",
+      "link": "https://www.myjoyonline.com/ghana-is-not-weak-in-engineering/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T10:52:38.000Z",
+      "summary": "“Ghana is very weak in engineering.” With those words, Madam Yang Yang, Chief Executive Officer of Zonda Tec Ghana Limited, explained last week why her company is establishing the Zonda…",
+      "categories": [
+        "Opinion",
+        "Engineering",
+        "Ghana"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Nkaseim community installs safety measures and infrastructure, calls on Lands Minister to inaugurate mining site",
       "link": "https://www.myjoyonline.com/nkaseim-community-installs-safety-measures-and-infrastructure-calls-on-lands-minister-to-inaugurate-mining-site/",
@@ -139,17 +189,6 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Afriwave marks 10th anniversary",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-afriwave-marks-10th-anniversary.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-21T09:38:48.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
       "title": "Tourism competitiveness depends on visitor quality experience – Minister",
       "link": "https://www.myjoyonline.com/tourism-competitiveness-depends-on-visitor-quality-experience-minister/",
       "source": "MyJoyOnline",
@@ -174,54 +213,6 @@ window.GDC_PAPERS = {
         "HP Business 6",
         "Business Roundtable",
         "Ishmael Yamson Foundation"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "NPP Loyal Ladies in Ho Central Constituency mobilise for 2028 election victory",
-      "link": "https://www.myjoyonline.com/npp-loyal-ladies-in-ho-central-constituency-mobilise-for-2028-election-victory/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T08:55:16.000Z",
-      "summary": "The New Patriotic Party (NPP) Loyal Ladies in the Ho Central Constituency have begun a reorganisation and mobilisation exercise aimed at strengthening the party’s support base ahead of the…",
-      "categories": [
-        "Politics",
-        "Regional",
-        "2028 Election",
-        "NPP Loyal Ladies"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana ready to host Anthony Joshua or Canelo Alvarez – Sharaf Mahama",
-      "link": "https://www.myjoyonline.com/ghana-ready-to-host-anthony-joshua-or-canelo-alvarez-sharaf-mahama/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T08:53:30.000Z",
-      "summary": "Mahama made this known while speaking about the growing ambitions of Legacy Rise Sports and its commitment to positioning Ghana as a major destination for international boxing.",
-      "categories": [
-        "Boxing",
-        "HP Sports 1",
-        "National",
-        "Sports",
-        "Anthony Joshua",
-        "Canelo Alvarez",
-        "Ghana",
-        "Nana Ama Agyemang",
-        "Sharaf Mahama"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghanaian arrested in Canada over alleged $200,000 stolen-goods trafficking operation",
-      "link": "https://www.myjoyonline.com/ghanaian-arrested-in-canada-over-alleged-200000-stolen-goods-trafficking-operation/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T08:49:43.000Z",
-      "summary": "A 69-year-old Ghanaian man has been arrested in Canada over an alleged stolen-goods trafficking operation involving goods valued at more than $200,000, while another Ghanaian has been…",
-      "categories": [
-        "National",
-        "Canada",
-        "Ghanaian",
-        "goods",
-        "Trafficking"
       ],
       "site": "https://www.myjoyonline.com/"
     },
