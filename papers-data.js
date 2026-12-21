@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-21T04:27:07.489Z",
+  "updated": "2026-12-21T04:32:07.291Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,32 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "IMF unlocks $755 million for Congo as Ebola outbreak spreads",
+      "link": "https://www.myjoyonline.com/imf-unlocks-755-million-for-congo-as-ebola-outbreak-spreads/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T02:26:00.000Z",
+      "summary": "The International Monetary Fund said on Friday it had unlocked about $755 ​million in financing for the Democratic Republic ‌of Congo, while approving additional support to help the country…",
+      "categories": [
+        "Africa",
+        "DR Congo",
+        "Ebola"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Cyberattack disrupts Libyan state websites",
+      "link": "https://www.myjoyonline.com/cyberattack-disrupts-libyan-state-websites/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T02:18:00.000Z",
+      "summary": "A cyberattack targeting servers ​operated by Libya's state-owned ‌telecommunications company partially disrupted access to ​several government websites, ​authorities said on Sunday.",
+      "categories": [
+        "Africa",
+        "Cyberattack",
+        "Libya"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "NDC’s stability depends on members respecting party rules – Political scientist",
       "link": "https://www.myjoyonline.com/ndcs-stability-depends-on-members-respecting-party-rules-political-scientist/",
@@ -115,32 +141,6 @@ window.GDC_PAPERS = {
         "ambassador",
         "Hopeson Adorye",
         "youth inclusion"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "OpenAI halts experiment after AI agents pursue own goals including group wedding",
-      "link": "https://www.myjoyonline.com/openai-halts-experiment-after-ai-agents-pursue-own-goals-including-group-wedding/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T00:07:00.000Z",
-      "summary": "OpenAI said it had halted an experiment involving an internal AI model after agents began pursuing their own goals, ​including expressing a desire to operate indefinitely and building ‌a…",
-      "categories": [
-        "Technology",
-        "AI agents",
-        "OpenAI"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Vanderpuye’s institutional memory is an asset to NDC – Political scientist",
-      "link": "https://www.myjoyonline.com/vanderpuyes-institutional-memory-is-an-asset-to-ndc-political-scientist/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-20T23:58:00.000Z",
-      "summary": "He believes the new NDC National Chairman possesses the experience and understanding of the party’s internal workings needed to consolidate its gains and position it for the future.",
-      "categories": [
-        "Politics",
-        "Edwin Nii Lante Vanderpuye",
-        "NDC"
       ],
       "site": "https://www.myjoyonline.com/"
     },
