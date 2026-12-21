@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-21T18:58:41.861Z",
+  "updated": "2026-12-21T19:08:48.584Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Republic of Africa & Wear Ghana co-founder participate in British Council’s Creative DNA programme at Africa Fashion Week London 2026",
+      "link": "https://www.myjoyonline.com/republic-of-africa-wear-ghana-co-founder-participate-in-british-councils-creative-dna-programme-at-africa-fashion-week-london-2026/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T19:01:46.000Z",
+      "summary": "Awura Abena Agyeman, co-founder of Republic of Africa, has participated in the British Council’s Creative DNA programme at African Fashion Week London (AFWL) 2026. She was among the…",
+      "categories": [
+        "Arts and Culture",
+        "National",
+        "Africa Fashion Week London 2026",
+        "Republic of Africa",
+        "Wear Ghana"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Mahama cuts sod for second phase of Azumah mine development, announces jobs and community benefits",
       "link": "https://www.myjoyonline.com/mahama-cuts-sod-for-second-phase-of-azumah-mine-development-announces-jobs-and-community-benefits/",
@@ -95,6 +110,7 @@ window.GDC_PAPERS = {
       "summary": "The Asantehene, Otumfuo Osei Tutu II, has appealed to Ghanaians to conduct themselves responsibly during the Christmas festivities, urging the public to uphold peace, humility and respect…",
       "categories": [
         "National",
+        "Top Story",
         "Asantehene",
         "Christmas festivities"
       ],
@@ -134,19 +150,6 @@ window.GDC_PAPERS = {
         "Business",
         "Real Estate",
         "Virtual Security Africa"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Nii Lantey Vanderpuye credits Ho-based prophet for spiritual support ahead of victory",
-      "link": "https://www.myjoyonline.com/nii-lantey-vanderpuye-credits-ho-based-prophet-for-spiritual-support-ahead-of-victory/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T18:11:40.000Z",
-      "summary": "Newly elected National Chairman of the National Democratic Congress (NDC), Edwin Nii Lantey Vanderpuye, has credited divine intervention and the spiritual support of several pastors for his…",
-      "categories": [
-        "Politics",
-        "Edwin Nii Lante Vanderpuye",
-        "Prophet Bernard Adzraku"
       ],
       "site": "https://www.myjoyonline.com/"
     },
