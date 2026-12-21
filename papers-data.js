@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-21T16:48:41.963Z",
+  "updated": "2026-12-21T17:08:42.500Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -27,8 +27,9 @@ window.GDC_PAPERS = {
       "published": "2026-12-21T16:45:00.000Z",
       "summary": "The Ministry of the Interior has declared Friday, December 25, and Monday, December 28, as public holidays to mark Christmas Day and Boxing Day.",
       "categories": [
-        "News",
-        "Interior Ministry"
+        "National",
+        "Interior Ministry",
+        "Public Holidays"
       ],
       "site": "https://www.myjoyonline.com/"
     },

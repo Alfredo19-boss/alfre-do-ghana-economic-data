@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-21T16:48:10.369Z",
+  "updated": "2026-12-21T17:08:10.631Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Supreme Court: Land Processing Fee Does Not Grant Ownership; Lands Commission Faulted Over 19-Year Delay",
+      "link": "https://thehighstreetjournal.com/supreme-court-land-processing-fee-does-not-grant-ownership-lands-commission-faulted-over-19-year-delay/",
+      "source": "The High Street Journal",
+      "published": "2026-12-21T16:58:45.000Z",
+      "summary": "The Court dismissed an appeal by Long Life Clinic, which sought to establish ownership of a disputed parcel of land based principally on a processing fee paid in 1998."
+    },
     {
       "title": "How cashew value addition can power jobs, businesses and national growth",
       "link": "https://www.myjoyonline.com/how-cashew-value-addition-can-power-jobs-businesses-and-national-growth/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "Ghana Business News",
       "published": "2026-12-17T07:03:01.000Z",
       "summary": "Architecture plays a critical role in shaping the identity of cities and enhancing tourism development, yet Ghana must improve infrastructure and spatial planning to unlock the full…"
-    },
-    {
-      "title": "‘You cannot ask for GH¢4bn and fail to spend it’ – Amin Adam challenges Finance Ministry",
-      "link": "https://www.myjoyonline.com/you-cannot-ask-for-gh%c2%a24bn-and-fail-to-spend-it-amin-adam-challenges-finance-ministry/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T05:12:00.000Z",
-      "summary": "Former Finance Minister Dr Mohammed Amin Adam has questioned the basis for the Ministry of Finance's proposed GH¢4 billion budget allocation, arguing that its recent spending record does…"
     }
   ]
 };
