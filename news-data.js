@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-21T10:12:39.346Z",
+  "updated": "2026-12-21T10:17:39.654Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "JM Mobility launches Yuchai-powered Foton trucks to boost Ghana’s transport and construction sectors",
+      "link": "https://www.myjoyonline.com/jm-mobility-launches-yuchai-powered-foton-trucks-to-boost-ghanas-transport-and-construction-sectors/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T10:08:51.000Z",
+      "summary": "Japan Motors, now JM Mobility, has launched a new range of Yuchai-powered Foton trucks in Ghana, offering businesses an alternative engine technology designed to improve fuel efficiency…"
+    },
     {
       "title": "Business Roundtable expands to three African cities in 2027",
       "link": "https://www.myjoyonline.com/business-roundtable-expands-to-three-african-cities-in-2027/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-16T13:20:25.000Z",
       "summary": "Finance Minister Dr. Cassiel Ato Forson has announced plans by the government to revitalise major tourist attractions in the Central Region. This is part of a broader strategy to transform…"
-    },
-    {
-      "title": "Navigating Ghana’s Multi-Layered Indirect Tax Landscape: Deloitte’s Strategic Advice for Businesses",
-      "link": "https://thehighstreetjournal.com/navigating-ghanas-multi-layered-indirect-tax-landscape-deloittes-strategic-advice-for-businesses/",
-      "source": "The High Street Journal",
-      "published": "2026-12-16T13:15:00.000Z",
-      "summary": "Deloitte Ghana’s 2026 tax guide advises businesses to look beyond standard VAT by factoring in GETFund and NHIL levies, managing specialized charges like CST, and accounting for 7% VAT…"
     }
   ]
 };
