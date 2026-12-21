@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-21T07:07:40.610Z",
+  "updated": "2026-12-21T07:12:41.598Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,46 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "House of Chiefs urges government to turn economic gains into improved living conditions",
+      "link": "https://www.myjoyonline.com/house-of-chiefs-urges-government-to-turn-economic-gains-into-improved-living-conditions/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T06:45:00.000Z",
+      "summary": "The National House of Chiefs (NHC) has called on the government to ensure that the country’s improving economic indicators translate into tangible relief and better living conditions for…",
+      "categories": [
+        "National",
+        "Government",
+        "House of Chiefs"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Nii Armah Ashietey urges NDC members to unite behind new leadership",
+      "link": "https://www.myjoyonline.com/nii-armah-ashietey-urges-ndc-members-to-unite-behind-new-leadership/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T06:39:00.000Z",
+      "summary": "Former Greater Accra Regional Minister Nii Armah Ashietey has called on members of the National Democratic Congress (NDC) to put their differences aside and unite behind the party’s newly…",
+      "categories": [
+        "National",
+        "NDC",
+        "Nii Armah Ashietey"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Passengers flee as KIA bus goes up in flames on Tema-Aflao Highway",
+      "link": "https://www.myjoyonline.com/passengers-flee-as-kia-bus-goes-up-in-flames-on-tema-aflao-highway/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T06:31:00.000Z",
+      "summary": "More than 20 passengers escaped without injuries after a Kia Grand Bird bus travelling from Takoradi to Aflao caught fire at Matsekorpe Junction on the Tema-Aflao Highway on Sunday…",
+      "categories": [
+        "National",
+        "Fire",
+        "Passengers",
+        "Tema-Aflao Highway"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Thousands of NPP supporters participate in “Big Walk’ in Sunyani",
       "link": "https://www.myjoyonline.com/thousands-of-npp-supporters-participate-in-big-walk-in-sunyani/",
@@ -81,46 +121,6 @@ window.GDC_PAPERS = {
         "National",
         "Ghanaians",
         "Trade Minister"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "National House of Chiefs cautions Ghanaians against bushfires",
-      "link": "https://www.myjoyonline.com/national-house-of-chiefs-cautions-ghanaians-against-bushfires/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T06:06:00.000Z",
-      "summary": "The National House of Chiefs (NHC) has cautioned Ghanaians against the indiscriminate use of fire as the harmattan season approaches.",
-      "categories": [
-        "National",
-        "Bushfires",
-        "House of Chiefs"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Party leadership changes will not determine Ghana’s next election – Miracles Aboagye",
-      "link": "https://www.myjoyonline.com/party-leadership-changes-will-not-determine-ghanas-next-election-miracles-aboagye/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T06:03:00.000Z",
-      "summary": "Director of Communications of the New Patriotic Party (NPP), Dennis Miracles Aboagye, has dismissed suggestions that changes in the national leadership of political parties will determine…",
-      "categories": [
-        "Politics",
-        "election 2028",
-        "Miracles Aboagye",
-        "NDC",
-        "NPP"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "We must preserve NDC’s founding values – Asiedu Nketiah to members",
-      "link": "https://www.myjoyonline.com/we-must-preserve-ndcs-founding-values-asiedu-nketiah-to-members/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T06:02:00.000Z",
-      "summary": "Johnson Asiedu Nketiah, the former National Chairman of the National Democratic Congress (NDC), has urged members to preserve the party’s founding values and governance principles to…",
-      "categories": [
-        "National",
-        "NDC"
       ],
       "site": "https://www.myjoyonline.com/"
     },

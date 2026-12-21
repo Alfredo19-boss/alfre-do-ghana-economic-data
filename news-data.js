@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-21T07:07:39.105Z",
+  "updated": "2026-12-21T07:12:39.843Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -15,12 +15,26 @@ window.GDC_NEWS = {
   "log": [
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (HTTP 415)",
-    "The High Street Journal: 10/10 stories",
-    "Ghana Business News: 5/10 stories",
+    "The High Street Journal: failed (HTTP 403)",
+    "Ghana Business News: 7/10 stories",
     "Ghana News Agency: failed (HTTP 415)",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Low trade insurance uptake exposes Ghanaian businesses to risks – Expert",
+      "link": "https://www.ghanabusinessnews.com/2026/12/21/low-trade-insurance-uptake-exposes-ghanaian-businesses-to-risks-expert/",
+      "source": "Ghana Business News",
+      "published": "2026-12-21T07:10:35.000Z",
+      "summary": "Mr. Samuel Boakye Opoku, Co-founder of Koutana Technologies, has disclosed that low uptake of trade insurance is exposing businesses involved in cross-border commerce to financial risks…"
+    },
+    {
+      "title": "PAPSS can reduce cost of intra-African trade – Fintech operator",
+      "link": "https://www.ghanabusinessnews.com/2026/12/21/papss-can-reduce-cost-of-intra-african-trade-fintech-operator/",
+      "source": "Ghana Business News",
+      "published": "2026-12-21T07:08:25.000Z",
+      "summary": "Mr Frank Anwelle, a Fintech Operator, has said that the Pan-African Payment and Settlement System (PAPSS) has the potential to reduce the cost of doing business across African countries by…"
+    },
     {
       "title": "Fintech innovations said to reduce cost, delays in cross-border payments",
       "link": "https://www.ghanabusinessnews.com/2026/12/21/fintech-innovations-said-to-reduce-cost-delays-in-cross-border-payments/",
@@ -1056,20 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-16T10:34:00.000Z",
       "summary": "Aluworks shareholders still own their shares after delisting, but the exchange’s notice gives them no new way to sell and promises no payment for them"
-    },
-    {
-      "title": "OMCs commence fuel price review at pumps, Star Oil drops petrol to GH¢12.77 and diesel at GH¢16.97…..",
-      "link": "https://www.myjoyonline.com/omcs-commence-fuel-price-review-at-pumps-star-oil-drops-petrol-to-gh%c2%a212-77-and-diesel-at-gh%c2%a216-97/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T10:06:57.000Z",
-      "summary": "Some Oil Marketing Companies (OMCs) have started reducing prices of petroleum products at the pumps."
-    },
-    {
-      "title": "IMF Says Weak Monetary Policy Transmission Prolonged Inflation Across Sub-Saharan Africa",
-      "link": "https://thehighstreetjournal.com/monetary-policy-prolonged-inflation/",
-      "source": "The High Street Journal",
-      "published": "2026-12-16T10:01:00.000Z",
-      "summary": "Central bank independence, banking competition and fiscal discipline are critical to improving inflation control, the fund says"
     }
   ]
 };
