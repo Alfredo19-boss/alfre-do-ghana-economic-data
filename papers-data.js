@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-21T17:28:40.017Z",
+  "updated": "2026-12-21T17:38:39.656Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,29 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Debibi United part ways with Head Coach Isaac Nii Armah and his technical team",
+      "link": "https://ghanaiantimes.com.gh/debibi-united-part-ways-with-head-coach-isaac-nii-armah-and-his-technical-team/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-21T17:36:48.000Z",
+      "summary": "Debibi United have parted ways with head coach Isaac Nii Armah and his technical team. Armah, widely regarded as one of Ghana’s most promising young coaches, guided Debibi United to their…",
+      "categories": [
+        "Sports"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Kwaw Ansah honoured for contribution to Black cinema",
+      "link": "https://ghanaiantimes.com.gh/kwaw-ansah-honoured-for-contribution-to-black-cinema/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-21T17:30:40.000Z",
+      "summary": "Veteran Ghanaian filmmaker Nana Kwaw Ansah has been honoured for his outstanding contribution to Black liberation cinema at the 2026 Abibitumi Abibifahodie Film Festival (AAFF), which was…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
     {
       "title": "Afenyo-Markin appeals to Mahama to pardon jailed mother of three before Christmas",
       "link": "https://ghanaiantimes.com.gh/afenyo-markin-appeals-to-mahama-to-pardon-jailed-mother-of-three-before-christmas/",
@@ -175,7 +198,6 @@ window.GDC_PAPERS = {
       "summary": "Health authorities in the Ashanti Region are sounding the alarm over a widening HIV testing and treatment gap, particularly among men.",
       "categories": [
         "Health",
-        "HP News 10",
         "HIV",
         "self-testing"
       ],
@@ -288,28 +310,6 @@ window.GDC_PAPERS = {
       "summary": "CHARLES Amartey Sogbordjor and Achimota-based young golfer, Ellen Amezado, emerged winners of the Danny List Junior Golf Tournament held at the Achimota Golf Club. Sogbordjor, one of…",
       "categories": [
         "Sports"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "51st SWAG Awards: Samson Deen adjudged 2026 Sports Personality of the Year",
-      "link": "https://ghanaiantimes.com.gh/51st-swag-awards-samson-deen-adjudged-2026-sports-personality-of-the-year/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-21T07:27:13.000Z",
-      "summary": "PRESIDENT of the National Paralympic Committee of Ghana (NPC Ghana), Mr Samson Deen, has been crowned the 2026 Sports Personality of the Year at the 51st Sports Writers Association of Ghana…",
-      "categories": [
-        "Sports"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "GSE records bullish performance as key indices advance",
-      "link": "https://ghanaiantimes.com.gh/gse-records-bullish-performance-as-key-indices-advance/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-21T07:24:04.000Z",
-      "summary": "THE Ghana Stock Exchange (GSE) ended last week on a positive note, with both the GSE Composite Index (GSE-CI) and the GSE Financial Stocks Index (GSE-FSI) recording gains, driven by price…",
-      "categories": [
-        "Business"
       ],
       "site": "https://ghanaiantimes.com.gh/"
     }
