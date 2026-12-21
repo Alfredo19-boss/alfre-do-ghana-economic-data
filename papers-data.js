@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-21T11:07:40.403Z",
+  "updated": "2026-12-21T11:22:40.699Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,31 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Cambridge teacher award winner highlights education’s role in transforming rural communities",
+      "link": "https://www.myjoyonline.com/cambridge-teacher-award-winner-highlights-educations-role-in-transforming-rural-communities/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T11:17:53.000Z",
+      "summary": "Abigail Agyeiwaa, a proud alumna of Valley View University and the Cambridge Dedicated Teacher 2026 Sub-Saharan Africa Regional Winner, says teaching goes beyond classroom instruction to…",
+      "categories": [
+        "Education",
+        "Cambridge teacher",
+        "Rural communities"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "NACOC heightens vigilance against emerging drug trafficking threats along Ghana’s coastline",
+      "link": "https://www.myjoyonline.com/nacoc-heightens-vigilance-against-emerging-drug-trafficking-threats-along-ghanas-coastline/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T11:15:31.000Z",
+      "summary": "The Narcotics Control Commission (NACOC) says emerging intelligence points to attempts by drug trafficking networks to exploit Ghana’s fish landing beaches and other locations along the…",
+      "categories": [
+        "National",
+        "NACOC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "ACCA Ghana Summit 2026 calls for a future-ready accountancy profession",
       "link": "https://www.myjoyonline.com/acca-ghana-summit-2026-calls-for-a-future-ready-accountancy-profession/",
@@ -76,6 +101,9 @@ window.GDC_PAPERS = {
       "published": "2026-12-21T10:52:38.000Z",
       "summary": "“Ghana is very weak in engineering.” With those words, Madam Yang Yang, Chief Executive Officer of Zonda Tec Ghana Limited, explained last week why her company is establishing the Zonda…",
       "categories": [
+        "HP News 6",
+        "HP Opinion 1",
+        "National",
         "Opinion",
         "Engineering",
         "Ghana"
@@ -132,20 +160,6 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Mahama’s ‘take the gift but don’t be swayed’ advice not the solution to vote-buying – Nana Akomea",
-      "link": "https://www.myjoyonline.com/mahamas-take-the-gift-but-dont-be-swayed-advice-not-the-solution-to-vote-buying-nana-akomea/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T10:02:59.000Z",
-      "summary": "Third National Vice-Chairman of the New Patriotic Party (NPP), Nana Akomea, has disagreed with President John Mahama's advice to delegates to accept gifts offered during internal elections…",
-      "categories": [
-        "HP News 1",
-        "National",
-        "President John Mahama",
-        "Vote-buying"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Information Services Department honours goverment communicators at excellence awards",
       "link": "https://www.graphic.com.gh/news/general-news/ghana-news-information-services-honours-govt-communicators-at-excellence-awards-fafa-michelle-dake-abrahams-maame-efua-cann-pick-topmost-awards.html",
       "source": "Daily Graphic",
@@ -199,19 +213,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Tourism competitiveness depends on visitor quality experience – Minister",
-      "link": "https://www.myjoyonline.com/tourism-competitiveness-depends-on-visitor-quality-experience-minister/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T09:31:11.000Z",
-      "summary": "Minister for Tourism, Culture and Creative Arts, Abla Dzifa Gomashie, has stressed that the country’s global competitiveness depends on the quality of experience offered to visitors, urging…",
-      "categories": [
-        "National",
-        "Competitiveness",
-        "Tourism"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Codetrain Africa equips graduates with AI skills for local and global job markets",
