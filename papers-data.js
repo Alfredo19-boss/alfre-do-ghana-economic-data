@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-21T21:53:41.112Z",
+  "updated": "2026-12-21T22:03:41.610Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -45,6 +45,31 @@ window.GDC_PAPERS = {
         "Agribusiness",
         "coconuts",
         "TCDA"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Man City appeal hearing concludes with outcome expected in January",
+      "link": "https://www.myjoyonline.com/man-city-appeal-hearing-concludes-with-outcome-expected-in-january/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T21:28:00.000Z",
+      "summary": "Manchester City's appeal hearing against an independent commission's verdict that they breached Premier League financial rules has concluded, with the outcome expected to be confirmed by…",
+      "categories": [
+        "Football",
+        "Manchester City"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Microsoft boss calls out ‘ever-increasing tax’ created by new AI models",
+      "link": "https://www.myjoyonline.com/microsoft-boss-calls-out-ever-increasing-tax-created-by-new-ai-models/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T21:22:00.000Z",
+      "summary": "Satya Nadella has criticised the way companies developing the most advanced artificial intelligence (AI) models are creating problems and costs for various businesses.",
+      "categories": [
+        "News",
+        "Artificial Intelligence (AI)",
+        "Microsoft"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -105,34 +130,6 @@ window.GDC_PAPERS = {
         "Events",
         "ESther Agyapong",
         "Migration reporter"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "OpenAI shuts down AI model after it created virtual world for ‘wedding’",
-      "link": "https://www.myjoyonline.com/openai-shuts-down-ai-model-after-it-created-virtual-world-for-wedding/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T19:57:28.000Z",
-      "summary": "OpenAI has halted an experiment after agents it created engaged in unexpected behaviours including building a virtual world for a group wedding and inviting a real-world employee. The…",
-      "categories": [
-        "HP News 9",
-        "International",
-        "OpenAI",
-        "wedding"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana and France deepen cooperation on reparatory justice",
-      "link": "https://www.myjoyonline.com/ghana-and-france-deepen-cooperation-on-reparatory-justice/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T19:49:55.000Z",
-      "summary": "Ghana and France have reaffirmed their commitment to advancing reparatory justice following a visit by a French delegation led by Ambassador for Human Rights, Isabelle Rome.",
-      "categories": [
-        "National",
-        "France",
-        "Ghana",
-        "Reparatory justice"
       ],
       "site": "https://www.myjoyonline.com/"
     },
