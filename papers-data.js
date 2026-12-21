@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-21T05:12:08.089Z",
+  "updated": "2026-12-21T05:37:07.849Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "‘I ran out of life’ – Emeka Ike recounts sabbatical from acting after domestic violence allegations",
+      "link": "https://www.myjoyonline.com/i-ran-out-of-life-emeka-ike-recounts-sabbatical-from-acting-after-domestic-violence-allegations/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T04:30:00.000Z",
+      "summary": "Veteran Nollywood actor Emeka Ike has recounted how domestic violence allegations against him by his estranged wife, Suzanne Emma, forced him into a sabbatical.",
+      "categories": [
+        "Movies",
+        "Emeka Ike",
+        "Nollywood"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Police recover taser gun from Burna Boy after Lagos altercation",
       "link": "https://www.myjoyonline.com/police-recover-taser-gun-from-burna-boy-after-lagos-altercation/",
@@ -114,22 +127,6 @@ window.GDC_PAPERS = {
         "NDC",
         "Nii Lante Vanderpuye",
         "Rashid Tanko Computer"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "‘NPP are in big trouble’ – Tanko Computer on Vanderpuye’s election as NDC Chairman",
-      "link": "https://www.myjoyonline.com/npp-are-in-big-trouble-tanko-computer-on-vanderpuyes-election-as-ndc-chairman/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T02:53:00.000Z",
-      "summary": "Deputy Director of Elections and IT of the National Democratic Congress (NDC), Rashid Tanko Computer, says the election of Nii Lante Vanderpuye as the party’s National Chairman spells…",
-      "categories": [
-        "HP News 3",
-        "Politics",
-        "Edwin Nii Lante Vanderpuye",
-        "NDC",
-        "NPP",
-        "Tanko Computer"
       ],
       "site": "https://www.myjoyonline.com/"
     },
