@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-21T07:12:39.843Z",
+  "updated": "2026-12-21T07:17:39.109Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -15,12 +15,19 @@ window.GDC_NEWS = {
   "log": [
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (HTTP 415)",
-    "The High Street Journal: failed (HTTP 403)",
-    "Ghana Business News: 7/10 stories",
+    "The High Street Journal: 10/10 stories",
+    "Ghana Business News: 8/10 stories",
     "Ghana News Agency: failed (HTTP 415)",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "When ministerial power overrides accountability: The ILGS Governing Council and the unfinished quest for justice",
+      "link": "https://www.ghanabusinessnews.com/2026/12/21/when-ministerial-power-overrides-accountability-the-ilgs-governing-council-and-the-unfinished-quest-for-justice/",
+      "source": "Ghana Business News",
+      "published": "2026-12-21T07:15:48.000Z",
+      "summary": "How an alleged ministerial intervention stalled an institutional investigation, weakened the authority of a Governing Council and raised troubling questions about the Mahama…"
+    },
     {
       "title": "Low trade insurance uptake exposes Ghanaian businesses to risks – Expert",
       "link": "https://www.ghanabusinessnews.com/2026/12/21/low-trade-insurance-uptake-exposes-ghanaian-businesses-to-risks-expert/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-16T11:20:00.000Z",
       "summary": "Falling borrowing costs and rising private sector credit offer Ghanaian businesses an opportunity to expand, but challenges remain in financing key productive sectors and industries."
-    },
-    {
-      "title": "If You Own Aluworks Shares, Can You Still Sell Them?",
-      "link": "https://thehighstreetjournal.com/if-you-own-aluworks-shares-can-you-still-sell-them/",
-      "source": "The High Street Journal",
-      "published": "2026-12-16T10:34:00.000Z",
-      "summary": "Aluworks shareholders still own their shares after delisting, but the exchange’s notice gives them no new way to sell and promises no payment for them"
     }
   ]
 };
