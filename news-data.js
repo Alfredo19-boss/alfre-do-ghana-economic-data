@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-21T12:17:39.549Z",
+  "updated": "2026-12-21T12:22:39.665Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Ghana, Nigeria Seek Common Ground Over Foreign Participation in Retail Trade",
+      "link": "https://thehighstreetjournal.com/ghana-nigeria-seek-common-ground-over-foreign-participation-in-retail-trade/",
+      "source": "The High Street Journal",
+      "published": "2026-12-21T12:20:23.000Z",
+      "summary": "GIPA and Nigerian High Commission push for dialogue to prevent further market disputes and strengthen bilateral trade relations."
+    },
     {
       "title": "Men Capture 61.1% of Secured Credit Value As Women Dominate Loan Registrations",
       "link": "https://thehighstreetjournal.com/men-capture-61-1-of-secured-credit-value-as-women-dominate-loan-registrations/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-16T20:02:00.000Z",
       "summary": "The UNOWAS Working Group on Women, Youth, Peace and Security has urged GES to publish its full investigation findings into the Obuasi school abuse case and strengthen safeguarding systems…"
-    },
-    {
-      "title": "SEC Urges Investors To Prioritise Research As Stock Market Risks Persist",
-      "link": "https://thehighstreetjournal.com/sec-urges-investors-to-prioritise-research-as-stock-market-risks-persist/",
-      "source": "The High Street Journal",
-      "published": "2026-12-16T18:22:50.000Z",
-      "summary": "The SEC has urged investors to research companies, assess financial fundamentals, use licensed brokers and monitor portfolios, warning that stock market returns are uncertain and never…"
     }
   ]
 };
