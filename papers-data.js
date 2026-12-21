@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-21T05:37:07.849Z",
+  "updated": "2026-12-21T05:47:07.709Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "‘There’s no comparison here’ – Tanko Computer on Vanderpuye and John Boadu",
+      "link": "https://www.myjoyonline.com/theres-no-comparison-here-tanko-computer-on-vanderpuye-and-john-boadu/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T04:48:00.000Z",
+      "summary": "Tanko Computer insists Vanderpuye is better equipped to lead a political party into a major election, citing his experience in electoral strategy, governance and party operations.",
+      "categories": [
+        "Politics",
+        "John Boadu",
+        "NDC",
+        "Nii Lante Vanderpuye",
+        "NPP"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "‘I ran out of life’ – Emeka Ike recounts sabbatical from acting after domestic violence allegations",
       "link": "https://www.myjoyonline.com/i-ran-out-of-life-emeka-ike-recounts-sabbatical-from-acting-after-domestic-violence-allegations/",
@@ -112,20 +127,6 @@ window.GDC_PAPERS = {
         "Politics",
         "Edwin Nii Lante Vanderpuye",
         "NDC",
-        "Rashid Tanko Computer"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Tanko Computer recalls Vanderpuye’s role in NDC’s historic 2008 election victory",
-      "link": "https://www.myjoyonline.com/tanko-computer-recalls-vanderpuyes-role-in-ndcs-historic-2008-election-victory/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T03:16:00.000Z",
-      "summary": "Deputy Director of Elections and IT of the National Democratic Congress (NDC), Rashid Tanko Computer, has recounted the instrumental role newly elected National Chairman Nii Lante…",
-      "categories": [
-        "Politics",
-        "NDC",
-        "Nii Lante Vanderpuye",
         "Rashid Tanko Computer"
       ],
       "site": "https://www.myjoyonline.com/"
