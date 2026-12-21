@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-21T07:52:40.333Z",
+  "updated": "2026-12-21T07:57:40.887Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,42 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "ghana news AWLN calls for improved access to justice for GBV survivors",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-awln-calls-for-improved-access-to-justice-for-gbv-survivors.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-21T07:56:54.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Ghana weather today: Morning fog in south, dry haze nationwide, 37°C in Tamale",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-weather-today-morning-fog-in-south-dry-haze-nationwide-37-c-in-tamale.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-21T07:55:06.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Fire guts Alibiiri Shopping Mall at Abeka Lapaz",
+      "link": "https://www.myjoyonline.com/fire-guts-alibiiri-shopping-mall-at-abeka-lapaz/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T07:40:00.000Z",
+      "summary": "A fire outbreak has gutted the Alibiiri Shopping Mall at Abeka Lapaz in Accra on Monday morning, December 21, raising concerns over potential losses to businesses operating at the facility.",
+      "categories": [
+        "HP News 2",
+        "Regional",
+        "Abeka Lapaz",
+        "Alibiiri Shopping Mall"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "President rules out 3rd-term bid three times",
       "link": "https://www.graphic.com.gh/news/general-news/ghana-news-president-rules-out-3rd-term-bid-three-times.html",
@@ -123,19 +159,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Trade Minister urges Ghanaians to patronise made-in-Ghana products",
-      "link": "https://www.myjoyonline.com/trade-minister-urges-ghanaians-to-patronise-made-in-ghana-products/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T06:12:00.000Z",
-      "summary": "Elizabeth Ofosu-Adjare, the Minister of Trade, Agribusiness and Industry, has urged Ghanaians to increase patronage of locally manufactured products to support industrialisation, create…",
-      "categories": [
-        "National",
-        "Ghanaians",
-        "Trade Minister"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "'Speak out against injustice' — Afenyo-Markin urges churches to hold public officials accountable",
       "link": "https://www.graphic.com.gh/news/politics/speak-out-against-injustice-afenyo-markin-urges-churches-to-hold-public-officials-accountable.html",
       "source": "Daily Graphic",
@@ -187,28 +210,6 @@ window.GDC_PAPERS = {
       "summary": "",
       "categories": [
         "Politics"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "President Mahama urges NCA, telcos to extend 5G benefits to underserved communities",
-      "link": "https://www.graphic.com.gh/news/general-news/president-mahama-urges-nca-telcos-to-extend-5g-benefits-to-underserved-communities.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-20T13:37:30.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Duffuor Foundation supports 2,560 vulnerable people in Sekyere Afram Plains communities",
-      "link": "https://www.graphic.com.gh/news/general-news/duffuor-foundation-supports-2-560-vulnerable-people-in-sekyere-afram-plains-communities.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-20T13:20:35.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
       ],
       "site": "https://www.graphic.com.gh/"
     },
