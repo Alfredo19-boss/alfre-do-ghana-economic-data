@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-21T10:57:40.875Z",
+  "updated": "2026-12-21T11:07:40.403Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,18 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "ACCA Ghana Summit 2026 calls for a future-ready accountancy profession",
+      "link": "https://www.myjoyonline.com/acca-ghana-summit-2026-calls-for-a-future-ready-accountancy-profession/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T11:01:13.000Z",
+      "summary": "The Association of Chartered Certified Accountants (ACCA) has reiterated its commitment to advancing the accountancy profession through the development of future-ready finance professionals…",
+      "categories": [
+        "Business",
+        "Investments"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "GJA mourns Ransford Tetteh, its former President and Daily Graphic Editor",
       "link": "https://www.graphic.com.gh/news/general-news/gja-mourns-ransford-tetteh-its-former-president-and-daily-graphic-editor.html",
@@ -198,21 +210,6 @@ window.GDC_PAPERS = {
         "National",
         "Competitiveness",
         "Tourism"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Business Roundtable expands to three African cities in 2027",
-      "link": "https://www.myjoyonline.com/business-roundtable-expands-to-three-african-cities-in-2027/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T09:02:34.000Z",
-      "summary": "The Ishmael Yamson Foundation has unveiled plans for a year-long Business Roundtable (BRT) programme spanning Accra, Kigali and Lagos. The 13th edition will feature six events and two new…",
-      "categories": [
-        "Business",
-        "Economy",
-        "HP Business 6",
-        "Business Roundtable",
-        "Ishmael Yamson Foundation"
       ],
       "site": "https://www.myjoyonline.com/"
     },

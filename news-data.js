@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-21T10:57:39.319Z",
+  "updated": "2026-12-21T11:07:39.022Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "ACCA Ghana Summit 2026 calls for a future-ready accountancy profession",
+      "link": "https://www.myjoyonline.com/acca-ghana-summit-2026-calls-for-a-future-ready-accountancy-profession/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T11:01:13.000Z",
+      "summary": "The Association of Chartered Certified Accountants (ACCA) has reiterated its commitment to advancing the accountancy profession through the development of future-ready finance professionals…"
+    },
     {
       "title": "Trade Minister Urges Ghanaians to Patronise Made-in-Ghana Products",
       "link": "https://thehighstreetjournal.com/trade-minister-urges-ghanaians-to-patronise-made-in-ghana-products/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-16T14:09:59.000Z",
       "summary": "Producer Price Inflation (PPI) eased to 4.9% in November 2026, down 0.3 percentage points from October 2026. According to data from the Ghana Statistical Service, the month-on-month…"
-    },
-    {
-      "title": "Producer Inflation Eases to 4.9% as Factory-Gate Prices Fall in November",
-      "link": "https://thehighstreetjournal.com/producer-inflation-eases-to-4-9-as-factory-gate-prices-fall-in-november/",
-      "source": "The High Street Journal",
-      "published": "2026-12-16T13:34:18.000Z",
-      "summary": "Producer inflation eases in November as mining prices fall, despite rising prices in electricity and gas."
     }
   ]
 };
