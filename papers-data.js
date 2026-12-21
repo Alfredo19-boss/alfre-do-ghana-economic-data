@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-21T17:38:39.656Z",
+  "updated": "2026-12-21T17:48:42.078Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,30 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "NPP congratulates new NDC National Officers, urges patriotism over party loyalty",
+      "link": "https://ghanaiantimes.com.gh/npp-congratulates-new-ndc-national-officers-urges-patriotism-over-party-loyalty/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-21T17:42:11.000Z",
+      "summary": "The New Patriotic Party (NPP) has congratulated the newly elected national officers of the National Democratic Congress (NDC) following the conclusion of the NDC’s internal elections. In a…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Gideon Fosu, Prosper Harrison Addo represent GFA at 19th WAFU B General Assembly",
+      "link": "https://ghanaiantimes.com.gh/gideon-fosu-prosper-harrison-addo-represent-gfa-at-19th-wafu-b-general-assembly/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-21T17:40:01.000Z",
+      "summary": "Executive Council member Gideon Fosu and General Secretary Prosper Harrison Addo represented the Football Association at the 19th Ordinary General Assembly of the West African Football…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
     {
       "title": "Debibi United part ways with Head Coach Isaac Nii Armah and his technical team",
       "link": "https://ghanaiantimes.com.gh/debibi-united-part-ways-with-head-coach-isaac-nii-armah-and-his-technical-team/",
@@ -288,28 +312,6 @@ window.GDC_PAPERS = {
       "summary": "THE Tamale Technical University (TaTU) has inaugurated a modern ceramics workshop equipped with cleaner energy technologies to promote sustainable ceramic production, research and…",
       "categories": [
         "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Ghana records 19% growth in tourist arrivals",
-      "link": "https://ghanaiantimes.com.gh/ghana-records-19-growth-in-tourist-arrivals/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-21T07:36:05.000Z",
-      "summary": "GHANA recorded a 19 per cent increase in international tourist arrivals between January and September 2026, welcoming 1,117,120 visitors, the Chief Executive Officer of the Ghana Tourism…",
-      "categories": [
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Sogbordjor, Amezado excel at Danny List Junior Golf Tournament",
-      "link": "https://ghanaiantimes.com.gh/sogbordjor-amezado-excel-at-danny-list-junior-golf-tournament/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-21T07:32:03.000Z",
-      "summary": "CHARLES Amartey Sogbordjor and Achimota-based young golfer, Ellen Amezado, emerged winners of the Danny List Junior Golf Tournament held at the Achimota Golf Club. Sogbordjor, one of…",
-      "categories": [
-        "Sports"
       ],
       "site": "https://ghanaiantimes.com.gh/"
     }
