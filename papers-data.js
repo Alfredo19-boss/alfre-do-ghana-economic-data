@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-21T04:07:08.143Z",
+  "updated": "2026-12-21T04:12:08.243Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -93,6 +93,32 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "Vanderpuye’s institutional memory is an asset to NDC – Political scientist",
+      "link": "https://www.myjoyonline.com/vanderpuyes-institutional-memory-is-an-asset-to-ndc-political-scientist/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-20T23:58:00.000Z",
+      "summary": "He believes the new NDC National Chairman possesses the experience and understanding of the party’s internal workings needed to consolidate its gains and position it for the future.",
+      "categories": [
+        "Politics",
+        "Edwin Nii Lante Vanderpuye",
+        "NDC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Nii Lantey Vanderpuye has what it takes to lead NDC – Amakye-Boateng",
+      "link": "https://www.myjoyonline.com/nii-lantey-vanderpuye-has-what-it-takes-to-lead-ndc-amakye-boateng/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-20T23:39:00.000Z",
+      "summary": "Political Science lecturer at the Kwame Nkrumah University of Science and Technology (KNUST), Dr Kwasi Amakye-Boateng, has expressed confidence in the ability of Nii Lantey Vanderpuye to…",
+      "categories": [
+        "Politics",
+        "Edwin Nii Lantey Vanderpuye",
+        "NDC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "The Showdown II: Theophilus Allotey retains WBO Super-Flyweight with 10 round stoppage of Charlie Edwards",
       "link": "https://www.myjoyonline.com/the-showdown-ii-theophilus-allotey-retains-wbo-super-flyweight-with-10-round-stoppage-of-charlie-edwards/",
       "source": "MyJoyOnline",
@@ -120,41 +146,6 @@ window.GDC_PAPERS = {
         "Top Story",
         "Edwin Nii Lantey Vanderpuye",
         "NDC"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "The Showdown II: Miller beats Yoka via 4th round stoppage",
-      "link": "https://www.myjoyonline.com/the-showdown-ii-miller-beats-yoka-via-4th-round-stoppage/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-20T23:12:26.000Z",
-      "summary": "Jarell Miller recovered from a first round knockdown to secured a fourth round stoppage win over Tony Yoka on Sunday night in a heavyweight contest. Miller dropped to his knees in the first…",
-      "categories": [
-        "Boxing",
-        "Comp. Sports",
-        "HP Sports 1",
-        "News",
-        "Ghana",
-        "Heavyweight boxing",
-        "Jarell Miller",
-        "Legacy Rise Sports",
-        "MatchRoom Sports",
-        "Tony Yoka"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Akim Aduasa chief apologises to MP after youth attack on campaign truck",
-      "link": "https://www.myjoyonline.com/akim-aduasa-chief-apologises-to-mp-after-youth-attack-on-campaign-truck/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-20T22:57:53.000Z",
-      "summary": "The Chief of Akim Aduasa in the Eastern Region has apologised to the Akim Swedru MP, Kennedy Osei Nyarko, following a violent confrontation involving some youth of the community that…",
-      "categories": [
-        "HP News 9",
-        "Politics",
-        "Akim Aduasa chief",
-        "Akim Swedru MP",
-        "Kennedy Osei Nyarko"
       ],
       "site": "https://www.myjoyonline.com/"
     },
