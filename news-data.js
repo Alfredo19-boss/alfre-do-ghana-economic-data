@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-21T00:22:06.216Z",
+  "updated": "2026-12-21T00:37:06.935Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "T-bills auction: Government records 27% undersubscription; yield on 91-day increases",
+      "link": "https://www.myjoyonline.com/t-bills-auction-government-records-27-undersubscription-yield-on-91-day-increases/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T00:32:50.000Z",
+      "summary": "Demand for treasury bills continues to fall as investors shift toward higher-yielding financial instruments to secure adequate returns. According to the latest Bank of Ghana auction…"
+    },
     {
       "title": "MMFL celebrates outstanding business partners as agent network hits 596,000",
       "link": "https://gna.org.gh/2026/12/mmfl-celebrates-outstanding-business-partners-as-agent-network-hits-596000/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-16T05:53:00.000Z",
       "summary": "Provident Insurance has officially unveiled its refreshed corporate identity, marking a significant milestone in the company’s journey and reaffirming its commitment to excellence…"
-    },
-    {
-      "title": "Tse Addo Car Dealers Take Over Pavements, Leaving Pedestrians to Walk on Gutters",
-      "link": "https://thehighstreetjournal.com/tse-addo-car-dealers-take-over-pavements-leaving-pedestrians-to-walk-on-gutters/",
-      "source": "The High Street Journal",
-      "published": "2026-12-16T05:05:00.000Z",
-      "summary": "If a woman selling tomatoes can be chased off a pavement, why should a car dealer be allowed to park an entire fleet on one?"
     }
   ]
 };

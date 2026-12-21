@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-21T00:22:07.715Z",
+  "updated": "2026-12-21T00:37:08.732Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,25 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "T-bills auction: Government records 27% undersubscription; yield on 91-day increases",
+      "link": "https://www.myjoyonline.com/t-bills-auction-government-records-27-undersubscription-yield-on-91-day-increases/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T00:32:50.000Z",
+      "summary": "Demand for treasury bills continues to fall as investors shift toward higher-yielding financial instruments to secure adequate returns. According to the latest Bank of Ghana auction…",
+      "categories": [
+        "Business",
+        "Economy",
+        "182-day",
+        "364-day",
+        "91-day",
+        "BoG",
+        "Interest rates",
+        "Ministry of Finance",
+        "T-Bills"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Hopeson Adorye calls for youth inclusion in peace talks after receiving ambassadorial honour",
       "link": "https://www.myjoyonline.com/hopeson-adorye-calls-for-youth-inclusion-in-peace-talks-after-receiving-ambassadorial-honour/",
@@ -121,18 +140,6 @@ window.GDC_PAPERS = {
         "Movies",
         "Dunesday",
         "US box office"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Huge demand for Grand Theft Auto VI drives up shop sales",
-      "link": "https://www.myjoyonline.com/huge-demand-for-grand-theft-auto-vi-drives-up-shop-sales/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-20T22:13:00.000Z",
-      "summary": "The release of Grand Theft Auto VI (GTA) last month helped to drive British retail sales higher last month, according to the latest official figures.",
-      "categories": [
-        "Technology",
-        "Grand Theft Auto 6"
       ],
       "site": "https://www.myjoyonline.com/"
     },
