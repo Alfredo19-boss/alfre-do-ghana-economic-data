@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-21T19:28:41.346Z",
+  "updated": "2026-12-21T19:38:41.071Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,24 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "David Selassie Anthony: How ‘De Accra Mayor’ built grassroots support to become NDC Deputy National Organiser",
+      "link": "https://www.myjoyonline.com/david-selassie-anthony-how-de-accra-mayor-built-grassroots-support-to-become-ndc-deputy-national-organiser/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T19:29:06.000Z",
+      "summary": "When the final results were announced at the Accra Sports Stadium in the early hours of Sunday, David Selassie Anthony emerged at the top of the ballot, securing 1,947 votes in a fiercely…",
+      "categories": [
+        "HP Opinion 2",
+        "In Focus",
+        "National",
+        "Opinion",
+        "Politics",
+        "De Accra Mayor",
+        "Deputy National Organiser",
+        "NDC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "The inconvenient truth: We have the genius to reach the stars, but not yet the conscience to feed our neighbours",
       "link": "https://www.myjoyonline.com/the-inconvenient-truth-we-have-the-genius-to-reach-the-stars-but-not-yet-the-conscience-to-feed-our-neighbours/",
@@ -113,22 +131,6 @@ window.GDC_PAPERS = {
         "Africa Fashion Week London 2026",
         "Republic of Africa",
         "Wear Ghana"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Mahama cuts sod for second phase of Azumah mine development, announces jobs and community benefits",
-      "link": "https://www.myjoyonline.com/mahama-cuts-sod-for-second-phase-of-azumah-mine-development-announces-jobs-and-community-benefits/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T18:51:42.000Z",
-      "summary": "President John Dramani Mahama has cut the sod for the second phase of the Azumah mine development, highlighting plans for job creation, skills training and community benefits as Ghana seeks…",
-      "categories": [
-        "Mining",
-        "National",
-        "azumah mine",
-        "community benefits",
-        "Jobs",
-        "Mahama"
       ],
       "site": "https://www.myjoyonline.com/"
     },
