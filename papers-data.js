@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-21T12:02:41.261Z",
+  "updated": "2026-12-21T12:12:41.355Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Fire guts Alibiiri Shopping Mall at Abeka Lapaz",
+      "link": "https://www.myjoyonline.com/fire-guts-alibiiri-shopping-mall-at-abeka-lapaz-2/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T12:06:14.000Z",
+      "summary": "Fire has gutted the newly opened Alibiiri Shopping Mall at Abeka Lapaz, near Famous Hotel, opposite Abrantie in Accra.",
+      "categories": [
+        "National",
+        "Photo Story",
+        "Abeka Lapaz",
+        "Fire Outbreak",
+        "Ghana National Fire Service"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Fidelity Bank to invest part of IPO proceeds in cybersecurity after industry attacks",
       "link": "https://www.myjoyonline.com/fidelity-bank-to-invest-part-of-ipo-proceeds-in-cybersecurity-after-industry-attacks/",
@@ -119,19 +134,6 @@ window.GDC_PAPERS = {
         "China",
         "mers",
         "WHO"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Cambridge teacher award winner highlights education’s role in transforming rural communities",
-      "link": "https://www.myjoyonline.com/cambridge-teacher-award-winner-highlights-educations-role-in-transforming-rural-communities/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T11:17:53.000Z",
-      "summary": "Abigail Agyeiwaa, a proud alumna of Valley View University and the Cambridge Dedicated Teacher 2026 Sub-Saharan Africa Regional Winner, says teaching goes beyond classroom instruction to…",
-      "categories": [
-        "Education",
-        "Cambridge teacher",
-        "Rural communities"
       ],
       "site": "https://www.myjoyonline.com/"
     },
