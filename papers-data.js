@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-21T05:02:10.920Z",
+  "updated": "2026-12-21T05:07:07.827Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "I won’t be ‘mumu’ for love – Fella on Medikal split",
+      "link": "https://www.myjoyonline.com/i-wont-be-mumu-for-love-fella-on-medikal-split/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T04:13:00.000Z",
+      "summary": "Actress and social media sensation Fella Makafui has set social media ablaze after declaring she is single, peaceful, and done doing “crazy things for love.”",
+      "categories": [
+        "Movies",
+        "Music",
+        "Fella Makafui",
+        "Medikal"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Pay Odo Broni GH¢10,000 – Court orders Akosua Serwaa",
       "link": "https://www.myjoyonline.com/pay-odo-broni-gh%c2%a210000-court-orders-akosua-serwaa/",
@@ -116,19 +130,6 @@ window.GDC_PAPERS = {
         "Africa",
         "DR Congo",
         "Ebola"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Cyberattack disrupts Libyan state websites",
-      "link": "https://www.myjoyonline.com/cyberattack-disrupts-libyan-state-websites/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T02:18:00.000Z",
-      "summary": "A cyberattack targeting servers ​operated by Libya's state-owned ‌telecommunications company partially disrupted access to ​several government websites, ​authorities said on Sunday.",
-      "categories": [
-        "Africa",
-        "Cyberattack",
-        "Libya"
       ],
       "site": "https://www.myjoyonline.com/"
     },

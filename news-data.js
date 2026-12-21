@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-21T05:02:09.479Z",
+  "updated": "2026-12-21T05:07:06.468Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,20 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "GEPA Has Been Busy — Here Is How Its Export Strategy Is Working",
+      "link": "https://thehighstreetjournal.com/gepa-has-been-busy-here-is-how-its-export-strategy-is-working/",
+      "source": "The High Street Journal",
+      "published": "2026-12-21T05:05:00.000Z",
+      "summary": "GEPA’s aggressive local and global hubs, markets, and festivals lifted Ghana’s non-traditional exports 30.7% to US 5.01billion, targeting US 10billion by 2030."
+    },
+    {
+      "title": "Industry-led Boatbuilding Program to Bridge Skills Gap, Create Maritime jobs",
+      "link": "https://thehighstreetjournal.com/industry-led-boatbuilding-program-to-bridge-skills-gap-create-maritime-jobs/",
+      "source": "The High Street Journal",
+      "published": "2026-12-21T05:03:00.000Z",
+      "summary": "Ghana is introducing industry-led boatbuilding training to reduce vessel imports, strengthen local maritime capacity, improve safety and create skilled jobs and business opportunities."
+    },
     {
       "title": "Beyond the Audit: ACEP, Anti-Corruption Coalitions Push NPA to Address Outstanding Infractions",
       "link": "https://thehighstreetjournal.com/beyond-the-audit-acep-anti-corruption-coalitions-push-npa-to-address-outstanding-infractions/",
@@ -1056,20 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-16T09:51:35.000Z",
       "summary": "MobileMoney Fintech Ltd (MMFL), the mobile financial services subsidiary of MTN Ghana, will host key players in Ghana’s financial technology (fintech) industry on Thursday, December 17, to…"
-    },
-    {
-      "title": "Ghana Wants Schools to Buy Local Rice, Can It Get the Orders Right?",
-      "link": "https://thehighstreetjournal.com/ghana-wants-schools-to-buy-local-rice-can-it-get-the-orders-right/",
-      "source": "The High Street Journal",
-      "published": "2026-12-16T09:37:18.000Z",
-      "summary": "Ghana wants schools to buy locally grown rice. A school audit shows why better ordering could matter as much as where the grain comes from."
-    },
-    {
-      "title": "The Luckiest Extends Season 4 Impact with Support for Three Security Agencies",
-      "link": "https://thehighstreetjournal.com/the-luckiest-extends-season-4-impact-with-support-for-three-security-agencies/",
-      "source": "The High Street Journal",
-      "published": "2026-12-16T08:00:00.000Z",
-      "summary": "The Luckiest Draw has extended its Season 4 corporate social responsibility programme beyond prize winnings, equipping three security agencies with operational and ICT tools to support…"
     }
   ]
 };
