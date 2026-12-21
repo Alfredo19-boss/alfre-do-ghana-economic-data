@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-21T17:48:42.078Z",
+  "updated": "2026-12-21T18:18:42.397Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,30 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Nii Lantey Vanderpuye credits Ho-based prophet for spiritual support ahead of victory",
+      "link": "https://www.myjoyonline.com/nii-lantey-vanderpuye-credits-ho-based-prophet-for-spiritual-support-ahead-of-victory/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T18:11:40.000Z",
+      "summary": "Newly elected National Chairman of the National Democratic Congress (NDC), Edwin Nii Lantey Vanderpuye, has credited divine intervention and the spiritual support of several pastors for his…",
+      "categories": [
+        "Politics",
+        "Edwin Nii Lante Vanderpuye",
+        "Prophet Bernard Adzraku"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Christmas banking under pressure: Can Ghana’s banks keep the money moving?",
+      "link": "https://www.myjoyonline.com/christmas-banking-under-pressure-can-ghanas-banks-keep-the-money-moving/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T18:11:37.000Z",
+      "summary": "Christmas in Ghana should be about shopping, travel, family reunions and celebrations, not worrying about whether one's money is accessible. Yet, following the recent cyberattack that…",
+      "categories": [
+        "Opinion"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "NPP congratulates new NDC National Officers, urges patriotism over party loyalty",
       "link": "https://ghanaiantimes.com.gh/npp-congratulates-new-ndc-national-officers-urges-patriotism-over-party-loyalty/",
@@ -197,33 +221,6 @@ window.GDC_PAPERS = {
         "Regional",
         "Kumasi Central Prison",
         "Louis Lamis"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Eastern Region: 2 dead, 3 injured in Akrumsu road crash",
-      "link": "https://www.myjoyonline.com/eastern-region-2-dead-3-injured-in-akrumsu-road-crash/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T15:48:31.000Z",
-      "summary": "Two persons have died and three others sustained injuries following a collision between a Kia Morning taxi and a Howo tipper truck at Akrumsu on the Osiem-Begoro Road in the Eastern Region.",
-      "categories": [
-        "HP News 1",
-        "National",
-        "Akrumsu road crash",
-        "Eastern Region"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Health authorities adopt self-testing among men to reduce HIV infections",
-      "link": "https://www.myjoyonline.com/health-authorities-adopt-self-testing-among-men-to-reduce-hiv-infections/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T15:48:22.000Z",
-      "summary": "Health authorities in the Ashanti Region are sounding the alarm over a widening HIV testing and treatment gap, particularly among men.",
-      "categories": [
-        "Health",
-        "HIV",
-        "self-testing"
       ],
       "site": "https://www.myjoyonline.com/"
     },
