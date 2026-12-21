@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-21T20:18:40.265Z",
+  "updated": "2026-12-21T20:28:41.304Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Esther Agyapong’s flood data story earns her a place among Ghana’s top migration reporters",
+      "link": "https://www.myjoyonline.com/esther-agyapongs-flood-data-story-earns-her-a-place-among-ghanas-top-migration-reporters/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T20:18:51.000Z",
+      "summary": "Freelance journalist, Esther Agyapong has been named second runner-up at the ATUU Migration Reporting Awards 2026 for a data story on how flooding affects human mobility and migration. The…",
+      "categories": [
+        "Events",
+        "ESther Agyapong",
+        "Migration reporter"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "OpenAI shuts down AI model after it created virtual world for ‘wedding’",
       "link": "https://www.myjoyonline.com/openai-shuts-down-ai-model-after-it-created-virtual-world-for-wedding/",
@@ -117,19 +130,6 @@ window.GDC_PAPERS = {
         "Agribusiness",
         "Cocoa board",
         "seedling suppy"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Alibiiri Mall fire: Assembly to consider demolition after structural assessment – MCE",
-      "link": "https://www.myjoyonline.com/alibiiri-mall-fire-assembly-to-consider-demolition-after-structural-assessment-mce/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T19:14:38.000Z",
-      "summary": "The Okaikwei North Municipal Assembly may demolish Alibiiri Mall at Lapaz if a structural assessment finds that the fire-damaged building is unsafe and cannot be retained.",
-      "categories": [
-        "Regional",
-        "Alibiiri Mall",
-        "Okaikwei North Assembly"
       ],
       "site": "https://www.myjoyonline.com/"
     },
