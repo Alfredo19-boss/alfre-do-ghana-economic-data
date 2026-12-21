@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-21T19:48:41.168Z",
+  "updated": "2026-12-21T19:58:41.934Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ghana and France deepen cooperation on reparatory justice",
+      "link": "https://www.myjoyonline.com/ghana-and-france-deepen-cooperation-on-reparatory-justice/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T19:49:55.000Z",
+      "summary": "Ghana and France have reaffirmed their commitment to advancing reparatory justice following a visit by a French delegation led by Ambassador for Human Rights, Isabelle Rome.",
+      "categories": [
+        "National",
+        "France",
+        "Ghana",
+        "Reparatory justice"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "PRESEC Legon alumni dominate top three teams at 2026 National Bible Quiz",
       "link": "https://www.myjoyonline.com/presec-legon-alumni-dominate-top-three-teams-at-2026-national-bible-quiz/",
@@ -116,20 +130,6 @@ window.GDC_PAPERS = {
         "Opinion",
         "Ghana",
         "Local governance"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "New Wa Airport to be completed in less than 24 months; Accra Terminal 2 refurbishment almost done",
-      "link": "https://www.myjoyonline.com/new-wa-airport-to-be-completed-in-less-than-24-months-accra-terminal-2-refurbishment-almost-done/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T19:07:43.000Z",
-      "summary": "President John Mahama says the new Wa Regional Airport is expected to be completed in less than 24 months, with the contractor assuring him that the facility will be ready ahead of schedule.",
-      "categories": [
-        "National",
-        "Accra Terminal 2",
-        "New Wa Airport",
-        "President John Mahama"
       ],
       "site": "https://www.myjoyonline.com/"
     },
