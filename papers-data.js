@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-21T04:52:07.590Z",
+  "updated": "2026-12-21T04:57:07.633Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,35 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Allow us to enjoy our journey – Hajia4Real",
+      "link": "https://www.myjoyonline.com/allow-us-to-enjoy-our-journey-hajia4real/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T03:40:00.000Z",
+      "summary": "Socialite Hajia4Real, born Mona Faiz Montrage, has fired back at social media commentators who have deliberately flooded her comment section to spread hate comments against her and her…",
+      "categories": [
+        "HP News 9",
+        "Music",
+        "National",
+        "Hajia4Real",
+        "Richard Nii Armah Quaye (RNAQ)"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Tanko Computer reveals Vanderpuye’s strategic role behind NDC’s electoral operations",
+      "link": "https://www.myjoyonline.com/tanko-computer-reveals-vanderpuyes-strategic-role-behind-ndcs-electoral-operations/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T03:33:00.000Z",
+      "summary": "Deputy Director of Elections and IT of the National Democratic Congress (NDC), Rashid Tanko Computer, has revealed the significant behind-the-scenes role newly elected National Chairman Nii…",
+      "categories": [
+        "Politics",
+        "Edwin Nii Lante Vanderpuye",
+        "NDC",
+        "Rashid Tanko Computer"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Tanko Computer recalls Vanderpuye’s role in NDC’s historic 2008 election victory",
       "link": "https://www.myjoyonline.com/tanko-computer-recalls-vanderpuyes-role-in-ndcs-historic-2008-election-victory/",
@@ -100,37 +129,6 @@ window.GDC_PAPERS = {
         "Politics",
         "NDC",
         "Nii Lante Vanderpuye"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Oil prices rise on supply worries stoked by Middle East attacks",
-      "link": "https://www.myjoyonline.com/oil-prices-rise-on-supply-worries-stoked-by-middle-east-attacks/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T01:53:00.000Z",
-      "summary": "Oil prices rose in early trade on Monday on persistent concerns about attacks on oil and gas facilities and tankers ​by Iran and Yemen’s Iran-aligned Houthis.",
-      "categories": [
-        "International",
-        "Oil prices",
-        "US-Iran war"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Banks wrote off GH¢2.5bn as bad debt in 10 months of 2026",
-      "link": "https://www.myjoyonline.com/banks-wrote-off-gh%c2%a22-5bn-as-bad-debt-in-10-months-of-2026/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T01:01:52.000Z",
-      "summary": "Banks in Ghana wrote off GH¢2.5 billion as bad debt in the first 10 months of 2026. This was a 56.7% year-on-year increase over the GH¢1.3 billion recorded in October 2025. According to the…",
-      "categories": [
-        "Banking and Finance",
-        "Business",
-        "HP Business 2",
-        "asset quality",
-        "Bad debt",
-        "BoG",
-        "NPL",
-        "provision"
       ],
       "site": "https://www.myjoyonline.com/"
     },
