@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-21T19:38:41.071Z",
+  "updated": "2026-12-21T19:48:41.168Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "PRESEC Legon alumni dominate top three teams at 2026 National Bible Quiz",
+      "link": "https://www.myjoyonline.com/presec-legon-alumni-dominate-top-three-teams-at-2026-national-bible-quiz/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T19:45:09.000Z",
+      "summary": "Presbyterian Boys’ Secondary School (PRESEC Legon) has reinforced its reputation for excellence in academic competitions, with its alumni making a strong showing at the 2026 National Bible…",
+      "categories": [
+        "Education",
+        "National",
+        "National Bible Quiz",
+        "Presec Legon"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "David Selassie Anthony: How ‘De Accra Mayor’ built grassroots support to become NDC Deputy National Organiser",
       "link": "https://www.myjoyonline.com/david-selassie-anthony-how-de-accra-mayor-built-grassroots-support-to-become-ndc-deputy-national-organiser/",
@@ -116,21 +130,6 @@ window.GDC_PAPERS = {
         "Accra Terminal 2",
         "New Wa Airport",
         "President John Mahama"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Republic of Africa & Wear Ghana co-founder participate in British Council’s Creative DNA programme at Africa Fashion Week London 2026",
-      "link": "https://www.myjoyonline.com/republic-of-africa-wear-ghana-co-founder-participate-in-british-councils-creative-dna-programme-at-africa-fashion-week-london-2026/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T19:01:46.000Z",
-      "summary": "Awura Abena Agyeman, co-founder of Republic of Africa, has participated in the British Council’s Creative DNA programme at African Fashion Week London (AFWL) 2026. She was among the…",
-      "categories": [
-        "Arts and Culture",
-        "National",
-        "Africa Fashion Week London 2026",
-        "Republic of Africa",
-        "Wear Ghana"
       ],
       "site": "https://www.myjoyonline.com/"
     },
