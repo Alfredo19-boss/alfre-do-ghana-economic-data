@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-21T20:58:40.691Z",
+  "updated": "2026-12-21T21:08:42.479Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -27,6 +27,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-21T20:53:09.000Z",
       "summary": "A severe fire has gutted the Sene East District Assembly office block at Kajaji, destroying an estimated 90% of the building and its contents.",
       "categories": [
+        "HP News 2",
         "Regional",
         "Fire",
         "Sene East District Assembly Office"
@@ -41,6 +42,7 @@ window.GDC_PAPERS = {
       "summary": "Music star, Black Sherif gave fans an unforgettable experience at the 2026 edition of Zaama Disco, delivering a night of captivating performances, impressive stage artistry and surprise…",
       "categories": [
         "Arts and Culture",
+        "HP News 8",
         "Music",
         "National",
         "Black Sherif",
