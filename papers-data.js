@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-21T00:37:08.732Z",
+  "updated": "2026-12-21T00:47:07.600Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,25 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Average banking industry CAR to reduce to 16.1% – BoG",
+      "link": "https://www.myjoyonline.com/average-banking-industry-car-to-reduce-to-16-1-bog/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T00:46:58.000Z",
+      "summary": "A stress test by the Bank of Ghana indicates that the average banking industry Capital Adequacy Ratio (CAR) is projected to reduce by 2.8 percentage points, from 18.9% to 16.1%, by end the…",
+      "categories": [
+        "Banking and Finance",
+        "Business",
+        "BoG",
+        "BSSI",
+        "Car",
+        "liquidity",
+        "NPL",
+        "Profitability",
+        "Stress Test"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "T-bills auction: Government records 27% undersubscription; yield on 91-day increases",
       "link": "https://www.myjoyonline.com/t-bills-auction-government-records-27-undersubscription-yield-on-91-day-increases/",
@@ -126,20 +145,6 @@ window.GDC_PAPERS = {
       "categories": [
         "International",
         "Prince William"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "‘Dunesday’ helps smash US box office record with $465m weekend",
-      "link": "https://www.myjoyonline.com/dunesday-helps-smash-us-box-office-record-with-465m-weekend-2/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-20T22:23:00.000Z",
-      "summary": "Avengers: Doomsday and Dune: Part Three have driven the biggest total box office weekend in North American history - a monster $465m (£364m) in ticket sales across all movies.",
-      "categories": [
-        "International",
-        "Movies",
-        "Dunesday",
-        "US box office"
       ],
       "site": "https://www.myjoyonline.com/"
     },
