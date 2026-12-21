@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-21T18:18:42.397Z",
+  "updated": "2026-12-21T18:38:41.085Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Virtual Security Africa indicates it navigated business uncertainties to sustain operations in 2026",
+      "link": "https://www.myjoyonline.com/virtual-security-africa-indicates-it-navigated-business-uncertainties-to-sustain-operations-in-2026/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T18:29:11.000Z",
+      "summary": "Cybersecurity Company, Virtual Security Africa, says it has remained resilient and sustained its operations despite business uncertainties that characterised 2026. The company says it is…",
+      "categories": [
+        "Business",
+        "Real Estate",
+        "Virtual Security Africa"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Nii Lantey Vanderpuye credits Ho-based prophet for spiritual support ahead of victory",
       "link": "https://www.myjoyonline.com/nii-lantey-vanderpuye-credits-ho-based-prophet-for-spiritual-support-ahead-of-victory/",
@@ -210,19 +223,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "128 months behind bars: Ghanaian artist Louis Lamis stages interactive courtroom inquiry at Kumasi Central Prison",
-      "link": "https://www.myjoyonline.com/128-months-behind-bars-ghanaian-artist-louis-lamis-stages-interactive-courtroom-inquiry-at-kumasi-central-prison/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T15:51:47.000Z",
-      "summary": "In an unprecedented convergence of fine art, theatrical inquiry, and legal reform, Ghanaian artist Louis Lamis presented The Court of Inquiry: Case 001, 128 Months (COI-2026-001) inside…",
-      "categories": [
-        "Regional",
-        "Kumasi Central Prison",
-        "Louis Lamis"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Ghana's Awura Abena Agyeman showcases Republic of Africa at British Council's Creative DNA in London",

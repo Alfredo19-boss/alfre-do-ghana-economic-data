@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-21T18:18:11.156Z",
+  "updated": "2026-12-21T18:38:11.684Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Virtual Security Africa indicates it navigated business uncertainties to sustain operations in 2026",
+      "link": "https://www.myjoyonline.com/virtual-security-africa-indicates-it-navigated-business-uncertainties-to-sustain-operations-in-2026/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T18:29:11.000Z",
+      "summary": "Cybersecurity Company, Virtual Security Africa, says it has remained resilient and sustained its operations despite business uncertainties that characterised 2026. The company says it is…"
+    },
     {
       "title": "Supreme Court: Land Processing Fee Does Not Grant Ownership; Lands Commission Faulted Over 19-Year Delay",
       "link": "https://thehighstreetjournal.com/supreme-court-land-processing-fee-does-not-grant-ownership-lands-commission-faulted-over-19-year-delay/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-17T07:04:55.000Z",
       "summary": "The Chamber of Licensed Gold Buyers (CLGB) has commended the Ghana Gold Board (GoldBod) for its role in strengthening the formalisation of Ghana’s artisanal and small-scale mining (ASM)…"
-    },
-    {
-      "title": "Architecture is key to Ghana’s tourism and urban development",
-      "link": "https://www.ghanabusinessnews.com/2026/12/17/architecture-is-key-to-ghanas-tourism-and-urban-development/",
-      "source": "Ghana Business News",
-      "published": "2026-12-17T07:03:01.000Z",
-      "summary": "Architecture plays a critical role in shaping the identity of cities and enhancing tourism development, yet Ghana must improve infrastructure and spatial planning to unlock the full…"
     }
   ]
 };
