@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-21T19:08:48.584Z",
+  "updated": "2026-12-21T19:18:43.833Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,47 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Alibiiri Mall fire: Assembly to consider demolition after structural assessment – MCE",
+      "link": "https://www.myjoyonline.com/alibiiri-mall-fire-assembly-to-consider-demolition-after-structural-assessment-mce/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T19:14:38.000Z",
+      "summary": "The Okaikwei North Municipal Assembly may demolish Alibiiri Mall at Lapaz if a structural assessment finds that the fire-damaged building is unsafe and cannot be retained.",
+      "categories": [
+        "Regional",
+        "Alibiiri Mall",
+        "Okaikwei North Assembly"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "The African descent and its whirlwinds – The dilemma in Ghana’s local governance architecture",
+      "link": "https://www.myjoyonline.com/the-african-descent-and-its-whirlwinds-the-dilemma-in-ghanas-local-governance-architecture/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T19:13:03.000Z",
+      "summary": "The Cost of Duplication in Ghana’s Governance Architecture Executive Director, Ignite Incept Africa LBG Ghana does not suffer from a lack of institutions. It suffers from an architecture…",
+      "categories": [
+        "HP Opinion 4",
+        "Opinion",
+        "Ghana",
+        "Local governance"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "New Wa Airport to be completed in less than 24 months; Accra Terminal 2 refurbishment almost done",
+      "link": "https://www.myjoyonline.com/new-wa-airport-to-be-completed-in-less-than-24-months-accra-terminal-2-refurbishment-almost-done/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T19:07:43.000Z",
+      "summary": "President John Mahama says the new Wa Regional Airport is expected to be completed in less than 24 months, with the contractor assuring him that the facility will be ready ahead of schedule.",
+      "categories": [
+        "National",
+        "Accra Terminal 2",
+        "New Wa Airport",
+        "President John Mahama"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Republic of Africa & Wear Ghana co-founder participate in British Council’s Creative DNA programme at Africa Fashion Week London 2026",
       "link": "https://www.myjoyonline.com/republic-of-africa-wear-ghana-co-founder-participate-in-british-councils-creative-dna-programme-at-africa-fashion-week-london-2026/",
@@ -103,20 +144,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Asantehene urges public to remain peaceful, law-abiding during Christmas festivities",
-      "link": "https://www.myjoyonline.com/asantehene-urges-public-to-remain-peaceful-law-abiding-during-christmas-festivities/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T18:40:44.000Z",
-      "summary": "The Asantehene, Otumfuo Osei Tutu II, has appealed to Ghanaians to conduct themselves responsibly during the Christmas festivities, urging the public to uphold peace, humility and respect…",
-      "categories": [
-        "National",
-        "Top Story",
-        "Asantehene",
-        "Christmas festivities"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "December 28 declared public holiday as Christmas and Boxing Day fall on Friday and Saturday",
       "link": "https://www.graphic.com.gh/news/general-news/december-28-declared-public-holiday-as-christmas-and-boxing-day-fall-on-friday-and-saturday.html",
       "source": "Daily Graphic",
@@ -126,32 +153,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "ORC to intensify business insolvency education, compliance drive in 2027",
-      "link": "https://www.myjoyonline.com/orc-to-intensify-business-insolvency-education-compliance-drive-in-2027/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T18:36:06.000Z",
-      "summary": "The Office of the Registrar of Companies (ORC) says it will intensify public education on Ghana’s business insolvency regime in 2027 as part of efforts to strengthen corporate governance…",
-      "categories": [
-        "Business",
-        "Economy",
-        "ORC"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Virtual Security Africa indicates it navigated business uncertainties to sustain operations in 2026",
-      "link": "https://www.myjoyonline.com/virtual-security-africa-indicates-it-navigated-business-uncertainties-to-sustain-operations-in-2026/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T18:29:11.000Z",
-      "summary": "Cybersecurity Company, Virtual Security Africa, says it has remained resilient and sustained its operations despite business uncertainties that characterised 2026. The company says it is…",
-      "categories": [
-        "Business",
-        "Real Estate",
-        "Virtual Security Africa"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "NPP congratulates new NDC National Officers, urges patriotism over party loyalty",

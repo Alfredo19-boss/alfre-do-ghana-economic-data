@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-21T19:08:42.879Z",
+  "updated": "2026-12-21T19:18:12.989Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -17,7 +17,7 @@ window.GDC_NEWS = {
     "Citi Newsroom: failed (not an RSS/Atom feed)",
     "The High Street Journal: 10/10 stories",
     "Ghana Business News: 8/10 stories",
-    "Ghana News Agency: failed (The operation was aborted due to timeout)",
+    "Ghana News Agency: 1/1 stories",
     "News Ghana: 0/0 stories"
   ],
   "items": [
