@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-21T00:52:07.584Z",
+  "updated": "2026-12-21T01:02:07.852Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,23 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Banks wrote off GH¢2.5bn as bad debt in 10 months of 2026",
+      "link": "https://www.myjoyonline.com/banks-wrote-off-gh%c2%a22-5bn-as-bad-debt-in-10-months-of-2026/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T01:01:52.000Z",
+      "summary": "Banks in Ghana wrote off GH¢2.5 billion as bad debt in the first 10 months of 2026. This was a 56.7% year-on-year increase over the GH¢1.3 billion recorded in October 2025. According to the…",
+      "categories": [
+        "Banking and Finance",
+        "Business",
+        "asset quality",
+        "Bad debt",
+        "BoG",
+        "NPL",
+        "provision"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Average banking industry CAR to reduce to 16.1% – BoG",
       "link": "https://www.myjoyonline.com/average-banking-industry-car-to-reduce-to-16-1-bog/",
@@ -133,18 +150,6 @@ window.GDC_PAPERS = {
       "categories": [
         "Music",
         "Kylie Minogue"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "William drags Christmas tree as family laugh in festive photos",
-      "link": "https://www.myjoyonline.com/william-drags-christmas-tree-as-family-laugh-in-festive-photos/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-20T22:23:00.000Z",
-      "summary": "A picture of Prince William dragging a Christmas tree as his family laugh behind him is among six festive photographs released by the Prince and Princess of Wales ahead of the holidays.",
-      "categories": [
-        "International",
-        "Prince William"
       ],
       "site": "https://www.myjoyonline.com/"
     },
