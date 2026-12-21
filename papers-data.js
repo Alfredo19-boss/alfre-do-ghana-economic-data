@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-21T01:27:07.999Z",
+  "updated": "2026-12-21T04:07:08.143Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -110,6 +110,20 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "NDC needs strengthening, not rebuilding – Dr Amakye-Boateng",
+      "link": "https://www.myjoyonline.com/ndc-needs-strengthening-not-rebuilding-dr-amakye-boateng/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-20T23:17:00.000Z",
+      "summary": "Political Science lecturer at the Kwame Nkrumah University of Science and Technology (KNUST), Dr Kwasi Amakye-Boateng, says the National Democratic Congress (NDC) does not need rebuilding…",
+      "categories": [
+        "Politics",
+        "Top Story",
+        "Edwin Nii Lantey Vanderpuye",
+        "NDC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "The Showdown II: Miller beats Yoka via 4th round stoppage",
       "link": "https://www.myjoyonline.com/the-showdown-ii-miller-beats-yoka-via-4th-round-stoppage/",
       "source": "MyJoyOnline",
@@ -141,18 +155,6 @@ window.GDC_PAPERS = {
         "Akim Aduasa chief",
         "Akim Swedru MP",
         "Kennedy Osei Nyarko"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Kylie Minogue on her new track: ‘I’m not expecting a Christmas number one’",
-      "link": "https://www.myjoyonline.com/kylie-minogue-on-her-new-track-im-not-expecting-a-christmas-number-one/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-20T22:40:00.000Z",
-      "summary": "She's already conquered the Christmas charts. Now, a year after securing her first festive number one, Kylie Minogue has joined forces with a group of young singers to bring a little extra…",
-      "categories": [
-        "Music",
-        "Kylie Minogue"
       ],
       "site": "https://www.myjoyonline.com/"
     },
