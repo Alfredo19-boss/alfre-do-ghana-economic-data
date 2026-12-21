@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-21T09:37:40.956Z",
+  "updated": "2026-12-21T10:07:40.313Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,96 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Okyenhene to play key roles in Achimota School centenary celebration",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-okyenhene-to-play-key-roles-in-achimota-school-centenary-celebration.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-21T10:04:19.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Mahama’s ‘take the gift but don’t be swayed’ advice not the solution to vote-buying – Nana Akomea",
+      "link": "https://www.myjoyonline.com/mahamas-take-the-gift-but-dont-be-swayed-advice-not-the-solution-to-vote-buying-nana-akomea/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T10:02:59.000Z",
+      "summary": "Third National Vice-Chairman of the New Patriotic Party (NPP), Nana Akomea, has disagreed with President John Mahama's advice to delegates to accept gifts offered during internal elections…",
+      "categories": [
+        "National",
+        "President John Mahama",
+        "Vote-buying"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Information Services honours govt communicators at excellence awards - Fafa Michelle, Dake-Abrahams, Maame Efua Cann pick topmost awards",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-information-services-honours-govt-communicators-at-excellence-awards-fafa-michelle-dake-abrahams-maame-efua-cann-pick-topmost-awards.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-21T10:00:47.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "ECG announces PowerApp update; See how to resolve error messages",
+      "link": "https://www.graphic.com.gh/news/general-news/ecg-announces-powerapp-update-issues-steps-to-resolve-error-messages.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-21T09:57:05.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "NCCE honours 29 retirees for over 30 years of service",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-ncce-honours-29-retirees-for-over-30-years-of-service.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-21T09:51:25.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Osu Eben-Ezer Presbyterian Church holds purification service for traditional families",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-osu-eben-ezer-presbyterian-church-holds-purification-service-for-traditional-families.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-21T09:48:16.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Allocate part of tourism levy to Regional GTA offices for development - Hoteliers to government",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-allocate-part-of-tourism-levy-to-regional-gta-offices-for-development-hoteliers-to-government.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-21T09:43:24.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Afriwave marks 10th anniversary",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-afriwave-marks-10th-anniversary.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-21T09:38:48.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
       "title": "Tourism competitiveness depends on visitor quality experience – Minister",
       "link": "https://www.myjoyonline.com/tourism-competitiveness-depends-on-visitor-quality-experience-minister/",
       "source": "MyJoyOnline",
@@ -32,6 +122,17 @@ window.GDC_PAPERS = {
         "Tourism"
       ],
       "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "A Rocha demands more ring-fenced funds for environmental protection",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-a-rocha-demands-more-ring-fenced-funds-for-environmental-protection.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-21T09:30:37.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "Business Roundtable expands to three African cities in 2027",
@@ -97,33 +198,11 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "ghana news AWLN calls for improved access to justice for GBV survivors",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-awln-calls-for-improved-access-to-justice-for-gbv-survivors.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-21T07:56:54.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Ghana weather today: Morning fog in south, dry haze nationwide, 37°C in Tamale",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-weather-today-morning-fog-in-south-dry-haze-nationwide-37-c-in-tamale.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-21T07:55:06.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
       "title": "Fire guts Alibiiri Shopping Mall at Abeka Lapaz",
       "link": "https://www.myjoyonline.com/fire-guts-alibiiri-shopping-mall-at-abeka-lapaz/",
       "source": "MyJoyOnline",
       "published": "2026-12-21T07:40:00.000Z",
-      "summary": "A fire outbreak has gutted the Alibiiri Shopping Mall at Abeka Lapaz in Accra on Monday morning, December 21, raising concerns over potential losses to businesses operating at the facility.",
+      "summary": "Fire has gutted the newly opened Alibiiri Shopping Mall at Abeka Lapaz in Accra, disrupting business activities and causing heavy traffic congestion along the N1 Highway.",
       "categories": [
         "Regional",
         "Top Story",
@@ -131,17 +210,6 @@ window.GDC_PAPERS = {
         "Alibiiri Shopping Mall"
       ],
       "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "President rules out 3rd-term bid three times",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-president-rules-out-3rd-term-bid-three-times.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-21T07:37:19.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "House of Chiefs urges government to turn economic gains into improved living conditions",
@@ -155,74 +223,6 @@ window.GDC_PAPERS = {
         "House of Chiefs"
       ],
       "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Nii Armah Ashietey urges NDC members to unite behind new leadership",
-      "link": "https://www.myjoyonline.com/nii-armah-ashietey-urges-ndc-members-to-unite-behind-new-leadership/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T06:39:00.000Z",
-      "summary": "Former Greater Accra Regional Minister Nii Armah Ashietey has called on members of the National Democratic Congress (NDC) to put their differences aside and unite behind the party’s newly…",
-      "categories": [
-        "National",
-        "NDC",
-        "Nii Armah Ashietey"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "'Speak out against injustice' — Afenyo-Markin urges churches to hold public officials accountable",
-      "link": "https://www.graphic.com.gh/news/politics/speak-out-against-injustice-afenyo-markin-urges-churches-to-hold-public-officials-accountable.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-20T21:46:51.000Z",
-      "summary": "",
-      "categories": [
-        "Politics"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Professor Eugene Kofuor Maafo Darteh appointed Pro Vice-Chancellor of UCC effective Jan 1, 2027",
-      "link": "https://www.graphic.com.gh/news/education/professor-eugene-kofuor-maafo-darteh-appointed-pro-vice-chancellor-of-ucc-effective-jan-1-2027.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-20T20:34:26.000Z",
-      "summary": "",
-      "categories": [
-        "Education"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Elvis Aaron Amenyitor, earns PhD in Accounting",
-      "link": "https://www.graphic.com.gh/news/education/elvis-aaron-amenyitor-earns-phd-in-accounting.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-20T18:38:44.000Z",
-      "summary": "",
-      "categories": [
-        "Education"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "NDC Chairmanship: Opong-Fosu accepts defeat, pledges support for new executives",
-      "link": "https://www.graphic.com.gh/news/politics/ndc-chairmanship-opong-fosu-accepts-defeat-pledges-support-for-new-executives.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-20T16:44:41.000Z",
-      "summary": "",
-      "categories": [
-        "Politics"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "NDC Regional Chairmen pledge support for Nii Lantey Vanderpuye and new executives",
-      "link": "https://www.graphic.com.gh/news/politics/ndc-regional-chairmen-pledge-support-for-nii-lantey-vanderpuye-and-new-executives.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-20T16:26:04.000Z",
-      "summary": "",
-      "categories": [
-        "Politics"
-      ],
-      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "Codetrain Africa equips graduates with AI skills for local and global job markets",
