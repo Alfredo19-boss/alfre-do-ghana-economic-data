@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-21T18:48:42.579Z",
+  "updated": "2026-12-21T18:58:41.861Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,60 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Mahama cuts sod for second phase of Azumah mine development, announces jobs and community benefits",
+      "link": "https://www.myjoyonline.com/mahama-cuts-sod-for-second-phase-of-azumah-mine-development-announces-jobs-and-community-benefits/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T18:51:42.000Z",
+      "summary": "President John Dramani Mahama has cut the sod for the second phase of the Azumah mine development, highlighting plans for job creation, skills training and community benefits as Ghana seeks…",
+      "categories": [
+        "Mining",
+        "National",
+        "azumah mine",
+        "community benefits",
+        "Jobs",
+        "Mahama"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "President Mahama cuts sod for new Wa Airport",
+      "link": "https://www.graphic.com.gh/news/general-news/president-mahama-cuts-sod-for-new-wa-airport.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-21T18:51:18.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "We’ve cleared all illegal miners from the forest; but 8,900 hectares of land destroyed – Lands Minister",
+      "link": "https://www.myjoyonline.com/weve-cleared-all-illegal-miners-from-the-forest-but-8900-hectares-of-land-destroyed-lands-minister/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T18:50:39.000Z",
+      "summary": "The Minister for Lands and Natural Resources, Emmanuel Armah-Kofi Buah, says the government has cleared illegal miners from forest reserves across the country, although an estimated 8,900…",
+      "categories": [
+        "National",
+        "Emmanuel Armah-Kofi Buah",
+        "forest",
+        "ILLEGAL MINERS"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Tony Asare: When politics pays more",
+      "link": "https://www.myjoyonline.com/tony-asare-when-politics-pays-more/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T18:48:43.000Z",
+      "summary": "Yesterday, my wife and I went to Attadeka, a suburb of Ashaiman, for the christening of a fourth baby boy. Attadeka is a depressed settlement. The roads are poor, and the drive through the…",
+      "categories": [
+        "Opinion",
+        "pay",
+        "Politics"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Disability organizations decry delay in re-enacting Persons with Disability Act after 20 years",
       "link": "https://www.myjoyonline.com/disability-organizations-decry-delay-in-re-enacting-persons-with-disability-act-after-20-years/",
@@ -93,17 +147,6 @@ window.GDC_PAPERS = {
         "Politics",
         "Edwin Nii Lante Vanderpuye",
         "Prophet Bernard Adzraku"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Christmas banking under pressure: Can Ghana’s banks keep the money moving?",
-      "link": "https://www.myjoyonline.com/christmas-banking-under-pressure-can-ghanas-banks-keep-the-money-moving/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T18:11:37.000Z",
-      "summary": "Christmas in Ghana should be about shopping, travel, family reunions and celebrations, not worrying about whether one's money is accessible. Yet, following the recent cyberattack that…",
-      "categories": [
-        "Opinion"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -191,33 +234,6 @@ window.GDC_PAPERS = {
       "site": "https://ghanaiantimes.com.gh/"
     },
     {
-      "title": "Interior Ministry declares December 25 and 28 public holidays",
-      "link": "https://www.myjoyonline.com/interior-ministry-declares-december-25-and-28-public-holidays/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T16:45:00.000Z",
-      "summary": "The Ministry of the Interior has declared Friday, December 25, and Monday, December 28, as public holidays to mark Christmas Day and Boxing Day.",
-      "categories": [
-        "HP News 7",
-        "National",
-        "Interior Ministry",
-        "Public Holidays"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Koforidua Local Prison officers stage show of force ahead of Christmas",
-      "link": "https://www.myjoyonline.com/koforidua-local-prison-officers-stage-show-of-force-ahead-of-christmas/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T16:43:06.000Z",
-      "summary": "More than 100 officers of the Koforidua Local Prison have staged a show of force exercise through the principal streets of Koforidua to demonstrate their operational readiness ahead of the…",
-      "categories": [
-        "Regional",
-        "Koforidua Local Prison",
-        "show of force"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Ghana Water assures uninterrupted supply for festive season",
       "link": "https://www.graphic.com.gh/news/general-news/ghana-water-assures-uninterrupted-supply-for-festive-season.html",
       "source": "Daily Graphic",
@@ -277,17 +293,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/csa-warns-of-critical-microsoft-flaw-as-hackers-exploit-vulnerability.html",
       "source": "Daily Graphic",
       "published": "2026-12-21T11:08:41.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "GJA mourns Ransford Tetteh, its former President and Daily Graphic Editor",
-      "link": "https://www.graphic.com.gh/news/general-news/gja-mourns-ransford-tetteh-its-former-president-and-daily-graphic-editor.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-21T10:56:03.000Z",
       "summary": "",
       "categories": [
         "General News"

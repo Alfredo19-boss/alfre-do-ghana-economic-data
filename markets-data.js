@@ -1,5 +1,5 @@
 window.GDC_MARKETS = {
-  "updated": "2026-12-21T18:48:08.151Z",
+  "updated": "2026-12-21T18:58:08.092Z",
   "note": "Market prices as last traded, from Yahoo Finance, with the cedi pairs on a daily mid-market rate. Exchanges close overnight and at weekends, so a price carries the moment it was quoted.",
   "source": "Yahoo Finance, with daily mid-market rates for the cedi",
   "log": [
@@ -17,11 +17,11 @@ window.GDC_MARKETS = {
         "name": "S&P 500",
         "unit": "",
         "dec": 0,
-        "value": 7340.4,
+        "value": 7338.16,
         "prev": 6984.58,
-        "change": 355.82,
-        "pct": 5.09,
-        "at": "2026-12-21T18:47:56.000Z",
+        "change": 353.58,
+        "pct": 5.06,
+        "at": "2026-12-21T18:57:57.000Z",
         "history": [
           {
             "date": "2026-09-15",
@@ -305,7 +305,7 @@ window.GDC_MARKETS = {
           },
           {
             "date": "2026-12-21",
-            "value": 7340.4
+            "value": 7338.16
           }
         ]
       },
@@ -314,11 +314,11 @@ window.GDC_MARKETS = {
         "name": "Dow Jones",
         "unit": "",
         "dec": 0,
-        "value": 49755.08,
+        "value": 49752.95,
         "prev": 48499.55,
-        "change": 1255.53,
-        "pct": 2.59,
-        "at": "2026-12-21T18:47:58.000Z",
+        "change": 1253.4,
+        "pct": 2.58,
+        "at": "2026-12-21T18:57:57.000Z",
         "history": [
           {
             "date": "2026-09-15",
@@ -602,7 +602,7 @@ window.GDC_MARKETS = {
           },
           {
             "date": "2026-12-21",
-            "value": 49755.08
+            "value": 49752.95
           }
         ]
       },
@@ -611,11 +611,11 @@ window.GDC_MARKETS = {
         "name": "Nasdaq",
         "unit": "",
         "dec": 0,
-        "value": 24974.564,
+        "value": 24957.842,
         "prev": 23308.75,
-        "change": 1665.81,
-        "pct": 7.15,
-        "at": "2026-12-21T18:47:58.000Z",
+        "change": 1649.09,
+        "pct": 7.07,
+        "at": "2026-12-21T18:57:57.000Z",
         "history": [
           {
             "date": "2026-09-15",
@@ -891,7 +891,7 @@ window.GDC_MARKETS = {
           },
           {
             "date": "2026-12-21",
-            "value": 24974.564
+            "value": 24957.842
           }
         ]
       },
@@ -2648,11 +2648,11 @@ window.GDC_MARKETS = {
         "name": "Gold",
         "unit": "US$/oz",
         "dec": 0,
-        "value": 3637,
+        "value": 3640.9,
         "prev": 3638.8,
-        "change": -1.8,
-        "pct": -0.05,
-        "at": "2026-12-21T18:37:45.000Z",
+        "change": 2.1,
+        "pct": 0.06,
+        "at": "2026-12-21T18:47:54.000Z",
         "history": [
           {
             "date": "2026-09-16",
@@ -2976,7 +2976,7 @@ window.GDC_MARKETS = {
           },
           {
             "date": "2026-12-21",
-            "value": 3637
+            "value": 3640.9
           }
         ]
       },
@@ -2985,11 +2985,11 @@ window.GDC_MARKETS = {
         "name": "Silver",
         "unit": "US$/oz",
         "dec": 2,
-        "value": 42.275,
+        "value": 42.39,
         "prev": 41.381,
-        "change": 0.894,
-        "pct": 2.16,
-        "at": "2026-12-21T18:37:47.000Z",
+        "change": 1.009,
+        "pct": 2.44,
+        "at": "2026-12-21T18:47:58.000Z",
         "history": [
           {
             "date": "2026-09-16",
@@ -3313,7 +3313,7 @@ window.GDC_MARKETS = {
           },
           {
             "date": "2026-12-21",
-            "value": 42.275
+            "value": 42.39
           }
         ]
       },
@@ -3322,11 +3322,11 @@ window.GDC_MARKETS = {
         "name": "Copper",
         "unit": "US$/lb",
         "dec": 2,
-        "value": 5.486,
+        "value": 5.49,
         "prev": 5.222,
-        "change": 0.264,
-        "pct": 5.06,
-        "at": "2026-12-21T18:37:39.000Z",
+        "change": 0.268,
+        "pct": 5.13,
+        "at": "2026-12-21T18:47:25.000Z",
         "history": [
           {
             "date": "2026-09-16",
@@ -3650,7 +3650,7 @@ window.GDC_MARKETS = {
           },
           {
             "date": "2026-12-21",
-            "value": 5.486
+            "value": 5.49
           }
         ]
       },
@@ -3659,11 +3659,11 @@ window.GDC_MARKETS = {
         "name": "Crude oil · WTI",
         "unit": "US$/bbl",
         "dec": 2,
-        "value": 81.47,
+        "value": 81.51,
         "prev": 78.34,
-        "change": 3.13,
-        "pct": 4,
-        "at": "2026-12-21T18:37:59.000Z",
+        "change": 3.17,
+        "pct": 4.05,
+        "at": "2026-12-21T18:48:00.000Z",
         "history": [
           {
             "date": "2026-09-16",
@@ -3987,7 +3987,7 @@ window.GDC_MARKETS = {
           },
           {
             "date": "2026-12-21",
-            "value": 81.47
+            "value": 81.51
           }
         ]
       },
@@ -3996,11 +3996,11 @@ window.GDC_MARKETS = {
         "name": "Crude oil · Brent",
         "unit": "US$/bbl",
         "dec": 2,
-        "value": 88.37,
+        "value": 88.42,
         "prev": 86.18,
-        "change": 2.19,
-        "pct": 2.54,
-        "at": "2026-12-21T18:37:59.000Z",
+        "change": 2.24,
+        "pct": 2.6,
+        "at": "2026-12-21T18:46:52.000Z",
         "history": [
           {
             "date": "2026-09-16",
@@ -4324,7 +4324,7 @@ window.GDC_MARKETS = {
           },
           {
             "date": "2026-12-21",
-            "value": 88.37
+            "value": 88.42
           }
         ]
       },
@@ -4333,11 +4333,11 @@ window.GDC_MARKETS = {
         "name": "Natural gas",
         "unit": "US$/MMBtu",
         "dec": 2,
-        "value": 3.504,
+        "value": 3.501,
         "prev": 3.897,
-        "change": -0.393,
-        "pct": -10.08,
-        "at": "2026-12-21T18:37:59.000Z",
+        "change": -0.396,
+        "pct": -10.16,
+        "at": "2026-12-21T18:47:57.000Z",
         "history": [
           {
             "date": "2026-09-16",
@@ -4677,7 +4677,7 @@ window.GDC_MARKETS = {
           },
           {
             "date": "2026-12-21",
-            "value": 3.504
+            "value": 3.501
           }
         ]
       },
@@ -4686,11 +4686,11 @@ window.GDC_MARKETS = {
         "name": "Cocoa",
         "unit": "US$/t",
         "dec": 0,
-        "value": 5760,
+        "value": 5756,
         "prev": 5575,
-        "change": 185,
-        "pct": 3.32,
-        "at": "2026-12-21T18:28:01.000Z",
+        "change": 181,
+        "pct": 3.25,
+        "at": "2026-12-21T18:29:58.000Z",
         "history": [
           {
             "date": "2026-09-15",
@@ -4994,7 +4994,7 @@ window.GDC_MARKETS = {
           },
           {
             "date": "2026-12-21",
-            "value": 5760
+            "value": 5756
           }
         ]
       },
@@ -5003,11 +5003,11 @@ window.GDC_MARKETS = {
         "name": "Coffee",
         "unit": "US¢/lb",
         "dec": 1,
-        "value": 287.9,
+        "value": 287.8,
         "prev": 281,
-        "change": 6.9,
-        "pct": 2.46,
-        "at": "2026-12-21T18:28:01.000Z",
+        "change": 6.8,
+        "pct": 2.42,
+        "at": "2026-12-21T18:29:59.000Z",
         "history": [
           {
             "date": "2026-09-15",
@@ -5307,7 +5307,7 @@ window.GDC_MARKETS = {
           },
           {
             "date": "2026-12-21",
-            "value": 287.9
+            "value": 287.8
           }
         ]
       },
@@ -5316,11 +5316,11 @@ window.GDC_MARKETS = {
         "name": "Maize",
         "unit": "US¢/bu",
         "dec": 1,
-        "value": 448.5,
+        "value": 448.25,
         "prev": 437.75,
-        "change": 10.75,
-        "pct": 2.46,
-        "at": "2026-12-21T18:38:00.000Z",
+        "change": 10.5,
+        "pct": 2.4,
+        "at": "2026-12-21T18:48:03.000Z",
         "history": [
           {
             "date": "2026-09-16",
@@ -5592,7 +5592,7 @@ window.GDC_MARKETS = {
           },
           {
             "date": "2026-12-21",
-            "value": 448.5
+            "value": 448.25
           }
         ]
       },
@@ -5601,11 +5601,11 @@ window.GDC_MARKETS = {
         "name": "Cotton",
         "unit": "US¢/lb",
         "dec": 2,
-        "value": 90,
+        "value": 90.02,
         "prev": 89.38,
-        "change": 0.62,
-        "pct": 0.69,
-        "at": "2026-12-21T18:28:05.000Z",
+        "change": 0.64,
+        "pct": 0.72,
+        "at": "2026-12-21T18:37:56.000Z",
         "history": [
           {
             "date": "2026-09-15",
@@ -5881,7 +5881,7 @@ window.GDC_MARKETS = {
           },
           {
             "date": "2026-12-21",
-            "value": 90
+            "value": 90.02
           }
         ]
       }
@@ -5892,11 +5892,11 @@ window.GDC_MARKETS = {
         "name": "Bitcoin",
         "unit": "US$",
         "dec": 0,
-        "value": 44718.36,
+        "value": 44803.52,
         "prev": 44772.535,
-        "change": -54.175,
-        "pct": -0.12,
-        "at": "2026-12-21T18:47:59.000Z",
+        "change": 30.985,
+        "pct": 0.07,
+        "at": "2026-12-21T18:58:01.000Z",
         "history": [
           {
             "date": "2026-09-16",
@@ -6284,7 +6284,7 @@ window.GDC_MARKETS = {
           },
           {
             "date": "2026-12-21",
-            "value": 44718.36
+            "value": 44803.52
           }
         ]
       },
@@ -6293,11 +6293,11 @@ window.GDC_MARKETS = {
         "name": "Ethereum",
         "unit": "US$",
         "dec": 0,
-        "value": 1475.95,
+        "value": 1475.07,
         "prev": 1435.2389,
-        "change": 40.7111,
-        "pct": 2.84,
-        "at": "2026-12-21T18:48:04.000Z",
+        "change": 39.8311,
+        "pct": 2.78,
+        "at": "2026-12-21T18:58:01.000Z",
         "history": [
           {
             "date": "2026-09-16",
@@ -6685,7 +6685,7 @@ window.GDC_MARKETS = {
           },
           {
             "date": "2026-12-21",
-            "value": 1475.95
+            "value": 1475.07
           }
         ]
       }
@@ -8898,11 +8898,11 @@ window.GDC_MARKETS = {
         "name": "Euro in dollars",
         "unit": "US$",
         "dec": 4,
-        "value": 1.0704,
+        "value": 1.0701,
         "prev": 1.0743,
-        "change": -0.0039,
-        "pct": -0.36,
-        "at": "2026-12-21T18:47:09.000Z",
+        "change": -0.0042,
+        "pct": -0.39,
+        "at": "2026-12-21T18:57:09.000Z",
         "history": [
           {
             "date": "2026-09-16",
@@ -9246,7 +9246,7 @@ window.GDC_MARKETS = {
           },
           {
             "date": "2026-12-21",
-            "value": 1.0704
+            "value": 1.0701
           }
         ]
       },
@@ -9255,11 +9255,11 @@ window.GDC_MARKETS = {
         "name": "Pound in dollars",
         "unit": "US$",
         "dec": 4,
-        "value": 1.278,
+        "value": 1.2775,
         "prev": 1.2849,
-        "change": -0.0069,
-        "pct": -0.54,
-        "at": "2026-12-21T18:47:09.000Z",
+        "change": -0.0074,
+        "pct": -0.58,
+        "at": "2026-12-21T18:57:09.000Z",
         "history": [
           {
             "date": "2026-09-16",
@@ -9627,7 +9627,7 @@ window.GDC_MARKETS = {
           },
           {
             "date": "2026-12-21",
-            "value": 1.278
+            "value": 1.2775
           }
         ]
       },

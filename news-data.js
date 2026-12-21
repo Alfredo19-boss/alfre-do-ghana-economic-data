@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-21T18:48:11.500Z",
+  "updated": "2026-12-21T18:58:12.047Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,20 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Governor Hails 2026 Growth and Lower Lending Rates, Admits Heritage Note and Cyber Lapses",
+      "link": "https://thehighstreetjournal.com/governor-hails-2026-growth-and-lower-lending-rates-admits-heritage-note-and-cyber-lapses/",
+      "source": "The High Street Journal",
+      "published": "2026-12-21T18:54:41.000Z",
+      "summary": "BoG Governor cites stronger growth and easing lending rates but acknowledges oversight failures in currency management and cybersecurity."
+    },
+    {
+      "title": "Mahama cuts sod for second phase of Azumah mine development, announces jobs and community benefits",
+      "link": "https://www.myjoyonline.com/mahama-cuts-sod-for-second-phase-of-azumah-mine-development-announces-jobs-and-community-benefits/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T18:51:42.000Z",
+      "summary": "President John Dramani Mahama has cut the sod for the second phase of the Azumah mine development, highlighting plans for job creation, skills training and community benefits as Ghana seeks…"
+    },
     {
       "title": "ORC to intensify business insolvency education, compliance drive in 2027",
       "link": "https://www.myjoyonline.com/orc-to-intensify-business-insolvency-education-compliance-drive-in-2027/",
@@ -1056,20 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-17T07:47:23.000Z",
       "summary": "The Governor of the Bank of Ghana (BoG), Dr. Johnson Asiama has said Ghana’s Heritage Series banknotes bring together currency security, practical functionality and the recognition of…"
-    },
-    {
-      "title": "Lower Volta dredgers seek government support to create 7,000 jobs, tackle galamsey",
-      "link": "https://www.ghanabusinessnews.com/2026/12/17/lower-volta-dredgers-seek-government-support-to-create-7000-jobs-tackle-galamsey/",
-      "source": "Ghana Business News",
-      "published": "2026-12-17T07:24:25.000Z",
-      "summary": "The Lower Volta Association of Small Scale Miners and Farmers has appealed to the government to allocate portions of the Lower Volta for regulated sand dredging and other economic…"
-    },
-    {
-      "title": "Money ready for Pwalugu Dam construction next year – Mahama",
-      "link": "https://www.myjoyonline.com/money-ready-for-pwalugu-dam-construction-next-year-mahama/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T07:16:59.000Z",
-      "summary": "President John Mahama says construction of the Pwalugu Dam will begin next year, assuring residents of the Upper East Region that funding for the project is available and a contractor is…"
     }
   ]
 };
