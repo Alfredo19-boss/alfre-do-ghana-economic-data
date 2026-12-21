@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-21T00:47:06.363Z",
+  "updated": "2026-12-21T00:52:06.166Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Average banking industry CAR to reduce to 16.1% – BoG",
+      "link": "https://www.myjoyonline.com/average-banking-industry-car-to-reduce-to-16-1-bog/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T00:46:58.000Z",
+      "summary": "A stress test by the Bank of Ghana indicates that the average banking industry Capital Adequacy Ratio (CAR) is projected to reduce by 2.8 percentage points, from 18.9% to 16.1%, by end the…"
+    },
     {
       "title": "T-bills auction: Government records 27% undersubscription; yield on 91-day increases",
       "link": "https://www.myjoyonline.com/t-bills-auction-government-records-27-undersubscription-yield-on-91-day-increases/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-16T07:30:49.000Z",
       "summary": "EV360 Ghana has opened a new showroom in Kwabenya, combining electric and hybrid vehicle sales with financing of up to seven years, charging solutions and after-sales support, while…"
-    },
-    {
-      "title": "Provident Insurance unveils refreshed corporate identity, reaffirms commitment to customers",
-      "link": "https://www.myjoyonline.com/provident-insurance-unveils-refreshed-corporate-identity-reaffirms-commitment-to-customers/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-16T05:53:00.000Z",
-      "summary": "Provident Insurance has officially unveiled its refreshed corporate identity, marking a significant milestone in the company’s journey and reaffirming its commitment to excellence…"
     }
   ]
 };
