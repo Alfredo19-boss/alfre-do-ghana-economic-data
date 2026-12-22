@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T21:28:26.772Z",
+  "updated": "2026-12-22T21:38:27.071Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -271,10 +271,10 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Court grants bail to ex-NSB boss Adu-Boahene and wife in GH¢28.4m GWCL fraud case",
-      "link": "https://www.graphic.com.gh/news/general-news/court-grants-bail-to-ex-nsb-boss-adu-boahene-and-wife-in-ghc28-4m-gwcl-fraud-case.html",
+      "title": "Muntaka says Ghana Police have deployed drones to monitor pickpockets in Makola, Kantamanto markets",
+      "link": "https://www.graphic.com.gh/news/general-news/police-deploy-drones-to-monitor-makola-kantamanto-markets-over-christmas-pickpocketing.html",
       "source": "Daily Graphic",
-      "published": "2026-12-22T16:50:19.000Z",
+      "published": "2026-12-22T16:53:00.000Z",
       "summary": "",
       "categories": [
         "General News"
