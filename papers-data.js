@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T14:29:54.604Z",
+  "updated": "2026-12-22T14:39:56.406Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "NPP warns prospective parliamentary candidates against early campaigning, Christmas gifts",
+      "link": "https://www.myjoyonline.com/npp-warns-prospective-parliamentary-candidates-against-early-campaigning-christmas-gifts/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T14:29:30.000Z",
+      "summary": "The New Patriotic Party (NPP) has warned prospective parliamentary candidates against using the Christmas festivities to distribute gifts, hampers, money and other items to delegates to…",
+      "categories": [
+        "National",
+        "NPP",
+        "prospective parliamentary candidates"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "BoG must compel banks to build robust systems against cyber-attacks in 2027 – Dr. Atuahene",
       "link": "https://www.myjoyonline.com/bog-must-compel-banks-to-build-robust-systems-against-cyber-attacks-in-2027-dr-atuahene/",
@@ -136,24 +149,7 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Joy Business End of Year Review: BoG must focus on rot in SDI sector in 2027 – Dr. Atuahene",
-      "link": "https://www.myjoyonline.com/joy-business-end-of-year-review-bog-must-focus-on-rot-in-sdi-sector-in-2027-dr-atuahene/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T13:40:20.000Z",
-      "summary": "A Banking Consultant, Dr. Richmond Atuahene has pointed out that the Special Deposit-Taking Institutions (SDIs) area of the financial sector will require special cleansing and supervision…",
-      "categories": [
-        "Banking and Finance",
-        "Business",
-        "Economy",
-        "HP Business 1",
-        "Banking Consultant",
-        "Dr. Richmond Atuahene",
-        "SDI"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Fuel trading operations of JP fuel station at Ajiringanor suspended over reckless car drifting show on forecourt",
+      "title": "Fuel retailing operations of JP fuel station at Ajiringanor suspended by NPA over reckless car drifting show on forecourt",
       "link": "https://www.graphic.com.gh/news/general-news/npa-suspends-jp-fuel-station-at-ajiringanor-over-reckless-driving.html",
       "source": "Daily Graphic",
       "published": "2026-12-22T13:27:56.000Z",

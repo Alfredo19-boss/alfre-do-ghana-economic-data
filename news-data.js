@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-22T14:29:27.706Z",
+  "updated": "2026-12-22T14:39:30.975Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -27,6 +27,13 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-22T14:29:00.000Z",
       "summary": "Trade insurance penetration below 1% is exposing Ghanaian importers and exporters to potentially costly cargo losses, highlighting the need for accessible insurance, financing and…"
+    },
+    {
+      "title": "BoG must compel banks to build robust systems against cyber-attacks in 2027 – Dr. Atuahene",
+      "link": "https://www.myjoyonline.com/bog-must-compel-banks-to-build-robust-systems-against-cyber-attacks-in-2027-dr-atuahene/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T14:27:39.000Z",
+      "summary": "Banking Consultant, Dr. Richmond Atuahene has advised the Bank of Ghana (BoG) to empower all financial institutions in the country to withstand the wave of cyber-attacks projected to hit…"
     },
     {
       "title": "‘Small’ Insurance Could Prevent ‘Big’ Overruns and Make Affordable Housing a Reality – Insurer Says",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-18T08:02:00.000Z",
       "summary": "Shipping lines operating in Ghana are resisting a directive by the Ghana Shippers’ Authority (GSA) to cap container administrative charges at GH¢720, insisting that the legality and…"
-    },
-    {
-      "title": "Ghana joins global real estate federation",
-      "link": "https://www.ghanabusinessnews.com/2026/12/18/ghana-joins-global-real-estate-federation/",
-      "source": "Ghana Business News",
-      "published": "2026-12-18T07:51:07.000Z",
-      "summary": "Ghana has officially joined the International Real Estate Federation (FIABCI) following the unanimous ratification of its national chapter at the federation's 45th Global Leadership Summit…"
     }
   ]
 };
