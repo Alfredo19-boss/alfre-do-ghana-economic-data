@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T08:14:21.138Z",
+  "updated": "2026-12-22T08:59:21.562Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Mahama cuts sod for Black Volta Gold Project, hails new era of Ghanaian-led mining",
+      "link": "https://www.myjoyonline.com/mahama-cuts-sod-for-black-volta-gold-project-hails-new-era-of-ghanaian-led-mining/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T08:53:39.000Z",
+      "summary": "President John Mahama has cut the sod for the construction of the Black Volta Gold Project, marking what he described as a significant shift towards indigenous Ghanaian ownership of…",
+      "categories": [
+        "National",
+        "Black Volta Gold Project",
+        "President John Mahama"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Boye-Hlorkah reveals Robinho as childhood idol ahead of decisive Women’s World Cup play-off",
       "link": "https://www.myjoyonline.com/boye-hlorkah-reveals-robinho-as-childhood-idol-ahead-of-decisive-womens-world-cup-play-off/",
@@ -41,6 +54,17 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/ghana-news-icu-calls-for-living-wage-in-2027.html",
       "source": "Daily Graphic",
       "published": "2026-12-22T07:30:21.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Media mourn former Daily Graphic Editor Ransford Tetteh",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-media-mourn-former-daily-graphic-editor.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-22T06:58:12.000Z",
       "summary": "",
       "categories": [
         "General News"
@@ -109,6 +133,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-22T05:37:00.000Z",
       "summary": "Ghana has been urged to draw relevant lessons from China’s governance and development experience to strengthen public sector reforms, improve institutional efficiency and enhance public…",
       "categories": [
+        "HP News 1",
         "National",
         "China",
         "Ghana"
@@ -125,21 +150,6 @@ window.GDC_PAPERS = {
         "National",
         "China",
         "Ghana"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Over 18 tonnes of cocaine seized in and outside Ghana over the past 22 months – NACOC",
-      "link": "https://www.myjoyonline.com/over-18-tonnes-of-cocaine-seized-in-and-outside-ghana-over-the-past-22-months-nacoc/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T05:24:00.000Z",
-      "summary": "The Narcotics Control Commission (NACOC) says the commission from March 2025 to December 2026, has seized 18.5 tonnes of cocaine in and out of Ghana.",
-      "categories": [
-        "National",
-        "News",
-        "Cocaine",
-        "Ghana",
-        "NACOC"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -286,17 +296,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/nacoc-heightens-vigilance-against-drug-trafficking-along-coastline.html",
       "source": "Daily Graphic",
       "published": "2026-12-21T12:03:55.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Fire guts parts of Alibiiri Mall at Lapaz",
-      "link": "https://www.graphic.com.gh/news/general-news/fire-guts-parts-of-alibiiri-mall-at-lapaz.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-21T11:45:42.000Z",
       "summary": "",
       "categories": [
         "General News"
