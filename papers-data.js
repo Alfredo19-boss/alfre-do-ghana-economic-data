@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T04:38:04.288Z",
+  "updated": "2026-12-22T04:48:04.535Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,32 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "‘Everybody was sort of a big shot in their own right’ – Adams Karim on NDC rivals",
+      "link": "https://www.myjoyonline.com/everybody-was-sort-of-a-big-shot-in-their-own-right-adams-karim-on-ndc-rivals/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T03:14:00.000Z",
+      "summary": "Newly elected Deputy National Communications Officer of the National Democratic Congress (NDC), Ewura Adams Karim, has revealed that although he was confident of winning the party’s…",
+      "categories": [
+        "Politics",
+        "Ewura Adams Karim",
+        "NDC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "IMF approves $2 billion Senegal programme, waives ‘deliberate’ misreporting",
+      "link": "https://www.myjoyonline.com/imf-approves-2-billion-senegal-programme-waives-deliberate-misreporting/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T02:55:00.000Z",
+      "summary": "The International Monetary Fund’s executive board approved a three-year, $2 billion lending programme for Senegal on Monday, confirming an earlier announcement by ​the president’s party and…",
+      "categories": [
+        "Africa",
+        "IMF",
+        "Senegal"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Cambridge University chancellor steps back from duties over ‘serious misconduct’ allegations",
       "link": "https://www.myjoyonline.com/cambridge-university-chancellor-steps-back-from-duties-over-serious-misconduct-allegations/",
@@ -93,35 +119,6 @@ window.GDC_PAPERS = {
       "categories": [
         "International",
         "JD Vance"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ewura Adams Karim admits surprise at margin of victory in NDC elections",
-      "link": "https://www.myjoyonline.com/ewura-adams-karim-admits-surprise-at-margin-of-victory-in-ndc-elections/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T23:48:00.000Z",
-      "summary": "Newly elected Deputy National Communications Officer of the National Democratic Congress (NDC), Ewura Adams Karim, says he expected to top the contest but was surprised by the margin of his…",
-      "categories": [
-        "HP News 5",
-        "Politics",
-        "Ewura Adams Karim",
-        "NDC"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "‘I outgrew Canada’: Some Africans are moving back home – but it’s not always easy",
-      "link": "https://www.myjoyonline.com/i-outgrew-canada-some-africans-are-moving-back-home-but-its-not-always-easy/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T23:20:00.000Z",
-      "summary": "When Hilda Boateng booked a flight from Accra to Canada in 2024, she thought she was leaving Ghana for good.",
-      "categories": [
-        "Africa",
-        "Diaspora",
-        "HP News 9",
-        "Africans in diaspora",
-        "Canada"
       ],
       "site": "https://www.myjoyonline.com/"
     },
