@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T22:38:27.320Z",
+  "updated": "2026-12-22T22:43:28.088Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Pair jailed for stealing cars worth £2.6m to ship to UAE",
+      "link": "https://www.myjoyonline.com/pair-jailed-for-stealing-cars-worth-2-6m-to-ship-to-uae/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T21:43:00.000Z",
+      "summary": "Two men who organised an international operation to steal cars worth £2.6m to ship to the United Arab Emirates (UAE) have been jailed.",
+      "categories": [
+        "International",
+        "Car Theft",
+        "UAE"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Dispatch rider granted GH¢200,000 bail over alleged theft",
       "link": "https://www.myjoyonline.com/dispatch-rider-granted-gh%c2%a2200000-bail-over-alleged-theft/",
@@ -113,23 +126,6 @@ window.GDC_PAPERS = {
         "National",
         "Fellowship",
         "Ghana"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "UN University institute adopts new name to strengthen focus on Africa’s natural resources",
-      "link": "https://www.myjoyonline.com/un-university-institute-adopts-new-name-to-strengthen-focus-on-africas-natural-resources/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T20:55:17.000Z",
-      "summary": "The United Nations University research institute in Accra has adopted a new name, United Nations University Africa Natural Resources, as it seeks to strengthen its focus on turning the…",
-      "categories": [
-        "Africa",
-        "Health",
-        "International",
-        "National",
-        "News",
-        "DR Richard Munang",
-        "UN University"
       ],
       "site": "https://www.myjoyonline.com/"
     },
