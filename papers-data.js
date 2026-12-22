@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T20:48:27.634Z",
+  "updated": "2026-12-22T20:58:29.220Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Abu Jinapor accuses Ablakwa of intolerance towards calls for accountability",
+      "link": "https://www.myjoyonline.com/abu-jinapor-accuses-ablakwa-of-intolerance-towards-calls-for-accountability/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T20:54:07.000Z",
+      "summary": "The Ranking Member on Parliament’s Foreign Affairs Committee, Samuel Abu Jinapor, has accused Foreign Affairs Minister Samuel Okudzeto Ablakwa of being intolerant of criticism and using…",
+      "categories": [
+        "National",
+        "Samuel Abu Jinapor",
+        "Samuel Okudzeto Ablakwa"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "US-based non-profit Aspire ED Project to host Free AI Summit in Accra",
       "link": "https://www.myjoyonline.com/us-based-non-profit-aspire-ed-project-to-host-free-ai-summit-in-accra/",
@@ -122,20 +135,6 @@ window.GDC_PAPERS = {
         "National",
         "Farmers",
         "Forestry Commission"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Agribusiness Chamber calls for National Agriculture Service to strengthen decentralisation",
-      "link": "https://www.myjoyonline.com/agribusiness-chamber-calls-for-national-agriculture-service-to-strengthen-decentralisation/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T19:34:05.000Z",
-      "summary": "The Chief Executive Officer of the Chamber of Agribusiness Ghana, Anthony Morrison, has called for the conversion of the Department of Agriculture into a National Agriculture Service to…",
-      "categories": [
-        "National",
-        "Anthony Morrison",
-        "Economy",
-        "Ghana"
       ],
       "site": "https://www.myjoyonline.com/"
     },
