@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T17:14:53.359Z",
+  "updated": "2026-12-22T17:19:53.946Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,18 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "2026 National Tourism Awards: Labadi Beach Hotel, Marwako, Land Tours Emerge top winners",
+      "link": "https://ghanaiantimes.com.gh/2026-national-tourism-awards-labadi-beach-hotel-marwako-land-tours-emerge-top-winners/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-22T17:19:32.000Z",
+      "summary": "The 29th edition of the National Tourism Awards was held on Friday, December 18, at the Osu Castle Gardens in Accra, under the theme “Celebrating Excellence Beyond Borders, The Black Star…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
     {
       "title": "PURC increases electricity, water tariffs for first quarter of 2027",
       "link": "https://ghanaiantimes.com.gh/purc-increases-electricity-water-tariffs-for-first-quarter-of-2027/",
@@ -301,17 +313,6 @@ window.GDC_PAPERS = {
       "summary": "THE Chief Executive Officer of Tema International Soccer School(TISA), Mr Samuel Ebo Dadzie, has called on the government to increase investment in youth football development to harness the…",
       "categories": [
         "Sports"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Mourinho rules out Endrick exit",
-      "link": "https://ghanaiantimes.com.gh/mourinho-rules-out-endrick-exit/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-22T08:16:35.000Z",
-      "summary": "JOSE Mourinho slammed the door on Endrick’s hopes of a winter escape from Real Madrid on Saturday, saying the Brazilian striker’s public plea for more playing time had only strengthened his…",
-      "categories": [
-        "Foriegn"
       ],
       "site": "https://ghanaiantimes.com.gh/"
     }

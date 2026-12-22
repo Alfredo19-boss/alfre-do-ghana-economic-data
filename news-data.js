@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-22T17:14:23.563Z",
+  "updated": "2026-12-22T17:19:27.153Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Ghana’s Coconut Price Floor Could Reshape Processing Costs, Farmer Incomes And Export Competitiveness",
+      "link": "https://thehighstreetjournal.com/ghanas-coconut-price-floor-could-reshape-processing-costs-farmer-incomes-and-export-competitiveness/",
+      "source": "The High Street Journal",
+      "published": "2026-12-22T17:15:00.000Z",
+      "summary": "Ghana’s new coconut price floor could improve farmer incomes, stimulate production and attract processing investment, but businesses face procurement cost pressures and enforcement…"
+    },
     {
       "title": "Court Gives Kofi Akpaloo Until December 24 To Appear Over Gh¢3.1m COCOBOD Contract",
       "link": "https://thehighstreetjournal.com/court-gives-kofi-akpaloo-until-december-24-to-appear-over-gh%c2%a23-1m-cocobod-contract/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-18T09:14:09.000Z",
       "summary": "The Shipowners and Agents’ Association of Ghana (SOAAG) has responded to the Ghana Shippers’ Authority (GSA), insisting that the GHS 720 per TEU cap on the Container Administrative Charge…"
-    },
-    {
-      "title": "Ghana targets medical tourism growth through new digital platform",
-      "link": "https://www.ghanabusinessnews.com/2026/12/18/ghana-targets-medical-tourism-growth-through-new-digital-platform/",
-      "source": "Ghana Business News",
-      "published": "2026-12-18T08:59:20.000Z",
-      "summary": "Ghana is positioning itself as a leading medical tourism destination in Africa through the launch of an integrated digital platform to connect international patients to accredited…"
     }
   ]
 };
