@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-22T04:57:33.930Z",
+  "updated": "2026-12-22T05:07:34.265Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,62 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Long Queues At Accra Int’l Airport Frustrate Passengers As Festive Travel Peaks",
+      "link": "https://thehighstreetjournal.com/long-queues-at-accra-intl-airport-frustrate-passengers-as-festive-travel-peaks/",
+      "source": "The High Street Journal",
+      "published": "2026-12-22T05:05:00.000Z",
+      "summary": "Festive travel surge exposes pressure on Accra airport screening and passenger processing as travellers complain of lengthy queues."
+    },
+    {
+      "title": "West African Cocoa Slump Props up Prices as Oil Outlook Weakens",
+      "link": "https://thehighstreetjournal.com/cocoa-production-risks-in-west-africa/",
+      "source": "The High Street Journal",
+      "published": "2026-12-22T05:03:00.000Z",
+      "summary": "Afreximbank warns that worsening crop prospects in Ghana and Côte d’Ivoire, alongside climate threats and geopolitical disruptions, are exposing African commodity exporters to renewed…"
+    },
+    {
+      "title": "The AI & Big Tech Compute Hunt: Africa as the New Infrastructure Frontier",
+      "link": "https://thehighstreetjournal.com/the-ai-big-tech-compute-hunt-africa-as-the-new-infrastructure-frontier/",
+      "source": "The High Street Journal",
+      "published": "2026-12-22T05:02:00.000Z",
+      "summary": "As artificial intelligence expands globally, tech giants seek African land and resources for data centers. However, holding under 3% of global capacity and facing massive power deficits…"
+    },
+    {
+      "title": "Your Dream Car Could Come With a Monthly Subscription Bill",
+      "link": "https://thehighstreetjournal.com/your-dream-car-could-come-with-a-monthly-subscription-bill/",
+      "source": "The High Street Journal",
+      "published": "2026-12-22T05:01:00.000Z",
+      "summary": "Automakers turn to monthly subscriptions for vehicle features, opening new revenue streams while potentially increasing the cost of car ownership."
+    },
+    {
+      "title": "The Luckiest Eyes Nigeria after Strongest Season Yet",
+      "link": "https://thehighstreetjournal.com/the-luckiest-eyes-nigeria-after-strongest-season-yet/",
+      "source": "The High Street Journal",
+      "published": "2026-12-22T05:00:00.000Z",
+      "summary": "The Luckiest is targeting expansion into Nigeria in 2027 after recording its strongest sales performance in four seasons, doubling its top prize to GH¢5 million and renewing its partnership…"
+    },
+    {
+      "title": "Banknote Error Puts BoG’s Quality Controls Under the Magnifier",
+      "link": "https://thehighstreetjournal.com/banknote-error-puts-bogs-quality-controls-under-the-magnifier/",
+      "source": "The High Street Journal",
+      "published": "2026-12-22T05:00:00.000Z",
+      "summary": "The GH¢5 banknote spelling error exposes weaknesses in Bank of Ghana oversight, raising broader concerns about institutional accountability, quality assurance and public trust."
+    },
+    {
+      "title": "West Africa-to-Asia Oil Tanker Freight Rates Jump 56% Amid Shipping Disruptions",
+      "link": "https://thehighstreetjournal.com/west-africatoasia-oiltanker-freight-rates/",
+      "source": "The High Street Journal",
+      "published": "2026-12-22T05:00:00.000Z",
+      "summary": "Freight rates for very large crude carriers transporting oil from West Africa to Asia surged 56% month-on-month in October, highlighting rising transportation costs and growing pressure on…"
+    },
+    {
+      "title": "ACEACRES 2026: 5 Land Transaction Pitfalls Developers Must Avoid for Litigation & Risk-Free Acquisitions",
+      "link": "https://thehighstreetjournal.com/aceacres-2026-5-land-transaction-pitfalls-developers-must-avoid-for-litigation-risk-free-acquisitions/",
+      "source": "The High Street Journal",
+      "published": "2026-12-22T05:00:00.000Z",
+      "summary": "Land lawyer Pauline Anaman identifies five transaction pitfalls developers must avoid, including defective transfers, unconscionable agreements, improper estate sales, prohibited freehold…"
+    },
     {
       "title": "Fidelity Bank pledges strong performance and sustainable returns to shareholders",
       "link": "https://www.myjoyonline.com/fidelity-bank-pledges-strong-performance-and-sustainable-returns-to-shareholders/",
@@ -1014,62 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-17T14:47:08.000Z",
       "summary": "Prof. Godfred Bokpin urges Ghana to address inefficient public spending, policy inconsistency and weak accountability, while TUC calls for home-grown solutions to end repeated IMF…"
-    },
-    {
-      "title": "Mahama’s New City Project envisioned as global economic and financial hub – Dr. Ato Forson",
-      "link": "https://www.myjoyonline.com/mahamas-new-city-project-envisioned-as-global-economic-and-financial-hub-dr-ato-forson/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T14:13:35.000Z",
-      "summary": "Finance Minister Dr. Cassiel Ato Forson has held a meeting with David Ofosu-Dorte, Founder, Senior Partner and Executive Chairman of AB & David Africa, and the team working on President…"
-    },
-    {
-      "title": "Simon Essilfie assumes leadership of Explorco ahead of Voltaian Basin exploration well",
-      "link": "https://www.myjoyonline.com/simon-essilfie-assumes-leadership-of-explorco-ahead-of-voltaian-basin-exploration-well/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T13:49:26.000Z",
-      "summary": "Simon Essilfie has assumed office as acting Managing Director of GNPC Exploration and Production Limited (Explorco), the upstream subsidiary of the Ghana National Petroleum Corporation…"
-    },
-    {
-      "title": "African Banks Raise Lending Rates Faster Than Deposit Rates, IMF Says",
-      "link": "https://thehighstreetjournal.com/african-banks-raise-lending-rates-faster/",
-      "source": "The High Street Journal",
-      "published": "2026-12-17T12:38:00.000Z",
-      "summary": "Lenders pass on 95% of central bank rate increases to borrowers, compared with 25% for depositors, highlighting weak banking competition across the region"
-    },
-    {
-      "title": "Artisans on TikTok vs. ‘Broke’ Professionals: Outdated Ethical Codes Threatening Certified Experts",
-      "link": "https://thehighstreetjournal.com/artisans-on-tiktok-vs-broke-professionals-outdated-ethical-codes-threatening-certified-experts/",
-      "source": "The High Street Journal",
-      "published": "2026-12-17T12:00:00.000Z",
-      "summary": "Social media-savvy artisans secure lucrative contracts using raw job-site videos, while certified engineers and architects struggle under legacy professional codes banning self-promotion…"
-    },
-    {
-      "title": "Advans Ghana ranked among top 50 companies in 2026 Club 100",
-      "link": "https://www.myjoyonline.com/advans-ghana-ranked-among-top-50-companies-in-2026-club-100/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T11:46:00.000Z",
-      "summary": "Advans Ghana made a remarkable leap in the 22nd Ghana Club 100 rankings, moving from 93rd position in 2024 to 48th in 2026. The 45-place improvement secures the institution a place among…"
-    },
-    {
-      "title": "Lack of trusted investment guidance inspired Ghana Property & Lifestyle Expo – Co-founders",
-      "link": "https://www.myjoyonline.com/lack-of-trusted-investment-guidance-inspired-ghana-property-lifestyle-expo-co-founders/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T11:17:34.000Z",
-      "summary": "The co-founders of the Ghana Property & Lifestyle Expo, Anna Agyekum and Victoria Agyekum, have revealed that the lack of reliable guidance for Ghanaians seeking to invest in the country’s…"
-    },
-    {
-      "title": "Paper Merchant launches media credibility index, storytelling awards",
-      "link": "https://www.myjoyonline.com/paper-merchant-launches-media-credibility-index-storytelling-awards/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T10:14:00.000Z",
-      "summary": "Paper Merchant Global Communications has introduced two initiatives aimed at strengthening public trust in Ghana's media and promoting emerging storytelling talent. The initiatives, dubbed…"
-    },
-    {
-      "title": "Prof. Agyeman-Duah’s Memoir Offers Lessons on Raising Responsible Adults in a Challenging Society",
-      "link": "https://thehighstreetjournal.com/prof-agyeman-duahs-memoir-offers-lessons-on-raising-responsible-adults-in-a-challenging-society/",
-      "source": "The High Street Journal",
-      "published": "2026-12-17T10:10:54.000Z",
-      "summary": "From a modest upbringing in Bechem to international recognition, Agyeman-Duah’s journey offers lessons on raising children who can overcome limitations and contribute meaningfully to…"
     }
   ]
 };
