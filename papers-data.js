@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T18:19:54.340Z",
+  "updated": "2026-12-22T18:34:54.823Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,18 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Barekese water plant back in operation after scheduled maintenance",
+      "link": "https://www.myjoyonline.com/barekese-water-plant-back-in-operation-after-scheduled-maintenance/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T18:29:50.000Z",
+      "summary": "Residents in the Kumasi Metropolitan Area and surrounding communities are expected to receive water supply following the resumption of operations at the Barekese Water Treatment Plant in…",
+      "categories": [
+        "National",
+        "Barekese water plant"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Dr Kingsley Agyemang targets 85% NPP votes in Akyem Maase ahead of 2028 election",
       "link": "https://www.myjoyonline.com/dr-kingsley-agyemang-targets-85-npp-votes-in-akyem-maase-ahead-of-2028-election/",
@@ -242,21 +254,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Court declines prosecution’s request for arrest warrant against LPG founder Kofi Akpalu",
-      "link": "https://www.myjoyonline.com/court-declines-prosecutions-request-for-arrest-warrant-against-lpg-founder-kofi-akpalu/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T16:54:29.000Z",
-      "summary": "The Criminal Court 5 Division of the High Court in Accra has declined a request by the prosecution for an arrest warrant against the founder of the Liberal Party of Ghana (LPG), Percival…",
-      "categories": [
-        "HP News 2",
-        "National",
-        "Arrest warrant",
-        "court",
-        "Kofi Akpalu"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Court grants bail to ex-NSB boss Adu-Boahene and wife in GH¢28.4m GWCL fraud case",
