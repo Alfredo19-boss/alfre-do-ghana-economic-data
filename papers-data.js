@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T05:54:21.351Z",
+  "updated": "2026-12-22T05:59:21.821Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "TCDA sets minimum farm-gate prices for coconuts",
+      "link": "https://www.myjoyonline.com/tcda-sets-minimum-farm-gate-prices-for-coconuts/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T05:54:00.000Z",
+      "summary": "The Tree Crops Development Authority (TCDA) has fixed minimum farm-gate prices for fresh and dry coconuts at GHS3.00 and GHS3.50 respectively. The prices, introduced under a new Coconut…",
+      "categories": [
+        "National",
+        "coconuts",
+        "TCDA"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Ghanaian-owned banks record 92.2 per cent growth in secured lending",
       "link": "https://www.myjoyonline.com/ghanaian-owned-banks-record-92-2-per-cent-growth-in-secured-lending/",
@@ -113,20 +126,6 @@ window.GDC_PAPERS = {
         "Banking and Finance",
         "National",
         "Bank of Ghana",
-        "Cyberattacks"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "BoG Governor opens up on frantic efforts to contain banking sector cyberattacks",
-      "link": "https://www.myjoyonline.com/bog-governor-opens-up-on-frantic-efforts-to-contain-banking-sector-cyberattacks/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T04:06:00.000Z",
-      "summary": "Bank of Ghana (BoG) Governor, Dr Johnson Asiama, has revealed how regulators scrambled to contain a wave of cyberattacks that threatened the stability of Ghana’s financial sector in late…",
-      "categories": [
-        "Banking and Finance",
-        "National",
-        "Bank of Ghana (BoG)",
         "Cyberattacks"
       ],
       "site": "https://www.myjoyonline.com/"
