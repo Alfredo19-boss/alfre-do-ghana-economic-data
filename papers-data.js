@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T21:38:27.071Z",
+  "updated": "2026-12-22T22:33:26.898Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -32,6 +32,19 @@ window.GDC_PAPERS = {
         "Cancer",
         "LYB Sports & Entertainment",
         "Valentine’s Day"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Retired teacher remanded over alleged theft of sister’s benefits, land sale",
+      "link": "https://www.myjoyonline.com/retired-teacher-remanded-over-alleged-theft-of-sisters-benefits-land-sale/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T21:22:00.000Z",
+      "summary": "A 64-year-old retired teacher has been remanded into prison custody by the Odumase-Krobo Circuit Court for allegedly misappropriating his late sister’s benefits and selling two plots of her…",
+      "categories": [
+        "Crime",
+        "Odumase-Krobo Circuit Court",
+        "Remand"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -117,19 +130,6 @@ window.GDC_PAPERS = {
         "National",
         "Samuel Abu Jinapor",
         "Samuel Okudzeto Ablakwa"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "US-based non-profit Aspire ED Project to host Free AI Summit in Accra",
-      "link": "https://www.myjoyonline.com/us-based-non-profit-aspire-ed-project-to-host-free-ai-summit-in-accra/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T20:43:12.000Z",
-      "summary": "Aspire ED Project, a United States-based nonprofit organisation dedicated to inspiring individuals to pursue higher education and empowering communities through education, technology and…",
-      "categories": [
-        "Technology",
-        "Accra",
-        "Free AI Summit"
       ],
       "site": "https://www.myjoyonline.com/"
     },
