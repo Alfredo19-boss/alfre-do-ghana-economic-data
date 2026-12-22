@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T21:23:27.879Z",
+  "updated": "2026-12-22T21:28:26.772Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,34 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Valentine’s Day for a Reason: LYB Sports & Entertainment rallies Ghanaian stars for the fight against cancer",
+      "link": "https://www.myjoyonline.com/valentines-day-for-a-reason-lyb-sports-entertainment-rallies-ghanaian-stars-for-the-fight-against-cancer/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T21:22:32.000Z",
+      "summary": "LYB Sports & Entertainment LLC, in partnership with Unlimited Cancer Care International (UCCI), is organising a star-studded concert in Kumasi to raise awareness about cancer and promote…",
+      "categories": [
+        "Arts and Culture",
+        "National",
+        "Cancer",
+        "LYB Sports & Entertainment",
+        "Valentine’s Day"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Benjamin Gambrah: British-born Ghanaian left back relishing Black Stars cap",
+      "link": "https://www.myjoyonline.com/benjamin-gambrah-british-born-ghanaian-left-back-relishing-black-stars-cap/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T21:20:44.000Z",
+      "summary": "Now 21, Gambrah has made 21 appearances during the 2026/27 season for Chipstead FC in the Combined Counties League Premier Division South.",
+      "categories": [
+        "Football",
+        "Benjamin Gambrah",
+        "Black Stars"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "I am ready for Black Stars call-up – Maxwell Woledzi",
       "link": "https://www.myjoyonline.com/i-am-ready-for-black-stars-call-up-maxwell-woledzi/",
@@ -102,33 +130,6 @@ window.GDC_PAPERS = {
         "Technology",
         "Accra",
         "Free AI Summit"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Collins Amankwah accepts NPP disciplinary caution, pledges commitment to party",
-      "link": "https://www.myjoyonline.com/collins-amankwah-accepts-npp-disciplinary-caution-pledges-commitment-to-party/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T20:36:53.000Z",
-      "summary": "Former Manhyia North Member of Parliament, Collins Owusu Amankwah, has accepted a caution issued by the New Patriotic Party’s (NPP) Disciplinary Committee following a case referred to it…",
-      "categories": [
-        "Politics",
-        "Collins Amankwah",
-        "NPP"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Prampram, Afienya, Krobo and other areas face water supply disruption",
-      "link": "https://www.myjoyonline.com/prampram-afienya-krobo-and-other-areas-face-water-supply-disruption/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T20:31:11.000Z",
-      "summary": "The Ghana Water Limited (GWL) has announced a disruption in water supply to several communities following technical challenges on the electricity supply network of the Electricity Company…",
-      "categories": [
-        "National",
-        "Afienya",
-        "Krobo",
-        "Prampram"
       ],
       "site": "https://www.myjoyonline.com/"
     },
