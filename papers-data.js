@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T18:39:54.551Z",
+  "updated": "2026-12-22T18:44:54.134Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,32 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Trump announces deal to sell Red Cross building to his library foundation",
+      "link": "https://www.myjoyonline.com/trump-announces-deal-to-sell-red-cross-building-to-his-library-foundation/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T18:39:20.000Z",
+      "summary": "President Donald Trump says his administration has agreed to sell the historic American Red Cross headquarters in Washington DC to the Trump presidential library foundation.",
+      "categories": [
+        "International",
+        "President Donald Trump",
+        "Red Cross building"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "GIBA celebrates Joy FM and Crystal TV for pioneering private broadcasting in Ghana",
+      "link": "https://www.myjoyonline.com/giba-celebrates-joy-fm-and-crystal-tv-for-pioneering-private-broadcasting-in-ghana/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T18:38:32.000Z",
+      "summary": "The Ghana Independent Broadcasters Association (GIBA) extends its warmest congratulations to the Multimedia Group Limited (JOY FM), led by Mr. Kwasi Twum, and the Crystal Radiovision…",
+      "categories": [
+        "National",
+        "Crystal TV",
+        "Joy FM"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Agbodza rejects Minority’s proposal to open Accra-Kumasi expressway sections before Christmas",
       "link": "https://www.myjoyonline.com/agbodza-rejects-minoritys-proposal-to-open-accra-kumasi-expressway-sections-before-christmas/",
@@ -140,19 +166,6 @@ window.GDC_PAPERS = {
       "site": "https://ghanaiantimes.com.gh/"
     },
     {
-      "title": "Forestry Commission raises alarm over attacks on forest guards",
-      "link": "https://www.myjoyonline.com/forestry-commission-raises-alarm-over-attacks-on-forest-guards/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T17:55:31.000Z",
-      "summary": "The Forestry Commission has raised concerns over growing security threats facing its forest protection personnel, revealing that two guards have been killed and nine others injured in…",
-      "categories": [
-        "National",
-        "forest guards",
-        "Forestry Commission"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Live by faith and emulate Christ this Christmas — Rev Dr Semanshia urges Christians",
       "link": "https://www.graphic.com.gh/news/general-news/live-by-faith-and-emulate-christ-this-christmas-rev-dr-semanshia-urges-christians.html",
       "source": "Daily Graphic",
@@ -173,19 +186,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "AFROSON1C X 2027 announces lineup featuring Anabel Rose, RCEE, AlorG and more",
-      "link": "https://www.myjoyonline.com/afroson1c-x-2027-announces-lineup-featuring-anabel-rose-rcee-alorg-and-more/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T17:53:42.000Z",
-      "summary": "AFROSON1C X has announced its artist lineup for the second edition. The festival returns to Accra on 9 January 2027, bringing together genre-bending African talent. The 2027 lineup features…",
-      "categories": [
-        "Music",
-        "AFROSON1C",
-        "Anabel Rose"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Stand In The Gap supports dialysis patients at Korle Bu with catheters and bill payments",
