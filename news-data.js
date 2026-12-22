@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-22T15:44:23.410Z",
+  "updated": "2026-12-22T15:49:24.315Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "We must use gold to sustain economic growth – CERPA",
+      "link": "https://www.myjoyonline.com/we-must-use-gold-to-sustain-economic-growth-cerpa/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T15:42:48.000Z",
+      "summary": "Government has been advised to look beyond the practice of using proceeds from gold production to just stabilize the cedi, to using the mineral resource to sustain the economy. As of…"
+    },
     {
       "title": "Trade Insurance Penetration Below 1% Leaves Ghanaian Businesses Exposed To Cross-Border Losses",
       "link": "https://thehighstreetjournal.com/trade-insurance-penetration-below-1-leaves-ghanaian-businesses-exposed-to-cross-border-losses/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-18T08:09:50.000Z",
       "summary": "Access Bank (Ghana) PLC, in strategic partnership with Development Bank Ghana LTD (DBG), has inaugurated a landmark US$100 million green financing programme, supported by long-term…"
-    },
-    {
-      "title": "Shipping lines resist GH¢720 container charge cap as dispute with Shippers’ Authority deepens",
-      "link": "https://www.myjoyonline.com/shipping-lines-push-back-against-gsa-gh%c2%a2720-container-charge-cap-insist-on-court-ruling/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T08:02:00.000Z",
-      "summary": "Shipping lines operating in Ghana are resisting a directive by the Ghana Shippers’ Authority (GSA) to cap container administrative charges at GH¢720, insisting that the legality and…"
     }
   ]
 };

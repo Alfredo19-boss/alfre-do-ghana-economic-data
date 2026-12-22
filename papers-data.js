@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T15:44:53.470Z",
+  "updated": "2026-12-22T15:49:54.459Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "SWAG Awards: Volta FA Chairman Daniel Agbogah receives Dedication and Valour award",
+      "link": "https://ghanaiantimes.com.gh/swag-awards-volta-fa-chairman-daniel-agbogah-receives-dedication-and-valour-award/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-22T15:47:12.000Z",
+      "summary": "Volta Regional Football Association Chairman, Daniel Agbogah, has received the Dedication and Valour Award at the 51st Sports Writers Association of Ghana (SWAG) Awards. Mr Agbogah was…",
+      "categories": [
+        "Sports"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
     {
       "title": "My experience at the Al-Rayan Model United Nations 2026",
       "link": "https://ghanaiantimes.com.gh/my-experience-at-the-al-rayan-model-united-nations-2026/",
@@ -294,17 +305,6 @@ window.GDC_PAPERS = {
       "source": "Ghanaian Times",
       "published": "2026-12-22T08:14:00.000Z",
       "summary": "LATE goals from Achraf Bencharki and Omar El Saaiy brought Al Ahly of Egypt a 3-1 CAF Confederation Cup win over fellow North African giants, Raja Casablanca, of Morocco on Sunday. Ahmed…",
-      "categories": [
-        "Foriegn"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Man Utd hit rock bottom as Arsenal maintain lead",
-      "link": "https://ghanaiantimes.com.gh/man-utd-hit-rock-bottom-as-arsenal-maintain-lead/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-22T08:11:04.000Z",
-      "summary": "ARSENAL left Manchester United bottom of the Premier League table for Christmas and tightened their grip on the title race with a 3-2 win on Sunday. Goals from Christos Tzolis, Piero…",
       "categories": [
         "Foriegn"
       ],
