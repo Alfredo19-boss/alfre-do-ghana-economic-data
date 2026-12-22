@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-22T05:59:20.638Z",
+  "updated": "2026-12-22T07:24:20.540Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -16,11 +16,18 @@ window.GDC_NEWS = {
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (HTTP 415)",
     "The High Street Journal: 10/10 stories",
-    "Ghana Business News: 8/10 stories",
+    "Ghana Business News: 9/10 stories",
     "Ghana News Agency: failed (HTTP 415)",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Germany warns of power vacuum after Guterres leaves UN",
+      "link": "https://www.ghanabusinessnews.com/2026/12/22/germany-warns-of-power-vacuum-after-guterres-leaves-un/",
+      "source": "Ghana Business News",
+      "published": "2026-12-22T07:24:00.000Z",
+      "summary": "Germany called on Monday for the United Nations Security Council to settle the succession of outgoing UN Secretary General António Guterres as quickly as possible."
+    },
     {
       "title": "Long Queues At Accra Int’l Airport Frustrate Passengers As Festive Travel Peaks",
       "link": "https://thehighstreetjournal.com/long-queues-at-accra-intl-airport-frustrate-passengers-as-festive-travel-peaks/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-17T16:26:24.000Z",
       "summary": "Amanda Clinton welcomes dual citizenship reforms but urges Parliament to strengthen Article 284 to address potential conflicts of interest and safeguard Ghana’s broader national interests."
-    },
-    {
-      "title": "When Can Hire Purchase Goods Be Reclaimed: The Law on Protected Goods in Ghana",
-      "link": "https://thehighstreetjournal.com/when-can-hire-purchase-goods-be-reclaimed-the-law-on-protected-goods-in-ghana/",
-      "source": "The High Street Journal",
-      "published": "2026-12-17T16:15:38.000Z",
-      "summary": "Under the Hire Purchase Act, once a hirer pays half the agreed price, the owner can no longer reclaim the goods without a court order and risks losing the entire sum already paid if they try"
     }
   ]
 };
