@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T17:54:54.031Z",
+  "updated": "2026-12-22T17:59:54.164Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,41 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Forestry Commission raises alarm over attacks on forest guards",
+      "link": "https://www.myjoyonline.com/forestry-commission-raises-alarm-over-attacks-on-forest-guards/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T17:55:31.000Z",
+      "summary": "The Forestry Commission has raised concerns over growing security threats facing its forest protection personnel, revealing that two guards have been killed and nine others injured in…",
+      "categories": [
+        "National",
+        "forest guards",
+        "Forestry Commission"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Live by faith and emulate Christ this Christmas — Rev Dr Semanshia urges Christians",
+      "link": "https://www.graphic.com.gh/news/general-news/live-by-faith-and-emulate-christ-this-christmas-rev-dr-semanshia-urges-christians.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-22T17:55:15.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "NPA, stakeholders assess six-month pilot of 24-hour economy programme",
+      "link": "https://www.graphic.com.gh/news/general-news/npa-stakeholders-assess-six-month-pilot-of-24-hour-economy-programme.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-22T17:54:09.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "AFROSON1C X 2027 announces lineup featuring Anabel Rose, RCEE, AlorG and more",
       "link": "https://www.myjoyonline.com/afroson1c-x-2027-announces-lineup-featuring-anabel-rose-rcee-alorg-and-more/",
@@ -186,22 +221,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Joy FM 90s Jam returns January 1 with music, nostalgia, offers early bird tickets at GH¢300",
-      "link": "https://www.myjoyonline.com/joy-fm-90s-jam-returns-january-1-with-music-nostalgia-offers-early-bird-tickets-at-gh%c2%a2300/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T16:51:06.000Z",
-      "summary": "Joy FM, a subsidiary of The Multimedia Group Limited, is set to bring back the sounds, fashion and memories of the 1990s as it prepares to host its annual 90s Jam on New Year’s Day, January…",
-      "categories": [
-        "Arts and Culture",
-        "HP News 8",
-        "Music",
-        "National",
-        "Radio & TV",
-        "Joy FM 90s Jam"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Court grants bail to ex-NSB boss Adu-Boahene and wife in GH¢28.4m GWCL fraud case",
       "link": "https://www.graphic.com.gh/news/general-news/court-grants-bail-to-ex-nsb-boss-adu-boahene-and-wife-in-ghc28-4m-gwcl-fraud-case.html",
       "source": "Daily Graphic",
@@ -220,28 +239,6 @@ window.GDC_PAPERS = {
       "summary": "",
       "categories": [
         "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Court grants GH¢15m bail to former GWCL manager Richard Appiah Otoo",
-      "link": "https://www.graphic.com.gh/news/general-news/court-grants-ghc15m-bail-to-former-gwcl-manager-richard-appiah-otoo.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-22T16:26:43.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Veep meets NDC Women’s Wing executives; urges unity, hardwork",
-      "link": "https://www.graphic.com.gh/news/politics/veep-meets-ndc-womens-wing-executives-urges-unity-hardwork.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-22T16:08:45.000Z",
-      "summary": "",
-      "categories": [
-        "Politics"
       ],
       "site": "https://www.graphic.com.gh/"
     },
