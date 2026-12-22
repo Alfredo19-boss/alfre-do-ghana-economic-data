@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T08:59:21.562Z",
+  "updated": "2026-12-22T09:09:20.981Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,12 +21,28 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "NDC’s Huudu Yahaya to be buried today as body arrives at Tamale airport",
+      "link": "https://www.myjoyonline.com/ndcs-huudu-yahaya-to-be-buried-today-as-body-arrives-at-tamale-airport/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T09:06:02.000Z",
+      "summary": "The remains of former National Democratic Congress (NDC) General Secretary, Alhaji Huudu Yahaya, have arrived at the Air Force Base in Tamale ahead of his burial on Tuesday, December 22.",
+      "categories": [
+        "National",
+        "Top Story",
+        "Burial",
+        "Huudu Yahaya",
+        "NDC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Mahama cuts sod for Black Volta Gold Project, hails new era of Ghanaian-led mining",
       "link": "https://www.myjoyonline.com/mahama-cuts-sod-for-black-volta-gold-project-hails-new-era-of-ghanaian-led-mining/",
       "source": "MyJoyOnline",
       "published": "2026-12-22T08:53:39.000Z",
       "summary": "President John Mahama has cut the sod for the construction of the Black Volta Gold Project, marking what he described as a significant shift towards indigenous Ghanaian ownership of…",
       "categories": [
+        "HP News 2",
         "National",
         "Black Volta Gold Project",
         "President John Mahama"
@@ -133,20 +149,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-22T05:37:00.000Z",
       "summary": "Ghana has been urged to draw relevant lessons from China’s governance and development experience to strengthen public sector reforms, improve institutional efficiency and enhance public…",
       "categories": [
-        "HP News 1",
-        "National",
-        "China",
-        "Ghana"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "China ready to support Ghana’s modernisation agenda – Ambassador",
-      "link": "https://www.myjoyonline.com/china-ready-to-support-ghanas-modernisation-agenda-ambassador/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T05:30:00.000Z",
-      "summary": "China has expressed its readiness to strengthen cooperation with Ghana to support the country’s economic modernisation agenda through knowledge sharing, institutional capacity building and…",
-      "categories": [
+        "HP News 3",
         "National",
         "China",
         "Ghana"
