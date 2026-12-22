@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T19:09:54.044Z",
+  "updated": "2026-12-22T19:14:54.671Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -41,7 +41,11 @@ window.GDC_PAPERS = {
       "summary": "Wizkid, Stonebwoy, King Promise, R2Bees, Kofi Mole, Wendy Shay and Saint Chicago are among the artistes billed for Taste the Culture 2026 at El-Wak Sports Stadium on Sunday, 27 December…",
       "categories": [
         "Events",
-        "HP Entertainment 2"
+        "HP Entertainment 2",
+        "King Promise",
+        "Stonebwoy",
+        "Taste the Culture",
+        "Wizkid"
       ],
       "site": "https://www.myjoyonline.com/"
     },
