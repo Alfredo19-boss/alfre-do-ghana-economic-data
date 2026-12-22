@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T09:24:22.205Z",
+  "updated": "2026-12-22T09:29:22.280Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -98,7 +98,9 @@ window.GDC_PAPERS = {
       "published": "2026-12-22T09:02:00.000Z",
       "summary": "The Urology and Nephrology Centre at the Korle Bu Teaching Hospital has received a donation of dialysis catheters from prayer group Stand in the Gap Kindred International (SIGKI).",
       "categories": [
-        "Health"
+        "Health",
+        "dialysis catheters",
+        "Korle Bu"
       ],
       "site": "https://www.myjoyonline.com/"
     },
