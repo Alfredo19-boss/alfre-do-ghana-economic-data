@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T11:14:22.851Z",
+  "updated": "2026-12-22T13:29:54.259Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,30 +21,133 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
-      "title": "40 new fire tenders pre-inspected and expected in Ghana by January 22 – Muntaka",
-      "link": "https://www.myjoyonline.com/40-new-fire-tenders-pre-inspected-and-expected-in-ghana-by-january-22-muntaka/",
+      "title": "Forestry Commission expands fleet with 26 vehicles, 52 motorbikes to strengthen forest protection",
+      "link": "https://www.myjoyonline.com/forestry-commission-expands-fleet-with-26-vehicles-52-motorbikes-to-strengthen-forest-protection/",
       "source": "MyJoyOnline",
-      "published": "2026-12-22T11:10:46.000Z",
-      "summary": "Interior Minister Muntaka Mohammed-Mubarak says 40 new fire tenders are expected to arrive in Ghana on January 22, 2027, following the completion of pre-shipment inspections.",
+      "published": "2026-12-22T13:27:12.000Z",
+      "summary": "The Forestry Commission has received 26 operational vehicles and 52 motorbikes in 2026 to strengthen its field operations and improve the protection of the country's forest reserves.",
       "categories": [
-        "National",
-        "fire tenders",
-        "Interior Minister"
+        "News",
+        "Forestry Commission",
+        "Motorbikes",
+        "Vehicles"
       ],
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "A green Christmas at West Hills Mall: Turning waste into wondrous decorations",
-      "link": "https://www.myjoyonline.com/a-green-christmas-at-west-hills-mall-turning-waste-into-wondrous-decorations/",
+      "title": "Ghana, Japan discuss Volivo-Dorfor Adidome Bridge, railway development",
+      "link": "https://www.myjoyonline.com/ghana-japan-discuss-volivo-dorfor-adidome-bridge-railway-development/",
       "source": "MyJoyOnline",
-      "published": "2026-12-22T11:02:42.000Z",
-      "summary": "This Christmas, West Hills Mall is giving waste a second chance by transforming everyday discarded materials into beautiful, creative and environmentally friendly festive decorations.",
+      "published": "2026-12-22T13:19:00.000Z",
+      "summary": "The Minister for Foreign Affairs, Samuel Okudzeto Ablakwa, has arrived in Tokyo, Japan, for talks with his Japanese counterpart, Toshimitsu Motegi, on key bilateral projects, including the…",
       "categories": [
-        "Regional",
-        "Green Christmas",
-        "West Hills Mall"
+        "National",
+        "Ghana",
+        "Japan",
+        "Volivo-Dorfor Adidome Bridge"
       ],
       "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "link": "https://www.myjoyonline.com/us-congress-passes-ai-chip-export-restrictions-in-wake-of-nvidia-scandal-2/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T13:18:37.000Z",
+      "summary": "The US Congress has passed new laws to restrict sales of America's most advanced AI chips overseas in the wake of the Nvidia scandal.",
+      "categories": [
+        "International",
+        "AI Chip",
+        "export restrictions",
+        "US Congress"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Wontumi’s conviction should deter politically connected galamseyers – Agalga",
+      "link": "https://www.myjoyonline.com/wontumis-conviction-should-deter-politically-connected-galamseyers-agalga/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T13:09:56.000Z",
+      "summary": "Majority Leader James Agalga says the imprisonment of former New Patriotic Party (NPP) Ashanti Regional Chairman, Bernard Antwi Boasiako, popularly known as Chairman Wontumi, should deter…",
+      "categories": [
+        "National",
+        "Agalga",
+        "Wontumi"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "NPA suspends JP fuel station at Adjiringanor over reckless driving",
+      "link": "https://www.myjoyonline.com/npa-suspends-jp-fuel-station-at-adjiringanor-over-reckless-driving/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T13:07:25.000Z",
+      "summary": "The National Petroleum Authority (NPA) has suspended operations at a JP fuel station at Adjiringanor in Accra following an incident involving reckless and dangerous driving within the…",
+      "categories": [
+        "National"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Hundreds of US flight delays and cancellations as winter storm threatens Christmas travel",
+      "link": "https://www.myjoyonline.com/hundreds-of-us-flight-delays-and-cancellations-as-winter-storm-threatens-christmas-travel/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T13:04:48.000Z",
+      "summary": "Hundreds of flights due to fly within, into or out of the US are delayed or cancelled as a winter storm grips the country days before Christmas.",
+      "categories": [
+        "International",
+        "Christmas travel",
+        "flight delays",
+        "US",
+        "Winter storm"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
+      "link": "https://www.myjoyonline.com/nigeria-shuts-border-crossings-after-influx-of-arabs-expelled-from-niger-2/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T13:00:44.000Z",
+      "summary": "Nigeria has ordered the closure of some border crossings with neighbouring Niger following the arrival of thousands of people expelled by the country’s military authorities. Many are from…",
+      "categories": [
+        "Africa",
+        "Arabs",
+        "Border crossings",
+        "Nigeria"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Five easy ways to stay healthy at Christmas",
+      "link": "https://www.myjoyonline.com/five-easy-ways-to-stay-healthy-at-christmas/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T12:55:32.000Z",
+      "summary": "Knowing how to stay healthy at Christmas can often be challenging. Continuing to eat well, stay active, and keep stress to a minimum while your social calendar is bursting at the seams is…",
+      "categories": [
+        "Lifestyle",
+        "Christmas"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Mahama’s ‘switch on your phones’ appeal exposes govt’s failures – NPP",
+      "link": "https://www.graphic.com.gh/news/general-news/mahamas-switch-on-your-phones-appeal-exposes-govts-failures-npp.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-22T12:41:01.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Utility tariffs up in 10 days: 3.80% for electricity, 2.35% for water",
+      "link": "https://www.graphic.com.gh/news/general-news/utility-tariffs-up-in-10-days-3-80-for-electricity-2-35-for-water.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-22T11:47:20.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "US Customs warns: Do not bring bushmeat back from Christmas holidays",
@@ -67,87 +170,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Muntaka proposes linking Traffitech offences to Ghana Card, passport services to enforce compliance",
-      "link": "https://www.myjoyonline.com/muntaka-proposes-linking-traffitech-offences-to-ghana-card-passport-services-to-enforce-compliance/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T10:14:08.000Z",
-      "summary": "The Minister for the Interior, Muntaka Mohammed-Mubarak, says the government is considering linking traffictech offences to access to key public services, including Ghana Card and passport…",
-      "categories": [
-        "HP News 2",
-        "National",
-        "compliance",
-        "Ghana Card",
-        "traffitech offences"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "NCCE engages out-of-school youth on corruption, rule of law",
-      "link": "https://www.myjoyonline.com/ncce-engages-out-of-school-youth-on-corruption-rule-of-law/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T10:07:34.000Z",
-      "summary": "The National Commission for Civic Education (NCCE) has engaged out-of-school youth in Tema on promoting accountability and tackling corruption in their communities. The Tema Metropolitan…",
-      "categories": [
-        "National",
-        "NCCE",
-        "Rule of Law"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "NAFCO moves to boost food reserves as Ghana braces for possible dry spell",
-      "link": "https://www.myjoyonline.com/nafco-moves-to-boost-food-reserves-as-ghana-braces-for-possible-dry-spell/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T10:03:52.000Z",
-      "summary": "The National Food Buffer Stock Company (NAFCO) is stepping up efforts to strengthen Ghana’s food reserves and protect the country against potential food shortages arising from forecast…",
-      "categories": [
-        "HP News 3",
-        "National",
-        "Food security",
-        "NAFCO"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "The Gambia reaffirms support for Morocco’s sovereignty over Western Sahara",
-      "link": "https://www.myjoyonline.com/the-gambia-reaffirms-support-for-moroccos-sovereignty-over-western-sahara/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T09:44:31.000Z",
-      "summary": "The Gambia has reaffirmed its support for Morocco’s sovereignty over Western Sahara and its proposed Autonomy Plan as a solution to the long-standing territorial dispute.",
-      "categories": [
-        "Africa",
-        "Morocco",
-        "The Gambia"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Over 800 officers deployed nationwide to ease Christmas traffic congestion – Muntaka",
-      "link": "https://www.myjoyonline.com/over-800-officers-deployed-nationwide-to-ease-christmas-traffic-congestion-muntaka/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T09:35:06.000Z",
-      "summary": "The Minister for the Interior, Muntaka Mohammed-Mubarak, says more than 800 additional police officers have been deployed to support traffic management across the country as authorities…",
-      "categories": [
-        "National",
-        "Top Story",
-        "Christmas traffic",
-        "Police officers"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Trump administration wants to pay some parents to stay at home with their children",
-      "link": "https://www.myjoyonline.com/trump-administration-wants-to-pay-some-parents-to-stay-at-home-with-their-children/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T09:35:00.000Z",
-      "summary": "For more than three decades, the federal government has helped needy parents pay for childcare so they can work or go to school, assistance that has become even more critical as the cost of…",
-      "categories": [
-        "International",
-        "Trump administration"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "US$2.775bn: The street value of cocaine seized by NACOC in 22 months",
@@ -183,6 +205,94 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
+      "title": "Tema Churches of Christ donate GH¢200,000 items to Nsawam Prison",
+      "link": "https://ghanaiantimes.com.gh/tema-churches-of-christ-donate-gh%c2%a2200000-items-to-nsawam-prison/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-22T08:25:40.000Z",
+      "summary": "THE Churches of Christ in Tema have donated food items and toiletries valued at GH¢200,000 to the male section of the Nsawam Medium Security Prison to support the welfare and upkeep of…",
+      "categories": [
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Fire guts Alibiiri Mall at Lapaz",
+      "link": "https://ghanaiantimes.com.gh/fire-guts-alibiiri-mall-at-lapaz/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-22T08:23:50.000Z",
+      "summary": "A FIRE yesterday morning gutted the Alibiiri Mall at Lapaz Bigot in Accra, destroying parts of the three-storey building and prompting the Ghana National Fire Service (GNFS) to deploy six…",
+      "categories": [
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Black Star Marathon Ghana @ 70 Heritage Edition slated for Jan. 16",
+      "link": "https://ghanaiantimes.com.gh/black-star-marathon-ghana-70-heritage-edition-slated-for-jan-16/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-22T08:21:42.000Z",
+      "summary": "THE Black Star Marathon Foundation has announced January 16, 2027, for the Black Star Marathon Ghana @ 70 Heritage Edition, scheduled to take place at the Independence Square in Accra. The…",
+      "categories": [
+        "Sports"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "TISS ends year with get-together …urges govt to invest in youth football development",
+      "link": "https://ghanaiantimes.com.gh/tiss-ends-year-with-get-together-urges-govt-to-invest-in-youth-football-development/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-22T08:20:22.000Z",
+      "summary": "THE Chief Executive Officer of Tema International Soccer School(TISA), Mr Samuel Ebo Dadzie, has called on the government to increase investment in youth football development to harness the…",
+      "categories": [
+        "Sports"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Mourinho rules out Endrick exit",
+      "link": "https://ghanaiantimes.com.gh/mourinho-rules-out-endrick-exit/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-22T08:16:35.000Z",
+      "summary": "JOSE Mourinho slammed the door on Endrick’s hopes of a winter escape from Real Madrid on Saturday, saying the Brazilian striker’s public plea for more playing time had only strengthened his…",
+      "categories": [
+        "Foriegn"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Ahly sink Raja in CAF Cup thanks to late goals",
+      "link": "https://ghanaiantimes.com.gh/ahly-sink-raja-in-caf-cup-thanks-to-late-goals/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-22T08:14:00.000Z",
+      "summary": "LATE goals from Achraf Bencharki and Omar El Saaiy brought Al Ahly of Egypt a 3-1 CAF Confederation Cup win over fellow North African giants, Raja Casablanca, of Morocco on Sunday. Ahmed…",
+      "categories": [
+        "Foriegn"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Man Utd hit rock bottom as Arsenal maintain lead",
+      "link": "https://ghanaiantimes.com.gh/man-utd-hit-rock-bottom-as-arsenal-maintain-lead/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-22T08:11:04.000Z",
+      "summary": "ARSENAL left Manchester United bottom of the Premier League table for Christmas and tightened their grip on the title race with a 3-2 win on Sunday. Goals from Christos Tzolis, Piero…",
+      "categories": [
+        "Foriegn"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "GPL: Aduana, Hearts of Oak stunned, Kotoko cruise past Port City",
+      "link": "https://ghanaiantimes.com.gh/gpl-aduana-hearts-of-oak-stunned-kotoko-cruise-past-port-city/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-22T08:07:22.000Z",
+      "summary": "VISION FC and Basake Holy Stars delivered the shock of Matchday 15 with dramatic stoppage-time victories over Aduana Stars in Dormaa and Hearts of Oak. However, Asante Kotoko, Swedru All…",
+      "categories": [
+        "Sports"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
       "title": "Church, state must collaborate effectively for development - Rev. Stephen Wengam urges",
       "link": "https://www.graphic.com.gh/news/general-news/ghana-news-church-state-must-collaborate-effectively-for-development-rev-stephen-wengam-urges.html",
       "source": "Daily Graphic",
@@ -192,122 +302,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "CLOGSAG urges govt to implement unique salary structure in 2027",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-clogsag-urges-govt-to-implement-unique-salary-structure-in-2027.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-22T07:44:08.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Digitalise nation’s oral history, records - Okyenhene",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-digitalise-nations-oral-history-records-okyenhene.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-22T07:39:51.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "NPP congratulates new NDC National Officers, urges patriotism over party loyalty",
-      "link": "https://ghanaiantimes.com.gh/npp-congratulates-new-ndc-national-officers-urges-patriotism-over-party-loyalty/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-21T17:42:11.000Z",
-      "summary": "The New Patriotic Party (NPP) has congratulated the newly elected national officers of the National Democratic Congress (NDC) following the conclusion of the NDC’s internal elections. In a…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Gideon Fosu, Prosper Harrison Addo represent GFA at 19th WAFU B General Assembly",
-      "link": "https://ghanaiantimes.com.gh/gideon-fosu-prosper-harrison-addo-represent-gfa-at-19th-wafu-b-general-assembly/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-21T17:40:01.000Z",
-      "summary": "Executive Council member Gideon Fosu and General Secretary Prosper Harrison Addo represented the Football Association at the 19th Ordinary General Assembly of the West African Football…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Debibi United part ways with Head Coach Isaac Nii Armah and his technical team",
-      "link": "https://ghanaiantimes.com.gh/debibi-united-part-ways-with-head-coach-isaac-nii-armah-and-his-technical-team/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-21T17:36:48.000Z",
-      "summary": "Debibi United have parted ways with head coach Isaac Nii Armah and his technical team. Armah, widely regarded as one of Ghana’s most promising young coaches, guided Debibi United to their…",
-      "categories": [
-        "Sports"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Kwaw Ansah honoured for contribution to Black cinema",
-      "link": "https://ghanaiantimes.com.gh/kwaw-ansah-honoured-for-contribution-to-black-cinema/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-21T17:30:40.000Z",
-      "summary": "Veteran Ghanaian filmmaker Nana Kwaw Ansah has been honoured for his outstanding contribution to Black liberation cinema at the 2026 Abibitumi Abibifahodie Film Festival (AAFF), which was…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Afenyo-Markin appeals to Mahama to pardon jailed mother of three before Christmas",
-      "link": "https://ghanaiantimes.com.gh/afenyo-markin-appeals-to-mahama-to-pardon-jailed-mother-of-three-before-christmas/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-21T17:28:04.000Z",
-      "summary": "The Minority Leader in Parliament, Alexander Afenyo-Markin, has appealed to President John Dramani Mahama to grant presidential pardon to Camila Alhassan, a mother of three serving a…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Nii Lantey Vanderpuye pledges inclusive and united leadership as NDC Chairman",
-      "link": "https://ghanaiantimes.com.gh/nii-lantey-vanderpuye-pledges-inclusive-and-united-leadership-as-ndc-chairman/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-21T17:25:57.000Z",
-      "summary": "The newly elected National Chairman of the National Democratic Congress (NDC), Mr Edwin Nii Lantey Vanderpuye, has pledged to lead an inclusive, fair and united party following his victory…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Minority caucus calls for urgent action to ease Accra-Kumasi Highway gridlock",
-      "link": "https://ghanaiantimes.com.gh/minority-caucus-calls-for-urgent-action-to-ease-accra-kumasi-highway-gridlock/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-21T17:23:25.000Z",
-      "summary": "The Minority Caucus in Parliament has called on the government to take immediate temporary measures to ease the heavy traffic congestion on the Accra-Kumasi Highway, which has left…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Tamale Technical University inaugurates modern ceramics workshop",
-      "link": "https://ghanaiantimes.com.gh/tamale-technical-university-inaugurates-modern-ceramics-workshop/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-21T07:37:56.000Z",
-      "summary": "THE Tamale Technical University (TaTU) has inaugurated a modern ceramics workshop equipped with cleaner energy technologies to promote sustainable ceramic production, research and…",
-      "categories": [
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
     }
   ]
 };

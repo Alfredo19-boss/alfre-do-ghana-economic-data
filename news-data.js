@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-22T11:14:21.745Z",
+  "updated": "2026-12-22T13:29:23.522Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -14,13 +14,62 @@ window.GDC_NEWS = {
   ],
   "log": [
     "MyJoyOnline: 50/50 stories",
-    "Citi Newsroom: failed (HTTP 403)",
+    "Citi Newsroom: failed (not an RSS/Atom feed)",
     "The High Street Journal: 10/10 stories",
     "Ghana Business News: 5/10 stories",
-    "Ghana News Agency: failed (HTTP 403)",
+    "Ghana News Agency: 1/1 stories",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "IMF Approves $2 Billion Loan Programme for Senegal After Hidden Debt Crisis",
+      "link": "https://thehighstreetjournal.com/imf-approves-2bloan-programmefor-senegal/",
+      "source": "The High Street Journal",
+      "published": "2026-12-22T12:37:00.000Z",
+      "summary": "The 36-month financing arrangement includes an immediate $365.6 million disbursement as the West African nation seeks to restore debt sustainability, rebuild investor confidence and address…"
+    },
+    {
+      "title": "Why Ghanaians Cannot Still Afford Available Housing Mortgages Despite Available Bank Financing",
+      "link": "https://thehighstreetjournal.com/why-ghanaians-cannot-still-afford-available-housing-mortgages-despite-available-bank-financing/",
+      "source": "The High Street Journal",
+      "published": "2026-12-22T12:10:00.000Z",
+      "summary": "ABSA's Prosper Akoto says Ghana's housing crisis stems from affordability, not housing availability, urging government, pension funds, banks and development financiers to mobilise cheaper…"
+    },
+    {
+      "title": "Cedi weakens against dollar, steady against pound, euro",
+      "link": "https://www.ghanabusinessnews.com/2026/12/22/cedi-weakens-against-dollar-steady-against-pound-euro/",
+      "source": "Ghana Business News",
+      "published": "2026-12-22T12:09:31.000Z",
+      "summary": "The Ghana cedi depreciated against the US dollar between December 14 and 21, 2026, while recording marginal losses against the British pound and euro."
+    },
+    {
+      "title": "Gold Fields Rewards UMaT’s Best Graduating Student with US$1,500 and Graduate Training Opportunity",
+      "link": "https://thehighstreetjournal.com/gold-fields-rewards-umats-best-graduating-student-with-us1500-and-graduate-training-opportunity/",
+      "source": "The High Street Journal",
+      "published": "2026-12-22T12:00:00.000Z",
+      "summary": "UMaT’s best graduating student, Anna Hannah Ansah, received US$1,500, a laptop and a two-year graduate training opportunity with Gold Fields after scoring 91.02 per cent."
+    },
+    {
+      "title": "Bank of Ghana reports gender differences in secured credit",
+      "link": "https://www.ghanabusinessnews.com/2026/12/22/bank-of-ghana-reports-gender-differences-in-secured-credit/",
+      "source": "Ghana Business News",
+      "published": "2026-12-22T11:59:29.000Z",
+      "summary": "Men and male-owned businesses received nearly seven times the value of secured credit registered for women and female-owned businesses in the third quarter of 2026."
+    },
+    {
+      "title": "SAS Calls for National General Aviation Strategy as Ghana Expands Airport Infrastructure",
+      "link": "https://thehighstreetjournal.com/sas-calls-for-national-general-aviation-strategy-as-ghana-expands-airport-infrastructure/",
+      "source": "The High Street Journal",
+      "published": "2026-12-22T11:39:19.000Z",
+      "summary": "SAS says airport expansion must be supported by policies that promote private aviation, rural connectivity and specialised air services."
+    },
+    {
+      "title": "Gold Fields Ghana Foundation Records 120 New Graduates from Mining Communities",
+      "link": "https://thehighstreetjournal.com/gold-fields-ghana-foundation-records-120-new-graduates-from-mining-communities/",
+      "source": "The High Street Journal",
+      "published": "2026-12-22T11:23:13.000Z",
+      "summary": "120 new graduates from Tarkwa and Damang completed their tertiary education on Gold Fields Ghana Foundation scholarships, with 85 earning qualifications in engineering or healthcare."
+    },
     {
       "title": "Beyond the Mine: Gold Fields Ghana Foundation Sustains Scholarship Support for Damang Students",
       "link": "https://thehighstreetjournal.com/beyond-the-mine-gold-fields-ghana-foundation-sustains-scholarship-support-for-damang-students/",
@@ -1021,55 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-18T06:25:00.000Z",
       "summary": "Zenith Bank Ghana has partnered with No Limit Foundation to provide financial literacy and business development training for entrepreneurs with disabilities as part of efforts to promote…"
-    },
-    {
-      "title": "Healthcare Costs Force Millions to Sacrifice Basic Needs, WHO warns",
-      "link": "https://thehighstreetjournal.com/healthcare-costs-force-millions-to-sacrifice-basic-needs-who-warns/",
-      "source": "The High Street Journal",
-      "published": "2026-12-18T05:41:54.000Z",
-      "summary": "High healthcare costs and shortages of medical professionals are undermining universal health coverage in the Eastern Mediterranean Region, with millions facing financial hardship to access…"
-    },
-    {
-      "title": "Building Resilient Farms Amid El Niño Threat: CAG Outlines Survival Blueprint for Ghanaian Farmers",
-      "link": "https://thehighstreetjournal.com/building-resilient-farms-amid-el-nino-threat-cag-outlines-survival-blueprint-for-ghanaian-farmers/",
-      "source": "The High Street Journal",
-      "published": "2026-12-18T05:05:00.000Z",
-      "summary": "The Chamber of Agribusiness Ghana issued a resilience guide urging farmers to adopt drought resistant crops, soil conservation techniques, bushfire precautions, adequate livestock fodder…"
-    },
-    {
-      "title": "December Festivities Create Business Opportunities Through Cultural Tourism",
-      "link": "https://thehighstreetjournal.com/december-festivities-creating-business-opportunities-through-cultural-tourism/",
-      "source": "The High Street Journal",
-      "published": "2026-12-18T05:03:00.000Z",
-      "summary": "Tourism Minister Dzifa Gomashie is urging festive spending on Ghanaian crafts, fashion, food and cultural experiences to strengthen local businesses and maximise economic opportunities from…"
-    },
-    {
-      "title": "Mines Chamber Calls for Support to Make Domestic Gold Refining Cost-Effective",
-      "link": "https://thehighstreetjournal.com/chamber-calls-for-support-to-make-domestic-gold-refining-cost-effective/",
-      "source": "The High Street Journal",
-      "published": "2026-12-18T05:02:00.000Z",
-      "summary": "Ghana’s gold refining ambitions face cost pressures as the Chamber of Mines seeks government incentives to improve refinery competitiveness, secure LBMA certification and attract regional…"
-    },
-    {
-      "title": "Afriwave Marks 10 Years in Ghana’s Telecom Interconnection Market",
-      "link": "https://thehighstreetjournal.com/afriwave-marks-10-years-in-ghanas-telecom-interconnection-market/",
-      "source": "The High Street Journal",
-      "published": "2026-12-18T05:01:00.000Z",
-      "summary": "Afriwave Telecom is targeting further growth in Ghana’s telecommunications market after 10 years as a licensed interconnection clearinghouse operator, with plans to strengthen its…"
-    },
-    {
-      "title": "African Businesses to Tackle Financing, Trade and Processing Barriers at 2027 Business Roundtable",
-      "link": "https://thehighstreetjournal.com/african-businesses-to-tackle-financing-trade-and-processing-barriers-at-2027-business-roundtable/",
-      "source": "The High Street Journal",
-      "published": "2026-12-18T05:00:00.000Z",
-      "summary": "The 2027 Business Roundtable will examine barriers to African business growth, including access to finance, local processing and export competitiveness, while introducing new initiatives to…"
-    },
-    {
-      "title": "GNPC Explorco completes land access requirements ahead of Voltaian Basin drilling",
-      "link": "https://www.myjoyonline.com/gnpc-explorco-completes-land-access-requirements-ahead-of-voltaian-basin-drilling/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T02:31:33.000Z",
-      "summary": "GNPC Explorco says it has completed all land access requirements for the Tua-1X exploratory well location at Chegu in the Mion District, a key step in preparations for drilling in the…"
     }
   ]
 };
