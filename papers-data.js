@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T20:58:29.220Z",
+  "updated": "2026-12-22T21:08:27.382Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,36 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Christmas: Vice President calls for stronger fellowship and service to Ghana",
+      "link": "https://www.myjoyonline.com/christmas-vice-president-calls-for-stronger-fellowship-and-service-to-ghana/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T20:57:10.000Z",
+      "summary": "Vice President Professor Jane Naana Opoku-Agyemang has urged Ghanaians to strengthen their bonds of fellowship and renew their commitment to national service as the country prepares to…",
+      "categories": [
+        "National",
+        "Fellowship",
+        "Ghana"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "UN University institute adopts new name to strengthen focus on Africa’s natural resources",
+      "link": "https://www.myjoyonline.com/un-university-institute-adopts-new-name-to-strengthen-focus-on-africas-natural-resources/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T20:55:17.000Z",
+      "summary": "The United Nations University research institute in Accra has adopted a new name, United Nations University Africa Natural Resources, as it seeks to strengthen its focus on turning the…",
+      "categories": [
+        "Africa",
+        "Health",
+        "International",
+        "National",
+        "News",
+        "DR Richard Munang",
+        "UN University"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Abu Jinapor accuses Ablakwa of intolerance towards calls for accountability",
       "link": "https://www.myjoyonline.com/abu-jinapor-accuses-ablakwa-of-intolerance-towards-calls-for-accountability/",
@@ -111,32 +141,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Don’t pursue denominational agendas in God’s church – Methodist Presiding Bishop",
-      "link": "https://www.myjoyonline.com/dont-pursue-denominational-agendas-in-gods-church-methodist-presiding-bishop/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T19:35:32.000Z",
-      "summary": "The Presiding Bishop of the Methodist Church Ghana, Most Rev. Prof. Johnson Kwabena Asamoah-Gyadu, has urged members of Accra Ridge Church (ARC) to put aside personal and denominational…",
-      "categories": [
-        "National",
-        "denominational agendas",
-        "Methodist Presiding Bishop"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Farmers engaging in destructive practices are digging their own graves – Forestry Commission Director",
-      "link": "https://www.myjoyonline.com/farmers-engaging-in-destructive-practices-are-digging-their-own-graves-forestry-commission-director/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T19:34:54.000Z",
-      "summary": "The Director of the Resource Management Support Centre of the Forestry Commission, Yaw Atuahene Nyarko, has cautioned farmers against destructive agricultural practices, warning that such…",
-      "categories": [
-        "National",
-        "Farmers",
-        "Forestry Commission"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Dr. Amaris Perbi’s ‘Victory’ celebrates faith, everyday triumphs and Ghana’s growing music industry",
