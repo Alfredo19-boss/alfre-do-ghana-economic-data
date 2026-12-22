@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T07:49:21.317Z",
+  "updated": "2026-12-22T08:14:21.138Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -35,6 +35,17 @@ window.GDC_PAPERS = {
         "Women's World Cup"
       ],
       "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "ICU calls for living wage in 2027",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-icu-calls-for-living-wage-in-2027.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-22T07:30:21.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "TCDA sets minimum farm-gate prices for coconuts",
@@ -286,17 +297,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/fire-guts-parts-of-alibiiri-mall-at-lapaz.html",
       "source": "Daily Graphic",
       "published": "2026-12-21T11:45:42.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "CSA warns of critical Microsoft flaw as hackers exploit vulnerability",
-      "link": "https://www.graphic.com.gh/news/general-news/csa-warns-of-critical-microsoft-flaw-as-hackers-exploit-vulnerability.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-21T11:08:41.000Z",
       "summary": "",
       "categories": [
         "General News"
