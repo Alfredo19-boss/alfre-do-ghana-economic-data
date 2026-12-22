@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T14:19:54.243Z",
+  "updated": "2026-12-22T14:29:54.604Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,24 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "BoG must compel banks to build robust systems against cyber-attacks in 2027 – Dr. Atuahene",
+      "link": "https://www.myjoyonline.com/bog-must-compel-banks-to-build-robust-systems-against-cyber-attacks-in-2027-dr-atuahene/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T14:27:39.000Z",
+      "summary": "Banking Consultant, Dr. Richmond Atuahene has advised the Bank of Ghana (BoG) to empower all financial institutions in the country to withstand the wave of cyber-attacks projected to hit…",
+      "categories": [
+        "Banking and Finance",
+        "Business",
+        "Economy",
+        "HP Business 2",
+        "Technology",
+        "Banking Consultant",
+        "BoG",
+        "Dr. Richmond Atuahene"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "KK Fosu and Kofi Nti headline BlackBerry Lounge’s Christmas Eve Highlife 101",
       "link": "https://www.myjoyonline.com/kk-fosu-and-kofi-nti-headline-blackberry-lounges-christmas-eve-highlife-101/",
@@ -135,19 +153,15 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "GES dismisses 3 Bono Region teachers over examination malpractice",
-      "link": "https://www.myjoyonline.com/ges-dismisses-3-bono-region-teachers-over-examination-malpractice/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T13:35:29.000Z",
-      "summary": "The Ghana Education Service (GES) has terminated the appointments of three teachers in the Bono Region over their involvement in examination malpractice.",
+      "title": "Fuel trading operations of JP fuel station at Ajiringanor suspended over reckless car drifting show on forecourt",
+      "link": "https://www.graphic.com.gh/news/general-news/npa-suspends-jp-fuel-station-at-ajiringanor-over-reckless-driving.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-22T13:27:56.000Z",
+      "summary": "",
       "categories": [
-        "Education",
-        "National",
-        "Bono Region teachers",
-        "Examination malpractice",
-        "Ghana Education Service"
+        "General News"
       ],
-      "site": "https://www.myjoyonline.com/"
+      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "Mahama’s ‘switch on your phones’ appeal exposes govt’s failures – NPP",
@@ -209,17 +223,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/us-2-775bn-the-street-value-of-cocaine-seized-by-nacoc-in-22-months.html",
       "source": "Daily Graphic",
       "published": "2026-12-22T09:33:15.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Assin Awisam man loses four fingers after questioning attacker over flashlight",
-      "link": "https://www.graphic.com.gh/news/general-news/assin-awisam-man-challenging-why-attacker-out-flashlight-in-his-face-gets-4-fingers-chopped-off.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-22T09:23:27.000Z",
       "summary": "",
       "categories": [
         "General News"

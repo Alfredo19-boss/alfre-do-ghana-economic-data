@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-22T14:19:24.512Z",
+  "updated": "2026-12-22T14:29:27.706Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Trade Insurance Penetration Below 1% Leaves Ghanaian Businesses Exposed To Cross-Border Losses",
+      "link": "https://thehighstreetjournal.com/trade-insurance-penetration-below-1-leaves-ghanaian-businesses-exposed-to-cross-border-losses/",
+      "source": "The High Street Journal",
+      "published": "2026-12-22T14:29:00.000Z",
+      "summary": "Trade insurance penetration below 1% is exposing Ghanaian importers and exporters to potentially costly cargo losses, highlighting the need for accessible insurance, financing and…"
+    },
     {
       "title": "‘Small’ Insurance Could Prevent ‘Big’ Overruns and Make Affordable Housing a Reality – Insurer Says",
       "link": "https://thehighstreetjournal.com/small-insurance-could-prevent-big-overruns-and-make-affordable-housing-a-reality-insurer-says/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "Ghana Business News",
       "published": "2026-12-18T07:51:07.000Z",
       "summary": "Ghana has officially joined the International Real Estate Federation (FIABCI) following the unanimous ratification of its national chapter at the federation's 45th Global Leadership Summit…"
-    },
-    {
-      "title": "Joe Mettle, Harmonious Chorale headline The Palms by Eagles Christmas carol service",
-      "link": "https://www.myjoyonline.com/joe-mettle-harmonious-chorale-headline-the-palms-by-eagles-christmas-carol-service/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T07:38:00.000Z",
-      "summary": "Award-winning gospel musician Joe Mettle and acclaimed choral group Harmonious Chorale brought the Christmas spirit alive at The Palms by Eagles' annual Christmas Carol Service in Accra…"
     }
   ]
 };
