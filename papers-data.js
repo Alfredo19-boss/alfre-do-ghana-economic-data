@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T09:39:22.545Z",
+  "updated": "2026-12-22T09:44:22.486Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -31,6 +31,18 @@ window.GDC_PAPERS = {
         "Top Story",
         "Christmas traffic",
         "Police officers"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Trump administration wants to pay some parents to stay at home with their children",
+      "link": "https://www.myjoyonline.com/trump-administration-wants-to-pay-some-parents-to-stay-at-home-with-their-children/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T09:35:00.000Z",
+      "summary": "For more than three decades, the federal government has helped needy parents pay for childcare so they can work or go to school, assistance that has become even more critical as the cost of…",
+      "categories": [
+        "International",
+        "Trump administration"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -134,25 +146,11 @@ window.GDC_PAPERS = {
       "summary": "The Bank of Ghana (BoG) is targeting more commercial bank listings on the Ghana Stock Exchange (GSE) in 2027 as part of a broader strategy to deepen the domestic capital market and improve…",
       "categories": [
         "Banking and Finance",
+        "HP Business 1",
         "HP News 7",
         "National",
         "BoG",
         "Ghana Stock Exchange (GSE)"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "NDC’s Huudu Yahaya to be buried today as body arrives at Tamale airport",
-      "link": "https://www.myjoyonline.com/ndcs-huudu-yahaya-to-be-buried-today-as-body-arrives-at-tamale-airport/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T09:06:02.000Z",
-      "summary": "The remains of former National Democratic Congress (NDC) General Secretary, Alhaji Huudu Yahaya, have arrived at the Air Force Base in Tamale ahead of his burial on Tuesday, December 22.",
-      "categories": [
-        "HP News 2",
-        "National",
-        "Burial",
-        "Huudu Yahaya",
-        "NDC"
       ],
       "site": "https://www.myjoyonline.com/"
     },
