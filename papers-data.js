@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T16:54:54.044Z",
+  "updated": "2026-12-22T16:59:54.230Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -27,6 +27,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-22T16:54:29.000Z",
       "summary": "The Criminal Court 5 Division of the High Court in Accra has declined a request by the prosecution for an arrest warrant against the founder of the Liberal Party of Ghana (LPG), Percival…",
       "categories": [
+        "HP News 2",
         "National",
         "Arrest warrant",
         "court",
@@ -68,6 +69,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-22T16:52:04.000Z",
       "summary": "Majority Chief Whip Rockson-Nelson Dafeamekpor has challenged newly sworn-in magistrates to end the culture of unnecessary adjournments, describing delays in the justice delivery system as…",
       "categories": [
+        "HP News 9",
         "National",
         "Adjournment",
         "Dafeamekpor",
@@ -83,6 +85,7 @@ window.GDC_PAPERS = {
       "summary": "Joy FM, a subsidiary of The Multimedia Group Limited, is set to bring back the sounds, fashion and memories of the 1990s as it prepares to host its annual 90s Jam on New Year’s Day, January…",
       "categories": [
         "Arts and Culture",
+        "HP News 8",
         "Music",
         "National",
         "Radio & TV",
@@ -123,6 +126,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-22T16:38:23.000Z",
       "summary": "Vice President Professor Naana Jane Opoku-Agyemang says the government is considering the introduction of a National Property Rate Collection System to strengthen revenue mobilisation and…",
       "categories": [
+        "HP News 10",
         "National",
         "Local governance",
         "Opoku-Agyemang"
