@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T05:49:21.329Z",
+  "updated": "2026-12-22T05:54:21.351Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,20 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Ghanaian-owned banks record 92.2 per cent growth in secured lending",
+      "link": "https://www.myjoyonline.com/ghanaian-owned-banks-record-92-2-per-cent-growth-in-secured-lending/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T05:49:00.000Z",
+      "summary": "Secured lending by Ghanaian-owned banks increased by 92.2 per cent to GHS9.4 billion in the third quarter of 2026.",
+      "categories": [
+        "National",
+        "Banks",
+        "Ghanaian",
+        "lending"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Let us strengthen our unity – Kumawu MP tells residents",
       "link": "https://www.myjoyonline.com/let-us-strengthen-our-unity-kumawu-mp-tells-residents/",
       "source": "MyJoyOnline",
@@ -31,6 +45,33 @@ window.GDC_PAPERS = {
         "Kumawu MP",
         "Residents",
         "Unity"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Cedi weakens against Dollar, steady against Pound, Euro",
+      "link": "https://www.myjoyonline.com/cedi-weakens-against-dollar-steady-against-pound-euro/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T05:42:00.000Z",
+      "summary": "The Ghana cedi depreciated against the US dollar between December 14 and 21, 2026, while recording marginal losses against the British pound and euro.",
+      "categories": [
+        "National",
+        "Cedi",
+        "Euro",
+        "Pound"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ghana urged to adopt China’s governance experience to strengthen public sector",
+      "link": "https://www.myjoyonline.com/ghana-urged-to-adopt-chinas-governance-experience-to-strengthen-public-sector/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T05:37:00.000Z",
+      "summary": "Ghana has been urged to draw relevant lessons from China’s governance and development experience to strengthen public sector reforms, improve institutional efficiency and enhance public…",
+      "categories": [
+        "National",
+        "China",
+        "Ghana"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -87,49 +128,6 @@ window.GDC_PAPERS = {
         "National",
         "Bank of Ghana (BoG)",
         "Cyberattacks"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Fidelity Bank pledges strong performance and sustainable returns to shareholders",
-      "link": "https://www.myjoyonline.com/fidelity-bank-pledges-strong-performance-and-sustainable-returns-to-shareholders/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T03:49:00.000Z",
-      "summary": "Fidelity Bank has pledged to deliver strong financial performance, prudent management and sustainable returns to shareholders following its historic listing on the Ghana Stock Exchange…",
-      "categories": [
-        "Banking and Finance",
-        "National",
-        "Fidelity Bank",
-        "GSE",
-        "IPO"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Fidelity Bank unveils four-pillar growth strategy after successful IPO",
-      "link": "https://www.myjoyonline.com/fidelity-bank-unveils-four-pillar-growth-strategy-after-successful-ipo/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T03:32:00.000Z",
-      "summary": "Fidelity Bank Ghana has unveiled a four-pillar growth strategy to drive profitability, accelerate digital transformation and deliver sustainable shareholder returns following its successful…",
-      "categories": [
-        "Banking and Finance",
-        "National",
-        "Fidelity Bank",
-        "GSE",
-        "IPO"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "‘Everybody was sort of a big shot in their own right’ – Adams Karim on NDC rivals",
-      "link": "https://www.myjoyonline.com/everybody-was-sort-of-a-big-shot-in-their-own-right-adams-karim-on-ndc-rivals/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T03:14:00.000Z",
-      "summary": "Newly elected Deputy National Communications Officer of the National Democratic Congress (NDC), Ewura Adams Karim, has revealed that although he was confident of winning the party’s…",
-      "categories": [
-        "Politics",
-        "Ewura Adams Karim",
-        "NDC"
       ],
       "site": "https://www.myjoyonline.com/"
     },
