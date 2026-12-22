@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T14:39:56.406Z",
+  "updated": "2026-12-22T14:49:55.117Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "You begged your appointees to switch on phones; Ghanaians want you to do same – NPP to Mahama",
+      "link": "https://www.myjoyonline.com/you-begged-your-appointees-to-switch-on-phones-ghanaians-want-you-to-do-same-npp-to-mahama/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T14:46:53.000Z",
+      "summary": "The New Patriotic Party (NPP) has urged President John Mahama to make himself accessible to Ghanaians, saying citizens facing economic and livelihood challenges also need his attention.",
+      "categories": [
+        "National",
+        "John Boadu",
+        "NPP",
+        "President John Mahama"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "NPP warns prospective parliamentary candidates against early campaigning, Christmas gifts",
       "link": "https://www.myjoyonline.com/npp-warns-prospective-parliamentary-candidates-against-early-campaigning-christmas-gifts/",
@@ -131,20 +145,6 @@ window.GDC_PAPERS = {
         "Regional",
         "Courage Quashigah Global Care Foundation",
         "Kedzi"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Mahama’s ‘switch on your phones’ appeal exposes appointees’ inaccessibility – John Boadu",
-      "link": "https://www.myjoyonline.com/mahamas-switch-on-your-phones-appeal-exposes-appointees-inaccessibility-john-boadu/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T13:46:28.000Z",
-      "summary": "The National Chairman of the New Patriotic Party (NPP), John Boadu, says President John Dramani Mahama’s appeal to his appointees to “switch on your phones again” exposes how inaccessible…",
-      "categories": [
-        "HP News 4",
-        "National",
-        "John Boadu",
-        "President John Mahama"
       ],
       "site": "https://www.myjoyonline.com/"
     },
