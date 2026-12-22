@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T15:39:54.960Z",
+  "updated": "2026-12-22T15:44:53.470Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,45 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "My experience at the Al-Rayan Model United Nations 2026",
+      "link": "https://ghanaiantimes.com.gh/my-experience-at-the-al-rayan-model-united-nations-2026/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-22T15:43:29.000Z",
+      "summary": "ARISMUN 2026 entailed an unforgettable experience filled with diplomacy, debate, confidence and collaboration. It was a 3 day confrence that included fun and educational activities to…",
+      "categories": [
+        "Sports"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "We must use gold to sustain economic growth – CERPA",
+      "link": "https://www.myjoyonline.com/we-must-use-gold-to-sustain-economic-growth-cerpa/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T15:42:48.000Z",
+      "summary": "Government has been advised to look beyond the practice of using proceeds from gold production to just stabilize the cedi, to using the mineral resource to sustain the economy. As of…",
+      "categories": [
+        "Business",
+        "HP Business 3",
+        "Mining",
+        "CERPA",
+        "Ebenezer Amankwah-Minkah"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "NACOC seizes 278,000 suspected Tramadol tablets in Ashanti Region",
+      "link": "https://www.myjoyonline.com/nacoc-seizes-278000-suspected-tramadol-tablets-in-ashanti-region/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T15:40:00.000Z",
+      "summary": "The Operations and Intelligence Teams of the Narcotics Control Commission (NACOC) Ashanti Regional Command have seized 278,000 tablets of suspected Tramadol (TimaKing 250) in two separate…",
+      "categories": [
+        "National",
+        "NACOC",
+        "suspected Tramadol"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "70 students qualify for Telecel Ghana Ethical Leadership Essay Competition national finale",
       "link": "https://www.myjoyonline.com/70-students-qualify-for-telecel-ghana-ethical-leadership-essay-competition-national-finale/",
@@ -114,36 +153,6 @@ window.GDC_PAPERS = {
         "Blackberry Lounge",
         "KK Fosu",
         "Kofi Nti"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Fire guts Bole District Hospital theatre, destroys key installations",
-      "link": "https://www.myjoyonline.com/fire-guts-bole-district-hospital-theatre-destroys-key-installations/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T14:14:45.000Z",
-      "summary": "Fire has engulfed the entire theatre department of the Bole District Hospital, destroying key installations and leaving hospital staff, personnel from the Ghana National Fire Service…",
-      "categories": [
-        "HP News 2",
-        "Regional",
-        "Bole District Hospital",
-        "Fire",
-        "Theatre"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Land tenure system threatens development in Aburi as skyrocketing prices, multiple sales frustrate assembly",
-      "link": "https://www.myjoyonline.com/land-tenure-system-threatens-development-in-aburi-as-skyrocketing-prices-multiple-sales-frustrate-assembly/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T14:10:29.000Z",
-      "summary": "Development efforts in Aburi and surrounding communities in the Akuapem South Municipality are facing growing challenges as escalating land prices, alleged multiple sales and disputed…",
-      "categories": [
-        "Regional",
-        "Aburi",
-        "Assembly",
-        "Land",
-        "tenure"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -298,17 +307,6 @@ window.GDC_PAPERS = {
       "summary": "ARSENAL left Manchester United bottom of the Premier League table for Christmas and tightened their grip on the title race with a 3-2 win on Sunday. Goals from Christos Tzolis, Piero…",
       "categories": [
         "Foriegn"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "GPL: Aduana, Hearts of Oak stunned, Kotoko cruise past Port City",
-      "link": "https://ghanaiantimes.com.gh/gpl-aduana-hearts-of-oak-stunned-kotoko-cruise-past-port-city/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-22T08:07:22.000Z",
-      "summary": "VISION FC and Basake Holy Stars delivered the shock of Matchday 15 with dramatic stoppage-time victories over Aduana Stars in Dormaa and Hearts of Oak. However, Asante Kotoko, Swedru All…",
-      "categories": [
-        "Sports"
       ],
       "site": "https://ghanaiantimes.com.gh/"
     }
