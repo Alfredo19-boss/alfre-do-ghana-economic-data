@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T11:04:21.958Z",
+  "updated": "2026-12-22T11:14:22.851Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "40 new fire tenders pre-inspected and expected in Ghana by January 22 – Muntaka",
+      "link": "https://www.myjoyonline.com/40-new-fire-tenders-pre-inspected-and-expected-in-ghana-by-january-22-muntaka/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T11:10:46.000Z",
+      "summary": "Interior Minister Muntaka Mohammed-Mubarak says 40 new fire tenders are expected to arrive in Ghana on January 22, 2027, following the completion of pre-shipment inspections.",
+      "categories": [
+        "National",
+        "fire tenders",
+        "Interior Minister"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "A green Christmas at West Hills Mall: Turning waste into wondrous decorations",
       "link": "https://www.myjoyonline.com/a-green-christmas-at-west-hills-mall-turning-waste-into-wondrous-decorations/",
@@ -133,21 +146,6 @@ window.GDC_PAPERS = {
       "categories": [
         "International",
         "Trump administration"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "BoG puts Fidelity Bank on notice over accountability after GSE listing",
-      "link": "https://www.myjoyonline.com/bog-puts-fidelity-bank-on-notice-over-accountability-after-gse-listing/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T09:34:49.000Z",
-      "summary": "Bank of Ghana (BoG) Governor Dr Johnson Asiama has put Fidelity Bank on notice over heightened expectations of transparency, accountability and corporate governance following its listing on…",
-      "categories": [
-        "Banking and Finance",
-        "National",
-        "Bank of Ghana (BoG)",
-        "Fidelity Bank",
-        "GSE"
       ],
       "site": "https://www.myjoyonline.com/"
     },
