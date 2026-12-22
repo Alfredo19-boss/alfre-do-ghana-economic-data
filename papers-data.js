@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T18:59:54.301Z",
+  "updated": "2026-12-22T19:09:54.044Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Lower inflation does not mean prices have fallen – Joe Jackson",
+      "link": "https://www.myjoyonline.com/lower-inflation-does-not-mean-prices-have-fallen-joe-jackson/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T19:02:40.000Z",
+      "summary": "Chief Executive Officer of Dalex Finance and Leasing Company PLC, Joe Jackson, says the decline in Ghana’s inflation rate does not mean prices of goods and services have fallen, but rather…",
+      "categories": [
+        "National",
+        "Inflation",
+        "Joe Jackson"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Wizkid, Stonebwoy, King Promise headline Taste the Culture 2026",
       "link": "https://www.myjoyonline.com/wizkid-stonebwoy-king-promise-headline-taste-the-culture-2026/",
@@ -112,18 +125,6 @@ window.GDC_PAPERS = {
         "National",
         "Accountability",
         "Journalists"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Barekese water plant back in operation after scheduled maintenance",
-      "link": "https://www.myjoyonline.com/barekese-water-plant-back-in-operation-after-scheduled-maintenance/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T18:29:50.000Z",
-      "summary": "Residents in the Kumasi Metropolitan Area and surrounding communities are expected to receive water supply following the resumption of operations at the Barekese Water Treatment Plant in…",
-      "categories": [
-        "National",
-        "Barekese water plant"
       ],
       "site": "https://www.myjoyonline.com/"
     },
