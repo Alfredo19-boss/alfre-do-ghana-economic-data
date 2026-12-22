@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T14:49:55.117Z",
+  "updated": "2026-12-22T15:04:54.205Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -160,6 +160,17 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
+      "title": "Two injured in fuel tanker, tricycle crash at Osino",
+      "link": "https://www.graphic.com.gh/news/general-news/two-injured-in-fuel-tanker-tricycle-crash-at-osino.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-22T12:43:32.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
       "title": "Mahama’s ‘switch on your phones’ appeal exposes govt’s failures – NPP",
       "link": "https://www.graphic.com.gh/news/general-news/mahamas-switch-on-your-phones-appeal-exposes-govts-failures-npp.html",
       "source": "Daily Graphic",
@@ -208,17 +219,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/19-years-after-justice-for-all-ineffective-tracking-missing-documents-still-contributing-to-prolonged-detention-of-accused-persons.html",
       "source": "Daily Graphic",
       "published": "2026-12-22T10:24:09.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "US$2.775bn: The street value of cocaine seized by NACOC in 22 months",
-      "link": "https://www.graphic.com.gh/news/general-news/us-2-775bn-the-street-value-of-cocaine-seized-by-nacoc-in-22-months.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-22T09:33:15.000Z",
       "summary": "",
       "categories": [
         "General News"
