@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T18:49:53.690Z",
+  "updated": "2026-12-22T18:54:53.670Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Six members of Maradona’s medical team guilty of contributing to his death",
+      "link": "https://www.myjoyonline.com/six-members-of-maradonas-medical-team-guilty-of-contributing-to-his-death/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T18:46:39.000Z",
+      "summary": "A court in Argentina has found six members of the medical team treating football legend Diego Maradona criminally responsible for his death in 2020.",
+      "categories": [
+        "Football",
+        "International",
+        "Sports",
+        "Diego Maradona",
+        "medical team"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
       "link": "https://www.myjoyonline.com/johannesburg-mayor-cuts-services-to-nigerian-diplomatic-mission-over-unpaid-bill/",
@@ -137,22 +152,6 @@ window.GDC_PAPERS = {
         "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "The Jema LPG Disaster: The complexities of insurance claims",
-      "link": "https://www.myjoyonline.com/the-jema-lpg-disaster-the-complexities-of-insurance-claims/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T18:06:48.000Z",
-      "summary": "Introduction The Saturday, December 12, 2026, liquefied petroleum gas (LPG) tanker explosion at Jema, near Kintampo in the Bono East Region, is another painful reminder of the devastating…",
-      "categories": [
-        "HP Opinion 2",
-        "In Focus",
-        "National",
-        "Opinion",
-        "Insurance claims",
-        "Jema gas explosion"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Miss Ghana Foundation extends health, financial literacy outreach to market women at Makola",
