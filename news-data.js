@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-22T16:09:24.015Z",
+  "updated": "2026-12-22T16:14:25.722Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Drama in SkyTrain Trial as Asamoah Refuses to Testify; Prosecution Seeks Conviction",
+      "link": "https://thehighstreetjournal.com/drama-in-skytrain-trial-as-asamoah-refuses-to-testify-prosecution-seeks-conviction/",
+      "source": "The High Street Journal",
+      "published": "2026-12-22T16:11:39.000Z",
+      "summary": "Solomon Asamoah and the second accused, Professor Christopher Ameyaw-Akumfi, former Board Chairman of GIIF, are standing trial over an alleged US$2 million payment connected to the proposed…"
+    },
     {
       "title": "PURC Announces New Utility Tariffs for First Quarter of 2027",
       "link": "https://thehighstreetjournal.com/purc-announces-new-utility-tariffs-for-first-quarter-of-2027/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-18T08:45:32.000Z",
       "summary": "Chief Business Officer of JP Trustees Limited, Joshua Larbi, has been named Young Professional of the Year at the 2026 Ghana Oil & Gas Awards. He received the honour at a ceremony held at…"
-    },
-    {
-      "title": "JP Boadi Service Station owner Jackson Prah named Petroleum Retailer of the Year at 2026 Ghana Oil and Gas Awards",
-      "link": "https://www.myjoyonline.com/jp-boadi-service-station-owner-jackson-prah-named-petroleum-retailer-of-the-year-at-2026-ghana-oil-and-gas-awards/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T08:45:32.000Z",
-      "summary": "Jackson Prah, owner of JP Boadi Service Station in Kumasi, has been named Petroleum Retailer of the Year at the 13th Ghana Oil and Gas Awards (GOGA) 2026. The award recognises his…"
     }
   ]
 };
