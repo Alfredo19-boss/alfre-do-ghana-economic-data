@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T20:38:27.743Z",
+  "updated": "2026-12-22T20:43:28.575Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Collins Amankwah accepts NPP disciplinary caution, pledges commitment to party",
+      "link": "https://www.myjoyonline.com/collins-amankwah-accepts-npp-disciplinary-caution-pledges-commitment-to-party/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T20:36:53.000Z",
+      "summary": "Former Manhyia North Member of Parliament, Collins Owusu Amankwah, has accepted a caution issued by the New Patriotic Party’s (NPP) Disciplinary Committee following a case referred to it…",
+      "categories": [
+        "Politics",
+        "Collins Amankwah",
+        "NPP"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Prampram, Afienya, Krobo and other areas face water supply disruption",
       "link": "https://www.myjoyonline.com/prampram-afienya-krobo-and-other-areas-face-water-supply-disruption/",
@@ -125,19 +138,6 @@ window.GDC_PAPERS = {
         "Telecom",
         "emergency number 112",
         "National Communications Authority"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Forestry Commission targets stronger forest protection and restoration in 2027",
-      "link": "https://www.myjoyonline.com/forestry-commission-targets-stronger-forest-protection-and-restoration-in-2027/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T19:29:22.000Z",
-      "summary": "The Forestry Commission has outlined measures to strengthen forest protection, accelerate landscape restoration, and improve sustainable management of Ghana’s forest and wildlife resources…",
-      "categories": [
-        "National",
-        "forest protection",
-        "Forestry Commission"
       ],
       "site": "https://www.myjoyonline.com/"
     },
