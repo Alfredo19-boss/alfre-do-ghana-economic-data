@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T16:44:54.234Z",
+  "updated": "2026-12-22T16:54:54.044Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,87 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Court declines prosecution’s request for arrest warrant against LPG founder Kofi Akpalu",
+      "link": "https://www.myjoyonline.com/court-declines-prosecutions-request-for-arrest-warrant-against-lpg-founder-kofi-akpalu/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T16:54:29.000Z",
+      "summary": "The Criminal Court 5 Division of the High Court in Accra has declined a request by the prosecution for an arrest warrant against the founder of the Liberal Party of Ghana (LPG), Percival…",
+      "categories": [
+        "National",
+        "Arrest warrant",
+        "court",
+        "Kofi Akpalu"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Erased, not repaid: the truth behind Ghana’s falling NPL ratio",
+      "link": "https://www.myjoyonline.com/erased-not-repaid-the-truth-behind-ghanas-falling-npl-ratio/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T16:52:22.000Z",
+      "summary": "The Bank of Ghana wants Ghanaians to jubilate. In its November 2026 Monetary Policy Report, it says credit risk has “strengthened” and that the banking industry’s non-performing loan (NPL)…",
+      "categories": [
+        "Opinion",
+        "Ghana",
+        "non-performing loan (NPL)"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Edem Agbana Carnival prioritises emerging talents in fourth edition",
+      "link": "https://www.myjoyonline.com/edem-agbana-carnival-prioritises-emerging-talents-in-fourth-edition/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T16:52:18.000Z",
+      "summary": "The organisers of the Edem Agbana Carnival have announced a shift in the artiste selection for the festival's fourth edition, with greater emphasis on emerging musical talents from the…",
+      "categories": [
+        "Arts and Culture",
+        "Edem Agbana Carnival",
+        "Eric Edem Agbana",
+        "Ketu North MP"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "“Delay is the most silent form of injustice” – Dafeamekpor charges new magistrates to end adjournment culture",
+      "link": "https://www.myjoyonline.com/delay-is-the-most-silent-form-of-injustice-dafeamekpor-charges-new-magistrates-to-end-adjournment-culture/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T16:52:04.000Z",
+      "summary": "Majority Chief Whip Rockson-Nelson Dafeamekpor has challenged newly sworn-in magistrates to end the culture of unnecessary adjournments, describing delays in the justice delivery system as…",
+      "categories": [
+        "National",
+        "Adjournment",
+        "Dafeamekpor",
+        "Magistrates"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Joy FM 90s Jam returns with music, nostalgia, offers early bird tickets at GH¢300",
+      "link": "https://www.myjoyonline.com/joy-fm-90s-jam-returns-with-music-nostalgia-offers-early-bird-tickets-at-gh%c2%a2300/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T16:51:06.000Z",
+      "summary": "Joy FM, a subsidiary of The Multimedia Group Limited, is set to bring back the sounds, fashion and memories of the 1990s as it prepares to host its annual 90s Jam on New Year’s Day, January…",
+      "categories": [
+        "Arts and Culture",
+        "Music",
+        "National",
+        "Radio & TV",
+        "Joy FM 90s Jam"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Court grants bail to ex-NSB boss Adu-Boahene and wife in GH¢28.4m GWCL fraud case",
+      "link": "https://www.graphic.com.gh/news/general-news/court-grants-bail-to-ex-nsb-boss-adu-boahene-and-wife-in-ghc28-4m-gwcl-fraud-case.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-22T16:50:19.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Education Ministry backs Extral Choral initiative to promote Ghanaian culture and talent development",
       "link": "https://www.myjoyonline.com/education-ministry-backs-extral-choral-initiative-to-promote-ghanaian-culture-and-talent-development/",
@@ -95,20 +176,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "CAGD dismisses reports of January 5 salary payment for government workers",
-      "link": "https://www.myjoyonline.com/cagd-dismisses-reports-of-january-5-salary-payment-for-government-workers/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T15:53:58.000Z",
-      "summary": "The Controller and Accountant-General’s Department (CAGD) has dismissed reports that the payment of December 2026 salaries to government workers has been postponed to January 5, 2027…",
-      "categories": [
-        "National",
-        "Top Story",
-        "CAGD",
-        "January 5"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "SWAG Awards: Volta FA Chairman Daniel Agbogah receives Dedication and Valour award",
       "link": "https://ghanaiantimes.com.gh/swag-awards-volta-fa-chairman-daniel-agbogah-receives-dedication-and-valour-award/",
       "source": "Ghanaian Times",
@@ -129,60 +196,6 @@ window.GDC_PAPERS = {
         "Sports"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "We must use gold to sustain economic growth – CERPA",
-      "link": "https://www.myjoyonline.com/we-must-use-gold-to-sustain-economic-growth-cerpa/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T15:42:48.000Z",
-      "summary": "Government has been advised to look beyond the practice of using proceeds from gold production to just stabilize the cedi, to using the mineral resource to sustain the economy. As of…",
-      "categories": [
-        "Business",
-        "HP Business 3",
-        "Mining",
-        "CERPA",
-        "Ebenezer Amankwah-Minkah"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "NACOC seizes 278,000 suspected Tramadol tablets in Ashanti Region",
-      "link": "https://www.myjoyonline.com/nacoc-seizes-278000-suspected-tramadol-tablets-in-ashanti-region/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T15:40:00.000Z",
-      "summary": "The Operations and Intelligence Teams of the Narcotics Control Commission (NACOC) Ashanti Regional Command have seized 278,000 tablets of suspected Tramadol (TimaKing 250) in two separate…",
-      "categories": [
-        "National",
-        "NACOC",
-        "suspected Tramadol"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "70 students qualify for Telecel Ghana Ethical Leadership Essay Competition national finale",
-      "link": "https://www.myjoyonline.com/70-students-qualify-for-telecel-ghana-ethical-leadership-essay-competition-national-finale/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T15:37:12.000Z",
-      "summary": "The Centre for Ethical Leadership (CEL) at Palm University College, in collaboration with Telecel Ghana and the David Okai Okantey Foundation, has successfully concluded the regional…",
-      "categories": [
-        "National",
-        "Telecel Ghana",
-        "Telecel Ghana Ethical Leadership Essay Competition"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "NPP presents seven demands to Mahama, vows to track government’s response",
-      "link": "https://www.myjoyonline.com/npp-presents-seven-demands-to-mahama-vows-to-track-governments-response/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T15:36:33.000Z",
-      "summary": "The New Patriotic Party (NPP) has presented seven demands to President John Mahama, covering cocoa payments, illegal mining, the cocaine trade, job creation and the cost of living, among…",
-      "categories": [
-        "National",
-        "NPP",
-        "President John Mahama"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Controller dismisses reports of December salary delay, says banks have started paying",
@@ -222,17 +235,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/two-injured-in-fuel-tanker-tricycle-crash-at-osino.html",
       "source": "Daily Graphic",
       "published": "2026-12-22T12:43:32.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Mahama’s ‘switch on your phones’ appeal exposes govt’s failures – NPP",
-      "link": "https://www.graphic.com.gh/news/general-news/mahamas-switch-on-your-phones-appeal-exposes-govts-failures-npp.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-22T12:41:01.000Z",
       "summary": "",
       "categories": [
         "General News"
