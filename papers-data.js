@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T09:09:20.981Z",
+  "updated": "2026-12-22T09:14:21.993Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,20 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "BoG targets more commercial bank listings on Ghana Stock Exchange in 2027",
+      "link": "https://www.myjoyonline.com/bog-targets-more-commercial-bank-listings-on-ghana-stock-exchange-in-2027/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T09:09:25.000Z",
+      "summary": "The Bank of Ghana (BoG) is targeting more commercial bank listings on the Ghana Stock Exchange (GSE) in 2027 as part of a broader strategy to deepen the domestic capital market and improve…",
+      "categories": [
+        "Banking and Finance",
+        "National",
+        "BoG",
+        "Ghana Stock Exchange (GSE)"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "NDC’s Huudu Yahaya to be buried today as body arrives at Tamale airport",
       "link": "https://www.myjoyonline.com/ndcs-huudu-yahaya-to-be-buried-today-as-body-arrives-at-tamale-airport/",
       "source": "MyJoyOnline",
@@ -34,6 +48,17 @@ window.GDC_PAPERS = {
         "NDC"
       ],
       "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Envoy calls for reparative justice after visiting Cape Coast, Elmina castles",
+      "link": "https://www.graphic.com.gh/news/general-news/envoy-calls-for-reparative-justice-after-visiting-cape-coast-elmina-castles.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-22T08:55:40.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "Mahama cuts sod for Black Volta Gold Project, hails new era of Ghanaian-led mining",
@@ -139,20 +164,6 @@ window.GDC_PAPERS = {
         "Cedi",
         "Euro",
         "Pound"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana urged to adopt China’s governance experience to strengthen public sector",
-      "link": "https://www.myjoyonline.com/ghana-urged-to-adopt-chinas-governance-experience-to-strengthen-public-sector/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T05:37:00.000Z",
-      "summary": "Ghana has been urged to draw relevant lessons from China’s governance and development experience to strengthen public sector reforms, improve institutional efficiency and enhance public…",
-      "categories": [
-        "HP News 3",
-        "National",
-        "China",
-        "Ghana"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -288,17 +299,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/ghanas-awura-abena-agyeman-showcases-republic-of-africa-at-british-councils-creative-dna-in-london.html",
       "source": "Daily Graphic",
       "published": "2026-12-21T15:14:31.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "NACOC heightens vigilance against drug trafficking along coastline",
-      "link": "https://www.graphic.com.gh/news/general-news/nacoc-heightens-vigilance-against-drug-trafficking-along-coastline.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-21T12:03:55.000Z",
       "summary": "",
       "categories": [
         "General News"

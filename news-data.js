@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-22T09:09:19.825Z",
+  "updated": "2026-12-22T09:14:20.835Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "BoG targets more commercial bank listings on Ghana Stock Exchange in 2027",
+      "link": "https://www.myjoyonline.com/bog-targets-more-commercial-bank-listings-on-ghana-stock-exchange-in-2027/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T09:09:25.000Z",
+      "summary": "The Bank of Ghana (BoG) is targeting more commercial bank listings on the Ghana Stock Exchange (GSE) in 2027 as part of a broader strategy to deepen the domestic capital market and improve…"
+    },
     {
       "title": "TCDA sets minimum farm-gate prices for coconuts",
       "link": "https://www.ghanabusinessnews.com/2026/12/22/tcda-sets-minimum-farm-gate-prices-for-coconuts/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-17T16:54:19.000Z",
       "summary": "Ghana's five biggest lenders tightened their grip on bank credit in the year by September, driven largely by a surge at GCB Bank, a PwC Ghana report showed, as the industry stepped up…"
-    },
-    {
-      "title": "Ghana’s Dual-Citizenship Debate: The Difference Between Where You Are Born and Where Your Allegiance Lies",
-      "link": "https://thehighstreetjournal.com/ghanas-dual-citizenship-debate-the-difference-between-where-you-are-born-and-where-your-allegiance-lies/",
-      "source": "The High Street Journal",
-      "published": "2026-12-17T16:38:20.000Z",
-      "summary": "As Parliament considers a consequential constitutional amendment, a less understood question emerges: who may aspire to Ghana's highest offices, and what does citizenship by birth actually…"
     }
   ]
 };
