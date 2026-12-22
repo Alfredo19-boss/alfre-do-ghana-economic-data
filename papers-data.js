@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T22:43:28.088Z",
+  "updated": "2026-12-22T23:03:27.160Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "PM Burnham says smartphones for young children like giving them cigarettes",
+      "link": "https://www.myjoyonline.com/pm-burnham-says-smartphones-for-young-children-like-giving-them-cigarettes/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T21:52:00.000Z",
+      "summary": "Giving a primary school-aged child a smartphone is like buying them a pack of cigarettes, Prime Minister Andy Burnham has said.",
+      "categories": [
+        "International",
+        "Cigarette",
+        "Smartphones"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Pair jailed for stealing cars worth £2.6m to ship to UAE",
       "link": "https://www.myjoyonline.com/pair-jailed-for-stealing-cars-worth-2-6m-to-ship-to-uae/",
@@ -113,19 +126,6 @@ window.GDC_PAPERS = {
         "Mahama Ayariga",
         "pavement blocks",
         "Tree planting"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Christmas: Vice President calls for stronger fellowship and service to Ghana",
-      "link": "https://www.myjoyonline.com/christmas-vice-president-calls-for-stronger-fellowship-and-service-to-ghana/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T20:57:10.000Z",
-      "summary": "Vice President Professor Jane Naana Opoku-Agyemang has urged Ghanaians to strengthen their bonds of fellowship and renew their commitment to national service as the country prepares to…",
-      "categories": [
-        "National",
-        "Fellowship",
-        "Ghana"
       ],
       "site": "https://www.myjoyonline.com/"
     },
