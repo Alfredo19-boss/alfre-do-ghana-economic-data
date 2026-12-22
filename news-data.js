@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-22T09:14:20.835Z",
+  "updated": "2026-12-22T09:19:20.082Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Ecobank, Visa International launch Tokenisation",
+      "link": "https://www.myjoyonline.com/ecobank-visa-international-launch-tokenisation/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T09:14:28.000Z",
+      "summary": "Ecobank Ghana, in partnership with Visa and Swoo Pay, has introduced a secure and convenient contactless payment solution, enabling its Visa debit and prepaid cardholders to make payments…"
+    },
     {
       "title": "BoG targets more commercial bank listings on Ghana Stock Exchange in 2027",
       "link": "https://www.myjoyonline.com/bog-targets-more-commercial-bank-listings-on-ghana-stock-exchange-in-2027/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-17T18:00:00.000Z",
       "summary": "Yellow Card says Ghana’s SEC regulatory sandbox is strengthening virtual asset policymaking by exposing regulators to industry operations, supporting innovation, improving consumer…"
-    },
-    {
-      "title": "5 Banks tighten grip on lending as GCB surges",
-      "link": "https://www.myjoyonline.com/5-banks-tighten-grip-on-lending-as-gcb-surges/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T16:54:19.000Z",
-      "summary": "Ghana's five biggest lenders tightened their grip on bank credit in the year by September, driven largely by a surge at GCB Bank, a PwC Ghana report showed, as the industry stepped up…"
     }
   ]
 };

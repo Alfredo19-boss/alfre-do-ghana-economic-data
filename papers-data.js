@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T09:14:21.993Z",
+  "updated": "2026-12-22T09:19:21.096Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,32 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Ecobank, Visa International launch Tokenisation",
+      "link": "https://www.myjoyonline.com/ecobank-visa-international-launch-tokenisation/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T09:14:28.000Z",
+      "summary": "Ecobank Ghana, in partnership with Visa and Swoo Pay, has introduced a secure and convenient contactless payment solution, enabling its Visa debit and prepaid cardholders to make payments…",
+      "categories": [
+        "Banking and Finance",
+        "Business"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "We’ll align our policies with New Economy Programme ahead of 2027 rollout – Trade Ministry",
+      "link": "https://www.myjoyonline.com/well-align-our-policies-with-new-economy-programme-ahead-of-2027-rollout-trade-ministry/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T09:13:53.000Z",
+      "summary": "The Ministry of Trade, Agribusiness and Industry is preparing to align its policies and programmes with the government’s New Economy Programme, which is expected to begin in 2027.",
+      "categories": [
+        "HP News 1",
+        "National",
+        "Elizabeth Ofosu-Adjare",
+        "new economy"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "BoG targets more commercial bank listings on Ghana Stock Exchange in 2027",
       "link": "https://www.myjoyonline.com/bog-targets-more-commercial-bank-listings-on-ghana-stock-exchange-in-2027/",
       "source": "MyJoyOnline",
@@ -28,6 +54,7 @@ window.GDC_PAPERS = {
       "summary": "The Bank of Ghana (BoG) is targeting more commercial bank listings on the Ghana Stock Exchange (GSE) in 2027 as part of a broader strategy to deepen the domestic capital market and improve…",
       "categories": [
         "Banking and Finance",
+        "HP News 7",
         "National",
         "BoG",
         "Ghana Stock Exchange (GSE)"
@@ -46,6 +73,17 @@ window.GDC_PAPERS = {
         "Burial",
         "Huudu Yahaya",
         "NDC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Dialysis pateints at Korle Bu receive free catheters, bill payment from Stand in the Gap Kindred Int’l",
+      "link": "https://www.myjoyonline.com/dialysis-pateints-at-korle-bu-receive-free-catheters-bill-payment-from-stand-in-the-gap-kindred-intl/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T09:02:00.000Z",
+      "summary": "The Urology and Nephrology Centre at the Korle Bu Teaching Hospital has a donation of dialysis catheters from global prayer group Stand in the Gap Kindred International (SIGKI) The…",
+      "categories": [
+        "Health"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -122,48 +160,6 @@ window.GDC_PAPERS = {
         "National",
         "coconuts",
         "TCDA"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghanaian-owned banks record 92.2 per cent growth in secured lending",
-      "link": "https://www.myjoyonline.com/ghanaian-owned-banks-record-92-2-per-cent-growth-in-secured-lending/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T05:49:00.000Z",
-      "summary": "Secured lending by Ghanaian-owned banks increased by 92.2 per cent to GHS9.4 billion in the third quarter of 2026.",
-      "categories": [
-        "National",
-        "Banks",
-        "Ghanaian",
-        "lending"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Let us strengthen our unity – Kumawu MP tells residents",
-      "link": "https://www.myjoyonline.com/let-us-strengthen-our-unity-kumawu-mp-tells-residents/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T05:46:58.000Z",
-      "summary": "Ernest Yaw Anim, the Member of Parliament (MP) for Kumawu, has stressed the need for NPP members and residents of the constituency to continue to strengthen unity and harmonious…",
-      "categories": [
-        "National",
-        "Kumawu MP",
-        "Residents",
-        "Unity"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Cedi weakens against Dollar, steady against Pound, Euro",
-      "link": "https://www.myjoyonline.com/cedi-weakens-against-dollar-steady-against-pound-euro/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T05:42:00.000Z",
-      "summary": "The Ghana cedi depreciated against the US dollar between December 14 and 21, 2026, while recording marginal losses against the British pound and euro.",
-      "categories": [
-        "National",
-        "Cedi",
-        "Euro",
-        "Pound"
       ],
       "site": "https://www.myjoyonline.com/"
     },
