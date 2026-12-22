@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-22T09:49:20.474Z",
+  "updated": "2026-12-22T09:54:20.960Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -447,6 +447,13 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-21T01:01:52.000Z",
       "summary": "Banks in Ghana wrote off GH¢2.5 billion as bad debt in the first 10 months of 2026. This was a 56.7% year-on-year increase over the GH¢1.3 billion recorded in October 2025. According to the…"
+    },
+    {
+      "title": "Banks’ provisions for loan losses, depreciation and other charges hit GH¢2.5bn",
+      "link": "https://www.myjoyonline.com/banks-provisions-for-loan-losses-depreciation-and-other-charges-hit-gh%c2%a22-5bn/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T01:01:52.000Z",
+      "summary": "Banks in Ghana recorded an 80.4% increase in provisions for loan losses, depreciation and other charges, with the total rising to GH¢2.52 billion in the ten months to October 2026."
     },
     {
       "title": "Average banking industry CAR to reduce to 16.1% – BoG",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-18T01:03:00.000Z",
       "summary": "The intense competition among oil marketing companies (OMCs) is preventing fuel retailers from charging consumers excessive prices, Board Chairman of the Chamber of Oil Marketing Companies…"
-    },
-    {
-      "title": "Sicily to offer €500 a month to stop young people leaving",
-      "link": "https://www.myjoyonline.com/sicily-to-offer-e500-a-month-to-stop-young-people-leaving/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T21:06:00.000Z",
-      "summary": "Sicily has passed a measure to issue €500 (£420; $535) monthly grants to young people who choose to stay and live on the island."
     }
   ]
 };
