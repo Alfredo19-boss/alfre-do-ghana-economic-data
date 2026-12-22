@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T21:08:27.382Z",
+  "updated": "2026-12-22T21:13:26.721Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Gov’t to remove pavement blocks in Accra to make way for tree planting – Ayariga",
+      "link": "https://www.myjoyonline.com/govt-to-remove-pavement-blocks-in-accra-to-make-way-for-tree-planting-ayariga/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T21:06:15.000Z",
+      "summary": "The government plans to remove sections of paved walkways in Accra to create space for tree planting as part of efforts to expand green spaces under the Accra Green and Clean City…",
+      "categories": [
+        "National",
+        "Mahama Ayariga",
+        "pavement blocks",
+        "Tree planting"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Christmas: Vice President calls for stronger fellowship and service to Ghana",
       "link": "https://www.myjoyonline.com/christmas-vice-president-calls-for-stronger-fellowship-and-service-to-ghana/",
@@ -114,20 +128,6 @@ window.GDC_PAPERS = {
         "Economy",
         "Ghana",
         "Prof Peter Quartey"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Court dismisses A-G, Minerals Commission’s objection in Northern Ashanti Mines case",
-      "link": "https://www.myjoyonline.com/court-dismisses-a-g-minerals-commissions-objection-in-northern-ashanti-mines-case/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T20:13:21.000Z",
-      "summary": "The High Court in Accra has dismissed a preliminary legal objection raised by the Attorney-General and the Minerals Commission in a suit filed by Northern Ashanti Mines Limited over the…",
-      "categories": [
-        "HP News 5",
-        "National",
-        "court",
-        "Minerals Commission"
       ],
       "site": "https://www.myjoyonline.com/"
     },
