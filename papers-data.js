@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T10:04:21.928Z",
+  "updated": "2026-12-22T10:09:22.169Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,32 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "NCCE engages out-of-school youth on corruption, rule of law",
+      "link": "https://www.myjoyonline.com/ncce-engages-out-of-school-youth-on-corruption-rule-of-law/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T10:07:34.000Z",
+      "summary": "The National Commission for Civic Education (NCCE) has engaged out-of-school youth in Tema on promoting accountability and tackling corruption in their communities. The Tema Metropolitan…",
+      "categories": [
+        "National",
+        "NCCE",
+        "Rule of Law"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "NAFCO moves to boost food reserves as Ghana braces for possible dry spell",
+      "link": "https://www.myjoyonline.com/nafco-moves-to-boost-food-reserves-as-ghana-braces-for-possible-dry-spell/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T10:03:52.000Z",
+      "summary": "The National Food Buffer Stock Company (NAFCO) is stepping up efforts to strengthen Ghana’s food reserves and protect the country against potential food shortages arising from forecast…",
+      "categories": [
+        "National",
+        "Food security",
+        "NAFCO"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "The Gambia reaffirms support for Morocco’s sovereignty over Western Sahara",
       "link": "https://www.myjoyonline.com/the-gambia-reaffirms-support-for-moroccos-sovereignty-over-western-sahara/",
@@ -121,33 +147,6 @@ window.GDC_PAPERS = {
         "National",
         "bad loans",
         "Bank of Ghana (BoG)"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ecobank, Visa International launch Tokenisation",
-      "link": "https://www.myjoyonline.com/ecobank-visa-international-launch-tokenisation/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T09:14:28.000Z",
-      "summary": "Ecobank Ghana, in partnership with Visa and Swoo Pay, has introduced a secure and convenient contactless payment solution, enabling its Visa debit and prepaid cardholders to make payments…",
-      "categories": [
-        "Banking and Finance",
-        "Business"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "We’ll align our policies with New Economy Programme ahead of 2027 rollout – Trade Ministry",
-      "link": "https://www.myjoyonline.com/well-align-our-policies-with-new-economy-programme-ahead-of-2027-rollout-trade-ministry/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T09:13:53.000Z",
-      "summary": "The Ministry of Trade, Agribusiness and Industry is preparing to align its policies and programmes with the government’s New Economy Programme, which is expected to begin in 2027.",
-      "categories": [
-        "HP Business 1",
-        "HP News 1",
-        "National",
-        "Elizabeth Ofosu-Adjare",
-        "new economy"
       ],
       "site": "https://www.myjoyonline.com/"
     },
