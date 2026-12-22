@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T05:34:21.345Z",
+  "updated": "2026-12-22T05:49:21.329Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,48 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Let us strengthen our unity – Kumawu MP tells residents",
+      "link": "https://www.myjoyonline.com/let-us-strengthen-our-unity-kumawu-mp-tells-residents/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T05:46:58.000Z",
+      "summary": "Ernest Yaw Anim, the Member of Parliament (MP) for Kumawu, has stressed the need for NPP members and residents of the constituency to continue to strengthen unity and harmonious…",
+      "categories": [
+        "National",
+        "Kumawu MP",
+        "Residents",
+        "Unity"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "China ready to support Ghana’s modernisation agenda – Ambassador",
+      "link": "https://www.myjoyonline.com/china-ready-to-support-ghanas-modernisation-agenda-ambassador/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T05:30:00.000Z",
+      "summary": "China has expressed its readiness to strengthen cooperation with Ghana to support the country’s economic modernisation agenda through knowledge sharing, institutional capacity building and…",
+      "categories": [
+        "National",
+        "China",
+        "Ghana"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Over 18 tonnes of cocaine seized in and outside Ghana over the past 22 months – NACOC",
+      "link": "https://www.myjoyonline.com/over-18-tonnes-of-cocaine-seized-in-and-outside-ghana-over-the-past-22-months-nacoc/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T05:24:00.000Z",
+      "summary": "The Narcotics Control Commission (NACOC) says the commission from March 2025 to December 2026, has seized 18.5 tonnes of cocaine in and out of Ghana.",
+      "categories": [
+        "National",
+        "News",
+        "Cocaine",
+        "Ghana",
+        "NACOC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "‘We became desperate; we needed to scramble’ – BoG Governor on cyberattacks",
       "link": "https://www.myjoyonline.com/we-became-desperate-we-needed-to-scramble-bog-governor-on-cyberattacks/",
@@ -84,44 +126,6 @@ window.GDC_PAPERS = {
       "source": "MyJoyOnline",
       "published": "2026-12-22T03:14:00.000Z",
       "summary": "Newly elected Deputy National Communications Officer of the National Democratic Congress (NDC), Ewura Adams Karim, has revealed that although he was confident of winning the party’s…",
-      "categories": [
-        "Politics",
-        "Ewura Adams Karim",
-        "NDC"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "IMF approves $2 billion Senegal programme, waives ‘deliberate’ misreporting",
-      "link": "https://www.myjoyonline.com/imf-approves-2-billion-senegal-programme-waives-deliberate-misreporting/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T02:55:00.000Z",
-      "summary": "The International Monetary Fund’s executive board approved a three-year, $2 billion lending programme for Senegal on Monday, confirming an earlier announcement by ​the president’s party and…",
-      "categories": [
-        "Africa",
-        "IMF",
-        "Senegal"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Cambridge University chancellor steps back from duties over ‘serious misconduct’ allegations",
-      "link": "https://www.myjoyonline.com/cambridge-university-chancellor-steps-back-from-duties-over-serious-misconduct-allegations/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T02:44:00.000Z",
-      "summary": "Cambridge University said its chancellor has temporarily stepped back from some official duties following allegations of serious misconduct, which he has ​denied.",
-      "categories": [
-        "International",
-        "Cambridge University"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ewura Adams Karim opens up on tough battle for NDC deputy communications slot",
-      "link": "https://www.myjoyonline.com/ewura-adams-karim-opens-up-on-tough-battle-for-ndc-deputy-communications-slot/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T02:34:00.000Z",
-      "summary": "Newly elected Deputy National Communications Officer of the National Democratic Congress (NDC), Ewura Adams Karim, has opened up about the fierce competition that characterised his bid for…",
       "categories": [
         "Politics",
         "Ewura Adams Karim",
