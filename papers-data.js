@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T18:44:54.134Z",
+  "updated": "2026-12-22T18:49:53.690Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
+      "link": "https://www.myjoyonline.com/johannesburg-mayor-cuts-services-to-nigerian-diplomatic-mission-over-unpaid-bill/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T18:43:34.000Z",
+      "summary": "The mayor of South Africa's largest city, Johannesburg, has disconnected electricity and water services to Nigeria's diplomatic offices over an unpaid bill.",
+      "categories": [
+        "Africa",
+        "International",
+        "Johannesburg Mayor",
+        "Nigerian diplomatic mission",
+        "unpaid bill"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Trump announces deal to sell Red Cross building to his library foundation",
       "link": "https://www.myjoyonline.com/trump-announces-deal-to-sell-red-cross-building-to-his-library-foundation/",
@@ -136,20 +151,6 @@ window.GDC_PAPERS = {
         "Opinion",
         "Insurance claims",
         "Jema gas explosion"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Methodist Presiding Bishop urges Ghanaians to put humanity above religious, political affiliations in Christmas message",
-      "link": "https://www.myjoyonline.com/methodist-presiding-bishop-urges-ghanaians-to-put-humanity-above-religious-political-affiliations-in-christmas-message/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T18:02:10.000Z",
-      "summary": "The Presiding Bishop of the Methodist Church Ghana, the Most Rev. Prof. Johnson K. Asamoah-Gyadu, has urged Ghanaians to place their shared humanity above religious, political and ethnic…",
-      "categories": [
-        "National",
-        "Christmas",
-        "Methodist Presiding Bishop",
-        "political affiliations"
       ],
       "site": "https://www.myjoyonline.com/"
     },
