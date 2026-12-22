@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T13:49:53.828Z",
+  "updated": "2026-12-22T13:59:53.880Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -41,6 +41,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-22T13:46:28.000Z",
       "summary": "The National Chairman of the New Patriotic Party (NPP), John Boadu, says President John Dramani Mahama’s appeal to his appointees to “switch on your phones again” exposes how inaccessible…",
       "categories": [
+        "HP News 4",
         "National",
         "John Boadu",
         "President John Mahama"

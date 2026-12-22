@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-22T13:49:23.554Z",
+  "updated": "2026-12-22T13:59:23.228Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "‘Small’ Insurance Could Prevent ‘Big’ Overruns and Make Affordable Housing a Reality – Insurer Says",
+      "link": "https://thehighstreetjournal.com/small-insurance-could-prevent-big-overruns-and-make-affordable-housing-a-reality-insurer-says/",
+      "source": "The High Street Journal",
+      "published": "2026-12-22T13:53:39.000Z",
+      "summary": "Imperial General Assurance's Josephine Asumbire says construction insurance can protect developers against accidents, theft, fire, flooding and project delays, reducing unexpected financial…"
+    },
     {
       "title": "Weak Consumer Spending Dampens Christmas Sales Despite Lower Market Prices",
       "link": "https://thehighstreetjournal.com/weak-consumer-spending-dampens-christmas-sales-despite-lower-market-prices/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-18T07:38:00.000Z",
       "summary": "Award-winning gospel musician Joe Mettle and acclaimed choral group Harmonious Chorale brought the Christmas spirit alive at The Palms by Eagles' annual Christmas Carol Service in Accra…"
-    },
-    {
-      "title": "EV360 expands Ghana’s electric mobility drive with new Kwabenya showroom",
-      "link": "https://www.myjoyonline.com/ev360-expands-ghanas-electric-mobility-drive-with-new-kwabenya-showroom/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T07:36:00.000Z",
-      "summary": "EV360 Ghana has unveiled its new showroom at Kwabenya, Accra, strengthening its commitment to making electric and hybrid mobility more accessible through an integrated offering that…"
     }
   ]
 };
