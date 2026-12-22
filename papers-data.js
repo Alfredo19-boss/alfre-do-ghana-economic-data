@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T09:29:22.280Z",
+  "updated": "2026-12-22T09:34:22.020Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,28 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "US$2.775bn: The street value of cocaine seized by NACOC in 22 months",
+      "link": "https://www.graphic.com.gh/news/general-news/us-2-775bn-the-street-value-of-cocaine-seized-by-nacoc-in-22-months.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-22T09:33:15.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Assin Awisam man loses four fingers after questioning attacker over flashlight",
+      "link": "https://www.graphic.com.gh/news/general-news/assin-awisam-man-challenging-why-attacker-out-flashlight-in-his-face-gets-4-fingers-chopped-off.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-22T09:23:27.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Ghana’s banking sector assets hit GH¢513bn as bad loans decline, says Governor Asiama",
       "link": "https://www.myjoyonline.com/ghanas-banking-sector-assets-hit-gh%c2%a2513bn-as-bad-loans-decline-says-governor-asiama/",
@@ -272,28 +294,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/ghana-water-assures-uninterrupted-supply-for-festive-season.html",
       "source": "Daily Graphic",
       "published": "2026-12-21T16:28:18.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Afriyie-Ankrah opens Memorial ICT Centre, calls for Greater Investment In Digital Education",
-      "link": "https://www.graphic.com.gh/news/general-news/afriyie-ankrah-opens-memorial-ict-centre-calls-for-greater-investment-in-digital-education.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-21T16:10:06.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Ghana's Awura Abena Agyeman showcases Republic of Africa at British Council's Creative DNA in London",
-      "link": "https://www.graphic.com.gh/news/general-news/ghanas-awura-abena-agyeman-showcases-republic-of-africa-at-british-councils-creative-dna-in-london.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-21T15:14:31.000Z",
       "summary": "",
       "categories": [
         "General News"
