@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-22T10:24:20.951Z",
+  "updated": "2026-12-22T10:49:20.916Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Beyond the Mine: Gold Fields Ghana Foundation Sustains Scholarship Support for Damang Students",
+      "link": "https://thehighstreetjournal.com/beyond-the-mine-gold-fields-ghana-foundation-sustains-scholarship-support-for-damang-students/",
+      "source": "The High Street Journal",
+      "published": "2026-12-22T10:47:20.000Z",
+      "summary": "Eight months after Gold Fields left Damang, 35 of 97 scholarship beneficiaries have graduated, while the Foundation continues funding the education of the remaining students."
+    },
     {
       "title": "Construction Insurance Critical to Unlocking Needed Financing Into Ghana’s Real Estate Sector",
       "link": "https://thehighstreetjournal.com/construction-insurance-critical-to-unlocking-needed-financing-into-ghanas-real-estate-sector/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-18T02:31:33.000Z",
       "summary": "GNPC Explorco says it has completed all land access requirements for the Tua-1X exploratory well location at Chegu in the Mion District, a key step in preparations for drilling in the…"
-    },
-    {
-      "title": "Petroleum price floor needs fresh review — COMAC chairman",
-      "link": "https://www.myjoyonline.com/petroleum-price-floor-needs-fresh-review-comac-chairman/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T02:12:00.000Z",
-      "summary": "The Board Chairman of the Chamber of Oil Marketing Companies (COMAC), Gabriel Kumi, has called for a fresh assessment of Ghana’s petroleum price floor, questioning whether the policy…"
     }
   ]
 };

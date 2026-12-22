@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T10:24:21.843Z",
+  "updated": "2026-12-22T10:49:21.848Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "19 years after 'Justice for All': Ineffective tracking, missing documents still contributing to prolonged detention of accused persons",
+      "link": "https://www.graphic.com.gh/news/general-news/19-years-after-justice-for-all-ineffective-tracking-missing-documents-still-contributing-to-prolonged-detention-of-accused-persons.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-22T10:24:09.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Muntaka proposes linking Traffitech offences to Ghana Card, passport services to enforce compliance",
       "link": "https://www.myjoyonline.com/muntaka-proposes-linking-traffitech-offences-to-ghana-card-passport-services-to-enforce-compliance/",
@@ -201,17 +212,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/ghana-news-icu-calls-for-living-wage-in-2027.html",
       "source": "Daily Graphic",
       "published": "2026-12-22T07:30:21.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Mahama cuts sod for new Wa Airport",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-mahama-cuts-sod-for-new-wa-airport.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-22T07:21:21.000Z",
       "summary": "",
       "categories": [
         "General News"
