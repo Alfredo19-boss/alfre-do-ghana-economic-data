@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T07:24:21.768Z",
+  "updated": "2026-12-22T07:44:20.717Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,22 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Boye-Hlorkah reveals Robinho as childhood idol ahead of decisive Women’s World Cup play-off",
+      "link": "https://www.myjoyonline.com/boye-hlorkah-reveals-robinho-as-childhood-idol-ahead-of-decisive-womens-world-cup-play-off/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T07:38:31.000Z",
+      "summary": "Black Queens forward Chantelle Boye-Hlorkah has named Brazilian football legend Robinho as her childhood idol. Boye-Hlorkah expressed how she idolised Robinho, sharing how he impacted her…",
+      "categories": [
+        "Football",
+        "Sports",
+        "Boye-Hlorkah",
+        "Robinho",
+        "Ruth Akoto-Donkor",
+        "Women's World Cup"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "TCDA sets minimum farm-gate prices for coconuts",
       "link": "https://www.myjoyonline.com/tcda-sets-minimum-farm-gate-prices-for-coconuts/",
@@ -113,20 +129,6 @@ window.GDC_PAPERS = {
         "Cocaine",
         "Ghana",
         "NACOC"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "‘We became desperate; we needed to scramble’ – BoG Governor on cyberattacks",
-      "link": "https://www.myjoyonline.com/we-became-desperate-we-needed-to-scramble-bog-governor-on-cyberattacks/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T04:21:00.000Z",
-      "summary": "Bank of Ghana (BoG) Governor, Dr Johnson Asiama, has revealed the extent of the anxiety that gripped the central bank following recent cyberattacks on the financial sector, forcing…",
-      "categories": [
-        "Banking and Finance",
-        "National",
-        "Bank of Ghana",
-        "Cyberattacks"
       ],
       "site": "https://www.myjoyonline.com/"
     },
