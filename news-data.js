@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-22T04:07:34.828Z",
+  "updated": "2026-12-22T04:17:34.749Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -90,6 +90,13 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-21T16:17:00.000Z",
       "summary": "Fintech innovations could reduce cross-border payment costs from 12% to 2%, improving business cash flow and trade competitiveness, but stronger interoperability, regulation and…"
+    },
+    {
+      "title": "Fidelity Bank Ghana PLC lists on the GSE following largest-ever banking IPO, raising GH¢1.65bn",
+      "link": "https://www.myjoyonline.com/fidelity-bank-ghana-plc-lists-on-the-gse-following-largest-ever-banking-ipo-raising-gh%c2%a21-65bn/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T15:40:00.000Z",
+      "summary": "Fidelity Bank Ghana PLC this morning announced the results of its initial public offering, following approval by the Securities and Exchange Commission (GSE)."
     },
     {
       "title": "Ghana Must Look to Rwanda, Zimbabwe to End Land Ownership Disputes & Multiple Sales – Lawyer",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "Ghana Business News",
       "published": "2026-12-17T08:17:54.000Z",
       "summary": "More than half of loans extended by Ghanaian banks to the agriculture, forestry and fishing sectors have become non-performing, raising concerns about credit risks and the sustainability of…"
-    },
-    {
-      "title": "After 23 years of postponements, Bawumia urges ECOWAS to drop elusive ECO for digital payment system",
-      "link": "https://www.myjoyonline.com/after-23-years-of-postponements-bawumia-urges-ecowas-to-drop-elusive-eco-for-digital-payment-system-2/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T08:17:27.000Z",
-      "summary": "After more than two decades of missed deadlines, Dr Mahamudu Bawumia says it is time for ECOWAS to abandon the pursuit of a single regional currency, the ECO. The 2028 NPP flagbearer made…"
     }
   ]
 };

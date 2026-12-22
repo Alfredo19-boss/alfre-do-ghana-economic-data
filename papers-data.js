@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T04:08:05.283Z",
+  "updated": "2026-12-22T04:18:05.239Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -27,6 +27,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-21T23:48:00.000Z",
       "summary": "Newly elected Deputy National Communications Officer of the National Democratic Congress (NDC), Ewura Adams Karim, says he expected to top the contest but was surprised by the margin of his…",
       "categories": [
+        "HP News 5",
         "Politics",
         "Ewura Adams Karim",
         "NDC"
@@ -42,6 +43,7 @@ window.GDC_PAPERS = {
       "categories": [
         "Africa",
         "Diaspora",
+        "HP News 9",
         "Africans in diaspora",
         "Canada"
       ],
