@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T15:19:54.689Z",
+  "updated": "2026-12-22T15:39:54.960Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,32 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "70 students qualify for Telecel Ghana Ethical Leadership Essay Competition national finale",
+      "link": "https://www.myjoyonline.com/70-students-qualify-for-telecel-ghana-ethical-leadership-essay-competition-national-finale/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T15:37:12.000Z",
+      "summary": "The Centre for Ethical Leadership (CEL) at Palm University College, in collaboration with Telecel Ghana and the David Okai Okantey Foundation, has successfully concluded the regional…",
+      "categories": [
+        "National",
+        "Telecel Ghana",
+        "Telecel Ghana Ethical Leadership Essay Competition"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "NPP presents seven demands to Mahama, vows to track government’s response",
+      "link": "https://www.myjoyonline.com/npp-presents-seven-demands-to-mahama-vows-to-track-governments-response/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T15:36:33.000Z",
+      "summary": "The New Patriotic Party (NPP) has presented seven demands to President John Mahama, covering cocoa payments, illegal mining, the cocaine trade, job creation and the cost of living, among…",
+      "categories": [
+        "National",
+        "NPP",
+        "President John Mahama"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Controller dismisses reports of December salary delay, says banks have started paying",
       "link": "https://www.graphic.com.gh/news/general-news/controller-dismisses-reports-of-december-salary-delay-says-banks-have-started-paying.html",
@@ -131,33 +157,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Dr Amaris Perbi’s ‘Victory’ celebrates everyday triumphs and Ghana’s music industry",
-      "link": "https://www.myjoyonline.com/dr-amaris-perbis-victory-celebrates-everyday-triumphs-and-ghanas-music-industry/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T14:04:49.000Z",
-      "summary": "Ghanaian gospel musician and entrepreneur Dr Amaris Perbi is using his song, ‘Victory’, to celebrate personal triumphs, encourage perseverance and highlight the growth of Ghana’s music…",
-      "categories": [
-        "Music",
-        "Dr Amaris Perby",
-        "Victory"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Over 500 children celebrate Christmas with gifts, fun in Kedzi",
-      "link": "https://www.myjoyonline.com/over-500-children-celebrate-christmas-with-gifts-fun-in-kedzi/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T13:47:04.000Z",
-      "summary": "The Germany-based Courage Quashigah Global Care Foundation e.V., in partnership with Quashigah Care Foundation Ghana and with support from AnJu Initiatives, USA, organised a Christmas…",
-      "categories": [
-        "National",
-        "Regional",
-        "Courage Quashigah Global Care Foundation",
-        "Kedzi"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Fuel retailing operations of JP fuel station at Ajiringanor suspended by NPA over reckless car drifting show on forecourt",
