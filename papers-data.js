@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T04:28:05.177Z",
+  "updated": "2026-12-22T04:38:04.288Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,31 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Cambridge University chancellor steps back from duties over ‘serious misconduct’ allegations",
+      "link": "https://www.myjoyonline.com/cambridge-university-chancellor-steps-back-from-duties-over-serious-misconduct-allegations/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T02:44:00.000Z",
+      "summary": "Cambridge University said its chancellor has temporarily stepped back from some official duties following allegations of serious misconduct, which he has ​denied.",
+      "categories": [
+        "International",
+        "Cambridge University"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ewura Adams Karim opens up on tough battle for NDC deputy communications slot",
+      "link": "https://www.myjoyonline.com/ewura-adams-karim-opens-up-on-tough-battle-for-ndc-deputy-communications-slot/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T02:34:00.000Z",
+      "summary": "Newly elected Deputy National Communications Officer of the National Democratic Congress (NDC), Ewura Adams Karim, has opened up about the fierce competition that characterised his bid for…",
+      "categories": [
+        "Politics",
+        "Ewura Adams Karim",
+        "NDC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "How Ewura Adams Karim assessed his rivals to win NDC communications race",
       "link": "https://www.myjoyonline.com/how-ewura-adams-karim-assessed-his-rivals-to-win-ndc-communications-race/",
       "source": "MyJoyOnline",
@@ -30,6 +55,19 @@ window.GDC_PAPERS = {
         "Politics",
         "Ewura Adams Karim",
         "NDC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Crypto exchange Binance reports $3 billion profit in 2025",
+      "link": "https://www.myjoyonline.com/crypto-exchange-binance-reports-3-billion-profit-in-2025/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T01:54:00.000Z",
+      "summary": "Binance, the ​world's largest crypto exchange, earned €2.8 billion ($3 billion) in pre-tax profit via Irish companies in 2025, ‌as new EU reporting requirements lifted the lid on a business…",
+      "categories": [
+        "International",
+        "Binance",
+        "Crypto"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -84,45 +122,6 @@ window.GDC_PAPERS = {
         "HP News 9",
         "Africans in diaspora",
         "Canada"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Equatorial Guinea president’s son freed after repaying money for plane sale",
-      "link": "https://www.myjoyonline.com/equatorial-guinea-presidents-son-freed-after-repaying-money-for-plane-sale/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T23:08:00.000Z",
-      "summary": "The son of Equatorial Guinea's long-serving president has been released from prison after serving part of a six-year sentence for illegally selling an aircraft belonging to the country's…",
-      "categories": [
-        "Africa",
-        "Equatorial Guinea",
-        "Plane sale"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "One rushed and one overturned – Aston Villa’s red card chaos",
-      "link": "https://www.myjoyonline.com/one-rushed-and-one-overturned-aston-villas-red-card-chaos/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T22:59:00.000Z",
-      "summary": "Unai Emery described Aston Villa's win at Chelsea as \"my Christmas\" - although that's probably not quite how his midfielder Joao Gomes will see it.",
-      "categories": [
-        "Football",
-        "Aston Villa",
-        "Chelsea"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Top Democrat says a US invasion of Cuba would be an ‘invitation to disaster’",
-      "link": "https://www.myjoyonline.com/top-democrat-says-a-us-invasion-of-cuba-would-be-an-invitation-to-disaster/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T22:50:00.000Z",
-      "summary": "The incoming chairman of a powerful Senate committee is warning that any attempt by US President Donald Trump to take military action in Cuba could lead to a prolonged occupation that would…",
-      "categories": [
-        "International",
-        "Cuba",
-        "US invasion"
       ],
       "site": "https://www.myjoyonline.com/"
     },
