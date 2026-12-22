@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T19:14:54.671Z",
+  "updated": "2026-12-22T20:13:26.800Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,74 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Don’t pursue denominational agendas in God’s church – Methodist Presiding Bishop",
+      "link": "https://www.myjoyonline.com/dont-pursue-denominational-agendas-in-gods-church-methodist-presiding-bishop/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T19:35:32.000Z",
+      "summary": "The Presiding Bishop of the Methodist Church Ghana, Most Rev. Prof. Johnson Kwabena Asamoah-Gyadu, has urged members of Accra Ridge Church (ARC) to put aside personal and denominational…",
+      "categories": [
+        "National",
+        "denominational agendas",
+        "Methodist Presiding Bishop"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Farmers engaging in destructive practices are digging their own graves – Forestry Commission Director",
+      "link": "https://www.myjoyonline.com/farmers-engaging-in-destructive-practices-are-digging-their-own-graves-forestry-commission-director/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T19:34:54.000Z",
+      "summary": "The Director of the Resource Management Support Centre of the Forestry Commission, Yaw Atuahene Nyarko, has cautioned farmers against destructive agricultural practices, warning that such…",
+      "categories": [
+        "National",
+        "Farmers",
+        "Forestry Commission"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Agribusiness Chamber calls for National Agriculture Service to strengthen decentralisation",
+      "link": "https://www.myjoyonline.com/agribusiness-chamber-calls-for-national-agriculture-service-to-strengthen-decentralisation/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T19:34:05.000Z",
+      "summary": "The Chief Executive Officer of the Chamber of Agribusiness Ghana, Anthony Morrison, has called for the conversion of the Department of Agriculture into a National Agriculture Service to…",
+      "categories": [
+        "National",
+        "Anthony Morrison",
+        "Economy",
+        "Ghana"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "NCA plans crackdown on abuse of emergency number 112",
+      "link": "https://www.myjoyonline.com/nca-plans-crackdown-on-abuse-of-emergency-number-112/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T19:31:57.000Z",
+      "summary": "The National Communications Authority (NCA) is considering criminal action against persistent prank callers who abuse Ghana’s emergency number 112.",
+      "categories": [
+        "HP News 3",
+        "National",
+        "Telecom",
+        "emergency number 112",
+        "National Communications Authority"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Forestry Commission targets stronger forest protection and restoration in 2027",
+      "link": "https://www.myjoyonline.com/forestry-commission-targets-stronger-forest-protection-and-restoration-in-2027/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T19:29:22.000Z",
+      "summary": "The Forestry Commission has outlined measures to strengthen forest protection, accelerate landscape restoration, and improve sustainable management of Ghana’s forest and wildlife resources…",
+      "categories": [
+        "National",
+        "forest protection",
+        "Forestry Commission"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Lower inflation does not mean prices have fallen – Joe Jackson",
       "link": "https://www.myjoyonline.com/lower-inflation-does-not-mean-prices-have-fallen-joe-jackson/",
@@ -61,74 +129,6 @@ window.GDC_PAPERS = {
         "Sports",
         "Diego Maradona",
         "medical team"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
-      "link": "https://www.myjoyonline.com/johannesburg-mayor-cuts-services-to-nigerian-diplomatic-mission-over-unpaid-bill/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T18:43:34.000Z",
-      "summary": "The mayor of South Africa's largest city, Johannesburg, has disconnected electricity and water services to Nigeria's diplomatic offices over an unpaid bill.",
-      "categories": [
-        "Africa",
-        "International",
-        "Johannesburg Mayor",
-        "Nigerian diplomatic mission",
-        "unpaid bill"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Trump announces deal to sell Red Cross building to his library foundation",
-      "link": "https://www.myjoyonline.com/trump-announces-deal-to-sell-red-cross-building-to-his-library-foundation/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T18:39:20.000Z",
-      "summary": "President Donald Trump says his administration has agreed to sell the historic American Red Cross headquarters in Washington DC to the Trump presidential library foundation.",
-      "categories": [
-        "International",
-        "President Donald Trump",
-        "Red Cross building"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "GIBA celebrates Joy FM and Crystal TV for pioneering private broadcasting in Ghana",
-      "link": "https://www.myjoyonline.com/giba-celebrates-joy-fm-and-crystal-tv-for-pioneering-private-broadcasting-in-ghana/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T18:38:32.000Z",
-      "summary": "The Ghana Independent Broadcasters Association (GIBA) extends its warmest congratulations to the Multimedia Group Limited (JOY FM), led by Mr. Kwasi Twum, and the Crystal Radiovision…",
-      "categories": [
-        "National",
-        "Crystal TV",
-        "Joy FM"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Agbodza rejects Minority’s proposal to open Accra-Kumasi expressway sections before Christmas",
-      "link": "https://www.myjoyonline.com/agbodza-rejects-minoritys-proposal-to-open-accra-kumasi-expressway-sections-before-christmas/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T18:34:07.000Z",
-      "summary": "Roads and Highways Minister Governs Kwame Agbodza has rejected calls by the Minority in Parliament for unfinished sections of the Accra-Kumasi highway to be temporarily opened to traffic…",
-      "categories": [
-        "National",
-        "Accra-Kumasi expressway",
-        "Agbodza",
-        "Christmas"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Journalists urged to revisit old scandals and pursue accountability beyond headlines",
-      "link": "https://www.myjoyonline.com/journalists-urged-to-revisit-old-scandals-and-pursue-accountability-beyond-headlines/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T18:31:38.000Z",
-      "summary": "Media and Communications Consultant Eyram Bashan has urged journalists to develop a stronger culture of follow-up investigations, warning that public accountability must not end when a…",
-      "categories": [
-        "National",
-        "Accountability",
-        "Journalists"
       ],
       "site": "https://www.myjoyonline.com/"
     },

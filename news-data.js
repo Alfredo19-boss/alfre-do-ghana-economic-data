@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-22T19:14:24.426Z",
+  "updated": "2026-12-22T20:12:57.007Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,20 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Fidelity Bank Prioritises Cyber Resilience in GH¢1.65bn IPO plans",
+      "link": "https://thehighstreetjournal.com/fidelity-bank-prioritises-cyber-resilience-in-gh%c2%a21-65bn-ipo-plans/",
+      "source": "The High Street Journal",
+      "published": "2026-12-22T20:07:50.000Z",
+      "summary": "Fidelity Bank Ghana will invest part of its GH¢1.65 billion IPO proceeds in technology upgrades and cybersecurity, as it begins trading on the Ghana Stock Exchange and enters a new phase of…"
+    },
+    {
+      "title": "NCA plans crackdown on abuse of emergency number 112",
+      "link": "https://www.myjoyonline.com/nca-plans-crackdown-on-abuse-of-emergency-number-112/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T19:31:57.000Z",
+      "summary": "The National Communications Authority (NCA) is considering criminal action against persistent prank callers who abuse Ghana’s emergency number 112."
+    },
     {
       "title": "Ghana’s Coconut Price Floor Could Reshape Processing Costs, Farmer Incomes And Export Competitiveness",
       "link": "https://thehighstreetjournal.com/ghanas-coconut-price-floor-could-reshape-processing-costs-farmer-incomes-and-export-competitiveness/",
@@ -1056,20 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-18T09:59:51.000Z",
       "summary": "MyJoyOnline has been adjudged the Overall Best Media Partner (Online) at the MobileMoney Fintech Limited (MMFL) Fintech Stakeholder Dinner and Awards Night, in recognition of its…"
-    },
-    {
-      "title": "Government working to revive defunct Ghana Airways – Mahama",
-      "link": "https://www.ghanabusinessnews.com/2026/12/18/government-working-to-revive-defunct-ghana-airways-mahama/",
-      "source": "Ghana Business News",
-      "published": "2026-12-18T09:24:55.000Z",
-      "summary": "President John Dramani Mahama has announced that the government is working to revive the defunct national carrier, Ghana Airways."
-    },
-    {
-      "title": "Shipping lines kick against GHS720 Container Charge Cap, says matter is still before court",
-      "link": "https://www.myjoyonline.com/shipping-lines-kick-against-ghs720-container-charge-cap-says-matter-is-still-before-court/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T09:14:09.000Z",
-      "summary": "The Shipowners and Agents’ Association of Ghana (SOAAG) has responded to the Ghana Shippers’ Authority (GSA), insisting that the GHS 720 per TEU cap on the Container Administrative Charge…"
     }
   ]
 };
