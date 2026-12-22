@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-22T13:39:23.003Z",
+  "updated": "2026-12-22T13:49:23.554Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,20 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Weak Consumer Spending Dampens Christmas Sales Despite Lower Market Prices",
+      "link": "https://thehighstreetjournal.com/weak-consumer-spending-dampens-christmas-sales-despite-lower-market-prices/",
+      "source": "The High Street Journal",
+      "published": "2026-12-22T13:42:43.000Z",
+      "summary": "Traders in Accra’s major markets report weak Christmas sales despite falling commodity prices, as tight household budgets force consumers to reduce purchases, dampening festive retail…"
+    },
+    {
+      "title": "Joy Business End of Year Review: BoG must focus on rot in SDI sector in 2027 – Dr. Atuahene",
+      "link": "https://www.myjoyonline.com/joy-business-end-of-year-review-bog-must-focus-on-rot-in-sdi-sector-in-2027-dr-atuahene/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T13:40:20.000Z",
+      "summary": "A Banking Consultant, Dr. Richmond Atuahene has pointed out that the Special Deposit-Taking Institutions (SDIs) area of the financial sector will require special cleansing and supervision…"
+    },
     {
       "title": "IMF Approves $2 Billion Loan Programme for Senegal After Hidden Debt Crisis",
       "link": "https://thehighstreetjournal.com/imf-approves-2bloan-programmefor-senegal/",
@@ -1056,20 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-18T07:36:00.000Z",
       "summary": "EV360 Ghana has unveiled its new showroom at Kwabenya, Accra, strengthening its commitment to making electric and hybrid mobility more accessible through an integrated offering that…"
-    },
-    {
-      "title": "Plot Enterprise turns cocoa processing into jobs, skills and greater local value with Afreximbank’s backing",
-      "link": "https://www.myjoyonline.com/plot-enterprise-turns-cocoa-processing-into-jobs-skills-and-greater-local-value-with-afreximbanks-backing/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T07:07:50.000Z",
-      "summary": "The hum of machinery at Plot Enterprise – a wholly Ghanaian-owned cocoa-processing company– in Eshiem, in the Sekondi-Takoradi Metropolis of the Western Region, tells a story that goes…"
-    },
-    {
-      "title": "Zenith Bank Ghana partners No Limit Foundation to provide financial literacy to persons with disabilities",
-      "link": "https://www.myjoyonline.com/zenith-bank-ghana-partners-no-limit-foundation-to-provide-financial-literacy-to-persons-with-disabilities/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T06:25:00.000Z",
-      "summary": "Zenith Bank Ghana has partnered with No Limit Foundation to provide financial literacy and business development training for entrepreneurs with disabilities as part of efforts to promote…"
     }
   ]
 };

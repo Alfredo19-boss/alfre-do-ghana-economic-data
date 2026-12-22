@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T13:39:53.395Z",
+  "updated": "2026-12-22T13:49:53.828Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,50 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Over 500 children celebrate Christmas with gifts, fun in Kedzi",
+      "link": "https://www.myjoyonline.com/over-500-children-celebrate-christmas-with-gifts-fun-in-kedzi/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T13:47:04.000Z",
+      "summary": "The Germany-based Courage Quashigah Global Care Foundation e.V., in partnership with Quashigah Care Foundation Ghana and with support from AnJu Initiatives, USA, organised a Christmas…",
+      "categories": [
+        "National",
+        "Regional",
+        "Courage Quashigah Global Care Foundation",
+        "Kedzi"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Mahama’s ‘switch on your phones’ appeal exposes appointees’ inaccessibility – John Boadu",
+      "link": "https://www.myjoyonline.com/mahamas-switch-on-your-phones-appeal-exposes-appointees-inaccessibility-john-boadu/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T13:46:28.000Z",
+      "summary": "The National Chairman of the New Patriotic Party (NPP), John Boadu, says President John Dramani Mahama’s appeal to his appointees to “switch on your phones again” exposes how inaccessible…",
+      "categories": [
+        "National",
+        "John Boadu",
+        "President John Mahama"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Joy Business End of Year Review: BoG must focus on rot in SDI sector in 2027 – Dr. Atuahene",
+      "link": "https://www.myjoyonline.com/joy-business-end-of-year-review-bog-must-focus-on-rot-in-sdi-sector-in-2027-dr-atuahene/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T13:40:20.000Z",
+      "summary": "A Banking Consultant, Dr. Richmond Atuahene has pointed out that the Special Deposit-Taking Institutions (SDIs) area of the financial sector will require special cleansing and supervision…",
+      "categories": [
+        "Banking and Finance",
+        "Business",
+        "Economy",
+        "HP Business 1",
+        "Banking Consultant",
+        "Dr. Richmond Atuahene",
+        "SDI"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "GES dismisses 3 Bono Region teachers over examination malpractice",
       "link": "https://www.myjoyonline.com/ges-dismisses-3-bono-region-teachers-over-examination-malpractice/",
@@ -92,51 +136,21 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "NPA suspends JP fuel station at Adjiringanor over reckless driving",
-      "link": "https://www.myjoyonline.com/npa-suspends-jp-fuel-station-at-adjiringanor-over-reckless-driving/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T13:07:25.000Z",
-      "summary": "The National Petroleum Authority (NPA) has suspended operations at a JP fuel station at Adjiringanor in Accra following an incident involving reckless and dangerous driving within the…",
-      "categories": [
-        "HP News 5",
-        "National"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Hundreds of US flight delays and cancellations as winter storm threatens Christmas travel",
-      "link": "https://www.myjoyonline.com/hundreds-of-us-flight-delays-and-cancellations-as-winter-storm-threatens-christmas-travel/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T13:04:48.000Z",
-      "summary": "Hundreds of flights due to fly within, into or out of the US are delayed or cancelled as a winter storm grips the country days before Christmas.",
-      "categories": [
-        "International",
-        "Christmas travel",
-        "flight delays",
-        "US",
-        "Winter storm"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
-      "link": "https://www.myjoyonline.com/nigeria-shuts-border-crossings-after-influx-of-arabs-expelled-from-niger-2/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T13:00:44.000Z",
-      "summary": "Nigeria has ordered the closure of some border crossings with neighbouring Niger following the arrival of thousands of people expelled by the country’s military authorities. Many are from…",
-      "categories": [
-        "Africa",
-        "Arabs",
-        "Border crossings",
-        "Nigeria"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Mahama’s ‘switch on your phones’ appeal exposes govt’s failures – NPP",
       "link": "https://www.graphic.com.gh/news/general-news/mahamas-switch-on-your-phones-appeal-exposes-govts-failures-npp.html",
       "source": "Daily Graphic",
       "published": "2026-12-22T12:41:01.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "High Court dismisses Minerals Commission, A-G’s objection in Northern Ashanti Mines case",
+      "link": "https://www.graphic.com.gh/news/general-news/high-court-dismisses-minerals-commission-a-gs-objection-in-northern-ashanti-mines-case.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-22T11:52:13.000Z",
       "summary": "",
       "categories": [
         "General News"
@@ -296,17 +310,6 @@ window.GDC_PAPERS = {
         "Sports"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Church, state must collaborate effectively for development - Rev. Stephen Wengam urges",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-church-state-must-collaborate-effectively-for-development-rev-stephen-wengam-urges.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-22T07:47:01.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
     }
   ]
 };
