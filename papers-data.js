@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T21:13:26.721Z",
+  "updated": "2026-12-22T21:23:27.879Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "I am ready for Black Stars call-up – Maxwell Woledzi",
+      "link": "https://www.myjoyonline.com/i-am-ready-for-black-stars-call-up-maxwell-woledzi/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T21:16:09.000Z",
+      "summary": "Woledzi, who was named the Major League Soccer (MLS) Defender of the Year, has been eyeing a call into the senior national team.",
+      "categories": [
+        "Football",
+        "Black Stars",
+        "maxwell woledzi",
+        "MLS",
+        "Nashville SC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Gov’t to remove pavement blocks in Accra to make way for tree planting – Ayariga",
       "link": "https://www.myjoyonline.com/govt-to-remove-pavement-blocks-in-accra-to-make-way-for-tree-planting-ayariga/",
@@ -114,20 +129,6 @@ window.GDC_PAPERS = {
         "Afienya",
         "Krobo",
         "Prampram"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana has made economic gains, but true test of stability will be 2028 election year – Prof. Quartey",
-      "link": "https://www.myjoyonline.com/ghana-has-made-economic-gains-but-true-test-of-stability-will-be-2028-election-year-prof-quartey/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T20:30:11.000Z",
-      "summary": "Economist at the University of Ghana, Professor Peter Quartey, says the real test of Ghana’s economic recovery will be whether the current macroeconomic stability can be sustained through…",
-      "categories": [
-        "National",
-        "Economy",
-        "Ghana",
-        "Prof Peter Quartey"
       ],
       "site": "https://www.myjoyonline.com/"
     },
