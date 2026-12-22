@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T16:29:53.860Z",
+  "updated": "2026-12-22T16:39:54.282Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,30 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Opoku-Agyemang eyes improved property rate collection to strengthen local governance",
+      "link": "https://www.myjoyonline.com/opoku-agyemang-eyes-improved-property-rate-collection-to-strengthen-local-governance/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T16:38:23.000Z",
+      "summary": "Vice President Professor Naana Jane Opoku-Agyemang says the government is considering the introduction of a National Property Rate Collection System to strengthen revenue mobilisation and…",
+      "categories": [
+        "National",
+        "Local governance",
+        "Opoku-Agyemang"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Court declines request to arrest Kofi Akpaloo, adjourns case to December 24",
+      "link": "https://www.graphic.com.gh/news/general-news/court-declines-request-to-arrest-kofi-akpaloo-adjourns-case-to-december-24.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-22T16:35:05.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Court grants GH¢15m bail to former GWCL manager Richard Appiah Otoo",
       "link": "https://www.graphic.com.gh/news/general-news/court-grants-ghc15m-bail-to-former-gwcl-manager-richard-appiah-otoo.html",
@@ -171,19 +195,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "NPP warns prospective parliamentary candidates against early campaigning, Christmas gifts",
-      "link": "https://www.myjoyonline.com/npp-warns-prospective-parliamentary-candidates-against-early-campaigning-christmas-gifts/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T14:29:30.000Z",
-      "summary": "The New Patriotic Party (NPP) has warned prospective parliamentary candidates against using the Christmas festivities to distribute gifts, hampers, money and other items to delegates to…",
-      "categories": [
-        "National",
-        "NPP",
-        "prospective parliamentary candidates"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Tamale Teaching Hospital cardiology centre project 70 per cent complete",
       "link": "https://www.graphic.com.gh/news/general-news/tamale-teaching-hospital-cardiology-centre-project-70-per-cent-complete.html",
       "source": "Daily Graphic",
@@ -221,17 +232,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/mahamas-switch-on-your-phones-appeal-exposes-govts-failures-npp.html",
       "source": "Daily Graphic",
       "published": "2026-12-22T12:41:01.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "High Court dismisses Minerals Commission, A-G’s objection in Northern Ashanti Mines case",
-      "link": "https://www.graphic.com.gh/news/general-news/high-court-dismisses-minerals-commission-a-gs-objection-in-northern-ashanti-mines-case.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-22T11:52:13.000Z",
       "summary": "",
       "categories": [
         "General News"
