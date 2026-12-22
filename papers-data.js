@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T10:49:21.848Z",
+  "updated": "2026-12-22T11:04:21.958Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,30 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "A green Christmas at West Hills Mall: Turning waste into wondrous decorations",
+      "link": "https://www.myjoyonline.com/a-green-christmas-at-west-hills-mall-turning-waste-into-wondrous-decorations/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T11:02:42.000Z",
+      "summary": "This Christmas, West Hills Mall is giving waste a second chance by transforming everyday discarded materials into beautiful, creative and environmentally friendly festive decorations.",
+      "categories": [
+        "Regional",
+        "Green Christmas",
+        "West Hills Mall"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "US Customs warns: Do not bring bushmeat back from Christmas holidays",
+      "link": "https://www.graphic.com.gh/news/general-news/us-customs-warns-do-not-bring-bushmeat-back-from-christmas-holidays.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-22T10:58:51.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "19 years after 'Justice for All': Ineffective tracking, missing documents still contributing to prolonged detention of accused persons",
       "link": "https://www.graphic.com.gh/news/general-news/19-years-after-justice-for-all-ineffective-tracking-missing-documents-still-contributing-to-prolonged-detention-of-accused-persons.html",
@@ -128,20 +152,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Stop chasing quick wealth – Appianyinase Chief advises Juaben youth",
-      "link": "https://www.myjoyonline.com/stop-chasing-quick-wealth-appianyinase-chief-advises-juaben-youth/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T09:34:40.000Z",
-      "summary": "The Chief of Appianyinase, Nana Kwanin Kwanfo I, has expressed worry over growing covetousness among some Ghanaians, particularly the youth, cautioning them against the desire to become…",
-      "categories": [
-        "Regional",
-        "Juaben",
-        "Wealth",
-        "Youth"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "US$2.775bn: The street value of cocaine seized by NACOC in 22 months",
       "link": "https://www.graphic.com.gh/news/general-news/us-2-775bn-the-street-value-of-cocaine-seized-by-nacoc-in-22-months.html",
       "source": "Daily Graphic",
@@ -201,17 +211,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/ghana-news-digitalise-nations-oral-history-records-okyenhene.html",
       "source": "Daily Graphic",
       "published": "2026-12-22T07:39:51.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "ICU calls for living wage in 2027",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-icu-calls-for-living-wage-in-2027.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-22T07:30:21.000Z",
       "summary": "",
       "categories": [
         "General News"
