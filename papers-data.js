@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T09:34:22.020Z",
+  "updated": "2026-12-22T09:39:22.545Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,49 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Over 800 officers deployed nationwide to ease Christmas traffic congestion – Muntaka",
+      "link": "https://www.myjoyonline.com/over-800-officers-deployed-nationwide-to-ease-christmas-traffic-congestion-muntaka/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T09:35:06.000Z",
+      "summary": "The Minister for the Interior, Muntaka Mohammed-Mubarak, says more than 800 additional police officers have been deployed to support traffic management across the country as authorities…",
+      "categories": [
+        "National",
+        "Top Story",
+        "Christmas traffic",
+        "Police officers"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "BoG puts Fidelity Bank on notice over accountability after GSE listing",
+      "link": "https://www.myjoyonline.com/bog-puts-fidelity-bank-on-notice-over-accountability-after-gse-listing/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T09:34:49.000Z",
+      "summary": "Bank of Ghana (BoG) Governor Dr Johnson Asiama has put Fidelity Bank on notice over heightened expectations of transparency, accountability and corporate governance following its listing on…",
+      "categories": [
+        "Banking and Finance",
+        "National",
+        "Bank of Ghana (BoG)",
+        "Fidelity Bank",
+        "GSE"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Stop chasing quick wealth – Appianyinase Chief advises Juaben youth",
+      "link": "https://www.myjoyonline.com/stop-chasing-quick-wealth-appianyinase-chief-advises-juaben-youth/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T09:34:40.000Z",
+      "summary": "The Chief of Appianyinase, Nana Kwanin Kwanfo I, has expressed worry over growing covetousness among some Ghanaians, particularly the youth, cautioning them against the desire to become…",
+      "categories": [
+        "Regional",
+        "Juaben",
+        "Wealth",
+        "Youth"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "US$2.775bn: The street value of cocaine seized by NACOC in 22 months",
       "link": "https://www.graphic.com.gh/news/general-news/us-2-775bn-the-street-value-of-cocaine-seized-by-nacoc-in-22-months.html",
@@ -105,35 +148,11 @@ window.GDC_PAPERS = {
       "published": "2026-12-22T09:06:02.000Z",
       "summary": "The remains of former National Democratic Congress (NDC) General Secretary, Alhaji Huudu Yahaya, have arrived at the Air Force Base in Tamale ahead of his burial on Tuesday, December 22.",
       "categories": [
+        "HP News 2",
         "National",
-        "Top Story",
         "Burial",
         "Huudu Yahaya",
         "NDC"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Stand in the Gap Kindred International donates dialysis catheters to Korle Bu",
-      "link": "https://www.myjoyonline.com/stand-in-the-gap-kindred-international-donates-dialysis-catheters-to-korle-bu/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T09:02:00.000Z",
-      "summary": "The Urology and Nephrology Centre at the Korle Bu Teaching Hospital has received a donation of dialysis catheters from prayer group Stand in the Gap Kindred International (SIGKI).",
-      "categories": [
-        "Health",
-        "dialysis catheters",
-        "Korle Bu"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Dialysis pateints at Korle Bu receive free catheters, bill payment from Stand in the Gap Kindred Int’l",
-      "link": "https://www.myjoyonline.com/dialysis-pateints-at-korle-bu-receive-free-catheters-bill-payment-from-stand-in-the-gap-kindred-intl/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T09:02:00.000Z",
-      "summary": "The Urology and Nephrology Centre at the Korle Bu Teaching Hospital has a donation of dialysis catheters from global prayer group Stand in the Gap Kindred International (SIGKI) The…",
-      "categories": [
-        "Health"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -147,20 +166,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Mahama cuts sod for Black Volta Gold Project, hails new era of Ghanaian-led mining",
-      "link": "https://www.myjoyonline.com/mahama-cuts-sod-for-black-volta-gold-project-hails-new-era-of-ghanaian-led-mining/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T08:53:39.000Z",
-      "summary": "President John Mahama has cut the sod for the construction of the Black Volta Gold Project, marking what he described as a significant shift towards indigenous Ghanaian ownership of…",
-      "categories": [
-        "HP News 2",
-        "National",
-        "Black Volta Gold Project",
-        "President John Mahama"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "ICU calls for living wage in 2027",

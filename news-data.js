@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-22T09:34:20.883Z",
+  "updated": "2026-12-22T09:39:21.392Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "BoG puts Fidelity Bank on notice over accountability after GSE listing",
+      "link": "https://www.myjoyonline.com/bog-puts-fidelity-bank-on-notice-over-accountability-after-gse-listing/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T09:34:49.000Z",
+      "summary": "Bank of Ghana (BoG) Governor Dr Johnson Asiama has put Fidelity Bank on notice over heightened expectations of transparency, accountability and corporate governance following its listing on…"
+    },
     {
       "title": "Ghana’s banking sector assets hit GH¢513bn as bad loans decline, says Governor Asiama",
       "link": "https://www.myjoyonline.com/ghanas-banking-sector-assets-hit-gh%c2%a2513bn-as-bad-loans-decline-says-governor-asiama/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-17T21:06:00.000Z",
       "summary": "Sicily has passed a measure to issue €500 (£420; $535) monthly grants to young people who choose to stay and live on the island."
-    },
-    {
-      "title": "El Niño threatens Ghana’s farms, water supply and food prices – Chamber of Agribusiness warns",
-      "link": "https://www.myjoyonline.com/el-nino-threatens-ghanas-farms-water-supply-and-food-prices-chamber-of-agribusiness-warns/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-17T19:20:20.000Z",
-      "summary": "The Chamber of Agribusiness is warning that the anticipated effects of El Niño could threaten agricultural production, water resources and food prices in Ghana between November 2026 and…"
     }
   ]
 };
