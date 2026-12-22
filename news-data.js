@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-22T05:07:34.265Z",
+  "updated": "2026-12-22T05:34:19.984Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -14,10 +14,10 @@ window.GDC_NEWS = {
   ],
   "log": [
     "MyJoyOnline: 50/50 stories",
-    "Citi Newsroom: failed (not an RSS/Atom feed)",
+    "Citi Newsroom: failed (HTTP 415)",
     "The High Street Journal: 10/10 stories",
     "Ghana Business News: 8/10 stories",
-    "Ghana News Agency: 1/1 stories",
+    "Ghana News Agency: failed (HTTP 415)",
     "News Ghana: 0/0 stories"
   ],
   "items": [
@@ -76,6 +76,20 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-22T05:00:00.000Z",
       "summary": "Land lawyer Pauline Anaman identifies five transaction pitfalls developers must avoid, including defective transfers, unconscionable agreements, improper estate sales, prohibited freehold…"
+    },
+    {
+      "title": "‘We became desperate; we needed to scramble’ – BoG Governor on cyberattacks",
+      "link": "https://www.myjoyonline.com/we-became-desperate-we-needed-to-scramble-bog-governor-on-cyberattacks/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T04:21:00.000Z",
+      "summary": "Bank of Ghana (BoG) Governor, Dr Johnson Asiama, has revealed the extent of the anxiety that gripped the central bank following recent cyberattacks on the financial sector, forcing…"
+    },
+    {
+      "title": "BoG Governor opens up on frantic efforts to contain banking sector cyberattacks",
+      "link": "https://www.myjoyonline.com/bog-governor-opens-up-on-frantic-efforts-to-contain-banking-sector-cyberattacks/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T04:06:00.000Z",
+      "summary": "Bank of Ghana (BoG) Governor, Dr Johnson Asiama, has revealed how regulators scrambled to contain a wave of cyberattacks that threatened the stability of Ghana’s financial sector in late…"
     },
     {
       "title": "Fidelity Bank pledges strong performance and sustainable returns to shareholders",
@@ -1056,20 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-17T16:15:38.000Z",
       "summary": "Under the Hire Purchase Act, once a hirer pays half the agreed price, the owner can no longer reclaim the goods without a court order and risks losing the entire sum already paid if they try"
-    },
-    {
-      "title": "Mitigating the Impact of El Nino: CAG Pushes for the Setup of Agric Emergency Fund & Taskforce",
-      "link": "https://thehighstreetjournal.com/mitigating-the-impact-of-el-nino-cag-pushes-for-the-setup-of-agric-emergency-fund-taskforce/",
-      "source": "The High Street Journal",
-      "published": "2026-12-17T15:30:00.000Z",
-      "summary": "The Chamber of Agribusiness Ghana (CAG) has issued an urgent call to the government and key agribusiness stakeholders to prepare immediately for a severe El Niño climate event threatening…"
-    },
-    {
-      "title": "Ghana Must Fix Governance, Spending Inefficiencies to Avoid 18th IMF Bailout – Bokpin",
-      "link": "https://thehighstreetjournal.com/ghana-must-fix-governance-spending-inefficiencies-to-avoid-18th-imf-bailout-bokpin/",
-      "source": "The High Street Journal",
-      "published": "2026-12-17T14:47:08.000Z",
-      "summary": "Prof. Godfred Bokpin urges Ghana to address inefficient public spending, policy inconsistency and weak accountability, while TUC calls for home-grown solutions to end repeated IMF…"
     }
   ]
 };

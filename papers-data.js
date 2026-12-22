@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T05:08:04.121Z",
+  "updated": "2026-12-22T05:34:21.345Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,34 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "‘We became desperate; we needed to scramble’ – BoG Governor on cyberattacks",
+      "link": "https://www.myjoyonline.com/we-became-desperate-we-needed-to-scramble-bog-governor-on-cyberattacks/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T04:21:00.000Z",
+      "summary": "Bank of Ghana (BoG) Governor, Dr Johnson Asiama, has revealed the extent of the anxiety that gripped the central bank following recent cyberattacks on the financial sector, forcing…",
+      "categories": [
+        "Banking and Finance",
+        "National",
+        "Bank of Ghana",
+        "Cyberattacks"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "BoG Governor opens up on frantic efforts to contain banking sector cyberattacks",
+      "link": "https://www.myjoyonline.com/bog-governor-opens-up-on-frantic-efforts-to-contain-banking-sector-cyberattacks/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T04:06:00.000Z",
+      "summary": "Bank of Ghana (BoG) Governor, Dr Johnson Asiama, has revealed how regulators scrambled to contain a wave of cyberattacks that threatened the stability of Ghana’s financial sector in late…",
+      "categories": [
+        "Banking and Finance",
+        "National",
+        "Bank of Ghana (BoG)",
+        "Cyberattacks"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Fidelity Bank pledges strong performance and sustainable returns to shareholders",
       "link": "https://www.myjoyonline.com/fidelity-bank-pledges-strong-performance-and-sustainable-returns-to-shareholders/",
@@ -98,32 +126,6 @@ window.GDC_PAPERS = {
         "Politics",
         "Ewura Adams Karim",
         "NDC"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "How Ewura Adams Karim assessed his rivals to win NDC communications race",
-      "link": "https://www.myjoyonline.com/how-ewura-adams-karim-assessed-his-rivals-to-win-ndc-communications-race/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T02:15:00.000Z",
-      "summary": "Newly elected Deputy National Communications Officer of the National Democratic Congress (NDC), Ewura Adams Karim, has revealed how a detailed assessment of his opponents shaped his…",
-      "categories": [
-        "Politics",
-        "Ewura Adams Karim",
-        "NDC"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Crypto exchange Binance reports $3 billion profit in 2025",
-      "link": "https://www.myjoyonline.com/crypto-exchange-binance-reports-3-billion-profit-in-2025/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T01:54:00.000Z",
-      "summary": "Binance, the ​world's largest crypto exchange, earned €2.8 billion ($3 billion) in pre-tax profit via Irish companies in 2025, ‌as new EU reporting requirements lifted the lid on a business…",
-      "categories": [
-        "International",
-        "Binance",
-        "Crypto"
       ],
       "site": "https://www.myjoyonline.com/"
     },
