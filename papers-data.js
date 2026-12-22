@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T14:09:54.405Z",
+  "updated": "2026-12-22T14:19:54.243Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,62 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "KK Fosu and Kofi Nti headline BlackBerry Lounge’s Christmas Eve Highlife 101",
+      "link": "https://www.myjoyonline.com/kk-fosu-and-kofi-nti-headline-blackberry-lounges-christmas-eve-highlife-101/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T14:18:05.000Z",
+      "summary": "Ghanaian highlife musicians KK Fosu and Kofi Nti will headline BlackBerry Lounge’s Highlife 101 concert on Thursday, 24 December 2026, in East Legon. The event, scheduled for 8:00 p.m. at…",
+      "categories": [
+        "Events",
+        "HP Entertainment 1",
+        "Blackberry Lounge",
+        "KK Fosu",
+        "Kofi Nti"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Fire guts Bole District Hospital theatre, destroys key installations",
+      "link": "https://www.myjoyonline.com/fire-guts-bole-district-hospital-theatre-destroys-key-installations/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T14:14:45.000Z",
+      "summary": "Fire has engulfed the entire theatre department of the Bole District Hospital, destroying key installations and leaving hospital staff, personnel from the Ghana National Fire Service…",
+      "categories": [
+        "HP News 2",
+        "Regional",
+        "Bole District Hospital",
+        "Fire",
+        "Theatre"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Land tenure system threatens development in Aburi as skyrocketing prices, multiple sales frustrate assembly",
+      "link": "https://www.myjoyonline.com/land-tenure-system-threatens-development-in-aburi-as-skyrocketing-prices-multiple-sales-frustrate-assembly/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T14:10:29.000Z",
+      "summary": "Development efforts in Aburi and surrounding communities in the Akuapem South Municipality are facing growing challenges as escalating land prices, alleged multiple sales and disputed…",
+      "categories": [
+        "Regional",
+        "Aburi",
+        "Assembly",
+        "Land",
+        "tenure"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Tamale Teaching Hospital cardiology centre project 70 per cent complete",
+      "link": "https://www.graphic.com.gh/news/general-news/tamale-teaching-hospital-cardiology-centre-project-70-per-cent-complete.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-22T14:08:58.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Dr Amaris Perbi’s ‘Victory’ celebrates everyday triumphs and Ghana’s music industry",
       "link": "https://www.myjoyonline.com/dr-amaris-perbis-victory-celebrates-everyday-triumphs-and-ghanas-music-industry/",
@@ -94,48 +150,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Forestry Commission expands fleet with 26 vehicles, 52 motorbikes to strengthen forest protection",
-      "link": "https://www.myjoyonline.com/forestry-commission-expands-fleet-with-26-vehicles-52-motorbikes-to-strengthen-forest-protection/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T13:27:12.000Z",
-      "summary": "The Forestry Commission has received 26 operational vehicles and 52 motorbikes in 2026 to strengthen its field operations and improve the protection of the country's forest reserves.",
-      "categories": [
-        "News",
-        "Forestry Commission",
-        "Motorbikes",
-        "Vehicles"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana, Japan discuss Volivo-Dorfor Adidome Bridge, railway development",
-      "link": "https://www.myjoyonline.com/ghana-japan-discuss-volivo-dorfor-adidome-bridge-railway-development/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T13:19:00.000Z",
-      "summary": "The Minister for Foreign Affairs, Samuel Okudzeto Ablakwa, has arrived in Tokyo, Japan, for talks with his Japanese counterpart, Toshimitsu Motegi, on key bilateral projects, including the…",
-      "categories": [
-        "National",
-        "Ghana",
-        "Japan",
-        "Volivo-Dorfor Adidome Bridge"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-      "link": "https://www.myjoyonline.com/us-congress-passes-ai-chip-export-restrictions-in-wake-of-nvidia-scandal-2/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T13:18:37.000Z",
-      "summary": "The US Congress has passed new laws to restrict sales of America's most advanced AI chips overseas in the wake of the Nvidia scandal.",
-      "categories": [
-        "International",
-        "AI Chip",
-        "export restrictions",
-        "US Congress"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Mahama’s ‘switch on your phones’ appeal exposes govt’s failures – NPP",
       "link": "https://www.graphic.com.gh/news/general-news/mahamas-switch-on-your-phones-appeal-exposes-govts-failures-npp.html",
       "source": "Daily Graphic",
@@ -206,17 +220,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/assin-awisam-man-challenging-why-attacker-out-flashlight-in-his-face-gets-4-fingers-chopped-off.html",
       "source": "Daily Graphic",
       "published": "2026-12-22T09:23:27.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Envoy calls for reparative justice after visiting Cape Coast, Elmina castles",
-      "link": "https://www.graphic.com.gh/news/general-news/envoy-calls-for-reparative-justice-after-visiting-cape-coast-elmina-castles.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-22T08:55:40.000Z",
       "summary": "",
       "categories": [
         "General News"
