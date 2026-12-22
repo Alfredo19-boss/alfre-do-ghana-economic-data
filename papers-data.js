@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T09:44:22.486Z",
+  "updated": "2026-12-22T09:49:21.534Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "The Gambia reaffirms support for Morocco’s sovereignty over Western Sahara",
+      "link": "https://www.myjoyonline.com/the-gambia-reaffirms-support-for-moroccos-sovereignty-over-western-sahara/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T09:44:31.000Z",
+      "summary": "The Gambia has reaffirmed its support for Morocco’s sovereignty over Western Sahara and its proposed Autonomy Plan as a solution to the long-standing territorial dispute.",
+      "categories": [
+        "Africa",
+        "Morocco",
+        "The Gambia"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Over 800 officers deployed nationwide to ease Christmas traffic congestion – Muntaka",
       "link": "https://www.myjoyonline.com/over-800-officers-deployed-nationwide-to-ease-christmas-traffic-congestion-muntaka/",
@@ -135,22 +148,6 @@ window.GDC_PAPERS = {
         "National",
         "Elizabeth Ofosu-Adjare",
         "new economy"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "BoG targets more commercial bank listings on Ghana Stock Exchange in 2027",
-      "link": "https://www.myjoyonline.com/bog-targets-more-commercial-bank-listings-on-ghana-stock-exchange-in-2027/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T09:09:25.000Z",
-      "summary": "The Bank of Ghana (BoG) is targeting more commercial bank listings on the Ghana Stock Exchange (GSE) in 2027 as part of a broader strategy to deepen the domestic capital market and improve…",
-      "categories": [
-        "Banking and Finance",
-        "HP Business 1",
-        "HP News 7",
-        "National",
-        "BoG",
-        "Ghana Stock Exchange (GSE)"
       ],
       "site": "https://www.myjoyonline.com/"
     },
