@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-22T07:44:19.569Z",
+  "updated": "2026-12-22T07:49:20.321Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "TCDA sets minimum farm-gate prices for coconuts",
+      "link": "https://www.ghanabusinessnews.com/2026/12/22/tcda-sets-minimum-farm-gate-prices-for-coconuts/",
+      "source": "Ghana Business News",
+      "published": "2026-12-22T07:44:19.000Z",
+      "summary": "The Tree Crops Development Authority (TCDA) has fixed minimum farm-gate prices for fresh and dry coconuts at GHS3.00 and GHS3.50 respectively."
+    },
     {
       "title": "Germany warns of power vacuum after Guterres leaves UN",
       "link": "https://www.ghanabusinessnews.com/2026/12/22/germany-warns-of-power-vacuum-after-guterres-leaves-un/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-17T16:38:20.000Z",
       "summary": "As Parliament considers a consequential constitutional amendment, a less understood question emerges: who may aspire to Ghana's highest offices, and what does citizenship by birth actually…"
-    },
-    {
-      "title": "Amanda Clinton Calls for Stronger Conflict-of-Interest Safeguards in Dual Citizenship Reforms",
-      "link": "https://thehighstreetjournal.com/amanda-clinton-calls-for-stronger-conflict-of-interest-safeguards-in-dual-citizenship-reforms/",
-      "source": "The High Street Journal",
-      "published": "2026-12-17T16:26:24.000Z",
-      "summary": "Amanda Clinton welcomes dual citizenship reforms but urges Parliament to strengthen Article 284 to address potential conflicts of interest and safeguard Ghana’s broader national interests."
     }
   ]
 };
