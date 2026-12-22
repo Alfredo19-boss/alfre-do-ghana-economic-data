@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T15:49:54.459Z",
+  "updated": "2026-12-22T15:54:54.357Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "CAGD dismisses reports of January 5 salary payment for government workers",
+      "link": "https://www.myjoyonline.com/cagd-dismisses-reports-of-january-5-salary-payment-for-government-workers/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T15:53:58.000Z",
+      "summary": "The Controller and Accountant-General’s Department (CAGD) has dismissed reports that the payment of December 2026 salaries to government workers has been postponed to January 5, 2027…",
+      "categories": [
+        "National",
+        "CAGD",
+        "January 5"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "SWAG Awards: Volta FA Chairman Daniel Agbogah receives Dedication and Valour award",
       "link": "https://ghanaiantimes.com.gh/swag-awards-volta-fa-chairman-daniel-agbogah-receives-dedication-and-valour-award/",
@@ -149,21 +162,6 @@ window.GDC_PAPERS = {
         "Banking Consultant",
         "BoG",
         "Dr. Richmond Atuahene"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "KK Fosu and Kofi Nti headline BlackBerry Lounge’s Christmas Eve Highlife 101",
-      "link": "https://www.myjoyonline.com/kk-fosu-and-kofi-nti-headline-blackberry-lounges-christmas-eve-highlife-101/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T14:18:05.000Z",
-      "summary": "Ghanaian highlife musicians KK Fosu and Kofi Nti will headline BlackBerry Lounge’s Highlife 101 concert on Thursday, 24 December 2026, in East Legon. The event, scheduled for 8:00 p.m. at…",
-      "categories": [
-        "Events",
-        "HP Entertainment 1",
-        "Blackberry Lounge",
-        "KK Fosu",
-        "Kofi Nti"
       ],
       "site": "https://www.myjoyonline.com/"
     },
