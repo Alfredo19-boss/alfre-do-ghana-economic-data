@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T17:04:54.849Z",
+  "updated": "2026-12-22T17:09:53.975Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -85,6 +85,22 @@ window.GDC_PAPERS = {
         "Adjournment",
         "Dafeamekpor",
         "Magistrates"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Joy FM 90s Jam returns January 1 with music, nostalgia, offers early bird tickets at GH¢300",
+      "link": "https://www.myjoyonline.com/joy-fm-90s-jam-returns-january-1-with-music-nostalgia-offers-early-bird-tickets-at-gh%c2%a2300/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T16:51:06.000Z",
+      "summary": "Joy FM, a subsidiary of The Multimedia Group Limited, is set to bring back the sounds, fashion and memories of the 1990s as it prepares to host its annual 90s Jam on New Year’s Day, January…",
+      "categories": [
+        "Arts and Culture",
+        "HP News 8",
+        "Music",
+        "National",
+        "Radio & TV",
+        "Joy FM 90s Jam"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -176,19 +192,6 @@ window.GDC_PAPERS = {
         "Politics"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Government enlists corporate Ghana to maintain Accra streets",
-      "link": "https://www.myjoyonline.com/government-enlists-corporate-ghana-to-maintain-accra-streets/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T16:06:49.000Z",
-      "summary": "Indiscriminate waste disposal, unauthorised structures, encroachment on public spaces and poor maintenance continue to undermine efforts to make Accra a clean, green and attractive city.",
-      "categories": [
-        "National",
-        "Accra",
-        "Government"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "SWAG Awards: Volta FA Chairman Daniel Agbogah receives Dedication and Valour award",
