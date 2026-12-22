@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T09:59:22.409Z",
+  "updated": "2026-12-22T10:04:21.928Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -163,6 +163,39 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
+      "title": "Church, state must collaborate effectively for development - Rev. Stephen Wengam urges",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-church-state-must-collaborate-effectively-for-development-rev-stephen-wengam-urges.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-22T07:47:01.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "CLOGSAG urges govt to implement unique salary structure in 2027",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-clogsag-urges-govt-to-implement-unique-salary-structure-in-2027.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-22T07:44:08.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Digitalise nation’s oral history, records - Okyenhene",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-digitalise-nations-oral-history-records-okyenhene.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-22T07:39:51.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
       "title": "ICU calls for living wage in 2027",
       "link": "https://www.graphic.com.gh/news/general-news/ghana-news-icu-calls-for-living-wage-in-2027.html",
       "source": "Daily Graphic",
@@ -174,32 +207,10 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Media mourn former Daily Graphic Editor Ransford Tetteh",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-media-mourn-former-daily-graphic-editor.html",
+      "title": "Mahama cuts sod for new Wa Airport",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-mahama-cuts-sod-for-new-wa-airport.html",
       "source": "Daily Graphic",
-      "published": "2026-12-22T06:58:12.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "President Mahama cuts sod for new Wa Airport",
-      "link": "https://www.graphic.com.gh/news/general-news/president-mahama-cuts-sod-for-new-wa-airport.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-21T18:51:18.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "December 28 declared public holiday as Christmas and Boxing Day fall on Friday and Saturday",
-      "link": "https://www.graphic.com.gh/news/general-news/december-28-declared-public-holiday-as-christmas-and-boxing-day-fall-on-friday-and-saturday.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-21T18:39:52.000Z",
+      "published": "2026-12-22T07:21:21.000Z",
       "summary": "",
       "categories": [
         "General News"
@@ -288,17 +299,6 @@ window.GDC_PAPERS = {
         "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Ghana Water assures uninterrupted supply for festive season",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-water-assures-uninterrupted-supply-for-festive-season.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-21T16:28:18.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "Tamale Technical University inaugurates modern ceramics workshop",
