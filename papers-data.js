@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-21T23:28:03.803Z",
+  "updated": "2026-12-22T03:38:03.678Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,31 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Top Democrat says a US invasion of Cuba would be an ‘invitation to disaster’",
+      "link": "https://www.myjoyonline.com/top-democrat-says-a-us-invasion-of-cuba-would-be-an-invitation-to-disaster/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T22:50:00.000Z",
+      "summary": "The incoming chairman of a powerful Senate committee is warning that any attempt by US President Donald Trump to take military action in Cuba could lead to a prolonged occupation that would…",
+      "categories": [
+        "International",
+        "Cuba",
+        "US invasion"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "UN Security Council backs caretaker secretary general after deadlock to pick new leader",
+      "link": "https://www.myjoyonline.com/un-security-council-backs-caretaker-secretary-general-after-deadlock-to-pick-new-leader/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T22:41:00.000Z",
+      "summary": "The UN Security Council recommended on Monday that Catherine Pollard be appointed as its caretaker secretary general, amid deadlock over who should permanently lead the global organisation…",
+      "categories": [
+        "International",
+        "UN Security Council"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Greenland’s PM says plan made in case he was seized by US",
       "link": "https://www.myjoyonline.com/greenlands-pm-says-plan-made-in-case-he-was-seized-by-us/",
@@ -97,32 +122,6 @@ window.GDC_PAPERS = {
         "Ghana",
         "Poland",
         "Romania"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "I block critics on social media – Kerkez",
-      "link": "https://www.myjoyonline.com/i-block-critics-on-social-media-kerkez/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T21:44:00.000Z",
-      "summary": "In an era when the vast majority of footballers are on social media, Milos Kerkez's response to seeing any criticism directed towards him online is simple.",
-      "categories": [
-        "News",
-        "Milos Kerkez",
-        "Social Media"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "TCDA sets GH¢3 minimum price for fresh coconuts, GH¢3.50 for dry",
-      "link": "https://www.myjoyonline.com/tcda-sets-gh%c2%a23-minimum-price-for-fresh-coconuts-gh%c2%a23-50-for-dry/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T21:38:59.000Z",
-      "summary": "The Tree Crops Development Authority (TCDA) has set minimum farm-gate prices of GH¢3 for fresh coconuts and GH¢3.50 for dry coconuts under a new pricing mechanism aimed at improving…",
-      "categories": [
-        "Agribusiness",
-        "coconuts",
-        "TCDA"
       ],
       "site": "https://www.myjoyonline.com/"
     },
