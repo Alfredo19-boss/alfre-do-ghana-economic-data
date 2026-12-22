@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T20:33:27.615Z",
+  "updated": "2026-12-22T20:38:27.743Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,13 +21,30 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Prampram, Afienya, Krobo and other areas face water supply disruption",
+      "link": "https://www.myjoyonline.com/prampram-afienya-krobo-and-other-areas-face-water-supply-disruption/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T20:31:11.000Z",
+      "summary": "The Ghana Water Limited (GWL) has announced a disruption in water supply to several communities following technical challenges on the electricity supply network of the Electricity Company…",
+      "categories": [
+        "National",
+        "Afienya",
+        "Krobo",
+        "Prampram"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Ghana has made economic gains, but true test of stability will be 2028 election year – Prof. Quartey",
       "link": "https://www.myjoyonline.com/ghana-has-made-economic-gains-but-true-test-of-stability-will-be-2028-election-year-prof-quartey/",
       "source": "MyJoyOnline",
       "published": "2026-12-22T20:30:11.000Z",
       "summary": "Economist at the University of Ghana, Professor Peter Quartey, says the real test of Ghana’s economic recovery will be whether the current macroeconomic stability can be sustained through…",
       "categories": [
-        "News"
+        "National",
+        "Economy",
+        "Ghana",
+        "Prof Peter Quartey"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -121,19 +138,6 @@ window.GDC_PAPERS = {
         "National",
         "forest protection",
         "Forestry Commission"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Lower inflation does not mean prices have fallen – Joe Jackson",
-      "link": "https://www.myjoyonline.com/lower-inflation-does-not-mean-prices-have-fallen-joe-jackson/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T19:02:40.000Z",
-      "summary": "Chief Executive Officer of Dalex Finance and Leasing Company PLC, Joe Jackson, says the decline in Ghana’s inflation rate does not mean prices of goods and services have fallen, but rather…",
-      "categories": [
-        "National",
-        "Inflation",
-        "Joe Jackson"
       ],
       "site": "https://www.myjoyonline.com/"
     },
