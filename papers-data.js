@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T10:09:22.169Z",
+  "updated": "2026-12-22T10:19:22.429Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Muntaka proposes linking Traffitech offences to Ghana Card, passport services to enforce compliance",
+      "link": "https://www.myjoyonline.com/muntaka-proposes-linking-traffitech-offences-to-ghana-card-passport-services-to-enforce-compliance/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T10:14:08.000Z",
+      "summary": "The Minister for the Interior, Muntaka Mohammed-Mubarak, says the government is considering linking traffictech offences to access to key public services, including Ghana Card and passport…",
+      "categories": [
+        "HP News 2",
+        "National",
+        "compliance",
+        "Ghana Card",
+        "traffitech offences"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "NCCE engages out-of-school youth on corruption, rule of law",
       "link": "https://www.myjoyonline.com/ncce-engages-out-of-school-youth-on-corruption-rule-of-law/",
@@ -40,6 +55,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-22T10:03:52.000Z",
       "summary": "The National Food Buffer Stock Company (NAFCO) is stepping up efforts to strengthen Ghana’s food reserves and protect the country against potential food shortages arising from forecast…",
       "categories": [
+        "HP News 3",
         "National",
         "Food security",
         "NAFCO"
@@ -135,20 +151,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Ghana’s banking sector assets hit GH¢513bn as bad loans decline, says Governor Asiama",
-      "link": "https://www.myjoyonline.com/ghanas-banking-sector-assets-hit-gh%c2%a2513bn-as-bad-loans-decline-says-governor-asiama/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T09:18:26.000Z",
-      "summary": "Bank of Ghana (BoG) Governor Dr Johnson Asiama has revealed that Ghana’s banking sector assets have surged to GH¢513 billion, with significant improvements in asset quality, capital…",
-      "categories": [
-        "Banking and Finance",
-        "National",
-        "bad loans",
-        "Bank of Ghana (BoG)"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Envoy calls for reparative justice after visiting Cape Coast, Elmina castles",
