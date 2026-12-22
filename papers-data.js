@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T17:59:54.164Z",
+  "updated": "2026-12-22T18:04:54.072Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,32 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Methodist Presiding Bishop urges Ghanaians to put humanity above religious, political affiliations in Christmas message",
+      "link": "https://www.myjoyonline.com/methodist-presiding-bishop-urges-ghanaians-to-put-humanity-above-religious-political-affiliations-in-christmas-message/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T18:02:10.000Z",
+      "summary": "The Presiding Bishop of the Methodist Church Ghana, the Most Rev. Prof. Johnson K. Asamoah-Gyadu, has urged Ghanaians to place their shared humanity above religious, political and ethnic…",
+      "categories": [
+        "National",
+        "Christmas",
+        "Methodist Presiding Bishop",
+        "political affiliations"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Miss Ghana Foundation extends health, financial literacy outreach to market women at Makola",
+      "link": "https://ghanaiantimes.com.gh/miss-ghana-foundation-extends-health-financial-literacy-outreach-to-market-women-at-makola/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-22T18:02:05.000Z",
+      "summary": "The Miss Ghana Foundation on Friday, December 18, 2026, organised a Christmas health, financial literacy and blood donation outreach for market women at Rawlings Park, Makola, in Accra…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
     {
       "title": "Forestry Commission raises alarm over attacks on forest guards",
       "link": "https://www.myjoyonline.com/forestry-commission-raises-alarm-over-attacks-on-forest-guards/",
@@ -206,21 +232,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "“Delay is the most silent form of injustice” – Dafeamekpor charges new magistrates to end adjournment culture",
-      "link": "https://www.myjoyonline.com/delay-is-the-most-silent-form-of-injustice-dafeamekpor-charges-new-magistrates-to-end-adjournment-culture/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T16:52:04.000Z",
-      "summary": "Majority Chief Whip Rockson-Nelson Dafeamekpor has challenged newly sworn-in magistrates to end the culture of unnecessary adjournments, describing delays in the justice delivery system as…",
-      "categories": [
-        "HP News 9",
-        "National",
-        "Adjournment",
-        "Dafeamekpor",
-        "Magistrates"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Court grants bail to ex-NSB boss Adu-Boahene and wife in GH¢28.4m GWCL fraud case",
       "link": "https://www.graphic.com.gh/news/general-news/court-grants-bail-to-ex-nsb-boss-adu-boahene-and-wife-in-ghc28-4m-gwcl-fraud-case.html",
       "source": "Daily Graphic",
@@ -292,17 +303,6 @@ window.GDC_PAPERS = {
       "source": "Ghanaian Times",
       "published": "2026-12-22T08:21:42.000Z",
       "summary": "THE Black Star Marathon Foundation has announced January 16, 2027, for the Black Star Marathon Ghana @ 70 Heritage Edition, scheduled to take place at the Independence Square in Accra. The…",
-      "categories": [
-        "Sports"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "TISS ends year with get-together …urges govt to invest in youth football development",
-      "link": "https://ghanaiantimes.com.gh/tiss-ends-year-with-get-together-urges-govt-to-invest-in-youth-football-development/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-22T08:20:22.000Z",
-      "summary": "THE Chief Executive Officer of Tema International Soccer School(TISA), Mr Samuel Ebo Dadzie, has called on the government to increase investment in youth football development to harness the…",
       "categories": [
         "Sports"
       ],
