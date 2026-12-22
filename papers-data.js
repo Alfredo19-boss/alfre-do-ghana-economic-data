@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T03:58:03.986Z",
+  "updated": "2026-12-22T04:08:05.283Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ewura Adams Karim admits surprise at margin of victory in NDC elections",
+      "link": "https://www.myjoyonline.com/ewura-adams-karim-admits-surprise-at-margin-of-victory-in-ndc-elections/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T23:48:00.000Z",
+      "summary": "Newly elected Deputy National Communications Officer of the National Democratic Congress (NDC), Ewura Adams Karim, says he expected to top the contest but was surprised by the margin of his…",
+      "categories": [
+        "Politics",
+        "Ewura Adams Karim",
+        "NDC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "‘I outgrew Canada’: Some Africans are moving back home – but it’s not always easy",
       "link": "https://www.myjoyonline.com/i-outgrew-canada-some-africans-are-moving-back-home-but-its-not-always-easy/",
@@ -108,20 +121,6 @@ window.GDC_PAPERS = {
         "AI Chip",
         "Nvidia",
         "US Congress"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Arsenal eye winger Nusa as Arteta bids to boost attack",
-      "link": "https://www.myjoyonline.com/arsenal-eye-winger-nusa-as-arteta-bids-to-boost-attack/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T22:09:00.000Z",
-      "summary": "RB Leipzig winger Antonio Nusa is on Mikel Arteta’s January wishlist as the Arsenal manager seeks improvement despite their six-point Premier League lead. Sunday’s nervy 3-2 win against…",
-      "categories": [
-        "Football",
-        "Antonio Nusa",
-        "Arsenal FC",
-        "Mikel Arteta"
       ],
       "site": "https://www.myjoyonline.com/"
     },
