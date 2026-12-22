@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T22:33:26.898Z",
+  "updated": "2026-12-22T22:38:27.320Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Dispatch rider granted GH¢200,000 bail over alleged theft",
+      "link": "https://www.myjoyonline.com/dispatch-rider-granted-gh%c2%a2200000-bail-over-alleged-theft/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T21:32:00.000Z",
+      "summary": "An Accra Circuit Court has granted GH¢200,000 bail to a dispatch rider accused of stealing GH¢28,600 and other valuables from a mobile money vendor.",
+      "categories": [
+        "Crime",
+        "Accra Circuit Court",
+        "Bail"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Valentine’s Day for a Reason: LYB Sports & Entertainment rallies Ghanaian stars for the fight against cancer",
       "link": "https://www.myjoyonline.com/valentines-day-for-a-reason-lyb-sports-entertainment-rallies-ghanaian-stars-for-the-fight-against-cancer/",
@@ -117,19 +130,6 @@ window.GDC_PAPERS = {
         "News",
         "DR Richard Munang",
         "UN University"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Abu Jinapor accuses Ablakwa of intolerance towards calls for accountability",
-      "link": "https://www.myjoyonline.com/abu-jinapor-accuses-ablakwa-of-intolerance-towards-calls-for-accountability/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T20:54:07.000Z",
-      "summary": "The Ranking Member on Parliament’s Foreign Affairs Committee, Samuel Abu Jinapor, has accused Foreign Affairs Minister Samuel Okudzeto Ablakwa of being intolerant of criticism and using…",
-      "categories": [
-        "National",
-        "Samuel Abu Jinapor",
-        "Samuel Okudzeto Ablakwa"
       ],
       "site": "https://www.myjoyonline.com/"
     },
