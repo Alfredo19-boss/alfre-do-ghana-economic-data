@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T18:14:54.741Z",
+  "updated": "2026-12-22T18:19:54.340Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Dr Kingsley Agyemang targets 85% NPP votes in Akyem Maase ahead of 2028 election",
+      "link": "https://www.myjoyonline.com/dr-kingsley-agyemang-targets-85-npp-votes-in-akyem-maase-ahead-of-2028-election/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T18:14:54.000Z",
+      "summary": "The Member of Parliament for Abuakwa South, Dr Kingsley Agyemang, says he is targeting an 85 per cent vote share for the New Patriotic Party (NPP) in the Akyem Maase Electoral Area in the…",
+      "categories": [
+        "Politics",
+        "Akyem Maase",
+        "Dr Kingsley Agyemang",
+        "NPP"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Dr. Amaris Perbi’s ‘Victory’ celebrates faith, everyday triumphs and Ghana’s growing music industry",
       "link": "https://ghanaiantimes.com.gh/dr-amaris-perbis-victory-celebrates-faith-everyday-triumphs-and-ghanas-growing-music-industry/",
@@ -241,19 +255,6 @@ window.GDC_PAPERS = {
         "Arrest warrant",
         "court",
         "Kofi Akpalu"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Erased, not repaid: the truth behind Ghana’s falling NPL ratio",
-      "link": "https://www.myjoyonline.com/erased-not-repaid-the-truth-behind-ghanas-falling-npl-ratio/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T16:52:22.000Z",
-      "summary": "The Bank of Ghana wants Ghanaians to jubilate. In its November 2026 Monetary Policy Report, it says credit risk has “strengthened” and that the banking industry’s non-performing loan (NPL)…",
-      "categories": [
-        "Opinion",
-        "Ghana",
-        "non-performing loan (NPL)"
       ],
       "site": "https://www.myjoyonline.com/"
     },
