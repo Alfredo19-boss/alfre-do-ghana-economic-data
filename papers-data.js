@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T17:29:54.893Z",
+  "updated": "2026-12-22T17:39:53.652Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Power fault disrupts water supply from Kpong Plant; See the affected areas",
+      "link": "https://www.graphic.com.gh/news/general-news/power-fault-disrupts-water-supply-from-kpong-plant-see-the-affected-areas.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-22T17:30:54.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Minority backs Nana Asafo-Agyei Ayeh over Ablakwa’s legal action",
       "link": "https://www.myjoyonline.com/minority-backs-nana-asafo-agyei-ayeh-over-ablakwas-legal-action/",
@@ -253,17 +264,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/tamale-teaching-hospital-cardiology-centre-project-70-per-cent-complete.html",
       "source": "Daily Graphic",
       "published": "2026-12-22T14:08:58.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Fuel retailing operations of JP fuel station at Ajiringanor suspended by NPA over reckless car drifting show on forecourt",
-      "link": "https://www.graphic.com.gh/news/general-news/npa-suspends-jp-fuel-station-at-ajiringanor-over-reckless-driving.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-22T13:27:56.000Z",
       "summary": "",
       "categories": [
         "General News"
