@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T16:14:54.346Z",
+  "updated": "2026-12-22T16:29:53.860Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Court grants GH¢15m bail to former GWCL manager Richard Appiah Otoo",
+      "link": "https://www.graphic.com.gh/news/general-news/court-grants-ghc15m-bail-to-former-gwcl-manager-richard-appiah-otoo.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-22T16:26:43.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Veep meets NDC Women’s Wing executives; urges unity, hardwork",
       "link": "https://www.graphic.com.gh/news/politics/veep-meets-ndc-womens-wing-executives-urges-unity-hardwork.html",
@@ -221,17 +232,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/high-court-dismisses-minerals-commission-a-gs-objection-in-northern-ashanti-mines-case.html",
       "source": "Daily Graphic",
       "published": "2026-12-22T11:52:13.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Utility tariffs up in 10 days: 3.80% for electricity, 2.35% for water",
-      "link": "https://www.graphic.com.gh/news/general-news/utility-tariffs-up-in-10-days-3-80-for-electricity-2-35-for-water.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-22T11:47:20.000Z",
       "summary": "",
       "categories": [
         "General News"
