@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T13:29:54.259Z",
+  "updated": "2026-12-22T13:39:53.395Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "GES dismisses 3 Bono Region teachers over examination malpractice",
+      "link": "https://www.myjoyonline.com/ges-dismisses-3-bono-region-teachers-over-examination-malpractice/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T13:35:29.000Z",
+      "summary": "The Ghana Education Service (GES) has terminated the appointments of three teachers in the Bono Region over their involvement in examination malpractice.",
+      "categories": [
+        "Education",
+        "National",
+        "Bono Region teachers",
+        "Examination malpractice",
+        "Ghana Education Service"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Forestry Commission expands fleet with 26 vehicles, 52 motorbikes to strengthen forest protection",
       "link": "https://www.myjoyonline.com/forestry-commission-expands-fleet-with-26-vehicles-52-motorbikes-to-strengthen-forest-protection/",
@@ -69,6 +84,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-22T13:09:56.000Z",
       "summary": "Majority Leader James Agalga says the imprisonment of former New Patriotic Party (NPP) Ashanti Regional Chairman, Bernard Antwi Boasiako, popularly known as Chairman Wontumi, should deter…",
       "categories": [
+        "HP News 6",
         "National",
         "Agalga",
         "Wontumi"
@@ -82,6 +98,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-22T13:07:25.000Z",
       "summary": "The National Petroleum Authority (NPA) has suspended operations at a JP fuel station at Adjiringanor in Accra following an incident involving reckless and dangerous driving within the…",
       "categories": [
+        "HP News 5",
         "National"
       ],
       "site": "https://www.myjoyonline.com/"
@@ -112,18 +129,6 @@ window.GDC_PAPERS = {
         "Arabs",
         "Border crossings",
         "Nigeria"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Five easy ways to stay healthy at Christmas",
-      "link": "https://www.myjoyonline.com/five-easy-ways-to-stay-healthy-at-christmas/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T12:55:32.000Z",
-      "summary": "Knowing how to stay healthy at Christmas can often be challenging. Continuing to eat well, stay active, and keep stress to a minimum while your social calendar is bursting at the seams is…",
-      "categories": [
-        "Lifestyle",
-        "Christmas"
       ],
       "site": "https://www.myjoyonline.com/"
     },
