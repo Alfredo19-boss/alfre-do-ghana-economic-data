@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T17:19:53.946Z",
+  "updated": "2026-12-22T17:29:54.893Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Minority backs Nana Asafo-Agyei Ayeh over Ablakwa’s legal action",
+      "link": "https://www.myjoyonline.com/minority-backs-nana-asafo-agyei-ayeh-over-ablakwas-legal-action/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T17:27:11.000Z",
+      "summary": "The Minority Caucus in Parliament has declared its support for the Member of Parliament for Bosome-Freho, Nana Asafo-Agyei Ayeh, following legal action instituted against him by Foreign…",
+      "categories": [
+        "Politics",
+        "Minority",
+        "Nana Asafo-Agyei Ayeh"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "2026 National Tourism Awards: Labadi Beach Hotel, Marwako, Land Tours Emerge top winners",
       "link": "https://ghanaiantimes.com.gh/2026-national-tourism-awards-labadi-beach-hotel-marwako-land-tours-emerge-top-winners/",
@@ -168,21 +181,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Education Ministry backs Extral Choral initiative to promote Ghanaian culture and talent development",
-      "link": "https://www.myjoyonline.com/education-ministry-backs-extral-choral-initiative-to-promote-ghanaian-culture-and-talent-development/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T16:39:44.000Z",
-      "summary": "The Ministry of Education has reaffirmed its commitment to supporting initiatives that promote music, creativity and talent development among young people, describing choral music as an…",
-      "categories": [
-        "Education",
-        "National",
-        "Extral Choral initiative",
-        "Ghanaian Culture",
-        "Ministry of Education"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Court declines request to arrest Kofi Akpaloo, adjourns case to December 24",
