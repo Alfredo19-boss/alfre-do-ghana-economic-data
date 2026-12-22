@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T20:18:27.101Z",
+  "updated": "2026-12-22T20:33:27.615Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ghana has made economic gains, but true test of stability will be 2028 election year – Prof. Quartey",
+      "link": "https://www.myjoyonline.com/ghana-has-made-economic-gains-but-true-test-of-stability-will-be-2028-election-year-prof-quartey/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T20:30:11.000Z",
+      "summary": "Economist at the University of Ghana, Professor Peter Quartey, says the real test of Ghana’s economic recovery will be whether the current macroeconomic stability can be sustained through…",
+      "categories": [
+        "News"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Court dismisses A-G, Minerals Commission’s objection in Northern Ashanti Mines case",
       "link": "https://www.myjoyonline.com/court-dismisses-a-g-minerals-commissions-objection-in-northern-ashanti-mines-case/",
@@ -123,22 +134,6 @@ window.GDC_PAPERS = {
         "National",
         "Inflation",
         "Joe Jackson"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Wizkid, Stonebwoy, King Promise headline Taste the Culture 2026",
-      "link": "https://www.myjoyonline.com/wizkid-stonebwoy-king-promise-headline-taste-the-culture-2026/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T18:50:43.000Z",
-      "summary": "Wizkid, Stonebwoy, King Promise, R2Bees, Kofi Mole, Wendy Shay and Saint Chicago are among the artistes billed for Taste the Culture 2026 at El-Wak Sports Stadium on Sunday, 27 December…",
-      "categories": [
-        "Events",
-        "HP Entertainment 2",
-        "King Promise",
-        "Stonebwoy",
-        "Taste the Culture",
-        "Wizkid"
       ],
       "site": "https://www.myjoyonline.com/"
     },
