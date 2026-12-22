@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T09:19:21.096Z",
+  "updated": "2026-12-22T09:24:22.205Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ghana’s banking sector assets hit GH¢513bn as bad loans decline, says Governor Asiama",
+      "link": "https://www.myjoyonline.com/ghanas-banking-sector-assets-hit-gh%c2%a2513bn-as-bad-loans-decline-says-governor-asiama/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T09:18:26.000Z",
+      "summary": "Bank of Ghana (BoG) Governor Dr Johnson Asiama has revealed that Ghana’s banking sector assets have surged to GH¢513 billion, with significant improvements in asset quality, capital…",
+      "categories": [
+        "Banking and Finance",
+        "National",
+        "bad loans",
+        "Bank of Ghana (BoG)"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Ecobank, Visa International launch Tokenisation",
       "link": "https://www.myjoyonline.com/ecobank-visa-international-launch-tokenisation/",
@@ -39,6 +53,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-22T09:13:53.000Z",
       "summary": "The Ministry of Trade, Agribusiness and Industry is preparing to align its policies and programmes with the government’s New Economy Programme, which is expected to begin in 2027.",
       "categories": [
+        "HP Business 1",
         "HP News 1",
         "National",
         "Elizabeth Ofosu-Adjare",
@@ -73,6 +88,17 @@ window.GDC_PAPERS = {
         "Burial",
         "Huudu Yahaya",
         "NDC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Stand in the Gap Kindred International donates dialysis catheters to Korle Bu",
+      "link": "https://www.myjoyonline.com/stand-in-the-gap-kindred-international-donates-dialysis-catheters-to-korle-bu/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T09:02:00.000Z",
+      "summary": "The Urology and Nephrology Centre at the Korle Bu Teaching Hospital has received a donation of dialysis catheters from prayer group Stand in the Gap Kindred International (SIGKI).",
+      "categories": [
+        "Health"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -113,22 +139,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Boye-Hlorkah reveals Robinho as childhood idol ahead of decisive Women’s World Cup play-off",
-      "link": "https://www.myjoyonline.com/boye-hlorkah-reveals-robinho-as-childhood-idol-ahead-of-decisive-womens-world-cup-play-off/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T07:38:31.000Z",
-      "summary": "Black Queens forward Chantelle Boye-Hlorkah has named Brazilian football legend Robinho as her childhood idol. Boye-Hlorkah expressed how she idolised Robinho, sharing how he impacted her…",
-      "categories": [
-        "Football",
-        "Sports",
-        "Boye-Hlorkah",
-        "Robinho",
-        "Ruth Akoto-Donkor",
-        "Women's World Cup"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "ICU calls for living wage in 2027",
       "link": "https://www.graphic.com.gh/news/general-news/ghana-news-icu-calls-for-living-wage-in-2027.html",
       "source": "Daily Graphic",
@@ -149,19 +159,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "TCDA sets minimum farm-gate prices for coconuts",
-      "link": "https://www.myjoyonline.com/tcda-sets-minimum-farm-gate-prices-for-coconuts/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T05:54:00.000Z",
-      "summary": "The Tree Crops Development Authority (TCDA) has fixed minimum farm-gate prices for fresh and dry coconuts at GHS3.00 and GHS3.50 respectively. The prices, introduced under a new Coconut…",
-      "categories": [
-        "National",
-        "coconuts",
-        "TCDA"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "President Mahama cuts sod for new Wa Airport",

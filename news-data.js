@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-22T09:19:20.082Z",
+  "updated": "2026-12-22T09:24:20.921Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Ghana’s banking sector assets hit GH¢513bn as bad loans decline, says Governor Asiama",
+      "link": "https://www.myjoyonline.com/ghanas-banking-sector-assets-hit-gh%c2%a2513bn-as-bad-loans-decline-says-governor-asiama/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T09:18:26.000Z",
+      "summary": "Bank of Ghana (BoG) Governor Dr Johnson Asiama has revealed that Ghana’s banking sector assets have surged to GH¢513 billion, with significant improvements in asset quality, capital…"
+    },
     {
       "title": "Ecobank, Visa International launch Tokenisation",
       "link": "https://www.myjoyonline.com/ecobank-visa-international-launch-tokenisation/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-17T19:20:20.000Z",
       "summary": "The Chamber of Agribusiness is warning that the anticipated effects of El Niño could threaten agricultural production, water resources and food prices in Ghana between November 2026 and…"
-    },
-    {
-      "title": "SEC Sandbox Paves Way for Ghana’s Virtual Asset Regulation",
-      "link": "https://thehighstreetjournal.com/sec-sandbox-paves-way-for-ghanas-virtual-asset-regulation/",
-      "source": "The High Street Journal",
-      "published": "2026-12-17T18:00:00.000Z",
-      "summary": "Yellow Card says Ghana’s SEC regulatory sandbox is strengthening virtual asset policymaking by exposing regulators to industry operations, supporting innovation, improving consumer…"
     }
   ]
 };
