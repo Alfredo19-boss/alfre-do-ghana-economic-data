@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T18:04:54.072Z",
+  "updated": "2026-12-22T18:09:54.142Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,34 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "H.E. Lana Zaki Nusseibeh: A candidacy for new era of global leadership",
+      "link": "https://ghanaiantimes.com.gh/h-e-lana-zaki-nusseibeh-a-candidacy-for-new-era-of-global-leadership/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-22T18:07:07.000Z",
+      "summary": "The United Nations stands at one of the most consequential crossroads in its history. Escalating geopolitical tensions, humanitarian emergencies, climate change, economic inequality and…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "The Jema LPG Disaster: The complexities of insurance claims",
+      "link": "https://www.myjoyonline.com/the-jema-lpg-disaster-the-complexities-of-insurance-claims/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T18:06:48.000Z",
+      "summary": "Introduction The Saturday, December 12, 2026, liquefied petroleum gas (LPG) tanker explosion at Jema, near Kintampo in the Bono East Region, is another painful reminder of the devastating…",
+      "categories": [
+        "HP Opinion 2",
+        "In Focus",
+        "National",
+        "Opinion",
+        "Insurance claims",
+        "Jema gas explosion"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Methodist Presiding Bishop urges Ghanaians to put humanity above religious, political affiliations in Christmas message",
       "link": "https://www.myjoyonline.com/methodist-presiding-bishop-urges-ghanaians-to-put-humanity-above-religious-political-affiliations-in-christmas-message/",
@@ -218,20 +246,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Edem Agbana Carnival prioritises emerging talents in fourth edition",
-      "link": "https://www.myjoyonline.com/edem-agbana-carnival-prioritises-emerging-talents-in-fourth-edition/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T16:52:18.000Z",
-      "summary": "The organisers of the Edem Agbana Carnival have announced a shift in the artiste selection for the festival's fourth edition, with greater emphasis on emerging musical talents from the…",
-      "categories": [
-        "Arts and Culture",
-        "Edem Agbana Carnival",
-        "Eric Edem Agbana",
-        "Ketu North MP"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Court grants bail to ex-NSB boss Adu-Boahene and wife in GH¢28.4m GWCL fraud case",
       "link": "https://www.graphic.com.gh/news/general-news/court-grants-bail-to-ex-nsb-boss-adu-boahene-and-wife-in-ghc28-4m-gwcl-fraud-case.html",
       "source": "Daily Graphic",
@@ -294,17 +308,6 @@ window.GDC_PAPERS = {
       "summary": "A FIRE yesterday morning gutted the Alibiiri Mall at Lapaz Bigot in Accra, destroying parts of the three-storey building and prompting the Ghana National Fire Service (GNFS) to deploy six…",
       "categories": [
         "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Black Star Marathon Ghana @ 70 Heritage Edition slated for Jan. 16",
-      "link": "https://ghanaiantimes.com.gh/black-star-marathon-ghana-70-heritage-edition-slated-for-jan-16/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-22T08:21:42.000Z",
-      "summary": "THE Black Star Marathon Foundation has announced January 16, 2027, for the Black Star Marathon Ghana @ 70 Heritage Edition, scheduled to take place at the Independence Square in Accra. The…",
-      "categories": [
-        "Sports"
       ],
       "site": "https://ghanaiantimes.com.gh/"
     }
