@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-22T09:54:20.960Z",
+  "updated": "2026-12-22T09:59:21.372Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Fidelity Bank raises GH¢1.65b in record IPO",
+      "link": "https://www.ghanabusinessnews.com/2026/12/22/fidelity-bank-raises-gh%c2%a21-65b-in-record-ipo/",
+      "source": "Ghana Business News",
+      "published": "2026-12-22T09:57:19.000Z",
+      "summary": "Fidelity Bank Ghana PLC has raised GH¢1.65 billion through its Initial Public Offering (IPO), the largest equity offer by a bank on the Ghana Stock Exchange (GSE)."
+    },
     {
       "title": "BoG puts Fidelity Bank on notice over accountability after GSE listing",
       "link": "https://www.myjoyonline.com/bog-puts-fidelity-bank-on-notice-over-accountability-after-gse-listing/",
@@ -1060,13 +1067,6 @@ window.GDC_NEWS = {
     {
       "title": "Overcharge motorists and lose customers — COMAC chairman warns oil marketers",
       "link": "https://www.myjoyonline.com/overcharge-motorists-and-lose-customers-comac-chairman-warns-oil-marketers/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T01:03:00.000Z",
-      "summary": "The intense competition among oil marketing companies (OMCs) is preventing fuel retailers from charging consumers excessive prices, Board Chairman of the Chamber of Oil Marketing Companies…"
-    },
-    {
-      "title": "Competition in the fuel market makes it difficult for companies to cheat consumers— COMAC",
-      "link": "https://www.myjoyonline.com/competition-in-the-fuel-market-makes-it-difficult-for-companies-to-cheat-consumers-comac/",
       "source": "MyJoyOnline",
       "published": "2026-12-18T01:03:00.000Z",
       "summary": "The intense competition among oil marketing companies (OMCs) is preventing fuel retailers from charging consumers excessive prices, Board Chairman of the Chamber of Oil Marketing Companies…"
