@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T20:43:28.575Z",
+  "updated": "2026-12-22T20:48:27.634Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "US-based non-profit Aspire ED Project to host Free AI Summit in Accra",
+      "link": "https://www.myjoyonline.com/us-based-non-profit-aspire-ed-project-to-host-free-ai-summit-in-accra/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T20:43:12.000Z",
+      "summary": "Aspire ED Project, a United States-based nonprofit organisation dedicated to inspiring individuals to pursue higher education and empowering communities through education, technology and…",
+      "categories": [
+        "Technology",
+        "Accra",
+        "Free AI Summit"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Collins Amankwah accepts NPP disciplinary caution, pledges commitment to party",
       "link": "https://www.myjoyonline.com/collins-amankwah-accepts-npp-disciplinary-caution-pledges-commitment-to-party/",
@@ -123,21 +136,6 @@ window.GDC_PAPERS = {
         "Anthony Morrison",
         "Economy",
         "Ghana"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "NCA plans crackdown on abuse of emergency number 112",
-      "link": "https://www.myjoyonline.com/nca-plans-crackdown-on-abuse-of-emergency-number-112/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T19:31:57.000Z",
-      "summary": "The National Communications Authority (NCA) is considering criminal action against persistent prank callers who abuse Ghana’s emergency number 112.",
-      "categories": [
-        "HP News 3",
-        "National",
-        "Telecom",
-        "emergency number 112",
-        "National Communications Authority"
       ],
       "site": "https://www.myjoyonline.com/"
     },
