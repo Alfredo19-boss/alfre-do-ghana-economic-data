@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T18:54:53.670Z",
+  "updated": "2026-12-22T18:59:54.301Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,18 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Wizkid, Stonebwoy, King Promise headline Taste the Culture 2026",
+      "link": "https://www.myjoyonline.com/wizkid-stonebwoy-king-promise-headline-taste-the-culture-2026/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T18:50:43.000Z",
+      "summary": "Wizkid, Stonebwoy, King Promise, R2Bees, Kofi Mole, Wendy Shay and Saint Chicago are among the artistes billed for Taste the Culture 2026 at El-Wak Sports Stadium on Sunday, 27 December…",
+      "categories": [
+        "Events",
+        "HP Entertainment 2"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Six members of Maradona’s medical team guilty of contributing to his death",
       "link": "https://www.myjoyonline.com/six-members-of-maradonas-medical-team-guilty-of-contributing-to-his-death/",
@@ -112,20 +124,6 @@ window.GDC_PAPERS = {
       "categories": [
         "National",
         "Barekese water plant"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Dr Kingsley Agyemang targets 85% NPP votes in Akyem Maase ahead of 2028 election",
-      "link": "https://www.myjoyonline.com/dr-kingsley-agyemang-targets-85-npp-votes-in-akyem-maase-ahead-of-2028-election/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T18:14:54.000Z",
-      "summary": "The Member of Parliament for Abuakwa South, Dr Kingsley Agyemang, says he is targeting an 85 per cent vote share for the New Patriotic Party (NPP) in the Akyem Maase Electoral Area in the…",
-      "categories": [
-        "Politics",
-        "Akyem Maase",
-        "Dr Kingsley Agyemang",
-        "NPP"
       ],
       "site": "https://www.myjoyonline.com/"
     },
