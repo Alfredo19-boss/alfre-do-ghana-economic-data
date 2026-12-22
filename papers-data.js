@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T18:09:54.142Z",
+  "updated": "2026-12-22T18:14:54.741Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,18 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Dr. Amaris Perbi’s ‘Victory’ celebrates faith, everyday triumphs and Ghana’s growing music industry",
+      "link": "https://ghanaiantimes.com.gh/dr-amaris-perbis-victory-celebrates-faith-everyday-triumphs-and-ghanas-growing-music-industry/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-22T18:09:58.000Z",
+      "summary": "Ghanaian gospel musician and entrepreneur, Dr. Amaris Perbi, is using his new song ‘Victory’ to deliver a message that cuts across genres, faiths and personal circumstances — everyone has a…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
     {
       "title": "H.E. Lana Zaki Nusseibeh: A candidacy for new era of global leadership",
       "link": "https://ghanaiantimes.com.gh/h-e-lana-zaki-nusseibeh-a-candidacy-for-new-era-of-global-leadership/",
@@ -295,17 +307,6 @@ window.GDC_PAPERS = {
       "source": "Ghanaian Times",
       "published": "2026-12-22T08:25:40.000Z",
       "summary": "THE Churches of Christ in Tema have donated food items and toiletries valued at GH¢200,000 to the male section of the Nsawam Medium Security Prison to support the welfare and upkeep of…",
-      "categories": [
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Fire guts Alibiiri Mall at Lapaz",
-      "link": "https://ghanaiantimes.com.gh/fire-guts-alibiiri-mall-at-lapaz/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-22T08:23:50.000Z",
-      "summary": "A FIRE yesterday morning gutted the Alibiiri Mall at Lapaz Bigot in Accra, destroying parts of the three-storey building and prompting the Ghana National Fire Service (GNFS) to deploy six…",
       "categories": [
         "News"
       ],
