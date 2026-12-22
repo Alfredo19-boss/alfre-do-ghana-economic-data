@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T15:54:54.357Z",
+  "updated": "2026-12-22T16:04:55.542Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -28,6 +28,7 @@ window.GDC_PAPERS = {
       "summary": "The Controller and Accountant-General’s Department (CAGD) has dismissed reports that the payment of December 2026 salaries to government workers has been postponed to January 5, 2027…",
       "categories": [
         "National",
+        "Top Story",
         "CAGD",
         "January 5"
       ],

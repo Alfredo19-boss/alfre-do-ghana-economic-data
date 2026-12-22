@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-22T15:54:23.815Z",
+  "updated": "2026-12-22T16:04:24.451Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "PURC Announces New Utility Tariffs for First Quarter of 2027",
+      "link": "https://thehighstreetjournal.com/purc-announces-new-utility-tariffs-for-first-quarter-of-2027/",
+      "source": "The High Street Journal",
+      "published": "2026-12-22T16:03:02.000Z",
+      "summary": "Households and businesses to face higher utility bills in the first quarter of 2027."
+    },
     {
       "title": "We must use gold to sustain economic growth – CERPA",
       "link": "https://www.myjoyonline.com/we-must-use-gold-to-sustain-economic-growth-cerpa/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-18T08:45:32.000Z",
       "summary": "Jackson Prah, owner of JP Boadi Service Station in Kumasi, has been named Petroleum Retailer of the Year at the 13th Ghana Oil and Gas Awards (GOGA) 2026. The award recognises his…"
-    },
-    {
-      "title": "Access Bank and DBG partner on $100m green financing programme",
-      "link": "https://www.myjoyonline.com/access-bank-and-dbg-partner-on-100m-green-financing-programme/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T08:09:50.000Z",
-      "summary": "Access Bank (Ghana) PLC, in strategic partnership with Development Bank Ghana LTD (DBG), has inaugurated a landmark US$100 million green financing programme, supported by long-term…"
     }
   ]
 };
