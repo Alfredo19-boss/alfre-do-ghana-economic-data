@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T17:39:53.652Z",
+  "updated": "2026-12-22T17:49:54.691Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,28 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Stand In The Gap supports dialysis patients at Korle Bu with catheters and bill payments",
+      "link": "https://www.graphic.com.gh/news/health/stand-in-the-gap-supports-dialysis-patients-at-korle-bu-with-catheters-and-bill-payments.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-22T17:46:16.000Z",
+      "summary": "",
+      "categories": [
+        "Health"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "NPA steps up safety inspections of petroleum tankers after Jema explosion",
+      "link": "https://www.graphic.com.gh/news/general-news/npa-steps-up-safety-inspections-of-petroleum-tankers-after-jema-explosion.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-22T17:40:30.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Power fault disrupts water supply from Kpong Plant; See the affected areas",
       "link": "https://www.graphic.com.gh/news/general-news/power-fault-disrupts-water-supply-from-kpong-plant-see-the-affected-areas.html",
@@ -247,28 +269,6 @@ window.GDC_PAPERS = {
         "Sports"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Controller dismisses reports of December salary delay, says banks have started paying",
-      "link": "https://www.graphic.com.gh/news/general-news/controller-dismisses-reports-of-december-salary-delay-says-banks-have-started-paying.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-22T15:09:38.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Tamale Teaching Hospital cardiology centre project 70 per cent complete",
-      "link": "https://www.graphic.com.gh/news/general-news/tamale-teaching-hospital-cardiology-centre-project-70-per-cent-complete.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-22T14:08:58.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "Tema Churches of Christ donate GH¢200,000 items to Nsawam Prison",
