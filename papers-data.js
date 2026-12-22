@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T16:04:55.542Z",
+  "updated": "2026-12-22T16:09:54.706Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,30 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Veep meets NDC Women’s Wing executives; urges unity, hardwork",
+      "link": "https://www.graphic.com.gh/news/politics/veep-meets-ndc-womens-wing-executives-urges-unity-hardwork.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-22T16:08:45.000Z",
+      "summary": "",
+      "categories": [
+        "Politics"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Government enlists corporate Ghana to maintain Accra streets",
+      "link": "https://www.myjoyonline.com/government-enlists-corporate-ghana-to-maintain-accra-streets/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T16:06:49.000Z",
+      "summary": "Indiscriminate waste disposal, unauthorised structures, encroachment on public spaces and poor maintenance continue to undermine efforts to make Accra a clean, green and attractive city.",
+      "categories": [
+        "National",
+        "Accra",
+        "Government"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "CAGD dismisses reports of January 5 salary payment for government workers",
       "link": "https://www.myjoyonline.com/cagd-dismisses-reports-of-january-5-salary-payment-for-government-workers/",
@@ -149,24 +173,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "BoG must compel banks to build robust systems against cyber-attacks in 2027 – Dr. Atuahene",
-      "link": "https://www.myjoyonline.com/bog-must-compel-banks-to-build-robust-systems-against-cyber-attacks-in-2027-dr-atuahene/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T14:27:39.000Z",
-      "summary": "Banking Consultant, Dr. Richmond Atuahene has advised the Bank of Ghana (BoG) to empower all financial institutions in the country to withstand the wave of cyber-attacks projected to hit…",
-      "categories": [
-        "Banking and Finance",
-        "Business",
-        "Economy",
-        "HP Business 2",
-        "Technology",
-        "Banking Consultant",
-        "BoG",
-        "Dr. Richmond Atuahene"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Tamale Teaching Hospital cardiology centre project 70 per cent complete",
       "link": "https://www.graphic.com.gh/news/general-news/tamale-teaching-hospital-cardiology-centre-project-70-per-cent-complete.html",
       "source": "Daily Graphic",
@@ -226,17 +232,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/utility-tariffs-up-in-10-days-3-80-for-electricity-2-35-for-water.html",
       "source": "Daily Graphic",
       "published": "2026-12-22T11:47:20.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "US Customs warns: Do not bring bushmeat back from Christmas holidays",
-      "link": "https://www.graphic.com.gh/news/general-news/us-customs-warns-do-not-bring-bushmeat-back-from-christmas-holidays.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-22T10:58:51.000Z",
       "summary": "",
       "categories": [
         "General News"
