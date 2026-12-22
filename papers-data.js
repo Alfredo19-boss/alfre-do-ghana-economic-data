@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T03:38:03.678Z",
+  "updated": "2026-12-22T03:48:03.977Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,32 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Equatorial Guinea president’s son freed after repaying money for plane sale",
+      "link": "https://www.myjoyonline.com/equatorial-guinea-presidents-son-freed-after-repaying-money-for-plane-sale/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T23:08:00.000Z",
+      "summary": "The son of Equatorial Guinea's long-serving president has been released from prison after serving part of a six-year sentence for illegally selling an aircraft belonging to the country's…",
+      "categories": [
+        "Africa",
+        "Equatorial Guinea",
+        "Plane sale"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "One rushed and one overturned – Aston Villa’s red card chaos",
+      "link": "https://www.myjoyonline.com/one-rushed-and-one-overturned-aston-villas-red-card-chaos/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T22:59:00.000Z",
+      "summary": "Unai Emery described Aston Villa's win at Chelsea as \"my Christmas\" - although that's probably not quite how his midfielder Joao Gomes will see it.",
+      "categories": [
+        "Football",
+        "Aston Villa",
+        "Chelsea"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Top Democrat says a US invasion of Cuba would be an ‘invitation to disaster’",
       "link": "https://www.myjoyonline.com/top-democrat-says-a-us-invasion-of-cuba-would-be-an-invitation-to-disaster/",
@@ -96,32 +122,6 @@ window.GDC_PAPERS = {
         "Richarlison",
         "Tottenham Hotspur",
         "Trabzonspor"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Martinez confirmed as new USA manager",
-      "link": "https://www.myjoyonline.com/martinez-confirmed-as-new-usa-manager/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T21:51:00.000Z",
-      "summary": "Former Portugal boss Roberto Martinez has been confirmed as the new USA national team manager.",
-      "categories": [
-        "News"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana pursues labour mobility agreements with Czech Republic, Romania and Poland",
-      "link": "https://www.myjoyonline.com/ghana-pursues-labour-mobility-agreements-with-czech-republic-romania-and-poland-2/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T21:44:36.000Z",
-      "summary": "Ghana is pursuing labour mobility agreements with the Czech Republic, Romania and Poland to create employment opportunities for trained Ghanaian professionals seeking work abroad. The…",
-      "categories": [
-        "International",
-        "National",
-        "Ghana",
-        "Poland",
-        "Romania"
       ],
       "site": "https://www.myjoyonline.com/"
     },
