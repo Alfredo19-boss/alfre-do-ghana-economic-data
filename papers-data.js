@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T04:18:05.239Z",
+  "updated": "2026-12-22T04:28:05.177Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,44 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "How Ewura Adams Karim assessed his rivals to win NDC communications race",
+      "link": "https://www.myjoyonline.com/how-ewura-adams-karim-assessed-his-rivals-to-win-ndc-communications-race/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T02:15:00.000Z",
+      "summary": "Newly elected Deputy National Communications Officer of the National Democratic Congress (NDC), Ewura Adams Karim, has revealed how a detailed assessment of his opponents shaped his…",
+      "categories": [
+        "Politics",
+        "Ewura Adams Karim",
+        "NDC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Trump Accounts: Elon Musk’s SpaceX gives millions of shares to kids",
+      "link": "https://www.myjoyonline.com/trump-accounts-elon-musks-spacex-gives-millions-of-shares-to-kids/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T00:05:00.000Z",
+      "summary": "Two shares of SpaceX, together worth about $300 (£225), have been deposited into more than 9 million Trump Accounts for children.",
+      "categories": [
+        "International",
+        "Elon Musk",
+        "SpaceX"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Vance calls out hecklers as he’s booed at conservative conference",
+      "link": "https://www.myjoyonline.com/vance-calls-out-hecklers-as-hes-booed-at-conservative-conference-2/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T23:56:00.000Z",
+      "summary": "US Vice-President JD Vance was booed and heckled repeatedly during remarks he made at a conservative conference in Arizona on Saturday.",
+      "categories": [
+        "International",
+        "JD Vance"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Ewura Adams Karim admits surprise at margin of victory in NDC elections",
       "link": "https://www.myjoyonline.com/ewura-adams-karim-admits-surprise-at-margin-of-victory-in-ndc-elections/",
@@ -85,44 +123,6 @@ window.GDC_PAPERS = {
         "International",
         "Cuba",
         "US invasion"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "UN Security Council backs caretaker secretary general after deadlock to pick new leader",
-      "link": "https://www.myjoyonline.com/un-security-council-backs-caretaker-secretary-general-after-deadlock-to-pick-new-leader/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T22:41:00.000Z",
-      "summary": "The UN Security Council recommended on Monday that Catherine Pollard be appointed as its caretaker secretary general, amid deadlock over who should permanently lead the global organisation…",
-      "categories": [
-        "International",
-        "UN Security Council"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Greenland’s PM says plan made in case he was seized by US",
-      "link": "https://www.myjoyonline.com/greenlands-pm-says-plan-made-in-case-he-was-seized-by-us/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T22:29:00.000Z",
-      "summary": "Greenland's prime minister has revealed that preparations were made in case he was seized by US military forces during a dispute over the island.",
-      "categories": [
-        "International",
-        "Greenland"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-      "link": "https://www.myjoyonline.com/us-congress-passes-ai-chip-export-restrictions-in-wake-of-nvidia-scandal/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T22:25:07.000Z",
-      "summary": "The US Congress has passed export legislation imposing controls on countries building equipment with American-made AI chips, and requiring firms to track semiconductors to prevent smuggling…",
-      "categories": [
-        "Technology",
-        "AI Chip",
-        "Nvidia",
-        "US Congress"
       ],
       "site": "https://www.myjoyonline.com/"
     },
