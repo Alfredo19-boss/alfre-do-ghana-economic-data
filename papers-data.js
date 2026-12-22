@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T20:13:26.800Z",
+  "updated": "2026-12-22T20:18:27.101Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,31 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Court dismisses A-G, Minerals Commission’s objection in Northern Ashanti Mines case",
+      "link": "https://www.myjoyonline.com/court-dismisses-a-g-minerals-commissions-objection-in-northern-ashanti-mines-case/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T20:13:21.000Z",
+      "summary": "The High Court in Accra has dismissed a preliminary legal objection raised by the Attorney-General and the Minerals Commission in a suit filed by Northern Ashanti Mines Limited over the…",
+      "categories": [
+        "HP News 5",
+        "National",
+        "court",
+        "Minerals Commission"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "NACOC seizes 278,000 suspected Tramadol tablets in Ashanti Region",
+      "link": "https://www.graphic.com.gh/news/general-news/nacoc-seizes-278-000-suspected-tramadol-tablets-in-ashanti-region.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-22T20:06:14.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Don’t pursue denominational agendas in God’s church – Methodist Presiding Bishop",
       "link": "https://www.myjoyonline.com/dont-pursue-denominational-agendas-in-gods-church-methodist-presiding-bishop/",
@@ -114,21 +139,6 @@ window.GDC_PAPERS = {
         "Stonebwoy",
         "Taste the Culture",
         "Wizkid"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Six members of Maradona’s medical team guilty of contributing to his death",
-      "link": "https://www.myjoyonline.com/six-members-of-maradonas-medical-team-guilty-of-contributing-to-his-death/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T18:46:39.000Z",
-      "summary": "A court in Argentina has found six members of the medical team treating football legend Diego Maradona criminally responsible for his death in 2020.",
-      "categories": [
-        "Football",
-        "International",
-        "Sports",
-        "Diego Maradona",
-        "medical team"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -263,17 +273,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/court-grants-bail-to-ex-nsb-boss-adu-boahene-and-wife-in-ghc28-4m-gwcl-fraud-case.html",
       "source": "Daily Graphic",
       "published": "2026-12-22T16:50:19.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Court declines request to arrest Kofi Akpaloo, adjourns case to December 24",
-      "link": "https://www.graphic.com.gh/news/general-news/court-declines-request-to-arrest-kofi-akpaloo-adjourns-case-to-december-24.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-22T16:35:05.000Z",
       "summary": "",
       "categories": [
         "General News"
