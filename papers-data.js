@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T03:48:03.977Z",
+  "updated": "2026-12-22T03:58:03.986Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "‘I outgrew Canada’: Some Africans are moving back home – but it’s not always easy",
+      "link": "https://www.myjoyonline.com/i-outgrew-canada-some-africans-are-moving-back-home-but-its-not-always-easy/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-21T23:20:00.000Z",
+      "summary": "When Hilda Boateng booked a flight from Accra to Canada in 2024, she thought she was leaving Ghana for good.",
+      "categories": [
+        "Africa",
+        "Diaspora",
+        "Africans in diaspora",
+        "Canada"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Equatorial Guinea president’s son freed after repaying money for plane sale",
       "link": "https://www.myjoyonline.com/equatorial-guinea-presidents-son-freed-after-repaying-money-for-plane-sale/",
@@ -108,20 +122,6 @@ window.GDC_PAPERS = {
         "Antonio Nusa",
         "Arsenal FC",
         "Mikel Arteta"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Tottenham agree to sell Richarlison to Trabzonspor",
-      "link": "https://www.myjoyonline.com/tottenham-agree-to-sell-richarlison-to-trabzonspor/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T22:00:00.000Z",
-      "summary": "Tottenham have agreed to sell Brazil forward Richarlison to Turkish side Trabzonspor in a deal worth about £10m.",
-      "categories": [
-        "Football",
-        "Richarlison",
-        "Tottenham Hotspur",
-        "Trabzonspor"
       ],
       "site": "https://www.myjoyonline.com/"
     },
