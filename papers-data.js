@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T04:48:04.535Z",
+  "updated": "2026-12-22T04:58:04.320Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,36 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Fidelity Bank pledges strong performance and sustainable returns to shareholders",
+      "link": "https://www.myjoyonline.com/fidelity-bank-pledges-strong-performance-and-sustainable-returns-to-shareholders/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T03:49:00.000Z",
+      "summary": "Fidelity Bank has pledged to deliver strong financial performance, prudent management and sustainable returns to shareholders following its historic listing on the Ghana Stock Exchange…",
+      "categories": [
+        "Banking and Finance",
+        "National",
+        "Fidelity Bank",
+        "GSE",
+        "IPO"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Fidelity Bank unveils four-pillar growth strategy after successful IPO",
+      "link": "https://www.myjoyonline.com/fidelity-bank-unveils-four-pillar-growth-strategy-after-successful-ipo/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T03:32:00.000Z",
+      "summary": "Fidelity Bank Ghana has unveiled a four-pillar growth strategy to drive profitability, accelerate digital transformation and deliver sustainable shareholder returns following its successful…",
+      "categories": [
+        "Banking and Finance",
+        "National",
+        "Fidelity Bank",
+        "GSE",
+        "IPO"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "‘Everybody was sort of a big shot in their own right’ – Adams Karim on NDC rivals",
       "link": "https://www.myjoyonline.com/everybody-was-sort-of-a-big-shot-in-their-own-right-adams-karim-on-ndc-rivals/",
@@ -94,31 +124,6 @@ window.GDC_PAPERS = {
         "International",
         "Binance",
         "Crypto"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Trump Accounts: Elon Musk’s SpaceX gives millions of shares to kids",
-      "link": "https://www.myjoyonline.com/trump-accounts-elon-musks-spacex-gives-millions-of-shares-to-kids/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T00:05:00.000Z",
-      "summary": "Two shares of SpaceX, together worth about $300 (£225), have been deposited into more than 9 million Trump Accounts for children.",
-      "categories": [
-        "International",
-        "Elon Musk",
-        "SpaceX"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Vance calls out hecklers as he’s booed at conservative conference",
-      "link": "https://www.myjoyonline.com/vance-calls-out-hecklers-as-hes-booed-at-conservative-conference-2/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T23:56:00.000Z",
-      "summary": "US Vice-President JD Vance was booed and heckled repeatedly during remarks he made at a conservative conference in Arizona on Saturday.",
-      "categories": [
-        "International",
-        "JD Vance"
       ],
       "site": "https://www.myjoyonline.com/"
     },

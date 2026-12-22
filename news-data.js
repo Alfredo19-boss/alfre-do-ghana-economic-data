@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-22T04:47:35.411Z",
+  "updated": "2026-12-22T04:57:33.930Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,20 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Fidelity Bank pledges strong performance and sustainable returns to shareholders",
+      "link": "https://www.myjoyonline.com/fidelity-bank-pledges-strong-performance-and-sustainable-returns-to-shareholders/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T03:49:00.000Z",
+      "summary": "Fidelity Bank has pledged to deliver strong financial performance, prudent management and sustainable returns to shareholders following its historic listing on the Ghana Stock Exchange…"
+    },
+    {
+      "title": "Fidelity Bank unveils four-pillar growth strategy after successful IPO",
+      "link": "https://www.myjoyonline.com/fidelity-bank-unveils-four-pillar-growth-strategy-after-successful-ipo/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T03:32:00.000Z",
+      "summary": "Fidelity Bank Ghana has unveiled a four-pillar growth strategy to drive profitability, accelerate digital transformation and deliver sustainable shareholder returns following its successful…"
+    },
     {
       "title": "TCDA sets GH¢3 minimum price for fresh coconuts, GH¢3.50 for dry",
       "link": "https://www.myjoyonline.com/tcda-sets-gh%c2%a23-minimum-price-for-fresh-coconuts-gh%c2%a23-50-for-dry/",
@@ -1056,20 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-17T10:10:54.000Z",
       "summary": "From a modest upbringing in Bechem to international recognition, Agyeman-Duah’s journey offers lessons on raising children who can overcome limitations and contribute meaningfully to…"
-    },
-    {
-      "title": "BOG HEARING: Order in the Room Is Order in the Record",
-      "link": "https://thehighstreetjournal.com/bog-hearing-order-in-the-room-is-order-in-the-record/",
-      "source": "The High Street Journal",
-      "published": "2026-12-17T08:19:24.000Z",
-      "summary": "Parliamentary accountability depends not only on the questions asked and answers given, but also on an orderly hearing that allows the public to follow proceedings."
-    },
-    {
-      "title": "Over half of loans to agriculture, forestry and fishing sectors non-performing – BoG",
-      "link": "https://www.ghanabusinessnews.com/2026/12/17/over-half-of-loans-to-agriculture-forestry-and-fishing-sectors-non-performing-bog/",
-      "source": "Ghana Business News",
-      "published": "2026-12-17T08:17:54.000Z",
-      "summary": "More than half of loans extended by Ghanaian banks to the agriculture, forestry and fishing sectors have become non-performing, raising concerns about credit risks and the sustainability of…"
     }
   ]
 };
