@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T18:34:54.823Z",
+  "updated": "2026-12-22T18:39:54.551Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,33 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Agbodza rejects Minority’s proposal to open Accra-Kumasi expressway sections before Christmas",
+      "link": "https://www.myjoyonline.com/agbodza-rejects-minoritys-proposal-to-open-accra-kumasi-expressway-sections-before-christmas/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T18:34:07.000Z",
+      "summary": "Roads and Highways Minister Governs Kwame Agbodza has rejected calls by the Minority in Parliament for unfinished sections of the Accra-Kumasi highway to be temporarily opened to traffic…",
+      "categories": [
+        "National",
+        "Accra-Kumasi expressway",
+        "Agbodza",
+        "Christmas"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Journalists urged to revisit old scandals and pursue accountability beyond headlines",
+      "link": "https://www.myjoyonline.com/journalists-urged-to-revisit-old-scandals-and-pursue-accountability-beyond-headlines/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T18:31:38.000Z",
+      "summary": "Media and Communications Consultant Eyram Bashan has urged journalists to develop a stronger culture of follow-up investigations, warning that public accountability must not end when a…",
+      "categories": [
+        "National",
+        "Accountability",
+        "Journalists"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Barekese water plant back in operation after scheduled maintenance",
       "link": "https://www.myjoyonline.com/barekese-water-plant-back-in-operation-after-scheduled-maintenance/",
@@ -194,19 +221,6 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Minority backs Nana Asafo-Agyei Ayeh over Ablakwa’s legal action",
-      "link": "https://www.myjoyonline.com/minority-backs-nana-asafo-agyei-ayeh-over-ablakwas-legal-action/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T17:27:11.000Z",
-      "summary": "The Minority Caucus in Parliament has declared its support for the Member of Parliament for Bosome-Freho, Nana Asafo-Agyei Ayeh, following legal action instituted against him by Foreign…",
-      "categories": [
-        "Politics",
-        "Minority",
-        "Nana Asafo-Agyei Ayeh"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "2026 National Tourism Awards: Labadi Beach Hotel, Marwako, Land Tours Emerge top winners",
       "link": "https://ghanaiantimes.com.gh/2026-national-tourism-awards-labadi-beach-hotel-marwako-land-tours-emerge-top-winners/",
       "source": "Ghanaian Times",
@@ -229,20 +243,6 @@ window.GDC_PAPERS = {
         "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Roads Minister calls for tougher sanctions against concrete spillage on roads",
-      "link": "https://www.myjoyonline.com/roads-minister-calls-for-tougher-sanctions-against-concrete-spillage-on-roads/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T17:10:43.000Z",
-      "summary": "The Minister for Roads and Highways, Kwame Governs Agbodza, has called for tougher sanctions against concrete producers and ready-mixed concrete suppliers whose operations result in…",
-      "categories": [
-        "National",
-        "concrete spillage",
-        "Kwame Governs Agbodza",
-        "Minister for Roads and Highways"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Hanan Abdul-Wahab, Godfred Dame absent as Appeal Court sets judgment date",
