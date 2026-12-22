@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T16:59:54.230Z",
+  "updated": "2026-12-22T17:04:54.849Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Hanan Abdul-Wahab, Godfred Dame absent as Appeal Court sets judgment date",
+      "link": "https://www.graphic.com.gh/news/general-news/hanan-abdul-wahab-godfred-dame-absent-as-appeal-court-sets-judgment-date.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-22T17:03:13.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Court declines prosecution’s request for arrest warrant against LPG founder Kofi Akpalu",
       "link": "https://www.myjoyonline.com/court-declines-prosecutions-request-for-arrest-warrant-against-lpg-founder-kofi-akpalu/",
@@ -228,17 +239,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/npa-suspends-jp-fuel-station-at-ajiringanor-over-reckless-driving.html",
       "source": "Daily Graphic",
       "published": "2026-12-22T13:27:56.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Two injured after 'reckless' tricycle rider crashed with fuel tanker at Osino",
-      "link": "https://www.graphic.com.gh/news/general-news/two-injured-in-fuel-tanker-tricycle-crash-at-osino.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-22T12:43:32.000Z",
       "summary": "",
       "categories": [
         "General News"
