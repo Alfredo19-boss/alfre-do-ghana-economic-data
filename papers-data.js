@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T17:09:53.975Z",
+  "updated": "2026-12-22T17:14:53.359Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,32 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "PURC increases electricity, water tariffs for first quarter of 2027",
+      "link": "https://ghanaiantimes.com.gh/purc-increases-electricity-water-tariffs-for-first-quarter-of-2027/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-22T17:13:58.000Z",
+      "summary": "The Public Utilities Regulatory Commission (PURC) has announced an upward review of electricity and water tariffs for the first quarter of 2027. In its 2027 First Quarter Tariff Review…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Roads Minister calls for tougher sanctions against concrete spillage on roads",
+      "link": "https://www.myjoyonline.com/roads-minister-calls-for-tougher-sanctions-against-concrete-spillage-on-roads/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T17:10:43.000Z",
+      "summary": "The Minister for Roads and Highways, Kwame Governs Agbodza, has called for tougher sanctions against concrete producers and ready-mixed concrete suppliers whose operations result in…",
+      "categories": [
+        "National",
+        "concrete spillage",
+        "Kwame Governs Agbodza",
+        "Minister for Roads and Highways"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Hanan Abdul-Wahab, Godfred Dame absent as Appeal Court sets judgment date",
       "link": "https://www.graphic.com.gh/news/general-news/hanan-abdul-wahab-godfred-dame-absent-as-appeal-court-sets-judgment-date.html",
@@ -143,20 +169,6 @@ window.GDC_PAPERS = {
         "Extral Choral initiative",
         "Ghanaian Culture",
         "Ministry of Education"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Opoku-Agyemang eyes improved property rate collection to strengthen local governance",
-      "link": "https://www.myjoyonline.com/opoku-agyemang-eyes-improved-property-rate-collection-to-strengthen-local-governance/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T16:38:23.000Z",
-      "summary": "Vice President Professor Naana Jane Opoku-Agyemang says the government is considering the introduction of a National Property Rate Collection System to strengthen revenue mobilisation and…",
-      "categories": [
-        "HP News 10",
-        "National",
-        "Local governance",
-        "Opoku-Agyemang"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -298,17 +310,6 @@ window.GDC_PAPERS = {
       "source": "Ghanaian Times",
       "published": "2026-12-22T08:16:35.000Z",
       "summary": "JOSE Mourinho slammed the door on Endrick’s hopes of a winter escape from Real Madrid on Saturday, saying the Brazilian striker’s public plea for more playing time had only strengthened his…",
-      "categories": [
-        "Foriegn"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Ahly sink Raja in CAF Cup thanks to late goals",
-      "link": "https://ghanaiantimes.com.gh/ahly-sink-raja-in-caf-cup-thanks-to-late-goals/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-22T08:14:00.000Z",
-      "summary": "LATE goals from Achraf Bencharki and Omar El Saaiy brought Al Ahly of Egypt a 3-1 CAF Confederation Cup win over fellow North African giants, Raja Casablanca, of Morocco on Sunday. Ahmed…",
       "categories": [
         "Foriegn"
       ],
