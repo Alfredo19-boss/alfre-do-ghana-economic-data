@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T13:59:53.880Z",
+  "updated": "2026-12-22T14:09:54.405Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Dr Amaris Perbi’s ‘Victory’ celebrates everyday triumphs and Ghana’s music industry",
+      "link": "https://www.myjoyonline.com/dr-amaris-perbis-victory-celebrates-everyday-triumphs-and-ghanas-music-industry/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T14:04:49.000Z",
+      "summary": "Ghanaian gospel musician and entrepreneur Dr Amaris Perbi is using his song, ‘Victory’, to celebrate personal triumphs, encourage perseverance and highlight the growth of Ghana’s music…",
+      "categories": [
+        "Music",
+        "Dr Amaris Perby",
+        "Victory"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Over 500 children celebrate Christmas with gifts, fun in Kedzi",
       "link": "https://www.myjoyonline.com/over-500-children-celebrate-christmas-with-gifts-fun-in-kedzi/",
@@ -119,20 +132,6 @@ window.GDC_PAPERS = {
         "AI Chip",
         "export restrictions",
         "US Congress"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Wontumi’s conviction should deter politically connected galamseyers – Agalga",
-      "link": "https://www.myjoyonline.com/wontumis-conviction-should-deter-politically-connected-galamseyers-agalga/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T13:09:56.000Z",
-      "summary": "Majority Leader James Agalga says the imprisonment of former New Patriotic Party (NPP) Ashanti Regional Chairman, Bernard Antwi Boasiako, popularly known as Chairman Wontumi, should deter…",
-      "categories": [
-        "HP News 6",
-        "National",
-        "Agalga",
-        "Wontumi"
       ],
       "site": "https://www.myjoyonline.com/"
     },
