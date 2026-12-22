@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T15:04:54.205Z",
+  "updated": "2026-12-22T15:19:54.689Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Controller dismisses reports of December salary delay, says banks have started paying",
+      "link": "https://www.graphic.com.gh/news/general-news/controller-dismisses-reports-of-december-salary-delay-says-banks-have-started-paying.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-22T15:09:38.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "You begged your appointees to switch on phones; Ghanaians want you to do same – NPP to Mahama",
       "link": "https://www.myjoyonline.com/you-begged-your-appointees-to-switch-on-phones-ghanaians-want-you-to-do-same-npp-to-mahama/",
@@ -160,7 +171,7 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Two injured in fuel tanker, tricycle crash at Osino",
+      "title": "Two injured after 'reckless' tricycle rider crashed with fuel tanker at Osino",
       "link": "https://www.graphic.com.gh/news/general-news/two-injured-in-fuel-tanker-tricycle-crash-at-osino.html",
       "source": "Daily Graphic",
       "published": "2026-12-22T12:43:32.000Z",
@@ -208,17 +219,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/us-customs-warns-do-not-bring-bushmeat-back-from-christmas-holidays.html",
       "source": "Daily Graphic",
       "published": "2026-12-22T10:58:51.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "19 years after 'Justice for All': Ineffective tracking, missing documents still contributing to prolonged detention of accused persons",
-      "link": "https://www.graphic.com.gh/news/general-news/19-years-after-justice-for-all-ineffective-tracking-missing-documents-still-contributing-to-prolonged-detention-of-accused-persons.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-22T10:24:09.000Z",
       "summary": "",
       "categories": [
         "General News"
