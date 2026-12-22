@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-22T10:19:21.301Z",
+  "updated": "2026-12-22T10:24:20.951Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Construction Insurance Critical to Unlocking Needed Financing Into Ghana’s Real Estate Sector",
+      "link": "https://thehighstreetjournal.com/construction-insurance-critical-to-unlocking-needed-financing-into-ghanas-real-estate-sector/",
+      "source": "The High Street Journal",
+      "published": "2026-12-22T10:22:39.000Z",
+      "summary": "Josephine Asumbire urges Ghana's real estate developers to embrace insurance, performance bonds and risk-management measures to protect investments, improve access to bank financing…"
+    },
     {
       "title": "Fidelity Bank raises GH¢1.65b in record IPO",
       "link": "https://www.ghanabusinessnews.com/2026/12/22/fidelity-bank-raises-gh%c2%a21-65b-in-record-ipo/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-18T02:12:00.000Z",
       "summary": "The Board Chairman of the Chamber of Oil Marketing Companies (COMAC), Gabriel Kumi, has called for a fresh assessment of Ghana’s petroleum price floor, questioning whether the policy…"
-    },
-    {
-      "title": "Overcharge motorists and lose customers — COMAC chairman warns oil marketers",
-      "link": "https://www.myjoyonline.com/overcharge-motorists-and-lose-customers-comac-chairman-warns-oil-marketers/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T01:03:00.000Z",
-      "summary": "The intense competition among oil marketing companies (OMCs) is preventing fuel retailers from charging consumers excessive prices, Board Chairman of the Chamber of Oil Marketing Companies…"
     }
   ]
 };
