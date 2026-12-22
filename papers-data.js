@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T17:49:54.691Z",
+  "updated": "2026-12-22T17:54:54.031Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "AFROSON1C X 2027 announces lineup featuring Anabel Rose, RCEE, AlorG and more",
+      "link": "https://www.myjoyonline.com/afroson1c-x-2027-announces-lineup-featuring-anabel-rose-rcee-alorg-and-more/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T17:53:42.000Z",
+      "summary": "AFROSON1C X has announced its artist lineup for the second edition. The festival returns to Accra on 9 January 2027, bringing together genre-bending African talent. The 2027 lineup features…",
+      "categories": [
+        "Music",
+        "AFROSON1C",
+        "Anabel Rose"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Stand In The Gap supports dialysis patients at Korle Bu with catheters and bill payments",
       "link": "https://www.graphic.com.gh/news/health/stand-in-the-gap-supports-dialysis-patients-at-korle-bu-with-catheters-and-bill-payments.html",
@@ -175,22 +188,6 @@ window.GDC_PAPERS = {
     {
       "title": "Joy FM 90s Jam returns January 1 with music, nostalgia, offers early bird tickets at GH¢300",
       "link": "https://www.myjoyonline.com/joy-fm-90s-jam-returns-january-1-with-music-nostalgia-offers-early-bird-tickets-at-gh%c2%a2300/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T16:51:06.000Z",
-      "summary": "Joy FM, a subsidiary of The Multimedia Group Limited, is set to bring back the sounds, fashion and memories of the 1990s as it prepares to host its annual 90s Jam on New Year’s Day, January…",
-      "categories": [
-        "Arts and Culture",
-        "HP News 8",
-        "Music",
-        "National",
-        "Radio & TV",
-        "Joy FM 90s Jam"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Joy FM 90s Jam returns with music, nostalgia, offers early bird tickets at GH¢300",
-      "link": "https://www.myjoyonline.com/joy-fm-90s-jam-returns-with-music-nostalgia-offers-early-bird-tickets-at-gh%c2%a2300/",
       "source": "MyJoyOnline",
       "published": "2026-12-22T16:51:06.000Z",
       "summary": "Joy FM, a subsidiary of The Multimedia Group Limited, is set to bring back the sounds, fashion and memories of the 1990s as it prepares to host its annual 90s Jam on New Year’s Day, January…",
