@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-22T16:39:23.265Z",
+  "updated": "2026-12-22T16:44:24.530Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -15,12 +15,19 @@ window.GDC_NEWS = {
   "log": [
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (not an RSS/Atom feed)",
-    "The High Street Journal: failed (HTTP 403)",
+    "The High Street Journal: 10/10 stories",
     "Ghana Business News: 5/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Court Gives Kofi Akpaloo Until December 24 To Appear Over Gh¢3.1m COCOBOD Contract",
+      "link": "https://thehighstreetjournal.com/court-gives-kofi-akpaloo-until-december-24-to-appear-over-gh%c2%a23-1m-cocobod-contract/",
+      "source": "The High Street Journal",
+      "published": "2026-12-22T16:34:50.000Z",
+      "summary": "Akpaloo faces 18 counts, including stealing, defrauding by false pretences, wilfully causing financial loss to the State and money laundering, involving GH¢3,169,432.22"
+    },
     {
       "title": "Drama in SkyTrain Trial as Asamoah Refuses to Testify; Prosecution Seeks Conviction",
       "link": "https://thehighstreetjournal.com/drama-in-skytrain-trial-as-asamoah-refuses-to-testify-prosecution-seeks-conviction/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "Ghana Business News",
       "published": "2026-12-18T08:59:20.000Z",
       "summary": "Ghana is positioning itself as a leading medical tourism destination in Africa through the launch of an integrated digital platform to connect international patients to accredited…"
-    },
-    {
-      "title": "JP Trustees Limited’s Joshua Larbi named Young Professional of the Year at 2026 Ghana Oil & Gas Awards",
-      "link": "https://www.myjoyonline.com/jp-trustees-limiteds-joshua-larbi-named-young-professional-of-the-year-at-2026-ghana-oil-gas-awards/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T08:45:32.000Z",
-      "summary": "Chief Business Officer of JP Trustees Limited, Joshua Larbi, has been named Young Professional of the Year at the 2026 Ghana Oil & Gas Awards. He received the honour at a ceremony held at…"
     }
   ]
 };

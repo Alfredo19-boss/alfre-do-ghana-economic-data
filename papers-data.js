@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T16:39:54.282Z",
+  "updated": "2026-12-22T16:44:54.234Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Education Ministry backs Extral Choral initiative to promote Ghanaian culture and talent development",
+      "link": "https://www.myjoyonline.com/education-ministry-backs-extral-choral-initiative-to-promote-ghanaian-culture-and-talent-development/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T16:39:44.000Z",
+      "summary": "The Ministry of Education has reaffirmed its commitment to supporting initiatives that promote music, creativity and talent development among young people, describing choral music as an…",
+      "categories": [
+        "Education",
+        "National",
+        "Extral Choral initiative",
+        "Ghanaian Culture",
+        "Ministry of Education"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Opoku-Agyemang eyes improved property rate collection to strengthen local governance",
       "link": "https://www.myjoyonline.com/opoku-agyemang-eyes-improved-property-rate-collection-to-strengthen-local-governance/",
@@ -179,20 +194,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "You begged your appointees to switch on phones; Ghanaians want you to do same – NPP to Mahama",
-      "link": "https://www.myjoyonline.com/you-begged-your-appointees-to-switch-on-phones-ghanaians-want-you-to-do-same-npp-to-mahama/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T14:46:53.000Z",
-      "summary": "The New Patriotic Party (NPP) has urged President John Mahama to make himself accessible to Ghanaians, saying citizens facing economic and livelihood challenges also need his attention.",
-      "categories": [
-        "National",
-        "John Boadu",
-        "NPP",
-        "President John Mahama"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Tamale Teaching Hospital cardiology centre project 70 per cent complete",
