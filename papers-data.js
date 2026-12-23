@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T06:22:41.081Z",
+  "updated": "2026-12-23T06:32:40.345Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -58,6 +58,7 @@ window.GDC_PAPERS = {
       "summary": "The Public Utilities Regulatory Commission (PURC) has attributed the latest increases in electricity and water tariffs largely to the depreciation of the cedi against the US dollar, which…",
       "categories": [
         "National",
+        "Top Story",
         "Electricity",
         "PURC",
         "Tariff",
@@ -131,6 +132,18 @@ window.GDC_PAPERS = {
         "Prayers"
       ],
       "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "NPA suspends operations at JP Fuel Station in Adjiringanor over reckless driving",
+      "link": "https://ghanaiantimes.com.gh/npa-suspends-operations-at-jp-fuel-station-in-adjiringanor-over-reckless-driving/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-23T05:09:00.000Z",
+      "summary": "The National Petroleum Authority (NPA) has suspended operations at a JP fuel station at Adjiringanor in Accra following an incident of reckless and dangerous vehicle manoeuvres within the…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
     },
     {
       "title": "NACOC seizes 278,000 suspected Tramadol tablets in Ashanti Region",
@@ -299,17 +312,6 @@ window.GDC_PAPERS = {
       "summary": "ARISMUN 2026 entailed an unforgettable experience filled with diplomacy, debate, confidence and collaboration. It was a 3 day confrence that included fun and educational activities to…",
       "categories": [
         "Sports"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Tema Churches of Christ donate GH¢200,000 items to Nsawam Prison",
-      "link": "https://ghanaiantimes.com.gh/tema-churches-of-christ-donate-gh%c2%a2200000-items-to-nsawam-prison/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-22T08:25:40.000Z",
-      "summary": "THE Churches of Christ in Tema have donated food items and toiletries valued at GH¢200,000 to the male section of the Nsawam Medium Security Prison to support the welfare and upkeep of…",
-      "categories": [
-        "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
     }
