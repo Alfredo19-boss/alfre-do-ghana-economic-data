@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T03:57:41.711Z",
+  "updated": "2026-12-23T04:02:40.827Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+      "link": "https://www.myjoyonline.com/no-immediate-plan-for-further-military-action-in-iran-says-trump-after-eisenkot-meeting/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T02:26:00.000Z",
+      "summary": "US President Donald Trump has said there are no immediate plans for further military action in Iran after talks with Israel's new Prime Minister Gadi Eisenkot.",
+      "categories": [
+        "International",
+        "Gadi Eisenkot",
+        "Iran",
+        "Israel"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Clint Eastwood: Giant of American cinema who spent decades at the top",
       "link": "https://www.myjoyonline.com/clint-eastwood-giant-of-american-cinema-who-spent-decades-at-the-top/",
@@ -113,18 +127,6 @@ window.GDC_PAPERS = {
         "Football",
         "Neymar",
         "Santos"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Rooney to star in new BBC football quiz show",
-      "link": "https://www.myjoyonline.com/rooney-to-star-in-new-bbc-football-quiz-show/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T22:45:00.000Z",
-      "summary": "Former England and Manchester United captain Wayne Rooney is to feature in a new BBC football quiz show called Can You Beat Wayne Rooney?",
-      "categories": [
-        "Football",
-        "Can you beat Wayne Rooney"
       ],
       "site": "https://www.myjoyonline.com/"
     },
