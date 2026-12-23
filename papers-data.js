@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T21:18:25.133Z",
+  "updated": "2026-12-23T21:38:25.649Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,12 +21,39 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Asutifi North District Assembly commences construction of 20 major development projects",
+      "link": "https://www.myjoyonline.com/asutifi-north-district-assembly-commences-construction-of-20-major-development-projects/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T21:30:05.000Z",
+      "summary": "The Asutifi North District Assembly in the Ahafo Region has cut sod for 20 distinct development projects spanning seven key sectors aimed at advancing healthcare, education, sanitation…",
+      "categories": [
+        "Regional",
+        "Asutifi North District Assembly"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Obuasi SHTS headmaster’s suit against Manasseh, MGL, was a nuisance suit – Samson Lardy Anyenini",
+      "link": "https://www.myjoyonline.com/obuasi-shts-headmasters-suit-against-manasseh-mgl-was-a-nuisance-suit-samson-lardy-anyenini/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T21:25:30.000Z",
+      "summary": "Private legal practitioner Samson Lardy Anyenini has described the lawsuit filed by the embattled former headmaster of Obuasi Senior High Technical School (SHTS) against investigative…",
+      "categories": [
+        "National",
+        "Top Story",
+        "Obuasi SHTS",
+        "Samson Lardy Anyenini"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Police to publicise hotline for videos of reckless driving – ACP Obeng",
       "link": "https://www.myjoyonline.com/police-to-publicise-hotline-for-videos-of-reckless-driving-acp-obeng/",
       "source": "MyJoyOnline",
       "published": "2026-12-23T21:05:30.000Z",
       "summary": "The Ghana Police Service is preparing to open up its existing channel for reporting traffic offences by making public a dedicated telephone number through which motorists and other road…",
       "categories": [
+        "HP News 2",
         "National",
         "Police",
         "traffic offences"
@@ -67,14 +94,14 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Livestream: JoyNews’ documentary ‘Investigating the OSP’ underway",
+      "title": "Playback: JoyNews’ documentary ‘Investigating the OSP’",
       "link": "https://www.myjoyonline.com/livestream-joynews-documentary-investigating-the-osp/",
       "source": "MyJoyOnline",
       "published": "2026-12-23T20:13:46.000Z",
-      "summary": "JoyNews’ documentary, ‘Investigating the OSP’, by investigative journalist Manasseh Azure Awuni, is currently underway. Watch the livestream below.",
+      "summary": "JoyNews’ documentary, ‘Investigating the OSP’, by investigative journalist Manasseh Azure Awuni, was premiered on Wednesday, December 23.",
       "categories": [
+        "HP News 1",
         "National",
-        "Top Story",
         "Investigating the OSP"
       ],
       "site": "https://www.myjoyonline.com/"
@@ -109,22 +136,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "From a brain tumour to Jubilee House: Gladys’ journey of survival and gratitude",
-      "link": "https://www.myjoyonline.com/from-a-brain-tumour-to-jubilee-house-gladys-journey-of-survival-and-gratitude/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T19:20:57.000Z",
-      "summary": "The Jubilee House was aglow with Christmas lights as the familiar sounds of carols, scripture readings and celebration filled the Presidential precinct for the annual Festival of Nine…",
-      "categories": [
-        "Features",
-        "HP News 4",
-        "National",
-        "brain tumour",
-        "Gladys Emefa Agbo-Wedzi",
-        "Jubilee House"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "President Mahama appeals to drivers to protect lives during Christmas travels",
       "link": "https://www.graphic.com.gh/news/general-news/president-mahama-appeals-to-drivers-to-protect-lives-during-christmas-travels.html",
       "source": "Daily Graphic",
@@ -134,20 +145,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Why GNPC Explorco must drill at Chegu , even if TUA-1X finds nothing",
-      "link": "https://www.myjoyonline.com/why-gnpc-explorco-must-drill-at-chegu-even-if-tua-1x-finds-nothing/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T18:49:37.000Z",
-      "summary": "In Chegu, in the Mion District, the question is no longer whether oil and gas might lie under the Voltaian Basin. The question is whether Ghana has the courage to find out. GNPC Explorco is…",
-      "categories": [
-        "Opinion",
-        "Chegu",
-        "Explorco",
-        "GNPC"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "KNUST, ADR-SRI join forces to promote alternative dispute resolution",
