@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T11:11:01.714Z",
+  "updated": "2026-12-23T11:21:01.375Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Praise Achievement Awards marks fifth anniversary with 44 winners",
+      "link": "https://www.myjoyonline.com/praise-achievement-awards-marks-fifth-anniversary-with-44-winners/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T11:12:43.000Z",
+      "summary": "The Praise Achievement Awards celebrated its fifth anniversary with 44 winners honoured at a ceremony held at the Perez Dome in Accra on Sunday, 13th December 2026.",
+      "categories": [
+        "Events",
+        "HP Entertainment 1",
+        "Fifth edition",
+        "Praise Achoevement Awards"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "ECG moves to boost Christmas power supply in Eastern Region",
       "link": "https://www.graphic.com.gh/news/general-news/ghana-news-ecg-moves-to-boost-christmas-power-supply-in-eastern-region.html",
@@ -226,21 +240,6 @@ window.GDC_PAPERS = {
         "National",
         "Opinion",
         "Bank of Ghana"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "When the State gets its own history wrong: Ghana’s Heritage Banknotes and the anatomy of institutional failure",
-      "link": "https://www.myjoyonline.com/when-the-state-gets-its-own-history-wrong-ghanas-heritage-banknotes-and-the-anatomy-of-institutional-failure/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T09:46:16.000Z",
-      "summary": "Somewhere between the approval of Ghana’s new five-cedi banknote and its arrival in the hands of the Ghanaian public, a single letter changed. The name of one of Africa’s most celebrated…",
-      "categories": [
-        "HP Opinion 1",
-        "In Focus",
-        "National",
-        "Opinion",
-        "Heritage Banknotes"
       ],
       "site": "https://www.myjoyonline.com/"
     },
