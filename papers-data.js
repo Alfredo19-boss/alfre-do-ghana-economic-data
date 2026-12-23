@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T11:41:01.249Z",
+  "updated": "2026-12-23T11:51:01.324Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,34 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "‘I dream of playing for Ghana’ – Real Zaragoza midfielder Yussif Saidu",
+      "link": "https://www.myjoyonline.com/i-dream-of-playing-for-ghana-real-zaragoza-midfielder-yussif-saidu/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T11:42:37.000Z",
+      "summary": "Saidu, who plays for Spanish side Real Zaragoza, has revealed he is doing everything possible to ensure he is noticed by the national team handlers.",
+      "categories": [
+        "Football",
+        "Black Stars",
+        "Real Zaragoza",
+        "Yussif Saidu"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Bice Osei Kuffour: Making Ghana a regional aviation hub",
+      "link": "https://www.myjoyonline.com/bice-osei-kuffour-making-ghana-a-regional-aviation-hub/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T11:40:44.000Z",
+      "summary": "Ghana should not merely aspire to be the place West Africans fly to. It should become the place West Africans find it easiest, smartest and most commercially attractive to fly through.",
+      "categories": [
+        "Travel and Tourism",
+        "aviation",
+        "Bice Osei Kuffour",
+        "Ghana"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "GHAMRO wins High Court battle over hotel music royalties",
       "link": "https://www.myjoyonline.com/ghamro-wins-high-court-battle-over-hotel-music-royalties/",
@@ -210,38 +238,6 @@ window.GDC_PAPERS = {
         "Ghana Football Association",
         "Kumasi Sports Stadium",
         "Pitches"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "“He’s a gift from God” – Antoine Semenyo picks Messi over Ronaldo",
-      "link": "https://www.myjoyonline.com/hes-a-gift-from-god-antoine-semenyo-picks-messi-over-ronaldo/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T10:12:39.000Z",
-      "summary": "Messi and Cristiano Ronaldo have been the leading names as far as the greatest players of all time are concerned, with many having divided opinions over the long-lasting debate.",
-      "categories": [
-        "Football",
-        "HP Sports 2",
-        "National",
-        "Antoine Semenyo",
-        "Cristiano Ronaldo",
-        "Lionel Messi"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Mahama V Mahama and Mahama – A phantansmagorical between power, exile and redemption",
-      "link": "https://www.myjoyonline.com/mahama-v-mahama-and-mahama-a-phantansmagorical-between-power-exile-and-redemption/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T10:08:17.000Z",
-      "summary": "“John, would Prof Mills be proud of the man sitting in Jubilee House today?” The room has three occupants: Mahama 1.0, Opposition Leader Mahama and President Mahama, enjoying his second…",
-      "categories": [
-        "HP Opinion 3",
-        "National",
-        "Opinion",
-        "Politics",
-        "Mahama",
-        "Power"
       ],
       "site": "https://www.myjoyonline.com/"
     },
