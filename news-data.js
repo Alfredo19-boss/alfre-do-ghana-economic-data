@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-23T11:50:35.297Z",
+  "updated": "2026-12-23T12:00:32.906Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "From Bad Loans to Business: A Call for BoG to Set Up a Distressed Debt Market To Trade Bad Debt",
+      "link": "https://thehighstreetjournal.com/from-bad-loans-to-business-a-call-for-bog-to-set-up-a-distressed-debt-market-to-trade-bad-debt/",
+      "source": "The High Street Journal",
+      "published": "2026-12-23T12:00:00.000Z",
+      "summary": "Dr. H. Aku Sarpong has proposed a Distressed Debt Market where investors buy non-performing bank loans at discounted prices and pursue recoveries, potentially easing banks’ bad-loan burdens…"
+    },
     {
       "title": "The Quest to Bring Justice Closer: Are 130 New Magistrates Enough?",
       "link": "https://thehighstreetjournal.com/the-quest-to-bring-justice-closer-are-130-new-magistrates-enough/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-18T18:11:28.000Z",
       "summary": "The Ghana Free Zones Authority (GFZA) has approved the application of Gomoa Special Economic Zone Limited to operate as a Free Zones Developer, paving the way for the development of the…"
-    },
-    {
-      "title": "MMFL Targets SME Financial Services Expansion As Fintech Looks Beyond Payments",
-      "link": "https://thehighstreetjournal.com/mmfl-targets-sme-financial-services-expansion-as-fintech-looks-beyond-payments/",
-      "source": "The High Street Journal",
-      "published": "2026-12-18T18:00:00.000Z",
-      "summary": "MMFL plans to deepen financial services for businesses and individuals in 2027, targeting SME digitisation, access to financing and sustainable growth across Ghana's expanding digital…"
     }
   ]
 };

@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T11:51:01.324Z",
+  "updated": "2026-12-23T12:01:01.835Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,65 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Go to Independence Square to drift; don’t endanger innocent people – NPA CEO",
+      "link": "https://www.myjoyonline.com/go-to-independence-square-to-drift-dont-endanger-innocent-people-npa-ceo/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T11:56:20.000Z",
+      "summary": "The Chief Executive Officer of the National Petroleum Authority (NPA), Edudzi Tamakloe, has challenged people who engage in car drifting to take their activities to places such as…",
+      "categories": [
+        "National",
+        "car drifting",
+        "NPA"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ashanti Region House of Chiefs inaugurates four traditional councils after 30 years of attaining paramountcy status",
+      "link": "https://www.myjoyonline.com/ashanti-region-house-of-chiefs-inaugurates-four-traditional-councils-after-30-years-of-attaining-paramountcy-status/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T11:54:46.000Z",
+      "summary": "The Ashanti Regional House of Chiefs has inaugurated four traditional councils after attaining paramountcy status in 1996, bringing an end to a three-decade wait for the formal…",
+      "categories": [
+        "Regional",
+        "Ashanti Regional House of Chiefs",
+        "traditional councils"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Wenchi High Court Complex commissioned to expand access to justice",
+      "link": "https://www.myjoyonline.com/wenchi-high-court-complex-commissioned-to-expand-access-to-justice/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T11:53:32.000Z",
+      "summary": "Residents of Wenchi and its surrounding districts now have easier access to justice following the commissioning of a newly constructed High Court complex in the heart of the Bono Region.",
+      "categories": [
+        "National"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Make ‘No to drugs’ regular sermon in churches, mosques - NACOC boss admonishes religious leaders",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-make-no-to-drugs-regular-sermon-in-churches-mosques-nacoc-boss-admonishes-religious-leaders.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-23T11:51:20.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "2nd Phase of Azumah Resources Mine: Indigenous companies have capacity to harness mineral resources - President",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-2nd-phase-of-azumah-resources-mine-indigenous-companies-have-capacity-to-harness-mineral-resources-president.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-23T11:48:10.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "‘I dream of playing for Ghana’ – Real Zaragoza midfielder Yussif Saidu",
       "link": "https://www.myjoyonline.com/i-dream-of-playing-for-ghana-real-zaragoza-midfielder-yussif-saidu/",
@@ -168,78 +227,6 @@ window.GDC_PAPERS = {
         "Education"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Academic City, Korle Bu Cardio Centre partner on innovation",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-academic-city-korle-bu-cardio-centre-partner-on-innovation.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-23T10:41:54.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Brain health initiative launched",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-brain-health-initiative-launched.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-23T10:36:37.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Poor pitches a major problem in Ghana – Antoine Semenyo",
-      "link": "https://www.myjoyonline.com/poor-pitches-a-major-problem-in-ghana-antoine-semenyo/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T10:30:30.000Z",
-      "summary": "The Manchester City forward believes expectations of national team players are often high, with supporters demanding goals and impressive displays without paying enough attention to the…",
-      "categories": [
-        "Football",
-        "National",
-        "Antoine Semenyo",
-        "Black Stars",
-        "Ghana"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "GWL urges residents to conserve water as dry season approaches",
-      "link": "https://www.myjoyonline.com/gwl-urges-residents-to-conserve-water-as-dry-season-approaches/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T10:27:54.000Z",
-      "summary": "Ghana Water Limited has urged residents to adopt water conservation practices, including storing water when supply is available and avoiding the use of hosepipes to wash vehicles, as the…",
-      "categories": [
-        "National",
-        "Dry Season",
-        "Ghana Water Limited"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Semenyo demands better pitches to reproduce club form with Black Stars",
-      "link": "https://www.myjoyonline.com/semenyo-demands-better-pitches-to-reproduce-club-form-with-black-stars/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T10:17:38.000Z",
-      "summary": "Semenyo, who made his debut for Ghana four years ago, has scored just three goals in 38 appearances.",
-      "categories": [
-        "Football",
-        "HP Sports 1",
-        "National",
-        "Sports",
-        "Accra Sports Stadium",
-        "Antoine Semenyo",
-        "Black Stars",
-        "Ebenezer Mensah",
-        "Ghana",
-        "Ghana Football Association",
-        "Kumasi Sports Stadium",
-        "Pitches"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "New Wa Airport to be completed in 24 months — Mahama",
