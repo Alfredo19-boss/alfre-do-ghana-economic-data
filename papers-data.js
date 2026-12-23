@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T06:02:41.542Z",
+  "updated": "2026-12-23T06:22:41.081Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -42,6 +42,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-23T05:52:00.000Z",
       "summary": "President John Dramani Mahama has directed TraffiTech to deploy its mobile monitoring units on major highways across the country to detect and penalise motorists who exceed speed limits…",
       "categories": [
+        "HP News 1",
         "National",
         "Christmas",
         "Mahama",
