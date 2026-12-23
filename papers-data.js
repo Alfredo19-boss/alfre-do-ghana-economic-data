@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T09:41:01.800Z",
+  "updated": "2026-12-23T09:51:01.037Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,62 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "When the State gets its own history wrong: Ghana’s Heritage Banknotes and the anatomy of institutional failure",
+      "link": "https://www.myjoyonline.com/when-the-state-gets-its-own-history-wrong-ghanas-heritage-banknotes-and-the-anatomy-of-institutional-failure/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T09:46:16.000Z",
+      "summary": "Somewhere between the approval of Ghana’s new five-cedi banknote and its arrival in the hands of the Ghanaian public, a single letter changed. The name of one of Africa’s most celebrated…",
+      "categories": [
+        "HP Opinion 1",
+        "In Focus",
+        "National",
+        "Opinion",
+        "Heritage Banknotes"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Takoradi Central Church of Christ donates equipment, GH¢50,000 to Kwesimintsim Hospital",
+      "link": "https://www.myjoyonline.com/takoradi-central-church-of-christ-donates-equipment-gh%c2%a250000-to-kwesimintsim-hospital/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T09:42:30.000Z",
+      "summary": "The Kwesimintsim Government Hospital has received medical equipment, essential consumables and GH¢50,000 from the Takoradi Central Church of Christ to strengthen healthcare delivery and…",
+      "categories": [
+        "Regional",
+        "Donation",
+        "Kwesimintsim hospital",
+        "Takoradi church of christ"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "From crowdfunding to climate action: Accra Flood Resilience Project secures €60,000 IOM grant",
+      "link": "https://www.myjoyonline.com/from-crowdfunding-to-climate-action-accra-flood-resilience-project-secures-e60000-iom-grant/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T09:41:25.000Z",
+      "summary": "A collaborative effort bringing together diaspora networks and local environmental organisations has secured €60,000 in additional funding to strengthen disaster preparedness and climate…",
+      "categories": [
+        "National",
+        "Accra flood",
+        "Climate Action",
+        "IOM"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "GPHA unions urge Acting Director-General to address delayed promotions, staff welfare",
+      "link": "https://www.myjoyonline.com/gpha-unions-urge-acting-director-general-to-address-delayed-promotions-staff-welfare/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T09:39:01.000Z",
+      "summary": "The four local unions of the Ghana Ports and Harbours Authority (GPHA) have called on Acting Director-General Tebon Zuma to prioritise delayed staff promotions, upgrading, inadequate…",
+      "categories": [
+        "Business",
+        "habours",
+        "ports"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Government secures release of 14 more Ghanaians from Libyan detention centre following diplomatic talks",
       "link": "https://www.myjoyonline.com/government-secures-release-of-14-more-ghanaians-from-libyan-detention-centre-following-diplomatic-talks/",
@@ -77,19 +133,6 @@ window.GDC_PAPERS = {
         "Accra-Kumasi Bypass project",
         "Contractors",
         "Minority"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Kaneshie Market explores Zero-Waste future as GYEM introduces new initiative",
-      "link": "https://www.myjoyonline.com/kaneshie-market-explores-zero-waste-future-as-gyem-introduces-new-initiative/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T09:19:48.000Z",
-      "summary": "The Ghana Youth Environmental Movement (GYEM) has engaged market leaders and other stakeholders at Kaneshie Market in Accra as part of plans to introduce a new approach to waste management…",
-      "categories": [
-        "Features",
-        "GYEM",
-        "Kaneshie Market"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -180,52 +223,6 @@ window.GDC_PAPERS = {
         "Foriegn"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Court dismisses Charles Nii Teiko Tagoe’s bid to strike out Blaise Asanga defamation suit",
-      "link": "https://www.myjoyonline.com/court-dismisses-charles-nii-teiko-tagoes-bid-to-strike-out-blaise-asanga-defamation-suit/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T05:58:00.000Z",
-      "summary": "The High Court in Accra has dismissed an application by former presidential staffer Charles Nii Teiko Tagoe seeking to have a defamation suit filed against him by Blaise Asanga, an aide to…",
-      "categories": [
-        "National",
-        "Ablakwa",
-        "Blaise Asanga",
-        "Charles Nii Teiko Tagoe",
-        "court"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Mahama orders TraffiTech mobile units onto highways to clamp down on speeding ahead of Christmas",
-      "link": "https://www.myjoyonline.com/mahama-orders-traffitech-mobile-units-onto-highways-to-clamp-down-on-speeding-ahead-of-christmas/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T05:52:00.000Z",
-      "summary": "President John Mahama has directed TrafficTech to deploy its mobile units onto major highways across the country to clamp down on speeding and reduce road accidents during the Christmas…",
-      "categories": [
-        "HP News 1",
-        "National",
-        "Christmas",
-        "Mahama",
-        "TraffiTech"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "PURC blames cedi depreciation for January electricity, water tariff increases",
-      "link": "https://www.myjoyonline.com/purc-blames-cedi-depreciation-for-january-electricity-water-tariff-increases/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T05:45:00.000Z",
-      "summary": "The Public Utilities Regulatory Commission (PURC) has attributed the latest increases in electricity and water tariffs largely to the depreciation of the cedi against the US dollar, which…",
-      "categories": [
-        "National",
-        "Top Story",
-        "Electricity",
-        "PURC",
-        "Tariff",
-        "Water"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "NACOC seizes 278,000 suspected Tramadol tablets in Ashanti Region",

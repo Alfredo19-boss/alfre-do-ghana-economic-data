@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-23T09:40:32.952Z",
+  "updated": "2026-12-23T09:50:30.521Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,20 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Poor Data Quality Threatens AI Adoption in Transfer Pricing, EY Survey Finds",
+      "link": "https://thehighstreetjournal.com/poor-data-quality-threatens-ai-adoption/",
+      "source": "The High Street Journal",
+      "published": "2026-12-23T09:48:47.000Z",
+      "summary": "Poor data quality and disconnected information systems are emerging as the biggest obstacles to artificial intelligence adoption in corporate tax functions"
+    },
+    {
+      "title": "GPHA unions urge Acting Director-General to address delayed promotions, staff welfare",
+      "link": "https://www.myjoyonline.com/gpha-unions-urge-acting-director-general-to-address-delayed-promotions-staff-welfare/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T09:39:01.000Z",
+      "summary": "The four local unions of the Ghana Ports and Harbours Authority (GPHA) have called on Acting Director-General Tebon Zuma to prioritise delayed staff promotions, upgrading, inadequate…"
+    },
     {
       "title": "AI Reshapes Banking as Human Judgement Becomes the New Advantage",
       "link": "https://thehighstreetjournal.com/ai-reshapes-banking-as-human-judgement-becomes-the-new-advantage/",
@@ -1056,20 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-18T17:51:38.000Z",
       "summary": "Imagine a Ghanaian banking industry in which every bank is well-capitalised, highly liquid, profitable and fully compliant with regulatory requirements, yet manufacturers cannot obtain…"
-    },
-    {
-      "title": "EU’S €1.91 Bn TikTok Fine Could Reshape Global Digital Advertising Business",
-      "link": "https://thehighstreetjournal.com/eus-e1-91-bn-tiktok-fine-could-reshape-global-digital-advertising-business/",
-      "source": "The High Street Journal",
-      "published": "2026-12-18T16:20:00.000Z",
-      "summary": "The European Commission's decision challenges the commercial use of engagement-driven platform design and could have implications for advertisers, creators and digital businesses worldwide."
-    },
-    {
-      "title": "Pesa secures Bank of Ghana approval as International Money Transfer Operator",
-      "link": "https://gna.org.gh/2026/12/pesa-secures-bank-of-ghana-approval-as-international-money-transfer-operator/",
-      "source": "Ghana News Agency",
-      "published": "2026-12-18T15:41:06.000Z",
-      "summary": "Stay up-to-date on the latest news from Ghana and the world. Visit the Ghana News Agency (GNA) website now. GNA provides comprehensive coverage of Ghanaian politics, economy, business and…"
     }
   ]
 };
