@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T08:41:02.075Z",
+  "updated": "2026-12-23T08:51:01.779Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,83 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Spanish Supreme Court upholds ex-football chief Rubiales ‘kiss’ conviction",
+      "link": "https://ghanaiantimes.com.gh/spanish-supreme-court-upholds-ex-football-chief-rubiales-kiss-conviction/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-23T08:50:52.000Z",
+      "summary": "Spain’s Supreme Court has upheld the sexual assault conviction of Luis Rubiales, the former head of the national football federation (RFEF), for kissing Jenni Hermoso on the mouth without…",
+      "categories": [
+        "Foriegn"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Watkins dismisses Premier League return amid Man United link",
+      "link": "https://ghanaiantimes.com.gh/watkins-dismisses-premier-league-return-amid-man-united-link/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-23T08:49:37.000Z",
+      "summary": "Al-Hilal ‌forward Ollie Watkins has shut ⁠down reports ⁠of a return to the English Premier League, saying he has no interest ⁠in leaving Saudi Arabia despite being linked with Manchester…",
+      "categories": [
+        "Foriegn"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Maradona doctors given prison terms of up to 10 years over his death",
+      "link": "https://ghanaiantimes.com.gh/maradona-doctors-given-prison-terms-of-up-to-10-years-over-his-death/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-23T08:48:27.000Z",
+      "summary": "A court in Argentina sentenced Diego Maradona’s doctor, psychiatrist and medical coordinator to prison terms of between eight and 10 years yesterday after convicting them of criminal…",
+      "categories": [
+        "Foriegn"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Neymar extends contract with Santos",
+      "link": "https://ghanaiantimes.com.gh/neymar-extends-contract-with-santos/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-23T08:46:36.000Z",
+      "summary": "Neymar has ended speculation about his future by signing a new contract with Brazilian club, Santos. The 34-year-old, who has previously been linked with a move to Major League Soccer…",
+      "categories": [
+        "Foriegn"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Martinez confirmed as new USA manager",
+      "link": "https://ghanaiantimes.com.gh/martinez-confirmed-as-new-usa-manager/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-23T08:44:49.000Z",
+      "summary": "Former Portugal boss, Roberto Martinez, has been confirmed as the new USA national team manager. Martinez, 53, had been out of work since July 8 following Portugal’s last-16 exit at the…",
+      "categories": [
+        "Foriegn"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Williams brothers’ hero, villain as resilient Bilbao beat Betis in Christmas thriller",
+      "link": "https://ghanaiantimes.com.gh/williams-brothers-hero-villain-as-resilient-bilbao-beat-betis-in-christmas-thriller/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-23T08:42:59.000Z",
+      "summary": "Iñaki Williams was sent off and his brother Nico scored the second-half winner as Athletic Bilbao came from behind to beat Real Betis 2-1 in La Liga on Monday. Williams’s brothers take…",
+      "categories": [
+        "Foriegn"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Alysson double gives Villa victory over Chelsea",
+      "link": "https://ghanaiantimes.com.gh/alysson-double-gives-villa-victory-over-chelsea/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-23T08:41:19.000Z",
+      "summary": "A 10-man Aston Villa defeated Chelsea 2-0 in an action-packed Premier League encounter at Stamford Bridge on Monday. Alysson got on the end of two first-half assists from Johan Manzambi to…",
+      "categories": [
+        "Foriegn"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
       "title": "FIFA approves 23 Ghanaian referees for 2027 Season",
       "link": "https://ghanaiantimes.com.gh/fifa-approves-23-ghanaian-referees-for-2027-season/",
       "source": "Ghanaian Times",
@@ -28,86 +105,6 @@ window.GDC_PAPERS = {
       "summary": "The Ghana Football Association (GFA) has announced the list of 23 Ghanaian match officials approved by FIFA to officiate international matches during the 2027 calendar year, with…",
       "categories": [
         "Sports"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Kotoko, Hearts chase Boxing Day momentum as festive GPL drama heats up",
-      "link": "https://ghanaiantimes.com.gh/kotoko-hearts-chase-boxing-day-momentum-as-festive-gpl-drama-heats-up/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-23T08:36:12.000Z",
-      "summary": "The Ghana Premier League (GPL) will continue through the Christmas period, with Matchweek 16 offering another round of exciting fixtures as clubs battle for points in the race for the…",
-      "categories": [
-        "Sports"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Absa Bank makes homeownership easier for Ghanaians abroad",
-      "link": "https://ghanaiantimes.com.gh/absa-bank-makes-homeownership-easier-for-ghanaians-abroad/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-23T08:32:06.000Z",
-      "summary": "ABSA Bank Ghana is helping Ghanaians living abroad overcome the challenges associated with owning property back home through mortgage financing solutions that support outright property…",
-      "categories": [
-        "Business"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Expedite passage of new Statistics Bill in 2027 …Govt Statistician urges Parliament",
-      "link": "https://ghanaiantimes.com.gh/expedite-passage-of-new-statistics-bill-in-2027-govt-statistician-urges-parliament/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-23T08:30:10.000Z",
-      "summary": "THE Government Statistician, Dr Alhassan Iddrisu, has called on Parliament to prioritise the passage of a new Statistics Bill, expected to be submitted to the House in 2027, saying it will…",
-      "categories": [
-        "Business"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "NCA to name, shame persistent 112 prank callers",
-      "link": "https://ghanaiantimes.com.gh/nca-to-name-shame-persistent-112-prank-callers/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-23T08:27:34.000Z",
-      "summary": "The National Communications Authority (NCA) is considering publishing the names of people who repeatedly make prank calls to Ghana’s emergency number, 112, as part of efforts to curb abuse…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Illegal power extensions blamed for low voltage, outages in Eastern Region",
-      "link": "https://ghanaiantimes.com.gh/illegal-power-extensions-blamed-for-low-voltage-outages-in-eastern-region/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-23T08:22:14.000Z",
-      "summary": "ILLEGAL extensions of electricity supply by some consumers are contributing to low voltage, frequent power outages and damage to transformers in parts of the Eastern Region, the General…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Forestry Commission seeks stronger public support to protect forests",
-      "link": "https://ghanaiantimes.com.gh/forestry-commission-seeks-stronger-public-support-to-protect-forests/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-23T08:18:33.000Z",
-      "summary": "THE Chief Executive of the Forestry Commission, Dr Hugh Brown, has called for greater public participation in protecting Ghana’s forests, saying the fight against illegal mining and forest…",
-      "categories": [
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Pres Mahama hails Azumah Mine project • Calls for greater local participation in mining",
-      "link": "https://ghanaiantimes.com.gh/pres-mahama-hails-azumah-mine-project-calls-for-greater-local-participation-in-mining/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-23T08:15:18.000Z",
-      "summary": "PRESIDENT John Dramani Mahama has called for greater participation by indigenous companies in Ghana’s mining sector, saying local firms now have the technology, skilled personnel and…",
-      "categories": [
-        "Hot!",
-        "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
     },
