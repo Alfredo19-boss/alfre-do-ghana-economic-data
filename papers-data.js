@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T06:42:41.115Z",
+  "updated": "2026-12-23T07:01:01.125Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,62 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Another 20 lives lost at Asitey: Beyond reactive rhetoric, Ghana’s daily road carnage must stop",
+      "link": "https://ghanaiantimes.com.gh/another-20-lives-lost-at-asitey-beyond-reactive-rhetoric-ghanas-daily-road-carnage-must-stop/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-23T06:57:06.000Z",
+      "summary": "With over 2,500 road deaths recorded in 11 months, automated cameras in Accra and long-term dualisation plans will not save today’s travellers unless highway enforcement, vehicle…",
+      "categories": [
+        "Features"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Africa’s next natural resource is data: Why the digital & AI economy will be built on information",
+      "link": "https://ghanaiantimes.com.gh/africas-next-natural-resource-is-data-why-the-digital-ai-economy-will-be-built-on-information/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-23T06:55:36.000Z",
+      "summary": "FOR generations, Africa’s economic story has been told through natural resources: gold, cocoa, oil, diamonds and copper. As the global economy becomes increasingly digital and artificial…",
+      "categories": [
+        "Features"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Expedite work on Accra-Kumasi dualisation – Minority",
+      "link": "https://ghanaiantimes.com.gh/expedite-work-on-accra-kumasi-dualisation-minority/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-23T06:50:30.000Z",
+      "summary": "The Ranking Member on Parliament’s Committee on Roads and Transport, Mr Kennedy Nyarko Osei, has called on the government to expedite work on the Accra-Kumasi Highway dualisation project to…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Christmas must inspire accountability and national renewal",
+      "link": "https://ghanaiantimes.com.gh/christmas-must-inspire-accountability-and-national-renewal/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-23T06:45:25.000Z",
+      "summary": "As Ghanaians prepare to celebrate Christmas and usher in a New Year, the message from Christian leaders is clear: the season must be about more than merrymaking, expensive celebrations and…",
+      "categories": [
+        "Editorial"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "MoMAG cautions mobile money agents against distance cash-outs",
+      "link": "https://ghanaiantimes.com.gh/momag-cautions-mobile-money-agents-against-distance-cash-outs/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-23T06:42:53.000Z",
+      "summary": "THE Mobile Money Advocacy Group Ghana (MoMAG) has cautioned mobile money agents against releasing cash to customers without physically verifying their identities. According to the group…",
+      "categories": [
+        "Crime"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
     {
       "title": "99 suspects arrested in Christmas special operations in Central Region",
       "link": "https://ghanaiantimes.com.gh/99-suspects-arrested-in-christmas-special-operations-in-central-region/",
@@ -181,42 +237,6 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Dr. Amaris Perbi’s ‘Victory’ celebrates faith, everyday triumphs and Ghana’s growing music industry",
-      "link": "https://ghanaiantimes.com.gh/dr-amaris-perbis-victory-celebrates-faith-everyday-triumphs-and-ghanas-growing-music-industry/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-22T18:09:58.000Z",
-      "summary": "Ghanaian gospel musician and entrepreneur, Dr. Amaris Perbi, is using his new song ‘Victory’ to deliver a message that cuts across genres, faiths and personal circumstances — everyone has a…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "H.E. Lana Zaki Nusseibeh: A candidacy for new era of global leadership",
-      "link": "https://ghanaiantimes.com.gh/h-e-lana-zaki-nusseibeh-a-candidacy-for-new-era-of-global-leadership/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-22T18:07:07.000Z",
-      "summary": "The United Nations stands at one of the most consequential crossroads in its history. Escalating geopolitical tensions, humanitarian emergencies, climate change, economic inequality and…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Miss Ghana Foundation extends health, financial literacy outreach to market women at Makola",
-      "link": "https://ghanaiantimes.com.gh/miss-ghana-foundation-extends-health-financial-literacy-outreach-to-market-women-at-makola/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-22T18:02:05.000Z",
-      "summary": "The Miss Ghana Foundation on Friday, December 18, 2026, organised a Christmas health, financial literacy and blood donation outreach for market women at Rawlings Park, Makola, in Accra…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
       "title": "Live by faith and emulate Christ this Christmas — Rev Dr Semanshia urges Christians",
       "link": "https://www.graphic.com.gh/news/general-news/live-by-faith-and-emulate-christ-this-christmas-rev-dr-semanshia-urges-christians.html",
       "source": "Daily Graphic",
@@ -270,30 +290,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "2026 National Tourism Awards: Labadi Beach Hotel, Marwako, Land Tours Emerge top winners",
-      "link": "https://ghanaiantimes.com.gh/2026-national-tourism-awards-labadi-beach-hotel-marwako-land-tours-emerge-top-winners/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-22T17:19:32.000Z",
-      "summary": "The 29th edition of the National Tourism Awards was held on Friday, December 18, at the Osu Castle Gardens in Accra, under the theme “Celebrating Excellence Beyond Borders, The Black Star…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "PURC increases electricity, water tariffs for first quarter of 2027",
-      "link": "https://ghanaiantimes.com.gh/purc-increases-electricity-water-tariffs-for-first-quarter-of-2027/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-22T17:13:58.000Z",
-      "summary": "The Public Utilities Regulatory Commission (PURC) has announced an upward review of electricity and water tariffs for the first quarter of 2027. In its 2027 First Quarter Tariff Review…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
     },
     {
       "title": "Hanan Abdul-Wahab, Godfred Dame absent as Appeal Court sets judgment date",
