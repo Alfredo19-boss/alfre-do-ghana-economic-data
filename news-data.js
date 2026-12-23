@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-23T20:02:50.850Z",
+  "updated": "2026-12-23T20:27:56.079Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "JP Clarifies: No drifting, racing or stunts were authorised at Adjiringanor Station",
+      "link": "https://www.myjoyonline.com/jp-clarifies-no-drifting-racing-or-stunts-were-authorised-at-adjiringanor-station/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T20:19:02.000Z",
+      "summary": "JP Trustees Ltd has explained the circumstances surrounding the reckless driving incident at its Adjiringanor service station, insisting that no vehicle displays, drifting, racing or stunts…"
+    },
     {
       "title": "45 women agripreneurs strengthen capacity under WIPO intellectual property programme in Accra",
       "link": "https://www.myjoyonline.com/45-women-agripreneurs-strengthen-capacity-under-wipo-intellectual-property-programme-in-accra/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "Ghana Business News",
       "published": "2026-12-19T09:27:01.000Z",
       "summary": "Parliament on Friday approved the Appropriation Bill, 2026, authorising the withdrawal of GH¢421,177,508,984 to finance government operations for the 2027 financial year, ending December…"
-    },
-    {
-      "title": "Tina Turner’s What’s Love Got to Do with It?",
-      "link": "https://thehighstreetjournal.com/tina-turners-whats-love-got-to-do-with-it/",
-      "source": "The High Street Journal",
-      "published": "2026-12-19T09:24:54.000Z",
-      "summary": "When the body says “Come closer” but the brain says “Remember what happened last time!” Ohhh Tina Turner! The woman with the magnificent hair, a pair of legs that were famously insured for…"
     }
   ]
 };

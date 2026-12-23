@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T20:03:21.554Z",
+  "updated": "2026-12-23T20:28:26.346Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,37 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "JP Clarifies: No drifting, racing or stunts were authorised at Adjiringanor Station",
+      "link": "https://www.myjoyonline.com/jp-clarifies-no-drifting-racing-or-stunts-were-authorised-at-adjiringanor-station/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T20:19:02.000Z",
+      "summary": "JP Trustees Ltd has explained the circumstances surrounding the reckless driving incident at its Adjiringanor service station, insisting that no vehicle displays, drifting, racing or stunts…",
+      "categories": [
+        "Business",
+        "HP Business 3",
+        "HP News 3",
+        "National",
+        "News",
+        "Adjiringanor Station",
+        "JP fuel station",
+        "JP Trustees Ltd"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Livestream: JoyNews’ documentary on Investigating the OSP",
+      "link": "https://www.myjoyonline.com/livestream-joynews-documentary-investigating-the-osp/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T20:13:46.000Z",
+      "summary": "JoyNews’ documentary, ‘Investigating the OSP’, by investigative journalist Manasseh Azure Awuni, is currently underway. Watch the livestream below.",
+      "categories": [
+        "National",
+        "Top Story",
+        "Investigating the OSP"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "45 women agripreneurs strengthen capacity under WIPO intellectual property programme in Accra",
       "link": "https://www.myjoyonline.com/45-women-agripreneurs-strengthen-capacity-under-wipo-intellectual-property-programme-in-accra/",
@@ -112,36 +143,6 @@ window.GDC_PAPERS = {
       "categories": [
         "International",
         "Christmas"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Fire razes six-bedroom compound house and destroys belongings at Bubuashie",
-      "link": "https://www.myjoyonline.com/fire-razes-six-bedroom-compound-house-and-destroys-belongings-at-bubuashie/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T18:27:48.000Z",
-      "summary": "A fire outbreak at Bubuashie, near Cable and Wireless in Accra, has destroyed a six-bedroom compound house, its attached kitchen and all personal belongings inside the property.",
-      "categories": [
-        "HP News 10",
-        "HP News 6",
-        "National",
-        "Bubuashie",
-        "Ghana National Fire Service"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana Prisons Service arrests eight suspected illegal miners near Duayaw Nkwanta prison",
-      "link": "https://www.myjoyonline.com/ghana-prisons-service-arrests-eight-suspected-illegal-miners-near-duayaw-nkwanta-prison/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T18:27:32.000Z",
-      "summary": "The Ghana Prisons Service has arrested eight persons suspected of engaging in illegal mining on land close to the prison facility at Duayaw Nkwanta in the Ahafo Region.",
-      "categories": [
-        "HP News 8",
-        "National",
-        "Duayaw Nkwanta prison",
-        "Ghana Prisons Service",
-        "Suspected illegal miners"
       ],
       "site": "https://www.myjoyonline.com/"
     },
