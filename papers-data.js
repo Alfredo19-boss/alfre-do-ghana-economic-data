@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T19:03:20.542Z",
+  "updated": "2026-12-23T19:33:21.357Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,46 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Greater Accra region records largest share of total secured credit of GH¢31.8bn – BoG",
+      "link": "https://www.myjoyonline.com/greater-accra-region-records-largest-share-of-total-secured-credit-of-gh%c2%a231-8bn-bog/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T19:29:03.000Z",
+      "summary": "The Greater Accra region recorded the largest share of total secured credit, accounting for GH¢31.8 billion, representing 84.3%, according to the 3rd Quarter Collateral Registry report by…",
+      "categories": [
+        "Banking and Finance",
+        "Business",
+        "Economy",
+        "HP Business 2"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "From a brain tumour to Jubilee House: Gladys’ journey of survival and gratitude",
+      "link": "https://www.myjoyonline.com/from-a-brain-tumour-to-jubilee-house-gladys-journey-of-survival-and-gratitude/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T19:20:57.000Z",
+      "summary": "The Jubilee House was aglow with Christmas lights as the familiar sounds of carols, scripture readings and celebration filled the Presidential precinct for the annual Festival of Nine…",
+      "categories": [
+        "Features",
+        "National",
+        "brain tumour",
+        "Gladys Emefa Agbo-Wedzi",
+        "Jubilee House"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "President Mahama appeals to drivers to protect lives during Christmas travels",
+      "link": "https://www.graphic.com.gh/news/general-news/president-mahama-appeals-to-drivers-to-protect-lives-during-christmas-travels.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-23T19:14:52.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Why GNPC Explorco must drill at Chegu , even if TUA-1X finds nothing",
       "link": "https://www.myjoyonline.com/why-gnpc-explorco-must-drill-at-chegu-even-if-tua-1x-finds-nothing/",
@@ -99,34 +139,6 @@ window.GDC_PAPERS = {
         "Top Story",
         "Acting Rent Commissioner",
         "UGEL"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "BoG grants authorisation to 16 FX Brokers to operate on Ghana Interbank FX market",
-      "link": "https://www.myjoyonline.com/bog-grants-authorisation-to-16-fx-brokers-to-operate-on-ghana-interbank-fx-market/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T18:14:55.000Z",
-      "summary": "The Bank of Ghana (BoG) has granted authorisation to 16 Foreign Exchange (FX) Brokers to operate on the Ghana Interbank FX market from January 1, 2027, to December 31, 2027. The firms…",
-      "categories": [
-        "Banking and Finance",
-        "Business",
-        "HP Business 1"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Kasapreko PLC donates GH¢150,000 to National Cardiothoracic Centre under Awake campaign",
-      "link": "https://www.myjoyonline.com/kasapreko-plc-donates-gh%c2%a2150000-to-national-cardiothoracic-centre-under-awake-campaign/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T17:57:22.000Z",
-      "summary": "Kasapreko PLC has donated GH¢150,000 to the National Cardiothoracic Centre at the Korle Bu Teaching Hospital to support patients requiring financial assistance for heart surgeries. The…",
-      "categories": [
-        "Business",
-        "Investments",
-        "Awake campaign",
-        "Kasapreko PLC",
-        "National Cardiothoracic Centre"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -260,17 +272,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/police-commence-nationwide-operation-father-christmas-ahead-of-festive-season.html",
       "source": "Daily Graphic",
       "published": "2026-12-23T12:25:41.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Traffitech to start arresting drink driving, wrong parking, road worthiness, no insurance and other offences from 2027 after successful over-speeding, red light arrests - Muntaka",
-      "link": "https://www.graphic.com.gh/news/general-news/traffitech-to-start-arresting-drink-driving-wrong-parking-road-worthiness-no-insurance-and-other-offences-from-2027-after-successful-over-speeding-red-light-arrests-muntaka.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-23T12:05:54.000Z",
       "summary": "",
       "categories": [
         "General News"

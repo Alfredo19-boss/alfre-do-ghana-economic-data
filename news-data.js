@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-23T19:02:55.441Z",
+  "updated": "2026-12-23T19:32:50.599Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Greater Accra region records largest share of total secured credit of GH¢31.8bn – BoG",
+      "link": "https://www.myjoyonline.com/greater-accra-region-records-largest-share-of-total-secured-credit-of-gh%c2%a231-8bn-bog/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T19:29:03.000Z",
+      "summary": "The Greater Accra region recorded the largest share of total secured credit, accounting for GH¢31.8 billion, representing 84.3%, according to the 3rd Quarter Collateral Registry report by…"
+    },
     {
       "title": "Christmas Spending Could Leave Ghanaian Households Under Financial Pressure In 2027",
       "link": "https://thehighstreetjournal.com/christmas-spending-could-leave-ghanaian-households-under-financial-pressure-in-2027/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "Ghana Business News",
       "published": "2026-12-19T09:22:12.000Z",
       "summary": "The Civil and Local Government Staff Association of Ghana (CLOGSAG) has urged the Government to implement its unique salary structure and improved conditions of service in 2027."
-    },
-    {
-      "title": "How Deutsche Bank financed Cameroon surveillance machine",
-      "link": "https://www.ghanabusinessnews.com/2026/12/19/how-deutsche-bank-financed-cameroon-surveillance-machine/",
-      "source": "Ghana Business News",
-      "published": "2026-12-19T08:22:35.000Z",
-      "summary": "Deutsche Bank so valued its lucrative relationship with Chinese technology giant Huawei it co-financed an $83.5 million loan to the authoritarian government of Cameroon to buy the company’s…"
     }
   ]
 };
