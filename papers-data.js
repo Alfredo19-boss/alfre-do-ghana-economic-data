@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T09:11:01.598Z",
+  "updated": "2026-12-23T09:31:01.290Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,33 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Contractors reject Minority’s claims that work has been abandoned on Accra-Kumasi Bypass project",
+      "link": "https://www.myjoyonline.com/contractors-reject-minoritys-claims-that-work-has-been-abandoned-on-accra-kumasi-bypass-project/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T09:22:37.000Z",
+      "summary": "Contractors working on the Accra-Kumasi Bypass project have rejected claims that work has been abandoned, insisting construction has continued despite concerns over the pace of work and…",
+      "categories": [
+        "National",
+        "Accra-Kumasi Bypass project",
+        "Contractors",
+        "Minority"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Kaneshie Market explores Zero-Waste future as GYEM introduces new initiative",
+      "link": "https://www.myjoyonline.com/kaneshie-market-explores-zero-waste-future-as-gyem-introduces-new-initiative/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T09:19:48.000Z",
+      "summary": "The Ghana Youth Environmental Movement (GYEM) has engaged market leaders and other stakeholders at Kaneshie Market in Accra as part of plans to introduce a new approach to waste management…",
+      "categories": [
+        "Features",
+        "GYEM",
+        "Kaneshie Market"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "New Wa Airport to be completed in 24 months — Mahama",
       "link": "https://ghanaiantimes.com.gh/new-wa-airport-to-be-completed-in-24-months-mahama/",
@@ -192,32 +219,6 @@ window.GDC_PAPERS = {
         "Technology",
         "Adiza Ibrahim",
         "Electroland Ghana Limited"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Armah Buah calls on Zongo leaders to lead fight against galamsey",
-      "link": "https://www.myjoyonline.com/armah-buah-calls-on-zongo-leaders-to-lead-fight-against-galamsey/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T05:29:00.000Z",
-      "summary": "The Minister for Lands and Natural Resources, Emmanuel Armah-Kofi Buah, has urged Zongo chiefs, religious leaders, youth groups and opinion leaders to take an active role in the fight…",
-      "categories": [
-        "National",
-        "Armah Buah",
-        "Galamsey"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "NCA seeks prayers and divine blessings as it marks 30 years of service",
-      "link": "https://www.myjoyonline.com/nca-seeks-prayers-and-divine-blessings-as-it-marks-30-years-of-service/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T05:22:00.000Z",
-      "summary": "The National Communications Authority (NCA) has paid a courtesy visit to the National Chief Imam, His Eminence Sheikh Osman Nuhu Sharubutu, as part of activities marking its 30th…",
-      "categories": [
-        "National",
-        "NCA",
-        "Prayers"
       ],
       "site": "https://www.myjoyonline.com/"
     },
