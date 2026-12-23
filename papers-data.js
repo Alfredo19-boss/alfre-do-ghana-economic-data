@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T22:28:24.789Z",
+  "updated": "2026-12-23T22:38:26.354Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Techiman North Assembly disburses GH₵270,000 to empower 80 persons with disabilities",
+      "link": "https://www.myjoyonline.com/techiman-north-assembly-disburses-gh%e2%82%b5270000-to-empower-80-persons-with-disabilities/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T22:27:47.000Z",
+      "summary": "The Techiman North District Assembly, in collaboration with the Department of Social Welfare, has disbursed items and financial assistance worth approximately GH₵270,000 to 80 Persons…",
+      "categories": [
+        "Regional",
+        "Persons with Disabilities",
+        "Techiman North District Assembly"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "JP apologises over drifting at Adjiringanor station, says manager intervened",
       "link": "https://www.graphic.com.gh/news/general-news/jp-apologises-over-drifting-at-adjiringanor-station-says-manager-intervened.html",
@@ -128,23 +141,6 @@ window.GDC_PAPERS = {
         "National",
         "Manasseh Azure Awuni",
         "Obuasi SHTS sexual abuse"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "JP Clarifies: No drifting, racing or stunts were authorised at Adjiringanor Station",
-      "link": "https://www.myjoyonline.com/jp-clarifies-no-drifting-racing-or-stunts-were-authorised-at-adjiringanor-station/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T20:19:02.000Z",
-      "summary": "JP Trustees Ltd has explained the circumstances surrounding the reckless driving incident at its Adjiringanor service station, insisting that no vehicle displays, drifting, racing or stunts…",
-      "categories": [
-        "Business",
-        "HP Business 3",
-        "National",
-        "News",
-        "Adjiringanor Station",
-        "JP fuel station",
-        "JP Trustees Ltd"
       ],
       "site": "https://www.myjoyonline.com/"
     },
