@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T07:11:00.994Z",
+  "updated": "2026-12-23T07:21:00.222Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,28 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "UCC, Jiangsu University partner to develop water-saving irrigation technologies",
+      "link": "https://ghanaiantimes.com.gh/ucc-jiangsu-university-partner-to-develop-water-saving-irrigation-technologies/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-23T07:18:42.000Z",
+      "summary": "THE University of Cape Coast (UCC) and Jiangsu University of China have signed a Memorandum of Understanding (MoU) to strengthen academic and research collaboration in agricultural…",
+      "categories": [
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Sustain peace to boost food production – Best Farmer",
+      "link": "https://ghanaiantimes.com.gh/sustain-peace-to-boost-food-production-best-farmer/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-23T07:11:45.000Z",
+      "summary": "THE Overall National Best Farmer for 2026, Dr David Kwabena Mensah, has called on traditional authorities and political leaders to sustain efforts to maintain peace in farming communities…",
+      "categories": [
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
     {
       "title": "Study exposes gaps in media coverage of tax justice, illicit financial flows",
       "link": "https://ghanaiantimes.com.gh/study-exposes-gaps-in-media-coverage-of-tax-justice-illicit-financial-flows/",
@@ -85,30 +107,6 @@ window.GDC_PAPERS = {
       "summary": "THE Mobile Money Advocacy Group Ghana (MoMAG) has cautioned mobile money agents against releasing cash to customers without physically verifying their identities. According to the group…",
       "categories": [
         "Crime"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "99 suspects arrested in Christmas special operations in Central Region",
-      "link": "https://ghanaiantimes.com.gh/99-suspects-arrested-in-christmas-special-operations-in-central-region/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-23T06:41:38.000Z",
-      "summary": "NINETY-NINE suspects have been arrested by the Ghana Police Service during a series of special operations in parts of the Central Region as part of efforts to clamp down on criminal…",
-      "categories": [
-        "Crime",
-        "Hot!"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "NPA suspends JP fuel station operations at Ajiringanor over reckless driving",
-      "link": "https://ghanaiantimes.com.gh/npa-suspends-jp-fuel-station-operations-at-ajiringanor-over-reckless-driving/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-23T06:37:20.000Z",
-      "summary": "THE National Petroleum Authority (NPA) has suspended operations at a JP fuel station at Ajiringanor in Accra following an incident involving reckless and dangerous vehicle manoeuvres within…",
-      "categories": [
-        "Hot!",
-        "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
     },
