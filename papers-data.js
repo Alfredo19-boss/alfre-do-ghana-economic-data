@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T04:12:41.571Z",
+  "updated": "2026-12-23T04:17:40.888Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "‘Dunesday’ lifts Hollywood box office past $10bn for first time since pandemic",
+      "link": "https://www.myjoyonline.com/dunesday-lifts-hollywood-box-office-past-10bn-for-first-time-since-pandemic/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T03:13:00.000Z",
+      "summary": "Dunesday weekend has lifted movie ticket sales in the US and Canada past $10bn (£7.8bn) this year for the first time since the Covid-19 pandemic. Avengers: Doomsday and Dune: Part Three…",
+      "categories": [
+        "International",
+        "Movies",
+        "Box Office",
+        "Dunesday"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Somalia’s national airline is back, but for how long can it stay airborne?",
       "link": "https://www.myjoyonline.com/somalias-national-airline-is-back-but-for-how-long-can-it-stay-airborne/",
@@ -111,19 +125,6 @@ window.GDC_PAPERS = {
         "Theatre",
         "Comedy",
         "OB Amponsah"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
-      "link": "https://www.myjoyonline.com/trump-confirms-deal-to-sell-historic-property-near-white-house-to-his-library-foundation/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T23:46:00.000Z",
-      "summary": "President Donald Trump says his administration has agreed to sell the historic American Red Cross headquarters in Washington DC to the Trump presidential library foundation. In a statement…",
-      "categories": [
-        "International",
-        "American Red Cross headquarters",
-        "Donald Trump"
       ],
       "site": "https://www.myjoyonline.com/"
     },
