@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T04:17:40.888Z",
+  "updated": "2026-12-23T04:37:41.108Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "‘Nigeria is not taking our market’ – GTDC Deputy CEO on December tourism rivalry",
+      "link": "https://www.myjoyonline.com/nigeria-is-not-taking-our-market-gtdc-deputy-ceo-on-december-tourism-rivalry/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T03:32:00.000Z",
+      "summary": "Deputy Chief Executive Officer of the Ghana Tourism Development Company (GTDC), Naomi B. Alabi, has dismissed suggestions that Nigeria is taking over Ghana’s December tourism market.",
+      "categories": [
+        "Music",
+        "National",
+        "Ghana Tourism Development Company (GTDC)",
+        "Tourism rivalry"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "‘Dunesday’ lifts Hollywood box office past $10bn for first time since pandemic",
       "link": "https://www.myjoyonline.com/dunesday-lifts-hollywood-box-office-past-10bn-for-first-time-since-pandemic/",
@@ -110,21 +124,6 @@ window.GDC_PAPERS = {
         "International",
         "Movies",
         "Clint Eastwood"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Entertainers are staging shows early to avoid Christmas competition – OB Amponsah",
-      "link": "https://www.myjoyonline.com/entertainers-are-staging-shows-early-to-avoid-christmas-competition-ob-amponsah/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T00:04:00.000Z",
-      "summary": "Comedian OB Amponsah says entertainers are increasingly staging their shows ahead of the peak Christmas festivities to avoid competing with major events during the festive season.",
-      "categories": [
-        "National",
-        "News",
-        "Theatre",
-        "Comedy",
-        "OB Amponsah"
       ],
       "site": "https://www.myjoyonline.com/"
     },
