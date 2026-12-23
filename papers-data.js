@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T22:48:25.092Z",
+  "updated": "2026-12-23T23:48:25.640Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Midway Hospital dedicates new Mrs Alice Kwashie Block",
+      "link": "https://www.graphic.com.gh/news/health/midway-hospital-dedicates-new-mrs-alice-kwashie-block.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-23T23:39:55.000Z",
+      "summary": "",
+      "categories": [
+        "Health"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "I’m appalled that Dela Coffie, Daniel Amponiy are walking freely – Samson Lardy",
       "link": "https://www.myjoyonline.com/im-appalled-that-dela-coffie-daniel-amponiy-are-walking-freely-samson-lardy/",
@@ -280,17 +291,6 @@ window.GDC_PAPERS = {
         "Legal Notices"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Anthrax, avian flu, swine fever: MoFA issues meat safety alert ahead of Christmas",
-      "link": "https://www.graphic.com.gh/news/general-news/anthrax-avian-flu-swine-fever-mofa-issues-meat-safety-alert-ahead-of-christmas.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-23T12:40:18.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "More than 100 children benefit from WABs Gives Back initiative",
