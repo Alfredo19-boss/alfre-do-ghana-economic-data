@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-23T18:02:49.678Z",
+  "updated": "2026-12-23T18:22:49.605Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -15,12 +15,19 @@ window.GDC_NEWS = {
   "log": [
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (not an RSS/Atom feed)",
-    "The High Street Journal: 10/10 stories",
+    "The High Street Journal: failed (HTTP 403)",
     "Ghana Business News: 2/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "BoG grants authorisation to 16 FX Brokers to operate on Ghana Interbank FX market",
+      "link": "https://www.myjoyonline.com/bog-grants-authorisation-to-16-fx-brokers-to-operate-on-ghana-interbank-fx-market/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T18:14:55.000Z",
+      "summary": "The Bank of Ghana (BoG) has granted authorisation to 16 Foreign Exchange (FX) Brokers to operate on the Ghana Interbank FX market from January 1, 2027, to December 31, 2027. The firms…"
+    },
     {
       "title": "Kasapreko PLC donates GH¢150,000 to National Cardiothoracic Centre under Awake campaign",
       "link": "https://www.myjoyonline.com/kasapreko-plc-donates-gh%c2%a2150000-to-national-cardiothoracic-centre-under-awake-campaign/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-19T05:22:10.000Z",
       "summary": "Emirates Skywards has surpassed 40 million members, expanding its rewards network to include rail travel, hotels, shopping, dining and lifestyle experiences across global markets."
-    },
-    {
-      "title": "High Feed Costs Threaten Poultry Farms As Farmers Struggle With Mounting Debts",
-      "link": "https://thehighstreetjournal.com/high-feed-costs-threaten-poultry-farms-as-farmers-struggle-with-mounting-debts/",
-      "source": "The High Street Journal",
-      "published": "2026-12-19T05:05:00.000Z",
-      "summary": "High feed costs and weak egg prices are squeezing Ghana’s poultry farmers, with mounting debts threatening farm operations, employment and investment, prompting calls for government…"
     }
   ]
 };

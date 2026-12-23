@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T18:03:19.300Z",
+  "updated": "2026-12-23T18:23:19.913Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "BoG grants authorisation to 16 FX Brokers to operate on Ghana Interbank FX market",
+      "link": "https://www.myjoyonline.com/bog-grants-authorisation-to-16-fx-brokers-to-operate-on-ghana-interbank-fx-market/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T18:14:55.000Z",
+      "summary": "The Bank of Ghana (BoG) has granted authorisation to 16 Foreign Exchange (FX) Brokers to operate on the Ghana Interbank FX market from January 1, 2027, to December 31, 2027. The firms…",
+      "categories": [
+        "Banking and Finance",
+        "Business",
+        "HP Business 1"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Kasapreko PLC donates GH¢150,000 to National Cardiothoracic Centre under Awake campaign",
       "link": "https://www.myjoyonline.com/kasapreko-plc-donates-gh%c2%a2150000-to-national-cardiothoracic-centre-under-awake-campaign/",
@@ -119,25 +132,21 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Gender Minister celebrates Christmas with children and Kayayei",
-      "link": "https://www.myjoyonline.com/gender-minister-celebrates-christmas-with-children-and-kayayei/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T16:45:08.000Z",
-      "summary": "Minister for Gender, Children and Social Protection, Dr Agnes Naa Momo Lartey, has celebrated Christmas with children and female head porters (Kayayei), sharing gifts and essential food…",
-      "categories": [
-        "National",
-        "Photo Story",
-        "children and Kayayei",
-        "Christmas celebration",
-        "Gender Minister"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "KNUST, ADR-SRI join forces to promote alternative dispute resolution",
       "link": "https://www.graphic.com.gh/news/general-news/knust-adr-sri-join-forces-to-promote-alternative-dispute-resolution.html",
       "source": "Daily Graphic",
       "published": "2026-12-23T16:32:25.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Ghana Consulate in Dubai on why it cannot purchase return air tickets for two stranded Ghanaian youngsters",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-consulate-in-dubai-on-why-it-cannot-purchase-return-air-tickets-for-two-stranded-ghanaian-youngsters.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-23T16:24:21.000Z",
       "summary": "",
       "categories": [
         "General News"
@@ -263,17 +272,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/traffitech-to-start-arresting-drink-driving-wrong-parking-road-worthiness-no-insurance-and-other-offences-from-2027-after-successful-over-speeding-red-light-arrests-muntaka.html",
       "source": "Daily Graphic",
       "published": "2026-12-23T12:05:54.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "70th Anniversary of bilateral relations: Ghana, Japan deepen ties",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-70th-anniversary-of-bilateral-relations-ghana-japan-deepen-ties.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-23T11:54:30.000Z",
       "summary": "",
       "categories": [
         "General News"
