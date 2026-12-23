@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T18:43:21.785Z",
+  "updated": "2026-12-23T18:53:20.914Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Illegal mining, land insecurity and shrinking markets threaten Fair Trade farmers",
+      "link": "https://www.myjoyonline.com/illegal-mining-land-insecurity-and-shrinking-markets-threaten-fair-trade-farmers/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T18:46:26.000Z",
+      "summary": "Illegal mining, growing insecurity over access to farmland and declining market opportunities are among the major challenges threatening the livelihoods of Fair Trade-certified farmers in…",
+      "categories": [
+        "National",
+        "Fair trade",
+        "Mining"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Why I’m choosing to spend Christmas alone",
       "link": "https://www.myjoyonline.com/why-im-choosing-to-spend-christmas-alone/",
@@ -114,22 +127,6 @@ window.GDC_PAPERS = {
         "National",
         "Accra-Kumasi Highway",
         "Contractors"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "NDC flagbearership: Don’t ruin relationships over candidates – Edudzi Tamekloe tells supporters",
-      "link": "https://www.myjoyonline.com/ndc-flagbearership-dont-ruin-relationships-over-candidates-edudzi-tamekloe-tells-supporters/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T17:38:24.000Z",
-      "summary": "The Director of Legal Affairs of the National Democratic Congress (NDC), Godwin Edudzi Tamekloe, has cautioned party supporters against personal attacks and hostile exchanges as they rally…",
-      "categories": [
-        "HP News 2",
-        "National",
-        "2028 flagbearer contest",
-        "Candidates",
-        "Grassroots",
-        "Relationships"
       ],
       "site": "https://www.myjoyonline.com/"
     },
