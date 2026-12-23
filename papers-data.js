@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T09:01:01.605Z",
+  "updated": "2026-12-23T09:11:01.598Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,28 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "New Wa Airport to be completed in 24 months — Mahama",
+      "link": "https://ghanaiantimes.com.gh/new-wa-airport-to-be-completed-in-24-months-mahama/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-23T09:09:01.000Z",
+      "summary": "PRESIDENT John Dramani Mahama has cut the sod for a new Wa Airport at Guli in the Wa Municipality of the Upper West Region. The Airport, which will be constructed on 3,000 acres of land…",
+      "categories": [
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Ho West Assembly empowers 38 PWDs with business skills, equipment",
+      "link": "https://ghanaiantimes.com.gh/ho-west-assembly-empowers-38-pwds-with-business-skills-equipment/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-23T09:06:05.000Z",
+      "summary": "THE Ho West District Assembly has trained 38 Persons with Disabilities (PWDs) in basic business management practices and presented them with working tools to enable them to establish and…",
+      "categories": [
+        "Sports"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
     {
       "title": "Treat sports as business, not charity – Sports Minister tells federations",
       "link": "https://ghanaiantimes.com.gh/treat-sports-as-business-not-charity-sports-minister-tells-federations/",
@@ -81,28 +103,6 @@ window.GDC_PAPERS = {
       "source": "Ghanaian Times",
       "published": "2026-12-23T08:49:37.000Z",
       "summary": "Al-Hilal ‌forward Ollie Watkins has shut ⁠down reports ⁠of a return to the English Premier League, saying he has no interest ⁠in leaving Saudi Arabia despite being linked with Manchester…",
-      "categories": [
-        "Foriegn"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Maradona doctors given prison terms of up to 10 years over his death",
-      "link": "https://ghanaiantimes.com.gh/maradona-doctors-given-prison-terms-of-up-to-10-years-over-his-death/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-23T08:48:27.000Z",
-      "summary": "A court in Argentina sentenced Diego Maradona’s doctor, psychiatrist and medical coordinator to prison terms of between eight and 10 years yesterday after convicting them of criminal…",
-      "categories": [
-        "Foriegn"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Neymar extends contract with Santos",
-      "link": "https://ghanaiantimes.com.gh/neymar-extends-contract-with-santos/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-23T08:46:36.000Z",
-      "summary": "Neymar has ended speculation about his future by signing a new contract with Brazilian club, Santos. The 34-year-old, who has previously been linked with a move to Major League Soccer…",
       "categories": [
         "Foriegn"
       ],
