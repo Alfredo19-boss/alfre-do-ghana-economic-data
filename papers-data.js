@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T16:53:19.980Z",
+  "updated": "2026-12-23T17:03:19.530Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ghana Consulate in Dubai denies claims it drove away nationals seeking return tickets",
+      "link": "https://www.myjoyonline.com/ghana-consulate-in-dubai-denies-claims-it-drove-away-nationals-seeking-return-tickets/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T16:57:43.000Z",
+      "summary": "The Consulate General of Ghana in Dubai has denied allegations that it drove away some Ghanaian nationals who approached it for assistance to purchase return air tickets to Ghana.",
+      "categories": [
+        "National",
+        "Ghana Consulate in Dubai",
+        "Ghanaian nationals"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Christmas: “Never slaughter, sell or eat sick animals” – MoFA cautions public",
       "link": "https://www.myjoyonline.com/christmas-never-slaughter-sell-or-eat-sick-animals-mofa-cautions-public/",
@@ -127,20 +140,6 @@ window.GDC_PAPERS = {
         "Photo Story",
         "Ghana Police Service",
         "Operation Father Christmas"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "ASH Africa marks 10 years, reports training over 82,000 young people and women",
-      "link": "https://www.myjoyonline.com/ash-africa-marks-10-years-reports-training-over-82000-young-people-and-women/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T16:23:27.000Z",
-      "summary": "ASH Africa, formerly Africa Skills Hub, has marked its tenth anniversary with a Thanksgiving Soirée in Accra, highlighting a decade of work in skills development, employment support and…",
-      "categories": [
-        "National",
-        "ASH Africa",
-        "Women",
-        "Young people"
       ],
       "site": "https://www.myjoyonline.com/"
     },
