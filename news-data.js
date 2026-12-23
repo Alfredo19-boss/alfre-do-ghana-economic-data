@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-23T14:52:49.639Z",
+  "updated": "2026-12-23T15:12:50.692Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,20 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "GLICO Health reaffirms commitment to childhood cancer care with third consecutive GH¢100,000 donation",
+      "link": "https://www.myjoyonline.com/glico-health-reaffirms-commitment-to-childhood-cancer-care-with-third-consecutive-gh%c2%a2100000-donation/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T15:07:40.000Z",
+      "summary": "For the third consecutive year, GLICO Health Insurance Ltd. has reaffirmed its commitment to supporting children battling cancer with a donation of GH¢100,000 to Lifeline for Childhood…"
+    },
+    {
+      "title": "ICU Pushes Living Wage As Key Labour Market Reform For 2027",
+      "link": "https://thehighstreetjournal.com/icu-pushes-living-wage-as-key-labour-market-reform-for-2027/",
+      "source": "The High Street Journal",
+      "published": "2026-12-23T15:05:00.000Z",
+      "summary": "ICU-Ghana wants government and employers to introduce a living wage in 2027, arguing better remuneration could reduce inequality, strengthen purchasing power and improve worker productivity."
+    },
     {
       "title": "NCA Holds MTN Compensation Over Dispute On Verification of 2.8 Million Affected Customers",
       "link": "https://thehighstreetjournal.com/nca-holds-mtn-compensation-over-dispute-on-verification-of-2-8-million-affected-customers/",
@@ -1056,20 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-19T05:01:00.000Z",
       "summary": "The UN is urging stronger international cooperation and safer migration routes as economic hardship and tighter immigration policies expose more migrants to dangerous journeys, exploitation…"
-    },
-    {
-      "title": "Serene Insurance Brings X’mas Cheer to Accra Psychiatric Hospital Inmates",
-      "link": "https://thehighstreetjournal.com/serene-insurance-brings-xmas-cheer-to-accra-psychiatric-hospital-inmates/",
-      "source": "The High Street Journal",
-      "published": "2026-12-19T05:00:00.000Z",
-      "summary": "Serene Insurance has donated food, toiletries and other essentials to Accra Psychiatric Hospital, extending a partnership that has supported patient welfare since 2023."
-    },
-    {
-      "title": "Israel, Ghana Target Stronger Economic And Security Ties In 2027",
-      "link": "https://thehighstreetjournal.com/israel-ghana-target-stronger-economic-and-security-ties-in-2027/",
-      "source": "The High Street Journal",
-      "published": "2026-12-19T05:00:00.000Z",
-      "summary": "Agriculture, fintech and cybersecurity top areas of proposed cooperation as both countries seek to deepen bilateral relations."
     }
   ]
 };

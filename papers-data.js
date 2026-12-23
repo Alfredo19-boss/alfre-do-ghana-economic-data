@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T14:53:19.796Z",
+  "updated": "2026-12-23T15:13:21.021Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "GLICO Health reaffirms commitment to childhood cancer care with third consecutive GH¢100,000 donation",
+      "link": "https://www.myjoyonline.com/glico-health-reaffirms-commitment-to-childhood-cancer-care-with-third-consecutive-gh%c2%a2100000-donation/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T15:07:40.000Z",
+      "summary": "For the third consecutive year, GLICO Health Insurance Ltd. has reaffirmed its commitment to supporting children battling cancer with a donation of GH¢100,000 to Lifeline for Childhood…",
+      "categories": [
+        "Business",
+        "HP Business 5",
+        "Investments",
+        "GLICO Health",
+        "Professor David Ofori-Adjei"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "USSUYA Ghana Limited reconstructs Atimpoku-Asikuma road, work 52% complete",
       "link": "https://www.myjoyonline.com/ussuya-ghana-limited-reconstructs-atimpoku-asikuma-road-work-52-complete/",
@@ -150,19 +165,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "National Seed Council gives 19 new crop varieties the go-ahead for release",
-      "link": "https://www.myjoyonline.com/national-seed-council-gives-19-new-crop-varieties-the-go-ahead-for-release/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T13:49:05.000Z",
-      "summary": "The National Seed Council has cleared 19 of 24 newly developed crop varieties for official release and registration, to pave the way for their commercial production and distribution to…",
-      "categories": [
-        "National",
-        "Crop",
-        "National seed council"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "COURT NOTICE: MISYL ENERGY COMPANY LTD. vrs HUMANO ENERGY",
