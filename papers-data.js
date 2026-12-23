@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T11:01:02.273Z",
+  "updated": "2026-12-23T11:11:01.714Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,50 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "ECG moves to boost Christmas power supply in Eastern Region",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-ecg-moves-to-boost-christmas-power-supply-in-eastern-region.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-23T11:07:10.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "More than 100 children benefit from WABs Gives Back initiative",
+      "link": "https://ghanaiantimes.com.gh/more-than-100-children-benefit-from-wabs-gives-back-initiative-2/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-23T11:02:15.000Z",
+      "summary": "More than 100 children at Suhyen in the Eastern Region have benefited from a community outreach programme organised by WABs, which combined the donation of footwear with sports education…",
+      "categories": [
+        "Sports"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Christmas fever builds up in Upper East",
+      "link": "https://www.graphic.com.gh/news/general-news/christmas-fever-builds-up-in-upper-east.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-23T11:00:52.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Research Institute honours 23 retirees",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-research-institute-honours-23-retirees.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-23T10:58:04.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Look beyond academic certificates - UEW VC urges graduates",
       "link": "https://www.graphic.com.gh/news/education/ghana-news-look-beyond-academic-certificates-uew-vc-urges-graduates.html",
@@ -104,17 +148,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Utility tariffs up in 9 days - 3.80% for electricity, 2.35% for water",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-utility-tariffs-up-in-9-days-3-80-for-electricity-2-35-for-water.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-23T10:24:26.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
       "title": "Semenyo demands better pitches to reproduce club form with Black Stars",
       "link": "https://www.myjoyonline.com/semenyo-demands-better-pitches-to-reproduce-club-form-with-black-stars/",
       "source": "MyJoyOnline",
@@ -195,28 +228,6 @@ window.GDC_PAPERS = {
         "Bank of Ghana"
       ],
       "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Libya frees 14 more Ghanaians from detention",
-      "link": "https://www.graphic.com.gh/news/general-news/libya-releases-14-more-ghanaians-from-detention.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-23T09:51:58.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Parliament celebrates Christmas with Festival of Nine Lessons and Carols",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-parliament-celebrates-christmas-with-festival-of-nine-lessons-and-carols.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-23T09:50:22.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "When the State gets its own history wrong: Ghana’s Heritage Banknotes and the anatomy of institutional failure",
@@ -305,17 +316,6 @@ window.GDC_PAPERS = {
       "source": "Ghanaian Times",
       "published": "2026-12-23T08:50:52.000Z",
       "summary": "Spain’s Supreme Court has upheld the sexual assault conviction of Luis Rubiales, the former head of the national football federation (RFEF), for kissing Jenni Hermoso on the mouth without…",
-      "categories": [
-        "Foriegn"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Watkins dismisses Premier League return amid Man United link",
-      "link": "https://ghanaiantimes.com.gh/watkins-dismisses-premier-league-return-amid-man-united-link/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-23T08:49:37.000Z",
-      "summary": "Al-Hilal ‌forward Ollie Watkins has shut ⁠down reports ⁠of a return to the English Premier League, saying he has no interest ⁠in leaving Saudi Arabia despite being linked with Manchester…",
       "categories": [
         "Foriegn"
       ],
