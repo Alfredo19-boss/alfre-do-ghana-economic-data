@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-23T18:32:49.915Z",
+  "updated": "2026-12-23T18:42:51.014Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -62,6 +62,13 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-23T16:28:26.000Z",
       "summary": "GIHOC Distilleries Company Limited is targeting a return to profitability in 2027 as management steps up efforts to revive the state-owned beverage manufacturer. Chief Executive Officer…"
+    },
+    {
+      "title": "Societe Generale rewards 4 more customers with GH¢10,000 each in final ‘Deposit & Win Mini Draw’",
+      "link": "https://www.myjoyonline.com/societe-generale-rewards-4-more-customers-with-gh%c2%a210000-each-in-final-deposit-win-mini-draw/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T15:37:00.000Z",
+      "summary": "Societe Generale Ghana has rewarded four more customers with GH¢10,000 each in the third and final mini draw of its Deposit & Win Promo, bringing the total number of winners to twelve. The…"
     },
     {
       "title": "GLICO Health reaffirms commitment to childhood cancer care with third consecutive GH¢100,000 donation",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "Ghana Business News",
       "published": "2026-12-19T08:22:35.000Z",
       "summary": "Deutsche Bank so valued its lucrative relationship with Chinese technology giant Huawei it co-financed an $83.5 million loan to the authoritarian government of Cameroon to buy the company’s…"
-    },
-    {
-      "title": "Ghana to Spend GH¢421 Billion in 2027 Following Parliamentary Approval",
-      "link": "https://thehighstreetjournal.com/ghana-to-spend-gh%c2%a2421-billion-in-2027-following-parliamentary-approval/",
-      "source": "The High Street Journal",
-      "published": "2026-12-19T08:08:48.000Z",
-      "summary": "Parliament approves Ghana’s GH¢421.2 billion spending plan for 2027, covering government operations, infrastructure development, public services and debt obligations, with projected…"
     }
   ]
 };

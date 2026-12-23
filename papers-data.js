@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T18:33:20.281Z",
+  "updated": "2026-12-23T18:43:21.785Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,12 +21,25 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Why I’m choosing to spend Christmas alone",
+      "link": "https://www.myjoyonline.com/why-im-choosing-to-spend-christmas-alone/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T18:35:35.000Z",
+      "summary": "\"I was thinking of going to Iceland so I can see the Northern Lights, and stay there for two, three days,\" Michelle Akpata, a community radio presenter, says, adding that she wants to try…",
+      "categories": [
+        "International",
+        "Christmas"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Fire razes six-bedroom compound house and destroys belongings at Bubuashie",
       "link": "https://www.myjoyonline.com/fire-razes-six-bedroom-compound-house-and-destroys-belongings-at-bubuashie/",
       "source": "MyJoyOnline",
       "published": "2026-12-23T18:27:48.000Z",
       "summary": "A fire outbreak at Bubuashie, near Cable and Wireless in Accra, has destroyed a six-bedroom compound house, its attached kitchen and all personal belongings inside the property.",
       "categories": [
+        "HP News 6",
         "National",
         "Bubuashie",
         "Ghana National Fire Service"
@@ -40,6 +53,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-23T18:27:32.000Z",
       "summary": "The Ghana Prisons Service has arrested eight persons suspected of engaging in illegal mining on land close to the prison facility at Duayaw Nkwanta in the Ahafo Region.",
       "categories": [
+        "HP News 8",
         "National",
         "Duayaw Nkwanta prison",
         "Ghana Prisons Service",
@@ -55,6 +69,7 @@ window.GDC_PAPERS = {
       "summary": "The Acting Rent Commissioner, Frederick Opoku, has warned that the University of Ghana Enterprises Limited (UGEL) will face prosecution in early 2027 if it fails to comply with the…",
       "categories": [
         "National",
+        "Top Story",
         "Acting Rent Commissioner",
         "UGEL"
       ],
@@ -115,18 +130,6 @@ window.GDC_PAPERS = {
         "Candidates",
         "Grassroots",
         "Relationships"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Edudzi Tameklo Writes: What next?",
-      "link": "https://www.myjoyonline.com/edudzi-tameklo-writes-what-next/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T17:24:33.000Z",
-      "summary": "In 2014, with the support of my campaign manager, Dzifa Gunu, I set out to campaign for election as the Greater Accra Deputy Regional Youth Organizer. I will usually meet him at the Law…",
-      "categories": [
-        "Opinion",
-        "Edudzi Tameklo"
       ],
       "site": "https://www.myjoyonline.com/"
     },
