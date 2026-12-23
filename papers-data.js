@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T05:12:40.364Z",
+  "updated": "2026-12-23T05:32:41.194Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,75 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Electroland assures customers of more options in 2027",
+      "link": "https://www.myjoyonline.com/electroland-assures-customers-of-more-options-in-2027/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T05:31:07.000Z",
+      "summary": "Electroland Ghana Limited (EGL) is thanking its customers for their continued patronage and confidence in its brands throughout 2026, as the company looks ahead to another year of serving…",
+      "categories": [
+        "Business",
+        "HP Business 5",
+        "Technology",
+        "Adiza Ibrahim",
+        "Electroland Ghana Limited"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Armah Buah calls on Zongo leaders to lead fight against galamsey",
+      "link": "https://www.myjoyonline.com/armah-buah-calls-on-zongo-leaders-to-lead-fight-against-galamsey/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T05:29:00.000Z",
+      "summary": "The Minister for Lands and Natural Resources, Emmanuel Armah-Kofi Buah, has urged Zongo chiefs, religious leaders, youth groups and opinion leaders to take an active role in the fight…",
+      "categories": [
+        "National",
+        "Armah Buah",
+        "Galamsey"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "NCA seeks prayers and divine blessings as it marks 30 years of service",
+      "link": "https://www.myjoyonline.com/nca-seeks-prayers-and-divine-blessings-as-it-marks-30-years-of-service/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T05:22:00.000Z",
+      "summary": "The National Communications Authority (NCA) has paid a courtesy visit to the National Chief Imam, His Eminence Sheikh Osman Nuhu Sharubutu, as part of activities marking its 30th…",
+      "categories": [
+        "National",
+        "NCA",
+        "Prayers"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Government seeks private sector support to keep Accra’s streets clean and green",
+      "link": "https://www.myjoyonline.com/government-seeks-private-sector-support-to-keep-accras-streets-clean-and-green/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T05:14:00.000Z",
+      "summary": "The Ministry of Local Government, Chieftaincy and Religious Affairs has engaged businesses and other stakeholders on plans to improve and maintain Accra’s streets and public spaces through…",
+      "categories": [
+        "National",
+        "Accra",
+        "Government",
+        "Green"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ga Mantse pledges support for Accra Green and Clean City Initiative",
+      "link": "https://www.myjoyonline.com/ga-mantse-pledges-support-for-accra-green-and-clean-city-initiative/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T05:07:00.000Z",
+      "summary": "The Ga Mantse, King Tackie Teiko Tsuru II, has pledged the support of traditional authorities for the Accra Green and Clean City Initiative through public education and community…",
+      "categories": [
+        "National",
+        "Accra Green",
+        "Ga Mantse",
+        "Mahama Ayariga"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Church of Pentecost, NACOC commissions Drop-in Centre to support persons battling drug addiction",
       "link": "https://www.myjoyonline.com/church-of-pentecost-nacoc-commissions-drop-in-centre-to-support-persons-battling-drug-addiction/",
@@ -57,76 +126,6 @@ window.GDC_PAPERS = {
         "National",
         "Accra-Kumasi Highway",
         "VIP"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "New Wa Airport expected to attract more airlines, boost Upper West economy – GACL",
-      "link": "https://www.myjoyonline.com/new-wa-airport-expected-to-attract-more-airlines-boost-upper-west-economy-gacl/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T04:40:00.000Z",
-      "summary": "The new Wa Airport is expected to attract additional airline operators to the Upper West Region, improve regional connectivity and stimulate economic activities, according to the Managing…",
-      "categories": [
-        "National",
-        "Airport",
-        "GACL",
-        "Wa"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Oil prices fall slightly after Trump says no Iran attack plan",
-      "link": "https://www.myjoyonline.com/oil-prices-fall-slightly-after-trump-says-no-iran-attack-plan/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T04:37:00.000Z",
-      "summary": "Oil prices fell on Wednesday after US President Donald Trump said there were no plans to attack Iran, a day ​after violence in the Middle East triggered a surge ‌in prices to…",
-      "categories": [
-        "International",
-        "Crude oil prices",
-        "US-Iran war"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "CSIR-CRI lauds government’s plan to use its purchasing power to grow Ghana’s agricultural sector",
-      "link": "https://www.myjoyonline.com/csir-cri-lauds-governments-plan-to-use-its-purchasing-power-to-grow-ghanas-agricultural-sector/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T04:32:00.000Z",
-      "summary": "Management of the Council for Scientific and Industrial Research-Crops Research Institute (CSIR-CRI) has welcomed the government’s plan of amending public procurement laws to allow state’s…",
-      "categories": [
-        "National",
-        "CSIR-CRI",
-        "Ghana",
-        "Government"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana arguably tops West Africa in heritage tourism – Naomi Alabi",
-      "link": "https://www.myjoyonline.com/ghana-arguably-tops-west-africa-in-heritage-tourism-naomi-alabi/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T04:26:00.000Z",
-      "summary": "Deputy CEO of the Ghana Tourism Development Company, Naomi B. Alabi, says Ghana arguably leads West Africa in heritage tourism despite growing competition from other countries in the…",
-      "categories": [
-        "National",
-        "Travel and Tourism",
-        "Ghana Tourism Development Company (GTDC)",
-        "Heritage tourism",
-        "Naomi Alabi"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Nigeria is stepping up its game; Ghana is not losing its tourism market – GTDC",
-      "link": "https://www.myjoyonline.com/nigeria-is-stepping-up-its-game-ghana-is-not-losing-its-tourism-market-gtdc/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T04:09:00.000Z",
-      "summary": "Deputy CEO of the Ghana Tourism Development Company (GTDC), Naomi B. Alabi, has dismissed suggestions that Ghana is losing its tourism market to Nigeria amid growing competition for…",
-      "categories": [
-        "National",
-        "Travel and Tourism",
-        "Ghana Tourism Development Company (GTDC)",
-        "Tourism market"
       ],
       "site": "https://www.myjoyonline.com/"
     },
