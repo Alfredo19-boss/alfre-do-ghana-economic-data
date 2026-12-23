@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T09:31:01.290Z",
+  "updated": "2026-12-23T09:41:01.800Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,12 +21,58 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Government secures release of 14 more Ghanaians from Libyan detention centre following diplomatic talks",
+      "link": "https://www.myjoyonline.com/government-secures-release-of-14-more-ghanaians-from-libyan-detention-centre-following-diplomatic-talks/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T09:33:19.000Z",
+      "summary": "The government has secured the release of 14 additional Ghanaians held at the Bir Ghanem Detention Centre in Libya following sustained diplomatic engagements with the North African…",
+      "categories": [
+        "National",
+        "Ablakwa",
+        "Detention",
+        "Government",
+        "Libya"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "CSIR-CRI evaluates four promising okra varieties to identify climate-resilient, farmer-preferred options for Ghana",
+      "link": "https://www.myjoyonline.com/csir-cri-evaluates-four-promising-okra-varieties-to-identify-climate-resilient-farmer-preferred-options-for-ghana/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T09:30:34.000Z",
+      "summary": "The Council for Scientific and Industrial Research–Crops Research Institute (CSIR-CRI) is intensifying efforts to improve okra production in Ghana through the evaluation of promising…",
+      "categories": [
+        "National",
+        "CSIR-CRI",
+        "okra varieties"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "WATCH: Asiedu Nketiah shares video of tributes amid speculation over 2028 NDC flagbearer race",
+      "link": "https://www.myjoyonline.com/watch-asiedu-nketiah-shares-video-of-tributes-amid-speculation-over-2028-ndc-flagbearer-race/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T09:27:46.000Z",
+      "summary": "The immediate past National Chairman of the National Democratic Congress (NDC), Johnson Asiedu Nketiah, has shared a video featuring tributes from Ghanaians acknowledging his contribution…",
+      "categories": [
+        "HP News 2",
+        "National",
+        "News",
+        "Politics",
+        "Asiedu Nketiah",
+        "Flagbearer race",
+        "NDC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Contractors reject Minority’s claims that work has been abandoned on Accra-Kumasi Bypass project",
       "link": "https://www.myjoyonline.com/contractors-reject-minoritys-claims-that-work-has-been-abandoned-on-accra-kumasi-bypass-project/",
       "source": "MyJoyOnline",
       "published": "2026-12-23T09:22:37.000Z",
       "summary": "Contractors working on the Accra-Kumasi Bypass project have rejected claims that work has been abandoned, insisting construction has continued despite concerns over the pace of work and…",
       "categories": [
+        "HP News 10",
         "National",
         "Accra-Kumasi Bypass project",
         "Contractors",
@@ -178,47 +224,6 @@ window.GDC_PAPERS = {
         "PURC",
         "Tariff",
         "Water"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Our resources are our wealth, but where are our champions",
-      "link": "https://www.myjoyonline.com/our-resources-are-our-wealth-but-where-are-our-champions/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T05:39:28.000Z",
-      "summary": "Ghana is blessed with some of the most coveted natural resources. Gold, oil, cocoa, timber, bauxite and manganese have shaped our economy for generations, generating export earnings…",
-      "categories": [
-        "Opinion",
-        "Natural Resources",
-        "Seidu Agongo"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "NYA holds Nine Lessons and Carols Service to end 2026",
-      "link": "https://www.myjoyonline.com/nya-holds-nine-lessons-and-carols-service-to-end-2026/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T05:35:00.000Z",
-      "summary": "The National Youth Authority (NYA) has organised a Nine Lessons and Carols Service for its staff as part of activities to mark the end of the year.",
-      "categories": [
-        "National",
-        "NYA",
-        "Osman Ayariga"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Electroland assures customers of more options in 2027",
-      "link": "https://www.myjoyonline.com/electroland-assures-customers-of-more-options-in-2027/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T05:31:07.000Z",
-      "summary": "Electroland Ghana Limited (EGL) is thanking its customers for their continued patronage and confidence in its brands throughout 2026, as the company looks ahead to another year of serving…",
-      "categories": [
-        "Business",
-        "HP Business 5",
-        "Technology",
-        "Adiza Ibrahim",
-        "Electroland Ghana Limited"
       ],
       "site": "https://www.myjoyonline.com/"
     },
