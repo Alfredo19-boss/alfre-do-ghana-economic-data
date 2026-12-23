@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T04:42:40.647Z",
+  "updated": "2026-12-23T04:47:41.770Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "CSIR-CRI lauds government’s plan to use its purchasing power to grow Ghana’s agricultural sector",
+      "link": "https://www.myjoyonline.com/csir-cri-lauds-governments-plan-to-use-its-purchasing-power-to-grow-ghanas-agricultural-sector/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T04:32:00.000Z",
+      "summary": "Management of the Council for Scientific and Industrial Research-Crops Research Institute (CSIR-CRI) has welcomed the government’s plan of amending public procurement laws to allow state’s…",
+      "categories": [
+        "National",
+        "CSIR-CRI",
+        "Ghana",
+        "Government"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Ghana, Nigeria in ‘boot-for-boot’ battle for December tourism – Naomi Alabi",
       "link": "https://www.myjoyonline.com/ghana-nigeria-in-boot-for-boot-battle-for-december-tourism-naomi-alabi/",
@@ -111,19 +125,6 @@ window.GDC_PAPERS = {
         "Gadi Eisenkot",
         "Iran",
         "Israel"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Clint Eastwood: Giant of American cinema who spent decades at the top",
-      "link": "https://www.myjoyonline.com/clint-eastwood-giant-of-american-cinema-who-spent-decades-at-the-top/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T02:15:00.000Z",
-      "summary": "Hollywood has many stars, but Clint Eastwood was an icon.",
-      "categories": [
-        "International",
-        "Movies",
-        "Clint Eastwood"
       ],
       "site": "https://www.myjoyonline.com/"
     },
