@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T20:58:26.544Z",
+  "updated": "2026-12-23T21:18:25.133Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Police to publicise hotline for videos of reckless driving – ACP Obeng",
+      "link": "https://www.myjoyonline.com/police-to-publicise-hotline-for-videos-of-reckless-driving-acp-obeng/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T21:05:30.000Z",
+      "summary": "The Ghana Police Service is preparing to open up its existing channel for reporting traffic offences by making public a dedicated telephone number through which motorists and other road…",
+      "categories": [
+        "National",
+        "Police",
+        "traffic offences"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Obuasi SHTS sexual abuse investigation sends strong warning to education officials – Manasseh Azure",
       "link": "https://www.myjoyonline.com/obuasi-shts-sexual-abuse-investigation-sends-strong-warning-to-education-officials-manasseh-azure/",
@@ -133,19 +146,6 @@ window.GDC_PAPERS = {
         "Chegu",
         "Explorco",
         "GNPC"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Illegal mining, land insecurity and shrinking markets threaten Fair Trade farmers",
-      "link": "https://www.myjoyonline.com/illegal-mining-land-insecurity-and-shrinking-markets-threaten-fair-trade-farmers/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T18:46:26.000Z",
-      "summary": "Illegal mining, growing insecurity over access to farmland and declining market opportunities are among the major challenges threatening the livelihoods of Fair Trade-certified farmers in…",
-      "categories": [
-        "National",
-        "Fair trade",
-        "Mining"
       ],
       "site": "https://www.myjoyonline.com/"
     },
