@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-23T05:02:14.005Z",
+  "updated": "2026-12-23T05:12:10.345Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,20 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "GH¢2.52bn Loan-Loss Provisions Could Mean Tougher Bank Scrutiny for Loan Applicants – Prof. Peprah",
+      "link": "https://thehighstreetjournal.com/gh%c2%a22-52bn-loan-loss-provisions-could-mean-tougher-bank-scrutiny-for-loan-applicants-prof-peprah/",
+      "source": "The High Street Journal",
+      "published": "2026-12-23T05:05:00.000Z",
+      "summary": "Ghanaian banks may tighten loan assessments as GH¢2.52 billion in loan-loss provisions raises credit risks, prompting BoG scrutiny of lending concentration. Prof. Peprah says borrowers must…"
+    },
+    {
+      "title": "Ghana’s Capital Market Emerges As Alternative To Foreign Borrowing As Businesses Seek Long-Term Financing",
+      "link": "https://thehighstreetjournal.com/ghanas-domestic-capital-market-emerges-as-alternative-to-foreign-borrowing-as-businesses-seek-long-term-financing/",
+      "source": "The High Street Journal",
+      "published": "2026-12-23T05:03:00.000Z",
+      "summary": "Ghana’s domestic capital market could reduce foreign borrowing risks, expand business financing and channel institutional savings into productive sectors, but investor confidence and…"
+    },
     {
       "title": "Fidelity Bank’s Market Debut Strengthens Call for Wider Corporate Listings",
       "link": "https://thehighstreetjournal.com/fidelity-banks-market-debut-strengthens-call-for-wider-corporate-listings/",
@@ -1056,20 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-18T14:40:43.000Z",
       "summary": "Limited employment opportunities, intense competition and misconceptions about aviation careers are challenging aspiring professionals, but industry experience and alternative career…"
-    },
-    {
-      "title": "Pesa secures BoG approval as international money transfer operator",
-      "link": "https://www.myjoyonline.com/pesa-secures-bog-approval-as-international-money-transfer-operator/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T14:00:00.000Z",
-      "summary": "Pesa, a global financial platform, has secured approval from the Bank of Ghana (BoG) to operate as a registered International Money Transfer Operator (IMTO) in the country. The approval…"
-    },
-    {
-      "title": "NGGL offers employment opportunities to 11,000 people-Samuel Osei",
-      "link": "https://gna.org.gh/2026/12/nggl-offers-employment-opportunities-to-11000-people-samuel-osei/",
-      "source": "Ghana News Agency",
-      "published": "2026-12-18T12:09:04.000Z",
-      "summary": "Stay up-to-date on the latest news from Ghana and the world. Visit the Ghana News Agency (GNA) website now. GNA provides comprehensive coverage of Ghanaian politics, economy, business and…"
     }
   ]
 };
