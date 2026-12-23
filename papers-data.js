@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T08:31:01.344Z",
+  "updated": "2026-12-23T08:41:02.075Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,39 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "FIFA approves 23 Ghanaian referees for 2027 Season",
+      "link": "https://ghanaiantimes.com.gh/fifa-approves-23-ghanaian-referees-for-2027-season/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-23T08:38:16.000Z",
+      "summary": "The Ghana Football Association (GFA) has announced the list of 23 Ghanaian match officials approved by FIFA to officiate international matches during the 2027 calendar year, with…",
+      "categories": [
+        "Sports"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Kotoko, Hearts chase Boxing Day momentum as festive GPL drama heats up",
+      "link": "https://ghanaiantimes.com.gh/kotoko-hearts-chase-boxing-day-momentum-as-festive-gpl-drama-heats-up/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-23T08:36:12.000Z",
+      "summary": "The Ghana Premier League (GPL) will continue through the Christmas period, with Matchweek 16 offering another round of exciting fixtures as clubs battle for points in the race for the…",
+      "categories": [
+        "Sports"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Absa Bank makes homeownership easier for Ghanaians abroad",
+      "link": "https://ghanaiantimes.com.gh/absa-bank-makes-homeownership-easier-for-ghanaians-abroad/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-23T08:32:06.000Z",
+      "summary": "ABSA Bank Ghana is helping Ghanaians living abroad overcome the challenges associated with owning property back home through mortgage financing solutions that support outright property…",
+      "categories": [
+        "Business"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
     {
       "title": "Expedite passage of new Statistics Bill in 2027 …Govt Statistician urges Parliament",
       "link": "https://ghanaiantimes.com.gh/expedite-passage-of-new-statistics-bill-in-2027-govt-statistician-urges-parliament/",
@@ -72,42 +105,6 @@ window.GDC_PAPERS = {
       "source": "Ghanaian Times",
       "published": "2026-12-23T08:15:18.000Z",
       "summary": "PRESIDENT John Dramani Mahama has called for greater participation by indigenous companies in Ghana’s mining sector, saying local firms now have the technology, skilled personnel and…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Demonstrate accountability, celebrate Christmas with modesty – Clergy urge Ghanaians",
-      "link": "https://ghanaiantimes.com.gh/demonstrate-accountability-celebrate-christmas-with-modesty-clergy-urge-ghanaians/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-23T07:54:48.000Z",
-      "summary": "Christian leaders have urged Ghanaians to celebrate Christmas with modesty and demonstrate greater accountability as they reflect on the birth of Christ and prepare for the New Year. They…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Strengthen food safety systems to boost exports – Dep. Minister",
-      "link": "https://ghanaiantimes.com.gh/strengthen-food-safety-systems-to-boost-exports-dep-minister/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-23T07:39:39.000Z",
-      "summary": "GHANA has marked 60 years of participation in the Codex Alimentarius Commission with a call for stronger food safety systems to protect public health and ensure that locally produced food…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "ORC to intensify corporate compliance, public education in 2027",
-      "link": "https://ghanaiantimes.com.gh/orc-to-intensify-corporate-compliance-public-education-in-2027/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-23T07:35:50.000Z",
-      "summary": "THE Office of the Registrar of Companies (ORC) says it will intensify efforts to strengthen corporate compliance and expand public education on business registration and regulatory…",
       "categories": [
         "Hot!",
         "News"
