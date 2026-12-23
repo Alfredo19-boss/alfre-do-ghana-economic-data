@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T08:21:01.139Z",
+  "updated": "2026-12-23T08:31:01.344Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,41 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Expedite passage of new Statistics Bill in 2027 …Govt Statistician urges Parliament",
+      "link": "https://ghanaiantimes.com.gh/expedite-passage-of-new-statistics-bill-in-2027-govt-statistician-urges-parliament/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-23T08:30:10.000Z",
+      "summary": "THE Government Statistician, Dr Alhassan Iddrisu, has called on Parliament to prioritise the passage of a new Statistics Bill, expected to be submitted to the House in 2027, saying it will…",
+      "categories": [
+        "Business"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "NCA to name, shame persistent 112 prank callers",
+      "link": "https://ghanaiantimes.com.gh/nca-to-name-shame-persistent-112-prank-callers/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-23T08:27:34.000Z",
+      "summary": "The National Communications Authority (NCA) is considering publishing the names of people who repeatedly make prank calls to Ghana’s emergency number, 112, as part of efforts to curb abuse…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Illegal power extensions blamed for low voltage, outages in Eastern Region",
+      "link": "https://ghanaiantimes.com.gh/illegal-power-extensions-blamed-for-low-voltage-outages-in-eastern-region/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-23T08:22:14.000Z",
+      "summary": "ILLEGAL extensions of electricity supply by some consumers are contributing to low voltage, frequent power outages and damage to transformers in parts of the Eastern Region, the General…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
     {
       "title": "Forestry Commission seeks stronger public support to protect forests",
       "link": "https://ghanaiantimes.com.gh/forestry-commission-seeks-stronger-public-support-to-protect-forests/",
@@ -73,40 +108,6 @@ window.GDC_PAPERS = {
       "source": "Ghanaian Times",
       "published": "2026-12-23T07:35:50.000Z",
       "summary": "THE Office of the Registrar of Companies (ORC) says it will intensify efforts to strengthen corporate compliance and expand public education on business registration and regulatory…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "UEW VC urges Jayee graduates to lead beyond certificates",
-      "link": "https://ghanaiantimes.com.gh/uew-vc-urges-jayee-graduates-to-lead-beyond-certificates/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-23T07:32:22.000Z",
-      "summary": "THE Vice-Chancellor of the University of Education, Winneba (UEW), Professor Stephen Jobson Mitchual, has urged graduates to look beyond academic certificates and use their training to…",
-      "categories": [
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "GCTU graduates 2,409 students at 37th Congregation",
-      "link": "https://ghanaiantimes.com.gh/gctu-graduates-2409-students-at-37th-congregation/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-23T07:27:15.000Z",
-      "summary": "The Ghana Communication Technology University (GCTU) has graduated 2,409 students at its 37th Congregation, with a call on them to apply their knowledge and technological skills to advance…",
-      "categories": [
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "GSA launches 24-hour services, commissions 264 inspectors",
-      "link": "https://ghanaiantimes.com.gh/gsa-launches-24-hour-services-commissions-264-inspectors/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-23T07:22:59.000Z",
-      "summary": "THE Ghana Standards Authority (GSA) has launched its 24-hour services and commissioned 264 Trading Standards Inspectors to strengthen quality assurance, improve market surveillance and…",
       "categories": [
         "Hot!",
         "News"
