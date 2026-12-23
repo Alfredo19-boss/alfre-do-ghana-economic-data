@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T08:51:01.779Z",
+  "updated": "2026-12-23T09:01:01.605Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,50 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Treat sports as business, not charity – Sports Minister tells federations",
+      "link": "https://ghanaiantimes.com.gh/treat-sports-as-business-not-charity-sports-minister-tells-federations/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-23T09:00:36.000Z",
+      "summary": "The Minister of Sports and Recreation (MoSR), Mr Kofi Iddie Adams, has asked heads of sports federations to change their approach to sports management and begin to see the sports industry…",
+      "categories": [
+        "Sports"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "FIFA facing Sport Integrity Global Alliance review in 2027",
+      "link": "https://ghanaiantimes.com.gh/fifa-facing-sport-integrity-global-alliance-review-in-2027/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-23T08:57:54.000Z",
+      "summary": "FIFA is facing an independent review in the New Year, whether or not the global football governing body agrees to take part. The Sport Integrity Global Alliance (SIGA) is preparing to carry…",
+      "categories": [
+        "Foriegn"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Nadal to face Shelton in Las Vegas exhibition",
+      "link": "https://ghanaiantimes.com.gh/nadal-to-face-shelton-in-las-vegas-exhibition/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-23T08:56:12.000Z",
+      "summary": "Rafael Nadal, the 22-time Grand Slam champion who retired from tennis in 2024, will take on American Ben Shelton when he returns to the court at the MGM Slam exhibition in Las Vegas in…",
+      "categories": [
+        "Foriegn"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Kenya toughens anti-doping sanctions",
+      "link": "https://ghanaiantimes.com.gh/kenya-toughens-anti-doping-sanctions/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-23T08:54:18.000Z",
+      "summary": "Kenyan athletes who dope could face up to three years in prison and large fines, under a new law strengthening anti-doping measures passed on Tuesday. The east African country has a…",
+      "categories": [
+        "Foriegn"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
     {
       "title": "Spanish Supreme Court upholds ex-football chief Rubiales ‘kiss’ conviction",
       "link": "https://ghanaiantimes.com.gh/spanish-supreme-court-upholds-ex-football-chief-rubiales-kiss-conviction/",
@@ -65,50 +109,6 @@ window.GDC_PAPERS = {
       "site": "https://ghanaiantimes.com.gh/"
     },
     {
-      "title": "Martinez confirmed as new USA manager",
-      "link": "https://ghanaiantimes.com.gh/martinez-confirmed-as-new-usa-manager/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-23T08:44:49.000Z",
-      "summary": "Former Portugal boss, Roberto Martinez, has been confirmed as the new USA national team manager. Martinez, 53, had been out of work since July 8 following Portugal’s last-16 exit at the…",
-      "categories": [
-        "Foriegn"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Williams brothers’ hero, villain as resilient Bilbao beat Betis in Christmas thriller",
-      "link": "https://ghanaiantimes.com.gh/williams-brothers-hero-villain-as-resilient-bilbao-beat-betis-in-christmas-thriller/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-23T08:42:59.000Z",
-      "summary": "Iñaki Williams was sent off and his brother Nico scored the second-half winner as Athletic Bilbao came from behind to beat Real Betis 2-1 in La Liga on Monday. Williams’s brothers take…",
-      "categories": [
-        "Foriegn"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Alysson double gives Villa victory over Chelsea",
-      "link": "https://ghanaiantimes.com.gh/alysson-double-gives-villa-victory-over-chelsea/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-23T08:41:19.000Z",
-      "summary": "A 10-man Aston Villa defeated Chelsea 2-0 in an action-packed Premier League encounter at Stamford Bridge on Monday. Alysson got on the end of two first-half assists from Johan Manzambi to…",
-      "categories": [
-        "Foriegn"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "FIFA approves 23 Ghanaian referees for 2027 Season",
-      "link": "https://ghanaiantimes.com.gh/fifa-approves-23-ghanaian-referees-for-2027-season/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-23T08:38:16.000Z",
-      "summary": "The Ghana Football Association (GFA) has announced the list of 23 Ghanaian match officials approved by FIFA to officiate international matches during the 2027 calendar year, with…",
-      "categories": [
-        "Sports"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
       "title": "Court dismisses Charles Nii Teiko Tagoe’s bid to strike out Blaise Asanga defamation suit",
       "link": "https://www.myjoyonline.com/court-dismisses-charles-nii-teiko-tagoes-bid-to-strike-out-blaise-asanga-defamation-suit/",
       "source": "MyJoyOnline",
@@ -128,7 +128,7 @@ window.GDC_PAPERS = {
       "link": "https://www.myjoyonline.com/mahama-orders-traffitech-mobile-units-onto-highways-to-clamp-down-on-speeding-ahead-of-christmas/",
       "source": "MyJoyOnline",
       "published": "2026-12-23T05:52:00.000Z",
-      "summary": "President John Dramani Mahama has directed TraffiTech to deploy its mobile monitoring units on major highways across the country to detect and penalise motorists who exceed speed limits…",
+      "summary": "President John Mahama has directed TrafficTech to deploy its mobile units onto major highways across the country to clamp down on speeding and reduce road accidents during the Christmas…",
       "categories": [
         "HP News 1",
         "National",
