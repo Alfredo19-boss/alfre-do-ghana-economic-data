@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T11:31:01.940Z",
+  "updated": "2026-12-23T11:41:01.249Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "GHAMRO wins High Court battle over hotel music royalties",
+      "link": "https://www.myjoyonline.com/ghamro-wins-high-court-battle-over-hotel-music-royalties/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T11:33:45.000Z",
+      "summary": "The High Court has dismissed the Ghana Hotels Association’s principal claims in its royalty dispute with GHAMRO and ARSOG, upholding the basis for collecting royalties from hotels.",
+      "categories": [
+        "HP Entertainment 3",
+        "Music",
+        "GHAMRO",
+        "High Court",
+        "Royalties"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Former Black Queens defender Kulu Yahaya Jawula unveils cover for debut novel ‘Shade From A Wilted Tree’",
       "link": "https://www.myjoyonline.com/former-black-queens-defender-kulu-yahaya-jawula-unveils-cover-for-debut-novel-shade-from-a-wilted-tree/",
@@ -227,20 +242,6 @@ window.GDC_PAPERS = {
         "Politics",
         "Mahama",
         "Power"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "President Mahama urges Ghanaians to rise above divisions, embrace unity",
-      "link": "https://www.myjoyonline.com/president-mahama-urges-ghanaians-to-rise-above-divisions-embrace-unity/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T10:03:22.000Z",
-      "summary": "President John Mahama has urged Ghanaians to rise above their differences and embrace the values that unite them, stressing the need for tolerance, mutual respect, and a commitment to the…",
-      "categories": [
-        "National",
-        "divisions",
-        "President John Mahama",
-        "Unity"
       ],
       "site": "https://www.myjoyonline.com/"
     },
