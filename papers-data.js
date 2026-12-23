@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T04:47:41.770Z",
+  "updated": "2026-12-23T04:52:40.925Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,33 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "VIP wants Accra-Kumasi highway bypasses completed to ease traffic",
+      "link": "https://www.myjoyonline.com/vip-wants-accra-kumasi-highway-bypasses-completed-to-ease-traffic/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T04:47:00.000Z",
+      "summary": "Ernest Frimpong Manso, General Manager of VIP Jeoun Transport Company Limited, has called for the speedy completion of four bypasses along the Accra-Kumasi highway. He said the bypasses at…",
+      "categories": [
+        "National",
+        "Accra-Kumasi Highway",
+        "VIP"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "New Wa Airport expected to attract more airlines, boost Upper West economy – GACL",
+      "link": "https://www.myjoyonline.com/new-wa-airport-expected-to-attract-more-airlines-boost-upper-west-economy-gacl/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T04:40:00.000Z",
+      "summary": "The new Wa Airport is expected to attract additional airline operators to the Upper West Region, improve regional connectivity and stimulate economic activities, according to the Managing…",
+      "categories": [
+        "National",
+        "Airport",
+        "GACL",
+        "Wa"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "CSIR-CRI lauds government’s plan to use its purchasing power to grow Ghana’s agricultural sector",
       "link": "https://www.myjoyonline.com/csir-cri-lauds-governments-plan-to-use-its-purchasing-power-to-grow-ghanas-agricultural-sector/",
       "source": "MyJoyOnline",
@@ -31,6 +58,20 @@ window.GDC_PAPERS = {
         "CSIR-CRI",
         "Ghana",
         "Government"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Nigeria is stepping up its game; Ghana is not losing its tourism market – GTDC",
+      "link": "https://www.myjoyonline.com/nigeria-is-stepping-up-its-game-ghana-is-not-losing-its-tourism-market-gtdc/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T04:09:00.000Z",
+      "summary": "Deputy CEO of the Ghana Tourism Development Company (GTDC), Naomi B. Alabi, has dismissed suggestions that Ghana is losing its tourism market to Nigeria amid growing competition for…",
+      "categories": [
+        "National",
+        "Travel and Tourism",
+        "Ghana Tourism Development Company (GTDC)",
+        "Tourism market"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -85,46 +126,6 @@ window.GDC_PAPERS = {
       "categories": [
         "Africa",
         "Somali Airlines"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Surrogacy ban in Georgia leaves couples racing to save their embryos",
-      "link": "https://www.myjoyonline.com/surrogacy-ban-in-georgia-leaves-couples-racing-to-save-their-embryos/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T02:50:00.000Z",
-      "summary": "Georgia was one of the few countries where commercial surrogacy - the practice of allowing women to be paid to carry someone else's child - was legal.",
-      "categories": [
-        "International",
-        "Georgia",
-        "Surrogacy"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Rapper 50 Cent pardoned of drug-related crimes he committed at 19",
-      "link": "https://www.myjoyonline.com/rapper-50-cent-pardoned-of-drug-related-crimes-he-committed-at-19/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T02:38:00.000Z",
-      "summary": "Rapper 50 Cent has been pardoned by New York Governor Kathy Hochul for drug-related convictions from more than 30 years ago.",
-      "categories": [
-        "International",
-        "Music",
-        "50 Cent"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-      "link": "https://www.myjoyonline.com/no-immediate-plan-for-further-military-action-in-iran-says-trump-after-eisenkot-meeting/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T02:26:00.000Z",
-      "summary": "US President Donald Trump has said there are no immediate plans for further military action in Iran after talks with Israel's new Prime Minister Gadi Eisenkot.",
-      "categories": [
-        "International",
-        "Gadi Eisenkot",
-        "Iran",
-        "Israel"
       ],
       "site": "https://www.myjoyonline.com/"
     },
