@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T10:21:01.849Z",
+  "updated": "2026-12-23T10:31:01.683Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -28,6 +28,7 @@ window.GDC_PAPERS = {
       "summary": "Semenyo, who made his debut for Ghana four years ago, has scored just three goals in 38 appearances.",
       "categories": [
         "Football",
+        "HP Sports 1",
         "National",
         "Sports",
         "Accra Sports Stadium",
@@ -49,6 +50,7 @@ window.GDC_PAPERS = {
       "summary": "Messi and Cristiano Ronaldo have been the leading names as far as the greatest players of all time are concerned, with many having divided opinions over the long-lasting debate.",
       "categories": [
         "Football",
+        "HP Sports 2",
         "National",
         "Antoine Semenyo",
         "Cristiano Ronaldo",
