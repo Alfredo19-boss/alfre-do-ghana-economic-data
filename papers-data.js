@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T07:01:01.125Z",
+  "updated": "2026-12-23T07:11:00.994Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,18 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Study exposes gaps in media coverage of tax justice, illicit financial flows",
+      "link": "https://ghanaiantimes.com.gh/study-exposes-gaps-in-media-coverage-of-tax-justice-illicit-financial-flows/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-23T07:04:15.000Z",
+      "summary": "A five-year study by the Media Foundation for West Africa (MFWA) has exposed significant gaps in the coverage of illicit financial flows (IFFs) and tax justice by Ghanaian newsrooms…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
     {
       "title": "Another 20 lives lost at Asitey: Beyond reactive rhetoric, Ghana’s daily road carnage must stop",
       "link": "https://ghanaiantimes.com.gh/another-20-lives-lost-at-asitey-beyond-reactive-rhetoric-ghanas-daily-road-carnage-must-stop/",
@@ -212,18 +224,6 @@ window.GDC_PAPERS = {
         "Prayers"
       ],
       "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "NPA suspends operations at JP Fuel Station in Adjiringanor over reckless driving",
-      "link": "https://ghanaiantimes.com.gh/npa-suspends-operations-at-jp-fuel-station-in-adjiringanor-over-reckless-driving/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-23T05:09:00.000Z",
-      "summary": "The National Petroleum Authority (NPA) has suspended operations at a JP fuel station at Adjiringanor in Accra following an incident of reckless and dangerous vehicle manoeuvres within the…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
     },
     {
       "title": "NACOC seizes 278,000 suspected Tramadol tablets in Ashanti Region",
