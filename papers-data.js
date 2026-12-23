@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T10:31:01.683Z",
+  "updated": "2026-12-23T10:41:01.382Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,67 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Brain health initiative launched",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-brain-health-initiative-launched.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-23T10:36:37.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Poor pitches a major problem in Ghana – Antoine Semenyo",
+      "link": "https://www.myjoyonline.com/poor-pitches-a-major-problem-in-ghana-antoine-semenyo/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T10:30:30.000Z",
+      "summary": "The Manchester City forward believes expectations of national team players are often high, with supporters demanding goals and impressive displays without paying enough attention to the…",
+      "categories": [
+        "Football",
+        "National",
+        "Antoine Semenyo",
+        "Black Stars",
+        "Ghana"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Forestry Commission’s paramilitary status agenda on course",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-forestry-commissions-paramilitary-status-agenda-on-course.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-23T10:28:37.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "GWL urges residents to conserve water as dry season approaches",
+      "link": "https://www.myjoyonline.com/gwl-urges-residents-to-conserve-water-as-dry-season-approaches/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T10:27:54.000Z",
+      "summary": "Ghana Water Limited has urged residents to adopt water conservation practices, including storing water when supply is available and avoiding the use of hosepipes to wash vehicles, as the…",
+      "categories": [
+        "National",
+        "Dry Season",
+        "Ghana Water Limited"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Utility tariffs up in 9 days - 3.80% for electricity, 2.35% for water",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-utility-tariffs-up-in-9-days-3-80-for-electricity-2-35-for-water.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-23T10:24:26.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Semenyo demands better pitches to reproduce club form with Black Stars",
       "link": "https://www.myjoyonline.com/semenyo-demands-better-pitches-to-reproduce-club-form-with-black-stars/",
@@ -162,34 +223,6 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Takoradi Central Church of Christ donates equipment, GH¢50,000 to Kwesimintsim Hospital",
-      "link": "https://www.myjoyonline.com/takoradi-central-church-of-christ-donates-equipment-gh%c2%a250000-to-kwesimintsim-hospital/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T09:42:30.000Z",
-      "summary": "The Kwesimintsim Government Hospital has received medical equipment, essential consumables and GH¢50,000 from the Takoradi Central Church of Christ to strengthen healthcare delivery and…",
-      "categories": [
-        "Regional",
-        "Donation",
-        "Kwesimintsim hospital",
-        "Takoradi church of christ"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "From crowdfunding to climate action: Accra Flood Resilience Project secures €60,000 IOM grant",
-      "link": "https://www.myjoyonline.com/from-crowdfunding-to-climate-action-accra-flood-resilience-project-secures-e60000-iom-grant/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T09:41:25.000Z",
-      "summary": "A collaborative effort bringing together diaspora networks and local environmental organisations has secured €60,000 in additional funding to strengthen disaster preparedness and climate…",
-      "categories": [
-        "National",
-        "Accra flood",
-        "Climate Action",
-        "IOM"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Adopt project management principles for devt - ECG MD",
       "link": "https://www.graphic.com.gh/news/general-news/ghana-news-adopt-project-management-principles-for-devt-ecg-md.html",
       "source": "Daily Graphic",
@@ -197,39 +230,6 @@ window.GDC_PAPERS = {
       "summary": "",
       "categories": [
         "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Reject gold exploration in sea outright - Fishery stakeholders to govt",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-reject-gold-exploration-in-sea-outright-fishery-stakeholders-to-govt.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-23T09:35:07.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Court of Appeal dismisses defamation suit against Zuria FM, presenter",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-court-of-appeal-dismisses-defamation-suit-against-zuria-fm-presenter.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-23T09:31:21.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Prepare well, retire in dignity - Teachers advised",
-      "link": "https://www.graphic.com.gh/news/education/ghana-news-prepare-well-retire-in-dignity-teachers-advised.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-23T09:29:17.000Z",
-      "summary": "",
-      "categories": [
-        "Education"
       ],
       "site": "https://www.graphic.com.gh/"
     },
