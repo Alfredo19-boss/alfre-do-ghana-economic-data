@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T17:43:19.720Z",
+  "updated": "2026-12-23T17:53:19.988Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Accra-Kumasi highway dualisation: Contractors on site, works progress despite funding, compensation, and galamsey challenges",
+      "link": "https://www.myjoyonline.com/accra-kumasi-highway-dualisation-contractors-on-site-works-progress-despite-funding-compensation-and-galamsey-challenges/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T17:40:24.000Z",
+      "summary": "Construction works on the dualisation of the Accra-Kumasi Highway are progressing, with contractors expressing cautious optimism about meeting the December 2027 completion deadline despite…",
+      "categories": [
+        "HP News 7",
+        "National",
+        "Accra-Kumasi Highway",
+        "Contractors"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "NDC flagbearership: Don’t ruin relationships over candidates – Edudzi Tamekloe tells supporters",
       "link": "https://www.myjoyonline.com/ndc-flagbearership-dont-ruin-relationships-over-candidates-edudzi-tamekloe-tells-supporters/",
@@ -69,6 +83,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-23T16:57:43.000Z",
       "summary": "The Consulate General of Ghana in Dubai has denied allegations that it drove away some Ghanaian nationals who approached it for assistance to purchase return air tickets to Ghana.",
       "categories": [
+        "HP News 5",
         "National",
         "Ghana Consulate in Dubai",
         "Ghanaian nationals"
@@ -113,21 +128,6 @@ window.GDC_PAPERS = {
         "Regional",
         "Bole Hospital",
         "healthcare services"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Midway Hospital director urges moderation in food, alcohol consumption during Christmas",
-      "link": "https://www.myjoyonline.com/midway-hospital-director-urges-moderation-in-food-alcohol-consumption-during-christmas/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T16:33:16.000Z",
-      "summary": "The Medical Director of Midway Hospital, Dr Gifty Quarshie-Ngissah, has urged Ghanaians to moderate their consumption of food, alcohol and sugary products during the Christmas festivities…",
-      "categories": [
-        "Health",
-        "Regional",
-        "Alcohol",
-        "Food",
-        "Midway Hospital"
       ],
       "site": "https://www.myjoyonline.com/"
     },
