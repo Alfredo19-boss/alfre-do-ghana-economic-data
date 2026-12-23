@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T02:57:41.307Z",
+  "updated": "2026-12-23T03:02:40.867Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Clint Eastwood: Giant of American cinema who spent decades at the top",
+      "link": "https://www.myjoyonline.com/clint-eastwood-giant-of-american-cinema-who-spent-decades-at-the-top/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T02:15:00.000Z",
+      "summary": "Hollywood has many stars, but Clint Eastwood was an icon.",
+      "categories": [
+        "International",
+        "Movies",
+        "Clint Eastwood"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Clint Eastwood, iconic movie star and Oscar-winning director, dies at 96",
       "link": "https://www.myjoyonline.com/clint-eastwood-iconic-movie-star-and-oscar-winning-director-dies-at-96/",
@@ -111,21 +124,6 @@ window.GDC_PAPERS = {
         "Football",
         "Benjamin Gambrah",
         "Black Stars"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "I am ready for Black Stars call-up – Maxwell Woledzi",
-      "link": "https://www.myjoyonline.com/i-am-ready-for-black-stars-call-up-maxwell-woledzi/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T21:16:09.000Z",
-      "summary": "Woledzi, who was named the Major League Soccer (MLS) Defender of the Year, has been eyeing a call into the senior national team.",
-      "categories": [
-        "Football",
-        "Black Stars",
-        "maxwell woledzi",
-        "MLS",
-        "Nashville SC"
       ],
       "site": "https://www.myjoyonline.com/"
     },
