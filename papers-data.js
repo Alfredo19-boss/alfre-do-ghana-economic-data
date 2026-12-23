@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T18:53:20.914Z",
+  "updated": "2026-12-23T19:03:20.542Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Why GNPC Explorco must drill at Chegu , even if TUA-1X finds nothing",
+      "link": "https://www.myjoyonline.com/why-gnpc-explorco-must-drill-at-chegu-even-if-tua-1x-finds-nothing/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T18:49:37.000Z",
+      "summary": "In Chegu, in the Mion District, the question is no longer whether oil and gas might lie under the Voltaian Basin. The question is whether Ghana has the courage to find out. GNPC Explorco is…",
+      "categories": [
+        "Opinion",
+        "Chegu",
+        "Explorco",
+        "GNPC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Illegal mining, land insecurity and shrinking markets threaten Fair Trade farmers",
       "link": "https://www.myjoyonline.com/illegal-mining-land-insecurity-and-shrinking-markets-threaten-fair-trade-farmers/",
@@ -113,20 +127,6 @@ window.GDC_PAPERS = {
         "Awake campaign",
         "Kasapreko PLC",
         "National Cardiothoracic Centre"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Accra-Kumasi highway dualisation: Contractors on site, works progress despite funding, compensation, and galamsey challenges",
-      "link": "https://www.myjoyonline.com/accra-kumasi-highway-dualisation-contractors-on-site-works-progress-despite-funding-compensation-and-galamsey-challenges/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T17:40:24.000Z",
-      "summary": "Construction works on the dualisation of the Accra-Kumasi Highway are progressing, with contractors expressing cautious optimism about meeting the December 2027 completion deadline despite…",
-      "categories": [
-        "HP News 7",
-        "National",
-        "Accra-Kumasi Highway",
-        "Contractors"
       ],
       "site": "https://www.myjoyonline.com/"
     },
