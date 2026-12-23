@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T08:01:00.786Z",
+  "updated": "2026-12-23T08:21:01.139Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,29 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Forestry Commission seeks stronger public support to protect forests",
+      "link": "https://ghanaiantimes.com.gh/forestry-commission-seeks-stronger-public-support-to-protect-forests/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-23T08:18:33.000Z",
+      "summary": "THE Chief Executive of the Forestry Commission, Dr Hugh Brown, has called for greater public participation in protecting Ghana’s forests, saying the fight against illegal mining and forest…",
+      "categories": [
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Pres Mahama hails Azumah Mine project • Calls for greater local participation in mining",
+      "link": "https://ghanaiantimes.com.gh/pres-mahama-hails-azumah-mine-project-calls-for-greater-local-participation-in-mining/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-23T08:15:18.000Z",
+      "summary": "PRESIDENT John Dramani Mahama has called for greater participation by indigenous companies in Ghana’s mining sector, saying local firms now have the technology, skilled personnel and…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
     {
       "title": "Demonstrate accountability, celebrate Christmas with modesty – Clergy urge Ghanaians",
       "link": "https://ghanaiantimes.com.gh/demonstrate-accountability-celebrate-christmas-with-modesty-clergy-urge-ghanaians/",
@@ -86,28 +109,6 @@ window.GDC_PAPERS = {
       "summary": "THE Ghana Standards Authority (GSA) has launched its 24-hour services and commissioned 264 Trading Standards Inspectors to strengthen quality assurance, improve market surveillance and…",
       "categories": [
         "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "UCC, Jiangsu University partner to develop water-saving irrigation technologies",
-      "link": "https://ghanaiantimes.com.gh/ucc-jiangsu-university-partner-to-develop-water-saving-irrigation-technologies/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-23T07:18:42.000Z",
-      "summary": "THE University of Cape Coast (UCC) and Jiangsu University of China have signed a Memorandum of Understanding (MoU) to strengthen academic and research collaboration in agricultural…",
-      "categories": [
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Sustain peace to boost food production – Best Farmer",
-      "link": "https://ghanaiantimes.com.gh/sustain-peace-to-boost-food-production-best-farmer/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-23T07:11:45.000Z",
-      "summary": "THE Overall National Best Farmer for 2026, Dr David Kwabena Mensah, has called on traditional authorities and political leaders to sustain efforts to maintain peace in farming communities…",
-      "categories": [
         "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
