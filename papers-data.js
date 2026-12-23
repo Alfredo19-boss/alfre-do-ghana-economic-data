@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T09:51:01.037Z",
+  "updated": "2026-12-23T10:01:02.339Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Who Watches the Watchman? The Bank of Ghana, currency integrity and the systemic risk of regulatory failure",
+      "link": "https://www.myjoyonline.com/who-watches-the-watchman-the-bank-of-ghana-currency-integrity-and-the-systemic-risk-of-regulatory-failure/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T09:52:42.000Z",
+      "summary": "When the institution entrusted with regulating an entire financial system faces questions about the effectiveness of its own internal controls, the implications extend far beyond an…",
+      "categories": [
+        "HP Opinion 2",
+        "National",
+        "Opinion",
+        "Bank of Ghana"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "When the State gets its own history wrong: Ghana’s Heritage Banknotes and the anatomy of institutional failure",
       "link": "https://www.myjoyonline.com/when-the-state-gets-its-own-history-wrong-ghanas-heritage-banknotes-and-the-anatomy-of-institutional-failure/",
@@ -118,21 +132,6 @@ window.GDC_PAPERS = {
         "Asiedu Nketiah",
         "Flagbearer race",
         "NDC"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Contractors reject Minority’s claims that work has been abandoned on Accra-Kumasi Bypass project",
-      "link": "https://www.myjoyonline.com/contractors-reject-minoritys-claims-that-work-has-been-abandoned-on-accra-kumasi-bypass-project/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T09:22:37.000Z",
-      "summary": "Contractors working on the Accra-Kumasi Bypass project have rejected claims that work has been abandoned, insisting construction has continued despite concerns over the pace of work and…",
-      "categories": [
-        "HP News 10",
-        "National",
-        "Accra-Kumasi Bypass project",
-        "Contractors",
-        "Minority"
       ],
       "site": "https://www.myjoyonline.com/"
     },
