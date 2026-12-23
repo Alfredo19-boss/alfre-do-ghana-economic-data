@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T16:43:20.591Z",
+  "updated": "2026-12-23T16:53:19.980Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,47 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Christmas: “Never slaughter, sell or eat sick animals” – MoFA cautions public",
+      "link": "https://www.myjoyonline.com/christmas-never-slaughter-sell-or-eat-sick-animals-mofa-cautions-public/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T16:45:48.000Z",
+      "summary": "The Ministry of Food and Agriculture (MoFA) has urged the public to exercise caution when purchasing and consuming meat during the Christmas and New Year celebrations, warning against the…",
+      "categories": [
+        "National",
+        "Christmas",
+        "MoFA"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Gender Minister celebrates Christmas with children and Kayayei",
+      "link": "https://www.myjoyonline.com/gender-minister-celebrates-christmas-with-children-and-kayayei/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T16:45:08.000Z",
+      "summary": "Minister for Gender, Children and Social Protection, Dr Agnes Naa Momo Lartey, has celebrated Christmas with children and female head porters (Kayayei), sharing gifts and essential food…",
+      "categories": [
+        "National",
+        "Photo Story",
+        "children and Kayayei",
+        "Christmas celebration",
+        "Gender Minister"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "GHS Director-General assures Bole Hospital of support following devastating fire outbreak",
+      "link": "https://www.myjoyonline.com/ghs-director-general-assures-bole-hospital-of-support-following-devastating-fire-outbreak/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T16:43:46.000Z",
+      "summary": "The Director-General of the Ghana Health Service, Professor Dr. Samuel Kaba Akoriyea, has assured management and staff of the Bole District Hospital of the Service's commitment to…",
+      "categories": [
+        "Regional",
+        "Bole Hospital",
+        "healthcare services"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Midway Hospital director urges moderation in food, alcohol consumption during Christmas",
       "link": "https://www.myjoyonline.com/midway-hospital-director-urges-moderation-in-food-alcohol-consumption-during-christmas/",
       "source": "MyJoyOnline",
@@ -34,6 +75,17 @@ window.GDC_PAPERS = {
         "Midway Hospital"
       ],
       "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "KNUST, ADR-SRI join forces to promote alternative dispute resolution",
+      "link": "https://www.graphic.com.gh/news/general-news/knust-adr-sri-join-forces-to-promote-alternative-dispute-resolution.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-23T16:32:25.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "GIHOC targets return to profitability in 2027",
@@ -93,34 +145,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "GETFund denies GH¢206m sole-source contract allegations, calls publication false",
-      "link": "https://www.myjoyonline.com/getfund-denies-gh%c2%a2206m-sole-source-contract-allegations-calls-publication-false/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T16:23:09.000Z",
-      "summary": "The Ghana Education Trust Fund (GETFund) has denied allegations that it awarded sole-source contracts worth GH¢206.35 million in December 2026, describing the claims published by Ghana…",
-      "categories": [
-        "National",
-        "Ghana Education Trust Fund",
-        "Ghana Today",
-        "sole-source contract"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana to commit over $50m annually to childhood vaccines from 2030",
-      "link": "https://www.myjoyonline.com/ghana-to-commit-over-50m-annually-to-childhood-vaccines-from-2030/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T16:22:55.000Z",
-      "summary": "Chief Executive Officer of the National Vaccine Institute, Dr Sodzi Sodzi-Tettey, says Ghana will need more than $50 million annually to procure childhood vaccines from 2030 when the…",
-      "categories": [
-        "National",
-        "Ghana",
-        "NVI",
-        "Vaccine"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "President Mahama reaffirms commitment to economic transformation, calls for unity",
       "link": "https://ghanaiantimes.com.gh/president-mahama-reaffirms-commitment-to-economic-transformation-calls-for-unity/",
       "source": "Ghanaian Times",
@@ -166,19 +190,6 @@ window.GDC_PAPERS = {
         "Uncategorized"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Standard Chartered deepens investment in women’s economic empowerment",
-      "link": "https://www.myjoyonline.com/standard-chartered-deepens-investment-in-womens-economic-empowerment/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T15:59:47.000Z",
-      "summary": "Standard Chartered Bank Ghana PLC, in partnership with the McAryee Foundation, has graduated the third cohort of the Women Entrepreneurial Skills Project (WESP), reinforcing its commitment…",
-      "categories": [
-        "National",
-        "Standard Chartered",
-        "Women"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Accra-Kumasi dualisation advances despite funding, compensation and galamsey hurdles",
@@ -262,17 +273,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/ghana-news-70th-anniversary-of-bilateral-relations-ghana-japan-deepen-ties.html",
       "source": "Daily Graphic",
       "published": "2026-12-23T11:54:30.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Make ‘No to drugs’ regular sermon in churches, mosques - NACOC boss admonishes religious leaders",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-make-no-to-drugs-regular-sermon-in-churches-mosques-nacoc-boss-admonishes-religious-leaders.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-23T11:51:20.000Z",
       "summary": "",
       "categories": [
         "General News"
