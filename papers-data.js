@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T21:58:26.417Z",
+  "updated": "2026-12-23T22:08:26.100Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -131,7 +131,6 @@ window.GDC_PAPERS = {
       "published": "2026-12-23T20:13:46.000Z",
       "summary": "JoyNews’ documentary, ‘Investigating the OSP’, by investigative journalist Manasseh Azure Awuni, was premiered on Wednesday, December 23.",
       "categories": [
-        "HP News 1",
         "National",
         "Investigating the OSP"
       ],
