@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-23T04:52:11.046Z",
+  "updated": "2026-12-23T05:02:14.005Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,20 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Fidelity Bank’s Market Debut Strengthens Call for Wider Corporate Listings",
+      "link": "https://thehighstreetjournal.com/fidelity-banks-market-debut-strengthens-call-for-wider-corporate-listings/",
+      "source": "The High Street Journal",
+      "published": "2026-12-23T05:02:00.000Z",
+      "summary": "Fidelity Bank’s GH¢1.65 billion market debut is adding momentum to calls for more banks and businesses to list on the Ghana Stock Exchange, widening access to long-term capital and…"
+    },
+    {
+      "title": "Emerging Economies Face Refinancing Risks as Global Borrowing Costs Loom",
+      "link": "https://thehighstreetjournal.com/emerging-economies-face-refinancing-risks-as-global-borrowing-costs-loom/",
+      "source": "The High Street Journal",
+      "published": "2026-12-23T05:01:00.000Z",
+      "summary": "OECD warns that rising debt burdens, refinancing pressures and tighter global financial conditions could threaten market access, financial stability and development spending across emerging…"
+    },
     {
       "title": "Fidelity Bank Prioritises Cyber Resilience in GH¢1.65bn IPO plans",
       "link": "https://thehighstreetjournal.com/fidelity-bank-prioritises-cyber-resilience-in-gh%c2%a21-65bn-ipo-plans/",
@@ -1056,20 +1070,6 @@ window.GDC_NEWS = {
       "source": "Ghana News Agency",
       "published": "2026-12-18T12:09:04.000Z",
       "summary": "Stay up-to-date on the latest news from Ghana and the world. Visit the Ghana News Agency (GNA) website now. GNA provides comprehensive coverage of Ghanaian politics, economy, business and…"
-    },
-    {
-      "title": "AfDB Approves $400 Mn Loan to Bring Power to 7.5 Million Nigerians",
-      "link": "https://thehighstreetjournal.com/afdb-approves-400-mn-loan-to-bring-power-to-7-5-million-nigerians/",
-      "source": "The High Street Journal",
-      "published": "2026-12-18T11:13:03.000Z",
-      "summary": "Nearly 86 ​million Nigerians lack electricity access, while many more ‌contend ⁠with unreliable supply, the bank said"
-    },
-    {
-      "title": "MyJoyOnline named Overall Best Online Media Partner at MoMo Fintech Stakeholder Awards",
-      "link": "https://www.myjoyonline.com/myjoyonline-named-overall-best-online-media-partner-at-momo-fintech-stakeholder-awards/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T09:59:51.000Z",
-      "summary": "MyJoyOnline has been adjudged the Overall Best Media Partner (Online) at the MobileMoney Fintech Limited (MMFL) Fintech Stakeholder Dinner and Awards Night, in recognition of its…"
     }
   ]
 };

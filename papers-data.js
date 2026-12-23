@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T04:52:40.925Z",
+  "updated": "2026-12-23T05:02:41.569Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,33 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Church of Pentecost, NACOC commissions Drop-in Centre to support persons battling drug addiction",
+      "link": "https://www.myjoyonline.com/church-of-pentecost-nacoc-commissions-drop-in-centre-to-support-persons-battling-drug-addiction/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T05:00:00.000Z",
+      "summary": "The Church of Pentecost (COP), in partnership with the Narcotics Control Commission (NACOC), has commissioned the Pentecost Drop-in Centre at Ashaley Botwe to provide rehabilitation and…",
+      "categories": [
+        "National",
+        "Church of Pentecost",
+        "NACOC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "ICU urges government, employers to adopt living wage in 2027",
+      "link": "https://www.myjoyonline.com/icu-urges-government-employers-to-adopt-living-wage-in-2027/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T04:54:00.000Z",
+      "summary": "The Industrial and Commercial Workers’ Union (ICU-Ghana) has called on the government and employers to introduce a living wage in 2027 to improve workers’ welfare.",
+      "categories": [
+        "National",
+        "News",
+        "Government",
+        "ICU"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "VIP wants Accra-Kumasi highway bypasses completed to ease traffic",
       "link": "https://www.myjoyonline.com/vip-wants-accra-kumasi-highway-bypasses-completed-to-ease-traffic/",
@@ -48,6 +75,19 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "Oil prices fall slightly after Trump says no Iran attack plan",
+      "link": "https://www.myjoyonline.com/oil-prices-fall-slightly-after-trump-says-no-iran-attack-plan/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T04:37:00.000Z",
+      "summary": "Oil prices fell on Wednesday after US President Donald Trump said there were no plans to attack Iran, a day ​after violence in the Middle East triggered a surge ‌in prices to…",
+      "categories": [
+        "International",
+        "Crude oil prices",
+        "US-Iran war"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "CSIR-CRI lauds government’s plan to use its purchasing power to grow Ghana’s agricultural sector",
       "link": "https://www.myjoyonline.com/csir-cri-lauds-governments-plan-to-use-its-purchasing-power-to-grow-ghanas-agricultural-sector/",
       "source": "MyJoyOnline",
@@ -62,6 +102,21 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "Ghana arguably tops West Africa in heritage tourism – Naomi Alabi",
+      "link": "https://www.myjoyonline.com/ghana-arguably-tops-west-africa-in-heritage-tourism-naomi-alabi/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T04:26:00.000Z",
+      "summary": "Deputy CEO of the Ghana Tourism Development Company, Naomi B. Alabi, says Ghana arguably leads West Africa in heritage tourism despite growing competition from other countries in the…",
+      "categories": [
+        "National",
+        "Travel and Tourism",
+        "Ghana Tourism Development Company (GTDC)",
+        "Heritage tourism",
+        "Naomi Alabi"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Nigeria is stepping up its game; Ghana is not losing its tourism market – GTDC",
       "link": "https://www.myjoyonline.com/nigeria-is-stepping-up-its-game-ghana-is-not-losing-its-tourism-market-gtdc/",
       "source": "MyJoyOnline",
@@ -72,60 +127,6 @@ window.GDC_PAPERS = {
         "Travel and Tourism",
         "Ghana Tourism Development Company (GTDC)",
         "Tourism market"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana, Nigeria in ‘boot-for-boot’ battle for December tourism – Naomi Alabi",
-      "link": "https://www.myjoyonline.com/ghana-nigeria-in-boot-for-boot-battle-for-december-tourism-naomi-alabi/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T03:50:00.000Z",
-      "summary": "Deputy Chief Executive Officer of the Ghana Tourism Development Company, Naomi B. Alabi, says Ghana and Nigeria are locked in fierce competition for December tourism as both countries seek…",
-      "categories": [
-        "HP News 3",
-        "Music",
-        "National",
-        "December Tourism"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "‘Nigeria is not taking our market’ – GTDC Deputy CEO on December tourism rivalry",
-      "link": "https://www.myjoyonline.com/nigeria-is-not-taking-our-market-gtdc-deputy-ceo-on-december-tourism-rivalry/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T03:32:00.000Z",
-      "summary": "Deputy Chief Executive Officer of the Ghana Tourism Development Company (GTDC), Naomi B. Alabi, has dismissed suggestions that Nigeria is taking over Ghana’s December tourism market.",
-      "categories": [
-        "Music",
-        "National",
-        "Ghana Tourism Development Company (GTDC)",
-        "Tourism rivalry"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "‘Dunesday’ lifts Hollywood box office past $10bn for first time since pandemic",
-      "link": "https://www.myjoyonline.com/dunesday-lifts-hollywood-box-office-past-10bn-for-first-time-since-pandemic/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T03:13:00.000Z",
-      "summary": "Dunesday weekend has lifted movie ticket sales in the US and Canada past $10bn (£7.8bn) this year for the first time since the Covid-19 pandemic. Avengers: Doomsday and Dune: Part Three…",
-      "categories": [
-        "International",
-        "Movies",
-        "Box Office",
-        "Dunesday"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Somalia’s national airline is back, but for how long can it stay airborne?",
-      "link": "https://www.myjoyonline.com/somalias-national-airline-is-back-but-for-how-long-can-it-stay-airborne/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T03:02:00.000Z",
-      "summary": "After 35 years being grounded, Somalia's national airline last week returned to the skies, but whether it can stay airborne for the long haul remains uncertain.",
-      "categories": [
-        "Africa",
-        "Somali Airlines"
       ],
       "site": "https://www.myjoyonline.com/"
     },
