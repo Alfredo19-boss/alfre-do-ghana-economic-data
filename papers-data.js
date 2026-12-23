@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T15:53:19.844Z",
+  "updated": "2026-12-23T16:03:20.564Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,44 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Work progressing on Accra-Kumasi dualisation, bypasses…December 2027 deadline to be met",
+      "link": "https://ghanaiantimes.com.gh/work-progressing-on-accra-kumasi-dualisation-bypasses-december-2027-deadline-to-be-met/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-23T16:00:14.000Z",
+      "summary": "Construction works on the dualisation and the various bypasses along the Accra-Kumasi Highway are progressing, with contractors expressing optimism about meeting the December 2027…",
+      "categories": [
+        "Uncategorized"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "CAMNHA-Ghana launched to promote maternal, newborn health and midwives’ well-being",
+      "link": "https://www.myjoyonline.com/camnha-ghana-launched-to-promote-maternal-newborn-health-and-midwives-well-being/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T15:50:56.000Z",
+      "summary": "The Canada-African Maternal and Newborn Health Association (CAMNHA), Ghana Branch, has been officially launched in Accra to promote maternal and newborn health and improve the psychosocial…",
+      "categories": [
+        "Health",
+        "News",
+        "CAMNHA-Ghana",
+        "midwives"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "SLTF reforms expand access to tertiary education financing",
+      "link": "https://www.myjoyonline.com/sltf-reforms-expand-access-to-tertiary-education-financing/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T15:50:49.000Z",
+      "summary": "The Student Loan Trust Fund (SLTF) says reforms introduced under the Mahama administration are improving access to tertiary education financing and reducing the financial burden on students…",
+      "categories": [
+        "National",
+        "SLTF",
+        "tertiary Education"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Police deploys drones to monitor pickpockets at Makola, Kantamanto markets",
       "link": "https://www.myjoyonline.com/police-deploys-drones-to-monitor-pickpockets-at-makola-kantamanto-markets/",
@@ -117,21 +155,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "‘It will be sad if he leaves’ – Jennifer Cudjoe on Björkegren’s future with Black Queens",
-      "link": "https://www.myjoyonline.com/it-will-be-sad-if-he-leaves-jennifer-cudjoe-on-bjorkegrens-future-with-black-queens/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T14:05:46.000Z",
-      "summary": "Black Queens midfielder Jennifer Cudjoe says she would be saddened if head coach Kim Lars Björkegren leaves to take charge of the Black Stars as permanent head coach. Ahead of the 2027…",
-      "categories": [
-        "Football",
-        "Sports",
-        "Ghana Football Association",
-        "Ministry of Sports",
-        "Ruth Akoto-Donkor"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Forestry Commission honours Jema anti-galamsey group and Western regional manager",
       "link": "https://www.graphic.com.gh/news/general-news/forestry-commission-honours-jema-anti-galamsey-group-and-western-regional-manager.html",
       "source": "Daily Graphic",
@@ -141,20 +164,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Michael Bozumbil: An entrepreneurial journey defined by vision, resilience and impact",
-      "link": "https://www.myjoyonline.com/michael-bozumbil-an-entrepreneurial-journey-defined-by-vision-resilience-and-impact/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T13:58:20.000Z",
-      "summary": "From a modest business idea in 2006 to leading one of Ghana’s recognized indigenous energy companies, Mr. Michael Bozumbil, Chief Executive Officer of PETROSOL Platinum Energy PLC…",
-      "categories": [
-        "Business",
-        "Energy",
-        "Michael Bozumbil",
-        "Petrosol"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Galamsey fight: 80 armed guards deployed to 10 forest protection camps",
@@ -294,17 +303,6 @@ window.GDC_PAPERS = {
       "source": "Ghanaian Times",
       "published": "2026-12-23T08:56:12.000Z",
       "summary": "Rafael Nadal, the 22-time Grand Slam champion who retired from tennis in 2024, will take on American Ben Shelton when he returns to the court at the MGM Slam exhibition in Las Vegas in…",
-      "categories": [
-        "Foriegn"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Kenya toughens anti-doping sanctions",
-      "link": "https://ghanaiantimes.com.gh/kenya-toughens-anti-doping-sanctions/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-23T08:54:18.000Z",
-      "summary": "Kenyan athletes who dope could face up to three years in prison and large fines, under a new law strengthening anti-doping measures passed on Tuesday. The east African country has a…",
       "categories": [
         "Foriegn"
       ],
