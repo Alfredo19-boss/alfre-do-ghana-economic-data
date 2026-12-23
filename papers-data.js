@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T03:32:40.965Z",
+  "updated": "2026-12-23T03:47:41.365Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -44,6 +44,34 @@ window.GDC_PAPERS = {
         "International",
         "Movies",
         "Clint Eastwood"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "November to January is peak season for Ghanaian entertainers – OB Amponsah",
+      "link": "https://www.myjoyonline.com/november-to-january-is-peak-season-for-ghanaian-entertainers-ob-amponsah/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T23:33:00.000Z",
+      "summary": "Comedian OB Amponsah has identified late November to early January as the busiest period for entertainers in Ghana, with the festive season driving a surge in entertainment events.",
+      "categories": [
+        "National",
+        "Theatre",
+        "OB Amponsah"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ghana’s entertainment ‘cocoa season’ begins in November – OB Amponsah",
+      "link": "https://www.myjoyonline.com/ghanas-entertainment-cocoa-season-begins-in-november-ob-amponsah/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T23:13:00.000Z",
+      "summary": "Comedian OB Amponsah says the country’s entertainment industry enters its busiest season in late November, contrary to the popular perception that December is when the festivities begin.",
+      "categories": [
+        "HP News 9",
+        "National",
+        "Theatre",
+        "Comedy",
+        "William OB Amponsah"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -95,33 +123,6 @@ window.GDC_PAPERS = {
         "Football",
         "Luis Rubiales",
         "World Cup kiss"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Man Utd consider move for England striker Toney",
-      "link": "https://www.myjoyonline.com/man-utd-consider-move-for-england-striker-toney/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T22:17:00.000Z",
-      "summary": "Manchester United are considering whether to make a move for Al-Ahli's England striker Ivan Toney.",
-      "categories": [
-        "Football",
-        "Ivan Toney",
-        "Manchester United"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "NBA approves new franchise in Las Vegas",
-      "link": "https://www.myjoyonline.com/nba-approves-new-franchise-in-las-vegas/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T22:08:00.000Z",
-      "summary": "The NBA has approved a new Las Vegas-based franchise after accepting a bid worth a reported $13bn in total from a group led by Walmart heiress Nancy Walton Laurie and her husband Bill…",
-      "categories": [
-        "International",
-        "Other Sports",
-        "Las Vegas",
-        "NBA"
       ],
       "site": "https://www.myjoyonline.com/"
     },
