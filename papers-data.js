@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-22T23:03:27.160Z",
+  "updated": "2026-12-23T02:57:41.307Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Clint Eastwood, iconic movie star and Oscar-winning director, dies at 96",
+      "link": "https://www.myjoyonline.com/clint-eastwood-iconic-movie-star-and-oscar-winning-director-dies-at-96/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T02:04:00.000Z",
+      "summary": "Clint Eastwood, the lean, laconic Hollywood giant who evolved from playing such legendary outsiders as the rule-breaking lawman “Dirty” Harry Callahan to an Oscar-winning run as the…",
+      "categories": [
+        "HP News 10",
+        "International",
+        "Movies",
+        "Clint Eastwood"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "PM Burnham says smartphones for young children like giving them cigarettes",
       "link": "https://www.myjoyonline.com/pm-burnham-says-smartphones-for-young-children-like-giving-them-cigarettes/",
@@ -112,20 +126,6 @@ window.GDC_PAPERS = {
         "maxwell woledzi",
         "MLS",
         "Nashville SC"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Gov’t to remove pavement blocks in Accra to make way for tree planting – Ayariga",
-      "link": "https://www.myjoyonline.com/govt-to-remove-pavement-blocks-in-accra-to-make-way-for-tree-planting-ayariga/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T21:06:15.000Z",
-      "summary": "The government plans to remove sections of paved walkways in Accra to create space for tree planting as part of efforts to expand green spaces under the Accra Green and Clean City…",
-      "categories": [
-        "National",
-        "Mahama Ayariga",
-        "pavement blocks",
-        "Tree planting"
       ],
       "site": "https://www.myjoyonline.com/"
     },
