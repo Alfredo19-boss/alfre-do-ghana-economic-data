@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T16:03:20.564Z",
+  "updated": "2026-12-23T16:13:19.843Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,42 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "President Mahama reaffirms commitment to economic transformation, calls for unity",
+      "link": "https://ghanaiantimes.com.gh/president-mahama-reaffirms-commitment-to-economic-transformation-calls-for-unity/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-23T16:11:01.000Z",
+      "summary": "President John Dramani Mahama has reaffirmed his commitment to Ghana’s economic transformation and national development, while calling on Ghanaians to uphold unity, tolerance and…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "14 more Ghanaians freed from Libyan Detention Centre",
+      "link": "https://ghanaiantimes.com.gh/14-more-ghanaians-freed-from-libyan-detention-centre/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-23T16:08:12.000Z",
+      "summary": "The government has secured the release of an additional 14 Ghanaians from the Bir Ghanem Detention Centre in Libya, following ongoing diplomatic negotiations with Libyan authorities. The…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Bortianor-Ngleshie Amanfro 2028: Winning NPP Primary is one thing, winning the seat is another",
+      "link": "https://ghanaiantimes.com.gh/bortianor-ngleshie-amanfro-2028-winning-npp-primary-is-one-thing-winning-the-seat-is-another/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-23T16:05:30.000Z",
+      "summary": "The race for the NPP parliamentary candidature in Bortianor-Ngleshie Amanfro is gradually taking shape following the party’s defeat in the 2024 general election. In that election, the NDC’s…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
       "title": "Work progressing on Accra-Kumasi dualisation, bypasses…December 2027 deadline to be met",
       "link": "https://ghanaiantimes.com.gh/work-progressing-on-accra-kumasi-dualisation-bypasses-december-2027-deadline-to-be-met/",
       "source": "Ghanaian Times",
@@ -30,6 +66,19 @@ window.GDC_PAPERS = {
         "Uncategorized"
       ],
       "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Standard Chartered deepens investment in women’s economic empowerment",
+      "link": "https://www.myjoyonline.com/standard-chartered-deepens-investment-in-womens-economic-empowerment/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T15:59:47.000Z",
+      "summary": "Standard Chartered Bank Ghana PLC, in partnership with the McAryee Foundation, has graduated the third cohort of the Women Entrepreneurial Skills Project (WESP), reinforcing its commitment…",
+      "categories": [
+        "National",
+        "Standard Chartered",
+        "Women"
+      ],
+      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "CAMNHA-Ghana launched to promote maternal, newborn health and midwives’ well-being",
@@ -138,19 +187,6 @@ window.GDC_PAPERS = {
         "NACOC",
         "rehabilitation support centre",
         "The Church of Pentecost"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Road crashes decline by 29.6 per cent in November – MTTD",
-      "link": "https://www.myjoyonline.com/road-crashes-decline-by-29-6-per-cent-in-november-mttd/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T14:10:04.000Z",
-      "summary": "Road crashes in Ghana declined by 29.6 per cent in November 2026, with injuries and fatalities also falling compared with the same period in 2025.",
-      "categories": [
-        "National",
-        "Motor Traffic and Transport Department",
-        "Road crashes"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -272,39 +308,6 @@ window.GDC_PAPERS = {
       "summary": "THE Ho West District Assembly has trained 38 Persons with Disabilities (PWDs) in basic business management practices and presented them with working tools to enable them to establish and…",
       "categories": [
         "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Treat sports as business, not charity – Sports Minister tells federations",
-      "link": "https://ghanaiantimes.com.gh/treat-sports-as-business-not-charity-sports-minister-tells-federations/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-23T09:00:36.000Z",
-      "summary": "The Minister of Sports and Recreation (MoSR), Mr Kofi Iddie Adams, has asked heads of sports federations to change their approach to sports management and begin to see the sports industry…",
-      "categories": [
-        "Sports"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "FIFA facing Sport Integrity Global Alliance review in 2027",
-      "link": "https://ghanaiantimes.com.gh/fifa-facing-sport-integrity-global-alliance-review-in-2027/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-23T08:57:54.000Z",
-      "summary": "FIFA is facing an independent review in the New Year, whether or not the global football governing body agrees to take part. The Sport Integrity Global Alliance (SIGA) is preparing to carry…",
-      "categories": [
-        "Foriegn"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Nadal to face Shelton in Las Vegas exhibition",
-      "link": "https://ghanaiantimes.com.gh/nadal-to-face-shelton-in-las-vegas-exhibition/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-23T08:56:12.000Z",
-      "summary": "Rafael Nadal, the 22-time Grand Slam champion who retired from tennis in 2024, will take on American Ben Shelton when he returns to the court at the MGM Slam exhibition in Las Vegas in…",
-      "categories": [
-        "Foriegn"
       ],
       "site": "https://ghanaiantimes.com.gh/"
     }
