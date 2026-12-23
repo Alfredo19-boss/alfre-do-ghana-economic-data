@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T19:33:21.357Z",
+  "updated": "2026-12-23T20:03:21.554Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "45 women agripreneurs strengthen capacity under WIPO intellectual property programme in Accra",
+      "link": "https://www.myjoyonline.com/45-women-agripreneurs-strengthen-capacity-under-wipo-intellectual-property-programme-in-accra/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T19:54:30.000Z",
+      "summary": "Forty-five women who run agribusinesses across Ghana were presented with certificates in Accra on Friday, 27 November 2026, at the close of the Women Agripreneurs Capacity Enhancement and…",
+      "categories": [
+        "Agribusiness",
+        "National",
+        "45 women",
+        "Agripreneurs",
+        "WIPO intellectual property programme"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Greater Accra region records largest share of total secured credit of GH¢31.8bn – BoG",
       "link": "https://www.myjoyonline.com/greater-accra-region-records-largest-share-of-total-secured-credit-of-gh%c2%a231-8bn-bog/",
@@ -42,6 +57,7 @@ window.GDC_PAPERS = {
       "summary": "The Jubilee House was aglow with Christmas lights as the familiar sounds of carols, scripture readings and celebration filled the Presidential precinct for the annual Festival of Nine…",
       "categories": [
         "Features",
+        "HP News 4",
         "National",
         "brain tumour",
         "Gladys Emefa Agbo-Wedzi",
@@ -106,6 +122,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-23T18:27:48.000Z",
       "summary": "A fire outbreak at Bubuashie, near Cable and Wireless in Accra, has destroyed a six-bedroom compound house, its attached kitchen and all personal belongings inside the property.",
       "categories": [
+        "HP News 10",
         "HP News 6",
         "National",
         "Bubuashie",
@@ -125,20 +142,6 @@ window.GDC_PAPERS = {
         "Duayaw Nkwanta prison",
         "Ghana Prisons Service",
         "Suspected illegal miners"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "We will prosecute UGEL early next year if it breaches rental rules – Acting Rent Commissioner",
-      "link": "https://www.myjoyonline.com/we-will-prosecute-ugel-early-next-year-if-it-breaches-rental-rules-acting-rent-commissioner/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T18:24:21.000Z",
-      "summary": "The Acting Rent Commissioner, Frederick Opoku, has warned that the University of Ghana Enterprises Limited (UGEL) will face prosecution in early 2027 if it fails to comply with the…",
-      "categories": [
-        "National",
-        "Top Story",
-        "Acting Rent Commissioner",
-        "UGEL"
       ],
       "site": "https://www.myjoyonline.com/"
     },

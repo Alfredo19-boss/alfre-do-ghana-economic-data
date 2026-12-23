@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-23T19:32:50.599Z",
+  "updated": "2026-12-23T20:02:50.850Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "45 women agripreneurs strengthen capacity under WIPO intellectual property programme in Accra",
+      "link": "https://www.myjoyonline.com/45-women-agripreneurs-strengthen-capacity-under-wipo-intellectual-property-programme-in-accra/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T19:54:30.000Z",
+      "summary": "Forty-five women who run agribusinesses across Ghana were presented with certificates in Accra on Friday, 27 November 2026, at the close of the Women Agripreneurs Capacity Enhancement and…"
+    },
     {
       "title": "Greater Accra region records largest share of total secured credit of GH¢31.8bn – BoG",
       "link": "https://www.myjoyonline.com/greater-accra-region-records-largest-share-of-total-secured-credit-of-gh%c2%a231-8bn-bog/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-19T09:24:54.000Z",
       "summary": "When the body says “Come closer” but the brain says “Remember what happened last time!” Ohhh Tina Turner! The woman with the magnificent hair, a pair of legs that were famously insured for…"
-    },
-    {
-      "title": "CLOGSAG calls for implementation of new salary structure in 2027",
-      "link": "https://www.ghanabusinessnews.com/2026/12/19/clogsag-calls-for-implementation-of-new-salary-structure-in-2027/",
-      "source": "Ghana Business News",
-      "published": "2026-12-19T09:22:12.000Z",
-      "summary": "The Civil and Local Government Staff Association of Ghana (CLOGSAG) has urged the Government to implement its unique salary structure and improved conditions of service in 2027."
     }
   ]
 };
