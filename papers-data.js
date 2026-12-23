@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T12:31:01.621Z",
+  "updated": "2026-12-23T12:41:03.048Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,28 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Anthrax, avian flu, swine fever: MoFA issues meat safety alert ahead of Christmas",
+      "link": "https://www.graphic.com.gh/news/general-news/anthrax-avian-flu-swine-fever-mofa-issues-meat-safety-alert-ahead-of-christmas.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-23T12:40:18.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Christmas security: Police step up nationwide patrols under Operation Father Christmas",
+      "link": "https://www.graphic.com.gh/news/general-news/police-commence-nationwide-operation-father-christmas-ahead-of-festive-season.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-23T12:25:41.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Agogo farmers resist return of nomadic herdsmen accused of fresh destruction of farmlands",
       "link": "https://www.myjoyonline.com/agogo-farmers-resist-return-of-nomadic-herdsmen-accused-of-fresh-destruction-of-farmlands/",
@@ -75,6 +97,17 @@ window.GDC_PAPERS = {
         "Christmas"
       ],
       "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Traffitech to start arresting drink driving, wrong parking, road worthiness, no insurance and other offences from 2027 after successful over-speeding, red light arrests - Muntaka",
+      "link": "https://www.graphic.com.gh/news/general-news/traffitech-to-start-arresting-drink-driving-wrong-parking-road-worthiness-no-insurance-and-other-offences-from-2027-after-successful-over-speeding-red-light-arrests-muntaka.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-23T12:05:54.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "Challenging Heights urges Parliament to ease business restrictions for ECOWAS citizens",
@@ -196,39 +229,6 @@ window.GDC_PAPERS = {
         "Sports"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Christmas fever builds up in Upper East",
-      "link": "https://www.graphic.com.gh/news/general-news/christmas-fever-builds-up-in-upper-east.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-23T11:00:52.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Research Institute honours 23 retirees",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-research-institute-honours-23-retirees.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-23T10:58:04.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Look beyond academic certificates - UEW VC urges graduates",
-      "link": "https://www.graphic.com.gh/news/education/ghana-news-look-beyond-academic-certificates-uew-vc-urges-graduates.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-23T10:50:37.000Z",
-      "summary": "",
-      "categories": [
-        "Education"
-      ],
-      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "New Wa Airport to be completed in 24 months — Mahama",
