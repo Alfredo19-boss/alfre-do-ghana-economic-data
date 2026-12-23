@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-23T05:32:10.920Z",
+  "updated": "2026-12-23T05:42:10.312Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Electroland assures customers of more options in 2027",
+      "link": "https://www.myjoyonline.com/electroland-assures-customers-of-more-options-in-2027/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T05:31:07.000Z",
+      "summary": "Electroland Ghana Limited (EGL) is thanking its customers for their continued patronage and confidence in its brands throughout 2026, as the company looks ahead to another year of serving…"
+    },
     {
       "title": "GH¢2.52bn Loan-Loss Provisions Could Mean Tougher Bank Scrutiny for Loan Applicants – Prof. Peprah",
       "link": "https://thehighstreetjournal.com/gh%c2%a22-52bn-loan-loss-provisions-could-mean-tougher-bank-scrutiny-for-loan-applicants-prof-peprah/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-18T15:00:00.000Z",
       "summary": "The proposed airport presents an opportunity to expand northern Ghana's commercial reach, but its economic success will depend on airline demand, supporting infrastructure and effective…"
-    },
-    {
-      "title": "Breaking Into Ghana’s Aviation Industry: An Expert’s Perspective on Challenges Facing Young Professionals",
-      "link": "https://thehighstreetjournal.com/breaking-into-ghanas-aviation-industry-an-experts-perspective-on-challenges-facing-young-professionals/",
-      "source": "The High Street Journal",
-      "published": "2026-12-18T14:40:43.000Z",
-      "summary": "Limited employment opportunities, intense competition and misconceptions about aviation careers are challenging aspiring professionals, but industry experience and alternative career…"
     }
   ]
 };

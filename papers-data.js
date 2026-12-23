@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T05:32:41.194Z",
+  "updated": "2026-12-23T05:42:41.172Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,32 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Our resources are our wealth, but where are our champions",
+      "link": "https://www.myjoyonline.com/our-resources-are-our-wealth-but-where-are-our-champions/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T05:39:28.000Z",
+      "summary": "Ghana is blessed with some of the most coveted natural resources. Gold, oil, cocoa, timber, bauxite and manganese have shaped our economy for generations, generating export earnings…",
+      "categories": [
+        "Opinion",
+        "Natural Resources",
+        "Seidu Agongo"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "NYA holds Nine Lessons and Carols Service to end 2026",
+      "link": "https://www.myjoyonline.com/nya-holds-nine-lessons-and-carols-service-to-end-2026/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T05:35:00.000Z",
+      "summary": "The National Youth Authority (NYA) has organised a Nine Lessons and Carols Service for its staff as part of activities to mark the end of the year.",
+      "categories": [
+        "National",
+        "NYA",
+        "Osman Ayariga"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Electroland assures customers of more options in 2027",
       "link": "https://www.myjoyonline.com/electroland-assures-customers-of-more-options-in-2027/",
@@ -99,33 +125,6 @@ window.GDC_PAPERS = {
         "National",
         "Church of Pentecost",
         "NACOC"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "ICU urges government, employers to adopt living wage in 2027",
-      "link": "https://www.myjoyonline.com/icu-urges-government-employers-to-adopt-living-wage-in-2027/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T04:54:00.000Z",
-      "summary": "The Industrial and Commercial Workers’ Union (ICU-Ghana) has called on the government and employers to introduce a living wage in 2027 to improve workers’ welfare.",
-      "categories": [
-        "National",
-        "News",
-        "Government",
-        "ICU"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "VIP wants Accra-Kumasi highway bypasses completed to ease traffic",
-      "link": "https://www.myjoyonline.com/vip-wants-accra-kumasi-highway-bypasses-completed-to-ease-traffic/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T04:47:00.000Z",
-      "summary": "Ernest Frimpong Manso, General Manager of VIP Jeoun Transport Company Limited, has called for the speedy completion of four bypasses along the Accra-Kumasi highway. He said the bypasses at…",
-      "categories": [
-        "National",
-        "Accra-Kumasi Highway",
-        "VIP"
       ],
       "site": "https://www.myjoyonline.com/"
     },
