@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T06:32:40.345Z",
+  "updated": "2026-12-23T06:42:41.115Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,30 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "99 suspects arrested in Christmas special operations in Central Region",
+      "link": "https://ghanaiantimes.com.gh/99-suspects-arrested-in-christmas-special-operations-in-central-region/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-23T06:41:38.000Z",
+      "summary": "NINETY-NINE suspects have been arrested by the Ghana Police Service during a series of special operations in parts of the Central Region as part of efforts to clamp down on criminal…",
+      "categories": [
+        "Crime",
+        "Hot!"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "NPA suspends JP fuel station operations at Ajiringanor over reckless driving",
+      "link": "https://ghanaiantimes.com.gh/npa-suspends-jp-fuel-station-operations-at-ajiringanor-over-reckless-driving/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-23T06:37:20.000Z",
+      "summary": "THE National Petroleum Authority (NPA) has suspended operations at a JP fuel station at Ajiringanor in Accra following an incident involving reckless and dangerous vehicle manoeuvres within…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
     {
       "title": "Court dismisses Charles Nii Teiko Tagoe’s bid to strike out Blaise Asanga defamation suit",
       "link": "https://www.myjoyonline.com/court-dismisses-charles-nii-teiko-tagoes-bid-to-strike-out-blaise-asanga-defamation-suit/",
@@ -292,28 +316,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "SWAG Awards: Volta FA Chairman Daniel Agbogah receives Dedication and Valour award",
-      "link": "https://ghanaiantimes.com.gh/swag-awards-volta-fa-chairman-daniel-agbogah-receives-dedication-and-valour-award/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-22T15:47:12.000Z",
-      "summary": "Volta Regional Football Association Chairman, Daniel Agbogah, has received the Dedication and Valour Award at the 51st Sports Writers Association of Ghana (SWAG) Awards. Mr Agbogah was…",
-      "categories": [
-        "Sports"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "My experience at the Al-Rayan Model United Nations 2026",
-      "link": "https://ghanaiantimes.com.gh/my-experience-at-the-al-rayan-model-united-nations-2026/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-22T15:43:29.000Z",
-      "summary": "ARISMUN 2026 entailed an unforgettable experience filled with diplomacy, debate, confidence and collaboration. It was a 3 day confrence that included fun and educational activities to…",
-      "categories": [
-        "Sports"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
     }
   ]
 };

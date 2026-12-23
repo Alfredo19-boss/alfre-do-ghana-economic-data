@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-23T06:32:09.774Z",
+  "updated": "2026-12-23T06:42:10.142Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "AI Reshapes Banking as Human Judgement Becomes the New Advantage",
+      "link": "https://thehighstreetjournal.com/ai-reshapes-banking-as-human-judgement-becomes-the-new-advantage/",
+      "source": "The High Street Journal",
+      "published": "2026-12-23T06:40:39.000Z",
+      "summary": "Stanbic Bank Ghana CEO Kwamina Asomaning says AI is shifting banking’s competitive advantage towards human judgement, customer relationships and cybersecurity, urging professionals to…"
+    },
     {
       "title": "Electroland assures customers of more options in 2027",
       "link": "https://www.myjoyonline.com/electroland-assures-customers-of-more-options-in-2027/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "Ghana News Agency",
       "published": "2026-12-18T15:41:06.000Z",
       "summary": "Stay up-to-date on the latest news from Ghana and the world. Visit the Ghana News Agency (GNA) website now. GNA provides comprehensive coverage of Ghanaian politics, economy, business and…"
-    },
-    {
-      "title": "Upper East Airport: Ghana Must Turn Infrastructure Investment Into Regional Economic Growth",
-      "link": "https://thehighstreetjournal.com/upper-east-airport-ghana-must-turn-infrastructure-investment-into-regional-economic-growth/",
-      "source": "The High Street Journal",
-      "published": "2026-12-18T15:00:00.000Z",
-      "summary": "The proposed airport presents an opportunity to expand northern Ghana's commercial reach, but its economic success will depend on airline demand, supporting infrastructure and effective…"
     }
   ]
 };
