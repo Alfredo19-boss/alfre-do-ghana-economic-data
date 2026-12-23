@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T20:48:26.085Z",
+  "updated": "2026-12-23T20:58:26.544Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -28,6 +28,7 @@ window.GDC_PAPERS = {
       "summary": "Investigative journalist Manasseh Azure Awuni says the outcome of the investigation into the alleged sexual abuse scandal at Obuasi Senior High Technical School (SHTS) has sent a strong…",
       "categories": [
         "Education",
+        "HP News 6",
         "National",
         "Manasseh Azure Awuni",
         "Obuasi SHTS sexual abuse"
@@ -53,7 +54,7 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Livestream: JoyNews’ documentary on Investigating the OSP",
+      "title": "Livestream: JoyNews’ documentary ‘Investigating the OSP’ underway",
       "link": "https://www.myjoyonline.com/livestream-joynews-documentary-investigating-the-osp/",
       "source": "MyJoyOnline",
       "published": "2026-12-23T20:13:46.000Z",
