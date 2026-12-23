@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T20:28:26.346Z",
+  "updated": "2026-12-23T20:48:26.085Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Obuasi SHTS sexual abuse investigation sends strong warning to education officials – Manasseh Azure",
+      "link": "https://www.myjoyonline.com/obuasi-shts-sexual-abuse-investigation-sends-strong-warning-to-education-officials-manasseh-azure/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T20:44:28.000Z",
+      "summary": "Investigative journalist Manasseh Azure Awuni says the outcome of the investigation into the alleged sexual abuse scandal at Obuasi Senior High Technical School (SHTS) has sent a strong…",
+      "categories": [
+        "Education",
+        "National",
+        "Manasseh Azure Awuni",
+        "Obuasi SHTS sexual abuse"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "JP Clarifies: No drifting, racing or stunts were authorised at Adjiringanor Station",
       "link": "https://www.myjoyonline.com/jp-clarifies-no-drifting-racing-or-stunts-were-authorised-at-adjiringanor-station/",
@@ -131,18 +145,6 @@ window.GDC_PAPERS = {
         "National",
         "Fair trade",
         "Mining"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Why I’m choosing to spend Christmas alone",
-      "link": "https://www.myjoyonline.com/why-im-choosing-to-spend-christmas-alone/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T18:35:35.000Z",
-      "summary": "\"I was thinking of going to Iceland so I can see the Northern Lights, and stay there for two, three days,\" Michelle Akpata, a community radio presenter, says, adding that she wants to try…",
-      "categories": [
-        "International",
-        "Christmas"
       ],
       "site": "https://www.myjoyonline.com/"
     },
