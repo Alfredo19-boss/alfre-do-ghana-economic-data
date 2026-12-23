@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T03:17:40.704Z",
+  "updated": "2026-12-23T03:22:40.811Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -44,6 +44,31 @@ window.GDC_PAPERS = {
         "International",
         "Movies",
         "Clint Eastwood"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Rooney to star in new BBC football quiz show",
+      "link": "https://www.myjoyonline.com/rooney-to-star-in-new-bbc-football-quiz-show/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T22:45:00.000Z",
+      "summary": "Former England and Manchester United captain Wayne Rooney is to feature in a new BBC football quiz show called Can You Beat Wayne Rooney?",
+      "categories": [
+        "Football",
+        "Can you beat Wayne Rooney"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "The teenager capped by three countries and tipped to replace Kane",
+      "link": "https://www.myjoyonline.com/the-teenager-capped-by-three-countries-and-tipped-to-replace-kane/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T22:36:00.000Z",
+      "summary": "England have tried everything in their search for a Harry Kane replacement - false nines, experienced target men and no striker at all.",
+      "categories": [
+        "Football",
+        "Alejandro Gomes Rodriguez",
+        "Harry Kane"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -97,32 +122,6 @@ window.GDC_PAPERS = {
         "International",
         "Cigarette",
         "Smartphones"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Pair jailed for stealing cars worth £2.6m to ship to UAE",
-      "link": "https://www.myjoyonline.com/pair-jailed-for-stealing-cars-worth-2-6m-to-ship-to-uae/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T21:43:00.000Z",
-      "summary": "Two men who organised an international operation to steal cars worth £2.6m to ship to the United Arab Emirates (UAE) have been jailed.",
-      "categories": [
-        "International",
-        "Car Theft",
-        "UAE"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Dispatch rider granted GH¢200,000 bail over alleged theft",
-      "link": "https://www.myjoyonline.com/dispatch-rider-granted-gh%c2%a2200000-bail-over-alleged-theft/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T21:32:00.000Z",
-      "summary": "An Accra Circuit Court has granted GH¢200,000 bail to a dispatch rider accused of stealing GH¢28,600 and other valuables from a mobile money vendor.",
-      "categories": [
-        "Crime",
-        "Accra Circuit Court",
-        "Bail"
       ],
       "site": "https://www.myjoyonline.com/"
     },
