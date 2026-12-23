@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T10:01:02.339Z",
+  "updated": "2026-12-23T10:11:01.645Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,20 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "President Mahama urges Ghanaians to rise above divisions, embrace unity",
+      "link": "https://www.myjoyonline.com/president-mahama-urges-ghanaians-to-rise-above-divisions-embrace-unity/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T10:03:22.000Z",
+      "summary": "President John Mahama has urged Ghanaians to rise above their differences and embrace the values that unite them, stressing the need for tolerance, mutual respect, and a commitment to the…",
+      "categories": [
+        "National",
+        "divisions",
+        "President John Mahama",
+        "Unity"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Who Watches the Watchman? The Bank of Ghana, currency integrity and the systemic risk of regulatory failure",
       "link": "https://www.myjoyonline.com/who-watches-the-watchman-the-bank-of-ghana-currency-integrity-and-the-systemic-risk-of-regulatory-failure/",
       "source": "MyJoyOnline",
@@ -33,6 +47,39 @@ window.GDC_PAPERS = {
         "Bank of Ghana"
       ],
       "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Libya frees 14 more Ghanaians from detention",
+      "link": "https://www.graphic.com.gh/news/general-news/libya-releases-14-more-ghanaians-from-detention.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-23T09:51:58.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Parliament celebrates Christmas with Festival of Nine Lessons and Carols",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-parliament-celebrates-christmas-with-festival-of-nine-lessons-and-carols.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-23T09:50:22.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Kofi Akpaloo ordered to appear in court on December 24",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-kofi-akpaloo-ordered-to-appear-in-court-on-december-24.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-23T09:46:24.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "When the State gets its own history wrong: Ghana’s Heritage Banknotes and the anatomy of institutional failure",
@@ -48,6 +95,17 @@ window.GDC_PAPERS = {
         "Heritage Banknotes"
       ],
       "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Relief work on TB, HIV makes progress",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-relief-work-on-tb-hiv-makes-progress.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-23T09:43:39.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "Takoradi Central Church of Christ donates equipment, GH¢50,000 to Kwesimintsim Hospital",
@@ -78,6 +136,17 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "Adopt project management principles for devt - ECG MD",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-adopt-project-management-principles-for-devt-ecg-md.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-23T09:40:15.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
       "title": "GPHA unions urge Acting Director-General to address delayed promotions, staff welfare",
       "link": "https://www.myjoyonline.com/gpha-unions-urge-acting-director-general-to-address-delayed-promotions-staff-welfare/",
       "source": "MyJoyOnline",
@@ -89,6 +158,17 @@ window.GDC_PAPERS = {
         "ports"
       ],
       "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Reject gold exploration in sea outright - Fishery stakeholders to govt",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-reject-gold-exploration-in-sea-outright-fishery-stakeholders-to-govt.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-23T09:35:07.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "Government secures release of 14 more Ghanaians from Libyan detention centre following diplomatic talks",
@@ -106,6 +186,17 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "Court of Appeal dismisses defamation suit against Zuria FM, presenter",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-court-of-appeal-dismisses-defamation-suit-against-zuria-fm-presenter.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-23T09:31:21.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
       "title": "CSIR-CRI evaluates four promising okra varieties to identify climate-resilient, farmer-preferred options for Ghana",
       "link": "https://www.myjoyonline.com/csir-cri-evaluates-four-promising-okra-varieties-to-identify-climate-resilient-farmer-preferred-options-for-ghana/",
       "source": "MyJoyOnline",
@@ -119,21 +210,15 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "WATCH: Asiedu Nketiah shares video of tributes amid speculation over 2028 NDC flagbearer race",
-      "link": "https://www.myjoyonline.com/watch-asiedu-nketiah-shares-video-of-tributes-amid-speculation-over-2028-ndc-flagbearer-race/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T09:27:46.000Z",
-      "summary": "The immediate past National Chairman of the National Democratic Congress (NDC), Johnson Asiedu Nketiah, has shared a video featuring tributes from Ghanaians acknowledging his contribution…",
+      "title": "Prepare well, retire in dignity - Teachers advised",
+      "link": "https://www.graphic.com.gh/news/education/ghana-news-prepare-well-retire-in-dignity-teachers-advised.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-23T09:29:17.000Z",
+      "summary": "",
       "categories": [
-        "HP News 2",
-        "National",
-        "News",
-        "Politics",
-        "Asiedu Nketiah",
-        "Flagbearer race",
-        "NDC"
+        "Education"
       ],
-      "site": "https://www.myjoyonline.com/"
+      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "New Wa Airport to be completed in 24 months — Mahama",
@@ -222,94 +307,6 @@ window.GDC_PAPERS = {
         "Foriegn"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "NACOC seizes 278,000 suspected Tramadol tablets in Ashanti Region",
-      "link": "https://www.graphic.com.gh/news/general-news/nacoc-seizes-278-000-suspected-tramadol-tablets-in-ashanti-region.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-22T20:06:14.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Live by faith and emulate Christ this Christmas — Rev Dr Semanshia urges Christians",
-      "link": "https://www.graphic.com.gh/news/general-news/live-by-faith-and-emulate-christ-this-christmas-rev-dr-semanshia-urges-christians.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-22T17:55:15.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "NPA, stakeholders assess six-month pilot of 24-hour economy programme",
-      "link": "https://www.graphic.com.gh/news/general-news/npa-stakeholders-assess-six-month-pilot-of-24-hour-economy-programme.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-22T17:54:09.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Stand In The Gap supports dialysis patients at Korle Bu with catheters and bill payments",
-      "link": "https://www.graphic.com.gh/news/health/stand-in-the-gap-supports-dialysis-patients-at-korle-bu-with-catheters-and-bill-payments.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-22T17:46:16.000Z",
-      "summary": "",
-      "categories": [
-        "Health"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "NPA steps up safety inspections of petroleum tankers after Jema explosion",
-      "link": "https://www.graphic.com.gh/news/general-news/npa-steps-up-safety-inspections-of-petroleum-tankers-after-jema-explosion.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-22T17:40:30.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Power fault disrupts water supply from Kpong Plant; See the affected areas",
-      "link": "https://www.graphic.com.gh/news/general-news/power-fault-disrupts-water-supply-from-kpong-plant-see-the-affected-areas.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-22T17:30:54.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Hanan Abdul-Wahab, Godfred Dame absent as Appeal Court sets judgment date",
-      "link": "https://www.graphic.com.gh/news/general-news/hanan-abdul-wahab-godfred-dame-absent-as-appeal-court-sets-judgment-date.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-22T17:03:13.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Muntaka says Ghana Police have deployed drones to monitor pickpockets in Makola, Kantamanto markets",
-      "link": "https://www.graphic.com.gh/news/general-news/police-deploy-drones-to-monitor-makola-kantamanto-markets-over-christmas-pickpocketing.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-22T16:53:00.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
     }
   ]
 };
