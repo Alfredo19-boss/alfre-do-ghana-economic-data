@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T04:02:40.827Z",
+  "updated": "2026-12-23T04:07:40.640Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Rapper 50 Cent pardoned of drug-related crimes he committed at 19",
+      "link": "https://www.myjoyonline.com/rapper-50-cent-pardoned-of-drug-related-crimes-he-committed-at-19/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T02:38:00.000Z",
+      "summary": "Rapper 50 Cent has been pardoned by New York Governor Kathy Hochul for drug-related convictions from more than 30 years ago.",
+      "categories": [
+        "International",
+        "Music",
+        "50 Cent"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
       "link": "https://www.myjoyonline.com/no-immediate-plan-for-further-military-action-in-iran-says-trump-after-eisenkot-meeting/",
@@ -114,19 +127,6 @@ window.GDC_PAPERS = {
         "Theatre",
         "Comedy",
         "William OB Amponsah"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Neymar extends contract with Santos",
-      "link": "https://www.myjoyonline.com/neymar-extends-contract-with-santos/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T22:56:00.000Z",
-      "summary": "Neymar has ended speculation about his future by signing a new contract with Brazilian club Santos.",
-      "categories": [
-        "Football",
-        "Neymar",
-        "Santos"
       ],
       "site": "https://www.myjoyonline.com/"
     },
