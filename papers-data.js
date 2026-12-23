@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T03:22:40.811Z",
+  "updated": "2026-12-23T03:32:40.965Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -44,6 +44,19 @@ window.GDC_PAPERS = {
         "International",
         "Movies",
         "Clint Eastwood"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Neymar extends contract with Santos",
+      "link": "https://www.myjoyonline.com/neymar-extends-contract-with-santos/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T22:56:00.000Z",
+      "summary": "Neymar has ended speculation about his future by signing a new contract with Brazilian club Santos.",
+      "categories": [
+        "Football",
+        "Neymar",
+        "Santos"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -109,19 +122,6 @@ window.GDC_PAPERS = {
         "Other Sports",
         "Las Vegas",
         "NBA"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "PM Burnham says smartphones for young children like giving them cigarettes",
-      "link": "https://www.myjoyonline.com/pm-burnham-says-smartphones-for-young-children-like-giving-them-cigarettes/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T21:52:00.000Z",
-      "summary": "Giving a primary school-aged child a smartphone is like buying them a pack of cigarettes, Prime Minister Andy Burnham has said.",
-      "categories": [
-        "International",
-        "Cigarette",
-        "Smartphones"
       ],
       "site": "https://www.myjoyonline.com/"
     },
