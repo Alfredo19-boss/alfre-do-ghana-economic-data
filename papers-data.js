@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T12:11:01.353Z",
+  "updated": "2026-12-23T12:21:01.899Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,48 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Agbodza pushes for tougher sanctions against concrete firms over road spillage",
+      "link": "https://www.myjoyonline.com/agbodza-pushes-for-tougher-sanctions-against-concrete-firms-over-road-spillage/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T12:15:58.000Z",
+      "summary": "The Minister for Roads and Highways, Kwame Governs Agbodza, is pushing for tougher sanctions against concrete manufacturers and ready-mixed concrete suppliers whose operations result in…",
+      "categories": [
+        "National",
+        "Agbodza",
+        "Concrete",
+        "Road",
+        "Spillage"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "WACEIS warns against manipulated election polls, vote-buying in West Africa",
+      "link": "https://www.myjoyonline.com/waceis-warns-against-manipulated-election-polls-vote-buying-in-west-africa/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T12:09:43.000Z",
+      "summary": "The West Africa Centre for Electoral Integrity and Security (WACEIS) has raised concerns about the manipulation of pre-election opinion polls and the growing use of money to gain electoral…",
+      "categories": [
+        "Politics",
+        "Election polls",
+        "Vote buying",
+        "West Africa Centre for Electoral Integrity and Security (WACEIS)"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Christmas in Chorkor 2026 to feature street dance, canoe regatta",
+      "link": "https://www.myjoyonline.com/christmas-in-chorkor-2026-to-feature-street-dance-canoe-regatta/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T12:08:59.000Z",
+      "summary": "The Black Star Experience edition of Christmas in Chorkor will run from 24th December 2026 to 2nd January 2027, featuring cultural activities and creative showcases across the historic…",
+      "categories": [
+        "Events",
+        "Chorkor",
+        "Christmas"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Challenging Heights urges Parliament to ease business restrictions for ECOWAS citizens",
       "link": "https://www.myjoyonline.com/challenging-heights-urges-parliament-to-ease-business-restrictions-for-ecowas-citizens/",
@@ -100,19 +142,6 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Wenchi High Court Complex commissioned to expand access to justice",
-      "link": "https://www.myjoyonline.com/wenchi-high-court-complex-commissioned-to-expand-access-to-justice/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T11:53:32.000Z",
-      "summary": "Residents of Wenchi and its surrounding districts now have easier access to justice following the commissioning of a newly constructed High Court complex in the heart of the Bono Region.",
-      "categories": [
-        "Regional",
-        "High Court Complex",
-        "Wenchi"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Make ‘No to drugs’ regular sermon in churches, mosques - NACOC boss admonishes religious leaders",
       "link": "https://www.graphic.com.gh/news/general-news/ghana-news-make-no-to-drugs-regular-sermon-in-churches-mosques-nacoc-boss-admonishes-religious-leaders.html",
       "source": "Daily Graphic",
@@ -133,34 +162,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "‘I dream of playing for Ghana’ – Real Zaragoza midfielder Yussif Saidu",
-      "link": "https://www.myjoyonline.com/i-dream-of-playing-for-ghana-real-zaragoza-midfielder-yussif-saidu/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T11:42:37.000Z",
-      "summary": "Saidu, who plays for Spanish side Real Zaragoza, has revealed he is doing everything possible to ensure he is noticed by the national team handlers.",
-      "categories": [
-        "Football",
-        "Black Stars",
-        "Real Zaragoza",
-        "Yussif Saidu"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Bice Osei Kuffour: Making Ghana a regional aviation hub",
-      "link": "https://www.myjoyonline.com/bice-osei-kuffour-making-ghana-a-regional-aviation-hub/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T11:40:44.000Z",
-      "summary": "Ghana should not merely aspire to be the place West Africans fly to. It should become the place West Africans find it easiest, smartest and most commercially attractive to fly through.",
-      "categories": [
-        "Travel and Tourism",
-        "aviation",
-        "Bice Osei Kuffour",
-        "Ghana"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Ghana secures release of 14 more citizens from Libya detention centre – Ablakwa",
