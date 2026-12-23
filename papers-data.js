@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T10:11:01.645Z",
+  "updated": "2026-12-23T10:21:01.849Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,58 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Semenyo demands better pitches to reproduce club form with Black Stars",
+      "link": "https://www.myjoyonline.com/semenyo-demands-better-pitches-to-reproduce-club-form-with-black-stars/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T10:17:38.000Z",
+      "summary": "Semenyo, who made his debut for Ghana four years ago, has scored just three goals in 38 appearances.",
+      "categories": [
+        "Football",
+        "National",
+        "Sports",
+        "Accra Sports Stadium",
+        "Antoine Semenyo",
+        "Black Stars",
+        "Ebenezer Mensah",
+        "Ghana",
+        "Ghana Football Association",
+        "Kumasi Sports Stadium",
+        "Pitches"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "“He’s a gift from God” – Antoine Semenyo picks Messi over Ronaldo",
+      "link": "https://www.myjoyonline.com/hes-a-gift-from-god-antoine-semenyo-picks-messi-over-ronaldo/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T10:12:39.000Z",
+      "summary": "Messi and Cristiano Ronaldo have been the leading names as far as the greatest players of all time are concerned, with many having divided opinions over the long-lasting debate.",
+      "categories": [
+        "Football",
+        "National",
+        "Antoine Semenyo",
+        "Cristiano Ronaldo",
+        "Lionel Messi"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Mahama V Mahama and Mahama – A phantansmagorical between power, exile and redemption",
+      "link": "https://www.myjoyonline.com/mahama-v-mahama-and-mahama-a-phantansmagorical-between-power-exile-and-redemption/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T10:08:17.000Z",
+      "summary": "“John, would Prof Mills be proud of the man sitting in Jubilee House today?” The room has three occupants: Mahama 1.0, Opposition Leader Mahama and President Mahama, enjoying his second…",
+      "categories": [
+        "HP Opinion 3",
+        "National",
+        "Opinion",
+        "Politics",
+        "Mahama",
+        "Power"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "President Mahama urges Ghanaians to rise above divisions, embrace unity",
       "link": "https://www.myjoyonline.com/president-mahama-urges-ghanaians-to-rise-above-divisions-embrace-unity/",
@@ -147,19 +199,6 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "GPHA unions urge Acting Director-General to address delayed promotions, staff welfare",
-      "link": "https://www.myjoyonline.com/gpha-unions-urge-acting-director-general-to-address-delayed-promotions-staff-welfare/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T09:39:01.000Z",
-      "summary": "The four local unions of the Ghana Ports and Harbours Authority (GPHA) have called on Acting Director-General Tebon Zuma to prioritise delayed staff promotions, upgrading, inadequate…",
-      "categories": [
-        "Business",
-        "habours",
-        "ports"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Reject gold exploration in sea outright - Fishery stakeholders to govt",
       "link": "https://www.graphic.com.gh/news/general-news/ghana-news-reject-gold-exploration-in-sea-outright-fishery-stakeholders-to-govt.html",
       "source": "Daily Graphic",
@@ -171,21 +210,6 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Government secures release of 14 more Ghanaians from Libyan detention centre following diplomatic talks",
-      "link": "https://www.myjoyonline.com/government-secures-release-of-14-more-ghanaians-from-libyan-detention-centre-following-diplomatic-talks/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T09:33:19.000Z",
-      "summary": "The government has secured the release of 14 additional Ghanaians held at the Bir Ghanem Detention Centre in Libya following sustained diplomatic engagements with the North African…",
-      "categories": [
-        "National",
-        "Ablakwa",
-        "Detention",
-        "Government",
-        "Libya"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Court of Appeal dismisses defamation suit against Zuria FM, presenter",
       "link": "https://www.graphic.com.gh/news/general-news/ghana-news-court-of-appeal-dismisses-defamation-suit-against-zuria-fm-presenter.html",
       "source": "Daily Graphic",
@@ -195,19 +219,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "CSIR-CRI evaluates four promising okra varieties to identify climate-resilient, farmer-preferred options for Ghana",
-      "link": "https://www.myjoyonline.com/csir-cri-evaluates-four-promising-okra-varieties-to-identify-climate-resilient-farmer-preferred-options-for-ghana/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T09:30:34.000Z",
-      "summary": "The Council for Scientific and Industrial Research–Crops Research Institute (CSIR-CRI) is intensifying efforts to improve okra production in Ghana through the evaluation of promising…",
-      "categories": [
-        "National",
-        "CSIR-CRI",
-        "okra varieties"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Prepare well, retire in dignity - Teachers advised",
@@ -238,7 +249,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-23T09:06:05.000Z",
       "summary": "THE Ho West District Assembly has trained 38 Persons with Disabilities (PWDs) in basic business management practices and presented them with working tools to enable them to establish and…",
       "categories": [
-        "Sports"
+        "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
     },
