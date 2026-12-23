@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T12:41:03.048Z",
+  "updated": "2026-12-23T14:43:20.560Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,160 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Accra-Kumasi dualisation advances despite funding, compensation and galamsey hurdles",
+      "link": "https://www.graphic.com.gh/news/general-news/accra-kumasi-dualisation-advances-despite-funding-compensation-and-galamsey-hurdles.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-23T14:35:57.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Fire destroys building at Okaishie Drug Lane in Accra",
+      "link": "https://www.myjoyonline.com/fire-destroys-building-at-okaishie-drug-lane-in-accra/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T14:28:08.000Z",
+      "summary": "A fire has destroyed a building at Okaishie Drug Lane, a busy commercial area in Accra, with firefighters working to bring the blaze under control. Four fire tenders from the Ghana National…",
+      "categories": [
+        "National",
+        "Okaishie Drug Lane"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Photos: The Church of Pentecost, NACOC establishes rehabilitation support centre at Ashale Botwe",
+      "link": "https://www.myjoyonline.com/photos-the-church-of-pentecost-nacoc-establishes-rehabilitation-support-centre-at-ashale-botwe/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T14:14:09.000Z",
+      "summary": "The Church of Pentecost has partnered with the Narcotics Control Commission (NACOC) to establish a drop-in centre at Ashale Botwe in the Greater Accra region to provide support services for…",
+      "categories": [
+        "National",
+        "Photo Story",
+        "NACOC",
+        "rehabilitation support centre",
+        "The Church of Pentecost"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Road crashes decline by 29.6 per cent in November – MTTD",
+      "link": "https://www.myjoyonline.com/road-crashes-decline-by-29-6-per-cent-in-november-mttd/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T14:10:04.000Z",
+      "summary": "Road crashes in Ghana declined by 29.6 per cent in November 2026, with injuries and fatalities also falling compared with the same period in 2025.",
+      "categories": [
+        "National",
+        "Motor Traffic and Transport Department",
+        "Road crashes"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "‘It will be sad if he leaves’ – Jennifer Cudjoe on Björkegren’s future with Black Queens",
+      "link": "https://www.myjoyonline.com/it-will-be-sad-if-he-leaves-jennifer-cudjoe-on-bjorkegrens-future-with-black-queens/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T14:05:46.000Z",
+      "summary": "Black Queens midfielder Jennifer Cudjoe says she would be saddened if head coach Kim Lars Björkegren leaves to take charge of the Black Stars as permanent head coach. Ahead of the 2027…",
+      "categories": [
+        "Football",
+        "Sports",
+        "Ghana Football Association",
+        "Ministry of Sports",
+        "Ruth Akoto-Donkor"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Forestry Commission honours Jema anti-galamsey group and Western regional manager",
+      "link": "https://www.graphic.com.gh/news/general-news/forestry-commission-honours-jema-anti-galamsey-group-and-western-regional-manager.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-23T13:59:34.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Michael Bozumbil: An entrepreneurial journey defined by vision, resilience and impact",
+      "link": "https://www.myjoyonline.com/michael-bozumbil-an-entrepreneurial-journey-defined-by-vision-resilience-and-impact/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T13:58:20.000Z",
+      "summary": "From a modest business idea in 2006 to leading one of Ghana’s recognized indigenous energy companies, Mr. Michael Bozumbil, Chief Executive Officer of PETROSOL Platinum Energy PLC…",
+      "categories": [
+        "Business",
+        "Energy",
+        "Michael Bozumbil",
+        "Petrosol"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Durban City cut ties with former Asante Kotoko coach Eric Tinkler",
+      "link": "https://www.myjoyonline.com/durban-city-cut-ties-with-former-asante-kotoko-coach-eric-tinkler/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T13:54:19.000Z",
+      "summary": "However, the former Cape Town City FC coach struggled to improve the team’s results, managing just three wins and eight defeats in 11 matches across the league, the Carling Knockout Cup…",
+      "categories": [
+        "Football",
+        "Sports",
+        "Asante Kotoko",
+        "Durban City",
+        "Eric Tinkler",
+        "Ruth Akoto-Donkor"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Galamsey fight: 80 armed guards deployed to 10 forest protection camps",
+      "link": "https://www.graphic.com.gh/news/general-news/galamsey-fight-80-armed-guards-deployed-to-10-forest-protection-camps.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-23T13:50:30.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "National Seed Council gives 19 new crop varieties the go-ahead for release",
+      "link": "https://www.myjoyonline.com/national-seed-council-gives-19-new-crop-varieties-the-go-ahead-for-release/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T13:49:05.000Z",
+      "summary": "The National Seed Council has cleared 19 of 24 newly developed crop varieties for official release and registration, to pave the way for their commercial production and distribution to…",
+      "categories": [
+        "National",
+        "Crop",
+        "National seed council"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "The position of the Ghanaian law on reneging on your promise that another person has relied on",
+      "link": "https://www.myjoyonline.com/the-position-of-the-ghanaian-law-on-reneging-on-your-promise-that-another-person-has-relied-on/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T13:47:32.000Z",
+      "summary": "In our daily dealings, we sometimes promise to give up or relax rights that we could otherwise enforce. We may do this for people with whom we already have an agreement or business…",
+      "categories": [
+        "Opinion",
+        "Law"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "COURT NOTICE: MISYL ENERGY COMPANY LTD. vrs HUMANO ENERGY",
+      "link": "https://ghanaiantimes.com.gh/court-notice-misyl-energy-company-ltd-vrs-humano-energy/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-23T13:19:23.000Z",
+      "summary": "Click below to view the official court proceedings and hearing notice. VIEW OFFICIAL COURT NOTICE (PDF)",
+      "categories": [
+        "Legal Notices"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
     {
       "title": "Anthrax, avian flu, swine fever: MoFA issues meat safety alert ahead of Christmas",
       "link": "https://www.graphic.com.gh/news/general-news/anthrax-avian-flu-swine-fever-mofa-issues-meat-safety-alert-ahead-of-christmas.html",
@@ -43,62 +197,6 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Agogo farmers resist return of nomadic herdsmen accused of fresh destruction of farmlands",
-      "link": "https://www.myjoyonline.com/agogo-farmers-resist-return-of-nomadic-herdsmen-accused-of-fresh-destruction-of-farmlands/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T12:20:44.000Z",
-      "summary": "There is mounting tension in the Asante Akyem North municipality of the Ashanti region as farmers resist the return of nomadic herdsmen to the area.",
-      "categories": [
-        "Regional",
-        "Agogo farmers",
-        "Farmlands",
-        "Nomadic herdsmen"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Agbodza pushes for tougher sanctions against concrete firms over road spillage",
-      "link": "https://www.myjoyonline.com/agbodza-pushes-for-tougher-sanctions-against-concrete-firms-over-road-spillage/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T12:15:58.000Z",
-      "summary": "The Minister for Roads and Highways, Kwame Governs Agbodza, is pushing for tougher sanctions against concrete manufacturers and ready-mixed concrete suppliers whose operations result in…",
-      "categories": [
-        "National",
-        "Agbodza",
-        "Concrete",
-        "Road",
-        "Spillage"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "WACEIS warns against manipulated election polls, vote-buying in West Africa",
-      "link": "https://www.myjoyonline.com/waceis-warns-against-manipulated-election-polls-vote-buying-in-west-africa/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T12:09:43.000Z",
-      "summary": "The West Africa Centre for Electoral Integrity and Security (WACEIS) has raised concerns about the manipulation of pre-election opinion polls and the growing use of money to gain electoral…",
-      "categories": [
-        "Politics",
-        "Election polls",
-        "Vote buying",
-        "West Africa Centre for Electoral Integrity and Security (WACEIS)"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Christmas in Chorkor 2026 to feature street dance, canoe regatta",
-      "link": "https://www.myjoyonline.com/christmas-in-chorkor-2026-to-feature-street-dance-canoe-regatta/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T12:08:59.000Z",
-      "summary": "The Black Star Experience edition of Christmas in Chorkor will run from 24th December 2026 to 2nd January 2027, featuring cultural activities and creative showcases across the historic…",
-      "categories": [
-        "Events",
-        "Chorkor",
-        "Christmas"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Traffitech to start arresting drink driving, wrong parking, road worthiness, no insurance and other offences from 2027 after successful over-speeding, red light arrests - Muntaka",
       "link": "https://www.graphic.com.gh/news/general-news/traffitech-to-start-arresting-drink-driving-wrong-parking-road-worthiness-no-insurance-and-other-offences-from-2027-after-successful-over-speeding-red-light-arrests-muntaka.html",
       "source": "Daily Graphic",
@@ -108,61 +206,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Challenging Heights urges Parliament to ease business restrictions for ECOWAS citizens",
-      "link": "https://www.myjoyonline.com/challenging-heights-urges-parliament-to-ease-business-restrictions-for-ecowas-citizens/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T12:05:47.000Z",
-      "summary": "Challenging Heights has urged Parliament to amend Ghana’s investment laws to give citizens of other ECOWAS countries a practical route into small-scale trade and services. The organisation…",
-      "categories": [
-        "National",
-        "Challenging Heights",
-        "ECOWAS",
-        "Parliament"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "ICU-Ghana calls for living wage in 2027, hails workers over VALCO sale protest",
-      "link": "https://www.myjoyonline.com/icu-ghana-calls-for-living-wage-in-2027-hails-workers-over-valco-sale-protest/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T12:02:39.000Z",
-      "summary": "The Industrial and Commercial Workers’ Union (ICU-Ghana) has called on government and employers to adopt and implement a living wage in 2027, saying workers deserve a fairer share of the…",
-      "categories": [
-        "National",
-        "ICU Ghana",
-        "Protest",
-        "valco sale"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "2026: Triumphs, turbulence and turning points in music",
-      "link": "https://www.myjoyonline.com/2026-triumphs-turbulence-and-turning-points-in-music/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T12:01:30.000Z",
-      "summary": "From Black Sherif's continued reign and MOLIY's global ascent to Kwesi Arthur's management showdown, the Obrafour–Hammer fallout, copyright battles and the painful exit of musical legends…",
-      "categories": [
-        "Music",
-        "2026",
-        "Ghana Music",
-        "turning point"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Go to Independence Square to drift; don’t endanger innocent people – NPA CEO",
-      "link": "https://www.myjoyonline.com/go-to-independence-square-to-drift-dont-endanger-innocent-people-npa-ceo/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T11:56:20.000Z",
-      "summary": "The Chief Executive Officer of the National Petroleum Authority (NPA), Edudzi Tamakloe, has challenged people who engage in car drifting to take their activities to places such as…",
-      "categories": [
-        "National",
-        "car drifting",
-        "NPA"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "70th Anniversary of bilateral relations: Ghana, Japan deepen ties",
@@ -180,39 +223,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/ghana-news-make-no-to-drugs-regular-sermon-in-churches-mosques-nacoc-boss-admonishes-religious-leaders.html",
       "source": "Daily Graphic",
       "published": "2026-12-23T11:51:20.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "2nd Phase of Azumah Resources Mine: Indigenous companies have capacity to harness mineral resources - President",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-2nd-phase-of-azumah-resources-mine-indigenous-companies-have-capacity-to-harness-mineral-resources-president.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-23T11:48:10.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Ghana secures release of 14 more citizens from Libya detention centre – Ablakwa",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-secures-release-of-14-more-citizens-from-libya-detention-centre-ablakwa.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-23T11:10:34.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "ECG moves to boost Christmas power supply in Eastern Region",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-ecg-moves-to-boost-christmas-power-supply-in-eastern-region.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-23T11:07:10.000Z",
       "summary": "",
       "categories": [
         "General News"
@@ -291,17 +301,6 @@ window.GDC_PAPERS = {
       "source": "Ghanaian Times",
       "published": "2026-12-23T08:54:18.000Z",
       "summary": "Kenyan athletes who dope could face up to three years in prison and large fines, under a new law strengthening anti-doping measures passed on Tuesday. The east African country has a…",
-      "categories": [
-        "Foriegn"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Spanish Supreme Court upholds ex-football chief Rubiales ‘kiss’ conviction",
-      "link": "https://ghanaiantimes.com.gh/spanish-supreme-court-upholds-ex-football-chief-rubiales-kiss-conviction/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-23T08:50:52.000Z",
-      "summary": "Spain’s Supreme Court has upheld the sexual assault conviction of Luis Rubiales, the former head of the national football federation (RFEF), for kissing Jenni Hermoso on the mouth without…",
       "categories": [
         "Foriegn"
       ],

@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-23T12:40:31.253Z",
+  "updated": "2026-12-23T14:42:49.954Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,41 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Banks Expand Secured Lending By 92.2% As Domestic Businesses Gain Greater Access To Asset-Backed Credit",
+      "link": "https://thehighstreetjournal.com/banks-expand-secured-lending-by-92-2-as-domestic-businesses-gain-greater-access-to-asset-backed-credit/",
+      "source": "The High Street Journal",
+      "published": "2026-12-23T14:23:00.000Z",
+      "summary": "Ghanaian-owned banks increased secured lending by 92.2%, strengthening their credit market position, but large businesses’ dominance highlights persistent challenges in financing SMEs and…"
+    },
+    {
+      "title": "Michael Bozumbil: An entrepreneurial journey defined by vision, resilience and impact",
+      "link": "https://www.myjoyonline.com/michael-bozumbil-an-entrepreneurial-journey-defined-by-vision-resilience-and-impact/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T13:58:20.000Z",
+      "summary": "From a modest business idea in 2006 to leading one of Ghana’s recognized indigenous energy companies, Mr. Michael Bozumbil, Chief Executive Officer of PETROSOL Platinum Energy PLC…"
+    },
+    {
+      "title": "Tall Buildings Without Tall Saviours: Ghana’s Skyline is Rising But Without Corresponding Firefighting Capacity",
+      "link": "https://thehighstreetjournal.com/tall-buildings-without-tall-saviours-ghanas-skyline-is-rising-but-without-corresponding-firefighting-capacity/",
+      "source": "The High Street Journal",
+      "published": "2026-12-23T13:22:00.000Z",
+      "summary": "Ghana’s expanding skyline is outpacing the GNFS’s high-rise firefighting capacity, exposing lives, businesses and investments to greater risks and highlighting the urgent need for…"
+    },
+    {
+      "title": "CIB Ghana inducts 256 new chartered bankers and graduates",
+      "link": "https://www.myjoyonline.com/cib-ghana-inducts-256-new-chartered-bankers-and-graduates/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T13:08:29.000Z",
+      "summary": "Chartered Institute of Bankers, Ghana (CIB Ghana) has inducted 256 new chartered bankers and graduated nine others at its 18th Induction and Graduation Ceremony, bringing to 1,569 the…"
+    },
+    {
+      "title": "Leicester alumni urged to leverage expertise for Ghana’s development",
+      "link": "https://www.myjoyonline.com/leicester-alumni-urged-to-leverage-expertise-for-ghanas-development/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T12:54:17.000Z",
+      "summary": "Members of the University of Leicester Alumni Association, Ghana Chapter, have been urged to harness their professional expertise, leadership influence and collective resources to promote…"
+    },
     {
       "title": "From Bad Loans to Business: A Call for BoG to Set Up a Distressed Debt Market To Trade Bad Debt",
       "link": "https://thehighstreetjournal.com/from-bad-loans-to-business-a-call-for-bog-to-set-up-a-distressed-debt-market-to-trade-bad-debt/",
@@ -1035,41 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-18T23:53:20.000Z",
       "summary": "Ghana’s sovereign risk spreads have been relatively stable since the last Monetary Policy Committee (MPC) meeting. This is compared favourably with peer economies in the sub-Saharan Africa…"
-    },
-    {
-      "title": "Government to pay 14.45 %, 15.25% interest rate on re-opened 4-year bond, 7-year bond",
-      "link": "https://www.myjoyonline.com/government-to-pay-14-45-15-25-interest-rate-on-re-opened-4-year-bond-7-year-bond/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T23:39:16.000Z",
-      "summary": "The government is expected to pay between 13.95% and 14.45% as the yield on the re-opened 4-year bond (tap issuance) that was closed on Thursday, December 17, 2026. This was after it…"
-    },
-    {
-      "title": "Credit-to-GDP remains negative, macro-financial risks moderate – BoG",
-      "link": "https://www.myjoyonline.com/credit-to-gdp-remains-negative-macro-financial-risks-moderate-bog/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T22:52:41.000Z",
-      "summary": "The credit-to-Gross Domestic Product (GDP) gap remained negative, indicating the economy is still in a low-risk credit environment, according to the November 2026 Monetary Policy Report…"
-    },
-    {
-      "title": "We have never seen this many cyber-attacks. This is why they’re happening",
-      "link": "https://www.myjoyonline.com/we-have-never-seen-this-many-cyber-attacks-this-is-why-theyre-happening/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T20:11:10.000Z",
-      "summary": "Take a look at the image above. Each logo is from an organisation that’s been affected by a cyber-attack since the start of November. It seems no sector is safe in what is an unprecedented…"
-    },
-    {
-      "title": "MMFL Identifies AI, Tokenisation And Cross-Border Payments As Next Fintech Frontier",
-      "link": "https://thehighstreetjournal.com/mmfl-identifies-ai-tokenisation-and-cross-border-payments-as-next-fintech-frontier/",
-      "source": "The High Street Journal",
-      "published": "2026-12-18T20:00:00.000Z",
-      "summary": "MMFL identifies artificial intelligence, tokenisation and cross-border payments as key fintech opportunities for 2027, while calling for stronger cybersecurity, interoperability and…"
-    },
-    {
-      "title": "GFZA approves Gomoa Special Economic Zone as Free Zones Developer",
-      "link": "https://www.myjoyonline.com/gfza-approves-gomoa-special-economic-zone-as-free-zones-developer/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T18:11:28.000Z",
-      "summary": "The Ghana Free Zones Authority (GFZA) has approved the application of Gomoa Special Economic Zone Limited to operate as a Free Zones Developer, paving the way for the development of the…"
     }
   ]
 };
