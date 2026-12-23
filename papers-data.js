@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T03:02:40.867Z",
+  "updated": "2026-12-23T03:12:40.698Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -44,6 +44,20 @@ window.GDC_PAPERS = {
         "International",
         "Movies",
         "Clint Eastwood"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "NBA approves new franchise in Las Vegas",
+      "link": "https://www.myjoyonline.com/nba-approves-new-franchise-in-las-vegas/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T22:08:00.000Z",
+      "summary": "The NBA has approved a new Las Vegas-based franchise after accepting a bid worth a reported $13bn in total from a group led by Walmart heiress Nancy Walton Laurie and her husband Bill…",
+      "categories": [
+        "International",
+        "Other Sports",
+        "Las Vegas",
+        "NBA"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -111,19 +125,6 @@ window.GDC_PAPERS = {
         "Crime",
         "Odumase-Krobo Circuit Court",
         "Remand"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Benjamin Gambrah: British-born Ghanaian left back relishing Black Stars cap",
-      "link": "https://www.myjoyonline.com/benjamin-gambrah-british-born-ghanaian-left-back-relishing-black-stars-cap/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T21:20:44.000Z",
-      "summary": "Now 21, Gambrah has made 21 appearances during the 2026/27 season for Chipstead FC in the Combined Counties League Premier Division South.",
-      "categories": [
-        "Football",
-        "Benjamin Gambrah",
-        "Black Stars"
       ],
       "site": "https://www.myjoyonline.com/"
     },
