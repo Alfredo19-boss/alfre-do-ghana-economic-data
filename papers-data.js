@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T07:31:00.854Z",
+  "updated": "2026-12-23T07:41:01.687Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,41 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Strengthen food safety systems to boost exports – Dep. Minister",
+      "link": "https://ghanaiantimes.com.gh/strengthen-food-safety-systems-to-boost-exports-dep-minister/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-23T07:39:39.000Z",
+      "summary": "GHANA has marked 60 years of participation in the Codex Alimentarius Commission with a call for stronger food safety systems to protect public health and ensure that locally produced food…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "ORC to intensify corporate compliance, public education in 2027",
+      "link": "https://ghanaiantimes.com.gh/orc-to-intensify-corporate-compliance-public-education-in-2027/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-23T07:35:50.000Z",
+      "summary": "THE Office of the Registrar of Companies (ORC) says it will intensify efforts to strengthen corporate compliance and expand public education on business registration and regulatory…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "UEW VC urges Jayee graduates to lead beyond certificates",
+      "link": "https://ghanaiantimes.com.gh/uew-vc-urges-jayee-graduates-to-lead-beyond-certificates/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-23T07:32:22.000Z",
+      "summary": "THE Vice-Chancellor of the University of Education, Winneba (UEW), Professor Stephen Jobson Mitchual, has urged graduates to look beyond academic certificates and use their training to…",
+      "categories": [
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
     {
       "title": "GCTU graduates 2,409 students at 37th Congregation",
       "link": "https://ghanaiantimes.com.gh/gctu-graduates-2409-students-at-37th-congregation/",
@@ -71,40 +106,6 @@ window.GDC_PAPERS = {
       "source": "Ghanaian Times",
       "published": "2026-12-23T07:04:15.000Z",
       "summary": "A five-year study by the Media Foundation for West Africa (MFWA) has exposed significant gaps in the coverage of illicit financial flows (IFFs) and tax justice by Ghanaian newsrooms…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Another 20 lives lost at Asitey: Beyond reactive rhetoric, Ghana’s daily road carnage must stop",
-      "link": "https://ghanaiantimes.com.gh/another-20-lives-lost-at-asitey-beyond-reactive-rhetoric-ghanas-daily-road-carnage-must-stop/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-23T06:57:06.000Z",
-      "summary": "With over 2,500 road deaths recorded in 11 months, automated cameras in Accra and long-term dualisation plans will not save today’s travellers unless highway enforcement, vehicle…",
-      "categories": [
-        "Features"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Africa’s next natural resource is data: Why the digital & AI economy will be built on information",
-      "link": "https://ghanaiantimes.com.gh/africas-next-natural-resource-is-data-why-the-digital-ai-economy-will-be-built-on-information/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-23T06:55:36.000Z",
-      "summary": "FOR generations, Africa’s economic story has been told through natural resources: gold, cocoa, oil, diamonds and copper. As the global economy becomes increasingly digital and artificial…",
-      "categories": [
-        "Features"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Expedite work on Accra-Kumasi dualisation – Minority",
-      "link": "https://ghanaiantimes.com.gh/expedite-work-on-accra-kumasi-dualisation-minority/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-23T06:50:30.000Z",
-      "summary": "The Ranking Member on Parliament’s Committee on Roads and Transport, Mr Kennedy Nyarko Osei, has called on the government to expedite work on the Accra-Kumasi Highway dualisation project to…",
       "categories": [
         "Hot!",
         "News"
