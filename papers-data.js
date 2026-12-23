@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T04:07:40.640Z",
+  "updated": "2026-12-23T04:12:41.571Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,31 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Somalia’s national airline is back, but for how long can it stay airborne?",
+      "link": "https://www.myjoyonline.com/somalias-national-airline-is-back-but-for-how-long-can-it-stay-airborne/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T03:02:00.000Z",
+      "summary": "After 35 years being grounded, Somalia's national airline last week returned to the skies, but whether it can stay airborne for the long haul remains uncertain.",
+      "categories": [
+        "Africa",
+        "Somali Airlines"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Surrogacy ban in Georgia leaves couples racing to save their embryos",
+      "link": "https://www.myjoyonline.com/surrogacy-ban-in-georgia-leaves-couples-racing-to-save-their-embryos/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T02:50:00.000Z",
+      "summary": "Georgia was one of the few countries where commercial surrogacy - the practice of allowing women to be paid to carry someone else's child - was legal.",
+      "categories": [
+        "International",
+        "Georgia",
+        "Surrogacy"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Rapper 50 Cent pardoned of drug-related crimes he committed at 19",
       "link": "https://www.myjoyonline.com/rapper-50-cent-pardoned-of-drug-related-crimes-he-committed-at-19/",
@@ -99,34 +124,6 @@ window.GDC_PAPERS = {
         "International",
         "American Red Cross headquarters",
         "Donald Trump"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "November to January is peak season for Ghanaian entertainers – OB Amponsah",
-      "link": "https://www.myjoyonline.com/november-to-january-is-peak-season-for-ghanaian-entertainers-ob-amponsah/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T23:33:00.000Z",
-      "summary": "Comedian OB Amponsah has identified late November to early January as the busiest period for entertainers in Ghana, with the festive season driving a surge in entertainment events.",
-      "categories": [
-        "National",
-        "Theatre",
-        "OB Amponsah"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana’s entertainment ‘cocoa season’ begins in November – OB Amponsah",
-      "link": "https://www.myjoyonline.com/ghanas-entertainment-cocoa-season-begins-in-november-ob-amponsah/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T23:13:00.000Z",
-      "summary": "Comedian OB Amponsah says the country’s entertainment industry enters its busiest season in late November, contrary to the popular perception that December is when the festivities begin.",
-      "categories": [
-        "HP News 9",
-        "National",
-        "Theatre",
-        "Comedy",
-        "William OB Amponsah"
       ],
       "site": "https://www.myjoyonline.com/"
     },
