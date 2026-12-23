@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-23T17:32:49.805Z",
+  "updated": "2026-12-23T17:42:49.981Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "MTN Ghana recognises agents, merchants for driving business growth",
+      "link": "https://gna.org.gh/2026/12/mtn-ghana-recognises-agents-merchants-for-driving-business-growth/",
+      "source": "Ghana News Agency",
+      "published": "2026-12-23T17:39:38.000Z",
+      "summary": "Stay up-to-date on the latest news from Ghana and the world. Visit the Ghana News Agency (GNA) website now. GNA provides comprehensive coverage of Ghanaian politics, economy, business and…"
+    },
     {
       "title": "GIHOC targets return to profitability in 2027",
       "link": "https://www.myjoyonline.com/gihoc-targets-return-to-profitability-in-2027/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-19T05:03:00.000Z",
       "summary": "Ghana's growing reliance on digital payments is exposing businesses to infrastructure disruptions, fraud and cybersecurity risks, prompting fintech leaders to demand stronger resilience and…"
-    },
-    {
-      "title": "Volunteerism: Why Young Ghanaians Must Learn to Give Before They Expect to Gain",
-      "link": "https://thehighstreetjournal.com/volunteerism-why-young-ghanaians-must-learn-to-give-before-they-expect-to-gain/",
-      "source": "The High Street Journal",
-      "published": "2026-12-19T05:02:00.000Z",
-      "summary": "As competition for jobs intensifies, volunteering offers young people an opportunity to develop practical skills, gain workplace experience and contribute to the communities they serve."
     }
   ]
 };

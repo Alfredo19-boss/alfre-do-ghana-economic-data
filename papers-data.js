@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T17:33:20.497Z",
+  "updated": "2026-12-23T17:43:19.720Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,22 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "NDC flagbearership: Don’t ruin relationships over candidates – Edudzi Tamekloe tells supporters",
+      "link": "https://www.myjoyonline.com/ndc-flagbearership-dont-ruin-relationships-over-candidates-edudzi-tamekloe-tells-supporters/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T17:38:24.000Z",
+      "summary": "The Director of Legal Affairs of the National Democratic Congress (NDC), Godwin Edudzi Tamekloe, has cautioned party supporters against personal attacks and hostile exchanges as they rally…",
+      "categories": [
+        "HP News 2",
+        "National",
+        "2028 flagbearer contest",
+        "Candidates",
+        "Grassroots",
+        "Relationships"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Edudzi Tameklo Writes: What next?",
       "link": "https://www.myjoyonline.com/edudzi-tameklo-writes-what-next/",
@@ -125,20 +141,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "GIHOC targets return to profitability in 2027",
-      "link": "https://www.myjoyonline.com/gihoc-targets-return-to-profitability-in-2027/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T16:28:26.000Z",
-      "summary": "GIHOC Distilleries Company Limited is targeting a return to profitability in 2027 as management steps up efforts to revive the state-owned beverage manufacturer. Chief Executive Officer…",
-      "categories": [
-        "Business",
-        "2027",
-        "GIHOC",
-        "Profit"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "President Mahama reaffirms commitment to economic transformation, calls for unity",
