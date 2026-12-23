@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T16:13:19.843Z",
+  "updated": "2026-12-23T16:33:21.065Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,91 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "GIHOC targets return to profitability in 2027",
+      "link": "https://www.myjoyonline.com/gihoc-targets-return-to-profitability-in-2027/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T16:28:26.000Z",
+      "summary": "GIHOC Distilleries Company Limited is targeting a return to profitability in 2027 as management steps up efforts to revive the state-owned beverage manufacturer. Chief Executive Officer…",
+      "categories": [
+        "Business",
+        "2027",
+        "GIHOC",
+        "Profit"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Prisons Service steps up security readiness at four facilities ahead of Christmas",
+      "link": "https://www.myjoyonline.com/prisons-service-steps-up-security-readiness-at-four-facilities-ahead-of-christmas/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T16:24:32.000Z",
+      "summary": "The Ghana Prisons Service has intensified security preparations ahead of the festive season, with officers at four prison facilities undertaking show of force exercises and route marches to…",
+      "categories": [
+        "National",
+        "Photo Story",
+        "Christmas",
+        "Ghana Prisons Service",
+        "show of force exercises"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Police launch Operation Father Christmas to boost security during festive season",
+      "link": "https://www.myjoyonline.com/police-launch-operation-father-christmas-to-boost-security-during-festive-season/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T16:24:20.000Z",
+      "summary": "The Ghana Police Service has launched its annual festive season security operation, dubbed Operation Father Christmas, to strengthen security and protect lives and property during the…",
+      "categories": [
+        "National",
+        "Photo Story",
+        "Ghana Police Service",
+        "Operation Father Christmas"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "ASH Africa marks 10 years, reports training over 82,000 young people and women",
+      "link": "https://www.myjoyonline.com/ash-africa-marks-10-years-reports-training-over-82000-young-people-and-women/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T16:23:27.000Z",
+      "summary": "ASH Africa, formerly Africa Skills Hub, has marked its tenth anniversary with a Thanksgiving Soirée in Accra, highlighting a decade of work in skills development, employment support and…",
+      "categories": [
+        "National",
+        "ASH Africa",
+        "Women",
+        "Young people"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "GETFund denies GH¢206m sole-source contract allegations, calls publication false",
+      "link": "https://www.myjoyonline.com/getfund-denies-gh%c2%a2206m-sole-source-contract-allegations-calls-publication-false/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T16:23:09.000Z",
+      "summary": "The Ghana Education Trust Fund (GETFund) has denied allegations that it awarded sole-source contracts worth GH¢206.35 million in December 2026, describing the claims published by Ghana…",
+      "categories": [
+        "National",
+        "Ghana Education Trust Fund",
+        "Ghana Today",
+        "sole-source contract"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ghana to commit over $50m annually to childhood vaccines from 2030",
+      "link": "https://www.myjoyonline.com/ghana-to-commit-over-50m-annually-to-childhood-vaccines-from-2030/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T16:22:55.000Z",
+      "summary": "Chief Executive Officer of the National Vaccine Institute, Dr Sodzi Sodzi-Tettey, says Ghana will need more than $50 million annually to procure childhood vaccines from 2030 when the…",
+      "categories": [
+        "National",
+        "Ghana",
+        "NVI",
+        "Vaccine"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "President Mahama reaffirms commitment to economic transformation, calls for unity",
       "link": "https://ghanaiantimes.com.gh/president-mahama-reaffirms-commitment-to-economic-transformation-calls-for-unity/",
@@ -95,63 +180,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "SLTF reforms expand access to tertiary education financing",
-      "link": "https://www.myjoyonline.com/sltf-reforms-expand-access-to-tertiary-education-financing/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T15:50:49.000Z",
-      "summary": "The Student Loan Trust Fund (SLTF) says reforms introduced under the Mahama administration are improving access to tertiary education financing and reducing the financial burden on students…",
-      "categories": [
-        "National",
-        "SLTF",
-        "tertiary Education"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Police deploys drones to monitor pickpockets at Makola, Kantamanto markets",
-      "link": "https://www.myjoyonline.com/police-deploys-drones-to-monitor-pickpockets-at-makola-kantamanto-markets/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T15:40:54.000Z",
-      "summary": "The Minister for the Interior, Muntaka Mohammed-Mubarak, says the Ghana Police Service has begun testing the use of drones to monitor activities at busy markets, including Makola and…",
-      "categories": [
-        "HP News 3",
-        "National",
-        "Drones",
-        "Ghana Police Service",
-        "Makola Shopping Mall",
-        "pickpockets"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "GLICO Health reaffirms commitment to childhood cancer care with third consecutive GH¢100,000 donation",
-      "link": "https://www.myjoyonline.com/glico-health-reaffirms-commitment-to-childhood-cancer-care-with-third-consecutive-gh%c2%a2100000-donation/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T15:07:40.000Z",
-      "summary": "For the third consecutive year, GLICO Health Insurance Ltd. has reaffirmed its commitment to supporting children battling cancer with a donation of GH¢100,000 to Lifeline for Childhood…",
-      "categories": [
-        "Business",
-        "HP Business 5",
-        "Investments",
-        "GLICO Health",
-        "Professor David Ofori-Adjei"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "USSUYA Ghana Limited reconstructs Atimpoku-Asikuma road, work 52% complete",
-      "link": "https://www.myjoyonline.com/ussuya-ghana-limited-reconstructs-atimpoku-asikuma-road-work-52-complete/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T14:39:57.000Z",
-      "summary": "Work on the 17.5-kilometre Atimpoku-Asikuma Junction road is more than 52 per cent complete. The project, being executed under the government's Big Push Road Project, is being undertaken by…",
-      "categories": [
-        "National",
-        "Atimpoku-Asikuma road",
-        "USSUYA Ghana limited"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Accra-Kumasi dualisation advances despite funding, compensation and galamsey hurdles",
       "link": "https://www.graphic.com.gh/news/general-news/accra-kumasi-dualisation-advances-despite-funding-compensation-and-galamsey-hurdles.html",
       "source": "Daily Graphic",
@@ -161,34 +189,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Fire destroys building at Okaishie Drug Lane in Accra",
-      "link": "https://www.myjoyonline.com/fire-destroys-building-at-okaishie-drug-lane-in-accra/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T14:28:08.000Z",
-      "summary": "A fire has destroyed a building at Okaishie Drug Lane, a busy commercial area in Accra, with firefighters working to bring the blaze under control. Four fire tenders from the Ghana National…",
-      "categories": [
-        "HP News 7",
-        "National",
-        "Okaishie Drug Lane"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Photos: The Church of Pentecost, NACOC establishes rehabilitation support centre at Ashale Botwe",
-      "link": "https://www.myjoyonline.com/photos-the-church-of-pentecost-nacoc-establishes-rehabilitation-support-centre-at-ashale-botwe/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T14:14:09.000Z",
-      "summary": "The Church of Pentecost has partnered with the Narcotics Control Commission (NACOC) to establish a drop-in centre at Ashale Botwe in the Greater Accra region to provide support services for…",
-      "categories": [
-        "National",
-        "Photo Story",
-        "NACOC",
-        "rehabilitation support centre",
-        "The Church of Pentecost"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Forestry Commission honours Jema anti-galamsey group and Western regional manager",

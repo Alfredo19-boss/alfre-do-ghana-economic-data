@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-23T16:12:49.425Z",
+  "updated": "2026-12-23T16:32:50.517Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "GIHOC targets return to profitability in 2027",
+      "link": "https://www.myjoyonline.com/gihoc-targets-return-to-profitability-in-2027/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T16:28:26.000Z",
+      "summary": "GIHOC Distilleries Company Limited is targeting a return to profitability in 2027 as management steps up efforts to revive the state-owned beverage manufacturer. Chief Executive Officer…"
+    },
     {
       "title": "GLICO Health reaffirms commitment to childhood cancer care with third consecutive GH¢100,000 donation",
       "link": "https://www.myjoyonline.com/glico-health-reaffirms-commitment-to-childhood-cancer-care-with-third-consecutive-gh%c2%a2100000-donation/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-19T05:02:00.000Z",
       "summary": "As competition for jobs intensifies, volunteering offers young people an opportunity to develop practical skills, gain workplace experience and contribute to the communities they serve."
-    },
-    {
-      "title": "Economic Shocks and Restrictive Migration Policies Expose Migrants to Greater risks, UN Warns",
-      "link": "https://thehighstreetjournal.com/economic-shocks-and-restrictive-migration-policies-expose-migrants-to-greater-risks-un-warns/",
-      "source": "The High Street Journal",
-      "published": "2026-12-19T05:01:00.000Z",
-      "summary": "The UN is urging stronger international cooperation and safer migration routes as economic hardship and tighter immigration policies expose more migrants to dangerous journeys, exploitation…"
     }
   ]
 };
