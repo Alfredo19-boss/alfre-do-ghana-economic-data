@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T22:08:26.100Z",
+  "updated": "2026-12-23T22:18:26.091Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,31 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "JP apologises over drifting at Adjiringanor station, says manager intervened",
+      "link": "https://www.graphic.com.gh/news/general-news/jp-apologises-over-drifting-at-adjiringanor-station-says-manager-intervened.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-23T22:12:33.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "OSP and other state agencies are accountable to Ghanaians but often act like they are not – Lawyer",
+      "link": "https://www.myjoyonline.com/osp-and-other-state-agencies-are-accountable-to-ghanaians-but-often-act-like-they-are-not-lawyer/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T22:09:56.000Z",
+      "summary": "Lawyer and communications strategist Carla Olympio has questioned the accountability and administrative standards of Ghana’s state investigative agencies, arguing that repeated errors in…",
+      "categories": [
+        "National",
+        "Carla Olympio",
+        "OSP",
+        "state agencies"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Multimedia Group rolls out Christmas live chicken discount sales on December 24 and 25",
       "link": "https://www.myjoyonline.com/multimedia-group-rolls-out-christmas-live-chicken-discount-sales-on-december-24-and-25/",
@@ -121,18 +146,6 @@ window.GDC_PAPERS = {
         "Adjiringanor Station",
         "JP fuel station",
         "JP Trustees Ltd"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Playback: JoyNews’ documentary ‘Investigating the OSP’",
-      "link": "https://www.myjoyonline.com/livestream-joynews-documentary-investigating-the-osp/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T20:13:46.000Z",
-      "summary": "JoyNews’ documentary, ‘Investigating the OSP’, by investigative journalist Manasseh Azure Awuni, was premiered on Wednesday, December 23.",
-      "categories": [
-        "National",
-        "Investigating the OSP"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -266,17 +279,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/anthrax-avian-flu-swine-fever-mofa-issues-meat-safety-alert-ahead-of-christmas.html",
       "source": "Daily Graphic",
       "published": "2026-12-23T12:40:18.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Christmas security: Police step up nationwide patrols under Operation Father Christmas",
-      "link": "https://www.graphic.com.gh/news/general-news/police-commence-nationwide-operation-father-christmas-ahead-of-festive-season.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-23T12:25:41.000Z",
       "summary": "",
       "categories": [
         "General News"
