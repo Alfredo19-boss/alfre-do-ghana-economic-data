@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T04:37:41.108Z",
+  "updated": "2026-12-23T04:42:40.647Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ghana, Nigeria in ‘boot-for-boot’ battle for December tourism – Naomi Alabi",
+      "link": "https://www.myjoyonline.com/ghana-nigeria-in-boot-for-boot-battle-for-december-tourism-naomi-alabi/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T03:50:00.000Z",
+      "summary": "Deputy Chief Executive Officer of the Ghana Tourism Development Company, Naomi B. Alabi, says Ghana and Nigeria are locked in fierce competition for December tourism as both countries seek…",
+      "categories": [
+        "HP News 3",
+        "Music",
+        "National",
+        "December Tourism"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "‘Nigeria is not taking our market’ – GTDC Deputy CEO on December tourism rivalry",
       "link": "https://www.myjoyonline.com/nigeria-is-not-taking-our-market-gtdc-deputy-ceo-on-december-tourism-rivalry/",
@@ -107,20 +121,6 @@ window.GDC_PAPERS = {
       "published": "2026-12-23T02:15:00.000Z",
       "summary": "Hollywood has many stars, but Clint Eastwood was an icon.",
       "categories": [
-        "International",
-        "Movies",
-        "Clint Eastwood"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Clint Eastwood, iconic movie star and Oscar-winning director, dies at 96",
-      "link": "https://www.myjoyonline.com/clint-eastwood-iconic-movie-star-and-oscar-winning-director-dies-at-96/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T02:04:00.000Z",
-      "summary": "Clint Eastwood, the lean, laconic Hollywood giant who evolved from playing such legendary outsiders as the rule-breaking lawman “Dirty” Harry Callahan to an Oscar-winning run as the…",
-      "categories": [
-        "HP News 10",
         "International",
         "Movies",
         "Clint Eastwood"
