@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T12:21:01.899Z",
+  "updated": "2026-12-23T12:31:01.621Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Agogo farmers resist return of nomadic herdsmen accused of fresh destruction of farmlands",
+      "link": "https://www.myjoyonline.com/agogo-farmers-resist-return-of-nomadic-herdsmen-accused-of-fresh-destruction-of-farmlands/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T12:20:44.000Z",
+      "summary": "There is mounting tension in the Asante Akyem North municipality of the Ashanti region as farmers resist the return of nomadic herdsmen to the area.",
+      "categories": [
+        "Regional",
+        "Agogo farmers",
+        "Farmlands",
+        "Nomadic herdsmen"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Agbodza pushes for tougher sanctions against concrete firms over road spillage",
       "link": "https://www.myjoyonline.com/agbodza-pushes-for-tougher-sanctions-against-concrete-firms-over-road-spillage/",
@@ -114,19 +128,6 @@ window.GDC_PAPERS = {
         "National",
         "car drifting",
         "NPA"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ashanti Region House of Chiefs inaugurates four traditional councils after 30 years of attaining paramountcy status",
-      "link": "https://www.myjoyonline.com/ashanti-region-house-of-chiefs-inaugurates-four-traditional-councils-after-30-years-of-attaining-paramountcy-status/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T11:54:46.000Z",
-      "summary": "The Ashanti Regional House of Chiefs has inaugurated four traditional councils after attaining paramountcy status in 1996, bringing an end to a three-decade wait for the formal…",
-      "categories": [
-        "Regional",
-        "Ashanti Regional House of Chiefs",
-        "traditional councils"
       ],
       "site": "https://www.myjoyonline.com/"
     },
