@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-23T14:42:49.954Z",
+  "updated": "2026-12-23T14:52:49.639Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "NCA Holds MTN Compensation Over Dispute On Verification of 2.8 Million Affected Customers",
+      "link": "https://thehighstreetjournal.com/nca-holds-mtn-compensation-over-dispute-on-verification-of-2-8-million-affected-customers/",
+      "source": "The High Street Journal",
+      "published": "2026-12-23T14:47:00.000Z",
+      "summary": "NCA has delayed MTN Ghana’s compensation to over 2.8 million outage victims while verifying subscriber records, raising questions about consumer protection, regulatory accountability and…"
+    },
     {
       "title": "Banks Expand Secured Lending By 92.2% As Domestic Businesses Gain Greater Access To Asset-Backed Credit",
       "link": "https://thehighstreetjournal.com/banks-expand-secured-lending-by-92-2-as-domestic-businesses-gain-greater-access-to-asset-backed-credit/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-19T05:00:00.000Z",
       "summary": "Agriculture, fintech and cybersecurity top areas of proposed cooperation as both countries seek to deepen bilateral relations."
-    },
-    {
-      "title": "Ghana’s sovereign risk spreads relatively stable",
-      "link": "https://www.myjoyonline.com/ghanas-sovereign-risk-spreads-relatively-stable/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T23:53:20.000Z",
-      "summary": "Ghana’s sovereign risk spreads have been relatively stable since the last Monetary Policy Committee (MPC) meeting. This is compared favourably with peer economies in the sub-Saharan Africa…"
     }
   ]
 };

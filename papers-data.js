@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T14:43:20.560Z",
+  "updated": "2026-12-23T14:53:19.796Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "USSUYA Ghana Limited reconstructs Atimpoku-Asikuma road, work 52% complete",
+      "link": "https://www.myjoyonline.com/ussuya-ghana-limited-reconstructs-atimpoku-asikuma-road-work-52-complete/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T14:39:57.000Z",
+      "summary": "Work on the 17.5-kilometre Atimpoku-Asikuma Junction road is more than 52 per cent complete. The project, being executed under the government's Big Push Road Project, is being undertaken by…",
+      "categories": [
+        "National",
+        "Atimpoku-Asikuma road",
+        "USSUYA Ghana limited"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Accra-Kumasi dualisation advances despite funding, compensation and galamsey hurdles",
       "link": "https://www.graphic.com.gh/news/general-news/accra-kumasi-dualisation-advances-despite-funding-compensation-and-galamsey-hurdles.html",
@@ -148,18 +161,6 @@ window.GDC_PAPERS = {
         "National",
         "Crop",
         "National seed council"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "The position of the Ghanaian law on reneging on your promise that another person has relied on",
-      "link": "https://www.myjoyonline.com/the-position-of-the-ghanaian-law-on-reneging-on-your-promise-that-another-person-has-relied-on/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T13:47:32.000Z",
-      "summary": "In our daily dealings, we sometimes promise to give up or relax rights that we could otherwise enforce. We may do this for people with whom we already have an agreement or business…",
-      "categories": [
-        "Opinion",
-        "Law"
       ],
       "site": "https://www.myjoyonline.com/"
     },
