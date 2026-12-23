@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T22:38:26.354Z",
+  "updated": "2026-12-23T22:48:25.092Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,32 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "I’m appalled that Dela Coffie, Daniel Amponiy are walking freely – Samson Lardy",
+      "link": "https://www.myjoyonline.com/im-appalled-that-dela-coffie-daniel-amponiy-are-walking-freely-samson-lardy/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T22:41:35.000Z",
+      "summary": "Private legal practitioner Samson Lardy Anyenini says he is appalled that Dela Coffie and Daniel Amponiy are still walking freely despite allegations that they forged official documents…",
+      "categories": [
+        "HP News 3",
+        "National",
+        "Daniel Amponiy",
+        "Dela Coffie",
+        "Samson Lardy Anyenini"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Baseball Scores, Standings and Playoffs: A Complete Guide for Fans",
+      "link": "https://ghanaiantimes.com.gh/baseball-scores-standings-and-playoffs-a-complete-guide-for-fans/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-23T22:41:00.000Z",
+      "summary": "More than any other sport, baseball generates a lot of information to wade through. Each of the 162 games a team plays during the regular season creates a score, affects a team’s position…",
+      "categories": [
+        "Technology"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
     {
       "title": "Techiman North Assembly disburses GH₵270,000 to empower 80 persons with disabilities",
       "link": "https://www.myjoyonline.com/techiman-north-assembly-disburses-gh%e2%82%b5270000-to-empower-80-persons-with-disabilities/",
@@ -51,6 +77,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-23T22:09:56.000Z",
       "summary": "Lawyer and communications strategist Carla Olympio has questioned the accountability and administrative standards of Ghana’s state investigative agencies, arguing that repeated errors in…",
       "categories": [
+        "HP News 5",
         "National",
         "Carla Olympio",
         "OSP",
@@ -126,21 +153,6 @@ window.GDC_PAPERS = {
         "National",
         "Police",
         "traffic offences"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Obuasi SHTS sexual abuse investigation sends strong warning to education officials – Manasseh Azure",
-      "link": "https://www.myjoyonline.com/obuasi-shts-sexual-abuse-investigation-sends-strong-warning-to-education-officials-manasseh-azure/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T20:44:28.000Z",
-      "summary": "Investigative journalist Manasseh Azure Awuni says the outcome of the investigation into the alleged sexual abuse scandal at Obuasi Senior High Technical School (SHTS) has sent a strong…",
-      "categories": [
-        "Education",
-        "HP News 6",
-        "National",
-        "Manasseh Azure Awuni",
-        "Obuasi SHTS sexual abuse"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -297,17 +309,6 @@ window.GDC_PAPERS = {
       "source": "Ghanaian Times",
       "published": "2026-12-23T09:09:01.000Z",
       "summary": "PRESIDENT John Dramani Mahama has cut the sod for a new Wa Airport at Guli in the Wa Municipality of the Upper West Region. The Airport, which will be constructed on 3,000 acres of land…",
-      "categories": [
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Ho West Assembly empowers 38 PWDs with business skills, equipment",
-      "link": "https://ghanaiantimes.com.gh/ho-west-assembly-empowers-38-pwds-with-business-skills-equipment/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-23T09:06:05.000Z",
-      "summary": "THE Ho West District Assembly has trained 38 Persons with Disabilities (PWDs) in basic business management practices and presented them with working tools to enable them to establish and…",
       "categories": [
         "News"
       ],
