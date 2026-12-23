@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T16:33:21.065Z",
+  "updated": "2026-12-23T16:43:20.591Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Midway Hospital director urges moderation in food, alcohol consumption during Christmas",
+      "link": "https://www.myjoyonline.com/midway-hospital-director-urges-moderation-in-food-alcohol-consumption-during-christmas/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T16:33:16.000Z",
+      "summary": "The Medical Director of Midway Hospital, Dr Gifty Quarshie-Ngissah, has urged Ghanaians to moderate their consumption of food, alcohol and sugary products during the Christmas festivities…",
+      "categories": [
+        "Health",
+        "Regional",
+        "Alcohol",
+        "Food",
+        "Midway Hospital"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "GIHOC targets return to profitability in 2027",
       "link": "https://www.myjoyonline.com/gihoc-targets-return-to-profitability-in-2027/",
@@ -162,20 +177,6 @@ window.GDC_PAPERS = {
         "National",
         "Standard Chartered",
         "Women"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "CAMNHA-Ghana launched to promote maternal, newborn health and midwives’ well-being",
-      "link": "https://www.myjoyonline.com/camnha-ghana-launched-to-promote-maternal-newborn-health-and-midwives-well-being/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T15:50:56.000Z",
-      "summary": "The Canada-African Maternal and Newborn Health Association (CAMNHA), Ghana Branch, has been officially launched in Accra to promote maternal and newborn health and improve the psychosocial…",
-      "categories": [
-        "Health",
-        "News",
-        "CAMNHA-Ghana",
-        "midwives"
       ],
       "site": "https://www.myjoyonline.com/"
     },
