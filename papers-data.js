@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T15:13:21.021Z",
+  "updated": "2026-12-23T15:53:19.844Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,22 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Police deploys drones to monitor pickpockets at Makola, Kantamanto markets",
+      "link": "https://www.myjoyonline.com/police-deploys-drones-to-monitor-pickpockets-at-makola-kantamanto-markets/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T15:40:54.000Z",
+      "summary": "The Minister for the Interior, Muntaka Mohammed-Mubarak, says the Ghana Police Service has begun testing the use of drones to monitor activities at busy markets, including Makola and…",
+      "categories": [
+        "HP News 3",
+        "National",
+        "Drones",
+        "Ghana Police Service",
+        "Makola Shopping Mall",
+        "pickpockets"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "GLICO Health reaffirms commitment to childhood cancer care with third consecutive GH¢100,000 donation",
       "link": "https://www.myjoyonline.com/glico-health-reaffirms-commitment-to-childhood-cancer-care-with-third-consecutive-gh%c2%a2100000-donation/",
@@ -66,6 +82,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-23T14:28:08.000Z",
       "summary": "A fire has destroyed a building at Okaishie Drug Lane, a busy commercial area in Accra, with firefighters working to bring the blaze under control. Four fire tenders from the Ghana National…",
       "categories": [
+        "HP News 7",
         "National",
         "Okaishie Drug Lane"
       ],
@@ -136,22 +153,6 @@ window.GDC_PAPERS = {
         "Energy",
         "Michael Bozumbil",
         "Petrosol"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Durban City cut ties with former Asante Kotoko coach Eric Tinkler",
-      "link": "https://www.myjoyonline.com/durban-city-cut-ties-with-former-asante-kotoko-coach-eric-tinkler/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T13:54:19.000Z",
-      "summary": "However, the former Cape Town City FC coach struggled to improve the team’s results, managing just three wins and eight defeats in 11 matches across the league, the Carling Knockout Cup…",
-      "categories": [
-        "Football",
-        "Sports",
-        "Asante Kotoko",
-        "Durban City",
-        "Eric Tinkler",
-        "Ruth Akoto-Donkor"
       ],
       "site": "https://www.myjoyonline.com/"
     },
