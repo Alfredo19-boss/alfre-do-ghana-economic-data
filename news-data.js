@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-23T17:52:49.440Z",
+  "updated": "2026-12-23T18:02:49.678Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Kasapreko PLC donates GH¢150,000 to National Cardiothoracic Centre under Awake campaign",
+      "link": "https://www.myjoyonline.com/kasapreko-plc-donates-gh%c2%a2150000-to-national-cardiothoracic-centre-under-awake-campaign/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T17:57:22.000Z",
+      "summary": "Kasapreko PLC has donated GH¢150,000 to the National Cardiothoracic Centre at the Korle Bu Teaching Hospital to support patients requiring financial assistance for heart surgeries. The…"
+    },
     {
       "title": "MTN Ghana recognises agents, merchants for driving business growth",
       "link": "https://gna.org.gh/2026/12/mtn-ghana-recognises-agents-merchants-for-driving-business-growth/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-19T05:05:00.000Z",
       "summary": "High feed costs and weak egg prices are squeezing Ghana’s poultry farmers, with mounting debts threatening farm operations, employment and investment, prompting calls for government…"
-    },
-    {
-      "title": "Payment Disruptions Put Ghana’s Digital Commerce Growth At Risk",
-      "link": "https://thehighstreetjournal.com/payment-disruptions-put-ghanas-digital-commerce-growth-at-risk/",
-      "source": "The High Street Journal",
-      "published": "2026-12-19T05:03:00.000Z",
-      "summary": "Ghana's growing reliance on digital payments is exposing businesses to infrastructure disruptions, fraud and cybersecurity risks, prompting fintech leaders to demand stronger resilience and…"
     }
   ]
 };

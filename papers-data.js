@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T17:53:19.988Z",
+  "updated": "2026-12-23T18:03:19.300Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Kasapreko PLC donates GH¢150,000 to National Cardiothoracic Centre under Awake campaign",
+      "link": "https://www.myjoyonline.com/kasapreko-plc-donates-gh%c2%a2150000-to-national-cardiothoracic-centre-under-awake-campaign/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T17:57:22.000Z",
+      "summary": "Kasapreko PLC has donated GH¢150,000 to the National Cardiothoracic Centre at the Korle Bu Teaching Hospital to support patients requiring financial assistance for heart surgeries. The…",
+      "categories": [
+        "Business",
+        "Investments",
+        "Awake campaign",
+        "Kasapreko PLC",
+        "National Cardiothoracic Centre"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Accra-Kumasi highway dualisation: Contractors on site, works progress despite funding, compensation, and galamsey challenges",
       "link": "https://www.myjoyonline.com/accra-kumasi-highway-dualisation-contractors-on-site-works-progress-despite-funding-compensation-and-galamsey-challenges/",
@@ -115,19 +130,6 @@ window.GDC_PAPERS = {
         "children and Kayayei",
         "Christmas celebration",
         "Gender Minister"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "GHS Director-General assures Bole Hospital of support following devastating fire outbreak",
-      "link": "https://www.myjoyonline.com/ghs-director-general-assures-bole-hospital-of-support-following-devastating-fire-outbreak/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T16:43:46.000Z",
-      "summary": "The Director-General of the Ghana Health Service, Professor Dr. Samuel Kaba Akoriyea, has assured management and staff of the Bole District Hospital of the Service's commitment to…",
-      "categories": [
-        "Regional",
-        "Bole Hospital",
-        "healthcare services"
       ],
       "site": "https://www.myjoyonline.com/"
     },
