@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T03:47:41.365Z",
+  "updated": "2026-12-23T03:57:41.711Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -44,6 +44,34 @@ window.GDC_PAPERS = {
         "International",
         "Movies",
         "Clint Eastwood"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Entertainers are staging shows early to avoid Christmas competition – OB Amponsah",
+      "link": "https://www.myjoyonline.com/entertainers-are-staging-shows-early-to-avoid-christmas-competition-ob-amponsah/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T00:04:00.000Z",
+      "summary": "Comedian OB Amponsah says entertainers are increasingly staging their shows ahead of the peak Christmas festivities to avoid competing with major events during the festive season.",
+      "categories": [
+        "National",
+        "News",
+        "Theatre",
+        "Comedy",
+        "OB Amponsah"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+      "link": "https://www.myjoyonline.com/trump-confirms-deal-to-sell-historic-property-near-white-house-to-his-library-foundation/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T23:46:00.000Z",
+      "summary": "President Donald Trump says his administration has agreed to sell the historic American Red Cross headquarters in Washington DC to the Trump presidential library foundation. In a statement…",
+      "categories": [
+        "International",
+        "American Red Cross headquarters",
+        "Donald Trump"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -97,32 +125,6 @@ window.GDC_PAPERS = {
       "categories": [
         "Football",
         "Can you beat Wayne Rooney"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "The teenager capped by three countries and tipped to replace Kane",
-      "link": "https://www.myjoyonline.com/the-teenager-capped-by-three-countries-and-tipped-to-replace-kane/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T22:36:00.000Z",
-      "summary": "England have tried everything in their search for a Harry Kane replacement - false nines, experienced target men and no striker at all.",
-      "categories": [
-        "Football",
-        "Alejandro Gomes Rodriguez",
-        "Harry Kane"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Spain’s Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
-      "link": "https://www.myjoyonline.com/spains-supreme-court-upholds-luis-rubiales-conviction-over-world-cup-kiss/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T22:28:00.000Z",
-      "summary": "Spain's Supreme Court has upheld the conviction of former football federation president Luis Rubiales who was found guilty of sexually assaulting national team captain Jenni Hermoso.",
-      "categories": [
-        "Football",
-        "Luis Rubiales",
-        "World Cup kiss"
       ],
       "site": "https://www.myjoyonline.com/"
     },
