@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T10:41:01.382Z",
+  "updated": "2026-12-23T11:01:02.273Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,39 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Look beyond academic certificates - UEW VC urges graduates",
+      "link": "https://www.graphic.com.gh/news/education/ghana-news-look-beyond-academic-certificates-uew-vc-urges-graduates.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-23T10:50:37.000Z",
+      "summary": "",
+      "categories": [
+        "Education"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Education Ministry launches Extra Choral festival",
+      "link": "https://www.graphic.com.gh/news/education/ghana-news-education-ministry-launches-extra-choral-festival.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-23T10:46:13.000Z",
+      "summary": "",
+      "categories": [
+        "Education"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Academic City, Korle Bu Cardio Centre partner on innovation",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-academic-city-korle-bu-cardio-centre-partner-on-innovation.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-23T10:41:54.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Brain health initiative launched",
       "link": "https://www.graphic.com.gh/news/general-news/ghana-news-brain-health-initiative-launched.html",
@@ -186,17 +219,6 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Kofi Akpaloo ordered to appear in court on December 24",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-kofi-akpaloo-ordered-to-appear-in-court-on-december-24.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-23T09:46:24.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
       "title": "When the State gets its own history wrong: Ghana’s Heritage Banknotes and the anatomy of institutional failure",
       "link": "https://www.myjoyonline.com/when-the-state-gets-its-own-history-wrong-ghanas-heritage-banknotes-and-the-anatomy-of-institutional-failure/",
       "source": "MyJoyOnline",
@@ -210,28 +232,6 @@ window.GDC_PAPERS = {
         "Heritage Banknotes"
       ],
       "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Relief work on TB, HIV makes progress",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-relief-work-on-tb-hiv-makes-progress.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-23T09:43:39.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Adopt project management principles for devt - ECG MD",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-adopt-project-management-principles-for-devt-ecg-md.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-23T09:40:15.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "New Wa Airport to be completed in 24 months — Mahama",
