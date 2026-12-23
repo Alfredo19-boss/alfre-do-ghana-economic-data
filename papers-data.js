@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T07:41:01.687Z",
+  "updated": "2026-12-23T08:01:00.786Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,18 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Demonstrate accountability, celebrate Christmas with modesty – Clergy urge Ghanaians",
+      "link": "https://ghanaiantimes.com.gh/demonstrate-accountability-celebrate-christmas-with-modesty-clergy-urge-ghanaians/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-23T07:54:48.000Z",
+      "summary": "Christian leaders have urged Ghanaians to celebrate Christmas with modesty and demonstrate greater accountability as they reflect on the birth of Christ and prepare for the New Year. They…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
     {
       "title": "Strengthen food safety systems to boost exports – Dep. Minister",
       "link": "https://ghanaiantimes.com.gh/strengthen-food-safety-systems-to-boost-exports-dep-minister/",
@@ -96,18 +108,6 @@ window.GDC_PAPERS = {
       "published": "2026-12-23T07:11:45.000Z",
       "summary": "THE Overall National Best Farmer for 2026, Dr David Kwabena Mensah, has called on traditional authorities and political leaders to sustain efforts to maintain peace in farming communities…",
       "categories": [
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Study exposes gaps in media coverage of tax justice, illicit financial flows",
-      "link": "https://ghanaiantimes.com.gh/study-exposes-gaps-in-media-coverage-of-tax-justice-illicit-financial-flows/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-23T07:04:15.000Z",
-      "summary": "A five-year study by the Media Foundation for West Africa (MFWA) has exposed significant gaps in the coverage of illicit financial flows (IFFs) and tax justice by Ghanaian newsrooms…",
-      "categories": [
-        "Hot!",
         "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
