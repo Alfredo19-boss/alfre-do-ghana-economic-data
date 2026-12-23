@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T03:12:40.698Z",
+  "updated": "2026-12-23T03:17:40.704Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -44,6 +44,32 @@ window.GDC_PAPERS = {
         "International",
         "Movies",
         "Clint Eastwood"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Spain’s Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
+      "link": "https://www.myjoyonline.com/spains-supreme-court-upholds-luis-rubiales-conviction-over-world-cup-kiss/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T22:28:00.000Z",
+      "summary": "Spain's Supreme Court has upheld the conviction of former football federation president Luis Rubiales who was found guilty of sexually assaulting national team captain Jenni Hermoso.",
+      "categories": [
+        "Football",
+        "Luis Rubiales",
+        "World Cup kiss"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Man Utd consider move for England striker Toney",
+      "link": "https://www.myjoyonline.com/man-utd-consider-move-for-england-striker-toney/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-22T22:17:00.000Z",
+      "summary": "Manchester United are considering whether to make a move for Al-Ahli's England striker Ivan Toney.",
+      "categories": [
+        "Football",
+        "Ivan Toney",
+        "Manchester United"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -97,34 +123,6 @@ window.GDC_PAPERS = {
         "Crime",
         "Accra Circuit Court",
         "Bail"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Valentine’s Day for a Reason: LYB Sports & Entertainment rallies Ghanaian stars for the fight against cancer",
-      "link": "https://www.myjoyonline.com/valentines-day-for-a-reason-lyb-sports-entertainment-rallies-ghanaian-stars-for-the-fight-against-cancer/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T21:22:32.000Z",
-      "summary": "LYB Sports & Entertainment LLC, in partnership with Unlimited Cancer Care International (UCCI), is organising a star-studded concert in Kumasi to raise awareness about cancer and promote…",
-      "categories": [
-        "Arts and Culture",
-        "National",
-        "Cancer",
-        "LYB Sports & Entertainment",
-        "Valentine’s Day"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Retired teacher remanded over alleged theft of sister’s benefits, land sale",
-      "link": "https://www.myjoyonline.com/retired-teacher-remanded-over-alleged-theft-of-sisters-benefits-land-sale/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T21:22:00.000Z",
-      "summary": "A 64-year-old retired teacher has been remanded into prison custody by the Odumase-Krobo Circuit Court for allegedly misappropriating his late sister’s benefits and selling two plots of her…",
-      "categories": [
-        "Crime",
-        "Odumase-Krobo Circuit Court",
-        "Remand"
       ],
       "site": "https://www.myjoyonline.com/"
     },
