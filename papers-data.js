@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T18:23:19.913Z",
+  "updated": "2026-12-23T18:33:20.281Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,46 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Fire razes six-bedroom compound house and destroys belongings at Bubuashie",
+      "link": "https://www.myjoyonline.com/fire-razes-six-bedroom-compound-house-and-destroys-belongings-at-bubuashie/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T18:27:48.000Z",
+      "summary": "A fire outbreak at Bubuashie, near Cable and Wireless in Accra, has destroyed a six-bedroom compound house, its attached kitchen and all personal belongings inside the property.",
+      "categories": [
+        "National",
+        "Bubuashie",
+        "Ghana National Fire Service"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ghana Prisons Service arrests eight suspected illegal miners near Duayaw Nkwanta prison",
+      "link": "https://www.myjoyonline.com/ghana-prisons-service-arrests-eight-suspected-illegal-miners-near-duayaw-nkwanta-prison/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T18:27:32.000Z",
+      "summary": "The Ghana Prisons Service has arrested eight persons suspected of engaging in illegal mining on land close to the prison facility at Duayaw Nkwanta in the Ahafo Region.",
+      "categories": [
+        "National",
+        "Duayaw Nkwanta prison",
+        "Ghana Prisons Service",
+        "Suspected illegal miners"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "We will prosecute UGEL early next year if it breaches rental rules – Acting Rent Commissioner",
+      "link": "https://www.myjoyonline.com/we-will-prosecute-ugel-early-next-year-if-it-breaches-rental-rules-acting-rent-commissioner/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T18:24:21.000Z",
+      "summary": "The Acting Rent Commissioner, Frederick Opoku, has warned that the University of Ghana Enterprises Limited (UGEL) will face prosecution in early 2027 if it fails to comply with the…",
+      "categories": [
+        "National",
+        "Acting Rent Commissioner",
+        "UGEL"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "BoG grants authorisation to 16 FX Brokers to operate on Ghana Interbank FX market",
       "link": "https://www.myjoyonline.com/bog-grants-authorisation-to-16-fx-brokers-to-operate-on-ghana-interbank-fx-market/",
@@ -87,47 +127,6 @@ window.GDC_PAPERS = {
       "categories": [
         "Opinion",
         "Edudzi Tameklo"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Mr Eazi’s Detty Rave goes big with two-day festival, international DJ lineup and secret venue",
-      "link": "https://www.myjoyonline.com/mr-eazis-detty-rave-goes-big-with-two-day-festival-international-dj-lineup-and-secret-venue/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T17:20:31.000Z",
-      "summary": "Mr Eazi’s Detty Rave is set to return to Accra this December with an expanded two-day festival, bringing together some of the biggest names in the DJ scene from Africa, Europe and the…",
-      "categories": [
-        "Events",
-        "Music",
-        "Detty Rave",
-        "Mr Eazi"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana Consulate in Dubai denies claims it drove away nationals seeking return tickets",
-      "link": "https://www.myjoyonline.com/ghana-consulate-in-dubai-denies-claims-it-drove-away-nationals-seeking-return-tickets/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T16:57:43.000Z",
-      "summary": "The Consulate General of Ghana in Dubai has denied allegations that it drove away some Ghanaian nationals who approached it for assistance to purchase return air tickets to Ghana.",
-      "categories": [
-        "HP News 5",
-        "National",
-        "Ghana Consulate in Dubai",
-        "Ghanaian nationals"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Christmas: “Never slaughter, sell or eat sick animals” – MoFA cautions public",
-      "link": "https://www.myjoyonline.com/christmas-never-slaughter-sell-or-eat-sick-animals-mofa-cautions-public/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T16:45:48.000Z",
-      "summary": "The Ministry of Food and Agriculture (MoFA) has urged the public to exercise caution when purchasing and consuming meat during the Christmas and New Year celebrations, warning against the…",
-      "categories": [
-        "National",
-        "Christmas",
-        "MoFA"
       ],
       "site": "https://www.myjoyonline.com/"
     },

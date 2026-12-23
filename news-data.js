@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-23T18:22:49.605Z",
+  "updated": "2026-12-23T18:32:49.915Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -15,12 +15,26 @@ window.GDC_NEWS = {
   "log": [
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (not an RSS/Atom feed)",
-    "The High Street Journal: failed (HTTP 403)",
+    "The High Street Journal: 10/10 stories",
     "Ghana Business News: 2/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Christmas Spending Could Leave Ghanaian Households Under Financial Pressure In 2027",
+      "link": "https://thehighstreetjournal.com/christmas-spending-could-leave-ghanaian-households-under-financial-pressure-in-2027/",
+      "source": "The High Street Journal",
+      "published": "2026-12-23T18:22:35.000Z",
+      "summary": "Economist Samuel Worlanyo Mensah warns that excessive Christmas spending and borrowing could weaken household savings, increase debt and undermine financial stability, urging restraint by…"
+    },
+    {
+      "title": "GAB Warns of Rising Fraud Risks During Christmas Season",
+      "link": "https://thehighstreetjournal.com/gab-warns-of-rising-fraud-risks-during-christmas-season/",
+      "source": "The High Street Journal",
+      "published": "2026-12-23T18:18:36.000Z",
+      "summary": "Customers are advised to watch out for impersonation, fraudulent promotions and suspicious online payment links."
+    },
     {
       "title": "BoG grants authorisation to 16 FX Brokers to operate on Ghana Interbank FX market",
       "link": "https://www.myjoyonline.com/bog-grants-authorisation-to-16-fx-brokers-to-operate-on-ghana-interbank-fx-market/",
@@ -1056,20 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-19T08:08:48.000Z",
       "summary": "Parliament approves Ghana’s GH¢421.2 billion spending plan for 2027, covering government operations, infrastructure development, public services and debt obligations, with projected…"
-    },
-    {
-      "title": "German trade with Canada up 12.6% as Ottawa seeks new alliances",
-      "link": "https://www.ghanabusinessnews.com/2026/12/19/german-trade-with-canada-up-12-6-as-ottawa-seeks-new-alliances/",
-      "source": "Ghana Business News",
-      "published": "2026-12-19T07:59:43.000Z",
-      "summary": "German trade with Canada has grown strongly in the first 10 months of the year, Germany's statistical office reported on Friday, as Ottawa seeks to reduce its dependence on the US."
-    },
-    {
-      "title": "Emirates Skywards Surpasses 40 million Members as Rewards Extend Beyond Air Travel",
-      "link": "https://thehighstreetjournal.com/emirates-skywards-surpasses-40-million-members-as-rewards-extend-beyond-air-travel/",
-      "source": "The High Street Journal",
-      "published": "2026-12-19T05:22:10.000Z",
-      "summary": "Emirates Skywards has surpassed 40 million members, expanding its rewards network to include rail travel, hotels, shopping, dining and lifestyle experiences across global markets."
     }
   ]
 };
