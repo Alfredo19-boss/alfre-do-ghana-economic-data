@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T07:21:00.222Z",
+  "updated": "2026-12-23T07:31:00.854Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,29 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "GCTU graduates 2,409 students at 37th Congregation",
+      "link": "https://ghanaiantimes.com.gh/gctu-graduates-2409-students-at-37th-congregation/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-23T07:27:15.000Z",
+      "summary": "The Ghana Communication Technology University (GCTU) has graduated 2,409 students at its 37th Congregation, with a call on them to apply their knowledge and technological skills to advance…",
+      "categories": [
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "GSA launches 24-hour services, commissions 264 inspectors",
+      "link": "https://ghanaiantimes.com.gh/gsa-launches-24-hour-services-commissions-264-inspectors/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-23T07:22:59.000Z",
+      "summary": "THE Ghana Standards Authority (GSA) has launched its 24-hour services and commissioned 264 Trading Standards Inspectors to strengthen quality assurance, improve market surveillance and…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
     {
       "title": "UCC, Jiangsu University partner to develop water-saving irrigation technologies",
       "link": "https://ghanaiantimes.com.gh/ucc-jiangsu-university-partner-to-develop-water-saving-irrigation-technologies/",
@@ -85,28 +108,6 @@ window.GDC_PAPERS = {
       "categories": [
         "Hot!",
         "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Christmas must inspire accountability and national renewal",
-      "link": "https://ghanaiantimes.com.gh/christmas-must-inspire-accountability-and-national-renewal/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-23T06:45:25.000Z",
-      "summary": "As Ghanaians prepare to celebrate Christmas and usher in a New Year, the message from Christian leaders is clear: the season must be about more than merrymaking, expensive celebrations and…",
-      "categories": [
-        "Editorial"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "MoMAG cautions mobile money agents against distance cash-outs",
-      "link": "https://ghanaiantimes.com.gh/momag-cautions-mobile-money-agents-against-distance-cash-outs/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-23T06:42:53.000Z",
-      "summary": "THE Mobile Money Advocacy Group Ghana (MoMAG) has cautioned mobile money agents against releasing cash to customers without physically verifying their identities. According to the group…",
-      "categories": [
-        "Crime"
       ],
       "site": "https://ghanaiantimes.com.gh/"
     },
