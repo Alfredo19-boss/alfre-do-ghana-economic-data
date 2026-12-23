@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T11:21:01.375Z",
+  "updated": "2026-12-23T11:31:01.940Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,21 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Former Black Queens defender Kulu Yahaya Jawula unveils cover for debut novel ‘Shade From A Wilted Tree’",
+      "link": "https://www.myjoyonline.com/former-black-queens-defender-kulu-yahaya-jawula-unveils-cover-for-debut-novel-shade-from-a-wilted-tree/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T11:19:38.000Z",
+      "summary": "The book marks a new chapter for the former international footballer, who has transitioned from football into corporate finance and now creative writing.",
+      "categories": [
+        "Books",
+        "Football",
+        "Black Queens",
+        "Kulu Yahaya Jawula",
+        "Shade From A Wilted Tree"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Praise Achievement Awards marks fifth anniversary with 44 winners",
       "link": "https://www.myjoyonline.com/praise-achievement-awards-marks-fifth-anniversary-with-44-winners/",
       "source": "MyJoyOnline",
@@ -33,6 +48,17 @@ window.GDC_PAPERS = {
         "Praise Achoevement Awards"
       ],
       "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ghana secures release of 14 more citizens from Libya detention centre – Ablakwa",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-secures-release-of-14-more-citizens-from-libya-detention-centre-ablakwa.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-23T11:10:34.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "ECG moves to boost Christmas power supply in Eastern Region",
@@ -138,17 +164,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Forestry Commission’s paramilitary status agenda on course",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-forestry-commissions-paramilitary-status-agenda-on-course.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-23T10:28:37.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
       "title": "GWL urges residents to conserve water as dry season approaches",
       "link": "https://www.myjoyonline.com/gwl-urges-residents-to-conserve-water-as-dry-season-approaches/",
       "source": "MyJoyOnline",
@@ -226,20 +241,6 @@ window.GDC_PAPERS = {
         "divisions",
         "President John Mahama",
         "Unity"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Who Watches the Watchman? The Bank of Ghana, currency integrity and the systemic risk of regulatory failure",
-      "link": "https://www.myjoyonline.com/who-watches-the-watchman-the-bank-of-ghana-currency-integrity-and-the-systemic-risk-of-regulatory-failure/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T09:52:42.000Z",
-      "summary": "When the institution entrusted with regulating an entire financial system faces questions about the effectiveness of its own internal controls, the implications extend far beyond an…",
-      "categories": [
-        "HP Opinion 2",
-        "National",
-        "Opinion",
-        "Bank of Ghana"
       ],
       "site": "https://www.myjoyonline.com/"
     },

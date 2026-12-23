@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-23T11:20:30.731Z",
+  "updated": "2026-12-23T11:30:31.358Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "The Quest to Bring Justice Closer: Are 130 New Magistrates Enough?",
+      "link": "https://thehighstreetjournal.com/the-quest-to-bring-justice-closer-are-130-new-magistrates-enough/",
+      "source": "The High Street Journal",
+      "published": "2026-12-23T11:27:01.000Z",
+      "summary": "The appointment of 130 new magistrates is a welcome step towards addressing Ghana’s judicial staffing shortages, but much more needs to be done to improve the infrastructure, funding and…"
+    },
     {
       "title": "Poor Data Quality Threatens AI Adoption in Transfer Pricing, EY Survey Finds",
       "link": "https://thehighstreetjournal.com/poor-data-quality-threatens-ai-adoption/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-18T18:00:00.000Z",
       "summary": "MMFL plans to deepen financial services for businesses and individuals in 2027, targeting SME digitisation, access to financing and sustainable growth across Ghana's expanding digital…"
-    },
-    {
-      "title": "The Basel III Paradox: Safer banks, weaker economy",
-      "link": "https://www.myjoyonline.com/the-basel-iii-paradox-safer-banks-weaker-economy/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-18T17:51:38.000Z",
-      "summary": "Imagine a Ghanaian banking industry in which every bank is well-capitalised, highly liquid, profitable and fully compliant with regulatory requirements, yet manufacturers cannot obtain…"
     }
   ]
 };
