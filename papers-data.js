@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T21:38:25.649Z",
+  "updated": "2026-12-23T21:58:26.417Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,37 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Multimedia Group rolls out Christmas live chicken discount sales on December 24 and 25",
+      "link": "https://www.myjoyonline.com/multimedia-group-rolls-out-christmas-live-chicken-discount-sales-on-december-24-and-25/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T21:48:33.000Z",
+      "summary": "The Multimedia Group Limited, in partnership with the Greater Accra Poultry Farmers Association, is set to hold a two-day live chicken discount sales event ahead of Christmas.",
+      "categories": [
+        "Food",
+        "HP News 1",
+        "Lifestyle",
+        "National",
+        "Multimedia Group",
+        "Xmas Live Chicken Discount Sales"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Apotdabogo No. 2 residents to end 40-year reliance on stream for drinking water",
+      "link": "https://www.myjoyonline.com/apotdabogo-no-2-residents-to-end-40-year-reliance-on-stream-for-drinking-water/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T21:48:13.000Z",
+      "summary": "Residents of Apotdabogo No. 2, a farming community in the Bawku West District of the Upper East Region, are set to gain access to an improved source of drinking water following the…",
+      "categories": [
+        "Regional",
+        "Bawku",
+        "EPA",
+        "potable Water",
+        "stream water"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Asutifi North District Assembly commences construction of 20 major development projects",
       "link": "https://www.myjoyonline.com/asutifi-north-district-assembly-commences-construction-of-20-major-development-projects/",
@@ -103,35 +134,6 @@ window.GDC_PAPERS = {
         "HP News 1",
         "National",
         "Investigating the OSP"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "45 women agripreneurs strengthen capacity under WIPO intellectual property programme in Accra",
-      "link": "https://www.myjoyonline.com/45-women-agripreneurs-strengthen-capacity-under-wipo-intellectual-property-programme-in-accra/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T19:54:30.000Z",
-      "summary": "Forty-five women who run agribusinesses across Ghana were presented with certificates in Accra on Friday, 27 November 2026, at the close of the Women Agripreneurs Capacity Enhancement and…",
-      "categories": [
-        "Agribusiness",
-        "National",
-        "45 women",
-        "Agripreneurs",
-        "WIPO intellectual property programme"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Greater Accra region records largest share of total secured credit of GH¢31.8bn – BoG",
-      "link": "https://www.myjoyonline.com/greater-accra-region-records-largest-share-of-total-secured-credit-of-gh%c2%a231-8bn-bog/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T19:29:03.000Z",
-      "summary": "The Greater Accra region recorded the largest share of total secured credit, accounting for GH¢31.8 billion, representing 84.3%, according to the 3rd Quarter Collateral Registry report by…",
-      "categories": [
-        "Banking and Finance",
-        "Business",
-        "Economy",
-        "HP Business 2"
       ],
       "site": "https://www.myjoyonline.com/"
     },
