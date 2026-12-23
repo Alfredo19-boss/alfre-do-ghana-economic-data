@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T12:01:01.835Z",
+  "updated": "2026-12-23T12:11:01.353Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,48 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Challenging Heights urges Parliament to ease business restrictions for ECOWAS citizens",
+      "link": "https://www.myjoyonline.com/challenging-heights-urges-parliament-to-ease-business-restrictions-for-ecowas-citizens/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T12:05:47.000Z",
+      "summary": "Challenging Heights has urged Parliament to amend Ghana’s investment laws to give citizens of other ECOWAS countries a practical route into small-scale trade and services. The organisation…",
+      "categories": [
+        "National",
+        "Challenging Heights",
+        "ECOWAS",
+        "Parliament"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "ICU-Ghana calls for living wage in 2027, hails workers over VALCO sale protest",
+      "link": "https://www.myjoyonline.com/icu-ghana-calls-for-living-wage-in-2027-hails-workers-over-valco-sale-protest/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T12:02:39.000Z",
+      "summary": "The Industrial and Commercial Workers’ Union (ICU-Ghana) has called on government and employers to adopt and implement a living wage in 2027, saying workers deserve a fairer share of the…",
+      "categories": [
+        "National",
+        "ICU Ghana",
+        "Protest",
+        "valco sale"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "2026: Triumphs, turbulence and turning points in music",
+      "link": "https://www.myjoyonline.com/2026-triumphs-turbulence-and-turning-points-in-music/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T12:01:30.000Z",
+      "summary": "From Black Sherif's continued reign and MOLIY's global ascent to Kwesi Arthur's management showdown, the Obrafour–Hammer fallout, copyright battles and the painful exit of musical legends…",
+      "categories": [
+        "Music",
+        "2026",
+        "Ghana Music",
+        "turning point"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Go to Independence Square to drift; don’t endanger innocent people – NPA CEO",
       "link": "https://www.myjoyonline.com/go-to-independence-square-to-drift-dont-endanger-innocent-people-npa-ceo/",
@@ -47,13 +89,26 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "70th Anniversary of bilateral relations: Ghana, Japan deepen ties",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-news-70th-anniversary-of-bilateral-relations-ghana-japan-deepen-ties.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-23T11:54:30.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
       "title": "Wenchi High Court Complex commissioned to expand access to justice",
       "link": "https://www.myjoyonline.com/wenchi-high-court-complex-commissioned-to-expand-access-to-justice/",
       "source": "MyJoyOnline",
       "published": "2026-12-23T11:53:32.000Z",
       "summary": "Residents of Wenchi and its surrounding districts now have easier access to justice following the commissioning of a newly constructed High Court complex in the heart of the Bono Region.",
       "categories": [
-        "National"
+        "Regional",
+        "High Court Complex",
+        "Wenchi"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -104,50 +159,6 @@ window.GDC_PAPERS = {
         "aviation",
         "Bice Osei Kuffour",
         "Ghana"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "GHAMRO wins High Court battle over hotel music royalties",
-      "link": "https://www.myjoyonline.com/ghamro-wins-high-court-battle-over-hotel-music-royalties/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T11:33:45.000Z",
-      "summary": "The High Court has dismissed the Ghana Hotels Association’s principal claims in its royalty dispute with GHAMRO and ARSOG, upholding the basis for collecting royalties from hotels.",
-      "categories": [
-        "HP Entertainment 3",
-        "Music",
-        "GHAMRO",
-        "High Court",
-        "Royalties"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Former Black Queens defender Kulu Yahaya Jawula unveils cover for debut novel ‘Shade From A Wilted Tree’",
-      "link": "https://www.myjoyonline.com/former-black-queens-defender-kulu-yahaya-jawula-unveils-cover-for-debut-novel-shade-from-a-wilted-tree/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T11:19:38.000Z",
-      "summary": "The book marks a new chapter for the former international footballer, who has transitioned from football into corporate finance and now creative writing.",
-      "categories": [
-        "Books",
-        "Football",
-        "Black Queens",
-        "Kulu Yahaya Jawula",
-        "Shade From A Wilted Tree"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Praise Achievement Awards marks fifth anniversary with 44 winners",
-      "link": "https://www.myjoyonline.com/praise-achievement-awards-marks-fifth-anniversary-with-44-winners/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T11:12:43.000Z",
-      "summary": "The Praise Achievement Awards celebrated its fifth anniversary with 44 winners honoured at a ceremony held at the Perez Dome in Accra on Sunday, 13th December 2026.",
-      "categories": [
-        "Events",
-        "HP Entertainment 1",
-        "Fifth edition",
-        "Praise Achoevement Awards"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -211,17 +222,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/education/ghana-news-look-beyond-academic-certificates-uew-vc-urges-graduates.html",
       "source": "Daily Graphic",
       "published": "2026-12-23T10:50:37.000Z",
-      "summary": "",
-      "categories": [
-        "Education"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Education Ministry launches Extra Choral festival",
-      "link": "https://www.graphic.com.gh/news/education/ghana-news-education-ministry-launches-extra-choral-festival.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-23T10:46:13.000Z",
       "summary": "",
       "categories": [
         "Education"
