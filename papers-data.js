@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T17:23:19.866Z",
+  "updated": "2026-12-23T17:33:20.497Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,32 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Edudzi Tameklo Writes: What next?",
+      "link": "https://www.myjoyonline.com/edudzi-tameklo-writes-what-next/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T17:24:33.000Z",
+      "summary": "In 2014, with the support of my campaign manager, Dzifa Gunu, I set out to campaign for election as the Greater Accra Deputy Regional Youth Organizer. I will usually meet him at the Law…",
+      "categories": [
+        "Opinion",
+        "Edudzi Tameklo"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Mr Eazi’s Detty Rave goes big with two-day festival, international DJ lineup and secret venue",
+      "link": "https://www.myjoyonline.com/mr-eazis-detty-rave-goes-big-with-two-day-festival-international-dj-lineup-and-secret-venue/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T17:20:31.000Z",
+      "summary": "Mr Eazi’s Detty Rave is set to return to Accra this December with an expanded two-day festival, bringing together some of the biggest names in the DJ scene from Africa, Europe and the…",
+      "categories": [
+        "Events",
+        "Music",
+        "Detty Rave",
+        "Mr Eazi"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Ghana Consulate in Dubai denies claims it drove away nationals seeking return tickets",
       "link": "https://www.myjoyonline.com/ghana-consulate-in-dubai-denies-claims-it-drove-away-nationals-seeking-return-tickets/",
@@ -111,35 +137,6 @@ window.GDC_PAPERS = {
         "2027",
         "GIHOC",
         "Profit"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Prisons Service steps up security readiness at four facilities ahead of Christmas",
-      "link": "https://www.myjoyonline.com/prisons-service-steps-up-security-readiness-at-four-facilities-ahead-of-christmas/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T16:24:32.000Z",
-      "summary": "The Ghana Prisons Service has intensified security preparations ahead of the festive season, with officers at four prison facilities undertaking show of force exercises and route marches to…",
-      "categories": [
-        "National",
-        "Photo Story",
-        "Christmas",
-        "Ghana Prisons Service",
-        "show of force exercises"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Police launch Operation Father Christmas to boost security during festive season",
-      "link": "https://www.myjoyonline.com/police-launch-operation-father-christmas-to-boost-security-during-festive-season/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T16:24:20.000Z",
-      "summary": "The Ghana Police Service has launched its annual festive season security operation, dubbed Operation Father Christmas, to strengthen security and protect lives and property during the…",
-      "categories": [
-        "National",
-        "Photo Story",
-        "Ghana Police Service",
-        "Operation Father Christmas"
       ],
       "site": "https://www.myjoyonline.com/"
     },
