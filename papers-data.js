@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T22:18:26.091Z",
+  "updated": "2026-12-23T22:28:24.789Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -140,7 +140,6 @@ window.GDC_PAPERS = {
       "categories": [
         "Business",
         "HP Business 3",
-        "HP News 3",
         "National",
         "News",
         "Adjiringanor Station",
