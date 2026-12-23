@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T05:52:41.104Z",
+  "updated": "2026-12-23T06:02:41.542Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,35 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Court dismisses Charles Nii Teiko Tagoe’s bid to strike out Blaise Asanga defamation suit",
+      "link": "https://www.myjoyonline.com/court-dismisses-charles-nii-teiko-tagoes-bid-to-strike-out-blaise-asanga-defamation-suit/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T05:58:00.000Z",
+      "summary": "The High Court in Accra has dismissed an application by former presidential staffer Charles Nii Teiko Tagoe seeking to have a defamation suit filed against him by Blaise Asanga, an aide to…",
+      "categories": [
+        "National",
+        "Ablakwa",
+        "Blaise Asanga",
+        "Charles Nii Teiko Tagoe",
+        "court"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Mahama orders TraffiTech mobile units onto highways to clamp down on speeding ahead of Christmas",
+      "link": "https://www.myjoyonline.com/mahama-orders-traffitech-mobile-units-onto-highways-to-clamp-down-on-speeding-ahead-of-christmas/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T05:52:00.000Z",
+      "summary": "President John Dramani Mahama has directed TraffiTech to deploy its mobile monitoring units on major highways across the country to detect and penalise motorists who exceed speed limits…",
+      "categories": [
+        "National",
+        "Christmas",
+        "Mahama",
+        "TraffiTech"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "PURC blames cedi depreciation for January electricity, water tariff increases",
       "link": "https://www.myjoyonline.com/purc-blames-cedi-depreciation-for-january-electricity-water-tariff-increases/",
@@ -99,34 +128,6 @@ window.GDC_PAPERS = {
         "National",
         "NCA",
         "Prayers"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Government seeks private sector support to keep Accra’s streets clean and green",
-      "link": "https://www.myjoyonline.com/government-seeks-private-sector-support-to-keep-accras-streets-clean-and-green/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T05:14:00.000Z",
-      "summary": "The Ministry of Local Government, Chieftaincy and Religious Affairs has engaged businesses and other stakeholders on plans to improve and maintain Accra’s streets and public spaces through…",
-      "categories": [
-        "National",
-        "Accra",
-        "Government",
-        "Green"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ga Mantse pledges support for Accra Green and Clean City Initiative",
-      "link": "https://www.myjoyonline.com/ga-mantse-pledges-support-for-accra-green-and-clean-city-initiative/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T05:07:00.000Z",
-      "summary": "The Ga Mantse, King Tackie Teiko Tsuru II, has pledged the support of traditional authorities for the Accra Green and Clean City Initiative through public education and community…",
-      "categories": [
-        "National",
-        "Accra Green",
-        "Ga Mantse",
-        "Mahama Ayariga"
       ],
       "site": "https://www.myjoyonline.com/"
     },
