@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T05:42:41.172Z",
+  "updated": "2026-12-23T05:52:41.104Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "PURC blames cedi depreciation for January electricity, water tariff increases",
+      "link": "https://www.myjoyonline.com/purc-blames-cedi-depreciation-for-january-electricity-water-tariff-increases/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T05:45:00.000Z",
+      "summary": "The Public Utilities Regulatory Commission (PURC) has attributed the latest increases in electricity and water tariffs largely to the depreciation of the cedi against the US dollar, which…",
+      "categories": [
+        "National",
+        "Electricity",
+        "PURC",
+        "Tariff",
+        "Water"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Our resources are our wealth, but where are our champions",
       "link": "https://www.myjoyonline.com/our-resources-are-our-wealth-but-where-are-our-champions/",
@@ -112,19 +127,6 @@ window.GDC_PAPERS = {
         "Accra Green",
         "Ga Mantse",
         "Mahama Ayariga"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Church of Pentecost, NACOC commissions Drop-in Centre to support persons battling drug addiction",
-      "link": "https://www.myjoyonline.com/church-of-pentecost-nacoc-commissions-drop-in-centre-to-support-persons-battling-drug-addiction/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T05:00:00.000Z",
-      "summary": "The Church of Pentecost (COP), in partnership with the Narcotics Control Commission (NACOC), has commissioned the Pentecost Drop-in Centre at Ashaley Botwe to provide rehabilitation and…",
-      "categories": [
-        "National",
-        "Church of Pentecost",
-        "NACOC"
       ],
       "site": "https://www.myjoyonline.com/"
     },
