@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T17:03:19.530Z",
+  "updated": "2026-12-23T17:23:19.866Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -186,7 +186,8 @@ window.GDC_PAPERS = {
       "published": "2026-12-23T16:00:14.000Z",
       "summary": "Construction works on the dualisation and the various bypasses along the Accra-Kumasi Highway are progressing, with contractors expressing optimism about meeting the December 2027…",
       "categories": [
-        "Uncategorized"
+        "Hot!",
+        "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
     },
