@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-24T16:08:44.648Z",
+  "updated": "2026-12-24T16:23:45.905Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Christmas outfits lose appeal as Kumasi tailors turn to sewing school uniforms",
+      "link": "https://www.myjoyonline.com/christmas-outfits-lose-appeal-as-kumasi-tailors-turn-to-sewing-school-uniforms/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T16:22:11.000Z",
+      "summary": "Some tailors at the Kumasi Central Market have lamented a sharp decline in demand for Christmas outfits this festive season, describing the situation as unprecedented. The poor patronage…",
+      "categories": [
+        "National",
+        "Christmas",
+        "School uniforms"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "KGL rejects Government’s claims of new NLA Deal, insists renegotiations are ongoing",
       "link": "https://www.myjoyonline.com/kgl-rejects-governments-claims-of-new-nla-deal-insists-renegotiations-are-ongoing/",
@@ -161,19 +174,6 @@ window.GDC_PAPERS = {
         "National",
         "KGL",
         "NLA"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ablakwa thanks Saudi Arabia for lifting exit ban on 7 Ghanaians over Hajj",
-      "link": "https://www.myjoyonline.com/ablakwa-thanks-saudi-arabia-for-lifting-exit-ban-on-7-ghanaians-over-hajj/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T14:46:39.000Z",
-      "summary": "Foreign Affairs Minister Samuel Okudzeto Ablakwa has expressed gratitude to the Government of Saudi Arabia for lifting an exit ban on seven Ghanaians who were allegedly in the country to…",
-      "categories": [
-        "National",
-        "Samuel Okudzeto Ablakwa",
-        "Saudi Arabia"
       ],
       "site": "https://www.myjoyonline.com/"
     },
