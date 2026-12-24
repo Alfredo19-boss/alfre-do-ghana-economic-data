@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T23:48:25.640Z",
+  "updated": "2026-12-23T23:58:24.901Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Asiedu Nketia dissociates himself from 2028 campaign posters",
+      "link": "https://www.graphic.com.gh/news/politics/asiedu-nketia-dissociates-himself-from-2028-campaign-posters.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-23T23:52:44.000Z",
+      "summary": "",
+      "categories": [
+        "Politics"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Midway Hospital dedicates new Mrs Alice Kwashie Block",
       "link": "https://www.graphic.com.gh/news/health/midway-hospital-dedicates-new-mrs-alice-kwashie-block.html",
@@ -264,17 +275,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/forestry-commission-honours-jema-anti-galamsey-group-and-western-regional-manager.html",
       "source": "Daily Graphic",
       "published": "2026-12-23T13:59:34.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Galamsey fight: 80 armed guards deployed to 10 forest protection camps",
-      "link": "https://www.graphic.com.gh/news/general-news/galamsey-fight-80-armed-guards-deployed-to-10-forest-protection-camps.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-23T13:50:30.000Z",
       "summary": "",
       "categories": [
         "General News"
