@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-24T01:30:39.978Z",
+  "updated": "2026-12-24T01:40:40.198Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -54,13 +54,29 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
+      "title": "Obuasi SHTS documentary impact exceeded my expectations – Manasseh Azure",
+      "link": "https://www.myjoyonline.com/obuasi-shts-documentary-impact-exceeded-my-expectations-manasseh-azure/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T23:17:00.000Z",
+      "summary": "Investigative journalist Manasseh Azure Awuni says the impact of his documentary exposing alleged sexual abuse at the Obuasi Senior High Technical School (SHTS) has exceeded his…",
+      "categories": [
+        "Education",
+        "HP News 3",
+        "Manasseh Azure Awuni",
+        "Obuasi SHTS abuse case"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "‘They’ve all been served some kind of justice’ – Manasseh on Obuasi SHTS scandal",
       "link": "https://www.myjoyonline.com/theyve-all-been-served-some-kind-of-justice-manasseh-on-obuasi-shts-scandal/",
       "source": "MyJoyOnline",
       "published": "2026-12-23T22:58:00.000Z",
       "summary": "Investigative journalist Manasseh Azure Awuni says the sanctions against education officials implicated in the Obuasi Senior High Technical School (SHTS) scandal should serve as a strong…",
       "categories": [
-        "Education"
+        "Education",
+        "Manasseh Azure Awuni",
+        "Obuasi SHTS"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -165,22 +181,6 @@ window.GDC_PAPERS = {
         "Carla Olympio",
         "OSP",
         "state agencies"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Multimedia Group rolls out Christmas live chicken discount sales on December 24 and 25",
-      "link": "https://www.myjoyonline.com/multimedia-group-rolls-out-christmas-live-chicken-discount-sales-on-december-24-and-25/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T21:48:33.000Z",
-      "summary": "The Multimedia Group Limited, in partnership with the Greater Accra Poultry Farmers Association, is set to hold a two-day live chicken discount sales event ahead of Christmas.",
-      "categories": [
-        "Food",
-        "HP News 1",
-        "Lifestyle",
-        "National",
-        "Multimedia Group",
-        "Xmas Live Chicken Discount Sales"
       ],
       "site": "https://www.myjoyonline.com/"
     },
