@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-24T18:28:44.781Z",
+  "updated": "2026-12-24T18:33:44.655Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -15,12 +15,19 @@ window.GDC_NEWS = {
   "log": [
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (HTTP 415)",
-    "The High Street Journal: failed (HTTP 403)",
+    "The High Street Journal: 10/10 stories",
     "Ghana Business News: 2/10 stories",
     "Ghana News Agency: failed (HTTP 415)",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Gov’t Renegotiates NLA-KGL Deal, Secures 50% Share of Lottery Revenue",
+      "link": "https://thehighstreetjournal.com/govt-renegotiates-nla-kgl-deal-secures-50-share-of-lottery-revenue/",
+      "source": "The High Street Journal",
+      "published": "2026-12-24T18:30:28.000Z",
+      "summary": "Ghana has renegotiated its NLA-KGL contract, raising the State's share of lottery revenue from 5.2% to 50%, while introducing stronger financial oversight, audit controls and accountability…"
+    },
     {
       "title": "MobileMoney Fintech urges agents to expand services to boost business growth",
       "link": "https://www.myjoyonline.com/mobilemoney-fintech-urges-agents-to-expand-services-to-boost-business-growth/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-20T12:19:57.000Z",
       "summary": "The co-founders of the Ghana Property & Lifestyle Expo (GPLE), Anna Agyekum and Victoria Agyekum, have urged members of the Ghanaian diaspora to prioritise due diligence and seek…"
-    },
-    {
-      "title": "Bank of Ghana Sets Five-Point 2027 Agenda Around Crypto Rules, AI and Resilience",
-      "link": "https://thehighstreetjournal.com/bank-of-ghana-sets-five-point-2027-agenda-around-crypto-rules-ai-and-resilience/",
-      "source": "The High Street Journal",
-      "published": "2026-12-20T12:00:18.000Z",
-      "summary": "The Bank of Ghana’s 2027 agenda prioritizes macroeconomic stability, tighter bank supervision, crypto regulation, AI and data investments, and stronger internal governance."
     }
   ]
 };

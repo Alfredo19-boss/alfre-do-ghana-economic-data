@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-24T18:28:46.077Z",
+  "updated": "2026-12-24T18:33:45.895Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,32 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Bright Ofori writes: Why the UN chose a “caretaker” over an “Acting” title for the first woman to lead the UN",
+      "link": "https://www.myjoyonline.com/bright-ofori-writes-why-the-un-chose-a-caretaker-over-an-acting-title-for-the-first-woman-to-lead-the-un/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T18:32:47.000Z",
+      "summary": "For months, behind closed doors, the world’s most powerful nations had been locked in a diplomatic stalemate. Eleven times, the Security Council had tried to agree on who should become the…",
+      "categories": [
+        "Opinion",
+        "Caretaker",
+        "UN"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Korle Bu allied health workers threaten Christmas Day strike over leadership concerns",
+      "link": "https://www.myjoyonline.com/korle-bu-allied-health-workers-threaten-christmas-day-strike-over-leadership-concerns/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T18:31:55.000Z",
+      "summary": "Allied health professionals at the Korle Bu Teaching Hospital have threatened to join the ongoing laboratory workers' protest with a strike from Friday, December 25, if the government fails…",
+      "categories": [
+        "National",
+        "Christmas Day",
+        "Korle Bu allied health workers"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Edem Agbana engages constituents to address local development needs",
       "link": "https://www.myjoyonline.com/edem-agbana-engages-constituents-to-address-local-development-needs/",
@@ -103,33 +129,6 @@ window.GDC_PAPERS = {
         "day one",
         "Multimedia Group Limited",
         "Xmas Live Chicken Discount Sales"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Eschew insults, lies, violence and tribalism – Catholic bishops tell politicians",
-      "link": "https://www.myjoyonline.com/eschew-insults-lies-violence-and-tribalism-catholic-bishops-tell-politicians/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T16:25:23.000Z",
-      "summary": "The Ghana Catholic Bishops’ Conference has called on politicians across the political divide to end insults, dishonesty, violence and tribalism, urging them to embrace dialogue and…",
-      "categories": [
-        "HP News 2",
-        "National",
-        "Insults",
-        "Violence"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Charles Asiedu Impact Awards 2026 celebrates excellence, dedicated service in Tano South",
-      "link": "https://www.myjoyonline.com/charles-asiedu-impact-awards-2026-celebrates-excellence-dedicated-service-in-tano-south/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T16:24:41.000Z",
-      "summary": "The Member of Parliament for Tano South, Charles Kwasi Asiedu, has successfully hosted the second edition of the Charles Asiedu Impact Awards, celebrating hardworking individuals whose…",
-      "categories": [
-        "Regional",
-        "Charles Asiedu Impact Awards",
-        "Tano South"
       ],
       "site": "https://www.myjoyonline.com/"
     },
