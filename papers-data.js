@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-24T02:10:40.398Z",
+  "updated": "2026-12-24T02:20:39.952Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,48 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Cole Palmer’s mansion burgled during Chelsea match",
+      "link": "https://www.myjoyonline.com/cole-palmers-mansion-burgled-during-chelsea-match/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T00:41:00.000Z",
+      "summary": "The home of Chelsea star Cole Palmer was broken into while he was playing a match, with jewellery and a watch reported stolen.",
+      "categories": [
+        "Football",
+        "Burgled",
+        "Chelsea",
+        "Cole Palmer"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Maresca happy with Donnarumma despite mistakes",
+      "link": "https://www.myjoyonline.com/maresca-happy-with-donnarumma-despite-mistakes/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T00:33:00.000Z",
+      "summary": "Manchester City manager Enzo Maresca has reiterated his support for goalkeeper Gianluigi Donnarumma and insists back-up Geronimo Rulli is \"good enough\" to play.",
+      "categories": [
+        "Football",
+        "Donnarumma",
+        "Enzo Maresca",
+        "Man City"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Bolton Wanderers footballer charged with rape",
+      "link": "https://www.myjoyonline.com/bolton-wanderers-footballer-charged-with-rape/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T00:24:00.000Z",
+      "summary": "A Bolton Wanderers footballer has been charged with rape.",
+      "categories": [
+        "Football",
+        "Bolton Wanderers",
+        "Rape",
+        "Richard Taylor"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "OSP in its current state is a waste of resources – Manasseh Azure",
       "link": "https://www.myjoyonline.com/osp-in-its-current-state-is-a-waste-of-resources-manasseh-azure/",
@@ -118,45 +160,6 @@ window.GDC_PAPERS = {
         "Football",
         "Arsenal",
         "Bukayo Saka"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Tiger Woods to use career money exemption to play on 2027 Tour",
-      "link": "https://www.myjoyonline.com/tiger-woods-to-use-career-money-exemption-to-play-on-2027-tour/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T23:24:00.000Z",
-      "summary": "Tiger Woods has chosen to activate his top-25 career money list exemption to compete on the 2027 PGA Tour before Wednesday's deadline.",
-      "categories": [
-        "Golf",
-        "Tiger Woods"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Obuasi SHTS documentary impact exceeded my expectations – Manasseh Azure",
-      "link": "https://www.myjoyonline.com/obuasi-shts-documentary-impact-exceeded-my-expectations-manasseh-azure/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T23:17:00.000Z",
-      "summary": "Investigative journalist Manasseh Azure Awuni says the impact of his documentary exposing alleged sexual abuse at the Obuasi Senior High Technical School (SHTS) has exceeded his…",
-      "categories": [
-        "Education",
-        "HP News 3",
-        "Manasseh Azure Awuni",
-        "Obuasi SHTS abuse case"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "‘They’ve all been served some kind of justice’ – Manasseh on Obuasi SHTS scandal",
-      "link": "https://www.myjoyonline.com/theyve-all-been-served-some-kind-of-justice-manasseh-on-obuasi-shts-scandal/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T22:58:00.000Z",
-      "summary": "Investigative journalist Manasseh Azure Awuni says the sanctions against education officials implicated in the Obuasi Senior High Technical School (SHTS) scandal should serve as a strong…",
-      "categories": [
-        "Education",
-        "Manasseh Azure Awuni",
-        "Obuasi SHTS"
       ],
       "site": "https://www.myjoyonline.com/"
     },
