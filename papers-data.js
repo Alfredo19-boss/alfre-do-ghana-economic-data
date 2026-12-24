@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-24T04:40:39.632Z",
+  "updated": "2026-12-24T04:50:40.153Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,45 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Severe weather sweeps across US on busiest travel day before Christmas",
+      "link": "https://www.myjoyonline.com/severe-weather-sweeps-across-us-on-busiest-travel-day-before-christmas/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T02:53:00.000Z",
+      "summary": "Severe storms are sweeping across parts of the US, disrupting Christmas travel plans for millions of Americans, with Wednesday expected to be among the busiest travel days of the year.",
+      "categories": [
+        "International",
+        "Snow storm",
+        "US"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "International graduates in US face uncertain futures amid work permit delays",
+      "link": "https://www.myjoyonline.com/international-graduates-in-us-face-uncertain-futures-amid-work-permit-delays/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T02:44:00.000Z",
+      "summary": "International graduates in the US face mounting backlogs and prolonged work- permit delays, leaving many uncertain about their career prospects and some considering returning home.",
+      "categories": [
+        "International",
+        "International graduates",
+        "US",
+        "Work Permits"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Final and biggest supermoon of 2026 brightens night sky around the world",
+      "link": "https://www.myjoyonline.com/final-and-biggest-supermoon-of-2026-brightens-night-sky-around-the-world/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T02:33:00.000Z",
+      "summary": "The last and biggest supermoon of the year has lit up the night sky around the world as it approached its nearest point to Earth.",
+      "categories": [
+        "International",
+        "Supermoon"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "South Korea’s ‘divorce of the century’ closes as court confirms $700m settlement",
       "link": "https://www.myjoyonline.com/south-koreas-divorce-of-the-century-closes-as-court-confirms-700m-settlement/",
@@ -84,49 +123,6 @@ window.GDC_PAPERS = {
         "Burgled",
         "Chelsea",
         "Cole Palmer"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Maresca happy with Donnarumma despite mistakes",
-      "link": "https://www.myjoyonline.com/maresca-happy-with-donnarumma-despite-mistakes/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T00:33:00.000Z",
-      "summary": "Manchester City manager Enzo Maresca has reiterated his support for goalkeeper Gianluigi Donnarumma and insists back-up Geronimo Rulli is \"good enough\" to play.",
-      "categories": [
-        "Football",
-        "Donnarumma",
-        "Enzo Maresca",
-        "Man City"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Bolton Wanderers footballer charged with rape",
-      "link": "https://www.myjoyonline.com/bolton-wanderers-footballer-charged-with-rape/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T00:24:00.000Z",
-      "summary": "A Bolton Wanderers footballer has been charged with rape.",
-      "categories": [
-        "Football",
-        "Bolton Wanderers",
-        "Rape",
-        "Richard Taylor"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "OSP in its current state is a waste of resources – Manasseh Azure",
-      "link": "https://www.myjoyonline.com/osp-in-its-current-state-is-a-waste-of-resources-manasseh-azure/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T00:17:00.000Z",
-      "summary": "Investigative journalist Manasseh Azure Awuni has assessed the Office of the Special Prosecutor (OSP), describing its current state as a waste of public resources and a contributor to the…",
-      "categories": [
-        "HP News 6",
-        "National",
-        "Corruption Fight",
-        "Manasseh Azure Awuni",
-        "OSP"
       ],
       "site": "https://www.myjoyonline.com/"
     },
