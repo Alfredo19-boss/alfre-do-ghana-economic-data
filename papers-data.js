@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-23T23:58:24.901Z",
+  "updated": "2026-12-24T00:08:24.914Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -28,6 +28,17 @@ window.GDC_PAPERS = {
       "summary": "",
       "categories": [
         "Politics"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Midway Hospital dedicates new Mrs Alice Quarshie Block",
+      "link": "https://www.graphic.com.gh/news/health/midway-hospital-dedicates-new-mrs-alice-quarshie-block.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-23T23:39:55.000Z",
+      "summary": "",
+      "categories": [
+        "Health"
       ],
       "site": "https://www.graphic.com.gh/"
     },
@@ -264,17 +275,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/accra-kumasi-dualisation-advances-despite-funding-compensation-and-galamsey-hurdles.html",
       "source": "Daily Graphic",
       "published": "2026-12-23T14:35:57.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Forestry Commission honours Jema anti-galamsey group and Western regional manager",
-      "link": "https://www.graphic.com.gh/news/general-news/forestry-commission-honours-jema-anti-galamsey-group-and-western-regional-manager.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-23T13:59:34.000Z",
       "summary": "",
       "categories": [
         "General News"
