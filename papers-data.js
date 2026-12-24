@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-24T09:08:52.019Z",
+  "updated": "2026-12-24T09:18:52.448Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Finding Love In Accra Episode 10: Stay until morning",
+      "link": "https://www.myjoyonline.com/finding-love-in-accra-episode-10-stay-until-morning/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T09:10:48.000Z",
+      "summary": "Read Also: Finding Love In Accra Episode 9: One more night This time, I opened the door and let him in. No ringing phone. No sudden wisdom from Emefa. Just Nii stepping into my room while I…",
+      "categories": [
+        "HP Lifestyle 1",
+        "In Focus",
+        "Lifestyle",
+        "National",
+        "Finding Love in Accra"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Asiedu Nketiah marks 70th birthday and 45 years of marriage",
       "link": "https://www.myjoyonline.com/asiedu-nketiah-marks-70th-birthday-and-45-years-of-marriage/",
@@ -133,20 +148,6 @@ window.GDC_PAPERS = {
         "Law",
         "Nadowli-Kaleo",
         "NCCE"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "NACOC seizes 7.2 million suspected drug tablets as 100 offenders remain in custody",
-      "link": "https://www.myjoyonline.com/nacoc-seizes-7-2-million-suspected-drug-tablets-as-100-offenders-remain-in-custody/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T06:02:00.000Z",
-      "summary": "The Narcotics Control Commission (NACOC) is holding more than 7.2 million tablets of suspected synthetic drugs seized in its operations, pending court approval for their destruction.",
-      "categories": [
-        "HP News 8",
-        "National",
-        "Drug",
-        "NACOC"
       ],
       "site": "https://www.myjoyonline.com/"
     },
