@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-24T10:08:52.164Z",
+  "updated": "2026-12-24T10:18:52.483Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,63 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "NIA staff celebrate year’s achievements at end-of-year thanksgiving and carol service",
+      "link": "https://www.myjoyonline.com/nia-staff-celebrate-years-achievements-at-end-of-year-thanksgiving-and-carol-service/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T10:14:39.000Z",
+      "summary": "The National Identification Authority (NIA) has held its End-of-Year Thanksgiving and Carol Service, bringing staff together to reflect on the year’s achievements and celebrate the…",
+      "categories": [
+        "National",
+        "carol service",
+        "NIA"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Volta Regional Council of Zabarma Chiefs urges REGSEC to curb conflict attempts",
+      "link": "https://www.myjoyonline.com/volta-regional-council-of-zabarma-chiefs-urges-regsec-to-curb-conflict-attempts/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T10:12:29.000Z",
+      "summary": "The Volta Regional Council of Zabarma Chiefs has petitioned the Volta Regional Security Council to stop activities that may fuel conflict in the region immediately.",
+      "categories": [
+        "Regional",
+        "conflict",
+        "REGSEC",
+        "Volta Regional Council of Zabarma Chiefs"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ronaldo, Messi and Ronaldinho make Jordan Ayew’s best XI of all time",
+      "link": "https://www.myjoyonline.com/ronaldo-messi-and-ronaldinho-make-jordan-ayews-best-xi-of-all-time/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T10:08:57.000Z",
+      "summary": "The Black Stars' captain named Cristiano Ronaldo, Lionel Messi and Ronaldinho in his starting team.",
+      "categories": [
+        "Football",
+        "Cristiano Ronaldo",
+        "Jordan Ayew",
+        "Lionel Messi"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Government renegotiates NLA-KGL deal to secure improved financial returns",
+      "link": "https://www.myjoyonline.com/government-renegotiates-nla-kgl-deal-to-secure-improved-financial-returns/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T10:08:44.000Z",
+      "summary": "Government says it has successfully renegotiated the digital lottery agreement between the National Lottery Authority (NLA) and KGL Technology to secure improved financial returns for the…",
+      "categories": [
+        "HP News 1",
+        "National",
+        "Ayine",
+        "Government",
+        "KGL",
+        "NLA"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Police arrest 17-year-old over possession of pump-action gun at New Longoro",
       "link": "https://www.myjoyonline.com/police-arrest-17-year-old-over-possession-of-pump-action-gun-at-new-longoro/",
@@ -65,72 +122,16 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Kojo Oppong Pepprah escapes serious injury following awkward fall in cup game",
-      "link": "https://www.myjoyonline.com/kojo-oppong-pepprah-escapes-serious-injury-following-awkward-fall-in-cup-game/",
+      "title": "Police arrest 203 suspects in Christmas anti-crime swoops across Western Central Region",
+      "link": "https://www.myjoyonline.com/police-arrest-203-suspects-in-christmas-anti-crime-swoops-across-western-central-region/",
       "source": "MyJoyOnline",
-      "published": "2026-12-24T09:43:52.000Z",
-      "summary": "The 22-year-old centre-back was taken to hospital for medical checks after landing awkwardly and suffering a heavy blow to his head and neck during the match.",
+      "published": "2026-12-24T09:48:00.000Z",
+      "summary": "The Ghana Police Service has arrested 203 suspects during a series of special operations across several communities in the Western Central Region as part of efforts to clamp down on crime…",
       "categories": [
-        "Football",
-        "Fenerbahce",
-        "Kojo Oppong Peprah"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Seven districts, five hospitals join forces to strengthen Ebola preparedness in Ashanti Region",
-      "link": "https://www.myjoyonline.com/seven-districts-five-hospitals-join-forces-to-strengthen-ebola-preparedness-in-ashanti-region/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T09:39:02.000Z",
-      "summary": "Health authorities in Ashanti Region have brought together seven districts and five hospitals for an Ebola simulation exercise to strengthen early detection, contact tracing and emergency…",
-      "categories": [
-        "Health",
-        "News",
-        "EBOLA SIMULATION",
-        "Kumawu",
-        "Sekyere East"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "After nearly 41 years in power, Africa’s fourth-longest-serving leader gets party backing for his son to succeed him in 2031",
-      "link": "https://www.myjoyonline.com/after-nearly-41-years-in-power-africas-fourth-longest-serving-leader-gets-party-backing-for-his-son-to-succeed-him-in-2031/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T09:36:06.000Z",
-      "summary": "Uganda's ruling party has endorsed President Yoweri Museveni's son, Muhoozi Kainerugaba, as its candidate for the 2031 presidential election, opening the way for a potential father-to-son…",
-      "categories": [
-        "Africa",
-        "President Yoweri Museveni",
-        "Uganda"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "St. Andrews Group Founder supports over 200 widows and aged persons",
-      "link": "https://www.myjoyonline.com/st-andrews-group-founder-supports-over-200-widows-and-aged-persons/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T09:35:27.000Z",
-      "summary": "The Founder of St. Andrews Group of Schools and Companies, Dr. Richard Kofi Asiedu, has extended his annual Christmas benevolence to more than 200 widows and aged persons in Assin Fosu…",
-      "categories": [
-        "Regional",
-        "aged",
-        "St. Andrews Group of Schools and Companies",
-        "Widows"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Finding Love In Accra Episode 10: Stay until morning",
-      "link": "https://www.myjoyonline.com/finding-love-in-accra-episode-10-stay-until-morning/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T09:10:48.000Z",
-      "summary": "Read Also: Finding Love In Accra Episode 9: One more night This time, I opened the door and let him in. No ringing phone. No sudden wisdom from Emefa. Just Nii stepping into my room while I…",
-      "categories": [
-        "HP Lifestyle 1",
-        "In Focus",
-        "Lifestyle",
         "National",
-        "Finding Love in Accra"
+        "Christmas",
+        "Crime",
+        "Police"
       ],
       "site": "https://www.myjoyonline.com/"
     },
