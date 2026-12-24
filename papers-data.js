@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-24T06:10:39.755Z",
+  "updated": "2026-12-24T06:20:39.797Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,65 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Missing the full picture: Gideon Boako’s fixation on a passing comment about Ato Forson",
+      "link": "https://www.myjoyonline.com/missing-the-full-picture-gideon-boakos-fixation-on-a-passing-comment-about-ato-forson/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T06:14:32.000Z",
+      "summary": "My friend Dr Gideon Boako has written a piece fixated on a passing comment I made on my talk show, PM:Express, about the Finance Minister, Dr Ato Forson.",
+      "categories": [
+        "HP News 7",
+        "Opinion",
+        "Politics",
+        "Dr Cassiel Ato Forson",
+        "Dr Gideon Boako",
+        "Evans Mensah"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Muntaka identifies Bawku conflict escalation as toughest period of his tenure",
+      "link": "https://www.myjoyonline.com/muntaka-identifies-bawku-conflict-escalation-as-toughest-period-of-his-tenure/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T06:13:00.000Z",
+      "summary": "Interior Minister Mubarak Mohammed Muntaka has described the escalation of the Bawku conflict as the most challenging period of his tenure, following the spread of violence to several…",
+      "categories": [
+        "HP News 10",
+        "National",
+        "Bawku",
+        "Muntaka"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Nadowli-Kaleo NCCE engages youth groups on rule of law, and the fight against corruption",
+      "link": "https://www.myjoyonline.com/nadowli-kaleo-ncce-engages-youth-groups-on-rule-of-law-and-the-fight-against-corruption/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T06:08:08.000Z",
+      "summary": "The Nadowli-Kaleo District Directorate of the National Commission for Civic Education (NCCE) has engaged selected youth groups in the district to strengthen their participation in the fight…",
+      "categories": [
+        "National",
+        "Corruption",
+        "Law",
+        "Nadowli-Kaleo",
+        "NCCE"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "NACOC seizes 7.2 million suspected drug tablets as 100 offenders remain in custody",
+      "link": "https://www.myjoyonline.com/nacoc-seizes-7-2-million-suspected-drug-tablets-as-100-offenders-remain-in-custody/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T06:02:00.000Z",
+      "summary": "The Narcotics Control Commission (NACOC) is holding more than 7.2 million tablets of suspected synthetic drugs seized in its operations, pending court approval for their destruction.",
+      "categories": [
+        "HP News 8",
+        "National",
+        "Drug",
+        "NACOC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Government spends GH¢917m on No Fees Stress Policy, supports 321,807 students",
       "link": "https://www.myjoyonline.com/government-spends-gh%c2%a2917m-on-no-fees-stress-policy-supports-321807-students/",
@@ -71,61 +130,6 @@ window.GDC_PAPERS = {
         "Edmond Kombat",
         "North East Region",
         "TOR MD"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "TDC donates 100KVA generator to Tema Manhean Polyclinic",
-      "link": "https://www.myjoyonline.com/tdc-donates-100kva-generator-to-tema-manhean-polyclinic/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T05:29:00.000Z",
-      "summary": "TDC Ghana Limited has donated a 100KVA generator set to the Tema Manhean Polyclinic to strengthen its power supply and support the delivery of essential healthcare services.",
-      "categories": [
-        "National",
-        "TDC",
-        "Tema Manhean Polyclinic"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Mahama calls for gratitude to God in Christmas message to Ghanaians",
-      "link": "https://www.myjoyonline.com/mahama-calls-for-gratitude-to-god-in-christmas-message-to-ghanaians/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T05:22:00.000Z",
-      "summary": "As the nation approaches the end of 2026, President John Dramani Mahama has urged Ghanaians to reflect with gratitude to God on the year’s blessings while acknowledging the hardships many…",
-      "categories": [
-        "National",
-        "Christmas",
-        "Ghanaians",
-        "Mahama"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Two injured after Honda Civic collides with fire tender at Nangbagu",
-      "link": "https://www.myjoyonline.com/two-injured-after-honda-civic-collides-with-fire-tender-at-nangbagu/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T05:16:00.000Z",
-      "summary": "Two occupants of an unregistered Honda Civic have been injured after their vehicle collided with a Ghana National Fire Service (GNFS) fire tender at Nangbagu in the Northern Region.",
-      "categories": [
-        "National",
-        "Fire",
-        "GNFS",
-        "Honda Civic",
-        "tender"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Nigerian appeals court upholds annulment of Atiku’s presidential nomination",
-      "link": "https://www.myjoyonline.com/nigerian-appeals-court-upholds-annulment-of-atikus-presidential-nomination/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T05:08:00.000Z",
-      "summary": "Nigeria's Court of Appeal on Wednesday upheld the annulment of former Vice President Atiku ​Abubakar's presidential nomination by the opposition African ‌Democratic Congress, casting…",
-      "categories": [
-        "Africa",
-        "#NigeriaElections",
-        "Atiku Abubakar"
       ],
       "site": "https://www.myjoyonline.com/"
     },
