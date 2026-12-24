@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-24T06:00:39.483Z",
+  "updated": "2026-12-24T06:10:39.755Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Government spends GH¢917m on No Fees Stress Policy, supports 321,807 students",
+      "link": "https://www.myjoyonline.com/government-spends-gh%c2%a2917m-on-no-fees-stress-policy-supports-321807-students/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T05:57:00.000Z",
+      "summary": "A total of 321,807 tertiary students have benefited from the government’s No Fees Stress Policy since its introduction in 2025, with GH¢917.08 million disbursed as of November 2026.",
+      "categories": [
+        "National",
+        "Education Minister Haruna Iddrisu",
+        "Government",
+        "No Fees Stress policy"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "NPC Ghana presents disability sports stadium proposal to Sports Minister",
       "link": "https://www.myjoyonline.com/npc-ghana-presents-disability-sports-stadium-proposal-to-sports-minister/",
@@ -112,20 +126,6 @@ window.GDC_PAPERS = {
         "Africa",
         "#NigeriaElections",
         "Atiku Abubakar"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Mahama calls for reconciliation and unity",
-      "link": "https://www.myjoyonline.com/mahama-calls-for-reconciliation-and-unity/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T05:08:00.000Z",
-      "summary": "In a heartfelt Christmas message to the nation, President John Dramani Mahama has called on Ghanaians to embrace the season as one of reconciliation, emphasising that peace requires more…",
-      "categories": [
-        "National",
-        "Christmas",
-        "Mahama",
-        "reconciliation"
       ],
       "site": "https://www.myjoyonline.com/"
     },
