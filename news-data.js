@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-24T17:08:44.166Z",
+  "updated": "2026-12-24T17:38:44.448Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -220,6 +220,13 @@ window.GDC_NEWS = {
     {
       "title": "Kasapreko PLC donates GH¢150,000 to National Cardiothoracic Centre under Awake campaign",
       "link": "https://www.myjoyonline.com/kasapreko-plc-donates-gh%c2%a2150000-to-national-cardiothoracic-centre-under-awake-campaign/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T17:57:22.000Z",
+      "summary": "Kasapreko PLC has donated GH¢150,000 to the National Cardiothoracic Centre at the Korle Bu Teaching Hospital to support patients requiring financial assistance for heart surgeries. The…"
+    },
+    {
+      "title": "Kasapreko PLC donates GH¢150,000 to National Cardiothoracic Centre under Awake One4Life campaign",
+      "link": "https://www.myjoyonline.com/kasapreko-plc-donates-gh%c2%a2150000-to-national-cardiothoracic-centre-under-awake-one4life-campaign/",
       "source": "MyJoyOnline",
       "published": "2026-12-23T17:57:22.000Z",
       "summary": "Kasapreko PLC has donated GH¢150,000 to the National Cardiothoracic Centre at the Korle Bu Teaching Hospital to support patients requiring financial assistance for heart surgeries. The…"
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-20T11:00:36.000Z",
       "summary": "The proposed Keta Port project is facing renewed calls for transparency after conflicting public statements about the number of companies shortlisted to invest in the facility"
-    },
-    {
-      "title": "Brightness International opens AfriMall in Afienya, announces over 30,000 jobs",
-      "link": "https://www.myjoyonline.com/brightness-international-opens-afrimall-in-afienya-announces-over-30000-jobs/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-20T10:29:17.000Z",
-      "summary": "China’s Greenhouse Group, now rebranded as Brightness International Group (BIG), has officially opened its Grand African Trade Center AfriMall at Afienya in the Greater Accra Region…"
     }
   ]
 };
