@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-24T13:28:53.503Z",
+  "updated": "2026-12-24T13:38:52.672Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,35 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Image Laundering in the African Church: How some pastors use associations to escape accountability",
+      "link": "https://www.myjoyonline.com/image-laundering-in-the-african-church-how-some-pastors-use-associations-to-escape-accountability/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T13:34:12.000Z",
+      "summary": "I have noticed a familiar pattern in many Charismatic church circles, especially in Africa. When certain preachers begin to lose credibility, not because they are being persecuted for…",
+      "categories": [
+        "HP Opinion 1",
+        "National",
+        "Opinion",
+        "Accountability",
+        "Christianity",
+        "image laundering"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Nadowli-Kaleo District Assembly disburses GH₵410,000 to 115 persons with disabilities",
+      "link": "https://www.myjoyonline.com/nadowli-kaleo-district-assembly-disburses-gh%e2%82%b5410000-to-115-persons-with-disabilities/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T13:31:34.000Z",
+      "summary": "The Nadowli-Kaleo District Assembly has disbursed a total of GH₵410,000 from the five per cent Persons with Disabilities (PWDs) Common Fund to 115 beneficiaries across the district.",
+      "categories": [
+        "Regional",
+        "Nadowli-Kaleo District Assembly",
+        "Persons with Disabilities"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "NACOC publishes approved fees and charges for permits, licences and drug testing services",
       "link": "https://www.myjoyonline.com/nacoc-publishes-approved-fees-and-charges-for-permits-licences-and-drug-testing-services/",
@@ -110,21 +139,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Supercar Spectacle set to thrill Ghana on January 2",
-      "link": "https://www.myjoyonline.com/supercar-spectacle-set-to-thrill-ghana-on-january-2/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T12:27:41.000Z",
-      "summary": "The highly anticipated event, which was postponed from December 2026, will mark the second edition of what is fast becoming one of Ghana’s biggest automotive and entertainment experiences.",
-      "categories": [
-        "Other Sports",
-        "Sports",
-        "Ghana",
-        "January 2",
-        "Supercar Spectacle"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Justice Gabriel Pwamang is acting Chief Justice following Baffoe-Bonnie's retirement",
       "link": "https://www.graphic.com.gh/news/general-news/justice-gabriel-pwamang-becomes-acting-chief-justice-following-baffoe-bonnies-retirement.html",
       "source": "Daily Graphic",
@@ -134,21 +148,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "NDC community chairman, two others shot dead in renewed violence near Tatale",
-      "link": "https://www.myjoyonline.com/ndc-community-chairman-two-others-shot-dead-in-renewed-violence-near-tatale/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T11:51:46.000Z",
-      "summary": "Fresh violence has erupted in Sangban near Tatale in the Northern Region, leaving at least three people dead, including a community chairman of the ruling National Democratic Congress (NDC)…",
-      "categories": [
-        "HP News 3",
-        "Regional",
-        "NDC community chairman",
-        "Tatale",
-        "Violence"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Baby trafficking conviction: medical doctor, two social workers sentenced to seven years each",
