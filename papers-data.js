@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-24T05:40:40.417Z",
+  "updated": "2026-12-24T05:50:40.301Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Christmas rush leaves scores of passengers stranded in Cape Coast",
+      "link": "https://www.myjoyonline.com/christmas-rush-leaves-scores-of-passengers-stranded-in-cape-coast/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T05:42:00.000Z",
+      "summary": "Scores of passengers are stranded at various lorry terminals in the Cape Coast Metropolis on Wednesday as Christmas drew near, with many struggling to secure vehicles to their destinations.",
+      "categories": [
+        "National",
+        "Cape Coast",
+        "Christmas"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "TOR MD Edmond Kombat marks birthday with donations, community centre project in North East Region",
       "link": "https://www.myjoyonline.com/tor-md-edmond-kombat-marks-birthday-with-donations-community-centre-project-in-north-east-region/",
@@ -91,40 +104,28 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Meta’s $16.8 billion settlement spurs scramble to ensure money helps teens",
-      "link": "https://www.myjoyonline.com/metas-16-8-billion-settlement-spurs-scramble-to-ensure-money-helps-teens/",
+      "title": "South African police say nine bodies found in suspected mass shooting",
+      "link": "https://www.myjoyonline.com/south-african-police-say-nine-bodies-found-in-suspected-mass-shooting/",
       "source": "MyJoyOnline",
-      "published": "2026-12-24T04:33:00.000Z",
-      "summary": "Iowa will receive at least $126.4 million from a sweeping $16.8 billion multistate settlement resolving claims that Meta Platforms' social media apps ‌contributed to a teen mental-health…",
+      "published": "2026-12-24T05:00:00.000Z",
+      "summary": "South African police on Wednesday found at ​least nine bodies, believed to be ‌those of illegal miners, following a suspected mass shooting west of Johannesburg, ​a senior police official…",
       "categories": [
-        "Technology",
-        "Meta",
-        "Social media addiction"
+        "Africa",
+        "Mass Shooting",
+        "South Africa"
       ],
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "German minister urges TikTok to enter European ownership talks",
-      "link": "https://www.myjoyonline.com/german-minister-urges-tiktok-to-enter-european-ownership-talks/",
+      "title": "Oil falls on Trump comments ruling out immediate Iran action",
+      "link": "https://www.myjoyonline.com/oil-falls-on-trump-comments-ruling-out-immediate-iran-action/",
       "source": "MyJoyOnline",
-      "published": "2026-12-24T04:24:00.000Z",
-      "summary": "German media minister Wolfram Weimer has given TikTok until the first quarter of 2027 to signal whether it is willing to discuss handing majority control of its European business to…",
-      "categories": [
-        "Technology",
-        "Germany",
-        "TikTok"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Tesla delivers first Cybercab to private customer amid US scrutiny",
-      "link": "https://www.myjoyonline.com/tesla-delivers-first-cybercab-to-private-customer-amid-us-scrutiny/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T04:16:00.000Z",
-      "summary": "Tesla has delivered its first Cybercab to an ‌external customer, CEO Elon Musk said on Wednesday, advancing its self-driving ambitions despite an ongoing US investigation into the vehicle's…",
+      "published": "2026-12-24T04:51:00.000Z",
+      "summary": "Oil prices extended losses on Thursday after US President Donald Trump ruled out immediate military action against Iran, easing concerns over further disruptions to Middle East ​oil…",
       "categories": [
         "International",
-        "Tesla"
+        "Oil prices",
+        "US_Iran war"
       ],
       "site": "https://www.myjoyonline.com/"
     },
