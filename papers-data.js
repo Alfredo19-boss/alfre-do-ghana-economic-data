@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-24T13:48:52.347Z",
+  "updated": "2026-12-24T13:58:52.051Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "DVLA to begin issuing new RFID-enabled number plates on February 1, 2027",
+      "link": "https://www.myjoyonline.com/dvla-to-begin-issuing-new-rfid-enabled-number-plates-on-february-1-2027/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T13:52:56.000Z",
+      "summary": "The Driver and Vehicle Licensing Authority (DVLA) said it will begin issuing new Radio Frequency Identification (RFID)-enabled number plates on February 1, 2027, as part of efforts to…",
+      "categories": [
+        "National",
+        "DVLA",
+        "February 1",
+        "RFID-enabled number plates"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "KGL pushes back: NLA renegotiation not concluded, no new agreement signed",
       "link": "https://www.graphic.com.gh/news/general-news/kgl-pushes-back-nla-renegotiation-not-concluded-no-new-agreement-signed.html",
@@ -131,21 +145,6 @@ window.GDC_PAPERS = {
         "Haruna Mubarak",
         "Jordan Ayew",
         "The Gambia"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Shisha, vaping, drink-driving: Public health groups sound alarm ahead of Christmas",
-      "link": "https://www.myjoyonline.com/shisha-vaping-drink-driving-public-health-groups-sound-alarm-ahead-of-christmas/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T12:37:48.000Z",
-      "summary": "For many Ghanaian families, Christmas is a time to reunite with loved ones, share meals, travel to hometowns and create cherished memories. But behind the celebrations, health experts are…",
-      "categories": [
-        "Health",
-        "Christmas",
-        "Drink-driving",
-        "Public health groups",
-        "Shisha"
       ],
       "site": "https://www.myjoyonline.com/"
     },
