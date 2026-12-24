@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-24T09:18:52.448Z",
+  "updated": "2026-12-24T09:28:51.799Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -58,6 +58,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-24T08:27:47.000Z",
       "summary": "The Okyenhene, Osagyefuo Amoatia Ofori Panin, has reaffirmed Osabarima Adu Darko III as the only legitimate chief of Asamankese and its surrounding communities, declaring that the Akyem…",
       "categories": [
+        "HP News 5",
         "In Focus",
         "News",
         "Adu Darko III",
