@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-24T05:50:40.301Z",
+  "updated": "2026-12-24T06:00:39.483Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "NPC Ghana presents disability sports stadium proposal to Sports Minister",
+      "link": "https://www.myjoyonline.com/npc-ghana-presents-disability-sports-stadium-proposal-to-sports-minister/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T05:49:00.000Z",
+      "summary": "The National Paralympic Committee of Ghana (NPC Ghana) has presented a proposal to the Ministry of Sports and Recreation for the construction of a 3,000-seat disability sports stadium and…",
+      "categories": [
+        "National",
+        "npc ghana",
+        "Sports Minister"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Christmas rush leaves scores of passengers stranded in Cape Coast",
       "link": "https://www.myjoyonline.com/christmas-rush-leaves-scores-of-passengers-stranded-in-cape-coast/",
@@ -90,6 +103,19 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "Nigerian appeals court upholds annulment of Atiku’s presidential nomination",
+      "link": "https://www.myjoyonline.com/nigerian-appeals-court-upholds-annulment-of-atikus-presidential-nomination/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T05:08:00.000Z",
+      "summary": "Nigeria's Court of Appeal on Wednesday upheld the annulment of former Vice President Atiku ​Abubakar's presidential nomination by the opposition African ‌Democratic Congress, casting…",
+      "categories": [
+        "Africa",
+        "#NigeriaElections",
+        "Atiku Abubakar"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Mahama calls for reconciliation and unity",
       "link": "https://www.myjoyonline.com/mahama-calls-for-reconciliation-and-unity/",
       "source": "MyJoyOnline",
@@ -100,32 +126,6 @@ window.GDC_PAPERS = {
         "Christmas",
         "Mahama",
         "reconciliation"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "South African police say nine bodies found in suspected mass shooting",
-      "link": "https://www.myjoyonline.com/south-african-police-say-nine-bodies-found-in-suspected-mass-shooting/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T05:00:00.000Z",
-      "summary": "South African police on Wednesday found at ​least nine bodies, believed to be ‌those of illegal miners, following a suspected mass shooting west of Johannesburg, ​a senior police official…",
-      "categories": [
-        "Africa",
-        "Mass Shooting",
-        "South Africa"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Oil falls on Trump comments ruling out immediate Iran action",
-      "link": "https://www.myjoyonline.com/oil-falls-on-trump-comments-ruling-out-immediate-iran-action/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T04:51:00.000Z",
-      "summary": "Oil prices extended losses on Thursday after US President Donald Trump ruled out immediate military action against Iran, easing concerns over further disruptions to Middle East ​oil…",
-      "categories": [
-        "International",
-        "Oil prices",
-        "US_Iran war"
       ],
       "site": "https://www.myjoyonline.com/"
     },
