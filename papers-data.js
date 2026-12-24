@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-24T19:23:46.233Z",
+  "updated": "2026-12-24T19:28:45.453Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "National Peace Council calls for calm in Bunkpurugu as Christmas approaches",
+      "link": "https://www.myjoyonline.com/national-peace-council-calls-for-calm-in-bunkpurugu-as-christmas-approaches/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T19:24:04.000Z",
+      "summary": "The National Peace Council has appealed to traditional leaders, the youth and security agencies in Bunkpurugu in the North East Region to work together to prevent further violence and…",
+      "categories": [
+        "National",
+        "Bunkpurugu",
+        "National peace council"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Joy FM Family Party in the Park promises exciting activities at Aburi Botanical Gardens on December 26",
       "link": "https://www.myjoyonline.com/joy-fm-family-party-in-the-park-promises-exciting-activities-at-aburi-botanical-gardens-on-december-26/",
@@ -113,21 +126,6 @@ window.GDC_PAPERS = {
         "National",
         "Christmas Day",
         "Korle Bu allied health workers"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Edem Agbana engages constituents to address local development needs",
-      "link": "https://www.myjoyonline.com/edem-agbana-engages-constituents-to-address-local-development-needs/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T18:26:31.000Z",
-      "summary": "The Member of Parliament for Ketu North, Eric Edem Agbana, has continued his engagements with constituents as part of efforts to understand their concerns and improve development across the…",
-      "categories": [
-        "Politics",
-        "Regional",
-        "constituents",
-        "Edem Agbana",
-        "local development"
       ],
       "site": "https://www.myjoyonline.com/"
     },
