@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-24T20:38:45.706Z",
+  "updated": "2026-12-24T21:33:46.259Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Chasing Messi and solving No 9 issue – inside Raphinha’s brilliant season",
+      "link": "https://www.myjoyonline.com/chasing-messi-and-solving-no-9-issue-inside-raphinhas-brilliant-season/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T21:16:00.000Z",
+      "summary": "When Raphinha was struggling to establish himself as an undisputed starter at Barcelona in the 2023-24 season, few could have predicted that just two years later he would be chasing a…",
+      "categories": [
+        "Football",
+        "Barcelona",
+        "Raphinha"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Viral video of ambulance transporting unauthorised goods is three years old – Ambulance Service clarifies",
       "link": "https://www.myjoyonline.com/viral-video-of-ambulance-transporting-unauthorised-goods-is-three-years-old-ambulance-service-clarifies/",
@@ -110,21 +123,6 @@ window.GDC_PAPERS = {
       "categories": [
         "National",
         "Air quality",
-        "EPA",
-        "Pollution"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "EPA launches national air quality data hub to track pollution in real time",
-      "link": "https://www.myjoyonline.com/epa-launches-national-air-quality-data-hub-to-track-pollution-in-real-time/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T18:42:29.000Z",
-      "summary": "The Environmental Protection Authority (EPA) has launched the Ghana Air Quality Data Hub, a national platform that brings together air quality data from across the country into one place…",
-      "categories": [
-        "Health",
-        "Technology",
-        "data hub",
         "EPA",
         "Pollution"
       ],
