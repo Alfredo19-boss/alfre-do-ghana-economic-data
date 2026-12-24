@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-24T13:58:22.272Z",
+  "updated": "2026-12-24T16:08:43.020Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -14,13 +14,41 @@ window.GDC_NEWS = {
   ],
   "log": [
     "MyJoyOnline: 50/50 stories",
-    "Citi Newsroom: failed (not an RSS/Atom feed)",
+    "Citi Newsroom: failed (HTTP 415)",
     "The High Street Journal: 10/10 stories",
     "Ghana Business News: 2/10 stories",
-    "Ghana News Agency: 1/1 stories",
+    "Ghana News Agency: failed (HTTP 415)",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "KGL rejects Government’s claims of new NLA Deal, insists renegotiations are ongoing",
+      "link": "https://www.myjoyonline.com/kgl-rejects-governments-claims-of-new-nla-deal-insists-renegotiations-are-ongoing/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T16:01:56.000Z",
+      "summary": "KGL Technology Ltd has disputed claims that it has reached a new agreement with the National Lottery Authority (NLA), insisting that negotiations between the two parties are still ongoing…"
+    },
+    {
+      "title": "CSA, ORC resolve dispute over cybersecurity service licensing",
+      "link": "https://www.myjoyonline.com/csa-orc-resolve-dispute-over-cybersecurity-service-licensing/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T15:55:40.000Z",
+      "summary": "The Cyber Security Authority (CSA) and the Office of the Registrar of Companies (ORC) have resolved regulatory issues concerning licensing requirements for companies providing cybersecurity…"
+    },
+    {
+      "title": "Are We Excited About Christmas or Just Happy to Be Away From Work?",
+      "link": "https://thehighstreetjournal.com/are-we-excited-about-christmas-or-just-happy-to-be-away-from-work/",
+      "source": "The High Street Journal",
+      "published": "2026-12-24T15:09:00.000Z",
+      "summary": "Beyond the excitement of Christmas lies a deeper question about whether the time and income workers sacrifice throughout the year translate into better, fulfilling lives."
+    },
+    {
+      "title": "DVLA to Begin Rollout of RFID-Enabled Number Plates on February 1, 2027",
+      "link": "https://thehighstreetjournal.com/dvla-to-begin-rollout-of-rfid-enabled-number-plates-on-february-1-2027/",
+      "source": "The High Street Journal",
+      "published": "2026-12-24T14:26:23.000Z",
+      "summary": "Vehicle owners with pre-2024 registrations urged to complete digital onboarding ahead of replacement exercise ending December 2028"
+    },
     {
       "title": "Zenith Bank Ghana brings festive cheer to Zenith Heights, lights up Accra",
       "link": "https://www.myjoyonline.com/zenith-bank-ghana-brings-festive-cheer-to-zenith-heights-lights-up-accra/",
@@ -1042,34 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-20T10:26:57.000Z",
       "summary": "The Minister of Trade, Agribusiness and Industry, Elizabeth Ofosu-Adjare, has called for increased patronage of Made-in-Ghana products and stronger partnerships between local manufacturers…"
-    },
-    {
-      "title": "Debt Interest Payments Reach 12% of Revenue in Median Sub-Saharan African Economy",
-      "link": "https://thehighstreetjournal.com/debt-interest-payments-reach-12-revenue/",
-      "source": "The High Street Journal",
-      "published": "2026-12-20T10:00:37.000Z",
-      "summary": "IMF says rising borrowing costs and accumulated debt are squeezing government finances, limiting the region’s ability to respond to economic shocks"
-    },
-    {
-      "title": "NCA Commences Nationwide 5G Network Testing Ahead of 2027 Launch",
-      "link": "https://thehighstreetjournal.com/nca-commences-nationwide-5g-network-testing-ahead-of-2027-launch/",
-      "source": "The High Street Journal",
-      "published": "2026-12-20T09:00:55.000Z",
-      "summary": "Sam George directs NCA to assess network performance and address technical challenges ahead of next year's rollout."
-    },
-    {
-      "title": "Ghana Free Zones Authority CEO hails Bright International Group for boosting industrialisation",
-      "link": "https://www.myjoyonline.com/ghana-free-zones-authority-ceo-hails-bright-international-group-for-boosting-industrialisation/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-20T08:45:00.000Z",
-      "summary": "The Chief Executive Officer of the Ghana Free Zones Authority (GFZA), Dr Mary Mawusi, has commended Bright International Ghana Group for its contribution to Ghana’s industrialisation drive…"
-    },
-    {
-      "title": "Regional Airport Expansion Poised to Spark General Aviation Boom in Ghana—Advocates Push for Legal Reforms",
-      "link": "https://thehighstreetjournal.com/regional-airport-expansion-poised-to-spark-general-aviation-boom-in-ghana-advocates-push-for-legal-reforms/",
-      "source": "The High Street Journal",
-      "published": "2026-12-20T08:08:23.000Z",
-      "summary": "New regional airports in Bolgatanga, Wa, and Sunyani could boost Ghana’s General Aviation, aiding tourism, farming, and healthcare if legal reforms pass."
     }
   ]
 };

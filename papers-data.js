@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-24T13:58:52.051Z",
+  "updated": "2026-12-24T16:08:44.648Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,16 +21,159 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
-      "title": "DVLA to begin issuing new RFID-enabled number plates on February 1, 2027",
-      "link": "https://www.myjoyonline.com/dvla-to-begin-issuing-new-rfid-enabled-number-plates-on-february-1-2027/",
+      "title": "KGL rejects Government’s claims of new NLA Deal, insists renegotiations are ongoing",
+      "link": "https://www.myjoyonline.com/kgl-rejects-governments-claims-of-new-nla-deal-insists-renegotiations-are-ongoing/",
       "source": "MyJoyOnline",
-      "published": "2026-12-24T13:52:56.000Z",
-      "summary": "The Driver and Vehicle Licensing Authority (DVLA) said it will begin issuing new Radio Frequency Identification (RFID)-enabled number plates on February 1, 2027, as part of efforts to…",
+      "published": "2026-12-24T16:01:56.000Z",
+      "summary": "KGL Technology Ltd has disputed claims that it has reached a new agreement with the National Lottery Authority (NLA), insisting that negotiations between the two parties are still ongoing…",
+      "categories": [
+        "Business",
+        "Economy",
+        "HP Business 2",
+        "HP News 6",
+        "KGL Technology Ltd",
+        "National Lotteries Authority",
+        "NLA"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "CSA, ORC resolve dispute over cybersecurity service licensing",
+      "link": "https://www.myjoyonline.com/csa-orc-resolve-dispute-over-cybersecurity-service-licensing/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T15:55:40.000Z",
+      "summary": "The Cyber Security Authority (CSA) and the Office of the Registrar of Companies (ORC) have resolved regulatory issues concerning licensing requirements for companies providing cybersecurity…",
+      "categories": [
+        "Business",
+        "Economy",
+        "HP Business 1"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Tano South MCE warns against knockouts, reckless riding ahead of Christmas",
+      "link": "https://www.graphic.com.gh/news/general-news/tano-south-mce-warns-against-knockouts-reckless-riding-ahead-of-christmas.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-24T15:42:54.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Intensify reparations fight — Rev. Al Sharpton urges Africans",
+      "link": "https://www.graphic.com.gh/news/general-news/intensify-reparations-fight-rev-al-sharpton-urges-africans.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-24T15:35:01.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "NHIA seeks support of Regional Ministers and MMDCEs to clamp down on illegal charges",
+      "link": "https://www.graphic.com.gh/news/general-news/nhia-seeks-support-of-regional-ministers-and-mmdces-to-clamp-down-on-illegal-charges.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-24T15:27:43.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Justice for All Programme sits at Kumasi Central and Obuasi prisons",
+      "link": "https://www.graphic.com.gh/news/general-news/justice-for-all-programme-sits-at-kumasi-central-and-obuasi-prisons.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-24T15:16:13.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Asantehemaa commends Garden City University for training nurses and midwives",
+      "link": "https://www.myjoyonline.com/asantehemaa-commends-garden-city-university-for-training-nurses-and-midwives/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T15:06:07.000Z",
+      "summary": "The Asantehemaa, Nana Yaa Akyaa II, has commended Garden City University (GCU) for its contribution to developing Ghana’s healthcare workforce through the training of nurses and midwives…",
+      "categories": [
+        "Education",
+        "Health",
+        "Asantehemaa",
+        "Garden City"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "ECG activates $17m Katamanso substation to improve electricity supply in Accra",
+      "link": "https://www.myjoyonline.com/ecg-activates-17m-katamanso-substation-to-improve-electricity-supply-in-accra/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T15:03:05.000Z",
+      "summary": "The Electricity Company of Ghana (ECG) has started connecting its $17 million Katamanso indoor substation to the national distribution network, with the intervention expected to improve…",
       "categories": [
         "National",
-        "DVLA",
-        "February 1",
-        "RFID-enabled number plates"
+        "ECG",
+        "Electricity supply",
+        "Katamanso substation"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Asantehene set to commission GCU’s 150-bed teaching hospital in 2027",
+      "link": "https://www.myjoyonline.com/asantehene-set-to-commission-gcus-150-bed-teaching-hospital-in-2027/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T15:01:37.000Z",
+      "summary": "The Asantehene, Otumfuo Osei Tutu II, has accepted an invitation to commission Garden City University's (GCU) 150-bed teaching hospital when construction is completed in 2027.",
+      "categories": [
+        "Education",
+        "Asantehene",
+        "GCU"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "GTP’s 60th anniversary initiative extends maternity bed support to Northern Ghana, bringing total to 289 beds",
+      "link": "https://www.myjoyonline.com/gtps-60th-anniversary-initiative-extends-maternity-bed-support-to-northern-ghana-bringing-total-to-289-beds/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T14:58:52.000Z",
+      "summary": "Tex Styles Ghana Limited (TSG), producers of GTP and Woodin African print brands, has extended its hospital support initiative to Northern Ghana, bringing the total number of maternity beds…",
+      "categories": [
+        "Art & Design",
+        "Arts and Culture",
+        "National",
+        "60th anniversary initiative",
+        "GTP",
+        "Northern Ghana"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "NLA renegotiation not concluded, no new agreement signed – KGL pushes back",
+      "link": "https://www.myjoyonline.com/nla-renegotiation-not-concluded-no-new-agreement-signed-kgl-pushes-back/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T14:54:41.000Z",
+      "summary": "KGL Technology Ltd says its contractual renegotiation with the National Lottery Authority (NLA) is not yet concluded and that it has not executed any new agreement or term sheet, in a…",
+      "categories": [
+        "National",
+        "KGL",
+        "NLA"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ablakwa thanks Saudi Arabia for lifting exit ban on 7 Ghanaians over Hajj",
+      "link": "https://www.myjoyonline.com/ablakwa-thanks-saudi-arabia-for-lifting-exit-ban-on-7-ghanaians-over-hajj/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T14:46:39.000Z",
+      "summary": "Foreign Affairs Minister Samuel Okudzeto Ablakwa has expressed gratitude to the Government of Saudi Arabia for lifting an exit ban on seven Ghanaians who were allegedly in the country to…",
+      "categories": [
+        "National",
+        "Samuel Okudzeto Ablakwa",
+        "Saudi Arabia"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -44,109 +187,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "COPEC calls for LPG tax cuts to make cooking gas more affordable",
-      "link": "https://www.myjoyonline.com/copec-calls-for-lpg-tax-cuts-to-make-cooking-gas-more-affordable/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T13:38:43.000Z",
-      "summary": "The Chamber of Petroleum Consumers (COPEC) wants the government to reduce taxes and levies on Liquefied Petroleum Gas (LPG) to ease the cost burden on consumers and boost its affordability…",
-      "categories": [
-        "National",
-        "News",
-        "COPEC",
-        "LPG"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Image Laundering in the African Church: How some pastors use associations to escape accountability",
-      "link": "https://www.myjoyonline.com/image-laundering-in-the-african-church-how-some-pastors-use-associations-to-escape-accountability/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T13:34:12.000Z",
-      "summary": "I have noticed a familiar pattern in many Charismatic church circles, especially in Africa. When certain preachers begin to lose credibility, not because they are being persecuted for…",
-      "categories": [
-        "HP Opinion 1",
-        "National",
-        "Opinion",
-        "Accountability",
-        "Christianity",
-        "image laundering"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Nadowli-Kaleo District Assembly disburses GH₵410,000 to 115 persons with disabilities",
-      "link": "https://www.myjoyonline.com/nadowli-kaleo-district-assembly-disburses-gh%e2%82%b5410000-to-115-persons-with-disabilities/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T13:31:34.000Z",
-      "summary": "The Nadowli-Kaleo District Assembly has disbursed a total of GH₵410,000 from the five per cent Persons with Disabilities (PWDs) Common Fund to 115 beneficiaries across the district.",
-      "categories": [
-        "Regional",
-        "Nadowli-Kaleo District Assembly",
-        "Persons with Disabilities"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "NACOC publishes approved fees and charges for permits, licences and drug testing services",
-      "link": "https://www.myjoyonline.com/nacoc-publishes-approved-fees-and-charges-for-permits-licences-and-drug-testing-services/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T13:26:45.000Z",
-      "summary": "The Narcotics Control Commission (NACOC) has published its approved fees and charges for services it provides, in line with the Fees and Charges (Miscellaneous Provisions) (Amendment)…",
-      "categories": [
-        "National",
-        "charges for permits",
-        "NACOC"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Zenith Bank Ghana brings festive cheer to Zenith Heights, lights up Accra",
-      "link": "https://www.myjoyonline.com/zenith-bank-ghana-brings-festive-cheer-to-zenith-heights-lights-up-accra/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T13:12:00.000Z",
-      "summary": "Zenith Bank Ghana has officially ushered in the Christmas season with the illumination of its head office, Zenith Heights, following an earlier festive light-up initiative undertaken in…",
-      "categories": [
-        "Banking and Finance",
-        "Business",
-        "HP Business 4",
-        "Ghana",
-        "Zenith Bank"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Pan African Hub for Climate Change and Disaster Management joins fight against road carnage",
-      "link": "https://www.myjoyonline.com/pan-african-hub-for-climate-change-joins-fight-against-road-carnage/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T12:55:57.000Z",
-      "summary": "The Pan African Hub for Climate Change, a non-governmental organisation that advocates for climate resilience, clean energy and food safety, has launched its maiden road safety campaign at…",
-      "categories": [
-        "National",
-        "Pan African Hub for Climate Change",
-        "Road Safety Campaign"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "2027 AFCONQ: Black Stars ‘lacked character’ in Gambia defeat – Jordan Ayew",
-      "link": "https://www.myjoyonline.com/2027-afconq-black-stars-lacked-character-in-gambia-defeat-jordan-ayew/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T12:55:49.000Z",
-      "summary": "After taking a two-goal lead, Ghana relinquished their advantage as the visitors came from behind to secure a 4-2 win at the Accra Sports Stadium.",
-      "categories": [
-        "Football",
-        "National",
-        "Sports",
-        "2027 AFCONQ",
-        "Black Stars",
-        "Ghana",
-        "Haruna Mubarak",
-        "Jordan Ayew",
-        "The Gambia"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Justice Gabriel Pwamang is acting Chief Justice following Baffoe-Bonnie's retirement",
@@ -178,50 +218,6 @@ window.GDC_PAPERS = {
       "summary": "",
       "categories": [
         "Education"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Police arrest 203 suspects in Christmas swoops across Western Central Region",
-      "link": "https://www.graphic.com.gh/news/general-news/police-arrest-203-suspects-in-christmas-swoops-across-western-central-region.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-24T11:10:51.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Government renegotiates NLA-KGL contract, secures half of lotto revenue for Ghana",
-      "link": "https://www.graphic.com.gh/news/general-news/government-renegotiates-nla-kgl-contract-secures-half-of-lotto-revenue-for-ghana.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-24T11:08:02.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Shisha, vaping, drink-driving: Public health groups sound alarm ahead of Christmas",
-      "link": "https://www.graphic.com.gh/news/general-news/shisha-vaping-drink-driving-public-health-groups-sound-alarm-ahead-of-christmas.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-24T10:59:48.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Asiedu Nketiah denies the posters, not the ambition - Seth Afum A. Dankwah writes",
-      "link": "https://www.graphic.com.gh/news/politics/asiedu-nketiah-denies-the-posters-not-the-ambition-seth-afum-a-dankwah-writes.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-24T10:59:26.000Z",
-      "summary": "",
-      "categories": [
-        "Politics"
       ],
       "site": "https://www.graphic.com.gh/"
     },
