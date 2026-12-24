@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-24T17:48:46.465Z",
+  "updated": "2026-12-24T18:03:45.527Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -85,6 +85,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-24T16:25:23.000Z",
       "summary": "The Ghana Catholic Bishops’ Conference has called on politicians across the political divide to end insults, dishonesty, violence and tribalism, urging them to embrace dialogue and…",
       "categories": [
+        "HP News 2",
         "National",
         "Insults",
         "Violence"
