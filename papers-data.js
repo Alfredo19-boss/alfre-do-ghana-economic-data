@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-24T12:58:52.298Z",
+  "updated": "2026-12-24T13:08:52.471Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,7 +21,7 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
-      "title": "Pan African Hub for Climate Change joins fight against road carnage",
+      "title": "Pan African Hub for Climate Change and Disaster Management joins fight against road carnage",
       "link": "https://www.myjoyonline.com/pan-african-hub-for-climate-change-joins-fight-against-road-carnage/",
       "source": "MyJoyOnline",
       "published": "2026-12-24T12:55:57.000Z",

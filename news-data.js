@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-24T12:58:22.052Z",
+  "updated": "2026-12-24T13:08:24.884Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "The December Economy Nobody Sees: One Person’s Salary Supports Several Lives",
+      "link": "https://thehighstreetjournal.com/the-december-economy-nobody-sees-one-persons-salary-supports-several-lives/",
+      "source": "The High Street Journal",
+      "published": "2026-12-24T13:08:00.000Z",
+      "summary": "Behind many Ghanaian paycheques are several dependants whose livelihoods reveal the economic importance of family support and its implications for workers’ own long-term financial security."
+    },
     {
       "title": "Ghanaian Businesses Advised To Hedge Commodity Risks As Price Volatility Threatens Profit Margins",
       "link": "https://thehighstreetjournal.com/ghanaian-businesses-advised-to-hedge-commodity-risks-as-price-volatility-threatens-profit-margins/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-20T07:24:33.000Z",
       "summary": "Afua Asafo-Adjei, Manager, Communications and Stakeholder Management at MobileMoney Fintech Limited (MMFL), has been named the company's 2026 CEO Most Valuable Employee."
-    },
-    {
-      "title": "Parliament passes Companies Amendment Bill, 2026 to allow ORC to use IGF for staff related expenses",
-      "link": "https://www.myjoyonline.com/parliament-passes-companies-amendment-bill-2026-to-allow-orc-to-use-igf-for-staff-related-expenses/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-20T07:23:58.000Z",
-      "summary": "Parliament has passed the Companies (Amendment) Bill, 2026, to allow the Office of the Registrar of Companies (ORC) to use its internally generated funds to finance salaries, statutory…"
     }
   ]
 };
