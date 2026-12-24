@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-24T05:00:13.617Z",
+  "updated": "2026-12-24T05:10:09.880Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,34 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Enjoyment in Safety: A 10-Point Guide to Keep Your Money Safe as Fraud Heightens Ahead of Christmas",
+      "link": "https://thehighstreetjournal.com/enjoyment-in-safety-a-10-point-guide-to-keep-your-money-safe-as-fraud-heightens-ahead-of-christmas/",
+      "source": "The High Street Journal",
+      "published": "2026-12-24T05:05:00.000Z",
+      "summary": "Ahead of Christmas, the Ghana Association of Banks has issued a ten-point security guide urging Ghanaians to stay vigilant against heightened festive fraud by protecting private…"
+    },
+    {
+      "title": "Harvests in Flames Up North: Raging Bushfires Threaten Food Basket Without Urgent Actions",
+      "link": "https://thehighstreetjournal.com/harvests-in-flames-up-north-raging-bushfires-threaten-food-basket-without-urgent-actions/",
+      "source": "The High Street Journal",
+      "published": "2026-12-24T05:03:00.000Z",
+      "summary": "Severe bushfires across Upper West Ghana destroy vast maize farms, driven by severe Harmattan winds, land feuds, and pastoral burning. Premature harvesting, soaring food prices, and…"
+    },
+    {
+      "title": "TUC Warns Cedi Stability and Imports Threatening Local Traders",
+      "link": "https://thehighstreetjournal.com/tuc-warns-cedi-stability-and-imports-threatening-local-traders/",
+      "source": "The High Street Journal",
+      "published": "2026-12-24T05:02:00.000Z",
+      "summary": "The TUC warns that rising imports and the expansion of China Malls are intensifying pressure on local traders, as cedi stability and weak consumer demand shift spending towards foreign…"
+    },
+    {
+      "title": "Can the New Economy’s Seventh Pillar Win Trust in Local Medicines?",
+      "link": "https://thehighstreetjournal.com/can-the-new-economys-seventh-pillar-win-trust-in-local-medicines/",
+      "source": "The High Street Journal",
+      "published": "2026-12-24T05:01:00.000Z",
+      "summary": "The government’s seventh New Economy pillar seeks to expand local production, but consumer confidence in imported medicines remains a hurdle."
+    },
     {
       "title": "Toyota Recalls 147,000 Tundra, Sequoia Hybrids Over Engine Defects",
       "link": "https://thehighstreetjournal.com/toyota-recalls-147000-tundra-sequoia-hybrids-over-engine-defects/",
@@ -1042,34 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-19T15:00:00.000Z",
       "summary": "Electricity and gas producer inflation reached 12.7% in November despite easing national producer inflation, raising concerns over business operating expenses and potential costs for…"
-    },
-    {
-      "title": "Bokpin Challenges Government Over Job Creation Claims, Demands Industry-Level Evidence",
-      "link": "https://thehighstreetjournal.com/bokpin-challenges-government-over-job-creation-claims-demands-industry-level-evidence/",
-      "source": "The High Street Journal",
-      "published": "2026-12-19T14:00:00.000Z",
-      "summary": "Prof. Bokpin wants organised labour to demand evidence behind government job creation claims, insisting that employment figures must identify the industries, companies and businesses…"
-    },
-    {
-      "title": "ECG and NEDCo to Remain State-Owned Under Private Sector Participation Plan – Energy Ministry",
-      "link": "https://thehighstreetjournal.com/ecg-and-nedco-to-remain-state-owned-under-private-sector-participation-plan-energy-ministry/",
-      "source": "The High Street Journal",
-      "published": "2026-12-19T12:00:00.000Z",
-      "summary": "Government maintains that ECG and NEDCo will remain state-owned, with proposed private sector participation intended to improve operational efficiency, revenue collection and financial…"
-    },
-    {
-      "title": "Israel Prioritises Trade Corridors and Diplomatic Ties Under Eisenkot",
-      "link": "https://thehighstreetjournal.com/israel-prioritises-trade-corridors-and-diplomatic-ties-under-eisenkot/",
-      "source": "The High Street Journal",
-      "published": "2026-12-19T10:58:20.000Z",
-      "summary": "Eisenkot administration seeks to strengthen regional trade partnerships, protect national security and rebuild Israel’s international standing."
-    },
-    {
-      "title": "Ghana’s Reopened Four- and Seven-Year Bonds Attract Nearly GH¢8 billion in Bids",
-      "link": "https://thehighstreetjournal.com/ghanas-reopened-four-and-seven-year-bonds-attract-nearly-gh%c2%a28-billion-in-bids/",
-      "source": "The High Street Journal",
-      "published": "2026-12-19T10:00:00.000Z",
-      "summary": "Ghana’s reopened four-year and seven-year bonds attracted nearly GH¢8 billion in bids as government seeks to reduce dependence on short-term borrowing and manage refinancing risks."
     }
   ]
 };

@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-24T05:00:39.895Z",
+  "updated": "2026-12-24T05:10:40.168Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,56 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Nigeria blacklists suspected financiers of terror groups and freezes their accounts",
+      "link": "https://www.myjoyonline.com/nigeria-blacklists-suspected-financiers-of-terror-groups-and-freezes-their-accounts/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T03:58:00.000Z",
+      "summary": "Nigeria has blacklisted seven individuals and four companies for allegedly financing terror networks and armed groups.",
+      "categories": [
+        "Africa",
+        "Nigeria",
+        "Terror groups financiers"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Tesla sued over fatal 2025 crash tied to driver-assistance technology",
+      "link": "https://www.myjoyonline.com/tesla-sued-over-fatal-2025-crash-tied-to-driver-assistance-technology/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T03:49:00.000Z",
+      "summary": "The family of an Illinois doctor killed in a 2025 crash has sued Tesla, ​alleging the company's driver-assistance software failed to warn or brake after detecting ‌a semi-truck crossing the…",
+      "categories": [
+        "International",
+        "Tesla"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Meta smart glasses could face Dutch ban over privacy backlash",
+      "link": "https://www.myjoyonline.com/meta-smart-glasses-could-face-dutch-ban-over-privacy-backlash/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T03:40:00.000Z",
+      "summary": "Meta will learn on Thursday if it ​can continue to sell its smart glasses in the Netherlands, where it faces a challenge from digital rights groups ‌concerned that the devices could be used…",
+      "categories": [
+        "Technology",
+        "Meta",
+        "Smart Glasses"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Asake’s Lagos Concert: FCCPC threatens heavy penalties over fans’ ‘Rip-Off’",
+      "link": "https://www.myjoyonline.com/asakes-lagos-concert-fccpc-threatens-heavy-penalties-over-fans-rip-off/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T03:29:00.000Z",
+      "summary": "The Federal Competition and Consumer Protection Commission, FCCPC, has cautioned show promoters and service providers in the entertainment industry against violating consumers' rights.",
+      "categories": [
+        "Music",
+        "Asake"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "My marriage crisis cost me over $300K, made me take a break from acting – Emeka Ike",
       "link": "https://www.myjoyonline.com/my-marriage-crisis-cost-me-over-300k-made-me-take-a-break-from-acting-emeka-ike/",
@@ -70,58 +120,6 @@ window.GDC_PAPERS = {
         "International",
         "Snow storm",
         "US"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "International graduates in US face uncertain futures amid work permit delays",
-      "link": "https://www.myjoyonline.com/international-graduates-in-us-face-uncertain-futures-amid-work-permit-delays/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T02:44:00.000Z",
-      "summary": "International graduates in the US face mounting backlogs and prolonged work- permit delays, leaving many uncertain about their career prospects and some considering returning home.",
-      "categories": [
-        "International",
-        "International graduates",
-        "US",
-        "Work Permits"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Final and biggest supermoon of 2026 brightens night sky around the world",
-      "link": "https://www.myjoyonline.com/final-and-biggest-supermoon-of-2026-brightens-night-sky-around-the-world/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T02:33:00.000Z",
-      "summary": "The last and biggest supermoon of the year has lit up the night sky around the world as it approached its nearest point to Earth.",
-      "categories": [
-        "International",
-        "Supermoon"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "South Korea’s ‘divorce of the century’ closes as court confirms $700m settlement",
-      "link": "https://www.myjoyonline.com/south-koreas-divorce-of-the-century-closes-as-court-confirms-700m-settlement/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T02:25:00.000Z",
-      "summary": "A bitter divorce battle involving the chairman of one of South Korea's largest firms has come to an end after the country's Supreme Court dismissed his appeal over the settlement with his…",
-      "categories": [
-        "International",
-        "Divorce of the century",
-        "South Korea"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Sports streamer DAZN explores sale, other options, sources say",
-      "link": "https://www.myjoyonline.com/sports-streamer-dazn-explores-sale-other-options-sources-say/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T02:15:00.000Z",
-      "summary": "The money-losing sports streaming platform DAZN, led by British-American billionaire Len Blavatnik, is ​exploring strategic options that could include a sale of the business, according to…",
-      "categories": [
-        "International",
-        "DAZN",
-        "Sports streamer"
       ],
       "site": "https://www.myjoyonline.com/"
     },
