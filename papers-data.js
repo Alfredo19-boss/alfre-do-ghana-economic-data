@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-24T00:08:24.914Z",
+  "updated": "2026-12-24T00:58:25.051Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -80,6 +80,19 @@ window.GDC_PAPERS = {
       "site": "https://ghanaiantimes.com.gh/"
     },
     {
+      "title": "Otoo granted GH¢15m bail in alleged GWCL contract fraud case",
+      "link": "https://www.myjoyonline.com/otoo-granted-gh%c2%a215m-bail-in-alleged-gwcl-contract-fraud-case/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T22:32:00.000Z",
+      "summary": "Richard Appiah Otoo, an accused person in an alleged GH¢2.525 million Ghana Water Company contract fraud case, has been granted GH¢15 million bail.",
+      "categories": [
+        "Crime",
+        "National",
+        "Ghana Water Company Limited (GWCL)"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Techiman North Assembly disburses GH₵270,000 to empower 80 persons with disabilities",
       "link": "https://www.myjoyonline.com/techiman-north-assembly-disburses-gh%e2%82%b5270000-to-empower-80-persons-with-disabilities/",
       "source": "MyJoyOnline",
@@ -89,6 +102,19 @@ window.GDC_PAPERS = {
         "Regional",
         "Persons with Disabilities",
         "Techiman North District Assembly"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Former NSB boss, wife granted bail in GH¢28.4m GWCL contract case",
+      "link": "https://www.myjoyonline.com/former-nsb-boss-wife-granted-bail-in-gh%c2%a228-4m-gwcl-contract-case/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T22:23:00.000Z",
+      "summary": "Kwabena Adu-Boahene, former National Signals Bureau (NSB) Director-General, and his wife, Angela Adjei-Boateng, have been granted bail over an alleged GH¢28.4 million fraud involving a…",
+      "categories": [
+        "National",
+        "Ghana Water Company Limited (GWCL)",
+        "Kwabena Adu-Boahene"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -158,34 +184,6 @@ window.GDC_PAPERS = {
       "categories": [
         "Regional",
         "Asutifi North District Assembly"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Obuasi SHTS headmaster’s suit against Manasseh, MGL, was a nuisance suit – Samson Lardy Anyenini",
-      "link": "https://www.myjoyonline.com/obuasi-shts-headmasters-suit-against-manasseh-mgl-was-a-nuisance-suit-samson-lardy-anyenini/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T21:25:30.000Z",
-      "summary": "Private legal practitioner Samson Lardy Anyenini has described the lawsuit filed by the embattled former headmaster of Obuasi Senior High Technical School (SHTS) against investigative…",
-      "categories": [
-        "National",
-        "Top Story",
-        "Obuasi SHTS",
-        "Samson Lardy Anyenini"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Police to publicise hotline for videos of reckless driving – ACP Obeng",
-      "link": "https://www.myjoyonline.com/police-to-publicise-hotline-for-videos-of-reckless-driving-acp-obeng/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T21:05:30.000Z",
-      "summary": "The Ghana Police Service is preparing to open up its existing channel for reporting traffic offences by making public a dedicated telephone number through which motorists and other road…",
-      "categories": [
-        "HP News 2",
-        "National",
-        "Police",
-        "traffic offences"
       ],
       "site": "https://www.myjoyonline.com/"
     },
