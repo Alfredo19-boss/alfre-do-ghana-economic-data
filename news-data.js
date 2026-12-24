@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-24T05:20:09.910Z",
+  "updated": "2026-12-24T05:30:13.235Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Milo Promo Generates 2.7M Entries as Nestlé Deepens Consumer Engagement",
+      "link": "https://thehighstreetjournal.com/milo-promo-generates-2-7m-entries-as-nestle-deepens-consumer-engagement/",
+      "source": "The High Street Journal",
+      "published": "2026-12-24T05:29:59.000Z",
+      "summary": "Nestlé Ghana’s Milo promotion attracted 2.7 million entries and rewarded 448,000 families, including 30 families receiving GH¢300,000 in educational support, as the brand used consumer…"
+    },
     {
       "title": "Enjoyment in Safety: A 10-Point Guide to Keep Your Money Safe as Fraud Heightens Ahead of Christmas",
       "link": "https://thehighstreetjournal.com/enjoyment-in-safety-a-10-point-guide-to-keep-your-money-safe-as-fraud-heightens-ahead-of-christmas/",
@@ -55,6 +62,13 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-24T05:00:00.000Z",
       "summary": "Two separate safety recalls target machining debris and potentially defective camshafts that could cause engines to stall while driving."
+    },
+    {
+      "title": "German minister urges TikTok to enter European ownership talks",
+      "link": "https://www.myjoyonline.com/german-minister-urges-tiktok-to-enter-european-ownership-talks/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T04:24:00.000Z",
+      "summary": "German media minister Wolfram Weimer has given TikTok until the first quarter of 2027 to signal whether it is willing to discuss handing majority control of its European business to…"
     },
     {
       "title": "JP Clarifies: No drifting, racing or stunts were authorised at Adjiringanor Station",
@@ -1056,20 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-19T17:37:33.000Z",
       "summary": "MFWA says investigative journalism has helped improve public services, expose procurement concerns and drive institutional reforms in Ghana and across West Africa, while strengthening media…"
-    },
-    {
-      "title": "FDA Warns Retailers And Consumers Against Sale Of Expired Food Products",
-      "link": "https://thehighstreetjournal.com/fda-warns-retailers-and-consumers-against-sale-of-expired-food-products/",
-      "source": "The High Street Journal",
-      "published": "2026-12-19T17:19:59.000Z",
-      "summary": "The FDA has warned consumers against purchasing expired food products, urging greater vigilance over festive season promotions, product labelling, packaging integrity and storage conditions…"
-    },
-    {
-      "title": "Energy Price Pressures Mount for Businesses Despite Easing Producer Inflation",
-      "link": "https://thehighstreetjournal.com/energy-price-pressures-mount-for-businesses-despite-easing-producer-inflation/",
-      "source": "The High Street Journal",
-      "published": "2026-12-19T15:00:00.000Z",
-      "summary": "Electricity and gas producer inflation reached 12.7% in November despite easing national producer inflation, raising concerns over business operating expenses and potential costs for…"
     }
   ]
 };

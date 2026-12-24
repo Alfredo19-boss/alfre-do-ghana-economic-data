@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-24T05:20:40.358Z",
+  "updated": "2026-12-24T05:30:40.570Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,33 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Mahama calls for reconciliation and unity",
+      "link": "https://www.myjoyonline.com/mahama-calls-for-reconciliation-and-unity/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T05:08:00.000Z",
+      "summary": "In a heartfelt Christmas message to the nation, President John Dramani Mahama has called on Ghanaians to embrace the season as one of reconciliation, emphasising that peace requires more…",
+      "categories": [
+        "National",
+        "Christmas",
+        "Mahama",
+        "reconciliation"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "German minister urges TikTok to enter European ownership talks",
+      "link": "https://www.myjoyonline.com/german-minister-urges-tiktok-to-enter-european-ownership-talks/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T04:24:00.000Z",
+      "summary": "German media minister Wolfram Weimer has given TikTok until the first quarter of 2027 to signal whether it is willing to discuss handing majority control of its European business to…",
+      "categories": [
+        "Technology",
+        "Germany",
+        "TikTok"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Tesla delivers first Cybercab to private customer amid US scrutiny",
       "link": "https://www.myjoyonline.com/tesla-delivers-first-cybercab-to-private-customer-amid-us-scrutiny/",
@@ -92,33 +119,6 @@ window.GDC_PAPERS = {
       "categories": [
         "Music",
         "Asake"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "My marriage crisis cost me over $300K, made me take a break from acting – Emeka Ike",
-      "link": "https://www.myjoyonline.com/my-marriage-crisis-cost-me-over-300k-made-me-take-a-break-from-acting-emeka-ike/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T03:20:00.000Z",
-      "summary": "Nollywood actor Emeka Ike has opened up about how his marriage crisis affected his career and led to the closure of his $345,000 Saint Nicholas College.",
-      "categories": [
-        "Movies",
-        "Divorce",
-        "Emeka Ike",
-        "Nollywood"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "‘Governors are Nigerians’ worst enemies’ – Emeka Ike",
-      "link": "https://www.myjoyonline.com/governors-are-nigerians-worst-enemies-emeka-ike/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T03:09:00.000Z",
-      "summary": "Veteran Nollywood actor, Emeka Ike has criticised state governors, describing them as the \"worst enemies\" of Nigerians.",
-      "categories": [
-        "Movies",
-        "Emeka Ike",
-        "Nollywood"
       ],
       "site": "https://www.myjoyonline.com/"
     },
