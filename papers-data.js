@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-24T18:33:45.895Z",
+  "updated": "2026-12-24T18:43:45.848Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "EPA launches national air quality data hub to track pollution in real time",
+      "link": "https://www.myjoyonline.com/epa-launches-national-air-quality-data-hub-to-track-pollution-in-real-time/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T18:42:29.000Z",
+      "summary": "The Environmental Protection Authority (EPA) has launched the Ghana Air Quality Data Hub, a national platform that brings together air quality data from across the country into one place…",
+      "categories": [
+        "Health",
+        "Technology",
+        "data hub",
+        "EPA",
+        "Pollution"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Bright Ofori writes: Why the UN chose a “caretaker” over an “Acting” title for the first woman to lead the UN",
       "link": "https://www.myjoyonline.com/bright-ofori-writes-why-the-un-chose-a-caretaker-over-an-acting-title-for-the-first-woman-to-lead-the-un/",
@@ -114,21 +129,6 @@ window.GDC_PAPERS = {
         "Health Minister",
         "Medical equipment",
         "Western North tour"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Over 100 live chickens sold on Day One of MGL’s Christmas discount sales",
-      "link": "https://www.myjoyonline.com/over-100-birds-sold-on-day-one-of-mgls-xmas-live-chicken-discount-sales/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T16:39:43.000Z",
-      "summary": "More than 100 birds were sold on the first day of Multimedia Group Limited's Christmas live chicken discount sales held at the Joy FM Car Park in Accra.",
-      "categories": [
-        "National",
-        "Top Story",
-        "day one",
-        "Multimedia Group Limited",
-        "Xmas Live Chicken Discount Sales"
       ],
       "site": "https://www.myjoyonline.com/"
     },
