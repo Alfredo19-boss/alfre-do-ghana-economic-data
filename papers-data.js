@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-24T13:08:52.471Z",
+  "updated": "2026-12-24T13:18:52.918Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Zenith Bank Ghana brings festive cheer to Zenith Heights, lights up Accra",
+      "link": "https://www.myjoyonline.com/zenith-bank-ghana-brings-festive-cheer-to-zenith-heights-lights-up-accra/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T13:12:00.000Z",
+      "summary": "Zenith Bank Ghana has officially ushered in the Christmas season with the illumination of its head office, Zenith Heights, following an earlier festive light-up initiative undertaken in…",
+      "categories": [
+        "Banking and Finance",
+        "Business",
+        "HP Business 4",
+        "Ghana",
+        "Zenith Bank"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Pan African Hub for Climate Change and Disaster Management joins fight against road carnage",
       "link": "https://www.myjoyonline.com/pan-african-hub-for-climate-change-joins-fight-against-road-carnage/",
@@ -179,20 +194,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Multimedia Group Xmas live chicken discount sales underway at Joy FM Car Park",
-      "link": "https://www.myjoyonline.com/multimedia-group-xmas-live-chicken-discount-sales-underway-at-joy-fm-car-park/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T11:02:54.000Z",
-      "summary": "The first day of the Christmas live chicken discount sales organised by the Multimedia Group Limited in partnership with the Greater Accra Poultry Farmers Association is underway at the Joy…",
-      "categories": [
-        "National",
-        "Top Story",
-        "Multimedia Group Limited",
-        "Xmas Live Chicken sales"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Shisha, vaping, drink-driving: Public health groups sound alarm ahead of Christmas",

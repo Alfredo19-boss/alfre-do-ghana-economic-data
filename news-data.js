@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-24T13:08:24.884Z",
+  "updated": "2026-12-24T13:18:22.602Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Zenith Bank Ghana brings festive cheer to Zenith Heights, lights up Accra",
+      "link": "https://www.myjoyonline.com/zenith-bank-ghana-brings-festive-cheer-to-zenith-heights-lights-up-accra/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T13:12:00.000Z",
+      "summary": "Zenith Bank Ghana has officially ushered in the Christmas season with the illumination of its head office, Zenith Heights, following an earlier festive light-up initiative undertaken in…"
+    },
     {
       "title": "The December Economy Nobody Sees: One Person’s Salary Supports Several Lives",
       "link": "https://thehighstreetjournal.com/the-december-economy-nobody-sees-one-persons-salary-supports-several-lives/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-20T08:08:23.000Z",
       "summary": "New regional airports in Bolgatanga, Wa, and Sunyani could boost Ghana’s General Aviation, aiding tourism, farming, and healthcare if legal reforms pass."
-    },
-    {
-      "title": "MobileMoney Fintech Limited’s Afua Asafo-Adjei named CEO’s Most Valuable Employee for 2026",
-      "link": "https://www.myjoyonline.com/mobilemoney-fintech-limiteds-afua-asafo-adjei-named-ceos-most-valuable-employee-for-2026/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-20T07:24:33.000Z",
-      "summary": "Afua Asafo-Adjei, Manager, Communications and Stakeholder Management at MobileMoney Fintech Limited (MMFL), has been named the company's 2026 CEO Most Valuable Employee."
     }
   ]
 };
