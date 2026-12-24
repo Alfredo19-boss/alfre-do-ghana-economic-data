@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-24T10:38:52.819Z",
+  "updated": "2026-12-24T10:48:52.593Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -170,6 +170,28 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
+      "title": "Two injured as car crashes into GNFS fire tender at Nangbagu",
+      "link": "https://www.graphic.com.gh/news/general-news/two-injured-as-car-crashes-into-gnfs-fire-tender-at-nangbagu.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-24T08:08:39.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Toyota to make Ghana regional hub, Meiji to open factory — Ablakwa reveals Japan deals",
+      "link": "https://www.graphic.com.gh/news/general-news/japan-talks-yield-toyota-expansion-meiji-cocoa-investment-ablakwa.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-24T08:04:59.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
       "title": "Lordina Foundation donates items to market women in Kumasi",
       "link": "https://www.graphic.com.gh/news/general-news/lordina-foundation-donates-items-to-market-women-in-kumasi.html",
       "source": "Daily Graphic",
@@ -223,28 +245,6 @@ window.GDC_PAPERS = {
         "Technology"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "JP apologises over drifting at Adjiringanor fuel station, says manager intervened",
-      "link": "https://www.graphic.com.gh/news/general-news/jp-apologises-over-drifting-at-adjiringanor-station-says-manager-intervened.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-23T22:12:33.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "President Mahama appeals to drivers to protect lives during Christmas travels",
-      "link": "https://www.graphic.com.gh/news/general-news/president-mahama-appeals-to-drivers-to-protect-lives-during-christmas-travels.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-23T19:14:52.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "President Mahama reaffirms commitment to economic transformation, calls for unity",

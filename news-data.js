@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-24T10:38:24.741Z",
+  "updated": "2026-12-24T10:48:25.452Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Akpaloo Appears In Court, Pleads Not Guilty To 18 Counts In Gh¢3.1m COCOBOD Case",
+      "link": "https://thehighstreetjournal.com/akpaloo-appears-in-court-pleads-not-guilty-to-18-counts-in-gh%c2%a23-1m-cocobod-case/",
+      "source": "The High Street Journal",
+      "published": "2026-12-24T10:48:03.000Z",
+      "summary": "Mr Akpaloo appeared in court early this morning, following the Court's decision last Tuesday to decline the prosecution's application for a warrant of arrest and grant him until today…"
+    },
     {
       "title": "Nearly $7 of Every $10 Ghana Earns From Exports Now Comes From Gold",
       "link": "https://thehighstreetjournal.com/nearly-7-of-every-10-ghana-earns-from-exports-now-comes-from-gold/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-20T05:03:00.000Z",
       "summary": "The National Seed Council has approved 19 new crop varieties, seeking to improve agricultural productivity, strengthen climate resilience, expand commercial opportunities and increase…"
-    },
-    {
-      "title": "Businesses Need More than Number-Crunchers as AI Reshapes Accounting",
-      "link": "https://thehighstreetjournal.com/businesses-need-more-than-number-crunchers-as-ai-reshapes-accounting/",
-      "source": "The High Street Journal",
-      "published": "2026-12-20T05:02:00.000Z",
-      "summary": "AI and automation are reshaping accounting jobs, increasing demand for professionals with digital, analytical and advisory skills as businesses move beyond routine financial reporting."
     }
   ]
 };
