@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-24T01:40:40.198Z",
+  "updated": "2026-12-24T01:50:40.412Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -54,6 +54,31 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
+      "title": "Arsenal must ‘minimise risk’ to Saka – Arteta",
+      "link": "https://www.myjoyonline.com/arsenal-must-minimise-risk-to-saka-arteta/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T23:34:00.000Z",
+      "summary": "Mikel Arteta says Arsenal have to \"minimise every risk\" as Bukayo Saka gets closer to a return to first-team action.",
+      "categories": [
+        "Football",
+        "Arsenal",
+        "Bukayo Saka"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Tiger Woods to use career money exemption to play on 2027 Tour",
+      "link": "https://www.myjoyonline.com/tiger-woods-to-use-career-money-exemption-to-play-on-2027-tour/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T23:24:00.000Z",
+      "summary": "Tiger Woods has chosen to activate his top-25 career money list exemption to compete on the 2027 PGA Tour before Wednesday's deadline.",
+      "categories": [
+        "Golf",
+        "Tiger Woods"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Obuasi SHTS documentary impact exceeded my expectations – Manasseh Azure",
       "link": "https://www.myjoyonline.com/obuasi-shts-documentary-impact-exceeded-my-expectations-manasseh-azure/",
       "source": "MyJoyOnline",
@@ -87,7 +112,6 @@ window.GDC_PAPERS = {
       "published": "2026-12-23T22:41:35.000Z",
       "summary": "Private legal practitioner Samson Lardy Anyenini says he is appalled that Dela Coffie and Daniel Amponiy are still walking freely despite allegations that they forged official documents…",
       "categories": [
-        "HP News 3",
         "National",
         "Daniel Amponiy",
         "Dela Coffie",
@@ -146,19 +170,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Former NSB boss, wife granted bail in GH¢28.4m GWCL contract case",
-      "link": "https://www.myjoyonline.com/former-nsb-boss-wife-granted-bail-in-gh%c2%a228-4m-gwcl-contract-case/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T22:23:00.000Z",
-      "summary": "Kwabena Adu-Boahene, former National Signals Bureau (NSB) Director-General, and his wife, Angela Adjei-Boateng, have been granted bail over an alleged GH¢28.4 million fraud involving a…",
-      "categories": [
-        "National",
-        "Ghana Water Company Limited (GWCL)",
-        "Kwabena Adu-Boahene"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "JP apologises over drifting at Adjiringanor station, says manager intervened",
       "link": "https://www.graphic.com.gh/news/general-news/jp-apologises-over-drifting-at-adjiringanor-station-says-manager-intervened.html",
       "source": "Daily Graphic",
@@ -168,21 +179,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "OSP and other state agencies are accountable to Ghanaians but often act like they are not – Lawyer",
-      "link": "https://www.myjoyonline.com/osp-and-other-state-agencies-are-accountable-to-ghanaians-but-often-act-like-they-are-not-lawyer/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T22:09:56.000Z",
-      "summary": "Lawyer and communications strategist Carla Olympio has questioned the accountability and administrative standards of Ghana’s state investigative agencies, arguing that repeated errors in…",
-      "categories": [
-        "HP News 5",
-        "National",
-        "Carla Olympio",
-        "OSP",
-        "state agencies"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "President Mahama appeals to drivers to protect lives during Christmas travels",
