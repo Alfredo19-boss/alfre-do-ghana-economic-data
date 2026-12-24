@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-24T09:38:52.417Z",
+  "updated": "2026-12-24T09:48:52.049Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,34 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Kojo Oppong Pepprah escapes serious injury following awkward fall in cup game",
+      "link": "https://www.myjoyonline.com/kojo-oppong-pepprah-escapes-serious-injury-following-awkward-fall-in-cup-game/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T09:43:52.000Z",
+      "summary": "The 22-year-old centre-back was taken to hospital for medical checks after landing awkwardly and suffering a heavy blow to his head and neck during the match.",
+      "categories": [
+        "Football",
+        "Fenerbahce",
+        "Kojo Oppong Peprah"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Seven districts, five hospitals join forces to strengthen Ebola preparedness in Ashanti Region",
+      "link": "https://www.myjoyonline.com/seven-districts-five-hospitals-join-forces-to-strengthen-ebola-preparedness-in-ashanti-region/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T09:39:02.000Z",
+      "summary": "Health authorities in Ashanti Region have brought together seven districts and five hospitals for an Ebola simulation exercise to strengthen early detection, contact tracing and emergency…",
+      "categories": [
+        "Health",
+        "News",
+        "EBOLA SIMULATION",
+        "Kumawu",
+        "Sekyere East"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "After nearly 41 years in power, Africa’s fourth-longest-serving leader gets party backing for his son to succeed him in 2031",
       "link": "https://www.myjoyonline.com/after-nearly-41-years-in-power-africas-fourth-longest-serving-leader-gets-party-backing-for-his-son-to-succeed-him-in-2031/",
@@ -95,31 +123,16 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "‘You should be playing for England’ – Semenyo reveals Bellingham words in Ghana-England clash",
-      "link": "https://www.myjoyonline.com/you-should-be-playing-for-england-semenyo-reveals-bellingham-words-in-ghana-england-clash/",
+      "title": "Cedi depreciated 13.1% in 2026 despite over $16bn intervention – Gideon Boako",
+      "link": "https://www.myjoyonline.com/cedi-depreciated-13-1-in-2026-despite-over-16bn-intervention-gideon-boako/",
       "source": "MyJoyOnline",
-      "published": "2026-12-24T08:23:14.000Z",
-      "summary": "Semenyo and Bellingham faced off during the group phase of the 2026 World Cup in Mexico, Canada and the USA, when the Black Stars played the Three Lions.",
+      "published": "2026-12-24T08:24:00.000Z",
+      "summary": "Tano North MP Dr Gideon Boako has questioned the effectiveness of Ghana’s foreign exchange interventions in 2026, arguing that more than US$16 billion injected into the market failed to…",
       "categories": [
-        "Football",
-        "Antoine Semenyo",
-        "Black Stars",
-        "Jude Bellingham"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Havedzi crowned champions of maiden Keta Unity Cup",
-      "link": "https://www.myjoyonline.com/havedzi-crowned-champions-of-maiden-keta-unity-cup/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T07:02:42.000Z",
-      "summary": "The inaugural Keta Unity Cup ended on Tuesday, 22 December 2026, after three days of exciting football, talent discovery and community engagement at Keta Senior High Technical School…",
-      "categories": [
-        "Football",
-        "Sports",
-        "Bernard Dong Bortey",
-        "Keta Unity cup",
-        "Yaw Preko"
+        "National",
+        "Cedi",
+        "Gideon Boako",
+        "IMF"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -133,22 +146,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Missing the full picture: Gideon Boako’s fixation on a passing comment about Ato Forson",
-      "link": "https://www.myjoyonline.com/missing-the-full-picture-gideon-boakos-fixation-on-a-passing-comment-about-ato-forson/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T06:14:32.000Z",
-      "summary": "My friend Dr Gideon Boako has written a piece fixated on a passing comment I made on my talk show, PM:Express, about the Finance Minister, Dr Ato Forson.",
-      "categories": [
-        "HP News 7",
-        "Opinion",
-        "Politics",
-        "Dr Cassiel Ato Forson",
-        "Dr Gideon Boako",
-        "Evans Mensah"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Asiedu Nketia dissociates himself from 2028 campaign posters",
