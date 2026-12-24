@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-24T10:58:52.612Z",
+  "updated": "2026-12-24T11:08:51.870Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,42 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Multimedia Group Xmas live chicken discount sales underway at Joy FM Car Park",
+      "link": "https://www.myjoyonline.com/multimedia-group-xmas-live-chicken-discount-sales-underway-at-joy-fm-car-park/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T11:02:54.000Z",
+      "summary": "The first day of the Christmas live chicken discount sales organised by the Multimedia Group Limited in partnership with the Greater Accra Poultry Farmers Association is underway at the Joy…",
+      "categories": [
+        "National",
+        "Top Story",
+        "Multimedia Group Limited",
+        "Xmas Live Chicken sales"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Shisha, vaping, drink-driving: Public health groups sound alarm ahead of Christmas",
+      "link": "https://www.graphic.com.gh/news/general-news/shisha-vaping-drink-driving-public-health-groups-sound-alarm-ahead-of-christmas.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-24T10:59:48.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Asiedu Nketiah denies the posters, not the ambition - Seth Afum A. Dankwah writes",
+      "link": "https://www.graphic.com.gh/news/politics/asiedu-nketiah-denies-the-posters-not-the-ambition-seth-afum-a-dankwah-writes.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-24T10:59:26.000Z",
+      "summary": "",
+      "categories": [
+        "Politics"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Ntiamoah Foundation supports 380 aged and persons with disabilities in Birim North District",
       "link": "https://www.graphic.com.gh/news/general-news/ntiamoah-foundation-supports-380-aged-and-persons-with-disabilities-in-birim-north-district.html",
@@ -132,23 +168,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "‘Football is not about rankings’ – Jordan Ayew confident Black Stars can beat Cote d’Ivoire",
-      "link": "https://www.myjoyonline.com/football-is-not-about-rankings-jordan-ayew-confident-black-stars-can-beat-cote-divoire/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T09:56:04.000Z",
-      "summary": "The Black Stars have enjoyed a slow start to the qualifiers, winning just two of their four games, with the remaining two set for March next year.",
-      "categories": [
-        "Football",
-        "HP Sports 6",
-        "National",
-        "Afcon 2027",
-        "Black Stars",
-        "Côte d’Ivoire",
-        "Jordan Ayew"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Police arrest 17-year-old with pump-action gun at New Longoro",
       "link": "https://www.graphic.com.gh/news/general-news/police-arrest-17-year-old-with-pump-action-gun-at-new-longoro.html",
       "source": "Daily Graphic",
@@ -211,28 +230,6 @@ window.GDC_PAPERS = {
       "summary": "",
       "categories": [
         "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Asiedu Nketia dissociates himself from 2028 campaign posters",
-      "link": "https://www.graphic.com.gh/news/politics/asiedu-nketia-dissociates-himself-from-2028-campaign-posters.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-23T23:52:44.000Z",
-      "summary": "",
-      "categories": [
-        "Politics"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Midway Hospital dedicates new Mrs Alice Quarshie Block",
-      "link": "https://www.graphic.com.gh/news/health/midway-hospital-dedicates-new-mrs-alice-quarshie-block.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-23T23:39:55.000Z",
-      "summary": "",
-      "categories": [
-        "Health"
       ],
       "site": "https://www.graphic.com.gh/"
     },
