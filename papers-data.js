@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-24T08:18:52.691Z",
+  "updated": "2026-12-24T08:28:52.025Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "‘You should be playing for England’ – Semenyo reveals Bellingham words in Ghana-England clash",
+      "link": "https://www.myjoyonline.com/you-should-be-playing-for-england-semenyo-reveals-bellingham-words-in-ghana-england-clash/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T08:23:14.000Z",
+      "summary": "Semenyo and Bellingham faced off during the group phase of the 2026 World Cup in Mexico, Canada and the USA, when the Black Stars played the Three Lions.",
+      "categories": [
+        "Football",
+        "Antoine Semenyo",
+        "Black Stars",
+        "Jude Bellingham"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Havedzi crowned champions of maiden Keta Unity Cup",
       "link": "https://www.myjoyonline.com/havedzi-crowned-champions-of-maiden-keta-unity-cup/",
@@ -130,19 +144,6 @@ window.GDC_PAPERS = {
         "National",
         "npc ghana",
         "Sports Minister"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Christmas rush leaves scores of passengers stranded in Cape Coast",
-      "link": "https://www.myjoyonline.com/christmas-rush-leaves-scores-of-passengers-stranded-in-cape-coast/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T05:42:00.000Z",
-      "summary": "Scores of passengers are stranded at various lorry terminals in the Cape Coast Metropolis on Wednesday as Christmas drew near, with many struggling to secure vehicles to their destinations.",
-      "categories": [
-        "National",
-        "Cape Coast",
-        "Christmas"
       ],
       "site": "https://www.myjoyonline.com/"
     },

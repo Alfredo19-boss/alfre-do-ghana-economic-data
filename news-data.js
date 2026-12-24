@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-24T08:18:22.480Z",
+  "updated": "2026-12-24T08:28:22.307Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -16,11 +16,18 @@ window.GDC_NEWS = {
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (not an RSS/Atom feed)",
     "The High Street Journal: 10/10 stories",
-    "Ghana Business News: 1/10 stories",
+    "Ghana Business News: 2/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Adu-Boahene and wife granted GH¢28.4m bail in GWCL contract case",
+      "link": "https://www.ghanabusinessnews.com/2026/12/24/adu-boahene-and-wife-granted-gh%c2%a228-4m-bail-in-gwcl-contract-case/",
+      "source": "Ghana Business News",
+      "published": "2026-12-24T08:27:47.000Z",
+      "summary": "Kwabena Adu-Boahene, former National Signals Bureau (NSB) Director-General, and his wife, Angela Adjei-Boateng, have been granted bail over an alleged GH¢28.4 million fraud involving a…"
+    },
     {
       "title": "Court grants accused GH¢15m bail in alleged GWCL contract fraud case",
       "link": "https://www.ghanabusinessnews.com/2026/12/24/court-grants-accused-gh%c2%a215m-bail-in-alleged-gwcl-contract-fraud-case/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-20T05:01:00.000Z",
       "summary": "The GTA is urging hospitality businesses in the Western Region to improve service delivery as more than 34 cultural events seek to attract Christmas visitors and stimulate tourism-related…"
-    },
-    {
-      "title": "CLOGSAG Salary Reform Could Shape Public Sector Productivity And Local Governance In 2027",
-      "link": "https://thehighstreetjournal.com/clogsag-salary-reform-could-shape-public-sector-productivity-and-local-governance-in-2027/",
-      "source": "The High Street Journal",
-      "published": "2026-12-20T05:00:00.000Z",
-      "summary": "CLOGSAG wants government to implement its new salary structure in 2027, arguing improved remuneration could strengthen public sector productivity, workforce retention and local government…"
     }
   ]
 };
