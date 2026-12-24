@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-24T18:43:45.848Z",
+  "updated": "2026-12-24T18:53:45.391Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,33 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Government to upgrade deprived health facilities to attract more doctors – Akandoh",
+      "link": "https://www.myjoyonline.com/government-to-upgrade-deprived-health-facilities-to-attract-more-doctors-akandoh/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T18:51:47.000Z",
+      "summary": "The government is taking steps to improve infrastructure and expand the capacity of health facilities in underserved districts to attract and retain medical doctors, Health Minister Kwabena…",
+      "categories": [
+        "National",
+        "Government",
+        "Health facilities"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "EPA declares 2027 year of pollution crackdown as it launches new real-time air quality data hub",
+      "link": "https://www.myjoyonline.com/epa-declares-2027-year-of-pollution-crackdown-as-it-launches-new-real-time-air-quality-data-hub/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T18:51:13.000Z",
+      "summary": "The Environmental Protection Authority (EPA) has declared 2027 its year of pollution, setting the stage for a crackdown on air, noise and effluent pollution across the country. At the heart…",
+      "categories": [
+        "National",
+        "Air quality",
+        "EPA",
+        "Pollution"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "EPA launches national air quality data hub to track pollution in real time",
       "link": "https://www.myjoyonline.com/epa-launches-national-air-quality-data-hub-to-track-pollution-in-real-time/",
@@ -99,36 +126,6 @@ window.GDC_PAPERS = {
         "National",
         "Jazzin Africa Festival",
         "Togo edition"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "MobileMoney Fintech urges agents to expand services to boost business growth",
-      "link": "https://www.myjoyonline.com/mobilemoney-fintech-urges-agents-to-expand-services-to-boost-business-growth/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T17:39:04.000Z",
-      "summary": "MobileMoney Fintech Ltd is urging its agents and merchants to move beyond traditional cash-in, cash-out and money transfer services to offering savings, insurance and investment products to…",
-      "categories": [
-        "Business",
-        "HP Business 3",
-        "Telecom",
-        "Abdul Razak Ali",
-        "MobileMoney Fintech"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Health Minister begins five-day Western North tour, delivers medical equipment to health facilities",
-      "link": "https://www.myjoyonline.com/health-minister-begins-five-day-western-north-tour-delivers-medical-equipment-to-health-facilities/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T17:03:40.000Z",
-      "summary": "Health Minister Kwabena Minitah Akandoh has begun a five-day tour of the Western North Region, during which he will visit all nine districts and deliver medical equipment to support…",
-      "categories": [
-        "Health",
-        "National",
-        "Health Minister",
-        "Medical equipment",
-        "Western North tour"
       ],
       "site": "https://www.myjoyonline.com/"
     },
