@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-24T11:28:52.262Z",
+  "updated": "2026-12-24T11:38:51.642Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -27,6 +27,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-24T11:21:50.000Z",
       "summary": "Justice Gabriel Pwamang has assumed the position of Acting Chief Justice of Ghana following the retirement of Justice Paul Baffoe-Bonnie from office on Thursday, December 24.",
       "categories": [
+        "HP News 4",
         "National",
         "Acting Chief Justice",
         "Justice Gabriel Pwamang"

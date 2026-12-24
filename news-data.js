@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-24T11:28:24.671Z",
+  "updated": "2026-12-24T11:38:21.195Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Bridging Spirits and Capital: How CaskX Transformed Bourbon Investment in 2026",
+      "link": "https://thehighstreetjournal.com/bridging-spirits-and-capital-how-caskx-transformed-bourbon-investment-in-2026/",
+      "source": "The High Street Journal",
+      "published": "2026-12-24T11:30:25.000Z",
+      "summary": "CaskX expanded its whiskey investment platform in 2026 through wealth management partnerships, personalised client experiences, portfolio diversification and industry engagements, while…"
+    },
     {
       "title": "Akpaloo Appears In Court, Pleads Not Guilty To 18 Counts In Gh¢3.1m COCOBOD Case",
       "link": "https://thehighstreetjournal.com/akpaloo-appears-in-court-pleads-not-guilty-to-18-counts-in-gh%c2%a23-1m-cocobod-case/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-20T05:05:00.000Z",
       "summary": "An international vehicle theft investigation has raised questions about import controls, consumer protection and the need to strengthen due diligence in Ghana's automobile trade."
-    },
-    {
-      "title": "Seed Council Approves 19 New Crop Varieties To Boost Yields And Climate Resilience",
-      "link": "https://thehighstreetjournal.com/seed-council-approves-19-new-crop-varieties-to-boost-yields-and-climate-resilience/",
-      "source": "The High Street Journal",
-      "published": "2026-12-20T05:03:00.000Z",
-      "summary": "The National Seed Council has approved 19 new crop varieties, seeking to improve agricultural productivity, strengthen climate resilience, expand commercial opportunities and increase…"
     }
   ]
 };
