@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-24T08:48:52.315Z",
+  "updated": "2026-12-24T09:08:52.019Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,22 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Asiedu Nketiah marks 70th birthday and 45 years of marriage",
+      "link": "https://www.myjoyonline.com/asiedu-nketiah-marks-70th-birthday-and-45-years-of-marriage/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T08:58:51.000Z",
+      "summary": "Former National Chairman of the National Democratic Congress (NDC), Johnson Asiedu Nketiah, is celebrating his 70th birthday alongside his wife, Vida Adomah Asiedu Nketiah, as the couple…",
+      "categories": [
+        "HP News 2",
+        "National",
+        "News",
+        "Asiedu Nketiah",
+        "birthday",
+        "NDC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Okyenhene reaffirms Adu Darko III as sole legitimate chief of Asamankese",
       "link": "https://www.myjoyonline.com/okyenhene-reaffirms-adu-darko-iii-as-sole-legitimate-chief-of-asamankese/",
@@ -131,21 +147,6 @@ window.GDC_PAPERS = {
         "National",
         "Drug",
         "NACOC"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Government spends GH¢917m on No Fees Stress Policy, supports 321,807 students",
-      "link": "https://www.myjoyonline.com/government-spends-gh%c2%a2917m-on-no-fees-stress-policy-supports-321807-students/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T05:57:00.000Z",
-      "summary": "A total of 321,807 tertiary students have benefited from the government’s No Fees Stress Policy since its introduction in 2025, with GH¢917.08 million disbursed as of November 2026.",
-      "categories": [
-        "National",
-        "Top Story",
-        "Education Minister Haruna Iddrisu",
-        "Government",
-        "No Fees Stress policy"
       ],
       "site": "https://www.myjoyonline.com/"
     },
