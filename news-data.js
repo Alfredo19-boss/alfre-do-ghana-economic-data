@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-24T12:18:21.277Z",
+  "updated": "2026-12-24T12:28:21.940Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,20 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Ghanaian Businesses Advised To Hedge Commodity Risks As Price Volatility Threatens Profit Margins",
+      "link": "https://thehighstreetjournal.com/ghanaian-businesses-advised-to-hedge-commodity-risks-as-price-volatility-threatens-profit-margins/",
+      "source": "The High Street Journal",
+      "published": "2026-12-24T12:26:00.000Z",
+      "summary": "Stanbic Bank Ghana's Oforiwaa Atipoe has urged businesses to adopt commodity price hedging, warning that unmanaged global price volatility threatens profit margins, cash flow and investment…"
+    },
+    {
+      "title": "Baffoe-Bonnie Retires; Pwamang Takes Charge of Judiciary in Acting Capacity",
+      "link": "https://thehighstreetjournal.com/baffoe-bonnie-retires-pwamang-takes-charge-of-judiciary-in-acting-capacity/",
+      "source": "The High Street Journal",
+      "published": "2026-12-24T12:24:11.000Z",
+      "summary": "The latest transition is grounded in Article 144(6) of the 1992 Constitution, which provides for the most senior Justice of the Supreme Court to perform the functions of the Chief Justice…"
+    },
     {
       "title": "Bridging Spirits and Capital: How CaskX Transformed Bourbon Investment in 2026",
       "link": "https://thehighstreetjournal.com/bridging-spirits-and-capital-how-caskx-transformed-bourbon-investment-in-2026/",
@@ -1056,20 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-20T07:23:58.000Z",
       "summary": "Parliament has passed the Companies (Amendment) Bill, 2026, to allow the Office of the Registrar of Companies (ORC) to use its internally generated funds to finance salaries, statutory…"
-    },
-    {
-      "title": "Parliament passes Bill to allow Registrar of Companies to use internally generated funds for staff expenses",
-      "link": "https://www.myjoyonline.com/parliament-passes-bill-to-allow-registrar-of-companies-to-use-internally-generated-funds-for-staff-expenses/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-20T07:23:58.000Z",
-      "summary": "Parliament has passed the Companies (Amendment) Bill, 2026, to allow the Office of the Registrar of Companies (ORC) to use its internally generated funds to finance salaries, statutory…"
-    },
-    {
-      "title": "GHANA’S USED-CAR MARKET FACES FRESH SCRUTINY AS CANADIAN POLICE UNCOVER EXPORT THEFT NETWORK",
-      "link": "https://thehighstreetjournal.com/ghanas-used-car-market-faces-fresh-scrutiny-as-canadian-police-uncover-export-theft-network/",
-      "source": "The High Street Journal",
-      "published": "2026-12-20T05:05:00.000Z",
-      "summary": "An international vehicle theft investigation has raised questions about import controls, consumer protection and the need to strengthen due diligence in Ghana's automobile trade."
     }
   ]
 };

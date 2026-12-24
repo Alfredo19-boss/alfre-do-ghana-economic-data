@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-24T12:18:52.029Z",
+  "updated": "2026-12-24T12:28:51.926Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Justice Gabriel Pwamang becomes Acting Chief Justice following Baffoe-Bonnie's retirement",
+      "link": "https://www.graphic.com.gh/news/general-news/justice-gabriel-pwamang-becomes-acting-chief-justice-following-baffoe-bonnies-retirement.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-24T12:23:44.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "NDC community chairman, two others shot dead in renewed violence near Tatale",
       "link": "https://www.myjoyonline.com/ndc-community-chairman-two-others-shot-dead-in-renewed-violence-near-tatale/",
@@ -223,17 +234,6 @@ window.GDC_PAPERS = {
         "Sports"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "No Fees Stress: 321,807 students supported with GH¢917.08m between 2025 and November 2026",
-      "link": "https://www.graphic.com.gh/news/education/no-fees-stress-321-807-students-supported-with-ghc917-08m-between-2025-and-november-2026.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-24T08:54:02.000Z",
-      "summary": "",
-      "categories": [
-        "Education"
-      ],
-      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "Baseball Scores, Standings and Playoffs: A Complete Guide for Fans",
