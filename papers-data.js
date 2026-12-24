@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-24T11:08:51.870Z",
+  "updated": "2026-12-24T11:18:52.678Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,28 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Colgate Ghana awards GH¢240,000 in scholarships to 16 students",
+      "link": "https://www.graphic.com.gh/news/education/colgate-ghana-awards-ghc240-000-in-scholarships-to-16-students.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-24T11:14:54.000Z",
+      "summary": "",
+      "categories": [
+        "Education"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Government renegotiates NLA-KGL contract, secures half of lotto revenue for Ghana",
+      "link": "https://www.graphic.com.gh/news/general-news/government-renegotiates-nla-kgl-contract-secures-half-of-lotto-revenue-for-ghana.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-24T11:08:02.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Multimedia Group Xmas live chicken discount sales underway at Joy FM Car Park",
       "link": "https://www.myjoyonline.com/multimedia-group-xmas-live-chicken-discount-sales-underway-at-joy-fm-car-park/",
@@ -205,28 +227,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/two-injured-as-car-crashes-into-gnfs-fire-tender-at-nangbagu.html",
       "source": "Daily Graphic",
       "published": "2026-12-24T08:08:39.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Toyota to make Ghana regional hub, Meiji to open factory — Ablakwa reveals Japan deals",
-      "link": "https://www.graphic.com.gh/news/general-news/japan-talks-yield-toyota-expansion-meiji-cocoa-investment-ablakwa.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-24T08:04:59.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Lordina Foundation donates items to market women in Kumasi",
-      "link": "https://www.graphic.com.gh/news/general-news/lordina-foundation-donates-items-to-market-women-in-kumasi.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-24T06:18:11.000Z",
       "summary": "",
       "categories": [
         "General News"
