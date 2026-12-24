@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-24T08:28:52.025Z",
+  "updated": "2026-12-24T08:38:51.787Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Okyenhene reaffirms Adu Darko III as sole legitimate chief of Asamankese",
+      "link": "https://www.myjoyonline.com/okyenhene-reaffirms-adu-darko-iii-as-sole-legitimate-chief-of-asamankese/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T08:27:47.000Z",
+      "summary": "The Okyenhene, Osagyefuo Amoatia Ofori Panin, has reaffirmed Osabarima Adu Darko III as the only legitimate chief of Asamankese and its surrounding communities, declaring that the Akyem…",
+      "categories": [
+        "News",
+        "Adu Darko III",
+        "Asamankese",
+        "Okyenhene"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "‘You should be playing for England’ – Semenyo reveals Bellingham words in Ghana-England clash",
       "link": "https://www.myjoyonline.com/you-should-be-playing-for-england-semenyo-reveals-bellingham-words-in-ghana-england-clash/",
@@ -131,19 +145,6 @@ window.GDC_PAPERS = {
         "Education Minister Haruna Iddrisu",
         "Government",
         "No Fees Stress policy"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "NPC Ghana presents disability sports stadium proposal to Sports Minister",
-      "link": "https://www.myjoyonline.com/npc-ghana-presents-disability-sports-stadium-proposal-to-sports-minister/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T05:49:00.000Z",
-      "summary": "The National Paralympic Committee of Ghana (NPC Ghana) has presented a proposal to the Ministry of Sports and Recreation for the construction of a 3,000-seat disability sports stadium and…",
-      "categories": [
-        "National",
-        "npc ghana",
-        "Sports Minister"
       ],
       "site": "https://www.myjoyonline.com/"
     },
