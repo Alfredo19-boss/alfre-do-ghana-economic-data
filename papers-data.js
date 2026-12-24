@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-24T11:58:52.758Z",
+  "updated": "2026-12-24T12:18:52.029Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -57,6 +57,17 @@ window.GDC_PAPERS = {
       "summary": "",
       "categories": [
         "Education"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Police arrest 203 suspects in Christmas swoops across Western Central Region",
+      "link": "https://www.graphic.com.gh/news/general-news/police-arrest-203-suspects-in-christmas-swoops-across-western-central-region.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-24T11:10:51.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
       ],
       "site": "https://www.graphic.com.gh/"
     },
@@ -221,17 +232,6 @@ window.GDC_PAPERS = {
       "summary": "",
       "categories": [
         "Education"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Two injured as car crashes into GNFS fire tender at Nangbagu",
-      "link": "https://www.graphic.com.gh/news/general-news/two-injured-as-car-crashes-into-gnfs-fire-tender-at-nangbagu.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-24T08:08:39.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
       ],
       "site": "https://www.graphic.com.gh/"
     },
