@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-24T04:50:40.153Z",
+  "updated": "2026-12-24T05:00:39.895Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,46 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "My marriage crisis cost me over $300K, made me take a break from acting – Emeka Ike",
+      "link": "https://www.myjoyonline.com/my-marriage-crisis-cost-me-over-300k-made-me-take-a-break-from-acting-emeka-ike/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T03:20:00.000Z",
+      "summary": "Nollywood actor Emeka Ike has opened up about how his marriage crisis affected his career and led to the closure of his $345,000 Saint Nicholas College.",
+      "categories": [
+        "Movies",
+        "Divorce",
+        "Emeka Ike",
+        "Nollywood"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "‘Governors are Nigerians’ worst enemies’ – Emeka Ike",
+      "link": "https://www.myjoyonline.com/governors-are-nigerians-worst-enemies-emeka-ike/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T03:09:00.000Z",
+      "summary": "Veteran Nollywood actor, Emeka Ike has criticised state governors, describing them as the \"worst enemies\" of Nigerians.",
+      "categories": [
+        "Movies",
+        "Emeka Ike",
+        "Nollywood"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Why it’s difficult to have lasting peace between Wizkid and me – Davido",
+      "link": "https://www.myjoyonline.com/why-its-difficult-to-have-lasting-peace-between-wizkid-and-me-davido/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T03:01:00.000Z",
+      "summary": "Nigerian singer David Adeleke, popularly known as Davido, has explained why it is difficult to have lasting peace between him and his colleague, Wizkid.",
+      "categories": [
+        "Music",
+        "Davido",
+        "Wizkid"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Severe weather sweeps across US on busiest travel day before Christmas",
       "link": "https://www.myjoyonline.com/severe-weather-sweeps-across-us-on-busiest-travel-day-before-christmas/",
@@ -82,47 +122,6 @@ window.GDC_PAPERS = {
         "International",
         "DAZN",
         "Sports streamer"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Anthropic’s internal AI agents could cheat safety controls, report says",
-      "link": "https://www.myjoyonline.com/anthropics-internal-ai-agents-could-cheat-safety-controls-report-says/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T02:06:00.000Z",
-      "summary": "Anthropic could struggle to detect and stop rogue AI agents operating within its own systems, an independent safety assessment has found.",
-      "categories": [
-        "Technology",
-        "Anthropic",
-        "Artificial Intelligence (AI)"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "US and China agree to extend trade truce by six months",
-      "link": "https://www.myjoyonline.com/us-and-china-agree-to-extend-trade-truce-by-six-months/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T01:53:00.000Z",
-      "summary": "The US and China have agreed to extend their trade truce by six months, Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced on Wednesday.",
-      "categories": [
-        "International",
-        "China",
-        "Trade truce",
-        "US"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Cole Palmer’s mansion burgled during Chelsea match",
-      "link": "https://www.myjoyonline.com/cole-palmers-mansion-burgled-during-chelsea-match/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T00:41:00.000Z",
-      "summary": "The home of Chelsea star Cole Palmer was broken into while he was playing a match, with jewellery and a watch reported stolen.",
-      "categories": [
-        "Football",
-        "Burgled",
-        "Chelsea",
-        "Cole Palmer"
       ],
       "site": "https://www.myjoyonline.com/"
     },

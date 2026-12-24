@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-24T04:50:09.913Z",
+  "updated": "2026-12-24T05:00:13.617Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Toyota Recalls 147,000 Tundra, Sequoia Hybrids Over Engine Defects",
+      "link": "https://thehighstreetjournal.com/toyota-recalls-147000-tundra-sequoia-hybrids-over-engine-defects/",
+      "source": "The High Street Journal",
+      "published": "2026-12-24T05:00:00.000Z",
+      "summary": "Two separate safety recalls target machining debris and potentially defective camshafts that could cause engines to stall while driving."
+    },
     {
       "title": "JP Clarifies: No drifting, racing or stunts were authorised at Adjiringanor Station",
       "link": "https://www.myjoyonline.com/jp-clarifies-no-drifting-racing-or-stunts-were-authorised-at-adjiringanor-station/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-19T10:00:00.000Z",
       "summary": "Ghana’s reopened four-year and seven-year bonds attracted nearly GH¢8 billion in bids as government seeks to reduce dependence on short-term borrowing and manage refinancing risks."
-    },
-    {
-      "title": "UNU Institute Sharpens Focus on Keeping More Value from Africa’s Natural Resources at Home",
-      "link": "https://thehighstreetjournal.com/unu-institute-sharpens-focus-on-keeping-more-value-from-africas-natural-resources-at-home/",
-      "source": "The High Street Journal",
-      "published": "2026-12-19T10:00:00.000Z",
-      "summary": "The United Nations University research institute in Accra has adopted a new identity, reaffirming its focus on helping African countries generate more jobs, businesses and economic benefits…"
     }
   ]
 };
