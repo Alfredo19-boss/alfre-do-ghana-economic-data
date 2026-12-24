@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-24T13:18:52.918Z",
+  "updated": "2026-12-24T13:28:53.503Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "NACOC publishes approved fees and charges for permits, licences and drug testing services",
+      "link": "https://www.myjoyonline.com/nacoc-publishes-approved-fees-and-charges-for-permits-licences-and-drug-testing-services/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T13:26:45.000Z",
+      "summary": "The Narcotics Control Commission (NACOC) has published its approved fees and charges for services it provides, in line with the Fees and Charges (Miscellaneous Provisions) (Amendment)…",
+      "categories": [
+        "National",
+        "charges for permits",
+        "NACOC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Zenith Bank Ghana brings festive cheer to Zenith Heights, lights up Accra",
       "link": "https://www.myjoyonline.com/zenith-bank-ghana-brings-festive-cheer-to-zenith-heights-lights-up-accra/",
@@ -112,7 +125,7 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Justice Gabriel Pwamang becomes Acting Chief Justice following Baffoe-Bonnie's retirement",
+      "title": "Justice Gabriel Pwamang is acting Chief Justice following Baffoe-Bonnie's retirement",
       "link": "https://www.graphic.com.gh/news/general-news/justice-gabriel-pwamang-becomes-acting-chief-justice-following-baffoe-bonnies-retirement.html",
       "source": "Daily Graphic",
       "published": "2026-12-24T12:23:44.000Z",
@@ -147,20 +160,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Justice Gabriel Pwamang assumes role of Acting Chief Justice as Baffoe-Bonnie retires",
-      "link": "https://www.myjoyonline.com/justice-gabriel-pwamang-assumes-role-of-acting-chief-justice-as-baffoe-bonnie-retires/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T11:21:50.000Z",
-      "summary": "Justice Gabriel Pwamang has assumed the position of Acting Chief Justice of Ghana following the retirement of Justice Paul Baffoe-Bonnie from office on Thursday, December 24.",
-      "categories": [
-        "HP News 1",
-        "National",
-        "Acting Chief Justice",
-        "Justice Gabriel Pwamang"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Colgate Ghana awards GH¢240,000 in scholarships to 16 students",
