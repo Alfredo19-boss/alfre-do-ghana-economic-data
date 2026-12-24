@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-24T06:30:40.471Z",
+  "updated": "2026-12-24T06:40:40.008Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Lordina Foundation donates items to market women in Kumasi",
+      "link": "https://www.graphic.com.gh/news/general-news/lordina-foundation-donates-items-to-market-women-in-kumasi.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-24T06:18:11.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Missing the full picture: Gideon Boako’s fixation on a passing comment about Ato Forson",
       "link": "https://www.myjoyonline.com/missing-the-full-picture-gideon-boakos-fixation-on-a-passing-comment-about-ato-forson/",
@@ -269,17 +280,6 @@ window.GDC_PAPERS = {
         "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Accra-Kumasi dualisation advances despite funding, compensation and galamsey hurdles",
-      "link": "https://www.graphic.com.gh/news/general-news/accra-kumasi-dualisation-advances-despite-funding-compensation-and-galamsey-hurdles.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-23T14:35:57.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "COURT NOTICE: MISYL ENERGY COMPANY LTD. vrs HUMANO ENERGY",
