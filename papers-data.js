@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-24T01:10:40.397Z",
+  "updated": "2026-12-24T01:30:39.978Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -52,6 +52,17 @@ window.GDC_PAPERS = {
         "Health"
       ],
       "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "‘They’ve all been served some kind of justice’ – Manasseh on Obuasi SHTS scandal",
+      "link": "https://www.myjoyonline.com/theyve-all-been-served-some-kind-of-justice-manasseh-on-obuasi-shts-scandal/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T22:58:00.000Z",
+      "summary": "Investigative journalist Manasseh Azure Awuni says the sanctions against education officials implicated in the Obuasi Senior High Technical School (SHTS) scandal should serve as a strong…",
+      "categories": [
+        "Education"
+      ],
+      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "I’m appalled that Dela Coffie, Daniel Amponiy are walking freely – Samson Lardy",
@@ -170,21 +181,6 @@ window.GDC_PAPERS = {
         "National",
         "Multimedia Group",
         "Xmas Live Chicken Discount Sales"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Apotdabogo No. 2 residents to end 40-year reliance on stream for drinking water",
-      "link": "https://www.myjoyonline.com/apotdabogo-no-2-residents-to-end-40-year-reliance-on-stream-for-drinking-water/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T21:48:13.000Z",
-      "summary": "Residents of Apotdabogo No. 2, a farming community in the Bawku West District of the Upper East Region, are set to gain access to an improved source of drinking water following the…",
-      "categories": [
-        "Regional",
-        "Bawku",
-        "EPA",
-        "potable Water",
-        "stream water"
       ],
       "site": "https://www.myjoyonline.com/"
     },
