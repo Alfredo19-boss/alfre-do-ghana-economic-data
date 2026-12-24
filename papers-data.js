@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-24T18:58:46.542Z",
+  "updated": "2026-12-24T19:23:46.233Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Joy FM Family Party in the Park promises exciting activities at Aburi Botanical Gardens on December 26",
+      "link": "https://www.myjoyonline.com/joy-fm-family-party-in-the-park-promises-exciting-activities-at-aburi-botanical-gardens-on-december-26/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T19:21:52.000Z",
+      "summary": "Families looking to spend quality time together this Boxing Day will have an opportunity to enjoy a day of music, games and entertainment as Joy FM stages the 2026 edition of its Family…",
+      "categories": [
+        "Arts and Culture",
+        "Events",
+        "HP News 1",
+        "National",
+        "Joy FM Family Party in the Park"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Former NHIA board chair Dr Ernest Kwarko honoured for expanding access to specialist medical training",
       "link": "https://www.myjoyonline.com/former-nhia-board-chair-dr-ernest-kwarko-honoured-for-expanding-access-to-specialist-medical-training/",
@@ -113,19 +128,6 @@ window.GDC_PAPERS = {
         "constituents",
         "Edem Agbana",
         "local development"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Government imposes 12-hour curfew on Bunkpurugu after renewed gunfire",
-      "link": "https://www.myjoyonline.com/government-imposes-12-hour-curfew-on-bunkpurugu-after-renewed-gunfire/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T18:24:17.000Z",
-      "summary": "The government has imposed a 12-hour curfew on Bunkpurugu township and its surrounding communities in the North East Region following renewed gunfire and reports of property destruction.",
-      "categories": [
-        "National",
-        "Bunkpurugu",
-        "Government"
       ],
       "site": "https://www.myjoyonline.com/"
     },
