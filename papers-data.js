@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-24T11:18:52.678Z",
+  "updated": "2026-12-24T11:28:52.262Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Justice Gabriel Pwamang assumes role of Acting Chief Justice as Baffoe-Bonnie retires",
+      "link": "https://www.myjoyonline.com/justice-gabriel-pwamang-assumes-role-of-acting-chief-justice-as-baffoe-bonnie-retires/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T11:21:50.000Z",
+      "summary": "Justice Gabriel Pwamang has assumed the position of Acting Chief Justice of Ghana following the retirement of Justice Paul Baffoe-Bonnie from office on Thursday, December 24.",
+      "categories": [
+        "National",
+        "Acting Chief Justice",
+        "Justice Gabriel Pwamang"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Colgate Ghana awards GH¢240,000 in scholarships to 16 students",
       "link": "https://www.graphic.com.gh/news/education/colgate-ghana-awards-ghc240-000-in-scholarships-to-16-students.html",
@@ -172,20 +185,6 @@ window.GDC_PAPERS = {
         "National",
         "New Longoro",
         "Police"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Sporadic gunfire rocks Bunkpurugu days after military exercise",
-      "link": "https://www.myjoyonline.com/sporadic-gunfire-rocks-bunkpurugu-days-after-military-exercise/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T10:05:16.000Z",
-      "summary": "Fresh gunfire has been reported in Bunkpurugu in the North East Region, with sporadic shooting continuing for several hours on Wednesday, December 23, despite the deployment of security…",
-      "categories": [
-        "HP News 5",
-        "Regional",
-        "Bunkpurugu",
-        "Gunfire"
       ],
       "site": "https://www.myjoyonline.com/"
     },
