@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-24T11:38:51.642Z",
+  "updated": "2026-12-24T11:58:52.758Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "NDC community chairman, two others shot dead in renewed violence near Tatale",
+      "link": "https://www.myjoyonline.com/ndc-community-chairman-two-others-shot-dead-in-renewed-violence-near-tatale/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T11:51:46.000Z",
+      "summary": "Fresh violence has erupted in Sangban near Tatale in the Northern Region, leaving at least three people dead, including a community chairman of the ruling National Democratic Congress (NDC)…",
+      "categories": [
+        "HP News 3",
+        "Regional",
+        "NDC community chairman",
+        "Tatale",
+        "Violence"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Justice Gabriel Pwamang assumes role of Acting Chief Justice as Baffoe-Bonnie retires",
       "link": "https://www.myjoyonline.com/justice-gabriel-pwamang-assumes-role-of-acting-chief-justice-as-baffoe-bonnie-retires/",
@@ -138,6 +153,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-24T10:12:29.000Z",
       "summary": "The Volta Regional Council of Zabarma Chiefs has petitioned the Volta Regional Security Council to stop activities that may fuel conflict in the region immediately.",
       "categories": [
+        "HP News 8",
         "Regional",
         "conflict",
         "REGSEC",
@@ -172,20 +188,6 @@ window.GDC_PAPERS = {
         "Government",
         "KGL",
         "NLA"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Police arrest 17-year-old over possession of pump-action gun at New Longoro",
-      "link": "https://www.myjoyonline.com/police-arrest-17-year-old-over-possession-of-pump-action-gun-at-new-longoro/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T10:05:39.000Z",
-      "summary": "The Ghana Police Service has arrested a 17-year-old boy for allegedly possessing a firearm without lawful authority at New Longoro in the Kintampo District of the Bono East Region.",
-      "categories": [
-        "Crime",
-        "National",
-        "New Longoro",
-        "Police"
       ],
       "site": "https://www.myjoyonline.com/"
     },
