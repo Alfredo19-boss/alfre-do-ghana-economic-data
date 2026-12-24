@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-24T12:48:52.865Z",
+  "updated": "2026-12-24T12:58:52.298Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,38 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Pan African Hub for Climate Change joins fight against road carnage",
+      "link": "https://www.myjoyonline.com/pan-african-hub-for-climate-change-joins-fight-against-road-carnage/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T12:55:57.000Z",
+      "summary": "The Pan African Hub for Climate Change, a non-governmental organisation that advocates for climate resilience, clean energy and food safety, has launched its maiden road safety campaign at…",
+      "categories": [
+        "National",
+        "Pan African Hub for Climate Change",
+        "Road Safety Campaign"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "2027 AFCONQ: Black Stars ‘lacked character’ in Gambia defeat – Jordan Ayew",
+      "link": "https://www.myjoyonline.com/2027-afconq-black-stars-lacked-character-in-gambia-defeat-jordan-ayew/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T12:55:49.000Z",
+      "summary": "After taking a two-goal lead, Ghana relinquished their advantage as the visitors came from behind to secure a 4-2 win at the Accra Sports Stadium.",
+      "categories": [
+        "Football",
+        "National",
+        "Sports",
+        "2027 AFCONQ",
+        "Black Stars",
+        "Ghana",
+        "Haruna Mubarak",
+        "Jordan Ayew",
+        "The Gambia"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Shisha, vaping, drink-driving: Public health groups sound alarm ahead of Christmas",
       "link": "https://www.myjoyonline.com/shisha-vaping-drink-driving-public-health-groups-sound-alarm-ahead-of-christmas/",
@@ -194,34 +226,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "One dead, over 20 houses burnt in renewed violence in Bunkprugu-Nakpanduri",
-      "link": "https://www.myjoyonline.com/one-dead-over-20-houses-burnt-in-renewed-violence-in-bunkprugu-nakpanduri/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T10:32:15.000Z",
-      "summary": "The Bunkprugu/Nakpanduri District Security Committee is holding an emergency meeting this morning following renewed violence in the area, which has left at least one person dead, two others…",
-      "categories": [
-        "HP News 2",
-        "Regional",
-        "Bunkprugu-Nakpanduri",
-        "Death",
-        "Violence"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "NIA staff celebrate year’s achievements at end-of-year thanksgiving and carol service",
-      "link": "https://www.myjoyonline.com/nia-staff-celebrate-years-achievements-at-end-of-year-thanksgiving-and-carol-service/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T10:14:39.000Z",
-      "summary": "The National Identification Authority (NIA) has held its End-of-Year Thanksgiving and Carol Service, bringing staff together to reflect on the year’s achievements and celebrate the…",
-      "categories": [
-        "National",
-        "carol service",
-        "NIA"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "More than 100 children benefit from WABs Gives Back initiative",
