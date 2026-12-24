@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-24T06:40:40.008Z",
+  "updated": "2026-12-24T06:50:39.765Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -190,7 +190,7 @@ window.GDC_PAPERS = {
       "site": "https://ghanaiantimes.com.gh/"
     },
     {
-      "title": "JP apologises over drifting at Adjiringanor station, says manager intervened",
+      "title": "JP apologises over drifting at Adjiringanor fuel station, says manager intervened",
       "link": "https://www.graphic.com.gh/news/general-news/jp-apologises-over-drifting-at-adjiringanor-station-says-manager-intervened.html",
       "source": "Daily Graphic",
       "published": "2026-12-23T22:12:33.000Z",
