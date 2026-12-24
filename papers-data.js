@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-24T09:48:52.049Z",
+  "updated": "2026-12-24T09:58:51.804Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,23 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "‘Football is not about rankings’ – Jordan Ayew confident Black Stars can beat Cote d’Ivoire",
+      "link": "https://www.myjoyonline.com/football-is-not-about-rankings-jordan-ayew-confident-black-stars-can-beat-cote-divoire/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T09:56:04.000Z",
+      "summary": "The Black Stars have enjoyed a slow start to the qualifiers, winning just two of their four games, with the remaining two set for March next year.",
+      "categories": [
+        "Football",
+        "HP Sports 6",
+        "National",
+        "Afcon 2027",
+        "Black Stars",
+        "Côte d’Ivoire",
+        "Jordan Ayew"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Kojo Oppong Pepprah escapes serious injury following awkward fall in cup game",
       "link": "https://www.myjoyonline.com/kojo-oppong-pepprah-escapes-serious-injury-following-awkward-fall-in-cup-game/",
@@ -119,20 +136,6 @@ window.GDC_PAPERS = {
         "Adu Darko III",
         "Asamankese",
         "Okyenhene"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Cedi depreciated 13.1% in 2026 despite over $16bn intervention – Gideon Boako",
-      "link": "https://www.myjoyonline.com/cedi-depreciated-13-1-in-2026-despite-over-16bn-intervention-gideon-boako/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T08:24:00.000Z",
-      "summary": "Tano North MP Dr Gideon Boako has questioned the effectiveness of Ghana’s foreign exchange interventions in 2026, arguing that more than US$16 billion injected into the market failed to…",
-      "categories": [
-        "National",
-        "Cedi",
-        "Gideon Boako",
-        "IMF"
       ],
       "site": "https://www.myjoyonline.com/"
     },
