@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-24T05:30:40.570Z",
+  "updated": "2026-12-24T05:40:40.417Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,62 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "TOR MD Edmond Kombat marks birthday with donations, community centre project in North East Region",
+      "link": "https://www.myjoyonline.com/tor-md-edmond-kombat-marks-birthday-with-donations-community-centre-project-in-north-east-region/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T05:35:00.000Z",
+      "summary": "The Managing Director of Tema Oil Refinery (TOR), Edmond Kombat Esq., has marked the climax of his birthday celebrations with donations and development initiatives in Kambatiak in the…",
+      "categories": [
+        "National",
+        "Edmond Kombat",
+        "North East Region",
+        "TOR MD"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "TDC donates 100KVA generator to Tema Manhean Polyclinic",
+      "link": "https://www.myjoyonline.com/tdc-donates-100kva-generator-to-tema-manhean-polyclinic/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T05:29:00.000Z",
+      "summary": "TDC Ghana Limited has donated a 100KVA generator set to the Tema Manhean Polyclinic to strengthen its power supply and support the delivery of essential healthcare services.",
+      "categories": [
+        "National",
+        "TDC",
+        "Tema Manhean Polyclinic"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Mahama calls for gratitude to God in Christmas message to Ghanaians",
+      "link": "https://www.myjoyonline.com/mahama-calls-for-gratitude-to-god-in-christmas-message-to-ghanaians/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T05:22:00.000Z",
+      "summary": "As the nation approaches the end of 2026, President John Dramani Mahama has urged Ghanaians to reflect with gratitude to God on the year’s blessings while acknowledging the hardships many…",
+      "categories": [
+        "National",
+        "Christmas",
+        "Ghanaians",
+        "Mahama"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Two injured after Honda Civic collides with fire tender at Nangbagu",
+      "link": "https://www.myjoyonline.com/two-injured-after-honda-civic-collides-with-fire-tender-at-nangbagu/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T05:16:00.000Z",
+      "summary": "Two occupants of an unregistered Honda Civic have been injured after their vehicle collided with a Ghana National Fire Service (GNFS) fire tender at Nangbagu in the Northern Region.",
+      "categories": [
+        "National",
+        "Fire",
+        "GNFS",
+        "Honda Civic",
+        "tender"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Mahama calls for reconciliation and unity",
       "link": "https://www.myjoyonline.com/mahama-calls-for-reconciliation-and-unity/",
       "source": "MyJoyOnline",
@@ -31,6 +87,19 @@ window.GDC_PAPERS = {
         "Christmas",
         "Mahama",
         "reconciliation"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Meta’s $16.8 billion settlement spurs scramble to ensure money helps teens",
+      "link": "https://www.myjoyonline.com/metas-16-8-billion-settlement-spurs-scramble-to-ensure-money-helps-teens/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T04:33:00.000Z",
+      "summary": "Iowa will receive at least $126.4 million from a sweeping $16.8 billion multistate settlement resolving claims that Meta Platforms' social media apps ‌contributed to a teen mental-health…",
+      "categories": [
+        "Technology",
+        "Meta",
+        "Social media addiction"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -56,69 +125,6 @@ window.GDC_PAPERS = {
       "categories": [
         "International",
         "Tesla"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
-      "link": "https://www.myjoyonline.com/kenya-declares-itself-free-of-ebola-after-42-days-with-no-new-cases/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T04:07:00.000Z",
-      "summary": "Kenya's health ministry has announced the country is Ebola-free, marking \"a significant milestone\" after completing the required 42-day monitoring period without any further infections.",
-      "categories": [
-        "Africa",
-        "Ebola",
-        "Kenya"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Nigeria blacklists suspected financiers of terror groups and freezes their accounts",
-      "link": "https://www.myjoyonline.com/nigeria-blacklists-suspected-financiers-of-terror-groups-and-freezes-their-accounts/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T03:58:00.000Z",
-      "summary": "Nigeria has blacklisted seven individuals and four companies for allegedly financing terror networks and armed groups.",
-      "categories": [
-        "Africa",
-        "Nigeria",
-        "Terror groups financiers"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Tesla sued over fatal 2025 crash tied to driver-assistance technology",
-      "link": "https://www.myjoyonline.com/tesla-sued-over-fatal-2025-crash-tied-to-driver-assistance-technology/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T03:49:00.000Z",
-      "summary": "The family of an Illinois doctor killed in a 2025 crash has sued Tesla, ​alleging the company's driver-assistance software failed to warn or brake after detecting ‌a semi-truck crossing the…",
-      "categories": [
-        "International",
-        "Tesla"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Meta smart glasses could face Dutch ban over privacy backlash",
-      "link": "https://www.myjoyonline.com/meta-smart-glasses-could-face-dutch-ban-over-privacy-backlash/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T03:40:00.000Z",
-      "summary": "Meta will learn on Thursday if it ​can continue to sell its smart glasses in the Netherlands, where it faces a challenge from digital rights groups ‌concerned that the devices could be used…",
-      "categories": [
-        "Technology",
-        "Meta",
-        "Smart Glasses"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Asake’s Lagos Concert: FCCPC threatens heavy penalties over fans’ ‘Rip-Off’",
-      "link": "https://www.myjoyonline.com/asakes-lagos-concert-fccpc-threatens-heavy-penalties-over-fans-rip-off/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T03:29:00.000Z",
-      "summary": "The Federal Competition and Consumer Protection Commission, FCCPC, has cautioned show promoters and service providers in the entertainment industry against violating consumers' rights.",
-      "categories": [
-        "Music",
-        "Asake"
       ],
       "site": "https://www.myjoyonline.com/"
     },

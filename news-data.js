@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-24T05:30:13.235Z",
+  "updated": "2026-12-24T05:40:10.259Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -62,6 +62,13 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-24T05:00:00.000Z",
       "summary": "Two separate safety recalls target machining debris and potentially defective camshafts that could cause engines to stall while driving."
+    },
+    {
+      "title": "Meta’s $16.8 billion settlement spurs scramble to ensure money helps teens",
+      "link": "https://www.myjoyonline.com/metas-16-8-billion-settlement-spurs-scramble-to-ensure-money-helps-teens/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T04:33:00.000Z",
+      "summary": "Iowa will receive at least $126.4 million from a sweeping $16.8 billion multistate settlement resolving claims that Meta Platforms' social media apps ‌contributed to a teen mental-health…"
     },
     {
       "title": "German minister urges TikTok to enter European ownership talks",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-20T05:00:00.000Z",
       "summary": "The new facility represents a major investment in domestic medical capacity, but its long-term value will depend on affordability, skilled personnel and reliable equipment maintenance."
-    },
-    {
-      "title": "Investigative Journalism Drives Public Accountability and Service Delivery Across West Africa",
-      "link": "https://thehighstreetjournal.com/investigative-journalism-drives-public-accountability-and-service-delivery-across-west-africa/",
-      "source": "The High Street Journal",
-      "published": "2026-12-19T17:37:33.000Z",
-      "summary": "MFWA says investigative journalism has helped improve public services, expose procurement concerns and drive institutional reforms in Ghana and across West Africa, while strengthening media…"
     }
   ]
 };
