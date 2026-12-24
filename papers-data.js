@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-24T20:23:46.185Z",
+  "updated": "2026-12-24T20:38:45.706Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,18 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Viral video of ambulance transporting unauthorised goods is three years old – Ambulance Service clarifies",
+      "link": "https://www.myjoyonline.com/viral-video-of-ambulance-transporting-unauthorised-goods-is-three-years-old-ambulance-service-clarifies/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T20:33:41.000Z",
+      "summary": "The National Ambulance Service has clarified that a video circulating on social media showing an ambulance being used to transport unauthorised goods dates back approximately three years…",
+      "categories": [
+        "National",
+        "Ghana National Ambulance Service"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "EOCO secures 7-year jail terms for doctor, two social welfare officials in baby harvesting case",
       "link": "https://www.myjoyonline.com/eoco-secures-7-year-jail-terms-for-doctor-two-social-welfare-officials-in-baby-harvesting-case/",
@@ -115,19 +127,6 @@ window.GDC_PAPERS = {
         "data hub",
         "EPA",
         "Pollution"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Bright Ofori writes: Why the UN chose a “caretaker” over an “Acting” title for the first woman to lead the UN",
-      "link": "https://www.myjoyonline.com/bright-ofori-writes-why-the-un-chose-a-caretaker-over-an-acting-title-for-the-first-woman-to-lead-the-un/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T18:32:47.000Z",
-      "summary": "For months, behind closed doors, the world’s most powerful nations had been locked in a diplomatic stalemate. Eleven times, the Security Council had tried to agree on who should become the…",
-      "categories": [
-        "Opinion",
-        "Caretaker",
-        "UN"
       ],
       "site": "https://www.myjoyonline.com/"
     },
