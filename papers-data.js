@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-24T13:38:52.672Z",
+  "updated": "2026-12-24T13:48:52.347Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,31 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "KGL pushes back: NLA renegotiation not concluded, no new agreement signed",
+      "link": "https://www.graphic.com.gh/news/general-news/kgl-pushes-back-nla-renegotiation-not-concluded-no-new-agreement-signed.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-24T13:44:55.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "COPEC calls for LPG tax cuts to make cooking gas more affordable",
+      "link": "https://www.myjoyonline.com/copec-calls-for-lpg-tax-cuts-to-make-cooking-gas-more-affordable/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T13:38:43.000Z",
+      "summary": "The Chamber of Petroleum Consumers (COPEC) wants the government to reduce taxes and levies on Liquefied Petroleum Gas (LPG) to ease the cost burden on consumers and boost its affordability…",
+      "categories": [
+        "National",
+        "News",
+        "COPEC",
+        "LPG"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Image Laundering in the African Church: How some pastors use associations to escape accountability",
       "link": "https://www.myjoyonline.com/image-laundering-in-the-african-church-how-some-pastors-use-associations-to-escape-accountability/",
@@ -125,20 +150,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Ashanti Region Lands Commission intensifies digital drive to simplify land registration, curb disputes",
-      "link": "https://www.myjoyonline.com/ashanti-region-lands-commission-intensifies-digital-drive-to-simplify-land-registration-curb-disputes/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T12:37:33.000Z",
-      "summary": "The Ashanti Regional Office of the Lands Commission is urging landowners and prospective property owners to make land registration a priority in 2027, as the Commission intensifies its…",
-      "categories": [
-        "Regional",
-        "Ashanti Region",
-        "digital drive",
-        "Lands Commission"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Justice Gabriel Pwamang is acting Chief Justice following Baffoe-Bonnie's retirement",
       "link": "https://www.graphic.com.gh/news/general-news/justice-gabriel-pwamang-becomes-acting-chief-justice-following-baffoe-bonnies-retirement.html",
       "source": "Daily Graphic",
@@ -212,17 +223,6 @@ window.GDC_PAPERS = {
       "summary": "",
       "categories": [
         "Politics"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Ntiamoah Foundation supports 380 aged and persons with disabilities in Birim North District",
-      "link": "https://www.graphic.com.gh/news/general-news/ntiamoah-foundation-supports-380-aged-and-persons-with-disabilities-in-birim-north-district.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-24T10:52:55.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
       ],
       "site": "https://www.graphic.com.gh/"
     },
