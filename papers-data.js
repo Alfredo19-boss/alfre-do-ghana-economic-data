@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-24T16:28:50.993Z",
+  "updated": "2026-12-24T16:38:46.217Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -70,7 +70,6 @@ window.GDC_PAPERS = {
         "Business",
         "Economy",
         "HP Business 2",
-        "HP News 6",
         "KGL Technology Ltd",
         "National Lotteries Authority",
         "NLA"
