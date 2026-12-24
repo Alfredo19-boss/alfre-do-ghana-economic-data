@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-24T06:20:39.797Z",
+  "updated": "2026-12-24T06:30:40.471Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -87,6 +87,7 @@ window.GDC_PAPERS = {
       "summary": "A total of 321,807 tertiary students have benefited from the government’s No Fees Stress Policy since its introduction in 2025, with GH¢917.08 million disbursed as of November 2026.",
       "categories": [
         "National",
+        "Top Story",
         "Education Minister Haruna Iddrisu",
         "Government",
         "No Fees Stress policy"
