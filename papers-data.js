@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-24T12:28:51.926Z",
+  "updated": "2026-12-24T12:38:53.398Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Supercar Spectacle set to thrill Ghana on January 2",
+      "link": "https://www.myjoyonline.com/supercar-spectacle-set-to-thrill-ghana-on-january-2/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T12:27:41.000Z",
+      "summary": "The highly anticipated event, which was postponed from December 2026, will mark the second edition of what is fast becoming one of Ghana’s biggest automotive and entertainment experiences.",
+      "categories": [
+        "Other Sports",
+        "Sports",
+        "Ghana",
+        "January 2",
+        "Supercar Spectacle"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Justice Gabriel Pwamang becomes Acting Chief Justice following Baffoe-Bonnie's retirement",
       "link": "https://www.graphic.com.gh/news/general-news/justice-gabriel-pwamang-becomes-acting-chief-justice-following-baffoe-bonnies-retirement.html",
@@ -45,6 +60,17 @@ window.GDC_PAPERS = {
         "Violence"
       ],
       "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Baby trafficking conviction: medical doctor, two social workers sentenced to seven years each",
+      "link": "https://www.graphic.com.gh/news/general-news/baby-trafficking-conviction-medical-doctor-two-social-workers-sentenced-to-seven-years-each.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-24T11:26:44.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "Justice Gabriel Pwamang assumes role of Acting Chief Justice as Baffoe-Bonnie retires",
@@ -196,33 +222,6 @@ window.GDC_PAPERS = {
         "Lionel Messi"
       ],
       "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Government renegotiates NLA-KGL deal to secure improved financial returns",
-      "link": "https://www.myjoyonline.com/government-renegotiates-nla-kgl-deal-to-secure-improved-financial-returns/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T10:08:44.000Z",
-      "summary": "Government says it has successfully renegotiated the digital lottery agreement between the National Lottery Authority (NLA) and KGL Technology to secure improved financial returns for the…",
-      "categories": [
-        "HP News 2",
-        "National",
-        "Ayine",
-        "Government",
-        "KGL",
-        "NLA"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Police arrest 17-year-old with pump-action gun at New Longoro",
-      "link": "https://www.graphic.com.gh/news/general-news/police-arrest-17-year-old-with-pump-action-gun-at-new-longoro.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-24T09:07:38.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "More than 100 children benefit from WABs Gives Back initiative",
