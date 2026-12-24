@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-24T17:38:44.448Z",
+  "updated": "2026-12-24T17:43:44.337Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "MobileMoney Fintech urges agents to expand services to boost business growth",
+      "link": "https://www.myjoyonline.com/mobilemoney-fintech-urges-agents-to-expand-services-to-boost-business-growth/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T17:39:04.000Z",
+      "summary": "MobileMoney Fintech Ltd is urging its agents and merchants to move beyond traditional cash-in, cash-out and money transfer services to offering savings, insurance and investment products to…"
+    },
     {
       "title": "MoMo Fraud, Robbery Risks Threaten Festive Season Transactions As Agents Face Security Concerns",
       "link": "https://thehighstreetjournal.com/momo-fraud-robbery-risks-threaten-festive-season-transactions-as-agents-face-security-concerns/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-20T12:00:18.000Z",
       "summary": "The Bank of Ghana’s 2027 agenda prioritizes macroeconomic stability, tighter bank supervision, crypto regulation, AI and data investments, and stronger internal governance."
-    },
-    {
-      "title": "GPHA Pressed to Clarify Keta Port Investor Selection",
-      "link": "https://thehighstreetjournal.com/gphapressedon-keta-port-investorselection/",
-      "source": "The High Street Journal",
-      "published": "2026-12-20T11:00:36.000Z",
-      "summary": "The proposed Keta Port project is facing renewed calls for transparency after conflicting public statements about the number of companies shortlisted to invest in the facility"
     }
   ]
 };

@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-24T17:38:45.807Z",
+  "updated": "2026-12-24T17:43:45.692Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "MobileMoney Fintech urges agents to expand services to boost business growth",
+      "link": "https://www.myjoyonline.com/mobilemoney-fintech-urges-agents-to-expand-services-to-boost-business-growth/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T17:39:04.000Z",
+      "summary": "MobileMoney Fintech Ltd is urging its agents and merchants to move beyond traditional cash-in, cash-out and money transfer services to offering savings, insurance and investment products to…",
+      "categories": [
+        "Business",
+        "HP Business 3",
+        "Telecom",
+        "Abdul Razak Ali",
+        "MobileMoney Fintech"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Health Minister begins five-day Western North tour, delivers medical equipment to health facilities",
       "link": "https://www.myjoyonline.com/health-minister-begins-five-day-western-north-tour-delivers-medical-equipment-to-health-facilities/",
@@ -162,20 +177,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Asantehemaa commends Garden City University for training nurses and midwives",
-      "link": "https://www.myjoyonline.com/asantehemaa-commends-garden-city-university-for-training-nurses-and-midwives/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T15:06:07.000Z",
-      "summary": "The Asantehemaa, Nana Yaa Akyaa II, has commended Garden City University (GCU) for its contribution to developing Ghana’s healthcare workforce through the training of nurses and midwives…",
-      "categories": [
-        "Education",
-        "Health",
-        "Asantehemaa",
-        "Garden City"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "KGL pushes back: NLA renegotiation not concluded, no new agreement signed",
