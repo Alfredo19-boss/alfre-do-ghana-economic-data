@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-24T10:18:52.483Z",
+  "updated": "2026-12-24T10:28:52.142Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -136,6 +136,28 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "Police arrest 17-year-old with pump-action gun at New Longoro",
+      "link": "https://www.graphic.com.gh/news/general-news/police-arrest-17-year-old-with-pump-action-gun-at-new-longoro.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-24T09:07:38.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "More than 100 children benefit from WABs Gives Back initiative",
+      "link": "https://ghanaiantimes.com.gh/more-than-100-children-benefit-from-wabs-gives-back-initiative/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-24T09:00:58.000Z",
+      "summary": "More than 100 children at Suhyen in the Eastern Region have benefited from a community outreach programme organised by WABs, which combined the donation of footwear with sports education…",
+      "categories": [
+        "Sports"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
       "title": "Lordina Foundation donates items to market women in Kumasi",
       "link": "https://www.graphic.com.gh/news/general-news/lordina-foundation-donates-items-to-market-women-in-kumasi.html",
       "source": "Daily Graphic",
@@ -224,17 +246,6 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Ghana Consulate in Dubai on why it cannot purchase return air tickets for two stranded Ghanaian youngsters",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-consulate-in-dubai-on-why-it-cannot-purchase-return-air-tickets-for-two-stranded-ghanaian-youngsters.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-23T16:24:21.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
       "title": "President Mahama reaffirms commitment to economic transformation, calls for unity",
       "link": "https://ghanaiantimes.com.gh/president-mahama-reaffirms-commitment-to-economic-transformation-calls-for-unity/",
       "source": "Ghanaian Times",
@@ -301,17 +312,6 @@ window.GDC_PAPERS = {
       "summary": "More than 100 children at Suhyen in the Eastern Region have benefited from a community outreach programme organised by WABs, which combined the donation of footwear with sports education…",
       "categories": [
         "Sports"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "New Wa Airport to be completed in 24 months — Mahama",
-      "link": "https://ghanaiantimes.com.gh/new-wa-airport-to-be-completed-in-24-months-mahama/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-23T09:09:01.000Z",
-      "summary": "PRESIDENT John Dramani Mahama has cut the sod for a new Wa Airport at Guli in the Wa Municipality of the Upper West Region. The Airport, which will be constructed on 3,000 acres of land…",
-      "categories": [
-        "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
     }
