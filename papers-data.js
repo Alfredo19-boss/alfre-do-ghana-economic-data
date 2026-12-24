@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-24T05:10:40.168Z",
+  "updated": "2026-12-24T05:20:40.358Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,31 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Tesla delivers first Cybercab to private customer amid US scrutiny",
+      "link": "https://www.myjoyonline.com/tesla-delivers-first-cybercab-to-private-customer-amid-us-scrutiny/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T04:16:00.000Z",
+      "summary": "Tesla has delivered its first Cybercab to an ‌external customer, CEO Elon Musk said on Wednesday, advancing its self-driving ambitions despite an ongoing US investigation into the vehicle's…",
+      "categories": [
+        "International",
+        "Tesla"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
+      "link": "https://www.myjoyonline.com/kenya-declares-itself-free-of-ebola-after-42-days-with-no-new-cases/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T04:07:00.000Z",
+      "summary": "Kenya's health ministry has announced the country is Ebola-free, marking \"a significant milestone\" after completing the required 42-day monitoring period without any further infections.",
+      "categories": [
+        "Africa",
+        "Ebola",
+        "Kenya"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Nigeria blacklists suspected financiers of terror groups and freezes their accounts",
       "link": "https://www.myjoyonline.com/nigeria-blacklists-suspected-financiers-of-terror-groups-and-freezes-their-accounts/",
@@ -94,32 +119,6 @@ window.GDC_PAPERS = {
         "Movies",
         "Emeka Ike",
         "Nollywood"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Why it’s difficult to have lasting peace between Wizkid and me – Davido",
-      "link": "https://www.myjoyonline.com/why-its-difficult-to-have-lasting-peace-between-wizkid-and-me-davido/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T03:01:00.000Z",
-      "summary": "Nigerian singer David Adeleke, popularly known as Davido, has explained why it is difficult to have lasting peace between him and his colleague, Wizkid.",
-      "categories": [
-        "Music",
-        "Davido",
-        "Wizkid"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Severe weather sweeps across US on busiest travel day before Christmas",
-      "link": "https://www.myjoyonline.com/severe-weather-sweeps-across-us-on-busiest-travel-day-before-christmas/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T02:53:00.000Z",
-      "summary": "Severe storms are sweeping across parts of the US, disrupting Christmas travel plans for millions of Americans, with Wednesday expected to be among the busiest travel days of the year.",
-      "categories": [
-        "International",
-        "Snow storm",
-        "US"
       ],
       "site": "https://www.myjoyonline.com/"
     },
