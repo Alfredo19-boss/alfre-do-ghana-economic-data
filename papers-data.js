@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-24T16:48:47.328Z",
+  "updated": "2026-12-24T17:08:45.806Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Health Minister begins five-day Western North tour, delivers medical equipment to health facilities",
+      "link": "https://www.myjoyonline.com/health-minister-begins-five-day-western-north-tour-delivers-medical-equipment-to-health-facilities/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T17:03:40.000Z",
+      "summary": "Health Minister Kwabena Minitah Akandoh has begun a five-day tour of the Western North Region, during which he will visit all nine districts and deliver medical equipment to support…",
+      "categories": [
+        "Health",
+        "National",
+        "Health Minister",
+        "Medical equipment",
+        "Western North tour"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Over 100 live chickens sold on Day One of MGL’s Christmas discount sales",
       "link": "https://www.myjoyonline.com/over-100-birds-sold-on-day-one-of-mgls-xmas-live-chicken-discount-sales/",
@@ -159,20 +174,6 @@ window.GDC_PAPERS = {
         "Health",
         "Asantehemaa",
         "Garden City"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "ECG activates $17m Katamanso substation to improve electricity supply in Accra",
-      "link": "https://www.myjoyonline.com/ecg-activates-17m-katamanso-substation-to-improve-electricity-supply-in-accra/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T15:03:05.000Z",
-      "summary": "The Electricity Company of Ghana (ECG) has started connecting its $17 million Katamanso indoor substation to the national distribution network, with the intervention expected to improve…",
-      "categories": [
-        "National",
-        "ECG",
-        "Electricity supply",
-        "Katamanso substation"
       ],
       "site": "https://www.myjoyonline.com/"
     },
