@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-24T18:53:45.391Z",
+  "updated": "2026-12-24T18:58:46.542Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Former NHIA board chair Dr Ernest Kwarko honoured for expanding access to specialist medical training",
+      "link": "https://www.myjoyonline.com/former-nhia-board-chair-dr-ernest-kwarko-honoured-for-expanding-access-to-specialist-medical-training/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T18:56:30.000Z",
+      "summary": "The Ghana College of Physicians and Surgeons has honoured former Board Chairman of the National Health Insurance Authority (NHIA), Dr Ernest Kwadwo Puni Kwarko, for his contribution to…",
+      "categories": [
+        "Education",
+        "Medical training",
+        "NHIA board"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Government to upgrade deprived health facilities to attract more doctors – Akandoh",
       "link": "https://www.myjoyonline.com/government-to-upgrade-deprived-health-facilities-to-attract-more-doctors-akandoh/",
@@ -113,19 +126,6 @@ window.GDC_PAPERS = {
         "National",
         "Bunkpurugu",
         "Government"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Jazzin Africa Festival launches Togo edition in Lomé",
-      "link": "https://www.myjoyonline.com/jazzin-africa-festival-launches-togo-edition-in-lome/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T17:47:34.000Z",
-      "summary": "The Jazzin Africa Festival (JAF) has officially launched its Togo edition in Lomé, marking a significant milestone in its expansion across West Africa and advancing its ambition to…",
-      "categories": [
-        "National",
-        "Jazzin Africa Festival",
-        "Togo edition"
       ],
       "site": "https://www.myjoyonline.com/"
     },
