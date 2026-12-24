@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-24T04:30:39.562Z",
+  "updated": "2026-12-24T04:40:39.632Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,45 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "South Korea’s ‘divorce of the century’ closes as court confirms $700m settlement",
+      "link": "https://www.myjoyonline.com/south-koreas-divorce-of-the-century-closes-as-court-confirms-700m-settlement/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T02:25:00.000Z",
+      "summary": "A bitter divorce battle involving the chairman of one of South Korea's largest firms has come to an end after the country's Supreme Court dismissed his appeal over the settlement with his…",
+      "categories": [
+        "International",
+        "Divorce of the century",
+        "South Korea"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Sports streamer DAZN explores sale, other options, sources say",
+      "link": "https://www.myjoyonline.com/sports-streamer-dazn-explores-sale-other-options-sources-say/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T02:15:00.000Z",
+      "summary": "The money-losing sports streaming platform DAZN, led by British-American billionaire Len Blavatnik, is ​exploring strategic options that could include a sale of the business, according to…",
+      "categories": [
+        "International",
+        "DAZN",
+        "Sports streamer"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Anthropic’s internal AI agents could cheat safety controls, report says",
+      "link": "https://www.myjoyonline.com/anthropics-internal-ai-agents-could-cheat-safety-controls-report-says/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T02:06:00.000Z",
+      "summary": "Anthropic could struggle to detect and stop rogue AI agents operating within its own systems, an independent safety assessment has found.",
+      "categories": [
+        "Technology",
+        "Anthropic",
+        "Artificial Intelligence (AI)"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "US and China agree to extend trade truce by six months",
       "link": "https://www.myjoyonline.com/us-and-china-agree-to-extend-trade-truce-by-six-months/",
@@ -92,32 +131,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Joey Barton remains in prison as bail refused",
-      "link": "https://www.myjoyonline.com/joey-barton-remains-in-prison-as-bail-refused/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T00:00:00.000Z",
-      "summary": "Former footballer Joey Barton will remain in prison over Christmas after bail was refused.",
-      "categories": [
-        "Football",
-        "Joey Barton"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "The lost art of nicknames and why Brazilians are dropping them",
-      "link": "https://www.myjoyonline.com/the-lost-art-of-nicknames-and-why-brazilians-are-dropping-them/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T23:54:00.000Z",
-      "summary": "They dubbed him Il Pendolino, the Express Train, a reflection of the relentless, marauding runs that characterised Cafu, which was in turn a nickname handed to the right-back for his…",
-      "categories": [
-        "Football",
-        "brazilians",
-        "Cafu",
-        "Kaka"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Asiedu Nketia dissociates himself from 2028 campaign posters",
       "link": "https://www.graphic.com.gh/news/politics/asiedu-nketia-dissociates-himself-from-2028-campaign-posters.html",
       "source": "Daily Graphic",
@@ -127,20 +140,6 @@ window.GDC_PAPERS = {
         "Politics"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Ekitike, Bradley recovery ‘slower than expected’ – Iraola",
-      "link": "https://www.myjoyonline.com/ekitike-bradley-recovery-slower-than-expected-iraola/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T23:42:00.000Z",
-      "summary": "Andoni Iraola says the return of Hugo Ekitike and Conor Bradley after injury is going \"slower than expected\".",
-      "categories": [
-        "Football",
-        "Conor Bradley",
-        "Hugo Ekitike",
-        "Liverpool"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Midway Hospital dedicates new Mrs Alice Quarshie Block",
