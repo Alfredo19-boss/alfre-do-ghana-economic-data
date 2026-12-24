@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-24T17:43:45.692Z",
+  "updated": "2026-12-24T17:48:46.465Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Jazzin Africa Festival launches Togo edition in Lomé",
+      "link": "https://www.myjoyonline.com/jazzin-africa-festival-launches-togo-edition-in-lome/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T17:47:34.000Z",
+      "summary": "The Jazzin Africa Festival (JAF) has officially launched its Togo edition in Lomé, marking a significant milestone in its expansion across West Africa and advancing its ambition to…",
+      "categories": [
+        "National",
+        "Jazzin Africa Festival",
+        "Togo edition"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "MobileMoney Fintech urges agents to expand services to boost business growth",
       "link": "https://www.myjoyonline.com/mobilemoney-fintech-urges-agents-to-expand-services-to-boost-business-growth/",
@@ -118,19 +131,6 @@ window.GDC_PAPERS = {
         "KGL Technology Ltd",
         "National Lotteries Authority",
         "NLA"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "CSA, ORC resolve dispute over cybersecurity service licensing",
-      "link": "https://www.myjoyonline.com/csa-orc-resolve-dispute-over-cybersecurity-service-licensing/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T15:55:40.000Z",
-      "summary": "The Cyber Security Authority (CSA) and the Office of the Registrar of Companies (ORC) have resolved regulatory issues concerning licensing requirements for companies providing cybersecurity…",
-      "categories": [
-        "Business",
-        "Economy",
-        "HP Business 1"
       ],
       "site": "https://www.myjoyonline.com/"
     },
