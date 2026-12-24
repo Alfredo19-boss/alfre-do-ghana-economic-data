@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-24T16:23:45.905Z",
+  "updated": "2026-12-24T16:28:50.993Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,12 +21,39 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Eschew insults, lies, violence and tribalism – Catholic bishops tell politicians",
+      "link": "https://www.myjoyonline.com/eschew-insults-lies-violence-and-tribalism-catholic-bishops-tell-politicians/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T16:25:23.000Z",
+      "summary": "The Ghana Catholic Bishops’ Conference has called on politicians across the political divide to end insults, dishonesty, violence and tribalism, urging them to embrace dialogue and…",
+      "categories": [
+        "National",
+        "Insults",
+        "Violence"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Charles Asiedu Impact Awards 2026 celebrates excellence, dedicated service in Tano South",
+      "link": "https://www.myjoyonline.com/charles-asiedu-impact-awards-2026-celebrates-excellence-dedicated-service-in-tano-south/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T16:24:41.000Z",
+      "summary": "The Member of Parliament for Tano South, Charles Kwasi Asiedu, has successfully hosted the second edition of the Charles Asiedu Impact Awards, celebrating hardworking individuals whose…",
+      "categories": [
+        "Regional",
+        "Charles Asiedu Impact Awards",
+        "Tano South"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Christmas outfits lose appeal as Kumasi tailors turn to sewing school uniforms",
       "link": "https://www.myjoyonline.com/christmas-outfits-lose-appeal-as-kumasi-tailors-turn-to-sewing-school-uniforms/",
       "source": "MyJoyOnline",
       "published": "2026-12-24T16:22:11.000Z",
       "summary": "Some tailors at the Kumasi Central Market have lamented a sharp decline in demand for Christmas outfits this festive season, describing the situation as unprecedented. The poor patronage…",
       "categories": [
+        "HP News 4",
         "National",
         "Christmas",
         "School uniforms"
@@ -145,35 +172,6 @@ window.GDC_PAPERS = {
         "Education",
         "Asantehene",
         "GCU"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "GTP’s 60th anniversary initiative extends maternity bed support to Northern Ghana, bringing total to 289 beds",
-      "link": "https://www.myjoyonline.com/gtps-60th-anniversary-initiative-extends-maternity-bed-support-to-northern-ghana-bringing-total-to-289-beds/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T14:58:52.000Z",
-      "summary": "Tex Styles Ghana Limited (TSG), producers of GTP and Woodin African print brands, has extended its hospital support initiative to Northern Ghana, bringing the total number of maternity beds…",
-      "categories": [
-        "Art & Design",
-        "Arts and Culture",
-        "National",
-        "60th anniversary initiative",
-        "GTP",
-        "Northern Ghana"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "NLA renegotiation not concluded, no new agreement signed – KGL pushes back",
-      "link": "https://www.myjoyonline.com/nla-renegotiation-not-concluded-no-new-agreement-signed-kgl-pushes-back/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T14:54:41.000Z",
-      "summary": "KGL Technology Ltd says its contractual renegotiation with the National Lottery Authority (NLA) is not yet concluded and that it has not executed any new agreement or term sheet, in a…",
-      "categories": [
-        "National",
-        "KGL",
-        "NLA"
       ],
       "site": "https://www.myjoyonline.com/"
     },

@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-24T16:23:44.404Z",
+  "updated": "2026-12-24T16:28:48.463Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "MoMo Fraud, Robbery Risks Threaten Festive Season Transactions As Agents Face Security Concerns",
+      "link": "https://thehighstreetjournal.com/momo-fraud-robbery-risks-threaten-festive-season-transactions-as-agents-face-security-concerns/",
+      "source": "The High Street Journal",
+      "published": "2026-12-24T16:28:00.000Z",
+      "summary": "UMAC has warned mobile money agents of rising festive-season fraud and robbery risks, urging stronger security, early closures and vigilance against AI-enabled scams and suspicious…"
+    },
     {
       "title": "KGL rejects Government’s claims of new NLA Deal, insists renegotiations are ongoing",
       "link": "https://www.myjoyonline.com/kgl-rejects-governments-claims-of-new-nla-deal-insists-renegotiations-are-ongoing/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-20T10:29:17.000Z",
       "summary": "China’s Greenhouse Group, now rebranded as Brightness International Group (BIG), has officially opened its Grand African Trade Center AfriMall at Afienya in the Greater Accra Region…"
-    },
-    {
-      "title": "Trade Minister urges Ghanaians to patronise Made-in-Ghana products at AfriMall opening",
-      "link": "https://www.myjoyonline.com/trade-minister-urges-ghanaians-to-patronise-made-in-ghana-products-at-afrimall-opening/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-20T10:26:57.000Z",
-      "summary": "The Minister of Trade, Agribusiness and Industry, Elizabeth Ofosu-Adjare, has called for increased patronage of Made-in-Ghana products and stronger partnerships between local manufacturers…"
     }
   ]
 };
