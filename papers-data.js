@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-24T02:00:39.729Z",
+  "updated": "2026-12-24T02:10:40.398Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,13 +21,43 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "OSP in its current state is a waste of resources – Manasseh Azure",
+      "link": "https://www.myjoyonline.com/osp-in-its-current-state-is-a-waste-of-resources-manasseh-azure/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T00:17:00.000Z",
+      "summary": "Investigative journalist Manasseh Azure Awuni has assessed the Office of the Special Prosecutor (OSP), describing its current state as a waste of public resources and a contributor to the…",
+      "categories": [
+        "HP News 6",
+        "National",
+        "Corruption Fight",
+        "Manasseh Azure Awuni",
+        "OSP"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Joey Barton remains in prison as bail refused",
+      "link": "https://www.myjoyonline.com/joey-barton-remains-in-prison-as-bail-refused/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T00:00:00.000Z",
+      "summary": "Former footballer Joey Barton will remain in prison over Christmas after bail was refused.",
+      "categories": [
+        "Football",
+        "Joey Barton"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "The lost art of nicknames and why Brazilians are dropping them",
       "link": "https://www.myjoyonline.com/the-lost-art-of-nicknames-and-why-brazilians-are-dropping-them/",
       "source": "MyJoyOnline",
       "published": "2026-12-23T23:54:00.000Z",
       "summary": "They dubbed him Il Pendolino, the Express Train, a reflection of the relentless, marauding runs that characterised Cafu, which was in turn a nickname handed to the right-back for his…",
       "categories": [
-        "Football"
+        "Football",
+        "brazilians",
+        "Cafu",
+        "Kaka"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -127,33 +157,6 @@ window.GDC_PAPERS = {
         "Education",
         "Manasseh Azure Awuni",
         "Obuasi SHTS"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "I’m appalled that Dela Coffie, Daniel Amponiy are walking freely – Samson Lardy",
-      "link": "https://www.myjoyonline.com/im-appalled-that-dela-coffie-daniel-amponiy-are-walking-freely-samson-lardy/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T22:41:35.000Z",
-      "summary": "Private legal practitioner Samson Lardy Anyenini says he is appalled that Dela Coffie and Daniel Amponiy are still walking freely despite allegations that they forged official documents…",
-      "categories": [
-        "National",
-        "Daniel Amponiy",
-        "Dela Coffie",
-        "Samson Lardy Anyenini"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Cecilia Marfo breaks down over viral ‘What shawa say’ song",
-      "link": "https://www.myjoyonline.com/cecilia-marfo-breaks-down-over-viral-what-shawa-say-song/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T22:41:00.000Z",
-      "summary": "Gospel musician Cecilia Marfo has revealed that she cried after Ghanaians made fun of her viral rendition of the popular praise song ‘What Shall I Say Unto the Lord’.",
-      "categories": [
-        "Music",
-        "Cecilia Marfo",
-        "What shawa say"
       ],
       "site": "https://www.myjoyonline.com/"
     },
