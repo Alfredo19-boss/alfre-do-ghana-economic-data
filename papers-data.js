@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-24T18:03:45.527Z",
+  "updated": "2026-12-24T18:28:46.077Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,34 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Edem Agbana engages constituents to address local development needs",
+      "link": "https://www.myjoyonline.com/edem-agbana-engages-constituents-to-address-local-development-needs/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T18:26:31.000Z",
+      "summary": "The Member of Parliament for Ketu North, Eric Edem Agbana, has continued his engagements with constituents as part of efforts to understand their concerns and improve development across the…",
+      "categories": [
+        "Politics",
+        "Regional",
+        "constituents",
+        "Edem Agbana",
+        "local development"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Government imposes 12-hour curfew on Bunkpurugu after renewed gunfire",
+      "link": "https://www.myjoyonline.com/government-imposes-12-hour-curfew-on-bunkpurugu-after-renewed-gunfire/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T18:24:17.000Z",
+      "summary": "The government has imposed a 12-hour curfew on Bunkpurugu township and its surrounding communities in the North East Region following renewed gunfire and reports of property destruction.",
+      "categories": [
+        "National",
+        "Bunkpurugu",
+        "Government"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Jazzin Africa Festival launches Togo edition in Lomé",
       "link": "https://www.myjoyonline.com/jazzin-africa-festival-launches-togo-edition-in-lome/",
@@ -102,36 +130,6 @@ window.GDC_PAPERS = {
         "Regional",
         "Charles Asiedu Impact Awards",
         "Tano South"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Christmas outfits lose appeal as Kumasi tailors turn to sewing school uniforms",
-      "link": "https://www.myjoyonline.com/christmas-outfits-lose-appeal-as-kumasi-tailors-turn-to-sewing-school-uniforms/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T16:22:11.000Z",
-      "summary": "Some tailors at the Kumasi Central Market have lamented a sharp decline in demand for Christmas outfits this festive season, describing the situation as unprecedented. The poor patronage…",
-      "categories": [
-        "HP News 4",
-        "National",
-        "Christmas",
-        "School uniforms"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "KGL rejects Government’s claims of new NLA Deal, insists renegotiations are ongoing",
-      "link": "https://www.myjoyonline.com/kgl-rejects-governments-claims-of-new-nla-deal-insists-renegotiations-are-ongoing/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T16:01:56.000Z",
-      "summary": "KGL Technology Ltd has disputed claims that it has reached a new agreement with the National Lottery Authority (NLA), insisting that negotiations between the two parties are still ongoing…",
-      "categories": [
-        "Business",
-        "Economy",
-        "HP Business 2",
-        "KGL Technology Ltd",
-        "National Lotteries Authority",
-        "NLA"
       ],
       "site": "https://www.myjoyonline.com/"
     },
