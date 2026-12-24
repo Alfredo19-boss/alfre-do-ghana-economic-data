@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-24T19:28:45.453Z",
+  "updated": "2026-12-24T20:13:45.358Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "EOCO secures 7-year jail terms for doctor, two social welfare officials in baby harvesting case",
+      "link": "https://www.myjoyonline.com/eoco-secures-7-year-jail-terms-for-doctor-two-social-welfare-officials-in-baby-harvesting-case/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T20:11:34.000Z",
+      "summary": "The Economic and Organised Crime Office (EOCO) has secured the conviction of a medical doctor and two officials of the Department of Social Welfare in a baby harvesting and selling case.",
+      "categories": [
+        "Crime",
+        "National",
+        "Baby harvesting",
+        "EOCO"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "National Peace Council calls for calm in Bunkpurugu as Christmas approaches",
       "link": "https://www.myjoyonline.com/national-peace-council-calls-for-calm-in-bunkpurugu-as-christmas-approaches/",
@@ -113,19 +127,6 @@ window.GDC_PAPERS = {
         "Opinion",
         "Caretaker",
         "UN"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Korle Bu allied health workers threaten Christmas Day strike over leadership concerns",
-      "link": "https://www.myjoyonline.com/korle-bu-allied-health-workers-threaten-christmas-day-strike-over-leadership-concerns/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T18:31:55.000Z",
-      "summary": "Allied health professionals at the Korle Bu Teaching Hospital have threatened to join the ongoing laboratory workers' protest with a strike from Friday, December 25, if the government fails…",
-      "categories": [
-        "National",
-        "Christmas Day",
-        "Korle Bu allied health workers"
       ],
       "site": "https://www.myjoyonline.com/"
     },
