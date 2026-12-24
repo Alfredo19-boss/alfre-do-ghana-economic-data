@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-24T00:57:55.067Z",
+  "updated": "2026-12-24T01:10:10.063Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -76,6 +76,13 @@ window.GDC_NEWS = {
       "source": "Ghana News Agency",
       "published": "2026-12-23T17:39:38.000Z",
       "summary": "Stay up-to-date on the latest news from Ghana and the world. Visit the Ghana News Agency (GNA) website now. GNA provides comprehensive coverage of Ghanaian politics, economy, business and…"
+    },
+    {
+      "title": "Absa offers mortgage solution to diaspora homebuilding woes",
+      "link": "https://www.myjoyonline.com/absa-offers-mortgage-solution-to-diaspora-homebuilding-woes/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T17:23:00.000Z",
+      "summary": "Absa Bank Ghana is offering Ghanaians living abroad an alternative to the risky practice of sending money to relatives to build homes on their behalf."
     },
     {
       "title": "GIHOC targets return to profitability in 2027",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-19T10:00:00.000Z",
       "summary": "The United Nations University research institute in Accra has adopted a new identity, reaffirming its focus on helping African countries generate more jobs, businesses and economic benefits…"
-    },
-    {
-      "title": "Ghana Parliament approves over GH¢421b Appropriation Bill for 2027 financial year",
-      "link": "https://www.ghanabusinessnews.com/2026/12/19/ghana-parliament-approves-over-gh%c2%a2421b-appropriation-bill-for-2027-financial-year/",
-      "source": "Ghana Business News",
-      "published": "2026-12-19T09:27:01.000Z",
-      "summary": "Parliament on Friday approved the Appropriation Bill, 2026, authorising the withdrawal of GH¢421,177,508,984 to finance government operations for the 2027 financial year, ending December…"
     }
   ]
 };

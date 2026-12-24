@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-24T00:58:25.051Z",
+  "updated": "2026-12-24T01:10:40.397Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -65,6 +65,19 @@ window.GDC_PAPERS = {
         "Daniel Amponiy",
         "Dela Coffie",
         "Samson Lardy Anyenini"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Cecilia Marfo breaks down over viral ‘What shawa say’ song",
+      "link": "https://www.myjoyonline.com/cecilia-marfo-breaks-down-over-viral-what-shawa-say-song/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T22:41:00.000Z",
+      "summary": "Gospel musician Cecilia Marfo has revealed that she cried after Ghanaians made fun of her viral rendition of the popular praise song ‘What Shall I Say Unto the Lord’.",
+      "categories": [
+        "Music",
+        "Cecilia Marfo",
+        "What shawa say"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -172,18 +185,6 @@ window.GDC_PAPERS = {
         "EPA",
         "potable Water",
         "stream water"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Asutifi North District Assembly commences construction of 20 major development projects",
-      "link": "https://www.myjoyonline.com/asutifi-north-district-assembly-commences-construction-of-20-major-development-projects/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T21:30:05.000Z",
-      "summary": "The Asutifi North District Assembly in the Ahafo Region has cut sod for 20 distinct development projects spanning seven key sectors aimed at advancing healthcare, education, sanitation…",
-      "categories": [
-        "Regional",
-        "Asutifi North District Assembly"
       ],
       "site": "https://www.myjoyonline.com/"
     },
