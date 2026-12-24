@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-24T02:20:39.952Z",
+  "updated": "2026-12-24T04:30:39.562Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "US and China agree to extend trade truce by six months",
+      "link": "https://www.myjoyonline.com/us-and-china-agree-to-extend-trade-truce-by-six-months/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T01:53:00.000Z",
+      "summary": "The US and China have agreed to extend their trade truce by six months, Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced on Wednesday.",
+      "categories": [
+        "International",
+        "China",
+        "Trade truce",
+        "US"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Cole Palmer’s mansion burgled during Chelsea match",
       "link": "https://www.myjoyonline.com/cole-palmers-mansion-burgled-during-chelsea-match/",
@@ -149,19 +163,6 @@ window.GDC_PAPERS = {
         "Health"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Arsenal must ‘minimise risk’ to Saka – Arteta",
-      "link": "https://www.myjoyonline.com/arsenal-must-minimise-risk-to-saka-arteta/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T23:34:00.000Z",
-      "summary": "Mikel Arteta says Arsenal have to \"minimise every risk\" as Bukayo Saka gets closer to a return to first-team action.",
-      "categories": [
-        "Football",
-        "Arsenal",
-        "Bukayo Saka"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Baseball Scores, Standings and Playoffs: A Complete Guide for Fans",
