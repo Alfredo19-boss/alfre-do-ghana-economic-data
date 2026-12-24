@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-24T06:50:09.828Z",
+  "updated": "2026-12-24T08:18:22.480Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -16,11 +16,18 @@ window.GDC_NEWS = {
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (not an RSS/Atom feed)",
     "The High Street Journal: 10/10 stories",
-    "Ghana Business News: 2/10 stories",
+    "Ghana Business News: 1/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Court grants accused GH¢15m bail in alleged GWCL contract fraud case",
+      "link": "https://www.ghanabusinessnews.com/2026/12/24/court-grants-accused-gh%c2%a215m-bail-in-alleged-gwcl-contract-fraud-case/",
+      "source": "Ghana Business News",
+      "published": "2026-12-24T07:50:59.000Z",
+      "summary": "Richard Appiah Otoo, an accused person in an alleged GH¢2.525 million Ghana Water Company contract fraud case, has been granted GH¢15 million bail."
+    },
     {
       "title": "Milo Promo Generates 2.7M Entries as Nestlé Deepens Consumer Engagement",
       "link": "https://thehighstreetjournal.com/milo-promo-generates-2-7m-entries-as-nestle-deepens-consumer-engagement/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-20T05:00:00.000Z",
       "summary": "CLOGSAG wants government to implement its new salary structure in 2027, arguing improved remuneration could strengthen public sector productivity, workforce retention and local government…"
-    },
-    {
-      "title": "BURKINA FASO’S 57 BILLION CFA FRANC CANCER CENTRE RAISES QUESTIONS ABOUT AFRICA’S HEALTHCARE DEPENDENCE",
-      "link": "https://thehighstreetjournal.com/burkina-fasos-57-billion-cfa-franc-cancer-centre-raises-questions-about-africas-healthcare-dependence/",
-      "source": "The High Street Journal",
-      "published": "2026-12-20T05:00:00.000Z",
-      "summary": "The new facility represents a major investment in domestic medical capacity, but its long-term value will depend on affordability, skilled personnel and reliable equipment maintenance."
     }
   ]
 };

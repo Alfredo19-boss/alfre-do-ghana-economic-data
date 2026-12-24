@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-24T06:50:39.765Z",
+  "updated": "2026-12-24T08:18:52.691Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Havedzi crowned champions of maiden Keta Unity Cup",
+      "link": "https://www.myjoyonline.com/havedzi-crowned-champions-of-maiden-keta-unity-cup/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T07:02:42.000Z",
+      "summary": "The inaugural Keta Unity Cup ended on Tuesday, 22 December 2026, after three days of exciting football, talent discovery and community engagement at Keta Senior High Technical School…",
+      "categories": [
+        "Football",
+        "Sports",
+        "Bernard Dong Bortey",
+        "Keta Unity cup",
+        "Yaw Preko"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Lordina Foundation donates items to market women in Kumasi",
       "link": "https://www.graphic.com.gh/news/general-news/lordina-foundation-donates-items-to-market-women-in-kumasi.html",
@@ -128,20 +143,6 @@ window.GDC_PAPERS = {
         "National",
         "Cape Coast",
         "Christmas"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "TOR MD Edmond Kombat marks birthday with donations, community centre project in North East Region",
-      "link": "https://www.myjoyonline.com/tor-md-edmond-kombat-marks-birthday-with-donations-community-centre-project-in-north-east-region/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T05:35:00.000Z",
-      "summary": "The Managing Director of Tema Oil Refinery (TOR), Edmond Kombat Esq., has marked the climax of his birthday celebrations with donations and development initiatives in Kambatiak in the…",
-      "categories": [
-        "National",
-        "Edmond Kombat",
-        "North East Region",
-        "TOR MD"
       ],
       "site": "https://www.myjoyonline.com/"
     },
