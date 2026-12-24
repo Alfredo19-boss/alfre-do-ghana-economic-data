@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-24T01:50:40.412Z",
+  "updated": "2026-12-24T02:00:39.729Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,17 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "The lost art of nicknames and why Brazilians are dropping them",
+      "link": "https://www.myjoyonline.com/the-lost-art-of-nicknames-and-why-brazilians-are-dropping-them/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T23:54:00.000Z",
+      "summary": "They dubbed him Il Pendolino, the Express Train, a reflection of the relentless, marauding runs that characterised Cafu, which was in turn a nickname handed to the right-back for his…",
+      "categories": [
+        "Football"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Asiedu Nketia dissociates himself from 2028 campaign posters",
       "link": "https://www.graphic.com.gh/news/politics/asiedu-nketia-dissociates-himself-from-2028-campaign-posters.html",
       "source": "Daily Graphic",
@@ -30,6 +41,20 @@ window.GDC_PAPERS = {
         "Politics"
       ],
       "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Ekitike, Bradley recovery ‘slower than expected’ – Iraola",
+      "link": "https://www.myjoyonline.com/ekitike-bradley-recovery-slower-than-expected-iraola/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-23T23:42:00.000Z",
+      "summary": "Andoni Iraola says the return of Hugo Ekitike and Conor Bradley after injury is going \"slower than expected\".",
+      "categories": [
+        "Football",
+        "Conor Bradley",
+        "Hugo Ekitike",
+        "Liverpool"
+      ],
+      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Midway Hospital dedicates new Mrs Alice Quarshie Block",
@@ -142,32 +167,6 @@ window.GDC_PAPERS = {
         "Technology"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Otoo granted GH¢15m bail in alleged GWCL contract fraud case",
-      "link": "https://www.myjoyonline.com/otoo-granted-gh%c2%a215m-bail-in-alleged-gwcl-contract-fraud-case/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T22:32:00.000Z",
-      "summary": "Richard Appiah Otoo, an accused person in an alleged GH¢2.525 million Ghana Water Company contract fraud case, has been granted GH¢15 million bail.",
-      "categories": [
-        "Crime",
-        "National",
-        "Ghana Water Company Limited (GWCL)"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Techiman North Assembly disburses GH₵270,000 to empower 80 persons with disabilities",
-      "link": "https://www.myjoyonline.com/techiman-north-assembly-disburses-gh%e2%82%b5270000-to-empower-80-persons-with-disabilities/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T22:27:47.000Z",
-      "summary": "The Techiman North District Assembly, in collaboration with the Department of Social Welfare, has disbursed items and financial assistance worth approximately GH₵270,000 to 80 Persons…",
-      "categories": [
-        "Regional",
-        "Persons with Disabilities",
-        "Techiman North District Assembly"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "JP apologises over drifting at Adjiringanor station, says manager intervened",
