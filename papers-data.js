@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-24T10:48:52.593Z",
+  "updated": "2026-12-24T10:58:52.612Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ntiamoah Foundation supports 380 aged and persons with disabilities in Birim North District",
+      "link": "https://www.graphic.com.gh/news/general-news/ntiamoah-foundation-supports-380-aged-and-persons-with-disabilities-in-birim-north-district.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-24T10:52:55.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "One dead, over 20 houses burnt in renewed violence in Bunkprugu-Nakpanduri",
       "link": "https://www.myjoyonline.com/one-dead-over-20-houses-burnt-in-renewed-violence-in-bunkprugu-nakpanduri/",
@@ -113,6 +124,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-24T10:05:16.000Z",
       "summary": "Fresh gunfire has been reported in Bunkpurugu in the North East Region, with sporadic shooting continuing for several hours on Wednesday, December 23, despite the deployment of security…",
       "categories": [
+        "HP News 5",
         "Regional",
         "Bunkpurugu",
         "Gunfire"
@@ -216,17 +228,6 @@ window.GDC_PAPERS = {
     {
       "title": "Midway Hospital dedicates new Mrs Alice Quarshie Block",
       "link": "https://www.graphic.com.gh/news/health/midway-hospital-dedicates-new-mrs-alice-quarshie-block.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-23T23:39:55.000Z",
-      "summary": "",
-      "categories": [
-        "Health"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Midway Hospital dedicates new Mrs Alice Kwashie Block",
-      "link": "https://www.graphic.com.gh/news/health/midway-hospital-dedicates-new-mrs-alice-kwashie-block.html",
       "source": "Daily Graphic",
       "published": "2026-12-23T23:39:55.000Z",
       "summary": "",
