@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-24T21:33:46.259Z",
+  "updated": "2026-12-24T21:55:57.141Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -129,6 +129,17 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "DVLA to begin issuing 2027 vehicle number plates from Feb 1, it will be Radio Frequency Identification-enabled",
+      "link": "https://www.graphic.com.gh/news/general-news/dvla-to-begin-issuing-2027-vehicle-number-plates-from-feb-1-it-will-be-radio-frequency-identification-enabled.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-24T16:48:59.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
       "title": "Tano South MCE warns against knockouts, reckless riding ahead of Christmas",
       "link": "https://www.graphic.com.gh/news/general-news/tano-south-mce-warns-against-knockouts-reckless-riding-ahead-of-christmas.html",
       "source": "Daily Graphic",
@@ -202,17 +213,6 @@ window.GDC_PAPERS = {
       "summary": "",
       "categories": [
         "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Colgate Ghana awards GH¢240,000 in scholarships to 16 students",
-      "link": "https://www.graphic.com.gh/news/education/colgate-ghana-awards-ghc240-000-in-scholarships-to-16-students.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-24T11:14:54.000Z",
-      "summary": "",
-      "categories": [
-        "Education"
       ],
       "site": "https://www.graphic.com.gh/"
     },
