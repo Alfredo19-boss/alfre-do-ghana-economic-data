@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-24T20:13:45.358Z",
+  "updated": "2026-12-24T20:23:46.185Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -28,6 +28,7 @@ window.GDC_PAPERS = {
       "summary": "The Economic and Organised Crime Office (EOCO) has secured the conviction of a medical doctor and two officials of the Department of Social Welfare in a baby harvesting and selling case.",
       "categories": [
         "Crime",
+        "HP News 2",
         "National",
         "Baby harvesting",
         "EOCO"
