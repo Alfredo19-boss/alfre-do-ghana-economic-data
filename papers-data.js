@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-24T12:38:53.398Z",
+  "updated": "2026-12-24T12:48:52.865Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,35 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Shisha, vaping, drink-driving: Public health groups sound alarm ahead of Christmas",
+      "link": "https://www.myjoyonline.com/shisha-vaping-drink-driving-public-health-groups-sound-alarm-ahead-of-christmas/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T12:37:48.000Z",
+      "summary": "For many Ghanaian families, Christmas is a time to reunite with loved ones, share meals, travel to hometowns and create cherished memories. But behind the celebrations, health experts are…",
+      "categories": [
+        "Health",
+        "Christmas",
+        "Drink-driving",
+        "Public health groups",
+        "Shisha"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ashanti Region Lands Commission intensifies digital drive to simplify land registration, curb disputes",
+      "link": "https://www.myjoyonline.com/ashanti-region-lands-commission-intensifies-digital-drive-to-simplify-land-registration-curb-disputes/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T12:37:33.000Z",
+      "summary": "The Ashanti Regional Office of the Lands Commission is urging landowners and prospective property owners to make land registration a priority in 2027, as the Commission intensifies its…",
+      "categories": [
+        "Regional",
+        "Ashanti Region",
+        "digital drive",
+        "Lands Commission"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Supercar Spectacle set to thrill Ghana on January 2",
       "link": "https://www.myjoyonline.com/supercar-spectacle-set-to-thrill-ghana-on-january-2/",
@@ -79,7 +108,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-24T11:21:50.000Z",
       "summary": "Justice Gabriel Pwamang has assumed the position of Acting Chief Justice of Ghana following the retirement of Justice Paul Baffoe-Bonnie from office on Thursday, December 24.",
       "categories": [
-        "HP News 4",
+        "HP News 1",
         "National",
         "Acting Chief Justice",
         "Justice Gabriel Pwamang"
@@ -173,7 +202,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-24T10:32:15.000Z",
       "summary": "The Bunkprugu/Nakpanduri District Security Committee is holding an emergency meeting this morning following renewed violence in the area, which has left at least one person dead, two others…",
       "categories": [
-        "HP News 1",
+        "HP News 2",
         "Regional",
         "Bunkprugu-Nakpanduri",
         "Death",
@@ -191,35 +220,6 @@ window.GDC_PAPERS = {
         "National",
         "carol service",
         "NIA"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Volta Regional Council of Zabarma Chiefs urges REGSEC to curb conflict attempts",
-      "link": "https://www.myjoyonline.com/volta-regional-council-of-zabarma-chiefs-urges-regsec-to-curb-conflict-attempts/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T10:12:29.000Z",
-      "summary": "The Volta Regional Council of Zabarma Chiefs has petitioned the Volta Regional Security Council to stop activities that may fuel conflict in the region immediately.",
-      "categories": [
-        "HP News 8",
-        "Regional",
-        "conflict",
-        "REGSEC",
-        "Volta Regional Council of Zabarma Chiefs"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ronaldo, Messi and Ronaldinho make Jordan Ayew’s best XI of all time",
-      "link": "https://www.myjoyonline.com/ronaldo-messi-and-ronaldinho-make-jordan-ayews-best-xi-of-all-time/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T10:08:57.000Z",
-      "summary": "The Black Stars' captain named Cristiano Ronaldo, Lionel Messi and Ronaldinho in his starting team.",
-      "categories": [
-        "Football",
-        "Cristiano Ronaldo",
-        "Jordan Ayew",
-        "Lionel Messi"
       ],
       "site": "https://www.myjoyonline.com/"
     },
