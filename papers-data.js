@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-24T09:58:51.804Z",
+  "updated": "2026-12-24T10:08:52.164Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,33 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Police arrest 17-year-old over possession of pump-action gun at New Longoro",
+      "link": "https://www.myjoyonline.com/police-arrest-17-year-old-over-possession-of-pump-action-gun-at-new-longoro/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T10:05:39.000Z",
+      "summary": "The Ghana Police Service has arrested a 17-year-old boy for allegedly possessing a firearm without lawful authority at New Longoro in the Kintampo District of the Bono East Region.",
+      "categories": [
+        "Crime",
+        "National",
+        "New Longoro",
+        "Police"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Sporadic gunfire rocks Bunkpurugu days after military exercise",
+      "link": "https://www.myjoyonline.com/sporadic-gunfire-rocks-bunkpurugu-days-after-military-exercise/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T10:05:16.000Z",
+      "summary": "Fresh gunfire has been reported in Bunkpurugu in the North East Region, with sporadic shooting continuing for several hours on Wednesday, December 23, despite the deployment of security…",
+      "categories": [
+        "Regional",
+        "Bunkpurugu",
+        "Gunfire"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "‘Football is not about rankings’ – Jordan Ayew confident Black Stars can beat Cote d’Ivoire",
       "link": "https://www.myjoyonline.com/football-is-not-about-rankings-jordan-ayew-confident-black-stars-can-beat-cote-divoire/",
@@ -104,38 +131,6 @@ window.GDC_PAPERS = {
         "Lifestyle",
         "National",
         "Finding Love in Accra"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Asiedu Nketiah marks 70th birthday and 45 years of marriage",
-      "link": "https://www.myjoyonline.com/asiedu-nketiah-marks-70th-birthday-and-45-years-of-marriage/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T08:58:51.000Z",
-      "summary": "Former National Chairman of the National Democratic Congress (NDC), Johnson Asiedu Nketiah, is celebrating his 70th birthday alongside his wife, Vida Adomah Asiedu Nketiah, as the couple…",
-      "categories": [
-        "HP News 2",
-        "National",
-        "News",
-        "Asiedu Nketiah",
-        "birthday",
-        "NDC"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Okyenhene reaffirms Adu Darko III as sole legitimate chief of Asamankese",
-      "link": "https://www.myjoyonline.com/okyenhene-reaffirms-adu-darko-iii-as-sole-legitimate-chief-of-asamankese/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T08:27:47.000Z",
-      "summary": "The Okyenhene, Osagyefuo Amoatia Ofori Panin, has reaffirmed Osabarima Adu Darko III as the only legitimate chief of Asamankese and its surrounding communities, declaring that the Akyem…",
-      "categories": [
-        "HP News 5",
-        "In Focus",
-        "News",
-        "Adu Darko III",
-        "Asamankese",
-        "Okyenhene"
       ],
       "site": "https://www.myjoyonline.com/"
     },
