@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-24T16:38:46.217Z",
+  "updated": "2026-12-24T16:43:46.829Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Over 100 birds sold on Day One of MGL’s Xmas Live Chicken discount sales",
+      "link": "https://www.myjoyonline.com/over-100-birds-sold-on-day-one-of-mgls-xmas-live-chicken-discount-sales/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T16:39:43.000Z",
+      "summary": "More than 100 birds were sold on the first day of Multimedia Group Limited's Christmas live chicken discount sales held at the Joy FM Car Park in Accra.",
+      "categories": [
+        "National",
+        "day one",
+        "Multimedia Group Limited",
+        "Xmas Live Chicken Discount Sales"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Eschew insults, lies, violence and tribalism – Catholic bishops tell politicians",
       "link": "https://www.myjoyonline.com/eschew-insults-lies-violence-and-tribalism-catholic-bishops-tell-politicians/",
@@ -158,19 +172,6 @@ window.GDC_PAPERS = {
         "ECG",
         "Electricity supply",
         "Katamanso substation"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Asantehene set to commission GCU’s 150-bed teaching hospital in 2027",
-      "link": "https://www.myjoyonline.com/asantehene-set-to-commission-gcus-150-bed-teaching-hospital-in-2027/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T15:01:37.000Z",
-      "summary": "The Asantehene, Otumfuo Osei Tutu II, has accepted an invitation to commission Garden City University's (GCU) 150-bed teaching hospital when construction is completed in 2027.",
-      "categories": [
-        "Education",
-        "Asantehene",
-        "GCU"
       ],
       "site": "https://www.myjoyonline.com/"
     },
