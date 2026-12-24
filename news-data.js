@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-24T10:28:22.041Z",
+  "updated": "2026-12-24T10:38:24.741Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Nearly $7 of Every $10 Ghana Earns From Exports Now Comes From Gold",
+      "link": "https://thehighstreetjournal.com/nearly-7-of-every-10-ghana-earns-from-exports-now-comes-from-gold/",
+      "source": "The High Street Journal",
+      "published": "2026-12-24T10:38:05.000Z",
+      "summary": "Gold accounted for nearly 70% of Ghana’s merchandise export earnings as Joe Jackson warned against relying on rising international prices to sustain recent economic gains."
+    },
     {
       "title": "Adu-Boahene and wife granted GH¢28.4m bail in GWCL contract case",
       "link": "https://www.ghanabusinessnews.com/2026/12/24/adu-boahene-and-wife-granted-gh%c2%a228-4m-bail-in-gwcl-contract-case/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-20T05:02:00.000Z",
       "summary": "AI and automation are reshaping accounting jobs, increasing demand for professionals with digital, analytical and advisory skills as businesses move beyond routine financial reporting."
-    },
-    {
-      "title": "GTA Challenges Hospitality Operators to Raise Service Standards",
-      "link": "https://thehighstreetjournal.com/gta-challenges-hospitality-operators-to-raise-service-standards/",
-      "source": "The High Street Journal",
-      "published": "2026-12-20T05:01:00.000Z",
-      "summary": "The GTA is urging hospitality businesses in the Western Region to improve service delivery as more than 34 cultural events seek to attract Christmas visitors and stimulate tourism-related…"
     }
   ]
 };

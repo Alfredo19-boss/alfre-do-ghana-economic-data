@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-24T10:28:52.142Z",
+  "updated": "2026-12-24T10:38:52.819Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "One dead, over 20 houses burnt in renewed violence in Bunkprugu-Nakpanduri",
+      "link": "https://www.myjoyonline.com/one-dead-over-20-houses-burnt-in-renewed-violence-in-bunkprugu-nakpanduri/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T10:32:15.000Z",
+      "summary": "The Bunkprugu/Nakpanduri District Security Committee is holding an emergency meeting this morning following renewed violence in the area, which has left at least one person dead, two others…",
+      "categories": [
+        "HP News 1",
+        "Regional",
+        "Bunkprugu-Nakpanduri",
+        "Death",
+        "Violence"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "NIA staff celebrate year’s achievements at end-of-year thanksgiving and carol service",
       "link": "https://www.myjoyonline.com/nia-staff-celebrate-years-achievements-at-end-of-year-thanksgiving-and-carol-service/",
@@ -68,7 +83,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-24T10:08:44.000Z",
       "summary": "Government says it has successfully renegotiated the digital lottery agreement between the National Lottery Authority (NLA) and KGL Technology to secure improved financial returns for the…",
       "categories": [
-        "HP News 1",
+        "HP News 2",
         "National",
         "Ayine",
         "Government",
@@ -122,20 +137,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Police arrest 203 suspects in Christmas anti-crime swoops across Western Central Region",
-      "link": "https://www.myjoyonline.com/police-arrest-203-suspects-in-christmas-anti-crime-swoops-across-western-central-region/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T09:48:00.000Z",
-      "summary": "The Ghana Police Service has arrested 203 suspects during a series of special operations across several communities in the Western Central Region as part of efforts to clamp down on crime…",
-      "categories": [
-        "National",
-        "Christmas",
-        "Crime",
-        "Police"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Police arrest 17-year-old with pump-action gun at New Longoro",
       "link": "https://www.graphic.com.gh/news/general-news/police-arrest-17-year-old-with-pump-action-gun-at-new-longoro.html",
       "source": "Daily Graphic",
@@ -156,6 +157,17 @@ window.GDC_PAPERS = {
         "Sports"
       ],
       "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "No Fees Stress: 321,807 students supported with GH¢917.08m between 2025 and November 2026",
+      "link": "https://www.graphic.com.gh/news/education/no-fees-stress-321-807-students-supported-with-ghc917-08m-between-2025-and-november-2026.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-24T08:54:02.000Z",
+      "summary": "",
+      "categories": [
+        "Education"
+      ],
+      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "Lordina Foundation donates items to market women in Kumasi",
@@ -228,17 +240,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/president-mahama-appeals-to-drivers-to-protect-lives-during-christmas-travels.html",
       "source": "Daily Graphic",
       "published": "2026-12-23T19:14:52.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "KNUST, ADR-SRI join forces to promote alternative dispute resolution",
-      "link": "https://www.graphic.com.gh/news/general-news/knust-adr-sri-join-forces-to-promote-alternative-dispute-resolution.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-23T16:32:25.000Z",
       "summary": "",
       "categories": [
         "General News"
