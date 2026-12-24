@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-24T09:28:51.799Z",
+  "updated": "2026-12-24T09:38:52.417Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,33 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "After nearly 41 years in power, Africa’s fourth-longest-serving leader gets party backing for his son to succeed him in 2031",
+      "link": "https://www.myjoyonline.com/after-nearly-41-years-in-power-africas-fourth-longest-serving-leader-gets-party-backing-for-his-son-to-succeed-him-in-2031/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T09:36:06.000Z",
+      "summary": "Uganda's ruling party has endorsed President Yoweri Museveni's son, Muhoozi Kainerugaba, as its candidate for the 2031 presidential election, opening the way for a potential father-to-son…",
+      "categories": [
+        "Africa",
+        "President Yoweri Museveni",
+        "Uganda"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "St. Andrews Group Founder supports over 200 widows and aged persons",
+      "link": "https://www.myjoyonline.com/st-andrews-group-founder-supports-over-200-widows-and-aged-persons/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T09:35:27.000Z",
+      "summary": "The Founder of St. Andrews Group of Schools and Companies, Dr. Richard Kofi Asiedu, has extended his annual Christmas benevolence to more than 200 widows and aged persons in Assin Fosu…",
+      "categories": [
+        "Regional",
+        "aged",
+        "St. Andrews Group of Schools and Companies",
+        "Widows"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Finding Love In Accra Episode 10: Stay until morning",
       "link": "https://www.myjoyonline.com/finding-love-in-accra-episode-10-stay-until-morning/",
@@ -120,35 +147,6 @@ window.GDC_PAPERS = {
         "Dr Cassiel Ato Forson",
         "Dr Gideon Boako",
         "Evans Mensah"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Muntaka identifies Bawku conflict escalation as toughest period of his tenure",
-      "link": "https://www.myjoyonline.com/muntaka-identifies-bawku-conflict-escalation-as-toughest-period-of-his-tenure/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T06:13:00.000Z",
-      "summary": "Interior Minister Mubarak Mohammed Muntaka has described the escalation of the Bawku conflict as the most challenging period of his tenure, following the spread of violence to several…",
-      "categories": [
-        "HP News 10",
-        "National",
-        "Bawku",
-        "Muntaka"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Nadowli-Kaleo NCCE engages youth groups on rule of law, and the fight against corruption",
-      "link": "https://www.myjoyonline.com/nadowli-kaleo-ncce-engages-youth-groups-on-rule-of-law-and-the-fight-against-corruption/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T06:08:08.000Z",
-      "summary": "The Nadowli-Kaleo District Directorate of the National Commission for Civic Education (NCCE) has engaged selected youth groups in the district to strengthen their participation in the fight…",
-      "categories": [
-        "National",
-        "Corruption",
-        "Law",
-        "Nadowli-Kaleo",
-        "NCCE"
       ],
       "site": "https://www.myjoyonline.com/"
     },
