@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-25T03:50:31.883Z",
+  "updated": "2026-12-25T04:00:32.474Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,32 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Pope prays for ‘peace of Christmas’ as Ukraine and Russia truce holds",
+      "link": "https://www.myjoyonline.com/pope-prays-for-peace-of-christmas-as-ukraine-and-russia-truce-holds/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-25T02:06:00.000Z",
+      "summary": "Pope Leo XIV has prayed for the \"peace of Christmas\" all over the world, as he led a Christmas Eve Mass in the Vatican.",
+      "categories": [
+        "International",
+        "Christmas Message",
+        "Pope Leo XIV",
+        "Russia",
+        "Ukraine"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Christmas Eve storm brings flight chaos and flood warnings to US",
+      "link": "https://www.myjoyonline.com/christmas-eve-storm-brings-flight-chaos-and-flood-warnings-to-us/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-25T00:05:00.000Z",
+      "summary": "Winter storms across the US are wreaking havoc on holiday travel as thousands of travellers face delays, cancellations, and ground stops due to inclement weather.",
+      "categories": [
+        "News"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "DVLA CEO reveals how he united divided directors to drive results",
       "link": "https://www.myjoyonline.com/dvla-ceo-reveals-how-he-united-divided-directors-to-drive-results/",
@@ -99,34 +125,6 @@ window.GDC_PAPERS = {
         "National",
         "DVLA",
         "New number plates"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "DVLA to roll out new vehicle number plates from February 1, 2027",
-      "link": "https://www.myjoyonline.com/dvla-to-roll-out-new-vehicle-number-plates-from-february-1-2027/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T22:12:00.000Z",
-      "summary": "The Driver and Vehicle Licensing Authority (DVLA) has announced that the rollout of its new Radio Frequency Identification (RFID)-enabled vehicle number plates will begin on February 1…",
-      "categories": [
-        "National",
-        "Top Story",
-        "DVLA",
-        "New number plates"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Real Madrid forward Vinicius Jr could be targeted again in January window",
-      "link": "https://www.myjoyonline.com/real-madrid-forward-vinicius-jr-could-be-targeted-again-in-january-window/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T21:52:00.000Z",
-      "summary": "Arsenal could revive their interest in Real Madrid forward Vinicius Jr in January, Sky Sports News understands.",
-      "categories": [
-        "Football",
-        "Arsenal",
-        "Real Madrid",
-        "Vinicius Jr"
       ],
       "site": "https://www.myjoyonline.com/"
     },
