@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-25T10:03:15.959Z",
+  "updated": "2026-12-25T10:13:16.062Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Gov’t Moves to Retire Remaining GH¢15.98bn of February 2027 Bonds Before Year-End",
+      "link": "https://thehighstreetjournal.com/govt-moves-to-retire-remaining-gh%c2%a215-98bn-of-february-2027-bonds-before-year-end/",
+      "source": "The High Street Journal",
+      "published": "2026-12-25T10:05:00.000Z",
+      "summary": "Government is offering bondholders early repayment of GH¢15.98 billion as it seeks to reduce pressure from GH¢52.6 billion in scheduled domestic debt payments next year."
+    },
     {
       "title": "Nigeria Plans US$1.65bn Plant to Convert Natural Gas Into Industrial Chemicals",
       "link": "https://thehighstreetjournal.com/nigeria-plans-us1-65bn-plant-to-convert-natural-gas-into-industrial-chemicals/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-21T05:00:00.000Z",
       "summary": "IMF Finance & Development editor says rising government debt, geopolitical shocks and uncertainty are testing central banks' independence, credibility and ability to control inflation"
-    },
-    {
-      "title": "Banks wrote off GH¢2.5bn as bad debt in 10 months of 2026",
-      "link": "https://www.myjoyonline.com/banks-wrote-off-gh%c2%a22-5bn-as-bad-debt-in-10-months-of-2026/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T01:01:52.000Z",
-      "summary": "Banks in Ghana wrote off GH¢2.5 billion as bad debt in the first 10 months of 2026. This was a 56.7% year-on-year increase over the GH¢1.3 billion recorded in October 2025. According to the…"
     }
   ]
 };

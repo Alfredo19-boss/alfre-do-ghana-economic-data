@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-25T10:03:45.977Z",
+  "updated": "2026-12-25T10:13:46.373Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Police arrest 37 suspects in Christmas special operations across Bono East Region",
+      "link": "https://www.myjoyonline.com/police-arrest-37-suspects-in-christmas-special-operations-across-bono-east-region/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-25T10:06:23.000Z",
+      "summary": "The Ghana Police Service has arrested 37 suspects during a series of swoops across the Bono East Region as part of its Christmas special operations.",
+      "categories": [
+        "Crime",
+        "Regional",
+        "Bono Region",
+        "Christmas special operation",
+        "Ghana Police Service"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Vice President wishes Ghanaians peaceful Christmas, prosperous New Year",
       "link": "https://www.graphic.com.gh/news/general-news/vice-president-wishes-ghanaians-peaceful-christmas-prosperous-new-year.html",
@@ -145,19 +160,6 @@ window.GDC_PAPERS = {
       "categories": [
         "Music",
         "DJ Sky"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "DVLA unveils new security feature to expose fake number plates",
-      "link": "https://www.myjoyonline.com/dvla-unveils-new-security-feature-to-expose-fake-number-plates/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-25T04:59:00.000Z",
-      "summary": "The Driver and Vehicle Licensing Authority (DVLA) has unveiled an ultraviolet security feature on its new vehicle number plates to help police officers detect counterfeit plates.",
-      "categories": [
-        "National",
-        "DVLA",
-        "New number plate"
       ],
       "site": "https://www.myjoyonline.com/"
     },
