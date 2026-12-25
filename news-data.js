@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-25T05:00:31.410Z",
+  "updated": "2026-12-25T05:05:35.119Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,34 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Christmas Is Reminding Some Workers of the Life They Have Little Time to Live",
+      "link": "https://thehighstreetjournal.com/christmas-is-reminding-some-workers-of-the-life-they-have-little-time-to-live/",
+      "source": "The High Street Journal",
+      "published": "2026-12-25T05:05:00.000Z",
+      "summary": "Beyond the festivities, Christmas gives many workers something their salaries cannot always buy: the time and freedom to enjoy the lives they work to afford."
+    },
+    {
+      "title": "How Keeping Some Cash on Hand Could Save Your Christmas Spending",
+      "link": "https://thehighstreetjournal.com/how-keeping-some-cash-on-hand-could-save-your-christmas-spending/",
+      "source": "The High Street Journal",
+      "published": "2026-12-25T05:03:00.000Z",
+      "summary": "Canada's advisory on emergency cash highlights the need for alternative payment options as Ghanaians prepare for the festive season."
+    },
+    {
+      "title": "Stronger Data Protection Could Help Curb Fraud as Digital Scams Persist",
+      "link": "https://thehighstreetjournal.com/stronger-data-protection-could-help-curb-fraud-as-digital-scams-persist/",
+      "source": "The High Street Journal",
+      "published": "2026-12-25T05:02:00.000Z",
+      "summary": "Growing unsolicited communications raise questions about consent, accountability and the handling of consumers' personal information."
+    },
+    {
+      "title": "Ghana’s US$200M Nuclear Investment Raises Stakes For Energy Security And Programme Readiness",
+      "link": "https://thehighstreetjournal.com/ghanas-us200-million-nuclear-investment-raises-stakes-for-energy-security-and-programme-readiness/",
+      "source": "The High Street Journal",
+      "published": "2026-12-25T05:01:00.000Z",
+      "summary": "Ghana’s US$200 million nuclear preparation investment could strengthen energy security, industrial growth and local expertise, but timely delivery of technical, regulatory and financing…"
+    },
     {
       "title": "Martell Brings Music, Rooftop Experiences to AfroFuture’s New Accra Destination",
       "link": "https://thehighstreetjournal.com/martell-brings-music-rooftop-experiences-to-afrofutures-new-accra-destination/",
@@ -1042,34 +1070,6 @@ window.GDC_NEWS = {
       "source": "Ghana News Agency",
       "published": "2026-12-20T17:50:11.000Z",
       "summary": "Stay up-to-date on the latest news from Ghana and the world. Visit the Ghana News Agency (GNA) website now. GNA provides comprehensive coverage of Ghanaian politics, economy, business and…"
-    },
-    {
-      "title": "Shielding the Supply Chain Against El Niño: CAG Proposes Guidelines to Agribusinesses & Finance Sector",
-      "link": "https://thehighstreetjournal.com/shielding-the-supply-chain-against-el-nino-cag-proposes-guidelines-to-agribusinesses-finance-sector/",
-      "source": "The High Street Journal",
-      "published": "2026-12-20T16:00:28.000Z",
-      "summary": "The Chamber of Agribusiness Ghana urges businesses and financial institutions to prepare for El Niño by securing drought-resistant inputs, strengthening storage, building food reserves…"
-    },
-    {
-      "title": "Festive Season Travel Creates New Revenue Opportunities for Ghana’s Ride-Hailing Operators",
-      "link": "https://thehighstreetjournal.com/festive-season-travel-creates-new-revenue-opportunities-for-ghanas-ride-hailing-operators/",
-      "source": "The High Street Journal",
-      "published": "2026-12-20T15:00:47.000Z",
-      "summary": "Increased visitor arrivals, social outings and heavy traffic are creating additional earning opportunities for drivers on platforms such as Bolt, Uber and Yango."
-    },
-    {
-      "title": "Promoting green mobility, penalising green choices: A citizen’s experience of Ghana import regime",
-      "link": "https://www.ghanabusinessnews.com/2026/12/20/promoting-green-mobility-penalising-green-choices-a-citizens-experience-of-ghana-import-regime/",
-      "source": "Ghana Business News",
-      "published": "2026-12-20T14:13:09.000Z",
-      "summary": "In 2025, I decided to import a 2023 Toyota Highlander Hybrid with a 2.5-litre engine from the United States of America."
-    },
-    {
-      "title": "Credit union disburses GH¢2.28m in loans to members in 2025",
-      "link": "https://www.ghanabusinessnews.com/2026/12/20/credit-union-disburses-gh%c2%a22-28m-in-loans-to-members-in-2025/",
-      "source": "Ghana Business News",
-      "published": "2026-12-20T14:10:16.000Z",
-      "summary": "The GNCCI Co-operative Credit Union Limited disbursed GH¢2.28 million in loans to its members in 2025, representing a significant increase over the GH¢1.34 million recorded in 2024."
     }
   ]
 };

@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-25T05:00:32.410Z",
+  "updated": "2026-12-25T05:05:36.222Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,32 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Nigeria’s Obi accuses Tinubu of tolerating violence ahead of key January vote",
+      "link": "https://www.myjoyonline.com/nigerias-obi-accuses-tinubu-of-tolerating-violence-ahead-of-key-january-vote/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-25T04:40:00.000Z",
+      "summary": "Nigerian opposition presidential candidate Peter Obi accused President Bola Tinubu on Wednesday of tolerating attacks on his supporters and demanded arrests over political violence ahead…",
+      "categories": [
+        "Africa",
+        "Nigeria",
+        "Peter Obi"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Six killed after lightning strikes soccer game in South Africa",
+      "link": "https://www.myjoyonline.com/six-killed-after-lightning-strikes-soccer-game-in-south-africa/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-25T04:31:00.000Z",
+      "summary": "Six people were killed and 11 ​others injured after ‌being struck by lightning while playing soccer in northern ​South Africa on ​Wednesday, local officials said.",
+      "categories": [
+        "Africa",
+        "Lightning",
+        "South Africa"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Libyan authorities reopen Tripoli International Airport after 12 years of closure",
       "link": "https://www.myjoyonline.com/libyan-authorities-reopen-tripoli-international-airport-after-12-years-of-closure/",
@@ -95,34 +121,6 @@ window.GDC_PAPERS = {
         "Africa",
         "Somali refugees",
         "US deportation"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Trump to sign bill restricting China’s access to AI chips; Beijing threatens retaliation",
-      "link": "https://www.myjoyonline.com/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-threatens-retaliation/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-25T03:07:00.000Z",
-      "summary": "US President Donald Trump said on Thursday he would sign legislation tightening ​restrictions on China's access to advanced American AI chips",
-      "categories": [
-        "Technology",
-        "Ai chips",
-        "China",
-        "Donald Trump",
-        "Nvidia"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Indian tax agency summonses Samsung’s Southwest Asia CEO and others, sources say",
-      "link": "https://www.myjoyonline.com/indian-tax-agency-summonses-samsungs-southwest-asia-ceo-and-others-sources-say/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-25T02:59:00.000Z",
-      "summary": "Indian authorities have summoned senior Samsung executives, including Southwest Asia CEO J.B. Park, ‌as part of their investigation into alleged tax evasion by the company over parts for…",
-      "categories": [
-        "Technology",
-        "India",
-        "Samsung"
       ],
       "site": "https://www.myjoyonline.com/"
     },
