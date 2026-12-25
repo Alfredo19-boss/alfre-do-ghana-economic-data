@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-25T12:23:16.268Z",
+  "updated": "2026-12-25T12:33:15.223Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Ghana Ranks 10th in Africa and Second in West Africa for Airline Seat Capacity This December",
+      "link": "https://thehighstreetjournal.com/ghana-ranks-10th-in-africa-and-second-in-west-africa-for-airline-seat-capacity-this-december/",
+      "source": "The High Street Journal",
+      "published": "2026-12-25T12:25:00.000Z",
+      "summary": "Ghana ranks tenth in Africa and second in West Africa for December airline capacity, recording the third-fastest growth among the continent’s ten largest aviation markets."
+    },
     {
       "title": "BoG Expands List of Authorised Interbank Forex Firms From 15 to 20 for 2027",
       "link": "https://thehighstreetjournal.com/bog-expands-list-of-authorised-interbank-forex-firms-from-15-to-20-for-2027/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "Ghana Business News",
       "published": "2026-12-21T07:06:06.000Z",
       "summary": "Two speakers participating in a discussion on the evolution of cross-border payments and international trade have said the future of the sector would depend on improving interoperability…"
-    },
-    {
-      "title": "Trade minister urges Ghanaians to patronise made-in-Ghana products",
-      "link": "https://www.ghanabusinessnews.com/2026/12/21/trade-minister-urges-ghanaians-to-patronise-made-in-ghana-products/",
-      "source": "Ghana Business News",
-      "published": "2026-12-21T06:54:13.000Z",
-      "summary": "Mrs Elizabeth Ofosu-Adjare, the Minister of Trade, Agribusiness and Industry, has urged Ghanaians to increase patronage of locally manufactured products to support industrialisation, create…"
     }
   ]
 };

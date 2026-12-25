@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-25T12:23:46.932Z",
+  "updated": "2026-12-25T12:33:45.571Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,13 +21,27 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Four RisingSun pupils become UCMAS world champions as 18 represent Ghana in Sri Lanka",
+      "link": "https://www.myjoyonline.com/four-risingsun-pupils-become-ucmas-world-champions-as-18-represent-ghana-in-sri-lanka/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-25T12:22:37.000Z",
+      "summary": "Four pupils of RisingSun Montessori Schools Limited in Accra have won world championship titles at the 2026 UCMAS International Competition in Sri Lanka, while seven other students from the…",
+      "categories": [
+        "Education",
+        "Ghana",
+        "RisingSun",
+        "UCMAS"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Fire guts plastic manufacturing company in Tamale, destroys industrial machinery",
       "link": "https://www.myjoyonline.com/fire-guts-plastic-manufacturing-company-in-tamale-destroys-industrial-machinery/",
       "source": "MyJoyOnline",
       "published": "2026-12-25T12:14:43.000Z",
       "summary": "A fire has swept through Mini Plus, a plastic manufacturing company in Tamale, destroying industrial machinery worth thousands of cedis. The Lebanese-owned company suffered extensive…",
       "categories": [
-        "HP News 2",
+        "HP News 3",
         "Regional",
         "Fire Outbreak",
         "plastic manufacturing company",
@@ -164,20 +178,6 @@ window.GDC_PAPERS = {
         "Regional",
         "Kintampo South District",
         "Road Accident"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Tano South Assembly to recruit more sanitation workers, deploy additional waste bins in 2027",
-      "link": "https://www.myjoyonline.com/tano-south-assembly-to-recruit-more-sanitation-workers-deploy-additional-waste-bins-in-2027/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-25T09:50:09.000Z",
-      "summary": "The Tano South Municipal Assembly in the Ahafo Region has announced plans to intensify its sanitation and hygiene drive in 2027, including the recruitment of 30 additional sanitation…",
-      "categories": [
-        "HP News 8",
-        "News",
-        "Sanitation workers",
-        "Tano South Assembly"
       ],
       "site": "https://www.myjoyonline.com/"
     },
