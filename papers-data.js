@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-25T02:50:31.428Z",
+  "updated": "2026-12-25T02:55:30.922Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Real Madrid forward Vinicius Jr could be targeted again in January window",
+      "link": "https://www.myjoyonline.com/real-madrid-forward-vinicius-jr-could-be-targeted-again-in-january-window/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T21:52:00.000Z",
+      "summary": "Arsenal could revive their interest in Real Madrid forward Vinicius Jr in January, Sky Sports News understands.",
+      "categories": [
+        "Football",
+        "Arsenal",
+        "Real Madrid",
+        "Vinicius Jr"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Liverpool favour Fajardo as new technical director",
       "link": "https://www.myjoyonline.com/liverpool-favour-fajardo-as-new-technical-director/",
@@ -112,19 +126,6 @@ window.GDC_PAPERS = {
         "HP News 1",
         "National",
         "Joy FM Family Party in the Park"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Former NHIA board chair Dr Ernest Kwarko honoured for expanding access to specialist medical training",
-      "link": "https://www.myjoyonline.com/former-nhia-board-chair-dr-ernest-kwarko-honoured-for-expanding-access-to-specialist-medical-training/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T18:56:30.000Z",
-      "summary": "The Ghana College of Physicians and Surgeons has honoured former Board Chairman of the National Health Insurance Authority (NHIA), Dr Ernest Kwadwo Puni Kwarko, for his contribution to…",
-      "categories": [
-        "Education",
-        "Medical training",
-        "NHIA board"
       ],
       "site": "https://www.myjoyonline.com/"
     },
