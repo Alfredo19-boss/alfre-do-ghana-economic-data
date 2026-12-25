@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-25T22:15:52.795Z",
+  "updated": "2026-12-25T22:25:52.963Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Akpaloo granted GH¢15m bail in COCOBOD road contract case",
+      "link": "https://www.myjoyonline.com/akpaloo-granted-gh%c2%a215m-bail-in-cocobod-road-contract-case/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-25T21:56:00.000Z",
+      "summary": "The Accra High Court has granted Percival Kofi Akpaloo bail in the sum of GH¢15 million with three sureties in a case involving an alleged financial loss to the state through a COCOBOD road…",
+      "categories": [
+        "National",
+        "COCOBOD",
+        "Percival Kofi Akpaloo"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Africa’s next natural resource is data: Why the digital & AI Economy Will Be Built on Information",
       "link": "https://www.myjoyonline.com/africas-next-natural-resource-is-data-why-the-digital-ai-economy-will-be-built-on-information/",
@@ -115,19 +128,6 @@ window.GDC_PAPERS = {
         "Health workers",
         "Kwabena Mintah Akandoh",
         "Medical equipment"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "China warns of global economic chaos over US chip law",
-      "link": "https://www.myjoyonline.com/china-warns-of-global-economic-chaos-over-us-chip-law/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-25T19:07:17.000Z",
-      "summary": "China has warned that new US controls on chip exports will lead to \"massive disruption and chaos in international supply chains\" if they become law.",
-      "categories": [
-        "International",
-        "China",
-        "US"
       ],
       "site": "https://www.myjoyonline.com/"
     },
