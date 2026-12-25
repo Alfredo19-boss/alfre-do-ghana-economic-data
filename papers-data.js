@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-25T14:53:45.582Z",
+  "updated": "2026-12-25T15:13:46.341Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,31 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Kenyasi No. 1 Youth Association marks 20th anniversary with Resource Centre, ICT push",
+      "link": "https://www.myjoyonline.com/kenyasi-no-1-youth-association-marks-20th-anniversary-with-resource-centre-ict-push/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-25T15:10:11.000Z",
+      "summary": "The Kenyasi No. 1 Youth Association (KNYA) has capped its 20th-anniversary celebrations with an ambitious infrastructure and skills development agenda, notably a modern Youth Development…",
+      "categories": [
+        "Regional",
+        "Kenyasi No. 1",
+        "Youth Association",
+        "Youth Development Resource Centre"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Bawumia spends Christmas Day with inmates at Nsawam including Wontumi and Camila Alhassan",
+      "link": "https://www.graphic.com.gh/news/general-news/bawumia-spends-christmas-day-with-inmates-at-nsawam-including-wontumi-and-camila-alhassan.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-25T14:51:21.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "North Tongu mothers to receive free childbirth care on Christmas Day – Ablakwa",
       "link": "https://www.myjoyonline.com/north-tongu-mothers-to-receive-free-childbirth-care-on-christmas-day-ablakwa/",
@@ -149,21 +174,6 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Christmas message: Catholic bishops caution against price inflation, expired goods and fake news",
-      "link": "https://www.myjoyonline.com/christmas-message-catholic-bishops-caution-against-price-inflation-expired-goods-and-fake-news/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-25T13:58:58.000Z",
-      "summary": "The Ghana Catholic Bishops' Conference has urged Ghanaians to embrace the true spiritual significance of Christmas, cautioning against excessive commercialisation and calling for integrity…",
-      "categories": [
-        "HP News 10",
-        "National",
-        "Catholic Bishops",
-        "Christmas",
-        "Inflation"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Mion: Bush fire destroys over 13,000 tubers of yam estimated at GH¢40,000",
       "link": "https://www.graphic.com.gh/news/general-news/mion-bush-fire-destroy-over-13-000-tubers-of-yam-estimated-at-ghc40-000.html",
       "source": "Daily Graphic",
@@ -250,17 +260,6 @@ window.GDC_PAPERS = {
         "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "PSWU congratulates Caesar Abagali on appointment as GNA General Manager",
-      "link": "https://www.graphic.com.gh/news/general-news/pswu-congratulates-caesar-abagali-on-appointment-as-gna-general-manager.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-25T11:43:08.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "More than 100 children benefit from WABs Gives Back initiative",
