@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-25T03:25:31.358Z",
+  "updated": "2026-12-25T03:30:31.067Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,34 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Sale of Meta smart glasses banned in Netherlands",
+      "link": "https://www.myjoyonline.com/sale-of-meta-smart-glasses-banned-in-netherlands/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T23:06:00.000Z",
+      "summary": "Meta must immediately stop selling its smart glasses in the Netherlands, a court has ruled.",
+      "categories": [
+        "Technology",
+        "Meta",
+        "Netherlands",
+        "Smart Glasses"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Justice for All Programme sits at Kumasi Central and Obuasi prisons",
+      "link": "https://www.myjoyonline.com/justice-for-all-programme-sits-at-kumasi-central-and-obuasi-prisons/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T22:53:00.000Z",
+      "summary": "The Justice for All Programme has held sessions at the Kumasi Central and Obuasi prisons to address pre-trial cases, hearing 31 applications at Kumasi Central Prison and 11 cases at the…",
+      "categories": [
+        "National",
+        "Justice For All Programme",
+        "Kumasi",
+        "Obuasi"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Intensify reparations fight — Rev. Al Sharpton urges Africans",
       "link": "https://www.myjoyonline.com/intensify-reparations-fight-rev-al-sharpton-urges-africans/",
@@ -99,31 +127,6 @@ window.GDC_PAPERS = {
         "Football",
         "Al-Nassr",
         "Ronaldo"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Chasing Messi and solving No 9 issue – inside Raphinha’s brilliant season",
-      "link": "https://www.myjoyonline.com/chasing-messi-and-solving-no-9-issue-inside-raphinhas-brilliant-season/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T21:16:00.000Z",
-      "summary": "When Raphinha was struggling to establish himself as an undisputed starter at Barcelona in the 2023-24 season, few could have predicted that just two years later he would be chasing a…",
-      "categories": [
-        "Football",
-        "Barcelona",
-        "Raphinha"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Viral video of ambulance transporting unauthorised goods is three years old – Ambulance Service clarifies",
-      "link": "https://www.myjoyonline.com/viral-video-of-ambulance-transporting-unauthorised-goods-is-three-years-old-ambulance-service-clarifies/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T20:33:41.000Z",
-      "summary": "The National Ambulance Service has clarified that a video circulating on social media showing an ambulance being used to transport unauthorised goods dates back approximately three years…",
-      "categories": [
-        "National",
-        "Ghana National Ambulance Service"
       ],
       "site": "https://www.myjoyonline.com/"
     },
