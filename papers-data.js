@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-25T04:15:32.618Z",
+  "updated": "2026-12-25T04:20:32.412Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "US student loan firm Navient investigates alleged theft of 1.1 million records",
+      "link": "https://www.myjoyonline.com/us-student-loan-firm-navient-investigates-alleged-theft-of-1-1-million-records/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-25T02:52:00.000Z",
+      "summary": "US student loan finance company Navient is investigating claims by a cyber extortion group that it stole roughly 1.1 ​million loan records, a company spokesperson said on Thursday.",
+      "categories": [
+        "International",
+        "Navient",
+        "Student loan firm"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "‘I didn’t single anyone out’ – DVLA CEO on his leadership approach",
       "link": "https://www.myjoyonline.com/i-didnt-single-anyone-out-dvla-ceo-on-his-leadership-approach/",
@@ -109,20 +122,6 @@ window.GDC_PAPERS = {
         "National",
         "DVLA",
         "Julius Neequaye Kotey"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Sale of Meta smart glasses banned in Netherlands",
-      "link": "https://www.myjoyonline.com/sale-of-meta-smart-glasses-banned-in-netherlands/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T23:06:00.000Z",
-      "summary": "Meta must immediately stop selling its smart glasses in the Netherlands, a court has ruled.",
-      "categories": [
-        "Technology",
-        "Meta",
-        "Netherlands",
-        "Smart Glasses"
       ],
       "site": "https://www.myjoyonline.com/"
     },
