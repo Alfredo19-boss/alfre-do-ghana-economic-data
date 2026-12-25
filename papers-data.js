@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-25T04:30:32.199Z",
+  "updated": "2026-12-25T04:35:32.039Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,31 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "US court finds FBI violated domestic surveillance rules",
+      "link": "https://www.myjoyonline.com/us-court-finds-fbi-violated-domestic-surveillance-rules/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-25T03:37:00.000Z",
+      "summary": "US intelligence officials released a court ruling showing that the FBI had violated rules governing a contentious domestic surveillance program, a day after the ​Senate voted to extend it.",
+      "categories": [
+        "International",
+        "FBI"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "US judge blocks Trump policy that removed migrant detainees’ location data",
+      "link": "https://www.myjoyonline.com/us-judge-blocks-trump-policy-that-removed-migrant-detainees-location-data/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-25T03:29:00.000Z",
+      "summary": "A US judge on Thursday temporarily ​blocked the Trump administration from removing migrants' locations ‌from a publicly accessible immigration detention database, saying a new policy made…",
+      "categories": [
+        "International",
+        "Donald Trump",
+        "Migrant detainee"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "US judge temporarily blocks Trump effort to deport Somali refugees",
       "link": "https://www.myjoyonline.com/us-judge-temporarily-blocks-trump-effort-to-deport-somali-refugees/",
@@ -97,34 +122,6 @@ window.GDC_PAPERS = {
         "Africa",
         "DR Congo",
         "Flood"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "The Nairobi roundabout home to 50 churches",
-      "link": "https://www.myjoyonline.com/the-nairobi-roundabout-home-to-50-churches/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-25T02:15:00.000Z",
-      "summary": "One roundabout in Nairobi will be especially busy this Christmas - it is home to about 50 different churches and people come from across Kenya's capital to worship there.",
-      "categories": [
-        "Africa",
-        "Church",
-        "Nairobi"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Pope prays for ‘peace of Christmas’ as Ukraine and Russia truce holds",
-      "link": "https://www.myjoyonline.com/pope-prays-for-peace-of-christmas-as-ukraine-and-russia-truce-holds/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-25T02:06:00.000Z",
-      "summary": "Pope Leo XIV has prayed for the \"peace of Christmas\" all over the world, as he led a Christmas Eve Mass in the Vatican.",
-      "categories": [
-        "International",
-        "Christmas Message",
-        "Pope Leo XIV",
-        "Russia",
-        "Ukraine"
       ],
       "site": "https://www.myjoyonline.com/"
     },
