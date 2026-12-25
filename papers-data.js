@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-25T15:33:45.985Z",
+  "updated": "2026-12-25T17:03:51.368Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,48 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Black Star HOGs promote road safety through Christmas charity ride",
+      "link": "https://www.myjoyonline.com/black-star-hogs-promote-road-safety-through-christmas-charity-ride/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-25T16:48:53.000Z",
+      "summary": "The Black Star HOGs have reaffirmed their commitment to road safety and charitable activities through their annual End-of-Year Christmas Charity Ride.",
+      "categories": [
+        "National",
+        "Black Star HOGs",
+        "Christmas charity ride"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Multimedia Group wraps up two-day Christmas live chicken discount sales",
+      "link": "https://www.myjoyonline.com/multimedia-group-wraps-up-two-day-christmas-live-chicken-discount-sales/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-25T16:16:33.000Z",
+      "summary": "The Multimedia Group Limited's two-day Christmas live chicken discount sales have ended at the Joy FM Car Park following strong patronage from shoppers over the two days.",
+      "categories": [
+        "National",
+        "Top Story",
+        "Multimedia Group Limited",
+        "Xmas Live Chicken Discount Sales"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Sports Minister receives 300 footballs from Nguvu Mining for Buem initiative",
+      "link": "https://www.myjoyonline.com/sports-minister-receives-300-footballs-from-nguvu-mining-for-buem-initiative/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-25T16:05:01.000Z",
+      "summary": "The donation, which forms part of the company's corporate social responsibility (CSR) programme, is aimed at strengthening grassroots football, promoting sporting participation among young…",
+      "categories": [
+        "Football",
+        "Sports",
+        "Kofi Adams",
+        "Nguvu Mining",
+        "Sports Minister"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Akandoh urges health workers to uphold professionalism and respect for patients",
       "link": "https://www.myjoyonline.com/akandoh-urges-health-workers-to-uphold-professionalism-and-respect-for-patients/",
@@ -40,11 +82,23 @@ window.GDC_PAPERS = {
       "published": "2026-12-25T15:23:20.000Z",
       "summary": "The University of Health and Allied Sciences (UHAS) has been thrown into mourning following the death of Linda Entsie, a Level 400 student pursuing a Bachelor of Dietetics, after a motor…",
       "categories": [
+        "HP News 2",
         "National",
         "Akuse Junction",
         "UHAS"
       ],
       "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "DVLA to charge GH¢400 for new smart RFID vehicle number plates from February 1, 2027, current plates cost average GH¢200",
+      "link": "https://www.graphic.com.gh/news/general-news/dvla-to-charge-ghc400-for-new-smart-number-plates-from-february-2027.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-25T15:21:38.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "Kenyasi No. 1 Youth Association marks 20th anniversary with Resource Centre, ICT push",
@@ -98,53 +152,6 @@ window.GDC_PAPERS = {
         "Korle Bu",
         "MELPWU",
         "Strike"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Christmas beyond the decorations",
-      "link": "https://www.myjoyonline.com/christmas-beyond-the-decorations/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-25T14:36:26.000Z",
-      "summary": "Christmas is here again. A season of beautiful lights, decorated Christmas trees, shopping, expensive gifts, delicious meals, family reunions, and celebrations. But as we celebrate, there…",
-      "categories": [
-        "HP Opinion 2",
-        "National",
-        "Opinion",
-        "Christmas",
-        "Christmas decorations",
-        "Stephen Armah Quaye"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Dr Bawumia spends Christmas with Wontumi and other inmates at Nsawam Prison",
-      "link": "https://www.myjoyonline.com/dr-bawumia-spends-christmas-with-wontumi-and-other-inmates-at-nsawam-prison/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-25T14:30:36.000Z",
-      "summary": "New Patriotic Party (NPP) flagbearer Dr Mahamudu Bawumia has spent Christmas with the party's former Ashanti Regional Chairman Bernard Antwi Boasiako, popularly known as Chairman Wontumi…",
-      "categories": [
-        "National",
-        "Chairman Wontumi",
-        "Christmas",
-        "Dr Mahamudu Bawumia",
-        "Nsawam medium security prison"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "From the Screen to the Soil: Borteyman is closer",
-      "link": "https://www.myjoyonline.com/from-the-screen-to-the-soil-borteyman-is-closer/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-25T14:25:11.000Z",
-      "summary": "Hon. Kofi Iddie Adams invited Samson Deen to present his plan in person, agreed to his approach in principle and allocated a portion of the Borteyman land for disability sport. The home…",
-      "categories": [
-        "Features",
-        "In Focus",
-        "National",
-        "Borteyman",
-        "Kofi Adams",
-        "Sports"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -208,17 +215,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/ecg-completes-90-of-katamanso-substation-120-000-customers-to-get-improved-power-supply.html",
       "source": "Daily Graphic",
       "published": "2026-12-25T13:13:13.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "NCA tightens regulatory sanctions on allowable call drop rate threshold; Telcos are now allowed only one percent call drop rate from previous 3%",
-      "link": "https://www.graphic.com.gh/news/general-news/nca-tightens-call-drop-rate-threshold-from-three-to-one-per-cent.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-25T12:59:00.000Z",
       "summary": "",
       "categories": [
         "General News"

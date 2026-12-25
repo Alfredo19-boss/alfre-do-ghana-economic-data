@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-25T15:33:15.921Z",
+  "updated": "2026-12-25T17:03:20.830Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,27 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Dutch Court Orders Meta to Halt Smart Glasses Sales Over Privacy Risks",
+      "link": "https://thehighstreetjournal.com/meta-ordered-to-halt-smart-glasses-sales/",
+      "source": "The High Street Journal",
+      "published": "2026-12-25T16:24:00.000Z",
+      "summary": "The interim decision by the Amsterdam District Court also bars Meta from processing recordings of people living in the country or using the footage to train artificial intelligence models"
+    },
+    {
+      "title": "South Korea Investigates Suspected AI-Powered Hack Exposing Data of 860,000 Travellers",
+      "link": "https://thehighstreetjournal.com/south-korea-investigates-ai-powered-hack/",
+      "source": "The High Street Journal",
+      "published": "2026-12-25T16:11:23.000Z",
+      "summary": "The potentially exposed information includes travellers' names, dates of birth, the first three characters of passport numbers and customs declaration details."
+    },
+    {
+      "title": "Operating at Just 20% of Capacity, Tema–Mpakadan Railway Looks to Christmas Tourism for More Business",
+      "link": "https://thehighstreetjournal.com/operating-at-just-20-of-capacity-tema-mpakadan-railway-looks-to-christmas-tourism-for-more-business/",
+      "source": "The High Street Journal",
+      "published": "2026-12-25T16:10:00.000Z",
+      "summary": "Ghana is targeting Christmas holidaymakers to generate additional business for the Tema–Mpakadan railway, which currently operates at only a fifth of its potential capacity."
+    },
     {
       "title": "Poor Network at Concerts and Church Events? NCA Says Organisers Can Request Extra Capacity",
       "link": "https://thehighstreetjournal.com/poor-network-at-concerts-and-church-events-nca-says-organisers-can-request-extra-capacity/",
@@ -1049,27 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-21T10:43:40.000Z",
       "summary": "The Trade Minister has urged Ghanaians to patronise locally manufactured products, while encouraging international investors to partner local businesses to strengthen industrialisation…"
-    },
-    {
-      "title": "JM Mobility launches Yuchai-powered Foton trucks to boost Ghana’s transport and construction sectors",
-      "link": "https://www.myjoyonline.com/jm-mobility-launches-yuchai-powered-foton-trucks-to-boost-ghanas-transport-and-construction-sectors/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T10:08:51.000Z",
-      "summary": "Japan Motors, now JM Mobility, has launched a new range of Yuchai-powered Foton trucks in Ghana, offering businesses an alternative engine technology designed to improve fuel efficiency…"
-    },
-    {
-      "title": "Business Roundtable expands to three African cities in 2027",
-      "link": "https://www.myjoyonline.com/business-roundtable-expands-to-three-african-cities-in-2027/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T09:02:34.000Z",
-      "summary": "The Ishmael Yamson Foundation has unveiled plans for a year-long Business Roundtable (BRT) programme spanning Accra, Kigali and Lagos. The 13th edition will feature six events and two new…"
-    },
-    {
-      "title": "Perseus Mining awards scholarship to 180 tertiary students for 26/27 academic year",
-      "link": "https://www.ghanabusinessnews.com/2026/12/21/perseus-mining-awards-scholarship-to-180-tertiary-students-for-26-27-academic-year/",
-      "source": "Ghana Business News",
-      "published": "2026-12-21T07:29:33.000Z",
-      "summary": "Perseus Mining Ghana Limited (PMGL) has awarded scholarships to 180 brilliant but needy tertiary students from its host and catchment communities for the 2026/2027 academic year."
     }
   ]
 };
