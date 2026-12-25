@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-25T18:23:51.153Z",
+  "updated": "2026-12-25T18:43:50.648Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Pobiman U-turn to be closed for Ofankor–Nsawam road construction",
+      "link": "https://www.myjoyonline.com/pobiman-u-turn-to-be-closed-for-ofankor-nsawam-road-construction/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-25T18:37:12.000Z",
+      "summary": "The Pobiman U-turn on the Ofankor–Nsawam dual carriageway will be closed from Monday, January 4, 2027, to allow construction works on the service roads along the 33.4-kilometre stretch to…",
+      "categories": [
+        "National",
+        "Ofankor–Nsawam road",
+        "Pobiman U-turn"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Kofi Kinaata’s ‘Boot for Boot’: A soundtrack for every situation, every emotion",
       "link": "https://www.myjoyonline.com/kofi-kinaatas-boot-for-boot-a-soundtrack-for-every-situation-every-emotion/",
@@ -133,19 +146,6 @@ window.GDC_PAPERS = {
         "Kofi Adams",
         "Nguvu Mining",
         "Sports Minister"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Akandoh urges health workers to uphold professionalism and respect for patients",
-      "link": "https://www.myjoyonline.com/akandoh-urges-health-workers-to-uphold-professionalism-and-respect-for-patients/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-25T15:25:49.000Z",
-      "summary": "The Minister of Health, Kwabena Mintah Akandoh, has called on health workers to uphold professionalism and ensure patients and their relatives are treated with dignity and respect at all…",
-      "categories": [
-        "National",
-        "Health workers",
-        "Kwabena Mintah Akandoh"
       ],
       "site": "https://www.myjoyonline.com/"
     },
