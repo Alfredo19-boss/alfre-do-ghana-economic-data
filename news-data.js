@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-25T11:53:15.464Z",
+  "updated": "2026-12-25T12:03:17.100Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "BoG Expands List of Authorised Interbank Forex Firms From 15 to 20 for 2027",
+      "link": "https://thehighstreetjournal.com/bog-expands-list-of-authorised-interbank-forex-firms-from-15-to-20-for-2027/",
+      "source": "The High Street Journal",
+      "published": "2026-12-25T12:00:00.000Z",
+      "summary": "Ghanaian banks will have more brokers to facilitate foreign currency transactions in 2027 as the Bank of Ghana expands its list of authorised forex firms."
+    },
     {
       "title": "Japanese Investment Prospects Raise Stakes For Ghana’s Manufacturing and Cocoa Value Addition Drive",
       "link": "https://thehighstreetjournal.com/japanese-investment-prospects-raise-stakes-for-ghanas-manufacturing-and-cocoa-value-addition-drive/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "Ghana Business News",
       "published": "2026-12-21T06:54:13.000Z",
       "summary": "Mrs Elizabeth Ofosu-Adjare, the Minister of Trade, Agribusiness and Industry, has urged Ghanaians to increase patronage of locally manufactured products to support industrialisation, create…"
-    },
-    {
-      "title": "GEPA Has Been Busy — Here Is How Its Export Strategy Is Working",
-      "link": "https://thehighstreetjournal.com/gepa-has-been-busy-here-is-how-its-export-strategy-is-working/",
-      "source": "The High Street Journal",
-      "published": "2026-12-21T05:05:00.000Z",
-      "summary": "GEPA’s aggressive local and global hubs, markets, and festivals lifted Ghana’s non-traditional exports 30.7% to US 5.01billion, targeting US 10billion by 2030."
     }
   ]
 };
