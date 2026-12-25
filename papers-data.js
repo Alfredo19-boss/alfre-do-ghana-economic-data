@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-25T02:55:30.922Z",
+  "updated": "2026-12-25T03:05:31.616Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "DVLA to roll out new vehicle number plates from February 1, 2027",
+      "link": "https://www.myjoyonline.com/dvla-to-roll-out-new-vehicle-number-plates-from-february-1-2027/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T22:12:00.000Z",
+      "summary": "The Driver and Vehicle Licensing Authority (DVLA) has announced that the rollout of its new Radio Frequency Identification (RFID)-enabled vehicle number plates will begin on February 1…",
+      "categories": [
+        "National",
+        "DVLA",
+        "New number plates"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Real Madrid forward Vinicius Jr could be targeted again in January window",
       "link": "https://www.myjoyonline.com/real-madrid-forward-vinicius-jr-could-be-targeted-again-in-january-window/",
@@ -111,21 +124,6 @@ window.GDC_PAPERS = {
         "National",
         "Bunkpurugu",
         "National peace council"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Joy FM Family Party in the Park promises exciting activities at Aburi Botanical Gardens on December 26",
-      "link": "https://www.myjoyonline.com/joy-fm-family-party-in-the-park-promises-exciting-activities-at-aburi-botanical-gardens-on-december-26/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T19:21:52.000Z",
-      "summary": "Families looking to spend quality time together this Boxing Day will have an opportunity to enjoy a day of music, games and entertainment as Joy FM stages the 2026 edition of its Family…",
-      "categories": [
-        "Arts and Culture",
-        "Events",
-        "HP News 1",
-        "National",
-        "Joy FM Family Party in the Park"
       ],
       "site": "https://www.myjoyonline.com/"
     },
