@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-25T03:35:31.676Z",
+  "updated": "2026-12-25T03:50:31.883Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,33 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "DVLA CEO reveals how he united divided directors to drive results",
+      "link": "https://www.myjoyonline.com/dvla-ceo-reveals-how-he-united-divided-directors-to-drive-results/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T23:46:00.000Z",
+      "summary": "Chief Executive Officer of the Driver and Vehicle Licensing Authority (DVLA), Julius Neequaye Kotey, has revealed how he inherited a divided management team and made restoring unity his…",
+      "categories": [
+        "National",
+        "DVLA",
+        "Julius Neequaye Kotey"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "DVLA directors were deeply divided when I took office – Julius Kotey",
+      "link": "https://www.myjoyonline.com/dvla-directors-were-deeply-divided-when-i-took-office-julius-kotey/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T23:24:00.000Z",
+      "summary": "Chief Executive Officer of the Driver and Vehicle Licensing Authority (DVLA), Julius Neequaye Kotey, has revealed that he inherited a deeply divided management team when he assumed office.",
+      "categories": [
+        "HP News 3",
+        "National",
+        "DVLA",
+        "Julius Neequaye Kotey"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Sale of Meta smart glasses banned in Netherlands",
       "link": "https://www.myjoyonline.com/sale-of-meta-smart-glasses-banned-in-netherlands/",
@@ -100,33 +127,6 @@ window.GDC_PAPERS = {
         "Arsenal",
         "Real Madrid",
         "Vinicius Jr"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Liverpool favour Fajardo as new technical director",
-      "link": "https://www.myjoyonline.com/liverpool-favour-fajardo-as-new-technical-director/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T21:40:00.000Z",
-      "summary": "Real Betis sporting director Manu Fajardo is expected to become Liverpool's technical director before the summer transfer window opens.",
-      "categories": [
-        "Football",
-        "Liverpool",
-        "Manu Fajardo",
-        "technical director"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ronaldo scores 992nd goal as Al-Nassr win Super Cup",
-      "link": "https://www.myjoyonline.com/ronaldo-scores-992nd-goal-as-al-nassr-win-super-cup/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T21:28:00.000Z",
-      "summary": "Cristiano Ronaldo scored his 992nd career goal as Al-Nassr beat Al-Ahli 3–1 in the final of the Saudi Super Cup in Kuwait City.",
-      "categories": [
-        "Football",
-        "Al-Nassr",
-        "Ronaldo"
       ],
       "site": "https://www.myjoyonline.com/"
     },
