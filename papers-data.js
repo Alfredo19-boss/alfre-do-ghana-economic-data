@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-25T20:33:50.740Z",
+  "updated": "2026-12-25T20:43:50.425Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "DVLA has no record of exact registered vehicles in Ghana; the data is missing – DVLA boss",
+      "link": "https://www.myjoyonline.com/dvla-has-no-record-of-exact-registered-vehicles-in-ghana-the-data-is-missing-dvla-boss/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-25T20:35:24.000Z",
+      "summary": "The Driver and Vehicle Licensing Authority (DVLA), through its Chief Executive, Julius Neequaye Kotey, has disclosed and confessed that it has lost some data on all registered vehicles in…",
+      "categories": [
+        "National",
+        "DVLA",
+        "Julius Neequaye Kotey"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Newsfile to discuss new utility tariffs, NDC flagbearer race, NLA-KGL deal and Baffoe-Bonnie’s retirement",
       "link": "https://www.myjoyonline.com/newsfile-to-discuss-new-utility-tariffs-ndc-flagbearer-race-nla-kgl-deal-and-baffoe-bonnies-retirement/",
@@ -115,23 +128,6 @@ window.GDC_PAPERS = {
         "National",
         "Ofankor–Nsawam road",
         "Pobiman U-turn"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Kofi Kinaata’s ‘Boot for Boot’: A soundtrack for every situation, every emotion",
-      "link": "https://www.myjoyonline.com/kofi-kinaatas-boot-for-boot-a-soundtrack-for-every-situation-every-emotion/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-25T18:03:35.000Z",
-      "summary": "In a music industry where hit songs are often defined by catchy hooks and infectious beats, Kofi Kinaata continues to remind listeners that the power of music lies just as much in its…",
-      "categories": [
-        "Arts and Culture",
-        "Features",
-        "HP Entertainment 2",
-        "Music",
-        "National",
-        "Boot for Boot",
-        "Kofi Kinaata"
       ],
       "site": "https://www.myjoyonline.com/"
     },
