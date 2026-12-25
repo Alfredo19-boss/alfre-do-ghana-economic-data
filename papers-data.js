@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-25T19:33:51.559Z",
+  "updated": "2026-12-25T19:43:50.685Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,22 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Health Minister presents medical equipment to Akontombra Government Hospital, promises more health workers",
+      "link": "https://www.myjoyonline.com/health-minister-presents-medical-equipment-to-akontombra-government-hospital-promises-more-health-workers/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-25T19:38:54.000Z",
+      "summary": "The Minister of Health, Kwabena Mintah Akandoh, has assured management of the Akontombra Government Hospital in the Western North Region that more doctors, nurses and midwives will be…",
+      "categories": [
+        "Health",
+        "National",
+        "Akontombra Government Hospital",
+        "Health workers",
+        "Kwabena Mintah Akandoh",
+        "Medical equipment"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "China warns of global economic chaos over US chip law",
       "link": "https://www.myjoyonline.com/china-warns-of-global-economic-chaos-over-us-chip-law/",
@@ -143,20 +159,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Multimedia Group wraps up two-day Christmas live chicken discount sales",
-      "link": "https://www.myjoyonline.com/multimedia-group-wraps-up-two-day-christmas-live-chicken-discount-sales/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-25T16:16:33.000Z",
-      "summary": "The Multimedia Group Limited's two-day Christmas live chicken discount sales have ended at the Joy FM Car Park following strong patronage from shoppers over the two days.",
-      "categories": [
-        "HP News 3",
-        "National",
-        "Multimedia Group Limited",
-        "Xmas Live Chicken Discount Sales"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "DVLA to charge GH¢400 for new smart RFID vehicle number plates from February 1, 2027, current plates cost average GH¢200",
