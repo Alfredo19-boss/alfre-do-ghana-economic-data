@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-25T03:30:30.243Z",
+  "updated": "2026-12-25T03:35:30.571Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Sale of Meta smart glasses banned in Netherlands",
+      "link": "https://www.myjoyonline.com/sale-of-meta-smart-glasses-banned-in-netherlands/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T23:06:00.000Z",
+      "summary": "Meta must immediately stop selling its smart glasses in the Netherlands, a court has ruled."
+    },
     {
       "title": "Gov’t Renegotiates NLA-KGL Deal, Secures 50% Share of Lottery Revenue",
       "link": "https://thehighstreetjournal.com/govt-renegotiates-nla-kgl-deal-secures-50-share-of-lottery-revenue/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-20T12:23:28.000Z",
       "summary": "The Acting Managing Director of ARB Apex Bank, Curtis William Brantuo, says ongoing reforms in the microfinance sector will position community banks and other financial institutions to…"
-    },
-    {
-      "title": "Ghana Property Expo @10: Diaspora urged to prioritise due diligence in property investments",
-      "link": "https://www.myjoyonline.com/ghana-property-expo-10-diaspora-urged-to-prioritise-due-diligence-in-property-investments/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-20T12:19:57.000Z",
-      "summary": "The co-founders of the Ghana Property & Lifestyle Expo (GPLE), Anna Agyekum and Victoria Agyekum, have urged members of the Ghanaian diaspora to prioritise due diligence and seek…"
     }
   ]
 };
