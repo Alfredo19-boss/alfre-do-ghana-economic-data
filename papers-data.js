@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-25T19:03:51.742Z",
+  "updated": "2026-12-25T19:13:50.739Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "China warns of global economic chaos over US chip law",
+      "link": "https://www.myjoyonline.com/china-warns-of-global-economic-chaos-over-us-chip-law/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-25T19:07:17.000Z",
+      "summary": "China has warned that new US controls on chip exports will lead to \"massive disruption and chaos in international supply chains\" if they become law.",
+      "categories": [
+        "International",
+        "China",
+        "US"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Pobiman U-turn to be closed for Ofankor–Nsawam road construction",
       "link": "https://www.myjoyonline.com/pobiman-u-turn-to-be-closed-for-ofankor-nsawam-road-construction/",
@@ -131,21 +144,6 @@ window.GDC_PAPERS = {
         "National",
         "Multimedia Group Limited",
         "Xmas Live Chicken Discount Sales"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Sports Minister receives 300 footballs from Nguvu Mining for Buem initiative",
-      "link": "https://www.myjoyonline.com/sports-minister-receives-300-footballs-from-nguvu-mining-for-buem-initiative/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-25T16:05:01.000Z",
-      "summary": "The donation, which forms part of the company's corporate social responsibility (CSR) programme, is aimed at strengthening grassroots football, promoting sporting participation among young…",
-      "categories": [
-        "Football",
-        "Sports",
-        "Kofi Adams",
-        "Nguvu Mining",
-        "Sports Minister"
       ],
       "site": "https://www.myjoyonline.com/"
     },
