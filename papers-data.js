@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-25T13:13:46.377Z",
+  "updated": "2026-12-25T13:23:45.529Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Tricycle rider killed in crash at Buobai Junction",
+      "link": "https://www.myjoyonline.com/tricycle-rider-killed-in-crash-at-buobai-junction/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-25T13:17:43.000Z",
+      "summary": "A tricycle rider has died after being knocked down by a Toyota Yaris at Buobai Junction in the Asokore Mampong Municipality of the Ashanti Region. The deceased, identified only as Nura, is…",
+      "categories": [
+        "Regional",
+        "Buobai Junction",
+        "tricycle rider"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "NCA tightens regulatory sanctions on allowable call drop rate threshold; Telcos are now allowed only one percent call drop rate from previous 3%",
       "link": "https://www.graphic.com.gh/news/general-news/nca-tightens-call-drop-rate-threshold-from-three-to-one-per-cent.html",
@@ -179,29 +192,16 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Ernest Yaw Anim celebrates Christmas with widows, orphans, aged and PWDs in Kumawu",
-      "link": "https://www.myjoyonline.com/ernest-yaw-anim-celebrates-christmas-with-widows-orphans-aged-and-pwds-in-kumawu/",
+      "title": "Ing. Gomashie, NPP Buem donate items and GH¢5,000 cash to support Adonten Health Walk",
+      "link": "https://www.myjoyonline.com/ing-gomashie-npp-buem-donate-items-and-gh%c2%a25000-cash-to-support-adonten-health-walk/",
       "source": "MyJoyOnline",
-      "published": "2026-12-25T11:11:00.000Z",
-      "summary": "The Member of Parliament for Kumawu, Ernest Yaw Anim, has celebrated Christmas with widows, orphans, the aged and persons with disabilities in the constituency. The celebration, held at the…",
+      "published": "2026-12-25T11:12:00.000Z",
+      "summary": "The New Patriotic Party (NPP) in the Buem Constituency, together with Ing. Wisdom Edem Gomashie, has donated assorted items and GH¢5,000 in cash towards the organisation of the 2026 Adonten…",
       "categories": [
-        "National",
-        "Ernest Anim",
-        "Kumawu MP"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Multimedia Group Christmas live chicken discount sales continue today as exercise enters final day",
-      "link": "https://www.myjoyonline.com/multimedia-group-christmas-live-chicken-discount-sales-continue-today-as-exercise-enters-final-day/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-25T10:18:07.000Z",
-      "summary": "The Multimedia Group Limited’s Christmas live chicken discount sales has entered its final day at the Joy FM Car Park in Accra, following the sale of more than 100 birds on the opening day.",
-      "categories": [
-        "National",
-        "Top Story",
-        "Multimedia Group Limited",
-        "Xmas Live Chicken Discount Sales"
+        "News",
+        "Buem",
+        "Gomashie",
+        "NPP"
       ],
       "site": "https://www.myjoyonline.com/"
     },
