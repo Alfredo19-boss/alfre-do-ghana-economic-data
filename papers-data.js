@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-25T06:40:33.258Z",
+  "updated": "2026-12-25T06:50:33.405Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Telecel Foundation transforms Kumasi South Hospital’s mother and baby unit",
+      "link": "https://www.myjoyonline.com/telecel-foundation-transforms-kumasi-south-hospitals-mother-and-baby-unit/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-25T05:43:00.000Z",
+      "summary": "The Telecel Ghana Foundation has handed over a fully renovated Mother and Baby Unit to the Kumasi South Hospital in the Ashanti Region, providing an improved healthcare environment for…",
+      "categories": [
+        "Health",
+        "Kumasi South Hospital",
+        "Mother and Baby Unit",
+        "Telecel Ghana Foundation"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Service excellence critical to Ghana’s global competitiveness – Chief of Staff",
       "link": "https://www.myjoyonline.com/service-excellence-critical-to-ghanas-global-competitiveness-chief-of-staff/",
@@ -108,19 +122,6 @@ window.GDC_PAPERS = {
         "Africa",
         "Libya",
         "Tripoli International Airport"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "New vehicle number plates meet international standards – DVLA CEO",
-      "link": "https://www.myjoyonline.com/new-vehicle-number-plates-meet-international-standards-dvla-ceo-2/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-25T04:16:00.000Z",
-      "summary": "The CEO of the Driver and Vehicle Licensing Authority (DVLA), Julius Neequaye Kotey, has defended the design of Ghana’s new vehicle number plates, insisting that they conform to…",
-      "categories": [
-        "National",
-        "DVLA",
-        "New number plates"
       ],
       "site": "https://www.myjoyonline.com/"
     },
