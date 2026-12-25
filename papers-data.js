@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-25T02:45:30.762Z",
+  "updated": "2026-12-25T02:50:31.428Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Liverpool favour Fajardo as new technical director",
+      "link": "https://www.myjoyonline.com/liverpool-favour-fajardo-as-new-technical-director/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T21:40:00.000Z",
+      "summary": "Real Betis sporting director Manu Fajardo is expected to become Liverpool's technical director before the summer transfer window opens.",
+      "categories": [
+        "Football",
+        "Liverpool",
+        "Manu Fajardo",
+        "technical director"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Ronaldo scores 992nd goal as Al-Nassr win Super Cup",
       "link": "https://www.myjoyonline.com/ronaldo-scores-992nd-goal-as-al-nassr-win-super-cup/",
@@ -111,19 +125,6 @@ window.GDC_PAPERS = {
         "Education",
         "Medical training",
         "NHIA board"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Government to upgrade deprived health facilities to attract more doctors – Akandoh",
-      "link": "https://www.myjoyonline.com/government-to-upgrade-deprived-health-facilities-to-attract-more-doctors-akandoh/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T18:51:47.000Z",
-      "summary": "The government is taking steps to improve infrastructure and expand the capacity of health facilities in underserved districts to attract and retain medical doctors, Health Minister Kwabena…",
-      "categories": [
-        "National",
-        "Government",
-        "Health facilities"
       ],
       "site": "https://www.myjoyonline.com/"
     },
