@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-25T18:43:20.350Z",
+  "updated": "2026-12-25T19:03:19.762Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "From Vehicle Assembly to Regional Hub: Toyota Looks to Expand Ghana Operations",
+      "link": "https://thehighstreetjournal.com/from-vehicle-assembly-to-regional-hub-toyota-looks-to-expand-ghana-operations/",
+      "source": "The High Street Journal",
+      "published": "2026-12-25T19:00:00.000Z",
+      "summary": "Toyota is looking to expand its Ghana operations to serve other African markets under AfCFTA, with additional employment opportunities expected for Ghanaians in the process."
+    },
     {
       "title": "Global Commodity Price Swings Threaten Ghanaian Manufacturers Beyond Exchange Rate Risks",
       "link": "https://thehighstreetjournal.com/global-commodity-price-swings-threaten-ghanaian-manufacturers-beyond-exchange-rate-risks/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-21T11:29:53.000Z",
       "summary": "Real estate developer Waylead Company Ghana Limited has commenced construction of a 1.3-million-litre underground water reservoir at its Alphabet City residential development in…"
-    },
-    {
-      "title": "ACCA Ghana Summit 2026 calls for a future-ready accountancy profession",
-      "link": "https://www.myjoyonline.com/acca-ghana-summit-2026-calls-for-a-future-ready-accountancy-profession/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T11:01:13.000Z",
-      "summary": "The Association of Chartered Certified Accountants (ACCA) has reiterated its commitment to advancing the accountancy profession through the development of future-ready finance professionals…"
     }
   ]
 };
