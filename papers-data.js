@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-25T10:13:46.373Z",
+  "updated": "2026-12-25T10:23:46.248Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,20 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Multimedia Group Christmas live chicken discount sales continue today as exercise enters final day",
+      "link": "https://www.myjoyonline.com/multimedia-group-christmas-live-chicken-discount-sales-continue-today-as-exercise-enters-final-day/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-25T10:18:07.000Z",
+      "summary": "The Multimedia Group Limited’s Christmas live chicken discount sales has entered its final day at the Joy FM Car Park in Accra, following the sale of more than 100 birds on the opening day.",
+      "categories": [
+        "National",
+        "Top Story",
+        "Multimedia Group Limited",
+        "Xmas Live Chicken Discount Sales"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Police arrest 37 suspects in Christmas special operations across Bono East Region",
       "link": "https://www.myjoyonline.com/police-arrest-37-suspects-in-christmas-special-operations-across-bono-east-region/",
       "source": "MyJoyOnline",
@@ -28,12 +42,24 @@ window.GDC_PAPERS = {
       "summary": "The Ghana Police Service has arrested 37 suspects during a series of swoops across the Bono East Region as part of its Christmas special operations.",
       "categories": [
         "Crime",
+        "HP News 4",
         "Regional",
         "Bono Region",
         "Christmas special operation",
         "Ghana Police Service"
       ],
       "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Vice President calls for unity, renewed hope in New Year",
+      "link": "https://www.graphic.com.gh/news/general-news/vice-president-calls-for-unity-renewed-hope-in-new-year.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-25T10:01:50.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "Vice President wishes Ghanaians peaceful Christmas, prosperous New Year",
@@ -53,6 +79,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-25T09:59:43.000Z",
       "summary": "A devastating road accident near Krutakyi in the Kintampo South District of the Bono East Region has claimed at least 10 lives, with about 50 others sustaining varying degrees of injury.",
       "categories": [
+        "HP News 6",
         "Regional",
         "Kintampo South District",
         "Road Accident"
@@ -152,18 +179,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "From packed campuses to DJ Awards glory: DJ Sky reflects on a remarkable 2026",
-      "link": "https://www.myjoyonline.com/from-packed-campuses-to-dj-awards-glory-dj-sky-reflects-on-a-remarkable-2026/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-25T05:11:00.000Z",
-      "summary": "Ghana-based disc jockey and music producer DJ Sky is rounding off an eventful 2026 marked by major performances, new music releases, creative collaborations and industry recognition.",
-      "categories": [
-        "Music",
-        "DJ Sky"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Minerals Commission opens new district office at Kyebi",
       "link": "https://www.graphic.com.gh/news/general-news/minerals-commission-opens-new-district-office-at-kyebi.html",
       "source": "Daily Graphic",
@@ -201,17 +216,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/hajj-warning-ghanaian-pilgrims-cautioned-against-unapproved-agents-as-seven-ghanaians-return-home.html",
       "source": "Daily Graphic",
       "published": "2026-12-24T16:45:47.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Tano South MCE warns against knockouts, reckless riding ahead of Christmas",
-      "link": "https://www.graphic.com.gh/news/general-news/tano-south-mce-warns-against-knockouts-reckless-riding-ahead-of-christmas.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-24T15:42:54.000Z",
       "summary": "",
       "categories": [
         "General News"

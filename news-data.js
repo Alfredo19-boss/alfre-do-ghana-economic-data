@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-25T10:13:16.062Z",
+  "updated": "2026-12-25T10:23:16.041Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Airlines Schedule 28,700 More Seats on Flights Departing Ghana This December",
+      "link": "https://thehighstreetjournal.com/airlines-schedule-28700-more-seats-on-flights-departing-ghana-this-december/",
+      "source": "The High Street Journal",
+      "published": "2026-12-25T10:20:00.000Z",
+      "summary": "Airlines scheduled 28,700 additional seats in Ghana this December, with capacity growing faster than eight of Africa’s ten largest aviation markets, except Nigeria and Egypt."
+    },
     {
       "title": "Gov’t Moves to Retire Remaining GH¢15.98bn of February 2027 Bonds Before Year-End",
       "link": "https://thehighstreetjournal.com/govt-moves-to-retire-remaining-gh%c2%a215-98bn-of-february-2027-bonds-before-year-end/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-21T05:01:00.000Z",
       "summary": "ACECN Chairman Daniel Kontie urges built-environment professionals to distinguish ethical, educational marketing from misleading advertising, advocating business and communication training…"
-    },
-    {
-      "title": "Central Banks Face Growing Pressure as Debt and Inflation Complicate Monetary Policy",
-      "link": "https://thehighstreetjournal.com/central-banks-face-growing-debt-pressure/",
-      "source": "The High Street Journal",
-      "published": "2026-12-21T05:00:00.000Z",
-      "summary": "IMF Finance & Development editor says rising government debt, geopolitical shocks and uncertainty are testing central banks' independence, credibility and ability to control inflation"
     }
   ]
 };
