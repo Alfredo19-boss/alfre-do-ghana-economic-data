@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-25T18:13:50.827Z",
+  "updated": "2026-12-25T18:23:51.153Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -70,6 +70,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-25T17:41:53.000Z",
       "summary": "The Minister for Health, Kwabena Mintah Akandoh, has issued a strong warning against attacks on health professionals, declaring that anyone who assaults a healthcare worker will face the…",
       "categories": [
+        "HP News 7",
         "National",
         "Enchi Government hospital",
         "Health Minister"
