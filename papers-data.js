@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-25T11:08:46.480Z",
+  "updated": "2026-12-25T11:43:45.928Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Amamorley Sun City residents usher in Christmas with 8th street party",
+      "link": "https://www.graphic.com.gh/news/general-news/amamorley-sun-city-residents-usher-in-christmas-with-8th-street-party.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-25T11:30:13.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Multimedia Group Christmas live chicken discount sales continue today as exercise enters final day",
       "link": "https://www.myjoyonline.com/multimedia-group-christmas-live-chicken-discount-sales-continue-today-as-exercise-enters-final-day/",
@@ -205,17 +216,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/dvla-to-begin-issuing-2027-vehicle-number-plates-from-feb-1-it-will-be-radio-frequency-identification-enabled.html",
       "source": "Daily Graphic",
       "published": "2026-12-24T16:48:59.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Hajj warning: Ghanaian pilgrims cautioned against unapproved agents as seven Ghanaians return home",
-      "link": "https://www.graphic.com.gh/news/general-news/hajj-warning-ghanaian-pilgrims-cautioned-against-unapproved-agents-as-seven-ghanaians-return-home.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-24T16:45:47.000Z",
       "summary": "",
       "categories": [
         "General News"

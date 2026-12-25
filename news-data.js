@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-25T11:08:15.873Z",
+  "updated": "2026-12-25T11:43:15.362Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Japanese Investment Prospects Raise Stakes For Ghana’s Manufacturing and Cocoa Value Addition Drive",
+      "link": "https://thehighstreetjournal.com/japanese-investment-prospects-raise-stakes-for-ghanas-manufacturing-and-cocoa-value-addition-drive/",
+      "source": "The High Street Journal",
+      "published": "2026-12-25T11:39:00.000Z",
+      "summary": "Toyota’s expansion plans, Meiji’s proposed cocoa factory and JBIC’s financing assessment could deepen Japanese investment in Ghana, supporting manufacturing, agricultural value addition…"
+    },
     {
       "title": "ECOWAS Bank Approves US$50m for Sentuo Oil Refinery Expansion",
       "link": "https://thehighstreetjournal.com/ecowas-bank-approves-us50m-for-sentuo-oil-refinery-expansion/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-21T05:05:00.000Z",
       "summary": "GEPA’s aggressive local and global hubs, markets, and festivals lifted Ghana’s non-traditional exports 30.7% to US 5.01billion, targeting US 10billion by 2030."
-    },
-    {
-      "title": "Industry-led Boatbuilding Program to Bridge Skills Gap, Create Maritime jobs",
-      "link": "https://thehighstreetjournal.com/industry-led-boatbuilding-program-to-bridge-skills-gap-create-maritime-jobs/",
-      "source": "The High Street Journal",
-      "published": "2026-12-21T05:03:00.000Z",
-      "summary": "Ghana is introducing industry-led boatbuilding training to reduce vessel imports, strengthen local maritime capacity, improve safety and create skilled jobs and business opportunities."
     }
   ]
 };
