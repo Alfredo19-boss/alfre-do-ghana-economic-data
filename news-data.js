@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-25T04:20:31.234Z",
+  "updated": "2026-12-25T04:25:31.178Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Indian tax agency summonses Samsung’s Southwest Asia CEO and others, sources say",
+      "link": "https://www.myjoyonline.com/indian-tax-agency-summonses-samsungs-southwest-asia-ceo-and-others-sources-say/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-25T02:59:00.000Z",
+      "summary": "Indian authorities have summoned senior Samsung executives, including Southwest Asia CEO J.B. Park, ‌as part of their investigation into alleged tax evasion by the company over parts for…"
+    },
     {
       "title": "Sale of Meta smart glasses banned in Netherlands",
       "link": "https://www.myjoyonline.com/sale-of-meta-smart-glasses-banned-in-netherlands/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-20T13:00:44.000Z",
       "summary": "Global labour agency calls for fair recruitment practices and stronger international cooperation to address discrimination, exploitation and barriers to social protection."
-    },
-    {
-      "title": "ARB Apex Bank projects stronger community banks, resilient microfinance sector in 2027",
-      "link": "https://www.myjoyonline.com/arb-apex-bank-projects-stronger-community-banks-resilient-microfinance-sector-in-2027/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-20T12:23:28.000Z",
-      "summary": "The Acting Managing Director of ARB Apex Bank, Curtis William Brantuo, says ongoing reforms in the microfinance sector will position community banks and other financial institutions to…"
     }
   ]
 };

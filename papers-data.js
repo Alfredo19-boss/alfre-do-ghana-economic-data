@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-25T04:20:32.412Z",
+  "updated": "2026-12-25T04:25:32.051Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,34 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Trump to sign bill restricting China’s access to AI chips; Beijing threatens retaliation",
+      "link": "https://www.myjoyonline.com/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-threatens-retaliation/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-25T03:07:00.000Z",
+      "summary": "US President Donald Trump said on Thursday he would sign legislation tightening ​restrictions on China's access to advanced American AI chips",
+      "categories": [
+        "Technology",
+        "Ai chips",
+        "China",
+        "Donald Trump",
+        "Nvidia"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Indian tax agency summonses Samsung’s Southwest Asia CEO and others, sources say",
+      "link": "https://www.myjoyonline.com/indian-tax-agency-summonses-samsungs-southwest-asia-ceo-and-others-sources-say/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-25T02:59:00.000Z",
+      "summary": "Indian authorities have summoned senior Samsung executives, including Southwest Asia CEO J.B. Park, ‌as part of their investigation into alleged tax evasion by the company over parts for…",
+      "categories": [
+        "Technology",
+        "India",
+        "Samsung"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "US student loan firm Navient investigates alleged theft of 1.1 million records",
       "link": "https://www.myjoyonline.com/us-student-loan-firm-navient-investigates-alleged-theft-of-1-1-million-records/",
@@ -95,33 +123,6 @@ window.GDC_PAPERS = {
       "summary": "Winter storms across the US are wreaking havoc on holiday travel as thousands of travellers face delays, cancellations, and ground stops due to inclement weather.",
       "categories": [
         "News"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "DVLA CEO reveals how he united divided directors to drive results",
-      "link": "https://www.myjoyonline.com/dvla-ceo-reveals-how-he-united-divided-directors-to-drive-results/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T23:46:00.000Z",
-      "summary": "Chief Executive Officer of the Driver and Vehicle Licensing Authority (DVLA), Julius Neequaye Kotey, has revealed how he inherited a divided management team and made restoring unity his…",
-      "categories": [
-        "National",
-        "DVLA",
-        "Julius Neequaye Kotey"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "DVLA directors were deeply divided when I took office – Julius Kotey",
-      "link": "https://www.myjoyonline.com/dvla-directors-were-deeply-divided-when-i-took-office-julius-kotey/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T23:24:00.000Z",
-      "summary": "Chief Executive Officer of the Driver and Vehicle Licensing Authority (DVLA), Julius Neequaye Kotey, has revealed that he inherited a deeply divided management team when he assumed office.",
-      "categories": [
-        "HP News 3",
-        "National",
-        "DVLA",
-        "Julius Neequaye Kotey"
       ],
       "site": "https://www.myjoyonline.com/"
     },
