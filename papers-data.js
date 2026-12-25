@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-25T03:05:31.616Z",
+  "updated": "2026-12-25T03:10:31.454Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -28,6 +28,7 @@ window.GDC_PAPERS = {
       "summary": "The Driver and Vehicle Licensing Authority (DVLA) has announced that the rollout of its new Radio Frequency Identification (RFID)-enabled vehicle number plates will begin on February 1…",
       "categories": [
         "National",
+        "Top Story",
         "DVLA",
         "New number plates"
       ],
