@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-25T14:03:46.457Z",
+  "updated": "2026-12-25T14:13:46.099Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,45 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Thank God Jesus was not born in Ghana",
+      "link": "https://www.myjoyonline.com/thank-god-jesus-was-not-born-in-ghana/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-25T14:09:26.000Z",
+      "summary": "Had Jesus Christ been born in Ghana, Christianity might never have survived its first twenty-four hours. Before the angels could finish singing “Glory to God in the highest”, Joseph would…",
+      "categories": [
+        "Opinion",
+        "Ghana",
+        "Jesus"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Uniting the past with the present to create the future Ghana deserves with Johnson Asiedu Nketiah",
+      "link": "https://www.myjoyonline.com/uniting-the-past-with-the-present-to-create-the-future-ghana-deserves-with-johnson-asiedu-nketiah/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-25T14:05:27.000Z",
+      "summary": "The National Democratic Congress (NDC) did not become one of Ghana's most enduring and influential political parties by accident. Its journey over the decades has been shaped by a conscious…",
+      "categories": [
+        "HP Opinion 1",
+        "National",
+        "Opinion",
+        "Ghana",
+        "Johnson Asiedu Nketiah"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Serve as anti-fire ambassadors - ECG boss to staff",
+      "link": "https://www.graphic.com.gh/news/general-news/serve-as-anti-fire-ambassadors-ecg-boss-to-staff.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-25T14:03:43.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
       "title": "Christmas message: Catholic bishops caution against price inflation, expired goods and fake news",
       "link": "https://www.myjoyonline.com/christmas-message-catholic-bishops-caution-against-price-inflation-expired-goods-and-fake-news/",
       "source": "MyJoyOnline",
@@ -34,6 +73,17 @@ window.GDC_PAPERS = {
         "Inflation"
       ],
       "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Mion: Bush fire destroys over 13,000 tubers of yam estimated at GH¢40,000",
+      "link": "https://www.graphic.com.gh/news/general-news/mion-bush-fire-destroy-over-13-000-tubers-of-yam-estimated-at-ghc40-000.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-25T13:57:50.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "We have not signed a new five-year deal with NLA – KGL Consultant denies AG’s statement",
@@ -114,20 +164,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Vice President urges Ghanaians to prioritise safety and well-being of others",
-      "link": "https://www.myjoyonline.com/vice-president-urges-ghanaians-to-prioritise-safety-and-well-being-of-others/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-25T13:30:09.000Z",
-      "summary": "Vice President Prof Jane Naana Opoku-Agyemang has urged Ghanaians to remain mindful of their safety and the well-being of others as they celebrate Christmas with their families and loved…",
-      "categories": [
-        "HP News 9",
-        "National",
-        "Christmas",
-        "Prof Jane Naana Opoku-Agyemang"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Police arrest two suspected motorbike robbers in Zuarungu, recover stolen bikes",
       "link": "https://www.graphic.com.gh/news/general-news/police-arrest-two-suspected-motorbike-robbers-in-zuarungu-recover-stolen-bikes.html",
       "source": "Daily Graphic",
@@ -137,19 +173,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Tricycle rider killed in crash at Buobai Junction",
-      "link": "https://www.myjoyonline.com/tricycle-rider-killed-in-crash-at-buobai-junction/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-25T13:17:43.000Z",
-      "summary": "A tricycle rider has died after being knocked down by a Toyota Yaris at Buobai Junction in the Asokore Mampong Municipality of the Ashanti Region. The deceased, identified only as Nura, is…",
-      "categories": [
-        "Regional",
-        "Buobai Junction",
-        "tricycle rider"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "ECG completes 90% of Katamanso substation, 120,000 customers to get improved power supply",
@@ -222,28 +245,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/amamorley-sun-city-residents-usher-in-christmas-with-8th-street-party.html",
       "source": "Daily Graphic",
       "published": "2026-12-25T11:30:13.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Vice President calls for unity, renewed hope in New Year",
-      "link": "https://www.graphic.com.gh/news/general-news/vice-president-calls-for-unity-renewed-hope-in-new-year.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-25T10:01:50.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Vice President wishes Ghanaians peaceful Christmas, prosperous New Year",
-      "link": "https://www.graphic.com.gh/news/general-news/vice-president-wishes-ghanaians-peaceful-christmas-prosperous-new-year.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-25T10:00:21.000Z",
       "summary": "",
       "categories": [
         "General News"

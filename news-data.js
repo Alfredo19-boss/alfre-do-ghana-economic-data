@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-25T14:03:15.927Z",
+  "updated": "2026-12-25T14:13:16.002Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Poor Network at Concerts and Church Events? NCA Says Organisers Can Request Extra Capacity",
+      "link": "https://thehighstreetjournal.com/poor-network-at-concerts-and-church-events-nca-says-organisers-can-request-extra-capacity/",
+      "source": "The High Street Journal",
+      "published": "2026-12-25T14:08:00.000Z",
+      "summary": "Event organisers can request additional mobile network capacity to reduce congestion, improve connectivity and support digital payments during concerts, church conventions and other large…"
+    },
     {
       "title": "Nearly Half of Ghanaians Now Cook With Gas, but Prices Could Slow Further Adoption -COMAC Chairman",
       "link": "https://thehighstreetjournal.com/nearly-half-of-ghanaians-now-cook-with-gas-but-prices-could-slow-further-adoption-comac-chairman/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "Ghana Business News",
       "published": "2026-12-21T07:29:33.000Z",
       "summary": "Perseus Mining Ghana Limited (PMGL) has awarded scholarships to 180 brilliant but needy tertiary students from its host and catchment communities for the 2026/2027 academic year."
-    },
-    {
-      "title": "When ministerial power overrides accountability: The ILGS Governing Council and the unfinished quest for justice",
-      "link": "https://www.ghanabusinessnews.com/2026/12/21/when-ministerial-power-overrides-accountability-the-ilgs-governing-council-and-the-unfinished-quest-for-justice/",
-      "source": "Ghana Business News",
-      "published": "2026-12-21T07:15:48.000Z",
-      "summary": "How an alleged ministerial intervention stalled an institutional investigation, weakened the authority of a Governing Council and raised troubling questions about the Mahama…"
     }
   ]
 };
