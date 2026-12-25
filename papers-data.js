@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-25T06:20:34.545Z",
+  "updated": "2026-12-25T06:40:33.258Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Service excellence critical to Ghana’s global competitiveness – Chief of Staff",
+      "link": "https://www.myjoyonline.com/service-excellence-critical-to-ghanas-global-competitiveness-chief-of-staff/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-25T05:32:00.000Z",
+      "summary": "The Chief of Staff, Dr Julius Debrah, has called on Ghanaian businesses, public institutions and emerging business leaders to embrace service excellence as a strategic imperative for…",
+      "categories": [
+        "Banking and Finance",
+        "National",
+        "Chief of Staff",
+        "Julius Debrah"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Save Nations Foundation spreads Christmas cheer to children at Happy Family Home",
       "link": "https://www.myjoyonline.com/save-nations-foundation-spreads-christmas-cheer-to-children-at-happy-family-home/",
@@ -106,20 +120,6 @@ window.GDC_PAPERS = {
       "categories": [
         "National",
         "DVLA",
-        "New number plates"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "New vehicle number plates meet international standards – DVLA CEO",
-      "link": "https://www.myjoyonline.com/new-vehicle-number-plates-meet-international-standards-dvla-ceo/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-25T03:55:00.000Z",
-      "summary": "Chief Executive Officer of the Driver and Vehicle Licensing Authority (DVLA), Julius Neequaye Kotey, has defended the design of Ghana’s new vehicle number plates, insisting that they…",
-      "categories": [
-        "National",
-        "DVLA",
-        "Julius Neequaye Kotey",
         "New number plates"
       ],
       "site": "https://www.myjoyonline.com/"

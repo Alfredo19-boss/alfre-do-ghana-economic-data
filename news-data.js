@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-25T06:20:32.603Z",
+  "updated": "2026-12-25T06:40:32.219Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Service excellence critical to Ghana’s global competitiveness – Chief of Staff",
+      "link": "https://www.myjoyonline.com/service-excellence-critical-to-ghanas-global-competitiveness-chief-of-staff/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-25T05:32:00.000Z",
+      "summary": "The Chief of Staff, Dr Julius Debrah, has called on Ghanaian businesses, public institutions and emerging business leaders to embrace service excellence as a strategic imperative for…"
+    },
     {
       "title": "Christmas Is Reminding Some Workers of the Life They Have Little Time to Live",
       "link": "https://thehighstreetjournal.com/christmas-is-reminding-some-workers-of-the-life-they-have-little-time-to-live/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-21T00:32:50.000Z",
       "summary": "Demand for treasury bills continues to fall as investors shift toward higher-yielding financial instruments to secure adequate returns. According to the latest Bank of Ghana auction…"
-    },
-    {
-      "title": "MMFL celebrates outstanding business partners as agent network hits 596,000",
-      "link": "https://gna.org.gh/2026/12/mmfl-celebrates-outstanding-business-partners-as-agent-network-hits-596000/",
-      "source": "Ghana News Agency",
-      "published": "2026-12-20T17:50:11.000Z",
-      "summary": "Stay up-to-date on the latest news from Ghana and the world. Visit the Ghana News Agency (GNA) website now. GNA provides comprehensive coverage of Ghanaian politics, economy, business and…"
     }
   ]
 };
