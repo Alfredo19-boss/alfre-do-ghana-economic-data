@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-25T04:05:32.131Z",
+  "updated": "2026-12-25T04:10:32.686Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "DR Congo floods kill at least 115 in Kinshasa",
+      "link": "https://www.myjoyonline.com/dr-congo-floods-kill-at-least-115-in-kinshasa/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-25T02:23:00.000Z",
+      "summary": "At least 115 people have died this week in severe flooding in the Democratic Republic of Congo's capital, Kinshasa, local officials say.",
+      "categories": [
+        "Africa",
+        "DR Congo",
+        "Flood"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "The Nairobi roundabout home to 50 churches",
       "link": "https://www.myjoyonline.com/the-nairobi-roundabout-home-to-50-churches/",
@@ -111,20 +124,6 @@ window.GDC_PAPERS = {
         "Justice For All Programme",
         "Kumasi",
         "Obuasi"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Intensify reparations fight — Rev. Al Sharpton urges Africans",
-      "link": "https://www.myjoyonline.com/intensify-reparations-fight-rev-al-sharpton-urges-africans/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T22:41:00.000Z",
-      "summary": "American civil rights leader and reparatory justice activist Rev. Al Sharpton has called for an intensified global fight for reparations, saying Africans everywhere must match the zeal…",
-      "categories": [
-        "Africa",
-        "National",
-        "Reparations",
-        "Rev. Al Sharpton"
       ],
       "site": "https://www.myjoyonline.com/"
     },
