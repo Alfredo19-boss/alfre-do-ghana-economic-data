@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-25T15:13:46.341Z",
+  "updated": "2026-12-25T15:33:45.985Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,32 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Akandoh urges health workers to uphold professionalism and respect for patients",
+      "link": "https://www.myjoyonline.com/akandoh-urges-health-workers-to-uphold-professionalism-and-respect-for-patients/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-25T15:25:49.000Z",
+      "summary": "The Minister of Health, Kwabena Mintah Akandoh, has called on health workers to uphold professionalism and ensure patients and their relatives are treated with dignity and respect at all…",
+      "categories": [
+        "National",
+        "Health workers",
+        "Kwabena Mintah Akandoh"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Akuse Junction crash claims life of UHAS Level 400 student",
+      "link": "https://www.myjoyonline.com/akuse-junction-crash-claims-life-of-uhas-level-400-student/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-25T15:23:20.000Z",
+      "summary": "The University of Health and Allied Sciences (UHAS) has been thrown into mourning following the death of Linda Entsie, a Level 400 student pursuing a Bachelor of Dietetics, after a motor…",
+      "categories": [
+        "National",
+        "Akuse Junction",
+        "UHAS"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Kenyasi No. 1 Youth Association marks 20th anniversary with Resource Centre, ICT push",
       "link": "https://www.myjoyonline.com/kenyasi-no-1-youth-association-marks-20th-anniversary-with-resource-centre-ict-push/",
@@ -132,35 +158,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Thank God Jesus was not born in Ghana",
-      "link": "https://www.myjoyonline.com/thank-god-jesus-was-not-born-in-ghana/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-25T14:09:26.000Z",
-      "summary": "Had Jesus Christ been born in Ghana, Christianity might never have survived its first twenty-four hours. Before the angels could finish singing “Glory to God in the highest”, Joseph would…",
-      "categories": [
-        "Opinion",
-        "Ghana",
-        "Jesus"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Uniting the past with the present to create the future Ghana deserves with Johnson Asiedu Nketiah",
-      "link": "https://www.myjoyonline.com/uniting-the-past-with-the-present-to-create-the-future-ghana-deserves-with-johnson-asiedu-nketiah/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-25T14:05:27.000Z",
-      "summary": "The National Democratic Congress (NDC) did not become one of Ghana's most enduring and influential political parties by accident. Its journey over the decades has been shaped by a conscious…",
-      "categories": [
-        "HP News 7",
-        "HP Opinion 1",
-        "National",
-        "Opinion",
-        "Ghana",
-        "Johnson Asiedu Nketiah"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Serve as anti-fire ambassadors - ECG boss to staff",
