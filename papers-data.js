@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-25T17:53:50.432Z",
+  "updated": "2026-12-25T18:03:51.139Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ghana remains peaceful despite localised tensions – Peace Council",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-remains-peaceful-despite-localised-tensions-peace-council.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-25T17:53:48.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "DVLA to charge GH¢400 for new RFID-enabled number plates from February 2027",
       "link": "https://www.myjoyonline.com/dvla-to-charge-gh%c2%a2400-for-new-rfid-enabled-number-plates-from-february-2027/",
@@ -205,17 +216,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/police-arrest-two-suspected-motorbike-robbers-in-zuarungu-recover-stolen-bikes.html",
       "source": "Daily Graphic",
       "published": "2026-12-25T13:21:57.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "ECG completes 90% of Katamanso substation, 120,000 customers to get improved power supply",
-      "link": "https://www.graphic.com.gh/news/general-news/ecg-completes-90-of-katamanso-substation-120-000-customers-to-get-improved-power-supply.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-25T13:13:13.000Z",
       "summary": "",
       "categories": [
         "General News"
