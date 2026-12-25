@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-25T14:33:45.831Z",
+  "updated": "2026-12-25T14:43:46.502Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,37 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "MELPWU embarks on strike over Korle Bu laboratory dispute",
+      "link": "https://www.myjoyonline.com/melpwu-embarks-on-strike-over-korle-bu-laboratory-dispute/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-25T14:39:37.000Z",
+      "summary": "The Medical Laboratory Professional Workers’ Union (MELPWU) has embarked on industrial action at the Korle Bu Teaching Hospital (KBTH) over concerns surrounding the administration…",
+      "categories": [
+        "Health",
+        "National",
+        "Korle Bu",
+        "MELPWU",
+        "Strike"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Christmas beyond the decorations",
+      "link": "https://www.myjoyonline.com/christmas-beyond-the-decorations/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-25T14:36:26.000Z",
+      "summary": "Christmas is here again. A season of beautiful lights, decorated Christmas trees, shopping, expensive gifts, delicious meals, family reunions, and celebrations. But as we celebrate, there…",
+      "categories": [
+        "HP Opinion 2",
+        "National",
+        "Opinion",
+        "Christmas",
+        "Christmas decorations",
+        "Stephen Armah Quaye"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Dr Bawumia spends Christmas with Wontumi and other inmates at Nsawam Prison",
       "link": "https://www.myjoyonline.com/dr-bawumia-spends-christmas-with-wontumi-and-other-inmates-at-nsawam-prison/",
@@ -82,6 +113,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-25T14:05:27.000Z",
       "summary": "The National Democratic Congress (NDC) did not become one of Ghana's most enduring and influential political parties by accident. Its journey over the decades has been shaped by a conscious…",
       "categories": [
+        "HP News 7",
         "HP Opinion 1",
         "National",
         "Opinion",
@@ -142,20 +174,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Bawumia calls for safe driving as Ghanaians celebrate Christmas",
-      "link": "https://www.myjoyonline.com/bawumia-calls-for-safe-driving-as-ghanaians-celebrate-christmas/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-25T13:43:58.000Z",
-      "summary": "New Patriotic Party (NPP) flagbearer Dr Mahamudu Bawumia has encouraged Ghanaians to use the Christmas season to strengthen family bonds, show kindness to others and reflect on the values…",
-      "categories": [
-        "HP News 8",
-        "National",
-        "Bawumia",
-        "Christmas"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Kpandai: Chiefs and residents demand roads, hospital, electricity, water projects at town hall meeting",
       "link": "https://www.graphic.com.gh/news/general-news/kpandai-chiefs-and-residents-demand-roads-hospital-electricity-water-projects-at-town-hall-meeting.html",
       "source": "Daily Graphic",
@@ -165,19 +183,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Turning Tamale International Airport into an agribusiness export hub",
-      "link": "https://www.myjoyonline.com/turning-tamale-international-airport-into-an-agribusiness-export-hub/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-25T13:42:37.000Z",
-      "summary": "We bring you seasonal greetings and wish you God’s speed and good health. We write to commend you for declaring Tamale International Airport a cargo airport. This is the best idea to not…",
-      "categories": [
-        "Opinion",
-        "agribusiness export hub",
-        "Tamale International Airport"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Police arrest two suspected motorbike robbers in Zuarungu, recover stolen bikes",
