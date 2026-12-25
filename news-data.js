@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-25T20:13:20.399Z",
+  "updated": "2026-12-25T20:23:20.481Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,20 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Anidasuo Reaches 1,000 Vulnerable Residents with Aid and Health Screening in Sekyere Afram Plains",
+      "link": "https://thehighstreetjournal.com/anidasuo-reaches-1000-vulnerable-residents-with-aid-and-health-screening-in-sekyere-afram-plains/",
+      "source": "The High Street Journal",
+      "published": "2026-12-25T20:21:21.000Z",
+      "summary": "The Anidasuo (Hope) Charity Event, an annual outreach initiative by the MP for Sekyere Afram Plains, has reached 1,000 elderly and vulnerable residents with charitable assistance and free…"
+    },
+    {
+      "title": "COPEC urges gov’t to modernise TOR, backs refinery’s long-term recovery",
+      "link": "https://www.myjoyonline.com/copec-urges-govt-to-modernise-tor-backs-refinerys-long-term-recovery/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-25T20:17:17.000Z",
+      "summary": "The Chamber of Petroleum Consumers (COPEC) has called on the government to prioritise the modernisation of the Tema Oil Refinery (TOR) as the facility resumes refining operations."
+    },
     {
       "title": "From Vehicle Assembly to Regional Hub: Toyota Looks to Expand Ghana Operations",
       "link": "https://thehighstreetjournal.com/from-vehicle-assembly-to-regional-hub-toyota-looks-to-expand-ghana-operations/",
@@ -1056,20 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-21T11:52:30.000Z",
       "summary": "Fidelity Bank has announced plans to invest part of the proceeds from its Initial Public Offering (IPO) in strengthening its cybersecurity infrastructure following recent attacks on Ghana’s…"
-    },
-    {
-      "title": "Fidelity Bank attracts GH¢1.64bn in Ghana’s biggest IPO in 8 years",
-      "link": "https://www.myjoyonline.com/fidelity-bank-attracts-gh%c2%a21-64bn-in-ghanas-biggest-ipo-in-8-years/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T11:40:00.000Z",
-      "summary": "Fidelity Bank has attracted GH¢1.64 billion in applications through its initial public offering (IPO), marking the biggest public share offer on the Ghana Stock Exchange (GSE) in eight…"
-    },
-    {
-      "title": "Waylead begins construction of 1.3-million-litre reservoir at Alphabet City",
-      "link": "https://www.myjoyonline.com/waylead-begins-construction-of-1-3-million-litre-reservoir-at-alphabet-city/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T11:29:53.000Z",
-      "summary": "Real estate developer Waylead Company Ghana Limited has commenced construction of a 1.3-million-litre underground water reservoir at its Alphabet City residential development in…"
     }
   ]
 };

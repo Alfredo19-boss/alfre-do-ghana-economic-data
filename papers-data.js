@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-25T20:13:50.343Z",
+  "updated": "2026-12-25T20:23:50.714Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,12 +21,29 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "COPEC urges gov’t to modernise TOR, backs refinery’s long-term recovery",
+      "link": "https://www.myjoyonline.com/copec-urges-govt-to-modernise-tor-backs-refinerys-long-term-recovery/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-25T20:17:17.000Z",
+      "summary": "The Chamber of Petroleum Consumers (COPEC) has called on the government to prioritise the modernisation of the Tema Oil Refinery (TOR) as the facility resumes refining operations.",
+      "categories": [
+        "Business",
+        "Energy",
+        "HP News 2",
+        "National",
+        "COPEC",
+        "Tema Oil Refinery (TOR)"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "RNAQ withdraws all settlement offers, ends negotiations with ex-wife",
       "link": "https://www.myjoyonline.com/rnaq-withdraws-all-settlement-offers-ends-negotiations-with-ex-wife/",
       "source": "MyJoyOnline",
       "published": "2026-12-25T20:05:19.000Z",
       "summary": "Businessman Richard Nii Armah Quaye has withdrawn all settlement proposals made to his former wife, Miss Joana Coffie and announced that he will no longer entertain any negotiations aimed…",
       "categories": [
+        "HP News 10",
         "National",
         "Richard Nii Armah Quaye"
       ],
@@ -39,6 +56,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-25T20:04:19.000Z",
       "summary": "The Office of businessman Richard Nii Armah Quaye (RNAQ) says the Ga Mantse, Nii Teiko Tsuru II, bears witness to settlement efforts between him and his former wife, Miss Joana Coffie…",
       "categories": [
+        "HP News 6",
         "National",
         "Joana Coffie",
         "Richard Nii Armah Quaye"
@@ -127,20 +145,6 @@ window.GDC_PAPERS = {
         "DVLA",
         "GH¢400",
         "RFID-enabled number plates"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Attack on health workers will be treated as a crime – Health Minister warns",
-      "link": "https://www.myjoyonline.com/attack-on-health-workers-will-be-treated-as-a-crime-health-minister-warns/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-25T17:41:53.000Z",
-      "summary": "The Minister for Health, Kwabena Mintah Akandoh, has issued a strong warning against attacks on health professionals, declaring that anyone who assaults a healthcare worker will face the…",
-      "categories": [
-        "HP News 7",
-        "National",
-        "Enchi Government hospital",
-        "Health Minister"
       ],
       "site": "https://www.myjoyonline.com/"
     },
