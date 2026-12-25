@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-25T13:33:45.607Z",
+  "updated": "2026-12-25T13:43:45.724Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,32 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "The ratchet tax on your table",
+      "link": "https://www.myjoyonline.com/the-ratchet-tax-on-your-table/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-25T13:40:31.000Z",
+      "summary": "Why single-digit inflation has not reached Ghana's kitchen table, and why Parliament must pass Competition and Consumer Protection laws in 2027.",
+      "categories": [
+        "Opinion",
+        "Ghana",
+        "Tax"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "AMA vows to prosecute anyone involved in revenue diversion",
+      "link": "https://www.myjoyonline.com/ama-vows-to-prosecute-anyone-involved-in-revenue-diversion/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-25T13:34:42.000Z",
+      "summary": "The Accra Metropolitan Assembly (AMA) has warned that staff and other individuals found diverting its revenue or facilitating the misappropriation of public funds will face prosecution as…",
+      "categories": [
+        "Regional",
+        "Accra Metropolitan Assembly (AMA)",
+        "revenue diversion"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Vice President urges Ghanaians to prioritise safety and well-being of others",
       "link": "https://www.myjoyonline.com/vice-president-urges-ghanaians-to-prioritise-safety-and-well-being-of-others/",
@@ -170,37 +196,6 @@ window.GDC_PAPERS = {
         "Fire Outbreak",
         "plastic manufacturing company",
         "Tamale"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghanaian siblings win UCMAS world titles in Sri Lanka",
-      "link": "https://www.myjoyonline.com/ghanaian-siblings-win-ucmas-world-titles-in-sri-lanka/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-25T12:02:04.000Z",
-      "summary": "Three siblings from Accra have won international recognition in mental arithmetic, with two claiming world championship titles and the third finishing among the top performers at a…",
-      "categories": [
-        "Education",
-        "HP News 6",
-        "National",
-        "GHANAIAN SIBLINGS",
-        "Sri Lanka",
-        "UCMAS"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "AJ Boateng Foundation donates to Ghana’s World Cup-winning Amputee Team",
-      "link": "https://www.myjoyonline.com/aj-boateng-foundation-donates-to-ghanas-world-cup-winning-amputee-team/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-25T11:47:19.000Z",
-      "summary": "The Ireland-based AJ Boateng Foundation, led by Maame Ajowa Boateng, has extended a gesture of support to Ghana’s National Amputee Football Team following their historic triumph at the 2026…",
-      "categories": [
-        "Football",
-        "Sports",
-        "AJ Boateng Foundation",
-        "Maame Ajowa Boateng",
-        "World Cup-winning Amputee Team"
       ],
       "site": "https://www.myjoyonline.com/"
     },
