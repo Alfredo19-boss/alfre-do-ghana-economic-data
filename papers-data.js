@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-25T19:13:50.739Z",
+  "updated": "2026-12-25T19:33:51.559Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -134,6 +134,17 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "DVLA has no record of exact registered vehicles in Ghana; the data is missing - DVLA boss Kotey discloses why new registration, plates is necessary",
+      "link": "https://www.graphic.com.gh/news/general-news/dvla-has-no-record-of-exact-registered-vehicles-in-ghana-the-data-is-missing-dvla-boss-kotey-discloses-why-new-registration-plates-is-necessary.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-25T16:39:21.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
       "title": "Multimedia Group wraps up two-day Christmas live chicken discount sales",
       "link": "https://www.myjoyonline.com/multimedia-group-wraps-up-two-day-christmas-live-chicken-discount-sales/",
       "source": "MyJoyOnline",
@@ -207,17 +218,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/kpandai-chiefs-and-residents-demand-roads-hospital-electricity-water-projects-at-town-hall-meeting.html",
       "source": "Daily Graphic",
       "published": "2026-12-25T13:43:43.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Police arrest two suspected motorbike robbers in Zuarungu, recover stolen bikes",
-      "link": "https://www.graphic.com.gh/news/general-news/police-arrest-two-suspected-motorbike-robbers-in-zuarungu-recover-stolen-bikes.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-25T13:21:57.000Z",
       "summary": "",
       "categories": [
         "General News"
