@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-25T05:10:30.817Z",
+  "updated": "2026-12-25T05:50:32.088Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -43,7 +43,7 @@ window.GDC_NEWS = {
       "summary": "Growing unsolicited communications raise questions about consent, accountability and the handling of consumers' personal information."
     },
     {
-      "title": "Ghana’s US$200M Nuclear Investment Raises Stakes For Energy Security And Programme Readiness",
+      "title": "Ghana’s US$200M Nuclear Investment Raises Stakes For Energy Security And Program Readiness",
       "link": "https://thehighstreetjournal.com/ghanas-us200-million-nuclear-investment-raises-stakes-for-energy-security-and-programme-readiness/",
       "source": "The High Street Journal",
       "published": "2026-12-25T05:01:00.000Z",

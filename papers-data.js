@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-25T05:10:31.883Z",
+  "updated": "2026-12-25T05:50:33.014Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,18 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "From packed campuses to DJ Awards glory: DJ Sky reflects on a remarkable 2026",
+      "link": "https://www.myjoyonline.com/from-packed-campuses-to-dj-awards-glory-dj-sky-reflects-on-a-remarkable-2026/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-25T05:11:00.000Z",
+      "summary": "Ghana-based disc jockey and music producer DJ Sky is rounding off an eventful 2026 marked by major performances, new music releases, creative collaborations and industry recognition.",
+      "categories": [
+        "Music",
+        "DJ Sky"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "DVLA unveils new security feature to expose fake number plates",
       "link": "https://www.myjoyonline.com/dvla-unveils-new-security-feature-to-expose-fake-number-plates/",
@@ -108,19 +120,6 @@ window.GDC_PAPERS = {
       "categories": [
         "International",
         "FBI"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "US judge blocks Trump policy that removed migrant detainees’ location data",
-      "link": "https://www.myjoyonline.com/us-judge-blocks-trump-policy-that-removed-migrant-detainees-location-data/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-25T03:29:00.000Z",
-      "summary": "A US judge on Thursday temporarily ​blocked the Trump administration from removing migrants' locations ‌from a publicly accessible immigration detention database, saying a new policy made…",
-      "categories": [
-        "International",
-        "Donald Trump",
-        "Migrant detainee"
       ],
       "site": "https://www.myjoyonline.com/"
     },
