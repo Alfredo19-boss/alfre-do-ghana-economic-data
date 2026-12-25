@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-25T03:20:31.983Z",
+  "updated": "2026-12-25T03:25:31.358Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Intensify reparations fight — Rev. Al Sharpton urges Africans",
+      "link": "https://www.myjoyonline.com/intensify-reparations-fight-rev-al-sharpton-urges-africans/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T22:41:00.000Z",
+      "summary": "American civil rights leader and reparatory justice activist Rev. Al Sharpton has called for an intensified global fight for reparations, saying Africans everywhere must match the zeal…",
+      "categories": [
+        "Africa",
+        "National",
+        "Reparations",
+        "Rev. Al Sharpton"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "DVLA to roll out new number plates from Feb. 1, 2027 – What vehicle owners need to know",
       "link": "https://www.myjoyonline.com/dvla-to-roll-out-new-number-plates-from-feb-1-2027-what-vehicle-owners-need-to-know/",
@@ -110,21 +124,6 @@ window.GDC_PAPERS = {
       "categories": [
         "National",
         "Ghana National Ambulance Service"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "EOCO secures 7-year jail terms for doctor, two social welfare officials in baby harvesting case",
-      "link": "https://www.myjoyonline.com/eoco-secures-7-year-jail-terms-for-doctor-two-social-welfare-officials-in-baby-harvesting-case/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T20:11:34.000Z",
-      "summary": "The Economic and Organised Crime Office (EOCO) has secured the conviction of a medical doctor and two officials of the Department of Social Welfare in a baby harvesting and selling case.",
-      "categories": [
-        "Crime",
-        "HP News 2",
-        "National",
-        "Baby harvesting",
-        "EOCO"
       ],
       "site": "https://www.myjoyonline.com/"
     },
