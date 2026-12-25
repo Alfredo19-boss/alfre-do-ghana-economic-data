@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-25T19:53:51.757Z",
+  "updated": "2026-12-25T20:13:50.343Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,31 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "RNAQ withdraws all settlement offers, ends negotiations with ex-wife",
+      "link": "https://www.myjoyonline.com/rnaq-withdraws-all-settlement-offers-ends-negotiations-with-ex-wife/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-25T20:05:19.000Z",
+      "summary": "Businessman Richard Nii Armah Quaye has withdrawn all settlement proposals made to his former wife, Miss Joana Coffie and announced that he will no longer entertain any negotiations aimed…",
+      "categories": [
+        "National",
+        "Richard Nii Armah Quaye"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ga Mantse’s Secretariat bears witness to Joana Coffie’s rejection of GH₵4m, house and car offer – RNAQ’s office",
+      "link": "https://www.myjoyonline.com/ga-mantses-secretariat-bears-witness-to-joana-coffies-rejection-of-gh%e2%82%b54m-house-and-car-offer-rnaqs-office/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-25T20:04:19.000Z",
+      "summary": "The Office of businessman Richard Nii Armah Quaye (RNAQ) says the Ga Mantse, Nii Teiko Tsuru II, bears witness to settlement efforts between him and his former wife, Miss Joana Coffie…",
+      "categories": [
+        "National",
+        "Joana Coffie",
+        "Richard Nii Armah Quaye"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Health Minister presents medical equipment to Akontombra Government Hospital, promises more health workers",
       "link": "https://www.myjoyonline.com/health-minister-presents-medical-equipment-to-akontombra-government-hospital-promises-more-health-workers/",
@@ -116,36 +141,6 @@ window.GDC_PAPERS = {
         "National",
         "Enchi Government hospital",
         "Health Minister"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Papa Watch: Omar Sterling’s powerful tribute to the hustler, teacher and father who shaped his legacy",
-      "link": "https://www.myjoyonline.com/papa-watch-omar-sterlings-powerful-tribute-to-the-hustler-teacher-and-father-who-shaped-his-legacy/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-25T17:28:04.000Z",
-      "summary": "Behind every great story is often an unsung hero whose sacrifices, wisdom and influence make the journey possible. For Omar Sterling, that hero is his father — a man affectionately known as…",
-      "categories": [
-        "Arts and Culture",
-        "Features",
-        "HP Entertainment 1",
-        "Music",
-        "National",
-        "Omar Sterling",
-        "Papa Watch"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Black Star HOGs promote road safety through Christmas charity ride",
-      "link": "https://www.myjoyonline.com/black-star-hogs-promote-road-safety-through-christmas-charity-ride/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-25T16:48:53.000Z",
-      "summary": "The Black Star HOGs have reaffirmed their commitment to road safety and charitable activities through their annual End-of-Year Christmas Charity Ride.",
-      "categories": [
-        "National",
-        "Black Star HOGs",
-        "Christmas charity ride"
       ],
       "site": "https://www.myjoyonline.com/"
     },
