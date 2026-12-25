@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-25T13:23:45.529Z",
+  "updated": "2026-12-25T13:33:45.607Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,30 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Vice President urges Ghanaians to prioritise safety and well-being of others",
+      "link": "https://www.myjoyonline.com/vice-president-urges-ghanaians-to-prioritise-safety-and-well-being-of-others/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-25T13:30:09.000Z",
+      "summary": "Vice President Prof Jane Naana Opoku-Agyemang has urged Ghanaians to remain mindful of their safety and the well-being of others as they celebrate Christmas with their families and loved…",
+      "categories": [
+        "National",
+        "Christmas",
+        "Prof Jane Naana Opoku-Agyemang"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Police arrest two suspected motorbike robbers in Zuarungu, recover stolen bikes",
+      "link": "https://www.graphic.com.gh/news/general-news/police-arrest-two-suspected-motorbike-robbers-in-zuarungu-recover-stolen-bikes.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-25T13:21:57.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
       "title": "Tricycle rider killed in crash at Buobai Junction",
       "link": "https://www.myjoyonline.com/tricycle-rider-killed-in-crash-at-buobai-junction/",
       "source": "MyJoyOnline",
@@ -32,6 +56,17 @@ window.GDC_PAPERS = {
         "tricycle rider"
       ],
       "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "ECG completes 90% of Katamanso substation, 120,000 customers to get improved power supply",
+      "link": "https://www.graphic.com.gh/news/general-news/ecg-completes-90-of-katamanso-substation-120-000-customers-to-get-improved-power-supply.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-25T13:13:13.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "NCA tightens regulatory sanctions on allowable call drop rate threshold; Telcos are now allowed only one percent call drop rate from previous 3%",
@@ -192,20 +227,6 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Ing. Gomashie, NPP Buem donate items and GH¢5,000 cash to support Adonten Health Walk",
-      "link": "https://www.myjoyonline.com/ing-gomashie-npp-buem-donate-items-and-gh%c2%a25000-cash-to-support-adonten-health-walk/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-25T11:12:00.000Z",
-      "summary": "The New Patriotic Party (NPP) in the Buem Constituency, together with Ing. Wisdom Edem Gomashie, has donated assorted items and GH¢5,000 in cash towards the organisation of the 2026 Adonten…",
-      "categories": [
-        "News",
-        "Buem",
-        "Gomashie",
-        "NPP"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Vice President calls for unity, renewed hope in New Year",
       "link": "https://www.graphic.com.gh/news/general-news/vice-president-calls-for-unity-renewed-hope-in-new-year.html",
       "source": "Daily Graphic",
@@ -235,28 +256,6 @@ window.GDC_PAPERS = {
       "summary": "",
       "categories": [
         "Politics"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "KGL consultant challenges Attorney-General to publish new NLA contract",
-      "link": "https://www.graphic.com.gh/news/general-news/kgl-consultant-challenges-attorney-general-to-publish-new-nla-contract.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-25T09:34:11.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Minerals Commission opens new district office at Kyebi",
-      "link": "https://www.graphic.com.gh/news/general-news/minerals-commission-opens-new-district-office-at-kyebi.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-24T19:36:03.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
       ],
       "site": "https://www.graphic.com.gh/"
     },

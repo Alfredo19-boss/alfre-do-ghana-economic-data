@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-25T13:23:15.203Z",
+  "updated": "2026-12-25T13:33:17.961Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Nearly Half of Ghanaians Now Cook With Gas, but Prices Could Slow Further Adoption -COMAC Chairman",
+      "link": "https://thehighstreetjournal.com/nearly-half-of-ghanaians-now-cook-with-gas-but-prices-could-slow-further-adoption-comac-chairman/",
+      "source": "The High Street Journal",
+      "published": "2026-12-25T13:33:00.000Z",
+      "summary": "Nearly half of Ghanaians now rely primarily on cooking gas, but rising refill costs threaten efforts to attract more households still using charcoal and firewood."
+    },
     {
       "title": "Cannabis Growers Face US$9,000 Licence Fee for One Acre Plus 20% Annual Regulatory Charge",
       "link": "https://thehighstreetjournal.com/cannabis-growers-face-us9000-licence-fee-for-one-acre-plus-20-annual-regulatory-charge/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "Ghana Business News",
       "published": "2026-12-21T07:15:48.000Z",
       "summary": "How an alleged ministerial intervention stalled an institutional investigation, weakened the authority of a Governing Council and raised troubling questions about the Mahama…"
-    },
-    {
-      "title": "Low trade insurance uptake exposes Ghanaian businesses to risks – Expert",
-      "link": "https://www.ghanabusinessnews.com/2026/12/21/low-trade-insurance-uptake-exposes-ghanaian-businesses-to-risks-expert/",
-      "source": "Ghana Business News",
-      "published": "2026-12-21T07:10:35.000Z",
-      "summary": "Mr. Samuel Boakye Opoku, Co-founder of Koutana Technologies, has disclosed that low uptake of trade insurance is exposing businesses involved in cross-border commerce to financial risks…"
     }
   ]
 };
