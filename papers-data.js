@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-25T12:03:46.723Z",
+  "updated": "2026-12-25T12:13:46.042Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ghanaian siblings win UCMAS world titles in Sri Lanka",
+      "link": "https://www.myjoyonline.com/ghanaian-siblings-win-ucmas-world-titles-in-sri-lanka/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-25T12:02:04.000Z",
+      "summary": "Three siblings from Accra have won international recognition in mental arithmetic, with two claiming world championship titles and the third finishing among the top performers at a…",
+      "categories": [
+        "Education",
+        "National",
+        "GHANAIAN SIBLINGS",
+        "Sri Lanka",
+        "UCMAS"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "AJ Boateng Foundation donates to Ghana’s World Cup-winning Amputee Team",
       "link": "https://www.myjoyonline.com/aj-boateng-foundation-donates-to-ghanas-world-cup-winning-amputee-team/",
@@ -185,20 +200,6 @@ window.GDC_PAPERS = {
         "Kumasi South Hospital",
         "Mother and Baby Unit",
         "Telecel Ghana Foundation"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Service excellence critical to Ghana’s global competitiveness – Chief of Staff",
-      "link": "https://www.myjoyonline.com/service-excellence-critical-to-ghanas-global-competitiveness-chief-of-staff/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-25T05:32:00.000Z",
-      "summary": "The Chief of Staff, Dr Julius Debrah, has called on Ghanaian businesses, public institutions and emerging business leaders to embrace service excellence as a strategic imperative for…",
-      "categories": [
-        "Banking and Finance",
-        "National",
-        "Chief of Staff",
-        "Julius Debrah"
       ],
       "site": "https://www.myjoyonline.com/"
     },
