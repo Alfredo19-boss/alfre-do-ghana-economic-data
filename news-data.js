@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-25T12:33:15.223Z",
+  "updated": "2026-12-25T12:43:16.152Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "UN warns land degradation is accelerating, threatening food security and livelihoods worldwide",
+      "link": "https://www.myjoyonline.com/un-warns-land-degradation-is-accelerating-threatening-food-security-and-livelihoods-worldwide/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-25T12:35:25.000Z",
+      "summary": "Land degradation is accelerating, with at least 100 million hectares lost to degradation every year, threatening food production, freshwater supplies and livelihoods worldwide, a new UN…"
+    },
     {
       "title": "Ghana Ranks 10th in Africa and Second in West Africa for Airline Seat Capacity This December",
       "link": "https://thehighstreetjournal.com/ghana-ranks-10th-in-africa-and-second-in-west-africa-for-airline-seat-capacity-this-december/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "Ghana Business News",
       "published": "2026-12-21T07:08:25.000Z",
       "summary": "Mr Frank Anwelle, a Fintech Operator, has said that the Pan-African Payment and Settlement System (PAPSS) has the potential to reduce the cost of doing business across African countries by…"
-    },
-    {
-      "title": "Fintech innovations said to reduce cost, delays in cross-border payments",
-      "link": "https://www.ghanabusinessnews.com/2026/12/21/fintech-innovations-said-to-reduce-cost-delays-in-cross-border-payments/",
-      "source": "Ghana Business News",
-      "published": "2026-12-21T07:06:06.000Z",
-      "summary": "Two speakers participating in a discussion on the evolution of cross-border payments and international trade have said the future of the sector would depend on improving interoperability…"
     }
   ]
 };

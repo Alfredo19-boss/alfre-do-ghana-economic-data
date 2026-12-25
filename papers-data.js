@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-25T12:33:45.571Z",
+  "updated": "2026-12-25T12:43:46.122Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,56 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "GIS junior officers crowned champions of 2026 Comptroller-General’s End-of-Year Game",
+      "link": "https://ghanaiantimes.com.gh/gis-junior-officers-crowned-champions-of-2026-comptroller-generals-end-of-year-game/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-25T12:43:42.000Z",
+      "summary": "The 2026 Ghana Immigration Service (GIS) Comptroller-General’s End-of-Year football match ended in defeat for the senior officers, who lost 3-0 to their junior counterparts at the McDan La…",
+      "categories": [
+        "Sports"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "New Times staff urged to protect, promote Corporation’s image",
+      "link": "https://ghanaiantimes.com.gh/new-times-staff-urged-to-protect-promote-corporations-image/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-25T12:40:12.000Z",
+      "summary": "The Professional Management Staff Union and the Local Unions of New Times Corporation have urged staff to protect and promote the positive image of the Corporation through their conduct…",
+      "categories": [
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "CSA, ORC resolve regulatory issues over cybersecurity licensing",
+      "link": "https://ghanaiantimes.com.gh/csa-orc-resolve-regulatory-issues-over-cybersecurity-licensing/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-25T12:36:33.000Z",
+      "summary": "The Cyber Security Authority (CSA) and the Office of the Registrar of Companies (ORC) have resolved regulatory issues concerning licensing requirements for organisations providing…",
+      "categories": [
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "UN warns land degradation is accelerating, threatening food security and livelihoods worldwide",
+      "link": "https://www.myjoyonline.com/un-warns-land-degradation-is-accelerating-threatening-food-security-and-livelihoods-worldwide/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-25T12:35:25.000Z",
+      "summary": "Land degradation is accelerating, with at least 100 million hectares lost to degradation every year, threatening food production, freshwater supplies and livelihoods worldwide, a new UN…",
+      "categories": [
+        "Africa",
+        "Agribusiness",
+        "International",
+        "National",
+        "Food security",
+        "Land degradation",
+        "UN report"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Four RisingSun pupils become UCMAS world champions as 18 represent Ghana in Sri Lanka",
       "link": "https://www.myjoyonline.com/four-risingsun-pupils-become-ucmas-world-champions-as-18-represent-ghana-in-sri-lanka/",
@@ -168,20 +218,6 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "10 dead, about 50 injured in Kintampo South crash involving three vehicles",
-      "link": "https://www.myjoyonline.com/10-dead-about-50-injured-in-kintampo-south-crash-involving-three-vehicles/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-25T09:59:43.000Z",
-      "summary": "A devastating road accident near Krutakyi in the Kintampo South District of the Bono East Region has claimed at least 10 lives, with about 50 others sustaining varying degrees of injury.",
-      "categories": [
-        "HP News 2",
-        "Regional",
-        "Kintampo South District",
-        "Road Accident"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Sekyere Afram Plains MP reaches 1,000 vulnerable constituents with Anidasuo Charity Event",
       "link": "https://www.graphic.com.gh/news/politics/sekyere-afram-plains-mp-reaches-1-000-vulnerable-constituents-with-anidasuo-charity-event.html",
       "source": "Daily Graphic",
@@ -280,40 +316,6 @@ window.GDC_PAPERS = {
       "categories": [
         "Hot!",
         "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Work progressing on Accra-Kumasi dualisation, bypasses…December 2027 deadline to be met",
-      "link": "https://ghanaiantimes.com.gh/work-progressing-on-accra-kumasi-dualisation-bypasses-december-2027-deadline-to-be-met/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-23T16:00:14.000Z",
-      "summary": "Construction works on the dualisation and the various bypasses along the Accra-Kumasi Highway are progressing, with contractors expressing optimism about meeting the December 2027…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "COURT NOTICE: MISYL ENERGY COMPANY LTD. vrs HUMANO ENERGY",
-      "link": "https://ghanaiantimes.com.gh/court-notice-misyl-energy-company-ltd-vrs-humano-energy/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-23T13:19:23.000Z",
-      "summary": "Click below to view the official court proceedings and hearing notice. VIEW OFFICIAL COURT NOTICE (PDF)",
-      "categories": [
-        "Legal Notices"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "More than 100 children benefit from WABs Gives Back initiative",
-      "link": "https://ghanaiantimes.com.gh/more-than-100-children-benefit-from-wabs-gives-back-initiative-2/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-23T11:02:15.000Z",
-      "summary": "More than 100 children at Suhyen in the Eastern Region have benefited from a community outreach programme organised by WABs, which combined the donation of footwear with sports education…",
-      "categories": [
-        "Sports"
       ],
       "site": "https://ghanaiantimes.com.gh/"
     }
