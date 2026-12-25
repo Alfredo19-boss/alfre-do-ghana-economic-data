@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-25T04:25:31.178Z",
+  "updated": "2026-12-25T04:30:31.095Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Trump to sign bill restricting China’s access to AI chips; Beijing threatens retaliation",
+      "link": "https://www.myjoyonline.com/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-threatens-retaliation/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-25T03:07:00.000Z",
+      "summary": "US President Donald Trump said on Thursday he would sign legislation tightening ​restrictions on China's access to advanced American AI chips"
+    },
     {
       "title": "Indian tax agency summonses Samsung’s Southwest Asia CEO and others, sources say",
       "link": "https://www.myjoyonline.com/indian-tax-agency-summonses-samsungs-southwest-asia-ceo-and-others-sources-say/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "Ghana Business News",
       "published": "2026-12-20T13:58:31.000Z",
       "summary": "The Ghana Tourism Authority (GTA) is considering an animal welfare policy to regulate tourism facilities and enterprises that keep animals or use animal products, as part of efforts to…"
-    },
-    {
-      "title": "ILO Urges Stronger Labour Protections For Migrant Workers",
-      "link": "https://thehighstreetjournal.com/ilo-urges-stronger-labour-protections-for-migrant-workers/",
-      "source": "The High Street Journal",
-      "published": "2026-12-20T13:00:44.000Z",
-      "summary": "Global labour agency calls for fair recruitment practices and stronger international cooperation to address discrimination, exploitation and barriers to social protection."
     }
   ]
 };

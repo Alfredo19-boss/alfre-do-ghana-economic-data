@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-25T04:25:32.051Z",
+  "updated": "2026-12-25T04:30:32.199Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "US judge temporarily blocks Trump effort to deport Somali refugees",
+      "link": "https://www.myjoyonline.com/us-judge-temporarily-blocks-trump-effort-to-deport-somali-refugees/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-25T03:15:00.000Z",
+      "summary": "A federal judge temporarily blocked US President ​Donald Trump's administration on Wednesday from making more than 4,400 Somali immigrants who were admitted to the US as refugees subject…",
+      "categories": [
+        "Africa",
+        "Somali refugees",
+        "US deportation"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Trump to sign bill restricting China’s access to AI chips; Beijing threatens retaliation",
       "link": "https://www.myjoyonline.com/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-threatens-retaliation/",
@@ -112,17 +125,6 @@ window.GDC_PAPERS = {
         "Pope Leo XIV",
         "Russia",
         "Ukraine"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Christmas Eve storm brings flight chaos and flood warnings to US",
-      "link": "https://www.myjoyonline.com/christmas-eve-storm-brings-flight-chaos-and-flood-warnings-to-us/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-25T00:05:00.000Z",
-      "summary": "Winter storms across the US are wreaking havoc on holiday travel as thousands of travellers face delays, cancellations, and ground stops due to inclement weather.",
-      "categories": [
-        "News"
       ],
       "site": "https://www.myjoyonline.com/"
     },
