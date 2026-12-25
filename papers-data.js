@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-25T20:23:50.714Z",
+  "updated": "2026-12-25T20:33:50.740Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Newsfile to discuss new utility tariffs, NDC flagbearer race, NLA-KGL deal and Baffoe-Bonnie’s retirement",
+      "link": "https://www.myjoyonline.com/newsfile-to-discuss-new-utility-tariffs-ndc-flagbearer-race-nla-kgl-deal-and-baffoe-bonnies-retirement/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-25T20:27:32.000Z",
+      "summary": "As Ghanaians prepare to enter 2027, the prospect of paying more for electricity and water, the race to lead the National Democratic Congress (NDC) into the 2028 elections and the question…",
+      "categories": [
+        "HP News 5",
+        "National",
+        "Newsfile"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "COPEC urges gov’t to modernise TOR, backs refinery’s long-term recovery",
       "link": "https://www.myjoyonline.com/copec-urges-govt-to-modernise-tor-backs-refinerys-long-term-recovery/",
@@ -132,21 +145,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "DVLA to charge GH¢400 for new RFID-enabled number plates from February 2027",
-      "link": "https://www.myjoyonline.com/dvla-to-charge-gh%c2%a2400-for-new-rfid-enabled-number-plates-from-february-2027/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-25T17:45:13.000Z",
-      "summary": "Vehicle owners in Ghana will pay GH¢400 for the new Radio Frequency Identification (RFID)-enabled number plates when the Driver and Vehicle Licensing Authority (DVLA) begins issuing them on…",
-      "categories": [
-        "HP News 1",
-        "National",
-        "DVLA",
-        "GH¢400",
-        "RFID-enabled number plates"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "DVLA has no record of exact registered vehicles in Ghana; the data is missing - DVLA boss Kotey discloses why new registration, plate is necessary",
