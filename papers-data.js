@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-25T20:43:50.425Z",
+  "updated": "2026-12-25T22:15:52.795Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Africa’s next natural resource is data: Why the digital & AI Economy Will Be Built on Information",
+      "link": "https://www.myjoyonline.com/africas-next-natural-resource-is-data-why-the-digital-ai-economy-will-be-built-on-information/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-25T21:42:00.000Z",
+      "summary": "As the global economy becomes increasingly digital and artificial intelligence reshapes industries, data is emerging as a powerful new resource and a driver of economic growth.",
+      "categories": [
+        "Opinion",
+        "Asiedu Ansu'",
+        "Data"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "DVLA has no record of exact registered vehicles in Ghana; the data is missing – DVLA boss",
       "link": "https://www.myjoyonline.com/dvla-has-no-record-of-exact-registered-vehicles-in-ghana-the-data-is-missing-dvla-boss/",
@@ -115,19 +128,6 @@ window.GDC_PAPERS = {
         "International",
         "China",
         "US"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Pobiman U-turn to be closed for Ofankor–Nsawam road construction",
-      "link": "https://www.myjoyonline.com/pobiman-u-turn-to-be-closed-for-ofankor-nsawam-road-construction/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-25T18:37:12.000Z",
-      "summary": "The Pobiman U-turn on the Ofankor–Nsawam dual carriageway will be closed from Monday, January 4, 2027, to allow construction works on the service roads along the 33.4-kilometre stretch to…",
-      "categories": [
-        "National",
-        "Ofankor–Nsawam road",
-        "Pobiman U-turn"
       ],
       "site": "https://www.myjoyonline.com/"
     },
