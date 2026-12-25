@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-25T04:35:32.039Z",
+  "updated": "2026-12-25T04:55:32.285Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "New vehicle number plates meet international standards – DVLA CEO",
+      "link": "https://www.myjoyonline.com/new-vehicle-number-plates-meet-international-standards-dvla-ceo/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-25T03:55:00.000Z",
+      "summary": "Chief Executive Officer of the Driver and Vehicle Licensing Authority (DVLA), Julius Neequaye Kotey, has defended the design of Ghana’s new vehicle number plates, insisting that they…",
+      "categories": [
+        "National",
+        "DVLA",
+        "Julius Neequaye Kotey",
+        "New number plates"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "US court finds FBI violated domestic surveillance rules",
       "link": "https://www.myjoyonline.com/us-court-finds-fbi-violated-domestic-surveillance-rules/",
@@ -109,19 +123,6 @@ window.GDC_PAPERS = {
         "National",
         "DVLA",
         "Julius Neequaye Kotey"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "DR Congo floods kill at least 115 in Kinshasa",
-      "link": "https://www.myjoyonline.com/dr-congo-floods-kill-at-least-115-in-kinshasa/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-25T02:23:00.000Z",
-      "summary": "At least 115 people have died this week in severe flooding in the Democratic Republic of Congo's capital, Kinshasa, local officials say.",
-      "categories": [
-        "Africa",
-        "DR Congo",
-        "Flood"
       ],
       "site": "https://www.myjoyonline.com/"
     },
