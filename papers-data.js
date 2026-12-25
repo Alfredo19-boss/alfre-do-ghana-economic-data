@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-25T19:43:50.685Z",
+  "updated": "2026-12-25T19:53:51.757Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -150,7 +150,7 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "DVLA has no record of exact registered vehicles in Ghana; the data is missing - DVLA boss Kotey discloses why new registration, plates is necessary",
+      "title": "DVLA has no record of exact registered vehicles in Ghana; the data is missing - DVLA boss Kotey discloses why new registration, plate is necessary",
       "link": "https://www.graphic.com.gh/news/general-news/dvla-has-no-record-of-exact-registered-vehicles-in-ghana-the-data-is-missing-dvla-boss-kotey-discloses-why-new-registration-plates-is-necessary.html",
       "source": "Daily Graphic",
       "published": "2026-12-25T16:39:21.000Z",
@@ -161,7 +161,7 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "DVLA to charge GH¢400 for new smart RFID vehicle number plates from February 1, 2027, current plates cost average GH¢200",
+      "title": "DVLA to charge GH¢400 for new RFID smart vehicle number plates from February 1, 2027, current plates cost average GH¢200",
       "link": "https://www.graphic.com.gh/news/general-news/dvla-to-charge-ghc400-for-new-smart-number-plates-from-february-2027.html",
       "source": "Daily Graphic",
       "published": "2026-12-25T15:21:38.000Z",
