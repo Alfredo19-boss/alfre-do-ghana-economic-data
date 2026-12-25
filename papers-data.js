@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-25T11:43:45.928Z",
+  "updated": "2026-12-25T11:53:45.631Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,32 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "AJ Boateng Foundation donates to Ghana’s World Cup-winning Amputee Team",
+      "link": "https://www.myjoyonline.com/aj-boateng-foundation-donates-to-ghanas-world-cup-winning-amputee-team/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-25T11:47:19.000Z",
+      "summary": "The Ireland-based AJ Boateng Foundation, led by Maame Ajowa Boateng, has extended a gesture of support to Ghana’s National Amputee Football Team following their historic triumph at the 2026…",
+      "categories": [
+        "Football",
+        "Sports",
+        "AJ Boateng Foundation",
+        "Maame Ajowa Boateng",
+        "World Cup-winning Amputee Team"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "PSWU congratulates Caesar Abagali on appointment as GNA General Manager",
+      "link": "https://www.graphic.com.gh/news/general-news/pswu-congratulates-caesar-abagali-on-appointment-as-gna-general-manager.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-25T11:43:08.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Amamorley Sun City residents usher in Christmas with 8th street party",
       "link": "https://www.graphic.com.gh/news/general-news/amamorley-sun-city-residents-usher-in-christmas-with-8th-street-party.html",
@@ -177,19 +203,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Save Nations Foundation spreads Christmas cheer to children at Happy Family Home",
-      "link": "https://www.myjoyonline.com/save-nations-foundation-spreads-christmas-cheer-to-children-at-happy-family-home/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-25T05:19:00.000Z",
-      "summary": "The Save Nations Foundation (SNF) has extended its Christmas celebrations to children at the Happy Family Home Orphanage at Kwashieman in Accra, donating food, drinks and an undisclosed…",
-      "categories": [
-        "National",
-        "Happy Family Home",
-        "Save Nations Foundation"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Minerals Commission opens new district office at Kyebi",
       "link": "https://www.graphic.com.gh/news/general-news/minerals-commission-opens-new-district-office-at-kyebi.html",
       "source": "Daily Graphic",
@@ -205,17 +218,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/christmas-message-catholic-bishops-caution-against-price-inflation-expired-goods-and-fake-news.html",
       "source": "Daily Graphic",
       "published": "2026-12-24T16:52:31.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "DVLA to begin issuing 2027 vehicle number plates from Feb 1, it will be Radio Frequency Identification-enabled",
-      "link": "https://www.graphic.com.gh/news/general-news/dvla-to-begin-issuing-2027-vehicle-number-plates-from-feb-1-it-will-be-radio-frequency-identification-enabled.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-24T16:48:59.000Z",
       "summary": "",
       "categories": [
         "General News"
