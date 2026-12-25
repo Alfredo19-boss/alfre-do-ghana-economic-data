@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-25T10:53:16.446Z",
+  "updated": "2026-12-25T11:08:15.873Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "ECOWAS Bank Approves US$50m for Sentuo Oil Refinery Expansion",
+      "link": "https://thehighstreetjournal.com/ecowas-bank-approves-us50m-for-sentuo-oil-refinery-expansion/",
+      "source": "The High Street Journal",
+      "published": "2026-12-25T11:05:00.000Z",
+      "summary": "The ECOWAS development bank has approved US$50 million to support Sentuo Oil Refinery’s expansion, which will more than double its existing crude oil processing capacity."
+    },
     {
       "title": "Freight Forwarders Push Pre-Arrival Cargo Release To Cut Import Costs At Ghana’s Ports",
       "link": "https://thehighstreetjournal.com/freight-forwarders-push-pre-arrival-cargo-release-to-cut-import-costs-at-ghanas-ports/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-21T05:03:00.000Z",
       "summary": "Ghana is introducing industry-led boatbuilding training to reduce vessel imports, strengthen local maritime capacity, improve safety and create skilled jobs and business opportunities."
-    },
-    {
-      "title": "Beyond the Audit: ACEP, Anti-Corruption Coalitions Push NPA to Address Outstanding Infractions",
-      "link": "https://thehighstreetjournal.com/beyond-the-audit-acep-anti-corruption-coalitions-push-npa-to-address-outstanding-infractions/",
-      "source": "The High Street Journal",
-      "published": "2026-12-21T05:02:00.000Z",
-      "summary": "ACEP, TI-Ghana and GACC are demanding stronger NPA accountability following audit findings, highlighting unresolved faulty tank gauging systems, petroleum margin surpluses and diversion…"
     }
   ]
 };
