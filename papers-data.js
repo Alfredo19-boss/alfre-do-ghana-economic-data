@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-25T04:10:32.686Z",
+  "updated": "2026-12-25T04:15:32.618Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "‘I didn’t single anyone out’ – DVLA CEO on his leadership approach",
+      "link": "https://www.myjoyonline.com/i-didnt-single-anyone-out-dvla-ceo-on-his-leadership-approach/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-25T02:40:00.000Z",
+      "summary": "Chief Executive Officer of the Driver and Vehicle Licensing Authority (DVLA), Julius Neequaye Kotey, has revealed how he inherited a divided management team and made uniting the Authority’s…",
+      "categories": [
+        "National",
+        "DVLA",
+        "Julius Neequaye Kotey"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "DR Congo floods kill at least 115 in Kinshasa",
       "link": "https://www.myjoyonline.com/dr-congo-floods-kill-at-least-115-in-kinshasa/",
@@ -110,20 +123,6 @@ window.GDC_PAPERS = {
         "Meta",
         "Netherlands",
         "Smart Glasses"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Justice for All Programme sits at Kumasi Central and Obuasi prisons",
-      "link": "https://www.myjoyonline.com/justice-for-all-programme-sits-at-kumasi-central-and-obuasi-prisons/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T22:53:00.000Z",
-      "summary": "The Justice for All Programme has held sessions at the Kumasi Central and Obuasi prisons to address pre-trial cases, hearing 31 applications at Kumasi Central Prison and 11 cases at the…",
-      "categories": [
-        "National",
-        "Justice For All Programme",
-        "Kumasi",
-        "Obuasi"
       ],
       "site": "https://www.myjoyonline.com/"
     },
