@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-25T05:50:33.014Z",
+  "updated": "2026-12-25T06:20:34.545Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Save Nations Foundation spreads Christmas cheer to children at Happy Family Home",
+      "link": "https://www.myjoyonline.com/save-nations-foundation-spreads-christmas-cheer-to-children-at-happy-family-home/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-25T05:19:00.000Z",
+      "summary": "The Save Nations Foundation (SNF) has extended its Christmas celebrations to children at the Happy Family Home Orphanage at Kwashieman in Accra, donating food, drinks and an undisclosed…",
+      "categories": [
+        "National",
+        "Happy Family Home",
+        "Save Nations Foundation"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "From packed campuses to DJ Awards glory: DJ Sky reflects on a remarkable 2026",
       "link": "https://www.myjoyonline.com/from-packed-campuses-to-dj-awards-glory-dj-sky-reflects-on-a-remarkable-2026/",
@@ -108,18 +121,6 @@ window.GDC_PAPERS = {
         "DVLA",
         "Julius Neequaye Kotey",
         "New number plates"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "US court finds FBI violated domestic surveillance rules",
-      "link": "https://www.myjoyonline.com/us-court-finds-fbi-violated-domestic-surveillance-rules/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-25T03:37:00.000Z",
-      "summary": "US intelligence officials released a court ruling showing that the FBI had violated rules governing a contentious domestic surveillance program, a day after the ​Senate voted to extend it.",
-      "categories": [
-        "International",
-        "FBI"
       ],
       "site": "https://www.myjoyonline.com/"
     },
