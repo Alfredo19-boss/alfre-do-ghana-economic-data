@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-25T18:03:51.139Z",
+  "updated": "2026-12-25T18:13:50.827Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,23 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Kofi Kinaata’s ‘Boot for Boot’: A soundtrack for every situation, every emotion",
+      "link": "https://www.myjoyonline.com/kofi-kinaatas-boot-for-boot-a-soundtrack-for-every-situation-every-emotion/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-25T18:03:35.000Z",
+      "summary": "In a music industry where hit songs are often defined by catchy hooks and infectious beats, Kofi Kinaata continues to remind listeners that the power of music lies just as much in its…",
+      "categories": [
+        "Arts and Culture",
+        "Features",
+        "HP Entertainment 2",
+        "Music",
+        "National",
+        "Boot for Boot",
+        "Kofi Kinaata"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Ghana remains peaceful despite localised tensions – Peace Council",
       "link": "https://www.graphic.com.gh/news/general-news/ghana-remains-peaceful-despite-localised-tensions-peace-council.html",
@@ -128,20 +145,6 @@ window.GDC_PAPERS = {
         "National",
         "Health workers",
         "Kwabena Mintah Akandoh"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Akuse Junction crash claims life of UHAS Level 400 student",
-      "link": "https://www.myjoyonline.com/akuse-junction-crash-claims-life-of-uhas-level-400-student/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-25T15:23:20.000Z",
-      "summary": "The University of Health and Allied Sciences (UHAS) has been thrown into mourning following the death of Linda Entsie, a Level 400 student pursuing a Bachelor of Dietetics, after a motor…",
-      "categories": [
-        "HP News 2",
-        "National",
-        "Akuse Junction",
-        "UHAS"
       ],
       "site": "https://www.myjoyonline.com/"
     },
