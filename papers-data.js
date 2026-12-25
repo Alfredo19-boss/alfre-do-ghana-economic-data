@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-24T21:55:57.141Z",
+  "updated": "2026-12-25T02:45:30.762Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ronaldo scores 992nd goal as Al-Nassr win Super Cup",
+      "link": "https://www.myjoyonline.com/ronaldo-scores-992nd-goal-as-al-nassr-win-super-cup/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T21:28:00.000Z",
+      "summary": "Cristiano Ronaldo scored his 992nd career goal as Al-Nassr beat Al-Ahli 3–1 in the final of the Saudi Super Cup in Kuwait City.",
+      "categories": [
+        "Football",
+        "Al-Nassr",
+        "Ronaldo"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Chasing Messi and solving No 9 issue – inside Raphinha’s brilliant season",
       "link": "https://www.myjoyonline.com/chasing-messi-and-solving-no-9-issue-inside-raphinhas-brilliant-season/",
@@ -111,20 +124,6 @@ window.GDC_PAPERS = {
         "National",
         "Government",
         "Health facilities"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "EPA declares 2027 year of pollution crackdown as it launches new real-time air quality data hub",
-      "link": "https://www.myjoyonline.com/epa-declares-2027-year-of-pollution-crackdown-as-it-launches-new-real-time-air-quality-data-hub/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T18:51:13.000Z",
-      "summary": "The Environmental Protection Authority (EPA) has declared 2027 its year of pollution, setting the stage for a crackdown on air, noise and effluent pollution across the country. At the heart…",
-      "categories": [
-        "National",
-        "Air quality",
-        "EPA",
-        "Pollution"
       ],
       "site": "https://www.myjoyonline.com/"
     },
