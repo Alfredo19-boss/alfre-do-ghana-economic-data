@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-25T07:35:33.425Z",
+  "updated": "2026-12-25T07:50:33.623Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -126,6 +126,17 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "Christmas message: Catholic bishops caution against price inflation, expired goods and fake news",
+      "link": "https://www.graphic.com.gh/news/general-news/christmas-message-catholic-bishops-caution-against-price-inflation-expired-goods-and-fake-news.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-24T16:52:31.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
       "title": "DVLA to begin issuing 2027 vehicle number plates from Feb 1, it will be Radio Frequency Identification-enabled",
       "link": "https://www.graphic.com.gh/news/general-news/dvla-to-begin-issuing-2027-vehicle-number-plates-from-feb-1-it-will-be-radio-frequency-identification-enabled.html",
       "source": "Daily Graphic",
@@ -196,17 +207,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/kgl-pushes-back-nla-renegotiation-not-concluded-no-new-agreement-signed.html",
       "source": "Daily Graphic",
       "published": "2026-12-24T13:44:55.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Justice Gabriel Pwamang is acting Chief Justice following Baffoe-Bonnie's retirement",
-      "link": "https://www.graphic.com.gh/news/general-news/justice-gabriel-pwamang-becomes-acting-chief-justice-following-baffoe-bonnies-retirement.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-24T12:23:44.000Z",
       "summary": "",
       "categories": [
         "General News"
