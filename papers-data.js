@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-25T17:43:51.115Z",
+  "updated": "2026-12-25T17:53:50.432Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "DVLA to charge GH¢400 for new RFID-enabled number plates from February 2027",
+      "link": "https://www.myjoyonline.com/dvla-to-charge-gh%c2%a2400-for-new-rfid-enabled-number-plates-from-february-2027/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-25T17:45:13.000Z",
+      "summary": "Vehicle owners in Ghana will pay GH¢400 for the new Radio Frequency Identification (RFID)-enabled number plates when the Driver and Vehicle Licensing Authority (DVLA) begins issuing them on…",
+      "categories": [
+        "HP News 1",
+        "National",
+        "DVLA",
+        "GH¢400",
+        "RFID-enabled number plates"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Attack on health workers will be treated as a crime – Health Minister warns",
       "link": "https://www.myjoyonline.com/attack-on-health-workers-will-be-treated-as-a-crime-health-minister-warns/",
@@ -70,8 +85,8 @@ window.GDC_PAPERS = {
       "published": "2026-12-25T16:16:33.000Z",
       "summary": "The Multimedia Group Limited's two-day Christmas live chicken discount sales have ended at the Joy FM Car Park following strong patronage from shoppers over the two days.",
       "categories": [
+        "HP News 3",
         "National",
-        "Top Story",
         "Multimedia Group Limited",
         "Xmas Live Chicken Discount Sales"
       ],
@@ -129,20 +144,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Kenyasi No. 1 Youth Association marks 20th anniversary with Resource Centre, ICT push",
-      "link": "https://www.myjoyonline.com/kenyasi-no-1-youth-association-marks-20th-anniversary-with-resource-centre-ict-push/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-25T15:10:11.000Z",
-      "summary": "The Kenyasi No. 1 Youth Association (KNYA) has capped its 20th-anniversary celebrations with an ambitious infrastructure and skills development agenda, notably a modern Youth Development…",
-      "categories": [
-        "Regional",
-        "Kenyasi No. 1",
-        "Youth Association",
-        "Youth Development Resource Centre"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Bawumia spends Christmas Day with inmates at Nsawam including Wontumi and Camila Alhassan",
