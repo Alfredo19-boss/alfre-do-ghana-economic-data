@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-25T17:33:50.598Z",
+  "updated": "2026-12-25T17:43:51.115Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,19 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Attack on health workers will be treated as a crime – Health Minister warns",
+      "link": "https://www.myjoyonline.com/attack-on-health-workers-will-be-treated-as-a-crime-health-minister-warns/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-25T17:41:53.000Z",
+      "summary": "The Minister for Health, Kwabena Mintah Akandoh, has issued a strong warning against attacks on health professionals, declaring that anyone who assaults a healthcare worker will face the…",
+      "categories": [
+        "National",
+        "Enchi Government hospital",
+        "Health Minister"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Papa Watch: Omar Sterling’s powerful tribute to the hustler, teacher and father who shaped his legacy",
       "link": "https://www.myjoyonline.com/papa-watch-omar-sterlings-powerful-tribute-to-the-hustler-teacher-and-father-who-shaped-his-legacy/",
       "source": "MyJoyOnline",
@@ -28,6 +41,8 @@ window.GDC_PAPERS = {
       "summary": "Behind every great story is often an unsung hero whose sacrifices, wisdom and influence make the journey possible. For Omar Sterling, that hero is his father — a man affectionately known as…",
       "categories": [
         "Arts and Culture",
+        "Features",
+        "HP Entertainment 1",
         "Music",
         "National",
         "Omar Sterling",
@@ -139,21 +154,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "North Tongu mothers to receive free childbirth care on Christmas Day – Ablakwa",
-      "link": "https://www.myjoyonline.com/north-tongu-mothers-to-receive-free-childbirth-care-on-christmas-day-ablakwa/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-25T14:49:40.000Z",
-      "summary": "The Member of Parliament for North Tongu, Samuel Okudzeto Ablakwa, says mothers who give birth at health facilities across the constituency on December 25 will not pay any…",
-      "categories": [
-        "Regional",
-        "Childbirth",
-        "Christmas Day",
-        "North Tongu",
-        "Samuel Okudzeto Ablakwa"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Christmas Day road crash; 10 dead, 50 reportedly injured in Kintampo area",

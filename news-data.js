@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-25T17:33:20.222Z",
+  "updated": "2026-12-25T17:43:20.400Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Global Commodity Price Swings Threaten Ghanaian Manufacturers Beyond Exchange Rate Risks",
+      "link": "https://thehighstreetjournal.com/global-commodity-price-swings-threaten-ghanaian-manufacturers-beyond-exchange-rate-risks/",
+      "source": "The High Street Journal",
+      "published": "2026-12-25T17:36:00.000Z",
+      "summary": "Ghanaian manufacturers face growing exposure to global raw-material and energy price swings, raising production costs and threatening margins, pricing stability and competitiveness amid…"
+    },
     {
       "title": "Dutch Court Orders Meta to Halt Smart Glasses Sales Over Privacy Risks",
       "link": "https://thehighstreetjournal.com/meta-ordered-to-halt-smart-glasses-sales/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-21T11:01:13.000Z",
       "summary": "The Association of Chartered Certified Accountants (ACCA) has reiterated its commitment to advancing the accountancy profession through the development of future-ready finance professionals…"
-    },
-    {
-      "title": "Trade Minister Urges Ghanaians to Patronise Made-in-Ghana Products",
-      "link": "https://thehighstreetjournal.com/trade-minister-urges-ghanaians-to-patronise-made-in-ghana-products/",
-      "source": "The High Street Journal",
-      "published": "2026-12-21T10:43:40.000Z",
-      "summary": "The Trade Minister has urged Ghanaians to patronise locally manufactured products, while encouraging international investors to partner local businesses to strengthen industrialisation…"
     }
   ]
 };
