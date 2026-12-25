@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-25T12:53:46.021Z",
+  "updated": "2026-12-25T13:03:46.232Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "NCA tightens call drop rate threshold from three to one per cent",
+      "link": "https://www.graphic.com.gh/news/general-news/nca-tightens-call-drop-rate-threshold-from-three-to-one-per-cent.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-25T12:59:00.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "10-year-old Ghanaian solves 200 maths questions in 8 minutes to win UCMAS title",
       "link": "https://www.myjoyonline.com/boy-10-solves-200-maths-questions-in-eight-minutes-to-win-international-title/",
@@ -243,17 +254,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/minerals-commission-opens-new-district-office-at-kyebi.html",
       "source": "Daily Graphic",
       "published": "2026-12-24T19:36:03.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Christmas message: Catholic bishops caution against price inflation, expired goods and fake news",
-      "link": "https://www.graphic.com.gh/news/general-news/christmas-message-catholic-bishops-caution-against-price-inflation-expired-goods-and-fake-news.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-24T16:52:31.000Z",
       "summary": "",
       "categories": [
         "General News"
