@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-25T04:00:32.474Z",
+  "updated": "2026-12-25T04:05:32.131Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "The Nairobi roundabout home to 50 churches",
+      "link": "https://www.myjoyonline.com/the-nairobi-roundabout-home-to-50-churches/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-25T02:15:00.000Z",
+      "summary": "One roundabout in Nairobi will be especially busy this Christmas - it is home to about 50 different churches and people come from across Kenya's capital to worship there.",
+      "categories": [
+        "Africa",
+        "Church",
+        "Nairobi"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Pope prays for ‘peace of Christmas’ as Ukraine and Russia truce holds",
       "link": "https://www.myjoyonline.com/pope-prays-for-peace-of-christmas-as-ukraine-and-russia-truce-holds/",
@@ -112,19 +125,6 @@ window.GDC_PAPERS = {
         "National",
         "Reparations",
         "Rev. Al Sharpton"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "DVLA to roll out new number plates from Feb. 1, 2027 – What vehicle owners need to know",
-      "link": "https://www.myjoyonline.com/dvla-to-roll-out-new-number-plates-from-feb-1-2027-what-vehicle-owners-need-to-know/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T22:30:00.000Z",
-      "summary": "The Driver and Vehicle Licensing Authority (DVLA) has announced February 1, 2027, as the commencement date for the rollout of Ghana’s new vehicle number plates equipped with Radio Frequency…",
-      "categories": [
-        "National",
-        "DVLA",
-        "New number plates"
       ],
       "site": "https://www.myjoyonline.com/"
     },
