@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-25T10:23:16.041Z",
+  "updated": "2026-12-25T10:53:16.446Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Freight Forwarders Push Pre-Arrival Cargo Release To Cut Import Costs At Ghana’s Ports",
+      "link": "https://thehighstreetjournal.com/freight-forwarders-push-pre-arrival-cargo-release-to-cut-import-costs-at-ghanas-ports/",
+      "source": "The High Street Journal",
+      "published": "2026-12-25T10:45:00.000Z",
+      "summary": "Freight forwarders want shipping-line release procedures completed before vessel arrival to protect importers’ free storage days, reduce additional port charges and improve cargo clearance…"
+    },
     {
       "title": "Airlines Schedule 28,700 More Seats on Flights Departing Ghana This December",
       "link": "https://thehighstreetjournal.com/airlines-schedule-28700-more-seats-on-flights-departing-ghana-this-december/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-21T05:02:00.000Z",
       "summary": "ACEP, TI-Ghana and GACC are demanding stronger NPA accountability following audit findings, highlighting unresolved faulty tank gauging systems, petroleum margin surpluses and diversion…"
-    },
-    {
-      "title": "Improving Ghana’s Built Environment: Why the Sector Must Draw a Line Between Marketing & Advertizing",
-      "link": "https://thehighstreetjournal.com/improving-ghanas-built-environment-why-the-sector-must-draw-a-line-between-marketing-advertizing/",
-      "source": "The High Street Journal",
-      "published": "2026-12-21T05:01:00.000Z",
-      "summary": "ACECN Chairman Daniel Kontie urges built-environment professionals to distinguish ethical, educational marketing from misleading advertising, advocating business and communication training…"
     }
   ]
 };
