@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-25T13:03:15.487Z",
+  "updated": "2026-12-25T13:13:16.174Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Cannabis Growers Face US$9,000 Licence Fee for One Acre Plus 20% Annual Regulatory Charge",
+      "link": "https://thehighstreetjournal.com/cannabis-growers-face-us9000-licence-fee-for-one-acre-plus-20-annual-regulatory-charge/",
+      "source": "The High Street Journal",
+      "published": "2026-12-25T13:11:00.000Z",
+      "summary": "Ghana’s cannabis cultivation licences start at US$9,000, with growers facing additional annual regulatory charges, application fees and mandatory permits for every cultivation cycle under…"
+    },
     {
       "title": "UN warns land degradation is accelerating, threatening food security and livelihoods worldwide",
       "link": "https://www.myjoyonline.com/un-warns-land-degradation-is-accelerating-threatening-food-security-and-livelihoods-worldwide/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "Ghana Business News",
       "published": "2026-12-21T07:10:35.000Z",
       "summary": "Mr. Samuel Boakye Opoku, Co-founder of Koutana Technologies, has disclosed that low uptake of trade insurance is exposing businesses involved in cross-border commerce to financial risks…"
-    },
-    {
-      "title": "PAPSS can reduce cost of intra-African trade – Fintech operator",
-      "link": "https://www.ghanabusinessnews.com/2026/12/21/papss-can-reduce-cost-of-intra-african-trade-fintech-operator/",
-      "source": "Ghana Business News",
-      "published": "2026-12-21T07:08:25.000Z",
-      "summary": "Mr Frank Anwelle, a Fintech Operator, has said that the Pan-African Payment and Settlement System (PAPSS) has the potential to reduce the cost of doing business across African countries by…"
     }
   ]
 };

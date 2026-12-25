@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-25T13:03:46.232Z",
+  "updated": "2026-12-25T13:13:46.377Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,7 +21,7 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
-      "title": "NCA tightens call drop rate threshold from three to one per cent",
+      "title": "NCA tightens regulatory sanctions on allowable call drop rate threshold; Telcos are now allowed only one percent call drop rate from previous 3%",
       "link": "https://www.graphic.com.gh/news/general-news/nca-tightens-call-drop-rate-threshold-from-three-to-one-per-cent.html",
       "source": "Daily Graphic",
       "published": "2026-12-25T12:59:00.000Z",
