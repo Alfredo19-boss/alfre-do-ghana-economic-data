@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-25T17:03:51.368Z",
+  "updated": "2026-12-25T17:33:50.598Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Papa Watch: Omar Sterling’s powerful tribute to the hustler, teacher and father who shaped his legacy",
+      "link": "https://www.myjoyonline.com/papa-watch-omar-sterlings-powerful-tribute-to-the-hustler-teacher-and-father-who-shaped-his-legacy/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-25T17:28:04.000Z",
+      "summary": "Behind every great story is often an unsung hero whose sacrifices, wisdom and influence make the journey possible. For Omar Sterling, that hero is his father — a man affectionately known as…",
+      "categories": [
+        "Arts and Culture",
+        "Music",
+        "National",
+        "Omar Sterling",
+        "Papa Watch"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Black Star HOGs promote road safety through Christmas charity ride",
       "link": "https://www.myjoyonline.com/black-star-hogs-promote-road-safety-through-christmas-charity-ride/",
@@ -137,21 +152,6 @@ window.GDC_PAPERS = {
         "Christmas Day",
         "North Tongu",
         "Samuel Okudzeto Ablakwa"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "MELPWU embarks on strike over Korle Bu laboratory dispute",
-      "link": "https://www.myjoyonline.com/melpwu-embarks-on-strike-over-korle-bu-laboratory-dispute/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-25T14:39:37.000Z",
-      "summary": "The Medical Laboratory Professional Workers’ Union (MELPWU) has embarked on industrial action at the Korle Bu Teaching Hospital (KBTH) over concerns surrounding the administration…",
-      "categories": [
-        "Health",
-        "National",
-        "Korle Bu",
-        "MELPWU",
-        "Strike"
       ],
       "site": "https://www.myjoyonline.com/"
     },
