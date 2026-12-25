@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-25T04:55:32.285Z",
+  "updated": "2026-12-25T05:00:32.410Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,32 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Libyan authorities reopen Tripoli International Airport after 12 years of closure",
+      "link": "https://www.myjoyonline.com/libyan-authorities-reopen-tripoli-international-airport-after-12-years-of-closure/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-25T04:25:00.000Z",
+      "summary": "Libya's Tripoli-based authorities on Thursday reopened Tripoli International Airport to commercial flights after ​more than a decade of closure due to conflict, the prime minister of the…",
+      "categories": [
+        "Africa",
+        "Libya",
+        "Tripoli International Airport"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "New vehicle number plates meet international standards – DVLA CEO",
+      "link": "https://www.myjoyonline.com/new-vehicle-number-plates-meet-international-standards-dvla-ceo-2/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-25T04:16:00.000Z",
+      "summary": "The CEO of the Driver and Vehicle Licensing Authority (DVLA), Julius Neequaye Kotey, has defended the design of Ghana’s new vehicle number plates, insisting that they conform to…",
+      "categories": [
+        "National",
+        "DVLA",
+        "New number plates"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "New vehicle number plates meet international standards – DVLA CEO",
       "link": "https://www.myjoyonline.com/new-vehicle-number-plates-meet-international-standards-dvla-ceo/",
@@ -97,32 +123,6 @@ window.GDC_PAPERS = {
         "Technology",
         "India",
         "Samsung"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "US student loan firm Navient investigates alleged theft of 1.1 million records",
-      "link": "https://www.myjoyonline.com/us-student-loan-firm-navient-investigates-alleged-theft-of-1-1-million-records/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-25T02:52:00.000Z",
-      "summary": "US student loan finance company Navient is investigating claims by a cyber extortion group that it stole roughly 1.1 ​million loan records, a company spokesperson said on Thursday.",
-      "categories": [
-        "International",
-        "Navient",
-        "Student loan firm"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "‘I didn’t single anyone out’ – DVLA CEO on his leadership approach",
-      "link": "https://www.myjoyonline.com/i-didnt-single-anyone-out-dvla-ceo-on-his-leadership-approach/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-25T02:40:00.000Z",
-      "summary": "Chief Executive Officer of the Driver and Vehicle Licensing Authority (DVLA), Julius Neequaye Kotey, has revealed how he inherited a divided management team and made uniting the Authority’s…",
-      "categories": [
-        "National",
-        "DVLA",
-        "Julius Neequaye Kotey"
       ],
       "site": "https://www.myjoyonline.com/"
     },

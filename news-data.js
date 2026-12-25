@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-25T04:55:31.254Z",
+  "updated": "2026-12-25T05:00:31.410Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,20 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Martell Brings Music, Rooftop Experiences to AfroFuture’s New Accra Destination",
+      "link": "https://thehighstreetjournal.com/martell-brings-music-rooftop-experiences-to-afrofutures-new-accra-destination/",
+      "source": "The High Street Journal",
+      "published": "2026-12-25T05:00:00.000Z",
+      "summary": "Martell is bringing four days of music, rooftop entertainment, cocktail experiences and cultural activities to AfroFuture's new Future Club in Accra from December 28 to 31, 2026."
+    },
+    {
+      "title": "Ghana’s Port Clearance Reforms Face Implementation Hurdles As Shipping Lines Demand Safeguards",
+      "link": "https://thehighstreetjournal.com/ghanas-port-clearance-reforms-face-implementation-hurdles-as-shipping-lines-demand-safeguards/",
+      "source": "The High Street Journal",
+      "published": "2026-12-25T05:00:00.000Z",
+      "summary": "Ghana’s port clearance reforms could reduce import costs and delays, but maritime stakeholders want clear guidelines to protect contractual obligations, cargo security and operational…"
+    },
     {
       "title": "Trump to sign bill restricting China’s access to AI chips; Beijing threatens retaliation",
       "link": "https://www.myjoyonline.com/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-threatens-retaliation/",
@@ -1056,20 +1070,6 @@ window.GDC_NEWS = {
       "source": "Ghana Business News",
       "published": "2026-12-20T14:10:16.000Z",
       "summary": "The GNCCI Co-operative Credit Union Limited disbursed GH¢2.28 million in loans to its members in 2025, representing a significant increase over the GH¢1.34 million recorded in 2024."
-    },
-    {
-      "title": "Afreximbank, Elsewedy Train 145 Young Africans as Clean-Tech Programme Attracts 882 Students",
-      "link": "https://thehighstreetjournal.com/afreximbank-elsewedy-train-145-africans/",
-      "source": "The High Street Journal",
-      "published": "2026-12-20T14:00:32.000Z",
-      "summary": "The partnership has placed 95 interns in industrial workplaces and trained another 50 graduates and students, while its 2026 clean-energy innovation competition attracted 260 teams from 15…"
-    },
-    {
-      "title": "Ghana Tourism Authority considers animal welfare policy",
-      "link": "https://www.ghanabusinessnews.com/2026/12/20/ghana-tourism-authority-considers-animal-welfare-policy/",
-      "source": "Ghana Business News",
-      "published": "2026-12-20T13:58:31.000Z",
-      "summary": "The Ghana Tourism Authority (GTA) is considering an animal welfare policy to regulate tourism facilities and enterprises that keep animals or use animal products, as part of efforts to…"
     }
   ]
 };
