@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-25T13:43:45.724Z",
+  "updated": "2026-12-25T13:53:46.092Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,33 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Bawumia calls for safe driving as Ghanaians celebrate Christmas",
+      "link": "https://www.myjoyonline.com/bawumia-calls-for-safe-driving-as-ghanaians-celebrate-christmas/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-25T13:43:58.000Z",
+      "summary": "New Patriotic Party (NPP) flagbearer Dr Mahamudu Bawumia has encouraged Ghanaians to use the Christmas season to strengthen family bonds, show kindness to others and reflect on the values…",
+      "categories": [
+        "HP News 8",
+        "National",
+        "Bawumia",
+        "Christmas"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Turning Tamale International Airport into an agribusiness export hub",
+      "link": "https://www.myjoyonline.com/turning-tamale-international-airport-into-an-agribusiness-export-hub/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-25T13:42:37.000Z",
+      "summary": "We bring you seasonal greetings and wish you God’s speed and good health. We write to commend you for declaring Tamale International Airport a cargo airport. This is the best idea to not…",
+      "categories": [
+        "Opinion",
+        "agribusiness export hub",
+        "Tamale International Airport"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "The ratchet tax on your table",
       "link": "https://www.myjoyonline.com/the-ratchet-tax-on-your-table/",
@@ -53,6 +80,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-25T13:30:09.000Z",
       "summary": "Vice President Prof Jane Naana Opoku-Agyemang has urged Ghanaians to remain mindful of their safety and the well-being of others as they celebrate Christmas with their families and loved…",
       "categories": [
+        "HP News 9",
         "National",
         "Christmas",
         "Prof Jane Naana Opoku-Agyemang"
@@ -167,35 +195,6 @@ window.GDC_PAPERS = {
         "Food security",
         "Land degradation",
         "UN report"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Four RisingSun pupils become UCMAS world champions as 18 represent Ghana in Sri Lanka",
-      "link": "https://www.myjoyonline.com/four-risingsun-pupils-become-ucmas-world-champions-as-18-represent-ghana-in-sri-lanka/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-25T12:22:37.000Z",
-      "summary": "Four pupils of RisingSun Montessori Schools Limited in Accra have won world championship titles at the 2026 UCMAS International Competition in Sri Lanka, while seven other students from the…",
-      "categories": [
-        "Education",
-        "Ghana",
-        "RisingSun",
-        "UCMAS"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Fire guts plastic manufacturing company in Tamale, destroys industrial machinery",
-      "link": "https://www.myjoyonline.com/fire-guts-plastic-manufacturing-company-in-tamale-destroys-industrial-machinery/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-25T12:14:43.000Z",
-      "summary": "A fire has swept through Mini Plus, a plastic manufacturing company in Tamale, destroying industrial machinery worth thousands of cedis. The Lebanese-owned company suffered extensive…",
-      "categories": [
-        "HP News 3",
-        "Regional",
-        "Fire Outbreak",
-        "plastic manufacturing company",
-        "Tamale"
       ],
       "site": "https://www.myjoyonline.com/"
     },
