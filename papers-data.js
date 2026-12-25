@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-25T14:23:46.527Z",
+  "updated": "2026-12-25T14:33:45.831Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,37 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Dr Bawumia spends Christmas with Wontumi and other inmates at Nsawam Prison",
+      "link": "https://www.myjoyonline.com/dr-bawumia-spends-christmas-with-wontumi-and-other-inmates-at-nsawam-prison/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-25T14:30:36.000Z",
+      "summary": "New Patriotic Party (NPP) flagbearer Dr Mahamudu Bawumia has spent Christmas with the party's former Ashanti Regional Chairman Bernard Antwi Boasiako, popularly known as Chairman Wontumi…",
+      "categories": [
+        "National",
+        "Chairman Wontumi",
+        "Christmas",
+        "Dr Mahamudu Bawumia",
+        "Nsawam medium security prison"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "From the Screen to the Soil: Borteyman is closer",
+      "link": "https://www.myjoyonline.com/from-the-screen-to-the-soil-borteyman-is-closer/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-25T14:25:11.000Z",
+      "summary": "Hon. Kofi Iddie Adams invited Samson Deen to present his plan in person, agreed to his approach in principle and allocated a portion of the Borteyman land for disability sport. The home…",
+      "categories": [
+        "Features",
+        "In Focus",
+        "National",
+        "Borteyman",
+        "Kofi Adams",
+        "Sports"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Christmas Day road crash; 10 dead, 50 reportedly injured in Kintampo area",
       "link": "https://www.graphic.com.gh/news/general-news/christmas-day-road-crash-10-dead-50-reportedly-injured-in-kintampo-area.html",
@@ -145,32 +176,6 @@ window.GDC_PAPERS = {
         "Opinion",
         "agribusiness export hub",
         "Tamale International Airport"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "The ratchet tax on your table",
-      "link": "https://www.myjoyonline.com/the-ratchet-tax-on-your-table/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-25T13:40:31.000Z",
-      "summary": "Why single-digit inflation has not reached Ghana's kitchen table, and why Parliament must pass Competition and Consumer Protection laws in 2027.",
-      "categories": [
-        "Opinion",
-        "Ghana",
-        "Tax"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "AMA vows to prosecute anyone involved in revenue diversion",
-      "link": "https://www.myjoyonline.com/ama-vows-to-prosecute-anyone-involved-in-revenue-diversion/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-25T13:34:42.000Z",
-      "summary": "The Accra Metropolitan Assembly (AMA) has warned that staff and other individuals found diverting its revenue or facilitating the misappropriation of public funds will face prosecution as…",
-      "categories": [
-        "Regional",
-        "Accra Metropolitan Assembly (AMA)",
-        "revenue diversion"
       ],
       "site": "https://www.myjoyonline.com/"
     },
