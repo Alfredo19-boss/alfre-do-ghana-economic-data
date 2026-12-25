@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-25T05:05:36.222Z",
+  "updated": "2026-12-25T05:10:31.883Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "DVLA unveils new security feature to expose fake number plates",
+      "link": "https://www.myjoyonline.com/dvla-unveils-new-security-feature-to-expose-fake-number-plates/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-25T04:59:00.000Z",
+      "summary": "The Driver and Vehicle Licensing Authority (DVLA) has unveiled an ultraviolet security feature on its new vehicle number plates to help police officers detect counterfeit plates.",
+      "categories": [
+        "National",
+        "DVLA",
+        "New number plate"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Nigeria’s Obi accuses Tinubu of tolerating violence ahead of key January vote",
       "link": "https://www.myjoyonline.com/nigerias-obi-accuses-tinubu-of-tolerating-violence-ahead-of-key-january-vote/",
@@ -108,19 +121,6 @@ window.GDC_PAPERS = {
         "International",
         "Donald Trump",
         "Migrant detainee"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "US judge temporarily blocks Trump effort to deport Somali refugees",
-      "link": "https://www.myjoyonline.com/us-judge-temporarily-blocks-trump-effort-to-deport-somali-refugees/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-25T03:15:00.000Z",
-      "summary": "A federal judge temporarily blocked US President ​Donald Trump's administration on Wednesday from making more than 4,400 Somali immigrants who were admitted to the US as refugees subject…",
-      "categories": [
-        "Africa",
-        "Somali refugees",
-        "US deportation"
       ],
       "site": "https://www.myjoyonline.com/"
     },
