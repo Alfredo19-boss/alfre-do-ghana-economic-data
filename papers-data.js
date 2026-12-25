@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-25T13:53:46.092Z",
+  "updated": "2026-12-25T14:03:46.457Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,35 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Christmas message: Catholic bishops caution against price inflation, expired goods and fake news",
+      "link": "https://www.myjoyonline.com/christmas-message-catholic-bishops-caution-against-price-inflation-expired-goods-and-fake-news/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-25T13:58:58.000Z",
+      "summary": "The Ghana Catholic Bishops' Conference has urged Ghanaians to embrace the true spiritual significance of Christmas, cautioning against excessive commercialisation and calling for integrity…",
+      "categories": [
+        "HP News 10",
+        "National",
+        "Catholic Bishops",
+        "Christmas",
+        "Inflation"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "We have not signed a new five-year deal with NLA – KGL Consultant denies AG’s statement",
+      "link": "https://www.myjoyonline.com/we-have-not-signed-a-new-five-year-deal-with-nla-kgl-consultant-denies-ags-statement/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-25T13:57:28.000Z",
+      "summary": "A senior consultant for KGL Technology Limited, Dr Kojo Opoku Razak, has denied signing a new five-year agreement with the National Lottery Authority (NLA), challenging the Attorney-General…",
+      "categories": [
+        "National",
+        "Dr Kojo Opoku Razak",
+        "KGL",
+        "NLA"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Bawumia calls for safe driving as Ghanaians celebrate Christmas",
       "link": "https://www.myjoyonline.com/bawumia-calls-for-safe-driving-as-ghanaians-celebrate-christmas/",
       "source": "MyJoyOnline",
@@ -33,6 +62,17 @@ window.GDC_PAPERS = {
         "Christmas"
       ],
       "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Kpandai: Chiefs and residents demand roads, hospital, electricity, water projects at town hall meeting",
+      "link": "https://www.graphic.com.gh/news/general-news/kpandai-chiefs-and-residents-demand-roads-hospital-electricity-water-projects-at-town-hall-meeting.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-25T13:43:43.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "Turning Tamale International Airport into an agribusiness export hub",
@@ -134,21 +174,6 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "10-year-old Ghanaian solves 200 maths questions in 8 minutes to win UCMAS title",
-      "link": "https://www.myjoyonline.com/boy-10-solves-200-maths-questions-in-eight-minutes-to-win-international-title/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-25T12:44:36.000Z",
-      "summary": "A 10-year-old Ghanaian pupil, Obrempong Kwame Agyekum, has emerged as an international champion after scoring a perfect 200 out of 200 in just eight minutes at the 2026 UCMAS International…",
-      "categories": [
-        "Education",
-        "News",
-        "Ghana",
-        "Sri Lanka",
-        "UCMAS"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "GIS junior officers crowned champions of 2026 Comptroller-General’s End-of-Year Game",
       "link": "https://ghanaiantimes.com.gh/gis-junior-officers-crowned-champions-of-2026-comptroller-generals-end-of-year-game/",
       "source": "Ghanaian Times",
@@ -180,23 +205,6 @@ window.GDC_PAPERS = {
         "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "UN warns land degradation is accelerating, threatening food security and livelihoods worldwide",
-      "link": "https://www.myjoyonline.com/un-warns-land-degradation-is-accelerating-threatening-food-security-and-livelihoods-worldwide/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-25T12:35:25.000Z",
-      "summary": "Land degradation is accelerating, with at least 100 million hectares lost to degradation every year, threatening food production, freshwater supplies and livelihoods worldwide, a new UN…",
-      "categories": [
-        "Africa",
-        "Agribusiness",
-        "International",
-        "National",
-        "Food security",
-        "Land degradation",
-        "UN report"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "PSWU congratulates Caesar Abagali on appointment as GNA General Manager",
@@ -239,17 +247,6 @@ window.GDC_PAPERS = {
       "summary": "",
       "categories": [
         "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Sekyere Afram Plains MP reaches 1,000 vulnerable constituents with Anidasuo Charity Event",
-      "link": "https://www.graphic.com.gh/news/politics/sekyere-afram-plains-mp-reaches-1-000-vulnerable-constituents-with-anidasuo-charity-event.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-25T09:44:13.000Z",
-      "summary": "",
-      "categories": [
-        "Politics"
       ],
       "site": "https://www.graphic.com.gh/"
     },
