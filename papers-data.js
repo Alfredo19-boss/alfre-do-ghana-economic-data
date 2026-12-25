@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-25T06:50:33.405Z",
+  "updated": "2026-12-25T07:35:33.425Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -137,6 +137,17 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
+      "title": "Hajj warning: Ghanaian pilgrims cautioned against unapproved agents as seven Ghanaians return home",
+      "link": "https://www.graphic.com.gh/news/general-news/hajj-warning-ghanaian-pilgrims-cautioned-against-unapproved-agents-as-seven-ghanaians-return-home.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-24T16:45:47.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
       "title": "Tano South MCE warns against knockouts, reckless riding ahead of Christmas",
       "link": "https://www.graphic.com.gh/news/general-news/tano-south-mce-warns-against-knockouts-reckless-riding-ahead-of-christmas.html",
       "source": "Daily Graphic",
@@ -196,17 +207,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/justice-gabriel-pwamang-becomes-acting-chief-justice-following-baffoe-bonnies-retirement.html",
       "source": "Daily Graphic",
       "published": "2026-12-24T12:23:44.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Baby trafficking conviction: medical doctor, two social workers sentenced to seven years each",
-      "link": "https://www.graphic.com.gh/news/general-news/baby-trafficking-conviction-medical-doctor-two-social-workers-sentenced-to-seven-years-each.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-24T11:26:44.000Z",
       "summary": "",
       "categories": [
         "General News"
