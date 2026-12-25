@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-25T14:43:46.502Z",
+  "updated": "2026-12-25T14:53:45.582Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "North Tongu mothers to receive free childbirth care on Christmas Day – Ablakwa",
+      "link": "https://www.myjoyonline.com/north-tongu-mothers-to-receive-free-childbirth-care-on-christmas-day-ablakwa/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-25T14:49:40.000Z",
+      "summary": "The Member of Parliament for North Tongu, Samuel Okudzeto Ablakwa, says mothers who give birth at health facilities across the constituency on December 25 will not pay any…",
+      "categories": [
+        "Regional",
+        "Childbirth",
+        "Christmas Day",
+        "North Tongu",
+        "Samuel Okudzeto Ablakwa"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "MELPWU embarks on strike over Korle Bu laboratory dispute",
       "link": "https://www.myjoyonline.com/melpwu-embarks-on-strike-over-korle-bu-laboratory-dispute/",
@@ -158,20 +173,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "We have not signed a new five-year deal with NLA – KGL Consultant denies AG’s statement",
-      "link": "https://www.myjoyonline.com/we-have-not-signed-a-new-five-year-deal-with-nla-kgl-consultant-denies-ags-statement/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-25T13:57:28.000Z",
-      "summary": "A senior consultant for KGL Technology Limited, Dr Kojo Opoku Razak, has denied signing a new five-year agreement with the National Lottery Authority (NLA), challenging the Attorney-General…",
-      "categories": [
-        "National",
-        "Dr Kojo Opoku Razak",
-        "KGL",
-        "NLA"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Kpandai: Chiefs and residents demand roads, hospital, electricity, water projects at town hall meeting",
