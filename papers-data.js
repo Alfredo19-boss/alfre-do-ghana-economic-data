@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-25T09:53:45.610Z",
+  "updated": "2026-12-25T10:03:45.977Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,30 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Vice President wishes Ghanaians peaceful Christmas, prosperous New Year",
+      "link": "https://www.graphic.com.gh/news/general-news/vice-president-wishes-ghanaians-peaceful-christmas-prosperous-new-year.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-25T10:00:21.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "10 dead, about 50 injured in Kintampo South crash involving three vehicles",
+      "link": "https://www.myjoyonline.com/10-dead-about-50-injured-in-kintampo-south-crash-involving-three-vehicles/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-25T09:59:43.000Z",
+      "summary": "A devastating road accident near Krutakyi in the Kintampo South District of the Bono East Region has claimed at least 10 lives, with about 50 others sustaining varying degrees of injury.",
+      "categories": [
+        "Regional",
+        "Kintampo South District",
+        "Road Accident"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Tano South Assembly to recruit more sanitation workers, deploy additional waste bins in 2027",
       "link": "https://www.myjoyonline.com/tano-south-assembly-to-recruit-more-sanitation-workers-deploy-additional-waste-bins-in-2027/",
@@ -138,19 +162,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Nigeria’s Obi accuses Tinubu of tolerating violence ahead of key January vote",
-      "link": "https://www.myjoyonline.com/nigerias-obi-accuses-tinubu-of-tolerating-violence-ahead-of-key-january-vote/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-25T04:40:00.000Z",
-      "summary": "Nigerian opposition presidential candidate Peter Obi accused President Bola Tinubu on Wednesday of tolerating attacks on his supporters and demanded arrests over political violence ahead…",
-      "categories": [
-        "Africa",
-        "Nigeria",
-        "Peter Obi"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Minerals Commission opens new district office at Kyebi",
       "link": "https://www.graphic.com.gh/news/general-news/minerals-commission-opens-new-district-office-at-kyebi.html",
       "source": "Daily Graphic",
@@ -199,17 +210,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/tano-south-mce-warns-against-knockouts-reckless-riding-ahead-of-christmas.html",
       "source": "Daily Graphic",
       "published": "2026-12-24T15:42:54.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Intensify reparations fight — Rev. Al Sharpton urges Africans",
-      "link": "https://www.graphic.com.gh/news/general-news/intensify-reparations-fight-rev-al-sharpton-urges-africans.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-24T15:35:01.000Z",
       "summary": "",
       "categories": [
         "General News"
