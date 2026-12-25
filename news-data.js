@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-25T07:50:32.686Z",
+  "updated": "2026-12-25T09:53:15.297Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -14,13 +14,34 @@ window.GDC_NEWS = {
   ],
   "log": [
     "MyJoyOnline: 50/50 stories",
-    "Citi Newsroom: failed (HTTP 415)",
+    "Citi Newsroom: failed (not an RSS/Atom feed)",
     "The High Street Journal: 10/10 stories",
-    "Ghana Business News: 2/10 stories",
-    "Ghana News Agency: failed (HTTP 415)",
+    "Ghana Business News: 3/10 stories",
+    "Ghana News Agency: 1/1 stories",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Nigeria Plans US$1.65bn Plant to Convert Natural Gas Into Industrial Chemicals",
+      "link": "https://thehighstreetjournal.com/nigeria-plans-us1-65bn-plant-to-convert-natural-gas-into-industrial-chemicals/",
+      "source": "The High Street Journal",
+      "published": "2026-12-25T09:30:50.000Z",
+      "summary": "Nigeria plans a US$1.65 billion methanol plant to convert natural gas into industrial chemicals, targeting increased manufacturing, additional export earnings and skilled employment…"
+    },
+    {
+      "title": "How 2 Ghanaian ALX Alumni Are Turning Peer Mentorship into a Culture of Giving Back",
+      "link": "https://thehighstreetjournal.com/how-2-ghanaian-alx-alumni-are-turning-peer-mentorship-into-a-culture-of-giving-back/",
+      "source": "The High Street Journal",
+      "published": "2026-12-25T09:19:10.000Z",
+      "summary": "Ghanaian ALX alumni Gabriel Agana Anongwin and Emmanuel Quansah are promoting peer mentorship through study groups, coding clubs and learner support, demonstrating how knowledge-sharing can…"
+    },
+    {
+      "title": "Ghana businesses urged to adopt commodity price hedging",
+      "link": "https://www.ghanabusinessnews.com/2026/12/25/ghana-businesses-urged-to-adopt-commodity-price-hedging/",
+      "source": "Ghana Business News",
+      "published": "2026-12-25T08:26:46.000Z",
+      "summary": "Ghanaian businesses risk substantial financial losses by neglecting commodity price hedging while focusing largely on protecting themselves against exchange rate fluctuations."
+    },
     {
       "title": "Service excellence critical to Ghana’s global competitiveness – Chief of Staff",
       "link": "https://www.myjoyonline.com/service-excellence-critical-to-ghanas-global-competitiveness-chief-of-staff/",
@@ -1049,27 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-21T01:01:52.000Z",
       "summary": "Banks in Ghana wrote off GH¢2.5 billion as bad debt in the first 10 months of 2026. This was a 56.7% year-on-year increase over the GH¢1.3 billion recorded in October 2025. According to the…"
-    },
-    {
-      "title": "Banks’ provisions for loan losses, depreciation and other charges hit GH¢2.5bn",
-      "link": "https://www.myjoyonline.com/banks-provisions-for-loan-losses-depreciation-and-other-charges-hit-gh%c2%a22-5bn/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T01:01:52.000Z",
-      "summary": "Banks in Ghana recorded an 80.4% increase in provisions for loan losses, depreciation and other charges, with the total rising to GH¢2.52 billion in the ten months to October 2026."
-    },
-    {
-      "title": "Average banking industry CAR to reduce to 16.1% – BoG",
-      "link": "https://www.myjoyonline.com/average-banking-industry-car-to-reduce-to-16-1-bog/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T00:46:58.000Z",
-      "summary": "A stress test by the Bank of Ghana indicates that the average banking industry Capital Adequacy Ratio (CAR) is projected to reduce by 2.8 percentage points, from 18.9% to 16.1%, by end the…"
-    },
-    {
-      "title": "T-bills auction: Government records 27% undersubscription; yield on 91-day increases",
-      "link": "https://www.myjoyonline.com/t-bills-auction-government-records-27-undersubscription-yield-on-91-day-increases/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T00:32:50.000Z",
-      "summary": "Demand for treasury bills continues to fall as investors shift toward higher-yielding financial instruments to secure adequate returns. According to the latest Bank of Ghana auction…"
     }
   ]
 };

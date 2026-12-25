@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-25T07:50:33.623Z",
+  "updated": "2026-12-25T09:53:45.610Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,57 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Tano South Assembly to recruit more sanitation workers, deploy additional waste bins in 2027",
+      "link": "https://www.myjoyonline.com/tano-south-assembly-to-recruit-more-sanitation-workers-deploy-additional-waste-bins-in-2027/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-25T09:50:09.000Z",
+      "summary": "The Tano South Municipal Assembly in the Ahafo Region has announced plans to intensify its sanitation and hygiene drive in 2027, including the recruitment of 30 additional sanitation…",
+      "categories": [
+        "News",
+        "Sanitation workers",
+        "Tano South Assembly"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Sekyere Afram Plains MP reaches 1,000 vulnerable constituents with Anidasuo Charity Event",
+      "link": "https://www.graphic.com.gh/news/politics/sekyere-afram-plains-mp-reaches-1-000-vulnerable-constituents-with-anidasuo-charity-event.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-25T09:44:13.000Z",
+      "summary": "",
+      "categories": [
+        "Politics"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "KGL consultant challenges Attorney-General to publish new NLA contract",
+      "link": "https://www.graphic.com.gh/news/general-news/kgl-consultant-challenges-attorney-general-to-publish-new-nla-contract.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-25T09:34:11.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Christmas: The reason for the season",
+      "link": "https://www.myjoyonline.com/christmas-the-reason-for-the-season/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-25T09:08:39.000Z",
+      "summary": "December in Accra has a sound. It is music from every corner. It is traffic, lights, new clothes, beach parties, and clubbing. The question on the minds and lips of many people is, “Where…",
+      "categories": [
+        "HP Opinion 1",
+        "In Focus",
+        "National",
+        "Opinion",
+        "Christmas",
+        "Gideon Nii Nunoofio"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Telecel Foundation transforms Kumasi South Hospital’s mother and baby unit",
       "link": "https://www.myjoyonline.com/telecel-foundation-transforms-kumasi-south-hospitals-mother-and-baby-unit/",
@@ -100,30 +151,15 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Six killed after lightning strikes soccer game in South Africa",
-      "link": "https://www.myjoyonline.com/six-killed-after-lightning-strikes-soccer-game-in-south-africa/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-25T04:31:00.000Z",
-      "summary": "Six people were killed and 11 ​others injured after ‌being struck by lightning while playing soccer in northern ​South Africa on ​Wednesday, local officials said.",
+      "title": "Minerals Commission opens new district office at Kyebi",
+      "link": "https://www.graphic.com.gh/news/general-news/minerals-commission-opens-new-district-office-at-kyebi.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-24T19:36:03.000Z",
+      "summary": "",
       "categories": [
-        "Africa",
-        "Lightning",
-        "South Africa"
+        "General News"
       ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Libyan authorities reopen Tripoli International Airport after 12 years of closure",
-      "link": "https://www.myjoyonline.com/libyan-authorities-reopen-tripoli-international-airport-after-12-years-of-closure/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-25T04:25:00.000Z",
-      "summary": "Libya's Tripoli-based authorities on Thursday reopened Tripoli International Airport to commercial flights after ​more than a decade of closure due to conflict, the prime minister of the…",
-      "categories": [
-        "Africa",
-        "Libya",
-        "Tripoli International Airport"
-      ],
-      "site": "https://www.myjoyonline.com/"
+      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "Christmas message: Catholic bishops caution against price inflation, expired goods and fake news",
@@ -174,39 +210,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/intensify-reparations-fight-rev-al-sharpton-urges-africans.html",
       "source": "Daily Graphic",
       "published": "2026-12-24T15:35:01.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "NHIA seeks support of Regional Ministers and MMDCEs to clamp down on illegal charges",
-      "link": "https://www.graphic.com.gh/news/general-news/nhia-seeks-support-of-regional-ministers-and-mmdces-to-clamp-down-on-illegal-charges.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-24T15:27:43.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Justice for All Programme sits at Kumasi Central and Obuasi prisons",
-      "link": "https://www.graphic.com.gh/news/general-news/justice-for-all-programme-sits-at-kumasi-central-and-obuasi-prisons.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-24T15:16:13.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "KGL pushes back: NLA renegotiation not concluded, no new agreement signed",
-      "link": "https://www.graphic.com.gh/news/general-news/kgl-pushes-back-nla-renegotiation-not-concluded-no-new-agreement-signed.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-24T13:44:55.000Z",
       "summary": "",
       "categories": [
         "General News"
