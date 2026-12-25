@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-25T12:43:46.122Z",
+  "updated": "2026-12-25T12:53:46.021Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "10-year-old Ghanaian solves 200 maths questions in 8 minutes to win UCMAS title",
+      "link": "https://www.myjoyonline.com/boy-10-solves-200-maths-questions-in-eight-minutes-to-win-international-title/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-25T12:44:36.000Z",
+      "summary": "A 10-year-old Ghanaian pupil, Obrempong Kwame Agyekum, has emerged as an international champion after scoring a perfect 200 out of 200 in just eight minutes at the 2026 UCMAS International…",
+      "categories": [
+        "Education",
+        "News",
+        "Ghana",
+        "Sri Lanka",
+        "UCMAS"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "GIS junior officers crowned champions of 2026 Comptroller-General’s End-of-Year Game",
       "link": "https://ghanaiantimes.com.gh/gis-junior-officers-crowned-champions-of-2026-comptroller-generals-end-of-year-game/",
@@ -176,22 +191,6 @@ window.GDC_PAPERS = {
         "Top Story",
         "Multimedia Group Limited",
         "Xmas Live Chicken Discount Sales"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Police arrest 37 suspects in Christmas special operations across Bono East Region",
-      "link": "https://www.myjoyonline.com/police-arrest-37-suspects-in-christmas-special-operations-across-bono-east-region/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-25T10:06:23.000Z",
-      "summary": "The Ghana Police Service has arrested 37 suspects during a series of swoops across the Bono East Region as part of its Christmas special operations.",
-      "categories": [
-        "Crime",
-        "HP News 4",
-        "Regional",
-        "Bono Region",
-        "Christmas special operation",
-        "Ghana Police Service"
       ],
       "site": "https://www.myjoyonline.com/"
     },
