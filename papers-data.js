@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-25T14:13:46.099Z",
+  "updated": "2026-12-25T14:23:46.527Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Christmas Day road crash; 10 dead, 50 reportedly injured in Kintampo area",
+      "link": "https://www.graphic.com.gh/news/general-news/christmas-day-road-crash-10-dead-50-reportedly-injured-in-kintampo-area.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-25T14:17:59.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Thank God Jesus was not born in Ghana",
       "link": "https://www.myjoyonline.com/thank-god-jesus-was-not-born-in-ghana/",
@@ -234,17 +245,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/pswu-congratulates-caesar-abagali-on-appointment-as-gna-general-manager.html",
       "source": "Daily Graphic",
       "published": "2026-12-25T11:43:08.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Amamorley Sun City residents usher in Christmas with 8th street party",
-      "link": "https://www.graphic.com.gh/news/general-news/amamorley-sun-city-residents-usher-in-christmas-with-8th-street-party.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-25T11:30:13.000Z",
       "summary": "",
       "categories": [
         "General News"
