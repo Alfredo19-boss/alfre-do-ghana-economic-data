@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-25T12:13:46.042Z",
+  "updated": "2026-12-25T12:23:46.932Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,21 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Fire guts plastic manufacturing company in Tamale, destroys industrial machinery",
+      "link": "https://www.myjoyonline.com/fire-guts-plastic-manufacturing-company-in-tamale-destroys-industrial-machinery/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-25T12:14:43.000Z",
+      "summary": "A fire has swept through Mini Plus, a plastic manufacturing company in Tamale, destroying industrial machinery worth thousands of cedis. The Lebanese-owned company suffered extensive…",
+      "categories": [
+        "HP News 2",
+        "Regional",
+        "Fire Outbreak",
+        "plastic manufacturing company",
+        "Tamale"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Ghanaian siblings win UCMAS world titles in Sri Lanka",
       "link": "https://www.myjoyonline.com/ghanaian-siblings-win-ucmas-world-titles-in-sri-lanka/",
       "source": "MyJoyOnline",
@@ -28,6 +43,7 @@ window.GDC_PAPERS = {
       "summary": "Three siblings from Accra have won international recognition in mental arithmetic, with two claiming world championship titles and the third finishing among the top performers at a…",
       "categories": [
         "Education",
+        "HP News 6",
         "National",
         "GHANAIAN SIBLINGS",
         "Sri Lanka",
@@ -71,6 +87,19 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Ernest Yaw Anim celebrates Christmas with widows, orphans, aged and PWDs in Kumawu",
+      "link": "https://www.myjoyonline.com/ernest-yaw-anim-celebrates-christmas-with-widows-orphans-aged-and-pwds-in-kumawu/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-25T11:11:00.000Z",
+      "summary": "The Member of Parliament for Kumawu, Ernest Yaw Anim, has celebrated Christmas with widows, orphans, the aged and persons with disabilities in the constituency. The celebration, held at the…",
+      "categories": [
+        "National",
+        "Ernest Anim",
+        "Kumawu MP"
+      ],
+      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Multimedia Group Christmas live chicken discount sales continue today as exercise enters final day",
@@ -131,7 +160,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-25T09:59:43.000Z",
       "summary": "A devastating road accident near Krutakyi in the Kintampo South District of the Bono East Region has claimed at least 10 lives, with about 50 others sustaining varying degrees of injury.",
       "categories": [
-        "HP News 6",
+        "HP News 2",
         "Regional",
         "Kintampo South District",
         "Road Accident"
@@ -145,6 +174,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-25T09:50:09.000Z",
       "summary": "The Tano South Municipal Assembly in the Ahafo Region has announced plans to intensify its sanitation and hygiene drive in 2027, including the recruitment of 30 additional sanitation…",
       "categories": [
+        "HP News 8",
         "News",
         "Sanitation workers",
         "Tano South Assembly"
@@ -172,36 +202,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Christmas: The reason for the season",
-      "link": "https://www.myjoyonline.com/christmas-the-reason-for-the-season/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-25T09:08:39.000Z",
-      "summary": "December in Accra has a sound. It is music from every corner. It is traffic, lights, new clothes, beach parties, and clubbing. The question on the minds and lips of many people is, “Where…",
-      "categories": [
-        "HP Opinion 1",
-        "In Focus",
-        "National",
-        "Opinion",
-        "Christmas",
-        "Gideon Nii Nunoofio"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Telecel Foundation transforms Kumasi South Hospital’s mother and baby unit",
-      "link": "https://www.myjoyonline.com/telecel-foundation-transforms-kumasi-south-hospitals-mother-and-baby-unit/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-25T05:43:00.000Z",
-      "summary": "The Telecel Ghana Foundation has handed over a fully renovated Mother and Baby Unit to the Kumasi South Hospital in the Ashanti Region, providing an improved healthcare environment for…",
-      "categories": [
-        "Health",
-        "Kumasi South Hospital",
-        "Mother and Baby Unit",
-        "Telecel Ghana Foundation"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Minerals Commission opens new district office at Kyebi",
