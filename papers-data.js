@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-25T03:10:31.454Z",
+  "updated": "2026-12-25T03:20:31.983Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "DVLA to roll out new number plates from Feb. 1, 2027 – What vehicle owners need to know",
+      "link": "https://www.myjoyonline.com/dvla-to-roll-out-new-number-plates-from-feb-1-2027-what-vehicle-owners-need-to-know/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-24T22:30:00.000Z",
+      "summary": "The Driver and Vehicle Licensing Authority (DVLA) has announced February 1, 2027, as the commencement date for the rollout of Ghana’s new vehicle number plates equipped with Radio Frequency…",
+      "categories": [
+        "National",
+        "DVLA",
+        "New number plates"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "DVLA to roll out new vehicle number plates from February 1, 2027",
       "link": "https://www.myjoyonline.com/dvla-to-roll-out-new-vehicle-number-plates-from-february-1-2027/",
@@ -112,19 +125,6 @@ window.GDC_PAPERS = {
         "National",
         "Baby harvesting",
         "EOCO"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "National Peace Council calls for calm in Bunkpurugu as Christmas approaches",
-      "link": "https://www.myjoyonline.com/national-peace-council-calls-for-calm-in-bunkpurugu-as-christmas-approaches/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T19:24:04.000Z",
-      "summary": "The National Peace Council has appealed to traditional leaders, the youth and security agencies in Bunkpurugu in the North East Region to work together to prevent further violence and…",
-      "categories": [
-        "National",
-        "Bunkpurugu",
-        "National peace council"
       ],
       "site": "https://www.myjoyonline.com/"
     },
