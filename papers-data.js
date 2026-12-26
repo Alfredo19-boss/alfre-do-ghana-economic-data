@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-26T17:31:20.339Z",
+  "updated": "2026-12-26T17:41:20.574Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Aban Band thrills patrons with Highlife, Hiplife and Afrobeats at Joy FM Family Party in the Park",
+      "link": "https://www.myjoyonline.com/aban-band-thrills-patrons-with-highlife-hiplife-and-afrobeats-at-joy-fm-family-party-in-the-park/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T17:33:20.000Z",
+      "summary": "The Aban Band delivered an energetic live performance at the 2026 edition of Joy FM’s Family Party in the Park, treating patrons to a blend of Highlife, Hiplife and Afrobeats at the Aburi…",
+      "categories": [
+        "Events",
+        "National",
+        "Aban Band",
+        "Joy FM Family Party in the Park"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "GPL 2026/27: GoldStars claim 2-1 victory at home over Chelsea",
       "link": "https://www.myjoyonline.com/gpl-2026-27-goldstars-claim-2-1-victory-at-home-over-chelsea/",
@@ -140,20 +154,6 @@ window.GDC_PAPERS = {
         "Photo Story",
         "Cooking contest",
         "Joy FM’s Family Party in the Park"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Technically, we haven’t signed new five-year deal with KGL – NLA boss",
-      "link": "https://www.myjoyonline.com/technically-we-havent-signed-new-five-year-deal-with-kgl-nla-boss/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T14:10:00.000Z",
-      "summary": "The Director-General of the National Lottery Authority (NLA), Mohammed Abdul-Salam, has confirmed that the Authority has not signed a new agreement with KGL Technology, despite progress in…",
-      "categories": [
-        "National",
-        "Agreement",
-        "KGL",
-        "NLA"
       ],
       "site": "https://www.myjoyonline.com/"
     },
