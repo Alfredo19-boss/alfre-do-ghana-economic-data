@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-26T12:09:03.708Z",
+  "updated": "2026-12-26T12:19:03.514Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Power Failures And Fibre Cuts Drive 85% Of Ghana’s Telecom Network Disruptions",
+      "link": "https://thehighstreetjournal.com/power-failures-and-fibre-cuts-drive-85-of-ghanas-telecom-network-disruptions/",
+      "source": "The High Street Journal",
+      "published": "2026-12-26T12:09:29.000Z",
+      "summary": "Power challenges and fibre cuts accounted for 85% of Ghana’s 795 telecom network incidents, prompting the NCA to strengthen infrastructure regulations and improve service reliability…"
+    },
     {
       "title": "While Others Celebrate Christmas, Some Ghanaian Farmers Are Counting the Cost of Months of Labour Lost to Fire",
       "link": "https://thehighstreetjournal.com/while-others-celebrate-christmas-some-ghanaian-farmers-are-counting-the-cost-of-months-of-labour-lost-to-fire/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-21T15:40:00.000Z",
       "summary": "Fidelity Bank Ghana PLC this morning announced the results of its initial public offering, following approval by the Securities and Exchange Commission (GSE)."
-    },
-    {
-      "title": "Ghana Must Look to Rwanda, Zimbabwe to End Land Ownership Disputes & Multiple Sales – Lawyer",
-      "link": "https://thehighstreetjournal.com/ghana-must-look-to-rwanda-zimbabwe-to-end-land-ownership-disputes-multiple-sales-lawyer/",
-      "source": "The High Street Journal",
-      "published": "2026-12-21T15:03:00.000Z",
-      "summary": "Land lawyer Pauline Anaman urges Ghana to adopt Rwanda's digital land registry, Zimbabwe's controlled database access and land trusts to strengthen ownership verification, curb multiple…"
     }
   ]
 };
