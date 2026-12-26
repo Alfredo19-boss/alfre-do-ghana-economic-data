@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-26T10:39:01.222Z",
+  "updated": "2026-12-26T10:49:02.554Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "CSA, Registrar of Companies resolve regulatory issues over cybersecurity licencing",
+      "link": "https://www.ghanabusinessnews.com/2026/12/26/csa-registrar-of-companies-resolve-regulatory-issues-over-cybersecurity-licencing/",
+      "source": "Ghana Business News",
+      "published": "2026-12-26T10:46:51.000Z",
+      "summary": "The Cyber Security Authority (CSA) and the Office of the Registrar of Companies (ORC) have resolved regulatory issues concerning licencing requirements for cybersecurity service providers…"
+    },
     {
       "title": "From Washington to Accra: Currency errors, accountability and Heritage cedi",
       "link": "https://www.ghanabusinessnews.com/2026/12/26/from-washington-to-accra-currency-errors-accountability-and-heritage-cedi/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-21T14:50:32.000Z",
       "summary": "The Ghana Cocoa Board (COCOBOD) has increased its free cocoa seedling distribution from 46 million in 2025 to 55 million this season as part of efforts to expand the country’s cocoa…"
-    },
-    {
-      "title": "ACEACRES 2026: How Due Diligence in Land Acquisition Could Reduce Ghana’s High Housing Cost",
-      "link": "https://thehighstreetjournal.com/aceacres-2026-how-due-diligence-in-land-acquisition-could-reduce-ghanas-high-housing-cost/",
-      "source": "The High Street Journal",
-      "published": "2026-12-21T14:05:00.000Z",
-      "summary": "Lands Commission Deputy Executive Secretary Raphael Hokey says proper due diligence in land acquisition can reduce multiple land purchases, ownership disputes, litigation expenses and…"
     }
   ]
 };

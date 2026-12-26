@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-26T10:39:32.044Z",
+  "updated": "2026-12-26T10:49:32.833Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,32 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Asiedu Nketiah must be commended for making the NDC a political party – Baffour Awuah",
+      "link": "https://www.myjoyonline.com/asiedu-nketiah-must-be-commended-for-making-the-ndc-a-political-party-baffour-awuah/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T10:36:57.000Z",
+      "summary": "Member of Parliament for Manhyia South, Nana Agyei Baffour Awuah, says outgone National Democratic Congress (NDC) Chairman Johnson Asiedu Nketiah deserves commendation for transforming the…",
+      "categories": [
+        "National",
+        "Asiedu Nketiah",
+        "NDC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Mahama failed to groom potential successors within his government – Baffour Awuah",
+      "link": "https://www.myjoyonline.com/mahama-failed-to-groom-potential-successors-within-his-government-baffour-awuah/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T10:35:59.000Z",
+      "summary": "The Vice Chairman of Parliament’s Subsidiary Legislation Committee, Nana Agyei Baffour Awuah, has blamed President John Mahama partly for the succession challenges facing the National…",
+      "categories": [
+        "Politics",
+        "Nana Agyei Baffour Awuah",
+        "President John Mahama"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Tampuli distributes 30 motorbikes, 400 streetlights to constituents in Gushegu",
       "link": "https://www.myjoyonline.com/tampuli-distributes-30-motorbikes-400-streetlights-to-constituents-in-gushegu/",
@@ -104,33 +130,6 @@ window.GDC_PAPERS = {
         "Baffour Awuah",
         "Mahama",
         "NDC"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Tariff hikes without improved service delivery amount to nuisance taxation – Gyampo",
-      "link": "https://www.myjoyonline.com/tariff-hikes-without-improved-service-delivery-amount-to-nuisance-taxation-gyampo/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T09:58:10.000Z",
-      "summary": "Chief Executive Officer of the Ghana Shippers Authority, Prof Ransford Gyampo, has criticised the continuous upward adjustment of utility tariffs without a corresponding improvement in the…",
-      "categories": [
-        "HP News 4",
-        "National",
-        "PURC",
-        "Utility tariff hikes"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Sulemana Briamah calls for fairness and efficiency in utility tariff adjustments",
-      "link": "https://www.myjoyonline.com/sulemana-briamah-calls-for-fairness-and-efficiency-in-utility-tariff-adjustments/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T09:57:24.000Z",
-      "summary": "Executive Director of the Media Foundation for West Africa (MFWA), Sulemana Briamah, has called for greater attention to affordability, efficiency and fairness in the management of…",
-      "categories": [
-        "National",
-        "Sulemana Briamah",
-        "utility tariff"
       ],
       "site": "https://www.myjoyonline.com/"
     },
