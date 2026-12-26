@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-26T23:16:39.172Z",
+  "updated": "2026-12-26T23:24:49.340Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,33 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Foreign Ministry rejects allegations of collusion, financial impropriety in Nana Agyei Ahyia case",
+      "link": "https://www.myjoyonline.com/foreign-ministry-rejects-allegations-of-collusion-financial-impropriety-in-nana-agyei-ahyia-case/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T21:53:00.000Z",
+      "summary": "The Foreign Affairs Ministry has rejected allegations of financial impropriety and collusion levelled against it and its officials by the family of the late Ghanaian student, Nana Agyei…",
+      "categories": [
+        "National",
+        "Ablakwa",
+        "Foreign Affairs Ministry"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Mobile money transactions hit nearly GH¢5 trillion as MMFL rewards 107 agents and merchants",
+      "link": "https://www.myjoyonline.com/mobile-money-transactions-hit-nearly-gh%c2%a25-trillion-as-mmfl-rewards-107-agents-and-merchants/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T21:44:00.000Z",
+      "summary": "MobileMoney Fintech Limited (MMFL) has honoured 107 outstanding mobile money agents and merchants in the Greater Accra Region, as the company pushes to expand digital financial services…",
+      "categories": [
+        "National",
+        "Telecom",
+        "MobileMoney Fintech Limited (MMFL)",
+        "MoMo"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Gyampo questions why electricity consumers must pay for exchange rate risks",
       "link": "https://www.myjoyonline.com/gyampo-questions-why-electricity-consumers-must-pay-for-exchange-rate-risks/",
@@ -106,33 +133,6 @@ window.GDC_PAPERS = {
         "Bono East Region",
         "MTN Ghana",
         "new mothers"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Human Trafficking Management Board reviews 2026 activities, sets priorities for 2027",
-      "link": "https://www.myjoyonline.com/human-trafficking-management-board-reviews-2026-activities-sets-priorities-for-2027/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T20:32:42.000Z",
-      "summary": "The Human Trafficking Management Board has reviewed Ghana’s anti-trafficking interventions for 2026 and begun preparations for its 2027 Annual Work Plan. The review took place at the…",
-      "categories": [
-        "National",
-        "Dr Agnes Naa Momo Lartey",
-        "Gender Minister"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Police arrest 300 suspects in Christmas swoops and traffic operations across Accra",
-      "link": "https://www.myjoyonline.com/police-arrest-300-suspects-in-christmas-swoops-and-traffic-operations-across-accra/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T20:31:01.000Z",
-      "summary": "The Ghana Police Service has arrested 300 suspects during a series of swoops and traffic operations conducted at several locations across the Greater Accra Region as part of its Christmas…",
-      "categories": [
-        "National",
-        "300 suspects",
-        "Christmas swoops",
-        "Police"
       ],
       "site": "https://www.myjoyonline.com/"
     },

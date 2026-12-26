@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-26T23:16:08.711Z",
+  "updated": "2026-12-26T23:24:19.082Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Mobile money transactions hit nearly GH¢5 trillion as MMFL rewards 107 agents and merchants",
+      "link": "https://www.myjoyonline.com/mobile-money-transactions-hit-nearly-gh%c2%a25-trillion-as-mmfl-rewards-107-agents-and-merchants/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T21:44:00.000Z",
+      "summary": "MobileMoney Fintech Limited (MMFL) has honoured 107 outstanding mobile money agents and merchants in the Greater Accra Region, as the company pushes to expand digital financial services…"
+    },
     {
       "title": "NCA Tightens Call Drop Rate Limit To 1%, Raises Pressure On Telecom Operators To Upgrade Networks",
       "link": "https://thehighstreetjournal.com/nca-tightens-call-drop-rate-limit-to-1-raises-pressure-on-telecom-operators-to-upgrade-networks/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-21T21:38:59.000Z",
       "summary": "The Tree Crops Development Authority (TCDA) has set minimum farm-gate prices of GH¢3 for fresh coconuts and GH¢3.50 for dry coconuts under a new pricing mechanism aimed at improving…"
-    },
-    {
-      "title": "Nescafé Promo Rewards Over 390 Consumers, Supports Small Businesses",
-      "link": "https://thehighstreetjournal.com/nescafe-promo-rewards-over-390-consumers-supports-small-businesses/",
-      "source": "The High Street Journal",
-      "published": "2026-12-21T19:22:33.000Z",
-      "summary": "Nescafé’s Real Vibes promotion attracted over 200,000 entries, rewarding more than 390 consumers with prizes supporting businesses, education and livelihoods across Ghana."
     }
   ]
 };
