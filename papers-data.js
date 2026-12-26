@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-26T16:11:19.988Z",
+  "updated": "2026-12-26T16:51:21.106Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,30 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Bechem: 90 outstanding individuals honoured at Charles Asiedu Impact Awards",
+      "link": "https://www.graphic.com.gh/news/politics/bechem-90-outstanding-individuals-honoured-at-charles-asiedu-impact-awards.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-26T16:49:19.000Z",
+      "summary": "",
+      "categories": [
+        "Politics"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Fiankona family wins ‘How Well Do You Know Your Family?’ trivia at Joy FM Family Party in the Park",
+      "link": "https://www.myjoyonline.com/fiankona-family-wins-how-well-do-you-know-your-family-trivia-at-joy-fm-family-party-in-the-park/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T16:46:08.000Z",
+      "summary": "The Fiankona family emerged winners of a family trivia competition at the 2026 Joy FM Family Party in the Park after demonstrating the strongest knowledge of one another in an entertaining…",
+      "categories": [
+        "National",
+        "Fiankona",
+        "Joy FM Party In The Park"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "We have not signed anything — NLA boss Abdul-Salam on KGL deal",
       "link": "https://www.graphic.com.gh/news/general-news/we-have-not-signed-anything-nla-boss-abdul-salam-on-kgl-deal.html",
@@ -133,19 +157,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Kumawu MP spreads Christmas cheer to security, health, education workers",
-      "link": "https://www.myjoyonline.com/kumawu-mp-spreads-christmas-cheer-to-security-health-education-workers/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T13:57:00.000Z",
-      "summary": "The Member of Parliament for Kumawu, Ernest Yaw Anim, has extended Christmas goodwill to public institutions and frontline workers in the constituency as part of efforts to recognise their…",
-      "categories": [
-        "National",
-        "Ernest Yaw Anim",
-        "Kumawu MP"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Temporary power outage in Accra East for emergency maintenance",
       "link": "https://www.graphic.com.gh/news/general-news/temporary-power-outage-in-accra-east-for-emergency-maintenance.html",
       "source": "Daily Graphic",
@@ -205,17 +216,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/icgc-serves-1-000-christmas-meals-to-patients-staff-of-eastern-regional-hospital.html",
       "source": "Daily Graphic",
       "published": "2026-12-26T08:18:02.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "No water supply for Sekondi-Takoradi for Christmas due to electric power disruption at two treatment plants",
-      "link": "https://www.graphic.com.gh/news/general-news/no-water-supply-for-sekondi-takoradi-for-christmas-due-to-electric-power-disruption-at-two-treatment-plants.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-26T06:13:00.000Z",
       "summary": "",
       "categories": [
         "General News"
