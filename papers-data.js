@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-26T04:52:39.442Z",
+  "updated": "2026-12-26T05:02:40.121Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,33 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Adjoa Andoh, other UK stars back appeal so no-one dies alone in hospital",
+      "link": "https://www.myjoyonline.com/adjoa-andoh-other-uk-stars-back-appeal-so-no-one-dies-alone-in-hospital/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T03:45:00.000Z",
+      "summary": "A charity providing companionship to dying patients in London hospitals has won the backing of celebrities including Sir Stephen Fry, Shobna Gulati and Adjoa Andoh.",
+      "categories": [
+        "International",
+        "Adjoa Andoh",
+        "Dying alone"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Bruce Willis’ wife calls for US dementia registry",
+      "link": "https://www.myjoyonline.com/bruce-willis-wife-calls-for-us-dementia-registry/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T03:37:00.000Z",
+      "summary": "The wife of actor Bruce Willis is urging US lawmakers to establish a national dementia registry to better track cases, which she argues would improve research into the disease.",
+      "categories": [
+        "International",
+        "Movies",
+        "Bruce Willis",
+        "dementia"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Love Is Blind South Africa fuels debate over paying bride prices",
       "link": "https://www.myjoyonline.com/love-is-blind-south-africa-fuels-debate-over-paying-bride-prices/",
@@ -95,35 +122,6 @@ window.GDC_PAPERS = {
         "National",
         "DVLA",
         "Julius Neequaye Kotey"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Newsfile to discuss new utility tariffs, NDC flagbearer race, NLA-KGL deal and Baffoe-Bonnie’s retirement",
-      "link": "https://www.myjoyonline.com/newsfile-to-discuss-new-utility-tariffs-ndc-flagbearer-race-nla-kgl-deal-and-baffoe-bonnies-retirement/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-25T20:27:32.000Z",
-      "summary": "As Ghanaians prepare to enter 2027, the prospect of paying more for electricity and water, the race to lead the National Democratic Congress (NDC) into the 2028 elections and the question…",
-      "categories": [
-        "HP News 5",
-        "National",
-        "Newsfile"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "COPEC urges gov’t to modernise TOR, backs refinery’s long-term recovery",
-      "link": "https://www.myjoyonline.com/copec-urges-govt-to-modernise-tor-backs-refinerys-long-term-recovery/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-25T20:17:17.000Z",
-      "summary": "The Chamber of Petroleum Consumers (COPEC) has called on the government to prioritise the modernisation of the Tema Oil Refinery (TOR) as the facility resumes refining operations.",
-      "categories": [
-        "Business",
-        "Energy",
-        "HP News 2",
-        "National",
-        "COPEC",
-        "Tema Oil Refinery (TOR)"
       ],
       "site": "https://www.myjoyonline.com/"
     },

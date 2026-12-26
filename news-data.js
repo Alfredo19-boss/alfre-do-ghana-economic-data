@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-26T04:52:09.276Z",
+  "updated": "2026-12-26T05:02:12.798Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,20 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "DVLA’s RFID Number Plate Rollout Set To Reshape Vehicle Registration From February 2027",
+      "link": "https://thehighstreetjournal.com/dvlas-rfid-number-plate-rollout-set-to-reshape-vehicle-registration-from-february-2027/",
+      "source": "The High Street Journal",
+      "published": "2026-12-26T05:02:00.000Z",
+      "summary": "DVLA will introduce RFID-enabled number plates from February 2027, beginning with newly registered vehicles, as existing vehicle owners prepare for a nationwide replacement exercise ending…"
+    },
+    {
+      "title": "Why Peer-to-Peer Learning Could Be the Missing Link in Africa’s Digital Skills Revolution",
+      "link": "https://thehighstreetjournal.com/why-peer-to-peer-learning-could-be-the-missing-link-in-africas-digital-skills-revolution/",
+      "source": "The High Street Journal",
+      "published": "2026-12-26T05:01:00.000Z",
+      "summary": "Peer-to-peer learning is strengthening technology education at ALX, helping learners overcome academic challenges, develop practical competencies and build collaborative skills through…"
+    },
     {
       "title": "Anidasuo Reaches 1,000 Vulnerable Residents with Aid and Health Screening in Sekyere Afram Plains",
       "link": "https://thehighstreetjournal.com/anidasuo-reaches-1000-vulnerable-residents-with-aid-and-health-screening-in-sekyere-afram-plains/",
@@ -1056,20 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-21T12:20:23.000Z",
       "summary": "GIPA and Nigerian High Commission push for dialogue to prevent further market disputes and strengthen bilateral trade relations."
-    },
-    {
-      "title": "Men Capture 61.1% of Secured Credit Value As Women Dominate Loan Registrations",
-      "link": "https://thehighstreetjournal.com/men-capture-61-1-of-secured-credit-value-as-women-dominate-loan-registrations/",
-      "source": "The High Street Journal",
-      "published": "2026-12-21T12:01:32.000Z",
-      "summary": "Men secured 61.1% of Ghana’s secured credit value in Q3 2026, while women dominated registrations, exposing a significant disparity in financing volumes and business expansion opportunities."
-    },
-    {
-      "title": "Fidelity Bank to invest part of IPO proceeds in cybersecurity after industry attacks",
-      "link": "https://www.myjoyonline.com/fidelity-bank-to-invest-part-of-ipo-proceeds-in-cybersecurity-after-industry-attacks/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T11:52:30.000Z",
-      "summary": "Fidelity Bank has announced plans to invest part of the proceeds from its Initial Public Offering (IPO) in strengthening its cybersecurity infrastructure following recent attacks on Ghana’s…"
     }
   ]
 };
