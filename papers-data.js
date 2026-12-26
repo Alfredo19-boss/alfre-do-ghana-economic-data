@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-26T06:22:40.782Z",
+  "updated": "2026-12-26T06:32:39.818Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -30,6 +30,21 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "BoG clears 20 firms to operate on Ghana’s interbank forex market in 2027",
+      "link": "https://www.myjoyonline.com/bog-clears-20-firms-to-operate-on-ghanas-interbank-forex-market-in-2027/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T05:56:00.000Z",
+      "summary": "The Bank of Ghana (BoG) has authorised 20 financial institutions to operate on Ghana’s interbank foreign exchange market in 2027, warning that firms that breach regulatory requirements risk…",
+      "categories": [
+        "Banking and Finance",
+        "HP News 6",
+        "National",
+        "Bank of Ghana (BoG)",
+        "Interbank Forex"
+      ],
+      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Wizkid doesn’t want people to know he’s kind – Tiwa Savage",
@@ -120,19 +135,6 @@ window.GDC_PAPERS = {
         "Africa",
         "Crowd crush",
         "Nigeria"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "King Charles warns AI must not eclipse humanity in Christmas message",
-      "link": "https://www.myjoyonline.com/king-charles-warns-ai-must-not-eclipse-humanity-in-christmas-message/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T04:34:00.000Z",
-      "summary": "Britain's King Charles used his annual Christmas message on ​Friday to deliver another warning about the rise of artificial intelligence, saying the \"white heat of technology\" should never…",
-      "categories": [
-        "International",
-        "Christmas Message",
-        "King Charles III"
       ],
       "site": "https://www.myjoyonline.com/"
     },

@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-26T06:22:10.099Z",
+  "updated": "2026-12-26T06:32:09.703Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "BoG clears 20 firms to operate on Ghana’s interbank forex market in 2027",
+      "link": "https://www.myjoyonline.com/bog-clears-20-firms-to-operate-on-ghanas-interbank-forex-market-in-2027/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T05:56:00.000Z",
+      "summary": "The Bank of Ghana (BoG) has authorised 20 financial institutions to operate on Ghana’s interbank foreign exchange market in 2027, warning that firms that breach regulatory requirements risk…"
+    },
     {
       "title": "Ghanaians Are Buying More Gas, but Growth in the Number of People Cooking With It Has Halved",
       "link": "https://thehighstreetjournal.com/ghanaians-are-buying-more-gas-but-growth-in-the-number-of-people-cooking-with-it-has-halved/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-21T13:03:32.000Z",
       "summary": "The Minister of Communications, Digital Technology and Innovation, Samuel Nartey George, has described Ghana’s telecommunications transformation over the past three decades as a national…"
-    },
-    {
-      "title": "GSE Targets 100 Listed Companies As It Plans 2027 Market Expansion",
-      "link": "https://thehighstreetjournal.com/gse-targets-100-listed-companies-as-it-plans-2027-market-expansion/",
-      "source": "The High Street Journal",
-      "published": "2026-12-21T13:00:00.000Z",
-      "summary": "Abena Amoah says the Exchange will pursue more private sector listings, introduce new investment products and launch an academy to help SMEs access capital."
     }
   ]
 };
