@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-26T09:09:32.373Z",
+  "updated": "2026-12-26T09:19:32.008Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,49 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Baffour Awuah questions Ghana’s economic recovery as utility tariffs rise",
+      "link": "https://www.myjoyonline.com/baffour-awuah-questions-ghanas-economic-recovery-as-utility-tariffs-rise/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T09:14:50.000Z",
+      "summary": "Nana Agyei Baffour Awuah, Vice-Chair of Parliament’s Subsidiary Legislation Committee, says the planned increases in electricity and water tariffs raise legitimate questions about whether…",
+      "categories": [
+        "National",
+        "Baffour Awuah",
+        "Ghana",
+        "Government",
+        "tariffs"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Tariff hikes could breed public disaffection towards government – Gyampo warns",
+      "link": "https://www.myjoyonline.com/tariff-hikes-could-breed-public-disaffection-towards-government-gyampo-warns/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T09:09:42.000Z",
+      "summary": "Chief Executive Officer of the Ghana Shippers’ Authority, Prof. Ransford Gyampo, has warned that persistent increases in utility tariffs without corresponding improvements in service…",
+      "categories": [
+        "National",
+        "Newsfile",
+        "Prof Ransford Gyampo",
+        "PURC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ghana has not recovered economically, government still pursuing austerity – Baffour Awuah",
+      "link": "https://www.myjoyonline.com/ghana-has-not-recovered-economically-government-still-pursuing-austerity-baffour-awuah/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T08:58:00.000Z",
+      "summary": "The Vice-Chair of Parliament’s Subsidiary Legislation Committee, Nana Agyei Baffour Awuah, has questioned claims of Ghana’s economic recovery, arguing that the country has yet to fully…",
+      "categories": [
+        "National",
+        "Baffour Awuah",
+        "Ghana",
+        "Government"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "PURC appears tilted towards service providers at expense of consumers – Prof Gyampo",
       "link": "https://www.myjoyonline.com/purc-appears-tilted-towards-service-providers-at-expense-of-consumers-prof-gyampo/",
       "source": "MyJoyOnline",
@@ -30,6 +73,21 @@ window.GDC_PAPERS = {
         "National",
         "Prof Gyampo",
         "PURC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+      "link": "https://www.myjoyonline.com/boko-haram-kills-56-chad-soldiers-near-niger-border-army-says/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T08:56:00.000Z",
+      "summary": "Boko Haram has killed 56 Chadian soldiers and injured more than 100 others in the militant group's latest cross-border attacks in the Lake Chad area, according to the country's army.",
+      "categories": [
+        "Africa",
+        "International",
+        "Boko Haram",
+        "Chad soldiers",
+        "Niger border"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -71,59 +129,6 @@ window.GDC_PAPERS = {
         "Prof. Gyampo",
         "PURC",
         "Water"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "2027 Budget to bring significant changes, development – Agalga",
-      "link": "https://www.myjoyonline.com/2027-budget-to-bring-significant-changes-development-agalga/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T08:27:00.000Z",
-      "summary": "Majority Leader in Parliament, James Agalga, has expressed optimism that the implementation of the government's 2027 Budget will bring significant changes, accelerate national development…",
-      "categories": [
-        "National",
-        "2027 Budget",
-        "Agalga"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Gender Ministry advisory board pledges continued support for ministry’s mandate",
-      "link": "https://www.myjoyonline.com/gender-ministry-advisory-board-pledges-continued-support-for-ministrys-mandate/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T08:08:47.000Z",
-      "summary": "The Ministerial Advisory Board of the Ministry of Gender, Children and Social Protection has reaffirmed its commitment to supporting the Ministry’s efforts to deliver on its mandate…",
-      "categories": [
-        "National",
-        "Dr Agnes Naa Momo Lartey",
-        "Gender Ministry"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Livestream: Newsfile discusses new utility tariffs, NDC flagbearer race and Baffoe-Bonnie’s retirement",
-      "link": "https://www.myjoyonline.com/livestream-newsfile-discusses-new-utility-tariffs-ndc-flagbearer-race-and-baffoe-bonnies-retirement/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T07:57:00.000Z",
-      "summary": "As Ghanaians prepare to enter 2027, the prospect of paying more for electricity and water, the race to lead the National Democratic Congress (NDC) into the 2028 elections and the question…",
-      "categories": [
-        "HP News 1",
-        "National",
-        "Newsfile"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Economic recovery not improving lives of ordinary Ghanaians – TUC",
-      "link": "https://www.myjoyonline.com/economic-recovery-not-improving-lives-of-ordinary-ghanaians-tuc/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T07:37:00.000Z",
-      "summary": "The Trades Union Congress (TUC) has expressed deep concern over Ghana’s economic recovery, warning that the impressive macroeconomic indicators are yet to translate into improved living…",
-      "categories": [
-        "Economy",
-        "National",
-        "economic recovery",
-        "Trades Union Congress (TUC) Ghana"
       ],
       "site": "https://www.myjoyonline.com/"
     },
