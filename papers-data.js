@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-26T10:49:32.833Z",
+  "updated": "2026-12-26T10:59:32.526Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Mahama’s ministerial choices have complicated NDC’s succession plans – Baffour Awuah",
+      "link": "https://www.myjoyonline.com/mahamas-ministerial-choices-have-complicated-ndcs-succession-plans-baffour-awuah/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T10:50:19.000Z",
+      "summary": "Vice Chairman of Parliament’s Subsidiary Legislation Committee, Nana Agyei Baffour Awuah, says President John Mahama’s ministerial appointments have complicated the National Democratic…",
+      "categories": [
+        "Politics",
+        "Nana Agyei Baffour Awuah",
+        "NDC",
+        "President John Mahama"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Asiedu Nketiah must be commended for making the NDC a political party – Baffour Awuah",
       "link": "https://www.myjoyonline.com/asiedu-nketiah-must-be-commended-for-making-the-ndc-a-political-party-baffour-awuah/",
@@ -116,20 +130,6 @@ window.GDC_PAPERS = {
         "Asiedu Nketiah",
         "NDC",
         "President John Mahama"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "NDC struggling to transition from Mahama due partly to his actions, inactions – Baffour Awuah",
-      "link": "https://www.myjoyonline.com/ndc-struggling-to-transition-from-mahama-due-partly-to-his-actions-inactions-baffour-awuah/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T10:11:48.000Z",
-      "summary": "Member of Parliament Nana Agyei Baffour Awuah has said the National Democratic Congress (NDC) has struggled to transition from the leadership of President John Dramani Mahama, unlike its…",
-      "categories": [
-        "National",
-        "Baffour Awuah",
-        "Mahama",
-        "NDC"
       ],
       "site": "https://www.myjoyonline.com/"
     },
