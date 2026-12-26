@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-26T12:39:33.241Z",
+  "updated": "2026-12-26T13:09:34.272Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Games, music and fun-filled activities light up Joy FM’s Family Party in the Park",
+      "link": "https://www.myjoyonline.com/games-music-and-fun-filled-activities-light-up-joy-fms-family-party-in-the-park/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T13:00:54.000Z",
+      "summary": "The Aburi Botanical Gardens is buzzing with excitement this Boxing Day as children and adults take part in a variety of games and fun-filled activities at Joy FM’s Family Party in the Park.",
+      "categories": [
+        "National",
+        "Photo Story",
+        "Games",
+        "Joy FM’s Family Party in the Park"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Lola Salon and Spa introduces 24-hour beauty services",
       "link": "https://www.myjoyonline.com/lola-salon-and-spa-introduces-24-hour-beauty-services/",
@@ -151,19 +165,6 @@ window.GDC_PAPERS = {
         "Aburi Gardens",
         "Families",
         "Joy FM Family Party in the Park"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Peace Council records 585 conflict cases across Ghana’s 16 regions in 2026",
-      "link": "https://www.myjoyonline.com/peace-council-records-585-conflict-cases-across-ghanas-16-regions-in-2026/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T10:59:24.000Z",
-      "summary": "The National Peace Council has recorded 585 conflict cases across Ghana’s 16 regions in 2026, with chieftaincy and land-related disputes accounting for nearly 70 per cent of the cases.",
-      "categories": [
-        "National",
-        "Ghana",
-        "Peace Council"
       ],
       "site": "https://www.myjoyonline.com/"
     },

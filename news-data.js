@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-26T12:39:02.939Z",
+  "updated": "2026-12-26T13:09:02.458Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Nigeria’s Domestic Airline Capacity Alone Is More Than Three Times Ghana’s Entire Aviation Market This December",
+      "link": "https://thehighstreetjournal.com/nigerias-domestic-airline-capacity-alone-is-more-than-three-times-ghanas-entire-aviation-market-this-december/",
+      "source": "The High Street Journal",
+      "published": "2026-12-26T13:00:36.000Z",
+      "summary": "Airlines scheduled 1.1 million seats for domestic travel in Nigeria this December, more than three times Ghana’s combined domestic and international airline capacity of 312,462."
+    },
     {
       "title": "Three Countries Account for Six of Africa’s 10 Busiest Airports This December",
       "link": "https://thehighstreetjournal.com/three-countries-account-for-six-of-africas-10-busiest-airports-this-december/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-21T16:18:20.000Z",
       "summary": "An Editorial by the Association of Cashew Processors Ghana (ACPG) Ghana’s cashew industry should be judged not only by the volume of nuts harvested or the revenue earned from exports, but…"
-    },
-    {
-      "title": "Fintech Innovation Could Cut Cross-Border Payment Costs To 2%, Boosting African Trade",
-      "link": "https://thehighstreetjournal.com/fintech-innovation-could-cut-cross-border-payment-costs-to-2-boosting-african-trade/",
-      "source": "The High Street Journal",
-      "published": "2026-12-21T16:17:00.000Z",
-      "summary": "Fintech innovations could reduce cross-border payment costs from 12% to 2%, improving business cash flow and trade competitiveness, but stronger interoperability, regulation and…"
     }
   ]
 };
