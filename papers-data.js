@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-26T20:46:39.622Z",
+  "updated": "2026-12-26T20:56:41.106Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,34 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Government to build National AI Centre, upgrade rural networks to 4G – Ato Forson",
+      "link": "https://www.myjoyonline.com/government-to-build-national-ai-centre-upgrade-rural-networks-to-4g-ato-forson/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T20:46:52.000Z",
+      "summary": "The government has announced plans to establish a National Artificial Intelligence (AI) Centre and upgrade rural telecommunications networks from 2G to 4G as part of its efforts to…",
+      "categories": [
+        "National",
+        "Ato Forson",
+        "Government",
+        "National AI Centre"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "MTN Ghana spreads festive joy to new mothers in Bono East Region with 15th annual baby hamper initiative",
+      "link": "https://www.myjoyonline.com/mtn-ghana-spreads-festive-joy-to-new-mothers-in-bono-east-region-with-15th-annual-baby-hamper-initiative/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T20:44:05.000Z",
+      "summary": "For 15 consecutive years, MTN Ghana has upheld a cherished Christmas tradition of gifting Baby Hampers to mothers who deliver during the festive season.",
+      "categories": [
+        "Regional",
+        "Bono East Region",
+        "MTN Ghana",
+        "new mothers"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Human Trafficking Management Board reviews 2026 activities, sets priorities for 2027",
       "link": "https://www.myjoyonline.com/human-trafficking-management-board-reviews-2026-activities-sets-priorities-for-2027/",
@@ -98,34 +126,6 @@ window.GDC_PAPERS = {
         "Christmas",
         "Kumasi",
         "Traders"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Oforikrom MP commits to more scholarships for constituents; 400 tertiary students already in the scheme",
-      "link": "https://www.myjoyonline.com/oforikrom-mp-commits-to-more-scholarships-for-constituents-400-tertiary-students-already-in-the-scheme/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T19:56:04.000Z",
-      "summary": "The Member of Parliament for the Oforikrom Constituency, Michael Aidoo, has committed to awarding more scholarships to constituents as part of efforts to improve the human capital of the…",
-      "categories": [
-        "Regional",
-        "Oforikrom MP",
-        "Scholarships"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Airlines add 28,700 more seats on flights leaving Ghana this December",
-      "link": "https://www.myjoyonline.com/airlines-add-28700-more-seats-on-flights-leaving-ghana-this-december/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T18:47:39.000Z",
-      "summary": "Airlines operating flights from Ghana have increased their scheduled departing seat capacity by 28,700 this December, representing a 10.1 per cent rise compared with the same period last…",
-      "categories": [
-        "National",
-        "Travel",
-        "Airlines",
-        "Flights",
-        "Ghana"
       ],
       "site": "https://www.myjoyonline.com/"
     },
