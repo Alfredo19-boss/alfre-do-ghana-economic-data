@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-26T16:56:20.406Z",
+  "updated": "2026-12-26T17:31:20.339Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "GPL 2026/27: GoldStars claim 2-1 victory at home over Chelsea",
+      "link": "https://www.myjoyonline.com/gpl-2026-27-goldstars-claim-2-1-victory-at-home-over-chelsea/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T17:22:23.000Z",
+      "summary": "The Miners claimed a 2-1 victory at Dun's Park to bounce back to winning ways.",
+      "categories": [
+        "Football",
+        "Berekum Chelsea",
+        "Bibiani Goldstars",
+        "Ghana Premier League"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Bechem: 90 outstanding individuals honoured at Charles Asiedu Impact Awards",
       "link": "https://www.graphic.com.gh/news/politics/bechem-90-outstanding-individuals-honoured-at-charles-asiedu-impact-awards.html",
@@ -140,20 +154,6 @@ window.GDC_PAPERS = {
         "Agreement",
         "KGL",
         "NLA"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "No bullets, just bubbles! Revelers turn Aburi Gardens into a bubble-filled party zone at Joy FM Family Party In The Park",
-      "link": "https://www.myjoyonline.com/no-bullets-just-bubbles-revelers-turn-aburi-gardens-into-a-bubble-filled-party-zone-at-joy-fm-family-party-in-the-park/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T14:08:48.000Z",
-      "summary": "Bubble guns have made an unexpected comeback among Ghanaian adults during celebrations, and Joy FM’s 2026 Family Party in the Park has become one of the latest places to witness the trend…",
-      "categories": [
-        "HP News 3",
-        "National",
-        "Aburi Garden",
-        "Joy FM Family Party in the Park"
       ],
       "site": "https://www.myjoyonline.com/"
     },
