@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-26T11:09:33.954Z",
+  "updated": "2026-12-26T11:19:33.143Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,35 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Free Wi-Fi for Kpembe as SLTF Deputy CEO boosts digital access for residents",
+      "link": "https://www.myjoyonline.com/free-wi-fi-for-kpembe-as-sltf-deputy-ceo-boosts-digital-access-for-residents/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T11:13:40.000Z",
+      "summary": "Residents of Kpembe in the Salaga South Constituency of the Savannah Region now have access to free internet services following the installation of community Wi-Fi facilities sponsored by…",
+      "categories": [
+        "Regional",
+        "Dr Salifu Hamid-Kanyiti",
+        "Free Wi-Fi",
+        "Kpembe"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Families turn up for Joy FM Family Party in the Park underway at Aburi Gardens",
+      "link": "https://www.myjoyonline.com/families-turn-up-for-joy-fm-family-party-in-the-park-underway-at-aburi-gardens/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T11:06:02.000Z",
+      "summary": "Families are making their way to the Aburi Botanical Gardens for Joy FM 2026 Family Party in the Park, as the annual Boxing Day celebration brings people together for a day of music, games…",
+      "categories": [
+        "National",
+        "Top Story",
+        "Aburi Gardens",
+        "Families",
+        "Joy FM Family Party in the Park"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Peace Council records 585 conflict cases across Ghana’s 16 regions in 2026",
       "link": "https://www.myjoyonline.com/peace-council-records-585-conflict-cases-across-ghanas-16-regions-in-2026/",
@@ -40,6 +69,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-26T10:50:19.000Z",
       "summary": "Vice Chairman of Parliament’s Subsidiary Legislation Committee, Nana Agyei Baffour Awuah, says President John Mahama’s ministerial appointments have complicated the National Democratic…",
       "categories": [
+        "HP News 3",
         "Politics",
         "Nana Agyei Baffour Awuah",
         "NDC",
@@ -97,37 +127,6 @@ window.GDC_PAPERS = {
         "Asiedu Nketiah",
         "Dr Ato Forson",
         "Nana Agyei Baffour Awuah"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "NPP wants to shift 2028 campaign from issues to personalities because it lacks message – Tony Aidoo",
-      "link": "https://www.myjoyonline.com/npp-wants-to-shift-2028-campaign-from-issues-to-personalities-because-it-lacks-message-tony-aidoo/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T10:25:33.000Z",
-      "summary": "Former Ghanaian Ambassador to the Netherlands, Dr Tony Aidoo, has accused the New Patriotic Party (NPP) of seeking to shift the focus of the 2028 general election campaign from policy…",
-      "categories": [
-        "National",
-        "election 2028",
-        "Mahama",
-        "NDC",
-        "NPP",
-        "Tony Aidoo"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Asiedu-Nketiah is the man to beat in NDC presidential race – Baffour Awuah",
-      "link": "https://www.myjoyonline.com/asiedu-nketiah-is-the-man-to-beat-in-ndc-presidential-race-baffour-awuah/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T10:15:03.000Z",
-      "summary": "Member of Parliament Nana Agyei Baffour Awuah has identified former National Democratic Congress (NDC) National Chairman Johnson Asiedu-Nketiah as a major contender in the party’s race to…",
-      "categories": [
-        "HP News 2",
-        "National",
-        "Asiedu-Nketiah",
-        "Baffour Awuah",
-        "NDC"
       ],
       "site": "https://www.myjoyonline.com/"
     },
