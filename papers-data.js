@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-26T17:56:21.099Z",
+  "updated": "2026-12-26T18:11:20.035Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ablakwa to present exporters' petition on right-hand-drive vehicle ban to Prez Mahama",
+      "link": "https://www.graphic.com.gh/news/general-news/ablakwa-to-present-exporters-petition-on-right-hand-drive-vehicle-ban-to-prez-mahama.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-26T18:02:26.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Japan agrees to begin talks with Ghana on possible visa-waiver arrangement",
       "link": "https://www.graphic.com.gh/news/general-news/japan-agrees-to-begin-talks-with-ghana-on-possible-visa-waiver-arrangement.html",
@@ -38,6 +49,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-26T17:48:13.000Z",
       "summary": "The Aburi Botanical Gardens came alive on Saturday, December 26, as families gathered for the 2026 edition of Joy FM’s Family Party in the Park, a celebration filled with music, games…",
       "categories": [
+        "HP News 8",
         "National",
         "Photo Story",
         "Joy FM Family Party in the Park"
@@ -209,17 +221,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/government-to-build-national-ai-centre-upgrade-rural-networks-to-4g-ato-forson.html",
       "source": "Daily Graphic",
       "published": "2026-12-26T12:05:54.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Police arrest 300 suspects in Christmas swoops across Greater Accra",
-      "link": "https://www.graphic.com.gh/news/general-news/police-arrest-300-suspects-in-christmas-swoops-across-greater-accra.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-26T12:02:34.000Z",
       "summary": "",
       "categories": [
         "General News"
