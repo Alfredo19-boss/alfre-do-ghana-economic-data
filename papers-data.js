@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-26T04:42:40.399Z",
+  "updated": "2026-12-26T04:52:39.442Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,32 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Love Is Blind South Africa fuels debate over paying bride prices",
+      "link": "https://www.myjoyonline.com/love-is-blind-south-africa-fuels-debate-over-paying-bride-prices/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T03:25:00.000Z",
+      "summary": "In Netflix's Love is Blind South Africa, contestants are asked to fall in love and get engaged without seeing each other first. But while love might be blind, it is not free.",
+      "categories": [
+        "Africa",
+        "Radio & TV",
+        "Love Is Blind South Africa"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+      "link": "https://www.myjoyonline.com/south-african-influencer-sbahle-mpisane-33-found-dead-in-johannesburg/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T03:14:00.000Z",
+      "summary": "A South African fitness influencer and reality TV star, Sbahle Mpisane, has been found dead in Johannesburg, local media report.",
+      "categories": [
+        "Africa",
+        "Sbahle Mpisane",
+        "South African influencer"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
       "link": "https://www.myjoyonline.com/us-storms-leave-thousands-without-power-and-travel-disrupted-on-christmas-day/",
@@ -98,33 +124,6 @@ window.GDC_PAPERS = {
         "National",
         "COPEC",
         "Tema Oil Refinery (TOR)"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "RNAQ withdraws all settlement offers, ends negotiations with ex-wife",
-      "link": "https://www.myjoyonline.com/rnaq-withdraws-all-settlement-offers-ends-negotiations-with-ex-wife/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-25T20:05:19.000Z",
-      "summary": "Businessman Richard Nii Armah Quaye has withdrawn all settlement proposals made to his former wife, Miss Joana Coffie and announced that he will no longer entertain any negotiations aimed…",
-      "categories": [
-        "HP News 10",
-        "National",
-        "Richard Nii Armah Quaye"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ga Mantse’s Secretariat bears witness to Joana Coffie’s rejection of GH₵4m, house and car offer – RNAQ’s office",
-      "link": "https://www.myjoyonline.com/ga-mantses-secretariat-bears-witness-to-joana-coffies-rejection-of-gh%e2%82%b54m-house-and-car-offer-rnaqs-office/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-25T20:04:19.000Z",
-      "summary": "The Office of businessman Richard Nii Armah Quaye (RNAQ) says the Ga Mantse, Nii Teiko Tsuru II, bears witness to settlement efforts between him and his former wife, Miss Joana Coffie…",
-      "categories": [
-        "HP News 6",
-        "National",
-        "Joana Coffie",
-        "Richard Nii Armah Quaye"
       ],
       "site": "https://www.myjoyonline.com/"
     },
