@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-26T22:46:39.944Z",
+  "updated": "2026-12-26T23:16:39.172Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Gyampo questions why electricity consumers must pay for exchange rate risks",
+      "link": "https://www.myjoyonline.com/gyampo-questions-why-electricity-consumers-must-pay-for-exchange-rate-risks/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T21:31:00.000Z",
+      "summary": "Chief Executive Officer of the Ghana Shippers Authority, Prof. Ransford Gyampo, has questioned the justification for increasing electricity tariffs on the back of exchange rate…",
+      "categories": [
+        "National",
+        "Prof Ransford Gyampo",
+        "PURC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Jordan Ayew sets up winner as Sheffield United stun Championship leaders Middlesbrough",
       "link": "https://www.myjoyonline.com/jordan-ayew-sets-up-winner-as-sheffield-united-stun-championship-leaders-middlesbrough/",
@@ -120,19 +133,6 @@ window.GDC_PAPERS = {
         "300 suspects",
         "Christmas swoops",
         "Police"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "NRSA cautions drivers against speeding, drink-driving during festivities",
-      "link": "https://www.myjoyonline.com/nrsa-cautions-drivers-against-speeding-drink-driving-during-festivities/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T20:27:58.000Z",
-      "summary": "The Ghana Chamber of Construction Industry (GhCCI) has called for a transparent payment schedule to settle outstanding arrears owed to contractors and consultants for work undertaken on…",
-      "categories": [
-        "National",
-        "Christmas",
-        "National Road Safety Authority"
       ],
       "site": "https://www.myjoyonline.com/"
     },
