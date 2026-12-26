@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-26T21:16:39.841Z",
+  "updated": "2026-12-26T21:26:39.824Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,22 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Jordan Ayew sets up winner as Sheffield United stun Championship leaders Middlesbrough",
+      "link": "https://www.myjoyonline.com/jordan-ayew-sets-up-winner-as-sheffield-united-stun-championship-leaders-middlesbrough/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T21:16:14.000Z",
+      "summary": "Ghana captain Jordan Ayew delivered the decisive assist as Sheffield United recorded a hard-fought 1-0 victory over Championship leaders Middlesbrough at Bramall Lane on Boxing Day. The…",
+      "categories": [
+        "Football",
+        "Sports",
+        "Adamu Benin Abdul Karim",
+        "Jordan Ayew",
+        "Middlesbrough",
+        "Sheffield United"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Joseph Opoku strikes late as Swansea City snatch draw at Wolves",
       "link": "https://www.myjoyonline.com/joseph-opoku-strikes-late-as-swansea-city-snatch-draw-at-wolves/",
@@ -117,20 +133,6 @@ window.GDC_PAPERS = {
         "National",
         "Christmas",
         "National Road Safety Authority"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Health Minister directs hospitals to establish client service units",
-      "link": "https://www.myjoyonline.com/health-minister-directs-hospitals-to-establish-client-service-units/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T20:17:56.000Z",
-      "summary": "The Minister for Health, Kwabena Mintah Akandoh, has called for improved communication between healthcare professionals and patients, expressing concern that some people receive treatment…",
-      "categories": [
-        "National",
-        "Hospitals",
-        "Kwabena Mintah Akandoh",
-        "Minister for Health"
       ],
       "site": "https://www.myjoyonline.com/"
     },
