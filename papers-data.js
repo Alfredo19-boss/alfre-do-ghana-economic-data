@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-26T21:26:39.824Z",
+  "updated": "2026-12-26T22:46:39.944Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -265,17 +265,6 @@ window.GDC_PAPERS = {
       "summary": "More than 100 children at Suhyen in the Eastern Region have benefited from a community outreach programme organised by WABs, which combined the donation of footwear with sports education…",
       "categories": [
         "Sports"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Baseball Scores, Standings and Playoffs: A Complete Guide for Fans",
-      "link": "https://ghanaiantimes.com.gh/baseball-scores-standings-and-playoffs-a-complete-guide-for-fans/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-23T22:41:00.000Z",
-      "summary": "More than any other sport, baseball generates a lot of information to wade through. Each of the 162 games a team plays during the regular season creates a score, affects a team’s position…",
-      "categories": [
-        "Technology"
       ],
       "site": "https://ghanaiantimes.com.gh/"
     }
