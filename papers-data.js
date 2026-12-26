@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-26T18:11:20.035Z",
+  "updated": "2026-12-26T18:26:21.499Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Two completed CHPS compounds handed over for use at Wuyumbo and Meme communities in Kpandai District",
+      "link": "https://www.graphic.com.gh/news/general-news/two-completed-chps-compounds-handed-over-for-use-at-wuyumbo-and-meme-communities-in-kpandai-district.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-26T18:12:43.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Ablakwa to present exporters' petition on right-hand-drive vehicle ban to Prez Mahama",
       "link": "https://www.graphic.com.gh/news/general-news/ablakwa-to-present-exporters-petition-on-right-hand-drive-vehicle-ban-to-prez-mahama.html",
@@ -210,17 +221,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/temporary-power-outage-in-accra-east-for-emergency-maintenance.html",
       "source": "Daily Graphic",
       "published": "2026-12-26T12:51:41.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Government to build National AI Centre, upgrade rural networks to 4G – Ato Forson",
-      "link": "https://www.graphic.com.gh/news/general-news/government-to-build-national-ai-centre-upgrade-rural-networks-to-4g-ato-forson.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-26T12:05:54.000Z",
       "summary": "",
       "categories": [
         "General News"
