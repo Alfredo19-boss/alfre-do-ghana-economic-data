@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-26T10:19:32.733Z",
+  "updated": "2026-12-26T10:29:32.377Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,12 +21,29 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "NPP wants to shift 2028 campaign from issues to personalities because it lacks message – Tony Aidoo",
+      "link": "https://www.myjoyonline.com/npp-wants-to-shift-2028-campaign-from-issues-to-personalities-because-it-lacks-message-tony-aidoo/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T10:25:33.000Z",
+      "summary": "Former Ghanaian Ambassador to the Netherlands, Dr Tony Aidoo, has accused the New Patriotic Party (NPP) of seeking to shift the focus of the 2028 general election campaign from policy…",
+      "categories": [
+        "National",
+        "election 2028",
+        "Mahama",
+        "NDC",
+        "NPP",
+        "Tony Aidoo"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Asiedu-Nketiah is the man to beat in NDC presidential race – Baffour Awuah",
       "link": "https://www.myjoyonline.com/asiedu-nketiah-is-the-man-to-beat-in-ndc-presidential-race-baffour-awuah/",
       "source": "MyJoyOnline",
       "published": "2026-12-26T10:15:03.000Z",
       "summary": "Member of Parliament Nana Agyei Baffour Awuah has identified former National Democratic Congress (NDC) National Chairman Johnson Asiedu-Nketiah as a major contender in the party’s race to…",
       "categories": [
+        "HP News 2",
         "National",
         "Asiedu-Nketiah",
         "Baffour Awuah",
@@ -41,6 +58,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-26T10:13:54.000Z",
       "summary": "Vice Chair of Parliament’s Subsidiary Legislation Committee, Nana Agyei Baffour Awuah, says the governing National Democratic Congress (NDC) is struggling to find a suitable successor to…",
       "categories": [
+        "HP News 7",
         "Politics",
         "Asiedu Nketiah",
         "NDC",
@@ -69,6 +87,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-26T09:58:10.000Z",
       "summary": "Chief Executive Officer of the Ghana Shippers Authority, Prof Ransford Gyampo, has criticised the continuous upward adjustment of utility tariffs without a corresponding improvement in the…",
       "categories": [
+        "HP News 4",
         "National",
         "PURC",
         "Utility tariff hikes"
@@ -112,6 +131,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-26T09:54:28.000Z",
       "summary": "Professor of Political Science at the University of Ghana, Ransford Gyampo, says the National Democratic Congress (NDC) currently looks attractive as political attention shifts towards the…",
       "categories": [
+        "HP News 9",
         "National",
         "Gyampo",
         "NDC"
@@ -119,18 +139,26 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Mahama cannot be a lame-duck president under 1992 Constitution – Prof Gyampo",
-      "link": "https://www.myjoyonline.com/mahama-cannot-be-a-lame-duck-president-under-1992-constitution-prof-gyampo/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T09:49:00.000Z",
-      "summary": "Professor of Political Science at the University of Ghana, Ransford Gyampo, has argued that President John Mahama cannot become a lame-duck president despite the political activities…",
+      "title": "Help a poor person outside your family this Christmas – Anglican Bishop",
+      "link": "https://www.graphic.com.gh/news/general-news/help-a-poor-person-outside-your-family-this-christmas-anglican-bishop.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-26T08:33:42.000Z",
+      "summary": "",
       "categories": [
-        "National",
-        "Mahama",
-        "NDC",
-        "Prof Gyampo"
+        "General News"
       ],
-      "site": "https://www.myjoyonline.com/"
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "ICGC serves 1,000 Christmas meals to patients, staff of Eastern Regional Hospital",
+      "link": "https://www.graphic.com.gh/news/general-news/icgc-serves-1-000-christmas-meals-to-patients-staff-of-eastern-regional-hospital.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-26T08:18:02.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "No water supply for Sekondi-Takoradi for Christmas due to electric power disruption at two treatment plants",
@@ -192,28 +220,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/christmas-day-road-crash-10-dead-50-reportedly-injured-in-kintampo-area.html",
       "source": "Daily Graphic",
       "published": "2026-12-25T14:17:59.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Serve as anti-fire ambassadors - ECG boss to staff",
-      "link": "https://www.graphic.com.gh/news/general-news/serve-as-anti-fire-ambassadors-ecg-boss-to-staff.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-25T14:03:43.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Mion: Bush fire destroys over 13,000 tubers of yam estimated at GH¢40,000",
-      "link": "https://www.graphic.com.gh/news/general-news/mion-bush-fire-destroy-over-13-000-tubers-of-yam-estimated-at-ghc40-000.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-25T13:57:50.000Z",
       "summary": "",
       "categories": [
         "General News"
