@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-26T12:29:03.787Z",
+  "updated": "2026-12-26T12:39:02.939Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Three Countries Account for Six of Africa’s 10 Busiest Airports This December",
+      "link": "https://thehighstreetjournal.com/three-countries-account-for-six-of-africas-10-busiest-airports-this-december/",
+      "source": "The High Street Journal",
+      "published": "2026-12-26T12:35:00.000Z",
+      "summary": "Egypt, Morocco and South Africa account for six of Africa’s 10 busiest airports, collectively representing nearly 21% of the continent’s scheduled airline capacity this December."
+    },
     {
       "title": "Power Failures And Fibre Cuts Drive 85% Of Ghana’s Telecom Network Disruptions",
       "link": "https://thehighstreetjournal.com/power-failures-and-fibre-cuts-drive-85-of-ghanas-telecom-network-disruptions/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-21T16:17:00.000Z",
       "summary": "Fintech innovations could reduce cross-border payment costs from 12% to 2%, improving business cash flow and trade competitiveness, but stronger interoperability, regulation and…"
-    },
-    {
-      "title": "Fidelity Bank Ghana PLC lists on the GSE following largest-ever banking IPO, raising GH¢1.65bn",
-      "link": "https://www.myjoyonline.com/fidelity-bank-ghana-plc-lists-on-the-gse-following-largest-ever-banking-ipo-raising-gh%c2%a21-65bn/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T15:40:00.000Z",
-      "summary": "Fidelity Bank Ghana PLC this morning announced the results of its initial public offering, following approval by the Securities and Exchange Commission (GSE)."
     }
   ]
 };
