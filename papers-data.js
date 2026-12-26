@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-26T17:41:20.574Z",
+  "updated": "2026-12-26T17:46:21.917Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "DPS International Ghana and Ghana Christian share top honours at December Inter-School Festival",
+      "link": "https://www.myjoyonline.com/dps-international-ghana-and-ghana-christian-share-top-honours-at-december-inter-school-festival/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T17:37:35.000Z",
+      "summary": "DPS International Ghana and Ghana Christian International High School were among the standout performers at the December edition of the Ghana Interschool Festival, with both schools winning…",
+      "categories": [
+        "News",
+        "Benaiah Elorm Dafeamekpor",
+        "DPS International Ghana",
+        "Ghana Christian"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Aban Band thrills patrons with Highlife, Hiplife and Afrobeats at Joy FM Family Party in the Park",
       "link": "https://www.myjoyonline.com/aban-band-thrills-patrons-with-highlife-hiplife-and-afrobeats-at-joy-fm-family-party-in-the-park/",
@@ -140,20 +154,6 @@ window.GDC_PAPERS = {
         "AFCON 2027 qualifiers",
         "Black Stars",
         "Fred Pappoe"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Pots, pans and family pride: Cooking contest adds flavour to Joy FM’s Family Party in the Park",
-      "link": "https://www.myjoyonline.com/pots-pans-and-family-pride-cooking-contest-adds-flavour-to-joy-fms-family-party-in-the-park/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T14:15:40.000Z",
-      "summary": "The spirit of family bonding took a culinary twist at the 2026 Joy FM Family Party in the Park as seven families brought their cooking skills to the fore in a competition at the Aburi…",
-      "categories": [
-        "National",
-        "Photo Story",
-        "Cooking contest",
-        "Joy FM’s Family Party in the Park"
       ],
       "site": "https://www.myjoyonline.com/"
     },
