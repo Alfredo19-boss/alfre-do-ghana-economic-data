@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-26T18:56:23.933Z",
+  "updated": "2026-12-26T19:16:19.224Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "NCA Tightens Call Drop Rate Limit To 1%, Raises Pressure On Telecom Operators To Upgrade Networks",
+      "link": "https://thehighstreetjournal.com/nca-tightens-call-drop-rate-limit-to-1-raises-pressure-on-telecom-operators-to-upgrade-networks/",
+      "source": "The High Street Journal",
+      "published": "2026-12-26T19:12:04.000Z",
+      "summary": "The NCA has reduced the permissible call drop rate from 3% to 1%, increasing regulatory pressure on telecom operators to strengthen infrastructure, improve reliability and minimise…"
+    },
     {
       "title": "Agriculture, Manufacturing And Tourism Emerge As Key Investment Priorities Under 24-Hour Economy",
       "link": "https://thehighstreetjournal.com/agriculture-manufacturing-and-tourism-emerge-as-key-investment-priorities-under-24-hour-economy/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-21T19:22:33.000Z",
       "summary": "Nescafé’s Real Vibes promotion attracted over 200,000 entries, rewarding more than 390 consumers with prizes supporting businesses, education and livelihoods across Ghana."
-    },
-    {
-      "title": "Ghana’s cocoa board pledges more support as seedling supply hits 55m",
-      "link": "https://www.myjoyonline.com/ghanas-cocoa-board-pledges-more-support-as-seedling-supply-hits-55m/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T19:20:58.000Z",
-      "summary": "The Ghana Cocoa Board (Cocobod) has promised to expand its support for farmers across the entire value chain, announcing it has distributed 55 million free cocoa seedlings this season…"
     }
   ]
 };
