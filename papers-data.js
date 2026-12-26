@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-26T16:01:21.224Z",
+  "updated": "2026-12-26T16:06:20.569Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -135,6 +135,17 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "Temporary power outage in Accra East for emergency maintenance",
+      "link": "https://www.graphic.com.gh/news/general-news/temporary-power-outage-in-accra-east-for-emergency-maintenance.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-26T12:51:41.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
       "title": "Government to build National AI Centre, upgrade rural networks to 4G – Ato Forson",
       "link": "https://www.graphic.com.gh/news/general-news/government-to-build-national-ai-centre-upgrade-rural-networks-to-4g-ato-forson.html",
       "source": "Daily Graphic",
@@ -205,17 +216,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/ghana-remains-peaceful-despite-localised-tensions-peace-council.html",
       "source": "Daily Graphic",
       "published": "2026-12-25T17:53:48.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "DVLA has no record of exact registered vehicles in Ghana; the data is missing - DVLA boss Kotey discloses why new registration, plate is necessary",
-      "link": "https://www.graphic.com.gh/news/general-news/dvla-has-no-record-of-exact-registered-vehicles-in-ghana-the-data-is-missing-dvla-boss-kotey-discloses-why-new-registration-plates-is-necessary.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-25T16:39:21.000Z",
       "summary": "",
       "categories": [
         "General News"
@@ -295,18 +295,6 @@ window.GDC_PAPERS = {
       "source": "Ghanaian Times",
       "published": "2026-12-23T16:08:12.000Z",
       "summary": "The government has secured the release of an additional 14 Ghanaians from the Bir Ghanem Detention Centre in Libya, following ongoing diplomatic negotiations with Libyan authorities. The…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Bortianor-Ngleshie Amanfro 2028: Winning NPP Primary is one thing, winning the seat is another",
-      "link": "https://ghanaiantimes.com.gh/bortianor-ngleshie-amanfro-2028-winning-npp-primary-is-one-thing-winning-the-seat-is-another/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-23T16:05:30.000Z",
-      "summary": "The race for the NPP parliamentary candidature in Bortianor-Ngleshie Amanfro is gradually taking shape following the party’s defeat in the 2024 general election. In that election, the NDC’s…",
       "categories": [
         "Hot!",
         "News"
