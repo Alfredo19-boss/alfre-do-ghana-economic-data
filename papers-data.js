@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-26T19:16:20.340Z",
+  "updated": "2026-12-26T20:06:39.421Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,33 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Christmas without the rush: How Kumasi traders are counting losses in a season meant for profit",
+      "link": "https://www.myjoyonline.com/christmas-without-the-rush-how-kumasi-traders-are-counting-losses-in-a-season-meant-for-profit/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T19:59:38.000Z",
+      "summary": "On Christmas morning at Akwatialine, Mohammed Abass sat quietly beside his goats, watching a market that should have been empty by now.",
+      "categories": [
+        "Features",
+        "Christmas",
+        "Kumasi",
+        "Traders"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Oforikrom MP commits to more scholarships for constituents; 400 tertiary students already in the scheme",
+      "link": "https://www.myjoyonline.com/oforikrom-mp-commits-to-more-scholarships-for-constituents-400-tertiary-students-already-in-the-scheme/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T19:56:04.000Z",
+      "summary": "The Member of Parliament for the Oforikrom Constituency, Michael Aidoo, has committed to awarding more scholarships to constituents as part of efforts to improve the human capital of the…",
+      "categories": [
+        "Regional",
+        "Oforikrom MP",
+        "Scholarships"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Airlines add 28,700 more seats on flights leaving Ghana this December",
       "link": "https://www.myjoyonline.com/airlines-add-28700-more-seats-on-flights-leaving-ghana-this-december/",
@@ -154,20 +181,6 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "DPS International Ghana and Ghana Christian share top honours at December Inter-School Festival",
-      "link": "https://www.myjoyonline.com/dps-international-ghana-and-ghana-christian-share-top-honours-at-december-inter-school-festival/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T17:37:35.000Z",
-      "summary": "DPS International Ghana and Ghana Christian International High School were among the standout performers at the December edition of the Ghana Interschool Festival, with both schools winning…",
-      "categories": [
-        "News",
-        "Benaiah Elorm Dafeamekpor",
-        "DPS International Ghana",
-        "Ghana Christian"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "MTN celebrates newborns, mothers and health workers at Christmas",
       "link": "https://www.graphic.com.gh/news/general-news/mtn-celebrates-newborns-mothers-and-health-workers-at-christmas.html",
       "source": "Daily Graphic",
@@ -177,21 +190,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Aban Band thrills patrons with Highlife, Hiplife and Afrobeats at Joy FM Family Party in the Park",
-      "link": "https://www.myjoyonline.com/aban-band-thrills-patrons-with-highlife-hiplife-and-afrobeats-at-joy-fm-family-party-in-the-park/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T17:33:20.000Z",
-      "summary": "The Aban Band delivered an energetic live performance at the 2026 edition of Joy FM’s Family Party in the Park, treating patrons to a blend of Highlife, Hiplife and Afrobeats at the Aburi…",
-      "categories": [
-        "Events",
-        "HP News 6",
-        "National",
-        "Aban Band",
-        "Joy FM Family Party in the Park"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Bechem: 90 outstanding individuals honoured at Charles Asiedu Impact Awards",
