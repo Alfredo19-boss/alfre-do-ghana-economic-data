@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-26T06:42:40.373Z",
+  "updated": "2026-12-26T07:02:39.887Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Mahama Ayariga urges Ghanaians to strengthen unity at Christmas",
+      "link": "https://www.myjoyonline.com/mahama-ayariga-urges-ghanaians-to-strengthen-unity-at-christmas/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T06:41:00.000Z",
+      "summary": "The Minister for Local Government, Chieftaincy and Religious Affairs, Mahama Ayariga, has urged Ghanaians to strengthen national unity, embrace compassion and support one another as the…",
+      "categories": [
+        "National",
+        "Ayariga",
+        "Ghanaians",
+        "Mahama"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "No water supply for Sekondi-Takoradi for Christmas due to electric power disruption at two treatment plants",
       "link": "https://www.graphic.com.gh/news/general-news/no-water-supply-for-sekondi-takoradi-for-christmas-due-to-electric-power-disruption-at-two-treatment-plants.html",
@@ -38,7 +52,10 @@ window.GDC_PAPERS = {
       "published": "2026-12-26T06:09:00.000Z",
       "summary": "Behind the beautiful smile of Gladys Emefa Agbo-Wedzi lies a story of survival, heartbreak and remarkable courage, a journey that this week led her from a hospital recovery bed to the warm…",
       "categories": [
-        "News"
+        "Health",
+        "News",
+        "Ghana Medical Trust Fund",
+        "Gladys Emefa Agbo-Wedzi"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -120,19 +137,6 @@ window.GDC_PAPERS = {
         "Music",
         "P-Square",
         "Peter Okoye"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Japan’s defence minister admits communication failures in soldier’s death",
-      "link": "https://www.myjoyonline.com/japans-defence-minister-admits-communication-failures-in-soldiers-death/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T04:58:00.000Z",
-      "summary": "Japanese Defence Minister Shinjiro Koizumi has acknowledged he did not properly communicate with top officials about the death of a soldier during a \"private training session\" two months…",
-      "categories": [
-        "International",
-        "Japan",
-        "Soldier"
       ],
       "site": "https://www.myjoyonline.com/"
     },
