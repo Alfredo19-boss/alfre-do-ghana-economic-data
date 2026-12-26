@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-26T09:29:01.677Z",
+  "updated": "2026-12-26T09:39:02.702Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,20 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Ghana Scouts Take Child Protection Campaign to Accra Streets",
+      "link": "https://thehighstreetjournal.com/ghana-scouts-take-child-protection-campaign-to-accra-streets/",
+      "source": "The High Street Journal",
+      "published": "2026-12-26T09:37:11.000Z",
+      "summary": "The Ghana Scout Association has concluded its Safe from Harm project with an Accra awareness float, urging greater community involvement in protecting children and young people from abuse."
+    },
+    {
+      "title": "‘People buy imported Banku Ta from China Mall’ – TUC raises concern over imports",
+      "link": "https://www.myjoyonline.com/people-buy-imported-banku-ta-from-china-mall-tuc-raises-concern-over-imports/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T09:27:39.000Z",
+      "summary": "The Trades Union Congress (TUC) has raised alarm over Ghana’s growing appetite for imported goods, warning that the appreciation of the cedi and the proliferation of China Malls are hurting…"
+    },
     {
       "title": "TOR’s Fuel Is Cheaper Than Imports but Refinery Needs Upgrades to Enhance Production – COPEC",
       "link": "https://thehighstreetjournal.com/tors-fuel-is-cheaper-than-imports-but-refinery-needs-upgrades-to-enhance-production-copec/",
@@ -1056,20 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-21T13:42:30.000Z",
       "summary": "Fidelity Bank attracted GH¢1.64 billion in applications as domestic investors backed its transition into a publicly listed institution."
-    },
-    {
-      "title": "NCA@30: Kwasi Twum, Multimedia Group honoured for pioneering private commercial radio in Ghana",
-      "link": "https://www.myjoyonline.com/nca30-kwasi-twum-multimedia-group-honoured-for-pioneering-private-commercial-radio-in-ghana/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T13:35:28.000Z",
-      "summary": "The National Communications Authority (NCA) has honoured media entrepreneur Kwasi Twum and Multimedia Group Limited for their pioneering contributions to Ghana’s broadcasting industry. The…"
-    },
-    {
-      "title": "Finance Minister unveils plan to transform Ghana’s textile and garment industry",
-      "link": "https://www.myjoyonline.com/finance-minister-unveils-plan-to-transform-ghanas-textile-and-garment-industry/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T13:21:39.000Z",
-      "summary": "Finance Minister Dr. Cassiel Ato Forson has outlined plans by the Mahama administration to transform Ghana’s textile and garment industry into a major source of employment, industrial…"
     }
   ]
 };

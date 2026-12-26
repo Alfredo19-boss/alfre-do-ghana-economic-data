@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-26T09:29:31.826Z",
+  "updated": "2026-12-26T09:39:32.709Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,36 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Sulemana Briamah questions higher utility tariffs amid concerns over unreliable electricity, water supply",
+      "link": "https://www.myjoyonline.com/sulemana-briamah-questions-higher-utility-tariffs-amid-concerns-over-unreliable-electricity-water-supply/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T09:29:21.000Z",
+      "summary": "The Executive Director of the Media Foundation for West Africa (MFWA), Sulemana Briamah, has questioned the justification for higher electricity and water tariffs amid persistent concerns…",
+      "categories": [
+        "National",
+        "Electricity",
+        "Sulemana Briamah",
+        "tariffs",
+        "Water"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "‘People buy imported Banku Ta from China Mall’ – TUC raises concern over imports",
+      "link": "https://www.myjoyonline.com/people-buy-imported-banku-ta-from-china-mall-tuc-raises-concern-over-imports/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T09:27:39.000Z",
+      "summary": "The Trades Union Congress (TUC) has raised alarm over Ghana’s growing appetite for imported goods, warning that the appreciation of the cedi and the proliferation of China Malls are hurting…",
+      "categories": [
+        "Economy",
+        "National",
+        "Banku ta",
+        "China Mall",
+        "TUC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Esther Gyimah Tetteh earns PhD with research into justice for campus sexual assault survivors",
       "link": "https://www.myjoyonline.com/esther-gyimah-tetteh-earns-phd-with-research-into-justice-for-campus-sexual-assault-survivors/",
@@ -101,35 +131,6 @@ window.GDC_PAPERS = {
         "National",
         "Prof Gyampo",
         "PURC"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-      "link": "https://www.myjoyonline.com/boko-haram-kills-56-chad-soldiers-near-niger-border-army-says/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T08:56:00.000Z",
-      "summary": "Boko Haram has killed 56 Chadian soldiers and injured more than 100 others in the militant group's latest cross-border attacks in the Lake Chad area, according to the country's army.",
-      "categories": [
-        "Africa",
-        "International",
-        "Boko Haram",
-        "Chad soldiers",
-        "Niger border"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Government must find ways to absorb utility tariff pressures – Ben Boakye",
-      "link": "https://www.myjoyonline.com/government-must-find-ways-to-absorb-utility-tariff-pressures-ben-boakye/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T08:53:26.000Z",
-      "summary": "The Executive Director of the Africa Centre for Energy Policy (ACEP), Ben Boakye, has urged the government to find ways of cushioning households and businesses against the impact of rising…",
-      "categories": [
-        "National",
-        "Ben Boakye",
-        "Government",
-        "utility"
       ],
       "site": "https://www.myjoyonline.com/"
     },
