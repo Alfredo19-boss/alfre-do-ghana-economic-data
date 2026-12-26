@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-26T13:29:03.894Z",
+  "updated": "2026-12-26T13:39:02.385Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "No Christmas Break for Bank Security Teams as Cyber Threats Prompt Calls for Cash Preparedness",
+      "link": "https://thehighstreetjournal.com/no-christmas-breakfor-bank-security-teams/",
+      "source": "The High Street Journal",
+      "published": "2026-12-26T13:30:00.000Z",
+      "summary": "The pressure reflects growing concerns about increasingly sophisticated cyberattacks, including threats potentially amplified by artificial intelligence"
+    },
     {
       "title": "Nigeria’s Domestic Airline Capacity Alone Is More Than Three Times Ghana’s Entire Aviation Market This December",
       "link": "https://thehighstreetjournal.com/nigerias-domestic-airline-capacity-alone-is-more-than-three-times-ghanas-entire-aviation-market-this-december/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-21T16:58:45.000Z",
       "summary": "The Court dismissed an appeal by Long Life Clinic, which sought to establish ownership of a disputed parcel of land based principally on a processing fee paid in 1998."
-    },
-    {
-      "title": "How cashew value addition can power jobs, businesses and national growth",
-      "link": "https://www.myjoyonline.com/how-cashew-value-addition-can-power-jobs-businesses-and-national-growth/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T16:18:20.000Z",
-      "summary": "An Editorial by the Association of Cashew Processors Ghana (ACPG) Ghana’s cashew industry should be judged not only by the volume of nuts harvested or the revenue earned from exports, but…"
     }
   ]
 };
