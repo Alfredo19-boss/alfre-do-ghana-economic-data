@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-26T10:29:02.554Z",
+  "updated": "2026-12-26T10:39:01.222Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -16,11 +16,18 @@ window.GDC_NEWS = {
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (not an RSS/Atom feed)",
     "The High Street Journal: 10/10 stories",
-    "Ghana Business News: 3/10 stories",
+    "Ghana Business News: 4/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "From Washington to Accra: Currency errors, accountability and Heritage cedi",
+      "link": "https://www.ghanabusinessnews.com/2026/12/26/from-washington-to-accra-currency-errors-accountability-and-heritage-cedi/",
+      "source": "Ghana Business News",
+      "published": "2026-12-26T10:38:13.000Z",
+      "summary": "Ghana must hold the Bank of Ghana accountable for mistakes on its new banknotes without allowing operational failures to overshadow the country's broader monetary progress."
+    },
     {
       "title": "Motorists to Pay GH¢400 for New Number Plates as DVLA Prepares for Nationwide Replacement",
       "link": "https://thehighstreetjournal.com/motorists-to-pay-gh%c2%a2400-for-new-number-plates-as-dvla-prepares-for-nationwide-replacement/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-21T14:05:00.000Z",
       "summary": "Lands Commission Deputy Executive Secretary Raphael Hokey says proper due diligence in land acquisition can reduce multiple land purchases, ownership disputes, litigation expenses and…"
-    },
-    {
-      "title": "BoG outlines five key priorities to shape Ghana’s financial and economic agenda in 2027",
-      "link": "https://www.myjoyonline.com/bog-outlines-five-key-priorities-to-shape-ghanas-financial-and-economic-agenda-in-2027/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T13:53:02.000Z",
-      "summary": "The Bank of Ghana (BoG) has outlined five strategic priorities for 2027, with plans to sustain macroeconomic stability, strengthen financial sector supervision and tighten regulation of…"
     }
   ]
 };

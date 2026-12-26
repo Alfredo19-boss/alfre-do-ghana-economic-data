@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-26T10:29:32.377Z",
+  "updated": "2026-12-26T10:39:32.044Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,33 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Tampuli distributes 30 motorbikes, 400 streetlights to constituents in Gushegu",
+      "link": "https://www.myjoyonline.com/tampuli-distributes-30-motorbikes-400-streetlights-to-constituents-in-gushegu/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T10:35:36.000Z",
+      "summary": "The Member of Parliament for Gushegu, Hassan Tampuli, has distributed 30 motorbikes and 400 streetlights to support development initiatives and improve security across the constituency.",
+      "categories": [
+        "National",
+        "Motorbikes",
+        "Tampuli"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ato Forson’s growing popularity may not be enough to beat Asiedu Nketiah – Baffour Awuah",
+      "link": "https://www.myjoyonline.com/ato-forsons-growing-popularity-may-not-be-enough-to-beat-asiedu-nketiah-baffour-awuah/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T10:28:22.000Z",
+      "summary": "The Vice Chair of Parliament’s Subsidiary Legislation Committee, Nana Agyei Baffour Awuah, says the growing national recognition of Finance Minister Dr Cassiel Ato Forson may not be enough…",
+      "categories": [
+        "Politics",
+        "Asiedu Nketiah",
+        "Dr Ato Forson",
+        "Nana Agyei Baffour Awuah"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "NPP wants to shift 2028 campaign from issues to personalities because it lacks message – Tony Aidoo",
       "link": "https://www.myjoyonline.com/npp-wants-to-shift-2028-campaign-from-issues-to-personalities-because-it-lacks-message-tony-aidoo/",
@@ -104,37 +131,6 @@ window.GDC_PAPERS = {
         "National",
         "Sulemana Briamah",
         "utility tariff"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Finding Love In Accra Episode 11: Please let this be real",
-      "link": "https://www.myjoyonline.com/finding-love-in-accra-episode-11-please-let-this-be-real/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T09:56:11.000Z",
-      "summary": "Read Also: Finding Love In Accra Episode 10: Stay until morning Tuesday went beautifully. Just Nii, waiting when I arrived, standing to hug me as though he had missed me as much as I had…",
-      "categories": [
-        "HP Lifestyle 1",
-        "HP Opinion 1",
-        "In Focus",
-        "Lifestyle",
-        "National",
-        "Opinion",
-        "Finding Love in Accra"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "NDC looks attractive ahead of 2028 presidential race – Prof Gyampo",
-      "link": "https://www.myjoyonline.com/ndc-looks-attractive-ahead-of-2028-presidential-race-prof-gyampo/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T09:54:28.000Z",
-      "summary": "Professor of Political Science at the University of Ghana, Ransford Gyampo, says the National Democratic Congress (NDC) currently looks attractive as political attention shifts towards the…",
-      "categories": [
-        "HP News 9",
-        "National",
-        "Gyampo",
-        "NDC"
       ],
       "site": "https://www.myjoyonline.com/"
     },
