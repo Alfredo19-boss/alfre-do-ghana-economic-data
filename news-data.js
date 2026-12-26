@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-26T13:39:02.385Z",
+  "updated": "2026-12-26T14:09:03.421Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Households and Businesses Brace for a Costlier Start to 2027 as Utility Tariffs Are Set to Rise",
+      "link": "https://thehighstreetjournal.com/households-and-businesses-brace-for-a-costlier-start-to-2027-as-utility-tariffs-are-set-to-rise/",
+      "source": "The High Street Journal",
+      "published": "2026-12-26T14:02:00.000Z",
+      "summary": "As Ghanaians celebrate Christmas, households and businesses face higher electricity and water bills in January, while power outages threaten sales and add to operating costs."
+    },
     {
       "title": "No Christmas Break for Bank Security Teams as Cyber Threats Prompt Calls for Cash Preparedness",
       "link": "https://thehighstreetjournal.com/no-christmas-breakfor-bank-security-teams/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-21T18:29:11.000Z",
       "summary": "Cybersecurity Company, Virtual Security Africa, says it has remained resilient and sustained its operations despite business uncertainties that characterised 2026. The company says it is…"
-    },
-    {
-      "title": "Supreme Court: Land Processing Fee Does Not Grant Ownership; Lands Commission Faulted Over 19-Year Delay",
-      "link": "https://thehighstreetjournal.com/supreme-court-land-processing-fee-does-not-grant-ownership-lands-commission-faulted-over-19-year-delay/",
-      "source": "The High Street Journal",
-      "published": "2026-12-21T16:58:45.000Z",
-      "summary": "The Court dismissed an appeal by Long Life Clinic, which sought to establish ownership of a disputed parcel of land based principally on a processing fee paid in 1998."
     }
   ]
 };
