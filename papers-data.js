@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-26T12:19:33.733Z",
+  "updated": "2026-12-26T12:29:33.798Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Lola Salon and Spa introduces 24-hour beauty services",
+      "link": "https://www.myjoyonline.com/lola-salon-and-spa-introduces-24-hour-beauty-services/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T12:25:34.000Z",
+      "summary": "Lola Salon and Spa has introduced round-the-clock hair and spa services, allowing customers to access beauty treatments at any time of the day or night. The initiative, unveiled during the…",
+      "categories": [
+        "HP Lifestyle 3",
+        "Lifestyle",
+        "National",
+        "24-hour beauty services",
+        "Lola Salon and Spa"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Government to build National AI Centre, upgrade rural networks to 4G – Ato Forson",
       "link": "https://www.graphic.com.gh/news/general-news/government-to-build-national-ai-centre-upgrade-rural-networks-to-4g-ato-forson.html",
@@ -149,21 +164,6 @@ window.GDC_PAPERS = {
         "National",
         "Ghana",
         "Peace Council"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Mahama’s ministerial choices have complicated NDC’s succession plans – Baffour Awuah",
-      "link": "https://www.myjoyonline.com/mahamas-ministerial-choices-have-complicated-ndcs-succession-plans-baffour-awuah/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T10:50:19.000Z",
-      "summary": "Vice Chairman of Parliament’s Subsidiary Legislation Committee, Nana Agyei Baffour Awuah, says President John Mahama’s ministerial appointments have complicated the National Democratic…",
-      "categories": [
-        "HP News 3",
-        "Politics",
-        "Nana Agyei Baffour Awuah",
-        "NDC",
-        "President John Mahama"
       ],
       "site": "https://www.myjoyonline.com/"
     },
