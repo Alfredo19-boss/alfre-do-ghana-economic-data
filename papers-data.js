@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-26T10:09:32.650Z",
+  "updated": "2026-12-26T10:19:32.733Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,48 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Asiedu-Nketiah is the man to beat in NDC presidential race – Baffour Awuah",
+      "link": "https://www.myjoyonline.com/asiedu-nketiah-is-the-man-to-beat-in-ndc-presidential-race-baffour-awuah/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T10:15:03.000Z",
+      "summary": "Member of Parliament Nana Agyei Baffour Awuah has identified former National Democratic Congress (NDC) National Chairman Johnson Asiedu-Nketiah as a major contender in the party’s race to…",
+      "categories": [
+        "National",
+        "Asiedu-Nketiah",
+        "Baffour Awuah",
+        "NDC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "NDC struggling to find a successor to Mahama – Baffour Awuah",
+      "link": "https://www.myjoyonline.com/ndc-struggling-to-find-a-successor-to-mahama-baffour-awuah/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T10:13:54.000Z",
+      "summary": "Vice Chair of Parliament’s Subsidiary Legislation Committee, Nana Agyei Baffour Awuah, says the governing National Democratic Congress (NDC) is struggling to find a suitable successor to…",
+      "categories": [
+        "Politics",
+        "Asiedu Nketiah",
+        "NDC",
+        "President John Mahama"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "NDC struggling to transition from Mahama due partly to his actions, inactions – Baffour Awuah",
+      "link": "https://www.myjoyonline.com/ndc-struggling-to-transition-from-mahama-due-partly-to-his-actions-inactions-baffour-awuah/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T10:11:48.000Z",
+      "summary": "Member of Parliament Nana Agyei Baffour Awuah has said the National Democratic Congress (NDC) has struggled to transition from the leadership of President John Dramani Mahama, unlike its…",
+      "categories": [
+        "National",
+        "Baffour Awuah",
+        "Mahama",
+        "NDC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Tariff hikes without improved service delivery amount to nuisance taxation – Gyampo",
       "link": "https://www.myjoyonline.com/tariff-hikes-without-improved-service-delivery-amount-to-nuisance-taxation-gyampo/",
@@ -87,50 +129,6 @@ window.GDC_PAPERS = {
         "Mahama",
         "NDC",
         "Prof Gyampo"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Sulemana Briamah questions higher utility tariffs amid concerns over unreliable electricity, water supply",
-      "link": "https://www.myjoyonline.com/sulemana-briamah-questions-higher-utility-tariffs-amid-concerns-over-unreliable-electricity-water-supply/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T09:29:21.000Z",
-      "summary": "The Executive Director of the Media Foundation for West Africa (MFWA), Sulemana Briamah, has questioned the justification for higher electricity and water tariffs amid persistent concerns…",
-      "categories": [
-        "National",
-        "Electricity",
-        "Sulemana Briamah",
-        "tariffs",
-        "Water"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "‘People buy imported Banku Ta from China Mall’ – TUC raises concern over imports",
-      "link": "https://www.myjoyonline.com/people-buy-imported-banku-ta-from-china-mall-tuc-raises-concern-over-imports/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T09:27:39.000Z",
-      "summary": "The Trades Union Congress (TUC) has raised alarm over Ghana’s growing appetite for imported goods, warning that the appreciation of the cedi and the proliferation of China Malls are hurting…",
-      "categories": [
-        "Economy",
-        "National",
-        "Banku ta",
-        "China Mall",
-        "TUC"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Esther Gyimah Tetteh earns PhD with research into justice for campus sexual assault survivors",
-      "link": "https://www.myjoyonline.com/esther-gyimah-tetteh-earns-phd-with-research-into-justice-for-campus-sexual-assault-survivors/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T09:21:04.000Z",
-      "summary": "Ghanaian researcher Esther Gyimah Tetteh has earned a Doctor of Philosophy (PhD) in International Conflict Management from Kennesaw State University (KSU) in the United States, following…",
-      "categories": [
-        "News",
-        "Esther Gyimah Tetteh",
-        "PHD",
-        "Researcher"
       ],
       "site": "https://www.myjoyonline.com/"
     },
