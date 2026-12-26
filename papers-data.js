@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-25T22:25:52.963Z",
+  "updated": "2026-12-26T04:42:40.399Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
+      "link": "https://www.myjoyonline.com/us-storms-leave-thousands-without-power-and-travel-disrupted-on-christmas-day/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T03:03:00.000Z",
+      "summary": "Winter storms threatened Christmas celebrations across the US as gusty winds, snow and rain left hundreds of thousands without power and disrupted travel plans.",
+      "categories": [
+        "International",
+        "US",
+        "winter storms"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Akpaloo granted GH¢15m bail in COCOBOD road contract case",
       "link": "https://www.myjoyonline.com/akpaloo-granted-gh%c2%a215m-bail-in-cocobod-road-contract-case/",
@@ -112,22 +125,6 @@ window.GDC_PAPERS = {
         "National",
         "Joana Coffie",
         "Richard Nii Armah Quaye"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Health Minister presents medical equipment to Akontombra Government Hospital, promises more health workers",
-      "link": "https://www.myjoyonline.com/health-minister-presents-medical-equipment-to-akontombra-government-hospital-promises-more-health-workers/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-25T19:38:54.000Z",
-      "summary": "The Minister of Health, Kwabena Mintah Akandoh, has assured management of the Akontombra Government Hospital in the Western North Region that more doctors, nurses and midwives will be…",
-      "categories": [
-        "Health",
-        "National",
-        "Akontombra Government Hospital",
-        "Health workers",
-        "Kwabena Mintah Akandoh",
-        "Medical equipment"
       ],
       "site": "https://www.myjoyonline.com/"
     },
