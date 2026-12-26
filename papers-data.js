@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-26T21:06:39.520Z",
+  "updated": "2026-12-26T21:16:39.841Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,22 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Joseph Opoku strikes late as Swansea City snatch draw at Wolves",
+      "link": "https://www.myjoyonline.com/joseph-opoku-strikes-late-as-swansea-city-snatch-draw-at-wolves/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T21:04:36.000Z",
+      "summary": "Ghana forward Joseph Opoku scored a dramatic 91st-minute equaliser as Swansea City rescued a 2-2 Boxing Day draw against Wolverhampton Wanderers at Molineux on Saturday, December 26, 2026…",
+      "categories": [
+        "Football",
+        "Sports",
+        "Adamu Benin Abdul Karim",
+        "Joseph Opoku",
+        "Swansea City",
+        "Wolves"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Wizkid returns to Ghana after 4 years for Taste The Culture concert",
       "link": "https://www.myjoyonline.com/wizkid-returns-to-ghana-after-4-years-for-taste-the-culture-concert/",
@@ -115,19 +131,6 @@ window.GDC_PAPERS = {
         "Hospitals",
         "Kwabena Mintah Akandoh",
         "Minister for Health"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "MTN donates 100 baby hampers to Christmas Day newborns at KATH",
-      "link": "https://www.myjoyonline.com/mtn-donates-100-baby-hampers-to-christmas-day-newborns-at-kath/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T20:03:43.000Z",
-      "summary": "MTN Ghana has donated 100 baby hampers to babies born on Christmas Day at the Komfo Anokye Teaching Hospital,as part of its annual Christmas baby hamper initiative.",
-      "categories": [
-        "Regional",
-        "Komfo Anokye Teaching Hospital",
-        "MTN Ghana"
       ],
       "site": "https://www.myjoyonline.com/"
     },
