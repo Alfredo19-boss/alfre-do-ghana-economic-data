@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-26T18:31:20.102Z",
+  "updated": "2026-12-26T18:41:20.306Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Massive turn-out, exciting moments as Joy FM Family Party in the Park delivers memorable Boxing Day celebration",
+      "link": "https://www.myjoyonline.com/massive-turn-out-exciting-moments-as-joy-fm-family-party-in-the-park-delivers-memorable-boxing-day-celebration/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T18:34:09.000Z",
+      "summary": "Music, laughter, dancing and colourful family moments defined the 2026 edition of Joy FM’s Family Party in the Park, as the Aburi Botanical Gardens hosted a festive gathering filled with…",
+      "categories": [
+        "National",
+        "Family Party in the Park",
+        "Joy FM"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Two completed CHPS compounds handed over for use at Wuyumbo and Meme communities in Kpandai District",
       "link": "https://www.graphic.com.gh/news/general-news/two-completed-chps-compounds-handed-over-for-use-at-wuyumbo-and-meme-communities-in-kpandai-district.html",
@@ -199,20 +212,6 @@ window.GDC_PAPERS = {
         "Ghana Premier League",
         "RAG",
         "Referees Association of Ghana"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Sights and sounds: Music, laughter, games and family fun take over Joy FM Family Party in the Park",
-      "link": "https://www.myjoyonline.com/sights-and-sounds-music-laughter-games-and-family-fun-take-over-joy-fm-family-party-in-the-park/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T15:40:42.000Z",
-      "summary": "The sights and sounds of Christmas came alive at the Aburi Botanical Gardens as Joy FM hosted the 2026 edition of its Family Party in the Park, bringing families together for a Boxing Day…",
-      "categories": [
-        "National",
-        "Photo Story",
-        "Top Story",
-        "Joy FM Family Party in the Park"
       ],
       "site": "https://www.myjoyonline.com/"
     },
