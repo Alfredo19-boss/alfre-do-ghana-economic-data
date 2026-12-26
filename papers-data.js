@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-26T06:02:40.318Z",
+  "updated": "2026-12-26T06:12:40.457Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,33 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Davido, Burna Boy spotted together after years of feud",
+      "link": "https://www.myjoyonline.com/davido-burna-boy-spotted-together-after-years-of-feud/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T05:27:00.000Z",
+      "summary": "Nigerian music stars, Davido and Burna Boy, have sparked speculation about a possible reconciliation after they were spotted together at a nightclub in Lagos.",
+      "categories": [
+        "Music",
+        "Burna Boy",
+        "Davido"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "‘I’m more prepared now’ – Funke Akindele hints at returning to politics",
+      "link": "https://www.myjoyonline.com/im-more-prepared-now-funke-akindele-hints-at-returning-to-politics/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T05:15:00.000Z",
+      "summary": "Nollywood actress Funke Akindele has hinted that she will return to politics.",
+      "categories": [
+        "Movies",
+        "Funke Akindele",
+        "Nollywood",
+        "Politics"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "‘I never knew my brother would be one to stand in my way’ – Peter Okoye",
       "link": "https://www.myjoyonline.com/i-never-knew-my-brother-would-be-one-to-stand-in-my-way-peter-okoye/",
@@ -97,33 +124,6 @@ window.GDC_PAPERS = {
         "ALKISS FASHION",
         "BILKIS",
         "Clothing"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Old Tafo commissions 18-unit classroom block for Uthmania Islamic School",
-      "link": "https://www.myjoyonline.com/old-tafo-commissions-18-unit-classroom-block-for-uthmania-islamic-school/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T04:04:00.000Z",
-      "summary": "An 18-unit classroom block has been commissioned for Uthmania Islamic KG, Primary and Junior High School in Old Tafo, Ashanti Region, to improve teaching and learning conditions. Municipal…",
-      "categories": [
-        "Education",
-        "News",
-        "Old Tafo",
-        "school commissioning"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "South Korea says suspected AI hack exposes data of 860,000 travellers",
-      "link": "https://www.myjoyonline.com/south-korea-says-suspected-ai-hack-exposes-data-of-860000-travellers/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T03:56:00.000Z",
-      "summary": "South Korea's customs agency said on Friday that ​a suspected AI-powered hack had breached its online ‌declaration system for travellers, exposing the personal data of an estimated 860,000…",
-      "categories": [
-        "Technology",
-        "AI hack",
-        "South Korea"
       ],
       "site": "https://www.myjoyonline.com/"
     },
