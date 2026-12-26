@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-26T20:16:40.455Z",
+  "updated": "2026-12-26T20:26:38.938Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Health Minister directs hospitals to establish client service units",
+      "link": "https://www.myjoyonline.com/health-minister-directs-hospitals-to-establish-client-service-units/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T20:17:56.000Z",
+      "summary": "The Minister for Health, Kwabena Mintah Akandoh, has called for improved communication between healthcare professionals and patients, expressing concern that some people receive treatment…",
+      "categories": [
+        "National",
+        "Hospitals",
+        "Kwabena Mintah Akandoh",
+        "Minister for Health"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "MTN donates 100 baby hampers to Christmas Day newborns at KATH",
       "link": "https://www.myjoyonline.com/mtn-donates-100-baby-hampers-to-christmas-day-newborns-at-kath/",
@@ -149,20 +163,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Photos: Joy FM Family Party in the Park brings families together for a day of fun, music and memories",
-      "link": "https://www.myjoyonline.com/photos-joy-fm-family-party-in-the-park-brings-families-together-for-a-day-of-fun-music-and-memories/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T17:48:13.000Z",
-      "summary": "The Aburi Botanical Gardens came alive on Saturday, December 26, as families gathered for the 2026 edition of Joy FM’s Family Party in the Park, a celebration filled with music, games…",
-      "categories": [
-        "HP News 8",
-        "National",
-        "Photo Story",
-        "Joy FM Family Party in the Park"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Ghana, Japan to mark 70 years of diplomatic ties, 100 years of Noguchi, 50 years of JOCV in 2027",
