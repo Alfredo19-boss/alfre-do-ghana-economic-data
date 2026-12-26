@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-26T18:41:20.306Z",
+  "updated": "2026-12-26T18:46:19.751Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "GTP extends Christmas spirit of giving to maternity wards in Western and Central Ghana, supporting 399 beds",
+      "link": "https://www.myjoyonline.com/gtp-extends-christmas-spirit-of-giving-to-maternity-wards-in-western-and-central-ghana-supporting-399-beds/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T18:37:40.000Z",
+      "summary": "Christmas is a season of hope, new beginnings and giving. For Tex Styles Ghana Limited (TSG), this spirit of generosity is reflected in its ongoing efforts to make a meaningful difference…",
+      "categories": [
+        "Health",
+        "National",
+        "maternity wards",
+        "Tex Styles Ghana Limited",
+        "Western and Central Ghana"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Massive turn-out, exciting moments as Joy FM Family Party in the Park delivers memorable Boxing Day celebration",
       "link": "https://www.myjoyonline.com/massive-turn-out-exciting-moments-as-joy-fm-family-party-in-the-park-delivers-memorable-boxing-day-celebration/",
@@ -198,22 +213,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Referees accuse GFA of withholding three seasons’ allowances, demand payment",
-      "link": "https://www.myjoyonline.com/referees-accuse-gfa-of-withholding-three-seasons-allowances-demand-payment/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T15:49:08.000Z",
-      "summary": "The Referees Association of Ghana (RAG) has accused the Ghana Football Association (GFA) of failing to pay referees their match allowances for the past three football seasons.",
-      "categories": [
-        "Football",
-        "HP Sports 4",
-        "Ghana FA",
-        "Ghana Premier League",
-        "RAG",
-        "Referees Association of Ghana"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Temporary power outage in Accra East for emergency maintenance",
