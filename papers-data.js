@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-26T13:09:34.272Z",
+  "updated": "2026-12-26T13:29:33.962Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -27,6 +27,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-26T13:00:54.000Z",
       "summary": "The Aburi Botanical Gardens is buzzing with excitement this Boxing Day as children and adults take part in a variety of games and fun-filled activities at Joy FM’s Family Party in the Park.",
       "categories": [
+        "HP News 1",
         "National",
         "Photo Story",
         "Games",
