@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-26T09:39:32.709Z",
+  "updated": "2026-12-26T09:59:32.744Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "NDC looks attractive ahead of 2028 presidential race – Prof Gyampo",
+      "link": "https://www.myjoyonline.com/ndc-looks-attractive-ahead-of-2028-presidential-race-prof-gyampo/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T09:54:28.000Z",
+      "summary": "Professor of Political Science at the University of Ghana, Ransford Gyampo, says the National Democratic Congress (NDC) currently looks attractive as political attention shifts towards the…",
+      "categories": [
+        "National",
+        "Gyampo",
+        "NDC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Sulemana Briamah questions higher utility tariffs amid concerns over unreliable electricity, water supply",
       "link": "https://www.myjoyonline.com/sulemana-briamah-questions-higher-utility-tariffs-amid-concerns-over-unreliable-electricity-water-supply/",
@@ -118,19 +131,6 @@ window.GDC_PAPERS = {
         "Baffour Awuah",
         "Ghana",
         "Government"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "PURC appears tilted towards service providers at expense of consumers – Prof Gyampo",
-      "link": "https://www.myjoyonline.com/purc-appears-tilted-towards-service-providers-at-expense-of-consumers-prof-gyampo/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T08:56:18.000Z",
-      "summary": "Professor of Political Science at the University of Ghana, Ransford Gyampo, has criticised the Public Utilities Regulatory Commission (PURC), arguing that its decisions appear to favour…",
-      "categories": [
-        "National",
-        "Prof Gyampo",
-        "PURC"
       ],
       "site": "https://www.myjoyonline.com/"
     },
