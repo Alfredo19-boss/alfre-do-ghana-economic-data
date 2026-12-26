@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-26T15:31:20.860Z",
+  "updated": "2026-12-26T15:36:20.348Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,35 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Adiza Ibrahim’s Intentional Women Conference empowers 500 young women in Tamale",
+      "link": "https://www.myjoyonline.com/adiza-ibrahims-intentional-women-conference-empowers-500-young-women-in-tamale/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T15:27:02.000Z",
+      "summary": "The Kuburah Diamonds Foundation has held the second edition of the Intentional Women Conference at Red Clays Studios in Tamale to help young women identify and leverage the opportunities…",
+      "categories": [
+        "News",
+        "Adiza Ibrahim",
+        "Intentional Women Conference",
+        "Tamale",
+        "Young women"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "84 coaches apply for Black Stars job as search committee settles on final three",
+      "link": "https://www.myjoyonline.com/84-coaches-apply-for-black-stars-job-as-search-committee-settles-on-final-three/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T15:26:34.000Z",
+      "summary": "According to the chairman of the search committee, Fred Pappoe, eight of the applicants have Ghanaian heritage, as he provided an update on the recruitment process.",
+      "categories": [
+        "Football",
+        "AFCON 2027 qualifiers",
+        "Black Stars",
+        "Fred Pappoe"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Pots, pans and family pride: Cooking contest adds flavour to Joy FM’s Family Party in the Park",
       "link": "https://www.myjoyonline.com/pots-pans-and-family-pride-cooking-contest-adds-flavour-to-joy-fms-family-party-in-the-park/",
@@ -124,36 +153,6 @@ window.GDC_PAPERS = {
         "Christmas",
         "Nana Kobi Boateng Nsusumesaa II",
         "Wenchi Ncheraa"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Kwanpa Band brings live music experience to Joy FM’s Family Party in the Park 2026",
-      "link": "https://www.myjoyonline.com/kwanpa-band-brings-live-music-experience-to-joy-fms-family-party-in-the-park-2026/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T11:55:17.000Z",
-      "summary": "The Kwanpa Band is among the key musical attractions at the 2026 edition of Joy FM’s Family Party in the Park. This added a live music dimension to the annual Boxing Day celebration at the…",
-      "categories": [
-        "HP News 2",
-        "Music",
-        "National",
-        "Aburi Botanical Gardens",
-        "Family Party in the Park",
-        "Kwanpa"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Mion: Bush fire destroys over 13,000 tubers of yam, estimated at GH¢40,000",
-      "link": "https://www.myjoyonline.com/mion-bush-fire-destroys-over-13000-tubers-of-yam-estimated-at-gh%c2%a240000/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T11:52:09.000Z",
-      "summary": "Bushfire has destroyed about 13,300 tubers of yam at farm at Mion in the Northern Region. The 34-year-old affected farmer at Bichabordo in the Mion District, Nicholas Kabuja, claims he has…",
-      "categories": [
-        "National",
-        "Regional",
-        "Bush fire",
-        "Mion"
       ],
       "site": "https://www.myjoyonline.com/"
     },
