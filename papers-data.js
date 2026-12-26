@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-26T23:34:50.185Z",
+  "updated": "2026-12-26T23:44:49.789Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Commercial motor rider remanded over robbery",
+      "link": "https://www.myjoyonline.com/commercial-motor-rider-remanded-over-robbery/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T22:07:00.000Z",
+      "summary": "A Tarkwa Circuit Court has remanded a commercial motor rider for allegedly robbing a mechanic of his bag containing iPhone 11 mobile phone and cash of GHS 2,500.",
+      "categories": [
+        "Crime"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Wait, what if General Mosquito is playing with our minds",
       "link": "https://www.myjoyonline.com/wait-what-if-general-mosquito-is-playing-with-our-minds/",
@@ -117,20 +128,6 @@ window.GDC_PAPERS = {
         "Ghana",
         "Grammy",
         "Wizkid"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Government to build National AI Centre, upgrade rural networks to 4G – Ato Forson",
-      "link": "https://www.myjoyonline.com/government-to-build-national-ai-centre-upgrade-rural-networks-to-4g-ato-forson/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T20:46:52.000Z",
-      "summary": "The government has announced plans to establish a National Artificial Intelligence (AI) Centre and upgrade rural telecommunications networks from 2G to 4G as part of its efforts to…",
-      "categories": [
-        "National",
-        "Ato Forson",
-        "Government",
-        "National AI Centre"
       ],
       "site": "https://www.myjoyonline.com/"
     },
