@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-26T11:19:33.143Z",
+  "updated": "2026-12-26T11:59:33.273Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,62 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "How Nana Kobi Boateng Nsusumesaa II gave Wenchi Ncheraa’s vulnerable women a Christmas to remember",
+      "link": "https://www.myjoyonline.com/how-nana-kobi-boateng-nsusumesaa-ii-gave-wenchi-ncheraas-vulnerable-women-a-christmas-to-remember/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T11:55:32.000Z",
+      "summary": "For many, Christmas is the most wonderful time of the year. It is a season of twinkling lights, shared meals, and the warm embrace of family. But for countless widows and elderly women in…",
+      "categories": [
+        "Regional",
+        "Christmas",
+        "Nana Kobi Boateng Nsusumesaa II",
+        "Wenchi Ncheraa"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Kwanpa Band brings live music experience to Joy FM’s Family Party in the Park 2026",
+      "link": "https://www.myjoyonline.com/kwanpa-band-brings-live-music-experience-to-joy-fms-family-party-in-the-park-2026/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T11:55:17.000Z",
+      "summary": "The Kwanpa Band is among the key musical attractions at the 2026 edition of Joy FM’s Family Party in the Park. This added a live music dimension to the annual Boxing Day celebration at the…",
+      "categories": [
+        "Music",
+        "National",
+        "Aburi Botanical Gardens",
+        "Family Party in the Park",
+        "Kwanpa"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Mion: Bush fire destroys over 13,000 tubers of yam, estimated at GH¢40,000",
+      "link": "https://www.myjoyonline.com/mion-bush-fire-destroys-over-13000-tubers-of-yam-estimated-at-gh%c2%a240000/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T11:52:09.000Z",
+      "summary": "Bushfire has destroyed about 13,300 tubers of yam at farm at Mion in the Northern Region. The 34-year-old affected farmer at Bichabordo in the Mion District, Nicholas Kabuja, claims he has…",
+      "categories": [
+        "National",
+        "Regional",
+        "Bush fire",
+        "Mion"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Motor rider remanded over alleged robbery of mechanic",
+      "link": "https://www.myjoyonline.com/motor-rider-remanded-over-alleged-robbery-of-mechanic/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T11:40:00.000Z",
+      "summary": "A Tarkwa Circuit Court has remanded a commercial motor rider into police custody for allegedly robbing a mechanic of an iPhone 11 mobile phone and GH¢2,500 in cash at Kokodei in the Western…",
+      "categories": [
+        "Crime",
+        "Mechanic",
+        "Motor rider"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Free Wi-Fi for Kpembe as SLTF Deputy CEO boosts digital access for residents",
       "link": "https://www.myjoyonline.com/free-wi-fi-for-kpembe-as-sltf-deputy-ceo-boosts-digital-access-for-residents/",
@@ -74,59 +130,6 @@ window.GDC_PAPERS = {
         "Nana Agyei Baffour Awuah",
         "NDC",
         "President John Mahama"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Asiedu Nketiah must be commended for making the NDC a political party – Baffour Awuah",
-      "link": "https://www.myjoyonline.com/asiedu-nketiah-must-be-commended-for-making-the-ndc-a-political-party-baffour-awuah/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T10:36:57.000Z",
-      "summary": "Member of Parliament for Manhyia South, Nana Agyei Baffour Awuah, says outgone National Democratic Congress (NDC) Chairman Johnson Asiedu Nketiah deserves commendation for transforming the…",
-      "categories": [
-        "National",
-        "Asiedu Nketiah",
-        "NDC"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Mahama failed to groom potential successors within his government – Baffour Awuah",
-      "link": "https://www.myjoyonline.com/mahama-failed-to-groom-potential-successors-within-his-government-baffour-awuah/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T10:35:59.000Z",
-      "summary": "The Vice Chairman of Parliament’s Subsidiary Legislation Committee, Nana Agyei Baffour Awuah, has blamed President John Mahama partly for the succession challenges facing the National…",
-      "categories": [
-        "Politics",
-        "Nana Agyei Baffour Awuah",
-        "President John Mahama"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Tampuli distributes 30 motorbikes, 400 streetlights to constituents in Gushegu",
-      "link": "https://www.myjoyonline.com/tampuli-distributes-30-motorbikes-400-streetlights-to-constituents-in-gushegu/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T10:35:36.000Z",
-      "summary": "The Member of Parliament for Gushegu, Hassan Tampuli, has distributed 30 motorbikes and 400 streetlights to support development initiatives and improve security across the constituency.",
-      "categories": [
-        "National",
-        "Motorbikes",
-        "Tampuli"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ato Forson’s growing popularity may not be enough to beat Asiedu Nketiah – Baffour Awuah",
-      "link": "https://www.myjoyonline.com/ato-forsons-growing-popularity-may-not-be-enough-to-beat-asiedu-nketiah-baffour-awuah/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T10:28:22.000Z",
-      "summary": "The Vice Chair of Parliament’s Subsidiary Legislation Committee, Nana Agyei Baffour Awuah, says the growing national recognition of Finance Minister Dr Cassiel Ato Forson may not be enough…",
-      "categories": [
-        "Politics",
-        "Asiedu Nketiah",
-        "Dr Ato Forson",
-        "Nana Agyei Baffour Awuah"
       ],
       "site": "https://www.myjoyonline.com/"
     },
