@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-26T09:19:32.008Z",
+  "updated": "2026-12-26T09:29:31.826Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,34 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Esther Gyimah Tetteh earns PhD with research into justice for campus sexual assault survivors",
+      "link": "https://www.myjoyonline.com/esther-gyimah-tetteh-earns-phd-with-research-into-justice-for-campus-sexual-assault-survivors/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T09:21:04.000Z",
+      "summary": "Ghanaian researcher Esther Gyimah Tetteh has earned a Doctor of Philosophy (PhD) in International Conflict Management from Kennesaw State University (KSU) in the United States, following…",
+      "categories": [
+        "News",
+        "Esther Gyimah Tetteh",
+        "PHD",
+        "Researcher"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Economic recovery looks good on paper; reality tells a different story – Baffour Awuah",
+      "link": "https://www.myjoyonline.com/economic-recovery-looks-good-on-paper-reality-tells-a-different-story-baffour-awuah/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T09:19:13.000Z",
+      "summary": "Nana Agyei Baffour Awuah, Vice-Chair of Parliament’s Subsidiary Legislation Committee, has questioned the impact of Ghana’s reported economic recovery on ordinary citizens, arguing that the…",
+      "categories": [
+        "National",
+        "Baffour Awuah",
+        "Government",
+        "Paper economy"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Baffour Awuah questions Ghana’s economic recovery as utility tariffs rise",
       "link": "https://www.myjoyonline.com/baffour-awuah-questions-ghanas-economic-recovery-as-utility-tariffs-rise/",
@@ -102,33 +130,6 @@ window.GDC_PAPERS = {
         "Ben Boakye",
         "Government",
         "utility"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Rural mothers become their children’s first teachers",
-      "link": "https://www.myjoyonline.com/rural-mothers-become-their-childrens-first-teachers/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T08:51:24.000Z",
-      "summary": "For Joyce Badu, a farmer in Abronye in the Bono Region, the thought of teaching her daughter was once daunting.",
-      "categories": [
-        "Opinion",
-        "rural mothers",
-        "Teaching"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Prof. Gyampo urges state agencies to align operations with Mahama government’s commitment to easing hardship",
-      "link": "https://www.myjoyonline.com/prof-gyampo-urges-state-agencies-to-align-operations-with-mahama-governments-commitment-to-easing-hardship/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T08:34:00.000Z",
-      "summary": "Professor of Political Science at the University of Ghana, Ransford Gyampo, has called on state agencies to ensure their operations reflect the government’s commitment to improving living…",
-      "categories": [
-        "National",
-        "Prof. Gyampo",
-        "PURC",
-        "Water"
       ],
       "site": "https://www.myjoyonline.com/"
     },
