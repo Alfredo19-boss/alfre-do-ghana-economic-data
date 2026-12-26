@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-26T14:09:03.421Z",
+  "updated": "2026-12-26T15:31:19.298Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -14,13 +14,27 @@ window.GDC_NEWS = {
   ],
   "log": [
     "MyJoyOnline: 50/50 stories",
-    "Citi Newsroom: failed (not an RSS/Atom feed)",
+    "Citi Newsroom: failed (HTTP 415)",
     "The High Street Journal: 10/10 stories",
     "Ghana Business News: 4/10 stories",
-    "Ghana News Agency: 1/1 stories",
+    "Ghana News Agency: failed (HTTP 415)",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Africa Gets Just 18% of Climate Finance From Private Investors as Funding Gap Widens",
+      "link": "https://thehighstreetjournal.com/africa-gets-just-18-of-climate-finance/",
+      "source": "The High Street Journal",
+      "published": "2026-12-26T15:03:00.000Z",
+      "summary": "Africa’s climate-finance shortfall is exposing the continent’s dependence on foreign funding, with high borrowing costs and weak domestic investment markets limiting the flow of capital…"
+    },
+    {
+      "title": "The NPP Lost Ghana in a Landslide. Could the NDC Be Opening the Door to Its Return?",
+      "link": "https://thehighstreetjournal.com/the-npp-lost-ghana-in-a-landslide-could-the-ndc-be-opening-the-door-to-its-return/",
+      "source": "The High Street Journal",
+      "published": "2026-12-26T14:22:29.000Z",
+      "summary": "The political vacuum emerging in Ghana could help explain why an unexpected opposition comeback in 2028 is no longer inconceivable."
+    },
     {
       "title": "Households and Businesses Brace for a Costlier Start to 2027 as Utility Tariffs Are Set to Rise",
       "link": "https://thehighstreetjournal.com/households-and-businesses-brace-for-a-costlier-start-to-2027-as-utility-tariffs-are-set-to-rise/",
@@ -1056,20 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-21T18:51:42.000Z",
       "summary": "President John Dramani Mahama has cut the sod for the second phase of the Azumah mine development, highlighting plans for job creation, skills training and community benefits as Ghana seeks…"
-    },
-    {
-      "title": "ORC to intensify business insolvency education, compliance drive in 2027",
-      "link": "https://www.myjoyonline.com/orc-to-intensify-business-insolvency-education-compliance-drive-in-2027/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T18:36:06.000Z",
-      "summary": "The Office of the Registrar of Companies (ORC) says it will intensify public education on Ghana’s business insolvency regime in 2027 as part of efforts to strengthen corporate governance…"
-    },
-    {
-      "title": "Virtual Security Africa indicates it navigated business uncertainties to sustain operations in 2026",
-      "link": "https://www.myjoyonline.com/virtual-security-africa-indicates-it-navigated-business-uncertainties-to-sustain-operations-in-2026/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T18:29:11.000Z",
-      "summary": "Cybersecurity Company, Virtual Security Africa, says it has remained resilient and sustained its operations despite business uncertainties that characterised 2026. The company says it is…"
     }
   ]
 };

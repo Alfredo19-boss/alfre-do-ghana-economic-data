@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-26T14:09:33.821Z",
+  "updated": "2026-12-26T15:31:20.860Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,47 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Pots, pans and family pride: Cooking contest adds flavour to Joy FM’s Family Party in the Park",
+      "link": "https://www.myjoyonline.com/pots-pans-and-family-pride-cooking-contest-adds-flavour-to-joy-fms-family-party-in-the-park/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T14:15:40.000Z",
+      "summary": "The spirit of family bonding took a culinary twist at the 2026 Joy FM Family Party in the Park as seven families brought their cooking skills to the fore in a competition at the Aburi…",
+      "categories": [
+        "National",
+        "Photo Story",
+        "Cooking contest",
+        "Joy FM’s Family Party in the Park"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "No bullets, just bubbles! Revelers turn Aburi Gardens into a bubble-filled party zone at Joy FM Family Party In The Park",
+      "link": "https://www.myjoyonline.com/no-bullets-just-bubbles-revelers-turn-aburi-gardens-into-a-bubble-filled-party-zone-at-joy-fm-family-party-in-the-park/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T14:08:48.000Z",
+      "summary": "Bubble guns have made an unexpected comeback among Ghanaian adults during celebrations, and Joy FM’s 2026 Family Party in the Park has become one of the latest places to witness the trend…",
+      "categories": [
+        "HP News 3",
+        "National",
+        "Aburi Garden",
+        "Joy FM Family Party in the Park"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Kumawu MP spreads Christmas cheer to security, health, education workers",
+      "link": "https://www.myjoyonline.com/kumawu-mp-spreads-christmas-cheer-to-security-health-education-workers/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T13:57:00.000Z",
+      "summary": "The Member of Parliament for Kumawu, Ernest Yaw Anim, has extended Christmas goodwill to public institutions and frontline workers in the constituency as part of efforts to recognise their…",
+      "categories": [
+        "National",
+        "Ernest Yaw Anim",
+        "Kumawu MP"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Games, music and fun-filled activities light up Joy FM’s Family Party in the Park",
       "link": "https://www.myjoyonline.com/games-music-and-fun-filled-activities-light-up-joy-fms-family-party-in-the-park/",
@@ -117,19 +158,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Motor rider remanded over alleged robbery of mechanic",
-      "link": "https://www.myjoyonline.com/motor-rider-remanded-over-alleged-robbery-of-mechanic/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T11:40:00.000Z",
-      "summary": "A Tarkwa Circuit Court has remanded a commercial motor rider into police custody for allegedly robbing a mechanic of an iPhone 11 mobile phone and GH¢2,500 in cash at Kokodei in the Western…",
-      "categories": [
-        "Crime",
-        "Mechanic",
-        "Motor rider"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Free Primary Healthcare to reach 210 districts by March 2027",
       "link": "https://www.graphic.com.gh/news/health/free-primary-healthcare-to-reach-210-districts-by-march-2027.html",
       "source": "Daily Graphic",
@@ -139,35 +167,6 @@ window.GDC_PAPERS = {
         "Health"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Free Wi-Fi for Kpembe as SLTF Deputy CEO boosts digital access for residents",
-      "link": "https://www.myjoyonline.com/free-wi-fi-for-kpembe-as-sltf-deputy-ceo-boosts-digital-access-for-residents/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T11:13:40.000Z",
-      "summary": "Residents of Kpembe in the Salaga South Constituency of the Savannah Region now have access to free internet services following the installation of community Wi-Fi facilities sponsored by…",
-      "categories": [
-        "Regional",
-        "Dr Salifu Hamid-Kanyiti",
-        "Free Wi-Fi",
-        "Kpembe"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Families turn up for Joy FM Family Party in the Park underway at Aburi Gardens",
-      "link": "https://www.myjoyonline.com/families-turn-up-for-joy-fm-family-party-in-the-park-underway-at-aburi-gardens/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T11:06:02.000Z",
-      "summary": "Families are making their way to the Aburi Botanical Gardens for Joy FM 2026 Family Party in the Park, as the annual Boxing Day celebration brings people together for a day of music, games…",
-      "categories": [
-        "National",
-        "Top Story",
-        "Aburi Gardens",
-        "Families",
-        "Joy FM Family Party in the Park"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Help a poor person outside your family this Christmas – Anglican Bishop",
