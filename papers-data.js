@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-26T07:02:39.887Z",
+  "updated": "2026-12-26T08:29:32.411Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,59 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Gender Ministry advisory board pledges continued support for ministry’s mandate",
+      "link": "https://www.myjoyonline.com/gender-ministry-advisory-board-pledges-continued-support-for-ministrys-mandate/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T08:08:47.000Z",
+      "summary": "The Ministerial Advisory Board of the Ministry of Gender, Children and Social Protection has reaffirmed its commitment to supporting the Ministry’s efforts to deliver on its mandate…",
+      "categories": [
+        "National",
+        "Dr Agnes Naa Momo Lartey",
+        "Gender Ministry"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Livestream: Newsfile discusses new utility tariffs, NDC flagbearer race and Baffoe-Bonnie’s retirement",
+      "link": "https://www.myjoyonline.com/livestream-newsfile-discusses-new-utility-tariffs-ndc-flagbearer-race-and-baffoe-bonnies-retirement/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T07:57:00.000Z",
+      "summary": "As Ghanaians prepare to enter 2027, the prospect of paying more for electricity and water, the race to lead the National Democratic Congress (NDC) into the 2028 elections and the question…",
+      "categories": [
+        "HP News 1",
+        "National",
+        "Newsfile"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Economic recovery not improving lives of ordinary Ghanaians – TUC",
+      "link": "https://www.myjoyonline.com/economic-recovery-not-improving-lives-of-ordinary-ghanaians-tuc/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T07:37:00.000Z",
+      "summary": "The Trades Union Congress (TUC) has expressed deep concern over Ghana’s economic recovery, warning that the impressive macroeconomic indicators are yet to translate into improved living…",
+      "categories": [
+        "Economy",
+        "National",
+        "economic recovery",
+        "Trades Union Congress (TUC) Ghana"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "TUC declares galamsey a national emergency, vows decisive action in 2027",
+      "link": "https://www.myjoyonline.com/tuc-declares-galamsey-a-national-emergency-vows-decisive-action-in-2027/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T07:02:00.000Z",
+      "summary": "The Trades Union Congress (TUC) has declared illegal mining, popularly known as galamsey, a national catastrophe and emergency, vowing to deploy every industrial relations tool at its…",
+      "categories": [
+        "National",
+        "Galamsey",
+        "TUC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Mahama Ayariga urges Ghanaians to strengthen unity at Christmas",
       "link": "https://www.myjoyonline.com/mahama-ayariga-urges-ghanaians-to-strengthen-unity-at-christmas/",
@@ -67,7 +120,7 @@ window.GDC_PAPERS = {
       "summary": "The Bank of Ghana (BoG) has authorised 20 financial institutions to operate on Ghana’s interbank foreign exchange market in 2027, warning that firms that breach regulatory requirements risk…",
       "categories": [
         "Banking and Finance",
-        "HP News 6",
+        "HP News 5",
         "National",
         "Bank of Ghana (BoG)",
         "Interbank Forex"
@@ -84,59 +137,6 @@ window.GDC_PAPERS = {
         "Music",
         "Tiwa Savage",
         "Wizkid"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "What do you know? – RNAQ slams critics",
-      "link": "https://www.myjoyonline.com/what-do-you-know-rnaq-slams-critics/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T05:35:00.000Z",
-      "summary": "Businessman Richard Nii Armah Quaye, popularly known as RNAQ, has slammed critics who have been judgemental towards him following his separation from his wife, Joana Quaye.",
-      "categories": [
-        "Music",
-        "National",
-        "Richard Nii Armah Quaye (RNAQ)"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Davido, Burna Boy spotted together after years of feud",
-      "link": "https://www.myjoyonline.com/davido-burna-boy-spotted-together-after-years-of-feud/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T05:27:00.000Z",
-      "summary": "Nigerian music stars, Davido and Burna Boy, have sparked speculation about a possible reconciliation after they were spotted together at a nightclub in Lagos.",
-      "categories": [
-        "Music",
-        "Burna Boy",
-        "Davido"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "‘I’m more prepared now’ – Funke Akindele hints at returning to politics",
-      "link": "https://www.myjoyonline.com/im-more-prepared-now-funke-akindele-hints-at-returning-to-politics/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T05:15:00.000Z",
-      "summary": "Nollywood actress Funke Akindele has hinted that she will return to politics.",
-      "categories": [
-        "Movies",
-        "Funke Akindele",
-        "Nollywood",
-        "Politics"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "‘I never knew my brother would be one to stand in my way’ – Peter Okoye",
-      "link": "https://www.myjoyonline.com/i-never-knew-my-brother-would-be-one-to-stand-in-my-way-peter-okoye/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T05:06:00.000Z",
-      "summary": "Nigerian singer and half of the defunct P-Square duo, Peter Okoye, popularly known as Mr P, has again revisited the alleged betrayal by his twin brother and former bandmate, Paul Okoye, aka…",
-      "categories": [
-        "Music",
-        "P-Square",
-        "Peter Okoye"
       ],
       "site": "https://www.myjoyonline.com/"
     },

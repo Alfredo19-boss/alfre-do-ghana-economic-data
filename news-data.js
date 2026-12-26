@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-26T07:02:10.232Z",
+  "updated": "2026-12-26T08:29:02.366Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,20 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "TOR’s Fuel Is Cheaper Than Imports but Refinery Needs Upgrades to Enhance Production – COPEC",
+      "link": "https://thehighstreetjournal.com/tors-fuel-is-cheaper-than-imports-but-refinery-needs-upgrades-to-enhance-production-copec/",
+      "source": "The High Street Journal",
+      "published": "2026-12-26T08:15:52.000Z",
+      "summary": "COPEC says fuel refined at TOR generally costs less than imports, but further investment is needed to improve fuel quality and strengthen Ghana’s petroleum security."
+    },
+    {
+      "title": "Economic recovery not improving lives of ordinary Ghanaians – TUC",
+      "link": "https://www.myjoyonline.com/economic-recovery-not-improving-lives-of-ordinary-ghanaians-tuc/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T07:37:00.000Z",
+      "summary": "The Trades Union Congress (TUC) has expressed deep concern over Ghana’s economic recovery, warning that the impressive macroeconomic indicators are yet to translate into improved living…"
+    },
     {
       "title": "BoG clears 20 firms to operate on Ghana’s interbank forex market in 2027",
       "link": "https://www.myjoyonline.com/bog-clears-20-firms-to-operate-on-ghanas-interbank-forex-market-in-2027/",
@@ -1056,20 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-21T13:21:39.000Z",
       "summary": "Finance Minister Dr. Cassiel Ato Forson has outlined plans by the Mahama administration to transform Ghana’s textile and garment industry into a major source of employment, industrial…"
-    },
-    {
-      "title": "NCA to officially launch Ghana’s 5G network this festive season – Sam George",
-      "link": "https://www.myjoyonline.com/nca-to-officially-launch-ghanas-5g-network-this-festive-season-sam-george/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T13:16:59.000Z",
-      "summary": "The National Communications Authority (NCA) is expected to launch Ghana’s fifth-generation (5G) mobile network this festive season, marking a major milestone in the country’s…"
-    },
-    {
-      "title": "NCA@30: Ghana’s telecom growth is a national achievement – Sam George",
-      "link": "https://www.myjoyonline.com/nca30-ghanas-telecom-growth-is-a-national-achievement-sam-george/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T13:03:32.000Z",
-      "summary": "The Minister of Communications, Digital Technology and Innovation, Samuel Nartey George, has described Ghana’s telecommunications transformation over the past three decades as a national…"
     }
   ]
 };
