@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-26T15:56:18.920Z",
+  "updated": "2026-12-26T16:01:19.850Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Accommodation Emerges as Biggest Expense for December Visitors to Ghana",
+      "link": "https://thehighstreetjournal.com/accommodation-emerges-as-biggest-expense-for-december-visitors-to-ghana/",
+      "source": "The High Street Journal",
+      "published": "2026-12-26T16:00:00.000Z",
+      "summary": "Visitors to Ghana spent an average of GH¢966.13 on accommodation last December, nearly three times their entertainment spending. Will rising prices change that this year?"
+    },
     {
       "title": "Africa Gets Just 18% of Climate Finance From Private Investors as Funding Gap Widens",
       "link": "https://thehighstreetjournal.com/africa-gets-just-18-of-climate-finance/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-21T18:54:41.000Z",
       "summary": "BoG Governor cites stronger growth and easing lending rates but acknowledges oversight failures in currency management and cybersecurity."
-    },
-    {
-      "title": "Mahama cuts sod for second phase of Azumah mine development, announces jobs and community benefits",
-      "link": "https://www.myjoyonline.com/mahama-cuts-sod-for-second-phase-of-azumah-mine-development-announces-jobs-and-community-benefits/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T18:51:42.000Z",
-      "summary": "President John Dramani Mahama has cut the sod for the second phase of the Azumah mine development, highlighting plans for job creation, skills training and community benefits as Ghana seeks…"
     }
   ]
 };
