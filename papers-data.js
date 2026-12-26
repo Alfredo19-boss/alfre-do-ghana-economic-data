@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-26T17:46:21.917Z",
+  "updated": "2026-12-26T17:51:20.179Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,34 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "GPL 2026/27: Vision FC stun Asante Kotoko with emphatic 3-0 victory",
+      "link": "https://www.myjoyonline.com/gpl-2026-27-vision-fc-stun-asante-kotoko-with-emphatic-3-0-victory/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T17:46:19.000Z",
+      "summary": "Vision FC thrashed Asante Kotoko 3-0 at the Accra Sports Stadium on Saturday in their Matchweek 16 Ghana Premier League encounter. Ruben Quaye was the standout performer, scoring twice in…",
+      "categories": [
+        "Football",
+        "National",
+        "Sports",
+        "Asante Kotoko",
+        "Haruna Mubarak",
+        "Ruben Quaye",
+        "Vision FC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ghana, Japan to mark 70 years of diplomatic ties, 100 years of Noguchi, 50 years of JOCV in 2027",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-japan-to-mark-70-years-of-diplomatic-ties-100-years-of-noguchi-50-years-of-jocv-in-2027.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-26T17:43:53.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
       "title": "DPS International Ghana and Ghana Christian share top honours at December Inter-School Festival",
       "link": "https://www.myjoyonline.com/dps-international-ghana-and-ghana-christian-share-top-honours-at-december-inter-school-festival/",
       "source": "MyJoyOnline",
@@ -33,6 +61,17 @@ window.GDC_PAPERS = {
         "Ghana Christian"
       ],
       "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "MTN celebrates newborns, mothers and health workers at Christmas",
+      "link": "https://www.graphic.com.gh/news/general-news/mtn-celebrates-newborns-mothers-and-health-workers-at-christmas.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-26T17:34:32.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "Aban Band thrills patrons with Highlife, Hiplife and Afrobeats at Joy FM Family Party in the Park",
@@ -144,20 +183,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "84 coaches apply for Black Stars job as search committee settles on final three",
-      "link": "https://www.myjoyonline.com/84-coaches-apply-for-black-stars-job-as-search-committee-settles-on-final-three/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T15:26:34.000Z",
-      "summary": "According to the chairman of the search committee, Fred Pappoe, eight of the applicants have Ghanaian heritage, as he provided an update on the recruitment process.",
-      "categories": [
-        "Football",
-        "AFCON 2027 qualifiers",
-        "Black Stars",
-        "Fred Pappoe"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Temporary power outage in Accra East for emergency maintenance",
       "link": "https://www.graphic.com.gh/news/general-news/temporary-power-outage-in-accra-east-for-emergency-maintenance.html",
       "source": "Daily Graphic",
@@ -198,28 +223,6 @@ window.GDC_PAPERS = {
       "summary": "",
       "categories": [
         "Health"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Help a poor person outside your family this Christmas – Anglican Bishop",
-      "link": "https://www.graphic.com.gh/news/general-news/help-a-poor-person-outside-your-family-this-christmas-anglican-bishop.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-26T08:33:42.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "ICGC serves 1,000 Christmas meals to patients, staff of Eastern Regional Hospital",
-      "link": "https://www.graphic.com.gh/news/general-news/icgc-serves-1-000-christmas-meals-to-patients-staff-of-eastern-regional-hospital.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-26T08:18:02.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
       ],
       "site": "https://www.graphic.com.gh/"
     },
