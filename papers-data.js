@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-26T18:46:19.751Z",
+  "updated": "2026-12-26T18:56:25.228Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,21 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Airlines add 28,700 more seats on flights leaving Ghana this December",
+      "link": "https://www.myjoyonline.com/airlines-add-28700-more-seats-on-flights-leaving-ghana-this-december/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T18:47:39.000Z",
+      "summary": "Airlines operating flights from Ghana have increased their scheduled departing seat capacity by 28,700 this December, representing a 10.1 per cent rise compared with the same period last…",
+      "categories": [
+        "National",
+        "Travel",
+        "Airlines",
+        "Flights",
+        "Ghana"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "GTP extends Christmas spirit of giving to maternity wards in Western and Central Ghana, supporting 399 beds",
       "link": "https://www.myjoyonline.com/gtp-extends-christmas-spirit-of-giving-to-maternity-wards-in-western-and-central-ghana-supporting-399-beds/",
       "source": "MyJoyOnline",
@@ -32,6 +47,20 @@ window.GDC_PAPERS = {
         "maternity wards",
         "Tex Styles Ghana Limited",
         "Western and Central Ghana"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Massive turnout, exciting moments as Joy FM Family Party in the Park delivers memorable Boxing Day celebration",
+      "link": "https://www.myjoyonline.com/massive-turnout-exciting-moments-as-joy-fm-family-party-in-the-park-delivers-memorable-boxing-day-celebration/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T18:34:09.000Z",
+      "summary": "Music, laughter, dancing and colourful family moments defined the 2026 edition of Joy FM’s Family Party in the Park, as the Aburi Botanical Gardens hosted a festive gathering filled with…",
+      "categories": [
+        "National",
+        "Top Story",
+        "Family Party in the Park",
+        "Joy FM"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -157,24 +186,10 @@ window.GDC_PAPERS = {
       "summary": "The Aban Band delivered an energetic live performance at the 2026 edition of Joy FM’s Family Party in the Park, treating patrons to a blend of Highlife, Hiplife and Afrobeats at the Aburi…",
       "categories": [
         "Events",
+        "HP News 6",
         "National",
         "Aban Band",
         "Joy FM Family Party in the Park"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "GPL 2026/27: GoldStars claim 2-1 victory at home over Chelsea",
-      "link": "https://www.myjoyonline.com/gpl-2026-27-goldstars-claim-2-1-victory-at-home-over-chelsea/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T17:22:23.000Z",
-      "summary": "The Miners claimed a 2-1 victory at Dun's Park to bounce back to winning ways.",
-      "categories": [
-        "Football",
-        "HP Sports 2",
-        "Berekum Chelsea",
-        "Bibiani Goldstars",
-        "Ghana Premier League"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -188,20 +203,6 @@ window.GDC_PAPERS = {
         "Politics"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Fiankona family wins ‘How Well Do You Know Your Family?’ trivia at Joy FM Family Party in the Park",
-      "link": "https://www.myjoyonline.com/fiankona-family-wins-how-well-do-you-know-your-family-trivia-at-joy-fm-family-party-in-the-park/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T16:46:08.000Z",
-      "summary": "The Fiankona family emerged winners of a family trivia competition at the 2026 Joy FM Family Party in the Park after demonstrating the strongest knowledge of one another in an entertaining…",
-      "categories": [
-        "HP News 7",
-        "National",
-        "Fiankona",
-        "Joy FM Party In The Park"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "We have not signed anything — NLA boss Abdul-Salam on KGL deal",
