@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-26T16:51:21.106Z",
+  "updated": "2026-12-26T16:56:20.406Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -38,6 +38,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-26T16:46:08.000Z",
       "summary": "The Fiankona family emerged winners of a family trivia competition at the 2026 Joy FM Family Party in the Park after demonstrating the strongest knowledge of one another in an entertaining…",
       "categories": [
+        "HP News 7",
         "National",
         "Fiankona",
         "Joy FM Party In The Park"
