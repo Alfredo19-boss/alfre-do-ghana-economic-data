@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-26T20:26:38.938Z",
+  "updated": "2026-12-26T20:36:40.096Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,33 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Police arrest 300 suspects in Christmas swoops and traffic operations across Accra",
+      "link": "https://www.myjoyonline.com/police-arrest-300-suspects-in-christmas-swoops-and-traffic-operations-across-accra/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T20:31:01.000Z",
+      "summary": "The Ghana Police Service has arrested 300 suspects during a series of swoops and traffic operations conducted at several locations across the Greater Accra Region as part of its Christmas…",
+      "categories": [
+        "National",
+        "300 suspects",
+        "Christmas swoops",
+        "Police"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "NRSA cautions drivers against speeding, drink-driving during festivities",
+      "link": "https://www.myjoyonline.com/nrsa-cautions-drivers-against-speeding-drink-driving-during-festivities/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T20:27:58.000Z",
+      "summary": "The Ghana Chamber of Construction Industry (GhCCI) has called for a transparent payment schedule to settle outstanding arrears owed to contractors and consultants for work undertaken on…",
+      "categories": [
+        "National",
+        "Christmas",
+        "National Road Safety Authority"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Health Minister directs hospitals to establish client service units",
       "link": "https://www.myjoyonline.com/health-minister-directs-hospitals-to-establish-client-service-units/",
@@ -101,33 +128,6 @@ window.GDC_PAPERS = {
         "maternity wards",
         "Tex Styles Ghana Limited",
         "Western and Central Ghana"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Massive turnout, exciting moments as Joy FM Family Party in the Park delivers memorable Boxing Day celebration",
-      "link": "https://www.myjoyonline.com/massive-turnout-exciting-moments-as-joy-fm-family-party-in-the-park-delivers-memorable-boxing-day-celebration/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T18:34:09.000Z",
-      "summary": "Music, laughter, dancing and colourful family moments defined the 2026 edition of Joy FM’s Family Party in the Park, as the Aburi Botanical Gardens hosted a festive gathering filled with…",
-      "categories": [
-        "National",
-        "Top Story",
-        "Family Party in the Park",
-        "Joy FM"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Massive turn-out, exciting moments as Joy FM Family Party in the Park delivers memorable Boxing Day celebration",
-      "link": "https://www.myjoyonline.com/massive-turn-out-exciting-moments-as-joy-fm-family-party-in-the-park-delivers-memorable-boxing-day-celebration/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T18:34:09.000Z",
-      "summary": "Music, laughter, dancing and colourful family moments defined the 2026 edition of Joy FM’s Family Party in the Park, as the Aburi Botanical Gardens hosted a festive gathering filled with…",
-      "categories": [
-        "National",
-        "Family Party in the Park",
-        "Joy FM"
       ],
       "site": "https://www.myjoyonline.com/"
     },
