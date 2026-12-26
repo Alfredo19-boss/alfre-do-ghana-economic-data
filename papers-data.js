@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-26T08:59:31.925Z",
+  "updated": "2026-12-26T09:09:32.373Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "PURC appears tilted towards service providers at expense of consumers – Prof Gyampo",
+      "link": "https://www.myjoyonline.com/purc-appears-tilted-towards-service-providers-at-expense-of-consumers-prof-gyampo/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T08:56:18.000Z",
+      "summary": "Professor of Political Science at the University of Ghana, Ransford Gyampo, has criticised the Public Utilities Regulatory Commission (PURC), arguing that its decisions appear to favour…",
+      "categories": [
+        "National",
+        "Prof Gyampo",
+        "PURC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Government must find ways to absorb utility tariff pressures – Ben Boakye",
       "link": "https://www.myjoyonline.com/government-must-find-ways-to-absorb-utility-tariff-pressures-ben-boakye/",
@@ -44,6 +57,33 @@ window.GDC_PAPERS = {
         "Opinion",
         "rural mothers",
         "Teaching"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Prof. Gyampo urges state agencies to align operations with Mahama government’s commitment to easing hardship",
+      "link": "https://www.myjoyonline.com/prof-gyampo-urges-state-agencies-to-align-operations-with-mahama-governments-commitment-to-easing-hardship/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T08:34:00.000Z",
+      "summary": "Professor of Political Science at the University of Ghana, Ransford Gyampo, has called on state agencies to ensure their operations reflect the government’s commitment to improving living…",
+      "categories": [
+        "National",
+        "Prof. Gyampo",
+        "PURC",
+        "Water"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "2027 Budget to bring significant changes, development – Agalga",
+      "link": "https://www.myjoyonline.com/2027-budget-to-bring-significant-changes-development-agalga/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T08:27:00.000Z",
+      "summary": "Majority Leader in Parliament, James Agalga, has expressed optimism that the implementation of the government's 2027 Budget will bring significant changes, accelerate national development…",
+      "categories": [
+        "National",
+        "2027 Budget",
+        "Agalga"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -88,33 +128,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "TUC declares galamsey a national emergency, vows decisive action in 2027",
-      "link": "https://www.myjoyonline.com/tuc-declares-galamsey-a-national-emergency-vows-decisive-action-in-2027/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T07:02:00.000Z",
-      "summary": "The Trades Union Congress (TUC) has declared illegal mining, popularly known as galamsey, a national catastrophe and emergency, vowing to deploy every industrial relations tool at its…",
-      "categories": [
-        "National",
-        "Galamsey",
-        "TUC"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Mahama Ayariga urges Ghanaians to strengthen unity at Christmas",
-      "link": "https://www.myjoyonline.com/mahama-ayariga-urges-ghanaians-to-strengthen-unity-at-christmas/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T06:41:00.000Z",
-      "summary": "The Minister for Local Government, Chieftaincy and Religious Affairs, Mahama Ayariga, has urged Ghanaians to strengthen national unity, embrace compassion and support one another as the…",
-      "categories": [
-        "National",
-        "Ayariga",
-        "Ghanaians",
-        "Mahama"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "No water supply for Sekondi-Takoradi for Christmas due to electric power disruption at two treatment plants",
       "link": "https://www.graphic.com.gh/news/general-news/no-water-supply-for-sekondi-takoradi-for-christmas-due-to-electric-power-disruption-at-two-treatment-plants.html",
       "source": "Daily Graphic",
@@ -124,20 +137,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Saved by Ghana Medical Trust Fund, Gladys fulfils wish to meet Mahama",
-      "link": "https://www.myjoyonline.com/saved-by-ghana-medical-trust-fund-gladys-fulfils-wish-to-meet-mahama/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T06:09:00.000Z",
-      "summary": "Behind the beautiful smile of Gladys Emefa Agbo-Wedzi lies a story of survival, heartbreak and remarkable courage, a journey that this week led her from a hospital recovery bed to the warm…",
-      "categories": [
-        "Health",
-        "News",
-        "Ghana Medical Trust Fund",
-        "Gladys Emefa Agbo-Wedzi"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Ghana remains peaceful despite localised tensions – Peace Council",
