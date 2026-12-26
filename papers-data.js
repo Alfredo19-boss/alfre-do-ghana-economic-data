@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-26T10:59:32.526Z",
+  "updated": "2026-12-26T11:09:33.954Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Peace Council records 585 conflict cases across Ghana’s 16 regions in 2026",
+      "link": "https://www.myjoyonline.com/peace-council-records-585-conflict-cases-across-ghanas-16-regions-in-2026/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T10:59:24.000Z",
+      "summary": "The National Peace Council has recorded 585 conflict cases across Ghana’s 16 regions in 2026, with chieftaincy and land-related disputes accounting for nearly 70 per cent of the cases.",
+      "categories": [
+        "National",
+        "Ghana",
+        "Peace Council"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Mahama’s ministerial choices have complicated NDC’s succession plans – Baffour Awuah",
       "link": "https://www.myjoyonline.com/mahamas-ministerial-choices-have-complicated-ndcs-succession-plans-baffour-awuah/",
@@ -115,21 +128,6 @@ window.GDC_PAPERS = {
         "Asiedu-Nketiah",
         "Baffour Awuah",
         "NDC"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "NDC struggling to find a successor to Mahama – Baffour Awuah",
-      "link": "https://www.myjoyonline.com/ndc-struggling-to-find-a-successor-to-mahama-baffour-awuah/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T10:13:54.000Z",
-      "summary": "Vice Chair of Parliament’s Subsidiary Legislation Committee, Nana Agyei Baffour Awuah, says the governing National Democratic Congress (NDC) is struggling to find a suitable successor to…",
-      "categories": [
-        "HP News 7",
-        "Politics",
-        "Asiedu Nketiah",
-        "NDC",
-        "President John Mahama"
       ],
       "site": "https://www.myjoyonline.com/"
     },
