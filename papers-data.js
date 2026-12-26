@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-26T06:12:40.457Z",
+  "updated": "2026-12-26T06:22:40.782Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,43 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "No water supply for Sekondi-Takoradi for Christmas due to electric power disruption at two treatment plants",
+      "link": "https://www.graphic.com.gh/news/general-news/no-water-supply-for-sekondi-takoradi-for-christmas-due-to-electric-power-disruption-at-two-treatment-plants.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-26T06:13:00.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Wizkid doesn’t want people to know he’s kind – Tiwa Savage",
+      "link": "https://www.myjoyonline.com/wizkid-doesnt-want-people-to-know-hes-kind-tiwa-savage/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T05:44:00.000Z",
+      "summary": "Nigerian singer Tiwa Savage has described her colleague Wizkid as amazing but often misunderstood.",
+      "categories": [
+        "Music",
+        "Tiwa Savage",
+        "Wizkid"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "What do you know? – RNAQ slams critics",
+      "link": "https://www.myjoyonline.com/what-do-you-know-rnaq-slams-critics/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T05:35:00.000Z",
+      "summary": "Businessman Richard Nii Armah Quaye, popularly known as RNAQ, has slammed critics who have been judgemental towards him following his separation from his wife, Joana Quaye.",
+      "categories": [
+        "Music",
+        "National",
+        "Richard Nii Armah Quaye (RNAQ)"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Davido, Burna Boy spotted together after years of feud",
       "link": "https://www.myjoyonline.com/davido-burna-boy-spotted-together-after-years-of-feud/",
@@ -100,34 +137,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Ecuador landslides triggered by heavy rains kill 17",
-      "link": "https://www.myjoyonline.com/ecuador-landslides-triggered-by-heavy-rains-kill-17/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T04:25:00.000Z",
-      "summary": "At least 17 people were killed in landslides ​triggered by heavy rains in northern Ecuador as the ​country grapples with the El Nino weather phenomenon, Infrastructure Minister ⁠Roberto…",
-      "categories": [
-        "International",
-        "Ecuador",
-        "Landslides"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "From Kumasi to Africa: Women graduates set sights on the future of modest fashion",
-      "link": "https://www.myjoyonline.com/from-kumasi-to-africa-women-graduates-set-sights-on-the-future-of-modest-fashion/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T04:16:00.000Z",
-      "summary": "A mother of twins who graduated as the best student, a beginner who has become a designer and two aspiring fashion entrepreneurs are among more than 100 graduates of a Kumasi-based fashion…",
-      "categories": [
-        "Arts and Culture",
-        "Fashion",
-        "ALKISS FASHION",
-        "BILKIS",
-        "Clothing"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Ghana remains peaceful despite localised tensions – Peace Council",
       "link": "https://www.graphic.com.gh/news/general-news/ghana-remains-peaceful-despite-localised-tensions-peace-council.html",
       "source": "Daily Graphic",
@@ -198,17 +207,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/mion-bush-fire-destroy-over-13-000-tubers-of-yam-estimated-at-ghc40-000.html",
       "source": "Daily Graphic",
       "published": "2026-12-25T13:57:50.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Kpandai: Chiefs and residents demand roads, hospital, electricity, water projects at town hall meeting",
-      "link": "https://www.graphic.com.gh/news/general-news/kpandai-chiefs-and-residents-demand-roads-hospital-electricity-water-projects-at-town-hall-meeting.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-25T13:43:43.000Z",
       "summary": "",
       "categories": [
         "General News"
