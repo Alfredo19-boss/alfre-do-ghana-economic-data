@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-26T08:29:32.411Z",
+  "updated": "2026-12-26T08:59:31.925Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,33 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Government must find ways to absorb utility tariff pressures – Ben Boakye",
+      "link": "https://www.myjoyonline.com/government-must-find-ways-to-absorb-utility-tariff-pressures-ben-boakye/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T08:53:26.000Z",
+      "summary": "The Executive Director of the Africa Centre for Energy Policy (ACEP), Ben Boakye, has urged the government to find ways of cushioning households and businesses against the impact of rising…",
+      "categories": [
+        "National",
+        "Ben Boakye",
+        "Government",
+        "utility"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Rural mothers become their children’s first teachers",
+      "link": "https://www.myjoyonline.com/rural-mothers-become-their-childrens-first-teachers/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T08:51:24.000Z",
+      "summary": "For Joyce Badu, a farmer in Abronye in the Bono Region, the thought of teaching her daughter was once daunting.",
+      "categories": [
+        "Opinion",
+        "rural mothers",
+        "Teaching"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Gender Ministry advisory board pledges continued support for ministry’s mandate",
       "link": "https://www.myjoyonline.com/gender-ministry-advisory-board-pledges-continued-support-for-ministrys-mandate/",
@@ -109,34 +136,6 @@ window.GDC_PAPERS = {
         "News",
         "Ghana Medical Trust Fund",
         "Gladys Emefa Agbo-Wedzi"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "BoG clears 20 firms to operate on Ghana’s interbank forex market in 2027",
-      "link": "https://www.myjoyonline.com/bog-clears-20-firms-to-operate-on-ghanas-interbank-forex-market-in-2027/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T05:56:00.000Z",
-      "summary": "The Bank of Ghana (BoG) has authorised 20 financial institutions to operate on Ghana’s interbank foreign exchange market in 2027, warning that firms that breach regulatory requirements risk…",
-      "categories": [
-        "Banking and Finance",
-        "HP News 5",
-        "National",
-        "Bank of Ghana (BoG)",
-        "Interbank Forex"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Wizkid doesn’t want people to know he’s kind – Tiwa Savage",
-      "link": "https://www.myjoyonline.com/wizkid-doesnt-want-people-to-know-hes-kind-tiwa-savage/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T05:44:00.000Z",
-      "summary": "Nigerian singer Tiwa Savage has described her colleague Wizkid as amazing but often misunderstood.",
-      "categories": [
-        "Music",
-        "Tiwa Savage",
-        "Wizkid"
       ],
       "site": "https://www.myjoyonline.com/"
     },
