@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-26T18:26:19.922Z",
+  "updated": "2026-12-26T18:31:18.869Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Agriculture, Manufacturing And Tourism Emerge As Key Investment Priorities Under 24-Hour Economy",
+      "link": "https://thehighstreetjournal.com/agriculture-manufacturing-and-tourism-emerge-as-key-investment-priorities-under-24-hour-economy/",
+      "source": "The High Street Journal",
+      "published": "2026-12-26T18:27:08.000Z",
+      "summary": "Ghana’s 24-Hour Economy is prioritising agriculture, manufacturing, machinery and technology, and tourism to boost domestic production, reduce imports, strengthen food security and create…"
+    },
     {
       "title": "Accommodation Emerges as Biggest Expense for December Visitors to Ghana",
       "link": "https://thehighstreetjournal.com/accommodation-emerges-as-biggest-expense-for-december-visitors-to-ghana/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-21T19:20:58.000Z",
       "summary": "The Ghana Cocoa Board (Cocobod) has promised to expand its support for farmers across the entire value chain, announcing it has distributed 55 million free cocoa seedlings this season…"
-    },
-    {
-      "title": "Governor Hails 2026 Growth and Lower Lending Rates, Admits Heritage Note and Cyber Lapses",
-      "link": "https://thehighstreetjournal.com/governor-hails-2026-growth-and-lower-lending-rates-admits-heritage-note-and-cyber-lapses/",
-      "source": "The High Street Journal",
-      "published": "2026-12-21T18:54:41.000Z",
-      "summary": "BoG Governor cites stronger growth and easing lending rates but acknowledges oversight failures in currency management and cybersecurity."
     }
   ]
 };
