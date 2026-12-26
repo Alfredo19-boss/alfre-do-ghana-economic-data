@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-26T05:02:40.121Z",
+  "updated": "2026-12-26T05:12:39.931Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "South Korea says suspected AI hack exposes data of 860,000 travellers",
+      "link": "https://www.myjoyonline.com/south-korea-says-suspected-ai-hack-exposes-data-of-860000-travellers/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T03:56:00.000Z",
+      "summary": "South Korea's customs agency said on Friday that ​a suspected AI-powered hack had breached its online ‌declaration system for travellers, exposing the personal data of an estimated 860,000…",
+      "categories": [
+        "Technology",
+        "AI hack",
+        "South Korea"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Adjoa Andoh, other UK stars back appeal so no-one dies alone in hospital",
       "link": "https://www.myjoyonline.com/adjoa-andoh-other-uk-stars-back-appeal-so-no-one-dies-alone-in-hospital/",
@@ -109,19 +122,6 @@ window.GDC_PAPERS = {
         "Opinion",
         "Asiedu Ansu'",
         "Data"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "DVLA has no record of exact registered vehicles in Ghana; the data is missing – DVLA boss",
-      "link": "https://www.myjoyonline.com/dvla-has-no-record-of-exact-registered-vehicles-in-ghana-the-data-is-missing-dvla-boss/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-25T20:35:24.000Z",
-      "summary": "The Driver and Vehicle Licensing Authority (DVLA), through its Chief Executive, Julius Neequaye Kotey, has disclosed and confessed that it has lost some data on all registered vehicles in…",
-      "categories": [
-        "National",
-        "DVLA",
-        "Julius Neequaye Kotey"
       ],
       "site": "https://www.myjoyonline.com/"
     },

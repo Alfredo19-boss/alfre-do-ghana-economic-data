@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-26T05:02:12.798Z",
+  "updated": "2026-12-26T05:12:09.766Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,20 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Ghanaians Are Buying More Gas, but Growth in the Number of People Cooking With It Has Halved",
+      "link": "https://thehighstreetjournal.com/ghanaians-are-buying-more-gas-but-growth-in-the-number-of-people-cooking-with-it-has-halved/",
+      "source": "The High Street Journal",
+      "published": "2026-12-26T05:05:00.000Z",
+      "summary": "Ghana’s LPG consumption grew nearly 11% in 2025, while the estimated annual increase in people relying primarily on cooking gas fell by more than half."
+    },
+    {
+      "title": "TUC Demands Patient Capital, Modern Machinery for Job-Creating Industries",
+      "link": "https://thehighstreetjournal.com/tuc-demands-patient-capital-modern-machinery-for-job-creating-industries/",
+      "source": "The High Street Journal",
+      "published": "2026-12-26T05:03:00.000Z",
+      "summary": "The TUC is urging government to provide long-term financing, modern machinery, technology and market access to local manufacturers and agricultural producers to expand production and create…"
+    },
     {
       "title": "DVLA’s RFID Number Plate Rollout Set To Reshape Vehicle Registration From February 2027",
       "link": "https://thehighstreetjournal.com/dvlas-rfid-number-plate-rollout-set-to-reshape-vehicle-registration-from-february-2027/",
@@ -1056,20 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-21T13:00:00.000Z",
       "summary": "Abena Amoah says the Exchange will pursue more private sector listings, introduce new investment products and launch an academy to help SMEs access capital."
-    },
-    {
-      "title": "ORC Targets Corporate Compliance To Strengthen Ghana’s Business Environment In 2027",
-      "link": "https://thehighstreetjournal.com/orc-targets-corporate-compliance-to-strengthen-ghanas-business-environment-in-2027/",
-      "source": "The High Street Journal",
-      "published": "2026-12-21T12:40:46.000Z",
-      "summary": "The ORC will strengthen corporate compliance, insolvency education and youth entrepreneurship awareness in 2027, seeking to improve regulatory accountability, formalise businesses and build…"
-    },
-    {
-      "title": "Ghana, Nigeria Seek Common Ground Over Foreign Participation in Retail Trade",
-      "link": "https://thehighstreetjournal.com/ghana-nigeria-seek-common-ground-over-foreign-participation-in-retail-trade/",
-      "source": "The High Street Journal",
-      "published": "2026-12-21T12:20:23.000Z",
-      "summary": "GIPA and Nigerian High Commission push for dialogue to prevent further market disputes and strengthen bilateral trade relations."
     }
   ]
 };
