@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-26T17:51:20.179Z",
+  "updated": "2026-12-26T17:56:21.099Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,30 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Japan agrees to begin talks with Ghana on possible visa-waiver arrangement",
+      "link": "https://www.graphic.com.gh/news/general-news/japan-agrees-to-begin-talks-with-ghana-on-possible-visa-waiver-arrangement.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-26T17:51:40.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Photos: Joy FM Family Party in the Park brings families together for a day of fun, music and memories",
+      "link": "https://www.myjoyonline.com/photos-joy-fm-family-party-in-the-park-brings-families-together-for-a-day-of-fun-music-and-memories/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T17:48:13.000Z",
+      "summary": "The Aburi Botanical Gardens came alive on Saturday, December 26, as families gathered for the 2026 edition of Joy FM’s Family Party in the Park, a celebration filled with music, games…",
+      "categories": [
+        "National",
+        "Photo Story",
+        "Joy FM Family Party in the Park"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "GPL 2026/27: Vision FC stun Asante Kotoko with emphatic 3-0 victory",
       "link": "https://www.myjoyonline.com/gpl-2026-27-vision-fc-stun-asante-kotoko-with-emphatic-3-0-victory/",
       "source": "MyJoyOnline",
@@ -28,6 +52,7 @@ window.GDC_PAPERS = {
       "summary": "Vision FC thrashed Asante Kotoko 3-0 at the Accra Sports Stadium on Saturday in their Matchweek 16 Ghana Premier League encounter. Ruben Quaye was the standout performer, scoring twice in…",
       "categories": [
         "Football",
+        "HP Sports 1",
         "National",
         "Sports",
         "Asante Kotoko",
@@ -95,6 +120,7 @@ window.GDC_PAPERS = {
       "summary": "The Miners claimed a 2-1 victory at Dun's Park to bounce back to winning ways.",
       "categories": [
         "Football",
+        "HP Sports 2",
         "Berekum Chelsea",
         "Bibiani Goldstars",
         "Ghana Premier League"
@@ -145,7 +171,7 @@ window.GDC_PAPERS = {
       "summary": "The Referees Association of Ghana (RAG) has accused the Ghana Football Association (GFA) of failing to pay referees their match allowances for the past three football seasons.",
       "categories": [
         "Football",
-        "HP Sports 1",
+        "HP Sports 4",
         "Ghana FA",
         "Ghana Premier League",
         "RAG",
@@ -164,21 +190,6 @@ window.GDC_PAPERS = {
         "Photo Story",
         "Top Story",
         "Joy FM Family Party in the Park"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Adiza Ibrahim’s Intentional Women Conference empowers 500 young women in Tamale",
-      "link": "https://www.myjoyonline.com/adiza-ibrahims-intentional-women-conference-empowers-500-young-women-in-tamale/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T15:27:02.000Z",
-      "summary": "The Kuburah Diamonds Foundation has held the second edition of the Intentional Women Conference at Red Clays Studios in Tamale to help young women identify and leverage the opportunities…",
-      "categories": [
-        "News",
-        "Adiza Ibrahim",
-        "Intentional Women Conference",
-        "Tamale",
-        "Young women"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -212,17 +223,6 @@ window.GDC_PAPERS = {
       "summary": "",
       "categories": [
         "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Free Primary Healthcare to reach 210 districts by March 2027",
-      "link": "https://www.graphic.com.gh/news/health/free-primary-healthcare-to-reach-210-districts-by-march-2027.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-26T11:35:34.000Z",
-      "summary": "",
-      "categories": [
-        "Health"
       ],
       "site": "https://www.graphic.com.gh/"
     },
