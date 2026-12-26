@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-26T15:36:20.348Z",
+  "updated": "2026-12-26T15:46:19.848Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Sights and sounds: Music, laughter, games and family fun take over Joy FM Family Party in the Park",
+      "link": "https://www.myjoyonline.com/sights-and-sounds-music-laughter-games-and-family-fun-take-over-joy-fm-family-party-in-the-park/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T15:40:42.000Z",
+      "summary": "The sights and sounds of Christmas came alive at the Aburi Botanical Gardens as Joy FM hosted the 2026 edition of its Family Party in the Park, bringing families together for a Boxing Day…",
+      "categories": [
+        "National",
+        "Photo Story",
+        "Joy FM Family Party in the Park"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Adiza Ibrahim’s Intentional Women Conference empowers 500 young women in Tamale",
       "link": "https://www.myjoyonline.com/adiza-ibrahims-intentional-women-conference-empowers-500-young-women-in-tamale/",
@@ -60,6 +73,20 @@ window.GDC_PAPERS = {
         "Photo Story",
         "Cooking contest",
         "Joy FM’s Family Party in the Park"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Technically, we haven’t signed new five-year deal with KGL – NLA boss",
+      "link": "https://www.myjoyonline.com/technically-we-havent-signed-new-five-year-deal-with-kgl-nla-boss/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T14:10:00.000Z",
+      "summary": "The Director-General of the National Lottery Authority (NLA), Mohammed Abdul-Salam, has confirmed that the Authority has not signed a new agreement with KGL Technology, despite progress in…",
+      "categories": [
+        "National",
+        "Agreement",
+        "KGL",
+        "NLA"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -106,21 +133,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Lola Salon and Spa introduces 24-hour beauty services",
-      "link": "https://www.myjoyonline.com/lola-salon-and-spa-introduces-24-hour-beauty-services/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T12:25:34.000Z",
-      "summary": "Lola Salon and Spa has introduced round-the-clock hair and spa services, allowing customers to access beauty treatments at any time of the day or night. The initiative, unveiled during the…",
-      "categories": [
-        "HP Lifestyle 3",
-        "Lifestyle",
-        "National",
-        "24-hour beauty services",
-        "Lola Salon and Spa"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Government to build National AI Centre, upgrade rural networks to 4G – Ato Forson",
       "link": "https://www.graphic.com.gh/news/general-news/government-to-build-national-ai-centre-upgrade-rural-networks-to-4g-ato-forson.html",
       "source": "Daily Graphic",
@@ -141,20 +153,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "How Nana Kobi Boateng Nsusumesaa II gave Wenchi Ncheraa’s vulnerable women a Christmas to remember",
-      "link": "https://www.myjoyonline.com/how-nana-kobi-boateng-nsusumesaa-ii-gave-wenchi-ncheraas-vulnerable-women-a-christmas-to-remember/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T11:55:32.000Z",
-      "summary": "For many, Christmas is the most wonderful time of the year. It is a season of twinkling lights, shared meals, and the warm embrace of family. But for countless widows and elderly women in…",
-      "categories": [
-        "Regional",
-        "Christmas",
-        "Nana Kobi Boateng Nsusumesaa II",
-        "Wenchi Ncheraa"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Free Primary Healthcare to reach 210 districts by March 2027",
