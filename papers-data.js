@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-26T16:06:20.569Z",
+  "updated": "2026-12-26T16:11:19.988Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "We have not signed anything — NLA boss Abdul-Salam on KGL deal",
+      "link": "https://www.graphic.com.gh/news/general-news/we-have-not-signed-anything-nla-boss-abdul-salam-on-kgl-deal.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-26T16:06:20.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Referees accuse GFA of withholding three seasons’ allowances, demand payment",
       "link": "https://www.myjoyonline.com/referees-accuse-gfa-of-withholding-three-seasons-allowances-demand-payment/",
@@ -212,17 +223,6 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Ghana remains peaceful despite localised tensions – Peace Council",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-remains-peaceful-despite-localised-tensions-peace-council.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-25T17:53:48.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
       "title": "GIS junior officers crowned champions of 2026 Comptroller-General’s End-of-Year Game",
       "link": "https://ghanaiantimes.com.gh/gis-junior-officers-crowned-champions-of-2026-comptroller-generals-end-of-year-game/",
       "source": "Ghanaian Times",
@@ -274,30 +274,6 @@ window.GDC_PAPERS = {
       "summary": "More than any other sport, baseball generates a lot of information to wade through. Each of the 162 games a team plays during the regular season creates a score, affects a team’s position…",
       "categories": [
         "Technology"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "President Mahama reaffirms commitment to economic transformation, calls for unity",
-      "link": "https://ghanaiantimes.com.gh/president-mahama-reaffirms-commitment-to-economic-transformation-calls-for-unity/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-23T16:11:01.000Z",
-      "summary": "President John Dramani Mahama has reaffirmed his commitment to Ghana’s economic transformation and national development, while calling on Ghanaians to uphold unity, tolerance and…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "14 more Ghanaians freed from Libyan Detention Centre",
-      "link": "https://ghanaiantimes.com.gh/14-more-ghanaians-freed-from-libyan-detention-centre/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-23T16:08:12.000Z",
-      "summary": "The government has secured the release of an additional 14 Ghanaians from the Bir Ghanem Detention Centre in Libya, following ongoing diplomatic negotiations with Libyan authorities. The…",
-      "categories": [
-        "Hot!",
-        "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
     }
