@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-26T20:36:40.096Z",
+  "updated": "2026-12-26T20:46:39.622Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Human Trafficking Management Board reviews 2026 activities, sets priorities for 2027",
+      "link": "https://www.myjoyonline.com/human-trafficking-management-board-reviews-2026-activities-sets-priorities-for-2027/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T20:32:42.000Z",
+      "summary": "The Human Trafficking Management Board has reviewed Ghana’s anti-trafficking interventions for 2026 and begun preparations for its 2027 Annual Work Plan. The review took place at the…",
+      "categories": [
+        "National",
+        "Dr Agnes Naa Momo Lartey",
+        "Gender Minister"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Police arrest 300 suspects in Christmas swoops and traffic operations across Accra",
       "link": "https://www.myjoyonline.com/police-arrest-300-suspects-in-christmas-swoops-and-traffic-operations-across-accra/",
@@ -113,21 +126,6 @@ window.GDC_PAPERS = {
         "Airlines",
         "Flights",
         "Ghana"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "GTP extends Christmas spirit of giving to maternity wards in Western and Central Ghana, supporting 399 beds",
-      "link": "https://www.myjoyonline.com/gtp-extends-christmas-spirit-of-giving-to-maternity-wards-in-western-and-central-ghana-supporting-399-beds/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T18:37:40.000Z",
-      "summary": "Christmas is a season of hope, new beginnings and giving. For Tex Styles Ghana Limited (TSG), this spirit of generosity is reflected in its ongoing efforts to make a meaningful difference…",
-      "categories": [
-        "Health",
-        "National",
-        "maternity wards",
-        "Tex Styles Ghana Limited",
-        "Western and Central Ghana"
       ],
       "site": "https://www.myjoyonline.com/"
     },
