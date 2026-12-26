@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-26T23:24:49.340Z",
+  "updated": "2026-12-26T23:34:50.185Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,18 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Wait, what if General Mosquito is playing with our minds",
+      "link": "https://www.myjoyonline.com/wait-what-if-general-mosquito-is-playing-with-our-minds/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T21:55:00.000Z",
+      "summary": "Is Johnson Asiedu Nketia preparing to become the NDC’s next presidential candidate, or is General Mosquito playing a much bigger political game? Recent developments, from his increasingly…",
+      "categories": [
+        "Opinion",
+        "General Mosquito"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Foreign Ministry rejects allegations of collusion, financial impropriety in Nana Agyei Ahyia case",
       "link": "https://www.myjoyonline.com/foreign-ministry-rejects-allegations-of-collusion-financial-impropriety-in-nana-agyei-ahyia-case/",
@@ -119,20 +131,6 @@ window.GDC_PAPERS = {
         "Ato Forson",
         "Government",
         "National AI Centre"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "MTN Ghana spreads festive joy to new mothers in Bono East Region with 15th annual baby hamper initiative",
-      "link": "https://www.myjoyonline.com/mtn-ghana-spreads-festive-joy-to-new-mothers-in-bono-east-region-with-15th-annual-baby-hamper-initiative/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T20:44:05.000Z",
-      "summary": "For 15 consecutive years, MTN Ghana has upheld a cherished Christmas tradition of gifting Baby Hampers to mothers who deliver during the festive season.",
-      "categories": [
-        "Regional",
-        "Bono East Region",
-        "MTN Ghana",
-        "new mothers"
       ],
       "site": "https://www.myjoyonline.com/"
     },
