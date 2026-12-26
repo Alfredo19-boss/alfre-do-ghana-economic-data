@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-26T05:42:39.959Z",
+  "updated": "2026-12-26T05:52:39.989Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,45 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Crowd crush kills 19 in Nigeria after false report of Christmas food handout",
+      "link": "https://www.myjoyonline.com/crowd-crush-kills-19-in-nigeria-after-false-report-of-christmas-food-handout/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T04:46:00.000Z",
+      "summary": "At least 19 people were killed and 12 injured ​during a crush in Nigeria's southern city ‌of Calabar on Friday when crowds gathered after erroneous information circulated about a Christmas…",
+      "categories": [
+        "Africa",
+        "Crowd crush",
+        "Nigeria"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "King Charles warns AI must not eclipse humanity in Christmas message",
+      "link": "https://www.myjoyonline.com/king-charles-warns-ai-must-not-eclipse-humanity-in-christmas-message/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T04:34:00.000Z",
+      "summary": "Britain's King Charles used his annual Christmas message on ​Friday to deliver another warning about the rise of artificial intelligence, saying the \"white heat of technology\" should never…",
+      "categories": [
+        "International",
+        "Christmas Message",
+        "King Charles III"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ecuador landslides triggered by heavy rains kill 17",
+      "link": "https://www.myjoyonline.com/ecuador-landslides-triggered-by-heavy-rains-kill-17/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T04:25:00.000Z",
+      "summary": "At least 17 people were killed in landslides ​triggered by heavy rains in northern Ecuador as the ​country grapples with the El Nino weather phenomenon, Infrastructure Minister ⁠Roberto…",
+      "categories": [
+        "International",
+        "Ecuador",
+        "Landslides"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "From Kumasi to Africa: Women graduates set sights on the future of modest fashion",
       "link": "https://www.myjoyonline.com/from-kumasi-to-africa-women-graduates-set-sights-on-the-future-of-modest-fashion/",
@@ -86,45 +125,6 @@ window.GDC_PAPERS = {
         "Movies",
         "Bruce Willis",
         "dementia"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Love Is Blind South Africa fuels debate over paying bride prices",
-      "link": "https://www.myjoyonline.com/love-is-blind-south-africa-fuels-debate-over-paying-bride-prices/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T03:25:00.000Z",
-      "summary": "In Netflix's Love is Blind South Africa, contestants are asked to fall in love and get engaged without seeing each other first. But while love might be blind, it is not free.",
-      "categories": [
-        "Africa",
-        "Radio & TV",
-        "Love Is Blind South Africa"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-      "link": "https://www.myjoyonline.com/south-african-influencer-sbahle-mpisane-33-found-dead-in-johannesburg/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T03:14:00.000Z",
-      "summary": "A South African fitness influencer and reality TV star, Sbahle Mpisane, has been found dead in Johannesburg, local media report.",
-      "categories": [
-        "Africa",
-        "Sbahle Mpisane",
-        "South African influencer"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
-      "link": "https://www.myjoyonline.com/us-storms-leave-thousands-without-power-and-travel-disrupted-on-christmas-day/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T03:03:00.000Z",
-      "summary": "Winter storms threatened Christmas celebrations across the US as gusty winds, snow and rain left hundreds of thousands without power and disrupted travel plans.",
-      "categories": [
-        "International",
-        "US",
-        "winter storms"
       ],
       "site": "https://www.myjoyonline.com/"
     },
