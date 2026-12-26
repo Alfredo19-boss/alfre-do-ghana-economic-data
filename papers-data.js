@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-26T05:32:40.554Z",
+  "updated": "2026-12-26T05:42:39.959Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "From Kumasi to Africa: Women graduates set sights on the future of modest fashion",
+      "link": "https://www.myjoyonline.com/from-kumasi-to-africa-women-graduates-set-sights-on-the-future-of-modest-fashion/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T04:16:00.000Z",
+      "summary": "A mother of twins who graduated as the best student, a beginner who has become a designer and two aspiring fashion entrepreneurs are among more than 100 graduates of a Kumasi-based fashion…",
+      "categories": [
+        "Arts and Culture",
+        "Fashion",
+        "ALKISS FASHION",
+        "BILKIS",
+        "Clothing"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Old Tafo commissions 18-unit classroom block for Uthmania Islamic School",
       "link": "https://www.myjoyonline.com/old-tafo-commissions-18-unit-classroom-block-for-uthmania-islamic-school/",
@@ -110,19 +125,6 @@ window.GDC_PAPERS = {
         "International",
         "US",
         "winter storms"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Akpaloo granted GH¢15m bail in COCOBOD road contract case",
-      "link": "https://www.myjoyonline.com/akpaloo-granted-gh%c2%a215m-bail-in-cocobod-road-contract-case/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-25T21:56:00.000Z",
-      "summary": "The Accra High Court has granted Percival Kofi Akpaloo bail in the sum of GH¢15 million with three sureties in a case involving an alleged financial loss to the state through a COCOBOD road…",
-      "categories": [
-        "National",
-        "COCOBOD",
-        "Percival Kofi Akpaloo"
       ],
       "site": "https://www.myjoyonline.com/"
     },
