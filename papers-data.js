@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-26T06:32:39.818Z",
+  "updated": "2026-12-26T06:42:40.373Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -30,6 +30,17 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Saved by Ghana Medical Trust Fund, Gladys fulfils wish to meet Mahama",
+      "link": "https://www.myjoyonline.com/saved-by-ghana-medical-trust-fund-gladys-fulfils-wish-to-meet-mahama/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T06:09:00.000Z",
+      "summary": "Behind the beautiful smile of Gladys Emefa Agbo-Wedzi lies a story of survival, heartbreak and remarkable courage, a journey that this week led her from a hospital recovery bed to the warm…",
+      "categories": [
+        "News"
+      ],
+      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "BoG clears 20 firms to operate on Ghana’s interbank forex market in 2027",
@@ -122,19 +133,6 @@ window.GDC_PAPERS = {
         "International",
         "Japan",
         "Soldier"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Crowd crush kills 19 in Nigeria after false report of Christmas food handout",
-      "link": "https://www.myjoyonline.com/crowd-crush-kills-19-in-nigeria-after-false-report-of-christmas-food-handout/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T04:46:00.000Z",
-      "summary": "At least 19 people were killed and 12 injured ​during a crush in Nigeria's southern city ‌of Calabar on Friday when crowds gathered after erroneous information circulated about a Christmas…",
-      "categories": [
-        "Africa",
-        "Crowd crush",
-        "Nigeria"
       ],
       "site": "https://www.myjoyonline.com/"
     },
