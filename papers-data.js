@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-26T20:56:41.106Z",
+  "updated": "2026-12-26T21:06:39.520Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,22 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Wizkid returns to Ghana after 4 years for Taste The Culture concert",
+      "link": "https://www.myjoyonline.com/wizkid-returns-to-ghana-after-4-years-for-taste-the-culture-concert/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T20:52:27.000Z",
+      "summary": "Nigerian Grammy winning Afrobeats star Wizkid has announced his return to Ghana after four years, expressing excitement ahead of his headline performance at the Taste The Culture concert…",
+      "categories": [
+        "Arts and Culture",
+        "Comp. Entertainment",
+        "Music",
+        "Ghana",
+        "Grammy",
+        "Wizkid"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Government to build National AI Centre, upgrade rural networks to 4G – Ato Forson",
       "link": "https://www.myjoyonline.com/government-to-build-national-ai-centre-upgrade-rural-networks-to-4g-ato-forson/",
@@ -112,20 +128,6 @@ window.GDC_PAPERS = {
         "Regional",
         "Komfo Anokye Teaching Hospital",
         "MTN Ghana"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Christmas without the rush: How Kumasi traders are counting losses in a season meant for profit",
-      "link": "https://www.myjoyonline.com/christmas-without-the-rush-how-kumasi-traders-are-counting-losses-in-a-season-meant-for-profit/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T19:59:38.000Z",
-      "summary": "On Christmas morning at Akwatialine, Mohammed Abass sat quietly beside his goats, watching a market that should have been empty by now.",
-      "categories": [
-        "Features",
-        "Christmas",
-        "Kumasi",
-        "Traders"
       ],
       "site": "https://www.myjoyonline.com/"
     },
