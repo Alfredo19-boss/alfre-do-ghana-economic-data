@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-26T05:12:39.931Z",
+  "updated": "2026-12-26T05:32:40.554Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Old Tafo commissions 18-unit classroom block for Uthmania Islamic School",
+      "link": "https://www.myjoyonline.com/old-tafo-commissions-18-unit-classroom-block-for-uthmania-islamic-school/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T04:04:00.000Z",
+      "summary": "An 18-unit classroom block has been commissioned for Uthmania Islamic KG, Primary and Junior High School in Old Tafo, Ashanti Region, to improve teaching and learning conditions. Municipal…",
+      "categories": [
+        "Education",
+        "News",
+        "Old Tafo",
+        "school commissioning"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "South Korea says suspected AI hack exposes data of 860,000 travellers",
       "link": "https://www.myjoyonline.com/south-korea-says-suspected-ai-hack-exposes-data-of-860000-travellers/",
@@ -109,19 +123,6 @@ window.GDC_PAPERS = {
         "National",
         "COCOBOD",
         "Percival Kofi Akpaloo"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Africa’s next natural resource is data: Why the digital & AI Economy Will Be Built on Information",
-      "link": "https://www.myjoyonline.com/africas-next-natural-resource-is-data-why-the-digital-ai-economy-will-be-built-on-information/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-25T21:42:00.000Z",
-      "summary": "As the global economy becomes increasingly digital and artificial intelligence reshapes industries, data is emerging as a powerful new resource and a driver of economic growth.",
-      "categories": [
-        "Opinion",
-        "Asiedu Ansu'",
-        "Data"
       ],
       "site": "https://www.myjoyonline.com/"
     },
