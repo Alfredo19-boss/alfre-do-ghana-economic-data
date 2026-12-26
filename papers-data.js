@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-26T09:59:32.744Z",
+  "updated": "2026-12-26T10:09:32.650Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,49 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Tariff hikes without improved service delivery amount to nuisance taxation – Gyampo",
+      "link": "https://www.myjoyonline.com/tariff-hikes-without-improved-service-delivery-amount-to-nuisance-taxation-gyampo/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T09:58:10.000Z",
+      "summary": "Chief Executive Officer of the Ghana Shippers Authority, Prof Ransford Gyampo, has criticised the continuous upward adjustment of utility tariffs without a corresponding improvement in the…",
+      "categories": [
+        "National",
+        "PURC",
+        "Utility tariff hikes"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Sulemana Briamah calls for fairness and efficiency in utility tariff adjustments",
+      "link": "https://www.myjoyonline.com/sulemana-briamah-calls-for-fairness-and-efficiency-in-utility-tariff-adjustments/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T09:57:24.000Z",
+      "summary": "Executive Director of the Media Foundation for West Africa (MFWA), Sulemana Briamah, has called for greater attention to affordability, efficiency and fairness in the management of…",
+      "categories": [
+        "National",
+        "Sulemana Briamah",
+        "utility tariff"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Finding Love In Accra Episode 11: Please let this be real",
+      "link": "https://www.myjoyonline.com/finding-love-in-accra-episode-11-please-let-this-be-real/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T09:56:11.000Z",
+      "summary": "Read Also: Finding Love In Accra Episode 10: Stay until morning Tuesday went beautifully. Just Nii, waiting when I arrived, standing to hug me as though he had missed me as much as I had…",
+      "categories": [
+        "HP Lifestyle 1",
+        "HP Opinion 1",
+        "In Focus",
+        "Lifestyle",
+        "National",
+        "Opinion",
+        "Finding Love in Accra"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "NDC looks attractive ahead of 2028 presidential race – Prof Gyampo",
       "link": "https://www.myjoyonline.com/ndc-looks-attractive-ahead-of-2028-presidential-race-prof-gyampo/",
       "source": "MyJoyOnline",
@@ -30,6 +73,20 @@ window.GDC_PAPERS = {
         "National",
         "Gyampo",
         "NDC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Mahama cannot be a lame-duck president under 1992 Constitution – Prof Gyampo",
+      "link": "https://www.myjoyonline.com/mahama-cannot-be-a-lame-duck-president-under-1992-constitution-prof-gyampo/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T09:49:00.000Z",
+      "summary": "Professor of Political Science at the University of Ghana, Ransford Gyampo, has argued that President John Mahama cannot become a lame-duck president despite the political activities…",
+      "categories": [
+        "National",
+        "Mahama",
+        "NDC",
+        "Prof Gyampo"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -74,63 +131,6 @@ window.GDC_PAPERS = {
         "Esther Gyimah Tetteh",
         "PHD",
         "Researcher"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Economic recovery looks good on paper; reality tells a different story – Baffour Awuah",
-      "link": "https://www.myjoyonline.com/economic-recovery-looks-good-on-paper-reality-tells-a-different-story-baffour-awuah/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T09:19:13.000Z",
-      "summary": "Nana Agyei Baffour Awuah, Vice-Chair of Parliament’s Subsidiary Legislation Committee, has questioned the impact of Ghana’s reported economic recovery on ordinary citizens, arguing that the…",
-      "categories": [
-        "National",
-        "Baffour Awuah",
-        "Government",
-        "Paper economy"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Baffour Awuah questions Ghana’s economic recovery as utility tariffs rise",
-      "link": "https://www.myjoyonline.com/baffour-awuah-questions-ghanas-economic-recovery-as-utility-tariffs-rise/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T09:14:50.000Z",
-      "summary": "Nana Agyei Baffour Awuah, Vice-Chair of Parliament’s Subsidiary Legislation Committee, says the planned increases in electricity and water tariffs raise legitimate questions about whether…",
-      "categories": [
-        "National",
-        "Baffour Awuah",
-        "Ghana",
-        "Government",
-        "tariffs"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Tariff hikes could breed public disaffection towards government – Gyampo warns",
-      "link": "https://www.myjoyonline.com/tariff-hikes-could-breed-public-disaffection-towards-government-gyampo-warns/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T09:09:42.000Z",
-      "summary": "Chief Executive Officer of the Ghana Shippers’ Authority, Prof. Ransford Gyampo, has warned that persistent increases in utility tariffs without corresponding improvements in service…",
-      "categories": [
-        "National",
-        "Newsfile",
-        "Prof Ransford Gyampo",
-        "PURC"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana has not recovered economically, government still pursuing austerity – Baffour Awuah",
-      "link": "https://www.myjoyonline.com/ghana-has-not-recovered-economically-government-still-pursuing-austerity-baffour-awuah/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T08:58:00.000Z",
-      "summary": "The Vice-Chair of Parliament’s Subsidiary Legislation Committee, Nana Agyei Baffour Awuah, has questioned claims of Ghana’s economic recovery, arguing that the country has yet to fully…",
-      "categories": [
-        "National",
-        "Baffour Awuah",
-        "Ghana",
-        "Government"
       ],
       "site": "https://www.myjoyonline.com/"
     },

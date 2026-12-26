@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-26T09:59:02.257Z",
+  "updated": "2026-12-26T10:09:02.198Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Motorists to Pay GH¢400 for New Number Plates as DVLA Prepares for Nationwide Replacement",
+      "link": "https://thehighstreetjournal.com/motorists-to-pay-gh%c2%a2400-for-new-number-plates-as-dvla-prepares-for-nationwide-replacement/",
+      "source": "The High Street Journal",
+      "published": "2026-12-26T10:00:22.000Z",
+      "summary": "Motorists will pay GH¢400 for new electronic number plates, twice the current average cost, with existing vehicle owners also required to replace their current plates."
+    },
     {
       "title": "Ghana Scouts Take Child Protection Campaign to Accra Streets",
       "link": "https://thehighstreetjournal.com/ghana-scouts-take-child-protection-campaign-to-accra-streets/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-21T13:53:02.000Z",
       "summary": "The Bank of Ghana (BoG) has outlined five strategic priorities for 2027, with plans to sustain macroeconomic stability, strengthen financial sector supervision and tighten regulation of…"
-    },
-    {
-      "title": "Fidelity Bank IPO Oversubscribed by 32% as Shares Debut on GSE",
-      "link": "https://thehighstreetjournal.com/fidelity-bank-ipo-oversubscribed-by-32-as-shares-debut-on-gse/",
-      "source": "The High Street Journal",
-      "published": "2026-12-21T13:42:30.000Z",
-      "summary": "Fidelity Bank attracted GH¢1.64 billion in applications as domestic investors backed its transition into a publicly listed institution."
     }
   ]
 };
