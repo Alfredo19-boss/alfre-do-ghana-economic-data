@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-26T11:59:03.157Z",
+  "updated": "2026-12-26T12:09:03.708Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "While Others Celebrate Christmas, Some Ghanaian Farmers Are Counting the Cost of Months of Labour Lost to Fire",
+      "link": "https://thehighstreetjournal.com/while-others-celebrate-christmas-some-ghanaian-farmers-are-counting-the-cost-of-months-of-labour-lost-to-fire/",
+      "source": "The High Street Journal",
+      "published": "2026-12-26T12:00:38.000Z",
+      "summary": "While others celebrate Christmas, some Ghanaian farmers are counting losses from devastating fires, struggling to repay debts, support families and finance their next farming season."
+    },
     {
       "title": "CSA, Registrar of Companies resolve regulatory issues over cybersecurity licencing",
       "link": "https://www.ghanabusinessnews.com/2026/12/26/csa-registrar-of-companies-resolve-regulatory-issues-over-cybersecurity-licencing/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-21T15:03:00.000Z",
       "summary": "Land lawyer Pauline Anaman urges Ghana to adopt Rwanda's digital land registry, Zimbabwe's controlled database access and land trusts to strengthen ownership verification, curb multiple…"
-    },
-    {
-      "title": "COCOBOD raises free cocoa seedling distribution to 55 million",
-      "link": "https://www.myjoyonline.com/cocobod-raises-free-cocoa-seedling-distribution-to-55-million/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T14:50:32.000Z",
-      "summary": "The Ghana Cocoa Board (COCOBOD) has increased its free cocoa seedling distribution from 46 million in 2025 to 55 million this season as part of efforts to expand the country’s cocoa…"
     }
   ]
 };

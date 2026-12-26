@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-26T11:59:33.273Z",
+  "updated": "2026-12-26T12:09:33.597Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,28 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Government to build National AI Centre, upgrade rural networks to 4G – Ato Forson",
+      "link": "https://www.graphic.com.gh/news/general-news/government-to-build-national-ai-centre-upgrade-rural-networks-to-4g-ato-forson.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-26T12:05:54.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Police arrest 300 suspects in Christmas swoops across Greater Accra",
+      "link": "https://www.graphic.com.gh/news/general-news/police-arrest-300-suspects-in-christmas-swoops-across-greater-accra.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-26T12:02:34.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "How Nana Kobi Boateng Nsusumesaa II gave Wenchi Ncheraa’s vulnerable women a Christmas to remember",
       "link": "https://www.myjoyonline.com/how-nana-kobi-boateng-nsusumesaa-ii-gave-wenchi-ncheraas-vulnerable-women-a-christmas-to-remember/",
@@ -41,6 +63,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-26T11:55:17.000Z",
       "summary": "The Kwanpa Band is among the key musical attractions at the 2026 edition of Joy FM’s Family Party in the Park. This added a live music dimension to the annual Boxing Day celebration at the…",
       "categories": [
+        "HP News 2",
         "Music",
         "National",
         "Aburi Botanical Gardens",
@@ -75,6 +98,17 @@ window.GDC_PAPERS = {
         "Motor rider"
       ],
       "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Free Primary Healthcare to reach 210 districts by March 2027",
+      "link": "https://www.graphic.com.gh/news/health/free-primary-healthcare-to-reach-210-districts-by-march-2027.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-26T11:35:34.000Z",
+      "summary": "",
+      "categories": [
+        "Health"
+      ],
+      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "Free Wi-Fi for Kpembe as SLTF Deputy CEO boosts digital access for residents",
@@ -182,39 +216,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/dvla-has-no-record-of-exact-registered-vehicles-in-ghana-the-data-is-missing-dvla-boss-kotey-discloses-why-new-registration-plates-is-necessary.html",
       "source": "Daily Graphic",
       "published": "2026-12-25T16:39:21.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "DVLA to charge GH¢400 for new RFID smart vehicle number plates from February 1, 2027, current plates cost average GH¢200",
-      "link": "https://www.graphic.com.gh/news/general-news/dvla-to-charge-ghc400-for-new-smart-number-plates-from-february-2027.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-25T15:21:38.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Bawumia spends Christmas Day with inmates at Nsawam including Wontumi and Camila Alhassan",
-      "link": "https://www.graphic.com.gh/news/general-news/bawumia-spends-christmas-day-with-inmates-at-nsawam-including-wontumi-and-camila-alhassan.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-25T14:51:21.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Christmas Day road crash; 10 dead, 50 reportedly injured in Kintampo area",
-      "link": "https://www.graphic.com.gh/news/general-news/christmas-day-road-crash-10-dead-50-reportedly-injured-in-kintampo-area.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-25T14:17:59.000Z",
       "summary": "",
       "categories": [
         "General News"
