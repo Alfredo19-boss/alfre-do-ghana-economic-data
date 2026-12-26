@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-26T05:52:39.989Z",
+  "updated": "2026-12-26T06:02:40.318Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,32 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "‘I never knew my brother would be one to stand in my way’ – Peter Okoye",
+      "link": "https://www.myjoyonline.com/i-never-knew-my-brother-would-be-one-to-stand-in-my-way-peter-okoye/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T05:06:00.000Z",
+      "summary": "Nigerian singer and half of the defunct P-Square duo, Peter Okoye, popularly known as Mr P, has again revisited the alleged betrayal by his twin brother and former bandmate, Paul Okoye, aka…",
+      "categories": [
+        "Music",
+        "P-Square",
+        "Peter Okoye"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Japan’s defence minister admits communication failures in soldier’s death",
+      "link": "https://www.myjoyonline.com/japans-defence-minister-admits-communication-failures-in-soldiers-death/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T04:58:00.000Z",
+      "summary": "Japanese Defence Minister Shinjiro Koizumi has acknowledged he did not properly communicate with top officials about the death of a soldier during a \"private training session\" two months…",
+      "categories": [
+        "International",
+        "Japan",
+        "Soldier"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Crowd crush kills 19 in Nigeria after false report of Christmas food handout",
       "link": "https://www.myjoyonline.com/crowd-crush-kills-19-in-nigeria-after-false-report-of-christmas-food-handout/",
@@ -98,33 +124,6 @@ window.GDC_PAPERS = {
         "Technology",
         "AI hack",
         "South Korea"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Adjoa Andoh, other UK stars back appeal so no-one dies alone in hospital",
-      "link": "https://www.myjoyonline.com/adjoa-andoh-other-uk-stars-back-appeal-so-no-one-dies-alone-in-hospital/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T03:45:00.000Z",
-      "summary": "A charity providing companionship to dying patients in London hospitals has won the backing of celebrities including Sir Stephen Fry, Shobna Gulati and Adjoa Andoh.",
-      "categories": [
-        "International",
-        "Adjoa Andoh",
-        "Dying alone"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Bruce Willis’ wife calls for US dementia registry",
-      "link": "https://www.myjoyonline.com/bruce-willis-wife-calls-for-us-dementia-registry/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T03:37:00.000Z",
-      "summary": "The wife of actor Bruce Willis is urging US lawmakers to establish a national dementia registry to better track cases, which she argues would improve research into the disease.",
-      "categories": [
-        "International",
-        "Movies",
-        "Bruce Willis",
-        "dementia"
       ],
       "site": "https://www.myjoyonline.com/"
     },
