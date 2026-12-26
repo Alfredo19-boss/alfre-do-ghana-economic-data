@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-26T20:06:39.421Z",
+  "updated": "2026-12-26T20:16:40.455Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "MTN donates 100 baby hampers to Christmas Day newborns at KATH",
+      "link": "https://www.myjoyonline.com/mtn-donates-100-baby-hampers-to-christmas-day-newborns-at-kath/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T20:03:43.000Z",
+      "summary": "MTN Ghana has donated 100 baby hampers to babies born on Christmas Day at the Komfo Anokye Teaching Hospital,as part of its annual Christmas baby hamper initiative.",
+      "categories": [
+        "Regional",
+        "Komfo Anokye Teaching Hospital",
+        "MTN Ghana"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Christmas without the rush: How Kumasi traders are counting losses in a season meant for profit",
       "link": "https://www.myjoyonline.com/christmas-without-the-rush-how-kumasi-traders-are-counting-losses-in-a-season-meant-for-profit/",
@@ -148,24 +161,6 @@ window.GDC_PAPERS = {
         "National",
         "Photo Story",
         "Joy FM Family Party in the Park"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "GPL 2026/27: Vision FC stun Asante Kotoko with emphatic 3-0 victory",
-      "link": "https://www.myjoyonline.com/gpl-2026-27-vision-fc-stun-asante-kotoko-with-emphatic-3-0-victory/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T17:46:19.000Z",
-      "summary": "Vision FC thrashed Asante Kotoko 3-0 at the Accra Sports Stadium on Saturday in their Matchweek 16 Ghana Premier League encounter. Ruben Quaye was the standout performer, scoring twice in…",
-      "categories": [
-        "Football",
-        "HP Sports 1",
-        "National",
-        "Sports",
-        "Asante Kotoko",
-        "Haruna Mubarak",
-        "Ruben Quaye",
-        "Vision FC"
       ],
       "site": "https://www.myjoyonline.com/"
     },
