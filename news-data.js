@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-27T07:20:15.735Z",
+  "updated": "2026-12-27T08:10:16.082Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "While Ghana Celebrates, Harmattan Fires Are Quietly Burning Next Year’s Food",
+      "link": "https://thehighstreetjournal.com/while-ghana-celebrates-harmattan-fires-are-quietly-burning-next-years-food/",
+      "source": "The High Street Journal",
+      "published": "2026-12-27T08:00:49.000Z",
+      "summary": "Harmattan bushfires are quietly destroying farms in Jeffisi, the North, Ashanti, and Volta, threatening maize prices and food security unless urgent action is taken."
+    },
     {
       "title": "24-Hour Economy Secures $5.5bn Investment Agreements For 33 Projects To Boost Business Competitiveness",
       "link": "https://thehighstreetjournal.com/24-hour-economy-secures-5-5bn-investment-agreements-for-33-projects-to-boost-business-competitiveness/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-22T05:00:00.000Z",
       "summary": "The GH¢5 banknote spelling error exposes weaknesses in Bank of Ghana oversight, raising broader concerns about institutional accountability, quality assurance and public trust."
-    },
-    {
-      "title": "West Africa-to-Asia Oil Tanker Freight Rates Jump 56% Amid Shipping Disruptions",
-      "link": "https://thehighstreetjournal.com/west-africatoasia-oiltanker-freight-rates/",
-      "source": "The High Street Journal",
-      "published": "2026-12-22T05:00:00.000Z",
-      "summary": "Freight rates for very large crude carriers transporting oil from West Africa to Asia surged 56% month-on-month in October, highlighting rising transportation costs and growing pressure on…"
     }
   ]
 };
