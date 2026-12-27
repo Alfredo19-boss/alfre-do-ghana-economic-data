@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-27T08:10:16.082Z",
+  "updated": "2026-12-27T08:30:15.809Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Decoupling alone will not solve port congestion – Borderless Alliance",
+      "link": "https://www.ghanabusinessnews.com/2026/12/27/decoupling-alone-will-not-solve-port-congestion-borderless-alliance/",
+      "source": "Ghana Business News",
+      "published": "2026-12-27T08:28:00.000Z",
+      "summary": "Mr Ziad Hamoui, the Chairman of Borderless Alliance, has cautioned that separating shipping-line cargo release from customs clearance alone will not resolve congestion and delays at Ghana’s…"
+    },
     {
       "title": "While Ghana Celebrates, Harmattan Fires Are Quietly Burning Next Year’s Food",
       "link": "https://thehighstreetjournal.com/while-ghana-celebrates-harmattan-fires-are-quietly-burning-next-years-food/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-22T05:00:00.000Z",
       "summary": "The Luckiest is targeting expansion into Nigeria in 2027 after recording its strongest sales performance in four seasons, doubling its top prize to GH¢5 million and renewing its partnership…"
-    },
-    {
-      "title": "Banknote Error Puts BoG’s Quality Controls Under the Magnifier",
-      "link": "https://thehighstreetjournal.com/banknote-error-puts-bogs-quality-controls-under-the-magnifier/",
-      "source": "The High Street Journal",
-      "published": "2026-12-22T05:00:00.000Z",
-      "summary": "The GH¢5 banknote spelling error exposes weaknesses in Bank of Ghana oversight, raising broader concerns about institutional accountability, quality assurance and public trust."
     }
   ]
 };
