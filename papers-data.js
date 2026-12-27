@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-27T12:26:47.918Z",
+  "updated": "2026-12-27T12:36:47.721Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,22 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Cocaine trafficking suspect arrested after nearly 2 years of surveillance over $350m drug case",
+      "link": "https://www.myjoyonline.com/cocaine-trafficking-suspect-arrested-after-nearly-2-years-of-surveillance-over-350m-drug-case/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-27T12:33:10.000Z",
+      "summary": "A Ghanaian businessman suspected of involvement in a major cocaine trafficking operation, Charles Hagan, popularly known as Panya, has reportedly been arrested by intelligence operatives at…",
+      "categories": [
+        "National",
+        "Arrest",
+        "Charles Hagan",
+        "Cocaine",
+        "Drug",
+        "Surveillance"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Philip Nai & Friends screens and feeds about 2,000 underprivileged children in La",
       "link": "https://www.myjoyonline.com/philip-nai-friends-screens-and-feeds-about-2000-underprivileged-children-in-la/",
@@ -119,19 +135,6 @@ window.GDC_PAPERS = {
         "Dr Mahamudu Bawumia",
         "NDC",
         "NPP",
-        "Tony Aidoo"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Tony Aidoo warns NDC executives against premature flagbearer politics",
-      "link": "https://www.myjoyonline.com/tony-aidoo-warns-ndc-executives-against-premature-flagbearer-politics/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-27T03:31:00.000Z",
-      "summary": "A leading member of the National Democratic Congress (NDC), Dr Tony Aidoo, has cautioned the party’s newly elected national executives against premature flagbearer politics ahead of the…",
-      "categories": [
-        "Politics",
-        "NDC",
         "Tony Aidoo"
       ],
       "site": "https://www.myjoyonline.com/"
