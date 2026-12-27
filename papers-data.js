@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-27T12:56:49.360Z",
+  "updated": "2026-12-27T13:06:48.474Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,12 +21,29 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Musah Superior: Agricultural transformation or another catalogue of promises? Mahama must account for his manifesto",
+      "link": "https://www.myjoyonline.com/musah-superior-agricultural-transformation-or-another-catalogue-of-promises-mahama-must-account-for-his-manifesto/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-27T13:02:49.000Z",
+      "summary": "The NDC rode into power in 2024 on a go-getting agricultural transformation agenda, promising to reposition agriculture as a major engine of economic growth, industrialisation, and job…",
+      "categories": [
+        "HP Opinion 1",
+        "National",
+        "Opinion",
+        "Agriculture",
+        "Mahama",
+        "Musah Superior"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Democracy Hub announces December 30 tour of galamsey-affected communities",
       "link": "https://www.myjoyonline.com/democracy-hub-announces-december-30-tour-of-galamsey-affected-communities/",
       "source": "MyJoyOnline",
       "published": "2026-12-27T12:51:53.000Z",
       "summary": "Democracy Hub will on December 30 embark on a tour of communities affected by illegal mining to assess the destruction of water bodies and farmlands and engage residents on the impact of…",
       "categories": [
+        "HP News 7",
         "National",
         "News",
         "Democracy Hub",
@@ -117,21 +134,6 @@ window.GDC_PAPERS = {
         "Children",
         "La Traditional Council",
         "Philip Nai & Friends"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "John Jinapor presents 181 motorbikes to NDC branch chairmen in Yapei-Kusawgu",
-      "link": "https://www.myjoyonline.com/john-jinapor-presents-181-motorbikes-to-ndc-branch-chairmen-in-yapei-kusawgu/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-27T06:11:55.000Z",
-      "summary": "The Member of Parliament for Yapei-Kusawgu and Minister for Energy and Green Transition, Dr John Abdulai Jinapor, has presented 181 brand-new motorbikes to National Democratic Congress…",
-      "categories": [
-        "National",
-        "John Jinapor",
-        "Motorbikes",
-        "NDC",
-        "Yapei-Kusawgu"
       ],
       "site": "https://www.myjoyonline.com/"
     },

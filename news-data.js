@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-27T12:56:18.479Z",
+  "updated": "2026-12-27T13:06:17.884Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "24-Hour Economy Creates 3,100 Jobs As Ports, DVLA Expand Shift Operations",
+      "link": "https://thehighstreetjournal.com/24-hour-economy-creates-3100-jobs-as-ports-dvla-expand-shift-operations/",
+      "source": "The High Street Journal",
+      "published": "2026-12-27T13:00:13.000Z",
+      "summary": "Ghana’s 24-Hour Economy has generated 3,100 jobs at GPHA and DVLA, while 268 filling stations and 33 private companies have adopted multi-shift operations."
+    },
     {
       "title": "Nearly GH¢5 Trillion Passed Through Ghana’s Mobile Money Platforms in Ten Months",
       "link": "https://thehighstreetjournal.com/nearly-gh%c2%a25-trillion-passed-through-ghanas-mobile-money-platforms-in-ten-months/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "Ghana Business News",
       "published": "2026-12-22T07:24:00.000Z",
       "summary": "Germany called on Monday for the United Nations Security Council to settle the succession of outgoing UN Secretary General António Guterres as quickly as possible."
-    },
-    {
-      "title": "Long Queues At Accra Int’l Airport Frustrate Passengers As Festive Travel Peaks",
-      "link": "https://thehighstreetjournal.com/long-queues-at-accra-intl-airport-frustrate-passengers-as-festive-travel-peaks/",
-      "source": "The High Street Journal",
-      "published": "2026-12-22T05:05:00.000Z",
-      "summary": "Festive travel surge exposes pressure on Accra airport screening and passenger processing as travellers complain of lengthy queues."
     }
   ]
 };
