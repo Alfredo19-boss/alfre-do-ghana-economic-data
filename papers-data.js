@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-27T12:36:47.721Z",
+  "updated": "2026-12-27T12:46:48.505Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -28,6 +28,7 @@ window.GDC_PAPERS = {
       "summary": "A Ghanaian businessman suspected of involvement in a major cocaine trafficking operation, Charles Hagan, popularly known as Panya, has reportedly been arrested by intelligence operatives at…",
       "categories": [
         "National",
+        "Top Story",
         "Arrest",
         "Charles Hagan",
         "Cocaine",
@@ -86,6 +87,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-27T05:41:00.000Z",
       "summary": "Latvian authorities have ended the criminal investigation into the death of Ghanaian student Nana Agyei Ahyia, ruling that the evidence gathered does not establish that a criminal offence…",
       "categories": [
+        "HP News 2",
         "National",
         "Ghanaian",
         "Latvia",
@@ -100,6 +102,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-27T04:36:00.000Z",
       "summary": "A leading member of the National Democratic Congress (NDC), Dr Tony Aidoo, has cautioned the party against sidelining its experienced communicators following the recent change in national…",
       "categories": [
+        "HP News 9",
         "Politics",
         "Communicators",
         "NDC",
