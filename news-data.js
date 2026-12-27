@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-27T10:00:15.847Z",
+  "updated": "2026-12-27T11:36:17.807Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "When Scarcity Backfires: How Festive Beverage Shortages Are Quietly Pushing Consumers to Rival Brands",
+      "link": "https://thehighstreetjournal.com/when-scarcity-backfires-how-festive-beverage-shortages-are-quietly-pushing-consumers-to-rival-brands/",
+      "source": "The High Street Journal",
+      "published": "2026-12-27T10:00:12.000Z",
+      "summary": "Repeated festive beverage shortages and wholesalers’ conditional-selling tactics frustrate retailers and push loyal consumers toward rivals, potentially eroding long-term demand for scarce…"
+    },
     {
       "title": "ECG activates Katamanso substation to improve electricity supply",
       "link": "https://www.ghanabusinessnews.com/2026/12/27/ecg-activates-katamanso-substation-to-improve-electricity-supply/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-22T05:03:00.000Z",
       "summary": "Afreximbank warns that worsening crop prospects in Ghana and Côte d’Ivoire, alongside climate threats and geopolitical disruptions, are exposing African commodity exporters to renewed…"
-    },
-    {
-      "title": "The AI & Big Tech Compute Hunt: Africa as the New Infrastructure Frontier",
-      "link": "https://thehighstreetjournal.com/the-ai-big-tech-compute-hunt-africa-as-the-new-infrastructure-frontier/",
-      "source": "The High Street Journal",
-      "published": "2026-12-22T05:02:00.000Z",
-      "summary": "As artificial intelligence expands globally, tech giants seek African land and resources for data centers. However, holding under 3% of global capacity and facing massive power deficits…"
     }
   ]
 };
