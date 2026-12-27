@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-27T13:06:48.474Z",
+  "updated": "2026-12-27T13:16:48.429Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,35 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Essential services remain operational despite laboratory workers’ strike – Korle Bu",
+      "link": "https://www.myjoyonline.com/essential-services-remain-operational-despite-laboratory-workers-strike-korle-bu/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-27T13:14:43.000Z",
+      "summary": "Management of the Korle Bu Teaching Hospital says essential healthcare services remain operational despite an ongoing strike by the hospital’s chapter of the Medical Laboratory Professional…",
+      "categories": [
+        "National",
+        "Korle Bu",
+        "laboratory workers",
+        "Strike"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Mahama’s catastrophic failure on galamsey – Musah Superior writes",
+      "link": "https://www.myjoyonline.com/mahamas-catastrophic-failure-on-galamsey-musah-superior-writes/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-27T13:08:31.000Z",
+      "summary": "When John Mahama and the National Democratic Congress (NDC) returned to power in 2025, they did so on a wave of public anger over illegal mining, or galamsey. For years, the leadership of…",
+      "categories": [
+        "HP Opinion 2",
+        "Opinion",
+        "Galamsey",
+        "Mahama",
+        "Musah Superior"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Musah Superior: Agricultural transformation or another catalogue of promises? Mahama must account for his manifesto",
       "link": "https://www.myjoyonline.com/musah-superior-agricultural-transformation-or-another-catalogue-of-promises-mahama-must-account-for-his-manifesto/",
@@ -103,37 +132,6 @@ window.GDC_PAPERS = {
         "Appointees",
         "President John Mahama",
         "Savannah region"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Cocaine trafficking suspect arrested after nearly 2 years of surveillance over $350m drug case",
-      "link": "https://www.myjoyonline.com/cocaine-trafficking-suspect-arrested-after-nearly-2-years-of-surveillance-over-350m-drug-case/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-27T12:33:10.000Z",
-      "summary": "A Ghanaian businessman suspected of involvement in a major cocaine trafficking operation, Charles Hagan, popularly known as Panya, has reportedly been arrested by intelligence operatives at…",
-      "categories": [
-        "National",
-        "Top Story",
-        "Arrest",
-        "Charles Hagan",
-        "Cocaine",
-        "Drug",
-        "Surveillance"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Philip Nai & Friends screens and feeds about 2,000 underprivileged children in La",
-      "link": "https://www.myjoyonline.com/philip-nai-friends-screens-and-feeds-about-2000-underprivileged-children-in-la/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-27T09:54:50.000Z",
-      "summary": "About 2,000 underprivileged children in La benefited from free health screenings, food, drinks and gifts at the seventh edition of the Philip Nai & Friends Christmas Charity Outreach. The…",
-      "categories": [
-        "Events",
-        "Children",
-        "La Traditional Council",
-        "Philip Nai & Friends"
       ],
       "site": "https://www.myjoyonline.com/"
     },
