@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-27T05:20:45.033Z",
+  "updated": "2026-12-27T06:20:44.852Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "John Jinapor presents 181 motorbikes to NDC branch chairmen in Yapei-Kusawgu",
+      "link": "https://www.myjoyonline.com/john-jinapor-presents-181-motorbikes-to-ndc-branch-chairmen-in-yapei-kusawgu/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-27T06:11:55.000Z",
+      "summary": "The Member of Parliament for Yapei-Kusawgu and Minister for Energy and Green Transition, Dr John Abdulai Jinapor, has presented 181 brand-new motorbikes to National Democratic Congress…",
+      "categories": [
+        "National",
+        "John Jinapor",
+        "Motorbikes",
+        "NDC",
+        "Yapei-Kusawgu"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Maize price crashes from GH¢600 to GH¢180 as Sissala farmers demand Grains Board",
       "link": "https://www.myjoyonline.com/maize-price-crashes-from-gh%c2%a2600-to-gh%c2%a2180-as-sissala-farmers-demand-grains-board/",
@@ -113,20 +128,6 @@ window.GDC_PAPERS = {
         "Boko Haram militants",
         "Chad president",
         "Niger"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ablakwa to take right-hand-drive vehicle import ban petition to Mahama",
-      "link": "https://www.myjoyonline.com/ablakwa-to-take-right-hand-drive-vehicle-import-ban-petition-to-mahama/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T23:54:00.000Z",
-      "summary": "Foreign Affairs Minister Samuel Okudzeto Ablakwa has pledged to present a petition from Ghanaian exporters and members of the Ghanaian community in Japan to President John Mahama over the…",
-      "categories": [
-        "National",
-        "Japan",
-        "Right-hand drive vehicle",
-        "Samuel Okudzeto Ablakwa"
       ],
       "site": "https://www.myjoyonline.com/"
     },

@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-27T05:20:14.876Z",
+  "updated": "2026-12-27T06:20:14.442Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
