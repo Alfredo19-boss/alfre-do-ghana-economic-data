@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-27T19:37:51.191Z",
+  "updated": "2026-12-27T20:07:51.283Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,33 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "GRA Customs seizes 6,000 gallons of smuggled cooking oil",
+      "link": "https://www.myjoyonline.com/gra-customs-seizes-6000-gallons-of-smuggled-cooking-oil/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-27T19:57:54.000Z",
+      "summary": "The Ghana Revenue Authority (GRA) has seized 6,000 gallons of cooking oil, packaged in 25-litre containers, smuggled into the country through an unapproved route, in defiance of a directive…",
+      "categories": [
+        "HP News 3",
+        "National",
+        "GRA",
+        "smuggled cooking oil"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+      "link": "https://www.myjoyonline.com/funeral-held-for-hezbollah-commander-killed-in-israeli-strike/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-27T19:56:14.000Z",
+      "summary": "Crowds of supporters have taken to the streets of Beirut for the funeral of Hezbollah's top military commander who was assassinated in an Israeli air strike in the south of the Lebanese…",
+      "categories": [
+        "International",
+        "Funeral",
+        "Hezbollah"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Haruna Iddrisu’s office disassociates itself from 2028 presidential campaign flyer",
       "link": "https://www.myjoyonline.com/haruna-iddrisus-office-disassociates-itself-from-2028-presidential-campaign-flyer/",
@@ -108,37 +135,6 @@ window.GDC_PAPERS = {
         "National",
         "expired products",
         "FDA"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "MELPWU strike: Korle Bu secures approvals to appoint substantive Allied Health Director",
-      "link": "https://www.myjoyonline.com/melpwu-strike-korle-bu-secures-approvals-to-appoint-substantive-allied-health-director/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-27T18:29:00.000Z",
-      "summary": "Korle Bu Teaching Hospital has secured the necessary regulatory approvals to proceed with the appointment of a substantive Director for its proposed Allied Health Professionals Directorate…",
-      "categories": [
-        "Health",
-        "National",
-        "Top Story",
-        "Allied Health Director",
-        "MELPWU strike"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "NDC removes unauthorised Asiedu Nketiah campaign billboards in Sunyani",
-      "link": "https://www.myjoyonline.com/ndc-removes-unauthorised-asiedu-nketiah-campaign-billboards-in-sunyani/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-27T18:17:37.000Z",
-      "summary": "Residents of Sunyani in the Bono Region woke up on Christmas Eve, December 24, 2026, to find large billboards bearing the image of the immediate past National Democratic Congress (NDC)…",
-      "categories": [
-        "HP News 2",
-        "National",
-        "Asiedu Nketiah",
-        "campaign billboards",
-        "NDC",
-        "Sunyani"
       ],
       "site": "https://www.myjoyonline.com/"
     },
