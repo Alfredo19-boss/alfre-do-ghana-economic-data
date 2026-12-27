@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-27T08:30:15.809Z",
+  "updated": "2026-12-27T08:40:15.550Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -16,11 +16,25 @@ window.GDC_NEWS = {
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (not an RSS/Atom feed)",
     "The High Street Journal: 10/10 stories",
-    "Ghana Business News: 4/10 stories",
+    "Ghana Business News: 5/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "ECG activates Katamanso substation to improve electricity supply",
+      "link": "https://www.ghanabusinessnews.com/2026/12/27/ecg-activates-katamanso-substation-to-improve-electricity-supply/",
+      "source": "Ghana Business News",
+      "published": "2026-12-27T08:38:24.000Z",
+      "summary": "The Electricity Company of Ghana (ECG), Accra East Region, has commenced operations at a new substation at Katamanso to improve electricity supply and reduce frequent power interruptions in…"
+    },
+    {
+      "title": "24-Hour Economy: Ports create 1,400 jobs, DVLA 1,700; 268 filling stations operate shifts",
+      "link": "https://www.ghanabusinessnews.com/2026/12/27/24-hour-economy-ports-create-1400-jobs-dvla-1700-268-filling-stations-operate-shifts/",
+      "source": "Ghana Business News",
+      "published": "2026-12-27T08:32:33.000Z",
+      "summary": "The Ghana Ports and Harbours Authority (GPHA) has created about 1,400 jobs, while the Driver and Vehicle Licensing Authority (DVLA) has generated 1,700 jobs under the government’s 24-Hour…"
+    },
     {
       "title": "Decoupling alone will not solve port congestion – Borderless Alliance",
       "link": "https://www.ghanabusinessnews.com/2026/12/27/decoupling-alone-will-not-solve-port-congestion-borderless-alliance/",
@@ -1056,20 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-22T05:02:00.000Z",
       "summary": "As artificial intelligence expands globally, tech giants seek African land and resources for data centers. However, holding under 3% of global capacity and facing massive power deficits…"
-    },
-    {
-      "title": "Your Dream Car Could Come With a Monthly Subscription Bill",
-      "link": "https://thehighstreetjournal.com/your-dream-car-could-come-with-a-monthly-subscription-bill/",
-      "source": "The High Street Journal",
-      "published": "2026-12-22T05:01:00.000Z",
-      "summary": "Automakers turn to monthly subscriptions for vehicle features, opening new revenue streams while potentially increasing the cost of car ownership."
-    },
-    {
-      "title": "The Luckiest Eyes Nigeria after Strongest Season Yet",
-      "link": "https://thehighstreetjournal.com/the-luckiest-eyes-nigeria-after-strongest-season-yet/",
-      "source": "The High Street Journal",
-      "published": "2026-12-22T05:00:00.000Z",
-      "summary": "The Luckiest is targeting expansion into Nigeria in 2027 after recording its strongest sales performance in four seasons, doubling its top prize to GH¢5 million and renewing its partnership…"
     }
   ]
 };
