@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-27T04:20:45.753Z",
+  "updated": "2026-12-27T04:30:46.033Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Chad President Deby says Boko Haram militants who killed 56 fled to Niger",
+      "link": "https://www.myjoyonline.com/chad-president-deby-says-boko-haram-militants-who-killed-56-fled-to-niger/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-27T00:05:00.000Z",
+      "summary": "The president of Chad, Mahamat Idriss Deby, said on Saturday that Boko Haram militants ‌who killed 56 Chadian soldiers and wounded 145 others had fled to Niger.",
+      "categories": [
+        "Africa",
+        "Boko Haram militants",
+        "Chad president",
+        "Niger"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Ablakwa to take right-hand-drive vehicle import ban petition to Mahama",
       "link": "https://www.myjoyonline.com/ablakwa-to-take-right-hand-drive-vehicle-import-ban-petition-to-mahama/",
@@ -111,19 +125,6 @@ window.GDC_PAPERS = {
         "International",
         "Cuba",
         "US"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
-      "link": "https://www.myjoyonline.com/hezbollah-protests-hit-airport-again-after-christmas-pause-in-beirut/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T22:17:00.000Z",
-      "summary": "Anti-government protests by Hezbollah supporters - suspended for two days over Christmas - have resumed in Lebanon, with roads leading to Beirut airport blocked again.",
-      "categories": [
-        "International",
-        "Beirut",
-        "Hezbollah"
       ],
       "site": "https://www.myjoyonline.com/"
     },
