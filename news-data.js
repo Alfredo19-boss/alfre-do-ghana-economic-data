@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-27T17:57:20.985Z",
+  "updated": "2026-12-27T18:07:21.254Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Rural Enterprise Development Offers New Income Opportunities For Women In Savannah Region",
+      "link": "https://thehighstreetjournal.com/rural-enterprise-development-offers-new-income-opportunities-for-women-in-savannah-region/",
+      "source": "The High Street Journal",
+      "published": "2026-12-27T18:00:00.000Z",
+      "summary": "Women in Savannah Region are building rural enterprises through soap production, livestock rearing and improved cooking technologies, with cooperative registration and savings plans…"
+    },
     {
       "title": "Ghana’s Decentralisation Reforms Target Local Business Growth, Jobs And Improved Service Delivery",
       "link": "https://thehighstreetjournal.com/ghanas-decentralisation-reforms-target-local-business-growth-jobs-and-improved-service-delivery/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-22T09:18:26.000Z",
       "summary": "Bank of Ghana (BoG) Governor Dr Johnson Asiama has revealed that Ghana’s banking sector assets have surged to GH¢513 billion, with significant improvements in asset quality, capital…"
-    },
-    {
-      "title": "Ecobank, Visa International launch Tokenisation",
-      "link": "https://www.myjoyonline.com/ecobank-visa-international-launch-tokenisation/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T09:14:28.000Z",
-      "summary": "Ecobank Ghana, in partnership with Visa and Swoo Pay, has introduced a secure and convenient contactless payment solution, enabling its Visa debit and prepaid cardholders to make payments…"
     }
   ]
 };

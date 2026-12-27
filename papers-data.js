@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-27T17:57:50.958Z",
+  "updated": "2026-12-27T18:07:52.327Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "'Unauthorised and fabricated': Haruna Iddrisu's Office rejects 2028 campaign poster",
+      "link": "https://www.graphic.com.gh/news/politics/unauthorised-and-fabricated-haruna-iddrisus-office-rejects-2028-campaign-poster.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-27T18:00:06.000Z",
+      "summary": "",
+      "categories": [
+        "Politics"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "GPL 26/27: Medeama stretch winning run after Bechem win",
       "link": "https://www.myjoyonline.com/gpl-26-27-medeama-stretch-winning-run-after-bechem-win/",
@@ -285,17 +296,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/two-completed-chps-compounds-handed-over-for-use-at-wuyumbo-and-meme-communities-in-kpandai-district.html",
       "source": "Daily Graphic",
       "published": "2026-12-26T18:12:43.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Ablakwa to present exporters' petition on right-hand-drive vehicle ban to Prez Mahama",
-      "link": "https://www.graphic.com.gh/news/general-news/ablakwa-to-present-exporters-petition-on-right-hand-drive-vehicle-ban-to-prez-mahama.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-26T18:02:26.000Z",
       "summary": "",
       "categories": [
         "General News"
