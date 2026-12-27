@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-27T00:04:49.839Z",
+  "updated": "2026-12-27T03:44:49.285Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "US ambassador says Cuba’s regime is ‘shaky’ as military activity draws attention",
+      "link": "https://www.myjoyonline.com/us-ambassador-says-cubas-regime-is-shaky-as-military-activity-draws-attention/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T22:30:00.000Z",
+      "summary": "US Ambassador to the UN Mike Waltz has said Cuba's regime is \"shaky\" and \"losing its footing\".",
+      "categories": [
+        "International",
+        "Cuba",
+        "US"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
       "link": "https://www.myjoyonline.com/hezbollah-protests-hit-airport-again-after-christmas-pause-in-beirut/",
@@ -109,22 +122,6 @@ window.GDC_PAPERS = {
         "Jordan Ayew",
         "Middlesbrough",
         "Sheffield United"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Joseph Opoku strikes late as Swansea City snatch draw at Wolves",
-      "link": "https://www.myjoyonline.com/joseph-opoku-strikes-late-as-swansea-city-snatch-draw-at-wolves/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T21:04:36.000Z",
-      "summary": "Ghana forward Joseph Opoku scored a dramatic 91st-minute equaliser as Swansea City rescued a 2-2 Boxing Day draw against Wolverhampton Wanderers at Molineux on Saturday, December 26, 2026…",
-      "categories": [
-        "Football",
-        "Sports",
-        "Adamu Benin Abdul Karim",
-        "Joseph Opoku",
-        "Swansea City",
-        "Wolves"
       ],
       "site": "https://www.myjoyonline.com/"
     },
