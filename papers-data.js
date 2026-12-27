@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-27T04:40:45.283Z",
+  "updated": "2026-12-27T04:50:45.756Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "‘It appears the Special Prosecutor Kissi Agyebeng is compromised’ – Manasseh Azure",
+      "link": "https://www.myjoyonline.com/it-appears-the-special-prosecutor-kissi-agyebeng-is-compromised-manasseh-azure/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-27T02:26:00.000Z",
+      "summary": "Investigative journalist Manasseh Azure Awuni has raised serious questions about the credibility of Special Prosecutor Kissi Agyebeng, suggesting that he may be compromised in the handling…",
+      "categories": [
+        "National",
+        "Kissi Agyebeng",
+        "Office of the Special Prosecutor’s (OSP)"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Three children, one woman stabbed to death in Florida",
       "link": "https://www.myjoyonline.com/three-children-one-woman-stabbed-to-death-in-florida/",
@@ -110,21 +123,6 @@ window.GDC_PAPERS = {
         "Football",
         "Hull City",
         "Liverpool"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Another ‘huge mistake’ – even Maresca says Donnarumma may need rest",
-      "link": "https://www.myjoyonline.com/another-huge-mistake-even-maresca-says-donnarumma-may-need-rest/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T22:41:00.000Z",
-      "summary": "Manchester City manager Enzo Maresca has been unwavering in his support for goalkeeper Gianluigi Donnarumma this season - but the Italy international's latest mistake could finally be a…",
-      "categories": [
-        "Football",
-        "Enzo Maresca",
-        "Gianluigi Donnarumma",
-        "Man City",
-        "Newcastle"
       ],
       "site": "https://www.myjoyonline.com/"
     },
