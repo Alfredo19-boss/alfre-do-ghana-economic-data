@@ -1,5 +1,5 @@
 window.GDC_MARKETS = {
-  "updated": "2026-12-27T02:04:17.054Z",
+  "updated": "2026-12-27T02:14:17.135Z",
   "note": "Market prices as last traded, from Yahoo Finance, with the cedi pairs on a daily mid-market rate. Exchanges close overnight and at weekends, so a price carries the moment it was quoted.",
   "source": "Yahoo Finance, with daily mid-market rates for the cedi",
   "log": [
@@ -6256,11 +6256,11 @@ window.GDC_MARKETS = {
         "name": "Bitcoin",
         "unit": "US$",
         "dec": 0,
-        "value": 49325.93,
+        "value": 49185.27,
         "prev": 46998.785,
-        "change": 2327.14,
-        "pct": 4.95,
-        "at": "2026-12-27T02:04:12.000Z",
+        "change": 2186.48,
+        "pct": 4.65,
+        "at": "2026-12-27T02:14:09.000Z",
         "history": [
           {
             "date": "2026-09-16",
@@ -6672,7 +6672,7 @@ window.GDC_MARKETS = {
           },
           {
             "date": "2026-12-27",
-            "value": 49325.93
+            "value": 49185.27
           }
         ]
       },
@@ -6681,11 +6681,11 @@ window.GDC_MARKETS = {
         "name": "Ethereum",
         "unit": "US$",
         "dec": 0,
-        "value": 1581.67,
+        "value": 1577.02,
         "prev": 1524.1122,
-        "change": 57.5578,
-        "pct": 3.78,
-        "at": "2026-12-27T02:04:08.000Z",
+        "change": 52.9078,
+        "pct": 3.47,
+        "at": "2026-12-27T02:14:12.000Z",
         "history": [
           {
             "date": "2026-09-16",
@@ -7097,7 +7097,7 @@ window.GDC_MARKETS = {
           },
           {
             "date": "2026-12-27",
-            "value": 1581.67
+            "value": 1577.02
           }
         ]
       }
@@ -9687,7 +9687,7 @@ window.GDC_MARKETS = {
         "prev": 1.2783,
         "change": 0.0013,
         "pct": 0.1,
-        "at": "2026-12-26T22:15:42.000Z",
+        "at": "2026-12-27T02:13:41.000Z",
         "history": [
           {
             "date": "2026-09-16",
@@ -10075,6 +10075,10 @@ window.GDC_MARKETS = {
           },
           {
             "date": "2026-12-26",
+            "value": 1.2796
+          },
+          {
+            "date": "2026-12-27",
             "value": 1.2796
           }
         ]
