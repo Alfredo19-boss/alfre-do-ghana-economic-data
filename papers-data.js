@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-27T04:30:46.033Z",
+  "updated": "2026-12-27T04:40:45.283Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Three children, one woman stabbed to death in Florida",
+      "link": "https://www.myjoyonline.com/three-children-one-woman-stabbed-to-death-in-florida/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-27T02:08:00.000Z",
+      "summary": "Three young children ​and a woman were found stabbed to death in an apartment on Saturday morning in ‌St. Petersburg, Florida, after a man called 911 emergency to report that he had killed…",
+      "categories": [
+        "International",
+        "Florida",
+        "Stabbing"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Chad President Deby says Boko Haram militants who killed 56 fled to Niger",
       "link": "https://www.myjoyonline.com/chad-president-deby-says-boko-haram-militants-who-killed-56-fled-to-niger/",
@@ -112,19 +125,6 @@ window.GDC_PAPERS = {
         "Gianluigi Donnarumma",
         "Man City",
         "Newcastle"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "US ambassador says Cuba’s regime is ‘shaky’ as military activity draws attention",
-      "link": "https://www.myjoyonline.com/us-ambassador-says-cubas-regime-is-shaky-as-military-activity-draws-attention/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T22:30:00.000Z",
-      "summary": "US Ambassador to the UN Mike Waltz has said Cuba's regime is \"shaky\" and \"losing its footing\".",
-      "categories": [
-        "International",
-        "Cuba",
-        "US"
       ],
       "site": "https://www.myjoyonline.com/"
     },
