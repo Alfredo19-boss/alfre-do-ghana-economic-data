@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-27T12:46:48.505Z",
+  "updated": "2026-12-27T12:56:49.360Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,75 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Democracy Hub announces December 30 tour of galamsey-affected communities",
+      "link": "https://www.myjoyonline.com/democracy-hub-announces-december-30-tour-of-galamsey-affected-communities/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-27T12:51:53.000Z",
+      "summary": "Democracy Hub will on December 30 embark on a tour of communities affected by illegal mining to assess the destruction of water bodies and farmlands and engage residents on the impact of…",
+      "categories": [
+        "National",
+        "News",
+        "Democracy Hub",
+        "Galamsey"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "‎MTN extends Christmas support to mothers and newborns at St. Anne Catholic Hospital",
+      "link": "https://www.myjoyonline.com/mtn-extends-christmas-support-to-mothers-and-newborns-at-st-anne-catholic-hospital/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-27T12:51:35.000Z",
+      "summary": "MTN Ghana has extended its annual corporate social responsibility initiative to St. Anne's Catholic Hospital in Damongo, Savannah Region, donating essential baby-care items worth thousands…",
+      "categories": [
+        "Regional",
+        "mothers and newborns",
+        "MTN Ghana",
+        "St. Anne Catholic Hospital"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Sissala farmers demand grains board after GH¢3m losses and price crash",
+      "link": "https://www.myjoyonline.com/sissala-farmers-demand-grains-board-after-gh%c2%a23m-losses-and-price-crash/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-27T12:50:47.000Z",
+      "summary": "Commercial farmers and youth leaders in the Sissala enclave have issued an urgent call for the establishment of a Sissala Grains Board and a common grain market to halt what they describe…",
+      "categories": [
+        "HP News 6",
+        "Regional",
+        "Grains Board",
+        "Sissala farmers"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Salaga North MP outlines development agenda, seeks second term",
+      "link": "https://www.myjoyonline.com/salaga-north-mp-outlines-development-agenda-seeks-second-term/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-27T12:46:49.000Z",
+      "summary": "The Member of Parliament for Salaga North, Alhassan Mumuni, has outlined an ambitious development agenda for the constituency, focusing on education, youth employment, agriculture…",
+      "categories": [
+        "Regional",
+        "Development agenda",
+        "Salaga North MP"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Two years down the line: A critical reflection on JM’s appointees from the Savannah Region",
+      "link": "https://www.myjoyonline.com/two-years-down-the-line-a-critical-reflection-on-jms-appointees-from-the-savannah-region/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-27T12:46:26.000Z",
+      "summary": "A golden opportunity, a disappointed grassroots and a generation of political ambitions under siege.",
+      "categories": [
+        "Opinion",
+        "Appointees",
+        "President John Mahama",
+        "Savannah region"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Cocaine trafficking suspect arrested after nearly 2 years of surveillance over $350m drug case",
       "link": "https://www.myjoyonline.com/cocaine-trafficking-suspect-arrested-after-nearly-2-years-of-surveillance-over-350m-drug-case/",
@@ -63,82 +132,6 @@ window.GDC_PAPERS = {
         "Motorbikes",
         "NDC",
         "Yapei-Kusawgu"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "NDC: Viral video of Mahama being booed in Damongo dates back to 2023",
-      "link": "https://www.myjoyonline.com/ndc-viral-video-of-mahama-being-booed-in-damongo-dates-back-to-2023/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-27T05:49:00.000Z",
-      "summary": "The Savannah Regional Secretariat of the National Democratic Congress (NDC) has rejected claims that President John Dramani Mahama was booed during a recent visit to Damongo, saying a video…",
-      "categories": [
-        "National",
-        "Damongo",
-        "Mahama",
-        "NDC"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Latvia closes probe into Ghanaian student’s death, finds no evidence of criminal wrongdoing",
-      "link": "https://www.myjoyonline.com/latvia-closes-probe-into-ghanaian-students-death-finds-no-evidence-of-criminal-wrongdoing/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-27T05:41:00.000Z",
-      "summary": "Latvian authorities have ended the criminal investigation into the death of Ghanaian student Nana Agyei Ahyia, ruling that the evidence gathered does not establish that a criminal offence…",
-      "categories": [
-        "HP News 2",
-        "National",
-        "Ghanaian",
-        "Latvia",
-        "Student"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "NDC must not sideline experienced communicators – Tony Aidoo",
-      "link": "https://www.myjoyonline.com/ndc-must-not-sideline-experienced-communicators-tony-aidoo/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-27T04:36:00.000Z",
-      "summary": "A leading member of the National Democratic Congress (NDC), Dr Tony Aidoo, has cautioned the party against sidelining its experienced communicators following the recent change in national…",
-      "categories": [
-        "HP News 9",
-        "Politics",
-        "Communicators",
-        "NDC",
-        "Sammy Gyamfi",
-        "Tony Aidoo"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "NPP has no campaign message for 2028 – Tony Aidoo claims",
-      "link": "https://www.myjoyonline.com/npp-has-no-campaign-message-for-2028-tony-aidoo-claims/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-27T04:18:00.000Z",
-      "summary": "Former Ghanaian Ambassador to the Netherlands and leading member of the National Democratic Congress (NDC), Dr Tony Aidoo, has claimed that the New Patriotic Party (NPP) has no credible…",
-      "categories": [
-        "Politics",
-        "Dr Mahamudu Bawumia",
-        "NDC",
-        "NPP",
-        "Tony Aidoo"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "NPP banking on Bawumia’s electoral exposure for 2028 – Tony Aidoo",
-      "link": "https://www.myjoyonline.com/npp-banking-on-bawumias-electoral-exposure-for-2028-tony-aidoo/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-27T03:59:00.000Z",
-      "summary": "A leading member of the National Democratic Congress (NDC), Dr Tony Aidoo, says the New Patriotic Party (NPP) is banking on Dr Mahamudu Bawumia’s extensive electoral exposure to gain an…",
-      "categories": [
-        "HP News 9",
-        "Politics",
-        "Dr Mahamudu Bawumia",
-        "NDC",
-        "NPP",
-        "Tony Aidoo"
       ],
       "site": "https://www.myjoyonline.com/"
     },
