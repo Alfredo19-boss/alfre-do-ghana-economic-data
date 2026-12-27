@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-27T18:37:50.741Z",
+  "updated": "2026-12-27T19:07:50.793Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "FDA destroys 300 tonnes of substandard products, urges vigilance this festive season",
+      "link": "https://www.myjoyonline.com/fda-destroys-300-tonnes-of-substandard-products-urges-vigilance-this-season/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-27T19:02:23.000Z",
+      "summary": "The Food and Drugs Authority (FDA) in the Central Region has destroyed a cumulative 300 tonnes of substandard and expired products during its quarterly safe disposal exercises in 2026.",
+      "categories": [
+        "National",
+        "expired products",
+        "FDA"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "MELPWU strike: Korle Bu secures approvals to appoint substantive Allied Health Director",
       "link": "https://www.myjoyonline.com/melpwu-strike-korle-bu-secures-approvals-to-appoint-substantive-allied-health-director/",
@@ -199,19 +212,6 @@ window.GDC_PAPERS = {
         "Sports"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Fighting corruption begins with individual responsibility – NCCE",
-      "link": "https://www.myjoyonline.com/fighting-corruption-begins-with-individual-responsibility-ncce/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-27T16:23:22.000Z",
-      "summary": "The National Commission for Civic Education (NCCE) has reminded young people that the fight against corruption begins with individual responsibility and a commitment to integrity in…",
-      "categories": [
-        "Regional",
-        "Corruption",
-        "NCCE"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Adiza Ibrahim’s Intentional Women Conference returns Tamale",
