@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-27T07:00:45.127Z",
+  "updated": "2026-12-27T07:10:45.411Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -64,6 +64,37 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "NPP has no campaign message for 2028 – Tony Aidoo claims",
+      "link": "https://www.myjoyonline.com/npp-has-no-campaign-message-for-2028-tony-aidoo-claims/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-27T04:18:00.000Z",
+      "summary": "Former Ghanaian Ambassador to the Netherlands and leading member of the National Democratic Congress (NDC), Dr Tony Aidoo, has claimed that the New Patriotic Party (NPP) has no credible…",
+      "categories": [
+        "Politics",
+        "Dr Mahamudu Bawumia",
+        "NDC",
+        "NPP",
+        "Tony Aidoo"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "NPP banking on Bawumia’s electoral exposure for 2028 – Tony Aidoo",
+      "link": "https://www.myjoyonline.com/npp-banking-on-bawumias-electoral-exposure-for-2028-tony-aidoo/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-27T03:59:00.000Z",
+      "summary": "A leading member of the National Democratic Congress (NDC), Dr Tony Aidoo, says the New Patriotic Party (NPP) is banking on Dr Mahamudu Bawumia’s extensive electoral exposure to gain an…",
+      "categories": [
+        "HP News 9",
+        "Politics",
+        "Dr Mahamudu Bawumia",
+        "NDC",
+        "NPP",
+        "Tony Aidoo"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Tony Aidoo warns NDC executives against premature flagbearer politics",
       "link": "https://www.myjoyonline.com/tony-aidoo-warns-ndc-executives-against-premature-flagbearer-politics/",
       "source": "MyJoyOnline",
@@ -100,33 +131,6 @@ window.GDC_PAPERS = {
       "categories": [
         "National",
         "Kissi Agyebeng",
-        "Manasseh Azure Awuni",
-        "Office of Special Prosecutor (OSP)"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Congo says Ebola outbreak death toll tops 7,000",
-      "link": "https://www.myjoyonline.com/congo-says-ebola-outbreak-death-toll-tops-7000/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-27T02:50:00.000Z",
-      "summary": "The Ebola outbreak in Democratic Republic of Congo has ​killed more than 7,000 people, government data showed on Saturday, ‌as the disease outpaces containment efforts.",
-      "categories": [
-        "Africa",
-        "Congo",
-        "Ebola"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Manasseh Azure raises questions over two stalled OSP investigations into Kingsley Agyemang",
-      "link": "https://www.myjoyonline.com/manasseh-azure-raises-questions-over-two-stalled-osp-investigations-into-kingsley-agyemang/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-27T02:41:00.000Z",
-      "summary": "Investigative journalist Manasseh Azure Awuni has raised fresh questions over the failure of the Office of the Special Prosecutor (OSP) to pursue two investigations involving Kingsley…",
-      "categories": [
-        "National",
-        "Investigating the OSP",
         "Manasseh Azure Awuni",
         "Office of Special Prosecutor (OSP)"
       ],
