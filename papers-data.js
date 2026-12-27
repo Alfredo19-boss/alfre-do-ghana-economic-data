@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-27T04:50:45.756Z",
+  "updated": "2026-12-27T05:00:44.717Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,33 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Congo says Ebola outbreak death toll tops 7,000",
+      "link": "https://www.myjoyonline.com/congo-says-ebola-outbreak-death-toll-tops-7000/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-27T02:50:00.000Z",
+      "summary": "The Ebola outbreak in Democratic Republic of Congo has ​killed more than 7,000 people, government data showed on Saturday, ‌as the disease outpaces containment efforts.",
+      "categories": [
+        "Africa",
+        "Congo",
+        "Ebola"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Manasseh Azure raises questions over two stalled OSP investigations into Kingsley Agyemang",
+      "link": "https://www.myjoyonline.com/manasseh-azure-raises-questions-over-two-stalled-osp-investigations-into-kingsley-agyemang/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-27T02:41:00.000Z",
+      "summary": "Investigative journalist Manasseh Azure Awuni has raised fresh questions over the failure of the Office of the Special Prosecutor (OSP) to pursue two investigations involving Kingsley…",
+      "categories": [
+        "National",
+        "Investigating the OSP",
+        "Manasseh Azure Awuni",
+        "Office of Special Prosecutor (OSP)"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "‘It appears the Special Prosecutor Kissi Agyebeng is compromised’ – Manasseh Azure",
       "link": "https://www.myjoyonline.com/it-appears-the-special-prosecutor-kissi-agyebeng-is-compromised-manasseh-azure/",
@@ -98,31 +125,6 @@ window.GDC_PAPERS = {
         "DNA",
         "Mike Ezuruonye",
         "Nollywood"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Don’t have late-night calls with ex-girlfriends, like their pictures – Wife tells Mr Eazi",
-      "link": "https://www.myjoyonline.com/dont-have-late-night-calls-with-ex-girlfriends-like-their-pictures-wife-tells-mr-eazi/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T23:05:00.000Z",
-      "summary": "Temi Otedola, wife of Nigerian singer Mr Eazi, has said she is okay with the Afrobeats star having cordial relationships with his ex-girlfriends but maintained that there must be boundaries.",
-      "categories": [
-        "Music",
-        "Mr Eazi"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Referee made ‘lot of mistakes in a row’ – Liverpool angry at Hull goal",
-      "link": "https://www.myjoyonline.com/referee-made-lot-of-mistakes-in-a-row-liverpool-angry-at-hull-goal/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T22:52:00.000Z",
-      "summary": "Andoni Iraola said referee Darren England made \"a lot of mistakes in a row\" leading up to Hull City's controversial equaliser against Liverpool.",
-      "categories": [
-        "Football",
-        "Hull City",
-        "Liverpool"
       ],
       "site": "https://www.myjoyonline.com/"
     },

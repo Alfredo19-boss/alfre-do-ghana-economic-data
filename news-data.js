@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-27T04:50:15.506Z",
+  "updated": "2026-12-27T05:00:17.482Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Nexi Says Hackers Stole Payment Transaction Data, Including Card Details",
+      "link": "https://thehighstreetjournal.com/nexi-says-hackers-stole-transaction-data/",
+      "source": "The High Street Journal",
+      "published": "2026-12-27T05:00:00.000Z",
+      "summary": "The company said it had contained the incident and established with a high degree of certainty that some transaction-related information had been taken"
+    },
     {
       "title": "Mobile money transactions hit nearly GH¢5 trillion as MMFL rewards 107 agents and merchants",
       "link": "https://www.myjoyonline.com/mobile-money-transactions-hit-nearly-gh%c2%a25-trillion-as-mmfl-rewards-107-agents-and-merchants/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-22T03:32:00.000Z",
       "summary": "Fidelity Bank Ghana has unveiled a four-pillar growth strategy to drive profitability, accelerate digital transformation and deliver sustainable shareholder returns following its successful…"
-    },
-    {
-      "title": "TCDA sets GH¢3 minimum price for fresh coconuts, GH¢3.50 for dry",
-      "link": "https://www.myjoyonline.com/tcda-sets-gh%c2%a23-minimum-price-for-fresh-coconuts-gh%c2%a23-50-for-dry/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-21T21:38:59.000Z",
-      "summary": "The Tree Crops Development Authority (TCDA) has set minimum farm-gate prices of GH¢3 for fresh coconuts and GH¢3.50 for dry coconuts under a new pricing mechanism aimed at improving…"
     }
   ]
 };
