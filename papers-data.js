@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-27T12:06:48.116Z",
+  "updated": "2026-12-27T12:26:47.918Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -137,7 +137,7 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Foreign Ministry denies bribery claims in late student's Latvia case, demands evidence by December 29",
+      "title": "Foreign Ministry denies bribery claims in late Latvia student's case, demands evidence by December 29",
       "link": "https://www.graphic.com.gh/news/general-news/foreign-ministry-denies-bribery-claims-in-late-students-latvia-case-demands-evidence-by-december-29.html",
       "source": "Daily Graphic",
       "published": "2026-12-26T22:47:18.000Z",
