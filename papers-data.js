@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-26T23:44:49.789Z",
+  "updated": "2026-12-27T00:04:49.839Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,11 +21,24 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+      "link": "https://www.myjoyonline.com/hezbollah-protests-hit-airport-again-after-christmas-pause-in-beirut/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T22:17:00.000Z",
+      "summary": "Anti-government protests by Hezbollah supporters - suspended for two days over Christmas - have resumed in Lebanon, with roads leading to Beirut airport blocked again.",
+      "categories": [
+        "International",
+        "Beirut",
+        "Hezbollah"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Commercial motor rider remanded over robbery",
       "link": "https://www.myjoyonline.com/commercial-motor-rider-remanded-over-robbery/",
       "source": "MyJoyOnline",
       "published": "2026-12-26T22:07:00.000Z",
-      "summary": "A Tarkwa Circuit Court has remanded a commercial motor rider for allegedly robbing a mechanic of his bag containing iPhone 11 mobile phone and cash of GHS 2,500.",
+      "summary": "A Tarkwa Circuit Court has remanded a commercial motor rider for allegedly robbing a mechanic of his bag containing an iPhone XI mobile phone and cash of GHS 2,500.",
       "categories": [
         "Crime"
       ],
@@ -112,22 +125,6 @@ window.GDC_PAPERS = {
         "Joseph Opoku",
         "Swansea City",
         "Wolves"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Wizkid returns to Ghana after 4 years for Taste The Culture concert",
-      "link": "https://www.myjoyonline.com/wizkid-returns-to-ghana-after-4-years-for-taste-the-culture-concert/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T20:52:27.000Z",
-      "summary": "Nigerian Grammy winning Afrobeats star Wizkid has announced his return to Ghana after four years, expressing excitement ahead of his headline performance at the Taste The Culture concert…",
-      "categories": [
-        "Arts and Culture",
-        "Comp. Entertainment",
-        "Music",
-        "Ghana",
-        "Grammy",
-        "Wizkid"
       ],
       "site": "https://www.myjoyonline.com/"
     },
