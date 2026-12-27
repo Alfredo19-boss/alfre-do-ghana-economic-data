@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-27T09:10:47.136Z",
+  "updated": "2026-12-27T10:00:46.132Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Philip Nai & Friends screens and feeds about 2,000 underprivileged children in La",
+      "link": "https://www.myjoyonline.com/philip-nai-friends-screens-and-feeds-about-2000-underprivileged-children-in-la/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-27T09:54:50.000Z",
+      "summary": "About 2,000 underprivileged children in La benefited from free health screenings, food, drinks and gifts at the seventh edition of the Philip Nai & Friends Christmas Charity Outreach. The…",
+      "categories": [
+        "Events",
+        "Children",
+        "La Traditional Council",
+        "Philip Nai & Friends"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "John Jinapor presents 181 motorbikes to NDC branch chairmen in Yapei-Kusawgu",
       "link": "https://www.myjoyonline.com/john-jinapor-presents-181-motorbikes-to-ndc-branch-chairmen-in-yapei-kusawgu/",
@@ -119,21 +133,6 @@ window.GDC_PAPERS = {
         "Politics",
         "NDC",
         "Tony Aidoo"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Maize price crashes from GH¢600 to GH¢180 as Sissala farmers demand Grains Board",
-      "link": "https://www.myjoyonline.com/maize-price-crashes-from-gh%c2%a2600-to-gh%c2%a2180-as-sissala-farmers-demand-grains-board/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-27T03:17:00.000Z",
-      "summary": "Commercial farmers and youth leaders in the Sissala enclave of the Upper West Region are demanding the establishment of a Sissala Grains Board and a common grain market to protect farmers…",
-      "categories": [
-        "Agribusiness",
-        "Regional",
-        "Grains Board",
-        "Maize prices",
-        "Sissala farmers"
       ],
       "site": "https://www.myjoyonline.com/"
     },
