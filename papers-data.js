@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-27T06:20:44.852Z",
+  "updated": "2026-12-27T06:40:44.705Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -32,6 +32,20 @@ window.GDC_PAPERS = {
         "Motorbikes",
         "NDC",
         "Yapei-Kusawgu"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Latvia closes probe into Ghanaian student’s death, finds no evidence of criminal wrongdoing",
+      "link": "https://www.myjoyonline.com/latvia-closes-probe-into-ghanaian-students-death-finds-no-evidence-of-criminal-wrongdoing/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-27T05:41:00.000Z",
+      "summary": "Latvian authorities have ended the criminal investigation into the death of Ghanaian student Nana Agyei Ahyia, ruling that the evidence gathered does not establish that a criminal offence…",
+      "categories": [
+        "National",
+        "Ghanaian",
+        "Latvia",
+        "Student"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -114,20 +128,6 @@ window.GDC_PAPERS = {
         "International",
         "Florida",
         "Stabbing"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Chad President Deby says Boko Haram militants who killed 56 fled to Niger",
-      "link": "https://www.myjoyonline.com/chad-president-deby-says-boko-haram-militants-who-killed-56-fled-to-niger/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-27T00:05:00.000Z",
-      "summary": "The president of Chad, Mahamat Idriss Deby, said on Saturday that Boko Haram militants ‌who killed 56 Chadian soldiers and wounded 145 others had fled to Niger.",
-      "categories": [
-        "Africa",
-        "Boko Haram militants",
-        "Chad president",
-        "Niger"
       ],
       "site": "https://www.myjoyonline.com/"
     },
