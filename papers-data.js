@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-27T05:10:45.656Z",
+  "updated": "2026-12-27T05:20:45.033Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Maize price crashes from GH¢600 to GH¢180 as Sissala farmers demand Grains Board",
+      "link": "https://www.myjoyonline.com/maize-price-crashes-from-gh%c2%a2600-to-gh%c2%a2180-as-sissala-farmers-demand-grains-board/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-27T03:17:00.000Z",
+      "summary": "Commercial farmers and youth leaders in the Sissala enclave of the Upper West Region are demanding the establishment of a Sissala Grains Board and a common grain market to protect farmers…",
+      "categories": [
+        "Agribusiness",
+        "Regional",
+        "Grains Board",
+        "Maize prices",
+        "Sissala farmers"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "OSP yet to officially respond to me after investigative documentary – Manasseh Azure",
       "link": "https://www.myjoyonline.com/osp-yet-to-officially-respond-to-me-after-investigative-documentary-manasseh-azure/",
@@ -112,19 +127,6 @@ window.GDC_PAPERS = {
         "Japan",
         "Right-hand drive vehicle",
         "Samuel Okudzeto Ablakwa"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "‘We have not signed anything’ – NLA boss opens up on KGL contract dispute",
-      "link": "https://www.myjoyonline.com/we-have-not-signed-anything-nla-boss-opens-up-on-kgl-contract-dispute/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T23:42:00.000Z",
-      "summary": "The Director-General of the National Lottery Authority (NLA), Mohammed Abdul-Salam, has revealed that no new contract has been signed with KGL Technology despite an agreement on…",
-      "categories": [
-        "National",
-        "KGL Technology",
-        "NLA"
       ],
       "site": "https://www.myjoyonline.com/"
     },

@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-27T05:10:15.555Z",
+  "updated": "2026-12-27T05:20:14.876Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -55,6 +55,13 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-27T05:00:00.000Z",
       "summary": "The company said it had contained the incident and established with a high degree of certainty that some transaction-related information had been taken"
+    },
+    {
+      "title": "Maize price crashes from GH¢600 to GH¢180 as Sissala farmers demand Grains Board",
+      "link": "https://www.myjoyonline.com/maize-price-crashes-from-gh%c2%a2600-to-gh%c2%a2180-as-sissala-farmers-demand-grains-board/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-27T03:17:00.000Z",
+      "summary": "Commercial farmers and youth leaders in the Sissala enclave of the Upper West Region are demanding the establishment of a Sissala Grains Board and a common grain market to protect farmers…"
     },
     {
       "title": "Mobile money transactions hit nearly GH¢5 trillion as MMFL rewards 107 agents and merchants",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-22T05:00:00.000Z",
       "summary": "Freight rates for very large crude carriers transporting oil from West Africa to Asia surged 56% month-on-month in October, highlighting rising transportation costs and growing pressure on…"
-    },
-    {
-      "title": "ACEACRES 2026: 5 Land Transaction Pitfalls Developers Must Avoid for Litigation & Risk-Free Acquisitions",
-      "link": "https://thehighstreetjournal.com/aceacres-2026-5-land-transaction-pitfalls-developers-must-avoid-for-litigation-risk-free-acquisitions/",
-      "source": "The High Street Journal",
-      "published": "2026-12-22T05:00:00.000Z",
-      "summary": "Land lawyer Pauline Anaman identifies five transaction pitfalls developers must avoid, including defective transfers, unconscionable agreements, improper estate sales, prohibited freehold…"
     }
   ]
 };
