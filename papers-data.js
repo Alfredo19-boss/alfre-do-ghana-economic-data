@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-27T08:40:45.782Z",
+  "updated": "2026-12-27T09:10:47.136Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -255,17 +255,6 @@ window.GDC_PAPERS = {
       "summary": "The Cyber Security Authority (CSA) and the Office of the Registrar of Companies (ORC) have resolved regulatory issues concerning licensing requirements for organisations providing…",
       "categories": [
         "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "More than 100 children benefit from WABs Gives Back initiative",
-      "link": "https://ghanaiantimes.com.gh/more-than-100-children-benefit-from-wabs-gives-back-initiative/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-24T09:00:58.000Z",
-      "summary": "More than 100 children at Suhyen in the Eastern Region have benefited from a community outreach programme organised by WABs, which combined the donation of footwear with sports education…",
-      "categories": [
-        "Sports"
       ],
       "site": "https://ghanaiantimes.com.gh/"
     }
