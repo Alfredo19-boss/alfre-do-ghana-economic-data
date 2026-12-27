@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-27T18:27:51.123Z",
+  "updated": "2026-12-27T18:37:50.741Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,12 +21,28 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "MELPWU strike: Korle Bu secures approvals to appoint substantive Allied Health Director",
+      "link": "https://www.myjoyonline.com/melpwu-strike-korle-bu-secures-approvals-to-appoint-substantive-allied-health-director/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-27T18:29:00.000Z",
+      "summary": "Korle Bu Teaching Hospital has secured the necessary regulatory approvals to proceed with the appointment of a substantive Director for its proposed Allied Health Professionals Directorate…",
+      "categories": [
+        "Health",
+        "National",
+        "Top Story",
+        "Allied Health Director",
+        "MELPWU strike"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "NDC removes unauthorised Asiedu Nketiah campaign billboards in Sunyani",
       "link": "https://www.myjoyonline.com/ndc-removes-unauthorised-asiedu-nketiah-campaign-billboards-in-sunyani/",
       "source": "MyJoyOnline",
       "published": "2026-12-27T18:17:37.000Z",
       "summary": "Residents of Sunyani in the Bono Region woke up on Christmas Eve, December 24, 2026, to find large billboards bearing the image of the immediate past National Democratic Congress (NDC)…",
       "categories": [
+        "HP News 2",
         "National",
         "Asiedu Nketiah",
         "campaign billboards",
@@ -194,21 +210,6 @@ window.GDC_PAPERS = {
         "Regional",
         "Corruption",
         "NCCE"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Two police officers interdicted, one in court over missing CZ service rifle",
-      "link": "https://www.myjoyonline.com/two-police-officers-interdicted-one-in-court-over-missing-cz-service-rifle/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-27T16:21:08.000Z",
-      "summary": "The Savannah Regional Police Command, led by DCOP David Kwaku Amoako, has arrested and interdicted two serving police officers stationed at the Salaga Divisional Police Command in the…",
-      "categories": [
-        "Crime",
-        "Regional",
-        "missing CZ service rifle",
-        "Police officers",
-        "Savannah Regional Police Command"
       ],
       "site": "https://www.myjoyonline.com/"
     },
