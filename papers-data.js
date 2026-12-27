@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-27T20:07:51.283Z",
+  "updated": "2026-12-27T20:37:51.449Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,24 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Establishing a hospital in Ghana: A comprehensive guide to planning, infrastructure, medical equipment and healthcare investment",
+      "link": "https://www.myjoyonline.com/establishing-a-hospital-in-ghana-a-comprehensive-guide-to-planning-infrastructure-medical-equipment-and-healthcare-investment/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-27T20:27:47.000Z",
+      "summary": "A strategic guide for healthcare investors, entrepreneurs, medical professionals and institutions looking to establish clinics, hospitals and diagnostic centres in Ghana. Introduction…",
+      "categories": [
+        "Health",
+        "HP Opinion 1",
+        "In Focus",
+        "National",
+        "Opinion",
+        "Ghana",
+        "healthcare investment",
+        "Hospital"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "GRA Customs seizes 6,000 gallons of smuggled cooking oil",
       "link": "https://www.myjoyonline.com/gra-customs-seizes-6000-gallons-of-smuggled-cooking-oil/",
@@ -122,19 +140,6 @@ window.GDC_PAPERS = {
         "domestic visits",
         "Ghana",
         "international arrivals"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "FDA destroys 300 tonnes of substandard products, urges vigilance this festive season",
-      "link": "https://www.myjoyonline.com/fda-destroys-300-tonnes-of-substandard-products-urges-vigilance-this-season/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-27T19:02:23.000Z",
-      "summary": "The Food and Drugs Authority (FDA) in the Central Region has destroyed a cumulative 300 tonnes of substandard and expired products during its quarterly safe disposal exercises in 2026.",
-      "categories": [
-        "National",
-        "expired products",
-        "FDA"
       ],
       "site": "https://www.myjoyonline.com/"
     },
