@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-27T22:43:50.538Z",
+  "updated": "2026-12-27T23:33:51.784Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,18 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "4J Band stages ‘Songs of Life’ concert with Stella Seal, Minister Nana Amoah",
+      "link": "https://www.myjoyonline.com/4j-band-stages-songs-of-life-concert-with-stella-seal-minister-nana-amoah/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-27T23:30:21.000Z",
+      "summary": "Gospel music group, 4J Band has held its ‘Songs of Life’ concert at Camp Elim Africa, bringing together gospel ministers Stella Seal and Minister Nana Amoah for an evening of praise…",
+      "categories": [
+        "Music",
+        "4J Band"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "NACOC tracks suspected mid-sea cocaine transfer off West Africa",
       "link": "https://www.myjoyonline.com/nacoc-tracks-suspected-mid-sea-cocaine-transfer-off-west-africa/",
@@ -120,21 +132,6 @@ window.GDC_PAPERS = {
         "Sports",
         "Ghana",
         "Ghana Badminton"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Drug abuse, illegal firearms fuelling galamsey-related violence – National Peace Council",
-      "link": "https://www.myjoyonline.com/drug-abuse-illegal-firearms-fuelling-galamsey-related-violence-national-peace-council/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-27T19:14:40.000Z",
-      "summary": "The National Peace Council has identified drug abuse and the proliferation of illicit firearms among illegal miners as major factors contributing to violent confrontations between galamsey…",
-      "categories": [
-        "National",
-        "Drug Abuse",
-        "galamsey-related violence",
-        "illegal firearms",
-        "Peace Council"
       ],
       "site": "https://www.myjoyonline.com/"
     },
