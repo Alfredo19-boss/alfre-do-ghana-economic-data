@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-27T19:07:50.793Z",
+  "updated": "2026-12-27T19:17:50.952Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,52 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Drug abuse, illegal firearms fuelling galamsey-related violence – National Peace Council",
+      "link": "https://www.myjoyonline.com/drug-abuse-illegal-firearms-fuelling-galamsey-related-violence-national-peace-council/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-27T19:14:40.000Z",
+      "summary": "The National Peace Council has identified drug abuse and the proliferation of illicit firearms among illegal miners as major factors contributing to violent confrontations between galamsey…",
+      "categories": [
+        "National",
+        "Drug Abuse",
+        "galamsey-related violence",
+        "illegal firearms",
+        "Peace Council"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Kojo Antwi celebrates 34 years of December 24 concert with tribute to Mahama, fans",
+      "link": "https://www.myjoyonline.com/kojo-antwi-celebrates-34-years-of-december-24-concert-with-tribute-to-mahama-fans/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-27T19:11:44.000Z",
+      "summary": "Ghanaian music legend Kojo Antwi marked 34 years of his annual December 24 concert tradition with a star-studded performance at the University of Professional Studies, Accra (UPSA)…",
+      "categories": [
+        "Music",
+        "News",
+        "Fans",
+        "Kojo Antwi",
+        "Mahama"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ghana records over 1.1m international arrivals, 1.25m domestic visits in nine months",
+      "link": "https://www.myjoyonline.com/ghana-records-over-1-1m-international-arrivals-1-25m-domestic-visits-in-nine-months/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-27T19:11:27.000Z",
+      "summary": "Ghana’s tourism industry has recorded strong growth in 2026, with international visitor arrivals climbing 19 per cent in the first nine months of the year, according to the Ghana Tourism…",
+      "categories": [
+        "Arts and Culture",
+        "News",
+        "Travel and Tourism",
+        "domestic visits",
+        "Ghana",
+        "international arrivals"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "FDA destroys 300 tonnes of substandard products, urges vigilance this festive season",
       "link": "https://www.myjoyonline.com/fda-destroys-300-tonnes-of-substandard-products-urges-vigilance-this-season/",
@@ -108,38 +154,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Yohuno at the helm: A Police Service finding renewed purpose, unity and hope",
-      "link": "https://www.myjoyonline.com/yohuno-at-the-helm-a-police-service-finding-renewed-purpose-unity-and-hope/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-27T17:29:54.000Z",
-      "summary": "A birthday is more than a celebration of age -- it is an opportunity to reflect on a person's contribution, the lives touched by their leadership and the institutions shaped by their…",
-      "categories": [
-        "Opinion",
-        "Edward Entsua",
-        "Police",
-        "Yohuno"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "GPL 25/26: Sloppy Hearts surrender two-goal lead to draw with Ashgold",
-      "link": "https://www.myjoyonline.com/gpl-25-26-sloppy-hearts-surrender-two-goal-lead-to-draw-with-ashgold/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-27T17:26:12.000Z",
-      "summary": "Hearts of Oak let a two-goal advanatge slip, ultimately settling for a 2-2 draw with FC AshantiGold 04 at the Accra Sports Stadium in the Ghana Premier League on Sunday. The Phobians…",
-      "categories": [
-        "Comp. Sports",
-        "Football",
-        "HP Sports 2",
-        "Sports",
-        "FC AshantiGold 04",
-        "Ghana",
-        "Ghana Premier League",
-        "Hearts of Oak"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Lab workers' strike: Korle Bu says surgeries, lab and X-Ray services still running",
       "link": "https://www.graphic.com.gh/news/general-news/lab-workers-strike-korle-bu-says-surgeries-lab-and-x-ray-services-still-running.html",
       "source": "Daily Graphic",
@@ -149,21 +163,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Young Apostles hold Dreams FC to goalless draw as Felix Aboagye sees red",
-      "link": "https://www.myjoyonline.com/young-apostles-hold-dreams-fc-to-goalless-draw-as-felix-aboagye-sees-red/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-27T17:16:48.000Z",
-      "summary": "Young Apostles held Dreams FC to a goalless draw in their Ghana Premier League Matchweek 16 encounter at the Tuba AstroTurf on Sunday. The two sides failed to find a breakthrough in a…",
-      "categories": [
-        "Football",
-        "Sports",
-        "2026/27 Ghana Premier League",
-        "Dreams Fc",
-        "Young Apostles"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Christmas Operations: Police arrest 300 suspects in Accra swoops",
