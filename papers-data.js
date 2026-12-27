@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-27T14:26:48.927Z",
+  "updated": "2026-12-27T17:47:51.222Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,33 +21,239 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
-      "title": "Ejura-Sekyedumase MP donates 300 bags of cement to Islamic school project as MCE launches Christmas football tournament",
-      "link": "https://www.myjoyonline.com/ejura-sekyedumase-mp-donates-300-bags-of-cement-to-islamic-school-project-as-mce-launches-christmas-football-tournament/",
+      "title": "GPL 2026/27: Aduana FC claim narrow victory over Basake Holy Stars",
+      "link": "https://www.myjoyonline.com/gpl-2026-27-aduana-fc-claim-narrow-victory-over-basake-holy-stars/",
       "source": "MyJoyOnline",
-      "published": "2026-12-27T14:22:28.000Z",
-      "summary": "Ejura-Sekyedumase MP Muhammed Bawah Braimah has donated 300 bags of cement towards the construction of Khairiya Islamic School, while Municipal Chief Executive Rafiu Adam Seidu has launched…",
+      "published": "2026-12-27T17:42:52.000Z",
+      "summary": "Aduana FC secured a hard-fought 1-0 victory over Basake Holy Stars in their Ghana Premier League Matchweek 16 encounter at the AAK II Sports Arena on Sunday. Seidu Saana scored the decisive…",
       "categories": [
-        "Education",
-        "News",
-        "Ejura",
-        "football tournament",
-        "MUHAMMED BAWA BRAIMAH"
+        "Football",
+        "Sports",
+        "Aduana FC",
+        "Basake Holy Stars",
+        "Nana Ama Agyemang"
       ],
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "NPP Women’s Wing spreads Christmas cheer to new mothers at Techiman Holy Family Hospital",
-      "link": "https://www.myjoyonline.com/npp-womens-wing-spreads-christmas-cheer-to-new-mothers-at-techiman-holy-family-hospital/",
+      "title": "Yohuno at the helm: A Police Service finding renewed purpose, unity and hope",
+      "link": "https://www.myjoyonline.com/yohuno-at-the-helm-a-police-service-finding-renewed-purpose-unity-and-hope/",
       "source": "MyJoyOnline",
-      "published": "2026-12-27T14:21:58.000Z",
-      "summary": "While many mothers are spending the Christmas holidays surrounded by family at home, others are marking the season from their delivery beds at the hospital.",
+      "published": "2026-12-27T17:29:54.000Z",
+      "summary": "A birthday is more than a celebration of age -- it is an opportunity to reflect on a person's contribution, the lives touched by their leadership and the institutions shaped by their…",
       "categories": [
-        "Regional",
-        "new mothers",
-        "NPP Women's Wing",
-        "Techiman Holy Family Hospital"
+        "Opinion",
+        "Edward Entsua",
+        "Police",
+        "Yohuno"
       ],
       "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "GPL 25/26: Sloppy Hearts surrender two-goal lead to draw with Ashgold",
+      "link": "https://www.myjoyonline.com/gpl-25-26-sloppy-hearts-surrender-two-goal-lead-to-draw-with-ashgold/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-27T17:26:12.000Z",
+      "summary": "Hearts of Oak let a two-goal advanatge slip, ultimately settling for a 2-2 draw with FC AshantiGold 04 at the Accra Sports Stadium in the Ghana Premier League on Sunday. The Phobians…",
+      "categories": [
+        "Comp. Sports",
+        "Football",
+        "HP Sports 2",
+        "Sports",
+        "FC AshantiGold 04",
+        "Ghana",
+        "Ghana Premier League",
+        "Hearts of Oak"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Lab workers' strike: Korle Bu says surgeries, lab and X-Ray services still running",
+      "link": "https://www.graphic.com.gh/news/general-news/lab-workers-strike-korle-bu-says-surgeries-lab-and-x-ray-services-still-running.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-27T17:24:29.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Young Apostles hold Dreams FC to goalless draw as Felix Aboagye sees red",
+      "link": "https://www.myjoyonline.com/young-apostles-hold-dreams-fc-to-goalless-draw-as-felix-aboagye-sees-red/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-27T17:16:48.000Z",
+      "summary": "Young Apostles held Dreams FC to a goalless draw in their Ghana Premier League Matchweek 16 encounter at the Tuba AstroTurf on Sunday. The two sides failed to find a breakthrough in a…",
+      "categories": [
+        "Football",
+        "Sports",
+        "2026/27 Ghana Premier League",
+        "Dreams Fc",
+        "Young Apostles"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Christmas Operations: Police arrest 300 suspects in Accra swoops",
+      "link": "https://ghanaiantimes.com.gh/christmas-operations-police-arrest-300-suspects-in-accra-swoops/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-27T16:45:49.000Z",
+      "summary": "A total of 300 suspects have been arrested by the Police during Christmas special swoops and traffic operations in the Greater Accra Region. The operations covered Nungua, Oblogo, Amanfro…",
+      "categories": [
+        "Crime",
+        "Hot!"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Nguvu Mining donates 300 footballs to support sports development",
+      "link": "https://ghanaiantimes.com.gh/nguvu-mining-donates-300-footballs-to-support-sports-development/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-27T16:37:18.000Z",
+      "summary": "Nguvu Mining Limited has donated 300 footballs to the Minister for Sports and Recreation, Mr Kofi Adams. The gesture is to support sports development at the grassroots with the initiative…",
+      "categories": [
+        "Hot!",
+        "Sports"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Akim Oda MP laments deteriorating ambulance system after vehicle abandoned for months",
+      "link": "https://ghanaiantimes.com.gh/akim-oda-mp-laments-deteriorating-ambulance-system-after-vehicle-abandoned-for-months/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-27T16:30:15.000Z",
+      "summary": "The Member of Parliament for Akim Oda, Akwasi Acquah, has raised concerns over the deteriorating state of Ghana’s ambulance system after an ambulance borrowed for an emergency referral was…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Premier League: Vision FC thrash Asante Kotoko 3-0 as Gold Stars overcome Berekum Chelsea on Boxing Day",
+      "link": "https://ghanaiantimes.com.gh/premier-league-vision-fc-thrash-asante-kotoko-3-0-as-gold-stars-overcome-berekum-chelsea-on-boxing-day/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-27T16:25:00.000Z",
+      "summary": "Vision FC swept aside Asante Kotoko 3-0 victory at the Accra Sports Stadium, while Bibiani Gold Stars returned to winning ways with a 2-1 triumph over Berekum Chelsea at Dun’s Park as the…",
+      "categories": [
+        "Hot!",
+        "Sports"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Fighting corruption begins with individual responsibility – NCCE",
+      "link": "https://www.myjoyonline.com/fighting-corruption-begins-with-individual-responsibility-ncce/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-27T16:23:22.000Z",
+      "summary": "The National Commission for Civic Education (NCCE) has reminded young people that the fight against corruption begins with individual responsibility and a commitment to integrity in…",
+      "categories": [
+        "Regional",
+        "Corruption",
+        "NCCE"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Two police officers interdicted, one in court over missing CZ service rifle",
+      "link": "https://www.myjoyonline.com/two-police-officers-interdicted-one-in-court-over-missing-cz-service-rifle/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-27T16:21:08.000Z",
+      "summary": "The Savannah Regional Police Command, led by DCOP David Kwaku Amoako, has arrested and interdicted two serving police officers stationed at the Salaga Divisional Police Command in the…",
+      "categories": [
+        "Crime",
+        "Regional",
+        "missing CZ service rifle",
+        "Police officers",
+        "Savannah Regional Police Command"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Adiza Ibrahim’s International Women Conference returns Tamale",
+      "link": "https://ghanaiantimes.com.gh/adiza-ibrahims-international-women-conference-returns-tamale/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-27T16:20:31.000Z",
+      "summary": "The Kuburah Diamonds Foundation has held the second edition of the Intentional Women Conference at Red Clays Studios in Tamale to help young women in identifying and leveraging the…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "NLC directs MELPWU to suspend strike pending determination of dispute",
+      "link": "https://www.myjoyonline.com/nlc-directs-melpwu-to-suspend-strike-pending-determination-of-dispute/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-27T15:57:56.000Z",
+      "summary": "The National Labour Commission (NLC) has summoned the Medical Laboratory Professional Workers’ Union (MELPWU) and its employer to appear before it on Monday, December 28, 2026, over the…",
+      "categories": [
+        "Health",
+        "HP News 1",
+        "National",
+        "Medical Laboratory Professional Workers’ Union (",
+        "National Labour Commission",
+        "Strike"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Foreign Affairs Ministry denies bribery, collusion allegations in Latvia death case",
+      "link": "https://ghanaiantimes.com.gh/foreign-affairs-ministry-denies-bribery-collusion-allegations-in-latvia-death-case/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-27T15:39:28.000Z",
+      "summary": "The Ministry of Foreign Affairs has rejected allegations that it or any of its officials received financial inducements or colluded with Latvian authorities to compromise investigations…",
+      "categories": [
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Party people – Nigerians find ways to enjoy ‘Detty December’ despite economic woes",
+      "link": "https://www.myjoyonline.com/party-people-nigerians-find-ways-to-enjoy-detty-december-despite-economic-woes/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-27T15:37:02.000Z",
+      "summary": "As Nigerians revel in the month-long festive celebrations, known in parts of West Africa as \"Detty December\", the rising costs of gigs and transport are forcing many young people to rethink…",
+      "categories": [
+        "Africa",
+        "International",
+        "Detty December",
+        "Nigerians"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "National Labour Commission summons Health Ministry, MELPWU over lab workers' strike",
+      "link": "https://www.graphic.com.gh/news/general-news/national-labour-commission-summons-health-ministry-melpwu-over-lab-workers-strike.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-27T15:26:42.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Tragedy at UHAS: Level 400 student dies after Akuse Junction crash",
+      "link": "https://www.graphic.com.gh/news/general-news/tragedy-at-uhas-level-400-student-linda-entsie-dies-after-akuse-junction-crash.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-27T14:50:57.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Omane Boamah remembered on 51st birthday",
+      "link": "https://www.graphic.com.gh/news/general-news/omane-boamah-remembered-on-51st-birthday.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-27T14:35:21.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "2027 Hajj: No extension after January 22, prospective pilgrims warned",
@@ -59,95 +265,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Essential services remain operational despite laboratory workers’ strike – Korle Bu",
-      "link": "https://www.myjoyonline.com/essential-services-remain-operational-despite-laboratory-workers-strike-korle-bu/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-27T13:14:43.000Z",
-      "summary": "Management of the Korle Bu Teaching Hospital says essential healthcare services remain operational despite an ongoing strike by the hospital’s chapter of the Medical Laboratory Professional…",
-      "categories": [
-        "HP News 2",
-        "National",
-        "Korle Bu",
-        "laboratory workers",
-        "Strike"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Mahama’s catastrophic failure on galamsey – Musah Superior writes",
-      "link": "https://www.myjoyonline.com/mahamas-catastrophic-failure-on-galamsey-musah-superior-writes/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-27T13:08:31.000Z",
-      "summary": "When John Mahama and the National Democratic Congress (NDC) returned to power in 2025, they did so on a wave of public anger over illegal mining, or galamsey. For years, the leadership of…",
-      "categories": [
-        "HP Opinion 2",
-        "Opinion",
-        "Galamsey",
-        "Mahama",
-        "Musah Superior"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Musah Superior: Agricultural transformation or another catalogue of promises? Mahama must account for his manifesto",
-      "link": "https://www.myjoyonline.com/musah-superior-agricultural-transformation-or-another-catalogue-of-promises-mahama-must-account-for-his-manifesto/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-27T13:02:49.000Z",
-      "summary": "The NDC rode into power in 2024 on a go-getting agricultural transformation agenda, promising to reposition agriculture as a major engine of economic growth, industrialisation, and job…",
-      "categories": [
-        "HP Opinion 1",
-        "National",
-        "Opinion",
-        "Agriculture",
-        "Mahama",
-        "Musah Superior"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Democracy Hub announces December 30 tour of galamsey-affected communities",
-      "link": "https://www.myjoyonline.com/democracy-hub-announces-december-30-tour-of-galamsey-affected-communities/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-27T12:51:53.000Z",
-      "summary": "Democracy Hub will on December 30 embark on a tour of communities affected by illegal mining to assess the destruction of water bodies and farmlands and engage residents on the impact of…",
-      "categories": [
-        "HP News 7",
-        "National",
-        "News",
-        "Democracy Hub",
-        "Galamsey"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "‎MTN extends Christmas support to mothers and newborns at St. Anne Catholic Hospital",
-      "link": "https://www.myjoyonline.com/mtn-extends-christmas-support-to-mothers-and-newborns-at-st-anne-catholic-hospital/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-27T12:51:35.000Z",
-      "summary": "MTN Ghana has extended its annual corporate social responsibility initiative to St. Anne's Catholic Hospital in Damongo, Savannah Region, donating essential baby-care items worth thousands…",
-      "categories": [
-        "Regional",
-        "mothers and newborns",
-        "MTN Ghana",
-        "St. Anne Catholic Hospital"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Sissala farmers demand grains board after GH¢3m losses and price crash",
-      "link": "https://www.myjoyonline.com/sissala-farmers-demand-grains-board-after-gh%c2%a23m-losses-and-price-crash/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-27T12:50:47.000Z",
-      "summary": "Commercial farmers and youth leaders in the Sissala enclave have issued an urgent call for the establishment of a Sissala Grains Board and a common grain market to halt what they describe…",
-      "categories": [
-        "HP News 6",
-        "Regional",
-        "Grains Board",
-        "Sissala farmers"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Foreign Ministry denies bribery claims in late Latvia student's case, demands evidence by December 29",
@@ -183,50 +300,6 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Japan agrees to begin talks with Ghana on possible visa-waiver arrangement",
-      "link": "https://www.graphic.com.gh/news/general-news/japan-agrees-to-begin-talks-with-ghana-on-possible-visa-waiver-arrangement.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-26T17:51:40.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Ghana, Japan to mark 70 years of diplomatic ties, 100 years of Noguchi, 50 years of JOCV in 2027",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-japan-to-mark-70-years-of-diplomatic-ties-100-years-of-noguchi-50-years-of-jocv-in-2027.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-26T17:43:53.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "MTN celebrates newborns, mothers and health workers at Christmas",
-      "link": "https://www.graphic.com.gh/news/general-news/mtn-celebrates-newborns-mothers-and-health-workers-at-christmas.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-26T17:34:32.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Bechem: 90 outstanding individuals honoured at Charles Asiedu Impact Awards",
-      "link": "https://www.graphic.com.gh/news/politics/bechem-90-outstanding-individuals-honoured-at-charles-asiedu-impact-awards.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-26T16:49:19.000Z",
-      "summary": "",
-      "categories": [
-        "Politics"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
       "title": "GIS junior officers crowned champions of 2026 Comptroller-General’s End-of-Year Game",
       "link": "https://ghanaiantimes.com.gh/gis-junior-officers-crowned-champions-of-2026-comptroller-generals-end-of-year-game/",
       "source": "Ghanaian Times",
@@ -243,17 +316,6 @@ window.GDC_PAPERS = {
       "source": "Ghanaian Times",
       "published": "2026-12-25T12:40:12.000Z",
       "summary": "The Professional Management Staff Union and the Local Unions of New Times Corporation have urged staff to protect and promote the positive image of the Corporation through their conduct…",
-      "categories": [
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "CSA, ORC resolve regulatory issues over cybersecurity licensing",
-      "link": "https://ghanaiantimes.com.gh/csa-orc-resolve-regulatory-issues-over-cybersecurity-licensing/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-25T12:36:33.000Z",
-      "summary": "The Cyber Security Authority (CSA) and the Office of the Registrar of Companies (ORC) have resolved regulatory issues concerning licensing requirements for organisations providing…",
       "categories": [
         "News"
       ],

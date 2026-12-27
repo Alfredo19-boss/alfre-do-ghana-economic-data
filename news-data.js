@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-27T14:26:18.245Z",
+  "updated": "2026-12-27T17:47:20.923Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,20 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Ghana’s Decentralisation Reforms Target Local Business Growth, Jobs And Improved Service Delivery",
+      "link": "https://thehighstreetjournal.com/ghanas-decentralisation-reforms-target-local-business-growth-jobs-and-improved-service-delivery/",
+      "source": "The High Street Journal",
+      "published": "2026-12-27T16:00:15.000Z",
+      "summary": "Ghana’s 2026–2030 decentralisation policy seeks to empower district assemblies through governance, financing and accountability reforms, with local business development, employment and…"
+    },
+    {
+      "title": "Ghana’s Traditional Markets Face Growing Competition on Price, Variety and Convenience",
+      "link": "https://thehighstreetjournal.com/ghanas-traditional-markets-face-growing-competition-on-price-variety-and-convenience/",
+      "source": "The High Street Journal",
+      "published": "2026-12-27T15:00:36.000Z",
+      "summary": "Ghana’s traditional markets face growing competition as modern retailers challenge their long-standing advantages in affordability, product variety and accessibility, while offering…"
+    },
     {
       "title": "24-Hour Economy Creates 3,100 Jobs As Ports, DVLA Expand Shift Operations",
       "link": "https://thehighstreetjournal.com/24-hour-economy-creates-3100-jobs-as-ports-dvla-expand-shift-operations/",
@@ -328,6 +342,13 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-25T16:10:00.000Z",
       "summary": "Ghana is targeting Christmas holidaymakers to generate additional business for the Tema–Mpakadan railway, which currently operates at only a fifth of its potential capacity."
+    },
+    {
+      "title": "Government to build National AI Centre, upgrade rural networks to 4G – Ato Forson",
+      "link": "https://www.myjoyonline.com/government-to-build-national-ai-centre-upgrade-rural-networks-to-4g-ato-forson-2/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-25T14:47:33.000Z",
+      "summary": "The government has announced plans to establish a National Artificial Intelligence (AI) Centre and upgrade rural telecommunications networks from 2G to 4G as part of efforts to transform…"
     },
     {
       "title": "Poor Network at Concerts and Church Events? NCA Says Organisers Can Request Extra Capacity",
@@ -1049,27 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-22T09:14:28.000Z",
       "summary": "Ecobank Ghana, in partnership with Visa and Swoo Pay, has introduced a secure and convenient contactless payment solution, enabling its Visa debit and prepaid cardholders to make payments…"
-    },
-    {
-      "title": "BoG targets more commercial bank listings on Ghana Stock Exchange in 2027",
-      "link": "https://www.myjoyonline.com/bog-targets-more-commercial-bank-listings-on-ghana-stock-exchange-in-2027/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T09:09:25.000Z",
-      "summary": "The Bank of Ghana (BoG) is targeting more commercial bank listings on the Ghana Stock Exchange (GSE) in 2027 as part of a broader strategy to deepen the domestic capital market and improve…"
-    },
-    {
-      "title": "TCDA sets minimum farm-gate prices for coconuts",
-      "link": "https://www.ghanabusinessnews.com/2026/12/22/tcda-sets-minimum-farm-gate-prices-for-coconuts/",
-      "source": "Ghana Business News",
-      "published": "2026-12-22T07:44:19.000Z",
-      "summary": "The Tree Crops Development Authority (TCDA) has fixed minimum farm-gate prices for fresh and dry coconuts at GHS3.00 and GHS3.50 respectively."
-    },
-    {
-      "title": "Germany warns of power vacuum after Guterres leaves UN",
-      "link": "https://www.ghanabusinessnews.com/2026/12/22/germany-warns-of-power-vacuum-after-guterres-leaves-un/",
-      "source": "Ghana Business News",
-      "published": "2026-12-22T07:24:00.000Z",
-      "summary": "Germany called on Monday for the United Nations Security Council to settle the succession of outgoing UN Secretary General António Guterres as quickly as possible."
     }
   ]
 };
