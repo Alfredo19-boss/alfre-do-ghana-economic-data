@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-27T03:44:49.285Z",
+  "updated": "2026-12-27T03:54:49.988Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,34 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Referee made ‘lot of mistakes in a row’ – Liverpool angry at Hull goal",
+      "link": "https://www.myjoyonline.com/referee-made-lot-of-mistakes-in-a-row-liverpool-angry-at-hull-goal/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T22:52:00.000Z",
+      "summary": "Andoni Iraola said referee Darren England made \"a lot of mistakes in a row\" leading up to Hull City's controversial equaliser against Liverpool.",
+      "categories": [
+        "Football",
+        "Hull City",
+        "Liverpool"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Another ‘huge mistake’ – even Maresca says Donnarumma may need rest",
+      "link": "https://www.myjoyonline.com/another-huge-mistake-even-maresca-says-donnarumma-may-need-rest/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T22:41:00.000Z",
+      "summary": "Manchester City manager Enzo Maresca has been unwavering in his support for goalkeeper Gianluigi Donnarumma this season - but the Italy international's latest mistake could finally be a…",
+      "categories": [
+        "Football",
+        "Enzo Maresca",
+        "Gianluigi Donnarumma",
+        "Man City",
+        "Newcastle"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "US ambassador says Cuba’s regime is ‘shaky’ as military activity draws attention",
       "link": "https://www.myjoyonline.com/us-ambassador-says-cubas-regime-is-shaky-as-military-activity-draws-attention/",
@@ -93,35 +121,6 @@ window.GDC_PAPERS = {
         "Telecom",
         "MobileMoney Fintech Limited (MMFL)",
         "MoMo"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Gyampo questions why electricity consumers must pay for exchange rate risks",
-      "link": "https://www.myjoyonline.com/gyampo-questions-why-electricity-consumers-must-pay-for-exchange-rate-risks/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T21:31:00.000Z",
-      "summary": "Chief Executive Officer of the Ghana Shippers Authority, Prof. Ransford Gyampo, has questioned the justification for increasing electricity tariffs on the back of exchange rate…",
-      "categories": [
-        "National",
-        "Prof Ransford Gyampo",
-        "PURC"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Jordan Ayew sets up winner as Sheffield United stun Championship leaders Middlesbrough",
-      "link": "https://www.myjoyonline.com/jordan-ayew-sets-up-winner-as-sheffield-united-stun-championship-leaders-middlesbrough/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T21:16:14.000Z",
-      "summary": "Ghana captain Jordan Ayew delivered the decisive assist as Sheffield United recorded a hard-fought 1-0 victory over Championship leaders Middlesbrough at Bramall Lane on Boxing Day. The…",
-      "categories": [
-        "Football",
-        "Sports",
-        "Adamu Benin Abdul Karim",
-        "Jordan Ayew",
-        "Middlesbrough",
-        "Sheffield United"
       ],
       "site": "https://www.myjoyonline.com/"
     },
