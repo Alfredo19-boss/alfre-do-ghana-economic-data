@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-27T20:37:51.449Z",
+  "updated": "2026-12-27T22:33:50.443Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,18 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Woods wants to play majors in 2027 after ‘long journey’",
+      "link": "https://www.myjoyonline.com/woods-wants-to-play-majors-in-2027-after-long-journey/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-27T21:10:00.000Z",
+      "summary": "Tiger Woods is targeting a return to golf's major championships next year as he reflected on embarking on his \"long journey\" back to the sport's elite level.",
+      "categories": [
+        "Golf",
+        "Tiger Woods"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Establishing a hospital in Ghana: A comprehensive guide to planning, infrastructure, medical equipment and healthcare investment",
       "link": "https://www.myjoyonline.com/establishing-a-hospital-in-ghana-a-comprehensive-guide-to-planning-infrastructure-medical-equipment-and-healthcare-investment/",
@@ -124,22 +136,6 @@ window.GDC_PAPERS = {
         "Fans",
         "Kojo Antwi",
         "Mahama"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana records over 1.1m international arrivals, 1.25m domestic visits in nine months",
-      "link": "https://www.myjoyonline.com/ghana-records-over-1-1m-international-arrivals-1-25m-domestic-visits-in-nine-months/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-27T19:11:27.000Z",
-      "summary": "Ghana’s tourism industry has recorded strong growth in 2026, with international visitor arrivals climbing 19 per cent in the first nine months of the year, according to the Ghana Tourism…",
-      "categories": [
-        "Arts and Culture",
-        "News",
-        "Travel and Tourism",
-        "domestic visits",
-        "Ghana",
-        "international arrivals"
       ],
       "site": "https://www.myjoyonline.com/"
     },
