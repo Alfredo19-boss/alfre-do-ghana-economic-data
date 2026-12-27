@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-27T22:33:50.443Z",
+  "updated": "2026-12-27T22:43:50.538Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "NACOC tracks suspected mid-sea cocaine transfer off West Africa",
+      "link": "https://www.myjoyonline.com/nacoc-tracks-suspected-mid-sea-cocaine-transfer-off-west-africa/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-27T22:34:34.000Z",
+      "summary": "A supply tug slowed to a near standstill off West Africa, loitered for hours and switched off its tracking signal for a while. Eleven days later it was under naval escort into a Spanish…",
+      "categories": [
+        "National",
+        "Cocaine",
+        "NACOC",
+        "West Africa"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Woods wants to play majors in 2027 after ‘long journey’",
       "link": "https://www.myjoyonline.com/woods-wants-to-play-majors-in-2027-after-long-journey/",
@@ -121,21 +135,6 @@ window.GDC_PAPERS = {
         "galamsey-related violence",
         "illegal firearms",
         "Peace Council"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Kojo Antwi celebrates 34 years of December 24 concert with tribute to Mahama, fans",
-      "link": "https://www.myjoyonline.com/kojo-antwi-celebrates-34-years-of-december-24-concert-with-tribute-to-mahama-fans/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-27T19:11:44.000Z",
-      "summary": "Ghanaian music legend Kojo Antwi marked 34 years of his annual December 24 concert tradition with a star-studded performance at the University of Professional Studies, Accra (UPSA)…",
-      "categories": [
-        "Music",
-        "News",
-        "Fans",
-        "Kojo Antwi",
-        "Mahama"
       ],
       "site": "https://www.myjoyonline.com/"
     },
