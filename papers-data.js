@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-27T23:33:51.784Z",
+  "updated": "2026-12-27T23:43:51.124Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -25,10 +25,13 @@ window.GDC_PAPERS = {
       "link": "https://www.myjoyonline.com/4j-band-stages-songs-of-life-concert-with-stella-seal-minister-nana-amoah/",
       "source": "MyJoyOnline",
       "published": "2026-12-27T23:30:21.000Z",
-      "summary": "Gospel music group, 4J Band has held its ‘Songs of Life’ concert at Camp Elim Africa, bringing together gospel ministers Stella Seal and Minister Nana Amoah for an evening of praise…",
+      "summary": "Gospel music group 4J Band has held its ‘Songs of Life’ concert at Camp Elim Africa, bringing together gospel ministers Stella Seal and Minister Nana Amoah for an evening of praise, worship…",
       "categories": [
+        "HP Entertainment 2",
         "Music",
-        "4J Band"
+        "4J Band",
+        "Nana Amoah",
+        "Stella Seal"
       ],
       "site": "https://www.myjoyonline.com/"
     },
