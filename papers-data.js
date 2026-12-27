@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-27T18:07:52.327Z",
+  "updated": "2026-12-27T18:27:51.123Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "NDC removes unauthorised Asiedu Nketiah campaign billboards in Sunyani",
+      "link": "https://www.myjoyonline.com/ndc-removes-unauthorised-asiedu-nketiah-campaign-billboards-in-sunyani/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-27T18:17:37.000Z",
+      "summary": "Residents of Sunyani in the Bono Region woke up on Christmas Eve, December 24, 2026, to find large billboards bearing the image of the immediate past National Democratic Congress (NDC)…",
+      "categories": [
+        "National",
+        "Asiedu Nketiah",
+        "campaign billboards",
+        "NDC",
+        "Sunyani"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "'Unauthorised and fabricated': Haruna Iddrisu's Office rejects 2028 campaign poster",
       "link": "https://www.graphic.com.gh/news/politics/unauthorised-and-fabricated-haruna-iddrisus-office-rejects-2028-campaign-poster.html",
@@ -198,8 +213,8 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Adiza Ibrahim’s International Women Conference returns Tamale",
-      "link": "https://ghanaiantimes.com.gh/adiza-ibrahims-international-women-conference-returns-tamale/",
+      "title": "Adiza Ibrahim’s Intentional Women Conference returns Tamale",
+      "link": "https://ghanaiantimes.com.gh/adiza-ibrahims-intentional-women-conference-returns-tamale/",
       "source": "Ghanaian Times",
       "published": "2026-12-27T16:20:31.000Z",
       "summary": "The Kuburah Diamonds Foundation has held the second edition of the Intentional Women Conference at Red Clays Studios in Tamale to help young women in identifying and leveraging the…",
@@ -210,20 +225,16 @@ window.GDC_PAPERS = {
       "site": "https://ghanaiantimes.com.gh/"
     },
     {
-      "title": "NLC directs MELPWU to suspend strike pending determination of dispute",
-      "link": "https://www.myjoyonline.com/nlc-directs-melpwu-to-suspend-strike-pending-determination-of-dispute/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-27T15:57:56.000Z",
-      "summary": "The National Labour Commission (NLC) has summoned the Medical Laboratory Professional Workers’ Union (MELPWU) and its employer to appear before it on Monday, December 28, 2026, over the…",
+      "title": "Adiza Ibrahim’s International Women Conference returns Tamale",
+      "link": "https://ghanaiantimes.com.gh/adiza-ibrahims-international-women-conference-returns-tamale/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-27T16:20:31.000Z",
+      "summary": "The Kuburah Diamonds Foundation has held the second edition of the Intentional Women Conference at Red Clays Studios in Tamale to help young women in identifying and leveraging the…",
       "categories": [
-        "Health",
-        "HP News 1",
-        "National",
-        "Medical Laboratory Professional Workers’ Union (",
-        "National Labour Commission",
-        "Strike"
+        "Hot!",
+        "News"
       ],
-      "site": "https://www.myjoyonline.com/"
+      "site": "https://ghanaiantimes.com.gh/"
     },
     {
       "title": "Foreign Affairs Ministry denies bribery, collusion allegations in Latvia death case",
@@ -310,17 +321,6 @@ window.GDC_PAPERS = {
       "summary": "The 2026 Ghana Immigration Service (GIS) Comptroller-General’s End-of-Year football match ended in defeat for the senior officers, who lost 3-0 to their junior counterparts at the McDan La…",
       "categories": [
         "Sports"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "New Times staff urged to protect, promote Corporation’s image",
-      "link": "https://ghanaiantimes.com.gh/new-times-staff-urged-to-protect-promote-corporations-image/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-25T12:40:12.000Z",
-      "summary": "The Professional Management Staff Union and the Local Unions of New Times Corporation have urged staff to protect and promote the positive image of the Corporation through their conduct…",
-      "categories": [
-        "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
     }
