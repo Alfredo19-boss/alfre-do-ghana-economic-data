@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-27T04:04:50.085Z",
+  "updated": "2026-12-27T04:20:45.753Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,33 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ablakwa to take right-hand-drive vehicle import ban petition to Mahama",
+      "link": "https://www.myjoyonline.com/ablakwa-to-take-right-hand-drive-vehicle-import-ban-petition-to-mahama/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T23:54:00.000Z",
+      "summary": "Foreign Affairs Minister Samuel Okudzeto Ablakwa has pledged to present a petition from Ghanaian exporters and members of the Ghanaian community in Japan to President John Mahama over the…",
+      "categories": [
+        "National",
+        "Japan",
+        "Right-hand drive vehicle",
+        "Samuel Okudzeto Ablakwa"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "‘We have not signed anything’ – NLA boss opens up on KGL contract dispute",
+      "link": "https://www.myjoyonline.com/we-have-not-signed-anything-nla-boss-opens-up-on-kgl-contract-dispute/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T23:42:00.000Z",
+      "summary": "The Director-General of the National Lottery Authority (NLA), Mohammed Abdul-Salam, has revealed that no new contract has been signed with KGL Technology despite an agreement on…",
+      "categories": [
+        "National",
+        "KGL Technology",
+        "NLA"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "DNA: It’s unfair to abandon child you’ve bonded with – Mike Ezuruonye",
       "link": "https://www.myjoyonline.com/dna-its-unfair-to-abandon-child-youve-bonded-with-mike-ezuruonye/",
@@ -97,29 +124,6 @@ window.GDC_PAPERS = {
         "International",
         "Beirut",
         "Hezbollah"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Commercial motor rider remanded over robbery",
-      "link": "https://www.myjoyonline.com/commercial-motor-rider-remanded-over-robbery/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T22:07:00.000Z",
-      "summary": "A Tarkwa Circuit Court has remanded a commercial motor rider for allegedly robbing a mechanic of his bag containing an iPhone XI mobile phone and cash of GHS 2,500.",
-      "categories": [
-        "Crime"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Wait, what if General Mosquito is playing with our minds",
-      "link": "https://www.myjoyonline.com/wait-what-if-general-mosquito-is-playing-with-our-minds/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T21:55:00.000Z",
-      "summary": "Is Johnson Asiedu Nketia preparing to become the NDC’s next presidential candidate, or is General Mosquito playing a much bigger political game? Recent developments, from his increasingly…",
-      "categories": [
-        "Opinion",
-        "General Mosquito"
       ],
       "site": "https://www.myjoyonline.com/"
     },
