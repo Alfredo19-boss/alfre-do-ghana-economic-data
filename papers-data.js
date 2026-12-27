@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-27T06:40:44.705Z",
+  "updated": "2026-12-27T07:00:45.127Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -36,6 +36,20 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "NDC: Viral video of Mahama being booed in Damongo dates back to 2023",
+      "link": "https://www.myjoyonline.com/ndc-viral-video-of-mahama-being-booed-in-damongo-dates-back-to-2023/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-27T05:49:00.000Z",
+      "summary": "The Savannah Regional Secretariat of the National Democratic Congress (NDC) has rejected claims that President John Dramani Mahama was booed during a recent visit to Damongo, saying a video…",
+      "categories": [
+        "National",
+        "Damongo",
+        "Mahama",
+        "NDC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Latvia closes probe into Ghanaian student’s death, finds no evidence of criminal wrongdoing",
       "link": "https://www.myjoyonline.com/latvia-closes-probe-into-ghanaian-students-death-finds-no-evidence-of-criminal-wrongdoing/",
       "source": "MyJoyOnline",
@@ -46,6 +60,19 @@ window.GDC_PAPERS = {
         "Ghanaian",
         "Latvia",
         "Student"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Tony Aidoo warns NDC executives against premature flagbearer politics",
+      "link": "https://www.myjoyonline.com/tony-aidoo-warns-ndc-executives-against-premature-flagbearer-politics/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-27T03:31:00.000Z",
+      "summary": "A leading member of the National Democratic Congress (NDC), Dr Tony Aidoo, has cautioned the party’s newly elected national executives against premature flagbearer politics ahead of the…",
+      "categories": [
+        "Politics",
+        "NDC",
+        "Tony Aidoo"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -102,32 +129,6 @@ window.GDC_PAPERS = {
         "Investigating the OSP",
         "Manasseh Azure Awuni",
         "Office of Special Prosecutor (OSP)"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "‘It appears the Special Prosecutor Kissi Agyebeng is compromised’ – Manasseh Azure",
-      "link": "https://www.myjoyonline.com/it-appears-the-special-prosecutor-kissi-agyebeng-is-compromised-manasseh-azure/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-27T02:26:00.000Z",
-      "summary": "Investigative journalist Manasseh Azure Awuni has raised serious questions about the credibility of Special Prosecutor Kissi Agyebeng, suggesting that he may be compromised in the handling…",
-      "categories": [
-        "National",
-        "Kissi Agyebeng",
-        "Office of the Special Prosecutor’s (OSP)"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Three children, one woman stabbed to death in Florida",
-      "link": "https://www.myjoyonline.com/three-children-one-woman-stabbed-to-death-in-florida/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-27T02:08:00.000Z",
-      "summary": "Three young children ​and a woman were found stabbed to death in an apartment on Saturday morning in ‌St. Petersburg, Florida, after a man called 911 emergency to report that he had killed…",
-      "categories": [
-        "International",
-        "Florida",
-        "Stabbing"
       ],
       "site": "https://www.myjoyonline.com/"
     },
