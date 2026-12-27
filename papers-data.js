@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-27T19:17:50.952Z",
+  "updated": "2026-12-27T19:37:51.191Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,38 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Haruna Iddrisu’s office disassociates itself from 2028 presidential campaign flyer",
+      "link": "https://www.myjoyonline.com/haruna-iddrisus-office-disassociates-itself-from-2028-presidential-campaign-flyer/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-27T19:29:30.000Z",
+      "summary": "The Office of the Minister for Education and Member of Parliament for Tamale South, Haruna Iddrisu, has disowned a flyer circulating on social media that seeks to promote him as a…",
+      "categories": [
+        "National",
+        "Haruna Iddrisu"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ghana Badminton concludes 2026 with President’s Cup Championship",
+      "link": "https://www.myjoyonline.com/ghana-badminton-concludes-2026-with-presidents-cup-championship/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-27T19:26:06.000Z",
+      "summary": "Ghana Badminton concluded the 2026 sporting year with the President’s Cup Championship at the Borteyman Sports Complex on December 26, where junior and senior players from across the…",
+      "categories": [
+        "Athletics",
+        "Boxing",
+        "Comp. Sports",
+        "Football",
+        "Golf",
+        "HP Sports 3",
+        "Other Sports",
+        "Sports",
+        "Ghana",
+        "Ghana Badminton"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Drug abuse, illegal firearms fuelling galamsey-related violence – National Peace Council",
       "link": "https://www.myjoyonline.com/drug-abuse-illegal-firearms-fuelling-galamsey-related-violence-national-peace-council/",
@@ -120,38 +152,6 @@ window.GDC_PAPERS = {
         "Politics"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "GPL 26/27: Medeama stretch winning run after Bechem win",
-      "link": "https://www.myjoyonline.com/gpl-26-27-medeama-stretch-winning-run-after-bechem-win/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-27T17:48:30.000Z",
-      "summary": "Ebenezer Adade’s strike two minutes before half-time was enough to hand league leaders Medeama SC a 1-0 victory over Bechem United. Ibrahim Tanko’s men dominated proceedings and deservedly…",
-      "categories": [
-        "Comp. Sports",
-        "Football",
-        "HP Sports 1",
-        "Sports",
-        "Ghana",
-        "Ghana Premier League",
-        "Medeama S.C."
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "GPL 2026/27: Aduana FC claim narrow victory over Basake Holy Stars",
-      "link": "https://www.myjoyonline.com/gpl-2026-27-aduana-fc-claim-narrow-victory-over-basake-holy-stars/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-27T17:42:52.000Z",
-      "summary": "Aduana FC secured a hard-fought 1-0 victory over Basake Holy Stars in their Ghana Premier League Matchweek 16 encounter at the AAK II Sports Arena on Sunday. Seidu Saana scored the decisive…",
-      "categories": [
-        "Football",
-        "Sports",
-        "Aduana FC",
-        "Basake Holy Stars",
-        "Nana Ama Agyemang"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Lab workers' strike: Korle Bu says surgeries, lab and X-Ray services still running",
