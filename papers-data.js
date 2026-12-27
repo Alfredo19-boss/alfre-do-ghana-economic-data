@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-27T17:47:51.222Z",
+  "updated": "2026-12-27T17:57:50.958Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,23 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "GPL 26/27: Medeama stretch winning run after Bechem win",
+      "link": "https://www.myjoyonline.com/gpl-26-27-medeama-stretch-winning-run-after-bechem-win/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-27T17:48:30.000Z",
+      "summary": "Ebenezer Adade’s strike two minutes before half-time was enough to hand league leaders Medeama SC a 1-0 victory over Bechem United. Ibrahim Tanko’s men dominated proceedings and deservedly…",
+      "categories": [
+        "Comp. Sports",
+        "Football",
+        "HP Sports 1",
+        "Sports",
+        "Ghana",
+        "Ghana Premier League",
+        "Medeama S.C."
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "GPL 2026/27: Aduana FC claim narrow victory over Basake Holy Stars",
       "link": "https://www.myjoyonline.com/gpl-2026-27-aduana-fc-claim-narrow-victory-over-basake-holy-stars/",
@@ -207,20 +224,6 @@ window.GDC_PAPERS = {
         "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Party people – Nigerians find ways to enjoy ‘Detty December’ despite economic woes",
-      "link": "https://www.myjoyonline.com/party-people-nigerians-find-ways-to-enjoy-detty-december-despite-economic-woes/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-27T15:37:02.000Z",
-      "summary": "As Nigerians revel in the month-long festive celebrations, known in parts of West Africa as \"Detty December\", the rising costs of gigs and transport are forcing many young people to rethink…",
-      "categories": [
-        "Africa",
-        "International",
-        "Detty December",
-        "Nigerians"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "National Labour Commission summons Health Ministry, MELPWU over lab workers' strike",
