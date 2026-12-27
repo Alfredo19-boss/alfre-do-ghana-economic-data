@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-27T11:36:47.956Z",
+  "updated": "2026-12-27T12:06:48.116Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -137,6 +137,17 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "Foreign Ministry denies bribery claims in late student's Latvia case, demands evidence by December 29",
+      "link": "https://www.graphic.com.gh/news/general-news/foreign-ministry-denies-bribery-claims-in-late-students-latvia-case-demands-evidence-by-december-29.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-26T22:47:18.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
       "title": "Two completed CHPS compounds handed over for use at Wuyumbo and Meme communities in Kpandai District",
       "link": "https://www.graphic.com.gh/news/general-news/two-completed-chps-compounds-handed-over-for-use-at-wuyumbo-and-meme-communities-in-kpandai-district.html",
       "source": "Daily Graphic",
@@ -207,17 +218,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/we-have-not-signed-anything-nla-boss-abdul-salam-on-kgl-deal.html",
       "source": "Daily Graphic",
       "published": "2026-12-26T16:06:20.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Temporary power outage in Accra East for emergency maintenance",
-      "link": "https://www.graphic.com.gh/news/general-news/temporary-power-outage-in-accra-east-for-emergency-maintenance.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-26T12:51:41.000Z",
       "summary": "",
       "categories": [
         "General News"

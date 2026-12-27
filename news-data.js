@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-27T11:36:17.807Z",
+  "updated": "2026-12-27T12:06:18.159Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Nearly GH¢5 Trillion Passed Through Ghana’s Mobile Money Platforms in Ten Months",
+      "link": "https://thehighstreetjournal.com/nearly-gh%c2%a25-trillion-passed-through-ghanas-mobile-money-platforms-in-ten-months/",
+      "source": "The High Street Journal",
+      "published": "2026-12-27T12:00:21.000Z",
+      "summary": "Nearly GH¢5 trillion in mobile money transactions highlights its growing role in everyday banking, making network reliability, cybersecurity and uninterrupted financial access increasingly…"
+    },
     {
       "title": "When Scarcity Backfires: How Festive Beverage Shortages Are Quietly Pushing Consumers to Rival Brands",
       "link": "https://thehighstreetjournal.com/when-scarcity-backfires-how-festive-beverage-shortages-are-quietly-pushing-consumers-to-rival-brands/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-22T05:05:00.000Z",
       "summary": "Festive travel surge exposes pressure on Accra airport screening and passenger processing as travellers complain of lengthy queues."
-    },
-    {
-      "title": "West African Cocoa Slump Props up Prices as Oil Outlook Weakens",
-      "link": "https://thehighstreetjournal.com/cocoa-production-risks-in-west-africa/",
-      "source": "The High Street Journal",
-      "published": "2026-12-22T05:03:00.000Z",
-      "summary": "Afreximbank warns that worsening crop prospects in Ghana and Côte d’Ivoire, alongside climate threats and geopolitical disruptions, are exposing African commodity exporters to renewed…"
     }
   ]
 };
