@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-27T07:10:45.411Z",
+  "updated": "2026-12-27T07:20:45.620Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -64,6 +64,21 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "NDC must not sideline experienced communicators – Tony Aidoo",
+      "link": "https://www.myjoyonline.com/ndc-must-not-sideline-experienced-communicators-tony-aidoo/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-27T04:36:00.000Z",
+      "summary": "A leading member of the National Democratic Congress (NDC), Dr Tony Aidoo, has cautioned the party against sidelining its experienced communicators following the recent change in national…",
+      "categories": [
+        "Politics",
+        "Communicators",
+        "NDC",
+        "Sammy Gyamfi",
+        "Tony Aidoo"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "NPP has no campaign message for 2028 – Tony Aidoo claims",
       "link": "https://www.myjoyonline.com/npp-has-no-campaign-message-for-2028-tony-aidoo-claims/",
       "source": "MyJoyOnline",
@@ -119,20 +134,6 @@ window.GDC_PAPERS = {
         "Grains Board",
         "Maize prices",
         "Sissala farmers"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "OSP yet to officially respond to me after investigative documentary – Manasseh Azure",
-      "link": "https://www.myjoyonline.com/osp-yet-to-officially-respond-to-me-after-investigative-documentary-manasseh-azure/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-27T03:08:00.000Z",
-      "summary": "Investigative journalist Manasseh Azure Awuni says the Office of the Special Prosecutor (OSP) has yet to officially respond to him following the airing of his investigative documentary…",
-      "categories": [
-        "National",
-        "Kissi Agyebeng",
-        "Manasseh Azure Awuni",
-        "Office of Special Prosecutor (OSP)"
       ],
       "site": "https://www.myjoyonline.com/"
     },
