@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-27T13:26:48.188Z",
+  "updated": "2026-12-27T14:26:48.927Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,46 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ejura-Sekyedumase MP donates 300 bags of cement to Islamic school project as MCE launches Christmas football tournament",
+      "link": "https://www.myjoyonline.com/ejura-sekyedumase-mp-donates-300-bags-of-cement-to-islamic-school-project-as-mce-launches-christmas-football-tournament/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-27T14:22:28.000Z",
+      "summary": "Ejura-Sekyedumase MP Muhammed Bawah Braimah has donated 300 bags of cement towards the construction of Khairiya Islamic School, while Municipal Chief Executive Rafiu Adam Seidu has launched…",
+      "categories": [
+        "Education",
+        "News",
+        "Ejura",
+        "football tournament",
+        "MUHAMMED BAWA BRAIMAH"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "NPP Women’s Wing spreads Christmas cheer to new mothers at Techiman Holy Family Hospital",
+      "link": "https://www.myjoyonline.com/npp-womens-wing-spreads-christmas-cheer-to-new-mothers-at-techiman-holy-family-hospital/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-27T14:21:58.000Z",
+      "summary": "While many mothers are spending the Christmas holidays surrounded by family at home, others are marking the season from their delivery beds at the hospital.",
+      "categories": [
+        "Regional",
+        "new mothers",
+        "NPP Women's Wing",
+        "Techiman Holy Family Hospital"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "2027 Hajj: No extension after January 22, prospective pilgrims warned",
+      "link": "https://www.graphic.com.gh/news/general-news/2027-hajj-no-extension-after-january-22-prospective-pilgrims-warned.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-27T14:13:46.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Essential services remain operational despite laboratory workers’ strike – Korle Bu",
       "link": "https://www.myjoyonline.com/essential-services-remain-operational-despite-laboratory-workers-strike-korle-bu/",
@@ -110,33 +150,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Salaga North MP outlines development agenda, seeks second term",
-      "link": "https://www.myjoyonline.com/salaga-north-mp-outlines-development-agenda-seeks-second-term/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-27T12:46:49.000Z",
-      "summary": "The Member of Parliament for Salaga North, Alhassan Mumuni, has outlined an ambitious development agenda for the constituency, focusing on education, youth employment, agriculture…",
-      "categories": [
-        "Regional",
-        "Development agenda",
-        "Salaga North MP"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Two years down the line: A critical reflection on JM’s appointees from the Savannah Region",
-      "link": "https://www.myjoyonline.com/two-years-down-the-line-a-critical-reflection-on-jms-appointees-from-the-savannah-region/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-27T12:46:26.000Z",
-      "summary": "A golden opportunity, a disappointed grassroots and a generation of political ambitions under siege.",
-      "categories": [
-        "Opinion",
-        "Appointees",
-        "President John Mahama",
-        "Savannah region"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Foreign Ministry denies bribery claims in late Latvia student's case, demands evidence by December 29",
       "link": "https://www.graphic.com.gh/news/general-news/foreign-ministry-denies-bribery-claims-in-late-students-latvia-case-demands-evidence-by-december-29.html",
       "source": "Daily Graphic",
@@ -210,17 +223,6 @@ window.GDC_PAPERS = {
       "summary": "",
       "categories": [
         "Politics"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "We have not signed anything — NLA boss Abdul-Salam on KGL deal",
-      "link": "https://www.graphic.com.gh/news/general-news/we-have-not-signed-anything-nla-boss-abdul-salam-on-kgl-deal.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-26T16:06:20.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
       ],
       "site": "https://www.graphic.com.gh/"
     },
