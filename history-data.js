@@ -3,7 +3,7 @@
  * Fetched by .github/workflows/history.yml. Do not edit by hand.
  */
 window.GDC_HISTORY = {
-  "updated": "2026-12-26T13:40:58.553Z",
+  "updated": "2026-12-27T13:57:19.777Z",
   "from": 1993,
   "source": "World Bank, World Development Indicators",
   "sourceUrl": "https://data.worldbank.org/country/ghana",
@@ -2794,7 +2794,7 @@ window.GDC_HISTORY = {
         },
         {
           "date": "2002",
-          "value": 347.60001
+          "value": 316.79999
         },
         {
           "date": "2003",
@@ -2838,7 +2838,7 @@ window.GDC_HISTORY = {
         },
         {
           "date": "2013",
-          "value": 1201.9
+          "value": 1250.6
         },
         {
           "date": "2014",
@@ -2862,7 +2862,7 @@ window.GDC_HISTORY = {
         },
         {
           "date": "2019",
-          "value": 1519.5
+          "value": 1465.6
         },
         {
           "date": "2020",
@@ -2882,7 +2882,7 @@ window.GDC_HISTORY = {
         },
         {
           "date": "2024",
-          "value": 2641
+          "value": 2657
         },
         {
           "date": "2025",
@@ -2890,7 +2890,7 @@ window.GDC_HISTORY = {
         },
         {
           "date": "2026",
-          "value": 3646.7
+          "value": 3651.5
         }
       ]
     },
@@ -2911,7 +2911,7 @@ window.GDC_HISTORY = {
         },
         {
           "date": "2002",
-          "value": 2021
+          "value": 1750
         },
         {
           "date": "2003",
@@ -2955,7 +2955,7 @@ window.GDC_HISTORY = {
         },
         {
           "date": "2013",
-          "value": 2709
+          "value": 2791
         },
         {
           "date": "2014",
@@ -2979,7 +2979,7 @@ window.GDC_HISTORY = {
         },
         {
           "date": "2019",
-          "value": 2540
+          "value": 2554
         },
         {
           "date": "2020",
@@ -2999,7 +2999,7 @@ window.GDC_HISTORY = {
         },
         {
           "date": "2024",
-          "value": 9839
+          "value": 9666
         },
         {
           "date": "2025",
@@ -3007,7 +3007,7 @@ window.GDC_HISTORY = {
         },
         {
           "date": "2026",
-          "value": 5692
+          "value": 5776
         }
       ]
     }
