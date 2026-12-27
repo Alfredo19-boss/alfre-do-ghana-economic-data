@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-27T03:54:49.988Z",
+  "updated": "2026-12-27T04:04:50.085Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,32 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "DNA: It’s unfair to abandon child you’ve bonded with – Mike Ezuruonye",
+      "link": "https://www.myjoyonline.com/dna-its-unfair-to-abandon-child-youve-bonded-with-mike-ezuruonye/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T23:16:00.000Z",
+      "summary": "Nollywood actor, Mike Ezuruonye has said it is unfair for a man to abandon a child he already shared a bond with just because a DNA test revealed the child isn't biologically his.",
+      "categories": [
+        "Movies",
+        "DNA",
+        "Mike Ezuruonye",
+        "Nollywood"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Don’t have late-night calls with ex-girlfriends, like their pictures – Wife tells Mr Eazi",
+      "link": "https://www.myjoyonline.com/dont-have-late-night-calls-with-ex-girlfriends-like-their-pictures-wife-tells-mr-eazi/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-26T23:05:00.000Z",
+      "summary": "Temi Otedola, wife of Nigerian singer Mr Eazi, has said she is okay with the Afrobeats star having cordial relationships with his ex-girlfriends but maintained that there must be boundaries.",
+      "categories": [
+        "Music",
+        "Mr Eazi"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Referee made ‘lot of mistakes in a row’ – Liverpool angry at Hull goal",
       "link": "https://www.myjoyonline.com/referee-made-lot-of-mistakes-in-a-row-liverpool-angry-at-hull-goal/",
@@ -94,33 +120,6 @@ window.GDC_PAPERS = {
       "categories": [
         "Opinion",
         "General Mosquito"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Foreign Ministry rejects allegations of collusion, financial impropriety in Nana Agyei Ahyia case",
-      "link": "https://www.myjoyonline.com/foreign-ministry-rejects-allegations-of-collusion-financial-impropriety-in-nana-agyei-ahyia-case/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T21:53:00.000Z",
-      "summary": "The Foreign Affairs Ministry has rejected allegations of financial impropriety and collusion levelled against it and its officials by the family of the late Ghanaian student, Nana Agyei…",
-      "categories": [
-        "National",
-        "Ablakwa",
-        "Foreign Affairs Ministry"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Mobile money transactions hit nearly GH¢5 trillion as MMFL rewards 107 agents and merchants",
-      "link": "https://www.myjoyonline.com/mobile-money-transactions-hit-nearly-gh%c2%a25-trillion-as-mmfl-rewards-107-agents-and-merchants/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T21:44:00.000Z",
-      "summary": "MobileMoney Fintech Limited (MMFL) has honoured 107 outstanding mobile money agents and merchants in the Greater Accra Region, as the company pushes to expand digital financial services…",
-      "categories": [
-        "National",
-        "Telecom",
-        "MobileMoney Fintech Limited (MMFL)",
-        "MoMo"
       ],
       "site": "https://www.myjoyonline.com/"
     },
