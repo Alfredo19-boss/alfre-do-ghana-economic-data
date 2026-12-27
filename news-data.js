@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-27T05:00:17.482Z",
+  "updated": "2026-12-27T05:10:15.555Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,34 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "24-Hour Economy Secures $5.5bn Investment Agreements For 33 Projects To Boost Business Competitiveness",
+      "link": "https://thehighstreetjournal.com/24-hour-economy-secures-5-5bn-investment-agreements-for-33-projects-to-boost-business-competitiveness/",
+      "source": "The High Street Journal",
+      "published": "2026-12-27T05:05:00.000Z",
+      "summary": "Ghana’s 24-Hour Economy has secured US$5.5 billion in agreements for 33 projects targeting lower energy costs, industrial expansion, local machinery production and business competitiveness."
+    },
+    {
+      "title": "From Fufu to Fante Fante: Inside Ghana’s Billion-Dollar Tourism Food Market",
+      "link": "https://thehighstreetjournal.com/from-fufu-to-fante-fante-inside-ghanas-billion-dollar-tourism-food-market/",
+      "source": "The High Street Journal",
+      "published": "2026-12-27T05:03:00.000Z",
+      "summary": "International visitors spent an estimated US$1.09 billion on food and drinks in Ghana in 2025, with traditional local dishes drawing some tourists to Cape Coast."
+    },
+    {
+      "title": "TUC Vows Nationwide Campaign Against Galamsey in 2027",
+      "link": "https://thehighstreetjournal.com/tuc-vows-nationwide-campaign-against-galamsey-in-2027/",
+      "source": "The High Street Journal",
+      "published": "2026-12-27T05:02:00.000Z",
+      "summary": "The TUC has declared 2027 a watershed year in the fight against galamsey, pledging to mobilise workers, national institutions and the public to end illegal mining across Ghana."
+    },
+    {
+      "title": "Foreign Aid to Sub-Saharan Africa Falls 26.3% as Financing Pressures Mount",
+      "link": "https://thehighstreetjournal.com/sub-saharan-foreign-aid-africa-falls26-3/",
+      "source": "The High Street Journal",
+      "published": "2026-12-27T05:01:00.000Z",
+      "summary": "The decline in funding to sub-Saharan Africa, partly attributed to cuts by major donor countries, comes as the continent faces an estimated annual financing gap of between $670 billion and…"
+    },
     {
       "title": "Nexi Says Hackers Stole Payment Transaction Data, Including Card Details",
       "link": "https://thehighstreetjournal.com/nexi-says-hackers-stole-transaction-data/",
@@ -1042,34 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-22T05:00:00.000Z",
       "summary": "Land lawyer Pauline Anaman identifies five transaction pitfalls developers must avoid, including defective transfers, unconscionable agreements, improper estate sales, prohibited freehold…"
-    },
-    {
-      "title": "‘We became desperate; we needed to scramble’ – BoG Governor on cyberattacks",
-      "link": "https://www.myjoyonline.com/we-became-desperate-we-needed-to-scramble-bog-governor-on-cyberattacks/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T04:21:00.000Z",
-      "summary": "Bank of Ghana (BoG) Governor, Dr Johnson Asiama, has revealed the extent of the anxiety that gripped the central bank following recent cyberattacks on the financial sector, forcing…"
-    },
-    {
-      "title": "BoG Governor opens up on frantic efforts to contain banking sector cyberattacks",
-      "link": "https://www.myjoyonline.com/bog-governor-opens-up-on-frantic-efforts-to-contain-banking-sector-cyberattacks/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T04:06:00.000Z",
-      "summary": "Bank of Ghana (BoG) Governor, Dr Johnson Asiama, has revealed how regulators scrambled to contain a wave of cyberattacks that threatened the stability of Ghana’s financial sector in late…"
-    },
-    {
-      "title": "Fidelity Bank pledges strong performance and sustainable returns to shareholders",
-      "link": "https://www.myjoyonline.com/fidelity-bank-pledges-strong-performance-and-sustainable-returns-to-shareholders/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T03:49:00.000Z",
-      "summary": "Fidelity Bank has pledged to deliver strong financial performance, prudent management and sustainable returns to shareholders following its historic listing on the Ghana Stock Exchange…"
-    },
-    {
-      "title": "Fidelity Bank unveils four-pillar growth strategy after successful IPO",
-      "link": "https://www.myjoyonline.com/fidelity-bank-unveils-four-pillar-growth-strategy-after-successful-ipo/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T03:32:00.000Z",
-      "summary": "Fidelity Bank Ghana has unveiled a four-pillar growth strategy to drive profitability, accelerate digital transformation and deliver sustainable shareholder returns following its successful…"
     }
   ]
 };

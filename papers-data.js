@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-27T05:00:44.717Z",
+  "updated": "2026-12-27T05:10:45.656Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "OSP yet to officially respond to me after investigative documentary – Manasseh Azure",
+      "link": "https://www.myjoyonline.com/osp-yet-to-officially-respond-to-me-after-investigative-documentary-manasseh-azure/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-27T03:08:00.000Z",
+      "summary": "Investigative journalist Manasseh Azure Awuni says the Office of the Special Prosecutor (OSP) has yet to officially respond to him following the airing of his investigative documentary…",
+      "categories": [
+        "National",
+        "Kissi Agyebeng",
+        "Manasseh Azure Awuni",
+        "Office of Special Prosecutor (OSP)"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Congo says Ebola outbreak death toll tops 7,000",
       "link": "https://www.myjoyonline.com/congo-says-ebola-outbreak-death-toll-tops-7000/",
@@ -111,20 +125,6 @@ window.GDC_PAPERS = {
         "National",
         "KGL Technology",
         "NLA"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "DNA: It’s unfair to abandon child you’ve bonded with – Mike Ezuruonye",
-      "link": "https://www.myjoyonline.com/dna-its-unfair-to-abandon-child-youve-bonded-with-mike-ezuruonye/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T23:16:00.000Z",
-      "summary": "Nollywood actor, Mike Ezuruonye has said it is unfair for a man to abandon a child he already shared a bond with just because a DNA test revealed the child isn't biologically his.",
-      "categories": [
-        "Movies",
-        "DNA",
-        "Mike Ezuruonye",
-        "Nollywood"
       ],
       "site": "https://www.myjoyonline.com/"
     },
