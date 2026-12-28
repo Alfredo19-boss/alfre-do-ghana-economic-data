@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-28T06:37:26.534Z",
+  "updated": "2026-12-28T07:37:25.215Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "A.M.E. Zion Bishop urges Ghanaians to promote peace and unity this Christmas",
+      "link": "https://www.myjoyonline.com/a-m-e-zion-bishop-urges-ghanaians-to-promote-peace-and-unity-this-christmas/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-28T07:29:08.000Z",
+      "summary": "The Presiding Bishop of the African Methodist Episcopal (A.M.E.) Zion Church, Western West Africa Episcopal District, Rt Rev Dr Hilliard Kwashie Dela Dogbe, has urged Ghanaians to use the…",
+      "categories": [
+        "National",
+        "AME Zion",
+        "Bishop",
+        "Christmas",
+        "Peace"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "When the sea closes: can fisher-citizen science help rebuild Ghana’s fisheries?",
       "link": "https://www.myjoyonline.com/when-the-sea-closes-can-fisher-citizen-science-help-rebuild-ghanas-fisheries/",
@@ -111,19 +126,6 @@ window.GDC_PAPERS = {
         "Banking and Finance",
         "Stanbic Bank",
         "Tokenisation growth"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Tell me what you search for, and I’ll tell you who you are",
-      "link": "https://www.myjoyonline.com/tell-me-what-you-search-for-and-ill-tell-you-who-you-are/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-28T04:38:00.000Z",
-      "summary": "Every day, millions of people quietly type questions into Google and other search engines that reveal far more than trends or interests.",
-      "categories": [
-        "Opinion",
-        "Portia Oduro-Morrison",
-        "Social Media"
       ],
       "site": "https://www.myjoyonline.com/"
     },
