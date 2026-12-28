@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-28T05:57:27.990Z",
+  "updated": "2026-12-28T06:07:25.780Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Tell me what you search for, and I’ll tell you who you are",
+      "link": "https://www.myjoyonline.com/tell-me-what-you-search-for-and-ill-tell-you-who-you-are/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-28T04:38:00.000Z",
+      "summary": "Every day, millions of people quietly type questions into Google and other search engines that reveal far more than trends or interests.",
+      "categories": [
+        "Opinion",
+        "Portia Oduro-Morrison",
+        "Social Media"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Bawumia in 2026: A busy, impactful year that rebuilt the NPP and restored hope to millions",
       "link": "https://www.myjoyonline.com/bawumia-in-2026-a-busy-impactful-year-that-rebuilt-the-npp-and-restored-hope-to-millions/",
@@ -109,19 +122,6 @@ window.GDC_PAPERS = {
       "categories": [
         "International",
         "Gold"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-      "link": "https://www.myjoyonline.com/singapore-becomes-first-country-to-charge-megaspeed-in-nvidia-chip-scandal/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-28T03:04:00.000Z",
-      "summary": "Singapore has brought criminal charges against Megaspeed, the technology firm at the centre of Nvidia's unfolding scandal.",
-      "categories": [
-        "Technology",
-        "Megaspeed",
-        "Nvidia"
       ],
       "site": "https://www.myjoyonline.com/"
     },

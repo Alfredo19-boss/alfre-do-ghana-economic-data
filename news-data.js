@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-28T05:56:56.826Z",
+  "updated": "2026-12-28T06:06:55.561Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -55,6 +55,13 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-28T05:01:00.000Z",
       "summary": "Ghana’s money supply grows and some food prices fall, yet cautious consumers are dampening Christmas sales, exposing the gap between economic liquidity and household purchasing power."
+    },
+    {
+      "title": "Regulatory clarity key to tokenisation growth in African capital markets – SIMS MD",
+      "link": "https://www.myjoyonline.com/regulatory-clarity-key-to-tokenisation-growth-in-african-capital-markets-sims-md/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-28T04:45:00.000Z",
+      "summary": "Kwabena Boamah, the Managing Director of Stanbic Investment Management Services (SIMS), has called for greater regulatory clarity and collaboration to support the integration of virtual…"
     },
     {
       "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "Ghana Business News",
       "published": "2026-12-22T11:59:29.000Z",
       "summary": "Men and male-owned businesses received nearly seven times the value of secured credit registered for women and female-owned businesses in the third quarter of 2026."
-    },
-    {
-      "title": "SAS Calls for National General Aviation Strategy as Ghana Expands Airport Infrastructure",
-      "link": "https://thehighstreetjournal.com/sas-calls-for-national-general-aviation-strategy-as-ghana-expands-airport-infrastructure/",
-      "source": "The High Street Journal",
-      "published": "2026-12-22T11:39:19.000Z",
-      "summary": "SAS says airport expansion must be supported by policies that promote private aviation, rural connectivity and specialised air services."
     }
   ]
 };
