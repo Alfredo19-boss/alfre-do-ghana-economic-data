@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-28T10:21:11.701Z",
+  "updated": "2026-12-28T10:31:11.878Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -16,11 +16,18 @@ window.GDC_NEWS = {
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (not an RSS/Atom feed)",
     "The High Street Journal: 10/10 stories",
-    "Ghana Business News: 4/10 stories",
+    "Ghana Business News: 3/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Mobile Money Interoperability Is Gradually Changing the Competitive Landscape in Ghana",
+      "link": "https://thehighstreetjournal.com/mobile-money-interoperability-is-gradually-changing-the-competitive-landscape-in-ghana/",
+      "source": "The High Street Journal",
+      "published": "2026-12-28T10:30:00.000Z",
+      "summary": "Growing mobile money interoperability in Ghana is expanding consumer choice and potentially reshaping competition among operators towards service quality, affordability and reliability…"
+    },
     {
       "title": "Samsung Vendor Hack Exposes Employee Data in Breach of Chipmaker’s Systems",
       "link": "https://thehighstreetjournal.com/samsung-vendor-hack-exposes-employee-data/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-22T12:37:00.000Z",
       "summary": "The 36-month financing arrangement includes an immediate $365.6 million disbursement as the West African nation seeks to restore debt sustainability, rebuild investor confidence and address…"
-    },
-    {
-      "title": "Why Ghanaians Cannot Still Afford Available Housing Mortgages Despite Available Bank Financing",
-      "link": "https://thehighstreetjournal.com/why-ghanaians-cannot-still-afford-available-housing-mortgages-despite-available-bank-financing/",
-      "source": "The High Street Journal",
-      "published": "2026-12-22T12:10:00.000Z",
-      "summary": "ABSA's Prosper Akoto says Ghana's housing crisis stems from affordability, not housing availability, urging government, pension funds, banks and development financiers to mobilise cheaper…"
     }
   ]
 };

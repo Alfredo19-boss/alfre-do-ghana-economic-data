@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-28T10:21:42.557Z",
+  "updated": "2026-12-28T10:31:42.359Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -64,7 +64,7 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Richard Nii Armah Quaye withdraws GH¢9.7m divorce settlement offer, says courts will decide",
+      "title": "Richard Nii Armah Quaye says he has withdrawn GH¢9.7m divorce settlement offer, says courts will decide",
       "link": "https://www.graphic.com.gh/news/general-news/richard-nii-armah-quaye-withdraws-ghc9-7m-divorce-settlement-offer-says-courts-will-decide.html",
       "source": "Daily Graphic",
       "published": "2026-12-28T09:42:40.000Z",
@@ -114,6 +114,17 @@ window.GDC_PAPERS = {
         "MELPWU"
       ],
       "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Customs seizes 6,000 gallons of smuggled cooking oil at unapproved route",
+      "link": "https://www.graphic.com.gh/news/general-news/customs-seizes-6-000-gallons-of-smuggled-cooking-oil-at-unapproved-route.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-28T08:40:14.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "Trump says US carried out military strikes on Cuba, claims Havana facility destroyed",
@@ -291,17 +302,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/omane-boamah-remembered-on-51st-birthday.html",
       "source": "Daily Graphic",
       "published": "2026-12-27T14:35:21.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "2027 Hajj: No extension after January 22, prospective pilgrims warned",
-      "link": "https://www.graphic.com.gh/news/general-news/2027-hajj-no-extension-after-january-22-prospective-pilgrims-warned.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-27T14:13:46.000Z",
       "summary": "",
       "categories": [
         "General News"
