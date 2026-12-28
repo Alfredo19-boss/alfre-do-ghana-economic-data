@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-28T13:01:43.159Z",
+  "updated": "2026-12-28T13:11:43.852Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,12 +21,26 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+      "link": "https://www.myjoyonline.com/ousted-pm-sheikh-hasina-vows-to-try-again-after-failed-attempt-to-return-to-bangladesh/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-28T13:00:08.000Z",
+      "summary": "Ousted Bangladesh prime minister Sheikh Hasina has vowed to try again after a high-stakes attempt to re-enter her country failed.",
+      "categories": [
+        "International",
+        "Bangladesh",
+        "Sheikh Hasina"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Serbia’s student-led movement declares victory in presidential election",
       "link": "https://www.myjoyonline.com/serbias-student-led-movement-declares-victory-in-presidential-election/",
       "source": "MyJoyOnline",
       "published": "2026-12-28T12:58:27.000Z",
       "summary": "Serbia's student led-movement declared victory in the country's presidential election on Sunday evening, with preliminary results showing their candidate, Radomir Saičić, winning more than…",
       "categories": [
+        "HP News 10",
         "International",
         "Serbia",
         "Victory"
@@ -129,21 +143,6 @@ window.GDC_PAPERS = {
         "Top Story",
         "CHRAJ",
         "COCOBOD"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "The identity of Satan in Islam",
-      "link": "https://www.myjoyonline.com/the-identity-of-satan-in-islam/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-28T12:18:24.000Z",
-      "summary": "This week on Behind The Lens with Queen Liz, Elizabeth Essuman examines the identity, origin and role of Satan, known as Shaytan or Iblis, in Islamic teachings.",
-      "categories": [
-        "Opinion",
-        "Elizabeth Essuman",
-        "Islam",
-        "religion",
-        "satan"
       ],
       "site": "https://www.myjoyonline.com/"
     },
