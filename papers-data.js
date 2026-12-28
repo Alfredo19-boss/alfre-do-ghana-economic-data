@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-28T12:21:43.265Z",
+  "updated": "2026-12-28T12:31:43.278Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,60 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Andrea Kimi Antonelli: The Youngest F1 Driver in the Mercedes F1 Drivers Lineup",
+      "link": "https://ghanaiantimes.com.gh/andrea-kimi-antonelli-the-youngest-f1-driver-in-the-mercedes-f1-drivers-lineup/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-28T12:28:35.000Z",
+      "summary": "At 20, Antonelli has his name on the world championship trophy. He finished the 2026 season 101 points clear of Max Verstappen, and people still call him the kid at Mercedes. The word…",
+      "categories": [
+        "Technology"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+      "link": "https://www.myjoyonline.com/zelensky-hails-strike-on-russia-using-only-ukrainian-ballistic-and-cruise-missiles/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-28T12:27:37.000Z",
+      "summary": "Ukraine's President Volodymyr Zelensky said the country has carried out its first strike inside Russia using only domestically-built cruise and ballistic missiles.",
+      "categories": [
+        "News",
+        "Russia",
+        "Ukrainian",
+        "Volodymyr Zelensky"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "CHRAJ clears COCOBOD Deputy CEO Ato Boateng of abuse of office allegations",
+      "link": "https://www.myjoyonline.com/chraj-clears-cocobod-deputy-ceo-ato-boateng-of-abuse-of-office-allegations/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-28T12:23:47.000Z",
+      "summary": "The Commission on Human Rights and Administrative Justice (CHRAJ) has cleared the Acting Deputy Chief Executive Officer of the Ghana Cocoa Board (COCOBOD) in charge of Finance and…",
+      "categories": [
+        "HP News 2",
+        "National",
+        "Ato Boateng",
+        "CHRAJ",
+        "COCOBOD"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "CHRAJ orders COCOBOD deputy CEO to declare Atlas Commodities interest, recuse himself from related matters",
+      "link": "https://www.myjoyonline.com/chraj-orders-cocobod-deputy-ceo-to-declare-atlas-commodities-interest-recuse-himself-from-related-matters/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-28T12:21:00.000Z",
+      "summary": "The Commission on Human Rights and Administrative Justice (CHRAJ) has directed the Acting Deputy Chief Executive Officer of the Ghana Cocoa Board (COCOBOD) in charge of Finance and…",
+      "categories": [
+        "National",
+        "Top Story",
+        "CHRAJ",
+        "COCOBOD"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "The identity of Satan in Islam",
       "link": "https://www.myjoyonline.com/the-identity-of-satan-in-islam/",
@@ -93,50 +147,6 @@ window.GDC_PAPERS = {
         "News",
         "Ejura-Sekyeredumasi",
         "PWDs"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Bawumia was central to economic mismanagement under Akufo-Addo – Kwakye Ofosu",
-      "link": "https://www.myjoyonline.com/bawumia-was-central-to-economic-mismanagement-under-akufo-addo-kwakye-ofosu/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-28T10:53:59.000Z",
-      "summary": "Minister for Government Communications, Felix Kwakye Ofosu, has held former Vice President Dr Mahamudu Bawumia responsible for the economic difficulties inherited by the Mahama…",
-      "categories": [
-        "HP News 6",
-        "National",
-        "Bawumia",
-        "Ghana’s economic crisis"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "NPP delayed IMF bailout, leaving Ghana with no option but DDEP – Kwakye Ofosu",
-      "link": "https://www.myjoyonline.com/npp-delayed-imf-bailout-leaving-ghana-with-no-option-but-ddep-kwakye-ofosu/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-28T10:12:15.000Z",
-      "summary": "Minister of Government Communications, Felix Kwakye Ofosu, says the Domestic Debt Exchange Programme (DDEP) was the only option available to the previous New Patriotic Party (NPP)…",
-      "categories": [
-        "HP News 5",
-        "National",
-        "DDEP",
-        "NPP’s economic mismanagement"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "NLC meets MELPWU and Korle Bu management over laboratory workers’ strike",
-      "link": "https://www.myjoyonline.com/nlc-meets-melpwu-and-korle-bu-management-over-laboratory-workers-strike/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-28T10:07:45.000Z",
-      "summary": "The National Labour Commission is locked in a crunch meeting with the Medical Laboratory Professional Workers’ Union (MELPWU) and management of the Korle Bu Teaching Hospital as efforts…",
-      "categories": [
-        "Health",
-        "National",
-        "Top Story",
-        "Korle Bu",
-        "MELPWU",
-        "NLC"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -310,17 +320,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "GIS junior officers crowned champions of 2026 Comptroller-General’s End-of-Year Game",
-      "link": "https://ghanaiantimes.com.gh/gis-junior-officers-crowned-champions-of-2026-comptroller-generals-end-of-year-game/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-25T12:43:42.000Z",
-      "summary": "The 2026 Ghana Immigration Service (GIS) Comptroller-General’s End-of-Year football match ended in defeat for the senior officers, who lost 3-0 to their junior counterparts at the McDan La…",
-      "categories": [
-        "Sports"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
     }
   ]
 };
