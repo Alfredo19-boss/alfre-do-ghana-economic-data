@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-28T11:31:14.698Z",
+  "updated": "2026-12-28T11:41:12.242Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -16,11 +16,18 @@ window.GDC_NEWS = {
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (not an RSS/Atom feed)",
     "The High Street Journal: 10/10 stories",
-    "Ghana Business News: 3/10 stories",
+    "Ghana Business News: 4/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "What the November cyber attacks mean for Ghana’s fintech ecosystem",
+      "link": "https://www.ghanabusinessnews.com/2026/12/28/what-the-november-cyber-attacks-mean-for-ghanas-fintech-ecosystem/",
+      "source": "Ghana Business News",
+      "published": "2026-12-28T11:37:50.000Z",
+      "summary": "The outage that froze bank apps, instant transfers and wallet top-ups from 27 November 2026 began as a banking story, but is now a fintech story, and its lessons will shape the sector for…"
+    },
     {
       "title": "Ejura-Sekyedumase supports 122 persons with disabilities with livelihood equipment and start-up capital",
       "link": "https://www.myjoyonline.com/ejura-sekyedumase-supports-122-persons-with-disabilities-with-livelihood-equipment-and-start-up-capital/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-22T13:42:43.000Z",
       "summary": "Traders in Accra’s major markets report weak Christmas sales despite falling commodity prices, as tight household budgets force consumers to reduce purchases, dampening festive retail…"
-    },
-    {
-      "title": "Joy Business End of Year Review: BoG must focus on rot in SDI sector in 2027 – Dr. Atuahene",
-      "link": "https://www.myjoyonline.com/joy-business-end-of-year-review-bog-must-focus-on-rot-in-sdi-sector-in-2027-dr-atuahene/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T13:40:20.000Z",
-      "summary": "A Banking Consultant, Dr. Richmond Atuahene has pointed out that the Special Deposit-Taking Institutions (SDIs) area of the financial sector will require special cleansing and supervision…"
     }
   ]
 };

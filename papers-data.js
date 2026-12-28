@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-28T11:31:44.044Z",
+  "updated": "2026-12-28T11:41:42.496Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,18 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Sclan Afro Youth Foundation boosts grassroots football in Ada with equipment donation",
+      "link": "https://www.myjoyonline.com/sclan-afro-youth-foundation-boosts-grassroots-football-in-ada-with-equipment-donation/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-28T11:32:08.000Z",
+      "summary": "Young footballers in Korlekope, in the Ada area of the Greater Accra Region, have received football equipment from the Sclan Afro Youth Foundation (SAYF) to support their training and…",
+      "categories": [
+        "Events",
+        "Sports"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Kpeshie Lagoon crash victims yet to be recovered after more than 24 hours",
       "link": "https://www.myjoyonline.com/kpeshie-lagoon-crash-victims-yet-to-be-recovered-after-more-than-24-hours/",
@@ -142,22 +154,6 @@ window.GDC_PAPERS = {
         "Ghana",
         "TUC",
         "Unemployment"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "GFAHP demands action from management before withdrawing support for MELPWU strike",
-      "link": "https://www.myjoyonline.com/gfahp-demands-action-from-management-before-withdrawing-support-for-melpwu-strike/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-28T08:46:14.000Z",
-      "summary": "The Ghana Federation of Allied Health Professions(GFAHP) has reaffirmed its support for the ongoing industrial strike by the Medical Laboratory Professional Workers’ Union (MELPWU)…",
-      "categories": [
-        "Health",
-        "HP News 10",
-        "National",
-        "Ghana federation of allied health professionals",
-        "Management",
-        "MELPWU"
       ],
       "site": "https://www.myjoyonline.com/"
     },
