@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-28T06:17:26.789Z",
+  "updated": "2026-12-28T06:27:26.292Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -31,6 +31,33 @@ window.GDC_PAPERS = {
         "fisher-citizen",
         "Ghana",
         "Keta"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Stanbic Bank donates GH¢250,000 to support Ga State Thanksgiving",
+      "link": "https://www.myjoyonline.com/stanbic-bank-donates-gh%c2%a2250000-to-support-ga-state-thanksgiving/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-28T05:26:00.000Z",
+      "summary": "Stanbic Bank Ghana has donated GH¢250,000 to support the Ga State's upcoming Thanksgiving celebration.",
+      "categories": [
+        "National",
+        "Ga State Thanksgiving",
+        "Stanbic Bank"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Proof over promise: Why experience usually gets the job",
+      "link": "https://www.myjoyonline.com/proof-over-promise-why-experience-usually-gets-the-job/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-28T05:12:00.000Z",
+      "summary": "Then I would reach the requirements and sink: “Minimum five years of demonstrable experience.” Five years, for work I was certain I could already do?",
+      "categories": [
+        "Opinion",
+        "Cheryl Priscilla R. Opoku",
+        "Experience",
+        "Job market"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -96,32 +123,6 @@ window.GDC_PAPERS = {
         "Politics",
         "Dr Tony Aidoo",
         "NDC succession politics"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "‘Drama queen, roadside chick’ – Mr P takes swipe at twin brother",
-      "link": "https://www.myjoyonline.com/drama-queen-roadside-chick-mr-p-takes-swipe-at-twin-brother/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-28T04:01:00.000Z",
-      "summary": "Nigerian singer, Peter Okoye, popularly known as Mr P, has reignited his public feud with his twin brother and former music partner, Paul Okoye, aka Rudeboy, after taking another swipe at…",
-      "categories": [
-        "Music",
-        "Mr P",
-        "P Square"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "At least 21 killed in Cameroon stadium crush ahead of concert",
-      "link": "https://www.myjoyonline.com/at-least-21-killed-in-cameroon-stadium-crush-ahead-of-concert/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-28T03:52:00.000Z",
-      "summary": "At least 21 people were ​killed and 31 ​injured in a crush at ⁠a stadium in ​Cameroon's capital Yaounde late ​Saturday as fans were queuing for a concert by ​French-Congolese rapper…",
-      "categories": [
-        "Africa",
-        "Cameroon",
-        "stadium crush"
       ],
       "site": "https://www.myjoyonline.com/"
     },
