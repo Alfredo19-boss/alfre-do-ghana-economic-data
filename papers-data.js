@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-28T13:21:44.503Z",
+  "updated": "2026-12-28T13:31:43.664Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "NLC negotiations with Korle Bu management and MELPWU continue as union warns of strike resumption",
+      "link": "https://www.myjoyonline.com/nlc-negotiations-with-korle-bu-management-and-melpwu-continue-as-union-warns-of-strike-resumption/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-28T13:22:54.000Z",
+      "summary": "Negotiations between the National Labour Commission (NLC), management of the Korle Bu Teaching Hospital and the Medical Laboratory Professional Workers' Union (MELPWU) are still ongoing…",
+      "categories": [
+        "National",
+        "News",
+        "Korle Bu strike",
+        "NLC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
       "link": "https://www.myjoyonline.com/ousted-pm-sheikh-hasina-vows-to-try-again-after-failed-attempt-to-return-to-bangladesh/",
@@ -84,6 +98,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-28T12:29:11.000Z",
       "summary": "On 14 July 2015, Professor Alex Dodoo appeared before Parliament’s Privileges Committee. He had described some MPs’ comments on proposed Ebola vaccine trials as “ignorant”.",
       "categories": [
+        "Features",
         "In Focus",
         "Opinion",
         "Parliament",
@@ -133,24 +148,21 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "CHRAJ orders COCOBOD deputy CEO to declare Atlas Commodities interest, recuse himself from related matters",
-      "link": "https://www.myjoyonline.com/chraj-orders-cocobod-deputy-ceo-to-declare-atlas-commodities-interest-recuse-himself-from-related-matters/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-28T12:21:00.000Z",
-      "summary": "The Commission on Human Rights and Administrative Justice (CHRAJ) has directed the Acting Deputy Chief Executive Officer of the Ghana Cocoa Board (COCOBOD) in charge of Finance and…",
-      "categories": [
-        "National",
-        "Top Story",
-        "CHRAJ",
-        "COCOBOD"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Dome-Kisseman Road closed for eight months to allow reconstruction and elevation of Kisseman Bridge",
       "link": "https://www.graphic.com.gh/news/general-news/dome-kisseman-road-closed-for-eight-months-over-bridge-reconstruction.html",
       "source": "Daily Graphic",
       "published": "2026-12-28T12:16:05.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Accra-Kumasi Expressway, 1,450 MW power plant among six projects starting next year – Kwakye Ofosu",
+      "link": "https://www.graphic.com.gh/news/general-news/accra-kumasi-expressway-1-450-mw-power-plant-among-six-mega-projects-starting-next-year-kwakye-ofosu.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-28T11:07:35.000Z",
       "summary": "",
       "categories": [
         "General News"
@@ -300,17 +312,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/national-labour-commission-summons-health-ministry-melpwu-over-lab-workers-strike.html",
       "source": "Daily Graphic",
       "published": "2026-12-27T15:26:42.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Tragedy at UHAS: Level 400 student dies after Akuse Junction crash",
-      "link": "https://www.graphic.com.gh/news/general-news/tragedy-at-uhas-level-400-student-linda-entsie-dies-after-akuse-junction-crash.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-27T14:50:57.000Z",
       "summary": "",
       "categories": [
         "General News"
