@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-28T20:47:09.893Z",
+  "updated": "2026-12-28T21:27:01.267Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "NPA reduces price floor from January 1; petrol to sell at GH¢12.24, diesel at GH¢15.14",
+      "link": "https://www.myjoyonline.com/npa-reduces-price-floor-from-january-1-petrol-to-sell-at-gh%c2%a212-24-diesel-at-gh%c2%a215-14/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-28T21:24:44.000Z",
+      "summary": "This represents a reduction of 83 pesewas from the previous price floor announced by the market regulator on December 16, 2026."
+    },
     {
       "title": "TCDA Sets GH¢5.22 Minimum Producer Price For Fresh Mango",
       "link": "https://thehighstreetjournal.com/tcda-sets-gh%c2%a25-22-minimum-producer-price-for-fresh-mango/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-23T09:48:47.000Z",
       "summary": "Poor data quality and disconnected information systems are emerging as the biggest obstacles to artificial intelligence adoption in corporate tax functions"
-    },
-    {
-      "title": "GPHA unions urge Acting Director-General to address delayed promotions, staff welfare",
-      "link": "https://www.myjoyonline.com/gpha-unions-urge-acting-director-general-to-address-delayed-promotions-staff-welfare/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T09:39:01.000Z",
-      "summary": "The four local unions of the Ghana Ports and Harbours Authority (GPHA) have called on Acting Director-General Tebon Zuma to prioritise delayed staff promotions, upgrading, inadequate…"
     }
   ]
 };

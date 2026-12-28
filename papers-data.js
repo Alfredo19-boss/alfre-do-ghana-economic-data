@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-28T20:47:32.646Z",
+  "updated": "2026-12-28T21:27:32.266Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,41 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "NPA reduces price floor from January 1; petrol to sell at GH¢12.24, diesel at GH¢15.14",
+      "link": "https://www.myjoyonline.com/npa-reduces-price-floor-from-january-1-petrol-to-sell-at-gh%c2%a212-24-diesel-at-gh%c2%a215-14/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-28T21:24:44.000Z",
+      "summary": "This represents a reduction of 83 pesewas from the previous price floor announced by the market regulator on December 16, 2026.",
+      "categories": [
+        "Business",
+        "Comp. Business",
+        "Composition",
+        "Energy",
+        "HP Business 1",
+        "National",
+        "Transport",
+        "Diesel",
+        "National Petroleum Authority (NPA)",
+        "Petrol",
+        "price floor"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Putin admits Russian cruise missile entered Finnish airspace",
+      "link": "https://www.myjoyonline.com/putin-admits-russian-cruise-missile-entered-finnish-airspace/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-28T21:03:00.000Z",
+      "summary": "Russia's President Vladimir Putin has acknowledged Moscow's \"responsibility\" for a cruise missile that entered Finnish airspace last week.",
+      "categories": [
+        "International",
+        "Cuba",
+        "US",
+        "Vladimir Putin"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Invisible wealth: The silent engine of economic development",
       "link": "https://www.myjoyonline.com/invisible-wealth-the-silent-engine-of-economic-development/",
@@ -109,37 +144,6 @@ window.GDC_PAPERS = {
         "FIFA World Cup",
         "Kofi Adams",
         "Sports Fund"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "GFA transfers full $5m FIFA payment to Sports Fund",
-      "link": "https://www.myjoyonline.com/gfa-transfers-full-5m-fifa-payment-to-sports-fund/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-28T19:54:20.000Z",
-      "summary": "The Ghana Football Association (GFA) has transferred the full $5 million it received from FIFA into the Ghana Sports Fund account, JoySports checks have revealed.",
-      "categories": [
-        "Football",
-        "HP Sports 1",
-        "2026 World Cup",
-        "FIFA World Cup",
-        "Kofi Adams",
-        "Sports Fund"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Cuba hopes international pressure will prevent further US attacks",
-      "link": "https://www.myjoyonline.com/cuba-hopes-international-pressure-will-prevent-further-us-attacks/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-28T19:39:38.000Z",
-      "summary": "The Cuban government will be hoping that international condemnation of US air strikes on a military installation in Havana can help contain further military action against the island nation.",
-      "categories": [
-        "International",
-        "News",
-        "attack",
-        "Cuba",
-        "US"
       ],
       "site": "https://www.myjoyonline.com/"
     },
