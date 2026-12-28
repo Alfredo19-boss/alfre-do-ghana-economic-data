@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-28T14:01:43.189Z",
+  "updated": "2026-12-28T14:11:43.811Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,33 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "GSE up 56.5% in 2026 as Ghana eyes 2027 tests",
+      "link": "https://www.myjoyonline.com/gse-up-56-5-in-2026-as-ghana-eyes-2027-tests/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-28T14:08:53.000Z",
+      "summary": "The third edition of the Bank of Ghana (BoG) Investor Bulletin report has shown that the Ghana Stock Exchange (GSE) Composite Index closed November at 13,726.36 points, with a year-to-date…",
+      "categories": [
+        "Banking and Finance",
+        "Business",
+        "Economy",
+        "HP Business 1",
+        "GSE"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Rubber export evasion: 8 trucks seized as Customs probes suspected rubber export violations",
+      "link": "https://ghanaiantimes.com.gh/rubber-export-evasion-8-trucks-seized-as-customs-probes-suspected-rubber-export-violations/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-28T14:07:32.000Z",
+      "summary": "The Customs Division of the Ghana Revenue Authority (GRA), with support from the Ghana Police Service, has intercepted eight trucks loaded with raw rubber in Tema over two days in what is…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
     {
       "title": "District assemblies cannot lead galamsey fight while complicit in illegal mining – Samuel Jinapor",
       "link": "https://www.myjoyonline.com/district-assemblies-cannot-lead-galamsey-fight-while-complicit-in-illegal-mining-samuel-jinapor/",
@@ -130,22 +157,6 @@ window.GDC_PAPERS = {
         "News",
         "Ghana National Fire Service (GNFS)",
         "Kpeshie lagoon"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "The HK Prempeh referral: Parliament is bigger than this quarrel",
-      "link": "https://www.myjoyonline.com/the-hk-prempeh-referral-parliament-is-bigger-than-this-quarrel/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-28T12:29:11.000Z",
-      "summary": "On 14 July 2015, Professor Alex Dodoo appeared before Parliament’s Privileges Committee. He had described some MPs’ comments on proposed Ebola vaccine trials as “ignorant”.",
-      "categories": [
-        "Features",
-        "In Focus",
-        "Opinion",
-        "Parliament",
-        "quarrel",
-        "The HK Prempeh referral"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -305,17 +316,6 @@ window.GDC_PAPERS = {
       "summary": "The Kuburah Diamonds Foundation has held the second edition of the Intentional Women Conference at Red Clays Studios in Tamale to help young women in identifying and leveraging the…",
       "categories": [
         "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Foreign Affairs Ministry denies bribery, collusion allegations in Latvia death case",
-      "link": "https://ghanaiantimes.com.gh/foreign-affairs-ministry-denies-bribery-collusion-allegations-in-latvia-death-case/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-27T15:39:28.000Z",
-      "summary": "The Ministry of Foreign Affairs has rejected allegations that it or any of its officials received financial inducements or colluded with Latvian authorities to compromise investigations…",
-      "categories": [
         "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
