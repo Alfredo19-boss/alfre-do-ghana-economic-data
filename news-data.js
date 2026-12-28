@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-28T11:51:12.002Z",
+  "updated": "2026-12-28T12:01:11.904Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -16,11 +16,18 @@ window.GDC_NEWS = {
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (not an RSS/Atom feed)",
     "The High Street Journal: 10/10 stories",
-    "Ghana Business News: 3/10 stories",
+    "Ghana Business News: 4/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Treasury Bill interest rates range between 4.83% and 9.98%",
+      "link": "https://www.ghanabusinessnews.com/2026/12/28/treasury-bill-interest-rates-range-between-4-83-and-9-98/",
+      "source": "Ghana Business News",
+      "published": "2026-12-28T11:53:01.000Z",
+      "summary": "Interest rates on Ghana’s Treasury bills ranged between 4.83 per cent and 9.98 per cent in the latest government securities auction conducted by the Bank of Ghana."
+    },
     {
       "title": "Sixteen FX brokers cleared to support Ghana’s interbank forex in 2027",
       "link": "https://www.ghanabusinessnews.com/2026/12/28/sixteen-fx-brokers-cleared-to-support-ghanas-interbank-forex-in-2027/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-22T14:29:00.000Z",
       "summary": "Trade insurance penetration below 1% is exposing Ghanaian importers and exporters to potentially costly cargo losses, highlighting the need for accessible insurance, financing and…"
-    },
-    {
-      "title": "BoG must compel banks to build robust systems against cyber-attacks in 2027 – Dr. Atuahene",
-      "link": "https://www.myjoyonline.com/bog-must-compel-banks-to-build-robust-systems-against-cyber-attacks-in-2027-dr-atuahene/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T14:27:39.000Z",
-      "summary": "Banking Consultant, Dr. Richmond Atuahene has advised the Bank of Ghana (BoG) to empower all financial institutions in the country to withstand the wave of cyber-attacks projected to hit…"
     }
   ]
 };
