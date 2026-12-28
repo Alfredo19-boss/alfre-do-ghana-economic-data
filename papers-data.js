@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-28T21:57:32.129Z",
+  "updated": "2026-12-28T22:07:32.308Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "'We Keep Going': Prof Laryea launches book, calls for leadership renewal in Africa",
+      "link": "https://www.graphic.com.gh/news/general-news/we-keep-going-prof-laryea-launches-book-calls-for-leadership-renewal-in-africa.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-28T21:50:08.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Democrat Schumer and other leading US lawmakers criticise Cuba strikes",
       "link": "https://www.myjoyonline.com/democrat-schumer-and-other-leading-us-lawmakers-criticise-cuba-strikes/",
@@ -288,17 +299,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/accra-kumasi-expressway-1-450-mw-power-plant-among-six-mega-projects-starting-next-year-kwakye-ofosu.html",
       "source": "Daily Graphic",
       "published": "2026-12-28T11:07:35.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Richard Nii Armah Quaye says he has withdrawn GH¢9.7m divorce settlement offer, says courts will decide",
-      "link": "https://www.graphic.com.gh/news/general-news/richard-nii-armah-quaye-withdraws-ghc9-7m-divorce-settlement-offer-says-courts-will-decide.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-28T09:42:40.000Z",
       "summary": "",
       "categories": [
         "General News"
