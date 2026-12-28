@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-28T10:11:42.278Z",
+  "updated": "2026-12-28T10:21:42.557Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,19 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "NPP delayed IMF bailout, leaving Ghana with no option but DDEP – Kwakye Ofosu",
+      "link": "https://www.myjoyonline.com/npp-delayed-imf-bailout-leaving-ghana-with-no-option-but-ddep-kwakye-ofosu/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-28T10:12:15.000Z",
+      "summary": "Minister of Government Communications, Felix Kwakye Ofosu, says the Domestic Debt Exchange Programme (DDEP) was the only option available to the previous New Patriotic Party (NPP)…",
+      "categories": [
+        "National",
+        "DDEP",
+        "NPP’s economic mismanagement"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "NLC meets MELPWU and Korle Bu management over laboratory workers’ strike",
       "link": "https://www.myjoyonline.com/nlc-meets-melpwu-and-korle-bu-management-over-laboratory-workers-strike/",
       "source": "MyJoyOnline",
@@ -29,6 +42,7 @@ window.GDC_PAPERS = {
       "categories": [
         "Health",
         "National",
+        "Top Story",
         "Korle Bu",
         "MELPWU",
         "NLC"
@@ -142,19 +156,6 @@ window.GDC_PAPERS = {
         "fisher-citizen",
         "Ghana",
         "Keta"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
-      "link": "https://www.myjoyonline.com/el-nino-linked-heatwave-in-bolivia-kills-13-president-says/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-28T05:50:00.000Z",
-      "summary": "Thirteen people have died as a result of a heatwave in southern Bolivia linked to this year's intense El Niño phenomenon, the country's president says.",
-      "categories": [
-        "International",
-        "Bolivia",
-        "El Niño"
       ],
       "site": "https://www.myjoyonline.com/"
     },
