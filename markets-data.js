@@ -1,5 +1,5 @@
 window.GDC_MARKETS = {
-  "updated": "2026-12-28T22:36:58.553Z",
+  "updated": "2026-12-28T22:46:58.222Z",
   "note": "Market prices as last traded, from Yahoo Finance, with the cedi pairs on a daily mid-market rate. Exchanges close overnight and at weekends, so a price carries the moment it was quoted.",
   "source": "Yahoo Finance, with daily mid-market rates for the cedi",
   "log": [
@@ -6352,11 +6352,11 @@ window.GDC_MARKETS = {
         "name": "Bitcoin",
         "unit": "US$",
         "dec": 0,
-        "value": 48506.81,
+        "value": 48634.76,
         "prev": 49187.496,
-        "change": -680.686,
-        "pct": -1.38,
-        "at": "2026-12-28T22:36:52.000Z",
+        "change": -552.736,
+        "pct": -1.12,
+        "at": "2026-12-28T22:46:49.000Z",
         "history": [
           {
             "date": "2026-09-16",
@@ -6772,7 +6772,7 @@ window.GDC_MARKETS = {
           },
           {
             "date": "2026-12-28",
-            "value": 48506.81
+            "value": 48634.76
           }
         ]
       },
@@ -6781,11 +6781,11 @@ window.GDC_MARKETS = {
         "name": "Ethereum",
         "unit": "US$",
         "dec": 0,
-        "value": 1554.18,
+        "value": 1556.8,
         "prev": 1559.9957,
-        "change": -5.8157,
-        "pct": -0.37,
-        "at": "2026-12-28T22:36:55.000Z",
+        "change": -3.1957,
+        "pct": -0.2,
+        "at": "2026-12-28T22:46:51.000Z",
         "history": [
           {
             "date": "2026-09-16",
@@ -7201,7 +7201,7 @@ window.GDC_MARKETS = {
           },
           {
             "date": "2026-12-28",
-            "value": 1554.18
+            "value": 1556.8
           }
         ]
       }
@@ -9418,7 +9418,7 @@ window.GDC_MARKETS = {
         "prev": 1.0707,
         "change": -0.0034,
         "pct": -0.32,
-        "at": "2026-12-28T22:36:41.000Z",
+        "at": "2026-12-28T22:46:42.000Z",
         "history": [
           {
             "date": "2026-09-16",
@@ -9799,7 +9799,7 @@ window.GDC_MARKETS = {
         "prev": 1.2778,
         "change": -0.0003,
         "pct": -0.02,
-        "at": "2026-12-28T22:36:41.000Z",
+        "at": "2026-12-28T22:46:42.000Z",
         "history": [
           {
             "date": "2026-09-16",
