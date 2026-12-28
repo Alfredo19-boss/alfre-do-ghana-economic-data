@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-28T13:11:13.025Z",
+  "updated": "2026-12-28T13:21:13.287Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "African Institutional Investors Put Just 2.7% of $4 Trillion Into Productive Sectors",
+      "link": "https://thehighstreetjournal.com/african-institutional-investors/",
+      "source": "The High Street Journal",
+      "published": "2026-12-28T13:17:00.000Z",
+      "summary": "Much of the capital managed by institutional investors is directed towards other investments, including government securities, rather than projects capable of expanding productive capacity"
+    },
     {
       "title": "ILGS construction saga: Millions paid, projects stalled, and procurement questions",
       "link": "https://www.ghanabusinessnews.com/2026/12/28/ilgs-construction-saga-millions-paid-projects-stalled-and-procurement-questions/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-22T16:11:39.000Z",
       "summary": "Solomon Asamoah and the second accused, Professor Christopher Ameyaw-Akumfi, former Board Chairman of GIIF, are standing trial over an alleged US$2 million payment connected to the proposed…"
-    },
-    {
-      "title": "PURC Announces New Utility Tariffs for First Quarter of 2027",
-      "link": "https://thehighstreetjournal.com/purc-announces-new-utility-tariffs-for-first-quarter-of-2027/",
-      "source": "The High Street Journal",
-      "published": "2026-12-22T16:03:02.000Z",
-      "summary": "Households and businesses to face higher utility bills in the first quarter of 2027."
     }
   ]
 };
