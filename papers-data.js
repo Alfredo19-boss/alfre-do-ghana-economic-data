@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-27T23:43:51.124Z",
+  "updated": "2026-12-28T04:27:27.713Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -46,6 +46,20 @@ window.GDC_PAPERS = {
         "Cocaine",
         "NACOC",
         "West Africa"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "João Pedro treble as Lampard suffers unhappy Chelsea reunion",
+      "link": "https://www.myjoyonline.com/joao-pedro-treble-as-lampard-suffers-unhappy-chelsea-reunion/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-27T21:28:00.000Z",
+      "summary": "João Pedro marked his first Chelsea start since October with a superb hat-trick as the ​London club swept aside Coventry City 3-1 on Sunday ‌to spoil former Stamford Bridge favourite Frank…",
+      "categories": [
+        "Football",
+        "Chelsea",
+        "Coventry City",
+        "João Pedro"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -115,26 +129,6 @@ window.GDC_PAPERS = {
       "categories": [
         "National",
         "Haruna Iddrisu"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana Badminton concludes 2026 with President’s Cup Championship",
-      "link": "https://www.myjoyonline.com/ghana-badminton-concludes-2026-with-presidents-cup-championship/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-27T19:26:06.000Z",
-      "summary": "Ghana Badminton concluded the 2026 sporting year with the President’s Cup Championship at the Borteyman Sports Complex on December 26, where junior and senior players from across the…",
-      "categories": [
-        "Athletics",
-        "Boxing",
-        "Comp. Sports",
-        "Football",
-        "Golf",
-        "HP Sports 3",
-        "Other Sports",
-        "Sports",
-        "Ghana",
-        "Ghana Badminton"
       ],
       "site": "https://www.myjoyonline.com/"
     },
