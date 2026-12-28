@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-28T13:31:12.933Z",
+  "updated": "2026-12-28T14:01:12.697Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Ghanaians Should Stop Expecting Any Lasting Electricity Tariff Cuts – IMANI Analyst Explains Why",
+      "link": "https://thehighstreetjournal.com/ghanaians-should-stop-expecting-any-lasting-electricity-tariff-cuts-imani-analyst-explains-why/",
+      "source": "The High Street Journal",
+      "published": "2026-12-28T14:00:00.000Z",
+      "summary": "IMANI Analyst Sitsofe Mensah warns that sustainable electricity tariff reductions remain unlikely unless ECG tackles high system losses, poor power quality, inaccurate billing, inadequate…"
+    },
     {
       "title": "African Institutional Investors Put Just 2.7% of $4 Trillion Into Productive Sectors",
       "link": "https://thehighstreetjournal.com/african-institutional-investors/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-22T16:34:50.000Z",
       "summary": "Akpaloo faces 18 counts, including stealing, defrauding by false pretences, wilfully causing financial loss to the State and money laundering, involving GH¢3,169,432.22"
-    },
-    {
-      "title": "Drama in SkyTrain Trial as Asamoah Refuses to Testify; Prosecution Seeks Conviction",
-      "link": "https://thehighstreetjournal.com/drama-in-skytrain-trial-as-asamoah-refuses-to-testify-prosecution-seeks-conviction/",
-      "source": "The High Street Journal",
-      "published": "2026-12-22T16:11:39.000Z",
-      "summary": "Solomon Asamoah and the second accused, Professor Christopher Ameyaw-Akumfi, former Board Chairman of GIIF, are standing trial over an alleged US$2 million payment connected to the proposed…"
     }
   ]
 };

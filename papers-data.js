@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-28T13:31:43.664Z",
+  "updated": "2026-12-28T14:01:43.189Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,48 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "District assemblies cannot lead galamsey fight while complicit in illegal mining – Samuel Jinapor",
+      "link": "https://www.myjoyonline.com/district-assemblies-cannot-lead-galamsey-fight-while-complicit-in-illegal-mining-samuel-jinapor/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-28T13:52:56.000Z",
+      "summary": "Former Lands and Natural Resources Minister Samuel A. Jinapor has questioned the government's decision to place district assemblies at the centre of efforts to combat illegal small-scale…",
+      "categories": [
+        "National",
+        "News",
+        "District Assemblies",
+        "Galamsey",
+        "Samuel A. Jinapor"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Labadi Beach Hotel’s Ekua Ghartey-Tsagli honoured at Hospitality Awards Africa in Lagos",
+      "link": "https://www.graphic.com.gh/news/general-news/labadi-beach-hotels-ekua-ghartey-tsagli-honoured-at-hospitality-awards-africa-in-lagos.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-28T13:52:04.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Communal labour alone cannot solve Ghana’s sanitation crisis – Bishop Atuahene",
+      "link": "https://www.myjoyonline.com/communal-labour-alone-cannot-solve-ghanas-sanitation-crisis-bishop-atuahene/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-28T13:51:47.000Z",
+      "summary": "The Catholic Bishop of the Goaso Diocese, Most Rev. Peter Kwaku Atuahene, has stated that occasional communal labour and clean-up exercises are not a lasting solution to Ghana’s sanitation…",
+      "categories": [
+        "National",
+        "News",
+        "Cleanliness",
+        "communal labour",
+        "Ghana",
+        "Sanitation"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "NLC negotiations with Korle Bu management and MELPWU continue as union warns of strike resumption",
       "link": "https://www.myjoyonline.com/nlc-negotiations-with-korle-bu-management-and-melpwu-continue-as-union-warns-of-strike-resumption/",
@@ -117,35 +159,6 @@ window.GDC_PAPERS = {
         "Technology"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
-      "link": "https://www.myjoyonline.com/zelensky-hails-strike-on-russia-using-only-ukrainian-ballistic-and-cruise-missiles/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-28T12:27:37.000Z",
-      "summary": "Ukraine's President Volodymyr Zelensky said the country has carried out its first strike inside Russia using only domestically-built cruise and ballistic missiles.",
-      "categories": [
-        "International",
-        "Russia",
-        "Ukrainian",
-        "Volodymyr Zelensky"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "CHRAJ clears COCOBOD Deputy CEO Ato Boateng of abuse of office allegations",
-      "link": "https://www.myjoyonline.com/chraj-clears-cocobod-deputy-ceo-ato-boateng-of-abuse-of-office-allegations/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-28T12:23:47.000Z",
-      "summary": "The Commission on Human Rights and Administrative Justice (CHRAJ) has cleared the Acting Deputy Chief Executive Officer of the Ghana Cocoa Board (COCOBOD) in charge of Finance and…",
-      "categories": [
-        "HP News 2",
-        "National",
-        "Ato Boateng",
-        "CHRAJ",
-        "COCOBOD"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Dome-Kisseman Road closed for eight months to allow reconstruction and elevation of Kisseman Bridge",
@@ -306,17 +319,6 @@ window.GDC_PAPERS = {
         "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "National Labour Commission summons Health Ministry, MELPWU over lab workers' strike",
-      "link": "https://www.graphic.com.gh/news/general-news/national-labour-commission-summons-health-ministry-melpwu-over-lab-workers-strike.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-27T15:26:42.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
     }
   ]
 };
