@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-28T05:17:25.549Z",
+  "updated": "2026-12-28T05:37:27.496Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "‘Drama queen, roadside chick’ – Mr P takes swipe at twin brother",
+      "link": "https://www.myjoyonline.com/drama-queen-roadside-chick-mr-p-takes-swipe-at-twin-brother/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-28T04:01:00.000Z",
+      "summary": "Nigerian singer, Peter Okoye, popularly known as Mr P, has reignited his public feud with his twin brother and former music partner, Paul Okoye, aka Rudeboy, after taking another swipe at…",
+      "categories": [
+        "Music",
+        "Mr P",
+        "P Square"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "At least 21 killed in Cameroon stadium crush ahead of concert",
       "link": "https://www.myjoyonline.com/at-least-21-killed-in-cameroon-stadium-crush-ahead-of-concert/",
@@ -93,6 +106,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-27T23:55:00.000Z",
       "summary": "Dr Tony Aidoo, a leading member of the National Democratic Congress (NDC), has cautioned the party’s new national executives against arrogance, political entitlement and excessive public…",
       "categories": [
+        "HP News 8",
         "Politics",
         "Dr Tony Aidoo",
         "NDC"
@@ -109,21 +123,6 @@ window.GDC_PAPERS = {
         "Football",
         "Man United",
         "Marcus Rashford"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "4J Band stages ‘Songs of Life’ concert with Stella Seal, Minister Nana Amoah",
-      "link": "https://www.myjoyonline.com/4j-band-stages-songs-of-life-concert-with-stella-seal-minister-nana-amoah/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-27T23:30:21.000Z",
-      "summary": "Gospel music group 4J Band has held its ‘Songs of Life’ concert at Camp Elim Africa, bringing together gospel ministers Stella Seal and Minister Nana Amoah for an evening of praise, worship…",
-      "categories": [
-        "HP Entertainment 2",
-        "Music",
-        "4J Band",
-        "Nana Amoah",
-        "Stella Seal"
       ],
       "site": "https://www.myjoyonline.com/"
     },
