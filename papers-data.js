@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-28T11:11:42.491Z",
+  "updated": "2026-12-28T11:21:43.428Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Kpeshie Lagoon crash victims yet to be recovered after more than 24 hours",
+      "link": "https://www.myjoyonline.com/kpeshie-lagoon-crash-victims-yet-to-be-recovered-after-more-than-24-hours/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-28T11:18:11.000Z",
+      "summary": "Rescue teams are yet to recover the bodies of victims of the Kpeshie Lagoon accident, more than 24 hours after the incident. The accident occurred on Sunday, December 27, 2026, and…",
+      "categories": [
+        "Regional",
+        "acident",
+        "Kpeshie lagoon",
+        "Vehicle"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Ejura-Sekyedumase supports 122 persons with disabilities with livelihood equipment and start-up capital",
       "link": "https://www.myjoyonline.com/ejura-sekyedumase-supports-122-persons-with-disabilities-with-livelihood-equipment-and-start-up-capital/",
@@ -156,21 +170,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Trump says US carried out military strikes on Cuba, claims Havana facility destroyed",
-      "link": "https://www.myjoyonline.com/trump-says-us-carried-out-military-strikes-on-cuba-claims-havana-facility-destroyed/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-28T07:44:40.000Z",
-      "summary": "US President Donald Trump says the United States has carried out military strikes against Cuba, targeting what he described as a military facility and naval shipyard in Havana. In a…",
-      "categories": [
-        "HP News 9",
-        "International",
-        "Cuba",
-        "Havana",
-        "Trump"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "'Unauthorised and fabricated': Haruna Iddrisu's Office rejects 2028 campaign poster",
