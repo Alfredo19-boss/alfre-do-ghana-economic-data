@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-28T11:41:12.242Z",
+  "updated": "2026-12-28T11:51:12.002Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -16,11 +16,25 @@ window.GDC_NEWS = {
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (not an RSS/Atom feed)",
     "The High Street Journal: 10/10 stories",
-    "Ghana Business News: 4/10 stories",
+    "Ghana Business News: 3/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Sixteen FX brokers cleared to support Ghana’s interbank forex in 2027",
+      "link": "https://www.ghanabusinessnews.com/2026/12/28/sixteen-fx-brokers-cleared-to-support-ghanas-interbank-forex-in-2027/",
+      "source": "Ghana Business News",
+      "published": "2026-12-28T11:49:09.000Z",
+      "summary": "The Bank of Ghana (BoG) has authorised 16 foreign exchange (FX) brokers to operate on Ghana's interbank foreign exchange market in 2027 to support foreign currency transactions among…"
+    },
+    {
+      "title": "24-Hour Economy agreements building $5b catalytic projects for businesses",
+      "link": "https://www.ghanabusinessnews.com/2026/12/28/24-hour-economy-agreements-building-5b-catalytic-projects-for-businesses/",
+      "source": "Ghana Business News",
+      "published": "2026-12-28T11:41:22.000Z",
+      "summary": "The 24-Hour Economy Programme has signed joint development agreements worth about $5.5 billion for 33 catalytic projects aimed at creating an enabling environment for businesses to grow and…"
+    },
     {
       "title": "What the November cyber attacks mean for Ghana’s fintech ecosystem",
       "link": "https://www.ghanabusinessnews.com/2026/12/28/what-the-november-cyber-attacks-mean-for-ghanas-fintech-ecosystem/",
@@ -1056,20 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-22T14:27:39.000Z",
       "summary": "Banking Consultant, Dr. Richmond Atuahene has advised the Bank of Ghana (BoG) to empower all financial institutions in the country to withstand the wave of cyber-attacks projected to hit…"
-    },
-    {
-      "title": "‘Small’ Insurance Could Prevent ‘Big’ Overruns and Make Affordable Housing a Reality – Insurer Says",
-      "link": "https://thehighstreetjournal.com/small-insurance-could-prevent-big-overruns-and-make-affordable-housing-a-reality-insurer-says/",
-      "source": "The High Street Journal",
-      "published": "2026-12-22T13:53:39.000Z",
-      "summary": "Imperial General Assurance's Josephine Asumbire says construction insurance can protect developers against accidents, theft, fire, flooding and project delays, reducing unexpected financial…"
-    },
-    {
-      "title": "Weak Consumer Spending Dampens Christmas Sales Despite Lower Market Prices",
-      "link": "https://thehighstreetjournal.com/weak-consumer-spending-dampens-christmas-sales-despite-lower-market-prices/",
-      "source": "The High Street Journal",
-      "published": "2026-12-22T13:42:43.000Z",
-      "summary": "Traders in Accra’s major markets report weak Christmas sales despite falling commodity prices, as tight household budgets force consumers to reduce purchases, dampening festive retail…"
     }
   ]
 };

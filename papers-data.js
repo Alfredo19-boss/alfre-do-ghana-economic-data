@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-28T11:41:42.496Z",
+  "updated": "2026-12-28T11:51:42.721Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,22 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Felix Kwakye Ofosu outlines six major infrastructure and industrial projects planned for 2027",
+      "link": "https://www.myjoyonline.com/felix-kwakye-ofosu-outlines-six-major-infrastructure-and-industrial-projects-planned-for-2027/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-28T11:42:22.000Z",
+      "summary": "Minister of Government Communications, Felix Kwakye Ofosu, has outlined six major infrastructure and industrial projects the Mahama administration plans to commence in 2027. In a post on X…",
+      "categories": [
+        "HP News 1",
+        "National",
+        "2027",
+        "industrial projects",
+        "Infrastructure",
+        "Kwakye Ofosu"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Sclan Afro Youth Foundation boosts grassroots football in Ada with equipment donation",
       "link": "https://www.myjoyonline.com/sclan-afro-youth-foundation-boosts-grassroots-football-in-ada-with-equipment-donation/",
       "source": "MyJoyOnline",
@@ -28,7 +44,10 @@ window.GDC_PAPERS = {
       "summary": "Young footballers in Korlekope, in the Ada area of the Greater Accra Region, have received football equipment from the Sclan Afro Youth Foundation (SAYF) to support their training and…",
       "categories": [
         "Events",
-        "Sports"
+        "Sports",
+        "Ada",
+        "Donation",
+        "Football"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -69,7 +88,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-28T10:53:59.000Z",
       "summary": "Minister for Government Communications, Felix Kwakye Ofosu, has held former Vice President Dr Mahamudu Bawumia responsible for the economic difficulties inherited by the Mahama…",
       "categories": [
-        "HP News 1",
+        "HP News 6",
         "National",
         "Bawumia",
         "Ghana’s economic crisis"
@@ -141,21 +160,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Public sector cannot solve Ghana’s unemployment crisis alone – TUC",
-      "link": "https://www.myjoyonline.com/public-sector-cannot-solve-ghanas-unemployment-crisis-alone-tuc/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-28T08:51:41.000Z",
-      "summary": "The Trades Union Congress (TUC) has cautioned that Ghana cannot rely on public sector recruitment to address its growing unemployment challenge, urging the government to strengthen local…",
-      "categories": [
-        "HP News 9",
-        "National",
-        "Ghana",
-        "TUC",
-        "Unemployment"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Customs seizes 6,000 gallons of smuggled cooking oil at unapproved route",
