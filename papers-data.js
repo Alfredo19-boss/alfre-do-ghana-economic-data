@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-28T05:37:27.496Z",
+  "updated": "2026-12-28T05:47:27.557Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Stop the succession noise and fight galamsey – Tony Aidoo to NDC executives",
+      "link": "https://www.myjoyonline.com/stop-the-succession-noise-and-fight-galamsey-tony-aidoo-to-ndc-executives/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-28T04:19:00.000Z",
+      "summary": "A leading member of the National Democratic Congress (NDC), Dr Tony Aidoo, has urged the party’s new national executives to prioritise the fight against illegal mining rather than engage in…",
+      "categories": [
+        "Politics",
+        "Dr Tony Aidoo",
+        "NDC succession politics"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "‘Drama queen, roadside chick’ – Mr P takes swipe at twin brother",
       "link": "https://www.myjoyonline.com/drama-queen-roadside-chick-mr-p-takes-swipe-at-twin-brother/",
@@ -110,19 +123,6 @@ window.GDC_PAPERS = {
         "Politics",
         "Dr Tony Aidoo",
         "NDC"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Rashford ends two-year goal drought as Man United escape relegation zone",
-      "link": "https://www.myjoyonline.com/rashford-ends-two-year-goal-drought-as-man-united-escape-relegation-zone/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-27T23:32:00.000Z",
-      "summary": "For Manchester United and ​Marcus Rashford, Sunday's 2-0 win over Nottingham Forest on a rain-swept night was an enormous relief, ‌with a long-overdue goal for the striker and perhaps the…",
-      "categories": [
-        "Football",
-        "Man United",
-        "Marcus Rashford"
       ],
       "site": "https://www.myjoyonline.com/"
     },
