@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-28T12:51:43.309Z",
+  "updated": "2026-12-28T13:01:43.159Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,49 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Serbia’s student-led movement declares victory in presidential election",
+      "link": "https://www.myjoyonline.com/serbias-student-led-movement-declares-victory-in-presidential-election/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-28T12:58:27.000Z",
+      "summary": "Serbia's student led-movement declared victory in the country's presidential election on Sunday evening, with preliminary results showing their candidate, Radomir Saičić, winning more than…",
+      "categories": [
+        "International",
+        "Serbia",
+        "Victory"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Cradle care brings christmas cheer to korle bu",
+      "link": "https://www.myjoyonline.com/cradle-care-brings-christmas-cheer-to-korle-bu/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-28T12:56:57.000Z",
+      "summary": "Cradle Care has continued its longstanding tradition of bringing joy to children and their families during the festive season by organising its annual Christmas party at the Korle Bu…",
+      "categories": [
+        "National",
+        "News",
+        "Christmas cheer",
+        "Cradle Care",
+        "Korle Bu"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "One body recovered from Kpeshie Lagoon as rescue operation continues",
+      "link": "https://www.myjoyonline.com/one-body-recovered-from-kpeshie-lagoon-as-rescue-operation-continues/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-28T12:49:30.000Z",
+      "summary": "The Ghana National Fire Service (GNFS) has retrieved the body of a man from the Kpeshie Lagoon following Sunday's accident, as the search continues for any other possible occupants of the…",
+      "categories": [
+        "HP News 1",
+        "National",
+        "News",
+        "Ghana National Fire Service (GNFS)",
+        "Kpeshie lagoon"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "The HK Prempeh referral: Parliament is bigger than this quarrel",
       "link": "https://www.myjoyonline.com/the-hk-prempeh-referral-parliament-is-bigger-than-this-quarrel/",
@@ -105,49 +148,15 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Felix Kwakye Ofosu outlines six major infrastructure and industrial projects planned for 2027",
-      "link": "https://www.myjoyonline.com/felix-kwakye-ofosu-outlines-six-major-infrastructure-and-industrial-projects-planned-for-2027/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-28T11:42:22.000Z",
-      "summary": "Minister of Government Communications, Felix Kwakye Ofosu, has outlined six major infrastructure and industrial projects the Mahama administration plans to commence in 2027. In a post on X…",
+      "title": "Dome-Kisseman Road closed for eight months to allow reconstruction and elevation of Kisseman Bridge",
+      "link": "https://www.graphic.com.gh/news/general-news/dome-kisseman-road-closed-for-eight-months-over-bridge-reconstruction.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-28T12:16:05.000Z",
+      "summary": "",
       "categories": [
-        "HP News 1",
-        "National",
-        "2027",
-        "industrial projects",
-        "Infrastructure",
-        "Kwakye Ofosu"
+        "General News"
       ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Sclan Afro Youth Foundation boosts grassroots football in Ada with equipment donation",
-      "link": "https://www.myjoyonline.com/sclan-afro-youth-foundation-boosts-grassroots-football-in-ada-with-equipment-donation/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-28T11:32:08.000Z",
-      "summary": "Young footballers in Korlekope, in the Ada area of the Greater Accra Region, have received football equipment from the Sclan Afro Youth Foundation (SAYF) to support their training and…",
-      "categories": [
-        "Events",
-        "Sports",
-        "Ada",
-        "Donation",
-        "Football"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Kpeshie Lagoon crash victims yet to be recovered after more than 24 hours",
-      "link": "https://www.myjoyonline.com/kpeshie-lagoon-crash-victims-yet-to-be-recovered-after-more-than-24-hours/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-28T11:18:11.000Z",
-      "summary": "Rescue teams are yet to recover the bodies of victims of the Kpeshie Lagoon accident, more than 24 hours after the incident. The accident occurred on Sunday, December 27, 2026, and…",
-      "categories": [
-        "Regional",
-        "acident",
-        "Kpeshie lagoon",
-        "Vehicle"
-      ],
-      "site": "https://www.myjoyonline.com/"
+      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "Richard Nii Armah Quaye says he has withdrawn GH¢9.7m divorce settlement offer, says courts will decide",
@@ -303,17 +312,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/tragedy-at-uhas-level-400-student-linda-entsie-dies-after-akuse-junction-crash.html",
       "source": "Daily Graphic",
       "published": "2026-12-27T14:50:57.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Omane Boamah remembered on 51st birthday",
-      "link": "https://www.graphic.com.gh/news/general-news/omane-boamah-remembered-on-51st-birthday.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-27T14:35:21.000Z",
       "summary": "",
       "categories": [
         "General News"
