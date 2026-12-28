@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-28T11:21:43.428Z",
+  "updated": "2026-12-28T11:31:44.044Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -27,6 +27,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-28T11:18:11.000Z",
       "summary": "Rescue teams are yet to recover the bodies of victims of the Kpeshie Lagoon accident, more than 24 hours after the incident. The accident occurred on Sunday, December 27, 2026, and…",
       "categories": [
+        "HP News 2",
         "Regional",
         "acident",
         "Kpeshie lagoon",
