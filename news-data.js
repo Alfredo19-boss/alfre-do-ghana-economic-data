@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-28T14:41:14.027Z",
+  "updated": "2026-12-28T14:51:12.954Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Banks stronger as bad loans fall to 13.1% – BoG Investor Bulletin report",
+      "link": "https://www.myjoyonline.com/banks-stronger-as-bad-loans-fall-to-13-1-bog-investor-bulletin-report/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-28T14:39:52.000Z",
+      "summary": "The banking sector remains solvent, profitable and liquid, this is according to the third edition of the Bank of Ghana (BoG) Investor Bulletin report published in December 2026. The report…"
+    },
     {
       "title": "GSE up 56.5% in November 2026 as Ghana eyes 2027 tests",
       "link": "https://www.myjoyonline.com/gse-up-56-5-in-2026-as-ghana-eyes-2027-tests/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-22T19:31:57.000Z",
       "summary": "The National Communications Authority (NCA) is considering criminal action against persistent prank callers who abuse Ghana’s emergency number 112."
-    },
-    {
-      "title": "Ghana’s Coconut Price Floor Could Reshape Processing Costs, Farmer Incomes And Export Competitiveness",
-      "link": "https://thehighstreetjournal.com/ghanas-coconut-price-floor-could-reshape-processing-costs-farmer-incomes-and-export-competitiveness/",
-      "source": "The High Street Journal",
-      "published": "2026-12-22T17:15:00.000Z",
-      "summary": "Ghana’s new coconut price floor could improve farmer incomes, stimulate production and attract processing investment, but businesses face procurement cost pressures and enforcement…"
     }
   ]
 };

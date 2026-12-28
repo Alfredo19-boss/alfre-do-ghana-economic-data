@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-28T14:41:45.057Z",
+  "updated": "2026-12-28T14:51:43.789Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,93 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "8th Obuasi Trade Show opens with 158 exhibitors targeting AfCFTA markets",
+      "link": "https://ghanaiantimes.com.gh/8th-obuasi-trade-show-opens-with-158-exhibitors-targeting-afcfta-markets/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-28T14:49:39.000Z",
+      "summary": "The 8th Obuasi Trade Show 2026 in Obuasi has opened with 158 exhibitors and 170 registered regional participants, with organisers targeting a 10 per cent increase in exhibitor sales before…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Christmas Leftovers: How safe is tomorrow’s meal?",
+      "link": "https://www.myjoyonline.com/christmas-leftovers-how-safe-is-tomorrows-meal/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-28T14:44:55.000Z",
+      "summary": "The guests have gone home, but half a tray of jollof, some grilled chicken and a bowl of salad are still on the dining table. Someone suggests putting everything in the refrigerator before…",
+      "categories": [
+        "Food",
+        "National",
+        "Opinion",
+        "Christmas",
+        "leftover",
+        "Meal"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Christmas on a Limited Budget: What really matters nutritionally?",
+      "link": "https://www.myjoyonline.com/christmas-on-a-limited-budget-what-really-matters-nutritionally/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-28T14:44:32.000Z",
+      "summary": "Much of the nutrition advice we encounter during Christmas assumes that food is available in abundance. We talk about portion control, avoiding overindulgence and managing leftovers. Yet…",
+      "categories": [
+        "National",
+        "Opinion",
+        "Budget",
+        "Christmas"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "A closer look at what we drink during the festive season",
+      "link": "https://www.myjoyonline.com/a-closer-look-at-what-we-drink-during-the-festive-season/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-28T14:44:01.000Z",
+      "summary": "At a Christmas gathering, you may remember the plate of food you ate but forget the bottle of soft drink you had whilst waiting for your meal, the glass of fruit juice that accompanied your…",
+      "categories": [
+        "Food",
+        "National",
+        "Opinion",
+        "drink",
+        "Festive Season"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Pelvic floor problems, once shrouded in secrecy, affect millions of women. Help is available",
+      "link": "https://www.myjoyonline.com/pelvic-floor-problems-once-shrouded-in-secrecy-affect-millions-of-women-help-is-available/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-28T14:42:56.000Z",
+      "summary": "Sherrie Palm wants to end the culture of shame and secrecy around a common condition affecting millions of women worldwide. Pelvic organ prolapse happens when the muscles and tissues of the…",
+      "categories": [
+        "Health",
+        "HP Lifestyle 1",
+        "Lifestyle",
+        "Pelvic floor"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Banks stronger as bad loans fall to 13.1% – BoG Investor Bulletin report",
+      "link": "https://www.myjoyonline.com/banks-stronger-as-bad-loans-fall-to-13-1-bog-investor-bulletin-report/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-28T14:39:52.000Z",
+      "summary": "The banking sector remains solvent, profitable and liquid, this is according to the third edition of the Bank of Ghana (BoG) Investor Bulletin report published in December 2026. The report…",
+      "categories": [
+        "Banking and Finance",
+        "Business",
+        "Economy",
+        "HP Business 2",
+        "BoG",
+        "Ghana"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "70 military officers graduate from Command and Staff College",
       "link": "https://ghanaiantimes.com.gh/70-military-officers-graduate-from-command-and-staff-college/",
@@ -100,21 +187,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "GSE up 56.5% in November 2026 as Ghana eyes 2027 tests",
-      "link": "https://www.myjoyonline.com/gse-up-56-5-in-2026-as-ghana-eyes-2027-tests/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-28T14:08:53.000Z",
-      "summary": "The third edition of the Bank of Ghana (BoG) Investor Bulletin report has shown that the Ghana Stock Exchange (GSE) Composite Index closed November at 13,726.36 points, with a year-to-date…",
-      "categories": [
-        "Banking and Finance",
-        "Business",
-        "Economy",
-        "HP Business 1",
-        "GSE"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Rubber export evasion: 8 trucks seized as Customs probes suspected rubber export violations",
       "link": "https://ghanaiantimes.com.gh/rubber-export-evasion-8-trucks-seized-as-customs-probes-suspected-rubber-export-violations/",
       "source": "Ghanaian Times",
@@ -127,21 +199,6 @@ window.GDC_PAPERS = {
       "site": "https://ghanaiantimes.com.gh/"
     },
     {
-      "title": "District assemblies cannot lead galamsey fight while complicit in illegal mining – Samuel Jinapor",
-      "link": "https://www.myjoyonline.com/district-assemblies-cannot-lead-galamsey-fight-while-complicit-in-illegal-mining-samuel-jinapor/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-28T13:52:56.000Z",
-      "summary": "Former Lands and Natural Resources Minister Samuel A. Jinapor has questioned the government's decision to place district assemblies at the centre of efforts to combat illegal small-scale…",
-      "categories": [
-        "National",
-        "News",
-        "District Assemblies",
-        "Galamsey",
-        "Samuel A. Jinapor"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Labadi Beach Hotel’s Ekua Ghartey-Tsagli honoured at Hospitality Awards Africa in Lagos",
       "link": "https://www.graphic.com.gh/news/general-news/labadi-beach-hotels-ekua-ghartey-tsagli-honoured-at-hospitality-awards-africa-in-lagos.html",
       "source": "Daily Graphic",
@@ -151,50 +208,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Communal labour alone cannot solve Ghana’s sanitation crisis – Bishop Atuahene",
-      "link": "https://www.myjoyonline.com/communal-labour-alone-cannot-solve-ghanas-sanitation-crisis-bishop-atuahene/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-28T13:51:47.000Z",
-      "summary": "The Catholic Bishop of the Goaso Diocese, Most Rev. Peter Kwaku Atuahene, has stated that occasional communal labour and clean-up exercises are not a lasting solution to Ghana’s sanitation…",
-      "categories": [
-        "National",
-        "News",
-        "Cleanliness",
-        "communal labour",
-        "Ghana",
-        "Sanitation"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "NLC negotiations with Korle Bu management and MELPWU continue as union warns of strike resumption",
-      "link": "https://www.myjoyonline.com/nlc-negotiations-with-korle-bu-management-and-melpwu-continue-as-union-warns-of-strike-resumption/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-28T13:22:54.000Z",
-      "summary": "Negotiations between the National Labour Commission (NLC), management of the Korle Bu Teaching Hospital and the Medical Laboratory Professional Workers' Union (MELPWU) are still ongoing…",
-      "categories": [
-        "HP News 7",
-        "National",
-        "News",
-        "Korle Bu strike",
-        "NLC"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
-      "link": "https://www.myjoyonline.com/ousted-pm-sheikh-hasina-vows-to-try-again-after-failed-attempt-to-return-to-bangladesh/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-28T13:00:08.000Z",
-      "summary": "Ousted Bangladesh prime minister Sheikh Hasina has vowed to try again after a high-stakes attempt to re-enter her country failed.",
-      "categories": [
-        "International",
-        "Bangladesh",
-        "Sheikh Hasina"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Andrea Kimi Antonelli: The Youngest F1 Driver in the Mercedes F1 Drivers Lineup",
@@ -306,18 +319,6 @@ window.GDC_PAPERS = {
       "categories": [
         "Hot!",
         "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Premier League: Vision FC thrash Asante Kotoko 3-0 as Gold Stars overcome Berekum Chelsea on Boxing Day",
-      "link": "https://ghanaiantimes.com.gh/premier-league-vision-fc-thrash-asante-kotoko-3-0-as-gold-stars-overcome-berekum-chelsea-on-boxing-day/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-27T16:25:00.000Z",
-      "summary": "Vision FC swept aside Asante Kotoko 3-0 victory at the Accra Sports Stadium, while Bibiani Gold Stars returned to winning ways with a 2-1 triumph over Berekum Chelsea at Dun’s Park as the…",
-      "categories": [
-        "Hot!",
-        "Sports"
       ],
       "site": "https://ghanaiantimes.com.gh/"
     }
