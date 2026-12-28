@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-28T06:27:26.292Z",
+  "updated": "2026-12-28T06:37:26.534Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -31,6 +31,33 @@ window.GDC_PAPERS = {
         "fisher-citizen",
         "Ghana",
         "Keta"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+      "link": "https://www.myjoyonline.com/el-nino-linked-heatwave-in-bolivia-kills-13-president-says/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-28T05:50:00.000Z",
+      "summary": "Thirteen people have died as a result of a heatwave in southern Bolivia linked to this year's intense El Niño phenomenon, the country's president says.",
+      "categories": [
+        "International",
+        "Bolivia",
+        "El Niño"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Stanbic Bank’s Stars of Hope illuminate Danquah Circle",
+      "link": "https://www.myjoyonline.com/stanbic-banks-stars-of-hope-illuminate-danquah-circle/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-28T05:38:00.000Z",
+      "summary": "The spirit of the festive season came alive at Danquah Circle on Wednesday evening as Stanbic Bank Ghana and the La Dade-Kotopon Municipal Assembly officially switched on the Christmas…",
+      "categories": [
+        "National",
+        "Danquah Circle",
+        "Stanbic Bank",
+        "Stars of Hope"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -97,32 +124,6 @@ window.GDC_PAPERS = {
         "Opinion",
         "Portia Oduro-Morrison",
         "Social Media"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Bawumia in 2026: A busy, impactful year that rebuilt the NPP and restored hope to millions",
-      "link": "https://www.myjoyonline.com/bawumia-in-2026-a-busy-impactful-year-that-rebuilt-the-npp-and-restored-hope-to-millions/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-28T04:26:00.000Z",
-      "summary": "In a year in which he staged a remarkable comeback as the NPP's Presidential Candidate, 2026 has been truly eventful and a year of great impact for Dr Mahamudu Bawumia—not only as…",
-      "categories": [
-        "Opinion",
-        "Dr Mahamudu Bawumia",
-        "NPP"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Stop the succession noise and fight galamsey – Tony Aidoo to NDC executives",
-      "link": "https://www.myjoyonline.com/stop-the-succession-noise-and-fight-galamsey-tony-aidoo-to-ndc-executives/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-28T04:19:00.000Z",
-      "summary": "A leading member of the National Democratic Congress (NDC), Dr Tony Aidoo, has urged the party’s new national executives to prioritise the fight against illegal mining rather than engage in…",
-      "categories": [
-        "Politics",
-        "Dr Tony Aidoo",
-        "NDC succession politics"
       ],
       "site": "https://www.myjoyonline.com/"
     },
