@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-28T09:51:12.334Z",
+  "updated": "2026-12-28T10:01:12.744Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Samsung Vendor Hack Exposes Employee Data in Breach of Chipmaker’s Systems",
+      "link": "https://thehighstreetjournal.com/samsung-vendor-hack-exposes-employee-data/",
+      "source": "The High Street Journal",
+      "published": "2026-12-28T09:52:47.000Z",
+      "summary": "The attackers obtained more than 1,600 telephone numbers and 145 employee names, according to lawmaker Kim Hyung-yun, who cited information from the government cybersecurity agency"
+    },
     {
       "title": "Cheques Remain Relevant for High-Value Transactions in Ghana Despite Growth in Digital Payments",
       "link": "https://thehighstreetjournal.com/cheques-remain-relevant-for-high-value-transactions-in-ghana-despite-growth-in-digital-payments/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-22T12:10:00.000Z",
       "summary": "ABSA's Prosper Akoto says Ghana's housing crisis stems from affordability, not housing availability, urging government, pension funds, banks and development financiers to mobilise cheaper…"
-    },
-    {
-      "title": "Cedi weakens against dollar, steady against pound, euro",
-      "link": "https://www.ghanabusinessnews.com/2026/12/22/cedi-weakens-against-dollar-steady-against-pound-euro/",
-      "source": "Ghana Business News",
-      "published": "2026-12-22T12:09:31.000Z",
-      "summary": "The Ghana cedi depreciated against the US dollar between December 14 and 21, 2026, while recording marginal losses against the British pound and euro."
     }
   ]
 };
