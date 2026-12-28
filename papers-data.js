@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-28T10:01:43.423Z",
+  "updated": "2026-12-28T10:11:42.278Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "NLC meets MELPWU and Korle Bu management over laboratory workers’ strike",
+      "link": "https://www.myjoyonline.com/nlc-meets-melpwu-and-korle-bu-management-over-laboratory-workers-strike/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-28T10:07:45.000Z",
+      "summary": "The National Labour Commission is locked in a crunch meeting with the Medical Laboratory Professional Workers’ Union (MELPWU) and management of the Korle Bu Teaching Hospital as efforts…",
+      "categories": [
+        "Health",
+        "National",
+        "Korle Bu",
+        "MELPWU",
+        "NLC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Dzidula Pink Foundation marks first anniversary with call for stronger support for breast cancer patients",
       "link": "https://www.myjoyonline.com/dzidula-pink-foundation-marks-first-anniversary-with-call-for-stronger-support-for-breast-cancer-patients/",
@@ -78,6 +93,7 @@ window.GDC_PAPERS = {
       "summary": "The Ghana Federation of Allied Health Professions(GFAHP) has reaffirmed its support for the ongoing industrial strike by the Medical Laboratory Professional Workers’ Union (MELPWU)…",
       "categories": [
         "Health",
+        "HP News 1",
         "National",
         "Ghana federation of allied health professionals",
         "Management",
@@ -139,20 +155,6 @@ window.GDC_PAPERS = {
         "International",
         "Bolivia",
         "El Niño"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Stanbic Bank’s Stars of Hope illuminate Danquah Circle",
-      "link": "https://www.myjoyonline.com/stanbic-banks-stars-of-hope-illuminate-danquah-circle/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-28T05:38:00.000Z",
-      "summary": "The spirit of the festive season came alive at Danquah Circle on Wednesday evening as Stanbic Bank Ghana and the La Dade-Kotopon Municipal Assembly officially switched on the Christmas…",
-      "categories": [
-        "National",
-        "Danquah Circle",
-        "Stanbic Bank",
-        "Stars of Hope"
       ],
       "site": "https://www.myjoyonline.com/"
     },
