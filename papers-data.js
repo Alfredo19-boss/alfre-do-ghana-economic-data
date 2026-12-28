@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-28T14:11:43.811Z",
+  "updated": "2026-12-28T14:21:43.452Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,7 +21,7 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
-      "title": "GSE up 56.5% in 2026 as Ghana eyes 2027 tests",
+      "title": "GSE up 56.5% in November 2026 as Ghana eyes 2027 tests",
       "link": "https://www.myjoyonline.com/gse-up-56-5-in-2026-as-ghana-eyes-2027-tests/",
       "source": "MyJoyOnline",
       "published": "2026-12-28T14:08:53.000Z",

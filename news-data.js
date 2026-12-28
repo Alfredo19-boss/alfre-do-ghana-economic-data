@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-28T14:11:12.615Z",
+  "updated": "2026-12-28T14:21:13.785Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "GSE up 56.5% in November 2026 as Ghana eyes 2027 tests",
+      "link": "https://www.myjoyonline.com/gse-up-56-5-in-2026-as-ghana-eyes-2027-tests/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-28T14:08:53.000Z",
+      "summary": "The third edition of the Bank of Ghana (BoG) Investor Bulletin report has shown that the Ghana Stock Exchange (GSE) Composite Index closed November at 13,726.36 points, with a year-to-date…"
+    },
     {
       "title": "Ghanaians Should Stop Expecting Any Lasting Electricity Tariff Cuts – IMANI Analyst Explains Why",
       "link": "https://thehighstreetjournal.com/ghanaians-should-stop-expecting-any-lasting-electricity-tariff-cuts-imani-analyst-explains-why/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-22T17:15:00.000Z",
       "summary": "Ghana’s new coconut price floor could improve farmer incomes, stimulate production and attract processing investment, but businesses face procurement cost pressures and enforcement…"
-    },
-    {
-      "title": "Court Gives Kofi Akpaloo Until December 24 To Appear Over Gh¢3.1m COCOBOD Contract",
-      "link": "https://thehighstreetjournal.com/court-gives-kofi-akpaloo-until-december-24-to-appear-over-gh%c2%a23-1m-cocobod-contract/",
-      "source": "The High Street Journal",
-      "published": "2026-12-22T16:34:50.000Z",
-      "summary": "Akpaloo faces 18 counts, including stealing, defrauding by false pretences, wilfully causing financial loss to the State and money laundering, involving GH¢3,169,432.22"
     }
   ]
 };
