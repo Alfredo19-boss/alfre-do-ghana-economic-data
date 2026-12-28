@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-28T14:51:43.789Z",
+  "updated": "2026-12-28T15:01:44.049Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,34 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Aborga Wins: Polissya midfielder talks about life in Ukraine, Black Stars dream and Monaco target",
+      "link": "https://www.myjoyonline.com/aborga-wins-polissya-midfielder-talks-about-life-in-ukraine-black-stars-dream-and-monaco-target/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-28T14:54:44.000Z",
+      "summary": "Polissya midfielder Aborga Wins is targeting a Black Stars debut within the next four years as he looks to establish himself in European football. The 18-year-old moved to Ukraine from…",
+      "categories": [
+        "Football",
+        "HP Sports 1",
+        "Sports",
+        "Aborga Wins",
+        "Adamu Benin Abdul Karim",
+        "Dansoman Wise XI FC",
+        "Polissya"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ghana shines at 2026 Universal Concept of Mental Arithmetic System (UCMAS) in Sri Lanka",
+      "link": "https://ghanaiantimes.com.gh/ghana-shines-at-2026-universal-concept-of-mental-arithmetic-system-ucmas-in-sri-lanka/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-28T14:52:43.000Z",
+      "summary": "Three siblings have once again raised Ghana’s flag high with impressive performances at the 2026 Universal Concept of Mental Arithmetic System (UCMAS) World Championship in Sri Lanka, where…",
+      "categories": [
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
       "title": "8th Obuasi Trade Show opens with 158 exhibitors targeting AfCFTA markets",
       "link": "https://ghanaiantimes.com.gh/8th-obuasi-trade-show-opens-with-158-exhibitors-targeting-afcfta-markets/",
       "source": "Ghanaian Times",
@@ -31,6 +59,21 @@ window.GDC_PAPERS = {
         "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "RUPAG commends Customs, Police for intercepting eight trucks carrying suspected export-bound raw rubber",
+      "link": "https://www.myjoyonline.com/rupag-commends-customs-police-for-intercepting-eight-trucks-carrying-suspected-export-bound-raw-rubber/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-28T14:49:20.000Z",
+      "summary": "The Rubber Processors Association of Ghana (RUPAG) has commended the Customs Division of the Ghana Revenue Authority (GRA) and the Ghana Police Service for intercepting eight trucks…",
+      "categories": [
+        "Business",
+        "National",
+        "eight raw rubber trucks",
+        "RUPAG",
+        "Tema"
+      ],
+      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Christmas Leftovers: How safe is tomorrow’s meal?",
@@ -157,36 +200,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Richard Nii Armah Quaye withdraws all settlement offers to ex-wife, opts for court",
-      "link": "https://www.myjoyonline.com/richard-nii-armah-quaye-withdraws-all-settlement-offers-to-ex-wife-opts-for-court/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-28T14:28:00.000Z",
-      "summary": "Businessman Richard Nii Armah Quaye has withdrawn all settlement offers made to his former wife, Joana Coffie, including a package his office valued at about GH¢9.7 million, saying their…",
-      "categories": [
-        "National",
-        "Divorce",
-        "Richard Nii Armah Quaye",
-        "Withdraw"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "18 CSOs urge Parliament to drop possible contempt proceedings against Prof. H. K. Prempeh",
-      "link": "https://www.myjoyonline.com/18-csos-urge-parliament-to-drop-possible-contempt-proceedings-against-prof-h-k-prempeh/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-28T14:25:43.000Z",
-      "summary": "Eighteen civil society organisations have called on Parliament to discontinue contempt proceedings against the Executive Director of the Centre for Democratic Development (CDD-Ghana)…",
-      "categories": [
-        "HP News 3",
-        "National",
-        "News",
-        "CSOs",
-        "Parliament",
-        "Prof H. K. Prempeh"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Rubber export evasion: 8 trucks seized as Customs probes suspected rubber export violations",
       "link": "https://ghanaiantimes.com.gh/rubber-export-evasion-8-trucks-seized-as-customs-probes-suspected-rubber-export-violations/",
       "source": "Ghanaian Times",
@@ -307,18 +320,6 @@ window.GDC_PAPERS = {
       "categories": [
         "Hot!",
         "Sports"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Akim Oda MP laments deteriorating ambulance system after vehicle abandoned for months",
-      "link": "https://ghanaiantimes.com.gh/akim-oda-mp-laments-deteriorating-ambulance-system-after-vehicle-abandoned-for-months/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-27T16:30:15.000Z",
-      "summary": "The Member of Parliament for Akim Oda, Akwasi Acquah, has raised concerns over the deteriorating state of Ghana’s ambulance system after an ambulance borrowed for an emergency referral was…",
-      "categories": [
-        "Hot!",
-        "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
     }

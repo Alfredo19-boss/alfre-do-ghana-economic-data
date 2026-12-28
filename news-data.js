@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-28T14:51:12.954Z",
+  "updated": "2026-12-28T15:01:13.518Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "RUPAG commends Customs, Police for intercepting eight trucks carrying suspected export-bound raw rubber",
+      "link": "https://www.myjoyonline.com/rupag-commends-customs-police-for-intercepting-eight-trucks-carrying-suspected-export-bound-raw-rubber/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-28T14:49:20.000Z",
+      "summary": "The Rubber Processors Association of Ghana (RUPAG) has commended the Customs Division of the Ghana Revenue Authority (GRA) and the Ghana Police Service for intercepting eight trucks…"
+    },
     {
       "title": "Banks stronger as bad loans fall to 13.1% – BoG Investor Bulletin report",
       "link": "https://www.myjoyonline.com/banks-stronger-as-bad-loans-fall-to-13-1-bog-investor-bulletin-report/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-22T20:07:50.000Z",
       "summary": "Fidelity Bank Ghana will invest part of its GH¢1.65 billion IPO proceeds in technology upgrades and cybersecurity, as it begins trading on the Ghana Stock Exchange and enters a new phase of…"
-    },
-    {
-      "title": "NCA plans crackdown on abuse of emergency number 112",
-      "link": "https://www.myjoyonline.com/nca-plans-crackdown-on-abuse-of-emergency-number-112/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T19:31:57.000Z",
-      "summary": "The National Communications Authority (NCA) is considering criminal action against persistent prank callers who abuse Ghana’s emergency number 112."
     }
   ]
 };
