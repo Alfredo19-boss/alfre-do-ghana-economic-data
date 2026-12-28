@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-28T14:31:44.012Z",
+  "updated": "2026-12-28T14:41:45.057Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,55 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "70 military officers graduate from Command and Staff College",
+      "link": "https://ghanaiantimes.com.gh/70-military-officers-graduate-from-command-and-staff-college/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-28T14:39:40.000Z",
+      "summary": "Seventy military officers from Ghana and three other African countries have graduated from the Ghana Armed Forces Command and Staff College (GAFCSC), Junior Division, after completing the…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Customs busts another rubber consignment billed for export",
+      "link": "https://www.graphic.com.gh/news/general-news/customs-busts-another-rubber-consignment-billed-for-export.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-28T14:37:37.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Church of Pentecost commissions drop-in centre for persons battling drug addiction",
+      "link": "https://ghanaiantimes.com.gh/church-of-pentecost-commissions-drop-in-centre-for-persons-battling-drug-addiction/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-28T14:36:35.000Z",
+      "summary": "The Church of Pentecost (COP) has commissioned a drop-in centre to provide counselling, rehabilitation support and referral services for persons struggling with substance use disorders, as…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Christmas on the Lake",
+      "link": "https://www.myjoyonline.com/christmas-on-the-lake/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-28T14:36:13.000Z",
+      "summary": "For some children, Christmas is not a season of joy, but a painful reminder of another year of stolen childhood. “We eat banku every day. On a good day, we eat it with some fish, but most…",
+      "categories": [
+        "Opinion",
+        "Child Labour",
+        "IJM",
+        "Lake Volta"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Richard Nii Armah Quaye withdraws all settlement offers to ex-wife, opts for court",
       "link": "https://www.myjoyonline.com/richard-nii-armah-quaye-withdraws-all-settlement-offers-to-ex-wife-opts-for-court/",
@@ -148,20 +197,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Serbia’s student-led movement declares victory in presidential election",
-      "link": "https://www.myjoyonline.com/serbias-student-led-movement-declares-victory-in-presidential-election/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-28T12:58:27.000Z",
-      "summary": "Serbia's student led-movement declared victory in the country's presidential election on Sunday evening, with preliminary results showing their candidate, Radomir Saičić, winning more than…",
-      "categories": [
-        "HP News 10",
-        "International",
-        "Serbia",
-        "Victory"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Andrea Kimi Antonelli: The Youngest F1 Driver in the Mercedes F1 Drivers Lineup",
       "link": "https://ghanaiantimes.com.gh/andrea-kimi-antonelli-the-youngest-f1-driver-in-the-mercedes-f1-drivers-lineup/",
       "source": "Ghanaian Times",
@@ -239,17 +274,6 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Lab workers' strike: Korle Bu says surgeries, lab and X-Ray services still running",
-      "link": "https://www.graphic.com.gh/news/general-news/lab-workers-strike-korle-bu-says-surgeries-lab-and-x-ray-services-still-running.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-27T17:24:29.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
       "title": "Christmas Operations: Police arrest 300 suspects in Accra swoops",
       "link": "https://ghanaiantimes.com.gh/christmas-operations-police-arrest-300-suspects-in-accra-swoops/",
       "source": "Ghanaian Times",
@@ -294,30 +318,6 @@ window.GDC_PAPERS = {
       "categories": [
         "Hot!",
         "Sports"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Adiza Ibrahim’s Intentional Women Conference returns Tamale",
-      "link": "https://ghanaiantimes.com.gh/adiza-ibrahims-intentional-women-conference-returns-tamale/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-27T16:20:31.000Z",
-      "summary": "The Kuburah Diamonds Foundation has held the second edition of the Intentional Women Conference at Red Clays Studios in Tamale to help young women in identifying and leveraging the…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Adiza Ibrahim’s International Women Conference returns Tamale",
-      "link": "https://ghanaiantimes.com.gh/adiza-ibrahims-international-women-conference-returns-tamale/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-27T16:20:31.000Z",
-      "summary": "The Kuburah Diamonds Foundation has held the second edition of the Intentional Women Conference at Red Clays Studios in Tamale to help young women in identifying and leveraging the…",
-      "categories": [
-        "Hot!",
-        "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
     }
