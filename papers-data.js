@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-28T12:11:43.186Z",
+  "updated": "2026-12-28T12:21:43.265Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "The identity of Satan in Islam",
+      "link": "https://www.myjoyonline.com/the-identity-of-satan-in-islam/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-28T12:18:24.000Z",
+      "summary": "This week on Behind The Lens with Queen Liz, Elizabeth Essuman examines the identity, origin and role of Satan, known as Shaytan or Iblis, in Islamic teachings.",
+      "categories": [
+        "Opinion",
+        "Elizabeth Essuman",
+        "Islam",
+        "religion",
+        "satan"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Felix Kwakye Ofosu outlines six major infrastructure and industrial projects planned for 2027",
       "link": "https://www.myjoyonline.com/felix-kwakye-ofosu-outlines-six-major-infrastructure-and-industrial-projects-planned-for-2027/",
@@ -122,20 +137,6 @@ window.GDC_PAPERS = {
         "Korle Bu",
         "MELPWU",
         "NLC"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Dzidula Pink Foundation marks first anniversary with call for stronger support for breast cancer patients",
-      "link": "https://www.myjoyonline.com/dzidula-pink-foundation-marks-first-anniversary-with-call-for-stronger-support-for-breast-cancer-patients/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-28T09:44:51.000Z",
-      "summary": "The Dzidula Pink Foundation has called for stronger partnerships and sustained financial support to help women battling breast cancer access timely diagnosis and treatment, as it marked its…",
-      "categories": [
-        "Health",
-        "Breast cancer patients",
-        "Dzidula Pink Foundation",
-        "First anniversary"
       ],
       "site": "https://www.myjoyonline.com/"
     },
