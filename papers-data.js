@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-28T21:27:32.266Z",
+  "updated": "2026-12-28T21:47:31.735Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,19 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Democrat Schumer and other leading US lawmakers criticise Cuba strikes",
+      "link": "https://www.myjoyonline.com/democrat-schumer-and-other-leading-us-lawmakers-criticise-cuba-strikes/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-28T21:39:15.000Z",
+      "summary": "Senior Democrat Chuck Schumer has blasted US strikes on Cuba as \"reckless military adventurism\" as he was joined by some other American lawmakers in criticising the attack.",
+      "categories": [
+        "International",
+        "Cuba",
+        "US"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "NPA reduces price floor from January 1; petrol to sell at GH¢12.24, diesel at GH¢15.14",
       "link": "https://www.myjoyonline.com/npa-reduces-price-floor-from-january-1-petrol-to-sell-at-gh%c2%a212-24-diesel-at-gh%c2%a215-14/",
       "source": "MyJoyOnline",
@@ -32,6 +45,7 @@ window.GDC_PAPERS = {
         "Composition",
         "Energy",
         "HP Business 1",
+        "HP News 3",
         "National",
         "Transport",
         "Diesel",
@@ -128,22 +142,6 @@ window.GDC_PAPERS = {
         "Borrowing",
         "Debt",
         "Dr Daniel Osabutey"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "World Cup 2026: GFA transfers full $5m FIFA prize money part-payment to Sports Fund",
-      "link": "https://www.myjoyonline.com/world-cup-2026-gfa-transfers-full-5m-fifa-prize-money-part-payment-to-sports-fund/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-28T19:54:20.000Z",
-      "summary": "The Ghana Football Association (GFA) has transferred the full $5 million it received from FIFA into the Ghana Sports Fund account, JoySports checks have revealed.",
-      "categories": [
-        "Football",
-        "HP Sports 1",
-        "2026 World Cup",
-        "FIFA World Cup",
-        "Kofi Adams",
-        "Sports Fund"
       ],
       "site": "https://www.myjoyonline.com/"
     },
