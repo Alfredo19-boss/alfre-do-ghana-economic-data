@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-28T04:47:25.657Z",
+  "updated": "2026-12-28T04:57:26.263Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,45 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Trump calls Taiwan part of China in social media post",
+      "link": "https://www.myjoyonline.com/trump-calls-taiwan-part-of-china-in-social-media-post/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-28T03:28:00.000Z",
+      "summary": "US President Donald Trump referred to Taiwan as part of China in a social media post on Sunday, a statement ​seemingly at odds with longstanding American policy regarding the ‌island and…",
+      "categories": [
+        "International",
+        "China",
+        "Donald Trump",
+        "Taiwan"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Gold drops over 1% as Fed rate-hike bets, firm dollar weigh",
+      "link": "https://www.myjoyonline.com/gold-drops-over-1-as-fed-rate-hike-bets-firm-dollar-weigh/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-28T03:15:00.000Z",
+      "summary": "Gold prices slipped more ​than 1% on Monday as persistent US inflation reinforced expectations of further ‌Federal Reserve interest rate hikes next year, while investors awaited minutes of…",
+      "categories": [
+        "International",
+        "Gold"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "link": "https://www.myjoyonline.com/singapore-becomes-first-country-to-charge-megaspeed-in-nvidia-chip-scandal/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-28T03:04:00.000Z",
+      "summary": "Singapore has brought criminal charges against Megaspeed, the technology firm at the centre of Nvidia's unfolding scandal.",
+      "categories": [
+        "Technology",
+        "Megaspeed",
+        "Nvidia"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Rashford ends two-year goal drought as Man United escape relegation zone",
       "link": "https://www.myjoyonline.com/rashford-ends-two-year-goal-drought-as-man-united-escape-relegation-zone/",
@@ -76,54 +115,15 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "‘We don’t want pompous leaders’ – Tony Aidoo warns NDC executives",
-      "link": "https://www.myjoyonline.com/we-dont-want-pompous-leaders-tony-aidoo-warns-ndc-executives/",
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "link": "https://www.myjoyonline.com/trump-says-he-will-not-sign-bill-that-puts-tight-limits-on-ai-chip-exports/",
       "source": "MyJoyOnline",
-      "published": "2026-12-27T21:59:00.000Z",
-      "summary": "A leading member of the National Democratic Congress (NDC), Dr Tony Aidoo, has cautioned the party’s newly elected national executives against arrogance and excessive public commentary…",
+      "published": "2026-12-27T22:13:00.000Z",
+      "summary": "US President Donald Trump has said he will not sign a bill that would put tighter limits on AI chip exports, calling it \"not necessary\" and arguing that it would do \"serious damage\" to the…",
       "categories": [
-        "Politics",
-        "NDC",
-        "Tony Aidoo"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Arsenal frustrated by struggling Crystal Palace",
-      "link": "https://www.myjoyonline.com/arsenal-frustrated-by-struggling-crystal-palace/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-27T21:40:00.000Z",
-      "summary": "Arsenal were held to a frustrating draw by struggling Crystal Palace at Selhurst Park, meaning their advantage at the top of the Premier League is down to four points.",
-      "categories": [
-        "Football",
-        "Arsenal",
-        "Crystal Palace"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "João Pedro treble as Lampard suffers unhappy Chelsea reunion",
-      "link": "https://www.myjoyonline.com/joao-pedro-treble-as-lampard-suffers-unhappy-chelsea-reunion/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-27T21:28:00.000Z",
-      "summary": "João Pedro marked his first Chelsea start since October with a superb hat-trick as the ​London club swept aside Coventry City 3-1 on Sunday ‌to spoil former Stamford Bridge favourite Frank…",
-      "categories": [
-        "Football",
-        "Chelsea",
-        "Coventry City",
-        "João Pedro"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Woods wants to play majors in 2027 after ‘long journey’",
-      "link": "https://www.myjoyonline.com/woods-wants-to-play-majors-in-2027-after-long-journey/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-27T21:10:00.000Z",
-      "summary": "Tiger Woods is targeting a return to golf's major championships next year as he reflected on embarking on his \"long journey\" back to the sport's elite level.",
-      "categories": [
-        "Golf",
-        "Tiger Woods"
+        "Technology",
+        "AI Chip",
+        "Donald Trump"
       ],
       "site": "https://www.myjoyonline.com/"
     },
