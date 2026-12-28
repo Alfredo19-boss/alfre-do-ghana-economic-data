@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-28T10:31:42.359Z",
+  "updated": "2026-12-28T11:01:42.662Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Bawumia was central to economic mismanagement under Akufo-Addo – Kwakye Ofosu",
+      "link": "https://www.myjoyonline.com/bawumia-was-central-to-economic-mismanagement-under-akufo-addo-kwakye-ofosu/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-28T10:53:59.000Z",
+      "summary": "Minister for Government Communications, Felix Kwakye Ofosu, has held former Vice President Dr Mahamudu Bawumia responsible for the economic difficulties inherited by the Mahama…",
+      "categories": [
+        "National",
+        "Bawumia",
+        "Ghana’s economic crisis"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "NPP delayed IMF bailout, leaving Ghana with no option but DDEP – Kwakye Ofosu",
       "link": "https://www.myjoyonline.com/npp-delayed-imf-bailout-leaving-ghana-with-no-option-but-ddep-kwakye-ofosu/",
@@ -153,20 +166,6 @@ window.GDC_PAPERS = {
         "Bishop",
         "Christmas",
         "Peace"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "When the sea closes: can fisher-citizen science help rebuild Ghana’s fisheries?",
-      "link": "https://www.myjoyonline.com/when-the-sea-closes-can-fisher-citizen-science-help-rebuild-ghanas-fisheries/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-28T06:08:32.000Z",
-      "summary": "For generations, fishing has sustained coastal communities in Ghana’s Volta Region, providing food, income and employment for thousands of households. But for many fishers along the Keta…",
-      "categories": [
-        "Opinion",
-        "fisher-citizen",
-        "Ghana",
-        "Keta"
       ],
       "site": "https://www.myjoyonline.com/"
     },
