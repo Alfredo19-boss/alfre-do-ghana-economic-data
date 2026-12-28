@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-28T11:01:42.662Z",
+  "updated": "2026-12-28T11:11:42.491Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,12 +21,28 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Ejura-Sekyedumase supports 122 persons with disabilities with livelihood equipment and start-up capital",
+      "link": "https://www.myjoyonline.com/ejura-sekyedumase-supports-122-persons-with-disabilities-with-livelihood-equipment-and-start-up-capital/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-28T11:03:58.000Z",
+      "summary": "Beneficiaries receive business equipment, start-up capital, educational and medical assistance as Social Welfare Department warns against selling items",
+      "categories": [
+        "Agribusiness",
+        "Business",
+        "News",
+        "Ejura-Sekyeredumasi",
+        "PWDs"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Bawumia was central to economic mismanagement under Akufo-Addo – Kwakye Ofosu",
       "link": "https://www.myjoyonline.com/bawumia-was-central-to-economic-mismanagement-under-akufo-addo-kwakye-ofosu/",
       "source": "MyJoyOnline",
       "published": "2026-12-28T10:53:59.000Z",
       "summary": "Minister for Government Communications, Felix Kwakye Ofosu, has held former Vice President Dr Mahamudu Bawumia responsible for the economic difficulties inherited by the Mahama…",
       "categories": [
+        "HP News 1",
         "National",
         "Bawumia",
         "Ghana’s economic crisis"
@@ -40,6 +56,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-28T10:12:15.000Z",
       "summary": "Minister of Government Communications, Felix Kwakye Ofosu, says the Domestic Debt Exchange Programme (DDEP) was the only option available to the previous New Patriotic Party (NPP)…",
       "categories": [
+        "HP News 5",
         "National",
         "DDEP",
         "NPP’s economic mismanagement"
@@ -105,6 +122,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-28T08:51:41.000Z",
       "summary": "The Trades Union Congress (TUC) has cautioned that Ghana cannot rely on public sector recruitment to address its growing unemployment challenge, urging the government to strengthen local…",
       "categories": [
+        "HP News 9",
         "National",
         "Ghana",
         "TUC",
@@ -120,7 +138,7 @@ window.GDC_PAPERS = {
       "summary": "The Ghana Federation of Allied Health Professions(GFAHP) has reaffirmed its support for the ongoing industrial strike by the Medical Laboratory Professional Workers’ Union (MELPWU)…",
       "categories": [
         "Health",
-        "HP News 1",
+        "HP News 10",
         "National",
         "Ghana federation of allied health professionals",
         "Management",
@@ -151,21 +169,6 @@ window.GDC_PAPERS = {
         "Cuba",
         "Havana",
         "Trump"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "A.M.E. Zion Bishop urges Ghanaians to promote peace and unity this Christmas",
-      "link": "https://www.myjoyonline.com/a-m-e-zion-bishop-urges-ghanaians-to-promote-peace-and-unity-this-christmas/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-28T07:29:08.000Z",
-      "summary": "The Presiding Bishop of the African Methodist Episcopal (A.M.E.) Zion Church, Western West Africa Episcopal District, Rt Rev Dr Hilliard Kwashie Dela Dogbe, has urged Ghanaians to use the…",
-      "categories": [
-        "National",
-        "AME Zion",
-        "Bishop",
-        "Christmas",
-        "Peace"
       ],
       "site": "https://www.myjoyonline.com/"
     },

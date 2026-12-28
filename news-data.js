@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-28T11:01:12.593Z",
+  "updated": "2026-12-28T11:11:11.949Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Ejura-Sekyedumase supports 122 persons with disabilities with livelihood equipment and start-up capital",
+      "link": "https://www.myjoyonline.com/ejura-sekyedumase-supports-122-persons-with-disabilities-with-livelihood-equipment-and-start-up-capital/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-28T11:03:58.000Z",
+      "summary": "Beneficiaries receive business equipment, start-up capital, educational and medical assistance as Social Welfare Department warns against selling items"
+    },
     {
       "title": "Mobile Money Interoperability Is Gradually Changing the Competitive Landscape in Ghana",
       "link": "https://thehighstreetjournal.com/mobile-money-interoperability-is-gradually-changing-the-competitive-landscape-in-ghana/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-22T13:40:20.000Z",
       "summary": "A Banking Consultant, Dr. Richmond Atuahene has pointed out that the Special Deposit-Taking Institutions (SDIs) area of the financial sector will require special cleansing and supervision…"
-    },
-    {
-      "title": "IMF Approves $2 Billion Loan Programme for Senegal After Hidden Debt Crisis",
-      "link": "https://thehighstreetjournal.com/imf-approves-2bloan-programmefor-senegal/",
-      "source": "The High Street Journal",
-      "published": "2026-12-22T12:37:00.000Z",
-      "summary": "The 36-month financing arrangement includes an immediate $365.6 million disbursement as the West African nation seeks to restore debt sustainability, rebuild investor confidence and address…"
     }
   ]
 };
