@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-28T06:07:25.780Z",
+  "updated": "2026-12-28T06:17:26.789Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,46 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "When the sea closes: can fisher-citizen science help rebuild Ghana’s fisheries?",
+      "link": "https://www.myjoyonline.com/when-the-sea-closes-can-fisher-citizen-science-help-rebuild-ghanas-fisheries/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-28T06:08:32.000Z",
+      "summary": "For generations, fishing has sustained coastal communities in Ghana’s Volta Region, providing food, income and employment for thousands of households. But for many fishers along the Keta…",
+      "categories": [
+        "Opinion",
+        "fisher-citizen",
+        "Ghana",
+        "Keta"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Gold carried Ghana through the oil shock. The harder test starts now",
+      "link": "https://www.myjoyonline.com/gold-carried-ghana-through-the-oil-shock-the-harder-test-starts-now/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-28T04:59:00.000Z",
+      "summary": "When war broke out in Iran earlier this year and crude prices jumped, many economists braced for familiar pain in Ghana: a widening trade gap, a sliding cedi and inflation creeping back up.",
+      "categories": [
+        "Opinion",
+        "Gold",
+        "Oil prices"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Regulatory clarity key to tokenisation growth in African capital markets – SIMS MD",
+      "link": "https://www.myjoyonline.com/regulatory-clarity-key-to-tokenisation-growth-in-african-capital-markets-sims-md/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-28T04:50:00.000Z",
+      "summary": "Kwabena Boamah, the Managing Director of Stanbic Investment Management Services (SIMS), has called for greater regulatory clarity and collaboration to support the integration of virtual…",
+      "categories": [
+        "Banking and Finance",
+        "Stanbic Bank",
+        "Tokenisation growth"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Tell me what you search for, and I’ll tell you who you are",
       "link": "https://www.myjoyonline.com/tell-me-what-you-search-for-and-ill-tell-you-who-you-are/",
@@ -82,46 +122,6 @@ window.GDC_PAPERS = {
         "Africa",
         "Cameroon",
         "stadium crush"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "China completes US trade barrier probes, holds back findings",
-      "link": "https://www.myjoyonline.com/china-completes-us-trade-barrier-probes-holds-back-findings/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-28T03:40:00.000Z",
-      "summary": "China said on Sunday it had wrapped up two investigations into ​US trade barriers but did not disclose its ‌findings, keeping Beijing's next move open just days after the two superpowers…",
-      "categories": [
-        "International",
-        "China",
-        "Trade barrier probe",
-        "US"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Trump calls Taiwan part of China in social media post",
-      "link": "https://www.myjoyonline.com/trump-calls-taiwan-part-of-china-in-social-media-post/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-28T03:28:00.000Z",
-      "summary": "US President Donald Trump referred to Taiwan as part of China in a social media post on Sunday, a statement ​seemingly at odds with longstanding American policy regarding the ‌island and…",
-      "categories": [
-        "International",
-        "China",
-        "Donald Trump",
-        "Taiwan"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Gold drops over 1% as Fed rate-hike bets, firm dollar weigh",
-      "link": "https://www.myjoyonline.com/gold-drops-over-1-as-fed-rate-hike-bets-firm-dollar-weigh/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-28T03:15:00.000Z",
-      "summary": "Gold prices slipped more ​than 1% on Monday as persistent US inflation reinforced expectations of further ‌Federal Reserve interest rate hikes next year, while investors awaited minutes of…",
-      "categories": [
-        "International",
-        "Gold"
       ],
       "site": "https://www.myjoyonline.com/"
     },

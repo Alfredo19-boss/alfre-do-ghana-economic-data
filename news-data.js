@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-28T06:06:55.561Z",
+  "updated": "2026-12-28T06:16:56.360Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -60,7 +60,7 @@ window.GDC_NEWS = {
       "title": "Regulatory clarity key to tokenisation growth in African capital markets – SIMS MD",
       "link": "https://www.myjoyonline.com/regulatory-clarity-key-to-tokenisation-growth-in-african-capital-markets-sims-md/",
       "source": "MyJoyOnline",
-      "published": "2026-12-28T04:45:00.000Z",
+      "published": "2026-12-28T04:50:00.000Z",
       "summary": "Kwabena Boamah, the Managing Director of Stanbic Investment Management Services (SIMS), has called for greater regulatory clarity and collaboration to support the integration of virtual…"
     },
     {
