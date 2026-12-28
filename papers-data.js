@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-28T05:07:25.396Z",
+  "updated": "2026-12-28T05:17:25.549Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "At least 21 killed in Cameroon stadium crush ahead of concert",
+      "link": "https://www.myjoyonline.com/at-least-21-killed-in-cameroon-stadium-crush-ahead-of-concert/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-28T03:52:00.000Z",
+      "summary": "At least 21 people were ​killed and 31 ​injured in a crush at ⁠a stadium in ​Cameroon's capital Yaounde late ​Saturday as fans were queuing for a concert by ​French-Congolese rapper…",
+      "categories": [
+        "Africa",
+        "Cameroon",
+        "stadium crush"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "China completes US trade barrier probes, holds back findings",
       "link": "https://www.myjoyonline.com/china-completes-us-trade-barrier-probes-holds-back-findings/",
@@ -74,6 +87,19 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "Tony Aidoo cautions NDC leaders against arrogance and entitlement",
+      "link": "https://www.myjoyonline.com/tony-aidoo-cautions-ndc-leaders-against-arrogance-and-entitlement/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-27T23:55:00.000Z",
+      "summary": "Dr Tony Aidoo, a leading member of the National Democratic Congress (NDC), has cautioned the party’s new national executives against arrogance, political entitlement and excessive public…",
+      "categories": [
+        "Politics",
+        "Dr Tony Aidoo",
+        "NDC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Rashford ends two-year goal drought as Man United escape relegation zone",
       "link": "https://www.myjoyonline.com/rashford-ends-two-year-goal-drought-as-man-united-escape-relegation-zone/",
       "source": "MyJoyOnline",
@@ -98,32 +124,6 @@ window.GDC_PAPERS = {
         "4J Band",
         "Nana Amoah",
         "Stella Seal"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Goalkeeping blunder costs Al-Nassr in Asian Champions League",
-      "link": "https://www.myjoyonline.com/goalkeeping-blunder-costs-al-nassr-in-asian-champions-league/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-27T23:23:00.000Z",
-      "summary": "Saudi Pro League champions Al-Nassr lost 2-1 to Al-Wasl in the Asian Champions League Elite on Sunday as a goalkeeping blunder from Raghed ​Al-Najjar meant Ange Postecoglou's much-changed…",
-      "categories": [
-        "Football",
-        "Al-Nassr",
-        "Cristiano Ronaldo"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Tony Aidoo anticipates end of delegate-based system for NDC flagbearer elections",
-      "link": "https://www.myjoyonline.com/tony-aidoo-anticipates-end-of-delegate-based-system-for-ndc-flagbearer-elections/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-27T22:56:00.000Z",
-      "summary": "Dr Tony Aidoo, a leading member of the National Democratic Congress (NDC), is anticipating a major shift in the party’s electoral system ahead of the election of its next presidential…",
-      "categories": [
-        "Politics",
-        "Dr Tony Aidoo",
-        "NDC"
       ],
       "site": "https://www.myjoyonline.com/"
     },
