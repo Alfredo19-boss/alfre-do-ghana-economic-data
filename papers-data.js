@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-28T04:37:25.996Z",
+  "updated": "2026-12-28T04:47:25.657Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -76,6 +76,32 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "‘We don’t want pompous leaders’ – Tony Aidoo warns NDC executives",
+      "link": "https://www.myjoyonline.com/we-dont-want-pompous-leaders-tony-aidoo-warns-ndc-executives/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-27T21:59:00.000Z",
+      "summary": "A leading member of the National Democratic Congress (NDC), Dr Tony Aidoo, has cautioned the party’s newly elected national executives against arrogance and excessive public commentary…",
+      "categories": [
+        "Politics",
+        "NDC",
+        "Tony Aidoo"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Arsenal frustrated by struggling Crystal Palace",
+      "link": "https://www.myjoyonline.com/arsenal-frustrated-by-struggling-crystal-palace/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-27T21:40:00.000Z",
+      "summary": "Arsenal were held to a frustrating draw by struggling Crystal Palace at Selhurst Park, meaning their advantage at the top of the Premier League is down to four points.",
+      "categories": [
+        "Football",
+        "Arsenal",
+        "Crystal Palace"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "João Pedro treble as Lampard suffers unhappy Chelsea reunion",
       "link": "https://www.myjoyonline.com/joao-pedro-treble-as-lampard-suffers-unhappy-chelsea-reunion/",
       "source": "MyJoyOnline",
@@ -98,38 +124,6 @@ window.GDC_PAPERS = {
       "categories": [
         "Golf",
         "Tiger Woods"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Establishing a hospital in Ghana: A comprehensive guide to planning, infrastructure, medical equipment and healthcare investment",
-      "link": "https://www.myjoyonline.com/establishing-a-hospital-in-ghana-a-comprehensive-guide-to-planning-infrastructure-medical-equipment-and-healthcare-investment/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-27T20:27:47.000Z",
-      "summary": "A strategic guide for healthcare investors, entrepreneurs, medical professionals and institutions looking to establish clinics, hospitals and diagnostic centres in Ghana. Introduction…",
-      "categories": [
-        "Health",
-        "HP Opinion 1",
-        "In Focus",
-        "National",
-        "Opinion",
-        "Ghana",
-        "healthcare investment",
-        "Hospital"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "GRA Customs seizes 6,000 gallons of smuggled cooking oil",
-      "link": "https://www.myjoyonline.com/gra-customs-seizes-6000-gallons-of-smuggled-cooking-oil/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-27T19:57:54.000Z",
-      "summary": "The Ghana Revenue Authority (GRA) has seized 6,000 gallons of cooking oil, packaged in 25-litre containers, smuggled into the country through an unapproved route, in defiance of a directive…",
-      "categories": [
-        "HP News 3",
-        "National",
-        "GRA",
-        "smuggled cooking oil"
       ],
       "site": "https://www.myjoyonline.com/"
     },

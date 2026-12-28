@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-28T04:36:55.694Z",
+  "updated": "2026-12-28T04:46:54.986Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "link": "https://www.myjoyonline.com/singapore-becomes-first-country-to-charge-megaspeed-in-nvidia-chip-scandal/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-28T03:04:00.000Z",
+      "summary": "Singapore has brought criminal charges against Megaspeed, the technology firm at the centre of Nvidia's unfolding scandal."
+    },
     {
       "title": "Rural Enterprise Development Offers New Income Opportunities For Women In Savannah Region",
       "link": "https://thehighstreetjournal.com/rural-enterprise-development-offers-new-income-opportunities-for-women-in-savannah-region/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-22T09:34:49.000Z",
       "summary": "Bank of Ghana (BoG) Governor Dr Johnson Asiama has put Fidelity Bank on notice over heightened expectations of transparency, accountability and corporate governance following its listing on…"
-    },
-    {
-      "title": "Ghana’s banking sector assets hit GH¢513bn as bad loans decline, says Governor Asiama",
-      "link": "https://www.myjoyonline.com/ghanas-banking-sector-assets-hit-gh%c2%a2513bn-as-bad-loans-decline-says-governor-asiama/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T09:18:26.000Z",
-      "summary": "Bank of Ghana (BoG) Governor Dr Johnson Asiama has revealed that Ghana’s banking sector assets have surged to GH¢513 billion, with significant improvements in asset quality, capital…"
     }
   ]
 };
