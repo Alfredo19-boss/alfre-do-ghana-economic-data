@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-28T12:01:11.904Z",
+  "updated": "2026-12-28T12:11:12.502Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -16,11 +16,25 @@ window.GDC_NEWS = {
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (not an RSS/Atom feed)",
     "The High Street Journal: 10/10 stories",
-    "Ghana Business News: 4/10 stories",
+    "Ghana Business News: 5/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "ILGS construction saga: Millions paid, projects stalled, and procurement questions",
+      "link": "https://www.ghanabusinessnews.com/2026/12/28/ilgs-construction-saga-millions-paid-projects-stalled-and-procurement-questions/",
+      "source": "Ghana Business News",
+      "published": "2026-12-28T12:05:55.000Z",
+      "summary": "The unfolding controversy surrounding the Institute of Local Government Studies (ILGS) is taking another troubling turn, with fresh concerns emerging over the management of several major…"
+    },
+    {
+      "title": "The Paper Vrs Pocket Economy Debate: What is the Ordinary Ghanaian’s Economic Reality?",
+      "link": "https://thehighstreetjournal.com/the-paper-vrs-pocket-economy-debate-what-is-the-ordinary-ghanaians-economic-reality/",
+      "source": "The High Street Journal",
+      "published": "2026-12-28T12:05:00.000Z",
+      "summary": "Policy Analyst Alfred Appiah says Ghana’s macroeconomic recovery has yet to translate into widespread household relief, arguing that sustainable economic transformation must deliver…"
+    },
     {
       "title": "Treasury Bill interest rates range between 4.83% and 9.98%",
       "link": "https://www.ghanabusinessnews.com/2026/12/28/treasury-bill-interest-rates-range-between-4-83-and-9-98/",
@@ -1056,20 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-22T16:03:02.000Z",
       "summary": "Households and businesses to face higher utility bills in the first quarter of 2027."
-    },
-    {
-      "title": "We must use gold to sustain economic growth – CERPA",
-      "link": "https://www.myjoyonline.com/we-must-use-gold-to-sustain-economic-growth-cerpa/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T15:42:48.000Z",
-      "summary": "Government has been advised to look beyond the practice of using proceeds from gold production to just stabilize the cedi, to using the mineral resource to sustain the economy. As of…"
-    },
-    {
-      "title": "Trade Insurance Penetration Below 1% Leaves Ghanaian Businesses Exposed To Cross-Border Losses",
-      "link": "https://thehighstreetjournal.com/trade-insurance-penetration-below-1-leaves-ghanaian-businesses-exposed-to-cross-border-losses/",
-      "source": "The High Street Journal",
-      "published": "2026-12-22T14:29:00.000Z",
-      "summary": "Trade insurance penetration below 1% is exposing Ghanaian importers and exporters to potentially costly cargo losses, highlighting the need for accessible insurance, financing and…"
     }
   ]
 };
