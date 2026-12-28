@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-28T22:17:31.433Z",
+  "updated": "2026-12-28T22:37:31.619Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "1,000 goals would top winning Ballon d’Or – Ronaldo",
+      "link": "https://www.myjoyonline.com/1000-goals-would-top-winning-ballon-dor-ronaldo/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-28T22:31:00.000Z",
+      "summary": "Cristiano Ronaldo says scoring 1,000 competitive goals would be a greater achievement than winning the Champions League or Ballon d'Or.",
+      "categories": [
+        "Football",
+        "1000 goals",
+        "Ballon d'Or",
+        "Ronaldo"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "GHEA appeals to Mahama to authorise explosion prevention system in schools",
       "link": "https://www.myjoyonline.com/ghea-appeals-to-mahama-to-authorise-explosion-prevention-system-in-schools/",
@@ -138,23 +152,6 @@ window.GDC_PAPERS = {
         "Cuba",
         "Ghanaian",
         "Students"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Why Ghana’s climate change education needs more mathematics",
-      "link": "https://www.myjoyonline.com/why-ghanas-climate-change-education-needs-more-mathematics/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-28T19:57:39.000Z",
-      "summary": "When farmers in northern Ghana face uncertainty about rainfall or residents of Accra experience recurring floods, they confront problems that extend beyond environmental concerns. Decisions…",
-      "categories": [
-        "Education",
-        "HP Opinion 2",
-        "National",
-        "Opinion",
-        "Climate change",
-        "Ghana",
-        "Mathematics"
       ],
       "site": "https://www.myjoyonline.com/"
     },
