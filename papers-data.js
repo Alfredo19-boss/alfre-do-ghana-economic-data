@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-28T22:07:32.308Z",
+  "updated": "2026-12-28T22:17:31.433Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "GHEA appeals to Mahama to authorise explosion prevention system in schools",
+      "link": "https://www.myjoyonline.com/ghea-appeals-to-mahama-to-authorise-explosion-prevention-system-in-schools/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-28T22:12:43.000Z",
+      "summary": "The Ghana Home Economics Association (GHEA) has appealed to President John Dramani Mahama to authorise the immediate rollout of the ATOM Explosion Prevention System in schools across the…",
+      "categories": [
+        "News",
+        "explosion prevention system",
+        "Ghana Home Economics Association (GHEA)",
+        "Mahama",
+        "schools"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "'We Keep Going': Prof Laryea launches book, calls for leadership renewal in Africa",
       "link": "https://www.graphic.com.gh/news/general-news/we-keep-going-prof-laryea-launches-book-calls-for-leadership-renewal-in-africa.html",
@@ -140,21 +155,6 @@ window.GDC_PAPERS = {
         "Climate change",
         "Ghana",
         "Mathematics"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Predictable borrowing strategy needed to manage debt costs – Economist",
-      "link": "https://www.myjoyonline.com/predictable-borrowing-strategy-needed-to-manage-debt-costs-economist/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-28T19:57:23.000Z",
-      "summary": "Senior Lecturer at the Accra Technical University Business School, Dr Daniel Osabutey, has urged the government to adopt a predictable borrowing strategy to strengthen debt management, ease…",
-      "categories": [
-        "National",
-        "News",
-        "Borrowing",
-        "Debt",
-        "Dr Daniel Osabutey"
       ],
       "site": "https://www.myjoyonline.com/"
     },
