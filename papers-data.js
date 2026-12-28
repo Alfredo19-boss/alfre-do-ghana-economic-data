@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-28T21:47:31.735Z",
+  "updated": "2026-12-28T21:57:32.129Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -76,6 +76,8 @@ window.GDC_PAPERS = {
       "published": "2026-12-28T20:38:54.000Z",
       "summary": "In my journey as an entrepreneur, real estate investor, educator and student of economic development, I have come to appreciate that there are two fundamental kinds of wealth: Visible…",
       "categories": [
+        "HP Opinion 1",
+        "National",
         "Opinion",
         "economic development",
         "Invisible wealth"
