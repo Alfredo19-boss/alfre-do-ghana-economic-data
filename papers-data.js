@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-28T04:27:27.713Z",
+  "updated": "2026-12-28T04:37:25.996Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,19 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Rashford ends two-year goal drought as Man United escape relegation zone",
+      "link": "https://www.myjoyonline.com/rashford-ends-two-year-goal-drought-as-man-united-escape-relegation-zone/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-27T23:32:00.000Z",
+      "summary": "For Manchester United and ​Marcus Rashford, Sunday's 2-0 win over Nottingham Forest on a rain-swept night was an enormous relief, ‌with a long-overdue goal for the striker and perhaps the…",
+      "categories": [
+        "Football",
+        "Man United",
+        "Marcus Rashford"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "4J Band stages ‘Songs of Life’ concert with Stella Seal, Minister Nana Amoah",
       "link": "https://www.myjoyonline.com/4j-band-stages-songs-of-life-concert-with-stella-seal-minister-nana-amoah/",
       "source": "MyJoyOnline",
@@ -32,6 +45,19 @@ window.GDC_PAPERS = {
         "4J Band",
         "Nana Amoah",
         "Stella Seal"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Goalkeeping blunder costs Al-Nassr in Asian Champions League",
+      "link": "https://www.myjoyonline.com/goalkeeping-blunder-costs-al-nassr-in-asian-champions-league/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-27T23:23:00.000Z",
+      "summary": "Saudi Pro League champions Al-Nassr lost 2-1 to Al-Wasl in the Asian Champions League Elite on Sunday as a goalkeeping blunder from Raghed ​Al-Najjar meant Ange Postecoglou's much-changed…",
+      "categories": [
+        "Football",
+        "Al-Nassr",
+        "Cristiano Ronaldo"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -104,31 +130,6 @@ window.GDC_PAPERS = {
         "National",
         "GRA",
         "smuggled cooking oil"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
-      "link": "https://www.myjoyonline.com/funeral-held-for-hezbollah-commander-killed-in-israeli-strike/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-27T19:56:14.000Z",
-      "summary": "Crowds of supporters have taken to the streets of Beirut for the funeral of Hezbollah's top military commander who was assassinated in an Israeli air strike in the south of the Lebanese…",
-      "categories": [
-        "International",
-        "Funeral",
-        "Hezbollah"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Haruna Iddrisu’s office disassociates itself from 2028 presidential campaign flyer",
-      "link": "https://www.myjoyonline.com/haruna-iddrisus-office-disassociates-itself-from-2028-presidential-campaign-flyer/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-27T19:29:30.000Z",
-      "summary": "The Office of the Minister for Education and Member of Parliament for Tamale South, Haruna Iddrisu, has disowned a flyer circulating on social media that seeks to promote him as a…",
-      "categories": [
-        "National",
-        "Haruna Iddrisu"
       ],
       "site": "https://www.myjoyonline.com/"
     },
