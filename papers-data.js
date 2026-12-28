@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-28T07:37:25.215Z",
+  "updated": "2026-12-28T09:21:42.410Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,61 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "1,500kg cocaine seizure: NACOC says drugs were loaded at sea after tug left Ghana",
+      "link": "https://www.graphic.com.gh/news/general-news/1-500kg-cocaine-seizure-nacoc-says-drugs-were-loaded-at-sea-after-tug-left-ghana.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-28T09:20:33.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Public sector cannot solve Ghana’s unemployment crisis alone – TUC",
+      "link": "https://www.myjoyonline.com/public-sector-cannot-solve-ghanas-unemployment-crisis-alone-tuc/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-28T08:51:41.000Z",
+      "summary": "The Trades Union Congress (TUC) has cautioned that Ghana cannot rely on public sector recruitment to address its growing unemployment challenge, urging the government to strengthen local…",
+      "categories": [
+        "National",
+        "Ghana",
+        "TUC",
+        "Unemployment"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "GFAHP demands action from management before withdrawing support for MELPWU strike",
+      "link": "https://www.myjoyonline.com/gfahp-demands-action-from-management-before-withdrawing-support-for-melpwu-strike/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-28T08:46:14.000Z",
+      "summary": "The Ghana Federation of Allied Health Professions(GFAHP) has reaffirmed its support for the ongoing industrial strike by the Medical Laboratory Professional Workers’ Union (MELPWU)…",
+      "categories": [
+        "Health",
+        "National",
+        "Ghana federation of allied health professionals",
+        "Management",
+        "MELPWU"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Trump says US carried out military strikes on Cuba, claims Havana facility destroyed",
+      "link": "https://www.myjoyonline.com/trump-says-us-carried-out-military-strikes-on-cuba-claims-havana-facility-destroyed/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-28T07:44:40.000Z",
+      "summary": "US President Donald Trump says the United States has carried out military strikes against Cuba, targeting what he described as a military facility and naval shipyard in Havana. In a…",
+      "categories": [
+        "HP News 9",
+        "International",
+        "Cuba",
+        "Havana",
+        "Trump"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "A.M.E. Zion Bishop urges Ghanaians to promote peace and unity this Christmas",
       "link": "https://www.myjoyonline.com/a-m-e-zion-bishop-urges-ghanaians-to-promote-peace-and-unity-this-christmas/",
@@ -86,46 +141,6 @@ window.GDC_PAPERS = {
         "National",
         "Ga State Thanksgiving",
         "Stanbic Bank"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Proof over promise: Why experience usually gets the job",
-      "link": "https://www.myjoyonline.com/proof-over-promise-why-experience-usually-gets-the-job/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-28T05:12:00.000Z",
-      "summary": "Then I would reach the requirements and sink: “Minimum five years of demonstrable experience.” Five years, for work I was certain I could already do?",
-      "categories": [
-        "Opinion",
-        "Cheryl Priscilla R. Opoku",
-        "Experience",
-        "Job market"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Gold carried Ghana through the oil shock. The harder test starts now",
-      "link": "https://www.myjoyonline.com/gold-carried-ghana-through-the-oil-shock-the-harder-test-starts-now/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-28T04:59:00.000Z",
-      "summary": "When war broke out in Iran earlier this year and crude prices jumped, many economists braced for familiar pain in Ghana: a widening trade gap, a sliding cedi and inflation creeping back up.",
-      "categories": [
-        "Opinion",
-        "Gold",
-        "Oil prices"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Regulatory clarity key to tokenisation growth in African capital markets – SIMS MD",
-      "link": "https://www.myjoyonline.com/regulatory-clarity-key-to-tokenisation-growth-in-african-capital-markets-sims-md/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-28T04:50:00.000Z",
-      "summary": "Kwabena Boamah, the Managing Director of Stanbic Investment Management Services (SIMS), has called for greater regulatory clarity and collaboration to support the integration of virtual…",
-      "categories": [
-        "Banking and Finance",
-        "Stanbic Bank",
-        "Tokenisation growth"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -283,17 +298,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/foreign-ministry-denies-bribery-claims-in-late-students-latvia-case-demands-evidence-by-december-29.html",
       "source": "Daily Graphic",
       "published": "2026-12-26T22:47:18.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Two completed CHPS compounds handed over for use at Wuyumbo and Meme communities in Kpandai District",
-      "link": "https://www.graphic.com.gh/news/general-news/two-completed-chps-compounds-handed-over-for-use-at-wuyumbo-and-meme-communities-in-kpandai-district.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-26T18:12:43.000Z",
       "summary": "",
       "categories": [
         "General News"
