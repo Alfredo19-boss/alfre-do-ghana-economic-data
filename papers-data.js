@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-28T22:37:31.619Z",
+  "updated": "2026-12-28T23:37:32.783Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -96,6 +96,21 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "Ghana risks losing drug fight without inter-agency coordination – Adib Saani",
+      "link": "https://www.myjoyonline.com/ghana-risks-losing-drug-fight-without-inter-agency-coordination-adib-saani/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-28T21:18:00.000Z",
+      "summary": "Security analyst Adib Saani has warned that Ghana’s fight against drug trafficking will remain ineffective if compromised security personnel continue to facilitate criminal networks despite…",
+      "categories": [
+        "National",
+        "News",
+        "Adib Saani",
+        "Drug Fight",
+        "Ghana"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Putin admits Russian cruise missile entered Finnish airspace",
       "link": "https://www.myjoyonline.com/putin-admits-russian-cruise-missile-entered-finnish-airspace/",
       "source": "MyJoyOnline",
@@ -137,21 +152,6 @@ window.GDC_PAPERS = {
         "International law",
         "UN",
         "US"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Scholarships Authority assures families of Ghanaian students’ safety in Cuba",
-      "link": "https://www.myjoyonline.com/scholarships-authority-assures-families-of-ghanaian-students-safety-in-cuba/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-28T20:10:06.000Z",
-      "summary": "The Ghana Scholarships Authority has assured parents and families that all Ghanaian students studying in Cuba under various scholarship programmes are safe amid reports of military strikes…",
-      "categories": [
-        "HP News 8",
-        "National",
-        "Cuba",
-        "Ghanaian",
-        "Students"
       ],
       "site": "https://www.myjoyonline.com/"
     },
