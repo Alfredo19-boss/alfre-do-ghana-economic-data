@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-28T15:01:44.049Z",
+  "updated": "2026-12-28T20:37:35.816Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,21 +21,164 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
-      "title": "Aborga Wins: Polissya midfielder talks about life in Ukraine, Black Stars dream and Monaco target",
-      "link": "https://www.myjoyonline.com/aborga-wins-polissya-midfielder-talks-about-life-in-ukraine-black-stars-dream-and-monaco-target/",
+      "title": "Macron and UN say US strikes on Cuba violated international law",
+      "link": "https://www.myjoyonline.com/macron-and-un-say-us-strikes-on-cuba-violated-international-law/",
       "source": "MyJoyOnline",
-      "published": "2026-12-28T14:54:44.000Z",
-      "summary": "Polissya midfielder Aborga Wins is targeting a Black Stars debut within the next four years as he looks to establish himself in European football. The 18-year-old moved to Ukraine from…",
+      "published": "2026-12-28T20:15:37.000Z",
+      "summary": "French President Emmanuel Macron and UN Secretary General António Guterres have said US air strikes on Cuba violated international law, as other world leaders raised concerns about the…",
+      "categories": [
+        "International",
+        "Cuba",
+        "Emmanuel Macron",
+        "International law",
+        "UN",
+        "US"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Scholarships Authority assures families of Ghanaian students’ safety in Cuba",
+      "link": "https://www.myjoyonline.com/scholarships-authority-assures-families-of-ghanaian-students-safety-in-cuba/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-28T20:10:06.000Z",
+      "summary": "The Ghana Scholarships Authority has assured parents and families that all Ghanaian students studying in Cuba under various scholarship programmes are safe amid reports of military strikes…",
+      "categories": [
+        "HP News 8",
+        "National",
+        "Cuba",
+        "Ghanaian",
+        "Students"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Why Ghana’s climate change education needs more mathematics",
+      "link": "https://www.myjoyonline.com/why-ghanas-climate-change-education-needs-more-mathematics/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-28T19:57:39.000Z",
+      "summary": "When farmers in northern Ghana face uncertainty about rainfall or residents of Accra experience recurring floods, they confront problems that extend beyond environmental concerns. Decisions…",
+      "categories": [
+        "Education",
+        "HP Opinion 2",
+        "National",
+        "Opinion",
+        "Climate change",
+        "Ghana",
+        "Mathematics"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Predictable borrowing strategy needed to manage debt costs – Economist",
+      "link": "https://www.myjoyonline.com/predictable-borrowing-strategy-needed-to-manage-debt-costs-economist/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-28T19:57:23.000Z",
+      "summary": "Senior Lecturer at the Accra Technical University Business School, Dr Daniel Osabutey, has urged the government to adopt a predictable borrowing strategy to strengthen debt management, ease…",
+      "categories": [
+        "National",
+        "News",
+        "Borrowing",
+        "Debt",
+        "Dr Daniel Osabutey"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "GFA transfers full $5m FIFA payment to Sports Fund",
+      "link": "https://www.myjoyonline.com/gfa-transfers-full-5m-fifa-payment-to-sports-fund/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-28T19:54:20.000Z",
+      "summary": "The Ghana Football Association (GFA) has transferred the full $5 million it received from FIFA into the Ghana Sports Fund account, JoySports checks have revealed.",
       "categories": [
         "Football",
         "HP Sports 1",
-        "Sports",
-        "Aborga Wins",
-        "Adamu Benin Abdul Karim",
-        "Dansoman Wise XI FC",
-        "Polissya"
+        "2026 World Cup",
+        "FIFA World Cup",
+        "Kofi Adams",
+        "Sports Fund"
       ],
       "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Cuba hopes international pressure will prevent further US attacks",
+      "link": "https://www.myjoyonline.com/cuba-hopes-international-pressure-will-prevent-further-us-attacks/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-28T19:39:38.000Z",
+      "summary": "The Cuban government will be hoping that international condemnation of US air strikes on a military installation in Havana can help contain further military action against the island nation.",
+      "categories": [
+        "International",
+        "News",
+        "attack",
+        "Cuba",
+        "US"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ghana is right to condemn US strikes on Cuba – Security analyst Vladimir Antwi-Danso",
+      "link": "https://www.myjoyonline.com/ghana-is-right-to-condemn-us-strikes-on-cuba-security-analyst-vladimir-antwi-danso/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-28T19:32:04.000Z",
+      "summary": "Security analyst Professor Vladimir Antwi-Danso says Ghana was justified in condemning the United States’ military strikes on Cuba, arguing that the action undermines the United Nations…",
+      "categories": [
+        "HP News 2",
+        "International",
+        "National",
+        "News",
+        "Cuba",
+        "Ghana",
+        "Professor Vladimir Antwi-Danso",
+        "US strikes"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Bimbo Ademoye’s A Child Called Stay hits 25 million views in 48 hours on YouTube",
+      "link": "https://www.myjoyonline.com/bimbo-ademoyes-a-child-called-stay-hits-25-million-views-in-48-hours-on-youtube/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-28T19:25:46.000Z",
+      "summary": "Nollywood actress and filmmaker Bimbo Ademoye has recorded another milestone on YouTube, with her latest film, A Child Called Stay, attracting 25 million views within 48 hours of its…",
+      "categories": [
+        "Africa",
+        "Movies",
+        "A Child Called Stay",
+        "Bimbo Ademoye",
+        "YouTube"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "'We don't care who it is that's trespassing' — Minister vows to protect CSIR lands",
+      "link": "https://www.graphic.com.gh/news/general-news/we-dont-care-who-it-is-thats-trespassing-minister-vows-to-protect-csir-lands.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-28T17:47:28.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Cradle Care brings Christmas cheer to 200 mothers and children at Korle Bu",
+      "link": "https://www.graphic.com.gh/news/general-news/cradle-care-brings-christmas-cheer-to-200-mothers-and-children-at-korle-bu.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-28T17:35:37.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Christmas demand pushes live dog prices to GH¢500–GH¢800 in Sunyani",
+      "link": "https://www.graphic.com.gh/news/general-news/christmas-demand-pushes-live-dog-prices-to-ghc500-ghc800-in-sunyani.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-28T16:54:42.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "Ghana shines at 2026 Universal Concept of Mental Arithmetic System (UCMAS) in Sri Lanka",
@@ -59,96 +202,6 @@ window.GDC_PAPERS = {
         "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "RUPAG commends Customs, Police for intercepting eight trucks carrying suspected export-bound raw rubber",
-      "link": "https://www.myjoyonline.com/rupag-commends-customs-police-for-intercepting-eight-trucks-carrying-suspected-export-bound-raw-rubber/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-28T14:49:20.000Z",
-      "summary": "The Rubber Processors Association of Ghana (RUPAG) has commended the Customs Division of the Ghana Revenue Authority (GRA) and the Ghana Police Service for intercepting eight trucks…",
-      "categories": [
-        "Business",
-        "National",
-        "eight raw rubber trucks",
-        "RUPAG",
-        "Tema"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Christmas Leftovers: How safe is tomorrow’s meal?",
-      "link": "https://www.myjoyonline.com/christmas-leftovers-how-safe-is-tomorrows-meal/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-28T14:44:55.000Z",
-      "summary": "The guests have gone home, but half a tray of jollof, some grilled chicken and a bowl of salad are still on the dining table. Someone suggests putting everything in the refrigerator before…",
-      "categories": [
-        "Food",
-        "National",
-        "Opinion",
-        "Christmas",
-        "leftover",
-        "Meal"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Christmas on a Limited Budget: What really matters nutritionally?",
-      "link": "https://www.myjoyonline.com/christmas-on-a-limited-budget-what-really-matters-nutritionally/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-28T14:44:32.000Z",
-      "summary": "Much of the nutrition advice we encounter during Christmas assumes that food is available in abundance. We talk about portion control, avoiding overindulgence and managing leftovers. Yet…",
-      "categories": [
-        "National",
-        "Opinion",
-        "Budget",
-        "Christmas"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "A closer look at what we drink during the festive season",
-      "link": "https://www.myjoyonline.com/a-closer-look-at-what-we-drink-during-the-festive-season/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-28T14:44:01.000Z",
-      "summary": "At a Christmas gathering, you may remember the plate of food you ate but forget the bottle of soft drink you had whilst waiting for your meal, the glass of fruit juice that accompanied your…",
-      "categories": [
-        "Food",
-        "National",
-        "Opinion",
-        "drink",
-        "Festive Season"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Pelvic floor problems, once shrouded in secrecy, affect millions of women. Help is available",
-      "link": "https://www.myjoyonline.com/pelvic-floor-problems-once-shrouded-in-secrecy-affect-millions-of-women-help-is-available/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-28T14:42:56.000Z",
-      "summary": "Sherrie Palm wants to end the culture of shame and secrecy around a common condition affecting millions of women worldwide. Pelvic organ prolapse happens when the muscles and tissues of the…",
-      "categories": [
-        "Health",
-        "HP Lifestyle 1",
-        "Lifestyle",
-        "Pelvic floor"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Banks stronger as bad loans fall to 13.1% – BoG Investor Bulletin report",
-      "link": "https://www.myjoyonline.com/banks-stronger-as-bad-loans-fall-to-13-1-bog-investor-bulletin-report/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-28T14:39:52.000Z",
-      "summary": "The banking sector remains solvent, profitable and liquid, this is according to the third edition of the Bank of Ghana (BoG) Investor Bulletin report published in December 2026. The report…",
-      "categories": [
-        "Banking and Finance",
-        "Business",
-        "Economy",
-        "HP Business 2",
-        "BoG",
-        "Ghana"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "70 military officers graduate from Command and Staff College",
@@ -184,20 +237,6 @@ window.GDC_PAPERS = {
         "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Christmas on the Lake",
-      "link": "https://www.myjoyonline.com/christmas-on-the-lake/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-28T14:36:13.000Z",
-      "summary": "For some children, Christmas is not a season of joy, but a painful reminder of another year of stolen childhood. “We eat banku every day. On a good day, we eat it with some fish, but most…",
-      "categories": [
-        "Opinion",
-        "Child Labour",
-        "IJM",
-        "Lake Volta"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Rubber export evasion: 8 trucks seized as Customs probes suspected rubber export violations",
@@ -263,39 +302,6 @@ window.GDC_PAPERS = {
       "summary": "",
       "categories": [
         "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "1,500kg cocaine seizure: NACOC says drugs were loaded at sea after tug left Ghana",
-      "link": "https://www.graphic.com.gh/news/general-news/1-500kg-cocaine-seizure-nacoc-says-drugs-were-loaded-at-sea-after-tug-left-ghana.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-28T09:20:33.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Customs seizes 6,000 gallons of smuggled cooking oil at unapproved route",
-      "link": "https://www.graphic.com.gh/news/general-news/customs-seizes-6-000-gallons-of-smuggled-cooking-oil-at-unapproved-route.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-28T08:40:14.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "'Unauthorised and fabricated': Haruna Iddrisu's Office rejects 2028 campaign poster",
-      "link": "https://www.graphic.com.gh/news/politics/unauthorised-and-fabricated-haruna-iddrisus-office-rejects-2028-campaign-poster.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-27T18:00:06.000Z",
-      "summary": "",
-      "categories": [
-        "Politics"
       ],
       "site": "https://www.graphic.com.gh/"
     },

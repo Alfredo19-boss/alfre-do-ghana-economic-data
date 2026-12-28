@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-28T15:01:13.518Z",
+  "updated": "2026-12-28T20:37:05.134Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -16,11 +16,60 @@ window.GDC_NEWS = {
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (not an RSS/Atom feed)",
     "The High Street Journal: 10/10 stories",
-    "Ghana Business News: 5/10 stories",
+    "Ghana Business News: 6/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "TCDA Sets GH¢5.22 Minimum Producer Price For Fresh Mango",
+      "link": "https://thehighstreetjournal.com/tcda-sets-gh%c2%a25-22-minimum-producer-price-for-fresh-mango/",
+      "source": "The High Street Journal",
+      "published": "2026-12-28T20:00:00.000Z",
+      "summary": "The TCDA has fixed GH¢5.22 per kilogram as the minimum producer price for second-grade fresh mango for the 2026 major season, allowing premiums for first-grade produce."
+    },
+    {
+      "title": "Heritage Towers: SSNIT misses occupancy targets as GH¢4m in rent arrears and unresolved rehabilitation raise fresh questions over pension investment",
+      "link": "https://www.ghanabusinessnews.com/2026/12/28/heritage-towers-ssnit-misses-occupancy-targets-as-gh%c2%a24m-in-rent-arrears-and-unresolved-rehabilitation-raise-fresh-questions-over-pension-investment/",
+      "source": "Ghana Business News",
+      "published": "2026-12-28T19:27:40.000Z",
+      "summary": "A building can remain prestigious on the outside while its investment performance deteriorates on the inside. At Heritage Towers, one of SSNIT’s commercial property investments in Accra…"
+    },
+    {
+      "title": "BoG Clears 16 FX Brokers To Support Ghana’s Interbank Forex Market In 2027",
+      "link": "https://thehighstreetjournal.com/bog-clears-16-fx-brokers-to-support-ghanas-interbank-forex-market-in-2027/",
+      "source": "The High Street Journal",
+      "published": "2026-12-28T18:15:00.000Z",
+      "summary": "The Bank of Ghana has approved 16 FX brokers and four cross-border financial service providers for 2027, strengthening regulatory oversight of interbank currency trading and foreign…"
+    },
+    {
+      "title": "Cash or Clicks? Holiday Cyberattacks Test Trust in Digital Money",
+      "link": "https://thehighstreetjournal.com/holiday-cyberattacks-test-digital-money/",
+      "source": "The High Street Journal",
+      "published": "2026-12-28T16:06:00.000Z",
+      "summary": "Banks from India to Togo are fighting intrusions as households spend more, leaving savers to weigh the risk in their pockets against the risk on their phones."
+    },
+    {
+      "title": "How Independent Is Ghana’s Special Prosecutor?",
+      "link": "https://thehighstreetjournal.com/how-independent-is-ghanas-special-prosecutor/",
+      "source": "The High Street Journal",
+      "published": "2026-12-28T15:40:42.000Z",
+      "summary": "Ghana’s Supreme Court affirmed the Special Prosecutor’s authority to prosecute corruption cases, but questions remain about institutional independence, prosecutorial accountability and the…"
+    },
+    {
+      "title": "Nima to Host First Branch of Women’s Development Bank, With Opening Expected in March 2027",
+      "link": "https://thehighstreetjournal.com/nima-to-host-first-branch-of-womens-development-bank-with-opening-expected-in-march-2027/",
+      "source": "The High Street Journal",
+      "published": "2026-12-28T15:20:30.000Z",
+      "summary": "Ghana’s Women’s Development Bank is expected to open its first branch in Nima in March 2027, bringing financial services closer to women entrepreneurs nationwide."
+    },
+    {
+      "title": "Shattering the ‘Free Money’ Fallacy: How Misunderstood Guarantees Risk Project Abandonment",
+      "link": "https://thehighstreetjournal.com/shattering-the-free-money-fallacy-how-misunderstood-guarantees-risk-project-abandonment/",
+      "source": "The High Street Journal",
+      "published": "2026-12-28T15:06:00.000Z",
+      "summary": "At the ACEACRES 2026 summit, Imperial General Assurance’s Josephine Asumbire urged developers to reject the \"free money\" myth around construction insurance. Proactive risk coverage protects…"
+    },
     {
       "title": "RUPAG commends Customs, Police for intercepting eight trucks carrying suspected export-bound raw rubber",
       "link": "https://www.myjoyonline.com/rupag-commends-customs-police-for-intercepting-eight-trucks-carrying-suspected-export-bound-raw-rubber/",
@@ -1021,55 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-23T09:39:01.000Z",
       "summary": "The four local unions of the Ghana Ports and Harbours Authority (GPHA) have called on Acting Director-General Tebon Zuma to prioritise delayed staff promotions, upgrading, inadequate…"
-    },
-    {
-      "title": "AI Reshapes Banking as Human Judgement Becomes the New Advantage",
-      "link": "https://thehighstreetjournal.com/ai-reshapes-banking-as-human-judgement-becomes-the-new-advantage/",
-      "source": "The High Street Journal",
-      "published": "2026-12-23T06:40:39.000Z",
-      "summary": "Stanbic Bank Ghana CEO Kwamina Asomaning says AI is shifting banking’s competitive advantage towards human judgement, customer relationships and cybersecurity, urging professionals to…"
-    },
-    {
-      "title": "Electroland assures customers of more options in 2027",
-      "link": "https://www.myjoyonline.com/electroland-assures-customers-of-more-options-in-2027/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T05:31:07.000Z",
-      "summary": "Electroland Ghana Limited (EGL) is thanking its customers for their continued patronage and confidence in its brands throughout 2026, as the company looks ahead to another year of serving…"
-    },
-    {
-      "title": "GH¢2.52bn Loan-Loss Provisions Could Mean Tougher Bank Scrutiny for Loan Applicants – Prof. Peprah",
-      "link": "https://thehighstreetjournal.com/gh%c2%a22-52bn-loan-loss-provisions-could-mean-tougher-bank-scrutiny-for-loan-applicants-prof-peprah/",
-      "source": "The High Street Journal",
-      "published": "2026-12-23T05:05:00.000Z",
-      "summary": "Ghanaian banks may tighten loan assessments as GH¢2.52 billion in loan-loss provisions raises credit risks, prompting BoG scrutiny of lending concentration. Prof. Peprah says borrowers must…"
-    },
-    {
-      "title": "Ghana’s Capital Market Emerges As Alternative To Foreign Borrowing As Businesses Seek Long-Term Financing",
-      "link": "https://thehighstreetjournal.com/ghanas-domestic-capital-market-emerges-as-alternative-to-foreign-borrowing-as-businesses-seek-long-term-financing/",
-      "source": "The High Street Journal",
-      "published": "2026-12-23T05:03:00.000Z",
-      "summary": "Ghana’s domestic capital market could reduce foreign borrowing risks, expand business financing and channel institutional savings into productive sectors, but investor confidence and…"
-    },
-    {
-      "title": "Fidelity Bank’s Market Debut Strengthens Call for Wider Corporate Listings",
-      "link": "https://thehighstreetjournal.com/fidelity-banks-market-debut-strengthens-call-for-wider-corporate-listings/",
-      "source": "The High Street Journal",
-      "published": "2026-12-23T05:02:00.000Z",
-      "summary": "Fidelity Bank’s GH¢1.65 billion market debut is adding momentum to calls for more banks and businesses to list on the Ghana Stock Exchange, widening access to long-term capital and…"
-    },
-    {
-      "title": "Emerging Economies Face Refinancing Risks as Global Borrowing Costs Loom",
-      "link": "https://thehighstreetjournal.com/emerging-economies-face-refinancing-risks-as-global-borrowing-costs-loom/",
-      "source": "The High Street Journal",
-      "published": "2026-12-23T05:01:00.000Z",
-      "summary": "OECD warns that rising debt burdens, refinancing pressures and tighter global financial conditions could threaten market access, financial stability and development spending across emerging…"
-    },
-    {
-      "title": "Fidelity Bank Prioritises Cyber Resilience in GH¢1.65bn IPO plans",
-      "link": "https://thehighstreetjournal.com/fidelity-bank-prioritises-cyber-resilience-in-gh%c2%a21-65bn-ipo-plans/",
-      "source": "The High Street Journal",
-      "published": "2026-12-22T20:07:50.000Z",
-      "summary": "Fidelity Bank Ghana will invest part of its GH¢1.65 billion IPO proceeds in technology upgrades and cybersecurity, as it begins trading on the Ghana Stock Exchange and enters a new phase of…"
     }
   ]
 };
