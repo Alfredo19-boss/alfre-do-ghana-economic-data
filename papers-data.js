@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-28T04:57:26.263Z",
+  "updated": "2026-12-28T05:07:25.396Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "China completes US trade barrier probes, holds back findings",
+      "link": "https://www.myjoyonline.com/china-completes-us-trade-barrier-probes-holds-back-findings/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-28T03:40:00.000Z",
+      "summary": "China said on Sunday it had wrapped up two investigations into ​US trade barriers but did not disclose its ‌findings, keeping Beijing's next move open just days after the two superpowers…",
+      "categories": [
+        "International",
+        "China",
+        "Trade barrier probe",
+        "US"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Trump calls Taiwan part of China in social media post",
       "link": "https://www.myjoyonline.com/trump-calls-taiwan-part-of-china-in-social-media-post/",
@@ -101,29 +115,15 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "NACOC tracks suspected mid-sea cocaine transfer off West Africa",
-      "link": "https://www.myjoyonline.com/nacoc-tracks-suspected-mid-sea-cocaine-transfer-off-west-africa/",
+      "title": "Tony Aidoo anticipates end of delegate-based system for NDC flagbearer elections",
+      "link": "https://www.myjoyonline.com/tony-aidoo-anticipates-end-of-delegate-based-system-for-ndc-flagbearer-elections/",
       "source": "MyJoyOnline",
-      "published": "2026-12-27T22:34:34.000Z",
-      "summary": "A supply tug slowed to a near standstill off West Africa, loitered for hours and switched off its tracking signal for a while. Eleven days later it was under naval escort into a Spanish…",
+      "published": "2026-12-27T22:56:00.000Z",
+      "summary": "Dr Tony Aidoo, a leading member of the National Democratic Congress (NDC), is anticipating a major shift in the party’s electoral system ahead of the election of its next presidential…",
       "categories": [
-        "National",
-        "Cocaine",
-        "NACOC",
-        "West Africa"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "link": "https://www.myjoyonline.com/trump-says-he-will-not-sign-bill-that-puts-tight-limits-on-ai-chip-exports/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-27T22:13:00.000Z",
-      "summary": "US President Donald Trump has said he will not sign a bill that would put tighter limits on AI chip exports, calling it \"not necessary\" and arguing that it would do \"serious damage\" to the…",
-      "categories": [
-        "Technology",
-        "AI Chip",
-        "Donald Trump"
+        "Politics",
+        "Dr Tony Aidoo",
+        "NDC"
       ],
       "site": "https://www.myjoyonline.com/"
     },

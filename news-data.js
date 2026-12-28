@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-28T04:56:56.056Z",
+  "updated": "2026-12-28T05:07:00.193Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,41 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Global Cyber Threat Keeps Ghana’s Banks on Red Alert as Attackers Hit Maybank Singapore",
+      "link": "https://thehighstreetjournal.com/global-cyber-threat-keeps-ghanas-banks-on-red-alert-as-attackers-hit-maybank-singapore/",
+      "source": "The High Street Journal",
+      "published": "2026-12-28T05:05:00.000Z",
+      "summary": "Global cyber threats keep Ghana’s banks on red alert after a Maybank Singapore breach hit 1,160 customers, with $227,000 transferred unauthorisedly."
+    },
+    {
+      "title": "Crowded Malls and Weak Market Sales Signalling a Possible Shift in Ghana’s Retail Economy",
+      "link": "https://thehighstreetjournal.com/crowded-malls-and-weak-market-sales-signalling-a-possible-shift-in-ghanas-retail-economy/",
+      "source": "The High Street Journal",
+      "published": "2026-12-28T05:04:00.000Z",
+      "summary": "Crowded malls and weak sales in traditional markets suggest Ghanaian consumers may be changing where they shop, driven by competitive pricing, convenience and evolving preferences."
+    },
+    {
+      "title": "THE SIX LAWS OF POWER: Could Ghana Be Preparing for Mahama’s Third Term While Everyone Says No?",
+      "link": "https://thehighstreetjournal.com/the-six-laws-of-power-could-ghana-be-preparing-for-mahamas-third-term-while-everyone-says-no/",
+      "source": "The High Street Journal",
+      "published": "2026-12-28T05:03:00.000Z",
+      "summary": "Six Supreme Court cases. A new Acting Chief Justice. A constitutional review that says two terms mean two terms. And a governing party still searching for its successor. What if the most…"
+    },
+    {
+      "title": "Price Control Chamber Demands Crackdown on Festive-Season Fare Overcharging",
+      "link": "https://thehighstreetjournal.com/price-control-chamber-demands-crackdown-on-festive-season-fare-overcharging/",
+      "source": "The High Street Journal",
+      "published": "2026-12-28T05:02:00.000Z",
+      "summary": "CPCG is demanding stricter enforcement of approved transport fares during the festive season, warning that overcharging is increasing household expenses and undermining consumer protection."
+    },
+    {
+      "title": "More Money in the Economy, Less Money in People’s Pockets: Ghana’s Christmas Liquidity Paradox",
+      "link": "https://thehighstreetjournal.com/more-money-in-the-economy-less-money-in-peoples-pockets-ghanas-christmas-liquidity-paradox/",
+      "source": "The High Street Journal",
+      "published": "2026-12-28T05:01:00.000Z",
+      "summary": "Ghana’s money supply grows and some food prices fall, yet cautious consumers are dampening Christmas sales, exposing the gap between economic liquidity and household purchasing power."
+    },
     {
       "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
       "link": "https://www.myjoyonline.com/singapore-becomes-first-country-to-charge-megaspeed-in-nvidia-chip-scandal/",
@@ -1035,41 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-22T11:39:19.000Z",
       "summary": "SAS says airport expansion must be supported by policies that promote private aviation, rural connectivity and specialised air services."
-    },
-    {
-      "title": "Gold Fields Ghana Foundation Records 120 New Graduates from Mining Communities",
-      "link": "https://thehighstreetjournal.com/gold-fields-ghana-foundation-records-120-new-graduates-from-mining-communities/",
-      "source": "The High Street Journal",
-      "published": "2026-12-22T11:23:13.000Z",
-      "summary": "120 new graduates from Tarkwa and Damang completed their tertiary education on Gold Fields Ghana Foundation scholarships, with 85 earning qualifications in engineering or healthcare."
-    },
-    {
-      "title": "Beyond the Mine: Gold Fields Ghana Foundation Sustains Scholarship Support for Damang Students",
-      "link": "https://thehighstreetjournal.com/beyond-the-mine-gold-fields-ghana-foundation-sustains-scholarship-support-for-damang-students/",
-      "source": "The High Street Journal",
-      "published": "2026-12-22T10:47:20.000Z",
-      "summary": "Eight months after Gold Fields left Damang, 35 of 97 scholarship beneficiaries have graduated, while the Foundation continues funding the education of the remaining students."
-    },
-    {
-      "title": "Construction Insurance Critical to Unlocking Needed Financing Into Ghana’s Real Estate Sector",
-      "link": "https://thehighstreetjournal.com/construction-insurance-critical-to-unlocking-needed-financing-into-ghanas-real-estate-sector/",
-      "source": "The High Street Journal",
-      "published": "2026-12-22T10:22:39.000Z",
-      "summary": "Josephine Asumbire urges Ghana's real estate developers to embrace insurance, performance bonds and risk-management measures to protect investments, improve access to bank financing…"
-    },
-    {
-      "title": "Fidelity Bank raises GH¢1.65b in record IPO",
-      "link": "https://www.ghanabusinessnews.com/2026/12/22/fidelity-bank-raises-gh%c2%a21-65b-in-record-ipo/",
-      "source": "Ghana Business News",
-      "published": "2026-12-22T09:57:19.000Z",
-      "summary": "Fidelity Bank Ghana PLC has raised GH¢1.65 billion through its Initial Public Offering (IPO), the largest equity offer by a bank on the Ghana Stock Exchange (GSE)."
-    },
-    {
-      "title": "BoG puts Fidelity Bank on notice over accountability after GSE listing",
-      "link": "https://www.myjoyonline.com/bog-puts-fidelity-bank-on-notice-over-accountability-after-gse-listing/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-22T09:34:49.000Z",
-      "summary": "Bank of Ghana (BoG) Governor Dr Johnson Asiama has put Fidelity Bank on notice over heightened expectations of transparency, accountability and corporate governance following its listing on…"
     }
   ]
 };
