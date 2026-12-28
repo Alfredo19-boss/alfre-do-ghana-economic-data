@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-28T14:21:43.452Z",
+  "updated": "2026-12-28T14:31:44.012Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,36 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Richard Nii Armah Quaye withdraws all settlement offers to ex-wife, opts for court",
+      "link": "https://www.myjoyonline.com/richard-nii-armah-quaye-withdraws-all-settlement-offers-to-ex-wife-opts-for-court/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-28T14:28:00.000Z",
+      "summary": "Businessman Richard Nii Armah Quaye has withdrawn all settlement offers made to his former wife, Joana Coffie, including a package his office valued at about GH¢9.7 million, saying their…",
+      "categories": [
+        "National",
+        "Divorce",
+        "Richard Nii Armah Quaye",
+        "Withdraw"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "18 CSOs urge Parliament to drop possible contempt proceedings against Prof. H. K. Prempeh",
+      "link": "https://www.myjoyonline.com/18-csos-urge-parliament-to-drop-possible-contempt-proceedings-against-prof-h-k-prempeh/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-28T14:25:43.000Z",
+      "summary": "Eighteen civil society organisations have called on Parliament to discontinue contempt proceedings against the Executive Director of the Centre for Democratic Development (CDD-Ghana)…",
+      "categories": [
+        "HP News 3",
+        "National",
+        "News",
+        "CSOs",
+        "Parliament",
+        "Prof H. K. Prempeh"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "GSE up 56.5% in November 2026 as Ghana eyes 2027 tests",
       "link": "https://www.myjoyonline.com/gse-up-56-5-in-2026-as-ghana-eyes-2027-tests/",
@@ -96,6 +126,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-28T13:22:54.000Z",
       "summary": "Negotiations between the National Labour Commission (NLC), management of the Korle Bu Teaching Hospital and the Medical Laboratory Professional Workers' Union (MELPWU) are still ongoing…",
       "categories": [
+        "HP News 7",
         "National",
         "News",
         "Korle Bu strike",
@@ -127,36 +158,6 @@ window.GDC_PAPERS = {
         "International",
         "Serbia",
         "Victory"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Cradle care brings christmas cheer to korle bu",
-      "link": "https://www.myjoyonline.com/cradle-care-brings-christmas-cheer-to-korle-bu/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-28T12:56:57.000Z",
-      "summary": "Cradle Care has continued its longstanding tradition of bringing joy to children and their families during the festive season by organising its annual Christmas party at the Korle Bu…",
-      "categories": [
-        "National",
-        "News",
-        "Christmas cheer",
-        "Cradle Care",
-        "Korle Bu"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "One body recovered from Kpeshie Lagoon as rescue operation continues",
-      "link": "https://www.myjoyonline.com/one-body-recovered-from-kpeshie-lagoon-as-rescue-operation-continues/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-28T12:49:30.000Z",
-      "summary": "The Ghana National Fire Service (GNFS) has retrieved the body of a man from the Kpeshie Lagoon following Sunday's accident, as the search continues for any other possible occupants of the…",
-      "categories": [
-        "HP News 1",
-        "National",
-        "News",
-        "Ghana National Fire Service (GNFS)",
-        "Kpeshie lagoon"
       ],
       "site": "https://www.myjoyonline.com/"
     },
