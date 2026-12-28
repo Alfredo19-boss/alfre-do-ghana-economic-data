@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-28T20:37:35.816Z",
+  "updated": "2026-12-28T20:47:32.646Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Invisible wealth: The silent engine of economic development",
+      "link": "https://www.myjoyonline.com/invisible-wealth-the-silent-engine-of-economic-development/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-28T20:38:54.000Z",
+      "summary": "In my journey as an entrepreneur, real estate investor, educator and student of economic development, I have come to appreciate that there are two fundamental kinds of wealth: Visible…",
+      "categories": [
+        "Opinion",
+        "economic development",
+        "Invisible wealth"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Macron and UN say US strikes on Cuba violated international law",
       "link": "https://www.myjoyonline.com/macron-and-un-say-us-strikes-on-cuba-violated-international-law/",
@@ -84,6 +97,22 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "World Cup 2026: GFA transfers full $5m FIFA prize money part-payment to Sports Fund",
+      "link": "https://www.myjoyonline.com/world-cup-2026-gfa-transfers-full-5m-fifa-prize-money-part-payment-to-sports-fund/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-28T19:54:20.000Z",
+      "summary": "The Ghana Football Association (GFA) has transferred the full $5 million it received from FIFA into the Ghana Sports Fund account, JoySports checks have revealed.",
+      "categories": [
+        "Football",
+        "HP Sports 1",
+        "2026 World Cup",
+        "FIFA World Cup",
+        "Kofi Adams",
+        "Sports Fund"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "GFA transfers full $5m FIFA payment to Sports Fund",
       "link": "https://www.myjoyonline.com/gfa-transfers-full-5m-fifa-payment-to-sports-fund/",
       "source": "MyJoyOnline",
@@ -111,39 +140,6 @@ window.GDC_PAPERS = {
         "attack",
         "Cuba",
         "US"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana is right to condemn US strikes on Cuba – Security analyst Vladimir Antwi-Danso",
-      "link": "https://www.myjoyonline.com/ghana-is-right-to-condemn-us-strikes-on-cuba-security-analyst-vladimir-antwi-danso/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-28T19:32:04.000Z",
-      "summary": "Security analyst Professor Vladimir Antwi-Danso says Ghana was justified in condemning the United States’ military strikes on Cuba, arguing that the action undermines the United Nations…",
-      "categories": [
-        "HP News 2",
-        "International",
-        "National",
-        "News",
-        "Cuba",
-        "Ghana",
-        "Professor Vladimir Antwi-Danso",
-        "US strikes"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Bimbo Ademoye’s A Child Called Stay hits 25 million views in 48 hours on YouTube",
-      "link": "https://www.myjoyonline.com/bimbo-ademoyes-a-child-called-stay-hits-25-million-views-in-48-hours-on-youtube/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-28T19:25:46.000Z",
-      "summary": "Nollywood actress and filmmaker Bimbo Ademoye has recorded another milestone on YouTube, with her latest film, A Child Called Stay, attracting 25 million views within 48 hours of its…",
-      "categories": [
-        "Africa",
-        "Movies",
-        "A Child Called Stay",
-        "Bimbo Ademoye",
-        "YouTube"
       ],
       "site": "https://www.myjoyonline.com/"
     },
