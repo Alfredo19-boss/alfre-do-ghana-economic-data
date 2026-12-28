@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-28T09:31:43.149Z",
+  "updated": "2026-12-28T09:51:42.791Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,31 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Dzidula Pink Foundation marks first anniversary with call for stronger support for breast cancer patients",
+      "link": "https://www.myjoyonline.com/dzidula-pink-foundation-marks-first-anniversary-with-call-for-stronger-support-for-breast-cancer-patients/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-28T09:44:51.000Z",
+      "summary": "The Dzidula Pink Foundation has called for stronger partnerships and sustained financial support to help women battling breast cancer access timely diagnosis and treatment, as it marked its…",
+      "categories": [
+        "Health",
+        "Breast cancer patients",
+        "Dzidula Pink Foundation",
+        "First anniversary"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Richard Nii Armah Quaye withdraws GH¢9.7m divorce settlement offer, says courts will decide",
+      "link": "https://www.graphic.com.gh/news/general-news/richard-nii-armah-quaye-withdraws-ghc9-7m-divorce-settlement-offer-says-courts-will-decide.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-28T09:42:40.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "1,500kg cocaine seizure: NACOC says drugs were loaded at sea after tug left Ghana",
       "link": "https://www.graphic.com.gh/news/general-news/1-500kg-cocaine-seizure-nacoc-says-drugs-were-loaded-at-sea-after-tug-left-ghana.html",
@@ -128,19 +153,6 @@ window.GDC_PAPERS = {
         "Danquah Circle",
         "Stanbic Bank",
         "Stars of Hope"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Stanbic Bank donates GH¢250,000 to support Ga State Thanksgiving",
-      "link": "https://www.myjoyonline.com/stanbic-bank-donates-gh%c2%a2250000-to-support-ga-state-thanksgiving/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-28T05:26:00.000Z",
-      "summary": "Stanbic Bank Ghana has donated GH¢250,000 to support the Ga State's upcoming Thanksgiving celebration.",
-      "categories": [
-        "National",
-        "Ga State Thanksgiving",
-        "Stanbic Bank"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -287,17 +299,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/2027-hajj-no-extension-after-january-22-prospective-pilgrims-warned.html",
       "source": "Daily Graphic",
       "published": "2026-12-27T14:13:46.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Foreign Ministry denies bribery claims in late Latvia student's case, demands evidence by December 29",
-      "link": "https://www.graphic.com.gh/news/general-news/foreign-ministry-denies-bribery-claims-in-late-students-latvia-case-demands-evidence-by-december-29.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-26T22:47:18.000Z",
       "summary": "",
       "categories": [
         "General News"

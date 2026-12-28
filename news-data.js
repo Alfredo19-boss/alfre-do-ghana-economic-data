@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-28T09:31:12.315Z",
+  "updated": "2026-12-28T09:51:12.334Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Cheques Remain Relevant for High-Value Transactions in Ghana Despite Growth in Digital Payments",
+      "link": "https://thehighstreetjournal.com/cheques-remain-relevant-for-high-value-transactions-in-ghana-despite-growth-in-digital-payments/",
+      "source": "The High Street Journal",
+      "published": "2026-12-28T09:45:00.000Z",
+      "summary": "Despite the rapid growth of digital payments in Ghana, declining cheque volumes and rising transaction values highlight their continued relevance in facilitating larger financial…"
+    },
     {
       "title": "Ghana’s Mobile Money Accounts Are Growing Faster Than Their Active Usage",
       "link": "https://thehighstreetjournal.com/ghanas-mobile-money-accounts-are-growing-faster-than-their-active-usage/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "Ghana Business News",
       "published": "2026-12-22T12:09:31.000Z",
       "summary": "The Ghana cedi depreciated against the US dollar between December 14 and 21, 2026, while recording marginal losses against the British pound and euro."
-    },
-    {
-      "title": "Gold Fields Rewards UMaT’s Best Graduating Student with US$1,500 and Graduate Training Opportunity",
-      "link": "https://thehighstreetjournal.com/gold-fields-rewards-umats-best-graduating-student-with-us1500-and-graduate-training-opportunity/",
-      "source": "The High Street Journal",
-      "published": "2026-12-22T12:00:00.000Z",
-      "summary": "UMaT’s best graduating student, Anna Hannah Ansah, received US$1,500, a laptop and a two-year graduate training opportunity with Gold Fields after scoring 91.02 per cent."
     }
   ]
 };
