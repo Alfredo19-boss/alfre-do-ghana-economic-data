@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-28T12:31:43.278Z",
+  "updated": "2026-12-28T12:41:43.129Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "The HK Prempeh referral: Parliament is bigger than this quarrel",
+      "link": "https://www.myjoyonline.com/the-hk-prempeh-referral-parliament-is-bigger-than-this-quarrel/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-28T12:29:11.000Z",
+      "summary": "On 14 July 2015, Professor Alex Dodoo appeared before Parliament’s Privileges Committee. He had described some MPs’ comments on proposed Ebola vaccine trials as “ignorant”.",
+      "categories": [
+        "In Focus",
+        "Opinion",
+        "Parliament",
+        "quarrel",
+        "The HK Prempeh referral"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Andrea Kimi Antonelli: The Youngest F1 Driver in the Mercedes F1 Drivers Lineup",
       "link": "https://ghanaiantimes.com.gh/andrea-kimi-antonelli-the-youngest-f1-driver-in-the-mercedes-f1-drivers-lineup/",
@@ -132,21 +147,6 @@ window.GDC_PAPERS = {
         "acident",
         "Kpeshie lagoon",
         "Vehicle"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ejura-Sekyedumase supports 122 persons with disabilities with livelihood equipment and start-up capital",
-      "link": "https://www.myjoyonline.com/ejura-sekyedumase-supports-122-persons-with-disabilities-with-livelihood-equipment-and-start-up-capital/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-28T11:03:58.000Z",
-      "summary": "Beneficiaries receive business equipment, start-up capital, educational and medical assistance as Social Welfare Department warns against selling items",
-      "categories": [
-        "Agribusiness",
-        "Business",
-        "News",
-        "Ejura-Sekyeredumasi",
-        "PWDs"
       ],
       "site": "https://www.myjoyonline.com/"
     },
