@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-28T09:21:12.035Z",
+  "updated": "2026-12-28T09:31:12.315Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Ghana’s Mobile Money Accounts Are Growing Faster Than Their Active Usage",
+      "link": "https://thehighstreetjournal.com/ghanas-mobile-money-accounts-are-growing-faster-than-their-active-usage/",
+      "source": "The High Street Journal",
+      "published": "2026-12-28T09:26:51.000Z",
+      "summary": "Ghana’s mobile money registrations are outpacing active account growth, highlighting a widening gap between access to financial services and their actual use in everyday economic activities."
+    },
     {
       "title": "Global Cyber Threat Keeps Ghana’s Banks on Red Alert as Attackers Hit Maybank Singapore",
       "link": "https://thehighstreetjournal.com/global-cyber-threat-keeps-ghanas-banks-on-red-alert-as-attackers-hit-maybank-singapore/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-22T12:00:00.000Z",
       "summary": "UMaT’s best graduating student, Anna Hannah Ansah, received US$1,500, a laptop and a two-year graduate training opportunity with Gold Fields after scoring 91.02 per cent."
-    },
-    {
-      "title": "Bank of Ghana reports gender differences in secured credit",
-      "link": "https://www.ghanabusinessnews.com/2026/12/22/bank-of-ghana-reports-gender-differences-in-secured-credit/",
-      "source": "Ghana Business News",
-      "published": "2026-12-22T11:59:29.000Z",
-      "summary": "Men and male-owned businesses received nearly seven times the value of secured credit registered for women and female-owned businesses in the third quarter of 2026."
     }
   ]
 };
