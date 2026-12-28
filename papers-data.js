@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-28T05:47:27.557Z",
+  "updated": "2026-12-28T05:57:27.990Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Bawumia in 2026: A busy, impactful year that rebuilt the NPP and restored hope to millions",
+      "link": "https://www.myjoyonline.com/bawumia-in-2026-a-busy-impactful-year-that-rebuilt-the-npp-and-restored-hope-to-millions/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-28T04:26:00.000Z",
+      "summary": "In a year in which he staged a remarkable comeback as the NPP's Presidential Candidate, 2026 has been truly eventful and a year of great impact for Dr Mahamudu Bawumia—not only as…",
+      "categories": [
+        "Opinion",
+        "Dr Mahamudu Bawumia",
+        "NPP"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Stop the succession noise and fight galamsey – Tony Aidoo to NDC executives",
       "link": "https://www.myjoyonline.com/stop-the-succession-noise-and-fight-galamsey-tony-aidoo-to-ndc-executives/",
@@ -109,20 +122,6 @@ window.GDC_PAPERS = {
         "Technology",
         "Megaspeed",
         "Nvidia"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Tony Aidoo cautions NDC leaders against arrogance and entitlement",
-      "link": "https://www.myjoyonline.com/tony-aidoo-cautions-ndc-leaders-against-arrogance-and-entitlement/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-27T23:55:00.000Z",
-      "summary": "Dr Tony Aidoo, a leading member of the National Democratic Congress (NDC), has cautioned the party’s new national executives against arrogance, political entitlement and excessive public…",
-      "categories": [
-        "HP News 8",
-        "Politics",
-        "Dr Tony Aidoo",
-        "NDC"
       ],
       "site": "https://www.myjoyonline.com/"
     },
