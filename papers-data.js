@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-29T12:30:13.408Z",
+  "updated": "2026-12-29T12:40:13.920Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,75 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Three Ghanaian pupils win world titles at UCMAS mental arithmetic championship in Sri Lanka",
+      "link": "https://www.graphic.com.gh/news/education/three-ghanaian-pupils-win-world-titles-at-ucmas-mental-arithmetic-championship-in-sri-lanka.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-29T12:36:40.000Z",
+      "summary": "",
+      "categories": [
+        "Education"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Bernard Tekpetey opens up on racist treatment by former Düsseldorf coach",
+      "link": "https://www.myjoyonline.com/bernard-tekpetey-opens-up-on-racist-treatment-by-former-dusseldorf-coach/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T12:34:07.000Z",
+      "summary": "Bernard Tekpetey has revealed how a former coach at Fortuna Düsseldorf made life difficult for him and other African players due to racism. Speaking in an interview, the Ludogorets Razgrad…",
+      "categories": [
+        "Comp. Sports",
+        "Football",
+        "HP Sports 3",
+        "Sports",
+        "Bernard Tekpertey",
+        "Dusseldorf",
+        "Germany",
+        "Ghana"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Adwuman Young Madrid crowned Denkyiraman Gideon Mensah Cup 2026 champions",
+      "link": "https://www.myjoyonline.com/adwuman-young-madrid-crowned-denkyiraman-gideon-mensah-cup-2026-champions/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T12:30:44.000Z",
+      "summary": "Adwuman Young Madrid have been crowned champions of the Denkyiraman Gideon Mensah Cup 2026 after beating Atechem Royals 2-0 in the final at the Dunkwa-on-Offin Youth Resource Centre. The…",
+      "categories": [
+        "Football",
+        "Sports",
+        "Adwuman Young Madrid",
+        "Denkyiraman Gideon Mensah Cup 2026",
+        "Nana Ama Agyemang"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Four convicted over GH¢200,000 MoMo robbery at Essam",
+      "link": "https://www.graphic.com.gh/news/general-news/four-convicted-over-ghc200-000-momo-robbery-at-essam.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-29T12:29:37.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "KMJ earns 11 nominations at 2027 Uollywood Awards",
+      "link": "https://www.myjoyonline.com/kmj-earns-11-nominations-at-2027-uollywood-awards/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T12:28:09.000Z",
+      "summary": "Ghanaian broadcaster Kpekpo Maxwell Justice, popularly known as KMJ, has earned 11 nominations at the 2027 Uollywood Awards.",
+      "categories": [
+        "Radio & TV",
+        "Awards",
+        "KMJ",
+        "Nominations"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "I still want to play for the Black Stars – Bernard Tekpetey",
       "link": "https://www.myjoyonline.com/i-still-want-to-play-for-the-black-stars-bernard-tekpetey/",
@@ -100,35 +169,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Bald Connect: Big Ghun hosts Accra’s first bald community meet up",
-      "link": "https://www.myjoyonline.com/bald-connect-big-ghun-hosts-accras-first-bald-community-meet-up/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-29T11:45:46.000Z",
-      "summary": "Ghanaian filmmaker and entertainer Big Ghun brought together bald men from across Ghana for the maiden edition of Bald Connect, held on Sunday, December 27, 2026, at the End Zone Sports Bar…",
-      "categories": [
-        "Events",
-        "Accra",
-        "Bald Connect",
-        "Big Ghun"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Merqury Quaye targets $1m to mark 15 years of Ghana DJ Awards, build DJ school",
-      "link": "https://www.myjoyonline.com/merqury-quaye-targets-1m-to-mark-15-years-of-ghana-dj-awards-build-dj-school/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-29T11:35:14.000Z",
-      "summary": "Entertainment entrepreneur and organiser of the Ghana DJ Awards, Merqury Quaye, has announced a US$1 million fundraising target to mark the 15th anniversary of the awards and support the…",
-      "categories": [
-        "Comp. Entertainment",
-        "Events",
-        "DJ Awards",
-        "Ghana DJ Awards",
-        "Merqury Quaye"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "TUC questions maize pricing as GH¢300 bag in Tumu sells for up to GH¢1,400 in Accra",
       "link": "https://www.graphic.com.gh/news/general-news/tuc-questions-maize-price-gap-after-ghc360-tumu-purchase-reportedly-sells-for-ghc1-400-in-accra.html",
       "source": "Daily Graphic",
@@ -138,21 +178,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "First batch of 1,100 national service personnel completes month-long military training at Bundase",
-      "link": "https://www.myjoyonline.com/first-batch-of-1100-national-service-personnel-completes-month-long-military-training-at-bundase/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-29T11:26:06.000Z",
-      "summary": "The military training introduced into Ghana’s National Service programme is aimed at developing responsible citizens, strengthening national cohesion and preparing young people to…",
-      "categories": [
-        "HP News 2",
-        "National",
-        "Bundase",
-        "Military training",
-        "National Service"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Forwarded messages and shared phones: Staying safe when betting online",
@@ -214,28 +239,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/book-on-finding-purpose-through-pain-launched.html",
       "source": "Daily Graphic",
       "published": "2026-12-29T08:04:02.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Ghana expresses 'deep concern' over US strikes in Cuba",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-expresses-deep-concern-over-us-strikes-in-cuba-ablakwa.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-29T07:49:33.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "'We Keep Going': Prof Laryea launches book, calls for leadership renewal in Africa",
-      "link": "https://www.graphic.com.gh/news/general-news/we-keep-going-prof-laryea-launches-book-calls-for-leadership-renewal-in-africa.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-28T21:50:08.000Z",
       "summary": "",
       "categories": [
         "General News"
