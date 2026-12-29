@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-29T17:15:14.441Z",
+  "updated": "2026-12-29T17:25:14.287Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,22 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ghana must not allow watch night services to hold the nation hostage!",
+      "link": "https://www.myjoyonline.com/ghana-must-not-allow-watch-night-services-to-hold-the-nation-hostage/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T17:20:35.000Z",
+      "summary": "When the clock strikes midnight on December 31, millions of Ghanaians will raise their voices in thanksgiving, wave white handkerchiefs and dance into the New Year. But while churches…",
+      "categories": [
+        "HP Opinion 3",
+        "National",
+        "Opinion",
+        "Ghana",
+        "Stephen Armah Quaye",
+        "Watch night services"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "One dead and five injured after California Sikh temple shooting",
       "link": "https://www.myjoyonline.com/one-dead-and-five-injured-after-california-sikh-temple-shooting/",
@@ -112,22 +128,6 @@ window.GDC_PAPERS = {
         "Farmers in Ketu North",
         "Member of Parliament",
         "modern technology"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Dual Citizenship Bill: Allow diaspora Ghanaians to become MPs, ministers – Dennis Ampofo",
-      "link": "https://www.myjoyonline.com/dual-citizenship-bill-allow-diaspora-ghanaians-to-become-mps-ministers-dennis-ampofo/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-29T16:08:48.000Z",
-      "summary": "Ghana must create opportunities for citizens in the diaspora to contribute their expertise to national development by easing restrictions on dual citizens seeking to occupy public office…",
-      "categories": [
-        "HP News 7",
-        "National",
-        "News",
-        "Diaspora",
-        "dual citizenship reforms",
-        "Ghana"
       ],
       "site": "https://www.myjoyonline.com/"
     },
