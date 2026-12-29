@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-29T06:49:22.244Z",
+  "updated": "2026-12-29T07:19:21.792Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Invisible wealth: The silent engine of economic development",
+      "link": "https://www.myjoyonline.com/invisible-wealth-the-silent-engine-of-economic-development-2/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T07:15:48.000Z",
+      "summary": "In my journey as an entrepreneur, real estate investor, educator and student of economic development, I have come to appreciate that there are two fundamental kinds of wealth: Visible…",
+      "categories": [
+        "Opinion",
+        "economic development",
+        "Entrepreneur",
+        "Wealth"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Four killed, one survives as XEJet Aircraft crashes near Owerri Airport — FAAN",
       "link": "https://www.myjoyonline.com/four-killed-one-survives-as-xejet-aircraft-crashes-near-owerri-airport-faan/",
@@ -116,21 +130,6 @@ window.GDC_PAPERS = {
         "Music",
         "Afrobeats",
         "Wizkid"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Christmas demand pushes live dog prices to GH¢500–GH¢800 in Sunyani",
-      "link": "https://www.myjoyonline.com/christmas-demand-pushes-live-dog-prices-to-gh%c2%a2500-gh%c2%a2800-in-sunyani/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-29T03:56:27.000Z",
-      "summary": "The sale and consumption of dog meat increased sharply in parts of the Sunyani Municipality during the Christmas festivities, sellers of the meat have said.",
-      "categories": [
-        "HP News 10",
-        "National",
-        "News",
-        "Dog",
-        "dog price"
       ],
       "site": "https://www.myjoyonline.com/"
     },
