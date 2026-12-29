@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-29T17:00:14.189Z",
+  "updated": "2026-12-29T17:10:13.437Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -27,7 +27,9 @@ window.GDC_PAPERS = {
       "published": "2026-12-29T16:44:18.000Z",
       "summary": "The Harry Potter TV series has reached more than 46.8 million viewers since its Christmas Day release, HBO owners Skydance have said.",
       "categories": [
-        "News"
+        "International",
+        "global viewers",
+        "Harry Potter"
       ],
       "site": "https://www.myjoyonline.com/"
     },
