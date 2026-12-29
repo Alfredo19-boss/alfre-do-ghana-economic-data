@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-29T14:30:14.391Z",
+  "updated": "2026-12-29T14:40:14.169Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "National Service allowance increased from GH¢750 to GH¢1200 - President Mahama",
+      "link": "https://www.graphic.com.gh/news/general-news/national-service-allowance-increased-from-ghc700-to-ghc1200-president-mahama.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-29T14:27:03.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Government announces new medical equipment for 14 hospitals under MahamaCares",
       "link": "https://www.myjoyonline.com/government-announces-new-medical-equipment-for-14-hospitals-under-mahamacares/",
@@ -223,17 +234,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/pelungu-chief-marks-10-years-on-throne-with-call-for-unity-and-development.html",
       "source": "Daily Graphic",
       "published": "2026-12-29T09:27:00.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Two forest guards shot dead by poachers in 2026, only 28 of 722 galamsey suspects prosecuted",
-      "link": "https://www.graphic.com.gh/news/general-news/two-forest-guards-shot-dead-by-poachers-in-2026-only-28-of-722-galamsey-suspects-prosecuted.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-29T09:17:36.000Z",
       "summary": "",
       "categories": [
         "General News"
