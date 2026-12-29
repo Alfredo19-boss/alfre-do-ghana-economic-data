@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-29T16:19:43.257Z",
+  "updated": "2026-12-29T16:29:43.728Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Telecel Cash and Star Oil partner to reward customers",
+      "link": "https://www.myjoyonline.com/telecel-cash-and-star-oil-partner-to-reward-customers/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T16:25:52.000Z",
+      "summary": "Telecel Cash and Star Oil have launched Fuel Rewards Programme initiative aimed at accelerating digital payment adoption while rewarding customers who use Telecel Cash to pay for fuel at…"
+    },
     {
       "title": "Togo, Djibouti Lead Africa’s Regional Trade as Economic Giants Lag",
       "link": "https://thehighstreetjournal.com/togo-djibouti-lead-regional-trade/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-23T18:14:55.000Z",
       "summary": "The Bank of Ghana (BoG) has granted authorisation to 16 Foreign Exchange (FX) Brokers to operate on the Ghana Interbank FX market from January 1, 2027, to December 31, 2027. The firms…"
-    },
-    {
-      "title": "Kasapreko PLC donates GH¢150,000 to National Cardiothoracic Centre under Awake campaign",
-      "link": "https://www.myjoyonline.com/kasapreko-plc-donates-gh%c2%a2150000-to-national-cardiothoracic-centre-under-awake-campaign/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T17:57:22.000Z",
-      "summary": "Kasapreko PLC has donated GH¢150,000 to the National Cardiothoracic Centre at the Korle Bu Teaching Hospital to support patients requiring financial assistance for heart surgeries. The…"
     }
   ]
 };

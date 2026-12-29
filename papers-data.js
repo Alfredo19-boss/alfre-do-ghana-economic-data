@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-29T16:20:13.750Z",
+  "updated": "2026-12-29T16:30:14.308Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,33 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Telecel Cash and Star Oil partner to reward customers",
+      "link": "https://www.myjoyonline.com/telecel-cash-and-star-oil-partner-to-reward-customers/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T16:25:52.000Z",
+      "summary": "Telecel Cash and Star Oil have launched Fuel Rewards Programme initiative aimed at accelerating digital payment adoption while rewarding customers who use Telecel Cash to pay for fuel at…",
+      "categories": [
+        "National",
+        "Telecom",
+        "Star Oil",
+        "Telecel"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Supreme Court overturns High Court ruling in No. 1 Oxford Street property dispute",
+      "link": "https://www.myjoyonline.com/supreme-court-overturns-high-court-ruling-in-no-1-oxford-street-property-dispute/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T16:18:42.000Z",
+      "summary": "The Supreme Court has quashed a High Court ruling in the legal dispute over the possession of No. 1 Oxford Street, a prominent luxury property in Accra, after finding that the judge who…",
+      "categories": [
+        "National",
+        "No. 1 Oxford Street",
+        "Supreme Court"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Farmers in Ketu North ready to embrace modern technology following engagement with Member of Parliament – Edem Agbana",
       "link": "https://www.myjoyonline.com/farmers-in-ketu-north-ready-to-embrace-modern-technology-following-engagement-with-member-of-parliament-edem-agbana/",
@@ -120,32 +147,6 @@ window.GDC_PAPERS = {
         "Musah Superior",
         "Muslim",
         "NPP"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "More than 500 young skaters compete at Sakumono Games",
-      "link": "https://www.myjoyonline.com/more-than-500-young-skaters-compete-at-sakumono-games/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-29T15:00:53.000Z",
-      "summary": "More than 500 young skaters have taken part in the seventh edition of the Sakumono Skating Games in Tema West.",
-      "categories": [
-        "HP Sports 3",
-        "Other Sports"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Youth challenges demand deliberate action, not encouragement alone – EPSU President",
-      "link": "https://www.myjoyonline.com/youth-challenges-demand-deliberate-action-not-encouragement-alone-epsu-president/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-29T14:58:05.000Z",
-      "summary": "The National President of the Evangelical Presbyterian Students Union (EPSU), Eric Seyram Senoo, says government, the church, families and other institutions must move from verbally…",
-      "categories": [
-        "National",
-        "deliberate action",
-        "encouragement",
-        "Ghana’s youth challenges"
       ],
       "site": "https://www.myjoyonline.com/"
     },
