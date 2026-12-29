@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-29T03:59:22.191Z",
+  "updated": "2026-12-29T04:09:22.483Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,13 +21,43 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Wizkid steals the show as Ghanaian stars light up Taste the Culture",
+      "link": "https://www.myjoyonline.com/wizkid-steals-the-show-as-ghanaian-stars-light-up-taste-the-culture/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T04:02:55.000Z",
+      "summary": "Thousands of music lovers converged on the El-Wak Sports Stadium in Accra on Sunday as Nigerian Afrobeats sensation Wizkid joined some of Ghana’s biggest music acts for the second edition…",
+      "categories": [
+        "Arts and Culture",
+        "Music",
+        "Afrobeats",
+        "Wizkid"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Christmas demand pushes live dog prices to GH¢500–GH¢800 in Sunyani",
+      "link": "https://www.myjoyonline.com/christmas-demand-pushes-live-dog-prices-to-gh%c2%a2500-gh%c2%a2800-in-sunyani/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T03:56:27.000Z",
+      "summary": "The sale and consumption of dog meat increased sharply in parts of the Sunyani Municipality during the Christmas festivities, sellers of the meat have said.",
+      "categories": [
+        "National",
+        "News",
+        "Dog",
+        "dog price"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Ablekuma North declares sanitation crackdown, targets daily street cleaning",
       "link": "https://www.myjoyonline.com/ablekuma-north-declares-sanitation-crackdown-targets-daily-street-cleaning/",
       "source": "MyJoyOnline",
       "published": "2026-12-29T03:51:19.000Z",
       "summary": "Residents and businesses in Ablekuma North are to face tougher sanitation enforcement in the coming year as the Municipal Assembly moves to step up efforts to rid the municipality of filth.",
       "categories": [
-        "News"
+        "News",
+        "Ablekuma",
+        "sanitiation"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -38,7 +68,8 @@ window.GDC_PAPERS = {
       "published": "2026-12-29T03:23:34.000Z",
       "summary": "She leaves home to grind pepper. She sleeps in another village to do it. Then she walks back. That is daily life for women in Nahadakui, a community in the Sissala East Municipality of the…",
       "categories": [
-        "News"
+        "News",
+        "grind"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -98,33 +129,6 @@ window.GDC_PAPERS = {
         "News",
         "Bangladesh",
         "Hasina"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Nigerian Professor urges African countries to deploy troops to Cuba as Trump announces US strike",
-      "link": "https://www.myjoyonline.com/nigerian-professor-urges-african-countries-to-deploy-troops-to-cuba-as-trump-announces-us-strike/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-28T23:58:00.000Z",
-      "summary": "Nigerian professor of political science and activist, Sylvester Odion Akhaine, has urged African countries to consider deploying troops to Cuba following United States President Donald…",
-      "categories": [
-        "Africa",
-        "International",
-        "Cuba",
-        "Trump",
-        "US"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Kassena-Nankana: Gumongo community left in the dark as electrification stalls for a decade",
-      "link": "https://www.myjoyonline.com/kassena-nankana-gumongo-community-left-in-the-dark-as-electrification-stalls-for-a-decade/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-28T23:47:56.000Z",
-      "summary": "Rosemary Akanvom lay on her bed in the maternity ward, her lower back aching. She had just given birth late at night in October 2026 and should have been resting. But the bumpy ride of…",
-      "categories": [
-        "News",
-        "electrification"
       ],
       "site": "https://www.myjoyonline.com/"
     },
