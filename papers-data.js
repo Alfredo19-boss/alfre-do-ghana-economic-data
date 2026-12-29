@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-29T01:57:32.863Z",
+  "updated": "2026-12-29T02:07:32.701Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,25 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Luv FM Family Party in the Park in Kumasi promises bigger New Year celebration with KK Fosu, Kofi Nti",
+      "link": "https://www.myjoyonline.com/luv-fm-family-party-in-the-park-in-kumasi-promises-bigger-new-year-celebration-with-kk-fosu-kofi-nti/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T01:35:38.000Z",
+      "summary": "Highlife stars KK Fosu and Kofi Nti will lead the musical attraction at this year’s Luv FM Family Party in the Park as the Kumasi-based radio station prepares to welcome 2027 with a day of…",
+      "categories": [
+        "Arts and Culture",
+        "Comp. Entertainment",
+        "Composition",
+        "HP Entertainment 1",
+        "HP News 9",
+        "Music",
+        "News",
+        "KK Fosu",
+        "Kofi Nti"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "2027 AFCON in East Africa will be successful – CAF President",
       "link": "https://www.myjoyonline.com/2027-afcon-in-east-africa-will-be-successful-caf-president/",
@@ -114,23 +133,6 @@ window.GDC_PAPERS = {
         "CSO",
         "Ethics",
         "Prempeh"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Dafeamekpor rejects CSOs’ pressure to withdraw Prof. Prempeh contempt petition",
-      "link": "https://www.myjoyonline.com/dafeamekpor-rejects-csos-pressure-to-withdraw-prof-prempeh-contempt-petition/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-28T22:14:00.000Z",
-      "summary": "The Member of Parliament for South Dayi, Rockson-Nelson Dafeamekpor, says a joint appeal by 18 civil society organisations for Parliament to discontinue possible contempt proceedings…",
-      "categories": [
-        "HP News 1",
-        "National",
-        "News",
-        "Contempt",
-        "Dafeamekpor",
-        "Parliament",
-        "Professor H. Kwasi Prempeh"
       ],
       "site": "https://www.myjoyonline.com/"
     },
