@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-29T04:39:22.601Z",
+  "updated": "2026-12-29T04:49:21.957Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,18 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Election 2028: ‘Bawumia is Ghana’s most prepared politician for presidency’ — Jinapor",
+      "link": "https://www.myjoyonline.com/election-2028-bawumia-is-ghanas-most-prepared-politician-for-presidency-jinapor/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T04:41:59.000Z",
+      "summary": "Former Vice-President Dr Mahamudu Bawumia has the experience and political credentials to lead Ghana, but the New Patriotic Party (NPP) must do considerably more than rely on his record to…",
+      "categories": [
+        "News",
+        "Politics"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "‘The economy is improving on paper, not in people’s pockets’ – Abu Jinapor",
       "link": "https://www.myjoyonline.com/the-economy-is-improving-on-paper-not-in-peoples-pockets-abu-jinapor/",
@@ -116,19 +128,6 @@ window.GDC_PAPERS = {
         "News",
         "KK Fosu",
         "Kofi Nti"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "ASG warns of fire danger from overloaded buildings, fake electrical fittings",
-      "link": "https://www.myjoyonline.com/asg-warns-of-fire-danger-from-overloaded-buildings-fake-electrical-fittings/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-29T01:22:00.000Z",
-      "summary": "The growing use of electrical appliances in buildings without corresponding upgrades to their wiring systems is creating a serious fire hazard, the Architectural Society of Ghana (ASG) has…",
-      "categories": [
-        "News",
-        "Architects",
-        "Electricals"
       ],
       "site": "https://www.myjoyonline.com/"
     },
