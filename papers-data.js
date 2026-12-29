@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-29T13:10:13.418Z",
+  "updated": "2026-12-29T13:20:14.075Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,61 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "GNFS contains four bushfires and a domestic fire in Eastern Region between December 25 and 29",
+      "link": "https://www.myjoyonline.com/gnfs-contains-four-bushfires-and-a-domestic-fire-in-eastern-region-between-december-25-and-29/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T13:16:41.000Z",
+      "summary": "The Ghana National Fire Service (GNFS) has contained four bushfires at separate locations in the Eastern Region between December 25 and 29, 2026, with an estimated GH¢5,000 in damage…",
+      "categories": [
+        "Regional",
+        "Eastern Region",
+        "Fire",
+        "GNFS",
+        "Nhiamenkyene"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Property rate payments to go cashless nationwide from 2027",
+      "link": "https://www.myjoyonline.com/property-rate-payments-to-go-cashless-nationwide-from-2027/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T13:13:53.000Z",
+      "summary": "The Ministry of Local Government, Chieftaincy and Religious Affairs (MLGCRA) has announced that all property rate payments for the 2027 fiscal year will be made exclusively through approved…",
+      "categories": [
+        "National",
+        "MLGCRA",
+        "property"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "UN warns of ‘alarming’ reports from Sudan as fears rise over cross-border conflict",
+      "link": "https://www.myjoyonline.com/un-warns-of-alarming-reports-from-sudan-as-fears-rise-over-cross-border-conflict/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T13:12:05.000Z",
+      "summary": "The United Nations has expressed concern over an escalation in fighting in eastern Sudan near the border with Ethiopia.",
+      "categories": [
+        "Africa",
+        "conflict",
+        "Sudan",
+        "UN"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+      "link": "https://www.myjoyonline.com/ukrainian-pilot-among-four-killed-in-plane-crash-near-nigerian-airport/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T13:08:23.000Z",
+      "summary": "Four people, including a Ukrainian pilot, have been killed after a plane crashed while approaching an airport in south-eastern Nigeria, authorities say.",
+      "categories": [
+        "Africa",
+        "Nigeria",
+        "Sala plane crash"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "UK-based Ghanaian targets AI literacy gap in Ghanaian orphanages",
       "link": "https://www.myjoyonline.com/uk-based-ghanaian-targets-ai-literacy-gap-in-ghanaian-orphanages/",
@@ -113,70 +168,6 @@ window.GDC_PAPERS = {
         "Awards",
         "KMJ",
         "Nominations"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "I still want to play for the Black Stars – Bernard Tekpetey",
-      "link": "https://www.myjoyonline.com/i-still-want-to-play-for-the-black-stars-bernard-tekpetey/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-29T12:26:21.000Z",
-      "summary": "Bernard Tekpetey has expressed his desire to play for the Black Stars again despite his prolonged snub by handlers of the national team. The Ludogorets Razgrad forward has enjoyed a…",
-      "categories": [
-        "Comp. Sports",
-        "Football",
-        "HP News 8",
-        "HP Sports 2",
-        "National",
-        "Sports",
-        "AFCON 2017",
-        "Bernard Terkpetey",
-        "Black Stars",
-        "Ghana",
-        "Ludogorets"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "National Service allowance last increased in 2023 from GH¢559 to GH¢715",
-      "link": "https://www.myjoyonline.com/national-service-allowance-last-increased-in-2023-from-gh%c2%a2559-to-gh%c2%a2715/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-29T12:24:06.000Z",
-      "summary": "The monthly allowance paid to National Service personnel was last adjusted in January 2023, when it increased from GH¢559.04 to GH¢715.57. The adjustment, announced by the then National…",
-      "categories": [
-        "National",
-        "2023",
-        "559 cedis",
-        "National Service Allowance"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Pope welcomes Chow Chow puppy Max to Vatican",
-      "link": "https://www.myjoyonline.com/pope-welcomes-chow-chow-puppy-max-to-vatican/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-29T12:18:17.000Z",
-      "summary": "Pope Leo has welcomed a Chow Chow puppy named Max into the Vatican.",
-      "categories": [
-        "International",
-        "Chow Chow puppy Max",
-        "Pope Leo",
-        "Vatican"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Mahama announces GH¢1,200 monthly allowance for National Service personnel from 2027",
-      "link": "https://www.myjoyonline.com/mahama-announces-gh%c2%a21200-monthly-allowance-for-national-service-personnel-from-2027/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-29T12:11:11.000Z",
-      "summary": "President John Mahama has announced an increase in the monthly National Service allowance to GH¢1,200, alongside plans to introduce branded uniforms for personnel from 2027. The…",
-      "categories": [
-        "National",
-        "Top Story",
-        "1200 allowance",
-        "Mahama",
-        "National Service Personnel"
       ],
       "site": "https://www.myjoyonline.com/"
     },
