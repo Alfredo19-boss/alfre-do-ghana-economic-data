@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-29T15:00:13.186Z",
+  "updated": "2026-12-29T15:10:13.148Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,49 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Dr Bawumia’s competence will get him elected as president, not because he is a Muslim – Musah Superior writes",
+      "link": "https://www.myjoyonline.com/dr-bawumias-competence-will-get-him-elected-as-president-not-because-he-is-a-muslim-musah-superior-writes/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T15:02:51.000Z",
+      "summary": "I am a Muslim, a Dagbana, and a Muslim. I detest religious and tribal politics. They are not only dangerous, but they undermine what we collectively seek and aspire to achieve as a country…",
+      "categories": [
+        "HP Opinion 2",
+        "National",
+        "Opinion",
+        "Bawumia",
+        "Musah Superior",
+        "Muslim",
+        "NPP"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "More than 500 young skaters compete at Sakumono Games",
+      "link": "https://www.myjoyonline.com/more-than-500-young-skaters-compete-at-sakumono-games/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T15:00:53.000Z",
+      "summary": "More than 500 young skaters have taken part in the seventh edition of the Sakumono Skating Games in Tema West.",
+      "categories": [
+        "HP Sports 3",
+        "Other Sports"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Youth challenges demand deliberate action, not encouragement alone – EPSU President",
+      "link": "https://www.myjoyonline.com/youth-challenges-demand-deliberate-action-not-encouragement-alone-epsu-president/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T14:58:05.000Z",
+      "summary": "The National President of the Evangelical Presbyterian Students Union (EPSU), Eric Seyram Senoo, says government, the church, families and other institutions must move from verbally…",
+      "categories": [
+        "National",
+        "deliberate action",
+        "encouragement",
+        "Ghana’s youth challenges"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "One dies, three missing as plane crashes in Imo",
       "link": "https://www.myjoyonline.com/one-dies-three-missing-as-plane-crashes-in-imo/",
       "source": "MyJoyOnline",
@@ -32,6 +75,17 @@ window.GDC_PAPERS = {
         "Plane crash"
       ],
       "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "First batch of National Service personnel completes month-long military training at Bundase",
+      "link": "https://www.graphic.com.gh/news/general-news/first-batch-of-national-service-personnel-completes-month-long-military-training-at-bundase.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-29T14:57:01.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "Four men convicted over GH¢200,000 Mobile Money robbery at Essam in Western North Region",
@@ -106,53 +160,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Awukugua chief appeals for museum to preserve Okomfo Anokye’s legacy",
-      "link": "https://www.myjoyonline.com/awukugua-chief-appeals-for-museum-to-preserve-okomfo-anokyes-legacy/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-29T13:42:35.000Z",
-      "summary": "The Awukugua Abontendomhene, Boffour Ayerekwa Kumankum, has appealed to the government and the Ministry of Tourism to establish a museum at Awukugua in the Akuapem area of the Eastern…",
-      "categories": [
-        "Regional",
-        "Boffour Ayerekwa Kumankum",
-        "Okomfo Anokye"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Patients relieved as Korle Bu laboratory services resume, but MELPWU awaits action on outstanding demands",
-      "link": "https://www.myjoyonline.com/patients-relieved-as-korle-bu-laboratory-services-resume-but-melpwu-awaits-action-on-outstanding-demands/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-29T13:36:23.000Z",
-      "summary": "Patients at the Korle Bu Teaching Hospital are receiving laboratory services again following the suspension of a nationwide strike by the Medical Laboratory Professional Workers Union…",
-      "categories": [
-        "Health",
-        "National",
-        "News",
-        "Korle Bu",
-        "Laboratory Services",
-        "Patients",
-        "Strike"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Dafeamekpor calls on CSOs defending Prof Prempeh to resign from NEACAP implementation committee",
-      "link": "https://www.myjoyonline.com/dafeamekpor-calls-on-csos-defending-prof-prempeh-to-resign-from-neacap-implementation-committee/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-29T13:33:35.000Z",
-      "summary": "The Majority Chief Whip and Member of Parliament for South Dayi, Rockson-Nelson Dafeamekpor, has called on civil society organisations (CSOs) defending Professor H. Kwasi Prempeh against…",
-      "categories": [
-        "In Focus",
-        "National",
-        "News",
-        "anti-corruption committee",
-        "CSOs",
-        "Dafeamekpor",
-        "Prof. Prempeh"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Bakerz Relish offers free eye surgeries to 50 needy elderly people in Sunyani",
       "link": "https://www.graphic.com.gh/news/education/bakerz-relish-offers-free-eye-surgeries-to-50-needy-elderly-people-in-sunyani.html",
       "source": "Daily Graphic",
@@ -223,17 +230,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/dvla-boss-on-number-of-electric-vehicles-in-ghana-and-why-a-contract-has-been-signed-for-supply-of-fire-extinguishers-for-evs.html",
       "source": "Daily Graphic",
       "published": "2026-12-29T09:44:22.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Pelungu chief marks 10 years on throne with call for unity and development",
-      "link": "https://www.graphic.com.gh/news/general-news/pelungu-chief-marks-10-years-on-throne-with-call-for-unity-and-development.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-29T09:27:00.000Z",
       "summary": "",
       "categories": [
         "General News"
