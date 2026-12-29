@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-29T12:10:13.974Z",
+  "updated": "2026-12-29T12:20:14.111Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,38 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Mahama announces GH¢1,200 monthly allowance for National Service personnel from 2027",
+      "link": "https://www.myjoyonline.com/mahama-announces-gh%c2%a21200-monthly-allowance-for-national-service-personnel-from-2027/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T12:11:11.000Z",
+      "summary": "President John Mahama has announced an increase in the monthly National Service allowance to GH¢1,200, alongside plans to introduce branded uniforms for personnel from 2027. The…",
+      "categories": [
+        "National",
+        "Top Story",
+        "1200 allowance",
+        "Mahama",
+        "National Service Personnel"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Bernard Tekpetey questions criteria for Black Stars player selection",
+      "link": "https://www.myjoyonline.com/bernard-tekpetey-questions-criteria-for-black-stars-player-selection/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T12:07:39.000Z",
+      "summary": "Ludogorets Razgrad forward Bernard Tekpetey has questioned the criteria used in selecting players for the Ghana national team, the Black Stars. The experienced forward has not played for…",
+      "categories": [
+        "Comp. Sports",
+        "Football",
+        "HP Sports 1",
+        "Sports",
+        "Black Stars",
+        "Ghana",
+        "Ludogorets"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Bald Connect: Big Ghun hosts Accra’s first bald community meet up",
       "link": "https://www.myjoyonline.com/bald-connect-big-ghun-hosts-accras-first-bald-community-meet-up/",
@@ -56,8 +88,8 @@ window.GDC_PAPERS = {
       "published": "2026-12-29T11:26:06.000Z",
       "summary": "The military training introduced into Ghana’s National Service programme is aimed at developing responsible citizens, strengthening national cohesion and preparing young people to…",
       "categories": [
+        "HP News 2",
         "National",
-        "Top Story",
         "Bundase",
         "Military training",
         "National Service"
@@ -116,35 +148,6 @@ window.GDC_PAPERS = {
         "Technology"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Assemblies of God Women’s Ministries donates items, provides free medical care to porters, hawkers in Kumasi",
-      "link": "https://www.myjoyonline.com/assemblies-of-god-womens-ministries-donates-items-provides-free-medical-care-to-porters-hawkers-in-kumasi/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-29T09:51:49.000Z",
-      "summary": "The National Women's Ministries of the Assemblies of God, Ghana, has celebrated this year's Christmas with female head porters \"kayayei\" and hawkers in Kumasi.",
-      "categories": [
-        "Regional",
-        "Assemblies of God Women's Ministries",
-        "free medical care to porters",
-        "hawkers in Kumasi"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana’s non-aligned policy justified condemnation of US attacks on Cuba – Dr Doke",
-      "link": "https://www.myjoyonline.com/ghanas-non-aligned-policy-justified-condemnation-of-us-attacks-on-cuba-dr-doke/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-29T09:50:11.000Z",
-      "summary": "A lecturer at the Ghana Armed Forces Command and Staff College (GAFCS), Dr Victor Doke, has defended Ghana’s decision to condemn the United States military strikes on Cuba, saying the…",
-      "categories": [
-        "HP News 3",
-        "National",
-        "Cuba",
-        "Ghana",
-        "US attacks"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "DVLA boss on number of electric vehicles in Ghana and why a contract has been signed for supply of fire extinguishers for EVs",
