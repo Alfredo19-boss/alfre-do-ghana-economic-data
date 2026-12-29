@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-29T08:59:22.342Z",
+  "updated": "2026-12-29T09:09:23.139Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,42 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Kunata Foundation to offer free breast cancer, eye screening for Kayayei at Kejetia on January 3",
+      "link": "https://www.graphic.com.gh/news/general-news/kunata-foundation-to-offer-free-breast-cancer-eye-screening-for-kayayei-at-kejetia-on-january-3.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-29T09:07:58.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "High food and rent costs continue to squeeze workers despite falling inflation – PURC Commissioner",
+      "link": "https://www.myjoyonline.com/high-food-and-rent-costs-continue-to-squeeze-workers-despite-falling-inflation-purc-commissioner/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T09:04:12.000Z",
+      "summary": "The Commissioner of the Public Utilities Regulatory Commission (PURC), Dr. Kwabena Nyarko Otoo, says the decline in Ghana's inflation rate has not translated into a reduction in the cost of…",
+      "categories": [
+        "Economy",
+        "National",
+        "dr nyarko otoo",
+        "Inflation"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Cuba: The last nail in the coffin of American diplomacy?",
+      "link": "https://www.myjoyonline.com/cuba-the-last-nail-in-the-coffin-of-american-diplomacy/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T09:02:19.000Z",
+      "summary": "Of all the countries Washington could have chosen to antagonise, it chose one whose dead are buried in African soil for the freedom of African people. Has America miscalculated? Venezuela…",
+      "categories": [
+        "Opinion"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Stonebwoy is a master when it comes to stagecraft",
       "link": "https://www.myjoyonline.com/stonebwoy-is-a-master-when-it-comes-to-stagecraft/",
@@ -124,30 +160,6 @@ window.GDC_PAPERS = {
         "HP News 1",
         "News",
         "Politics"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Why falling inflation hasn’t eased financial pressure on Ghanaians – Abu Jinapor",
-      "link": "https://www.myjoyonline.com/why-falling-inflation-hasnt-eased-financial-pressure-on-ghanaians-abu-jinapor/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-29T04:33:40.000Z",
-      "summary": "The gap between Ghana’s improving inflation figures and the financial struggles of ordinary households remains a major concern, with the Member of Parliament for Damongo, Samuel Abu…",
-      "categories": [
-        "News",
-        "Top Story"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "‘The economy is improving on paper, not in people’s pockets’ – Abu Jinapor",
-      "link": "https://www.myjoyonline.com/the-economy-is-improving-on-paper-not-in-peoples-pockets-abu-jinapor/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-29T04:33:40.000Z",
-      "summary": "The gap between Ghana’s improving inflation figures and the financial struggles of ordinary households remains a major concern, with the Member of Parliament for Damongo, Samuel Abu…",
-      "categories": [
-        "News",
-        "Top Story"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -264,17 +276,6 @@ window.GDC_PAPERS = {
         "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Labadi Beach Hotel’s Ekua Ghartey-Tsagli honoured at Hospitality Awards Africa in Lagos",
-      "link": "https://www.graphic.com.gh/news/general-news/labadi-beach-hotels-ekua-ghartey-tsagli-honoured-at-hospitality-awards-africa-in-lagos.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-28T13:52:04.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "Andrea Kimi Antonelli: The Youngest F1 Driver in the Mercedes F1 Drivers Lineup",

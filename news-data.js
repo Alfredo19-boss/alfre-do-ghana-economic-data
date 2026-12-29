@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-29T08:58:52.024Z",
+  "updated": "2026-12-29T09:08:51.963Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "High food and rent costs continue to squeeze workers despite falling inflation – PURC Commissioner",
+      "link": "https://www.myjoyonline.com/high-food-and-rent-costs-continue-to-squeeze-workers-despite-falling-inflation-purc-commissioner/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T09:04:12.000Z",
+      "summary": "The Commissioner of the Public Utilities Regulatory Commission (PURC), Dr. Kwabena Nyarko Otoo, says the decline in Ghana's inflation rate has not translated into a reduction in the cost of…"
+    },
     {
       "title": "Tema West doubles property rate revenue – MCE",
       "link": "https://www.ghanabusinessnews.com/2026/12/29/tema-west-doubles-property-rate-revenue-mce/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-23T14:47:00.000Z",
       "summary": "NCA has delayed MTN Ghana’s compensation to over 2.8 million outage victims while verifying subscriber records, raising questions about consumer protection, regulatory accountability and…"
-    },
-    {
-      "title": "Banks Expand Secured Lending By 92.2% As Domestic Businesses Gain Greater Access To Asset-Backed Credit",
-      "link": "https://thehighstreetjournal.com/banks-expand-secured-lending-by-92-2-as-domestic-businesses-gain-greater-access-to-asset-backed-credit/",
-      "source": "The High Street Journal",
-      "published": "2026-12-23T14:23:00.000Z",
-      "summary": "Ghanaian-owned banks increased secured lending by 92.2%, strengthening their credit market position, but large businesses’ dominance highlights persistent challenges in financing SMEs and…"
     }
   ]
 };
