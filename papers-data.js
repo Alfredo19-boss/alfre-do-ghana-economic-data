@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-29T16:40:14.030Z",
+  "updated": "2026-12-29T16:50:13.906Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,31 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Harry Potter TV series breaks HBO premiere record with 46.8m viewers",
+      "link": "https://www.myjoyonline.com/harry-potter-tv-series-breaks-hbo-premiere-record-with-46-8m-viewers/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T16:44:18.000Z",
+      "summary": "The Harry Potter TV series has reached more than 46.8 million viewers since its Christmas Day release, HBO owners Skydance have said.",
+      "categories": [
+        "News"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Make fire investigation reports public, hold officials accountable – Architectural Society",
+      "link": "https://www.myjoyonline.com/make-fire-investigation-reports-public-hold-officials-accountable-architectural-society/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T16:38:42.000Z",
+      "summary": "The Architectural Society of Ghana (ASG) is calling for greater accountability from institutions responsible for building inspections and fire safety enforcement following recent fire…",
+      "categories": [
+        "National",
+        "News",
+        "Architectural Society of Ghana",
+        "Fire incidents"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "No final decision reached on 13th-month salary payment – KATH management",
       "link": "https://www.myjoyonline.com/no-final-decision-reached-on-13th-month-salary-payment-kath-management/",
@@ -105,19 +130,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Road to Gomoa Wonderland: Escaping Accra’s festive-season pressures",
-      "link": "https://www.myjoyonline.com/road-to-gomoa-wonderland-escaping-accras-festive-season-pressures/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-29T15:50:55.000Z",
-      "summary": "As Christmas celebrations gather momentum, some residents of Accra are leaving the capital’s congestion and busy routines behind for a refreshing holiday experience at Gomoa Wonderland.",
-      "categories": [
-        "National",
-        "Accra’s festive-season pressures",
-        "Road to Gomoa Wonderland"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "President Mahama, First Lady spread Christmas cheer to children at three orphanages",
       "link": "https://www.graphic.com.gh/news/general-news/president-mahama-first-lady-spread-christmas-cheer-to-children-at-three-orphanages.html",
       "source": "Daily Graphic",
@@ -127,24 +139,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Finding Love In Accra Episode 12: The question I had already asked",
-      "link": "https://www.myjoyonline.com/finding-love-in-accra-episode-12-the-question-i-had-already-asked/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-29T15:17:38.000Z",
-      "summary": "Read Also: Finding Love In Accra Episode 11: Please let this be real By Tuesday, I had become the sort of woman who smiled before answering her phone. Embarrassing. I had opinions about…",
-      "categories": [
-        "HP Lifestyle 1",
-        "In Focus",
-        "Lifestyle",
-        "National",
-        "Relationships",
-        "Accra",
-        "Finding Love in Accra",
-        "Love"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "First batch of National Service personnel completes month-long military training at Bundase",
