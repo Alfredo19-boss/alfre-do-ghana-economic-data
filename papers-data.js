@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-29T13:30:14.008Z",
+  "updated": "2026-12-29T13:40:19.903Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,53 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Patients relieved as Korle Bu laboratory services resume, but MELPWU awaits action on outstanding demands",
+      "link": "https://www.myjoyonline.com/patients-relieved-as-korle-bu-laboratory-services-resume-but-melpwu-awaits-action-on-outstanding-demands/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T13:36:23.000Z",
+      "summary": "Patients at the Korle Bu Teaching Hospital are receiving laboratory services again following the suspension of a nationwide strike by the Medical Laboratory Professional Workers Union…",
+      "categories": [
+        "Health",
+        "National",
+        "News",
+        "Korle Bu",
+        "Laboratory Services",
+        "Patients",
+        "Strike"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Dafeamekpor calls on CSOs defending Prof Prempeh to resign from NEACAP implementation committee",
+      "link": "https://www.myjoyonline.com/dafeamekpor-calls-on-csos-defending-prof-prempeh-to-resign-from-neacap-implementation-committee/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T13:33:35.000Z",
+      "summary": "The Majority Chief Whip and Member of Parliament for South Dayi, Rockson-Nelson Dafeamekpor, has called on civil society organisations (CSOs) defending Professor H. Kwasi Prempeh against…",
+      "categories": [
+        "National",
+        "News",
+        "anti-corruption committee",
+        "CSOs",
+        "Dafeamekpor",
+        "Prof. Prempeh"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Mankessim targets new palace in 18 months, event centre under five-year development plan",
+      "link": "https://www.myjoyonline.com/mankessim-targets-new-palace-in-18-months-event-centre-under-five-year-development-plan/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T13:31:13.000Z",
+      "summary": "The Mankessim Traditional Council is targeting the construction of a new palace within 18 months and an event centre as part of a five-year development plan aimed at transforming the…",
+      "categories": [
+        "Regional",
+        "event centre",
+        "Mankessim",
+        "pala"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "GNFS contains four bushfires and a domestic fire in Eastern Region between December 25 and 29",
       "link": "https://www.myjoyonline.com/gnfs-contains-four-bushfires-and-a-domestic-fire-in-eastern-region-between-december-25-and-29/",
@@ -115,39 +162,6 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Bernard Tekpetey opens up on racist treatment by former Düsseldorf coach",
-      "link": "https://www.myjoyonline.com/bernard-tekpetey-opens-up-on-racist-treatment-by-former-dusseldorf-coach/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-29T12:34:07.000Z",
-      "summary": "Bernard Tekpetey has revealed how a former coach at Fortuna Düsseldorf made life difficult for him and other African players due to racism. Speaking in an interview, the Ludogorets Razgrad…",
-      "categories": [
-        "Comp. Sports",
-        "Football",
-        "HP Sports 3",
-        "Sports",
-        "Bernard Tekpertey",
-        "Dusseldorf",
-        "Germany",
-        "Ghana"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Adwuman Young Madrid crowned Denkyiraman Gideon Mensah Cup 2026 champions",
-      "link": "https://www.myjoyonline.com/adwuman-young-madrid-crowned-denkyiraman-gideon-mensah-cup-2026-champions/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-29T12:30:44.000Z",
-      "summary": "Adwuman Young Madrid have been crowned champions of the Denkyiraman Gideon Mensah Cup 2026 after beating Atechem Royals 2-0 in the final at the Dunkwa-on-Offin Youth Resource Centre. The…",
-      "categories": [
-        "Football",
-        "Sports",
-        "Adwuman Young Madrid",
-        "Denkyiraman Gideon Mensah Cup 2026",
-        "Nana Ama Agyemang"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Four convicted over GH¢200,000 MoMo robbery at Essam",
       "link": "https://www.graphic.com.gh/news/general-news/four-convicted-over-ghc200-000-momo-robbery-at-essam.html",
       "source": "Daily Graphic",
@@ -157,20 +171,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "KMJ earns 11 nominations at 2027 Uollywood Awards",
-      "link": "https://www.myjoyonline.com/kmj-earns-11-nominations-at-2027-uollywood-awards/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-29T12:28:09.000Z",
-      "summary": "Ghanaian broadcaster Kpekpo Maxwell Justice, popularly known as KMJ, has earned 11 nominations at the 2027 Uollywood Awards.",
-      "categories": [
-        "Radio & TV",
-        "Awards",
-        "KMJ",
-        "Nominations"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Why is maize priced at GH¢300 per bag in Tumu and up to GH¢1,400 for same bag in Accra - TUC Deputy Secretary-General",
