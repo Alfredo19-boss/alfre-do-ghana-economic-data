@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-29T01:47:32.955Z",
+  "updated": "2026-12-29T01:57:32.863Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -31,6 +31,19 @@ window.GDC_PAPERS = {
         "Afcon 2027",
         "CAF",
         "Patrice Motsepe"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Hasina’s foiled homecoming tests India’s gamble on Bangladesh",
+      "link": "https://www.myjoyonline.com/hasinas-foiled-homecoming-tests-indias-gamble-on-bangladesh/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T00:21:06.000Z",
+      "summary": "India has a Bangladesh problem again. Just when there were tentative signs of a reset with Dhaka, Sheikh Hasina’s dramatic attempt to return home has threatened to derail it. The ousted…",
+      "categories": [
+        "News",
+        "Bangladesh",
+        "Hasina"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -118,21 +131,6 @@ window.GDC_PAPERS = {
         "Dafeamekpor",
         "Parliament",
         "Professor H. Kwasi Prempeh"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "GHEA appeals to Mahama to authorise explosion prevention system in schools",
-      "link": "https://www.myjoyonline.com/ghea-appeals-to-mahama-to-authorise-explosion-prevention-system-in-schools/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-28T22:12:43.000Z",
-      "summary": "The Ghana Home Economics Association (GHEA) has appealed to President John Dramani Mahama to authorise the immediate rollout of the ATOM Explosion Prevention System in schools across the…",
-      "categories": [
-        "News",
-        "explosion prevention system",
-        "Ghana Home Economics Association (GHEA)",
-        "Mahama",
-        "schools"
       ],
       "site": "https://www.myjoyonline.com/"
     },
