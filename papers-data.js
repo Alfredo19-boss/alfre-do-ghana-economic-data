@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-29T13:50:14.174Z",
+  "updated": "2026-12-29T14:00:13.487Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,36 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Fire destroys 12-bedroom compound house at Bamahu in Wa Municipality",
+      "link": "https://www.myjoyonline.com/fire-destroys-12-bedroom-compound-house-at-bamahu-in-wa-municipality/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T13:56:34.000Z",
+      "summary": "A 12-bedroom compound house has been engulfed by fire at Bamahu in the Wa Municipality, prompting a response from the Ghana National Fire Service (GNFS).",
+      "categories": [
+        "News",
+        "Regional",
+        "12-bedroom compound house",
+        "Bamahu",
+        "Fire"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ghana demands apology from Johannesburg mayor and DW Africa after Nigerian arrested over utility debt is wrongly identified as Ghanaian",
+      "link": "https://www.myjoyonline.com/ghana-demands-apology-from-johannesburg-mayor-and-dw-africa-after-nigerian-arrested-over-utility-debt-is-wrongly-identified-as-ghanaian/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T13:54:37.000Z",
+      "summary": "The Ghana High Commission in Pretoria, South Africa, has demanded a retraction and an unqualified apology from Johannesburg Executive Mayor Herman Mashaba and DW Africa over reports…",
+      "categories": [
+        "National",
+        "DW Africa",
+        "Ghana High Commission",
+        "Ghanaian",
+        "Johannesburg Mayor"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Awukugua chief appeals for museum to preserve Okomfo Anokye’s legacy",
       "link": "https://www.myjoyonline.com/awukugua-chief-appeals-for-museum-to-preserve-okomfo-anokyes-legacy/",
@@ -107,33 +137,6 @@ window.GDC_PAPERS = {
         "National",
         "MLGCRA",
         "property"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "UN warns of ‘alarming’ reports from Sudan as fears rise over cross-border conflict",
-      "link": "https://www.myjoyonline.com/un-warns-of-alarming-reports-from-sudan-as-fears-rise-over-cross-border-conflict/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-29T13:12:05.000Z",
-      "summary": "The United Nations has expressed concern over an escalation in fighting in eastern Sudan near the border with Ethiopia.",
-      "categories": [
-        "Africa",
-        "conflict",
-        "Sudan",
-        "UN"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
-      "link": "https://www.myjoyonline.com/ukrainian-pilot-among-four-killed-in-plane-crash-near-nigerian-airport/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-29T13:08:23.000Z",
-      "summary": "Four people, including a Ukrainian pilot, have been killed after a plane crashed while approaching an airport in south-eastern Nigeria, authorities say.",
-      "categories": [
-        "Africa",
-        "Nigeria",
-        "Sala plane crash"
       ],
       "site": "https://www.myjoyonline.com/"
     },
