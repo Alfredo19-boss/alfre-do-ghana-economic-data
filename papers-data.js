@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-29T06:19:21.676Z",
+  "updated": "2026-12-29T06:49:22.244Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Four killed, one survives as XEJet Aircraft crashes near Owerri Airport — FAAN",
+      "link": "https://www.myjoyonline.com/four-killed-one-survives-as-xejet-aircraft-crashes-near-owerri-airport-faan/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T06:39:36.000Z",
+      "summary": "Four persons have reportedly lost their lives while one person survived following the crash of an XEJet aircraft near the Sam Mbakwe International Cargo Airport in Owerri, Imo State…",
+      "categories": [
+        "Africa",
+        "International",
+        "Aircraft",
+        "Crash",
+        "jet"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Abu Jinapor punches holes in government’s foreign policy",
       "link": "https://www.myjoyonline.com/abu-jinapor-punches-holes-in-governments-foreign-policy/",
@@ -116,19 +131,6 @@ window.GDC_PAPERS = {
         "News",
         "Dog",
         "dog price"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ablekuma North declares sanitation crackdown, targets daily street cleaning",
-      "link": "https://www.myjoyonline.com/ablekuma-north-declares-sanitation-crackdown-targets-daily-street-cleaning/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-29T03:51:19.000Z",
-      "summary": "Residents and businesses in Ablekuma North are to face tougher sanitation enforcement in the coming year as the Municipal Assembly moves to step up efforts to rid the municipality of filth.",
-      "categories": [
-        "News",
-        "Ablekuma",
-        "sanitiation"
       ],
       "site": "https://www.myjoyonline.com/"
     },
