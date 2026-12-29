@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-29T19:41:32.525Z",
+  "updated": "2026-12-29T19:46:32.196Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -15,12 +15,19 @@ window.GDC_NEWS = {
   "log": [
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (HTTP 415)",
-    "The High Street Journal: failed (HTTP 403)",
+    "The High Street Journal: 10/10 stories",
     "Ghana Business News: 4/10 stories",
     "Ghana News Agency: failed (HTTP 415)",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "FDA Destroys 300 Tonnes of Expired Products As Consumer Safety Concerns Rise During Festive Season",
+      "link": "https://thehighstreetjournal.com/fda-destroys-300-tonnes-of-expired-products-as-consumer-safety-concerns-rise-during-festive-season/",
+      "source": "The High Street Journal",
+      "published": "2026-12-29T18:45:31.000Z",
+      "summary": "The FDA destroyed 300 tonnes of expired and substandard products in Central Region in 2026, urging consumers to check expiry dates and patronise hygienic food businesses during festivities."
+    },
     {
       "title": "Telecel Cash and Star Oil partner to reward customers",
       "link": "https://www.myjoyonline.com/telecel-cash-and-star-oil-partner-to-reward-customers/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-23T18:18:36.000Z",
       "summary": "Customers are advised to watch out for impersonation, fraudulent promotions and suspicious online payment links."
-    },
-    {
-      "title": "BoG grants authorisation to 16 FX Brokers to operate on Ghana Interbank FX market",
-      "link": "https://www.myjoyonline.com/bog-grants-authorisation-to-16-fx-brokers-to-operate-on-ghana-interbank-fx-market/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T18:14:55.000Z",
-      "summary": "The Bank of Ghana (BoG) has granted authorisation to 16 Foreign Exchange (FX) Brokers to operate on the Ghana Interbank FX market from January 1, 2027, to December 31, 2027. The firms…"
     }
   ]
 };
