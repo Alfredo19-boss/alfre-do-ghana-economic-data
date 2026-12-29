@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-29T08:09:22.655Z",
+  "updated": "2026-12-29T08:19:22.745Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,7 +21,18 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
-      "title": "Ghana expresses 'deep concern' over US strikes in Cuba - Ablakwa",
+      "title": "Book on finding purpose through pain launched",
+      "link": "https://www.graphic.com.gh/news/general-news/book-on-finding-purpose-through-pain-launched.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-29T08:04:02.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Ghana expresses 'deep concern' over US strikes in Cuba",
       "link": "https://www.graphic.com.gh/news/general-news/ghana-expresses-deep-concern-over-us-strikes-in-cuba-ablakwa.html",
       "source": "Daily Graphic",
       "published": "2026-12-29T07:49:33.000Z",
@@ -279,17 +290,6 @@ window.GDC_PAPERS = {
         "Technology"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Dome-Kisseman Road closed for eight months to allow reconstruction and elevation of Kisseman Bridge",
-      "link": "https://www.graphic.com.gh/news/general-news/dome-kisseman-road-closed-for-eight-months-over-bridge-reconstruction.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-28T12:16:05.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "Christmas Operations: Police arrest 300 suspects in Accra swoops",
