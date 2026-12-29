@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-29T05:39:22.453Z",
+  "updated": "2026-12-29T05:49:22.663Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -80,6 +80,7 @@ window.GDC_PAPERS = {
       "summary": "A Ghanaian woman provided the inspiration for Slow Down, the popular collaboration between Nigerian music star Wizkid and Ghanaian duo R2Bees, the singer has disclosed. Wizkid made the…",
       "categories": [
         "Arts and Culture",
+        "HP Entertainment 2",
         "In Focus",
         "Music",
         "News",
@@ -96,6 +97,7 @@ window.GDC_PAPERS = {
       "summary": "Thousands of music lovers converged on the El-Wak Sports Stadium in Accra on Sunday as Nigerian Afrobeats sensation Wizkid joined some of Ghana’s biggest music acts for the second edition…",
       "categories": [
         "Arts and Culture",
+        "HP Entertainment 3",
         "Music",
         "Afrobeats",
         "Wizkid"
