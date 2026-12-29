@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-29T17:25:14.287Z",
+  "updated": "2026-12-29T17:45:14.163Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -46,6 +46,19 @@ window.GDC_PAPERS = {
         "International",
         "California Sikh",
         "Shooting"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ghana’s Pre-Tertiary Education Under Review: Policy, Politics, Law and Institutional Accountability in 2026",
+      "link": "https://www.myjoyonline.com/ghanas-pre-tertiary-education-under-review-policy-politics-law-and-institutional-accountability-in-2026/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T17:00:00.000Z",
+      "summary": "Educational Policy and Governance Specialist | Lawyer Introduction: A Year of Policy Ambition and Institutional Accountability Ghana’s pre-tertiary education sector experienced a year of…",
+      "categories": [
+        "Education",
+        "BECE",
+        "Jacob Anderson PhD"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -114,20 +127,6 @@ window.GDC_PAPERS = {
         "Top Story",
         "No. 1 Oxford Street",
         "Supreme Court"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Farmers in Ketu North ready to embrace modern technology following engagement with Member of Parliament – Edem Agbana",
-      "link": "https://www.myjoyonline.com/farmers-in-ketu-north-ready-to-embrace-modern-technology-following-engagement-with-member-of-parliament-edem-agbana/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-29T16:09:49.000Z",
-      "summary": "Farmers in the Ketu North Constituency have expressed readiness to adopt modern technology in agriculture to improve productivity, processing and the competitiveness of locally produced…",
-      "categories": [
-        "News",
-        "Farmers in Ketu North",
-        "Member of Parliament",
-        "modern technology"
       ],
       "site": "https://www.myjoyonline.com/"
     },
