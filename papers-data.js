@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-28T23:37:32.783Z",
+  "updated": "2026-12-28T23:57:34.172Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,18 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Kassena-Nankana: Gumongo community left in the dark as electrification stalls for a decade",
+      "link": "https://www.myjoyonline.com/kassena-nankana-gumongo-community-left-in-the-dark-as-electrification-stalls-for-a-decade/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-28T23:47:56.000Z",
+      "summary": "Rosemary Akanvom lay on her bed in the maternity ward, her lower back aching. She had just given birth late at night in October 2026 and should have been resting. But the bumpy ride of…",
+      "categories": [
+        "News",
+        "electrification"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "1,000 goals would top winning Ballon d’Or – Ronaldo",
       "link": "https://www.myjoyonline.com/1000-goals-would-top-winning-ballon-dor-ronaldo/",
@@ -136,22 +148,6 @@ window.GDC_PAPERS = {
         "Opinion",
         "economic development",
         "Invisible wealth"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Macron and UN say US strikes on Cuba violated international law",
-      "link": "https://www.myjoyonline.com/macron-and-un-say-us-strikes-on-cuba-violated-international-law/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-28T20:15:37.000Z",
-      "summary": "French President Emmanuel Macron and UN Secretary General António Guterres have said US air strikes on Cuba violated international law, as other world leaders raised concerns about the…",
-      "categories": [
-        "International",
-        "Cuba",
-        "Emmanuel Macron",
-        "International law",
-        "UN",
-        "US"
       ],
       "site": "https://www.myjoyonline.com/"
     },
