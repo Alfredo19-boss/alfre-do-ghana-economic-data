@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-29T02:17:33.306Z",
+  "updated": "2026-12-29T03:29:24.345Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,10 +21,21 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "She sleeps away from home just to grind food — the story of Nahadakui",
+      "link": "https://www.myjoyonline.com/she-sleeps-away-from-home-just-to-grind-food-the-story-of-nahadakui/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T03:23:34.000Z",
+      "summary": "She leaves home to grind pepper. She sleeps in another village to do it. Then she walks back. That is daily life for women in Nahadakui, a community in the Sissala East Municipality of the…",
+      "categories": [
+        "News"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Luv FM Family Party in the Park in Kumasi promises bigger New Year celebration with KK Fosu, Kofi Nti",
       "link": "https://www.myjoyonline.com/luv-fm-family-party-in-the-park-in-kumasi-promises-bigger-new-year-celebration-with-kk-fosu-kofi-nti/",
       "source": "MyJoyOnline",
-      "published": "2026-12-29T01:35:38.000Z",
+      "published": "2026-12-29T02:20:38.000Z",
       "summary": "Highlife stars KK Fosu and Kofi Nti will lead the musical attraction at this year’s Luv FM Family Party in the Park as the Kumasi-based radio station prepares to welcome 2027 with a day of…",
       "categories": [
         "Arts and Culture",
@@ -36,6 +47,19 @@ window.GDC_PAPERS = {
         "News",
         "KK Fosu",
         "Kofi Nti"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "ASG warns of fire danger from overloaded buildings, fake electrical fittings",
+      "link": "https://www.myjoyonline.com/asg-warns-of-fire-danger-from-overloaded-buildings-fake-electrical-fittings/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T01:22:00.000Z",
+      "summary": "The growing use of electrical appliances in buildings without corresponding upgrades to their wiring systems is creating a serious fire hazard, the Architectural Society of Ghana (ASG) has…",
+      "categories": [
+        "News",
+        "Architects",
+        "Electricals"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -104,33 +128,6 @@ window.GDC_PAPERS = {
         "Cuba",
         "UK",
         "US"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "‘It’s bombs, not thunder’: Cubans at home and abroad react to US attack",
-      "link": "https://www.myjoyonline.com/its-bombs-not-thunder-cubans-at-home-and-abroad-react-to-us-attack/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-28T22:49:00.000Z",
-      "summary": "Cubans living on the Communist-run island had been warned for decades by their government to prepare for a possible US attack. But since the Bay of Pigs invasion in 1961, there had been no…",
-      "categories": [
-        "News",
-        "Cuba",
-        "US"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "1,000 goals would top winning Ballon d’Or – Ronaldo",
-      "link": "https://www.myjoyonline.com/1000-goals-would-top-winning-ballon-dor-ronaldo/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-28T22:31:00.000Z",
-      "summary": "Cristiano Ronaldo says scoring 1,000 competitive goals would be a greater achievement than winning the Champions League or Ballon d'Or.",
-      "categories": [
-        "Football",
-        "1000 goals",
-        "Ballon d'Or",
-        "Ronaldo"
       ],
       "site": "https://www.myjoyonline.com/"
     },
