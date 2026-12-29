@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-29T12:20:14.111Z",
+  "updated": "2026-12-29T12:30:13.408Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,53 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "I still want to play for the Black Stars – Bernard Tekpetey",
+      "link": "https://www.myjoyonline.com/i-still-want-to-play-for-the-black-stars-bernard-tekpetey/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T12:26:21.000Z",
+      "summary": "Bernard Tekpetey has expressed his desire to play for the Black Stars again despite his prolonged snub by handlers of the national team. The Ludogorets Razgrad forward has enjoyed a…",
+      "categories": [
+        "Comp. Sports",
+        "Football",
+        "HP Sports 2",
+        "Sports",
+        "AFCON 2017",
+        "Bernard Terkpetey",
+        "Black Stars",
+        "Ghana",
+        "Ludogorets"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "National Service allowance last increased in 2023 from GH¢559 to GH¢715",
+      "link": "https://www.myjoyonline.com/national-service-allowance-last-increased-in-2023-from-gh%c2%a2559-to-gh%c2%a2715/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T12:24:06.000Z",
+      "summary": "The monthly allowance paid to National Service personnel was last adjusted in January 2023, when it increased from GH¢559.04 to GH¢715.57. The adjustment, announced by the then National…",
+      "categories": [
+        "National",
+        "2023",
+        "559 cedis",
+        "National Service Allowance"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Pope welcomes Chow Chow puppy Max to Vatican",
+      "link": "https://www.myjoyonline.com/pope-welcomes-chow-chow-puppy-max-to-vatican/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T12:18:17.000Z",
+      "summary": "Pope Leo has welcomed a Chow Chow puppy named Max into the Vatican.",
+      "categories": [
+        "International",
+        "Chow Chow puppy Max",
+        "Pope Leo",
+        "Vatican"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Mahama announces GH¢1,200 monthly allowance for National Service personnel from 2027",
       "link": "https://www.myjoyonline.com/mahama-announces-gh%c2%a21200-monthly-allowance-for-national-service-personnel-from-2027/",
@@ -82,6 +129,17 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "TUC questions maize pricing as GH¢300 bag in Tumu sells for up to GH¢1,400 in Accra",
+      "link": "https://www.graphic.com.gh/news/general-news/tuc-questions-maize-price-gap-after-ghc360-tumu-purchase-reportedly-sells-for-ghc1-400-in-accra.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-29T11:30:51.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
       "title": "First batch of 1,100 national service personnel completes month-long military training at Bundase",
       "link": "https://www.myjoyonline.com/first-batch-of-1100-national-service-personnel-completes-month-long-military-training-at-bundase/",
       "source": "MyJoyOnline",
@@ -93,48 +151,6 @@ window.GDC_PAPERS = {
         "Bundase",
         "Military training",
         "National Service"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "I want to play for Black Stars within four years – Aborga Wins",
-      "link": "https://www.myjoyonline.com/i-want-to-play-for-black-stars-within-four-years-aborga-wins/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-29T11:18:31.000Z",
-      "summary": "Polissya midfielder Aborga Wins is targeting a place in the Black Stars within the next three to four years. The 18-year-old joined the Ukrainian club from third-tier side Dansoman Wise XI…",
-      "categories": [
-        "Football",
-        "Sports",
-        "Aborga Wins",
-        "Adamu Benin Abdul Karim",
-        "Black Stars"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "MC DAY organises end-of-year charity outreach to support families in Madina Zongo, Accra",
-      "link": "https://www.myjoyonline.com/mc-day-organises-end-of-year-charity-outreach-to-support-families-in-madina-zongo-accra/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-29T11:05:57.000Z",
-      "summary": "International Master of Ceremonies and media communications professional Olumide Samson Olagoke, popularly known as MC DAY – The Global Voice, has organised an end-of-year charity outreach…",
-      "categories": [
-        "National",
-        "Charity",
-        "Madina",
-        "MC DAY"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana ready to evacuate nationals from Cuba if security situation worsens – GAFCS lecturer",
-      "link": "https://www.myjoyonline.com/ghana-ready-to-evacuate-nationals-from-cuba-if-security-situation-worsens-gafcs-lecturer/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-29T10:50:17.000Z",
-      "summary": "A lecturer at the Ghana Armed Forces Command and Staff College (GAFCS), Dr Victor Doke, says Ghana could evacuate its nationals from Cuba if the security situation deteriorates following…",
-      "categories": [
-        "National",
-        "Cuba",
-        "Ghana"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -220,17 +236,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/we-keep-going-prof-laryea-launches-book-calls-for-leadership-renewal-in-africa.html",
       "source": "Daily Graphic",
       "published": "2026-12-28T21:50:08.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "'We don't care who it is that's trespassing' — Minister vows to protect CSIR lands",
-      "link": "https://www.graphic.com.gh/news/general-news/we-dont-care-who-it-is-thats-trespassing-minister-vows-to-protect-csir-lands.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-28T17:47:28.000Z",
       "summary": "",
       "categories": [
         "General News"
