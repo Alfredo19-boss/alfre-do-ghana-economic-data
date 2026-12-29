@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-29T15:10:13.148Z",
+  "updated": "2026-12-29T15:20:13.528Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,24 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Finding Love In Accra Episode 12: The question I had already asked",
+      "link": "https://www.myjoyonline.com/finding-love-in-accra-episode-12-the-question-i-had-already-asked/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T15:17:38.000Z",
+      "summary": "By Tuesday, I had become the sort of woman who smiled before answering her phone. Embarrassing. I had opinions about women like that. Now I was one of them, standing in my kitchen…",
+      "categories": [
+        "HP Lifestyle 1",
+        "In Focus",
+        "Lifestyle",
+        "National",
+        "Relationships",
+        "Accra",
+        "Finding Love in Accra",
+        "Love"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Dr Bawumia’s competence will get him elected as president, not because he is a Muslim – Musah Superior writes",
       "link": "https://www.myjoyonline.com/dr-bawumias-competence-will-get-him-elected-as-president-not-because-he-is-a-muslim-musah-superior-writes/",
@@ -141,21 +159,6 @@ window.GDC_PAPERS = {
         "12-bedroom compound house",
         "Bamahu",
         "Fire"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana demands apology from Johannesburg mayor and DW Africa after Nigerian arrested over utility debt is wrongly identified as Ghanaian",
-      "link": "https://www.myjoyonline.com/ghana-demands-apology-from-johannesburg-mayor-and-dw-africa-after-nigerian-arrested-over-utility-debt-is-wrongly-identified-as-ghanaian/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-29T13:54:37.000Z",
-      "summary": "The Ghana High Commission in Pretoria, South Africa, has demanded a retraction and an unqualified apology from Johannesburg Executive Mayor Herman Mashaba and DW Africa over reports…",
-      "categories": [
-        "National",
-        "DW Africa",
-        "Ghana High Commission",
-        "Ghanaian",
-        "Johannesburg Mayor"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -307,14 +310,13 @@ window.GDC_PAPERS = {
       "site": "https://ghanaiantimes.com.gh/"
     },
     {
-      "title": "Christmas Operations: Police arrest 300 suspects in Accra swoops",
-      "link": "https://ghanaiantimes.com.gh/christmas-operations-police-arrest-300-suspects-in-accra-swoops/",
+      "title": "Inmates, PWDs, and Vulnerable Groups Receive Assorted Donations from Juke Food and Logistics",
+      "link": "https://ghanaiantimes.com.gh/inmates-pwds-and-vulnerable-groups-receive-assorted-donations-from-juke-food-and-logistics/",
       "source": "Ghanaian Times",
-      "published": "2026-12-27T16:45:49.000Z",
-      "summary": "A total of 300 suspects have been arrested by the Police during Christmas special swoops and traffic operations in the Greater Accra Region. The operations covered Nungua, Oblogo, Amanfro…",
+      "published": "2026-12-28T03:14:00.000Z",
+      "summary": "In an exclusive fulfilment of camaraderie, the Jukes Hunger and Shelter Impact has practised the biblical message that expatiates on the need for caring for the needy and prisoners. Citing…",
       "categories": [
-        "Crime",
-        "Hot!"
+        "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
     }
