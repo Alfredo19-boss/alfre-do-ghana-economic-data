@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-29T08:19:22.745Z",
+  "updated": "2026-12-29T08:39:21.992Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Stonebwoy is a master when it comes to stagecraft",
+      "link": "https://www.myjoyonline.com/stonebwoy-is-a-master-when-it-comes-to-stagecraft/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T08:27:58.000Z",
+      "summary": "In the world of music, having hit songs, a strong fan base and an impressive voice are important, but they are not enough to make someone a complete entertainer. The ability to command a…",
+      "categories": [
+        "Opinion",
+        "dickson boadi",
+        "Stonebwoy"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Book on finding purpose through pain launched",
       "link": "https://www.graphic.com.gh/news/general-news/book-on-finding-purpose-through-pain-launched.html",
@@ -135,23 +148,6 @@ window.GDC_PAPERS = {
       "categories": [
         "News",
         "Top Story"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghanaian woman inspired my hit with R2Bees — Wizkid reveals",
-      "link": "https://www.myjoyonline.com/ghanaian-woman-inspired-my-hit-with-r2bees-wizkid-reveals/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-29T04:18:06.000Z",
-      "summary": "A Ghanaian woman provided the inspiration for Slow Down, the popular collaboration between Nigerian music star Wizkid and Ghanaian duo R2Bees, the singer has disclosed. Wizkid made the…",
-      "categories": [
-        "Arts and Culture",
-        "HP Entertainment 2",
-        "In Focus",
-        "Music",
-        "News",
-        "Slow Down",
-        "Wizkid"
       ],
       "site": "https://www.myjoyonline.com/"
     },
