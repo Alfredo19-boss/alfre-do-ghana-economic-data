@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-29T21:31:37.073Z",
+  "updated": "2026-12-29T21:36:33.808Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Kwadwo Safo Kantanka alleges armed land guards have disrupted Kantanka operations at Mpota",
+      "link": "https://www.myjoyonline.com/kwadwo-safo-kantanka-alleges-armed-land-guards-have-disrupted-kantanka-operations-at-mpota/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T21:32:12.000Z",
+      "summary": "Nana Kwadwo Safo Akofena, leader of the Kristo Asafo Mission of Ghana, has alleged that armed land guards have disrupted operations at the Kantanka industrial facility at Mpota following…",
+      "categories": [
+        "National",
+        "Kantanka",
+        "Mpota",
+        "Nana Kwadwo Safo Akofena"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Kantanka eyes bus, electric vehicle production and expansion across Africa – Kwadwo Safo Akofena",
       "link": "https://www.myjoyonline.com/kantanka-eyes-bus-electric-vehicle-production-and-expansion-across-africa-kwadwo-safo-akofena/",
@@ -118,20 +132,6 @@ window.GDC_PAPERS = {
         "Regional",
         "Hohoe Zongo",
         "Police"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "BHOBU supports Bishop Herman College with GH₵35,000 worth of equipment",
-      "link": "https://www.myjoyonline.com/bhobu-supports-bishop-herman-college-with-gh%e2%82%b535000-worth-of-equipment/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-29T20:02:19.000Z",
-      "summary": "The donation follows the successful staging of the 10th Anniversary edition of the BHOBU Games in September 2026 and is aimed at supporting three key departments of the school: Sports…",
-      "categories": [
-        "Football",
-        "Sports",
-        "BHOBU",
-        "Bishop Herman College"
       ],
       "site": "https://www.myjoyonline.com/"
     },
