@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-29T07:19:21.792Z",
+  "updated": "2026-12-29T07:39:22.858Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Kwame Nkrumah Foundation launches fashion merchandise inspired by Nkrumah’s legacy",
+      "link": "https://www.myjoyonline.com/kwame-nkrumah-foundation-launches-fashion-merchandise-inspired-by-nkrumahs-legacy/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T07:32:47.000Z",
+      "summary": "The image and ideas of Ghana’s first President, Dr Kwame Nkrumah, are being brought into contemporary African fashion through a new merchandise collection aimed at connecting younger…",
+      "categories": [
+        "Arts and Culture",
+        "Fashion",
+        "National",
+        "fashion merchandise",
+        "Nkrumah legacy"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Invisible wealth: The silent engine of economic development",
       "link": "https://www.myjoyonline.com/invisible-wealth-the-silent-engine-of-economic-development-2/",
@@ -114,21 +129,6 @@ window.GDC_PAPERS = {
         "Music",
         "News",
         "Slow Down",
-        "Wizkid"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Wizkid steals the show as Ghanaian stars light up Taste the Culture",
-      "link": "https://www.myjoyonline.com/wizkid-steals-the-show-as-ghanaian-stars-light-up-taste-the-culture/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-29T04:02:55.000Z",
-      "summary": "Thousands of music lovers converged on the El-Wak Sports Stadium in Accra on Sunday as Nigerian Afrobeats sensation Wizkid joined some of Ghana’s biggest music acts for the second edition…",
-      "categories": [
-        "Arts and Culture",
-        "HP Entertainment 3",
-        "Music",
-        "Afrobeats",
         "Wizkid"
       ],
       "site": "https://www.myjoyonline.com/"
