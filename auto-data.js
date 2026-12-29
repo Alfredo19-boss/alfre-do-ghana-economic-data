@@ -3,7 +3,7 @@
  * Do not edit by hand; the next scheduled run overwrites this file.
  */
 window.GDC_AUTO = {
-  "updated": "2026-12-29T14:06:56.610Z",
+  "updated": "2026-12-29T15:06:56.462Z",
   "values": {
     "fx.usd": {
       "value": 11.93,
@@ -31,7 +31,7 @@ window.GDC_AUTO = {
       "note": "Per ounce"
     },
     "cocoa.usdPerTonne": {
-      "value": 5550,
+      "value": 5563,
       "date": "2026-12-29",
       "source": "ICE New York cocoa futures",
       "url": "https://finance.yahoo.com/quote/CC=F",
@@ -976,7 +976,7 @@ window.GDC_AUTO = {
       },
       {
         "date": "2026-12-29",
-        "value": 5550
+        "value": 5563
       }
     ]
   },
@@ -1230,6 +1230,14 @@ window.GDC_AUTO = {
   },
   "log": [
     {
+      "at": "2026-12-29T15:06:56.462Z",
+      "messages": [
+        "BoG FX: fx.usd, fx.gbp, fx.eur; table 18 currencies",
+        "currency-api: fx.usd, fx.gbp, fx.eur, gold.usdPerOz; table 25 currencies",
+        "cocoa: ok"
+      ]
+    },
+    {
       "at": "2026-12-29T14:06:56.610Z",
       "messages": [
         "BoG FX: fx.usd, fx.gbp, fx.eur; table 18 currencies",
@@ -1327,14 +1335,6 @@ window.GDC_AUTO = {
     },
     {
       "at": "2026-12-28T22:44:14.554Z",
-      "messages": [
-        "BoG FX: fx.usd, fx.gbp, fx.eur; table 18 currencies",
-        "currency-api: fx.usd, fx.gbp, fx.eur, gold.usdPerOz; table 25 currencies",
-        "cocoa: ok"
-      ]
-    },
-    {
-      "at": "2026-12-28T21:44:14.476Z",
       "messages": [
         "BoG FX: fx.usd, fx.gbp, fx.eur; table 18 currencies",
         "currency-api: fx.usd, fx.gbp, fx.eur, gold.usdPerOz; table 25 currencies",

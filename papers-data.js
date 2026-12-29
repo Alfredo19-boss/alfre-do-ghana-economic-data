@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-29T14:50:13.308Z",
+  "updated": "2026-12-29T15:00:13.186Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,19 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "One dies, three missing as plane crashes in Imo",
+      "link": "https://www.myjoyonline.com/one-dies-three-missing-as-plane-crashes-in-imo/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T14:57:26.000Z",
+      "summary": "One person has been confirmed dead, while three others remain missing after an XE Jet aircraft crashed near the airport in Owerri, Imo State, during its approach to landing. The Minister of…",
+      "categories": [
+        "Africa",
+        "IMO",
+        "Plane crash"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Four men convicted over GH¢200,000 Mobile Money robbery at Essam in Western North Region",
       "link": "https://www.myjoyonline.com/four-men-convicted-over-gh%c2%a2200000-mobile-money-robbery-at-essam-in-western-north-region/",
       "source": "MyJoyOnline",
@@ -28,6 +41,7 @@ window.GDC_PAPERS = {
       "summary": "The Sefwi Bodi Circuit Court has convicted four men over the robbery of a Mobile Money vendor at Essam in the Sefwi Debiso District of the Western North Region.",
       "categories": [
         "Crime",
+        "HP News 2",
         "National",
         "Regional",
         "Mobile Money",
@@ -135,20 +149,6 @@ window.GDC_PAPERS = {
         "CSOs",
         "Dafeamekpor",
         "Prof. Prempeh"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Mankessim targets new palace in 18 months, event centre under five-year development plan",
-      "link": "https://www.myjoyonline.com/mankessim-targets-new-palace-in-18-months-event-centre-under-five-year-development-plan/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-29T13:31:13.000Z",
-      "summary": "The Mankessim Traditional Council is targeting the construction of a new palace within 18 months and an event centre as part of a five-year development plan aimed at transforming the…",
-      "categories": [
-        "Regional",
-        "event centre",
-        "Mankessim",
-        "pala"
       ],
       "site": "https://www.myjoyonline.com/"
     },
