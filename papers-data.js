@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-29T07:39:22.858Z",
+  "updated": "2026-12-29T07:59:21.720Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ghana expresses 'deep concern' over US strikes in Cuba - Ablakwa",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-expresses-deep-concern-over-us-strikes-in-cuba-ablakwa.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-29T07:49:33.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Kwame Nkrumah Foundation launches fashion merchandise inspired by Nkrumah’s legacy",
       "link": "https://www.myjoyonline.com/kwame-nkrumah-foundation-launches-fashion-merchandise-inspired-by-nkrumahs-legacy/",
@@ -274,17 +285,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/dome-kisseman-road-closed-for-eight-months-over-bridge-reconstruction.html",
       "source": "Daily Graphic",
       "published": "2026-12-28T12:16:05.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Accra-Kumasi Expressway, 1,450 MW power plant among six projects starting next year – Kwakye Ofosu",
-      "link": "https://www.graphic.com.gh/news/general-news/accra-kumasi-expressway-1-450-mw-power-plant-among-six-mega-projects-starting-next-year-kwakye-ofosu.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-28T11:07:35.000Z",
       "summary": "",
       "categories": [
         "General News"
