@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-29T21:16:34.668Z",
+  "updated": "2026-12-29T21:26:33.757Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "NASPA welcomes increase in National Service allowance from GH¢715 to GH¢1,200",
+      "link": "https://www.myjoyonline.com/naspa-welcomes-increase-in-national-service-allowance-from-gh%c2%a2715-to-gh%c2%a21200/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T21:20:13.000Z",
+      "summary": "The President of the National Service Personnel Association (NASPA), Dr Vincent Kojo Siabi, has welcomed the increase in the monthly National Service allowance to GH¢1,200, describing the…",
+      "categories": [
+        "National",
+        "News",
+        "NASPA President",
+        "National Service Allowance"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Walewale MP rolls out GH¢1.4m empowerment package, supports 278 students with scholarships",
       "link": "https://www.myjoyonline.com/walewale-mp-rolls-out-gh%c2%a21-4m-empowerment-package-supports-278-students-with-scholarships/",
@@ -145,20 +159,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Sawla District Police Commander, two daughters involved in an accident",
-      "link": "https://www.myjoyonline.com/sawla-district-police-commander-two-daughters-involved-in-an-accident/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-29T18:23:07.000Z",
-      "summary": "The District Police Commander for Sawla, DSP Francis Nartey, and his two daughters have sustained injuries after a tricycle reportedly crashed into their vehicle at the Sawla Hospital…",
-      "categories": [
-        "News",
-        "Regional",
-        "Accident",
-        "Sawla District Police Commander"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "President Mahama and First Lady Lordina donate food items to three orphanages during Christmas",
