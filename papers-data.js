@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-29T03:29:24.345Z",
+  "updated": "2026-12-29T03:59:22.191Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ablekuma North declares sanitation crackdown, targets daily street cleaning",
+      "link": "https://www.myjoyonline.com/ablekuma-north-declares-sanitation-crackdown-targets-daily-street-cleaning/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T03:51:19.000Z",
+      "summary": "Residents and businesses in Ablekuma North are to face tougher sanitation enforcement in the coming year as the Municipal Assembly moves to step up efforts to rid the municipality of filth.",
+      "categories": [
+        "News"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "She sleeps away from home just to grind food — the story of Nahadakui",
       "link": "https://www.myjoyonline.com/she-sleeps-away-from-home-just-to-grind-food-the-story-of-nahadakui/",
@@ -114,20 +125,6 @@ window.GDC_PAPERS = {
       "categories": [
         "News",
         "electrification"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Cross-party MPs urge Burnham to condemn US strike on Cuba",
-      "link": "https://www.myjoyonline.com/cross-party-mps-urge-burnham-to-condemn-us-strike-on-cuba/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-28T23:26:00.000Z",
-      "summary": "A cross-party group of 43 parliamentarians has written to Prime Minister Andy Burnham, calling for the UK government to condemn US military strikes on Cuba. The letter, which has been…",
-      "categories": [
-        "International",
-        "Cuba",
-        "UK",
-        "US"
       ],
       "site": "https://www.myjoyonline.com/"
     },
