@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-29T02:07:32.701Z",
+  "updated": "2026-12-29T02:17:33.306Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -57,12 +57,27 @@ window.GDC_PAPERS = {
       "title": "Hasina’s foiled homecoming tests India’s gamble on Bangladesh",
       "link": "https://www.myjoyonline.com/hasinas-foiled-homecoming-tests-indias-gamble-on-bangladesh/",
       "source": "MyJoyOnline",
-      "published": "2026-12-29T00:21:06.000Z",
+      "published": "2026-12-29T00:37:06.000Z",
       "summary": "India has a Bangladesh problem again. Just when there were tentative signs of a reset with Dhaka, Sheikh Hasina’s dramatic attempt to return home has threatened to derail it. The ousted…",
       "categories": [
         "News",
         "Bangladesh",
         "Hasina"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Nigerian Professor urges African countries to deploy troops to Cuba as Trump announces US strike",
+      "link": "https://www.myjoyonline.com/nigerian-professor-urges-african-countries-to-deploy-troops-to-cuba-as-trump-announces-us-strike/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-28T23:58:00.000Z",
+      "summary": "Nigerian professor of political science and activist, Sylvester Odion Akhaine, has urged African countries to consider deploying troops to Cuba following United States President Donald…",
+      "categories": [
+        "Africa",
+        "International",
+        "Cuba",
+        "Trump",
+        "US"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -116,23 +131,6 @@ window.GDC_PAPERS = {
         "1000 goals",
         "Ballon d'Or",
         "Ronaldo"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "‘You cannot preach accountability and avoid scrutiny’ — Dafeamekpor slams pro-Prempeh CSOs",
-      "link": "https://www.myjoyonline.com/you-cannot-preach-accountability-and-avoid-scrutiny-dafeamekpor-slams-pro-prempeh-csos/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-28T22:18:00.000Z",
-      "summary": "The Majority Chief Whip, Rockson-Nelson Dafeamekpor, has challenged civil society organisations (CSOs) calling for the discontinuation of possible contempt proceedings against Professor H…",
-      "categories": [
-        "HP News 2",
-        "National",
-        "News",
-        "Accountability",
-        "CSO",
-        "Ethics",
-        "Prempeh"
       ],
       "site": "https://www.myjoyonline.com/"
     },
