@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-29T19:46:33.661Z",
+  "updated": "2026-12-29T20:06:33.405Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "BHOBU supports Bishop Herman College with GH₵35,000 worth of equipment",
+      "link": "https://www.myjoyonline.com/bhobu-supports-bishop-herman-college-with-gh%e2%82%b535000-worth-of-equipment/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T20:02:19.000Z",
+      "summary": "The donation follows the successful staging of the 10th Anniversary edition of the BHOBU Games in September 2026 and is aimed at supporting three key departments of the school: Sports…",
+      "categories": [
+        "Football",
+        "Sports",
+        "BHOBU",
+        "Bishop Herman College"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "President Mahama to cut sod for Ghana's biggest power plant in January",
       "link": "https://www.graphic.com.gh/news/general-news/president-mahama-to-cut-sod-for-ghanas-biggest-power-plant-in-january.html",
@@ -140,20 +154,6 @@ window.GDC_PAPERS = {
         "International",
         "global viewers",
         "Harry Potter"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Make fire investigation reports public, hold officials accountable – Architectural Society",
-      "link": "https://www.myjoyonline.com/make-fire-investigation-reports-public-hold-officials-accountable-architectural-society/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-29T16:38:42.000Z",
-      "summary": "The Architectural Society of Ghana (ASG) is calling for greater accountability from institutions responsible for building inspections and fire safety enforcement following recent fire…",
-      "categories": [
-        "National",
-        "News",
-        "Architectural Society of Ghana",
-        "Fire incidents"
       ],
       "site": "https://www.myjoyonline.com/"
     },
