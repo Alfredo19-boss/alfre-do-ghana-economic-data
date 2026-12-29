@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-29T13:20:14.075Z",
+  "updated": "2026-12-29T13:30:14.008Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -42,6 +42,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-29T13:13:53.000Z",
       "summary": "The Ministry of Local Government, Chieftaincy and Religious Affairs (MLGCRA) has announced that all property rate payments for the 2027 fiscal year will be made exclusively through approved…",
       "categories": [
+        "HP News 1",
         "National",
         "MLGCRA",
         "property"
