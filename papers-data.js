@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-29T20:56:33.960Z",
+  "updated": "2026-12-29T21:01:34.087Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,34 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "NSA management working to clear 2–3 months’ National Service allowance arrears – NASPA President",
+      "link": "https://www.myjoyonline.com/nsa-management-working-to-clear-2-3-months-national-service-allowance-arrears-naspa-president/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T20:58:25.000Z",
+      "summary": "The President of the National Service Personnel Association (NASPA), Dr Vincent Kojo Siabi, says management of the National Service Authority is working to address outstanding allowance…",
+      "categories": [
+        "National",
+        "News",
+        "Dr Vincent Kojo Siabi",
+        "NASPA President",
+        "National Service Allowance"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Gov’t declares January 8 a public holiday to mark Constitution Day",
+      "link": "https://www.myjoyonline.com/govt-declares-january-8-a-public-holiday-to-mark-constitution-day/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T20:54:28.000Z",
+      "summary": "President John Dramani Mahama has declared Friday, January 8, 2027, a public holiday to mark Constitution Day, following the statutory holiday falling on a Thursday.",
+      "categories": [
+        "National",
+        "Top Story",
+        "Holiday"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Police arrest suspect over fatal stabbing of 43-year-old man at Hohoe Zongo",
       "link": "https://www.myjoyonline.com/police-arrest-suspect-over-fatal-stabbing-of-43-year-old-man-at-hohoe-zongo/",
@@ -132,32 +160,6 @@ window.GDC_PAPERS = {
         "Ghana",
         "Stephen Armah Quaye",
         "Watch night services"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "One dead and five injured after California Sikh temple shooting",
-      "link": "https://www.myjoyonline.com/one-dead-and-five-injured-after-california-sikh-temple-shooting/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-29T17:08:40.000Z",
-      "summary": "A man has died and five others were injured after a shooting at a Sikh temple in northern California on Sunday.",
-      "categories": [
-        "International",
-        "California Sikh",
-        "Shooting"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana’s Pre-Tertiary Education Under Review: Policy, Politics, Law and Institutional Accountability in 2026",
-      "link": "https://www.myjoyonline.com/ghanas-pre-tertiary-education-under-review-policy-politics-law-and-institutional-accountability-in-2026/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-29T17:00:00.000Z",
-      "summary": "Educational Policy and Governance Specialist | Lawyer Introduction: A Year of Policy Ambition and Institutional Accountability Ghana’s pre-tertiary education sector experienced a year of…",
-      "categories": [
-        "Education",
-        "BECE",
-        "Jacob Anderson PhD"
       ],
       "site": "https://www.myjoyonline.com/"
     },
