@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-29T21:36:33.808Z",
+  "updated": "2026-12-29T22:01:33.796Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,22 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Kusaug Region: Mahama refers petition to split the Upper East Region to the Council of State",
+      "link": "https://www.myjoyonline.com/kusaug-region-mahama-refers-petition-to-split-the-upper-east-region-to-the-council-of-state/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T21:57:23.000Z",
+      "summary": "The proposal to carve a new region out of the Upper East Region has moved to the next stage of constitutional consideration after President John Dramani Mahama referred a petition by the…",
+      "categories": [
+        "National",
+        "News",
+        "Council of State",
+        "Kusaug Region",
+        "Mahama",
+        "Upper East Region"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Kwadwo Safo Kantanka alleges armed land guards have disrupted Kantanka operations at Mpota",
       "link": "https://www.myjoyonline.com/kwadwo-safo-kantanka-alleges-armed-land-guards-have-disrupted-kantanka-operations-at-mpota/",
@@ -115,23 +131,6 @@ window.GDC_PAPERS = {
         "National",
         "Top Story",
         "Holiday"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Police arrest suspect over fatal stabbing of 43-year-old man at Hohoe Zongo",
-      "link": "https://www.myjoyonline.com/police-arrest-suspect-over-fatal-stabbing-of-43-year-old-man-at-hohoe-zongo/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-29T20:45:08.000Z",
-      "summary": "The Volta North Regional Police Command has arrested a man identified as Seidu Majid in connection with the stabbing death of a 43-year-old man at Hohoe Zongo in the Volta Region.",
-      "categories": [
-        "Crime",
-        "HP News 5",
-        "National",
-        "News",
-        "Regional",
-        "Hohoe Zongo",
-        "Police"
       ],
       "site": "https://www.myjoyonline.com/"
     },
