@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-29T00:17:32.383Z",
+  "updated": "2026-12-29T00:27:33.911Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -53,12 +53,30 @@ window.GDC_PAPERS = {
       "published": "2026-12-28T22:18:00.000Z",
       "summary": "The Majority Chief Whip, Rockson-Nelson Dafeamekpor, has challenged civil society organisations (CSOs) calling for the discontinuation of possible contempt proceedings against Professor H…",
       "categories": [
+        "HP News 2",
         "National",
         "News",
         "Accountability",
         "CSO",
         "Ethics",
         "Prempeh"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Dafeamekpor rejects CSOs’ pressure to withdraw Prof. Prempeh contempt petition",
+      "link": "https://www.myjoyonline.com/dafeamekpor-rejects-csos-pressure-to-withdraw-prof-prempeh-contempt-petition/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-28T22:14:00.000Z",
+      "summary": "The Member of Parliament for South Dayi, Rockson-Nelson Dafeamekpor, says a joint appeal by 18 civil society organisations for Parliament to discontinue possible contempt proceedings…",
+      "categories": [
+        "HP News 1",
+        "National",
+        "News",
+        "Contempt",
+        "Dafeamekpor",
+        "Parliament",
+        "Professor H. Kwasi Prempeh"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -135,20 +153,6 @@ window.GDC_PAPERS = {
         "Adib Saani",
         "Drug Fight",
         "Ghana"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Putin admits Russian cruise missile entered Finnish airspace",
-      "link": "https://www.myjoyonline.com/putin-admits-russian-cruise-missile-entered-finnish-airspace/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-28T21:03:00.000Z",
-      "summary": "Russia's President Vladimir Putin has acknowledged Moscow's \"responsibility\" for a cruise missile that entered Finnish airspace last week.",
-      "categories": [
-        "International",
-        "Cuba",
-        "US",
-        "Vladimir Putin"
       ],
       "site": "https://www.myjoyonline.com/"
     },
