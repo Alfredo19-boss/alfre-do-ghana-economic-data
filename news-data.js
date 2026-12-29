@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-29T12:49:43.734Z",
+  "updated": "2026-12-29T13:09:43.222Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Togo, Djibouti Lead Africa’s Regional Trade as Economic Giants Lag",
+      "link": "https://thehighstreetjournal.com/togo-djibouti-lead-regional-trade/",
+      "source": "The High Street Journal",
+      "published": "2026-12-29T13:04:00.000Z",
+      "summary": "Strategic ports, access to landlocked markets and the ability to supply neighbouring countries can create commercial opportunities that extend beyond a country’s own consumer base"
+    },
     {
       "title": "UK-based Ghanaian targets AI literacy gap in Ghanaian orphanages",
       "link": "https://www.myjoyonline.com/uk-based-ghanaian-targets-ai-literacy-gap-in-ghanaian-orphanages/",
@@ -1060,13 +1067,6 @@ window.GDC_NEWS = {
     {
       "title": "Kasapreko PLC donates GH¢150,000 to National Cardiothoracic Centre under Awake campaign",
       "link": "https://www.myjoyonline.com/kasapreko-plc-donates-gh%c2%a2150000-to-national-cardiothoracic-centre-under-awake-campaign/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T17:57:22.000Z",
-      "summary": "Kasapreko PLC has donated GH¢150,000 to the National Cardiothoracic Centre at the Korle Bu Teaching Hospital to support patients requiring financial assistance for heart surgeries. The…"
-    },
-    {
-      "title": "Kasapreko PLC donates GH¢150,000 to National Cardiothoracic Centre under Awake One4Life campaign",
-      "link": "https://www.myjoyonline.com/kasapreko-plc-donates-gh%c2%a2150000-to-national-cardiothoracic-centre-under-awake-one4life-campaign/",
       "source": "MyJoyOnline",
       "published": "2026-12-23T17:57:22.000Z",
       "summary": "Kasapreko PLC has donated GH¢150,000 to the National Cardiothoracic Centre at the Korle Bu Teaching Hospital to support patients requiring financial assistance for heart surgeries. The…"
