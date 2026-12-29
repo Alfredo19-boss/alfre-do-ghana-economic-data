@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-29T22:21:33.447Z",
+  "updated": "2026-12-29T22:26:33.043Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,24 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Jordan Ayew scores as Sheffield Draw at Derby",
+      "link": "https://www.myjoyonline.com/jordan-ayew-scores-as-sheffield-draw-at-derby/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T22:20:33.000Z",
+      "summary": "Ghanaian international Jordan Ayew was on the scoresheet as his side, Sheffield United drew away to Derby County in the championship. The forward found the net in the 62nd after he chanced…",
+      "categories": [
+        "Comp. Sports",
+        "Football",
+        "HP Sports 2",
+        "Sports",
+        "Black Stars",
+        "Championship",
+        "Ghana",
+        "Jordan Ayew"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Mahama refers petition to create Kusaug Region to the Council of State",
       "link": "https://www.myjoyonline.com/mahama-refers-petition-to-create-kusaug-region-to-the-council-of-state/",
@@ -60,6 +78,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-29T21:32:12.000Z",
       "summary": "Nana Kwadwo Safo Akofena, leader of the Kristo Asafo Mission of Ghana, has alleged that armed land guards have disrupted operations at the Kantanka industrial facility at Mpota following…",
       "categories": [
+        "HP News 2",
         "National",
         "Kantanka",
         "Mpota",
@@ -87,6 +106,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-29T21:20:13.000Z",
       "summary": "The President of the National Service Personnel Association (NASPA), Dr Vincent Kojo Siabi, has welcomed the increase in the monthly National Service allowance to GH¢1,200, describing the…",
       "categories": [
+        "HP News 3",
         "National",
         "News",
         "NASPA President",
@@ -119,22 +139,6 @@ window.GDC_PAPERS = {
         "Storms",
         "US",
         "west coast"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "NSA management working to clear 2–3 months’ National Service allowance arrears – NASPA President",
-      "link": "https://www.myjoyonline.com/nsa-management-working-to-clear-2-3-months-national-service-allowance-arrears-naspa-president/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-29T20:58:25.000Z",
-      "summary": "The President of the National Service Personnel Association (NASPA), Dr Vincent Kojo Siabi, says management of the National Service Authority is working to address outstanding allowance…",
-      "categories": [
-        "HP News 4",
-        "National",
-        "News",
-        "Dr Vincent Kojo Siabi",
-        "NASPA President",
-        "National Service Allowance"
       ],
       "site": "https://www.myjoyonline.com/"
     },
