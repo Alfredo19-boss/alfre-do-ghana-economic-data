@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-29T16:30:14.308Z",
+  "updated": "2026-12-29T16:40:14.030Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "No final decision reached on 13th-month salary payment – KATH management",
+      "link": "https://www.myjoyonline.com/no-final-decision-reached-on-13th-month-salary-payment-kath-management/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T16:37:28.000Z",
+      "summary": "The Management of the Komfo Anokye Teaching Hospital (KATH) has dismissed reports that its Chief Executive Officer and Director of Finance have proposed paying staff 15 per cent of their…",
+      "categories": [
+        "National",
+        "KATH",
+        "salary proposal"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Telecel Cash and Star Oil partner to reward customers",
       "link": "https://www.myjoyonline.com/telecel-cash-and-star-oil-partner-to-reward-customers/",
@@ -130,23 +143,6 @@ window.GDC_PAPERS = {
         "Accra",
         "Finding Love in Accra",
         "Love"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Dr Bawumia’s competence will get him elected as president, not because he is a Muslim – Musah Superior writes",
-      "link": "https://www.myjoyonline.com/dr-bawumias-competence-will-get-him-elected-as-president-not-because-he-is-a-muslim-musah-superior-writes/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-29T15:02:51.000Z",
-      "summary": "I am a Muslim, a Dagbana, and a Muslim. I detest religious and tribal politics. They are not only dangerous, but they undermine what we collectively seek and aspire to achieve as a country…",
-      "categories": [
-        "HP Opinion 2",
-        "National",
-        "Opinion",
-        "Bawumia",
-        "Musah Superior",
-        "Muslim",
-        "NPP"
       ],
       "site": "https://www.myjoyonline.com/"
     },
