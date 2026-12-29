@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-29T16:00:14.137Z",
+  "updated": "2026-12-29T16:20:13.750Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,35 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Farmers in Ketu North ready to embrace modern technology following engagement with Member of Parliament – Edem Agbana",
+      "link": "https://www.myjoyonline.com/farmers-in-ketu-north-ready-to-embrace-modern-technology-following-engagement-with-member-of-parliament-edem-agbana/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T16:09:49.000Z",
+      "summary": "Farmers in the Ketu North Constituency have expressed readiness to adopt modern technology in agriculture to improve productivity, processing and the competitiveness of locally produced…",
+      "categories": [
+        "News",
+        "Farmers in Ketu North",
+        "Member of Parliament",
+        "modern technology"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Dual Citizenship Bill: Allow diaspora Ghanaians to become MPs, ministers – Dennis Ampofo",
+      "link": "https://www.myjoyonline.com/dual-citizenship-bill-allow-diaspora-ghanaians-to-become-mps-ministers-dennis-ampofo/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T16:08:48.000Z",
+      "summary": "Ghana must create opportunities for citizens in the diaspora to contribute their expertise to national development by easing restrictions on dual citizens seeking to occupy public office…",
+      "categories": [
+        "National",
+        "News",
+        "Diaspora",
+        "dual citizenship reforms",
+        "Ghana"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "GNFS warns against unattended cooking, fireworks ahead of December 31 night",
       "link": "https://www.myjoyonline.com/gnfs-warns-against-unattended-cooking-fireworks-ahead-of-december-31-night/",
@@ -121,19 +150,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "One dies, three missing as plane crashes in Imo",
-      "link": "https://www.myjoyonline.com/one-dies-three-missing-as-plane-crashes-in-imo/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-29T14:57:26.000Z",
-      "summary": "One person has been confirmed dead, while three others remain missing after an XE Jet aircraft crashed near the airport in Owerri, Imo State, during its approach to landing. The Minister of…",
-      "categories": [
-        "Africa",
-        "IMO",
-        "Plane crash"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "First batch of National Service personnel completes month-long military training at Bundase",
       "link": "https://www.graphic.com.gh/news/general-news/first-batch-of-national-service-personnel-completes-month-long-military-training-at-bundase.html",
       "source": "Daily Graphic",
@@ -143,22 +159,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Four men convicted over GH¢200,000 Mobile Money robbery at Essam in Western North Region",
-      "link": "https://www.myjoyonline.com/four-men-convicted-over-gh%c2%a2200000-mobile-money-robbery-at-essam-in-western-north-region/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-29T14:38:37.000Z",
-      "summary": "The Sefwi Bodi Circuit Court has convicted four men over the robbery of a Mobile Money vendor at Essam in the Sefwi Debiso District of the Western North Region.",
-      "categories": [
-        "Crime",
-        "HP News 2",
-        "National",
-        "Regional",
-        "Mobile Money",
-        "Western North"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "National Service allowance increased from GH¢750 to GH¢1200 - President Mahama",
