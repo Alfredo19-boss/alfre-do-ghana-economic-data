@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-29T00:27:33.911Z",
+  "updated": "2026-12-29T01:07:33.223Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -120,6 +120,21 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "The six laws of power: Could Ghana be preparing for Mahama’s third term while everyone says no?",
+      "link": "https://www.myjoyonline.com/the-six-laws-of-power-could-ghana-be-preparing-for-mahamas-third-term-while-everyone-says-no/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-28T21:25:00.000Z",
+      "summary": "Six Supreme Court cases. A new Acting Chief Justice. A constitutional review that says two terms mean two terms. And a governing party still searching for its successor. What if the most…",
+      "categories": [
+        "Opinion",
+        "Judiciary",
+        "Mahama",
+        "NDC",
+        "NPP"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "NPA reduces price floor from January 1; petrol to sell at GH¢12.24, diesel at GH¢15.14",
       "link": "https://www.myjoyonline.com/npa-reduces-price-floor-from-january-1-petrol-to-sell-at-gh%c2%a212-24-diesel-at-gh%c2%a215-14/",
       "source": "MyJoyOnline",
@@ -138,21 +153,6 @@ window.GDC_PAPERS = {
         "National Petroleum Authority (NPA)",
         "Petrol",
         "price floor"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana risks losing drug fight without inter-agency coordination – Adib Saani",
-      "link": "https://www.myjoyonline.com/ghana-risks-losing-drug-fight-without-inter-agency-coordination-adib-saani/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-28T21:18:00.000Z",
-      "summary": "Security analyst Adib Saani has warned that Ghana’s fight against drug trafficking will remain ineffective if compromised security personnel continue to facilitate criminal networks despite…",
-      "categories": [
-        "National",
-        "News",
-        "Adib Saani",
-        "Drug Fight",
-        "Ghana"
       ],
       "site": "https://www.myjoyonline.com/"
     },
