@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-29T11:59:43.504Z",
+  "updated": "2026-12-29T12:09:43.139Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "The Mortgage ‘Discrimination’: Banks Prioritising Salaried Workers Over Non-Salaried Workers Despite Capacity",
+      "link": "https://thehighstreetjournal.com/the-mortgage-discrimination-banks-prioritising-salaried-workers-over-non-salaried-workers-despite-capacity/",
+      "source": "The High Street Journal",
+      "published": "2026-12-29T12:00:00.000Z",
+      "summary": "Absa’s Prosper Akoto says Ghana’s mortgage market unfairly favours salaried workers, excluding capable entrepreneurs. He urges banks to assess business income, mobile money transactions and…"
+    },
     {
       "title": "AI Cyberattacks Expose Weak Links in Banking Systems",
       "link": "https://thehighstreetjournal.com/ai-cyberattacks-banking-systems/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "Ghana News Agency",
       "published": "2026-12-23T17:39:38.000Z",
       "summary": "Stay up-to-date on the latest news from Ghana and the world. Visit the Ghana News Agency (GNA) website now. GNA provides comprehensive coverage of Ghanaian politics, economy, business and…"
-    },
-    {
-      "title": "Absa offers mortgage solution to diaspora homebuilding woes",
-      "link": "https://www.myjoyonline.com/absa-offers-mortgage-solution-to-diaspora-homebuilding-woes/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T17:23:00.000Z",
-      "summary": "Absa Bank Ghana is offering Ghanaians living abroad an alternative to the risky practice of sending money to relatives to build homes on their behalf."
     }
   ]
 };
