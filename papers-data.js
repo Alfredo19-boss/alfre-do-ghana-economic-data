@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-29T20:26:33.843Z",
+  "updated": "2026-12-29T20:51:33.746Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Police arrest suspect over fatal stabbing of 43-year-old man at Hohoe Zongo",
+      "link": "https://www.myjoyonline.com/police-arrest-suspect-over-fatal-stabbing-of-43-year-old-man-at-hohoe-zongo/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T20:45:08.000Z",
+      "summary": "The Volta North Regional Police Command has arrested a man identified as Seidu Majid in connection with the stabbing death of a 43-year-old man at Hohoe Zongo in the Volta Region.",
+      "categories": [
+        "Crime",
+        "Regional",
+        "Hohoe Zongo",
+        "Police"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "BHOBU supports Bishop Herman College with GH₵35,000 worth of equipment",
       "link": "https://www.myjoyonline.com/bhobu-supports-bishop-herman-college-with-gh%e2%82%b535000-worth-of-equipment/",
@@ -141,19 +155,6 @@ window.GDC_PAPERS = {
         "Education",
         "BECE",
         "Jacob Anderson PhD"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Harry Potter TV series breaks HBO premiere record with 46.8m viewers",
-      "link": "https://www.myjoyonline.com/harry-potter-tv-series-breaks-hbo-premiere-record-with-46-8m-viewers/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-29T16:44:18.000Z",
-      "summary": "The Harry Potter TV series has reached more than 46.8 million viewers since its Christmas Day release, HBO owners Skydance have said.",
-      "categories": [
-        "International",
-        "global viewers",
-        "Harry Potter"
       ],
       "site": "https://www.myjoyonline.com/"
     },
