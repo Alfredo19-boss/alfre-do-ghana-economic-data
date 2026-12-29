@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-29T14:40:14.169Z",
+  "updated": "2026-12-29T14:50:13.308Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Four men convicted over GH¢200,000 Mobile Money robbery at Essam in Western North Region",
+      "link": "https://www.myjoyonline.com/four-men-convicted-over-gh%c2%a2200000-mobile-money-robbery-at-essam-in-western-north-region/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T14:38:37.000Z",
+      "summary": "The Sefwi Bodi Circuit Court has convicted four men over the robbery of a Mobile Money vendor at Essam in the Sefwi Debiso District of the Western North Region.",
+      "categories": [
+        "Crime",
+        "National",
+        "Regional",
+        "Mobile Money",
+        "Western North"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "National Service allowance increased from GH¢750 to GH¢1200 - President Mahama",
       "link": "https://www.graphic.com.gh/news/general-news/national-service-allowance-increased-from-ghc700-to-ghc1200-president-mahama.html",
@@ -134,21 +149,6 @@ window.GDC_PAPERS = {
         "event centre",
         "Mankessim",
         "pala"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "GNFS contains four bushfires and a domestic fire in Eastern Region between December 25 and 29",
-      "link": "https://www.myjoyonline.com/gnfs-contains-four-bushfires-and-a-domestic-fire-in-eastern-region-between-december-25-and-29/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-29T13:16:41.000Z",
-      "summary": "The Ghana National Fire Service (GNFS) has contained four bushfires at separate locations in the Eastern Region between December 25 and 29, 2026, with an estimated GH¢5,000 in damage…",
-      "categories": [
-        "Regional",
-        "Eastern Region",
-        "Fire",
-        "GNFS",
-        "Nhiamenkyene"
       ],
       "site": "https://www.myjoyonline.com/"
     },
