@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-29T15:30:13.931Z",
+  "updated": "2026-12-29T15:40:15.250Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "President Mahama, First Lady spread Christmas cheer to children at three orphanages",
+      "link": "https://www.graphic.com.gh/news/general-news/president-mahama-first-lady-spread-christmas-cheer-to-children-at-three-orphanages.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-29T15:33:09.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Finding Love In Accra Episode 12: The question I had already asked",
       "link": "https://www.myjoyonline.com/finding-love-in-accra-episode-12-the-question-i-had-already-asked/",
@@ -227,17 +238,6 @@ window.GDC_PAPERS = {
         "Technology"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "DVLA boss on number of electric vehicles in Ghana and why a contract has been signed for supply of fire extinguishers for EVs",
-      "link": "https://www.graphic.com.gh/news/general-news/dvla-boss-on-number-of-electric-vehicles-in-ghana-and-why-a-contract-has-been-signed-for-supply-of-fire-extinguishers-for-evs.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-29T09:44:22.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "Ghana shines at 2026 Universal Concept of Mental Arithmetic System (UCMAS) in Sri Lanka",
