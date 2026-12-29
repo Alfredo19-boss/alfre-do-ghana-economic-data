@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-29T04:49:21.957Z",
+  "updated": "2026-12-29T05:09:22.212Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -39,7 +39,8 @@ window.GDC_PAPERS = {
       "published": "2026-12-29T04:33:40.000Z",
       "summary": "The gap between Ghana’s improving inflation figures and the financial struggles of ordinary households remains a major concern, with the Member of Parliament for Damongo, Samuel Abu…",
       "categories": [
-        "News"
+        "News",
+        "Top Story"
       ],
       "site": "https://www.myjoyonline.com/"
     },

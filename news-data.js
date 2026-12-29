@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-29T04:48:55.830Z",
+  "updated": "2026-12-29T05:08:52.314Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,41 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "December’s Early Payday and the Illusion of Extra Money: When January Reminds You That You’re Employed",
+      "link": "https://thehighstreetjournal.com/decembers-early-payday-and-the-illusion-of-extra-money-when-january-reminds-you-that-youre-employed/",
+      "source": "The High Street Journal",
+      "published": "2026-12-29T05:05:00.000Z",
+      "summary": "An early December salary may feel like a festive gift, but for some workers, the excitement of Christmas spending gives way to January's financial hangover, mounting obligations and the…"
+    },
+    {
+      "title": "GSE Targets More Corporate Listings, Deeper Investor Participation in 2027",
+      "link": "https://thehighstreetjournal.com/gse-targets-more-corporate-listings-deeper-investor-participation-in-2027/",
+      "source": "The High Street Journal",
+      "published": "2026-12-29T05:03:00.000Z",
+      "summary": "The Ghana Stock Exchange is targeting more corporate listings, deeper market liquidity and broader investor participation in 2027, as it seeks to expand access to business financing…"
+    },
+    {
+      "title": "Six Major Projects Set to Shape Ghana’s Construction and Industrial Economy in 2027",
+      "link": "https://thehighstreetjournal.com/six-major-projects-set-to-shape-ghanas-construction-and-industrial-economy-in-2027/",
+      "source": "The High Street Journal",
+      "published": "2026-12-29T05:02:00.000Z",
+      "summary": "Ghana plans to commence six major projects in 2027, spanning transport, energy, agriculture, manufacturing and tourism, creating potential opportunities for businesses, suppliers…"
+    },
+    {
+      "title": "Ghana’s AI Gold-Mapping Plan: A Test of Geological Data Accuracy and Control",
+      "link": "https://thehighstreetjournal.com/ai-gold-mapping-a-test-of-geological-data/",
+      "source": "The High Street Journal",
+      "published": "2026-12-29T05:01:00.000Z",
+      "summary": "The proposal, outlined by Minister of State for Government Communications Felix Kwakye Ofosu, is intended to help identify mineral-rich areas and guide small- and medium-scale miners"
+    },
+    {
+      "title": "AfCFTA Faces $100 Billion Trade Finance Gap as Implementation Lags Across Africa",
+      "link": "https://thehighstreetjournal.com/afcfta-faces-100bn-trade-finance-gap/",
+      "source": "The High Street Journal",
+      "published": "2026-12-29T05:00:00.000Z",
+      "summary": "Africa’s push to create a single continental market is being constrained by an estimated $100 billion annual trade finance deficit, with small and medium-sized businesses facing the…"
+    },
     {
       "title": "NPA reduces price floor from January 1; petrol to sell at GH¢12.24, diesel at GH¢15.14",
       "link": "https://www.myjoyonline.com/npa-reduces-price-floor-from-january-1-petrol-to-sell-at-gh%c2%a212-24-diesel-at-gh%c2%a215-14/",
@@ -1035,41 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-23T13:22:00.000Z",
       "summary": "Ghana’s expanding skyline is outpacing the GNFS’s high-rise firefighting capacity, exposing lives, businesses and investments to greater risks and highlighting the urgent need for…"
-    },
-    {
-      "title": "CIB Ghana inducts 256 new chartered bankers and graduates",
-      "link": "https://www.myjoyonline.com/cib-ghana-inducts-256-new-chartered-bankers-and-graduates/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T13:08:29.000Z",
-      "summary": "Chartered Institute of Bankers, Ghana (CIB Ghana) has inducted 256 new chartered bankers and graduated nine others at its 18th Induction and Graduation Ceremony, bringing to 1,569 the…"
-    },
-    {
-      "title": "Leicester alumni urged to leverage expertise for Ghana’s development",
-      "link": "https://www.myjoyonline.com/leicester-alumni-urged-to-leverage-expertise-for-ghanas-development/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T12:54:17.000Z",
-      "summary": "Members of the University of Leicester Alumni Association, Ghana Chapter, have been urged to harness their professional expertise, leadership influence and collective resources to promote…"
-    },
-    {
-      "title": "From Bad Loans to Business: A Call for BoG to Set Up a Distressed Debt Market To Trade Bad Debt",
-      "link": "https://thehighstreetjournal.com/from-bad-loans-to-business-a-call-for-bog-to-set-up-a-distressed-debt-market-to-trade-bad-debt/",
-      "source": "The High Street Journal",
-      "published": "2026-12-23T12:00:00.000Z",
-      "summary": "Dr. H. Aku Sarpong has proposed a Distressed Debt Market where investors buy non-performing bank loans at discounted prices and pursue recoveries, potentially easing banks’ bad-loan burdens…"
-    },
-    {
-      "title": "The Quest to Bring Justice Closer: Are 130 New Magistrates Enough?",
-      "link": "https://thehighstreetjournal.com/the-quest-to-bring-justice-closer-are-130-new-magistrates-enough/",
-      "source": "The High Street Journal",
-      "published": "2026-12-23T11:27:01.000Z",
-      "summary": "The appointment of 130 new magistrates is a welcome step towards addressing Ghana’s judicial staffing shortages, but much more needs to be done to improve the infrastructure, funding and…"
-    },
-    {
-      "title": "Poor Data Quality Threatens AI Adoption in Transfer Pricing, EY Survey Finds",
-      "link": "https://thehighstreetjournal.com/poor-data-quality-threatens-ai-adoption/",
-      "source": "The High Street Journal",
-      "published": "2026-12-23T09:48:47.000Z",
-      "summary": "Poor data quality and disconnected information systems are emerging as the biggest obstacles to artificial intelligence adoption in corporate tax functions"
     }
   ]
 };
