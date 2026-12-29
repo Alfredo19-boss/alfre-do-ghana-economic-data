@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-29T01:37:33.005Z",
+  "updated": "2026-12-29T01:47:32.955Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -43,6 +43,33 @@ window.GDC_PAPERS = {
       "categories": [
         "News",
         "electrification"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Cross-party MPs urge Burnham to condemn US strike on Cuba",
+      "link": "https://www.myjoyonline.com/cross-party-mps-urge-burnham-to-condemn-us-strike-on-cuba/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-28T23:26:00.000Z",
+      "summary": "A cross-party group of 43 parliamentarians has written to Prime Minister Andy Burnham, calling for the UK government to condemn US military strikes on Cuba. The letter, which has been…",
+      "categories": [
+        "International",
+        "Cuba",
+        "UK",
+        "US"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "‘It’s bombs, not thunder’: Cubans at home and abroad react to US attack",
+      "link": "https://www.myjoyonline.com/its-bombs-not-thunder-cubans-at-home-and-abroad-react-to-us-attack/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-28T22:49:00.000Z",
+      "summary": "Cubans living on the Communist-run island had been warned for decades by their government to prepare for a possible US attack. But since the Bay of Pigs invasion in 1961, there had been no…",
+      "categories": [
+        "News",
+        "Cuba",
+        "US"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -119,34 +146,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Democrat Schumer and other leading US lawmakers criticise Cuba strikes",
-      "link": "https://www.myjoyonline.com/democrat-schumer-and-other-leading-us-lawmakers-criticise-cuba-strikes/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-28T21:39:15.000Z",
-      "summary": "Senior Democrat Chuck Schumer has blasted US strikes on Cuba as \"reckless military adventurism\" as he was joined by some other American lawmakers in criticising the attack.",
-      "categories": [
-        "International",
-        "Cuba",
-        "US"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Albums and music to look forward to in 2027",
-      "link": "https://www.myjoyonline.com/albums-and-music-to-look-forward-to-in-2027/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-28T21:38:00.000Z",
-      "summary": "In the immortal words of Shampoo: “Uh-oh, we’re in trouble.” Concert prices are out of control. People have stopped listening to new music. An AI-generated song has topped the charts in…",
-      "categories": [
-        "Arts and Culture",
-        "International",
-        "Music",
-        "Beyonce",
-        "Jay Z"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "'We don't care who it is that's trespassing' — Minister vows to protect CSIR lands",
