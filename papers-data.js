@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-29T21:26:33.757Z",
+  "updated": "2026-12-29T21:31:37.073Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Kantanka eyes bus, electric vehicle production and expansion across Africa – Kwadwo Safo Akofena",
+      "link": "https://www.myjoyonline.com/kantanka-eyes-bus-electric-vehicle-production-and-expansion-across-africa-kwadwo-safo-akofena/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T21:24:30.000Z",
+      "summary": "The Kantanka Group is considering an expansion into bus manufacturing and electric vehicles as part of efforts to grow its automobile business beyond Ghana, its leader, Nana Kwadwo Safo…",
+      "categories": [
+        "National",
+        "Kantanka",
+        "Nana Kwadwo Safo Akofena"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "NASPA welcomes increase in National Service allowance from GH¢715 to GH¢1,200",
       "link": "https://www.myjoyonline.com/naspa-welcomes-increase-in-national-service-allowance-from-gh%c2%a2715-to-gh%c2%a21200/",
@@ -132,22 +145,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "We have a serious paedophilia problem in Ghana – NPP communicator, Kemi Musah",
-      "link": "https://www.myjoyonline.com/we-have-a-serious-paedophilia-problem-in-ghana-npp-communicator-kemi-musah/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-29T19:20:37.000Z",
-      "summary": "A member of the New Patriotic Party (NPP) Communications Team, Kemi Musah, has raised concerns about what she describes as a serious paedophilia problem in Ghana, calling for an end to the…",
-      "categories": [
-        "National",
-        "News",
-        "Ghana",
-        "Kemi Musah",
-        "NPP Communicator",
-        "paedophilia problem"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Cheddar loses again as Supreme Court quashes High Court ruling on No. 1 Oxford Street building",
