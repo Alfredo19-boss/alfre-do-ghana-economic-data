@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-29T05:49:22.663Z",
+  "updated": "2026-12-29T06:19:21.676Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -126,7 +126,6 @@ window.GDC_PAPERS = {
       "published": "2026-12-29T03:51:19.000Z",
       "summary": "Residents and businesses in Ablekuma North are to face tougher sanitation enforcement in the coming year as the Municipal Assembly moves to step up efforts to rid the municipality of filth.",
       "categories": [
-        "HP News 8",
         "News",
         "Ablekuma",
         "sanitiation"
