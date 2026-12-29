@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-29T04:09:22.483Z",
+  "updated": "2026-12-29T04:29:22.356Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,22 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ghanaian woman inspired my hit with R2Bees — Wizkid reveals",
+      "link": "https://www.myjoyonline.com/ghanaian-woman-inspired-my-hit-with-r2bees-wizkid-reveals/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T04:18:06.000Z",
+      "summary": "A Ghanaian woman provided the inspiration for Slow Down, the popular collaboration between Nigerian music star Wizkid and Ghanaian duo R2Bees, the singer has disclosed. Wizkid made the…",
+      "categories": [
+        "Arts and Culture",
+        "In Focus",
+        "Music",
+        "News",
+        "Slow Down",
+        "Wizkid"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Wizkid steals the show as Ghanaian stars light up Taste the Culture",
       "link": "https://www.myjoyonline.com/wizkid-steals-the-show-as-ghanaian-stars-light-up-taste-the-culture/",
@@ -116,19 +132,6 @@ window.GDC_PAPERS = {
         "Afcon 2027",
         "CAF",
         "Patrice Motsepe"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Hasina’s foiled homecoming tests India’s gamble on Bangladesh",
-      "link": "https://www.myjoyonline.com/hasinas-foiled-homecoming-tests-indias-gamble-on-bangladesh/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-29T00:37:06.000Z",
-      "summary": "India has a Bangladesh problem again. Just when there were tentative signs of a reset with Dhaka, Sheikh Hasina’s dramatic attempt to return home has threatened to derail it. The ousted…",
-      "categories": [
-        "News",
-        "Bangladesh",
-        "Hasina"
       ],
       "site": "https://www.myjoyonline.com/"
     },
