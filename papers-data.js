@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-29T20:51:33.746Z",
+  "updated": "2026-12-29T20:56:33.960Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -28,6 +28,9 @@ window.GDC_PAPERS = {
       "summary": "The Volta North Regional Police Command has arrested a man identified as Seidu Majid in connection with the stabbing death of a 43-year-old man at Hohoe Zongo in the Volta Region.",
       "categories": [
         "Crime",
+        "HP News 5",
+        "National",
+        "News",
         "Regional",
         "Hohoe Zongo",
         "Police"
