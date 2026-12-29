@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-29T17:10:13.437Z",
+  "updated": "2026-12-29T17:15:14.441Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "One dead and five injured after California Sikh temple shooting",
+      "link": "https://www.myjoyonline.com/one-dead-and-five-injured-after-california-sikh-temple-shooting/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T17:08:40.000Z",
+      "summary": "A man has died and five others were injured after a shooting at a Sikh temple in northern California on Sunday.",
+      "categories": [
+        "International",
+        "California Sikh",
+        "Shooting"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Harry Potter TV series breaks HBO premiere record with 46.8m viewers",
       "link": "https://www.myjoyonline.com/harry-potter-tv-series-breaks-hbo-premiere-record-with-46-8m-viewers/",
@@ -115,21 +128,6 @@ window.GDC_PAPERS = {
         "Diaspora",
         "dual citizenship reforms",
         "Ghana"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "GNFS warns against unattended cooking, fireworks ahead of December 31 night",
-      "link": "https://www.myjoyonline.com/gnfs-warns-against-unattended-cooking-fireworks-ahead-of-december-31-night/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-29T15:53:13.000Z",
-      "summary": "The Ghana National Fire Service (GNFS) has cautioned members of the public to observe strict fire safety measures during the December 31 night celebrations to prevent fire outbreaks and…",
-      "categories": [
-        "National",
-        "News",
-        "GNFS",
-        "Mr Hudu Baba",
-        "safety measures"
       ],
       "site": "https://www.myjoyonline.com/"
     },
