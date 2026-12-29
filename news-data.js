@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-29T07:58:51.129Z",
+  "updated": "2026-12-29T08:08:52.846Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Tema West doubles property rate revenue – MCE",
+      "link": "https://www.ghanabusinessnews.com/2026/12/29/tema-west-doubles-property-rate-revenue-mce/",
+      "source": "Ghana Business News",
+      "published": "2026-12-29T08:08:26.000Z",
+      "summary": "The Tema West Municipal Assembly (TWMA) has doubled its property-rate revenue following an expansion of its billing coverage and improvements in revenue collection, Mr Ludwig Teye Totimeh…"
+    },
     {
       "title": "December’s Early Payday and the Illusion of Extra Money: When January Reminds You That You’re Employed",
       "link": "https://thehighstreetjournal.com/decembers-early-payday-and-the-illusion-of-extra-money-when-january-reminds-you-that-youre-employed/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-23T13:58:20.000Z",
       "summary": "From a modest business idea in 2006 to leading one of Ghana’s recognized indigenous energy companies, Mr. Michael Bozumbil, Chief Executive Officer of PETROSOL Platinum Energy PLC…"
-    },
-    {
-      "title": "Tall Buildings Without Tall Saviours: Ghana’s Skyline is Rising But Without Corresponding Firefighting Capacity",
-      "link": "https://thehighstreetjournal.com/tall-buildings-without-tall-saviours-ghanas-skyline-is-rising-but-without-corresponding-firefighting-capacity/",
-      "source": "The High Street Journal",
-      "published": "2026-12-23T13:22:00.000Z",
-      "summary": "Ghana’s expanding skyline is outpacing the GNFS’s high-rise firefighting capacity, exposing lives, businesses and investments to greater risks and highlighting the urgent need for…"
     }
   ]
 };
