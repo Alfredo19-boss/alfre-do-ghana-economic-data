@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-28T23:57:34.172Z",
+  "updated": "2026-12-29T00:17:32.383Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -43,6 +43,22 @@ window.GDC_PAPERS = {
         "1000 goals",
         "Ballon d'Or",
         "Ronaldo"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "‘You cannot preach accountability and avoid scrutiny’ — Dafeamekpor slams pro-Prempeh CSOs",
+      "link": "https://www.myjoyonline.com/you-cannot-preach-accountability-and-avoid-scrutiny-dafeamekpor-slams-pro-prempeh-csos/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-28T22:18:00.000Z",
+      "summary": "The Majority Chief Whip, Rockson-Nelson Dafeamekpor, has challenged civil society organisations (CSOs) calling for the discontinuation of possible contempt proceedings against Professor H…",
+      "categories": [
+        "National",
+        "News",
+        "Accountability",
+        "CSO",
+        "Ethics",
+        "Prempeh"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -133,21 +149,6 @@ window.GDC_PAPERS = {
         "Cuba",
         "US",
         "Vladimir Putin"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Invisible wealth: The silent engine of economic development",
-      "link": "https://www.myjoyonline.com/invisible-wealth-the-silent-engine-of-economic-development/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-28T20:38:54.000Z",
-      "summary": "In my journey as an entrepreneur, real estate investor, educator and student of economic development, I have come to appreciate that there are two fundamental kinds of wealth: Visible…",
-      "categories": [
-        "HP Opinion 1",
-        "National",
-        "Opinion",
-        "economic development",
-        "Invisible wealth"
       ],
       "site": "https://www.myjoyonline.com/"
     },
