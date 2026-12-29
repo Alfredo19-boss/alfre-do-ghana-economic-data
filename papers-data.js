@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-29T01:07:33.223Z",
+  "updated": "2026-12-29T01:17:32.992Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "2027 AFCON in East Africa will be successful – CAF President",
+      "link": "https://www.myjoyonline.com/2027-afcon-in-east-africa-will-be-successful-caf-president/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T01:13:49.000Z",
+      "summary": "The tournament, officially branded AFCON PAMOJA 2027, is scheduled to take place in June and July 2027, marking the first time in the competition's history that three countries will jointly…",
+      "categories": [
+        "Football",
+        "Afcon 2027",
+        "CAF",
+        "Patrice Motsepe"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Kassena-Nankana: Gumongo community left in the dark as electrification stalls for a decade",
       "link": "https://www.myjoyonline.com/kassena-nankana-gumongo-community-left-in-the-dark-as-electrification-stalls-for-a-decade/",
@@ -131,28 +145,6 @@ window.GDC_PAPERS = {
         "Mahama",
         "NDC",
         "NPP"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "NPA reduces price floor from January 1; petrol to sell at GH¢12.24, diesel at GH¢15.14",
-      "link": "https://www.myjoyonline.com/npa-reduces-price-floor-from-january-1-petrol-to-sell-at-gh%c2%a212-24-diesel-at-gh%c2%a215-14/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-28T21:24:44.000Z",
-      "summary": "This represents a reduction of 83 pesewas from the previous price floor announced by the market regulator on December 16, 2026.",
-      "categories": [
-        "Business",
-        "Comp. Business",
-        "Composition",
-        "Energy",
-        "HP Business 1",
-        "HP News 3",
-        "National",
-        "Transport",
-        "Diesel",
-        "National Petroleum Authority (NPA)",
-        "Petrol",
-        "price floor"
       ],
       "site": "https://www.myjoyonline.com/"
     },
