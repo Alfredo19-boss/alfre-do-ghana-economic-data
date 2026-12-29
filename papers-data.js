@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-29T12:40:13.920Z",
+  "updated": "2026-12-29T12:50:14.301Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,33 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "UK-based Ghanaian targets AI literacy gap in Ghanaian orphanages",
+      "link": "https://www.myjoyonline.com/uk-based-ghanaian-targets-ai-literacy-gap-in-ghanaian-orphanages/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T12:42:10.000Z",
+      "summary": "UK-based Ghanaian data expert and AI researcher Nana Yaa Damptey is extending her technology-for-good initiatives to vulnerable communities and charitable organisations in Ghana to equip…",
+      "categories": [
+        "HP Lifestyle 1",
+        "National",
+        "Technology",
+        "Ghanaian",
+        "Nana Yaa Damptey",
+        "Orphanages"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Bakerz Relish offers free eye surgeries to 50 needy elderly people in Sunyani",
+      "link": "https://www.graphic.com.gh/news/education/bakerz-relish-offers-free-eye-surgeries-to-50-needy-elderly-people-in-sunyani.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-29T12:40:32.000Z",
+      "summary": "",
+      "categories": [
+        "Education"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Three Ghanaian pupils win world titles at UCMAS mental arithmetic championship in Sri Lanka",
       "link": "https://www.graphic.com.gh/news/education/three-ghanaian-pupils-win-world-titles-at-ucmas-mental-arithmetic-championship-in-sri-lanka.html",
@@ -98,7 +125,9 @@ window.GDC_PAPERS = {
       "categories": [
         "Comp. Sports",
         "Football",
+        "HP News 8",
         "HP Sports 2",
+        "National",
         "Sports",
         "AFCON 2017",
         "Bernard Terkpetey",
@@ -152,21 +181,15 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Bernard Tekpetey questions criteria for Black Stars player selection",
-      "link": "https://www.myjoyonline.com/bernard-tekpetey-questions-criteria-for-black-stars-player-selection/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-29T12:07:39.000Z",
-      "summary": "Ludogorets Razgrad forward Bernard Tekpetey has questioned the criteria used in selecting players for the Ghana national team, the Black Stars. The experienced forward has not played for…",
+      "title": "Why is maize priced at GH¢300 per bag in Tumu and up to GH¢1,400 for same bag in Accra - TUC Deputy Secretary-General",
+      "link": "https://www.graphic.com.gh/news/general-news/why-is-maize-priced-at-ghc300-per-bag-in-tumu-and-up-to-ghc1-400-for-same-bag-in-accra-tuc-deputy-secretary-general.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-29T11:30:51.000Z",
+      "summary": "",
       "categories": [
-        "Comp. Sports",
-        "Football",
-        "HP Sports 1",
-        "Sports",
-        "Black Stars",
-        "Ghana",
-        "Ludogorets"
+        "General News"
       ],
-      "site": "https://www.myjoyonline.com/"
+      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "TUC questions maize pricing as GH¢300 bag in Tumu sells for up to GH¢1,400 in Accra",
@@ -217,28 +240,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/two-forest-guards-shot-dead-by-poachers-in-2026-only-28-of-722-galamsey-suspects-prosecuted.html",
       "source": "Daily Graphic",
       "published": "2026-12-29T09:17:36.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Kunata Foundation to offer free breast cancer, eye screening for Kayayei at Kejetia on January 3",
-      "link": "https://www.graphic.com.gh/news/general-news/kunata-foundation-to-offer-free-breast-cancer-eye-screening-for-kayayei-at-kejetia-on-january-3.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-29T09:07:58.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Book on finding purpose through pain launched",
-      "link": "https://www.graphic.com.gh/news/general-news/book-on-finding-purpose-through-pain-launched.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-29T08:04:02.000Z",
       "summary": "",
       "categories": [
         "General News"

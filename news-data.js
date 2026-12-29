@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-29T12:39:43.335Z",
+  "updated": "2026-12-29T12:49:43.734Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "UK-based Ghanaian targets AI literacy gap in Ghanaian orphanages",
+      "link": "https://www.myjoyonline.com/uk-based-ghanaian-targets-ai-literacy-gap-in-ghanaian-orphanages/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T12:42:10.000Z",
+      "summary": "UK-based Ghanaian data expert and AI researcher Nana Yaa Damptey is extending her technology-for-good initiatives to vulnerable communities and charitable organisations in Ghana to equip…"
+    },
     {
       "title": "The Mortgage ‘Discrimination’: Banks Prioritising Salaried Workers Over Non-Salaried Workers Despite Capacity",
       "link": "https://thehighstreetjournal.com/the-mortgage-discrimination-banks-prioritising-salaried-workers-over-non-salaried-workers-despite-capacity/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-23T17:57:22.000Z",
       "summary": "Kasapreko PLC has donated GH¢150,000 to the National Cardiothoracic Centre at the Korle Bu Teaching Hospital to support patients requiring financial assistance for heart surgeries. The…"
-    },
-    {
-      "title": "MTN Ghana recognises agents, merchants for driving business growth",
-      "link": "https://gna.org.gh/2026/12/mtn-ghana-recognises-agents-merchants-for-driving-business-growth/",
-      "source": "Ghana News Agency",
-      "published": "2026-12-23T17:39:38.000Z",
-      "summary": "Stay up-to-date on the latest news from Ghana and the world. Visit the Ghana News Agency (GNA) website now. GNA provides comprehensive coverage of Ghanaian politics, economy, business and…"
     }
   ]
 };
