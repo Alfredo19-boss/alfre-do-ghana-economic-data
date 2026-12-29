@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-29T01:17:32.992Z",
+  "updated": "2026-12-29T01:37:33.005Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -134,17 +134,17 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "The six laws of power: Could Ghana be preparing for Mahama’s third term while everyone says no?",
-      "link": "https://www.myjoyonline.com/the-six-laws-of-power-could-ghana-be-preparing-for-mahamas-third-term-while-everyone-says-no/",
+      "title": "Albums and music to look forward to in 2027",
+      "link": "https://www.myjoyonline.com/albums-and-music-to-look-forward-to-in-2027/",
       "source": "MyJoyOnline",
-      "published": "2026-12-28T21:25:00.000Z",
-      "summary": "Six Supreme Court cases. A new Acting Chief Justice. A constitutional review that says two terms mean two terms. And a governing party still searching for its successor. What if the most…",
+      "published": "2026-12-28T21:38:00.000Z",
+      "summary": "In the immortal words of Shampoo: “Uh-oh, we’re in trouble.” Concert prices are out of control. People have stopped listening to new music. An AI-generated song has topped the charts in…",
       "categories": [
-        "Opinion",
-        "Judiciary",
-        "Mahama",
-        "NDC",
-        "NPP"
+        "Arts and Culture",
+        "International",
+        "Music",
+        "Beyonce",
+        "Jay Z"
       ],
       "site": "https://www.myjoyonline.com/"
     },
