@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-29T15:20:13.528Z",
+  "updated": "2026-12-29T15:30:13.931Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -25,7 +25,7 @@ window.GDC_PAPERS = {
       "link": "https://www.myjoyonline.com/finding-love-in-accra-episode-12-the-question-i-had-already-asked/",
       "source": "MyJoyOnline",
       "published": "2026-12-29T15:17:38.000Z",
-      "summary": "By Tuesday, I had become the sort of woman who smiled before answering her phone. Embarrassing. I had opinions about women like that. Now I was one of them, standing in my kitchen…",
+      "summary": "Read Also: Finding Love In Accra Episode 11: Please let this be real By Tuesday, I had become the sort of woman who smiled before answering her phone. Embarrassing. I had opinions about…",
       "categories": [
         "HP Lifestyle 1",
         "In Focus",
