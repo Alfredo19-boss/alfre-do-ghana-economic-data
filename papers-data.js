@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-29T14:00:13.487Z",
+  "updated": "2026-12-29T14:30:14.391Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Government announces new medical equipment for 14 hospitals under MahamaCares",
+      "link": "https://www.myjoyonline.com/government-announces-new-medical-equipment-for-14-hospitals-under-mahamacares/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T14:21:57.000Z",
+      "summary": "The government has outlined plans to distribute thousands of pieces of medical equipment to health facilities across the country as part of efforts to improve healthcare delivery and expand…",
+      "categories": [
+        "National",
+        "Government",
+        "Hospitals",
+        "MahamaCares",
+        "Medical equipment"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Fire destroys 12-bedroom compound house at Bamahu in Wa Municipality",
       "link": "https://www.myjoyonline.com/fire-destroys-12-bedroom-compound-house-at-bamahu-in-wa-municipality/",
@@ -123,20 +138,6 @@ window.GDC_PAPERS = {
         "Fire",
         "GNFS",
         "Nhiamenkyene"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Property rate payments to go cashless nationwide from 2027",
-      "link": "https://www.myjoyonline.com/property-rate-payments-to-go-cashless-nationwide-from-2027/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-29T13:13:53.000Z",
-      "summary": "The Ministry of Local Government, Chieftaincy and Religious Affairs (MLGCRA) has announced that all property rate payments for the 2027 fiscal year will be made exclusively through approved…",
-      "categories": [
-        "HP News 1",
-        "National",
-        "MLGCRA",
-        "property"
       ],
       "site": "https://www.myjoyonline.com/"
     },
