@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-29T08:38:51.648Z",
+  "updated": "2026-12-29T08:58:52.024Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -69,6 +69,13 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-28T21:24:44.000Z",
       "summary": "This represents a reduction of 83 pesewas from the previous price floor announced by the market regulator on December 16, 2026."
+    },
+    {
+      "title": "Rubber traders move over 20 truckloads of stock to Tema in search of buyers",
+      "link": "https://www.myjoyonline.com/rubber-traders-move-over-20-truckloads-of-stock-to-tema-in-search-of-buyers/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-28T20:44:00.000Z",
+      "summary": "Rubber traders and aggregators have transported more than 20 truckloads of raw rubber to Tema in search of buyers, following what they describe as a growing reluctance by local processing…"
     },
     {
       "title": "TCDA Sets GH¢5.22 Minimum Producer Price For Fresh Mango",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-23T14:23:00.000Z",
       "summary": "Ghanaian-owned banks increased secured lending by 92.2%, strengthening their credit market position, but large businesses’ dominance highlights persistent challenges in financing SMEs and…"
-    },
-    {
-      "title": "Michael Bozumbil: An entrepreneurial journey defined by vision, resilience and impact",
-      "link": "https://www.myjoyonline.com/michael-bozumbil-an-entrepreneurial-journey-defined-by-vision-resilience-and-impact/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T13:58:20.000Z",
-      "summary": "From a modest business idea in 2006 to leading one of Ghana’s recognized indigenous energy companies, Mr. Michael Bozumbil, Chief Executive Officer of PETROSOL Platinum Energy PLC…"
     }
   ]
 };
