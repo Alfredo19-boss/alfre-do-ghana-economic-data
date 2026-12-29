@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-29T21:01:34.087Z",
+  "updated": "2026-12-29T21:06:33.238Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,12 +21,27 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
+      "link": "https://www.myjoyonline.com/three-dead-after-storms-in-us-northeast-as-west-coast-braces-for-more-severe-weather/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T20:59:27.000Z",
+      "summary": "At least three people have died after a powerful nor'easter intensified into a bomb cyclone, pummelling the US East Coast with wind, rain and snow.",
+      "categories": [
+        "International",
+        "Storms",
+        "US",
+        "west coast"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "NSA management working to clear 2–3 months’ National Service allowance arrears – NASPA President",
       "link": "https://www.myjoyonline.com/nsa-management-working-to-clear-2-3-months-national-service-allowance-arrears-naspa-president/",
       "source": "MyJoyOnline",
       "published": "2026-12-29T20:58:25.000Z",
       "summary": "The President of the National Service Personnel Association (NASPA), Dr Vincent Kojo Siabi, says management of the National Service Authority is working to address outstanding allowance…",
       "categories": [
+        "HP News 4",
         "National",
         "News",
         "Dr Vincent Kojo Siabi",
@@ -144,22 +159,6 @@ window.GDC_PAPERS = {
         "Cocaine",
         "Krebs Geo",
         "NACOC"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana must not allow watch night services to hold the nation hostage!",
-      "link": "https://www.myjoyonline.com/ghana-must-not-allow-watch-night-services-to-hold-the-nation-hostage/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-29T17:20:35.000Z",
-      "summary": "When the clock strikes midnight on December 31, millions of Ghanaians will raise their voices in thanksgiving, wave white handkerchiefs and dance into the New Year. But while churches…",
-      "categories": [
-        "HP Opinion 3",
-        "National",
-        "Opinion",
-        "Ghana",
-        "Stephen Armah Quaye",
-        "Watch night services"
       ],
       "site": "https://www.myjoyonline.com/"
     },
