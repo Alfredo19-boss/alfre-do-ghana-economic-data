@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-29T21:11:34.180Z",
+  "updated": "2026-12-29T21:16:34.668Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Walewale MP rolls out GH¢1.4m empowerment package, supports 278 students with scholarships",
+      "link": "https://www.myjoyonline.com/walewale-mp-rolls-out-gh%c2%a21-4m-empowerment-package-supports-278-students-with-scholarships/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T21:08:55.000Z",
+      "summary": "The Member of Parliament for Walewale, Dr Tiah Kabiru Mahama, has rolled out a series of empowerment and human development interventions worth millions of cedis, targeting women, artisans…",
+      "categories": [
+        "Regional",
+        "Scholarships",
+        "Students",
+        "Walewale MP"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
       "link": "https://www.myjoyonline.com/three-dead-after-storms-in-us-northeast-as-west-coast-braces-for-more-severe-weather/",
@@ -122,7 +136,7 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Cheddar loses again as Supreme Court quashes High Court ruling that ordered No. 1 Oxford Street building to be given back to him",
+      "title": "Cheddar loses again as Supreme Court quashes High Court ruling on No. 1 Oxford Street building",
       "link": "https://www.graphic.com.gh/news/general-news/supreme-court-quashes-justice-alifo-ruling-in-no-1-oxford-street-case.html",
       "source": "Daily Graphic",
       "published": "2026-12-29T19:06:54.000Z",
@@ -143,22 +157,6 @@ window.GDC_PAPERS = {
         "Regional",
         "Accident",
         "Sawla District Police Commander"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Krebs Geo tugboat did not load cocaine at Takoradi Port – NACOC insists",
-      "link": "https://www.myjoyonline.com/krebs-geo-tugboat-did-not-load-cocaine-at-takoradi-port-nacoc-insists/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-29T18:20:04.000Z",
-      "summary": "The Narcotics Control Commission (NACOC) has ruled out the Takoradi Port as the point where suspected cocaine seized aboard the tugboat Krebs Geo was loaded, insisting that the vessel left…",
-      "categories": [
-        "HP News 8",
-        "National",
-        "News",
-        "Cocaine",
-        "Krebs Geo",
-        "NACOC"
       ],
       "site": "https://www.myjoyonline.com/"
     },
