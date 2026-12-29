@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-29T22:01:33.796Z",
+  "updated": "2026-12-29T22:06:33.560Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,22 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Mahama refers petition to create Kusaug Region to the Council of State",
+      "link": "https://www.myjoyonline.com/mahama-refers-petition-to-create-kusaug-region-to-the-council-of-state/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T21:57:23.000Z",
+      "summary": "The proposal to carve a new region out of the Upper East Region has moved to the next stage of constitutional consideration after President John Dramani Mahama referred a petition by the…",
+      "categories": [
+        "National",
+        "News",
+        "Council of State",
+        "Kusaug Region",
+        "Mahama",
+        "Upper East Region"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Kusaug Region: Mahama refers petition to split the Upper East Region to the Council of State",
       "link": "https://www.myjoyonline.com/kusaug-region-mahama-refers-petition-to-split-the-upper-east-region-to-the-council-of-state/",
@@ -118,19 +134,6 @@ window.GDC_PAPERS = {
         "Dr Vincent Kojo Siabi",
         "NASPA President",
         "National Service Allowance"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Gov’t declares January 8 a public holiday to mark Constitution Day",
-      "link": "https://www.myjoyonline.com/govt-declares-january-8-a-public-holiday-to-mark-constitution-day/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-29T20:54:28.000Z",
-      "summary": "President John Dramani Mahama has declared Friday, January 8, 2027, a public holiday to mark Constitution Day, following the statutory holiday falling on a Thursday.",
-      "categories": [
-        "National",
-        "Top Story",
-        "Holiday"
       ],
       "site": "https://www.myjoyonline.com/"
     },
