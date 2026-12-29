@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-29T17:45:14.163Z",
+  "updated": "2026-12-29T19:41:33.782Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,74 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "President Mahama to cut sod for Ghana's biggest power plant in January",
+      "link": "https://www.graphic.com.gh/news/general-news/president-mahama-to-cut-sod-for-ghanas-biggest-power-plant-in-january.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-29T19:22:38.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "We have a serious paedophilia problem in Ghana – NPP communicator, Kemi Musah",
+      "link": "https://www.myjoyonline.com/we-have-a-serious-paedophilia-problem-in-ghana-npp-communicator-kemi-musah/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T19:20:37.000Z",
+      "summary": "A member of the New Patriotic Party (NPP) Communications Team, Kemi Musah, has raised concerns about what she describes as a serious paedophilia problem in Ghana, calling for an end to the…",
+      "categories": [
+        "National",
+        "News",
+        "Ghana",
+        "Kemi Musah",
+        "NPP Communicator",
+        "paedophilia problem"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Supreme Court Quashes Justice Alifo Ruling In No. 1 Oxford Street Case",
+      "link": "https://www.graphic.com.gh/news/general-news/supreme-court-quashes-justice-alifo-ruling-in-no-1-oxford-street-case.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-29T19:06:54.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Sawla District Police Commander, two daughters involved in an accident",
+      "link": "https://www.myjoyonline.com/sawla-district-police-commander-two-daughters-involved-in-an-accident/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T18:23:07.000Z",
+      "summary": "The District Police Commander for Sawla, DSP Francis Nartey, and his two daughters have sustained injuries after a tricycle reportedly crashed into their vehicle at the Sawla Hospital…",
+      "categories": [
+        "News",
+        "Regional",
+        "Accident",
+        "Sawla District Police Commander"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Krebs Geo tugboat did not load cocaine at Takoradi Port – NACOC insists",
+      "link": "https://www.myjoyonline.com/krebs-geo-tugboat-did-not-load-cocaine-at-takoradi-port-nacoc-insists/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T18:20:04.000Z",
+      "summary": "The Narcotics Control Commission (NACOC) has ruled out the Takoradi Port as the point where suspected cocaine seized aboard the tugboat Krebs Geo was loaded, insisting that the vessel left…",
+      "categories": [
+        "HP News 8",
+        "National",
+        "News",
+        "Cocaine",
+        "Krebs Geo",
+        "NACOC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Ghana must not allow watch night services to hold the nation hostage!",
       "link": "https://www.myjoyonline.com/ghana-must-not-allow-watch-night-services-to-hold-the-nation-hostage/",
@@ -90,48 +158,7 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "No final decision reached on 13th-month salary payment – KATH management",
-      "link": "https://www.myjoyonline.com/no-final-decision-reached-on-13th-month-salary-payment-kath-management/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-29T16:37:28.000Z",
-      "summary": "The Management of the Komfo Anokye Teaching Hospital (KATH) has dismissed reports that its Chief Executive Officer and Director of Finance have proposed paying staff 15 per cent of their…",
-      "categories": [
-        "National",
-        "KATH",
-        "salary proposal"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Telecel Cash and Star Oil partner to reward customers",
-      "link": "https://www.myjoyonline.com/telecel-cash-and-star-oil-partner-to-reward-customers/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-29T16:25:52.000Z",
-      "summary": "Telecel Cash and Star Oil have launched Fuel Rewards Programme initiative aimed at accelerating digital payment adoption while rewarding customers who use Telecel Cash to pay for fuel at…",
-      "categories": [
-        "National",
-        "Telecom",
-        "Star Oil",
-        "Telecel"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Supreme Court overturns High Court ruling in No. 1 Oxford Street property dispute",
-      "link": "https://www.myjoyonline.com/supreme-court-overturns-high-court-ruling-in-no-1-oxford-street-property-dispute/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-29T16:18:42.000Z",
-      "summary": "The Supreme Court has quashed a High Court ruling in the legal dispute over the possession of No. 1 Oxford Street, a prominent luxury property in Accra, after finding that the judge who…",
-      "categories": [
-        "National",
-        "Top Story",
-        "No. 1 Oxford Street",
-        "Supreme Court"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "President Mahama, First Lady spread Christmas cheer to children at three orphanages",
+      "title": "President Mahama and First Lady Lordina donate food items to three orphanages during Christmas",
       "link": "https://www.graphic.com.gh/news/general-news/president-mahama-first-lady-spread-christmas-cheer-to-children-at-three-orphanages.html",
       "source": "Daily Graphic",
       "published": "2026-12-29T15:33:09.000Z",
@@ -190,28 +217,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/four-convicted-over-ghc200-000-momo-robbery-at-essam.html",
       "source": "Daily Graphic",
       "published": "2026-12-29T12:29:37.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Why is maize priced at GH¢300 per bag in Tumu and up to GH¢1,400 for same bag in Accra - TUC Deputy Secretary-General",
-      "link": "https://www.graphic.com.gh/news/general-news/why-is-maize-priced-at-ghc300-per-bag-in-tumu-and-up-to-ghc1-400-for-same-bag-in-accra-tuc-deputy-secretary-general.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-29T11:30:51.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "TUC questions maize pricing as GH¢300 bag in Tumu sells for up to GH¢1,400 in Accra",
-      "link": "https://www.graphic.com.gh/news/general-news/tuc-questions-maize-price-gap-after-ghc360-tumu-purchase-reportedly-sells-for-ghc1-400-in-accra.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-29T11:30:51.000Z",
       "summary": "",
       "categories": [
         "General News"
