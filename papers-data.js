@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-29T13:40:19.903Z",
+  "updated": "2026-12-29T13:50:14.174Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Awukugua chief appeals for museum to preserve Okomfo Anokye’s legacy",
+      "link": "https://www.myjoyonline.com/awukugua-chief-appeals-for-museum-to-preserve-okomfo-anokyes-legacy/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T13:42:35.000Z",
+      "summary": "The Awukugua Abontendomhene, Boffour Ayerekwa Kumankum, has appealed to the government and the Ministry of Tourism to establish a museum at Awukugua in the Akuapem area of the Eastern…",
+      "categories": [
+        "Regional",
+        "Boffour Ayerekwa Kumankum",
+        "Okomfo Anokye"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Patients relieved as Korle Bu laboratory services resume, but MELPWU awaits action on outstanding demands",
       "link": "https://www.myjoyonline.com/patients-relieved-as-korle-bu-laboratory-services-resume-but-melpwu-awaits-action-on-outstanding-demands/",
@@ -44,6 +57,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-29T13:33:35.000Z",
       "summary": "The Majority Chief Whip and Member of Parliament for South Dayi, Rockson-Nelson Dafeamekpor, has called on civil society organisations (CSOs) defending Professor H. Kwasi Prempeh against…",
       "categories": [
+        "In Focus",
         "National",
         "News",
         "anti-corruption committee",
@@ -120,22 +134,6 @@ window.GDC_PAPERS = {
         "Africa",
         "Nigeria",
         "Sala plane crash"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "UK-based Ghanaian targets AI literacy gap in Ghanaian orphanages",
-      "link": "https://www.myjoyonline.com/uk-based-ghanaian-targets-ai-literacy-gap-in-ghanaian-orphanages/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-29T12:42:10.000Z",
-      "summary": "UK-based Ghanaian data expert and AI researcher Nana Yaa Damptey is extending her technology-for-good initiatives to vulnerable communities and charitable organisations in Ghana to equip…",
-      "categories": [
-        "HP Lifestyle 1",
-        "National",
-        "Technology",
-        "Ghanaian",
-        "Nana Yaa Damptey",
-        "Orphanages"
       ],
       "site": "https://www.myjoyonline.com/"
     },
