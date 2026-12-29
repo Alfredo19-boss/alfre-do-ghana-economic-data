@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-29T22:06:33.560Z",
+  "updated": "2026-12-29T22:21:33.447Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -29,6 +29,7 @@ window.GDC_PAPERS = {
       "categories": [
         "National",
         "News",
+        "Top Story",
         "Council of State",
         "Kusaug Region",
         "Mahama",
