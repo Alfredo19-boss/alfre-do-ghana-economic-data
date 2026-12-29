@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-29T09:09:23.139Z",
+  "updated": "2026-12-29T12:00:14.021Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,165 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Bald Connect: Big Ghun hosts Accra’s first bald community meet up",
+      "link": "https://www.myjoyonline.com/bald-connect-big-ghun-hosts-accras-first-bald-community-meet-up/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T11:45:46.000Z",
+      "summary": "Ghanaian filmmaker and entertainer Big Ghun brought together bald men from across Ghana for the maiden edition of Bald Connect, held on Sunday, December 27, 2026, at the End Zone Sports Bar…",
+      "categories": [
+        "Events",
+        "Accra",
+        "Bald Connect",
+        "Big Ghun"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Merqury Quaye targets $1m to mark 15 years of Ghana DJ Awards, build DJ school",
+      "link": "https://www.myjoyonline.com/merqury-quaye-targets-1m-to-mark-15-years-of-ghana-dj-awards-build-dj-school/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T11:35:14.000Z",
+      "summary": "Entertainment entrepreneur and organiser of the Ghana DJ Awards, Merqury Quaye, has announced a US$1 million fundraising target to mark the 15th anniversary of the awards and support the…",
+      "categories": [
+        "Comp. Entertainment",
+        "Events",
+        "DJ Awards",
+        "Ghana DJ Awards",
+        "Merqury Quaye"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "First batch of 1,100 national service personnel completes month-long military training at Bundase",
+      "link": "https://www.myjoyonline.com/first-batch-of-1100-national-service-personnel-completes-month-long-military-training-at-bundase/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T11:26:06.000Z",
+      "summary": "The military training introduced into Ghana’s National Service programme is aimed at developing responsible citizens, strengthening national cohesion and preparing young people to…",
+      "categories": [
+        "National",
+        "Top Story",
+        "Bundase",
+        "Military training",
+        "National Service"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "I want to play for Black Stars within four years – Aborga Wins",
+      "link": "https://www.myjoyonline.com/i-want-to-play-for-black-stars-within-four-years-aborga-wins/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T11:18:31.000Z",
+      "summary": "Polissya midfielder Aborga Wins is targeting a place in the Black Stars within the next three to four years. The 18-year-old joined the Ukrainian club from third-tier side Dansoman Wise XI…",
+      "categories": [
+        "Football",
+        "Sports",
+        "Aborga Wins",
+        "Adamu Benin Abdul Karim",
+        "Black Stars"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "MC DAY organises end-of-year charity outreach to support families in Madina Zongo, Accra",
+      "link": "https://www.myjoyonline.com/mc-day-organises-end-of-year-charity-outreach-to-support-families-in-madina-zongo-accra/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T11:05:57.000Z",
+      "summary": "International Master of Ceremonies and media communications professional Olumide Samson Olagoke, popularly known as MC DAY – The Global Voice, has organised an end-of-year charity outreach…",
+      "categories": [
+        "National",
+        "Charity",
+        "Madina",
+        "MC DAY"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ghana ready to evacuate nationals from Cuba if security situation worsens – GAFCS lecturer",
+      "link": "https://www.myjoyonline.com/ghana-ready-to-evacuate-nationals-from-cuba-if-security-situation-worsens-gafcs-lecturer/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T10:50:17.000Z",
+      "summary": "A lecturer at the Ghana Armed Forces Command and Staff College (GAFCS), Dr Victor Doke, says Ghana could evacuate its nationals from Cuba if the security situation deteriorates following…",
+      "categories": [
+        "National",
+        "Cuba",
+        "Ghana"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Forwarded messages and shared phones: Staying safe when betting online",
+      "link": "https://ghanaiantimes.com.gh/forwarded-messages-and-shared-phones-staying-safe-when-betting-online/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-29T10:38:29.000Z",
+      "summary": "A message arrives in a WhatsApp group shortly before a Saturday match. It contains a file to install, a promise of sure winnings and an invitation to act before kick-off. For an adult who…",
+      "categories": [
+        "Technology"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Assemblies of God Women’s Ministries donates items, provides free medical care to porters, hawkers in Kumasi",
+      "link": "https://www.myjoyonline.com/assemblies-of-god-womens-ministries-donates-items-provides-free-medical-care-to-porters-hawkers-in-kumasi/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T09:51:49.000Z",
+      "summary": "The National Women's Ministries of the Assemblies of God, Ghana, has celebrated this year's Christmas with female head porters \"kayayei\" and hawkers in Kumasi.",
+      "categories": [
+        "Regional",
+        "Assemblies of God Women's Ministries",
+        "free medical care to porters",
+        "hawkers in Kumasi"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ghana’s non-aligned policy justified condemnation of US attacks on Cuba – Dr Doke",
+      "link": "https://www.myjoyonline.com/ghanas-non-aligned-policy-justified-condemnation-of-us-attacks-on-cuba-dr-doke/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T09:50:11.000Z",
+      "summary": "A lecturer at the Ghana Armed Forces Command and Staff College (GAFCS), Dr Victor Doke, has defended Ghana’s decision to condemn the United States military strikes on Cuba, saying the…",
+      "categories": [
+        "HP News 3",
+        "National",
+        "Cuba",
+        "Ghana",
+        "US attacks"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "DVLA boss on number of electric vehicles in Ghana and why a contract has been signed for supply of fire extinguishers for EVs",
+      "link": "https://www.graphic.com.gh/news/general-news/dvla-boss-on-number-of-electric-vehicles-in-ghana-and-why-a-contract-has-been-signed-for-supply-of-fire-extinguishers-for-evs.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-29T09:44:22.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Pelungu chief marks 10 years on throne with call for unity and development",
+      "link": "https://www.graphic.com.gh/news/general-news/pelungu-chief-marks-10-years-on-throne-with-call-for-unity-and-development.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-29T09:27:00.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Two forest guards shot dead by poachers in 2026, only 28 of 722 galamsey suspects prosecuted",
+      "link": "https://www.graphic.com.gh/news/general-news/two-forest-guards-shot-dead-by-poachers-in-2026-only-28-of-722-galamsey-suspects-prosecuted.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-29T09:17:36.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
       "title": "Kunata Foundation to offer free breast cancer, eye screening for Kayayei at Kejetia on January 3",
       "link": "https://www.graphic.com.gh/news/general-news/kunata-foundation-to-offer-free-breast-cancer-eye-screening-for-kayayei-at-kejetia-on-january-3.html",
       "source": "Daily Graphic",
@@ -30,44 +189,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "High food and rent costs continue to squeeze workers despite falling inflation – PURC Commissioner",
-      "link": "https://www.myjoyonline.com/high-food-and-rent-costs-continue-to-squeeze-workers-despite-falling-inflation-purc-commissioner/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-29T09:04:12.000Z",
-      "summary": "The Commissioner of the Public Utilities Regulatory Commission (PURC), Dr. Kwabena Nyarko Otoo, says the decline in Ghana's inflation rate has not translated into a reduction in the cost of…",
-      "categories": [
-        "Economy",
-        "National",
-        "dr nyarko otoo",
-        "Inflation"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Cuba: The last nail in the coffin of American diplomacy?",
-      "link": "https://www.myjoyonline.com/cuba-the-last-nail-in-the-coffin-of-american-diplomacy/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-29T09:02:19.000Z",
-      "summary": "Of all the countries Washington could have chosen to antagonise, it chose one whose dead are buried in African soil for the freedom of African people. Has America miscalculated? Venezuela…",
-      "categories": [
-        "Opinion"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Stonebwoy is a master when it comes to stagecraft",
-      "link": "https://www.myjoyonline.com/stonebwoy-is-a-master-when-it-comes-to-stagecraft/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-29T08:27:58.000Z",
-      "summary": "In the world of music, having hit songs, a strong fan base and an impressive voice are important, but they are not enough to make someone a complete entertainer. The ability to command a…",
-      "categories": [
-        "Opinion",
-        "dickson boadi",
-        "Stonebwoy"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Book on finding purpose through pain launched",
@@ -92,78 +213,6 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Kwame Nkrumah Foundation launches fashion merchandise inspired by Nkrumah’s legacy",
-      "link": "https://www.myjoyonline.com/kwame-nkrumah-foundation-launches-fashion-merchandise-inspired-by-nkrumahs-legacy/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-29T07:32:47.000Z",
-      "summary": "The image and ideas of Ghana’s first President, Dr Kwame Nkrumah, are being brought into contemporary African fashion through a new merchandise collection aimed at connecting younger…",
-      "categories": [
-        "Arts and Culture",
-        "Fashion",
-        "National",
-        "fashion merchandise",
-        "Nkrumah legacy"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Invisible wealth: The silent engine of economic development",
-      "link": "https://www.myjoyonline.com/invisible-wealth-the-silent-engine-of-economic-development-2/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-29T07:15:48.000Z",
-      "summary": "In my journey as an entrepreneur, real estate investor, educator and student of economic development, I have come to appreciate that there are two fundamental kinds of wealth: Visible…",
-      "categories": [
-        "Opinion",
-        "economic development",
-        "Entrepreneur",
-        "Wealth"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Four killed, one survives as XEJet Aircraft crashes near Owerri Airport — FAAN",
-      "link": "https://www.myjoyonline.com/four-killed-one-survives-as-xejet-aircraft-crashes-near-owerri-airport-faan/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-29T06:39:36.000Z",
-      "summary": "Four persons have reportedly lost their lives while one person survived following the crash of an XEJet aircraft near the Sam Mbakwe International Cargo Airport in Owerri, Imo State…",
-      "categories": [
-        "Africa",
-        "International",
-        "Aircraft",
-        "Crash",
-        "jet"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Abu Jinapor punches holes in government’s foreign policy",
-      "link": "https://www.myjoyonline.com/abu-jinapor-punches-holes-in-governments-foreign-policy/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-29T05:30:40.000Z",
-      "summary": "The Member of Parliament for Damongo, Samuel Abu Jinapor, has cautioned the government against what he describes as an emerging ideological tilt towards Eastern powers, warning that the…",
-      "categories": [
-        "HP News 2",
-        "News",
-        "Politics",
-        "foriegn affairs",
-        "governmenr"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Election 2028: ‘Bawumia is Ghana’s most prepared politician for presidency’ — Jinapor",
-      "link": "https://www.myjoyonline.com/election-2028-bawumia-is-ghanas-most-prepared-politician-for-presidency-jinapor/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-29T04:41:59.000Z",
-      "summary": "Former Vice-President Dr Mahamudu Bawumia has the experience and political credentials to lead Ghana, but the New Patriotic Party (NPP) must do considerably more than rely on his record to…",
-      "categories": [
-        "HP News 1",
-        "News",
-        "Politics"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "'We Keep Going': Prof Laryea launches book, calls for leadership renewal in Africa",
       "link": "https://www.graphic.com.gh/news/general-news/we-keep-going-prof-laryea-launches-book-calls-for-leadership-renewal-in-africa.html",
       "source": "Daily Graphic",
@@ -179,28 +228,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/we-dont-care-who-it-is-thats-trespassing-minister-vows-to-protect-csir-lands.html",
       "source": "Daily Graphic",
       "published": "2026-12-28T17:47:28.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Cradle Care brings Christmas cheer to 200 mothers and children at Korle Bu",
-      "link": "https://www.graphic.com.gh/news/general-news/cradle-care-brings-christmas-cheer-to-200-mothers-and-children-at-korle-bu.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-28T17:35:37.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Christmas demand pushes live dog prices to GH¢500–GH¢800 in Sunyani",
-      "link": "https://www.graphic.com.gh/news/general-news/christmas-demand-pushes-live-dog-prices-to-ghc500-ghc800-in-sunyani.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-28T16:54:42.000Z",
       "summary": "",
       "categories": [
         "General News"
@@ -241,17 +268,6 @@ window.GDC_PAPERS = {
         "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Customs busts another rubber consignment billed for export",
-      "link": "https://www.graphic.com.gh/news/general-news/customs-busts-another-rubber-consignment-billed-for-export.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-28T14:37:37.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "Church of Pentecost commissions drop-in centre for persons battling drug addiction",
@@ -297,18 +313,6 @@ window.GDC_PAPERS = {
       "categories": [
         "Crime",
         "Hot!"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Nguvu Mining donates 300 footballs to support sports development",
-      "link": "https://ghanaiantimes.com.gh/nguvu-mining-donates-300-footballs-to-support-sports-development/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-27T16:37:18.000Z",
-      "summary": "Nguvu Mining Limited has donated 300 footballs to the Minister for Sports and Recreation, Mr Kofi Adams. The gesture is to support sports development at the grassroots with the initiative…",
-      "categories": [
-        "Hot!",
-        "Sports"
       ],
       "site": "https://ghanaiantimes.com.gh/"
     }

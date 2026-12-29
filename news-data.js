@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-29T09:08:51.963Z",
+  "updated": "2026-12-29T11:59:43.504Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -16,17 +16,52 @@ window.GDC_NEWS = {
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (not an RSS/Atom feed)",
     "The High Street Journal: 10/10 stories",
-    "Ghana Business News: 5/10 stories",
+    "Ghana Business News: 4/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: 0/0 stories"
   ],
   "items": [
     {
-      "title": "High food and rent costs continue to squeeze workers despite falling inflation – PURC Commissioner",
+      "title": "AI Cyberattacks Expose Weak Links in Banking Systems",
+      "link": "https://thehighstreetjournal.com/ai-cyberattacks-banking-systems/",
+      "source": "The High Street Journal",
+      "published": "2026-12-29T10:30:00.000Z",
+      "summary": "Rather than breaching banks' central systems, attackers reportedly manipulated Enterprise Resource Planning (ERP) and office automation software used by companies"
+    },
+    {
+      "title": "Customs seizes 6,000 gallons of smuggled cooking oil, warns importers",
+      "link": "https://www.ghanabusinessnews.com/2026/12/29/customs-seizes-6000-gallons-of-smuggled-cooking-oil-warns-importers/",
+      "source": "Ghana Business News",
+      "published": "2026-12-29T10:19:06.000Z",
+      "summary": "The Preventive Wing of the Customs Division of the Ghana Revenue Authority (GRA) has intercepted and seized 6,000 gallons of cooking oil allegedly smuggled into the country through an…"
+    },
+    {
+      "title": "TUC Demands Cancellation of 10 Offshore Mining Licences Over Environmental Risks",
+      "link": "https://thehighstreetjournal.com/tuc-demands-cancellation-of-10-offshore-mining-licences-over-environmental-risks/",
+      "source": "The High Street Journal",
+      "published": "2026-12-29T10:00:00.000Z",
+      "summary": "The TUC wants government to cancel 10 offshore mineral reconnaissance licences, warning that potential seabed mining threatens marine ecosystems, fishing livelihoods and coastal…"
+    },
+    {
+      "title": "Mahama to cut sod for Ghana’s largest power plant in January as EPC selection nears completion",
+      "link": "https://www.myjoyonline.com/mahama-to-cut-sod-for-ghanas-largest-power-plant-in-january-as-epc-selection-nears-completion/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T09:37:06.000Z",
+      "summary": "The Minister for Finance, Dr Cassiel Ato Forson, says the international competitive tendering process to select a contractor for Ghana’s proposed 1,450-megawatt thermal power plant is…"
+    },
+    {
+      "title": "SSNIT’s real estate gamble: The World Trade Centre: A crisis of occupancy and a trail of unpaid rent",
+      "link": "https://www.ghanabusinessnews.com/2026/12/29/ssnits-real-estate-gamble-the-world-trade-centre-a-crisis-of-occupancy-and-a-trail-of-unpaid-rent/",
+      "source": "Ghana Business News",
+      "published": "2026-12-29T09:18:21.000Z",
+      "summary": "There is something deeply troubling about a landmark commercial property owned entirely by Ghana’s Social Security and National Insurance Trust (SSNIT) recording an occupancy rate of just…"
+    },
+    {
+      "title": "High food and rent costs continue to squeeze workers despite falling inflation – Dr Nyarko Otoo",
       "link": "https://www.myjoyonline.com/high-food-and-rent-costs-continue-to-squeeze-workers-despite-falling-inflation-purc-commissioner/",
       "source": "MyJoyOnline",
       "published": "2026-12-29T09:04:12.000Z",
-      "summary": "The Commissioner of the Public Utilities Regulatory Commission (PURC), Dr. Kwabena Nyarko Otoo, says the decline in Ghana's inflation rate has not translated into a reduction in the cost of…"
+      "summary": "The Deputy General Secretary of the Trade Union Congress (TUC), Dr Kwabena Nyarko Otoo, says that the decline in Ghana's inflation rate has not translated into lower living costs for…"
     },
     {
       "title": "Tema West doubles property rate revenue – MCE",
@@ -1035,41 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-23T17:23:00.000Z",
       "summary": "Absa Bank Ghana is offering Ghanaians living abroad an alternative to the risky practice of sending money to relatives to build homes on their behalf."
-    },
-    {
-      "title": "GIHOC targets return to profitability in 2027",
-      "link": "https://www.myjoyonline.com/gihoc-targets-return-to-profitability-in-2027/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T16:28:26.000Z",
-      "summary": "GIHOC Distilleries Company Limited is targeting a return to profitability in 2027 as management steps up efforts to revive the state-owned beverage manufacturer. Chief Executive Officer…"
-    },
-    {
-      "title": "Societe Generale rewards 4 more customers with GH¢10,000 each in final ‘Deposit & Win Mini Draw’",
-      "link": "https://www.myjoyonline.com/societe-generale-rewards-4-more-customers-with-gh%c2%a210000-each-in-final-deposit-win-mini-draw/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T15:37:00.000Z",
-      "summary": "Societe Generale Ghana has rewarded four more customers with GH¢10,000 each in the third and final mini draw of its Deposit & Win Promo, bringing the total number of winners to twelve. The…"
-    },
-    {
-      "title": "GLICO Health reaffirms commitment to childhood cancer care with third consecutive GH¢100,000 donation",
-      "link": "https://www.myjoyonline.com/glico-health-reaffirms-commitment-to-childhood-cancer-care-with-third-consecutive-gh%c2%a2100000-donation/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T15:07:40.000Z",
-      "summary": "For the third consecutive year, GLICO Health Insurance Ltd. has reaffirmed its commitment to supporting children battling cancer with a donation of GH¢100,000 to Lifeline for Childhood…"
-    },
-    {
-      "title": "ICU Pushes Living Wage As Key Labour Market Reform For 2027",
-      "link": "https://thehighstreetjournal.com/icu-pushes-living-wage-as-key-labour-market-reform-for-2027/",
-      "source": "The High Street Journal",
-      "published": "2026-12-23T15:05:00.000Z",
-      "summary": "ICU-Ghana wants government and employers to introduce a living wage in 2027, arguing better remuneration could reduce inequality, strengthen purchasing power and improve worker productivity."
-    },
-    {
-      "title": "NCA Holds MTN Compensation Over Dispute On Verification of 2.8 Million Affected Customers",
-      "link": "https://thehighstreetjournal.com/nca-holds-mtn-compensation-over-dispute-on-verification-of-2-8-million-affected-customers/",
-      "source": "The High Street Journal",
-      "published": "2026-12-23T14:47:00.000Z",
-      "summary": "NCA has delayed MTN Ghana’s compensation to over 2.8 million outage victims while verifying subscriber records, raising questions about consumer protection, regulatory accountability and…"
     }
   ]
 };
