@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-29T21:06:33.238Z",
+  "updated": "2026-12-29T21:11:34.180Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -122,7 +122,7 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Cheddar loses again as Supreme Court quashes High Court ruling that ordered No. 1 Oxford Street building to be handed back to him",
+      "title": "Cheddar loses again as Supreme Court quashes High Court ruling that ordered No. 1 Oxford Street building to be given back to him",
       "link": "https://www.graphic.com.gh/news/general-news/supreme-court-quashes-justice-alifo-ruling-in-no-1-oxford-street-case.html",
       "source": "Daily Graphic",
       "published": "2026-12-29T19:06:54.000Z",
