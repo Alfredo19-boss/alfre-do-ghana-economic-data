@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-29T15:40:15.250Z",
+  "updated": "2026-12-29T16:00:14.137Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,34 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "GNFS warns against unattended cooking, fireworks ahead of December 31 night",
+      "link": "https://www.myjoyonline.com/gnfs-warns-against-unattended-cooking-fireworks-ahead-of-december-31-night/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T15:53:13.000Z",
+      "summary": "The Ghana National Fire Service (GNFS) has cautioned members of the public to observe strict fire safety measures during the December 31 night celebrations to prevent fire outbreaks and…",
+      "categories": [
+        "National",
+        "News",
+        "GNFS",
+        "Mr Hudu Baba",
+        "safety measures"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Road to Gomoa Wonderland: Escaping Accra’s festive-season pressures",
+      "link": "https://www.myjoyonline.com/road-to-gomoa-wonderland-escaping-accras-festive-season-pressures/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T15:50:55.000Z",
+      "summary": "As Christmas celebrations gather momentum, some residents of Accra are leaving the capital’s congestion and busy routines behind for a refreshing holiday experience at Gomoa Wonderland.",
+      "categories": [
+        "National",
+        "Accra’s festive-season pressures",
+        "Road to Gomoa Wonderland"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "President Mahama, First Lady spread Christmas cheer to children at three orphanages",
       "link": "https://www.graphic.com.gh/news/general-news/president-mahama-first-lady-spread-christmas-cheer-to-children-at-three-orphanages.html",
@@ -142,36 +170,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Government announces new medical equipment for 14 hospitals under MahamaCares",
-      "link": "https://www.myjoyonline.com/government-announces-new-medical-equipment-for-14-hospitals-under-mahamacares/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-29T14:21:57.000Z",
-      "summary": "The government has outlined plans to distribute thousands of pieces of medical equipment to health facilities across the country as part of efforts to improve healthcare delivery and expand…",
-      "categories": [
-        "National",
-        "Government",
-        "Hospitals",
-        "MahamaCares",
-        "Medical equipment"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Fire destroys 12-bedroom compound house at Bamahu in Wa Municipality",
-      "link": "https://www.myjoyonline.com/fire-destroys-12-bedroom-compound-house-at-bamahu-in-wa-municipality/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-29T13:56:34.000Z",
-      "summary": "A 12-bedroom compound house has been engulfed by fire at Bamahu in the Wa Municipality, prompting a response from the Ghana National Fire Service (GNFS).",
-      "categories": [
-        "News",
-        "Regional",
-        "12-bedroom compound house",
-        "Bamahu",
-        "Fire"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Bakerz Relish offers free eye surgeries to 50 needy elderly people in Sunyani",
