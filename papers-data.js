@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-29T05:09:22.212Z",
+  "updated": "2026-12-29T05:19:22.772Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -27,8 +27,21 @@ window.GDC_PAPERS = {
       "published": "2026-12-29T04:41:59.000Z",
       "summary": "Former Vice-President Dr Mahamudu Bawumia has the experience and political credentials to lead Ghana, but the New Patriotic Party (NPP) must do considerably more than rely on his record to…",
       "categories": [
+        "HP News 1",
         "News",
         "Politics"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Why falling inflation hasn’t eased financial pressure on Ghanaians – Abu Jinapor",
+      "link": "https://www.myjoyonline.com/why-falling-inflation-hasnt-eased-financial-pressure-on-ghanaians-abu-jinapor/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T04:33:40.000Z",
+      "summary": "The gap between Ghana’s improving inflation figures and the financial struggles of ordinary households remains a major concern, with the Member of Parliament for Damongo, Samuel Abu…",
+      "categories": [
+        "News",
+        "Top Story"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -81,6 +94,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-29T03:56:27.000Z",
       "summary": "The sale and consumption of dog meat increased sharply in parts of the Sunyani Municipality during the Christmas festivities, sellers of the meat have said.",
       "categories": [
+        "HP News 10",
         "National",
         "News",
         "Dog",
@@ -95,6 +109,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-29T03:51:19.000Z",
       "summary": "Residents and businesses in Ablekuma North are to face tougher sanitation enforcement in the coming year as the Municipal Assembly moves to step up efforts to rid the municipality of filth.",
       "categories": [
+        "HP News 8",
         "News",
         "Ablekuma",
         "sanitiation"
@@ -110,25 +125,6 @@ window.GDC_PAPERS = {
       "categories": [
         "News",
         "grind"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Luv FM Family Party in the Park in Kumasi promises bigger New Year celebration with KK Fosu, Kofi Nti",
-      "link": "https://www.myjoyonline.com/luv-fm-family-party-in-the-park-in-kumasi-promises-bigger-new-year-celebration-with-kk-fosu-kofi-nti/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-29T02:20:38.000Z",
-      "summary": "Highlife stars KK Fosu and Kofi Nti will lead the musical attraction at this year’s Luv FM Family Party in the Park as the Kumasi-based radio station prepares to welcome 2027 with a day of…",
-      "categories": [
-        "Arts and Culture",
-        "Comp. Entertainment",
-        "Composition",
-        "HP Entertainment 1",
-        "HP News 9",
-        "Music",
-        "News",
-        "KK Fosu",
-        "Kofi Nti"
       ],
       "site": "https://www.myjoyonline.com/"
     },
