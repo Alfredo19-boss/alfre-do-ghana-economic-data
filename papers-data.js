@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-29T16:50:13.906Z",
+  "updated": "2026-12-29T17:00:14.189Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -80,6 +80,7 @@ window.GDC_PAPERS = {
       "summary": "The Supreme Court has quashed a High Court ruling in the legal dispute over the possession of No. 1 Oxford Street, a prominent luxury property in Accra, after finding that the judge who…",
       "categories": [
         "National",
+        "Top Story",
         "No. 1 Oxford Street",
         "Supreme Court"
       ],
@@ -106,6 +107,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-29T16:08:48.000Z",
       "summary": "Ghana must create opportunities for citizens in the diaspora to contribute their expertise to national development by easing restrictions on dual citizens seeking to occupy public office…",
       "categories": [
+        "HP News 7",
         "National",
         "News",
         "Diaspora",
