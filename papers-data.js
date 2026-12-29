@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-29T04:29:22.356Z",
+  "updated": "2026-12-29T04:39:22.601Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "‘The economy is improving on paper, not in people’s pockets’ – Abu Jinapor",
+      "link": "https://www.myjoyonline.com/the-economy-is-improving-on-paper-not-in-peoples-pockets-abu-jinapor/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T04:33:40.000Z",
+      "summary": "The gap between Ghana’s improving inflation figures and the financial struggles of ordinary households remains a major concern, with the Member of Parliament for Damongo, Samuel Abu…",
+      "categories": [
+        "News"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Ghanaian woman inspired my hit with R2Bees — Wizkid reveals",
       "link": "https://www.myjoyonline.com/ghanaian-woman-inspired-my-hit-with-r2bees-wizkid-reveals/",
@@ -118,20 +129,6 @@ window.GDC_PAPERS = {
         "News",
         "Architects",
         "Electricals"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "2027 AFCON in East Africa will be successful – CAF President",
-      "link": "https://www.myjoyonline.com/2027-afcon-in-east-africa-will-be-successful-caf-president/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-29T01:13:49.000Z",
-      "summary": "The tournament, officially branded AFCON PAMOJA 2027, is scheduled to take place in June and July 2027, marking the first time in the competition's history that three countries will jointly…",
-      "categories": [
-        "Football",
-        "Afcon 2027",
-        "CAF",
-        "Patrice Motsepe"
       ],
       "site": "https://www.myjoyonline.com/"
     },
