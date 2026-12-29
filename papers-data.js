@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-29T05:19:22.772Z",
+  "updated": "2026-12-29T05:39:22.453Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Abu Jinapor punches holes in government’s foreign policy",
+      "link": "https://www.myjoyonline.com/abu-jinapor-punches-holes-in-governments-foreign-policy/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T05:30:40.000Z",
+      "summary": "The Member of Parliament for Damongo, Samuel Abu Jinapor, has cautioned the government against what he describes as an emerging ideological tilt towards Eastern powers, warning that the…",
+      "categories": [
+        "HP News 2",
+        "News",
+        "Politics",
+        "foriegn affairs",
+        "governmenr"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Election 2028: ‘Bawumia is Ghana’s most prepared politician for presidency’ — Jinapor",
       "link": "https://www.myjoyonline.com/election-2028-bawumia-is-ghanas-most-prepared-politician-for-presidency-jinapor/",
@@ -113,18 +128,6 @@ window.GDC_PAPERS = {
         "News",
         "Ablekuma",
         "sanitiation"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "She sleeps away from home just to grind food — the story of Nahadakui",
-      "link": "https://www.myjoyonline.com/she-sleeps-away-from-home-just-to-grind-food-the-story-of-nahadakui/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-29T03:23:34.000Z",
-      "summary": "She leaves home to grind pepper. She sleeps in another village to do it. Then she walks back. That is daily life for women in Nahadakui, a community in the Sissala East Municipality of the…",
-      "categories": [
-        "News",
-        "grind"
       ],
       "site": "https://www.myjoyonline.com/"
     },
