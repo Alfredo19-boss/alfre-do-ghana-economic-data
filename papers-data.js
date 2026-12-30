@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-30T21:20:17.269Z",
+  "updated": "2026-12-30T21:30:18.683Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "MTN Ghana announces appointment of Former Fidelity Bank MD Edward Oppong Effah as Independent Non-Executive Director",
+      "link": "https://www.myjoyonline.com/mtn-ghana-announces-appointment-of-former-fidelity-bank-md-edward-oppong-effah-as-independent-non-executive-director/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T21:20:11.000Z",
+      "summary": "Telecom’s giant MTN (Scancom PLC) has announced the appointed of investment banker and Founder of Fidelity Bank Group , Edward Oppong Effah as Independent Non-Executive Director of its…",
+      "categories": [
+        "National",
+        "MTN",
+        "MTN Ghana"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Maritime Workers Union Chairman challenges new GPHA Director-General to deliver on longstanding workers’ demands",
       "link": "https://www.myjoyonline.com/maritime-workers-union-chairman-challenges-new-gpha-director-general-to-deliver-on-longstanding-workers-demands/",
@@ -130,19 +143,6 @@ window.GDC_PAPERS = {
         "Opinion",
         "Plan",
         "Prophecy"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Education Ministry highlights 15 interventions in 2026, targets end to double-track system",
-      "link": "https://www.myjoyonline.com/education-ministry-highlights-15-interventions-in-2026-targets-end-to-double-track-system/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T18:25:40.000Z",
-      "summary": "The Ministry of Education has outlined 15 major interventions pursued by the government in 2026, including a US$331 million school infrastructure programme intended to address accommodation…",
-      "categories": [
-        "Education",
-        "Double Track",
-        "Education Ministry"
       ],
       "site": "https://www.myjoyonline.com/"
     },
