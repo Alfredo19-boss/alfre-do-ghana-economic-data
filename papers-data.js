@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-30T01:06:33.452Z",
+  "updated": "2026-12-30T01:12:27.107Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -24,7 +24,7 @@ window.GDC_PAPERS = {
       "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
       "link": "https://www.myjoyonline.com/four-dead-after-storms-in-us-northeast-as-west-coast-braces-for-more-severe-weather/",
       "source": "MyJoyOnline",
-      "published": "2026-12-30T01:03:51.000Z",
+      "published": "2026-12-30T00:13:51.000Z",
       "summary": "At least four people have died after a powerful nor’easter intensified into a bomb cyclone, pummelling the US East Coast with wind, rain and snow. In Virginia and West Virginia, three…",
       "categories": [
         "International",
