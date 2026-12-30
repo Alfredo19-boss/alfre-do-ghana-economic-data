@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-30T05:01:55.291Z",
+  "updated": "2026-12-30T05:11:51.654Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,27 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "No Rural Bank Will Be Closed Down by December 31 – Bank of Ghana Sources",
+      "link": "https://thehighstreetjournal.com/no-rural-bank-will-be-closed-down-by-december-31-bank-of-ghana-sources/",
+      "source": "The High Street Journal",
+      "published": "2026-12-30T05:05:00.000Z",
+      "summary": "Bank of Ghana sources confirm no rural bank will close by December 31, assuring flexible support as institutions transition to Community Banks with higher capital."
+    },
+    {
+      "title": "AI Cyberattacks Expose Weak Links in Ghana’s Digital Payments Chain",
+      "link": "https://thehighstreetjournal.com/ai-cyberattacks-expose-weak-links-in-ghanas-digital-payments-chain/",
+      "source": "The High Street Journal",
+      "published": "2026-12-30T05:03:00.000Z",
+      "summary": "Ghana’s digital payment ecosystem faces growing cyber risks as attacks exploit third-party software and payment providers, prompting calls for stronger security across banks, fintechs and…"
+    },
+    {
+      "title": "Can a Director Be Jailed for His Company’s Tax Debt? The Court of Appeal Explains",
+      "link": "https://thehighstreetjournal.com/can-a-director-be-jailed-for-his-companys-tax-debt-the-court-of-appeal-explains/",
+      "source": "The High Street Journal",
+      "published": "2026-12-30T05:02:00.000Z",
+      "summary": "The Court of Appeal has affirmed that company directors and managers can face criminal prosecution for unpaid corporate taxes, unless they demonstrate reasonable care, diligence and skill."
+    },
     {
       "title": "Ghana to Introduce Mandatory Cashless Property Rate Payments in 2027",
       "link": "https://thehighstreetjournal.com/ghana-to-introduce-mandatory-cashless-property-rate-payments-in-2027/",
@@ -1049,27 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-24T05:01:00.000Z",
       "summary": "The government’s seventh New Economy pillar seeks to expand local production, but consumer confidence in imported medicines remains a hurdle."
-    },
-    {
-      "title": "Toyota Recalls 147,000 Tundra, Sequoia Hybrids Over Engine Defects",
-      "link": "https://thehighstreetjournal.com/toyota-recalls-147000-tundra-sequoia-hybrids-over-engine-defects/",
-      "source": "The High Street Journal",
-      "published": "2026-12-24T05:00:00.000Z",
-      "summary": "Two separate safety recalls target machining debris and potentially defective camshafts that could cause engines to stall while driving."
-    },
-    {
-      "title": "Meta’s $16.8 billion settlement spurs scramble to ensure money helps teens",
-      "link": "https://www.myjoyonline.com/metas-16-8-billion-settlement-spurs-scramble-to-ensure-money-helps-teens/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T04:33:00.000Z",
-      "summary": "Iowa will receive at least $126.4 million from a sweeping $16.8 billion multistate settlement resolving claims that Meta Platforms' social media apps ‌contributed to a teen mental-health…"
-    },
-    {
-      "title": "German minister urges TikTok to enter European ownership talks",
-      "link": "https://www.myjoyonline.com/german-minister-urges-tiktok-to-enter-european-ownership-talks/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T04:24:00.000Z",
-      "summary": "German media minister Wolfram Weimer has given TikTok until the first quarter of 2027 to signal whether it is willing to discuss handing majority control of its European business to…"
     }
   ]
 };
