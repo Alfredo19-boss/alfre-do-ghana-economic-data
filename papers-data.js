@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-30T19:50:17.889Z",
+  "updated": "2026-12-30T20:00:18.026Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,25 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Former Gambia and Mali trainer Tom Saintfiet set to succeed Carlos Queiroz as Black Stars coach",
+      "link": "https://www.myjoyonline.com/former-gambia-and-mali-trainer-tom-saintfiet-set-to-succeed-carlos-queiroz-as-black-stars-coach/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T19:55:08.000Z",
+      "summary": "Former Gambia and Mali trainer Tom Saintfiet is set to be appointed as the new head coach of the Black Stars. The fifty-three year-old beat competition from the Panama coach, Thomas…",
+      "categories": [
+        "Comp. Sports",
+        "Football",
+        "HP Sports 1",
+        "Sports",
+        "Black Stars",
+        "GFA",
+        "GHA",
+        "Ghana",
+        "Tom Saintfiet"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Six major infrastructure and industrial projects expected to commence in Ghana in 2027",
       "link": "https://www.myjoyonline.com/six-major-infrastructure-and-industrial-projects-expected-to-commence-in-ghana-in-2027/",
@@ -128,21 +147,6 @@ window.GDC_PAPERS = {
         "Comedy",
         "L’Extase Ltd",
         "You’re Ghana Laugh"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "‘I wish Ghanaians were paying more for water to improve supply’ – Stanley Martey",
-      "link": "https://www.myjoyonline.com/i-wish-ghanaians-were-paying-more-for-water-to-improve-supply-stanley-martey/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T18:16:27.000Z",
-      "summary": "The Communications Manager at Ghana Water Limited (GWL), Stanley Martey, has expressed the wish that Ghanaians were paying more for water consumption, arguing that higher tariffs could help…",
-      "categories": [
-        "HP News 10",
-        "National",
-        "Ghanaians",
-        "Stanley Martey",
-        "Water"
       ],
       "site": "https://www.myjoyonline.com/"
     },
