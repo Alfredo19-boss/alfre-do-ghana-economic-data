@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-30T23:40:36.116Z",
+  "updated": "2026-12-30T23:50:35.968Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Statistics Bill must be passed in 2027 — Government Statistician",
+      "link": "https://www.myjoyonline.com/statistics-bill-must-be-passed-in-2027-government-statistician/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T22:55:54.000Z",
+      "summary": "The Government Statistician, Dr Alhassan Iddrisu, has urged Parliament to give priority to a proposed Statistics Bill in 2027, warning that the future credibility and independence of…",
+      "categories": [
+        "News",
+        "statistics",
+        "Statistics Bill"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Arsenal move six points clear to heap pressure on Arbeloa",
       "link": "https://www.myjoyonline.com/arsenal-move-six-points-clear-to-heap-pressure-on-arbeloa/",
@@ -116,20 +129,6 @@ window.GDC_PAPERS = {
         "Decentralisation",
         "Ghana",
         "Professor Baffour Agyemang-Duah"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Transforming Ghana’s legal sector: 5 Major reform developments under Ayine in 2026",
-      "link": "https://www.myjoyonline.com/transforming-ghanas-legal-sector-5-major-reform-developments-under-ayine-in-2026/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T21:53:00.000Z",
-      "summary": "Yet, for generations, limited opportunities for professional legal training, intense competition for admission, and institutional arrangements that have struggled to keep pace with the…",
-      "categories": [
-        "Opinion",
-        "Attorney General and Minister of Justice",
-        "Benjamin Alpha Aidoo",
-        "Dr Dominic Ayine"
       ],
       "site": "https://www.myjoyonline.com/"
     },
