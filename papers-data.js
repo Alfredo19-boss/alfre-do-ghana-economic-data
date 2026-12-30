@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-30T12:49:24.656Z",
+  "updated": "2026-12-30T12:59:23.979Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,22 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Kusaug Region debate: We don’t need more regions; empower districts instead – Government Analyst",
+      "link": "https://www.myjoyonline.com/kusaug-region-debate-we-dont-need-more-regions-empower-districts-instead-government-analyst/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T12:55:53.000Z",
+      "summary": "Government analyst and lecturer at the University of Professional Studies, Accra (UPSA), Nii Amartei Amartey, says Ghana does not need additional administrative regions, arguing that…",
+      "categories": [
+        "National",
+        "News",
+        "Districts",
+        "Kusaug Region",
+        "Nii Amartei Amartey",
+        "Regions"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Ghana Sports Fund explores sports development partnership with Kayseri, Türkiye",
       "link": "https://www.myjoyonline.com/ghana-sports-fund-explores-sports-development-partnership-with-kayseri-turkiye/",
@@ -139,21 +155,6 @@ window.GDC_PAPERS = {
         "Ebenezer Mensah",
         "Emmanuel Osei-Sarpong",
         "NSA"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Question suspicious wealth before accepting donations – Muntaka tells clergy",
-      "link": "https://www.myjoyonline.com/question-suspicious-wealth-before-accepting-donations-muntaka-tells-clergy/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T11:21:07.000Z",
-      "summary": "The Minister for the Interior, Mohammed Muntaka Mubarak, has urged religious leaders to scrutinise the sources of wealth of individuals who make financial donations to churches and mosques…",
-      "categories": [
-        "National",
-        "Top Story",
-        "Clergy",
-        "Donations",
-        "Muntaka"
       ],
       "site": "https://www.myjoyonline.com/"
     },
