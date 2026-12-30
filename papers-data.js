@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-30T09:49:23.787Z",
+  "updated": "2026-12-30T09:59:23.988Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Rubber Processors Association of Ghana disputes claims of no ready market for local rubber",
+      "link": "https://www.myjoyonline.com/rubber-processors-association-of-ghana-disputes-claims-of-no-ready-market-for-local-rubber/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T09:55:15.000Z",
+      "summary": "The Rubber Processors Association of Ghana (RUPAG) has disputed claims by rubber traders that domestic processors are failing to provide a ready market for locally produced rubber…",
+      "categories": [
+        "News",
+        "ready market",
+        "Rubber",
+        "rubber processors"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "TCDA opens Volta Regional Office in Ho, creates jobs for 15 young people",
       "link": "https://www.myjoyonline.com/tcda-opens-volta-regional-office-in-ho-creates-jobs-for-15-young-people/",
@@ -42,6 +56,9 @@ window.GDC_PAPERS = {
       "published": "2026-12-30T09:40:01.000Z",
       "summary": "In a few days, 2026 will be behind us. Before the Ghana Revenue Authority turns to the work of a new year, I want to account to the people who paid for this one: the trader who registered…",
       "categories": [
+        "Features",
+        "HP Business 2",
+        "HP News 5",
         "News",
         "Opinion",
         "Ghana",
@@ -132,19 +149,6 @@ window.GDC_PAPERS = {
         "Free SHS funding",
         "Infrastructure",
         "threatens"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "When Parliament demands respect instead of earning it… Ghana’s dangerous assault on the right to criticise",
-      "link": "https://www.myjoyonline.com/when-parliament-demands-respect-instead-of-earning-it-ghanas-dangerous-assault-on-the-right-to-criticise/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T09:11:00.000Z",
-      "summary": "There is something increasingly uncomfortable about the relationship between Ghana's Parliament and the very people who give it its constitutional authority.",
-      "categories": [
-        "Opinion",
-        "H. Kwasi Prempeh",
-        "Parliament"
       ],
       "site": "https://www.myjoyonline.com/"
     },

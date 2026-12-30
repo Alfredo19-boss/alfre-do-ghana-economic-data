@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-30T09:48:53.569Z",
+  "updated": "2026-12-30T09:58:53.886Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Rubber Processors Association of Ghana disputes claims of no ready market for local rubber",
+      "link": "https://www.myjoyonline.com/rubber-processors-association-of-ghana-disputes-claims-of-no-ready-market-for-local-rubber/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T09:55:15.000Z",
+      "summary": "The Rubber Processors Association of Ghana (RUPAG) has disputed claims by rubber traders that domestic processors are failing to provide a ready market for locally produced rubber…"
+    },
     {
       "title": "Price of petrol projected to drop by 3.58 % and diesel by 4.78 % from January 1 – COMAC",
       "link": "https://www.myjoyonline.com/price-of-petrol-projected-to-drop-by-3-58-and-diesel-by-4-78-from-january-1-comac/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "Ghana Business News",
       "published": "2026-12-24T08:27:47.000Z",
       "summary": "Kwabena Adu-Boahene, former National Signals Bureau (NSB) Director-General, and his wife, Angela Adjei-Boateng, have been granted bail over an alleged GH¢28.4 million fraud involving a…"
-    },
-    {
-      "title": "Court grants accused GH¢15m bail in alleged GWCL contract fraud case",
-      "link": "https://www.ghanabusinessnews.com/2026/12/24/court-grants-accused-gh%c2%a215m-bail-in-alleged-gwcl-contract-fraud-case/",
-      "source": "Ghana Business News",
-      "published": "2026-12-24T07:50:59.000Z",
-      "summary": "Richard Appiah Otoo, an accused person in an alleged GH¢2.525 million Ghana Water Company contract fraud case, has been granted GH¢15 million bail."
     }
   ]
 };
