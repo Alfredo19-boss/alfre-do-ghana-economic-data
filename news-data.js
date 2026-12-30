@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-30T05:11:51.654Z",
+  "updated": "2026-12-30T05:21:52.044Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Ghana’s Debt Strategy Faces Cost Test As Government Raises GH¢7.93bn From Bond Market",
+      "link": "https://thehighstreetjournal.com/ghanas-debt-strategy-faces-cost-test-as-government-raises-gh%c2%a27-93bn-from-bond-market/",
+      "source": "The High Street Journal",
+      "published": "2026-12-30T05:12:13.000Z",
+      "summary": "Ghana’s GH¢7.93 billion bond issuance highlights investor appetite but raises concerns about expensive borrowing, refinancing risks and potential crowding out of private-sector credit, an…"
+    },
     {
       "title": "No Rural Bank Will Be Closed Down by December 31 – Bank of Ghana Sources",
       "link": "https://thehighstreetjournal.com/no-rural-bank-will-be-closed-down-by-december-31-bank-of-ghana-sources/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-24T05:02:00.000Z",
       "summary": "The TUC warns that rising imports and the expansion of China Malls are intensifying pressure on local traders, as cedi stability and weak consumer demand shift spending towards foreign…"
-    },
-    {
-      "title": "Can the New Economy’s Seventh Pillar Win Trust in Local Medicines?",
-      "link": "https://thehighstreetjournal.com/can-the-new-economys-seventh-pillar-win-trust-in-local-medicines/",
-      "source": "The High Street Journal",
-      "published": "2026-12-24T05:01:00.000Z",
-      "summary": "The government’s seventh New Economy pillar seeks to expand local production, but consumer confidence in imported medicines remains a hurdle."
     }
   ]
 };

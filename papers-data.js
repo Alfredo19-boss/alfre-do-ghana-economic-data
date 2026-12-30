@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-30T05:12:22.005Z",
+  "updated": "2026-12-30T05:22:22.576Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,22 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "UK slashes graduate visa period from two years to 18 months",
+      "link": "https://www.myjoyonline.com/uk-slashes-graduate-visa-period-from-two-years-to-18-months/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T05:14:00.000Z",
+      "summary": "International students completing eligible courses in the United Kingdom will have six months less to remain and work in the country after graduation, following a reduction in the duration…",
+      "categories": [
+        "International",
+        "News",
+        "Education",
+        "Graduate",
+        "UK",
+        "visa"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Three arrested over alleged military impersonation, extortion of miners",
       "link": "https://www.myjoyonline.com/three-arrested-over-alleged-military-impersonation-extortion-of-miners/",
@@ -118,21 +134,6 @@ window.GDC_PAPERS = {
         "Donations",
         "Mahama",
         "Orphanage"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "‘No need to evacuate Ghanaians from Cuba yet’ — Antwi-Danso",
-      "link": "https://www.myjoyonline.com/no-need-to-evacuate-ghanaians-from-cuba-yet-antwi-danso/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-29T23:55:00.000Z",
-      "summary": "Foreign policy analyst Professor Vladimir Antwi-Danso has urged the government to resist pressure for an immediate evacuation of Ghanaians in Cuba, arguing that the security situation does…",
-      "categories": [
-        "National",
-        "News",
-        "Cuba",
-        "Ghana",
-        "US"
       ],
       "site": "https://www.myjoyonline.com/"
     },
