@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-30T23:20:35.408Z",
+  "updated": "2026-12-30T23:30:35.919Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,31 +21,6 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
-      "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
-      "link": "https://www.myjoyonline.com/second-48-hour-ceasefire-between-ukraine-and-russia-takes-effect/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T22:37:00.000Z",
-      "summary": "A ceasefire between Moscow and Kyiv has taken effect and is due to last until the evening of 1 January. The truce – which took effect at 23:00 on Wednesday (21:00 GMT) – followed a series…",
-      "categories": [
-        "News",
-        "Russia",
-        "Ukraine"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
-      "link": "https://www.myjoyonline.com/snapchat-owner-agrees-to-pay-up-to-500m-in-us-child-safety-settlement/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T22:10:00.000Z",
-      "summary": "Snap Inc., the parent company of Snapchat, has agreed to pay up to $500m to settle allegations its platform was deliberately designed to be addictive to young users. The agreement follows…",
-      "categories": [
-        "News",
-        "Snapchat"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Detty Rave 2026 delivers two nights of nonstop global dance culture in Accra",
       "link": "https://www.myjoyonline.com/detty-rave-2026-delivers-two-nights-of-nonstop-global-dance-culture-in-accra/",
       "source": "MyJoyOnline",
@@ -55,6 +30,20 @@ window.GDC_PAPERS = {
         "Music",
         "Detty Rave",
         "Mr Eazi"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Early Rashford goal helps Man Utd to back-to-back wins",
+      "link": "https://www.myjoyonline.com/early-rashford-goal-helps-man-utd-to-back-to-back-wins/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T22:04:24.000Z",
+      "summary": "Marcus Rashford scored Manchester United’s fastest goal of the season to set Mauricio Pochettino’s men on their way to victory against Sunderland and secure back-to-back wins for the first…",
+      "categories": [
+        "Football",
+        "Sports",
+        "Man Utd",
+        "Rashford"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -129,6 +118,19 @@ window.GDC_PAPERS = {
         "David Adoliba",
         "Kusaug Region",
         "Professor Baffour Agyemang-Duah"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+      "link": "https://www.myjoyonline.com/second-48-hour-ceasefire-between-ukraine-and-russia-takes-effect/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T21:50:00.000Z",
+      "summary": "A ceasefire between Moscow and Kyiv has taken effect and is due to last until the evening of 1 January. The truce – which took effect at 23:00 on Wednesday (21:00 GMT) – followed a series…",
+      "categories": [
+        "News",
+        "Russia",
+        "Ukraine"
       ],
       "site": "https://www.myjoyonline.com/"
     },
