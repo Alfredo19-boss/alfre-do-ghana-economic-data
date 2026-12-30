@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-30T09:39:24.696Z",
+  "updated": "2026-12-30T09:49:23.787Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,36 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "TCDA opens Volta Regional Office in Ho, creates jobs for 15 young people",
+      "link": "https://www.myjoyonline.com/tcda-opens-volta-regional-office-in-ho-creates-jobs-for-15-young-people/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T09:45:00.000Z",
+      "summary": "The Tree Crops Development Authority (TCDA) has opened its Volta Regional Office in Ho, creating employment opportunities for 15 young people from the Region. The office forms part of the…",
+      "categories": [
+        "Events",
+        "Health",
+        "Ho",
+        "TCDA",
+        "Volta regional office"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "More revenue, no new taxes: What Ghana achieved together in 2026",
+      "link": "https://www.myjoyonline.com/more-revenue-no-new-taxes-what-ghana-achieved-together-in-2026/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T09:40:01.000Z",
+      "summary": "In a few days, 2026 will be behind us. Before the Ghana Revenue Authority turns to the work of a new year, I want to account to the people who paid for this one: the trader who registered…",
+      "categories": [
+        "News",
+        "Opinion",
+        "Ghana",
+        "More revenue",
+        "no new taxes"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "RUPAG rebuts exporters’ claims over raw rubber ban",
       "link": "https://ghanaiantimes.com.gh/rupag-rebuts-exporters-claims-over-raw-rubber-ban/",
@@ -115,38 +145,6 @@ window.GDC_PAPERS = {
         "Opinion",
         "H. Kwasi Prempeh",
         "Parliament"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Black Sherif rushed off stage after speaker structure collapse at Obuasi carnival",
-      "link": "https://www.myjoyonline.com/black-sherif-rushed-off-stage-after-speaker-structure-collapse-at-obuasi-carnival/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T09:10:44.000Z",
-      "summary": "Black Sherif was reportedly rushed off stage after performing just one song at the Obuasi Energy Drink Carnival in Obuasi, following the collapse of speaker structures on attendees. The…",
-      "categories": [
-        "Events",
-        "HP News 4",
-        "Regional",
-        "Black Sherif",
-        "Obuasi carnival",
-        "structure collapse"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Several injured as speaker trusses collapse at Obuasi Energy Drink Carnival",
-      "link": "https://www.myjoyonline.com/several-injured-as-speaker-trusses-collapse-at-obuasi-energy-drink-carnival/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T08:55:36.000Z",
-      "summary": "Several people have reportedly sustained injuries after speaker trusses collapsed on attendees at the Obuasi Energy Drink Carnival in Obuasi in the Ashanti Region. The incident occurred…",
-      "categories": [
-        "Events",
-        "Regional",
-        "Top Story",
-        "injured",
-        "obuasi energy drink",
-        "trusses"
       ],
       "site": "https://www.myjoyonline.com/"
     },
