@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-30T20:30:18.306Z",
+  "updated": "2026-12-30T21:20:17.269Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Maritime Workers Union Chairman challenges new GPHA Director-General to deliver on longstanding workers’ demands",
+      "link": "https://www.myjoyonline.com/maritime-workers-union-chairman-challenges-new-gpha-director-general-to-deliver-on-longstanding-workers-demands/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T21:07:13.000Z",
+      "summary": "The Chairman of the Maritime and Dockworkers Union (MDU) Tema District Council, Emmanuel Arhin, has challenged the new Director-General of the Ghana Ports and Harbours Authority (GPHA)…",
+      "categories": [
+        "National",
+        "martime workers union",
+        "workers demands"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Former Gambia and Mali trainer Tom Saintfiet set to succeed Carlos Queiroz as Black Stars coach",
       "link": "https://www.myjoyonline.com/former-gambia-and-mali-trainer-tom-saintfiet-set-to-succeed-carlos-queiroz-as-black-stars-coach/",
@@ -130,25 +143,6 @@ window.GDC_PAPERS = {
         "Education",
         "Double Track",
         "Education Ministry"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Black Star Comedy Experience – ‘You’re Ghana Laugh’ postponed",
-      "link": "https://www.myjoyonline.com/black-star-comedy-experience-youre-ghana-laugh-postponed/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T18:18:50.000Z",
-      "summary": "The organisers of the Black Star Comedy Experience, dubbed You’re Ghana Laugh, have announced the postponement of the event, which was scheduled for January 2, 2027, at the University of…",
-      "categories": [
-        "Arts and Culture",
-        "Comp. Entertainment",
-        "Events",
-        "HP Entertainment 2",
-        "Afro Admiral Inc",
-        "Black Star Comedy Experience",
-        "Comedy",
-        "L’Extase Ltd",
-        "You’re Ghana Laugh"
       ],
       "site": "https://www.myjoyonline.com/"
     },
