@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-30T12:38:53.834Z",
+  "updated": "2026-12-30T12:48:54.190Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "GRA Surpasses 2025 Revenue in Ten Months Despite VAT Reductions, Targets GH¢266bn in 2027",
+      "link": "https://thehighstreetjournal.com/gra-surpasses-2025-revenue-in-ten-months-despite-vat-reductions-targets-gh%c2%a2266bn-in-2027/",
+      "source": "The High Street Journal",
+      "published": "2026-12-30T12:47:48.000Z",
+      "summary": "GRA surpassed its full-year 2025 revenue within ten months of 2026 despite VAT reductions, targeting GH¢266 billion in 2027 through improved compliance and broader taxation."
+    },
     {
       "title": "Finding Mortgages Too Expensive? A Joint-Income Ownership Mortgage Could Be Your Leeway Out",
       "link": "https://thehighstreetjournal.com/finding-mortgages-too-expensive-a-joint-income-ownership-mortgage-could-be-your-leeway-out/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-24T14:26:23.000Z",
       "summary": "Vehicle owners with pre-2024 registrations urged to complete digital onboarding ahead of replacement exercise ending December 2028"
-    },
-    {
-      "title": "Zenith Bank Ghana brings festive cheer to Zenith Heights, lights up Accra",
-      "link": "https://www.myjoyonline.com/zenith-bank-ghana-brings-festive-cheer-to-zenith-heights-lights-up-accra/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T13:12:00.000Z",
-      "summary": "Zenith Bank Ghana has officially ushered in the Christmas season with the illumination of its head office, Zenith Heights, following an earlier festive light-up initiative undertaken in…"
     }
   ]
 };
