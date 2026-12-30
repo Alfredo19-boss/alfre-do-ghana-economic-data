@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-30T01:01:33.222Z",
+  "updated": "2026-12-30T01:06:33.452Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,33 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
+      "link": "https://www.myjoyonline.com/four-dead-after-storms-in-us-northeast-as-west-coast-braces-for-more-severe-weather/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T01:03:51.000Z",
+      "summary": "At least four people have died after a powerful nor’easter intensified into a bomb cyclone, pummelling the US East Coast with wind, rain and snow. In Virginia and West Virginia, three…",
+      "categories": [
+        "International",
+        "Storm",
+        "US",
+        "west coast"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Cubans tell of anxiety and fears over what could follow US strikes",
+      "link": "https://www.myjoyonline.com/cubans-tell-of-anxiety-and-fears-over-what-could-follow-us-strikes/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T23:28:00.000Z",
+      "summary": "Within two hours of the air strike at a warehouse in the Port of Havana, state security agents knocked at Manuel Cuesta Morúa’s door in Alamar, outside the Cuban capital. The prominent…",
+      "categories": [
+        "International",
+        "Cuba",
+        "US. attack"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "St. Andrew’s Catholic Church turns Christmas celebration into a night of love, unity and joy in Toronto",
       "link": "https://www.myjoyonline.com/st-andrews-catholic-church-turns-christmas-celebration-into-a-night-of-love-unity-and-joy-in-toronto/",
@@ -113,37 +140,6 @@ window.GDC_PAPERS = {
         "Kusaug Region",
         "Mahama",
         "Upper East Region"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Kwadwo Safo Kantanka alleges armed land guards have disrupted Kantanka operations at Mpota",
-      "link": "https://www.myjoyonline.com/kwadwo-safo-kantanka-alleges-armed-land-guards-have-disrupted-kantanka-operations-at-mpota/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-29T21:32:12.000Z",
-      "summary": "Nana Kwadwo Safo Akofena, leader of the Kristo Asafo Mission of Ghana, has alleged that armed land guards have disrupted operations at the Kantanka industrial facility at Mpota following…",
-      "categories": [
-        "HP News 2",
-        "National",
-        "Kantanka",
-        "Mpota",
-        "Nana Kwadwo Safo Akofena"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-      "link": "https://www.myjoyonline.com/us-defends-attack-on-cuba-after-fierce-criticism-from-china-and-russia-at-emergency-un-meeting/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-29T21:31:00.000Z",
-      "summary": "The US has insisted that Cuba poses a “growing offensive military threat” after facing fierce criticism at the United Nations from world powers, which urged it to hold off from further…",
-      "categories": [
-        "International",
-        "China",
-        "Cuba",
-        "Russia",
-        "UN",
-        "US"
       ],
       "site": "https://www.myjoyonline.com/"
     },
