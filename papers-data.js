@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-30T08:59:24.352Z",
+  "updated": "2026-12-30T09:09:23.810Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,33 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Several injured as speaker trusses collapse at Obuasi Energy Drink Carnival",
+      "link": "https://www.myjoyonline.com/several-injured-as-speaker-trusses-collapse-at-obuasi-energy-drink-carnival/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T08:55:36.000Z",
+      "summary": "Several people have reportedly sustained injuries after speaker trusses collapsed on attendees at the Obuasi Energy Drink Carnival in Obuasi in the Ashanti Region. The incident occurred…",
+      "categories": [
+        "Events",
+        "Regional",
+        "Top Story",
+        "injured",
+        "obuasi energy drink",
+        "trusses"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "January 1 and 8, 2027 declared statutory public holidays",
+      "link": "https://www.graphic.com.gh/news/general-news/january-1-and-8-2027-declared-statutory-public-holidays.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-30T08:54:31.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "NFA announces 24 projects selected for GH¢20m Film Development Fund",
       "link": "https://www.myjoyonline.com/nfa-announces-24-projects-selected-for-gh%c2%a220m-film-development-fund/",
@@ -53,6 +80,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-30T07:58:24.000Z",
       "summary": "Earlier this week, IMANI issued a public alert challenging the arithmetic gymnastics behind the Public Utilities Regulatory Commission’s (PURC) decision to hike electricity tariffs by…",
       "categories": [
+        "In Focus",
         "News",
         "Opinion",
         "IMANI",
@@ -67,6 +95,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-30T07:40:30.000Z",
       "summary": "The Narcotics Control Commission (NACOC) is set to launch a new public intelligence platform dubbed “NACOC Intelline”, aimed at encouraging citizens to actively participate in identifying…",
       "categories": [
+        "HP News 2",
         "National",
         "Drug trafficking",
         "NACOC"
@@ -137,21 +166,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "President Mahama urges National Service personnel to sustain discipline after military training",
-      "link": "https://www.myjoyonline.com/president-mahama-urges-national-service-personnel-to-sustain-discipline-after-military-training/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T06:00:02.000Z",
-      "summary": "President John Mahama has urged graduates of the military training programme for National Service personnel to uphold the discipline acquired during the exercise as they return to their…",
-      "categories": [
-        "National",
-        "News",
-        "Discipline",
-        "Military",
-        "NSS"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "President Mahama to cut sod for Ghana's biggest power plant in January",
       "link": "https://www.graphic.com.gh/news/general-news/president-mahama-to-cut-sod-for-ghanas-biggest-power-plant-in-january.html",
       "source": "Daily Graphic",
@@ -211,17 +225,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/education/bakerz-relish-offers-free-eye-surgeries-to-50-needy-elderly-people-in-sunyani.html",
       "source": "Daily Graphic",
       "published": "2026-12-29T12:40:32.000Z",
-      "summary": "",
-      "categories": [
-        "Education"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Three Ghanaian pupils win world titles at UCMAS mental arithmetic championship in Sri Lanka",
-      "link": "https://www.graphic.com.gh/news/education/three-ghanaian-pupils-win-world-titles-at-ucmas-mental-arithmetic-championship-in-sri-lanka.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-29T12:36:40.000Z",
       "summary": "",
       "categories": [
         "Education"
