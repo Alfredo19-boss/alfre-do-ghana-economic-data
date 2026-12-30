@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-30T00:21:33.507Z",
+  "updated": "2026-12-30T00:31:32.885Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -29,6 +29,20 @@ window.GDC_PAPERS = {
       "categories": [
         "News",
         "NPP"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ahmadiyya is the renaissance of Islam — Ameer declares at 94th Jalsa Salana",
+      "link": "https://www.myjoyonline.com/ahmadiyya-is-the-renaissance-of-islam-ameer-declares-at-94th-jalsa-salana/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T22:31:00.000Z",
+      "summary": "Thousands of faithful from all 16 regions of Ghana gathered at Baghe Ahmad — the Garden of Ahmad — at Pomadze, near Winneba Junction, for the 94th Jalsa Salana, the National Annual…",
+      "categories": [
+        "News",
+        "Ahmadiyya",
+        "Islam",
+        "Muslim"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -123,20 +137,6 @@ window.GDC_PAPERS = {
         "News",
         "NASPA President",
         "National Service Allowance"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Walewale MP rolls out GH¢1.4m empowerment package, supports 278 students with scholarships",
-      "link": "https://www.myjoyonline.com/walewale-mp-rolls-out-gh%c2%a21-4m-empowerment-package-supports-278-students-with-scholarships/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-29T21:08:55.000Z",
-      "summary": "The Member of Parliament for Walewale, Dr Tiah Kabiru Mahama, has rolled out a series of empowerment and human development interventions worth millions of cedis, targeting women, artisans…",
-      "categories": [
-        "Regional",
-        "Scholarships",
-        "Students",
-        "Walewale MP"
       ],
       "site": "https://www.myjoyonline.com/"
     },
