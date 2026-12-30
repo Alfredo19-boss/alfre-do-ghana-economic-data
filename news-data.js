@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-30T17:49:47.547Z",
+  "updated": "2026-12-30T18:09:48.805Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,20 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Ghana building cost inflation holds at 5.5% in November – GSS",
+      "link": "https://www.myjoyonline.com/ghana-building-cost-inflation-holds-at-5-5-in-november-gss/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T18:07:22.000Z",
+      "summary": "Ghana’s building cost inflation remained unchanged at 5.5% in November 2026, as rising prices of construction materials and equipment continued to put pressure on building projects. The…"
+    },
+    {
+      "title": "Building Cost Inflation Holds at 5.5% as Material Prices Rise",
+      "link": "https://thehighstreetjournal.com/building-cost-inflation-holds-at-5-5-as-material-prices-rise/",
+      "source": "The High Street Journal",
+      "published": "2026-12-30T18:00:00.000Z",
+      "summary": "Labour cost declines help contain overall inflation, but developers and households continue to face higher construction expenses."
+    },
     {
       "title": "Rising Global Cyber Threats Spur Growth in Ghana’s Cybersecurity Industry",
       "link": "https://thehighstreetjournal.com/rising-global-cyber-threats-spur-growth-in-ghanas-cybersecurity-industry/",
@@ -1056,20 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-25T03:07:00.000Z",
       "summary": "US President Donald Trump said on Thursday he would sign legislation tightening ​restrictions on China's access to advanced American AI chips"
-    },
-    {
-      "title": "Indian tax agency summonses Samsung’s Southwest Asia CEO and others, sources say",
-      "link": "https://www.myjoyonline.com/indian-tax-agency-summonses-samsungs-southwest-asia-ceo-and-others-sources-say/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-25T02:59:00.000Z",
-      "summary": "Indian authorities have summoned senior Samsung executives, including Southwest Asia CEO J.B. Park, ‌as part of their investigation into alleged tax evasion by the company over parts for…"
-    },
-    {
-      "title": "Sale of Meta smart glasses banned in Netherlands",
-      "link": "https://www.myjoyonline.com/sale-of-meta-smart-glasses-banned-in-netherlands/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T23:06:00.000Z",
-      "summary": "Meta must immediately stop selling its smart glasses in the Netherlands, a court has ruled."
     }
   ]
 };
