@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-30T05:52:21.161Z",
+  "updated": "2026-12-30T06:02:22.197Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -40,6 +40,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-30T05:44:00.000Z",
       "summary": "The Ghana Ports and Harbours Authority (GPHA) has created about 1,400 jobs, while the Driver and Vehicle Licensing Authority (DVLA) has generated 1,700 jobs under the Government’s 24-Hour…",
       "categories": [
+        "HP News 2",
         "News",
         "Economy"
       ],
@@ -52,6 +53,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-30T05:40:25.000Z",
       "summary": "The Police has asked for a date to enable them file disclosures in the case in which a student is accused of stealing Bishop Daniel Obinim’s GHS1.5 million. Prosecution, led by Chief…",
       "categories": [
+        "HP News 9",
         "News"
       ],
       "site": "https://www.myjoyonline.com/"
@@ -63,6 +65,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-30T05:14:00.000Z",
       "summary": "International students completing eligible courses in the United Kingdom will have six months less to remain and work in the country after graduation, following a reduction in the duration…",
       "categories": [
+        "HP News 10",
         "International",
         "News",
         "Education",
@@ -79,6 +82,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-30T04:01:41.000Z",
       "summary": "A police patrol on the Aburi-Nsawam highway has led to the arrest of three men suspected of operating in a group that allegedly posed as military personnel to extort money from miners in…",
       "categories": [
+        "HP News 8",
         "News",
         "Arrest",
         "Military",
@@ -108,6 +112,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-30T03:09:24.000Z",
       "summary": "The family of Nana Agyei Ahyia, the Ghanaian student who died in Latvia, is demanding a fresh examination of the circumstances surrounding his death, insisting that the decision to close…",
       "categories": [
+        "HP News 3",
         "National",
         "News",
         "Death probe",
@@ -117,8 +122,8 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Mahama to cut sod for Ghana’s biggest power plant in January – Finance Minister",
-      "link": "https://www.myjoyonline.com/mahama-to-cut-sod-for-ghanas-biggest-power-plant-in-january-finance-minister/",
+      "title": "Mahama to cut sod for Ghana’s biggest power plant in January 2027 – Finance Minister",
+      "link": "https://www.myjoyonline.com/mahama-to-cut-sod-for-ghanas-biggest-power-plant-in-january-2027-finance-minister/",
       "source": "MyJoyOnline",
       "published": "2026-12-30T02:22:00.000Z",
       "summary": "Ghana’s ambition to expand its electricity generation capacity is moving towards implementation, with the government nearing the selection of a contractor for a 1,450-megawatt thermal power…",

@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-30T05:51:50.825Z",
+  "updated": "2026-12-30T06:01:51.581Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -73,6 +73,13 @@ window.GDC_NEWS = {
     {
       "title": "Mahama to cut sod for Ghana’s biggest power plant in January – Finance Minister",
       "link": "https://www.myjoyonline.com/mahama-to-cut-sod-for-ghanas-biggest-power-plant-in-january-finance-minister/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T02:22:00.000Z",
+      "summary": "Ghana’s ambition to expand its electricity generation capacity is moving towards implementation, with the government nearing the selection of a contractor for a 1,450-megawatt thermal power…"
+    },
+    {
+      "title": "Mahama to cut sod for Ghana’s biggest power plant in January 2027 – Finance Minister",
+      "link": "https://www.myjoyonline.com/mahama-to-cut-sod-for-ghanas-biggest-power-plant-in-january-2027-finance-minister/",
       "source": "MyJoyOnline",
       "published": "2026-12-30T02:22:00.000Z",
       "summary": "Ghana’s ambition to expand its electricity generation capacity is moving towards implementation, with the government nearing the selection of a contractor for a 1,450-megawatt thermal power…"
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-24T05:03:00.000Z",
       "summary": "Severe bushfires across Upper West Ghana destroy vast maize farms, driven by severe Harmattan winds, land feuds, and pastoral burning. Premature harvesting, soaring food prices, and…"
-    },
-    {
-      "title": "TUC Warns Cedi Stability and Imports Threatening Local Traders",
-      "link": "https://thehighstreetjournal.com/tuc-warns-cedi-stability-and-imports-threatening-local-traders/",
-      "source": "The High Street Journal",
-      "published": "2026-12-24T05:02:00.000Z",
-      "summary": "The TUC warns that rising imports and the expansion of China Malls are intensifying pressure on local traders, as cedi stability and weak consumer demand shift spending towards foreign…"
     }
   ]
 };
