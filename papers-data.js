@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-30T00:51:33.937Z",
+  "updated": "2026-12-30T01:01:33.222Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -55,7 +55,7 @@ window.GDC_PAPERS = {
       "title": "Ahmadiyya is the renaissance of Islam — Ameer declares at 94th Jalsa Salana",
       "link": "https://www.myjoyonline.com/ahmadiyya-is-the-renaissance-of-islam-ameer-declares-at-94th-jalsa-salana/",
       "source": "MyJoyOnline",
-      "published": "2026-12-29T22:31:00.000Z",
+      "published": "2026-12-29T22:27:00.000Z",
       "summary": "Thousands of faithful from all 16 regions of Ghana gathered at Baghe Ahmad — the Garden of Ahmad — at Pomadze, near Winneba Junction, for the 94th Jalsa Salana, the National Annual…",
       "categories": [
         "News",
@@ -132,15 +132,18 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Kantanka eyes bus, electric vehicle production and expansion across Africa – Kwadwo Safo Akofena",
-      "link": "https://www.myjoyonline.com/kantanka-eyes-bus-electric-vehicle-production-and-expansion-across-africa-kwadwo-safo-akofena/",
+      "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+      "link": "https://www.myjoyonline.com/us-defends-attack-on-cuba-after-fierce-criticism-from-china-and-russia-at-emergency-un-meeting/",
       "source": "MyJoyOnline",
-      "published": "2026-12-29T21:24:30.000Z",
-      "summary": "The Kantanka Group is considering an expansion into bus manufacturing and electric vehicles as part of efforts to grow its automobile business beyond Ghana, its leader, Nana Kwadwo Safo…",
+      "published": "2026-12-29T21:31:00.000Z",
+      "summary": "The US has insisted that Cuba poses a “growing offensive military threat” after facing fierce criticism at the United Nations from world powers, which urged it to hold off from further…",
       "categories": [
-        "National",
-        "Kantanka",
-        "Nana Kwadwo Safo Akofena"
+        "International",
+        "China",
+        "Cuba",
+        "Russia",
+        "UN",
+        "US"
       ],
       "site": "https://www.myjoyonline.com/"
     },
