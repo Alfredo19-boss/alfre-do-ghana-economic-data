@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-30T17:10:16.998Z",
+  "updated": "2026-12-30T17:20:19.485Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,45 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Meta AI boss apologises for using slur and calling humans ‘stupid’ in leaked audio",
+      "link": "https://www.myjoyonline.com/meta-ai-boss-apologises-for-using-slur-and-calling-humans-stupid-in-leaked-audio/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T17:11:27.000Z",
+      "summary": "Meta's chief AI officer Alexandr Wang has apologised after leaked audio captured him calling humans \"stupid\" and using an offensive slur about human intelligence at a private event.",
+      "categories": [
+        "International",
+        "apologise",
+        "Humans",
+        "Meta AI"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Israel prioritises security, Gaza peace plan, regional cooperation",
+      "link": "https://ghanaiantimes.com.gh/israel-prioritises-security-gaza-peace-plan-regional-cooperation/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-30T17:11:17.000Z",
+      "summary": "Israel’s new government has identified national security, the disarmament of Hamas, regional cooperation and the restoration of the country’s international credibility as key priorities of…",
+      "categories": [
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Cuba ‘will not kneel before the empire’, President Díaz-Canel says",
+      "link": "https://www.myjoyonline.com/cuba-will-not-kneel-before-the-empire-president-diaz-canel-says/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T17:10:52.000Z",
+      "summary": "Cuban President Miguel Díaz-Canel has said his country “will not kneel before the empire” two days after the US military carried out an attack on a shipyard in the Cuban capital, Havana…",
+      "categories": [
+        "International",
+        "News",
+        "Cuba",
+        "President Díaz-Canel"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Ghana demands apology over Nigerian wrongly tagged Ghanaian in South Africa",
       "link": "https://ghanaiantimes.com.gh/ghana-demands-apology-over-nigerian-wrongly-tagged-ghanaian-in-south-africa/",
@@ -136,35 +175,6 @@ window.GDC_PAPERS = {
         "GWCL",
         "NEDCO",
         "utility"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Agnes Harriet Ewuradjoa-Kakraba Katsina Carr",
-      "link": "https://www.myjoyonline.com/agnes-harriet-ewuradjoa-kakraba-katsina-carr/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T14:39:15.000Z",
-      "summary": "A Life Worth Celebrating “I fought the good fight, I finished my race, and I kept the faith” 2 Timothy 4:7Ebusupanyin Mrs Bessie Modupe Christian, The Intsiful and allied families of Cape…",
-      "categories": [
-        "National",
-        "Obituary",
-        "Agnes Harriet Ewuradjoa-Kakraba Katsina Carr"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Education Ministry urges CHASS to reopen schools on January 5",
-      "link": "https://www.myjoyonline.com/education-ministry-urges-chass-to-reopen-schools-on-january-5/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T14:33:15.000Z",
-      "summary": "The Ministry of Education has urged the Conference of Heads of Assisted Secondary Schools (CHASS) to ensure that schools reopen on Tuesday, January 5, 2027, in line with the approved…",
-      "categories": [
-        "Education",
-        "HP News 2",
-        "National",
-        "CHASS",
-        "Education Ministry",
-        "SHS"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -309,18 +319,6 @@ window.GDC_PAPERS = {
       "source": "Ghanaian Times",
       "published": "2026-12-28T14:36:35.000Z",
       "summary": "The Church of Pentecost (COP) has commissioned a drop-in centre to provide counselling, rehabilitation support and referral services for persons struggling with substance use disorders, as…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Rubber export evasion: 8 trucks seized as Customs probes suspected rubber export violations",
-      "link": "https://ghanaiantimes.com.gh/rubber-export-evasion-8-trucks-seized-as-customs-probes-suspected-rubber-export-violations/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-28T14:07:32.000Z",
-      "summary": "The Customs Division of the Ghana Revenue Authority (GRA), with support from the Ghana Police Service, has intercepted eight trucks loaded with raw rubber in Tema over two days in what is…",
       "categories": [
         "Hot!",
         "News"
