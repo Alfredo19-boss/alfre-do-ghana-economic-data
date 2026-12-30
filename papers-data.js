@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-30T09:29:24.095Z",
+  "updated": "2026-12-30T09:39:24.696Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,75 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "RUPAG rebuts exporters’ claims over raw rubber ban",
+      "link": "https://ghanaiantimes.com.gh/rupag-rebuts-exporters-claims-over-raw-rubber-ban/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-30T09:32:28.000Z",
+      "summary": "The Rubber Processors Association of Ghana (RUPAG) has dismissed claims by some rubber traders that domestic processors are refusing to buy their produce, insisting that available industry…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
+    {
+      "title": "Politicians know how to fix Accra flooding but lack commitment – Nana Akomea",
+      "link": "https://www.myjoyonline.com/politicians-know-how-to-fix-accra-flooding-but-lack-commitment-nana-akomea/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T09:30:35.000Z",
+      "summary": "Third National Vice-Chairman of the New Patriotic Party (NPP), Nana Akomea, has blamed the persistent flooding in Accra and other unresolved national challenges on a lack of political will…",
+      "categories": [
+        "National",
+        "Accra",
+        "Accra Floods",
+        "Floodings",
+        "Nana Akomea"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "AI, robotics and languages: IFEST urges teacher preparation ahead of curriculum rollout",
+      "link": "https://www.myjoyonline.com/ai-robotics-and-languages-ifest-urges-teacher-preparation-ahead-of-curriculum-rollout/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T09:28:42.000Z",
+      "summary": "Ghana's plans to introduce artificial intelligence (AI), coding, computational thinking and additional language studies into basic education could expand learning opportunities for pupils…",
+      "categories": [
+        "Education",
+        "National",
+        "AI",
+        "IFEST",
+        "Robotics"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Price of petrol projected to drop by 3.58 % and diesel by 4.78 % from January 1 – COMAC",
+      "link": "https://www.myjoyonline.com/price-of-petrol-projected-to-drop-by-3-58-and-diesel-by-4-78-from-january-1-comac/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T09:27:29.000Z",
+      "summary": "Prices of petroleum products are expected to fall significantly at the pumps from January 1, 2027, offering some relief to motorists and businesses.",
+      "categories": [
+        "Energy",
+        "HP Business 1",
+        "National",
+        "Diesel",
+        "Fuel Prices",
+        "Petrol"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "The Hidden Tax of Piracy – How illegal streaming drains Africa of jobs, opportunity and creative output – like a tariff on its own culture",
+      "link": "https://www.myjoyonline.com/the-hidden-tax-of-piracy-how-illegal-streaming-drains-africa-of-jobs-opportunity-and-creative-output-like-a-tariff-on-its-own-culture/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T09:26:50.000Z",
+      "summary": "Creative expression is a human urge, but it can only become a full-time career when it is financially viable. Because of its fundamental importance, entire industries have been built around…",
+      "categories": [
+        "Arts and Culture"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Review GETFund funding for Free SHS to protect infrastructure spending – IFEST",
       "link": "https://www.myjoyonline.com/review-getfund-funding-for-free-shs-to-protect-infrastructure-spending-ifest/",
       "source": "MyJoyOnline",
@@ -33,6 +102,19 @@ window.GDC_PAPERS = {
         "Free SHS funding",
         "Infrastructure",
         "threatens"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "When Parliament demands respect instead of earning it… Ghana’s dangerous assault on the right to criticise",
+      "link": "https://www.myjoyonline.com/when-parliament-demands-respect-instead-of-earning-it-ghanas-dangerous-assault-on-the-right-to-criticise/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T09:11:00.000Z",
+      "summary": "There is something increasingly uncomfortable about the relationship between Ghana's Parliament and the very people who give it its constitutional authority.",
+      "categories": [
+        "Opinion",
+        "H. Kwasi Prempeh",
+        "Parliament"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -80,21 +162,6 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "NFA announces 24 projects selected for GH¢20m Film Development Fund",
-      "link": "https://www.myjoyonline.com/nfa-announces-24-projects-selected-for-gh%c2%a220m-film-development-fund/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T08:13:50.000Z",
-      "summary": "The National Film Authority (NFA) has selected 24 projects for funding under the first cycle of its GH¢20 million Film Development Fund. The announcement marks a step towards building a…",
-      "categories": [
-        "HP Entertainment 1",
-        "Movies",
-        "24 films",
-        "film fund",
-        "National Film Authority"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Bawku: Give us our own regional administration separate from Upper East; President Mahama forwards Kusaug Traditonal Area petition to Council of State",
       "link": "https://www.graphic.com.gh/news/politics/give-us-our-own-regional-administration-separate-from-upper-east-president-mahama-forwards-kusaug-traditonal-area-petition-to-council-of-state.html",
       "source": "Daily Graphic",
@@ -104,63 +171,6 @@ window.GDC_PAPERS = {
         "Politics"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Epistemic blindness and fiscal arbitrage: The structural perversity of Ghana’s power sector “Reform”",
-      "link": "https://www.myjoyonline.com/epistemic-blindness-and-fiscal-arbitrage-the-structural-perversity-of-ghanas-power-sector-reform/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T07:58:24.000Z",
-      "summary": "Earlier this week, IMANI issued a public alert challenging the arithmetic gymnastics behind the Public Utilities Regulatory Commission’s (PURC) decision to hike electricity tariffs by…",
-      "categories": [
-        "In Focus",
-        "News",
-        "Opinion",
-        "IMANI",
-        "Power Sector"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "NACOC to launch ‘NACOC Intelline’ platform to boost public participation in fight against drug trafficking",
-      "link": "https://www.myjoyonline.com/nacoc-to-launch-nacoc-intelline-platform-to-boost-public-participation-in-fight-against-drug-trafficking/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T07:40:30.000Z",
-      "summary": "The Narcotics Control Commission (NACOC) is set to launch a new public intelligence platform dubbed “NACOC Intelline”, aimed at encouraging citizens to actively participate in identifying…",
-      "categories": [
-        "HP News 2",
-        "National",
-        "Drug trafficking",
-        "NACOC"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Former immigration officer launches NaCCA-approved core literature book to boost literacy in Upper West",
-      "link": "https://www.myjoyonline.com/former-immigration-officer-launches-nacca-approved-core-literature-book-to-boost-literacy-in-upper-west/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T07:09:06.000Z",
-      "summary": "Educators, traditional leaders and political figures gathered in Wa on Monday to launch Golden Basket of Core Literature, a new supplementary textbook designed to help senior high and…",
-      "categories": [
-        "Education",
-        "News",
-        "book",
-        "School"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "From Bole to the professorial heights: The academic journey of Daniel Dramani Kipo-Sunyehzi",
-      "link": "https://www.myjoyonline.com/from-bole-to-the-professorial-heights-the-academic-journey-of-daniel-dramani-kipo-sunyehzi/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T06:39:04.000Z",
-      "summary": "Born in Bole, raised in Sawla and shaped by his early experiences in Damongo and Tamale, Professor Daniel Dramani Kipo-Sunyehzi’s journey to the highest academic rank is one of steady…",
-      "categories": [
-        "Education",
-        "News",
-        "Bole",
-        "Professot"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "President Mahama to cut sod for Ghana's biggest power plant in January",
@@ -306,17 +316,6 @@ window.GDC_PAPERS = {
       "summary": "At 20, Antonelli has his name on the world championship trophy. He finished the 2026 season 101 points clear of Max Verstappen, and people still call him the kid at Mercedes. The word…",
       "categories": [
         "Technology"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Inmates, PWDs, and Vulnerable Groups Receive Assorted Donations from Juke Food and Logistics",
-      "link": "https://ghanaiantimes.com.gh/inmates-pwds-and-vulnerable-groups-receive-assorted-donations-from-juke-food-and-logistics/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-28T03:14:00.000Z",
-      "summary": "In an exclusive fulfilment of camaraderie, the Jukes Hunger and Shelter Impact has practised the biblical message that expatiates on the need for caring for the needy and prisoners. Citing…",
-      "categories": [
-        "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
     }

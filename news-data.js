@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-30T09:28:54.750Z",
+  "updated": "2026-12-30T09:38:54.812Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Price of petrol projected to drop by 3.58 % and diesel by 4.78 % from January 1 – COMAC",
+      "link": "https://www.myjoyonline.com/price-of-petrol-projected-to-drop-by-3-58-and-diesel-by-4-78-from-january-1-comac/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T09:27:29.000Z",
+      "summary": "Prices of petroleum products are expected to fall significantly at the pumps from January 1, 2027, offering some relief to motorists and businesses."
+    },
     {
       "title": "German labour minister expects economic boost from minimum wage rise",
       "link": "https://www.ghanabusinessnews.com/2026/12/30/german-labour-minister-expects-economic-boost-from-minimum-wage-rise/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "Ghana Business News",
       "published": "2026-12-24T07:50:59.000Z",
       "summary": "Richard Appiah Otoo, an accused person in an alleged GH¢2.525 million Ghana Water Company contract fraud case, has been granted GH¢15 million bail."
-    },
-    {
-      "title": "Milo Promo Generates 2.7M Entries as Nestlé Deepens Consumer Engagement",
-      "link": "https://thehighstreetjournal.com/milo-promo-generates-2-7m-entries-as-nestle-deepens-consumer-engagement/",
-      "source": "The High Street Journal",
-      "published": "2026-12-24T05:29:59.000Z",
-      "summary": "Nestlé Ghana’s Milo promotion attracted 2.7 million entries and rewarded 448,000 families, including 30 families receiving GH¢300,000 in educational support, as the brand used consumer…"
     }
   ]
 };
