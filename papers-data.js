@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-30T11:09:24.736Z",
+  "updated": "2026-12-30T11:19:24.331Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -34,6 +34,17 @@ window.GDC_PAPERS = {
         "Inusah Fuseni"
       ],
       "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Johannesburg arrest: Ghana High Commission says suspect is Nigerian, not Ghanaian",
+      "link": "https://www.graphic.com.gh/news/general-news/johannesburg-arrest-ghana-high-commission-says-suspect-is-nigerian-not-ghanaian.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-30T10:09:07.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "CADEG calls for expansion of mass transit and safer urban transport systems to tackle congestion",
@@ -165,6 +176,17 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "Afenyo-Markin's New Year message: We will earn your support in 2028",
+      "link": "https://www.graphic.com.gh/news/politics/afenyo-markins-new-year-message-we-will-earn-your-support-in-2028.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-30T09:13:13.000Z",
+      "summary": "",
+      "categories": [
+        "Politics"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
       "title": "Property rate payments to go cashless from 2027 – Local Government Ministry",
       "link": "https://www.graphic.com.gh/news/general-news/property-rate-payments-to-go-cashless-from-2027-local-government-ministry.html",
       "source": "Daily Graphic",
@@ -213,28 +235,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/supreme-court-quashes-justice-alifo-ruling-in-no-1-oxford-street-case.html",
       "source": "Daily Graphic",
       "published": "2026-12-29T19:06:54.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "President Mahama and First Lady Lordina donate food items to three orphanages during Christmas",
-      "link": "https://www.graphic.com.gh/news/general-news/president-mahama-first-lady-spread-christmas-cheer-to-children-at-three-orphanages.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-29T15:33:09.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "First batch of National Service personnel completes month-long military training at Bundase",
-      "link": "https://www.graphic.com.gh/news/general-news/first-batch-of-national-service-personnel-completes-month-long-military-training-at-bundase.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-29T14:57:01.000Z",
       "summary": "",
       "categories": [
         "General News"
