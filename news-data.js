@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-30T06:51:50.113Z",
+  "updated": "2026-12-30T08:58:54.163Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -16,11 +16,18 @@ window.GDC_NEWS = {
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (not an RSS/Atom feed)",
     "The High Street Journal: 10/10 stories",
-    "Ghana Business News: 4/10 stories",
+    "Ghana Business News: 3/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "German labour minister expects economic boost from minimum wage rise",
+      "link": "https://www.ghanabusinessnews.com/2026/12/30/german-labour-minister-expects-economic-boost-from-minimum-wage-rise/",
+      "source": "Ghana Business News",
+      "published": "2026-12-30T08:10:49.000Z",
+      "summary": "German Labour Minister Alexander Schweitzer said on Tuesday that he expects the increase in the minimum wage to €14.60 ($15.59) per hour on January 1 to provide a boost to the country's…"
+    },
     {
       "title": "National Service Poultry Farm sells 25,000 chickens this Christmas; Mahama directs Exim Bank to support expansion",
       "link": "https://www.myjoyonline.com/national-service-poultry-farm-sells-25000-chickens-this-christmas-mahama-directs-exim-bank-to-support-expansion/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-24T05:29:59.000Z",
       "summary": "Nestlé Ghana’s Milo promotion attracted 2.7 million entries and rewarded 448,000 families, including 30 families receiving GH¢300,000 in educational support, as the brand used consumer…"
-    },
-    {
-      "title": "Enjoyment in Safety: A 10-Point Guide to Keep Your Money Safe as Fraud Heightens Ahead of Christmas",
-      "link": "https://thehighstreetjournal.com/enjoyment-in-safety-a-10-point-guide-to-keep-your-money-safe-as-fraud-heightens-ahead-of-christmas/",
-      "source": "The High Street Journal",
-      "published": "2026-12-24T05:05:00.000Z",
-      "summary": "Ahead of Christmas, the Ghana Association of Banks has issued a ten-point security guide urging Ghanaians to stay vigilant against heightened festive fraud by protecting private…"
     }
   ]
 };

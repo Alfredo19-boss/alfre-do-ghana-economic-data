@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-30T06:52:20.737Z",
+  "updated": "2026-12-30T08:59:24.352Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,14 +21,69 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "NFA announces 24 projects selected for GH¢20m Film Development Fund",
+      "link": "https://www.myjoyonline.com/nfa-announces-24-projects-selected-for-gh%c2%a220m-film-development-fund/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T08:13:50.000Z",
+      "summary": "The National Film Authority (NFA) has selected 24 projects for funding under the first cycle of its GH¢20 million Film Development Fund. The announcement marks a step towards building a…",
+      "categories": [
+        "HP Entertainment 1",
+        "Movies",
+        "24 films",
+        "film fund",
+        "National Film Authority"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Bawku: Give us our own regional administration separate from Upper East; President Mahama forwards Kusaug Traditonal Area petition to Council of State",
+      "link": "https://www.graphic.com.gh/news/politics/give-us-our-own-regional-administration-separate-from-upper-east-president-mahama-forwards-kusaug-traditonal-area-petition-to-council-of-state.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-30T08:13:47.000Z",
+      "summary": "",
+      "categories": [
+        "Politics"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Epistemic blindness and fiscal arbitrage: The structural perversity of Ghana’s power sector “Reform”",
+      "link": "https://www.myjoyonline.com/epistemic-blindness-and-fiscal-arbitrage-the-structural-perversity-of-ghanas-power-sector-reform/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T07:58:24.000Z",
+      "summary": "Earlier this week, IMANI issued a public alert challenging the arithmetic gymnastics behind the Public Utilities Regulatory Commission’s (PURC) decision to hike electricity tariffs by…",
+      "categories": [
+        "News",
+        "Opinion",
+        "IMANI",
+        "Power Sector"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "NACOC to launch ‘NACOC Intelline’ platform to boost public participation in fight against drug trafficking",
+      "link": "https://www.myjoyonline.com/nacoc-to-launch-nacoc-intelline-platform-to-boost-public-participation-in-fight-against-drug-trafficking/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T07:40:30.000Z",
+      "summary": "The Narcotics Control Commission (NACOC) is set to launch a new public intelligence platform dubbed “NACOC Intelline”, aimed at encouraging citizens to actively participate in identifying…",
+      "categories": [
+        "National",
+        "Drug trafficking",
+        "NACOC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Former immigration officer launches NaCCA-approved core literature book to boost literacy in Upper West",
       "link": "https://www.myjoyonline.com/former-immigration-officer-launches-nacca-approved-core-literature-book-to-boost-literacy-in-upper-west/",
       "source": "MyJoyOnline",
-      "published": "2026-12-30T06:45:06.000Z",
+      "published": "2026-12-30T07:09:06.000Z",
       "summary": "Educators, traditional leaders and political figures gathered in Wa on Monday to launch Golden Basket of Core Literature, a new supplementary textbook designed to help senior high and…",
       "categories": [
         "Education",
-        "News"
+        "News",
+        "book",
+        "School"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -40,7 +95,9 @@ window.GDC_PAPERS = {
       "summary": "Born in Bole, raised in Sawla and shaped by his early experiences in Damongo and Tamale, Professor Daniel Dramani Kipo-Sunyehzi’s journey to the highest academic rank is one of steady…",
       "categories": [
         "Education",
-        "News"
+        "News",
+        "Bole",
+        "Professot"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -52,7 +109,11 @@ window.GDC_PAPERS = {
       "summary": "The National Service Poultry Farm has sold 25,000 chickens on the market this Christmas, President John Mahama has disclosed, announcing that he has directed Ghana Exim Bank to support the…",
       "categories": [
         "Agribusiness",
-        "Business"
+        "Business",
+        "HP News 7",
+        "News",
+        "NSS. Mahama",
+        "Poultry"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -63,9 +124,11 @@ window.GDC_PAPERS = {
       "published": "2026-12-30T06:09:00.000Z",
       "summary": "As Professor H. Kwasi Prempeh, Executive Director of the Centre for Democratic Development (CDD-Ghana), faces possible proceedings before Parliament’s Committee of Privileges and…",
       "categories": [
+        "Comp. Opinion",
+        "Composition",
         "HP Opinion 1",
         "In Focus",
-        "News",
+        "National",
         "Opinion",
         "Free speech",
         "Parliament",
@@ -80,47 +143,11 @@ window.GDC_PAPERS = {
       "published": "2026-12-30T06:00:02.000Z",
       "summary": "President John Mahama has urged graduates of the military training programme for National Service personnel to uphold the discipline acquired during the exercise as they return to their…",
       "categories": [
-        "In Focus",
         "National",
-        "News"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Dr Amaris Perbi releases Gospel-rooted Afrobeats single, ‘Victory’",
-      "link": "https://www.myjoyonline.com/dr-amaris-perbi-releases-gospel-rooted-afrobeats-single-victory/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T05:46:04.000Z",
-      "summary": "Ghanaian recording artist, author and entrepreneur Dr Amaris Perbi has released ‘Victory’, a Gospel-rooted Afrobeats single blending Amapiano influences with a message of resilience and…",
-      "categories": [
-        "Music",
-        "Amaris Perbi",
-        "Victory"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "24-Hour Economy: Ports create 1,400 jobs, DVLA 1,700; 268 filling stations operate shifts",
-      "link": "https://www.myjoyonline.com/24-hour-economy-ports-create-1400-jobs-dvla-1700-268-filling-stations-operate-shifts/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T05:44:00.000Z",
-      "summary": "The Ghana Ports and Harbours Authority (GPHA) has created about 1,400 jobs, while the Driver and Vehicle Licensing Authority (DVLA) has generated 1,700 jobs under the Government’s 24-Hour…",
-      "categories": [
-        "HP News 2",
         "News",
-        "Economy"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Police seek adjournment for disclosure on Bishop Obinim’s cash case",
-      "link": "https://www.myjoyonline.com/police-seek-adjournment-for-disclosure-on-bishop-obinims-cash-case/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T05:40:25.000Z",
-      "summary": "The Police has asked for a date to enable them file disclosures in the case in which a student is accused of stealing Bishop Daniel Obinim’s GHS1.5 million. Prosecution, led by Chief…",
-      "categories": [
-        "HP News 9",
-        "News"
+        "Discipline",
+        "Military",
+        "NSS"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -198,17 +225,6 @@ window.GDC_PAPERS = {
       "summary": "",
       "categories": [
         "Education"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Four convicted over GH¢200,000 MoMo robbery at Essam",
-      "link": "https://www.graphic.com.gh/news/general-news/four-convicted-over-ghc200-000-momo-robbery-at-essam.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-29T12:29:37.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
       ],
       "site": "https://www.graphic.com.gh/"
     },
