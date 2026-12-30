@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-30T23:10:36.199Z",
+  "updated": "2026-12-30T23:20:35.408Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,31 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+      "link": "https://www.myjoyonline.com/second-48-hour-ceasefire-between-ukraine-and-russia-takes-effect/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T22:37:00.000Z",
+      "summary": "A ceasefire between Moscow and Kyiv has taken effect and is due to last until the evening of 1 January. The truce – which took effect at 23:00 on Wednesday (21:00 GMT) – followed a series…",
+      "categories": [
+        "News",
+        "Russia",
+        "Ukraine"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+      "link": "https://www.myjoyonline.com/snapchat-owner-agrees-to-pay-up-to-500m-in-us-child-safety-settlement/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T22:10:00.000Z",
+      "summary": "Snap Inc., the parent company of Snapchat, has agreed to pay up to $500m to settle allegations its platform was deliberately designed to be addictive to young users. The agreement follows…",
+      "categories": [
+        "News",
+        "Snapchat"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Detty Rave 2026 delivers two nights of nonstop global dance culture in Accra",
       "link": "https://www.myjoyonline.com/detty-rave-2026-delivers-two-nights-of-nonstop-global-dance-culture-in-accra/",
@@ -104,35 +129,6 @@ window.GDC_PAPERS = {
         "David Adoliba",
         "Kusaug Region",
         "Professor Baffour Agyemang-Duah"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Kusaug deserves a fair share of national development through a new region – Overlord’s spokesperson",
-      "link": "https://www.myjoyonline.com/kusaug-deserves-a-fair-share-of-national-development-through-a-new-region-overlords-spokesperson/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T21:46:07.000Z",
-      "summary": "Spokesperson for the Overlord of the Kusaug Traditional Area, David Adoliba, says the creation of a separate Kusaug Region will give residents a greater opportunity to benefit from national…",
-      "categories": [
-        "HP News 4",
-        "National",
-        "News",
-        "David Adoliba",
-        "Kusaug"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Baywatch to Neuromancer: 10 of the best TV shows to watch in January",
-      "link": "https://www.myjoyonline.com/baywatch-to-neuromancer-10-of-the-best-tv-shows-to-watch-in-january/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T21:28:15.000Z",
-      "summary": "From a reboot of the sexy LA lifeguard drama to an adaptation of William Gibson’s sci-fi masterpiece and the return of The Pitt – these are the best series to watch and stream in January…",
-      "categories": [
-        "Movies",
-        "Baywatch",
-        "Neuromancer",
-        "TV show"
       ],
       "site": "https://www.myjoyonline.com/"
     },
