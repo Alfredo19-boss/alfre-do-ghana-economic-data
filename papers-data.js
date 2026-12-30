@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-30T22:30:16.507Z",
+  "updated": "2026-12-30T23:00:35.787Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -54,7 +54,6 @@ window.GDC_PAPERS = {
       "published": "2026-12-30T21:58:55.000Z",
       "summary": "International Relations Analyst, Dr Ishmael Hlovor, has described the failure of Ghanaian authorities to pay students studying in Cuba their outstanding allowances for more than a year as…",
       "categories": [
-        "International",
         "National",
         "News",
         "Cuba",
