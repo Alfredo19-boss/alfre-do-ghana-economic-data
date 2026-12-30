@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-30T09:09:23.810Z",
+  "updated": "2026-12-30T09:19:24.048Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Black Sherif rushed off stage after speaker structure collapse at Obuasi carnival",
+      "link": "https://www.myjoyonline.com/black-sherif-rushed-off-stage-after-speaker-structure-collapse-at-obuasi-carnival/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T09:10:44.000Z",
+      "summary": "Black Sherif was reportedly rushed off stage after performing just one song at the Obuasi Energy Drink Carnival in Obuasi, following the collapse of speaker structures on attendees. The…",
+      "categories": [
+        "Events",
+        "Regional",
+        "Black Sherif",
+        "Obuasi carnival",
+        "structure collapse"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Several injured as speaker trusses collapse at Obuasi Energy Drink Carnival",
       "link": "https://www.myjoyonline.com/several-injured-as-speaker-trusses-collapse-at-obuasi-energy-drink-carnival/",
@@ -143,25 +158,6 @@ window.GDC_PAPERS = {
         "News",
         "NSS. Mahama",
         "Poultry"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Government and Parliament must be careful not to make Professor Prempeh a martyr for free speech",
-      "link": "https://www.myjoyonline.com/government-and-parliament-must-be-careful-not-to-make-professor-prempeh-a-martyr-for-free-speech/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T06:09:00.000Z",
-      "summary": "As Professor H. Kwasi Prempeh, Executive Director of the Centre for Democratic Development (CDD-Ghana), faces possible proceedings before Parliament’s Committee of Privileges and…",
-      "categories": [
-        "Comp. Opinion",
-        "Composition",
-        "HP Opinion 1",
-        "In Focus",
-        "National",
-        "Opinion",
-        "Free speech",
-        "Parliament",
-        "Prof Prempeh"
       ],
       "site": "https://www.myjoyonline.com/"
     },
