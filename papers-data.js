@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-30T23:00:35.787Z",
+  "updated": "2026-12-30T23:10:36.199Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -123,20 +123,16 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "MTN Ghana announces appointment of former Fidelity Bank MD Edward Oppong Effah as Independent Non-Executive Director",
-      "link": "https://www.myjoyonline.com/mtn-ghana-announces-appointment-of-former-fidelity-bank-md-edward-oppong-effah-as-independent-non-executive-director/",
+      "title": "Baywatch to Neuromancer: 10 of the best TV shows to watch in January",
+      "link": "https://www.myjoyonline.com/baywatch-to-neuromancer-10-of-the-best-tv-shows-to-watch-in-january/",
       "source": "MyJoyOnline",
-      "published": "2026-12-30T21:20:11.000Z",
-      "summary": "Telecom giant MTN (Scancom PLC) has announced the appointment of investment banker and Founder of Fidelity Bank Group, Edward Oppong Effah, as Independent Non-Executive Director of its…",
+      "published": "2026-12-30T21:28:15.000Z",
+      "summary": "From a reboot of the sexy LA lifeguard drama to an adaptation of William Gibson’s sci-fi masterpiece and the return of The Pitt – these are the best series to watch and stream in January…",
       "categories": [
-        "Banking and Finance",
-        "Business",
-        "HP Business 1",
-        "HP News 3",
-        "National",
-        "News",
-        "MTN",
-        "MTN Ghana"
+        "Movies",
+        "Baywatch",
+        "Neuromancer",
+        "TV show"
       ],
       "site": "https://www.myjoyonline.com/"
     },
