@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-30T03:01:51.448Z",
+  "updated": "2026-12-30T03:11:50.903Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Mahama to cut sod for Ghana’s biggest power plant in January – Finance Minister",
+      "link": "https://www.myjoyonline.com/mahama-to-cut-sod-for-ghanas-biggest-power-plant-in-january-finance-minister/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T02:22:00.000Z",
+      "summary": "Ghana’s ambition to expand its electricity generation capacity is moving towards implementation, with the government nearing the selection of a contractor for a 1,450-megawatt thermal power…"
+    },
     {
       "title": "VR glasses, new Xbox and 116-inch TVs – five gadgets to look out for in 2027",
       "link": "https://www.myjoyonline.com/vr-glasses-new-xbox-and-116-inch-tvs-five-gadgets-to-look-out-for-in-2027/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-23T19:29:03.000Z",
       "summary": "The Greater Accra region recorded the largest share of total secured credit, accounting for GH¢31.8 billion, representing 84.3%, according to the 3rd Quarter Collateral Registry report by…"
-    },
-    {
-      "title": "Christmas Spending Could Leave Ghanaian Households Under Financial Pressure In 2027",
-      "link": "https://thehighstreetjournal.com/christmas-spending-could-leave-ghanaian-households-under-financial-pressure-in-2027/",
-      "source": "The High Street Journal",
-      "published": "2026-12-23T18:22:35.000Z",
-      "summary": "Economist Samuel Worlanyo Mensah warns that excessive Christmas spending and borrowing could weaken household savings, increase debt and undermine financial stability, urging restraint by…"
     }
   ]
 };

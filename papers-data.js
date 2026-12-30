@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-30T03:02:22.442Z",
+  "updated": "2026-12-30T03:12:21.402Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -24,7 +24,7 @@ window.GDC_PAPERS = {
       "title": "Nana Agyei Ahyia: Family wants Latvia to revisit death probe",
       "link": "https://www.myjoyonline.com/nana-agyei-ahyia-family-wants-latvia-to-revisit-death-probe/",
       "source": "MyJoyOnline",
-      "published": "2026-12-30T02:48:24.000Z",
+      "published": "2026-12-30T03:09:24.000Z",
       "summary": "The family of Nana Agyei Ahyia, the Ghanaian student who died in Latvia, is demanding a fresh examination of the circumstances surrounding his death, insisting that the decision to close…",
       "categories": [
         "National",
@@ -32,6 +32,21 @@ window.GDC_PAPERS = {
         "Death probe",
         "Latvia",
         "Nana Agyei Ahyia"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Mahama to cut sod for Ghana’s biggest power plant in January – Finance Minister",
+      "link": "https://www.myjoyonline.com/mahama-to-cut-sod-for-ghanas-biggest-power-plant-in-january-finance-minister/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T02:22:00.000Z",
+      "summary": "Ghana’s ambition to expand its electricity generation capacity is moving towards implementation, with the government nearing the selection of a contractor for a 1,450-megawatt thermal power…",
+      "categories": [
+        "Energy",
+        "News",
+        "Electricity",
+        "Mahama",
+        "Power"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -119,21 +134,6 @@ window.GDC_PAPERS = {
         "Christmas",
         "St. Andrew’s Catholic Church",
         "Toronto"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Upper West NPP Regional Secretary donates medical equipment, tricycle to three Sissala East facilities",
-      "link": "https://www.myjoyonline.com/upper-west-npp-regional-secretary-donates-medical-equipment-tricycle-to-three-sissala-east-facilities/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-29T22:48:00.000Z",
-      "summary": "Maternal healthcare delivery in the Sissala East Municipality has received a timely boost following the donation of essential medical equipment and a motor tricycle to three rural health…",
-      "categories": [
-        "News",
-        "Health",
-        "Hospital",
-        "Medical",
-        "NPP"
       ],
       "site": "https://www.myjoyonline.com/"
     },
