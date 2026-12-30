@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-30T03:32:22.632Z",
+  "updated": "2026-12-30T03:42:21.271Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -24,7 +24,7 @@ window.GDC_PAPERS = {
       "title": "The Chief Justice, the Constitution and the limits of geography: What Ghanaian law really requires (Part 2)",
       "link": "https://www.myjoyonline.com/the-chief-justice-the-constitution-and-the-limits-of-geography-what-ghanaian-law-really-requires/",
       "source": "MyJoyOnline",
-      "published": "2026-12-30T03:25:04.000Z",
+      "published": "2026-12-30T03:35:04.000Z",
       "summary": "Sequel to: “The North is not a tribe: Why geography cannot decide who leads — A story Ghana must hear” Part 1 made a cultural and historical point. Northern Ghana is not one tribe. It is…",
       "categories": [
         "Opinion",
