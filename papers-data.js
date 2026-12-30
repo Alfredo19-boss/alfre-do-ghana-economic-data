@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-30T09:19:24.048Z",
+  "updated": "2026-12-30T09:29:24.095Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,22 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Review GETFund funding for Free SHS to protect infrastructure spending – IFEST",
+      "link": "https://www.myjoyonline.com/review-getfund-funding-for-free-shs-to-protect-infrastructure-spending-ifest/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T09:20:08.000Z",
+      "summary": "The Executive Director of the Institute for Education Studies (IFEST), Dr Peter Anti Partey, has proposed allocating 30% of the Ghana Education Trust Fund (GETFund) resources to the Free…",
+      "categories": [
+        "Education",
+        "HP News 3",
+        "National",
+        "Free SHS funding",
+        "Infrastructure",
+        "threatens"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Black Sherif rushed off stage after speaker structure collapse at Obuasi carnival",
       "link": "https://www.myjoyonline.com/black-sherif-rushed-off-stage-after-speaker-structure-collapse-at-obuasi-carnival/",
       "source": "MyJoyOnline",
@@ -28,6 +44,7 @@ window.GDC_PAPERS = {
       "summary": "Black Sherif was reportedly rushed off stage after performing just one song at the Obuasi Energy Drink Carnival in Obuasi, following the collapse of speaker structures on attendees. The…",
       "categories": [
         "Events",
+        "HP News 4",
         "Regional",
         "Black Sherif",
         "Obuasi carnival",
@@ -142,22 +159,6 @@ window.GDC_PAPERS = {
         "News",
         "Bole",
         "Professot"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "National Service Poultry Farm sells 25,000 chickens this Christmas; Mahama directs Exim Bank to support expansion",
-      "link": "https://www.myjoyonline.com/national-service-poultry-farm-sells-25000-chickens-this-christmas-mahama-directs-exim-bank-to-support-expansion/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T06:32:09.000Z",
-      "summary": "The National Service Poultry Farm has sold 25,000 chickens on the market this Christmas, President John Mahama has disclosed, announcing that he has directed Ghana Exim Bank to support the…",
-      "categories": [
-        "Agribusiness",
-        "Business",
-        "HP News 7",
-        "News",
-        "NSS. Mahama",
-        "Poultry"
       ],
       "site": "https://www.myjoyonline.com/"
     },
