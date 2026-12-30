@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-30T22:20:18.697Z",
+  "updated": "2026-12-30T22:30:16.507Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Detty Rave 2026 delivers two nights of nonstop global dance culture in Accra",
+      "link": "https://www.myjoyonline.com/detty-rave-2026-delivers-two-nights-of-nonstop-global-dance-culture-in-accra/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T22:05:00.000Z",
+      "summary": "For seven editions, Detty Rave was a one-night affair. In 2026, Mr Eazi changed the formula, expanding the festival into two nights for the first time, with separate line-ups and musical…",
+      "categories": [
+        "Music",
+        "Detty Rave",
+        "Mr Eazi"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Accra floods: Nana Akomea calls for sanctions against MMDCEs over building in waterways",
       "link": "https://www.myjoyonline.com/accra-floods-nana-akomea-calls-for-sanctions-against-mmdces-over-building-in-waterways/",
@@ -125,21 +138,6 @@ window.GDC_PAPERS = {
         "News",
         "MTN",
         "MTN Ghana"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "RUPAG disputes traders’ claims over raw rubber export ban, defends local processors",
-      "link": "https://www.myjoyonline.com/rupag-disputes-traders-claims-over-raw-rubber-export-ban-defends-local-processors/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T21:18:00.000Z",
-      "summary": "The Rubber Processors Association of Ghana (RUPAG) has rejected claims that local processors are failing to provide a viable market for farmers and traders, insisting the domestic industry…",
-      "categories": [
-        "Business",
-        "News",
-        "ban",
-        "Export",
-        "Rubber"
       ],
       "site": "https://www.myjoyonline.com/"
     },
