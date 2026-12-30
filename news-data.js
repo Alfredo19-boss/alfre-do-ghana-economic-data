@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-30T10:08:54.941Z",
+  "updated": "2026-12-30T10:38:53.786Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "SEC Gives Industry Players 24-Hour Ultimatum to Report Cyber Attacks, Data Breaches & Outages",
+      "link": "https://thehighstreetjournal.com/sec-gives-industry-players-24-hour-ultimatum-to-report-cyber-attacks-data-breaches-outages/",
+      "source": "The High Street Journal",
+      "published": "2026-12-30T10:33:37.000Z",
+      "summary": "Under Ghana’s SEC 2026 guidelines, financial data providers must disclose cyberattacks, breaches, or system outages within 24 hours of discovery. Full investigation reports follow within…"
+    },
     {
       "title": "CADEG calls for expansion of mass transit and safer urban transport systems to tackle congestion",
       "link": "https://www.myjoyonline.com/cadeg-calls-for-expansion-of-mass-transit-and-safer-urban-transport-systems-to-tackle-congestion/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-24T11:30:25.000Z",
       "summary": "CaskX expanded its whiskey investment platform in 2026 through wealth management partnerships, personalised client experiences, portfolio diversification and industry engagements, while…"
-    },
-    {
-      "title": "Akpaloo Appears In Court, Pleads Not Guilty To 18 Counts In Gh¢3.1m COCOBOD Case",
-      "link": "https://thehighstreetjournal.com/akpaloo-appears-in-court-pleads-not-guilty-to-18-counts-in-gh%c2%a23-1m-cocobod-case/",
-      "source": "The High Street Journal",
-      "published": "2026-12-24T10:48:03.000Z",
-      "summary": "Mr Akpaloo appeared in court early this morning, following the Court's decision last Tuesday to decline the prosecution's application for a warrant of arrest and grant him until today…"
     }
   ]
 };
