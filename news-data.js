@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-30T11:38:53.455Z",
+  "updated": "2026-12-30T11:48:53.746Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -16,11 +16,18 @@ window.GDC_NEWS = {
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (not an RSS/Atom feed)",
     "The High Street Journal: 10/10 stories",
-    "Ghana Business News: 1/10 stories",
+    "Ghana Business News: 2/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "The SSNIT real estate gamble: Billions of pension funds in bricks, empty towers and unanswered questions",
+      "link": "https://www.ghanabusinessnews.com/2026/12/30/the-ssnit-real-estate-gamble-billions-of-pension-funds-in-bricks-empty-towers-and-unanswered-questions/",
+      "source": "Ghana Business News",
+      "published": "2026-12-30T11:46:51.000Z",
+      "summary": "This is the concluding part of investigations into SSNIT's property investments, and it reveals worrying vacancies, delayed projects, mounting maintenance concerns and unanswered financial…"
+    },
     {
       "title": "Intra-African Trade Share Falls Despite Push for Regional Integration",
       "link": "https://thehighstreetjournal.com/intra-african-trade-share-falls/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-24T12:26:00.000Z",
       "summary": "Stanbic Bank Ghana's Oforiwaa Atipoe has urged businesses to adopt commodity price hedging, warning that unmanaged global price volatility threatens profit margins, cash flow and investment…"
-    },
-    {
-      "title": "Baffoe-Bonnie Retires; Pwamang Takes Charge of Judiciary in Acting Capacity",
-      "link": "https://thehighstreetjournal.com/baffoe-bonnie-retires-pwamang-takes-charge-of-judiciary-in-acting-capacity/",
-      "source": "The High Street Journal",
-      "published": "2026-12-24T12:24:11.000Z",
-      "summary": "The latest transition is grounded in Article 144(6) of the 1992 Constitution, which provides for the most senior Justice of the Supreme Court to perform the functions of the Chief Justice…"
     }
   ]
 };

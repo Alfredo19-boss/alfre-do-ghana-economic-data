@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-30T11:39:23.631Z",
+  "updated": "2026-12-30T11:49:24.505Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,7 +21,18 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
-      "title": "Asanko Gold, Project C.U.R.E. equip 10 Ashanti health facilities with US$527,445 medical supplies",
+      "title": "Komfo Anokye Teaching Hospital dismisses claims of 15% 13th-month salary proposal as misleading",
+      "link": "https://www.graphic.com.gh/news/general-news/komfo-anokye-teaching-hospital-dismisses-claims-of-15-13th-month-salary-proposal-as-misleading.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-30T11:39:28.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Asanko Gold supports 10 health facilities in Ashanti",
       "link": "https://www.graphic.com.gh/news/general-news/asanko-gold-project-c-u-r-e-equip-10-ashanti-health-facilities-with-us-527-445-medical-supplies.html",
       "source": "Daily Graphic",
       "published": "2026-12-30T11:30:35.000Z",
@@ -222,17 +233,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/property-rate-payments-to-go-cashless-from-2027-local-government-ministry.html",
       "source": "Daily Graphic",
       "published": "2026-12-30T09:04:21.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "January 1 and 8, 2027 declared statutory public holidays",
-      "link": "https://www.graphic.com.gh/news/general-news/january-1-and-8-2027-declared-statutory-public-holidays.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-30T08:54:31.000Z",
       "summary": "",
       "categories": [
         "General News"
