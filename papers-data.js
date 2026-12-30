@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-30T19:30:17.823Z",
+  "updated": "2026-12-30T19:50:17.889Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -31,6 +31,20 @@ window.GDC_PAPERS = {
         "Ghana",
         "infrstructure",
         "Project"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Shatta Wale urges Ghanaians to stop attacking Richard Nii Armah Quaye over marriage",
+      "link": "https://www.myjoyonline.com/shatta-wale-urges-ghanaians-to-stop-attacking-richard-nii-armah-quaye-over-marriage/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T19:00:00.000Z",
+      "summary": "Ghanaian reggae-dancehall artiste Charles Nii Armah Mensah Jr., popularly known as Shatta Wale, has criticised people who have taken to social media to attack businessman Richard Nii Armah…",
+      "categories": [
+        "Music",
+        "National",
+        "Richard Nii Armah Quaye",
+        "Shatta Wale"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -129,22 +143,6 @@ window.GDC_PAPERS = {
         "Ghanaians",
         "Stanley Martey",
         "Water"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Bawa Rock donates GH¢750,000 to settle bills of needy KATH patients",
-      "link": "https://www.myjoyonline.com/bawa-rock-donates-gh%c2%a2750000-to-settle-bills-of-needy-kath-patients/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T18:14:34.000Z",
-      "summary": "Bawa Rock Company Limited has donated GH¢750,000 to the Komfo Anokye Teaching Hospital (KATH) to help settle the medical bills of financially disadvantaged patients receiving care at its…",
-      "categories": [
-        "Health",
-        "Mining",
-        "Regional",
-        "Bawa Rock",
-        "Donation",
-        "Komfo Anokye Teaching Hospital"
       ],
       "site": "https://www.myjoyonline.com/"
     },
