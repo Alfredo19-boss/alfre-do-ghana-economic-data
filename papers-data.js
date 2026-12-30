@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-30T22:10:18.020Z",
+  "updated": "2026-12-30T22:20:18.697Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -62,6 +62,20 @@ window.GDC_PAPERS = {
         "Decentralisation",
         "Ghana",
         "Professor Baffour Agyemang-Duah"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Transforming Ghana’s legal sector: 5 Major reform developments under Ayine in 2026",
+      "link": "https://www.myjoyonline.com/transforming-ghanas-legal-sector-5-major-reform-developments-under-ayine-in-2026/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T21:53:00.000Z",
+      "summary": "Yet, for generations, limited opportunities for professional legal training, intense competition for admission, and institutional arrangements that have struggled to keep pace with the…",
+      "categories": [
+        "Opinion",
+        "Attorney General and Minister of Justice",
+        "Benjamin Alpha Aidoo",
+        "Dr Dominic Ayine"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -126,19 +140,6 @@ window.GDC_PAPERS = {
         "ban",
         "Export",
         "Rubber"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Maritime Workers Union Chairman challenges new GPHA Director-General to deliver on longstanding workers’ demands",
-      "link": "https://www.myjoyonline.com/maritime-workers-union-chairman-challenges-new-gpha-director-general-to-deliver-on-longstanding-workers-demands/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T21:07:13.000Z",
-      "summary": "The Chairman of the Maritime and Dockworkers Union (MDU) Tema District Council, Emmanuel Arhin, has challenged the new Director-General of the Ghana Ports and Harbours Authority (GPHA)…",
-      "categories": [
-        "National",
-        "martime workers union",
-        "workers demands"
       ],
       "site": "https://www.myjoyonline.com/"
     },
