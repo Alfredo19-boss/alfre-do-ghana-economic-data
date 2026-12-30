@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-30T17:20:19.485Z",
+  "updated": "2026-12-30T17:40:16.491Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,52 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "GWL explains why customers may receive water bills despite supply interruptions",
+      "link": "https://www.myjoyonline.com/gwl-explains-why-customers-may-receive-water-bills-despite-supply-interruptions/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T17:34:54.000Z",
+      "summary": "Ghana Water Limited (GWL) has explained that customers who receive water bills despite having no water supply may be billed based on estimated consumption rather than actual meter readings.",
+      "categories": [
+        "HP News 8",
+        "National",
+        "News",
+        "Bills",
+        "GWL",
+        "water supply"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ghanaian reggae artist Educator Luntera set to release a 10-track album titled ‘Music in 2027’",
+      "link": "https://www.myjoyonline.com/ghanaian-reggae-artist-educator-luntera-set-to-release-a-10-track-album-titled-music-in-2027/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T17:30:00.000Z",
+      "summary": "Educator Luntera, known in private life as Prosper Luntera, is set to release a 10-track album titled Music in 2027, marking a significant milestone in his musical journey.",
+      "categories": [
+        "Music",
+        "National",
+        "Educator Luntera",
+        "reggae artist"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "GTP supports 567 maternity beds nationwide through 60th anniversary initiative",
+      "link": "https://www.myjoyonline.com/gtp-supports-567-maternity-beds-nationwide-through-60th-anniversary-initiative/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T17:27:26.000Z",
+      "summary": "Tex Styles Ghana Limited (TSG), producers of the GTP and Woodin African print brands, has concluded its 60th anniversary community initiative, extending support to maternity wards in…",
+      "categories": [
+        "National",
+        "News",
+        "60th anniversary community initiative",
+        "Ghana",
+        "GTP",
+        "maternity beds"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Meta AI boss apologises for using slur and calling humans ‘stupid’ in leaked audio",
       "link": "https://www.myjoyonline.com/meta-ai-boss-apologises-for-using-slur-and-calling-humans-stupid-in-leaked-audio/",
@@ -94,7 +140,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-30T15:53:57.000Z",
       "summary": "Twenty-seven Ghanaian medical students studying in Cuba under government scholarships are owed 12 months of stipends and six years of book allowances, leaving them struggling to meet their…",
       "categories": [
-        "International",
+        "HP News 5",
         "National",
         "News",
         "book allowances",
@@ -127,54 +173,6 @@ window.GDC_PAPERS = {
         "Dr Wuaku",
         "Partnership",
         "sustainable sports infrastructure"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Nhyira FM brings Christmas cheer to 300 children from 25 Ashanti region orphanages at 2026 Aboodoo",
-      "link": "https://www.myjoyonline.com/nhyira-fm-brings-christmas-cheer-to-300-children-from-25-ashanti-region-orphanages-at-2026-aboodoo/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T15:03:59.000Z",
-      "summary": "More than 300 children from 25 registered orphanages across the Ashanti Region are expected to benefit from this year’s Nhyira FM Aboodoo, an annual corporate social responsibility…",
-      "categories": [
-        "Events",
-        "In Focus",
-        "Regional",
-        "abodoo",
-        "Christmas cheer",
-        "Nhyira FM"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Fidelity Bank Ghana concludes record IPO year in Africa",
-      "link": "https://www.myjoyonline.com/fidelity-bank-ghana-concludes-record-ipo-year-in-africa/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T15:02:00.000Z",
-      "summary": "To wrap up a year of record Initial Public Offerings (IPOs) in Africa that surpassed those in the US, Europe, Asia and Latin America, Fidelity Bank Ghana went public on the Ghana Stock…",
-      "categories": [
-        "Banking and Finance",
-        "Business",
-        "HP Business 2",
-        "National",
-        "Fidelity Bank Ghana",
-        "IPO"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Education Ministry appeals to ECG, NEDCo and GWCL to halt SHS disconnections",
-      "link": "https://www.myjoyonline.com/education-ministry-appeals-to-ecg-nedco-and-gwcl-to-halt-shs-disconnections/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T14:44:25.000Z",
-      "summary": "The Ministry of Education has appealed to the Electricity Company of Ghana (ECG), Northern Electricity Distribution Company (NEDCo) and Ghana Water Company Limited (GWCL) to consider…",
-      "categories": [
-        "Education",
-        "HP News 4",
-        "ECG",
-        "GWCL",
-        "NEDCO",
-        "utility"
       ],
       "site": "https://www.myjoyonline.com/"
     },
