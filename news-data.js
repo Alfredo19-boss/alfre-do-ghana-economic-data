@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-30T12:58:56.949Z",
+  "updated": "2026-12-30T13:08:54.042Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "The Promise of a Christmas Gift: When Does the Law Hold Us to Our Word?",
+      "link": "https://thehighstreetjournal.com/the-promise-of-a-christmas-gift-when-does-the-law-hold-us-to-our-word/",
+      "source": "The High Street Journal",
+      "published": "2026-12-30T13:02:00.000Z",
+      "summary": "Not every promise made during the festive season creates a legal obligation. Whether the law will enforce it depends on the parties’ intention and the circumstances surrounding the promise"
+    },
     {
       "title": "GRA Surpasses 2025 Revenue in Ten Months Despite VAT Reductions, Targets GH¢266bn in 2027",
       "link": "https://thehighstreetjournal.com/gra-surpasses-2025-revenue-in-ten-months-despite-vat-reductions-targets-gh%c2%a2266bn-in-2027/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-24T15:09:00.000Z",
       "summary": "Beyond the excitement of Christmas lies a deeper question about whether the time and income workers sacrifice throughout the year translate into better, fulfilling lives."
-    },
-    {
-      "title": "DVLA to Begin Rollout of RFID-Enabled Number Plates on February 1, 2027",
-      "link": "https://thehighstreetjournal.com/dvla-to-begin-rollout-of-rfid-enabled-number-plates-on-february-1-2027/",
-      "source": "The High Street Journal",
-      "published": "2026-12-24T14:26:23.000Z",
-      "summary": "Vehicle owners with pre-2024 registrations urged to complete digital onboarding ahead of replacement exercise ending December 2028"
     }
   ]
 };

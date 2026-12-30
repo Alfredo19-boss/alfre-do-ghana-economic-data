@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-30T12:59:23.979Z",
+  "updated": "2026-12-30T13:09:25.085Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,12 +21,39 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Tebon Zumah takes over as Acting GPHA Director-General",
+      "link": "https://www.graphic.com.gh/news/general-news/tebon-zumah-takes-over-as-acting-gpha-director-general.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-30T13:00:47.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "EPA to allow 3–6-month transition for styrofoam ban before arrests",
+      "link": "https://www.myjoyonline.com/epa-to-allow-3-6-month-transition-for-styrofoam-ban-before-arrests/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T12:57:26.000Z",
+      "summary": "The Environmental Protection Authority (EPA) has outlined a phased approach to enforcing the ban on styrofoam products, which takes effect on January 1, 2027, indicating that businesses…",
+      "categories": [
+        "National",
+        "Top Story",
+        "Enforcement",
+        "EPA",
+        "styrofoam"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Kusaug Region debate: We don’t need more regions; empower districts instead – Government Analyst",
       "link": "https://www.myjoyonline.com/kusaug-region-debate-we-dont-need-more-regions-empower-districts-instead-government-analyst/",
       "source": "MyJoyOnline",
       "published": "2026-12-30T12:55:53.000Z",
       "summary": "Government analyst and lecturer at the University of Professional Studies, Accra (UPSA), Nii Amartei Amartey, says Ghana does not need additional administrative regions, arguing that…",
       "categories": [
+        "HP News 1",
         "National",
         "News",
         "Districts",
@@ -58,6 +85,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-30T12:32:04.000Z",
       "summary": "The border community of Wuru in the Sissala East District of the Upper West Region is emerging as a significant security flashpoint amid growing concerns over the activities of suspected…",
       "categories": [
+        "In Focus",
         "Regional",
         "Burkina Faso",
         "Jihadist",
@@ -143,22 +171,6 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Overuse of national stadia puts pressure on facilities – NSA boss",
-      "link": "https://www.myjoyonline.com/overuse-of-national-stadia-puts-pressure-on-facilities-nsa-boss/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T11:24:05.000Z",
-      "summary": "The Director-General of the National Sports Authority (NSA), Professor Emmanuel Osei-Sarpong, has attributed the pressure on national stadia to the frequent use of the facilities by…",
-      "categories": [
-        "Football",
-        "HP Sports 1",
-        "Sports",
-        "Ebenezer Mensah",
-        "Emmanuel Osei-Sarpong",
-        "NSA"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Johannesburg arrest: Ghana High Commission says suspect is Nigerian, not Ghanaian",
       "link": "https://www.graphic.com.gh/news/general-news/johannesburg-arrest-ghana-high-commission-says-suspect-is-nigerian-not-ghanaian.html",
       "source": "Daily Graphic",
@@ -222,17 +234,6 @@ window.GDC_PAPERS = {
       "summary": "",
       "categories": [
         "Politics"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Property rate payments to go cashless from 2027 – Local Government Ministry",
-      "link": "https://www.graphic.com.gh/news/general-news/property-rate-payments-to-go-cashless-from-2027-local-government-ministry.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-30T09:04:21.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
       ],
       "site": "https://www.graphic.com.gh/"
     },
