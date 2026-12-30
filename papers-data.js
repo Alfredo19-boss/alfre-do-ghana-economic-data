@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-30T18:30:17.540Z",
+  "updated": "2026-12-30T18:40:17.001Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,22 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Entering 2027: Do you have a plan or just a prophecy?",
+      "link": "https://www.myjoyonline.com/entering-2027-do-you-have-a-plan-or-just-a-prophecy/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T18:30:00.000Z",
+      "summary": "As 31st December approaches, many of us are preparing to go to church to cross over into 2027. We will pray, receive prophecies, make declarations and claim divine breakthroughs.",
+      "categories": [
+        "HP News 7",
+        "HP Opinion 2",
+        "National",
+        "Opinion",
+        "Plan",
+        "Prophecy"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Education Ministry highlights 15 interventions in 2026, targets end to double-track system",
       "link": "https://www.myjoyonline.com/education-ministry-highlights-15-interventions-in-2026-targets-end-to-double-track-system/",
@@ -59,6 +75,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-30T18:16:27.000Z",
       "summary": "The Communications Manager at Ghana Water Limited (GWL), Stanley Martey, has expressed the wish that Ghanaians were paying more for water consumption, arguing that higher tariffs could help…",
       "categories": [
+        "HP News 10",
         "National",
         "Ghanaians",
         "Stanley Martey",
@@ -125,22 +142,6 @@ window.GDC_PAPERS = {
         "News",
         "Christians",
         "Mozambique"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "GWL explains why customers may receive water bills despite supply interruptions",
-      "link": "https://www.myjoyonline.com/gwl-explains-why-customers-may-receive-water-bills-despite-supply-interruptions/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T17:34:54.000Z",
-      "summary": "Ghana Water Limited (GWL) has explained that customers who receive water bills despite having no water supply may be billed based on estimated consumption rather than actual meter readings.",
-      "categories": [
-        "HP News 8",
-        "National",
-        "News",
-        "Bills",
-        "GWL",
-        "water supply"
       ],
       "site": "https://www.myjoyonline.com/"
     },
