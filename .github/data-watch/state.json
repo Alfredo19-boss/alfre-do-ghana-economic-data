@@ -1,6 +1,6 @@
 {
   "bog-sefd": {
-    "checked": "2026-12-29T16:54:48.239Z",
+    "checked": "2026-12-30T16:45:18.624Z",
     "seen": [
       "https://www.bog.gov.gh/econ_fin_data/summary-of-economic-and-financial-data-july-2026/",
       "https://www.bog.gov.gh/econ_fin_data/charts-summary-of-economic-and-financial-charts-july-2026/",
@@ -19,7 +19,7 @@
     ]
   },
   "bog-mpc": {
-    "checked": "2026-12-29T16:54:50.594Z",
+    "checked": "2026-12-30T16:45:21.314Z",
     "seen": [
       "https://www.bog.gov.gh/mpc_press_release/mpc-press-release-july-2026/",
       "https://www.bog.gov.gh/mpc_press_release/mpc-press-release-may-2026/",
@@ -32,7 +32,7 @@
     ]
   },
   "gss-home": {
-    "checked": "2026-12-29T16:54:51.410Z",
+    "checked": "2026-12-30T16:45:22.484Z",
     "seen": [
       "https://statsghana.gov.gh/CPI_Inflation_Cal.html",
       "https://statsghana.gov.gh/highlights/gdp-performance",
@@ -43,7 +43,7 @@
     ]
   },
   "mofep": {
-    "checked": "2026-12-29T16:54:52.376Z",
+    "checked": "2026-12-30T16:45:23.598Z",
     "seen": [
       "https://mofep.gov.gh/fiscal-data",
       "https://mofep.gov.gh/public-debt",
@@ -64,7 +64,7 @@
     ]
   },
   "npa": {
-    "checked": "2026-12-29T16:54:53.596Z",
+    "checked": "2026-12-30T16:45:25.593Z",
     "seen": [
       "https://npa.gov.gh/indicative-prices/",
       "https://npa.gov.gh/price-build-up-2/",
@@ -75,7 +75,7 @@
     ]
   },
   "purc": {
-    "checked": "2026-12-29T16:54:52.756Z",
+    "checked": "2026-12-30T16:45:24.441Z",
     "seen": [
       "https://www.purc.com.gh/sub_subcategories/1768",
       "https://www.purc.com.gh/categ/tariffs/subcategories/electricity-consumption-estimator",
