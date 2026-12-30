@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-30T14:38:54.412Z",
+  "updated": "2026-12-30T16:49:58.681Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -17,13 +17,41 @@ window.GDC_NEWS = {
     "Citi Newsroom: failed (not an RSS/Atom feed)",
     "The High Street Journal: 10/10 stories",
     "Ghana Business News: 2/10 stories",
-    "Ghana News Agency: 1/1 stories",
+    "Ghana News Agency: failed (fetch failed)",
     "News Ghana: 0/0 stories"
   ],
   "items": [
     {
+      "title": "Rising Global Cyber Threats Spur Growth in Ghana’s Cybersecurity Industry",
+      "link": "https://thehighstreetjournal.com/rising-global-cyber-threats-spur-growth-in-ghanas-cybersecurity-industry/",
+      "source": "The High Street Journal",
+      "published": "2026-12-30T16:03:00.000Z",
+      "summary": "Growth in licensed providers and accredited professionals highlights the expanding role of the cybersecurity industry."
+    },
+    {
+      "title": "The Rise of Type-C Chargers: How a Single Decision of the EU is Affecting Your Electronics at Home",
+      "link": "https://thehighstreetjournal.com/the-rise-of-type-c-chargers-how-a-single-decision-of-the-eu-is-affecting-your-electronics-at-home/",
+      "source": "The High Street Journal",
+      "published": "2026-12-30T15:06:00.000Z",
+      "summary": "The EU’s common charger legislation has accelerated USB-C adoption worldwide, transforming how electronic devices charge. Beyond convenience, the decision aims to save consumers money…"
+    },
+    {
+      "title": "Fidelity Bank Ghana concludes record IPO year in Africa",
+      "link": "https://www.myjoyonline.com/fidelity-bank-ghana-concludes-record-ipo-year-in-africa/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T15:02:00.000Z",
+      "summary": "To wrap up a year of record Initial Public Offerings (IPOs) in Africa that surpassed those in the US, Europe, Asia and Latin America, Fidelity Bank Ghana went public on the Ghana Stock…"
+    },
+    {
       "title": "New GPHA acting Director-General pledges operational reforms as he assumes office",
       "link": "https://www.myjoyonline.com/new-gpha-acting-director-general-pledges-operational-reforms-as-he-assumes-office/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T14:27:29.000Z",
+      "summary": "The Acting Director-General of the Ghana Ports and Harbours Authority, Tebon Zumah, has pledged to work closely with the government, management, staff and industry stakeholders to address…"
+    },
+    {
+      "title": "New GPHA acting Director-General, Tebon Zumah, pledges operational reforms as he assumes office",
+      "link": "https://www.myjoyonline.com/new-gpha-acting-director-general-tebon-zumah-pledges-operational-reforms-as-he-assumes-office/",
       "source": "MyJoyOnline",
       "published": "2026-12-30T14:27:29.000Z",
       "summary": "The Acting Director-General of the Ghana Ports and Harbours Authority, Tebon Zumah, has pledged to work closely with the government, management, staff and industry stakeholders to address…"
@@ -1042,34 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-24T23:06:00.000Z",
       "summary": "Meta must immediately stop selling its smart glasses in the Netherlands, a court has ruled."
-    },
-    {
-      "title": "Gov’t Renegotiates NLA-KGL Deal, Secures 50% Share of Lottery Revenue",
-      "link": "https://thehighstreetjournal.com/govt-renegotiates-nla-kgl-deal-secures-50-share-of-lottery-revenue/",
-      "source": "The High Street Journal",
-      "published": "2026-12-24T18:30:28.000Z",
-      "summary": "Ghana has renegotiated its NLA-KGL contract, raising the State's share of lottery revenue from 5.2% to 50%, while introducing stronger financial oversight, audit controls and accountability…"
-    },
-    {
-      "title": "MobileMoney Fintech urges agents to expand services to boost business growth",
-      "link": "https://www.myjoyonline.com/mobilemoney-fintech-urges-agents-to-expand-services-to-boost-business-growth/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T17:39:04.000Z",
-      "summary": "MobileMoney Fintech Ltd is urging its agents and merchants to move beyond traditional cash-in, cash-out and money transfer services to offering savings, insurance and investment products to…"
-    },
-    {
-      "title": "MoMo Fraud, Robbery Risks Threaten Festive Season Transactions As Agents Face Security Concerns",
-      "link": "https://thehighstreetjournal.com/momo-fraud-robbery-risks-threaten-festive-season-transactions-as-agents-face-security-concerns/",
-      "source": "The High Street Journal",
-      "published": "2026-12-24T16:28:00.000Z",
-      "summary": "UMAC has warned mobile money agents of rising festive-season fraud and robbery risks, urging stronger security, early closures and vigilance against AI-enabled scams and suspicious…"
-    },
-    {
-      "title": "KGL rejects Government’s claims of new NLA Deal, insists renegotiations are ongoing",
-      "link": "https://www.myjoyonline.com/kgl-rejects-governments-claims-of-new-nla-deal-insists-renegotiations-are-ongoing/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T16:01:56.000Z",
-      "summary": "KGL Technology Ltd has disputed claims that it has reached a new agreement with the National Lottery Authority (NLA), insisting that negotiations between the two parties are still ongoing…"
     }
   ]
 };

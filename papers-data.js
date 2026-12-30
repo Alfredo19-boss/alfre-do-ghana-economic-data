@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-30T14:39:24.381Z",
+  "updated": "2026-12-30T16:50:30.404Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,126 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "NPP Karaga demands probe into alleged military escort for GETFund deputy administrator",
+      "link": "https://www.myjoyonline.com/npp-karaga-demands-probe-into-alleged-military-escort-for-getfund-deputy-administrator/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T16:38:21.000Z",
+      "summary": "The New Patriotic Party (NPP) in Karaga Constituency in the Northern Region has called on the Military High Command to investigate reports that a Deputy Administrator of the Ghana Education…",
+      "categories": [
+        "National",
+        "News",
+        "Politics",
+        "Karaga",
+        "Military",
+        "NPP"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ghanaian medical students in Cuba owed 12 months’ stipends, six years’ book allowances",
+      "link": "https://www.myjoyonline.com/ghanaian-medical-students-in-cuba-owed-12-months-stipends-six-years-book-allowances/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T15:53:57.000Z",
+      "summary": "Twenty-seven Ghanaian medical students studying in Cuba under government scholarships are owed 12 months of stipends and six years of book allowances, leaving them struggling to meet their…",
+      "categories": [
+        "International",
+        "National",
+        "News",
+        "book allowances",
+        "Cuba",
+        "Ghanaian medical students",
+        "NUGS",
+        "Stipends"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Education Ministry directs CHASS to reopen schools on January 5, 2027",
+      "link": "https://www.graphic.com.gh/news/general-news/education-ministry-directs-chass-to-reopen-schools-on-january-5-2027.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-30T15:42:04.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Ghana Sports Fund seeks Türkiye partnership for early talent identification, sustainable sports infrastructure",
+      "link": "https://www.myjoyonline.com/ghana-sports-fund-seeks-turkiye-partnership-for-early-talent-identification-sustainable-sports-infrastructure/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T15:10:49.000Z",
+      "summary": "The Administrator of the Ghana Sports Fund, Dr David Kofi Wuaku, has called for a more structured approach to sports development in Ghana, emphasising early talent identification and…",
+      "categories": [
+        "National",
+        "Dr Wuaku",
+        "Partnership",
+        "sustainable sports infrastructure"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Nhyira FM brings Christmas cheer to 300 children from 25 Ashanti region orphanages at 2026 Aboodoo",
+      "link": "https://www.myjoyonline.com/nhyira-fm-brings-christmas-cheer-to-300-children-from-25-ashanti-region-orphanages-at-2026-aboodoo/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T15:03:59.000Z",
+      "summary": "More than 300 children from 25 registered orphanages across the Ashanti Region are expected to benefit from this year’s Nhyira FM Aboodoo, an annual corporate social responsibility…",
+      "categories": [
+        "Events",
+        "In Focus",
+        "Regional",
+        "abodoo",
+        "Christmas cheer",
+        "Nhyira FM"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Fidelity Bank Ghana concludes record IPO year in Africa",
+      "link": "https://www.myjoyonline.com/fidelity-bank-ghana-concludes-record-ipo-year-in-africa/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T15:02:00.000Z",
+      "summary": "To wrap up a year of record Initial Public Offerings (IPOs) in Africa that surpassed those in the US, Europe, Asia and Latin America, Fidelity Bank Ghana went public on the Ghana Stock…",
+      "categories": [
+        "Banking and Finance",
+        "Business",
+        "HP Business 2",
+        "National",
+        "Fidelity Bank Ghana",
+        "IPO"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Education Ministry appeals to ECG, NEDCo and GWCL to halt SHS disconnections",
+      "link": "https://www.myjoyonline.com/education-ministry-appeals-to-ecg-nedco-and-gwcl-to-halt-shs-disconnections/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T14:44:25.000Z",
+      "summary": "The Ministry of Education has appealed to the Electricity Company of Ghana (ECG), Northern Electricity Distribution Company (NEDCo) and Ghana Water Company Limited (GWCL) to consider…",
+      "categories": [
+        "Education",
+        "HP News 4",
+        "ECG",
+        "GWCL",
+        "NEDCO",
+        "utility"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Agnes Harriet Ewuradjoa-Kakraba Katsina Carr",
+      "link": "https://www.myjoyonline.com/agnes-harriet-ewuradjoa-kakraba-katsina-carr/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T14:39:15.000Z",
+      "summary": "A Life Worth Celebrating “I fought the good fight, I finished my race, and I kept the faith” 2 Timothy 4:7Ebusupanyin Mrs Bessie Modupe Christian, The Intsiful and allied families of Cape…",
+      "categories": [
+        "National",
+        "Obituary",
+        "Agnes Harriet Ewuradjoa-Kakraba Katsina Carr"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Education Ministry urges CHASS to reopen schools on January 5",
       "link": "https://www.myjoyonline.com/education-ministry-urges-chass-to-reopen-schools-on-january-5/",
       "source": "MyJoyOnline",
@@ -28,56 +148,11 @@ window.GDC_PAPERS = {
       "summary": "The Ministry of Education has urged the Conference of Heads of Assisted Secondary Schools (CHASS) to ensure that schools reopen on Tuesday, January 5, 2027, in line with the approved…",
       "categories": [
         "Education",
+        "HP News 2",
         "National",
         "CHASS",
         "Education Ministry",
         "SHS"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "New GPHA acting Director-General pledges operational reforms as he assumes office",
-      "link": "https://www.myjoyonline.com/new-gpha-acting-director-general-pledges-operational-reforms-as-he-assumes-office/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T14:27:29.000Z",
-      "summary": "The Acting Director-General of the Ghana Ports and Harbours Authority, Tebon Zumah, has pledged to work closely with the government, management, staff and industry stakeholders to address…",
-      "categories": [
-        "Business",
-        "HP Business 3",
-        "National",
-        "News",
-        "Acting GPHA Director-General",
-        "port reforms",
-        "Tebon Zumah"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Gov’t announces 2027 public holidays; Constitution Day, Independence Day to be observed on different dates",
-      "link": "https://www.myjoyonline.com/govt-announces-2027-public-holidays-constitution-day-independence-day-to-be-observed-on-different-dates/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T14:24:13.000Z",
-      "summary": "The Ministry of the Interior has released the list of statutory public holidays and commemorative days for 2027, outlining the dates on which Ghanaians will observe major national…",
-      "categories": [
-        "National",
-        "Constitution day",
-        "Government",
-        "Holidays"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Mahama third-term debate appears orchestrated – Nana Akomea",
-      "link": "https://www.myjoyonline.com/mahama-third-term-debate-appears-orchestrated-nana-akomea/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T14:17:22.000Z",
-      "summary": "The New Patriotic Party (NPP) has questioned the circumstances surrounding renewed discussions about a possible third term for President John Dramani Mahama, alleging that the debate is…",
-      "categories": [
-        "News",
-        "Politics",
-        "Mahama third-term debate",
-        "Nana Akomea",
-        "NPP"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -93,34 +168,6 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-      "link": "https://www.myjoyonline.com/russia-and-ukraine-carry-out-deadly-strikes-ahead-of-new-year-ceasefire/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T14:10:23.000Z",
-      "summary": "Russia and Ukraine have traded deadly strikes on each other, hours before a two-day ceasefire is due to come into force to mark the new year.",
-      "categories": [
-        "International",
-        "Russia",
-        "Strike",
-        "Ukraine"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Kind Hearted Beings CEO brings Christmas cheer to children at Achimota Abofu",
-      "link": "https://www.myjoyonline.com/kind-hearted-beings-ceo-brings-christmas-cheer-to-children-at-achimota-abofu/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T13:58:37.000Z",
-      "summary": "The Chief Executive Officer of Kind Hearted Beings, Barima Osei Asare, has brought Christmas cheer to children at Achimota Abofu in Accra through a community outreach initiative aimed at…",
-      "categories": [
-        "National",
-        "Achimota",
-        "Barima Osei Asare",
-        "Christmas"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Galamsey can fall by 90% under cooperative mining model, says rCOMSDEP coordinator",
       "link": "https://www.graphic.com.gh/news/general-news/galamsey-can-fall-by-90-under-cooperative-mining-model-says-rcomsdep-coordinator.html",
       "source": "Daily Graphic",
@@ -130,36 +177,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Creation of new regions driven by lobbying, not development – Governance analyst",
-      "link": "https://www.myjoyonline.com/creation-of-new-regions-driven-by-lobbying-not-development-governance-analyst/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T13:49:04.000Z",
-      "summary": "Government analyst and lecturer at the University of Professional Studies, Accra (UPSA), Nii Amartei Amartey, has questioned the growing demands for the creation of new region in Ghana…",
-      "categories": [
-        "National",
-        "News",
-        "Top Story",
-        "New region",
-        "Nii Amartei Amartey"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Creation of new regions driven by lobbying, not development – Government analyst",
-      "link": "https://www.myjoyonline.com/creation-of-new-regions-driven-by-lobbying-not-development-government-analyst/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T13:49:04.000Z",
-      "summary": "Government analyst and lecturer at the University of Professional Studies, Accra (UPSA), Nii Amartei Amartey, has questioned the growing demands for the creation of new region in Ghana…",
-      "categories": [
-        "National",
-        "News",
-        "Top Story",
-        "New region",
-        "Nii Amartei Amartey"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Tebon Zumah takes over as Acting GPHA Director-General",
@@ -210,17 +227,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/police-arrest-suspect-over-murder-of-43-year-old-at-hohoe-zongo.html",
       "source": "Daily Graphic",
       "published": "2026-12-30T09:51:45.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "CSA, ORC resolve cybersecurity licensing regulatory issues",
-      "link": "https://www.graphic.com.gh/news/general-news/csa-orc-resolve-cybersecurity-licensing-regulatory-issues.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-30T09:39:49.000Z",
       "summary": "",
       "categories": [
         "General News"
