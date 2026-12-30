@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-30T03:12:21.402Z",
+  "updated": "2026-12-30T03:32:22.632Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "The Chief Justice, the Constitution and the limits of geography: What Ghanaian law really requires (Part 2)",
+      "link": "https://www.myjoyonline.com/the-chief-justice-the-constitution-and-the-limits-of-geography-what-ghanaian-law-really-requires/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T03:25:04.000Z",
+      "summary": "Sequel to: “The North is not a tribe: Why geography cannot decide who leads — A story Ghana must hear” Part 1 made a cultural and historical point. Northern Ghana is not one tribe. It is…",
+      "categories": [
+        "Opinion",
+        "Chief Justice",
+        "Constiution",
+        "Ghana",
+        "Law"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Nana Agyei Ahyia: Family wants Latvia to revisit death probe",
       "link": "https://www.myjoyonline.com/nana-agyei-ahyia-family-wants-latvia-to-revisit-death-probe/",
@@ -118,22 +133,6 @@ window.GDC_PAPERS = {
         "forest",
         "forest guard",
         "Poachers"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "St. Andrew’s Catholic Church turns Christmas celebration into a night of love, unity and joy in Toronto",
-      "link": "https://www.myjoyonline.com/st-andrews-catholic-church-turns-christmas-celebration-into-a-night-of-love-unity-and-joy-in-toronto/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-29T23:16:00.000Z",
-      "summary": "Christmas 2026 will remain a memorable season for some Ghanaian leaders and members of St. Andrew’s Catholic Church in Etobicoke, Toronto, after a beautiful celebration brought together…",
-      "categories": [
-        "Diaspora",
-        "International",
-        "News",
-        "Christmas",
-        "St. Andrew’s Catholic Church",
-        "Toronto"
       ],
       "site": "https://www.myjoyonline.com/"
     },
