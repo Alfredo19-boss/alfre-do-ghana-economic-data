@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-30T16:50:30.404Z",
+  "updated": "2026-12-30T17:10:16.998Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,18 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ghana demands apology over Nigerian wrongly tagged Ghanaian in South Africa",
+      "link": "https://ghanaiantimes.com.gh/ghana-demands-apology-over-nigerian-wrongly-tagged-ghanaian-in-south-africa/",
+      "source": "Ghanaian Times",
+      "published": "2026-12-30T17:06:41.000Z",
+      "summary": "The Ghana High Commission in South Africa has demanded an immediate retraction and apology from the Mayor of Johannesburg, Mr Herman Mashaba, and DW Africa for wrongly identifying a…",
+      "categories": [
+        "Hot!",
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
     {
       "title": "NPP Karaga demands probe into alleged military escort for GETFund deputy administrator",
       "link": "https://www.myjoyonline.com/npp-karaga-demands-probe-into-alleged-military-escort-for-getfund-deputy-administrator/",
@@ -312,17 +324,6 @@ window.GDC_PAPERS = {
       "categories": [
         "Hot!",
         "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Andrea Kimi Antonelli: The Youngest F1 Driver in the Mercedes F1 Drivers Lineup",
-      "link": "https://ghanaiantimes.com.gh/andrea-kimi-antonelli-the-youngest-f1-driver-in-the-mercedes-f1-drivers-lineup/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-28T12:28:35.000Z",
-      "summary": "At 20, Antonelli has his name on the world championship trophy. He finished the 2026 season 101 points clear of Max Verstappen, and people still call him the kid at Mercedes. The word…",
-      "categories": [
-        "Technology"
       ],
       "site": "https://ghanaiantimes.com.gh/"
     }
