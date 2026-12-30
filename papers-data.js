@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-29T22:26:33.043Z",
+  "updated": "2026-12-30T00:11:33.533Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Upper West NPP Regional Secretary donates medical equipment, tricycle to three Sissala East facilities",
+      "link": "https://www.myjoyonline.com/upper-west-npp-regional-secretary-donates-medical-equipment-tricycle-to-three-sissala-east-facilities/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T22:48:00.000Z",
+      "summary": "Maternal healthcare delivery in the Sissala East Municipality has received a timely boost following the donation of essential medical equipment and a motor tricycle to three rural health…",
+      "categories": [
+        "News"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Jordan Ayew scores as Sheffield Draw at Derby",
       "link": "https://www.myjoyonline.com/jordan-ayew-scores-as-sheffield-draw-at-derby/",
@@ -125,20 +136,6 @@ window.GDC_PAPERS = {
         "Scholarships",
         "Students",
         "Walewale MP"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
-      "link": "https://www.myjoyonline.com/three-dead-after-storms-in-us-northeast-as-west-coast-braces-for-more-severe-weather/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-29T20:59:27.000Z",
-      "summary": "At least three people have died after a powerful nor'easter intensified into a bomb cyclone, pummelling the US East Coast with wind, rain and snow.",
-      "categories": [
-        "International",
-        "Storms",
-        "US",
-        "west coast"
       ],
       "site": "https://www.myjoyonline.com/"
     },
