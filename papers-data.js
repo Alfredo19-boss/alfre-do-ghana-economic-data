@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-30T12:29:24.212Z",
+  "updated": "2026-12-30T12:39:24.392Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,35 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ghana Sports Fund explores sports development partnership with Kayseri, Türkiye",
+      "link": "https://www.myjoyonline.com/ghana-sports-fund-explores-sports-development-partnership-with-kayseri-turkiye/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T12:34:43.000Z",
+      "summary": "The Administrator of the Ghana Sports Fund, Dr David Kofi Wuaku, has held talks with sports authorities in Kayseri, Türkiye, to explore opportunities for collaboration and knowledge-sharing…",
+      "categories": [
+        "National",
+        "News",
+        "Collaboration with Kayseri",
+        "Ghana Sports Fund",
+        "International sports"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Wuru emerges as security flashpoint amid concerns over jihadists infiltration along Ghana-Burkina Faso border",
+      "link": "https://www.myjoyonline.com/wuru-emerges-as-security-flashpoint-amid-concerns-over-jihadists-infiltration-along-ghana-burkina-faso-border/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T12:32:04.000Z",
+      "summary": "The border community of Wuru in the Sissala East District of the Upper West Region is emerging as a significant security flashpoint amid growing concerns over the activities of suspected…",
+      "categories": [
+        "Regional",
+        "Burkina Faso",
+        "Jihadist",
+        "Wuru"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Six dead during US East Coast storm as West Coast braces for own disruption",
       "link": "https://www.myjoyonline.com/six-dead-during-us-east-coast-storm-as-west-coast-braces-for-own-disruption/",
@@ -129,21 +158,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Galamsey fight must involve citizens, not government alone – Inusah Fuseini",
-      "link": "https://www.myjoyonline.com/galamsey-fight-must-involve-citizens-not-government-alone-inusah-fuseini/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T10:46:27.000Z",
-      "summary": "Former Tamale Central MP and Minister for Lands and Natural Resources, Inusah Fuseini, says the responsibility for ending illegal mining, popularly known as galamsey in the country, no…",
-      "categories": [
-        "HP News 7",
-        "National",
-        "Galamsey",
-        "Illegal mining",
-        "Inusah Fuseni"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Johannesburg arrest: Ghana High Commission says suspect is Nigerian, not Ghanaian",
       "link": "https://www.graphic.com.gh/news/general-news/johannesburg-arrest-ghana-high-commission-says-suspect-is-nigerian-not-ghanaian.html",
       "source": "Daily Graphic",
@@ -153,20 +167,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "CADEG calls for expansion of mass transit and safer urban transport systems to tackle congestion",
-      "link": "https://www.myjoyonline.com/cadeg-calls-for-expansion-of-mass-transit-and-safer-urban-transport-systems-to-tackle-congestion/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T10:02:31.000Z",
-      "summary": "The President of the Chamber of Automobile Dealership Ghana (CADEG), Obrempong Nana Adu Bonsu Agyekum Prempeh, has urged Ghana to expand urban mass transit systems and develop safer walking…",
-      "categories": [
-        "National",
-        "Transport",
-        "CADEG",
-        "Metro mass transit"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Police arrest suspect over murder of 43-year-old at Hohoe Zongo",
