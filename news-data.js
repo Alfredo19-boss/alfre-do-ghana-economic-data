@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-30T11:58:54.282Z",
+  "updated": "2026-12-30T12:08:53.779Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Finding Mortgages Too Expensive? A Joint-Income Ownership Mortgage Could Be Your Leeway Out",
+      "link": "https://thehighstreetjournal.com/finding-mortgages-too-expensive-a-joint-income-ownership-mortgage-could-be-your-leeway-out/",
+      "source": "The High Street Journal",
+      "published": "2026-12-30T12:01:00.000Z",
+      "summary": "Absa’s Prosper Akoto encourages couples to combine their incomes when applying for mortgages, arguing that joint-income financing can improve affordability, increase borrowing capacity and…"
+    },
     {
       "title": "F-Line Housing Project: SSNIT’s conflicting figures raise fresh questions about a GH¢61.7m investment",
       "link": "https://www.ghanabusinessnews.com/2026/12/30/f-line-housing-project-ssnits-conflicting-figures-raise-fresh-questions-about-a-gh%c2%a261-7m-investment/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-24T13:12:00.000Z",
       "summary": "Zenith Bank Ghana has officially ushered in the Christmas season with the illumination of its head office, Zenith Heights, following an earlier festive light-up initiative undertaken in…"
-    },
-    {
-      "title": "The December Economy Nobody Sees: One Person’s Salary Supports Several Lives",
-      "link": "https://thehighstreetjournal.com/the-december-economy-nobody-sees-one-persons-salary-supports-several-lives/",
-      "source": "The High Street Journal",
-      "published": "2026-12-24T13:08:00.000Z",
-      "summary": "Behind many Ghanaian paycheques are several dependants whose livelihoods reveal the economic importance of family support and its implications for workers’ own long-term financial security."
     }
   ]
 };

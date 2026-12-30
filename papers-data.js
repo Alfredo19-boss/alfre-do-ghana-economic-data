@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-30T11:59:24.150Z",
+  "updated": "2026-12-30T12:09:24.336Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Able to tell: PWD journalists telling the story despite it all",
+      "link": "https://www.myjoyonline.com/able-to-tell-pwd-journalists-telling-the-story-despite-it-all/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T12:01:12.000Z",
+      "summary": "On this Monday morning, Ivan Heathcote-Fumador sits at the Ultimate FM newsroom, across his desk, and on his laptop.",
+      "categories": [
+        "Features",
+        "Able to Tell",
+        "PWD journalists",
+        "story"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Komfo Anokye Teaching Hospital dismisses claims of 15% 13th-month salary proposal as misleading",
       "link": "https://www.graphic.com.gh/news/general-news/komfo-anokye-teaching-hospital-dismisses-claims-of-15-13th-month-salary-proposal-as-misleading.html",
@@ -167,21 +181,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "TCDA opens Volta Regional Office in Ho, creates jobs for 15 young people",
-      "link": "https://www.myjoyonline.com/tcda-opens-volta-regional-office-in-ho-creates-jobs-for-15-young-people/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T09:45:00.000Z",
-      "summary": "The Tree Crops Development Authority (TCDA) has opened its Volta Regional Office in Ho, creating employment opportunities for 15 young people from the Region. The office forms part of the…",
-      "categories": [
-        "Events",
-        "Health",
-        "Ho",
-        "TCDA",
-        "Volta regional office"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "CSA, ORC resolve cybersecurity licensing regulatory issues",
