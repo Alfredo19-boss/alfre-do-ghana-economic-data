@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-30T14:09:24.337Z",
+  "updated": "2026-12-30T14:19:25.895Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,31 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "See all the public holidays in Ghana in 2027",
+      "link": "https://www.graphic.com.gh/news/general-news/see-all-the-public-holidays-in-ghana-in-2027.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-30T14:14:05.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+      "link": "https://www.myjoyonline.com/russia-and-ukraine-carry-out-deadly-strikes-ahead-of-new-year-ceasefire/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T14:10:23.000Z",
+      "summary": "Russia and Ukraine have traded deadly strikes on each other, hours before a two-day ceasefire is due to come into force to mark the new year.",
+      "categories": [
+        "International",
+        "Russia",
+        "Strike",
+        "Ukraine"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Kind Hearted Beings CEO brings Christmas cheer to children at Achimota Abofu",
       "link": "https://www.myjoyonline.com/kind-hearted-beings-ceo-brings-christmas-cheer-to-children-at-achimota-abofu/",
@@ -46,6 +71,21 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
+      "title": "Creation of new regions driven by lobbying, not development – Governance analyst",
+      "link": "https://www.myjoyonline.com/creation-of-new-regions-driven-by-lobbying-not-development-governance-analyst/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T13:49:04.000Z",
+      "summary": "Government analyst and lecturer at the University of Professional Studies, Accra (UPSA), Nii Amartei Amartey, has questioned the growing demands for the creation of new region in Ghana…",
+      "categories": [
+        "National",
+        "News",
+        "Top Story",
+        "New region",
+        "Nii Amartei Amartey"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Creation of new regions driven by lobbying, not development – Government analyst",
       "link": "https://www.myjoyonline.com/creation-of-new-regions-driven-by-lobbying-not-development-government-analyst/",
       "source": "MyJoyOnline",
@@ -68,9 +108,13 @@ window.GDC_PAPERS = {
       "summary": "Ghanaians will enter 2027 with higher electricity and water tariffs, a nationwide ban on Styrofoam and new rules on banking, road safety, and travel, as a series of government and…",
       "categories": [
         "Analysis",
+        "HP News 5",
         "HP Research 1",
         "National",
-        "News"
+        "News",
+        "2017",
+        "Ghana",
+        "Tariff hikes"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -101,8 +145,8 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Kusaug Region debate: We don’t need more regions; empower districts instead – Government Analyst",
-      "link": "https://www.myjoyonline.com/kusaug-region-debate-we-dont-need-more-regions-empower-districts-instead-government-analyst/",
+      "title": "Kusaug Region debate: We don’t need more regions; empower districts instead – Governance Analyst",
+      "link": "https://www.myjoyonline.com/kusaug-region-debate-we-dont-need-more-regions-empower-districts-instead-governance-analyst/",
       "source": "MyJoyOnline",
       "published": "2026-12-30T12:55:53.000Z",
       "summary": "Government analyst and lecturer at the University of Professional Studies, Accra (UPSA), Nii Amartei Amartey, says Ghana does not need additional administrative regions, arguing that…",
@@ -118,46 +162,19 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Ghana Sports Fund explores sports development partnership with Kayseri, Türkiye",
-      "link": "https://www.myjoyonline.com/ghana-sports-fund-explores-sports-development-partnership-with-kayseri-turkiye/",
+      "title": "Kusaug Region debate: We don’t need more regions; empower districts instead – Government Analyst",
+      "link": "https://www.myjoyonline.com/kusaug-region-debate-we-dont-need-more-regions-empower-districts-instead-government-analyst/",
       "source": "MyJoyOnline",
-      "published": "2026-12-30T12:34:43.000Z",
-      "summary": "The Administrator of the Ghana Sports Fund, Dr David Kofi Wuaku, has held talks with sports authorities in Kayseri, Türkiye, to explore opportunities for collaboration and knowledge-sharing…",
+      "published": "2026-12-30T12:55:53.000Z",
+      "summary": "Government analyst and lecturer at the University of Professional Studies, Accra (UPSA), Nii Amartei Amartey, says Ghana does not need additional administrative regions, arguing that…",
       "categories": [
+        "HP News 1",
         "National",
         "News",
-        "Collaboration with Kayseri",
-        "Ghana Sports Fund",
-        "International sports"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Wuru emerges as security flashpoint amid concerns over jihadists infiltration along Ghana-Burkina Faso border",
-      "link": "https://www.myjoyonline.com/wuru-emerges-as-security-flashpoint-amid-concerns-over-jihadists-infiltration-along-ghana-burkina-faso-border/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T12:32:04.000Z",
-      "summary": "The border community of Wuru in the Sissala East District of the Upper West Region is emerging as a significant security flashpoint amid growing concerns over the activities of suspected…",
-      "categories": [
-        "In Focus",
-        "Regional",
-        "Burkina Faso",
-        "Jihadist",
-        "Wuru"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Six dead during US East Coast storm as West Coast braces for own disruption",
-      "link": "https://www.myjoyonline.com/six-dead-during-us-east-coast-storm-as-west-coast-braces-for-own-disruption/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T12:23:45.000Z",
-      "summary": "At least six people have died in recent incidents linked to a powerful storm that has pummelled the US East Coast with wind, rain and snow.",
-      "categories": [
-        "International",
-        "East Coast",
-        "US",
-        "west coast"
+        "Districts",
+        "Kusaug Region",
+        "Nii Amartei Amartey",
+        "Regions"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -227,17 +244,6 @@ window.GDC_PAPERS = {
         "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Eight MRI machines, 10 CT scanners: MahamaCares to equip 14 hospitals from February 2027",
-      "link": "https://www.graphic.com.gh/news/general-news/eight-mri-machines-10-ct-scanners-mahamacares-to-equip-14-hospitals-from-february-2027.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-30T09:26:13.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "Forwarded messages and shared phones: Staying safe when betting online",

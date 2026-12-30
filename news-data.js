@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-30T14:08:55.626Z",
+  "updated": "2026-12-30T14:18:54.472Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Catching Market Rigging in 48 Hours: Data Providers Turned Into Financial Crime Watchdogs",
+      "link": "https://thehighstreetjournal.com/catching-market-rigging-in-48-hours-data-providers-turned-into-financial-crime-watchdogs/",
+      "source": "The High Street Journal",
+      "published": "2026-12-30T14:12:00.000Z",
+      "summary": "Ghana’s SEC framework deputizes financial data vendors as market crime watchdogs. Providers must report suspected insider trading, manipulation, or abuse within two business days, supported…"
+    },
     {
       "title": "The Promise of a Christmas Gift: When Does the Law Hold Us to Our Word?",
       "link": "https://thehighstreetjournal.com/the-promise-of-a-christmas-gift-when-does-the-law-hold-us-to-our-word/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-24T15:55:40.000Z",
       "summary": "The Cyber Security Authority (CSA) and the Office of the Registrar of Companies (ORC) have resolved regulatory issues concerning licensing requirements for companies providing cybersecurity…"
-    },
-    {
-      "title": "Are We Excited About Christmas or Just Happy to Be Away From Work?",
-      "link": "https://thehighstreetjournal.com/are-we-excited-about-christmas-or-just-happy-to-be-away-from-work/",
-      "source": "The High Street Journal",
-      "published": "2026-12-24T15:09:00.000Z",
-      "summary": "Beyond the excitement of Christmas lies a deeper question about whether the time and income workers sacrifice throughout the year translate into better, fulfilling lives."
     }
   ]
 };
