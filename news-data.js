@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-30T18:39:46.789Z",
+  "updated": "2026-12-30T18:59:53.413Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "MTN Ghana becomes first approved operator to begin nationwide 5G trials",
+      "link": "https://www.myjoyonline.com/mtn-ghana-becomes-first-approved-operator-to-begin-nationwide-5g-trials/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T18:56:45.000Z",
+      "summary": "MTN Ghana has commenced 5G network technology trials across the country, becoming the first of the companies approved by the National Communications Authority (NCA) to begin testing, as…"
+    },
     {
       "title": "Bawa Rock donates GH¢750,000 to settle bills of needy KATH patients",
       "link": "https://www.myjoyonline.com/bawa-rock-donates-gh%c2%a2750000-to-settle-bills-of-needy-kath-patients/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-25T05:00:00.000Z",
       "summary": "Martell is bringing four days of music, rooftop entertainment, cocktail experiences and cultural activities to AfroFuture's new Future Club in Accra from December 28 to 31, 2026."
-    },
-    {
-      "title": "Ghana’s Port Clearance Reforms Face Implementation Hurdles As Shipping Lines Demand Safeguards",
-      "link": "https://thehighstreetjournal.com/ghanas-port-clearance-reforms-face-implementation-hurdles-as-shipping-lines-demand-safeguards/",
-      "source": "The High Street Journal",
-      "published": "2026-12-25T05:00:00.000Z",
-      "summary": "Ghana’s port clearance reforms could reduce import costs and delays, but maritime stakeholders want clear guidelines to protect contractual obligations, cargo security and operational…"
     }
   ]
 };

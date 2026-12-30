@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-30T18:40:17.001Z",
+  "updated": "2026-12-30T19:00:18.687Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,40 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "MTN Ghana becomes first approved operator to begin nationwide 5G trials",
+      "link": "https://www.myjoyonline.com/mtn-ghana-becomes-first-approved-operator-to-begin-nationwide-5g-trials/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T18:56:45.000Z",
+      "summary": "MTN Ghana has commenced 5G network technology trials across the country, becoming the first of the companies approved by the National Communications Authority (NCA) to begin testing, as…",
+      "categories": [
+        "Business",
+        "HP Business 1",
+        "National",
+        "Telecom",
+        "5G",
+        "MTN",
+        "Nationwide"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Kusaug Region debate: Ghana risks creating ‘micro regions’ if demands are not checked – Prof Agyemang-Duah",
+      "link": "https://www.myjoyonline.com/kusaug-region-debate-ghana-risks-creating-micro-regions-if-demands-are-not-checked-prof-agyemang-duah/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T18:50:08.000Z",
+      "summary": "Governance analyst, Professor Baffour Agyemang-Duah, has warned that Ghana risks creating what he describes as “micro regions” if demands for the creation of new regions are not carefully…",
+      "categories": [
+        "National",
+        "News",
+        "Top Story",
+        "Ghana",
+        "Kusaug Region debate",
+        "micro regions",
+        "Professor Baffour Agyemang-Duah"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Entering 2027: Do you have a plan or just a prophecy?",
       "link": "https://www.myjoyonline.com/entering-2027-do-you-have-a-plan-or-just-a-prophecy/",
@@ -111,37 +145,6 @@ window.GDC_PAPERS = {
         "Flydubai",
         "Trial",
         "UAE"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana building cost inflation holds at 5.5% in November – GSS",
-      "link": "https://www.myjoyonline.com/ghana-building-cost-inflation-holds-at-5-5-in-november-gss/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T18:07:22.000Z",
-      "summary": "Ghana’s building cost inflation remained unchanged at 5.5% in November 2026, as rising prices of construction materials and equipment continued to put pressure on building projects. The…",
-      "categories": [
-        "Business",
-        "National",
-        "Real Estate",
-        "building cost",
-        "GSS",
-        "Inflation"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Bishop says more than 30 Christians beheaded in Mozambique",
-      "link": "https://www.myjoyonline.com/bishop-says-more-than-30-christians-beheaded-in-mozambique/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T17:39:55.000Z",
-      "summary": "A Catholic bishop has told the BBC that the bodies of 34 people have been found beheaded after being abducted by gunmen from three churches at a remote village in northern Mozambique.",
-      "categories": [
-        "Africa",
-        "International",
-        "News",
-        "Christians",
-        "Mozambique"
       ],
       "site": "https://www.myjoyonline.com/"
     },
