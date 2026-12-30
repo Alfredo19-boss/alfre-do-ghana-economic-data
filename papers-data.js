@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-30T06:42:20.890Z",
+  "updated": "2026-12-30T06:52:20.737Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,18 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Former immigration officer launches NaCCA-approved core literature book to boost literacy in Upper West",
+      "link": "https://www.myjoyonline.com/former-immigration-officer-launches-nacca-approved-core-literature-book-to-boost-literacy-in-upper-west/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T06:45:06.000Z",
+      "summary": "Educators, traditional leaders and political figures gathered in Wa on Monday to launch Golden Basket of Core Literature, a new supplementary textbook designed to help senior high and…",
+      "categories": [
+        "Education",
+        "News"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "From Bole to the professorial heights: The academic journey of Daniel Dramani Kipo-Sunyehzi",
       "link": "https://www.myjoyonline.com/from-bole-to-the-professorial-heights-the-academic-journey-of-daniel-dramani-kipo-sunyehzi/",
@@ -40,8 +52,7 @@ window.GDC_PAPERS = {
       "summary": "The National Service Poultry Farm has sold 25,000 chickens on the market this Christmas, President John Mahama has disclosed, announcing that he has directed Ghana Exim Bank to support the…",
       "categories": [
         "Agribusiness",
-        "Business",
-        "In Focus"
+        "Business"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -52,6 +63,9 @@ window.GDC_PAPERS = {
       "published": "2026-12-30T06:09:00.000Z",
       "summary": "As Professor H. Kwasi Prempeh, Executive Director of the Centre for Democratic Development (CDD-Ghana), faces possible proceedings before Parliament’s Committee of Privileges and…",
       "categories": [
+        "HP Opinion 1",
+        "In Focus",
+        "News",
         "Opinion",
         "Free speech",
         "Parliament",
@@ -107,23 +121,6 @@ window.GDC_PAPERS = {
       "categories": [
         "HP News 9",
         "News"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "UK slashes graduate visa period from two years to 18 months",
-      "link": "https://www.myjoyonline.com/uk-slashes-graduate-visa-period-from-two-years-to-18-months/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T05:14:00.000Z",
-      "summary": "International students completing eligible courses in the United Kingdom will have six months less to remain and work in the country after graduation, following a reduction in the duration…",
-      "categories": [
-        "HP News 10",
-        "International",
-        "News",
-        "Education",
-        "Graduate",
-        "UK",
-        "visa"
       ],
       "site": "https://www.myjoyonline.com/"
     },
