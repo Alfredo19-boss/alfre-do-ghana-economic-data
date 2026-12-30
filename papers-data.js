@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-30T20:20:18.901Z",
+  "updated": "2026-12-30T20:30:18.306Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -25,7 +25,7 @@ window.GDC_PAPERS = {
       "link": "https://www.myjoyonline.com/former-gambia-and-mali-trainer-tom-saintfiet-set-to-succeed-carlos-queiroz-as-black-stars-coach/",
       "source": "MyJoyOnline",
       "published": "2026-12-30T19:55:08.000Z",
-      "summary": "Former Gambia and Mali trainer Tom Saintfiet is set to be appointed as the new head coach of the Black Stars. The fifty-three year-old beat competition from the Panama coach, Thomas…",
+      "summary": "Former Gambia and Mali trainer Tom Saintfiet is set to be appointed as the new head coach of the Black Stars. The fifty-three-year-old beat competition from the Panama coach, Thomas…",
       "categories": [
         "Comp. Sports",
         "Football",
@@ -93,6 +93,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-30T18:50:08.000Z",
       "summary": "Governance analyst, Professor Baffour Agyemang-Duah, has warned that Ghana risks creating what he describes as “micro regions” if demands for the creation of new regions are not carefully…",
       "categories": [
+        "HP News 2",
         "National",
         "News",
         "Top Story",
