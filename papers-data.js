@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-30T14:29:24.175Z",
+  "updated": "2026-12-30T14:39:24.381Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,38 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Education Ministry urges CHASS to reopen schools on January 5",
+      "link": "https://www.myjoyonline.com/education-ministry-urges-chass-to-reopen-schools-on-january-5/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T14:33:15.000Z",
+      "summary": "The Ministry of Education has urged the Conference of Heads of Assisted Secondary Schools (CHASS) to ensure that schools reopen on Tuesday, January 5, 2027, in line with the approved…",
+      "categories": [
+        "Education",
+        "National",
+        "CHASS",
+        "Education Ministry",
+        "SHS"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "New GPHA acting Director-General pledges operational reforms as he assumes office",
+      "link": "https://www.myjoyonline.com/new-gpha-acting-director-general-pledges-operational-reforms-as-he-assumes-office/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T14:27:29.000Z",
+      "summary": "The Acting Director-General of the Ghana Ports and Harbours Authority, Tebon Zumah, has pledged to work closely with the government, management, staff and industry stakeholders to address…",
+      "categories": [
+        "Business",
+        "HP Business 3",
+        "National",
+        "News",
+        "Acting GPHA Director-General",
+        "port reforms",
+        "Tebon Zumah"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Gov’t announces 2027 public holidays; Constitution Day, Independence Day to be observed on different dates",
       "link": "https://www.myjoyonline.com/govt-announces-2027-public-holidays-constitution-day-independence-day-to-be-observed-on-different-dates/",
@@ -130,24 +162,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "16 changes, including bans and tariff hikes, taking effect in Ghana from January 2027",
-      "link": "https://www.myjoyonline.com/16-changes-including-bans-and-tariff-hikes-taking-effect-in-ghana-from-january-2027/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T13:37:45.000Z",
-      "summary": "Ghanaians will enter 2027 with higher electricity and water tariffs, a nationwide ban on Styrofoam and new rules on banking, road safety, and travel, as a series of government and…",
-      "categories": [
-        "Analysis",
-        "HP News 5",
-        "HP Research 1",
-        "National",
-        "News",
-        "2017",
-        "Ghana",
-        "Tariff hikes"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Tebon Zumah takes over as Acting GPHA Director-General",
       "link": "https://www.graphic.com.gh/news/general-news/tebon-zumah-takes-over-as-acting-gpha-director-general.html",
       "source": "Daily Graphic",
@@ -157,21 +171,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "EPA to allow 3–6-month transition for styrofoam ban before arrests",
-      "link": "https://www.myjoyonline.com/epa-to-allow-3-6-month-transition-for-styrofoam-ban-before-arrests/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T12:57:26.000Z",
-      "summary": "The Environmental Protection Authority (EPA) has outlined a phased approach to enforcing the ban on styrofoam products, which takes effect on January 1, 2027, indicating that businesses…",
-      "categories": [
-        "HP News 9",
-        "National",
-        "Enforcement",
-        "EPA",
-        "styrofoam"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Komfo Anokye Teaching Hospital dismisses claims of 15% 13th-month salary proposal as misleading",

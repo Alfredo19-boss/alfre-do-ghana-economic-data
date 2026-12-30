@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-30T14:28:53.768Z",
+  "updated": "2026-12-30T14:38:54.412Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "New GPHA acting Director-General pledges operational reforms as he assumes office",
+      "link": "https://www.myjoyonline.com/new-gpha-acting-director-general-pledges-operational-reforms-as-he-assumes-office/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T14:27:29.000Z",
+      "summary": "The Acting Director-General of the Ghana Ports and Harbours Authority, Tebon Zumah, has pledged to work closely with the government, management, staff and industry stakeholders to address…"
+    },
     {
       "title": "Catching Market Rigging in 48 Hours: Data Providers Turned Into Financial Crime Watchdogs",
       "link": "https://thehighstreetjournal.com/catching-market-rigging-in-48-hours-data-providers-turned-into-financial-crime-watchdogs/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-24T16:01:56.000Z",
       "summary": "KGL Technology Ltd has disputed claims that it has reached a new agreement with the National Lottery Authority (NLA), insisting that negotiations between the two parties are still ongoing…"
-    },
-    {
-      "title": "CSA, ORC resolve dispute over cybersecurity service licensing",
-      "link": "https://www.myjoyonline.com/csa-orc-resolve-dispute-over-cybersecurity-service-licensing/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-24T15:55:40.000Z",
-      "summary": "The Cyber Security Authority (CSA) and the Office of the Registrar of Companies (ORC) have resolved regulatory issues concerning licensing requirements for companies providing cybersecurity…"
     }
   ]
 };
