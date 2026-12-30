@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-30T10:59:24.829Z",
+  "updated": "2026-12-30T11:09:24.736Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -27,6 +27,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-30T10:46:27.000Z",
       "summary": "Former Tamale Central MP and Minister for Lands and Natural Resources, Inusah Fuseini, says the responsibility for ending illegal mining, popularly known as galamsey in the country, no…",
       "categories": [
+        "HP News 7",
         "National",
         "Galamsey",
         "Illegal mining",

@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-30T10:58:54.399Z",
+  "updated": "2026-12-30T11:08:54.041Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Intra-African Trade Share Falls Despite Push for Regional Integration",
+      "link": "https://thehighstreetjournal.com/intra-african-trade-share-falls/",
+      "source": "The High Street Journal",
+      "published": "2026-12-30T11:01:23.000Z",
+      "summary": "Intra-African merchandise trade accounted for 15% of the continent’s total merchandise trade in 2025, down two percentage points from 201"
+    },
     {
       "title": "SEC Gives Industry Players 24-Hour Ultimatum to Report Cyber Attacks, Data Breaches & Outages",
       "link": "https://thehighstreetjournal.com/sec-gives-industry-players-24-hour-ultimatum-to-report-cyber-attacks-data-breaches-outages/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-24T12:24:11.000Z",
       "summary": "The latest transition is grounded in Article 144(6) of the 1992 Constitution, which provides for the most senior Justice of the Supreme Court to perform the functions of the Chief Justice…"
-    },
-    {
-      "title": "Bridging Spirits and Capital: How CaskX Transformed Bourbon Investment in 2026",
-      "link": "https://thehighstreetjournal.com/bridging-spirits-and-capital-how-caskx-transformed-bourbon-investment-in-2026/",
-      "source": "The High Street Journal",
-      "published": "2026-12-24T11:30:25.000Z",
-      "summary": "CaskX expanded its whiskey investment platform in 2026 through wealth management partnerships, personalised client experiences, portfolio diversification and industry engagements, while…"
     }
   ]
 };
