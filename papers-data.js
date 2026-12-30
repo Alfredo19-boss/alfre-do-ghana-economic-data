@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-30T02:52:20.883Z",
+  "updated": "2026-12-30T03:02:22.442Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -32,6 +32,19 @@ window.GDC_PAPERS = {
         "Death probe",
         "Latvia",
         "Nana Agyei Ahyia"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Cubans tell of anxiety and fears over what could follow US strikes",
+      "link": "https://www.myjoyonline.com/cubans-tell-of-anxiety-and-fears-over-what-could-follow-us-strikes/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T01:49:00.000Z",
+      "summary": "Within two hours of the air strike at a warehouse in the Port of Havana, state security agents knocked at Manuel Cuesta Morúa’s door in Alamar, outside the Cuban capital. The prominent…",
+      "categories": [
+        "International",
+        "Cuba",
+        "US. attack"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -80,15 +93,16 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Cubans tell of anxiety and fears over what could follow US strikes",
-      "link": "https://www.myjoyonline.com/cubans-tell-of-anxiety-and-fears-over-what-could-follow-us-strikes/",
+      "title": "Two forest guards shot dead by poachers in 2026, only 28 of 722 galamsey suspects prosecuted",
+      "link": "https://www.myjoyonline.com/two-forest-guards-shot-dead-by-poachers-in-2026-only-28-of-722-galamsey-suspects-prosecuted/",
       "source": "MyJoyOnline",
       "published": "2026-12-29T23:28:00.000Z",
-      "summary": "Within two hours of the air strike at a warehouse in the Port of Havana, state security agents knocked at Manuel Cuesta Morúa’s door in Alamar, outside the Cuban capital. The prominent…",
+      "summary": "Two Ghanaian forest guards were shot dead by poachers in 2026, and nine other frontline staff were injured while protecting Ghana’s reserves, the Forestry Commission has said in its 2026…",
       "categories": [
-        "International",
-        "Cuba",
-        "US. attack"
+        "News",
+        "forest",
+        "forest guard",
+        "Poachers"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -120,20 +134,6 @@ window.GDC_PAPERS = {
         "Hospital",
         "Medical",
         "NPP"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ahmadiyya is the renaissance of Islam — Ameer declares at 94th Jalsa Salana",
-      "link": "https://www.myjoyonline.com/ahmadiyya-is-the-renaissance-of-islam-ameer-declares-at-94th-jalsa-salana/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-29T22:27:00.000Z",
-      "summary": "Thousands of faithful from all 16 regions of Ghana gathered at Baghe Ahmad — the Garden of Ahmad — at Pomadze, near Winneba Junction, for the 94th Jalsa Salana, the National Annual…",
-      "categories": [
-        "News",
-        "Ahmadiyya",
-        "Islam",
-        "Muslim"
       ],
       "site": "https://www.myjoyonline.com/"
     },
