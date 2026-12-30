@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-30T18:20:16.595Z",
+  "updated": "2026-12-30T18:30:17.540Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,38 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Education Ministry highlights 15 interventions in 2026, targets end to double-track system",
+      "link": "https://www.myjoyonline.com/education-ministry-highlights-15-interventions-in-2026-targets-end-to-double-track-system/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T18:25:40.000Z",
+      "summary": "The Ministry of Education has outlined 15 major interventions pursued by the government in 2026, including a US$331 million school infrastructure programme intended to address accommodation…",
+      "categories": [
+        "Education",
+        "Double Track",
+        "Education Ministry"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Black Star Comedy Experience – ‘You’re Ghana Laugh’ postponed",
+      "link": "https://www.myjoyonline.com/black-star-comedy-experience-youre-ghana-laugh-postponed/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T18:18:50.000Z",
+      "summary": "The organisers of the Black Star Comedy Experience, dubbed You’re Ghana Laugh, have announced the postponement of the event, which was scheduled for January 2, 2027, at the University of…",
+      "categories": [
+        "Arts and Culture",
+        "Comp. Entertainment",
+        "Events",
+        "HP Entertainment 2",
+        "Afro Admiral Inc",
+        "Black Star Comedy Experience",
+        "Comedy",
+        "L’Extase Ltd",
+        "You’re Ghana Laugh"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "‘I wish Ghanaians were paying more for water to improve supply’ – Stanley Martey",
       "link": "https://www.myjoyonline.com/i-wish-ghanaians-were-paying-more-for-water-to-improve-supply-stanley-martey/",
@@ -109,36 +141,6 @@ window.GDC_PAPERS = {
         "Bills",
         "GWL",
         "water supply"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghanaian reggae artist Educator Luntera set to release a 10-track album titled ‘Music in 2027’",
-      "link": "https://www.myjoyonline.com/ghanaian-reggae-artist-educator-luntera-set-to-release-a-10-track-album-titled-music-in-2027/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T17:30:00.000Z",
-      "summary": "Educator Luntera, known in private life as Prosper Luntera, is set to release a 10-track album titled Music in 2027, marking a significant milestone in his musical journey.",
-      "categories": [
-        "Music",
-        "National",
-        "Educator Luntera",
-        "reggae artist"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "GTP supports 567 maternity beds nationwide through 60th anniversary initiative",
-      "link": "https://www.myjoyonline.com/gtp-supports-567-maternity-beds-nationwide-through-60th-anniversary-initiative/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T17:27:26.000Z",
-      "summary": "Tex Styles Ghana Limited (TSG), producers of the GTP and Woodin African print brands, has concluded its 60th anniversary community initiative, extending support to maternity wards in…",
-      "categories": [
-        "National",
-        "News",
-        "60th anniversary community initiative",
-        "Ghana",
-        "GTP",
-        "maternity beds"
       ],
       "site": "https://www.myjoyonline.com/"
     },
