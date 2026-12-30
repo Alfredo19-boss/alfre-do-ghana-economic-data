@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-30T11:48:53.746Z",
+  "updated": "2026-12-30T11:58:54.282Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "F-Line Housing Project: SSNIT’s conflicting figures raise fresh questions about a GH¢61.7m investment",
+      "link": "https://www.ghanabusinessnews.com/2026/12/30/f-line-housing-project-ssnits-conflicting-figures-raise-fresh-questions-about-a-gh%c2%a261-7m-investment/",
+      "source": "Ghana Business News",
+      "published": "2026-12-30T11:55:02.000Z",
+      "summary": "The Social Security and National Insurance Trust (SSNIT) has offered fresh information about its troubled F-Line Housing Project, but rather than resolving concerns about the investment…"
+    },
     {
       "title": "The SSNIT real estate gamble: Billions of pension funds in bricks, empty towers and unanswered questions",
       "link": "https://www.ghanabusinessnews.com/2026/12/30/the-ssnit-real-estate-gamble-billions-of-pension-funds-in-bricks-empty-towers-and-unanswered-questions/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-24T13:08:00.000Z",
       "summary": "Behind many Ghanaian paycheques are several dependants whose livelihoods reveal the economic importance of family support and its implications for workers’ own long-term financial security."
-    },
-    {
-      "title": "Ghanaian Businesses Advised To Hedge Commodity Risks As Price Volatility Threatens Profit Margins",
-      "link": "https://thehighstreetjournal.com/ghanaian-businesses-advised-to-hedge-commodity-risks-as-price-volatility-threatens-profit-margins/",
-      "source": "The High Street Journal",
-      "published": "2026-12-24T12:26:00.000Z",
-      "summary": "Stanbic Bank Ghana's Oforiwaa Atipoe has urged businesses to adopt commodity price hedging, warning that unmanaged global price volatility threatens profit margins, cash flow and investment…"
     }
   ]
 };
