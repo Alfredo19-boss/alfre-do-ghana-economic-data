@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-30T10:39:23.525Z",
+  "updated": "2026-12-30T10:59:24.829Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Galamsey fight must involve citizens, not government alone – Inusah Fuseini",
+      "link": "https://www.myjoyonline.com/galamsey-fight-must-involve-citizens-not-government-alone-inusah-fuseini/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T10:46:27.000Z",
+      "summary": "Former Tamale Central MP and Minister for Lands and Natural Resources, Inusah Fuseini, says the responsibility for ending illegal mining, popularly known as galamsey in the country, no…",
+      "categories": [
+        "National",
+        "Galamsey",
+        "Illegal mining",
+        "Inusah Fuseni"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "CADEG calls for expansion of mass transit and safer urban transport systems to tackle congestion",
       "link": "https://www.myjoyonline.com/cadeg-calls-for-expansion-of-mass-transit-and-safer-urban-transport-systems-to-tackle-congestion/",
@@ -77,6 +91,17 @@ window.GDC_PAPERS = {
         "rubber processors"
       ],
       "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Police arrest suspect over murder of 43-year-old at Hohoe Zongo",
+      "link": "https://www.graphic.com.gh/news/general-news/police-arrest-suspect-over-murder-of-43-year-old-at-hohoe-zongo.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-30T09:51:45.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "TCDA opens Volta Regional Office in Ho, creates jobs for 15 young people",
@@ -139,19 +164,15 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "AI, robotics and languages: IFEST urges teacher preparation ahead of curriculum rollout",
-      "link": "https://www.myjoyonline.com/ai-robotics-and-languages-ifest-urges-teacher-preparation-ahead-of-curriculum-rollout/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T09:28:42.000Z",
-      "summary": "Ghana's plans to introduce artificial intelligence (AI), coding, computational thinking and additional language studies into basic education could expand learning opportunities for pupils…",
+      "title": "Property rate payments to go cashless from 2027 – Local Government Ministry",
+      "link": "https://www.graphic.com.gh/news/general-news/property-rate-payments-to-go-cashless-from-2027-local-government-ministry.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-30T09:04:21.000Z",
+      "summary": "",
       "categories": [
-        "Education",
-        "National",
-        "AI",
-        "IFEST",
-        "Robotics"
+        "General News"
       ],
-      "site": "https://www.myjoyonline.com/"
+      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "January 1 and 8, 2027 declared statutory public holidays",
@@ -216,28 +237,6 @@ window.GDC_PAPERS = {
       "summary": "",
       "categories": [
         "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "National Service allowance increased from GH¢750 to GH¢1200 - President Mahama",
-      "link": "https://www.graphic.com.gh/news/general-news/national-service-allowance-increased-from-ghc700-to-ghc1200-president-mahama.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-29T14:27:03.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Bakerz Relish offers free eye surgeries to 50 needy elderly people in Sunyani",
-      "link": "https://www.graphic.com.gh/news/education/bakerz-relish-offers-free-eye-surgeries-to-50-needy-elderly-people-in-sunyani.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-29T12:40:32.000Z",
-      "summary": "",
-      "categories": [
-        "Education"
       ],
       "site": "https://www.graphic.com.gh/"
     },
