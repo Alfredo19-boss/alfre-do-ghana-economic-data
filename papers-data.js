@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-30T11:19:24.331Z",
+  "updated": "2026-12-30T11:29:24.228Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,36 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Overuse of national stadia puts pressure on facilities – NSA boss",
+      "link": "https://www.myjoyonline.com/overuse-of-national-stadia-puts-pressure-on-facilities-nsa-boss/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T11:24:05.000Z",
+      "summary": "The Director-General of the National Sports Authority (NSA), Professor Emmanuel Osei-Sarpong, has attributed the pressure on national stadia to the frequent use of the facilities by…",
+      "categories": [
+        "Football",
+        "Sports",
+        "Ebenezer Mensah",
+        "Emmanuel Osei-Sarpong",
+        "NSA"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Question suspicious wealth before accepting donations – Muntaka tells clergy",
+      "link": "https://www.myjoyonline.com/question-suspicious-wealth-before-accepting-donations-muntaka-tells-clergy/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T11:21:07.000Z",
+      "summary": "The Minister for the Interior, Mohammed Muntaka Mubarak, has urged religious leaders to scrutinise the sources of wealth of individuals who make financial donations to churches and mosques…",
+      "categories": [
+        "National",
+        "Top Story",
+        "Clergy",
+        "Donations",
+        "Muntaka"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Galamsey fight must involve citizens, not government alone – Inusah Fuseini",
       "link": "https://www.myjoyonline.com/galamsey-fight-must-involve-citizens-not-government-alone-inusah-fuseini/",
@@ -131,22 +161,15 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "More revenue, no new taxes: What Ghana achieved together in 2026",
-      "link": "https://www.myjoyonline.com/more-revenue-no-new-taxes-what-ghana-achieved-together-in-2026/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T09:40:01.000Z",
-      "summary": "In a few days, 2026 will be behind us. Before the Ghana Revenue Authority turns to the work of a new year, I want to account to the people who paid for this one: the trader who registered…",
+      "title": "CSA, ORC resolve cybersecurity licensing regulatory issues",
+      "link": "https://www.graphic.com.gh/news/general-news/csa-orc-resolve-cybersecurity-licensing-regulatory-issues.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-30T09:39:49.000Z",
+      "summary": "",
       "categories": [
-        "Features",
-        "HP Business 2",
-        "HP News 5",
-        "News",
-        "Opinion",
-        "Ghana",
-        "More revenue",
-        "no new taxes"
+        "General News"
       ],
-      "site": "https://www.myjoyonline.com/"
+      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "RUPAG rebuts exporters’ claims over raw rubber ban",
@@ -161,19 +184,15 @@ window.GDC_PAPERS = {
       "site": "https://ghanaiantimes.com.gh/"
     },
     {
-      "title": "Politicians know how to fix Accra flooding but lack commitment – Nana Akomea",
-      "link": "https://www.myjoyonline.com/politicians-know-how-to-fix-accra-flooding-but-lack-commitment-nana-akomea/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T09:30:35.000Z",
-      "summary": "Third National Vice-Chairman of the New Patriotic Party (NPP), Nana Akomea, has blamed the persistent flooding in Accra and other unresolved national challenges on a lack of political will…",
+      "title": "Eight MRI machines, 10 CT scanners: MahamaCares to equip 14 hospitals from February 2027",
+      "link": "https://www.graphic.com.gh/news/general-news/eight-mri-machines-10-ct-scanners-mahamacares-to-equip-14-hospitals-from-february-2027.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-30T09:26:13.000Z",
+      "summary": "",
       "categories": [
-        "National",
-        "Accra",
-        "Accra Floods",
-        "Floodings",
-        "Nana Akomea"
+        "General News"
       ],
-      "site": "https://www.myjoyonline.com/"
+      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "Afenyo-Markin's New Year message: We will earn your support in 2028",
@@ -216,28 +235,6 @@ window.GDC_PAPERS = {
       "summary": "",
       "categories": [
         "Politics"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "President Mahama to cut sod for Ghana's biggest power plant in January",
-      "link": "https://www.graphic.com.gh/news/general-news/president-mahama-to-cut-sod-for-ghanas-biggest-power-plant-in-january.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-29T19:22:38.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Cheddar loses again as Supreme Court quashes High Court ruling on No. 1 Oxford Street building",
-      "link": "https://www.graphic.com.gh/news/general-news/supreme-court-quashes-justice-alifo-ruling-in-no-1-oxford-street-case.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-29T19:06:54.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
       ],
       "site": "https://www.graphic.com.gh/"
     },
