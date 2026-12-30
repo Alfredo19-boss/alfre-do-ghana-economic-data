@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-30T14:19:25.895Z",
+  "updated": "2026-12-30T14:29:24.175Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,35 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Gov’t announces 2027 public holidays; Constitution Day, Independence Day to be observed on different dates",
+      "link": "https://www.myjoyonline.com/govt-announces-2027-public-holidays-constitution-day-independence-day-to-be-observed-on-different-dates/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T14:24:13.000Z",
+      "summary": "The Ministry of the Interior has released the list of statutory public holidays and commemorative days for 2027, outlining the dates on which Ghanaians will observe major national…",
+      "categories": [
+        "National",
+        "Constitution day",
+        "Government",
+        "Holidays"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Mahama third-term debate appears orchestrated – Nana Akomea",
+      "link": "https://www.myjoyonline.com/mahama-third-term-debate-appears-orchestrated-nana-akomea/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T14:17:22.000Z",
+      "summary": "The New Patriotic Party (NPP) has questioned the circumstances surrounding renewed discussions about a possible third term for President John Dramani Mahama, alleging that the debate is…",
+      "categories": [
+        "News",
+        "Politics",
+        "Mahama third-term debate",
+        "Nana Akomea",
+        "NPP"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "See all the public holidays in Ghana in 2027",
       "link": "https://www.graphic.com.gh/news/general-news/see-all-the-public-holidays-in-ghana-in-2027.html",
@@ -141,40 +170,6 @@ window.GDC_PAPERS = {
         "Enforcement",
         "EPA",
         "styrofoam"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Kusaug Region debate: We don’t need more regions; empower districts instead – Governance Analyst",
-      "link": "https://www.myjoyonline.com/kusaug-region-debate-we-dont-need-more-regions-empower-districts-instead-governance-analyst/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T12:55:53.000Z",
-      "summary": "Government analyst and lecturer at the University of Professional Studies, Accra (UPSA), Nii Amartei Amartey, says Ghana does not need additional administrative regions, arguing that…",
-      "categories": [
-        "HP News 1",
-        "National",
-        "News",
-        "Districts",
-        "Kusaug Region",
-        "Nii Amartei Amartey",
-        "Regions"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Kusaug Region debate: We don’t need more regions; empower districts instead – Government Analyst",
-      "link": "https://www.myjoyonline.com/kusaug-region-debate-we-dont-need-more-regions-empower-districts-instead-government-analyst/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T12:55:53.000Z",
-      "summary": "Government analyst and lecturer at the University of Professional Studies, Accra (UPSA), Nii Amartei Amartey, says Ghana does not need additional administrative regions, arguing that…",
-      "categories": [
-        "HP News 1",
-        "National",
-        "News",
-        "Districts",
-        "Kusaug Region",
-        "Nii Amartei Amartey",
-        "Regions"
       ],
       "site": "https://www.myjoyonline.com/"
     },
