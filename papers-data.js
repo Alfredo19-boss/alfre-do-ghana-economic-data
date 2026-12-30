@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-30T21:40:18.455Z",
+  "updated": "2026-12-30T21:50:16.745Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Kusaug deserves a fair share of national development through a new region – Overlord’s spokesperson",
+      "link": "https://www.myjoyonline.com/kusaug-deserves-a-fair-share-of-national-development-through-a-new-region-overlords-spokesperson/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T21:46:07.000Z",
+      "summary": "Spokesperson for the Overlord of the Kusaug Traditional Area, David Adoliba, says the creation of a separate Kusaug Region will give residents a greater opportunity to benefit from national…",
+      "categories": [
+        "National",
+        "News",
+        "David Adoliba",
+        "Kusaug"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "MTN Ghana announces appointment of former Fidelity Bank MD Edward Oppong Effah as Independent Non-Executive Director",
       "link": "https://www.myjoyonline.com/mtn-ghana-announces-appointment-of-former-fidelity-bank-md-edward-oppong-effah-as-independent-non-executive-director/",
@@ -132,22 +146,6 @@ window.GDC_PAPERS = {
         "Kusaug Region debate",
         "micro regions",
         "Professor Baffour Agyemang-Duah"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Entering 2027: Do you have a plan or just a prophecy?",
-      "link": "https://www.myjoyonline.com/entering-2027-do-you-have-a-plan-or-just-a-prophecy/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T18:30:00.000Z",
-      "summary": "As 31st December approaches, many of us are preparing to go to church to cross over into 2027. We will pray, receive prophecies, make declarations and claim divine breakthroughs.",
-      "categories": [
-        "HP News 7",
-        "HP Opinion 2",
-        "National",
-        "Opinion",
-        "Plan",
-        "Prophecy"
       ],
       "site": "https://www.myjoyonline.com/"
     },
