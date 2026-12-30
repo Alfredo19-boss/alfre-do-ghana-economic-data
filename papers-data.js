@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-30T06:02:22.197Z",
+  "updated": "2026-12-30T06:12:23.224Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,33 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Government and Parliament must be careful not to make Professor Prempeh a martyr for free speech",
+      "link": "https://www.myjoyonline.com/government-and-parliament-must-be-careful-not-to-make-professor-prempeh-a-martyr-for-free-speech/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T06:09:00.000Z",
+      "summary": "As Professor H. Kwasi Prempeh, Executive Director of the Centre for Democratic Development (CDD-Ghana), faces possible proceedings before Parliament’s Committee of Privileges and…",
+      "categories": [
+        "Opinion",
+        "Free speech",
+        "Parliament",
+        "Prof Prempeh"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "President Mahama urges National Service personnel to sustain discipline after military training",
+      "link": "https://www.myjoyonline.com/president-mahama-urges-national-service-personnel-to-sustain-discipline-after-military-training/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T06:00:02.000Z",
+      "summary": "President John Mahama has urged graduates of the military training programme for National Service personnel to uphold the discipline acquired during the exercise as they return to their…",
+      "categories": [
+        "In Focus",
+        "National",
+        "News"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Dr Amaris Perbi releases Gospel-rooted Afrobeats single, ‘Victory’",
       "link": "https://www.myjoyonline.com/dr-amaris-perbi-releases-gospel-rooted-afrobeats-single-victory/",
@@ -102,38 +129,6 @@ window.GDC_PAPERS = {
         "Constiution",
         "Ghana",
         "Law"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Nana Agyei Ahyia: Family wants Latvia to revisit death probe",
-      "link": "https://www.myjoyonline.com/nana-agyei-ahyia-family-wants-latvia-to-revisit-death-probe/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T03:09:24.000Z",
-      "summary": "The family of Nana Agyei Ahyia, the Ghanaian student who died in Latvia, is demanding a fresh examination of the circumstances surrounding his death, insisting that the decision to close…",
-      "categories": [
-        "HP News 3",
-        "National",
-        "News",
-        "Death probe",
-        "Latvia",
-        "Nana Agyei Ahyia"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Mahama to cut sod for Ghana’s biggest power plant in January 2027 – Finance Minister",
-      "link": "https://www.myjoyonline.com/mahama-to-cut-sod-for-ghanas-biggest-power-plant-in-january-2027-finance-minister/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T02:22:00.000Z",
-      "summary": "Ghana’s ambition to expand its electricity generation capacity is moving towards implementation, with the government nearing the selection of a contractor for a 1,450-megawatt thermal power…",
-      "categories": [
-        "Energy",
-        "News",
-        "Top Story",
-        "Electricity",
-        "Mahama",
-        "Power"
       ],
       "site": "https://www.myjoyonline.com/"
     },
