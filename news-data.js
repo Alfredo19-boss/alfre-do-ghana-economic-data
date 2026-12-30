@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-30T09:58:53.886Z",
+  "updated": "2026-12-30T10:08:54.941Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,20 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "CADEG calls for expansion of mass transit and safer urban transport systems to tackle congestion",
+      "link": "https://www.myjoyonline.com/cadeg-calls-for-expansion-of-mass-transit-and-safer-urban-transport-systems-to-tackle-congestion/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T10:02:31.000Z",
+      "summary": "The President of the Chamber of Automobile Dealership Ghana (CADEG), Obrempong Nana Adu Bonsu Agyekum Prempeh, has urged Ghana to expand urban mass transit systems and develop safer walking…"
+    },
+    {
+      "title": "NPA’s fuel price floor cuts must translate into pump relief – Oil and Gas Expert",
+      "link": "https://www.myjoyonline.com/npas-fuel-price-floor-cuts-must-translate-into-pump-relief-oil-and-gas-expert/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T10:01:54.000Z",
+      "summary": "Oil and gas logistics and supply chain management expert, James Agbesi Kudozia, has urged Oil Marketing Companies (OMCs) to fully reflect reductions in the National Petroleum Authority's…"
+    },
     {
       "title": "Rubber Processors Association of Ghana disputes claims of no ready market for local rubber",
       "link": "https://www.myjoyonline.com/rubber-processors-association-of-ghana-disputes-claims-of-no-ready-market-for-local-rubber/",
@@ -1056,20 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-24T10:48:03.000Z",
       "summary": "Mr Akpaloo appeared in court early this morning, following the Court's decision last Tuesday to decline the prosecution's application for a warrant of arrest and grant him until today…"
-    },
-    {
-      "title": "Nearly $7 of Every $10 Ghana Earns From Exports Now Comes From Gold",
-      "link": "https://thehighstreetjournal.com/nearly-7-of-every-10-ghana-earns-from-exports-now-comes-from-gold/",
-      "source": "The High Street Journal",
-      "published": "2026-12-24T10:38:05.000Z",
-      "summary": "Gold accounted for nearly 70% of Ghana’s merchandise export earnings as Joe Jackson warned against relying on rising international prices to sustain recent economic gains."
-    },
-    {
-      "title": "Adu-Boahene and wife granted GH¢28.4m bail in GWCL contract case",
-      "link": "https://www.ghanabusinessnews.com/2026/12/24/adu-boahene-and-wife-granted-gh%c2%a228-4m-bail-in-gwcl-contract-case/",
-      "source": "Ghana Business News",
-      "published": "2026-12-24T08:27:47.000Z",
-      "summary": "Kwabena Adu-Boahene, former National Signals Bureau (NSB) Director-General, and his wife, Angela Adjei-Boateng, have been granted bail over an alleged GH¢28.4 million fraud involving a…"
     }
   ]
 };

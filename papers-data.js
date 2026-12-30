@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-30T09:59:23.988Z",
+  "updated": "2026-12-30T10:09:24.476Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,12 +21,56 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "CADEG calls for expansion of mass transit and safer urban transport systems to tackle congestion",
+      "link": "https://www.myjoyonline.com/cadeg-calls-for-expansion-of-mass-transit-and-safer-urban-transport-systems-to-tackle-congestion/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T10:02:31.000Z",
+      "summary": "The President of the Chamber of Automobile Dealership Ghana (CADEG), Obrempong Nana Adu Bonsu Agyekum Prempeh, has urged Ghana to expand urban mass transit systems and develop safer walking…",
+      "categories": [
+        "National",
+        "Transport",
+        "CADEG",
+        "Metro mass transit"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "NPA’s fuel price floor cuts must translate into pump relief – Oil and Gas Expert",
+      "link": "https://www.myjoyonline.com/npas-fuel-price-floor-cuts-must-translate-into-pump-relief-oil-and-gas-expert/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T10:01:54.000Z",
+      "summary": "Oil and gas logistics and supply chain management expert, James Agbesi Kudozia, has urged Oil Marketing Companies (OMCs) to fully reflect reductions in the National Petroleum Authority's…",
+      "categories": [
+        "Energy",
+        "HP News 6",
+        "National",
+        "James Agbesi Kudozia",
+        "NPA",
+        "Oil and Gas"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Empires die when people stop fearing them",
+      "link": "https://www.myjoyonline.com/empires-die-when-people-stop-fearing-them/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T09:57:20.000Z",
+      "summary": "On 23 September 1960, the Soviet leader Nikita Khrushchev took the podium of the United Nations General Assembly and demanded an immediate end to colonialism throughout the world. The…",
+      "categories": [
+        "Opinion",
+        "Ivan Lukachuk"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Rubber Processors Association of Ghana disputes claims of no ready market for local rubber",
       "link": "https://www.myjoyonline.com/rubber-processors-association-of-ghana-disputes-claims-of-no-ready-market-for-local-rubber/",
       "source": "MyJoyOnline",
       "published": "2026-12-30T09:55:15.000Z",
       "summary": "The Rubber Processors Association of Ghana (RUPAG) has disputed claims by rubber traders that domestic processors are failing to provide a ready market for locally produced rubber…",
       "categories": [
+        "Agribusiness",
+        "Business",
         "News",
         "ready market",
         "Rubber",
@@ -106,49 +150,6 @@ window.GDC_PAPERS = {
         "AI",
         "IFEST",
         "Robotics"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Price of petrol projected to drop by 3.58 % and diesel by 4.78 % from January 1 – COMAC",
-      "link": "https://www.myjoyonline.com/price-of-petrol-projected-to-drop-by-3-58-and-diesel-by-4-78-from-january-1-comac/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T09:27:29.000Z",
-      "summary": "Prices of petroleum products are expected to fall significantly at the pumps from January 1, 2027, offering some relief to motorists and businesses.",
-      "categories": [
-        "Energy",
-        "HP Business 1",
-        "National",
-        "Diesel",
-        "Fuel Prices",
-        "Petrol"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "The Hidden Tax of Piracy – How illegal streaming drains Africa of jobs, opportunity and creative output – like a tariff on its own culture",
-      "link": "https://www.myjoyonline.com/the-hidden-tax-of-piracy-how-illegal-streaming-drains-africa-of-jobs-opportunity-and-creative-output-like-a-tariff-on-its-own-culture/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T09:26:50.000Z",
-      "summary": "Creative expression is a human urge, but it can only become a full-time career when it is financially viable. Because of its fundamental importance, entire industries have been built around…",
-      "categories": [
-        "Arts and Culture"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Review GETFund funding for Free SHS to protect infrastructure spending – IFEST",
-      "link": "https://www.myjoyonline.com/review-getfund-funding-for-free-shs-to-protect-infrastructure-spending-ifest/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T09:20:08.000Z",
-      "summary": "The Executive Director of the Institute for Education Studies (IFEST), Dr Peter Anti Partey, has proposed allocating 30% of the Ghana Education Trust Fund (GETFund) resources to the Free…",
-      "categories": [
-        "Education",
-        "HP News 3",
-        "National",
-        "Free SHS funding",
-        "Infrastructure",
-        "threatens"
       ],
       "site": "https://www.myjoyonline.com/"
     },
