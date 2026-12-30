@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-30T11:29:24.228Z",
+  "updated": "2026-12-30T11:39:23.631Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,17 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Asanko Gold, Project C.U.R.E. equip 10 Ashanti health facilities with US$527,445 medical supplies",
+      "link": "https://www.graphic.com.gh/news/general-news/asanko-gold-project-c-u-r-e-equip-10-ashanti-health-facilities-with-us-527-445-medical-supplies.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-30T11:30:35.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
       "title": "Overuse of national stadia puts pressure on facilities – NSA boss",
       "link": "https://www.myjoyonline.com/overuse-of-national-stadia-puts-pressure-on-facilities-nsa-boss/",
       "source": "MyJoyOnline",
@@ -28,6 +39,7 @@ window.GDC_PAPERS = {
       "summary": "The Director-General of the National Sports Authority (NSA), Professor Emmanuel Osei-Sarpong, has attributed the pressure on national stadia to the frequent use of the facilities by…",
       "categories": [
         "Football",
+        "HP Sports 1",
         "Sports",
         "Ebenezer Mensah",
         "Emmanuel Osei-Sarpong",
@@ -224,17 +236,6 @@ window.GDC_PAPERS = {
       "summary": "",
       "categories": [
         "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Bawku: Give us our own regional administration separate from Upper East; President Mahama forwards Kusaug Traditonal Area petition to Council of State",
-      "link": "https://www.graphic.com.gh/news/politics/give-us-our-own-regional-administration-separate-from-upper-east-president-mahama-forwards-kusaug-traditonal-area-petition-to-council-of-state.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-30T08:13:47.000Z",
-      "summary": "",
-      "categories": [
-        "Politics"
       ],
       "site": "https://www.graphic.com.gh/"
     },
