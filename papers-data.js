@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-30T00:36:33.608Z",
+  "updated": "2026-12-30T00:41:32.914Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,22 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "St. Andrew’s Catholic Church turns Christmas celebration into a night of love, unity and joy in Toronto",
+      "link": "https://www.myjoyonline.com/st-andrews-catholic-church-turns-christmas-celebration-into-a-night-of-love-unity-and-joy-in-toronto/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T23:16:00.000Z",
+      "summary": "Christmas 2026 will remain a memorable season for some Ghanaian leaders and members of St. Andrew’s Catholic Church in Etobicoke, Toronto, after a beautiful celebration brought together…",
+      "categories": [
+        "Diaspora",
+        "International",
+        "News",
+        "Christmas",
+        "St. Andrew’s Catholic Church",
+        "Toronto"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Upper West NPP Regional Secretary donates medical equipment, tricycle to three Sissala East facilities",
       "link": "https://www.myjoyonline.com/upper-west-npp-regional-secretary-donates-medical-equipment-tricycle-to-three-sissala-east-facilities/",
@@ -125,21 +141,6 @@ window.GDC_PAPERS = {
         "National",
         "Kantanka",
         "Nana Kwadwo Safo Akofena"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "NASPA welcomes increase in National Service allowance from GH¢715 to GH¢1,200",
-      "link": "https://www.myjoyonline.com/naspa-welcomes-increase-in-national-service-allowance-from-gh%c2%a2715-to-gh%c2%a21200/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-29T21:20:13.000Z",
-      "summary": "The President of the National Service Personnel Association (NASPA), Dr Vincent Kojo Siabi, has welcomed the increase in the monthly National Service allowance to GH¢1,200, describing the…",
-      "categories": [
-        "HP News 3",
-        "National",
-        "News",
-        "NASPA President",
-        "National Service Allowance"
       ],
       "site": "https://www.myjoyonline.com/"
     },
