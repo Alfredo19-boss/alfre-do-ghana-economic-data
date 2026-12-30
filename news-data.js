@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-30T00:41:31.753Z",
+  "updated": "2026-12-30T00:51:32.811Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "VR glasses, new Xbox and 116-inch TVs – five gadgets to look out for in 2027",
+      "link": "https://www.myjoyonline.com/vr-glasses-new-xbox-and-116-inch-tvs-five-gadgets-to-look-out-for-in-2027/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-29T21:09:00.000Z",
+      "summary": "From smart glasses to game consoles, 2027 is shaping up to be another bumper year for gadget fans. In January, the Consumer Electronics Show (CES) – the Las Vegas industry event where…"
+    },
     {
       "title": "FDA Destroys 300 Tonnes of Expired Products As Consumer Safety Concerns Rise During Festive Season",
       "link": "https://thehighstreetjournal.com/fda-destroys-300-tonnes-of-expired-products-as-consumer-safety-concerns-rise-during-festive-season/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-23T18:22:35.000Z",
       "summary": "Economist Samuel Worlanyo Mensah warns that excessive Christmas spending and borrowing could weaken household savings, increase debt and undermine financial stability, urging restraint by…"
-    },
-    {
-      "title": "GAB Warns of Rising Fraud Risks During Christmas Season",
-      "link": "https://thehighstreetjournal.com/gab-warns-of-rising-fraud-risks-during-christmas-season/",
-      "source": "The High Street Journal",
-      "published": "2026-12-23T18:18:36.000Z",
-      "summary": "Customers are advised to watch out for impersonation, fraudulent promotions and suspicious online payment links."
     }
   ]
 };
