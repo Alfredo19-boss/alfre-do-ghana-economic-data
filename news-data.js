@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-30T06:21:51.978Z",
+  "updated": "2026-12-30T06:41:50.898Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "National Service Poultry Farm sells 25,000 chickens this Christmas; Mahama directs Exim Bank to support expansion",
+      "link": "https://www.myjoyonline.com/national-service-poultry-farm-sells-25000-chickens-this-christmas-mahama-directs-exim-bank-to-support-expansion/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T06:32:09.000Z",
+      "summary": "The National Service Poultry Farm has sold 25,000 chickens on the market this Christmas, President John Mahama has disclosed, announcing that he has directed Ghana Exim Bank to support the…"
+    },
     {
       "title": "Ghana’s Debt Strategy Faces Cost Test As Government Raises GH¢7.93bn From Bond Market",
       "link": "https://thehighstreetjournal.com/ghanas-debt-strategy-faces-cost-test-as-government-raises-gh%c2%a27-93bn-from-bond-market/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-24T05:05:00.000Z",
       "summary": "Ahead of Christmas, the Ghana Association of Banks has issued a ten-point security guide urging Ghanaians to stay vigilant against heightened festive fraud by protecting private…"
-    },
-    {
-      "title": "Harvests in Flames Up North: Raging Bushfires Threaten Food Basket Without Urgent Actions",
-      "link": "https://thehighstreetjournal.com/harvests-in-flames-up-north-raging-bushfires-threaten-food-basket-without-urgent-actions/",
-      "source": "The High Street Journal",
-      "published": "2026-12-24T05:03:00.000Z",
-      "summary": "Severe bushfires across Upper West Ghana destroy vast maize farms, driven by severe Harmattan winds, land feuds, and pastoral burning. Premature harvesting, soaring food prices, and…"
     }
   ]
 };

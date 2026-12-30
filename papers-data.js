@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-30T06:22:22.146Z",
+  "updated": "2026-12-30T06:42:20.890Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,31 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "From Bole to the professorial heights: The academic journey of Daniel Dramani Kipo-Sunyehzi",
+      "link": "https://www.myjoyonline.com/from-bole-to-the-professorial-heights-the-academic-journey-of-daniel-dramani-kipo-sunyehzi/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T06:39:04.000Z",
+      "summary": "Born in Bole, raised in Sawla and shaped by his early experiences in Damongo and Tamale, Professor Daniel Dramani Kipo-Sunyehzi’s journey to the highest academic rank is one of steady…",
+      "categories": [
+        "Education",
+        "News"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "National Service Poultry Farm sells 25,000 chickens this Christmas; Mahama directs Exim Bank to support expansion",
+      "link": "https://www.myjoyonline.com/national-service-poultry-farm-sells-25000-chickens-this-christmas-mahama-directs-exim-bank-to-support-expansion/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T06:32:09.000Z",
+      "summary": "The National Service Poultry Farm has sold 25,000 chickens on the market this Christmas, President John Mahama has disclosed, announcing that he has directed Ghana Exim Bank to support the…",
+      "categories": [
+        "Agribusiness",
+        "Business",
+        "In Focus"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Government and Parliament must be careful not to make Professor Prempeh a martyr for free speech",
       "link": "https://www.myjoyonline.com/government-and-parliament-must-be-careful-not-to-make-professor-prempeh-a-martyr-for-free-speech/",
@@ -99,35 +124,6 @@ window.GDC_PAPERS = {
         "Graduate",
         "UK",
         "visa"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Okocha escapes aircraft crash, four killed",
-      "link": "https://www.myjoyonline.com/okocha-escapes-aircraft-crash-four-killed/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T05:04:00.000Z",
-      "summary": "Former Nigeria captain Austin ‘Jay-Jay’ Okocha narrowly escaped tragedy after an aircraft scheduled to fly him and a group of friends back to Lagos crashed near Sam Mbakwe International…",
-      "categories": [
-        "Football",
-        "HP Sports 2",
-        "okocha",
-        "Plane crash"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Three arrested over alleged military impersonation, extortion of miners",
-      "link": "https://www.myjoyonline.com/three-arrested-over-alleged-military-impersonation-extortion-of-miners/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T04:01:41.000Z",
-      "summary": "A police patrol on the Aburi-Nsawam highway has led to the arrest of three men suspected of operating in a group that allegedly posed as military personnel to extort money from miners in…",
-      "categories": [
-        "HP News 8",
-        "News",
-        "Arrest",
-        "Military",
-        "Police"
       ],
       "site": "https://www.myjoyonline.com/"
     },
