@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-30T21:29:48.143Z",
+  "updated": "2026-12-30T21:39:47.945Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "MTN Ghana announces appointment of former Fidelity Bank MD Edward Oppong Effah as Independent Non-Executive Director",
+      "link": "https://www.myjoyonline.com/mtn-ghana-announces-appointment-of-former-fidelity-bank-md-edward-oppong-effah-as-independent-non-executive-director/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T21:20:11.000Z",
+      "summary": "Telecom giant MTN (Scancom PLC) has announced the appointment of investment banker and Founder of Fidelity Bank Group, Edward Oppong Effah, as Independent Non-Executive Director of its…"
+    },
     {
       "title": "MTN Ghana becomes first approved operator to begin nationwide 5G trials",
       "link": "https://www.myjoyonline.com/mtn-ghana-becomes-first-approved-operator-to-begin-nationwide-5g-trials/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-25T05:01:00.000Z",
       "summary": "Ghana’s US$200 million nuclear preparation investment could strengthen energy security, industrial growth and local expertise, but timely delivery of technical, regulatory and financing…"
-    },
-    {
-      "title": "Martell Brings Music, Rooftop Experiences to AfroFuture’s New Accra Destination",
-      "link": "https://thehighstreetjournal.com/martell-brings-music-rooftop-experiences-to-afrofutures-new-accra-destination/",
-      "source": "The High Street Journal",
-      "published": "2026-12-25T05:00:00.000Z",
-      "summary": "Martell is bringing four days of music, rooftop entertainment, cocktail experiences and cultural activities to AfroFuture's new Future Club in Accra from December 28 to 31, 2026."
     }
   ]
 };
