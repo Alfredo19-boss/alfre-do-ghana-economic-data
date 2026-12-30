@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-30T13:59:25.073Z",
+  "updated": "2026-12-30T14:09:24.337Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,31 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Kind Hearted Beings CEO brings Christmas cheer to children at Achimota Abofu",
+      "link": "https://www.myjoyonline.com/kind-hearted-beings-ceo-brings-christmas-cheer-to-children-at-achimota-abofu/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T13:58:37.000Z",
+      "summary": "The Chief Executive Officer of Kind Hearted Beings, Barima Osei Asare, has brought Christmas cheer to children at Achimota Abofu in Accra through a community outreach initiative aimed at…",
+      "categories": [
+        "National",
+        "Achimota",
+        "Barima Osei Asare",
+        "Christmas"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Galamsey can fall by 90% under cooperative mining model, says rCOMSDEP coordinator",
+      "link": "https://www.graphic.com.gh/news/general-news/galamsey-can-fall-by-90-under-cooperative-mining-model-says-rcomsdep-coordinator.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-30T13:49:33.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
       "title": "Creation of new regions driven by lobbying, not development – Government analyst",
       "link": "https://www.myjoyonline.com/creation-of-new-regions-driven-by-lobbying-not-development-government-analyst/",
       "source": "MyJoyOnline",
@@ -29,6 +54,7 @@ window.GDC_PAPERS = {
       "categories": [
         "National",
         "News",
+        "Top Story",
         "New region",
         "Nii Amartei Amartey"
       ],
@@ -66,8 +92,8 @@ window.GDC_PAPERS = {
       "published": "2026-12-30T12:57:26.000Z",
       "summary": "The Environmental Protection Authority (EPA) has outlined a phased approach to enforcing the ban on styrofoam products, which takes effect on January 1, 2027, indicating that businesses…",
       "categories": [
+        "HP News 9",
         "National",
-        "Top Story",
         "Enforcement",
         "EPA",
         "styrofoam"
@@ -132,19 +158,6 @@ window.GDC_PAPERS = {
         "East Coast",
         "US",
         "west coast"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "No Ghanaian student reported injured in Cuba strikes – NUGS",
-      "link": "https://www.myjoyonline.com/no-ghanaian-student-reported-injured-in-cuba-strikes-nugs/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T12:21:41.000Z",
-      "summary": "The National Union of Ghana Students (NUGS) has confirmed that no Ghanaian student has been reported injured following US military strikes on facilities in Havana, Cuba. In a press…",
-      "categories": [
-        "Education",
-        "Cuba strikes",
-        "NUGS"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -223,17 +236,6 @@ window.GDC_PAPERS = {
       "summary": "",
       "categories": [
         "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Afenyo-Markin's New Year message: We will earn your support in 2028",
-      "link": "https://www.graphic.com.gh/news/politics/afenyo-markins-new-year-message-we-will-earn-your-support-in-2028.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-30T09:13:13.000Z",
-      "summary": "",
-      "categories": [
-        "Politics"
       ],
       "site": "https://www.graphic.com.gh/"
     },
