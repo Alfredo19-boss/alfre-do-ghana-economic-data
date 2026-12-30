@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-30T23:30:35.919Z",
+  "updated": "2026-12-30T23:40:36.116Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,34 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Arsenal move six points clear to heap pressure on Arbeloa",
+      "link": "https://www.myjoyonline.com/arsenal-move-six-points-clear-to-heap-pressure-on-arbeloa/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T22:38:03.000Z",
+      "summary": "Arsenal moved six points clear at the top of the table after coming from behind to beat Fulham and heap more pressure on their manager Alvaro Arbeloa. The Gunners took the chance to extend…",
+      "categories": [
+        "Football",
+        "Sports",
+        "Arbeloa",
+        "Arsenal",
+        "Fulham"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Liverpool fight back to hit five at Villa",
+      "link": "https://www.myjoyonline.com/liverpool-fight-back-to-hit-five-at-villa/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T22:17:44.000Z",
+      "summary": "Liverpool launched a stunning comeback to hit five goals at 10-man Aston Villa as Andoni Iraola’s side recovered from going 2-0 down to claim an astonishing victory. Pau Torres’ first goal…",
+      "categories": [
+        "News",
+        "Aston Villa",
+        "Liverpool"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Detty Rave 2026 delivers two nights of nonstop global dance culture in Accra",
       "link": "https://www.myjoyonline.com/detty-rave-2026-delivers-two-nights-of-nonstop-global-dance-culture-in-accra/",
@@ -102,35 +130,6 @@ window.GDC_PAPERS = {
         "Attorney General and Minister of Justice",
         "Benjamin Alpha Aidoo",
         "Dr Dominic Ayine"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "New Kusaug region will improve early response to Bawku conflict – Overlord’s spokesperson",
-      "link": "https://www.myjoyonline.com/new-kusaug-region-will-improve-early-response-to-bawku-conflict-overlords-spokesperson/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T21:52:04.000Z",
-      "summary": "Spokesperson for the Overlord of the Kusaug Traditional Area, David Adoliba, says the proposed creation of the Kusaug Region will help improve early detection and response to security…",
-      "categories": [
-        "National",
-        "News",
-        "Bawku",
-        "David Adoliba",
-        "Kusaug Region",
-        "Professor Baffour Agyemang-Duah"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
-      "link": "https://www.myjoyonline.com/second-48-hour-ceasefire-between-ukraine-and-russia-takes-effect/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T21:50:00.000Z",
-      "summary": "A ceasefire between Moscow and Kyiv has taken effect and is due to last until the evening of 1 January. The truce – which took effect at 23:00 on Wednesday (21:00 GMT) – followed a series…",
-      "categories": [
-        "News",
-        "Russia",
-        "Ukraine"
       ],
       "site": "https://www.myjoyonline.com/"
     },
