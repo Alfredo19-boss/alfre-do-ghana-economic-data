@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-30T05:22:22.576Z",
+  "updated": "2026-12-30T05:52:21.161Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,42 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Dr Amaris Perbi releases Gospel-rooted Afrobeats single, ‘Victory’",
+      "link": "https://www.myjoyonline.com/dr-amaris-perbi-releases-gospel-rooted-afrobeats-single-victory/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T05:46:04.000Z",
+      "summary": "Ghanaian recording artist, author and entrepreneur Dr Amaris Perbi has released ‘Victory’, a Gospel-rooted Afrobeats single blending Amapiano influences with a message of resilience and…",
+      "categories": [
+        "Music",
+        "Amaris Perbi",
+        "Victory"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "24-Hour Economy: Ports create 1,400 jobs, DVLA 1,700; 268 filling stations operate shifts",
+      "link": "https://www.myjoyonline.com/24-hour-economy-ports-create-1400-jobs-dvla-1700-268-filling-stations-operate-shifts/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T05:44:00.000Z",
+      "summary": "The Ghana Ports and Harbours Authority (GPHA) has created about 1,400 jobs, while the Driver and Vehicle Licensing Authority (DVLA) has generated 1,700 jobs under the Government’s 24-Hour…",
+      "categories": [
+        "News",
+        "Economy"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Police seek adjournment for disclosure on Bishop Obinim’s cash case",
+      "link": "https://www.myjoyonline.com/police-seek-adjournment-for-disclosure-on-bishop-obinims-cash-case/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T05:40:25.000Z",
+      "summary": "The Police has asked for a date to enable them file disclosures in the case in which a student is accused of stealing Bishop Daniel Obinim’s GHS1.5 million. Prosecution, led by Chief…",
+      "categories": [
+        "News"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "UK slashes graduate visa period from two years to 18 months",
       "link": "https://www.myjoyonline.com/uk-slashes-graduate-visa-period-from-two-years-to-18-months/",
@@ -89,51 +125,10 @@ window.GDC_PAPERS = {
       "categories": [
         "Energy",
         "News",
+        "Top Story",
         "Electricity",
         "Mahama",
         "Power"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Cubans tell of anxiety and fears over what could follow US strikes",
-      "link": "https://www.myjoyonline.com/cubans-tell-of-anxiety-and-fears-over-what-could-follow-us-strikes/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T01:49:00.000Z",
-      "summary": "Within two hours of the air strike at a warehouse in the Port of Havana, state security agents knocked at Manuel Cuesta Morúa’s door in Alamar, outside the Cuban capital. The prominent…",
-      "categories": [
-        "International",
-        "Cuba",
-        "US. attack"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
-      "link": "https://www.myjoyonline.com/four-dead-after-storms-in-us-northeast-as-west-coast-braces-for-more-severe-weather/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T01:11:51.000Z",
-      "summary": "At least four people have died after a powerful nor’easter intensified into a bomb cyclone, pummelling the US East Coast with wind, rain and snow. In Virginia and West Virginia, three…",
-      "categories": [
-        "International",
-        "Storm",
-        "US",
-        "west coast"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Mahama supports three orphanages with food, essential supplies",
-      "link": "https://www.myjoyonline.com/mahama-supports-three-orphanages-with-food-essential-supplies/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T00:13:18.000Z",
-      "summary": "President John Dramani Mahama has provided food and household supplies to three children’s homes in the Greater Accra and Central regions as part of his annual Christmas gesture to support…",
-      "categories": [
-        "National",
-        "News",
-        "Donations",
-        "Mahama",
-        "Orphanage"
       ],
       "site": "https://www.myjoyonline.com/"
     },
