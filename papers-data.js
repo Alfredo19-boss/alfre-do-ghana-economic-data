@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-30T19:10:17.900Z",
+  "updated": "2026-12-30T19:30:17.823Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Six major infrastructure and industrial projects expected to commence in Ghana in 2027",
+      "link": "https://www.myjoyonline.com/six-major-infrastructure-and-industrial-projects-expected-to-commence-in-ghana-in-2027/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T19:24:56.000Z",
+      "summary": "Government is expected to commence six major infrastructure, energy, industrial and tourism projects in 2027, as part of efforts to expand the country's economic capacity, improve…",
+      "categories": [
+        "National",
+        "Ghana",
+        "infrstructure",
+        "Project"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "MTN Ghana becomes first approved operator to begin nationwide 5G trials",
       "link": "https://www.myjoyonline.com/mtn-ghana-becomes-first-approved-operator-to-begin-nationwide-5g-trials/",
@@ -131,21 +145,6 @@ window.GDC_PAPERS = {
         "Bawa Rock",
         "Donation",
         "Komfo Anokye Teaching Hospital"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Flydubai co-pilot to stand trial in UAE on hijacking and terrorism charges",
-      "link": "https://www.myjoyonline.com/flydubai-co-pilot-to-stand-trial-in-uae-on-hijacking-and-terrorism-charges/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T18:10:35.000Z",
-      "summary": "The United Arab Emirates' attorney general has ordered that the Omani co-pilot accused of attempting to crash a flydubai plane stand trial on charges including hijacking, attempted murder…",
-      "categories": [
-        "International",
-        "News",
-        "Flydubai",
-        "Trial",
-        "UAE"
       ],
       "site": "https://www.myjoyonline.com/"
     },
