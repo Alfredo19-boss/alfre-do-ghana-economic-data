@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-30T18:10:18.500Z",
+  "updated": "2026-12-30T18:20:16.595Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,67 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "‘I wish Ghanaians were paying more for water to improve supply’ – Stanley Martey",
+      "link": "https://www.myjoyonline.com/i-wish-ghanaians-were-paying-more-for-water-to-improve-supply-stanley-martey/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T18:16:27.000Z",
+      "summary": "The Communications Manager at Ghana Water Limited (GWL), Stanley Martey, has expressed the wish that Ghanaians were paying more for water consumption, arguing that higher tariffs could help…",
+      "categories": [
+        "National",
+        "Ghanaians",
+        "Stanley Martey",
+        "Water"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Bawa Rock donates GH¢750,000 to settle bills of needy KATH patients",
+      "link": "https://www.myjoyonline.com/bawa-rock-donates-gh%c2%a2750000-to-settle-bills-of-needy-kath-patients/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T18:14:34.000Z",
+      "summary": "Bawa Rock Company Limited has donated GH¢750,000 to the Komfo Anokye Teaching Hospital (KATH) to help settle the medical bills of financially disadvantaged patients receiving care at its…",
+      "categories": [
+        "Health",
+        "Mining",
+        "Regional",
+        "Bawa Rock",
+        "Donation",
+        "Komfo Anokye Teaching Hospital"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Flydubai co-pilot to stand trial in UAE on hijacking and terrorism charges",
+      "link": "https://www.myjoyonline.com/flydubai-co-pilot-to-stand-trial-in-uae-on-hijacking-and-terrorism-charges/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T18:10:35.000Z",
+      "summary": "The United Arab Emirates' attorney general has ordered that the Omani co-pilot accused of attempting to crash a flydubai plane stand trial on charges including hijacking, attempted murder…",
+      "categories": [
+        "International",
+        "News",
+        "Flydubai",
+        "Trial",
+        "UAE"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ghana building cost inflation holds at 5.5% in November – GSS",
+      "link": "https://www.myjoyonline.com/ghana-building-cost-inflation-holds-at-5-5-in-november-gss/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T18:07:22.000Z",
+      "summary": "Ghana’s building cost inflation remained unchanged at 5.5% in November 2026, as rising prices of construction materials and equipment continued to put pressure on building projects. The…",
+      "categories": [
+        "Business",
+        "National",
+        "Real Estate",
+        "building cost",
+        "GSS",
+        "Inflation"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Bishop says more than 30 Christians beheaded in Mozambique",
       "link": "https://www.myjoyonline.com/bishop-says-more-than-30-christians-beheaded-in-mozambique/",
@@ -82,20 +143,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Meta AI boss apologises for using slur and calling humans ‘stupid’ in leaked audio",
-      "link": "https://www.myjoyonline.com/meta-ai-boss-apologises-for-using-slur-and-calling-humans-stupid-in-leaked-audio/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T17:11:27.000Z",
-      "summary": "Meta's chief AI officer Alexandr Wang has apologised after leaked audio captured him calling humans \"stupid\" and using an offensive slur about human intelligence at a private event.",
-      "categories": [
-        "International",
-        "apologise",
-        "Humans",
-        "Meta AI"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Israel prioritises security, Gaza peace plan, regional cooperation",
       "link": "https://ghanaiantimes.com.gh/israel-prioritises-security-gaza-peace-plan-regional-cooperation/",
       "source": "Ghanaian Times",
@@ -105,20 +152,6 @@ window.GDC_PAPERS = {
         "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Cuba ‘will not kneel before the empire’, President Díaz-Canel says",
-      "link": "https://www.myjoyonline.com/cuba-will-not-kneel-before-the-empire-president-diaz-canel-says/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T17:10:52.000Z",
-      "summary": "Cuban President Miguel Díaz-Canel has said his country “will not kneel before the empire” two days after the US military carried out an attack on a shipyard in the Cuban capital, Havana…",
-      "categories": [
-        "International",
-        "News",
-        "Cuba",
-        "President Díaz-Canel"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Ghana demands apology over Nigerian wrongly tagged Ghanaian in South Africa",
@@ -131,40 +164,6 @@ window.GDC_PAPERS = {
         "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "NPP Karaga demands probe into alleged military escort for GETFund deputy administrator",
-      "link": "https://www.myjoyonline.com/npp-karaga-demands-probe-into-alleged-military-escort-for-getfund-deputy-administrator/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T16:38:21.000Z",
-      "summary": "The New Patriotic Party (NPP) in Karaga Constituency in the Northern Region has called on the Military High Command to investigate reports that a Deputy Administrator of the Ghana Education…",
-      "categories": [
-        "National",
-        "News",
-        "Politics",
-        "Karaga",
-        "Military",
-        "NPP"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghanaian medical students in Cuba owed 12 months’ stipends, six years’ book allowances",
-      "link": "https://www.myjoyonline.com/ghanaian-medical-students-in-cuba-owed-12-months-stipends-six-years-book-allowances/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T15:53:57.000Z",
-      "summary": "Twenty-seven Ghanaian medical students studying in Cuba under government scholarships are owed 12 months of stipends and six years of book allowances, leaving them struggling to meet their…",
-      "categories": [
-        "HP News 5",
-        "National",
-        "News",
-        "book allowances",
-        "Cuba",
-        "Ghanaian medical students",
-        "NUGS",
-        "Stipends"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Education Ministry directs CHASS to reopen schools on January 5, 2027",

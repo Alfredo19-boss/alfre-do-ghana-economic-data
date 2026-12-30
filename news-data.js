@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-30T18:09:48.805Z",
+  "updated": "2026-12-30T18:19:49.382Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Bawa Rock donates GH¢750,000 to settle bills of needy KATH patients",
+      "link": "https://www.myjoyonline.com/bawa-rock-donates-gh%c2%a2750000-to-settle-bills-of-needy-kath-patients/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T18:14:34.000Z",
+      "summary": "Bawa Rock Company Limited has donated GH¢750,000 to the Komfo Anokye Teaching Hospital (KATH) to help settle the medical bills of financially disadvantaged patients receiving care at its…"
+    },
     {
       "title": "Ghana building cost inflation holds at 5.5% in November – GSS",
       "link": "https://www.myjoyonline.com/ghana-building-cost-inflation-holds-at-5-5-in-november-gss/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-25T05:00:00.000Z",
       "summary": "Ghana’s port clearance reforms could reduce import costs and delays, but maritime stakeholders want clear guidelines to protect contractual obligations, cargo security and operational…"
-    },
-    {
-      "title": "Trump to sign bill restricting China’s access to AI chips; Beijing threatens retaliation",
-      "link": "https://www.myjoyonline.com/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-threatens-retaliation/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-25T03:07:00.000Z",
-      "summary": "US President Donald Trump said on Thursday he would sign legislation tightening ​restrictions on China's access to advanced American AI chips"
     }
   ]
 };
