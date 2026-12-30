@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-30T13:49:23.918Z",
+  "updated": "2026-12-30T13:59:25.073Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Creation of new regions driven by lobbying, not development – Government analyst",
+      "link": "https://www.myjoyonline.com/creation-of-new-regions-driven-by-lobbying-not-development-government-analyst/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T13:49:04.000Z",
+      "summary": "Government analyst and lecturer at the University of Professional Studies, Accra (UPSA), Nii Amartei Amartey, has questioned the growing demands for the creation of new region in Ghana…",
+      "categories": [
+        "National",
+        "News",
+        "New region",
+        "Nii Amartei Amartey"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "16 changes, including bans and tariff hikes, taking effect in Ghana from January 2027",
       "link": "https://www.myjoyonline.com/16-changes-including-bans-and-tariff-hikes-taking-effect-in-ghana-from-january-2027/",
@@ -131,20 +145,6 @@ window.GDC_PAPERS = {
         "Education",
         "Cuba strikes",
         "NUGS"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Google says cutting-edge AI code stolen in Christmas hack",
-      "link": "https://www.myjoyonline.com/google-says-cutting-edge-ai-code-stolen-in-christmas-hack/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T12:20:07.000Z",
-      "summary": "Google said on Tuesday that hackers have stolen copies of the code behind two of its cutting-edge artificial intelligence (AI) models after a cyber-security breach over Christmas.",
-      "categories": [
-        "International",
-        "AI",
-        "Christmas",
-        "Google"
       ],
       "site": "https://www.myjoyonline.com/"
     },
