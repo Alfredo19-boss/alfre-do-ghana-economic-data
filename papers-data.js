@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-30T02:42:20.486Z",
+  "updated": "2026-12-30T02:52:20.883Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,16 +21,46 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Nana Agyei Ahyia: Family wants Latvia to revisit death probe",
+      "link": "https://www.myjoyonline.com/nana-agyei-ahyia-family-wants-latvia-to-revisit-death-probe/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T02:48:24.000Z",
+      "summary": "The family of Nana Agyei Ahyia, the Ghanaian student who died in Latvia, is demanding a fresh examination of the circumstances surrounding his death, insisting that the decision to close…",
+      "categories": [
+        "National",
+        "News",
+        "Death probe",
+        "Latvia",
+        "Nana Agyei Ahyia"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
       "link": "https://www.myjoyonline.com/four-dead-after-storms-in-us-northeast-as-west-coast-braces-for-more-severe-weather/",
       "source": "MyJoyOnline",
-      "published": "2026-12-30T00:43:51.000Z",
+      "published": "2026-12-30T01:11:51.000Z",
       "summary": "At least four people have died after a powerful nor’easter intensified into a bomb cyclone, pummelling the US East Coast with wind, rain and snow. In Virginia and West Virginia, three…",
       "categories": [
         "International",
         "Storm",
         "US",
         "west coast"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Mahama supports three orphanages with food, essential supplies",
+      "link": "https://www.myjoyonline.com/mahama-supports-three-orphanages-with-food-essential-supplies/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T00:13:18.000Z",
+      "summary": "President John Dramani Mahama has provided food and household supplies to three children’s homes in the Greater Accra and Central regions as part of his annual Christmas gesture to support…",
+      "categories": [
+        "National",
+        "News",
+        "Donations",
+        "Mahama",
+        "Orphanage"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -104,41 +134,6 @@ window.GDC_PAPERS = {
         "Ahmadiyya",
         "Islam",
         "Muslim"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Jordan Ayew scores as Sheffield Draw at Derby",
-      "link": "https://www.myjoyonline.com/jordan-ayew-scores-as-sheffield-draw-at-derby/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-29T22:20:33.000Z",
-      "summary": "Ghanaian international Jordan Ayew was on the scoresheet as his side, Sheffield United drew away to Derby County in the championship. The forward found the net in the 62nd after he chanced…",
-      "categories": [
-        "Comp. Sports",
-        "Football",
-        "HP Sports 2",
-        "Sports",
-        "Black Stars",
-        "Championship",
-        "Ghana",
-        "Jordan Ayew"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Mahama refers petition to create Kusaug Region to the Council of State",
-      "link": "https://www.myjoyonline.com/mahama-refers-petition-to-create-kusaug-region-to-the-council-of-state/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-29T21:57:23.000Z",
-      "summary": "The proposal to carve a new region out of the Upper East Region has moved to the next stage of constitutional consideration after President John Dramani Mahama referred a petition by the…",
-      "categories": [
-        "National",
-        "News",
-        "Top Story",
-        "Council of State",
-        "Kusaug Region",
-        "Mahama",
-        "Upper East Region"
       ],
       "site": "https://www.myjoyonline.com/"
     },
