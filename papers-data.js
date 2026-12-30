@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-30T03:42:21.271Z",
+  "updated": "2026-12-30T04:02:21.927Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Three arrested over alleged military impersonation, extortion of miners",
+      "link": "https://www.myjoyonline.com/three-arrested-over-alleged-military-impersonation-extortion-of-miners/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T03:53:41.000Z",
+      "summary": "A police patrol on the Aburi-Nsawam highway has led to the arrest of three men suspected of operating in a group that allegedly posed as military personnel to extort money from miners in…",
+      "categories": [
+        "News",
+        "Arrest",
+        "Military",
+        "Police"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "The Chief Justice, the Constitution and the limits of geography: What Ghanaian law really requires (Part 2)",
       "link": "https://www.myjoyonline.com/the-chief-justice-the-constitution-and-the-limits-of-geography-what-ghanaian-law-really-requires/",
@@ -119,20 +133,6 @@ window.GDC_PAPERS = {
         "Cuba",
         "Ghana",
         "US"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Two forest guards shot dead by poachers in 2026, only 28 of 722 galamsey suspects prosecuted",
-      "link": "https://www.myjoyonline.com/two-forest-guards-shot-dead-by-poachers-in-2026-only-28-of-722-galamsey-suspects-prosecuted/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-29T23:28:00.000Z",
-      "summary": "Two Ghanaian forest guards were shot dead by poachers in 2026, and nine other frontline staff were injured while protecting Ghana’s reserves, the Forestry Commission has said in its 2026…",
-      "categories": [
-        "News",
-        "forest",
-        "forest guard",
-        "Poachers"
       ],
       "site": "https://www.myjoyonline.com/"
     },
