@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-30T21:50:16.745Z",
+  "updated": "2026-12-30T22:00:19.299Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,12 +21,44 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Ghana must rethink decentralisation before creating more regions – Governance analyst",
+      "link": "https://www.myjoyonline.com/ghana-must-rethink-decentralisation-before-creating-more-regions-governance-analyst/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T21:56:56.000Z",
+      "summary": "Governance analyst, Professor Baffour Agyemang-Duah, has called for a review of Ghana's decentralisation system before the country considers creating additional regions, arguing that the…",
+      "categories": [
+        "National",
+        "News",
+        "Decentralisation",
+        "Ghana",
+        "Professor Baffour Agyemang-Duah"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "New Kusaug region will improve early response to Bawku conflict – Overlord’s spokesperson",
+      "link": "https://www.myjoyonline.com/new-kusaug-region-will-improve-early-response-to-bawku-conflict-overlords-spokesperson/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T21:52:04.000Z",
+      "summary": "Spokesperson for the Overlord of the Kusaug Traditional Area, David Adoliba, says the proposed creation of the Kusaug Region will help improve early detection and response to security…",
+      "categories": [
+        "National",
+        "News",
+        "Bawku",
+        "David Adoliba",
+        "Kusaug Region",
+        "Professor Baffour Agyemang-Duah"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Kusaug deserves a fair share of national development through a new region – Overlord’s spokesperson",
       "link": "https://www.myjoyonline.com/kusaug-deserves-a-fair-share-of-national-development-through-a-new-region-overlords-spokesperson/",
       "source": "MyJoyOnline",
       "published": "2026-12-30T21:46:07.000Z",
       "summary": "Spokesperson for the Overlord of the Kusaug Traditional Area, David Adoliba, says the creation of a separate Kusaug Region will give residents a greater opportunity to benefit from national…",
       "categories": [
+        "HP News 4",
         "National",
         "News",
         "David Adoliba",
@@ -53,6 +85,21 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "RUPAG disputes traders’ claims over raw rubber export ban, defends local processors",
+      "link": "https://www.myjoyonline.com/rupag-disputes-traders-claims-over-raw-rubber-export-ban-defends-local-processors/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T21:18:00.000Z",
+      "summary": "The Rubber Processors Association of Ghana (RUPAG) has rejected claims that local processors are failing to provide a viable market for farmers and traders, insisting the domestic industry…",
+      "categories": [
+        "Business",
+        "News",
+        "ban",
+        "Export",
+        "Rubber"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Maritime Workers Union Chairman challenges new GPHA Director-General to deliver on longstanding workers’ demands",
       "link": "https://www.myjoyonline.com/maritime-workers-union-chairman-challenges-new-gpha-director-general-to-deliver-on-longstanding-workers-demands/",
       "source": "MyJoyOnline",
@@ -62,6 +109,20 @@ window.GDC_PAPERS = {
         "National",
         "martime workers union",
         "workers demands"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Gov’t to support a national, regional houses of queen mothers – Ayariga",
+      "link": "https://www.myjoyonline.com/govt-to-support-a-national-regional-houses-of-queen-mothers-ayariga/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T20:49:00.000Z",
+      "summary": "Government is making plans to support queen mothers across the country to establish a national and regional institutional structure to strengthen their participation in national development.",
+      "categories": [
+        "National",
+        "News",
+        "Ayariga",
+        "Queen mothers"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -82,70 +143,6 @@ window.GDC_PAPERS = {
         "GHA",
         "Ghana",
         "Tom Saintfiet"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Six major infrastructure and industrial projects expected to commence in Ghana in 2027",
-      "link": "https://www.myjoyonline.com/six-major-infrastructure-and-industrial-projects-expected-to-commence-in-ghana-in-2027/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T19:24:56.000Z",
-      "summary": "Government is expected to commence six major infrastructure, energy, industrial and tourism projects in 2027, as part of efforts to expand the country's economic capacity, improve…",
-      "categories": [
-        "National",
-        "Ghana",
-        "infrstructure",
-        "Project"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Shatta Wale urges Ghanaians to stop attacking Richard Nii Armah Quaye over marriage",
-      "link": "https://www.myjoyonline.com/shatta-wale-urges-ghanaians-to-stop-attacking-richard-nii-armah-quaye-over-marriage/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T19:00:00.000Z",
-      "summary": "Ghanaian reggae-dancehall artiste Charles Nii Armah Mensah Jr., popularly known as Shatta Wale, has criticised people who have taken to social media to attack businessman Richard Nii Armah…",
-      "categories": [
-        "Music",
-        "National",
-        "Richard Nii Armah Quaye",
-        "Shatta Wale"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "MTN Ghana becomes first approved operator to begin nationwide 5G trials",
-      "link": "https://www.myjoyonline.com/mtn-ghana-becomes-first-approved-operator-to-begin-nationwide-5g-trials/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T18:56:45.000Z",
-      "summary": "MTN Ghana has commenced 5G network technology trials across the country, becoming the first of the companies approved by the National Communications Authority (NCA) to begin testing, as…",
-      "categories": [
-        "Business",
-        "HP Business 1",
-        "HP News 1",
-        "National",
-        "Telecom",
-        "5G",
-        "MTN",
-        "Nationwide"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Kusaug Region debate: Ghana risks creating ‘micro regions’ if demands are not checked – Prof Agyemang-Duah",
-      "link": "https://www.myjoyonline.com/kusaug-region-debate-ghana-risks-creating-micro-regions-if-demands-are-not-checked-prof-agyemang-duah/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T18:50:08.000Z",
-      "summary": "Governance analyst, Professor Baffour Agyemang-Duah, has warned that Ghana risks creating what he describes as “micro regions” if demands for the creation of new regions are not carefully…",
-      "categories": [
-        "HP News 2",
-        "National",
-        "News",
-        "Top Story",
-        "Ghana",
-        "Kusaug Region debate",
-        "micro regions",
-        "Professor Baffour Agyemang-Duah"
       ],
       "site": "https://www.myjoyonline.com/"
     },

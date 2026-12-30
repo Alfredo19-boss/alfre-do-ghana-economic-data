@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-30T21:49:46.949Z",
+  "updated": "2026-12-30T21:59:48.021Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -27,6 +27,13 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-30T21:20:11.000Z",
       "summary": "Telecom giant MTN (Scancom PLC) has announced the appointment of investment banker and Founder of Fidelity Bank Group, Edward Oppong Effah, as Independent Non-Executive Director of its…"
+    },
+    {
+      "title": "RUPAG disputes traders’ claims over raw rubber export ban, defends local processors",
+      "link": "https://www.myjoyonline.com/rupag-disputes-traders-claims-over-raw-rubber-export-ban-defends-local-processors/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T21:18:00.000Z",
+      "summary": "The Rubber Processors Association of Ghana (RUPAG) has rejected claims that local processors are failing to provide a viable market for farmers and traders, insisting the domestic industry…"
     },
     {
       "title": "MTN Ghana becomes first approved operator to begin nationwide 5G trials",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-25T05:02:00.000Z",
       "summary": "Growing unsolicited communications raise questions about consent, accountability and the handling of consumers' personal information."
-    },
-    {
-      "title": "Ghana’s US$200M Nuclear Investment Raises Stakes For Energy Security And Program Readiness",
-      "link": "https://thehighstreetjournal.com/ghanas-us200-million-nuclear-investment-raises-stakes-for-energy-security-and-programme-readiness/",
-      "source": "The High Street Journal",
-      "published": "2026-12-25T05:01:00.000Z",
-      "summary": "Ghana’s US$200 million nuclear preparation investment could strengthen energy security, industrial growth and local expertise, but timely delivery of technical, regulatory and financing…"
     }
   ]
 };
