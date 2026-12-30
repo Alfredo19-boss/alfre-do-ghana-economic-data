@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-30T13:09:25.085Z",
+  "updated": "2026-12-30T13:49:23.918Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "16 changes, including bans and tariff hikes, taking effect in Ghana from January 2027",
+      "link": "https://www.myjoyonline.com/16-changes-including-bans-and-tariff-hikes-taking-effect-in-ghana-from-january-2027/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T13:37:45.000Z",
+      "summary": "Ghanaians will enter 2027 with higher electricity and water tariffs, a nationwide ban on Styrofoam and new rules on banking, road safety, and travel, as a series of government and…",
+      "categories": [
+        "Analysis",
+        "HP Research 1",
+        "National",
+        "News"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Tebon Zumah takes over as Acting GPHA Director-General",
       "link": "https://www.graphic.com.gh/news/general-news/tebon-zumah-takes-over-as-acting-gpha-director-general.html",
@@ -131,20 +145,6 @@ window.GDC_PAPERS = {
         "AI",
         "Christmas",
         "Google"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Able to tell: PWD journalists telling the story despite it all",
-      "link": "https://www.myjoyonline.com/able-to-tell-pwd-journalists-telling-the-story-despite-it-all/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T12:01:12.000Z",
-      "summary": "On this Monday morning, Ivan Heathcote-Fumador sits at the Ultimate FM newsroom, across his desk, and on his laptop.",
-      "categories": [
-        "Features",
-        "Able to Tell",
-        "PWD journalists",
-        "story"
       ],
       "site": "https://www.myjoyonline.com/"
     },
