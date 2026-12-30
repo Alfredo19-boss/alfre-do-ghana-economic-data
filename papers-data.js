@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-30T06:12:23.224Z",
+  "updated": "2026-12-30T06:22:22.146Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -103,6 +103,20 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "Okocha escapes aircraft crash, four killed",
+      "link": "https://www.myjoyonline.com/okocha-escapes-aircraft-crash-four-killed/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T05:04:00.000Z",
+      "summary": "Former Nigeria captain Austin ‘Jay-Jay’ Okocha narrowly escaped tragedy after an aircraft scheduled to fly him and a group of friends back to Lagos crashed near Sam Mbakwe International…",
+      "categories": [
+        "Football",
+        "HP Sports 2",
+        "okocha",
+        "Plane crash"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Three arrested over alleged military impersonation, extortion of miners",
       "link": "https://www.myjoyonline.com/three-arrested-over-alleged-military-impersonation-extortion-of-miners/",
       "source": "MyJoyOnline",
@@ -114,21 +128,6 @@ window.GDC_PAPERS = {
         "Arrest",
         "Military",
         "Police"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "The Chief Justice, the Constitution and the limits of geography: What Ghanaian law really requires (Part 2)",
-      "link": "https://www.myjoyonline.com/the-chief-justice-the-constitution-and-the-limits-of-geography-what-ghanaian-law-really-requires/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T03:35:04.000Z",
-      "summary": "Sequel to: “The North is not a tribe: Why geography cannot decide who leads — A story Ghana must hear” Part 1 made a cultural and historical point. Northern Ghana is not one tribe. It is…",
-      "categories": [
-        "Opinion",
-        "Chief Justice",
-        "Constiution",
-        "Ghana",
-        "Law"
       ],
       "site": "https://www.myjoyonline.com/"
     },
