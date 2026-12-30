@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-30T12:09:24.336Z",
+  "updated": "2026-12-30T12:29:24.212Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,47 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Six dead during US East Coast storm as West Coast braces for own disruption",
+      "link": "https://www.myjoyonline.com/six-dead-during-us-east-coast-storm-as-west-coast-braces-for-own-disruption/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T12:23:45.000Z",
+      "summary": "At least six people have died in recent incidents linked to a powerful storm that has pummelled the US East Coast with wind, rain and snow.",
+      "categories": [
+        "International",
+        "East Coast",
+        "US",
+        "west coast"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "No Ghanaian student reported injured in Cuba strikes – NUGS",
+      "link": "https://www.myjoyonline.com/no-ghanaian-student-reported-injured-in-cuba-strikes-nugs/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T12:21:41.000Z",
+      "summary": "The National Union of Ghana Students (NUGS) has confirmed that no Ghanaian student has been reported injured following US military strikes on facilities in Havana, Cuba. In a press…",
+      "categories": [
+        "Education",
+        "Cuba strikes",
+        "NUGS"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "link": "https://www.myjoyonline.com/google-says-cutting-edge-ai-code-stolen-in-christmas-hack/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T12:20:07.000Z",
+      "summary": "Google said on Tuesday that hackers have stolen copies of the code behind two of its cutting-edge artificial intelligence (AI) models after a cyber-security breach over Christmas.",
+      "categories": [
+        "International",
+        "AI",
+        "Christmas",
+        "Google"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Able to tell: PWD journalists telling the story despite it all",
       "link": "https://www.myjoyonline.com/able-to-tell-pwd-journalists-telling-the-story-despite-it-all/",
@@ -124,50 +165,6 @@ window.GDC_PAPERS = {
         "Transport",
         "CADEG",
         "Metro mass transit"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "NPA’s fuel price floor cuts must translate into pump relief – Oil and Gas Expert",
-      "link": "https://www.myjoyonline.com/npas-fuel-price-floor-cuts-must-translate-into-pump-relief-oil-and-gas-expert/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T10:01:54.000Z",
-      "summary": "Oil and gas logistics and supply chain management expert, James Agbesi Kudozia, has urged Oil Marketing Companies (OMCs) to fully reflect reductions in the National Petroleum Authority's…",
-      "categories": [
-        "Energy",
-        "HP News 6",
-        "National",
-        "James Agbesi Kudozia",
-        "NPA",
-        "Oil and Gas"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Empires die when people stop fearing them",
-      "link": "https://www.myjoyonline.com/empires-die-when-people-stop-fearing-them/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T09:57:20.000Z",
-      "summary": "On 23 September 1960, the Soviet leader Nikita Khrushchev took the podium of the United Nations General Assembly and demanded an immediate end to colonialism throughout the world. The…",
-      "categories": [
-        "Opinion",
-        "Ivan Lukachuk"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Rubber Processors Association of Ghana disputes claims of no ready market for local rubber",
-      "link": "https://www.myjoyonline.com/rubber-processors-association-of-ghana-disputes-claims-of-no-ready-market-for-local-rubber/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T09:55:15.000Z",
-      "summary": "The Rubber Processors Association of Ghana (RUPAG) has disputed claims by rubber traders that domestic processors are failing to provide a ready market for locally produced rubber…",
-      "categories": [
-        "Agribusiness",
-        "Business",
-        "News",
-        "ready market",
-        "Rubber",
-        "rubber processors"
       ],
       "site": "https://www.myjoyonline.com/"
     },
