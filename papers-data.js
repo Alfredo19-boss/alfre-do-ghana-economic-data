@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-30T17:40:16.491Z",
+  "updated": "2026-12-30T17:50:17.743Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Bishop says more than 30 Christians beheaded in Mozambique",
+      "link": "https://www.myjoyonline.com/bishop-says-more-than-30-christians-beheaded-in-mozambique/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T17:39:55.000Z",
+      "summary": "A Catholic bishop has told the BBC that the bodies of 34 people have been found beheaded after being abducted by gunmen from three churches at a remote village in northern Mozambique.",
+      "categories": [
+        "Africa",
+        "International",
+        "News",
+        "Christians",
+        "Mozambique"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "GWL explains why customers may receive water bills despite supply interruptions",
       "link": "https://www.myjoyonline.com/gwl-explains-why-customers-may-receive-water-bills-despite-supply-interruptions/",
@@ -161,20 +176,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Ghana Sports Fund seeks Türkiye partnership for early talent identification, sustainable sports infrastructure",
-      "link": "https://www.myjoyonline.com/ghana-sports-fund-seeks-turkiye-partnership-for-early-talent-identification-sustainable-sports-infrastructure/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T15:10:49.000Z",
-      "summary": "The Administrator of the Ghana Sports Fund, Dr David Kofi Wuaku, has called for a more structured approach to sports development in Ghana, emphasising early talent identification and…",
-      "categories": [
-        "National",
-        "Dr Wuaku",
-        "Partnership",
-        "sustainable sports infrastructure"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "See all the public holidays in Ghana in 2027",

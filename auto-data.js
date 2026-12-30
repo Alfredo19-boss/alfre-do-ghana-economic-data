@@ -3,23 +3,23 @@
  * Do not edit by hand; the next scheduled run overwrites this file.
  */
 window.GDC_AUTO = {
-  "updated": "2026-12-30T16:57:06.275Z",
+  "updated": "2026-12-30T17:57:01.205Z",
   "values": {
     "fx.usd": {
-      "value": 11.7559,
-      "date": "2026-12-29",
+      "value": 12.02,
+      "date": "2026-12-30",
       "source": "Bank of Ghana interbank mid-rate",
       "url": "https://www.bog.gov.gh/treasury-and-the-markets/daily-interbank-fx-rates/"
     },
     "fx.gbp": {
-      "value": 15.0329,
-      "date": "2026-12-29",
+      "value": 15.272,
+      "date": "2026-12-30",
       "source": "Bank of Ghana interbank mid-rate",
       "url": "https://www.bog.gov.gh/treasury-and-the-markets/daily-interbank-fx-rates/"
     },
     "fx.eur": {
-      "value": 12.5457,
-      "date": "2026-12-29",
+      "value": 12.7379,
+      "date": "2026-12-30",
       "source": "Bank of Ghana interbank mid-rate",
       "url": "https://www.bog.gov.gh/treasury-and-the-markets/daily-interbank-fx-rates/"
     },
@@ -31,7 +31,7 @@ window.GDC_AUTO = {
       "note": "Per ounce"
     },
     "cocoa.usdPerTonne": {
-      "value": 5312,
+      "value": 5301,
       "date": "2026-12-30",
       "source": "ICE New York cocoa futures",
       "url": "https://finance.yahoo.com/quote/CC=F",
@@ -190,6 +190,10 @@ window.GDC_AUTO = {
     {
       "date": "2026-12-29",
       "rate": 11.7559
+    },
+    {
+      "date": "2026-12-30",
+      "rate": 12.02
     }
   ],
   "history": {
@@ -345,6 +349,10 @@ window.GDC_AUTO = {
       {
         "date": "2026-12-29",
         "value": 11.7559
+      },
+      {
+        "date": "2026-12-30",
+        "value": 12.02
       }
     ],
     "fx.gbp": [
@@ -499,6 +507,10 @@ window.GDC_AUTO = {
       {
         "date": "2026-12-29",
         "value": 15.0329
+      },
+      {
+        "date": "2026-12-30",
+        "value": 15.272
       }
     ],
     "fx.eur": [
@@ -653,6 +665,10 @@ window.GDC_AUTO = {
       {
         "date": "2026-12-29",
         "value": 12.5457
+      },
+      {
+        "date": "2026-12-30",
+        "value": 12.7379
       }
     ],
     "gold.usdPerOz": [
@@ -1000,13 +1016,136 @@ window.GDC_AUTO = {
       },
       {
         "date": "2026-12-30",
-        "value": 5312
+        "value": 5301
       }
     ]
   },
   "fxTable": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "rates": {
+      "USD": {
+        "ghs": 12.02,
+        "src": "BoG"
+      },
+      "GBP": {
+        "ghs": 15.272,
+        "src": "BoG"
+      },
+      "CHF": {
+        "ghs": 13.8371,
+        "src": "BoG"
+      },
+      "AUD": {
+        "ghs": 7.7765,
+        "src": "BoG"
+      },
+      "CAD": {
+        "ghs": 8.3285,
+        "src": "BoG"
+      },
+      "DKK": {
+        "ghs": 1.7039,
+        "src": "BoG"
+      },
+      "JPY": {
+        "ghs": 0.074,
+        "src": "BoG"
+      },
+      "NZD": {
+        "ghs": 6.4288,
+        "src": "BoG"
+      },
+      "NOK": {
+        "ghs": 1.1998,
+        "src": "BoG"
+      },
+      "SEK": {
+        "ghs": 1.1347,
+        "src": "BoG"
+      },
+      "ZAR": {
+        "ghs": 0.6678,
+        "src": "BoG"
+      },
+      "EUR": {
+        "ghs": 12.7379,
+        "src": "BoG"
+      },
+      "CNY": {
+        "ghs": 1.8041,
+        "src": "BoG"
+      },
+      "XOF": {
+        "ghs": 0.0194187,
+        "src": "BoG"
+      },
+      "GMD": {
+        "ghs": 0.162285,
+        "src": "BoG"
+      },
+      "MRO": {
+        "ghs": 0.0336224,
+        "src": "BoG"
+      },
+      "NGN": {
+        "ghs": 0.00867166,
+        "src": "BoG"
+      },
+      "SLL": {
+        "ghs": 0.000508162,
+        "src": "market"
+      },
+      "AED": {
+        "ghs": 3.26169,
+        "src": "market"
+      },
+      "INR": {
+        "ghs": 0.127962,
+        "src": "market"
+      },
+      "SAR": {
+        "ghs": 3.19428,
+        "src": "market"
+      },
+      "KES": {
+        "ghs": 0.0921492,
+        "src": "market"
+      },
+      "EGP": {
+        "ghs": 0.2223,
+        "src": "market"
+      },
+      "MAD": {
+        "ghs": 1.16663,
+        "src": "market"
+      },
+      "XAF": {
+        "ghs": 0.019477,
+        "src": "market"
+      },
+      "TZS": {
+        "ghs": 0.0042623,
+        "src": "market"
+      },
+      "UGX": {
+        "ghs": 0.00277596,
+        "src": "market"
+      },
+      "ETB": {
+        "ghs": 0.0742269,
+        "src": "market"
+      },
+      "RWF": {
+        "ghs": 0.00810538,
+        "src": "market"
+      },
+      "BWP": {
+        "ghs": 0.829481,
+        "src": "market"
+      }
+    },
+    "prevDate": "2026-12-29",
+    "prev": {
       "USD": {
         "ghs": 11.7559,
         "src": "BoG"
@@ -1127,132 +1266,17 @@ window.GDC_AUTO = {
         "ghs": 0.829481,
         "src": "market"
       }
-    },
-    "prevDate": "2026-12-28",
-    "prev": {
-      "USD": {
-        "ghs": 11.93,
-        "src": "BoG"
-      },
-      "GBP": {
-        "ghs": 15.2519,
-        "src": "BoG"
-      },
-      "CHF": {
-        "ghs": 13.8183,
-        "src": "BoG"
-      },
-      "AUD": {
-        "ghs": 7.7823,
-        "src": "BoG"
-      },
-      "CAD": {
-        "ghs": 8.319,
-        "src": "BoG"
-      },
-      "DKK": {
-        "ghs": 1.7088,
-        "src": "BoG"
-      },
-      "JPY": {
-        "ghs": 0.0737,
-        "src": "BoG"
-      },
-      "NZD": {
-        "ghs": 6.4356,
-        "src": "BoG"
-      },
-      "NOK": {
-        "ghs": 1.1993,
-        "src": "BoG"
-      },
-      "SEK": {
-        "ghs": 1.1367,
-        "src": "BoG"
-      },
-      "ZAR": {
-        "ghs": 0.6735,
-        "src": "BoG"
-      },
-      "EUR": {
-        "ghs": 12.7727,
-        "src": "BoG"
-      },
-      "CNY": {
-        "ghs": 1.7864,
-        "src": "BoG"
-      },
-      "XOF": {
-        "ghs": 0.0194718,
-        "src": "BoG"
-      },
-      "GMD": {
-        "ghs": 0.160813,
-        "src": "BoG"
-      },
-      "MRO": {
-        "ghs": 0.0333706,
-        "src": "BoG"
-      },
-      "NGN": {
-        "ghs": 0.00854278,
-        "src": "BoG"
-      },
-      "SLL": {
-        "ghs": 0.496524,
-        "src": "BoG"
-      },
-      "AED": {
-        "ghs": 3.26794,
-        "src": "market"
-      },
-      "INR": {
-        "ghs": 0.128737,
-        "src": "market"
-      },
-      "SAR": {
-        "ghs": 3.2004,
-        "src": "market"
-      },
-      "KES": {
-        "ghs": 0.0923225,
-        "src": "market"
-      },
-      "EGP": {
-        "ghs": 0.222429,
-        "src": "market"
-      },
-      "MAD": {
-        "ghs": 1.16604,
-        "src": "market"
-      },
-      "XAF": {
-        "ghs": 0.0195433,
-        "src": "market"
-      },
-      "TZS": {
-        "ghs": 0.00426896,
-        "src": "market"
-      },
-      "UGX": {
-        "ghs": 0.00277498,
-        "src": "market"
-      },
-      "ETB": {
-        "ghs": 0.0743212,
-        "src": "market"
-      },
-      "RWF": {
-        "ghs": 0.00811853,
-        "src": "market"
-      },
-      "BWP": {
-        "ghs": 0.829482,
-        "src": "market"
-      }
     }
   },
   "log": [
+    {
+      "at": "2026-12-30T17:57:01.205Z",
+      "messages": [
+        "BoG FX: fx.usd, fx.gbp, fx.eur; table 17 currencies",
+        "currency-api: fx.usd, fx.gbp, fx.eur, gold.usdPerOz; table 25 currencies",
+        "cocoa: ok"
+      ]
+    },
     {
       "at": "2026-12-30T16:57:06.275Z",
       "messages": [
@@ -1351,14 +1375,6 @@ window.GDC_AUTO = {
     },
     {
       "at": "2026-12-30T02:19:04.023Z",
-      "messages": [
-        "BoG FX: fx.usd, fx.gbp, fx.eur; table 18 currencies",
-        "currency-api: fx.usd, fx.gbp, fx.eur, gold.usdPerOz; table 25 currencies",
-        "cocoa: ok"
-      ]
-    },
-    {
-      "at": "2026-12-30T01:19:09.599Z",
       "messages": [
         "BoG FX: fx.usd, fx.gbp, fx.eur; table 18 currencies",
         "currency-api: fx.usd, fx.gbp, fx.eur, gold.usdPerOz; table 25 currencies",
