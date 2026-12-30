@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-30T04:41:51.053Z",
+  "updated": "2026-12-30T05:01:55.291Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,27 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Ghana to Introduce Mandatory Cashless Property Rate Payments in 2027",
+      "link": "https://thehighstreetjournal.com/ghana-to-introduce-mandatory-cashless-property-rate-payments-in-2027/",
+      "source": "The High Street Journal",
+      "published": "2026-12-30T05:01:00.000Z",
+      "summary": "Government abolishes cash payments for property rates as MMDAs prepare to move revenue collection onto approved electronic platforms."
+    },
+    {
+      "title": "Ghana’s Cybersecurity Regulators Resolve Dispute as Global Cyber Threats Intensify",
+      "link": "https://thehighstreetjournal.com/ghanas-cybersecurity-regulators-resolve-dispute-as-global-cyber-threats-intensify/",
+      "source": "The High Street Journal",
+      "published": "2026-12-30T05:00:00.000Z",
+      "summary": "CSA and ORC settle licensing disagreements following months of tensions, renewing focus on regulatory coordination and stronger digital security oversight."
+    },
+    {
+      "title": "TCDA Targets Stronger Regulation And Local Processing To Boost Tree Crop Industry In 2027",
+      "link": "https://thehighstreetjournal.com/tcda-targets-stronger-regulation-and-local-processing-to-boost-tree-crop-industry-in-2027/",
+      "source": "The High Street Journal",
+      "published": "2026-12-30T05:00:00.000Z",
+      "summary": "The TCDA plans tougher regulation, expanded farmer support and increased local processing in 2027 to attract investment, improve productivity and strengthen Ghana’s competitiveness across…"
+    },
     {
       "title": "Mahama to cut sod for Ghana’s biggest power plant in January – Finance Minister",
       "link": "https://www.myjoyonline.com/mahama-to-cut-sod-for-ghanas-biggest-power-plant-in-january-finance-minister/",
@@ -1049,27 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-24T04:24:00.000Z",
       "summary": "German media minister Wolfram Weimer has given TikTok until the first quarter of 2027 to signal whether it is willing to discuss handing majority control of its European business to…"
-    },
-    {
-      "title": "JP Clarifies: No drifting, racing or stunts were authorised at Adjiringanor Station",
-      "link": "https://www.myjoyonline.com/jp-clarifies-no-drifting-racing-or-stunts-were-authorised-at-adjiringanor-station/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T20:19:02.000Z",
-      "summary": "JP Trustees Ltd has explained the circumstances surrounding the reckless driving incident at its Adjiringanor service station, insisting that no vehicle displays, drifting, racing or stunts…"
-    },
-    {
-      "title": "45 women agripreneurs strengthen capacity under WIPO intellectual property programme in Accra",
-      "link": "https://www.myjoyonline.com/45-women-agripreneurs-strengthen-capacity-under-wipo-intellectual-property-programme-in-accra/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T19:54:30.000Z",
-      "summary": "Forty-five women who run agribusinesses across Ghana were presented with certificates in Accra on Friday, 27 November 2026, at the close of the Women Agripreneurs Capacity Enhancement and…"
-    },
-    {
-      "title": "Greater Accra region records largest share of total secured credit of GH¢31.8bn – BoG",
-      "link": "https://www.myjoyonline.com/greater-accra-region-records-largest-share-of-total-secured-credit-of-gh%c2%a231-8bn-bog/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-23T19:29:03.000Z",
-      "summary": "The Greater Accra region recorded the largest share of total secured credit, accounting for GH¢31.8 billion, representing 84.3%, according to the 3rd Quarter Collateral Registry report by…"
     }
   ]
 };
