@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-30T00:31:32.885Z",
+  "updated": "2026-12-30T00:36:33.608Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -28,6 +28,9 @@ window.GDC_PAPERS = {
       "summary": "Maternal healthcare delivery in the Sissala East Municipality has received a timely boost following the donation of essential medical equipment and a motor tricycle to three rural health…",
       "categories": [
         "News",
+        "Health",
+        "Hospital",
+        "Medical",
         "NPP"
       ],
       "site": "https://www.myjoyonline.com/"
