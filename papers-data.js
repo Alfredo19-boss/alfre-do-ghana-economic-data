@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-30T22:00:19.299Z",
+  "updated": "2026-12-30T22:10:18.020Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,36 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Accra floods: Nana Akomea calls for sanctions against MMDCEs over building in waterways",
+      "link": "https://www.myjoyonline.com/accra-floods-nana-akomea-calls-for-sanctions-against-mmdces-over-building-in-waterways/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T22:02:41.000Z",
+      "summary": "Third National Vice-Chairman of the New Patriotic Party (NPP), Nana Akomea, has called for Metropolitan, Municipal and District Chief Executives (MMDCEs) to be held accountable for allowing…",
+      "categories": [
+        "National",
+        "Accra Floods",
+        "Floodings",
+        "Nana Akomea"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Leaving Ghanaian students in Cuba without stipends for a year is unfortunate – Dr Hlovor",
+      "link": "https://www.myjoyonline.com/leaving-ghanaian-students-in-cuba-without-stipends-for-a-year-is-unfortunate-dr-hlovor/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T21:58:55.000Z",
+      "summary": "International Relations Analyst, Dr Ishmael Hlovor, has described the failure of Ghanaian authorities to pay students studying in Cuba their outstanding allowances for more than a year as…",
+      "categories": [
+        "International",
+        "National",
+        "News",
+        "Cuba",
+        "Dr Ishmael Hlovor",
+        "Ghanaian students"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Ghana must rethink decentralisation before creating more regions – Governance analyst",
       "link": "https://www.myjoyonline.com/ghana-must-rethink-decentralisation-before-creating-more-regions-governance-analyst/",
@@ -109,40 +139,6 @@ window.GDC_PAPERS = {
         "National",
         "martime workers union",
         "workers demands"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Gov’t to support a national, regional houses of queen mothers – Ayariga",
-      "link": "https://www.myjoyonline.com/govt-to-support-a-national-regional-houses-of-queen-mothers-ayariga/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T20:49:00.000Z",
-      "summary": "Government is making plans to support queen mothers across the country to establish a national and regional institutional structure to strengthen their participation in national development.",
-      "categories": [
-        "National",
-        "News",
-        "Ayariga",
-        "Queen mothers"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Former Gambia and Mali trainer Tom Saintfiet set to succeed Carlos Queiroz as Black Stars coach",
-      "link": "https://www.myjoyonline.com/former-gambia-and-mali-trainer-tom-saintfiet-set-to-succeed-carlos-queiroz-as-black-stars-coach/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T19:55:08.000Z",
-      "summary": "Former Gambia and Mali trainer Tom Saintfiet is set to be appointed as the new head coach of the Black Stars. The fifty-three-year-old beat competition from the Panama coach, Thomas…",
-      "categories": [
-        "Comp. Sports",
-        "Football",
-        "HP Sports 1",
-        "Sports",
-        "Top Story",
-        "Black Stars",
-        "GFA",
-        "GHA",
-        "Ghana",
-        "Tom Saintfiet"
       ],
       "site": "https://www.myjoyonline.com/"
     },
