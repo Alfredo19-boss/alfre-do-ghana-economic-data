@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-31T17:16:25.765Z",
+  "updated": "2026-12-31T17:36:23.696Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Afrobeat DJ of the Year DJ Ikon names top songs of 2026",
+      "link": "https://www.myjoyonline.com/afrobeat-dj-of-the-year-dj-ikon-names-top-songs-of-2026/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-31T17:27:21.000Z",
+      "summary": "Hitz FM disc jockey Kwabena Koduah, popularly known as DJ Ikon, has unveiled his selection of outstanding Ghanaian songs for 2026 following his recognition as Best Afrobeat DJ at the 2026…",
+      "categories": [
+        "Music",
+        "National",
+        "DJ Ikon"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "No extension for styrofoam ban despite three-to-six-month stock clearance window – EPA",
       "link": "https://www.myjoyonline.com/no-extension-for-styrofoam-ban-despite-three-to-six-month-stock-clearance-window-epa/",
@@ -56,9 +69,24 @@ window.GDC_PAPERS = {
       "summary": "The Executive Director of Africa Education Watch, Kofi Asare, has attributed persistent funding challenges facing senior high schools to a misalignment between schools' cash flow…",
       "categories": [
         "Education",
+        "HP News 2",
         "National",
         "Kofi Asare",
         "SHS"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Schools risk power cuts over unpaid ECG bills – Africa Education Watch",
+      "link": "https://www.myjoyonline.com/schools-risk-power-cuts-over-unpaid-ecg-bills-africa-education-watch/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-31T16:42:55.000Z",
+      "summary": "The Executive Director of Africa Education Watch, Kofi Asare, has urged government to urgently clear outstanding electricity debts owed by educational institutions, warning that several…",
+      "categories": [
+        "Education",
+        "National",
+        "Electricity",
+        "Kofi Asare"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -104,19 +132,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "‘I sometimes wish I were back in Parliament debating’ – Atta Akyea on life after Parliament",
-      "link": "https://www.myjoyonline.com/i-sometimes-wish-i-were-back-in-parliament-debating-atta-akyea-on-life-after-parliament/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-31T16:02:34.000Z",
-      "summary": "Former Member of Parliament for Abuakwa South and private legal practitioner, Samuel Atta Akyea, has reflected on life after 16 years in Parliament, saying although he does not necessarily…",
-      "categories": [
-        "National",
-        "Politics",
-        "Samuel Atta Akyea"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "From Styrofoam ban to RFID plates and ECOWAS travel: The new rules taking effect in Ghana come 2027",
       "link": "https://www.graphic.com.gh/news/general-news/from-styrofoam-ban-to-rfid-plates-and-ecowas-travel-the-new-rules-taking-effect-in-ghana-come-2027.html",
       "source": "Daily Graphic",
@@ -126,21 +141,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "CHASS demands release of outstanding funds ahead of January 5 SHS reopening",
-      "link": "https://www.myjoyonline.com/chass-demands-release-of-outstanding-funds-ahead-of-january-5-shs-reopening/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-31T15:23:21.000Z",
-      "summary": "The Conference of Heads of Assisted Secondary Schools (CHASS) is appealing to government to urgently release outstanding funds owed senior high schools ahead of the January 5 reopening.",
-      "categories": [
-        "Education",
-        "HP News 1",
-        "National",
-        "CHASS",
-        "Funds"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Contract for actual construction of Accra-Kumasi Expressway signed - Roads Minister",
