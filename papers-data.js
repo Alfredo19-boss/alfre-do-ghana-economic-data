@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-31T08:05:47.651Z",
+  "updated": "2026-12-31T08:15:47.518Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -157,7 +157,7 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Accra beautification: Stones cleared from Liberation Road median For grass And trees",
+      "title": "Accra beautification: Stones cleared from Liberation Road median for grass and trees",
       "link": "https://www.graphic.com.gh/news/general-news/accra-beautification-stones-cleared-from-liberation-road-median-for-grass-and-trees.html",
       "source": "Daily Graphic",
       "published": "2026-12-30T18:56:01.000Z",
