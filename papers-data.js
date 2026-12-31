@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-31T20:45:37.040Z",
+  "updated": "2026-12-31T20:50:37.565Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ablakwa aknowledges Kufuor’s commendation, pledges to keep learning with humility",
+      "link": "https://www.myjoyonline.com/ablakwa-aknowledges-kufuors-commendation-pledges-to-keep-learning-with-humility/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-31T20:38:18.000Z",
+      "summary": "Foreign Affairs Minister Samuel Okudzeto Ablakwa has expressed appreciation for former President John Agyekum Kufuor's assessment of his abilities, describing the remarks as humbling and…",
+      "categories": [
+        "National",
+        "Humility",
+        "John Agyekum Kufuor",
+        "Samuel Okudzeto Ablakwa"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Ablakwa responds to Kufuor’s assessment, pledges to keep learning with humility",
       "link": "https://www.myjoyonline.com/ablakwa-responds-to-kufuors-assessment-pledges-to-keep-learning-with-humility/",
@@ -41,6 +55,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-31T20:32:47.000Z",
       "summary": "Former President John Agyekum Kufuor has described Foreign Affairs Minister Samuel Okudzeto Ablakwa as a gifted individual but cautioned him against becoming complacent, insisting that…",
       "categories": [
+        "HP News 4",
         "National",
         "News",
         "Humility",
@@ -70,6 +85,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-31T19:01:20.000Z",
       "summary": "Ghana’s Ambassador to the United States, Victor Smith, has called for political renewal, responsible leadership and attitudinal change as the country marks the 45th anniversary of the…",
       "categories": [
+        "HP News 8",
         "National",
         "News",
         "December 31 Revolution",
@@ -133,21 +149,6 @@ window.GDC_PAPERS = {
         "News",
         "Free SHS",
         "Kofi Asare"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "How to get a cannabis licence in Ghana",
-      "link": "https://www.myjoyonline.com/how-to-get-a-cannabis-licence-in-ghana/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-31T18:26:10.000Z",
-      "summary": "Ghana’s cannabis regime opened in 2026, six years after the law was first passed and twice struck down by the Supreme Court. Here is what NACOC licenses, what it does not, and what it took…",
-      "categories": [
-        "Features",
-        "National",
-        "Cannabis",
-        "Ghana",
-        "license"
       ],
       "site": "https://www.myjoyonline.com/"
     },
