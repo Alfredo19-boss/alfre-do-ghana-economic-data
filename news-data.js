@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-31T01:30:05.427Z",
+  "updated": "2026-12-31T05:05:20.764Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,41 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Branding NSS Personnel: A Made-in-Ghana Boost for Local Apparel Industry or Another Import Bill?",
+      "link": "https://thehighstreetjournal.com/branding-nss-personnel-a-made-in-ghana-boost-for-local-apparel-industry-or-another-import-bill/",
+      "source": "The High Street Journal",
+      "published": "2026-12-31T05:05:00.000Z",
+      "summary": "Ghana’s planned National Service polo initiative could become a major boost for local garment manufacturers, create thousands of jobs and strengthen industrialisation, but only if…"
+    },
+    {
+      "title": "The Great Manufacturing Shift: China Moves From the Margins to Become World’s Factory in 20Yrs",
+      "link": "https://thehighstreetjournal.com/the-great-manufacturing-shift-china-moves-from-the-margins-to-become-worlds-factory-in-20yrs/",
+      "source": "The High Street Journal",
+      "published": "2026-12-31T05:03:00.000Z",
+      "summary": "China’s manufacturing share surged from 8.5% in 2004 to 27.4% in 2024, overtaking traditional industrial powers through massive production capacity, infrastructure, technology and supply…"
+    },
+    {
+      "title": "Businesses Brace for Operational Changes as EPA Moves to Enforce Styrofoam Ban",
+      "link": "https://thehighstreetjournal.com/businesses-brace-for-operational-changes-as-epa-moves-to-enforce-styrofoam-ban/",
+      "source": "The High Street Journal",
+      "published": "2026-12-31T05:02:00.000Z",
+      "summary": "With the January 1 deadline approaching, businesses face a transition that could increase packaging costs, disrupt established supply chains and create new compliance responsibilities."
+    },
+    {
+      "title": "Will US Military Actions Trigger Another Global Economic Crisis in Early 2027?",
+      "link": "https://thehighstreetjournal.com/will-us-military-actions-trigger-another-global-economic-crisis-in-early-2027/",
+      "source": "The High Street Journal",
+      "published": "2026-12-31T05:01:00.000Z",
+      "summary": "With nickel, cobalt, pharmaceutical exports and international medical services exposed to a widening geopolitical confrontation, further escalation could complicate global trade and…"
+    },
+    {
+      "title": "Africa World Airlines Targets Regional Expansion With Second Embraer E190",
+      "link": "https://thehighstreetjournal.com/africa-world-airlines-targets-regional-expansion-with-second-embraer-e190/",
+      "source": "The High Street Journal",
+      "published": "2026-12-31T05:00:00.000Z",
+      "summary": "Africa World Airlines is expanding its fleet and regional network ahead of 2027, with new aircraft, additional destinations and plans to strengthen Accra’s position as West Africa’s…"
+    },
     {
       "title": "MTN Ghana honours mobile money agents and merchants in Northern Ghana as transactions hit one billion in a month",
       "link": "https://www.myjoyonline.com/mtn-ghana-honours-mobile-money-agents-and-merchants-in-northern-ghana-as-transactions-hit-one-billion-in-a-month/",
@@ -1035,41 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-25T09:30:50.000Z",
       "summary": "Nigeria plans a US$1.65 billion methanol plant to convert natural gas into industrial chemicals, targeting increased manufacturing, additional export earnings and skilled employment…"
-    },
-    {
-      "title": "How 2 Ghanaian ALX Alumni Are Turning Peer Mentorship into a Culture of Giving Back",
-      "link": "https://thehighstreetjournal.com/how-2-ghanaian-alx-alumni-are-turning-peer-mentorship-into-a-culture-of-giving-back/",
-      "source": "The High Street Journal",
-      "published": "2026-12-25T09:19:10.000Z",
-      "summary": "Ghanaian ALX alumni Gabriel Agana Anongwin and Emmanuel Quansah are promoting peer mentorship through study groups, coding clubs and learner support, demonstrating how knowledge-sharing can…"
-    },
-    {
-      "title": "Ghana businesses urged to adopt commodity price hedging",
-      "link": "https://www.ghanabusinessnews.com/2026/12/25/ghana-businesses-urged-to-adopt-commodity-price-hedging/",
-      "source": "Ghana Business News",
-      "published": "2026-12-25T08:26:46.000Z",
-      "summary": "Ghanaian businesses risk substantial financial losses by neglecting commodity price hedging while focusing largely on protecting themselves against exchange rate fluctuations."
-    },
-    {
-      "title": "Service excellence critical to Ghana’s global competitiveness – Chief of Staff",
-      "link": "https://www.myjoyonline.com/service-excellence-critical-to-ghanas-global-competitiveness-chief-of-staff/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-25T05:32:00.000Z",
-      "summary": "The Chief of Staff, Dr Julius Debrah, has called on Ghanaian businesses, public institutions and emerging business leaders to embrace service excellence as a strategic imperative for…"
-    },
-    {
-      "title": "Christmas Is Reminding Some Workers of the Life They Have Little Time to Live",
-      "link": "https://thehighstreetjournal.com/christmas-is-reminding-some-workers-of-the-life-they-have-little-time-to-live/",
-      "source": "The High Street Journal",
-      "published": "2026-12-25T05:05:00.000Z",
-      "summary": "Beyond the festivities, Christmas gives many workers something their salaries cannot always buy: the time and freedom to enjoy the lives they work to afford."
-    },
-    {
-      "title": "How Keeping Some Cash on Hand Could Save Your Christmas Spending",
-      "link": "https://thehighstreetjournal.com/how-keeping-some-cash-on-hand-could-save-your-christmas-spending/",
-      "source": "The High Street Journal",
-      "published": "2026-12-25T05:03:00.000Z",
-      "summary": "Canada's advisory on emergency cash highlights the need for alternative payment options as Ghanaians prepare for the festive season."
     }
   ]
 };
