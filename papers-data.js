@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-31T14:56:24.503Z",
+  "updated": "2026-12-31T15:06:25.622Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,86 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Nigerian singer surrenders to police after concert no-show sparks deadly rampage",
+      "link": "https://www.myjoyonline.com/nigerian-singer-surrenders-to-police-after-concert-no-show-sparks-deadly-rampage/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-31T15:04:38.000Z",
+      "summary": "Nigerian singer Seyi Vibez has surrendered to the police after he failed to show up at his concert in Lagos, leading frustrated fans to go on the rampage, leaving three people dead.",
+      "categories": [
+        "Africa",
+        "News",
+        "Nigeria",
+        "Police",
+        "rampage"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+      "link": "https://www.myjoyonline.com/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-sudan/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-31T15:03:55.000Z",
+      "summary": "An Al Jazeera cameraman has been killed in a drone strike in Sudan, near the border with Ethiopia, the news outlet says.",
+      "categories": [
+        "Africa",
+        "International",
+        "Al Jazeera",
+        "cameraman"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "2026: A year that changed me in ways words cannot explain",
+      "link": "https://www.myjoyonline.com/2026-a-year-that-changed-me-in-ways-words-cannot-explain/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-31T15:03:50.000Z",
+      "summary": "If someone had told me at the beginning of 2026 how much this year would change my life, would I have believed them? Probably not. Some years come and go, but others leave footprints that…",
+      "categories": [
+        "Opinion",
+        "2026",
+        "year"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+      "link": "https://www.myjoyonline.com/tour-bus-crashes-in-turkey-killing-23-and-injuring-25/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-31T15:01:37.000Z",
+      "summary": "At least 23 people were killed and 25 others injured in eastern Turkey when a tour bus travelling to Georgia veered off an icy mountainous road and plunged some 50m down a slope…",
+      "categories": [
+        "International",
+        "Tour",
+        "Turkey"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Foreign Affairs Ministry lists 55 achievements in 2026",
+      "link": "https://www.myjoyonline.com/foreign-affairs-ministry-lists-55-achievements-in-2026/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-31T14:58:30.000Z",
+      "summary": "The Ministry of Foreign Affairs has outlined 55 major achievements recorded in 2026, highlighting Ghana’s diplomatic engagements, passport reforms, reparatory justice efforts, international…",
+      "categories": [
+        "National",
+        "News",
+        "achievements",
+        "Foreign Affairs Ministry"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "From Cincinnati to Ghana: Paris unveils stunning visuals for ‘Fever Dream’",
+      "link": "https://www.myjoyonline.com/from-cincinnati-to-ghana-paris-unveils-stunning-visuals-for-fever-dream/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-31T14:56:05.000Z",
+      "summary": "Icon Global Music Group-signed artiste Paris has released the official music video for ‘Fever Dream’, one of the standout records on his latest project, PHEVER EP. The Cincinnati-based R&B…",
+      "categories": [
+        "Music"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Akosua Manu calls for NHIS cover for critical maternal care",
       "link": "https://www.myjoyonline.com/akosua-manu-calls-for-nhis-cover-for-critical-maternal-care/",
@@ -48,6 +128,17 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "Gov't is prioritising firm power alongside solar expansion and not a pure solar alternative - NDC's First Deputy Communications Officer",
+      "link": "https://www.graphic.com.gh/news/politics/govt-is-prioritising-firm-power-alongside-solar-expansion-and-not-a-pure-solar-alternative-ndcs-first-deputy-communications-officer.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-31T14:42:45.000Z",
+      "summary": "",
+      "categories": [
+        "Politics"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
       "title": "Bawku Naba calls for consolidation of peace at 39th Samanpiid Festival",
       "link": "https://www.graphic.com.gh/news/general-news/bawku-naba-calls-for-consolidation-of-peace-at-39th-samanpiid-festival.html",
       "source": "Daily Graphic",
@@ -57,24 +148,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Free SHS: Zero mentions in 2027 budget, and still no full-year bill for 2025 and 2026",
-      "link": "https://www.myjoyonline.com/free-shs-zero-mentions-in-2027-budget-and-still-no-full-year-bill-for-2025-and-2026/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-31T14:15:18.000Z",
-      "summary": "Free SHS, the policy that keeps more than a million Ghanaian teenagers in school, is not mentioned once in the government’s 2027 budget. A search of both the Budget Speech and the full…",
-      "categories": [
-        "Analysis",
-        "Education",
-        "Fact-Check",
-        "HP Research 2",
-        "National",
-        "2027 Budget",
-        "Free SHS",
-        "no full-year bill for 2025 and 2026"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Asanko Gold hands over CHPS compound to Krofrom community",
@@ -97,81 +170,6 @@ window.GDC_PAPERS = {
         "Education"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Government signs construction contract for Accra-Kumasi Expressway",
-      "link": "https://www.myjoyonline.com/government-signs-construction-contract-for-accra-kumasi-expressway/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-31T13:46:28.000Z",
-      "summary": "The contract for the construction of the Accra-Kumasi Expressway has been signed, Roads and Highways Minister Kwame Agbodza has announced. In a post on X on Thursday, December 31, 2026, Mr…",
-      "categories": [
-        "HP News 3",
-        "National",
-        "Accra-Kumasi",
-        "Construction",
-        "Expressway"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Why I was not impressed with Baffoe-Bonnie’s performance as Chief Justice – Atta Akyea explains",
-      "link": "https://www.myjoyonline.com/why-i-was-not-impressed-with-baffoe-bonnies-performance-as-chief-justice-atta-akyea-explains/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-31T13:43:00.000Z",
-      "summary": "Former Abuakwa South Member of Parliament and private legal practitioner, Samuel Atta Akyea, has expressed dissatisfaction with the performance of former Chief Justice Paul Baffoe-Bonnie…",
-      "categories": [
-        "HP News 2",
-        "National",
-        "News",
-        "Atta Akyea",
-        "Baffoe-Bonnie",
-        "Chief Justice"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "‘I sometimes wish I was on my feet making those arguments’ – Atta Akyea on life after Parliament",
-      "link": "https://www.myjoyonline.com/i-sometimes-wish-i-was-on-my-feet-making-those-arguments-atta-akyea-on-life-after-parliament/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-31T13:28:35.000Z",
-      "summary": "Former Member of Parliament for Abuakwa South and private legal practitioner, Samuel Atta Akyea, has reflected on life after 16 years in Parliament, saying although he does not necessarily…",
-      "categories": [
-        "HP News 5",
-        "National",
-        "News",
-        "Atta Akyea",
-        "Parliament"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Balancing Cost and Care: Betty Ansah’s healthcare procurement research",
-      "link": "https://www.myjoyonline.com/balancing-cost-and-care-betty-ansahs-healthcare-procurement-research/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-31T13:22:41.000Z",
-      "summary": "As healthcare institutions face mounting financial pressures and persistent supply shortages, questions are emerging about how procurement practices can be improved without compromising…",
-      "categories": [
-        "Features",
-        "Health",
-        "Betty Ansah",
-        "healthcare procurement"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Support us, we’ll fight galamsey in six months – Progressive Small-Scale Miners to gov’t",
-      "link": "https://www.myjoyonline.com/support-us-well-fight-galamsey-in-six-months-progressive-small-scale-miners-to-govt/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-31T13:19:55.000Z",
-      "summary": "The ABA Progressive Small-Scale Miners has appealed to the government to support its proposed self-policing initiative to help tackle illegal mining, popularly known as galamsey, within six…",
-      "categories": [
-        "HP News 1",
-        "National",
-        "six months",
-        "Support us",
-        "we’ll fight galamsey"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Ghana needs cheaper power, govt should rather consider investing in 2000mw solar power - Bawumia",
@@ -211,17 +209,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/epa-rules-out-grace-period-as-styrofoam-ban-takes-effect-january-1.html",
       "source": "Daily Graphic",
       "published": "2026-12-31T07:51:41.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Ghanaian energy economist appointed President of Cambridge University Energy Network",
-      "link": "https://www.graphic.com.gh/news/general-news/ghanaian-energy-economist-appointed-president-of-cambridge-university-energy-network.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-31T07:42:21.000Z",
       "summary": "",
       "categories": [
         "General News"
