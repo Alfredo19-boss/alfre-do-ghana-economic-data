@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-31T15:06:25.622Z",
+  "updated": "2026-12-31T15:16:25.927Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,73 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Busunu Paramount Chief appeals for drainage systems and access roads to curb flooding",
+      "link": "https://www.graphic.com.gh/news/general-news/busunu-paramount-chief-appeals-for-drainage-systems-and-access-roads-to-curb-flooding.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-31T15:15:37.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Former Liberia vice-president ordered back to prison over drug charges",
+      "link": "https://www.myjoyonline.com/former-liberia-vice-president-ordered-back-to-prison-over-drug-charges/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-31T15:10:23.000Z",
+      "summary": "A court in Liberia has ordered former Vice-President Jewel Howard-Taylor to return to prison after prosecutors said her health had improved.",
+      "categories": [
+        "Africa",
+        "HP News 8",
+        "International",
+        "News",
+        "Drug",
+        "Liberia",
+        "Prison"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
+      "link": "https://www.myjoyonline.com/russia-and-ukraine-swap-hundreds-more-prisoners-as-new-year-ceasefire-appears-to-hold/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-31T15:06:36.000Z",
+      "summary": "The latest ceasefire between Russia and Ukraine appears to be holding after a peaceful night in Kyiv and across Ukraine, with no air raid sirens or reports of frontline confrontation.",
+      "categories": [
+        "International",
+        "Prisoners",
+        "Russia",
+        "Ukraine"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+      "link": "https://www.myjoyonline.com/uk-woman-trafficked-to-epstein-ranch-new-mexico-investigation-alleges/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-31T15:06:16.000Z",
+      "summary": "A woman was allegedly trafficked from the UK by paedophile financier Jeffrey Epstein to his notorious New Mexico property known as Zorro Ranch, according a major investigation by US…",
+      "categories": [
+        "International",
+        "Jeffrey Epstein",
+        "New Mexico",
+        "UK"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "West Gonja to begin major infrastructure projects in Busunu in January 2027",
+      "link": "https://www.graphic.com.gh/news/general-news/west-gonja-to-begin-major-infrastructure-projects-in-busunu-in-january-2027.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-31T15:06:02.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Nigerian singer surrenders to police after concert no-show sparks deadly rampage",
       "link": "https://www.myjoyonline.com/nigerian-singer-surrenders-to-police-after-concert-no-show-sparks-deadly-rampage/",
@@ -82,48 +149,11 @@ window.GDC_PAPERS = {
       "published": "2026-12-31T14:58:30.000Z",
       "summary": "The Ministry of Foreign Affairs has outlined 55 major achievements recorded in 2026, highlighting Ghana’s diplomatic engagements, passport reforms, reparatory justice efforts, international…",
       "categories": [
+        "HP News 4",
         "National",
         "News",
         "achievements",
         "Foreign Affairs Ministry"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "From Cincinnati to Ghana: Paris unveils stunning visuals for ‘Fever Dream’",
-      "link": "https://www.myjoyonline.com/from-cincinnati-to-ghana-paris-unveils-stunning-visuals-for-fever-dream/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-31T14:56:05.000Z",
-      "summary": "Icon Global Music Group-signed artiste Paris has released the official music video for ‘Fever Dream’, one of the standout records on his latest project, PHEVER EP. The Cincinnati-based R&B…",
-      "categories": [
-        "Music"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Akosua Manu calls for NHIS cover for critical maternal care",
-      "link": "https://www.myjoyonline.com/akosua-manu-calls-for-nhis-cover-for-critical-maternal-care/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-31T14:50:13.000Z",
-      "summary": "Special Aide and Advisor on Gender and Social Protection to the New Patrotic Party's flagbearer Dr. Mahamudu Bawumia, Akosua Manu has called for the National Health Insurance Scheme (NHIS)…",
-      "categories": [
-        "Health",
-        "Akosua Manu",
-        "NHIS"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Trump signs legislation to ban Chinese cars from US market",
-      "link": "https://www.myjoyonline.com/trump-signs-legislation-to-ban-chinese-cars-from-us-market/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-31T14:49:32.000Z",
-      "summary": "US President Donald Trump has signed legislation to ban Chinese cars from being sold in America until at least 2042, the White House has said.",
-      "categories": [
-        "International",
-        "Chinese",
-        "Donald Trump",
-        "US"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -187,28 +217,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/kewukiba-the-homecoming-celebration-of-the-people-of-nawuri.html",
       "source": "Daily Graphic",
       "published": "2026-12-31T12:39:12.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Let Love Lead fetes children, widows at Christmas",
-      "link": "https://www.graphic.com.gh/news/general-news/let-love-lead-fetes-children-widows-at-christmas.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-31T08:29:02.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "EPA rules out grace period as Styrofoam ban takes effect January 1",
-      "link": "https://www.graphic.com.gh/news/general-news/epa-rules-out-grace-period-as-styrofoam-ban-takes-effect-january-1.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-31T07:51:41.000Z",
       "summary": "",
       "categories": [
         "General News"

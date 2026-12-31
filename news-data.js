@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-31T15:05:52.992Z",
+  "updated": "2026-12-31T15:15:54.344Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Why Ghana’s 2027 AU Chairmanship Could Come at a Critical Time for Africa",
+      "link": "https://thehighstreetjournal.com/why-ghanas-2027-au-chairmanship-could-come-at-a-critical-time-for-africa/",
+      "source": "The High Street Journal",
+      "published": "2026-12-31T15:13:00.000Z",
+      "summary": "From mounting debt pressures and limited industrial capacity to fragmented trade and economic dependence, Ghana's incoming leadership offers an opportunity to pursue a different development…"
+    },
     {
       "title": "‘Cheap’ to Frame but Expensive to Finish – The Contrasting Tales of Building Stages in Ghana",
       "link": "https://thehighstreetjournal.com/cheap-to-frame-but-expensive-to-finish-the-contrasting-tales-of-building-stages-in-ghana/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-25T17:36:00.000Z",
       "summary": "Ghanaian manufacturers face growing exposure to global raw-material and energy price swings, raising production costs and threatening margins, pricing stability and competitiveness amid…"
-    },
-    {
-      "title": "Dutch Court Orders Meta to Halt Smart Glasses Sales Over Privacy Risks",
-      "link": "https://thehighstreetjournal.com/meta-ordered-to-halt-smart-glasses-sales/",
-      "source": "The High Street Journal",
-      "published": "2026-12-25T16:24:00.000Z",
-      "summary": "The interim decision by the Amsterdam District Court also bars Meta from processing recordings of people living in the country or using the footage to train artificial intelligence models"
     }
   ]
 };
