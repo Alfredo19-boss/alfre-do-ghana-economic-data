@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-31T15:56:23.616Z",
+  "updated": "2026-12-31T16:06:24.858Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "‘I sometimes wish I were back in Parliament debating’ – Atta Akyea on life after Parliament",
+      "link": "https://www.myjoyonline.com/i-sometimes-wish-i-were-back-in-parliament-debating-atta-akyea-on-life-after-parliament/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-31T16:02:34.000Z",
+      "summary": "Former Member of Parliament for Abuakwa South and private legal practitioner, Samuel Atta Akyea, has reflected on life after 16 years in Parliament, saying although he does not necessarily…",
+      "categories": [
+        "National",
+        "Politics",
+        "Samuel Atta Akyea"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "From Styrofoam ban to RFID plates and ECOWAS travel: The new rules taking effect in Ghana come 2027",
       "link": "https://www.graphic.com.gh/news/general-news/from-styrofoam-ban-to-rfid-plates-and-ecowas-travel-the-new-rules-taking-effect-in-ghana-come-2027.html",
@@ -163,19 +176,6 @@ window.GDC_PAPERS = {
         "Opinion",
         "2026",
         "year"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
-      "link": "https://www.myjoyonline.com/tour-bus-crashes-in-turkey-killing-23-and-injuring-25/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-31T15:01:37.000Z",
-      "summary": "At least 23 people were killed and 25 others injured in eastern Turkey when a tour bus travelling to Georgia veered off an icy mountainous road and plunged some 50m down a slope…",
-      "categories": [
-        "International",
-        "Tour",
-        "Turkey"
       ],
       "site": "https://www.myjoyonline.com/"
     },

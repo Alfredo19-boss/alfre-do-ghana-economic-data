@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-31T15:55:53.904Z",
+  "updated": "2026-12-31T16:05:54.004Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "AWA Expansion Could Strengthen Ghana’s Position As West African Aviation Hub",
+      "link": "https://thehighstreetjournal.com/awa-expansion-could-strengthen-ghanas-position-as-west-african-aviation-hub/",
+      "source": "The High Street Journal",
+      "published": "2026-12-31T16:00:00.000Z",
+      "summary": "AWA’s planned fleet expansion could strengthen Ghana’s regional aviation position, improve business connectivity, support cross-border trade and create opportunities across the country’s…"
+    },
     {
       "title": "Why Ghana’s 2027 AU Chairmanship Could Come at a Critical Time for Africa",
       "link": "https://thehighstreetjournal.com/why-ghanas-2027-au-chairmanship-could-come-at-a-critical-time-for-africa/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-25T19:00:00.000Z",
       "summary": "Toyota is looking to expand its Ghana operations to serve other African markets under AfCFTA, with additional employment opportunities expected for Ghanaians in the process."
-    },
-    {
-      "title": "Global Commodity Price Swings Threaten Ghanaian Manufacturers Beyond Exchange Rate Risks",
-      "link": "https://thehighstreetjournal.com/global-commodity-price-swings-threaten-ghanaian-manufacturers-beyond-exchange-rate-risks/",
-      "source": "The High Street Journal",
-      "published": "2026-12-25T17:36:00.000Z",
-      "summary": "Ghanaian manufacturers face growing exposure to global raw-material and energy price swings, raising production costs and threatening margins, pricing stability and competitiveness amid…"
     }
   ]
 };
