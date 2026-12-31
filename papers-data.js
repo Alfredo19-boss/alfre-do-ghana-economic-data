@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-31T15:16:25.927Z",
+  "updated": "2026-12-31T15:26:23.500Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,31 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "CHASS demands release of outstanding funds ahead of January 5 SHS reopening",
+      "link": "https://www.myjoyonline.com/chass-demands-release-of-outstanding-funds-ahead-of-january-5-shs-reopening/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-31T15:23:21.000Z",
+      "summary": "The Conference of Heads of Assisted Secondary Schools (CHASS) is appealing to government to urgently release outstanding funds owed senior high schools ahead of the January 5 reopening.",
+      "categories": [
+        "Education",
+        "National",
+        "CHASS",
+        "Funds"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Contract for actual construction of Accra-Kumasi Expressway signed - Roads Minister",
+      "link": "https://www.graphic.com.gh/news/general-news/contract-for-actual-construction-of-accra-kumasi-expressway-signed-roads-minister.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-31T15:20:57.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Busunu Paramount Chief appeals for drainage systems and access roads to curb flooding",
       "link": "https://www.graphic.com.gh/news/general-news/busunu-paramount-chief-appeals-for-drainage-systems-and-access-roads-to-curb-flooding.html",
@@ -143,21 +168,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Foreign Affairs Ministry lists 55 achievements in 2026",
-      "link": "https://www.myjoyonline.com/foreign-affairs-ministry-lists-55-achievements-in-2026/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-31T14:58:30.000Z",
-      "summary": "The Ministry of Foreign Affairs has outlined 55 major achievements recorded in 2026, highlighting Ghana’s diplomatic engagements, passport reforms, reparatory justice efforts, international…",
-      "categories": [
-        "HP News 4",
-        "National",
-        "News",
-        "achievements",
-        "Foreign Affairs Ministry"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Gov't is prioritising firm power alongside solar expansion and not a pure solar alternative - NDC's First Deputy Communications Officer",
       "link": "https://www.graphic.com.gh/news/politics/govt-is-prioritising-firm-power-alongside-solar-expansion-and-not-a-pure-solar-alternative-ndcs-first-deputy-communications-officer.html",
       "source": "Daily Graphic",
@@ -209,17 +219,6 @@ window.GDC_PAPERS = {
       "summary": "",
       "categories": [
         "Politics"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Kewukiba: The homecoming celebration of the people of Nawuri",
-      "link": "https://www.graphic.com.gh/news/general-news/kewukiba-the-homecoming-celebration-of-the-people-of-nawuri.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-31T12:39:12.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
       ],
       "site": "https://www.graphic.com.gh/"
     },
