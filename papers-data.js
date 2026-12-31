@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-31T17:06:23.814Z",
+  "updated": "2026-12-31T17:16:25.765Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "No extension for styrofoam ban despite three-to-six-month stock clearance window – EPA",
+      "link": "https://www.myjoyonline.com/no-extension-for-styrofoam-ban-despite-three-to-six-month-stock-clearance-window-epa/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-31T17:12:09.000Z",
+      "summary": "The Environmental Protection Authority (EPA) has clarified that Ghana’s ban on polystyrene products takes effect on January 1, 2027, insisting that the three-to-six-month window announced…",
+      "categories": [
+        "National",
+        "EPA",
+        "January",
+        "Polystyrene ban"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "NSA thanks Mahama for increasing national service allowance to GH¢1,200",
       "link": "https://www.myjoyonline.com/nsa-thanks-mahama-for-increasing-national-service-allowance-to-gh%c2%a21200/",
@@ -149,23 +163,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Former Liberia vice-president ordered back to prison over drug charges",
-      "link": "https://www.myjoyonline.com/former-liberia-vice-president-ordered-back-to-prison-over-drug-charges/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-31T15:10:23.000Z",
-      "summary": "A court in Liberia has ordered former Vice-President Jewel Howard-Taylor to return to prison after prosecutors said her health had improved.",
-      "categories": [
-        "Africa",
-        "HP News 8",
-        "International",
-        "News",
-        "Drug",
-        "Liberia",
-        "Prison"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "West Gonja to begin major infrastructure projects in Busunu in January 2027",
