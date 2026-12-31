@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-31T23:15:37.308Z",
+  "updated": "2026-12-31T23:25:37.563Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,18 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Actor sues over Grand Theft Auto 6 character’s resemblance to him",
+      "link": "https://www.myjoyonline.com/actor-sues-over-grand-theft-auto-6-characters-resemblance-to-him/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-31T23:20:49.000Z",
+      "summary": "An actor has sued the makers of Grand Theft Auto 6, claiming images of one of the game’s characters bear a substantial resemblance to him. George Anthony Richardson says he took part in…",
+      "categories": [
+        "International",
+        "Grand Theft Auto"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Report officials demanding bribes from investors – US envoy",
       "link": "https://www.myjoyonline.com/report-officials-demanding-bribes-from-investors-us-envoy/",
@@ -120,20 +132,6 @@ window.GDC_PAPERS = {
         "Criminals",
         "New Year Eve",
         "Security"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Health Ministry clarifies 13th-month salary arrangement, says payment responsibility rests with health facilities",
-      "link": "https://www.myjoyonline.com/health-ministry-clarifies-13th-month-salary-arrangement-says-payment-responsibility-rests-with-health-facilities/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-31T20:48:00.000Z",
-      "summary": "The Ministry of Health has rejected a media report suggesting that the government cannot pay health workers a 13th-month salary, describing the publication as misleading and insisting that…",
-      "categories": [
-        "Health",
-        "National",
-        "Health Ministry",
-        "salary arrangement"
       ],
       "site": "https://www.myjoyonline.com/"
     },
