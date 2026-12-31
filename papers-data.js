@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-31T15:26:23.500Z",
+  "updated": "2026-12-31T15:36:24.105Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -28,6 +28,7 @@ window.GDC_PAPERS = {
       "summary": "The Conference of Heads of Assisted Secondary Schools (CHASS) is appealing to government to urgently release outstanding funds owed senior high schools ahead of the January 5 reopening.",
       "categories": [
         "Education",
+        "HP News 1",
         "National",
         "CHASS",
         "Funds"
