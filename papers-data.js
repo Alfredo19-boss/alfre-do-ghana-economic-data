@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-31T14:46:24.997Z",
+  "updated": "2026-12-31T14:56:24.503Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,33 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Akosua Manu calls for NHIS cover for critical maternal care",
+      "link": "https://www.myjoyonline.com/akosua-manu-calls-for-nhis-cover-for-critical-maternal-care/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-31T14:50:13.000Z",
+      "summary": "Special Aide and Advisor on Gender and Social Protection to the New Patrotic Party's flagbearer Dr. Mahamudu Bawumia, Akosua Manu has called for the National Health Insurance Scheme (NHIS)…",
+      "categories": [
+        "Health",
+        "Akosua Manu",
+        "NHIS"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Trump signs legislation to ban Chinese cars from US market",
+      "link": "https://www.myjoyonline.com/trump-signs-legislation-to-ban-chinese-cars-from-us-market/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-31T14:49:32.000Z",
+      "summary": "US President Donald Trump has signed legislation to ban Chinese cars from being sold in America until at least 2042, the White House has said.",
+      "categories": [
+        "International",
+        "Chinese",
+        "Donald Trump",
+        "US"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Bawku Naba calls for consolidation of peace at 39th Samanpiid Festival",
       "link": "https://www.graphic.com.gh/news/general-news/bawku-naba-calls-for-consolidation-of-peace-at-39th-samanpiid-festival.html",
@@ -147,21 +174,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Ghana calls for withdrawal of external actors fuelling conflicts in Sudan, South Sudan",
-      "link": "https://www.myjoyonline.com/ghana-calls-for-withdrawal-of-external-actors-fuelling-conflicts-in-sudan-south-sudan/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-31T13:18:53.000Z",
-      "summary": "Ghana has called for the withdrawal of external actors it accuses of worsening the conflicts in Sudan and South Sudan, insisting that African-led efforts should be given the opportunity to…",
-      "categories": [
-        "Africa",
-        "HP News 9",
-        "National",
-        "South Sudan",
-        "Sudan"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Ghana needs cheaper power, govt should rather consider investing in 2000mw solar power - Bawumia",
       "link": "https://www.graphic.com.gh/news/politics/ghana-needs-cheaper-power-govt-should-rather-consider-investing-in-2000mw-solar-power.html",
       "source": "Daily Graphic",
@@ -171,19 +183,6 @@ window.GDC_PAPERS = {
         "Politics"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "At least 28 dead and dozens missing after avalanche buries Kashmir village",
-      "link": "https://www.myjoyonline.com/at-least-28-dead-and-dozens-missing-after-avalanche-buries-kashmir-village/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-31T12:53:10.000Z",
-      "summary": "At least 28 people have died and 60 more are missing after a massive avalanche struck a remote village in Indian-administered Kashmir, officials say.",
-      "categories": [
-        "International",
-        "avalanche",
-        "Kashmir village"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Kewukiba: The homecoming celebration of the people of Nawuri",
@@ -272,29 +271,6 @@ window.GDC_PAPERS = {
       "summary": "A message arrives in a WhatsApp group shortly before a Saturday match. It contains a file to install, a promise of sure winnings and an invitation to act before kick-off. For an adult who…",
       "categories": [
         "Technology"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Ghana shines at 2026 Universal Concept of Mental Arithmetic System (UCMAS) in Sri Lanka",
-      "link": "https://ghanaiantimes.com.gh/ghana-shines-at-2026-universal-concept-of-mental-arithmetic-system-ucmas-in-sri-lanka/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-28T14:52:43.000Z",
-      "summary": "Three siblings have once again raised Ghana’s flag high with impressive performances at the 2026 Universal Concept of Mental Arithmetic System (UCMAS) World Championship in Sri Lanka, where…",
-      "categories": [
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "8th Obuasi Trade Show opens with 158 exhibitors targeting AfCFTA markets",
-      "link": "https://ghanaiantimes.com.gh/8th-obuasi-trade-show-opens-with-158-exhibitors-targeting-afcfta-markets/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-28T14:49:39.000Z",
-      "summary": "The 8th Obuasi Trade Show 2026 in Obuasi has opened with 158 exhibitors and 170 registered regional participants, with organisers targeting a 10 per cent increase in exhibitor sales before…",
-      "categories": [
-        "Hot!",
-        "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
     }
