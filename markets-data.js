@@ -1,5 +1,5 @@
 window.GDC_MARKETS = {
-  "updated": "2026-12-31T19:50:35.416Z",
+  "updated": "2026-12-31T19:55:35.299Z",
   "note": "Market prices as last traded, from Yahoo Finance, with the cedi pairs on a daily mid-market rate. Exchanges close overnight and at weekends, so a price carries the moment it was quoted.",
   "source": "Yahoo Finance, with daily mid-market rates for the cedi",
   "log": [
@@ -18,11 +18,11 @@ window.GDC_MARKETS = {
         "name": "S&P 500",
         "unit": "",
         "dec": 0,
-        "value": 7243.03,
+        "value": 7249.44,
         "prev": 7378.44,
-        "change": -135.41,
-        "pct": -1.84,
-        "at": "2026-12-31T19:50:24.000Z",
+        "change": -129,
+        "pct": -1.75,
+        "at": "2026-12-31T19:55:24.000Z",
         "history": [
           {
             "date": "2026-09-15",
@@ -358,7 +358,7 @@ window.GDC_MARKETS = {
           },
           {
             "date": "2026-12-31",
-            "value": 7243.03
+            "value": 7249.44
           }
         ]
       },
@@ -367,11 +367,11 @@ window.GDC_MARKETS = {
         "name": "Dow Jones",
         "unit": "",
         "dec": 0,
-        "value": 49405.34,
+        "value": 49433.86,
         "prev": 50106.46,
-        "change": -701.12,
-        "pct": -1.4,
-        "at": "2026-12-31T19:50:26.000Z",
+        "change": -672.6,
+        "pct": -1.34,
+        "at": "2026-12-31T19:55:24.000Z",
         "history": [
           {
             "date": "2026-09-15",
@@ -707,7 +707,7 @@ window.GDC_MARKETS = {
           },
           {
             "date": "2026-12-31",
-            "value": 49405.34
+            "value": 49433.86
           }
         ]
       },
@@ -716,11 +716,11 @@ window.GDC_MARKETS = {
         "name": "Nasdaq",
         "unit": "",
         "dec": 0,
-        "value": 24399.906,
+        "value": 24425.049,
         "prev": 25028.96,
-        "change": -629.054,
-        "pct": -2.51,
-        "at": "2026-12-31T19:50:26.000Z",
+        "change": -603.911,
+        "pct": -2.41,
+        "at": "2026-12-31T19:55:13.000Z",
         "history": [
           {
             "date": "2026-09-15",
@@ -1024,7 +1024,7 @@ window.GDC_MARKETS = {
           },
           {
             "date": "2026-12-31",
-            "value": 24399.906
+            "value": 24425.049
           }
         ]
       },
@@ -6569,11 +6569,11 @@ window.GDC_MARKETS = {
         "name": "Bitcoin",
         "unit": "US$",
         "dec": 0,
-        "value": 49254.85,
+        "value": 49268.01,
         "prev": 49236.99,
-        "change": 17.86,
-        "pct": 0.04,
-        "at": "2026-12-31T19:50:29.000Z",
+        "change": 31.02,
+        "pct": 0.06,
+        "at": "2026-12-31T19:55:20.000Z",
         "history": [
           {
             "date": "2026-09-16",
@@ -7001,7 +7001,7 @@ window.GDC_MARKETS = {
           },
           {
             "date": "2026-12-31",
-            "value": 49254.85
+            "value": 49268.01
           }
         ]
       },
@@ -7010,11 +7010,11 @@ window.GDC_MARKETS = {
         "name": "Ethereum",
         "unit": "US$",
         "dec": 0,
-        "value": 1586.13,
+        "value": 1588.52,
         "prev": 1577.5526,
-        "change": 8.5774,
-        "pct": 0.54,
-        "at": "2026-12-31T19:50:30.000Z",
+        "change": 10.9674,
+        "pct": 0.7,
+        "at": "2026-12-31T19:55:30.000Z",
         "history": [
           {
             "date": "2026-09-16",
@@ -7442,7 +7442,7 @@ window.GDC_MARKETS = {
           },
           {
             "date": "2026-12-31",
-            "value": 1586.13
+            "value": 1588.52
           }
         ]
       }
@@ -9659,7 +9659,7 @@ window.GDC_MARKETS = {
         "prev": 1.0698,
         "change": -0.0152,
         "pct": -1.42,
-        "at": "2026-12-31T19:49:46.000Z",
+        "at": "2026-12-31T19:54:46.000Z",
         "history": [
           {
             "date": "2026-09-16",
@@ -10052,7 +10052,7 @@ window.GDC_MARKETS = {
         "prev": 1.2786,
         "change": -0.0112,
         "pct": -0.88,
-        "at": "2026-12-31T19:49:46.000Z",
+        "at": "2026-12-31T19:54:46.000Z",
         "history": [
           {
             "date": "2026-09-16",
