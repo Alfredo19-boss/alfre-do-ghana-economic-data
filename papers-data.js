@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-31T16:56:26.288Z",
+  "updated": "2026-12-31T17:06:23.814Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "NSA thanks Mahama for increasing national service allowance to GH¢1,200",
+      "link": "https://www.myjoyonline.com/nsa-thanks-mahama-for-increasing-national-service-allowance-to-gh%c2%a21200/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-31T16:58:34.000Z",
+      "summary": "The National Service Authority (NSA) has expressed appreciation to President John Dramani Mahama for approving an increase in the monthly allowance of National Service Personnel from…",
+      "categories": [
+        "National",
+        "Allowance",
+        "Mahama",
+        "NSA"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "SHS funding delays stem from cash flow mismatch, not lack of funds – Kofi Asare",
       "link": "https://www.myjoyonline.com/shs-funding-delays-stem-from-cash-flow-mismatch-not-lack-of-funds-kofi-asare/",
@@ -150,20 +164,6 @@ window.GDC_PAPERS = {
         "Drug",
         "Liberia",
         "Prison"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
-      "link": "https://www.myjoyonline.com/russia-and-ukraine-swap-hundreds-more-prisoners-as-new-year-ceasefire-appears-to-hold/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-31T15:06:36.000Z",
-      "summary": "The latest ceasefire between Russia and Ukraine appears to be holding after a peaceful night in Kyiv and across Ukraine, with no air raid sirens or reports of frontline confrontation.",
-      "categories": [
-        "International",
-        "Prisoners",
-        "Russia",
-        "Ukraine"
       ],
       "site": "https://www.myjoyonline.com/"
     },
