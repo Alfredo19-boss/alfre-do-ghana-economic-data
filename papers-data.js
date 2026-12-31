@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-31T23:35:37.416Z",
+  "updated": "2026-12-31T23:40:37.591Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -32,6 +32,17 @@ window.GDC_PAPERS = {
         "Alpha Hour",
         "Church",
         "Watch Night. 31 December"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Trump’s latest plans to reshape Washington face dramatic New Year’s Eve vote",
+      "link": "https://www.myjoyonline.com/trumps-latest-plans-to-reshape-washington-face-dramatic-new-years-eve-vote/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-31T21:44:00.000Z",
+      "summary": "The future of two of US President Donald Trump’s projects to reshape Washington, DC, could be determined on the last day of 2026, when a powerful commission is set to vote on overhauling a…",
+      "categories": [
+        "International"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -116,18 +127,6 @@ window.GDC_PAPERS = {
         "News",
         "bribe",
         "US"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Actor sues over Grand Theft Auto 6 character’s resemblance to him",
-      "link": "https://www.myjoyonline.com/actor-sues-over-grand-theft-auto-6-characters-resemblance-to-him/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-31T21:09:49.000Z",
-      "summary": "An actor has sued the makers of Grand Theft Auto 6, claiming images of one of the game’s characters bear a substantial resemblance to him. George Anthony Richardson says he took part in…",
-      "categories": [
-        "International",
-        "Grand Theft Auto"
       ],
       "site": "https://www.myjoyonline.com/"
     },
