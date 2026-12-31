@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-31T06:45:18.650Z",
+  "updated": "2026-12-31T07:35:18.864Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "From the Classroom to the International Chessboard: GSTS Student Emerges as Best Under-14 Player in Lomé",
+      "link": "https://thehighstreetjournal.com/from-the-classroom-to-the-international-chessboard-gsts-student-emerges-as-best-under-14-player-in-lome/",
+      "source": "The High Street Journal",
+      "published": "2026-12-31T07:25:42.000Z",
+      "summary": "GSTS Form One student Harry Sarkodee-Addo emerged as the best Under-14 player at an international chess championship in Lomé, showcasing Ghana’s promising young chess talent."
+    },
     {
       "title": "GRA Banks on Technology and Wider Tax Coverage to Raise GH¢266bn in 2027",
       "link": "https://thehighstreetjournal.com/gra-banks-on-technology-and-wider-tax-coverage-to-raise-gh%c2%a2266bn-in-2027/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-25T10:20:00.000Z",
       "summary": "Airlines scheduled 28,700 additional seats in Ghana this December, with capacity growing faster than eight of Africa’s ten largest aviation markets, except Nigeria and Egypt."
-    },
-    {
-      "title": "Gov’t Moves to Retire Remaining GH¢15.98bn of February 2027 Bonds Before Year-End",
-      "link": "https://thehighstreetjournal.com/govt-moves-to-retire-remaining-gh%c2%a215-98bn-of-february-2027-bonds-before-year-end/",
-      "source": "The High Street Journal",
-      "published": "2026-12-25T10:05:00.000Z",
-      "summary": "Government is offering bondholders early repayment of GH¢15.98 billion as it seeks to reduce pressure from GH¢52.6 billion in scheduled domestic debt payments next year."
     }
   ]
 };
