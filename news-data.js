@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-31T23:40:36.295Z",
+  "updated": "2026-12-31T23:45:36.842Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Ghana’s gold export revenue could end 2026 at $25bn",
+      "link": "https://www.myjoyonline.com/ghanas-gold-export-revenue-could-end-2026-at-25bn/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-31T23:37:46.000Z",
+      "summary": "Ghana could end 2026 with about $25 billion in gold export revenue, 19% more than the $21 billion it earned last year, according to projections by JoyNews Research based on Bank of Ghana…"
+    },
     {
       "title": "The gold that built confidence, and a cedi that found its footing: Ghana’s economic story",
       "link": "https://www.ghanabusinessnews.com/2026/12/31/the-gold-that-built-confidence-and-a-cedi-that-found-its-footing-ghanas-economic-story/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-26T05:03:00.000Z",
       "summary": "The TUC is urging government to provide long-term financing, modern machinery, technology and market access to local manufacturers and agricultural producers to expand production and create…"
-    },
-    {
-      "title": "DVLA’s RFID Number Plate Rollout Set To Reshape Vehicle Registration From February 2027",
-      "link": "https://thehighstreetjournal.com/dvlas-rfid-number-plate-rollout-set-to-reshape-vehicle-registration-from-february-2027/",
-      "source": "The High Street Journal",
-      "published": "2026-12-26T05:02:00.000Z",
-      "summary": "DVLA will introduce RFID-enabled number plates from February 2027, beginning with newly registered vehicles, as existing vehicle owners prepare for a nationwide replacement exercise ending…"
     }
   ]
 };

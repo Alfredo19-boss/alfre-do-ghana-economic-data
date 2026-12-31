@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-31T23:40:37.591Z",
+  "updated": "2026-12-31T23:45:38.267Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,37 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ghana’s gold export revenue could end 2026 at $25bn",
+      "link": "https://www.myjoyonline.com/ghanas-gold-export-revenue-could-end-2026-at-25bn/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-31T23:37:46.000Z",
+      "summary": "Ghana could end 2026 with about $25 billion in gold export revenue, 19% more than the $21 billion it earned last year, according to projections by JoyNews Research based on Bank of Ghana…",
+      "categories": [
+        "Analysis",
+        "HP Business 2",
+        "HP Research 1",
+        "Mining",
+        "National",
+        "News",
+        "Galamsey",
+        "Ghana",
+        "Goldbod",
+        "IMF"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Trump says US working to get stranded Americans out of Cuba",
+      "link": "https://www.myjoyonline.com/trump-says-us-working-to-get-stranded-americans-out-of-cuba/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-31T22:34:00.000Z",
+      "summary": "US President Donald Trump has said his administration is working to get stranded Americans out of Cuba after the US launched a military strike in the country earlier this week. “We’re…",
+      "categories": [
+        "International"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Alpha Hour, Philadelphia, ICGC lead major 31st Night gatherings",
       "link": "https://www.myjoyonline.com/alpha-hour-philadelphia-icgc-lead-major-31st-night-gatherings/",
@@ -100,33 +131,6 @@ window.GDC_PAPERS = {
         "National",
         "News",
         "Accra–Kumasi Expressway"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Accra–Kumasi Expressway: Chinese firm wins main contracts as Ghanaian company handles pavements",
-      "link": "https://www.myjoyonline.com/accra-kumasi-expressway-chinese-firm-wins-main-contracts-as-ghanaian-company-handles-pavements/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-31T21:16:00.000Z",
-      "summary": "A Chinese construction company has secured contracts to build both sections of the proposed Accra-Kumasi Expressway, while a Ghanaian-owned firm has been awarded a major pavement works…",
-      "categories": [
-        "National",
-        "News",
-        "Top Story",
-        "Accra–Kumasi Expressway"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Report officials demanding bribes from investors – US envoy",
-      "link": "https://www.myjoyonline.com/report-officials-demanding-bribes-from-investors-us-envoy/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-31T21:11:18.000Z",
-      "summary": "Ghana risks losing investment opportunities as some public officials allegedly demand illegal payments and frustrate people seeking to establish businesses or relocate to the country, the…",
-      "categories": [
-        "News",
-        "bribe",
-        "US"
       ],
       "site": "https://www.myjoyonline.com/"
     },
