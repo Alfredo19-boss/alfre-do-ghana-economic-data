@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-31T07:55:49.108Z",
+  "updated": "2026-12-31T08:05:47.651Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -157,6 +157,17 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "Accra beautification: Stones cleared from Liberation Road median For grass And trees",
+      "link": "https://www.graphic.com.gh/news/general-news/accra-beautification-stones-cleared-from-liberation-road-median-for-grass-and-trees.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-30T18:56:01.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
       "title": "Israel prioritises security, Gaza peace plan, regional cooperation",
       "link": "https://ghanaiantimes.com.gh/israel-prioritises-security-gaza-peace-plan-regional-cooperation/",
       "source": "Ghanaian Times",
@@ -228,17 +239,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/komfo-anokye-teaching-hospital-dismisses-claims-of-15-13th-month-salary-proposal-as-misleading.html",
       "source": "Daily Graphic",
       "published": "2026-12-30T11:39:28.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Asanko Gold supports 10 health facilities in Ashanti",
-      "link": "https://www.graphic.com.gh/news/general-news/asanko-gold-project-c-u-r-e-equip-10-ashanti-health-facilities-with-us-527-445-medical-supplies.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-30T11:30:35.000Z",
       "summary": "",
       "categories": [
         "General News"
