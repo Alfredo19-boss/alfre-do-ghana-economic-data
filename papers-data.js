@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-31T12:46:23.606Z",
+  "updated": "2026-12-31T12:56:23.722Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "At least 28 dead and dozens missing after avalanche buries Kashmir village",
+      "link": "https://www.myjoyonline.com/at-least-28-dead-and-dozens-missing-after-avalanche-buries-kashmir-village/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-31T12:53:10.000Z",
+      "summary": "At least 28 people have died and 60 more are missing after a massive avalanche struck a remote village in Indian-administered Kashmir, officials say.",
+      "categories": [
+        "HP News 10",
+        "International",
+        "News",
+        "avalanche",
+        "Kashmir"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Obuase Beverages apologises after stage collapse at Obuase Energy Drink Carnival 2026",
       "link": "https://www.myjoyonline.com/obuase-beverages-apologises-after-stage-collapse-at-obuase-energy-drink-carnival-2026/",
@@ -124,19 +139,6 @@ window.GDC_PAPERS = {
         "Businesses",
         "Ghana Tourism Authority",
         "licensing"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Open Letter to Mahama: Our roads are being constructed, but who is protecting our lungs?",
-      "link": "https://www.myjoyonline.com/open-letter-to-mahama-our-roads-are-being-constructed-but-who-is-protecting-our-lungs/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-31T10:23:00.000Z",
-      "summary": "I write as a concerned citizen who has watched, for almost four years, the ongoing road construction between Nsawam and Amasaman and other parts of Accra.",
-      "categories": [
-        "Opinion",
-        "President John Mahama",
-        "Road Construction"
       ],
       "site": "https://www.myjoyonline.com/"
     },
