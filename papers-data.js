@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-31T21:05:38.262Z",
+  "updated": "2026-12-31T21:25:38.899Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -27,8 +27,8 @@ window.GDC_PAPERS = {
       "published": "2026-12-31T20:46:38.000Z",
       "summary": "The Government of Ghana has signed major construction contracts for the US$2.986 billion Accra-Kumasi Expressway, paving the way for the commencement of construction in January 2027.",
       "categories": [
-        "HP News 1",
         "National",
+        "Top Story",
         "Accra-Kumasi expressway",
         "Construction"
       ],
@@ -143,10 +143,10 @@ window.GDC_PAPERS = {
       "published": "2026-12-31T18:38:12.000Z",
       "summary": "The General Secretary of the National Democratic Congress (NDC), Fifi Fiavi Kwetey, has warned prospective aspirants seeking positions within the party against allowing their supporters to…",
       "categories": [
+        "HP News 1",
         "National",
         "News",
         "Politics",
-        "Top Story",
         "Fifi Fiavi Kwetey",
         "NDC"
       ],
