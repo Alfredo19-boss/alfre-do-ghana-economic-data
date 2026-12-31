@@ -1,5 +1,5 @@
 window.GDC_MARKETS = {
-  "updated": "2026-12-31T21:55:35.411Z",
+  "updated": "2026-12-31T22:00:35.475Z",
   "note": "Market prices as last traded, from Yahoo Finance, with the cedi pairs on a daily mid-market rate. Exchanges close overnight and at weekends, so a price carries the moment it was quoted.",
   "source": "Yahoo Finance, with daily mid-market rates for the cedi",
   "log": [
@@ -720,7 +720,7 @@ window.GDC_MARKETS = {
         "prev": 25028.96,
         "change": -535.792,
         "pct": -2.14,
-        "at": "2026-12-31T21:55:25.000Z",
+        "at": "2026-12-31T22:00:25.000Z",
         "history": [
           {
             "date": "2026-09-15",
@@ -6569,11 +6569,11 @@ window.GDC_MARKETS = {
         "name": "Bitcoin",
         "unit": "US$",
         "dec": 0,
-        "value": 49366.49,
+        "value": 49361.42,
         "prev": 49236.99,
-        "change": 129.5,
-        "pct": 0.26,
-        "at": "2026-12-31T21:55:29.000Z",
+        "change": 124.43,
+        "pct": 0.25,
+        "at": "2026-12-31T22:00:30.000Z",
         "history": [
           {
             "date": "2026-09-16",
@@ -7001,7 +7001,7 @@ window.GDC_MARKETS = {
           },
           {
             "date": "2026-12-31",
-            "value": 49366.49
+            "value": 49361.42
           }
         ]
       },
@@ -7010,11 +7010,11 @@ window.GDC_MARKETS = {
         "name": "Ethereum",
         "unit": "US$",
         "dec": 0,
-        "value": 1593.53,
+        "value": 1594.68,
         "prev": 1577.5526,
-        "change": 15.9774,
-        "pct": 1.01,
-        "at": "2026-12-31T21:55:30.000Z",
+        "change": 17.1274,
+        "pct": 1.09,
+        "at": "2026-12-31T22:00:31.000Z",
         "history": [
           {
             "date": "2026-09-16",
@@ -7442,7 +7442,7 @@ window.GDC_MARKETS = {
           },
           {
             "date": "2026-12-31",
-            "value": 1593.53
+            "value": 1594.68
           }
         ]
       }
@@ -9655,11 +9655,11 @@ window.GDC_MARKETS = {
         "name": "Euro in dollars",
         "unit": "US$",
         "dec": 4,
-        "value": 1.0544,
+        "value": 1.0545,
         "prev": 1.0698,
-        "change": -0.0154,
-        "pct": -1.44,
-        "at": "2026-12-31T21:54:43.000Z",
+        "change": -0.0153,
+        "pct": -1.43,
+        "at": "2026-12-31T21:59:43.000Z",
         "history": [
           {
             "date": "2026-09-16",
@@ -10039,7 +10039,7 @@ window.GDC_MARKETS = {
           },
           {
             "date": "2026-12-31",
-            "value": 1.0544
+            "value": 1.0545
           }
         ]
       },
@@ -10052,7 +10052,7 @@ window.GDC_MARKETS = {
         "prev": 1.2786,
         "change": -0.0119,
         "pct": -0.93,
-        "at": "2026-12-31T21:54:43.000Z",
+        "at": "2026-12-31T21:59:43.000Z",
         "history": [
           {
             "date": "2026-09-16",

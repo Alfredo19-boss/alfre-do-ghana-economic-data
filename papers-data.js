@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-31T21:55:37.567Z",
+  "updated": "2026-12-31T22:00:38.254Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -27,7 +27,9 @@ window.GDC_PAPERS = {
       "published": "2026-12-31T21:16:00.000Z",
       "summary": "A Chinese construction company has secured contracts to build both sections of the proposed Accra-Kumasi Expressway, while a Ghanaian-owned firm has been awarded a major pavement works…",
       "categories": [
-        "News"
+        "National",
+        "News",
+        "Accra–Kumasi Expressway"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -38,6 +40,7 @@ window.GDC_PAPERS = {
       "published": "2026-12-31T20:46:38.000Z",
       "summary": "The Government of Ghana has signed major construction contracts for the US$2.986 billion Accra-Kumasi Expressway, paving the way for the commencement of construction in January 2027.",
       "categories": [
+        "HP News 3",
         "National",
         "Top Story",
         "Accra-Kumasi expressway",
