@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-31T22:20:37.800Z",
+  "updated": "2026-12-31T22:50:37.310Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Alpha Hour, Philadelphia, ICGC lead major 31st Night gatherings",
+      "link": "https://www.myjoyonline.com/alpha-hour-philadelphia-icgc-lead-major-31st-night-gatherings/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-31T22:42:39.000Z",
+      "summary": "Churches across the country are holding special watchnight services to usher worshippers into 2027, with some of the biggest congregations expected at major religious gatherings in Accra…",
+      "categories": [
+        "News"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Accra–Kumasi Expressway: Chinese firm wins main contract as Ghanaian company handles pavements",
       "link": "https://www.myjoyonline.com/accra-kumasi-expressway-chinese-firm-wins-main-contract-as-ghanaian-company-handles-pavements/",
@@ -118,22 +129,6 @@ window.GDC_PAPERS = {
         "News",
         "Ebenezer Bonsra",
         "University Energy Network (CUEN)"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Victor Smith calls for political renewal as Ghana marks the 45th December 31 Revolution anniversary",
-      "link": "https://www.myjoyonline.com/victor-smith-calls-for-political-renewal-as-ghana-marks-the-45th-december-31-revolution-anniversary/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-31T19:01:20.000Z",
-      "summary": "Ghana’s Ambassador to the United States, Victor Smith, has called for political renewal, responsible leadership and attitudinal change as the country marks the 45th anniversary of the…",
-      "categories": [
-        "HP News 8",
-        "National",
-        "News",
-        "December 31 Revolution",
-        "Ghana",
-        "Victor Smith"
       ],
       "site": "https://www.myjoyonline.com/"
     },
