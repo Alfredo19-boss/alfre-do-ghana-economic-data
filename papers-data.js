@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-31T16:46:25.446Z",
+  "updated": "2026-12-31T16:56:26.288Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "SHS funding delays stem from cash flow mismatch, not lack of funds – Kofi Asare",
+      "link": "https://www.myjoyonline.com/shs-funding-delays-stem-from-cash-flow-mismatch-not-lack-of-funds-kofi-asare/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-31T16:53:30.000Z",
+      "summary": "The Executive Director of Africa Education Watch, Kofi Asare, has attributed persistent funding challenges facing senior high schools to a misalignment between schools' cash flow…",
+      "categories": [
+        "Education",
+        "National",
+        "Kofi Asare",
+        "SHS"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Schools, universities risk power cuts over unpaid ECG bills – Africa Education Watch",
       "link": "https://www.myjoyonline.com/schools-universities-risk-power-cuts-over-unpaid-ecg-bills-africa-education-watch/",
@@ -150,20 +164,6 @@ window.GDC_PAPERS = {
         "Prisoners",
         "Russia",
         "Ukraine"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
-      "link": "https://www.myjoyonline.com/uk-woman-trafficked-to-epstein-ranch-new-mexico-investigation-alleges/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-31T15:06:16.000Z",
-      "summary": "A woman was allegedly trafficked from the UK by paedophile financier Jeffrey Epstein to his notorious New Mexico property known as Zorro Ranch, according a major investigation by US…",
-      "categories": [
-        "International",
-        "Jeffrey Epstein",
-        "New Mexico",
-        "UK"
       ],
       "site": "https://www.myjoyonline.com/"
     },
