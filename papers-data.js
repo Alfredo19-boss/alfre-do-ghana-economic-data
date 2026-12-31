@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-31T07:35:48.710Z",
+  "updated": "2026-12-31T07:45:47.556Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ghanaian energy economist appointed President of Cambridge University Energy Network",
+      "link": "https://www.graphic.com.gh/news/general-news/ghanaian-energy-economist-appointed-president-of-cambridge-university-energy-network.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-31T07:42:21.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Joy Sports partners Black Star Marathon for 2027 Heritage Edition",
       "link": "https://www.myjoyonline.com/joy-sports-partners-black-star-marathon-for-2027-heritage-edition/",
@@ -228,17 +239,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/johannesburg-arrest-ghana-high-commission-says-suspect-is-nigerian-not-ghanaian.html",
       "source": "Daily Graphic",
       "published": "2026-12-30T10:09:07.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Police arrest suspect over murder of 43-year-old at Hohoe Zongo",
-      "link": "https://www.graphic.com.gh/news/general-news/police-arrest-suspect-over-murder-of-43-year-old-at-hohoe-zongo.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-30T09:51:45.000Z",
       "summary": "",
       "categories": [
         "General News"
