@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-31T08:35:17.867Z",
+  "updated": "2026-12-31T08:45:17.481Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -16,11 +16,18 @@ window.GDC_NEWS = {
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (not an RSS/Atom feed)",
     "The High Street Journal: 10/10 stories",
-    "Ghana Business News: 2/10 stories",
+    "Ghana Business News: 3/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "German business leaders fed up with government",
+      "link": "https://www.ghanabusinessnews.com/2026/12/31/german-business-leaders-fed-up-with-government/",
+      "source": "Ghana Business News",
+      "published": "2026-12-31T08:35:32.000Z",
+      "summary": "The German government has recently alienated many business leaders despite improved economic prospects through its bickering over pensions and disputes over fixed-term contracts and…"
+    },
     {
       "title": "From the Classroom to the International Chessboard: GSTS Student Emerges as Best Under-14 Player in Lomé",
       "link": "https://thehighstreetjournal.com/from-the-classroom-to-the-international-chessboard-gsts-student-emerges-as-best-under-14-player-in-lome/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-25T10:45:00.000Z",
       "summary": "Freight forwarders want shipping-line release procedures completed before vessel arrival to protect importers’ free storage days, reduce additional port charges and improve cargo clearance…"
-    },
-    {
-      "title": "Airlines Schedule 28,700 More Seats on Flights Departing Ghana This December",
-      "link": "https://thehighstreetjournal.com/airlines-schedule-28700-more-seats-on-flights-departing-ghana-this-december/",
-      "source": "The High Street Journal",
-      "published": "2026-12-25T10:20:00.000Z",
-      "summary": "Airlines scheduled 28,700 additional seats in Ghana this December, with capacity growing faster than eight of Africa’s ten largest aviation markets, except Nigeria and Egypt."
     }
   ]
 };
