@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-31T22:05:37.660Z",
+  "updated": "2026-12-31T22:20:37.800Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Accra–Kumasi Expressway: Chinese firm wins main contract as Ghanaian company handles pavements",
+      "link": "https://www.myjoyonline.com/accra-kumasi-expressway-chinese-firm-wins-main-contract-as-ghanaian-company-handles-pavements/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-31T21:16:00.000Z",
+      "summary": "A Chinese construction company has secured contracts to build both sections of the proposed Accra-Kumasi Expressway, while a Ghanaian-owned firm has been awarded a major pavement works…",
+      "categories": [
+        "National",
+        "News",
+        "Top Story",
+        "Accra–Kumasi Expressway"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Accra–Kumasi Expressway: Chinese firm wins main contracts as Ghanaian company handles pavements",
       "link": "https://www.myjoyonline.com/accra-kumasi-expressway-chinese-firm-wins-main-contracts-as-ghanaian-company-handles-pavements/",
@@ -133,23 +147,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Unprofessional conduct, administrative delays undermining investor confidence – Ambassador Smith",
-      "link": "https://www.myjoyonline.com/unprofessional-conduct-administrative-delays-undermining-investor-confidence-ambassador-smith/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-31T18:42:28.000Z",
-      "summary": "Ghana’s efforts to attract foreign investment risk being undermined by bureaucratic bottlenecks, unprofessional conduct and administrative delays within public institutions, Ghana’s…",
-      "categories": [
-        "HP News 2",
-        "National",
-        "News",
-        "administrative delays",
-        "Ghana’s Ambassador to US",
-        "unprofessional conduct",
-        "Victor Smith"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "From Styrofoam ban to RFID plates and ECOWAS travel: The new rules taking effect in Ghana come 2027",
