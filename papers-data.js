@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-31T14:16:27.846Z",
+  "updated": "2026-12-31T14:26:24.169Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,24 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Free SHS: Zero mentions in 2027 budget, and still no full-year bill for 2025 and 2026",
+      "link": "https://www.myjoyonline.com/free-shs-zero-mentions-in-2027-budget-and-still-no-full-year-bill-for-2025-and-2026/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-31T14:15:18.000Z",
+      "summary": "Free SHS, the policy that keeps more than a million Ghanaian teenagers in school, is not mentioned once in the government’s 2027 budget. A search of both the Budget Speech and the full…",
+      "categories": [
+        "Analysis",
+        "Education",
+        "Fact-Check",
+        "HP Research 2",
+        "National",
+        "2027 Budget",
+        "Free SHS",
+        "no full-year bill for 2025 and 2026"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Asanko Gold hands over CHPS compound to Krofrom community",
       "link": "https://www.graphic.com.gh/news/general-news/asanko-gold-hands-over-chps-compound-to-krofrom-community.html",
@@ -166,22 +184,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Obuase Beverages apologises after stage collapse at Obuase Energy Drink Carnival 2026",
-      "link": "https://www.myjoyonline.com/obuase-beverages-apologises-after-stage-collapse-at-obuase-energy-drink-carnival-2026/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-31T11:59:43.000Z",
-      "summary": "Obuase Beverages Company Limited has accepted responsibility for the stage collapse that disrupted the Obuase Energy Drink Carnival 2026, apologising to artistes, patrons and residents of…",
-      "categories": [
-        "Events",
-        "HP News 7",
-        "Regional",
-        "accepts responsibility",
-        "Energy Drink Carnival",
-        "Obuase Beverages"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Let Love Lead fetes children, widows at Christmas",

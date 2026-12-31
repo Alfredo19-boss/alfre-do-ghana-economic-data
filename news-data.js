@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-31T14:15:52.731Z",
+  "updated": "2026-12-31T14:25:54.203Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "‘Cheap’ to Frame but Expensive to Finish – The Contrasting Tales of Building Stages in Ghana",
+      "link": "https://thehighstreetjournal.com/cheap-to-frame-but-expensive-to-finish-the-contrasting-tales-of-building-stages-in-ghana/",
+      "source": "The High Street Journal",
+      "published": "2026-12-31T14:20:00.000Z",
+      "summary": "Ghana’s building cost inflation held at 5.5 percent in November 2026, masking a sharp split: falling cement and steel prices made structural framing cheaper, while surging electrical…"
+    },
     {
       "title": "Material Price Spikes Counter Falling Wages to Hold Building Inflation Steady in November 2026",
       "link": "https://thehighstreetjournal.com/material-price-spikes-counter-falling-wages-to-hold-building-inflation-steady-in-november-2026/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-25T16:24:00.000Z",
       "summary": "The interim decision by the Amsterdam District Court also bars Meta from processing recordings of people living in the country or using the footage to train artificial intelligence models"
-    },
-    {
-      "title": "South Korea Investigates Suspected AI-Powered Hack Exposing Data of 860,000 Travellers",
-      "link": "https://thehighstreetjournal.com/south-korea-investigates-ai-powered-hack/",
-      "source": "The High Street Journal",
-      "published": "2026-12-25T16:11:23.000Z",
-      "summary": "The potentially exposed information includes travellers' names, dates of birth, the first three characters of passport numbers and customs declaration details."
     }
   ]
 };
