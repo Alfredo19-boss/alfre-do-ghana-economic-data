@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-31T22:55:38.174Z",
+  "updated": "2026-12-31T23:00:37.673Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -28,7 +28,10 @@ window.GDC_PAPERS = {
       "summary": "Churches across the country are holding special watchnight services to usher worshippers into 2027, with some of the biggest congregations expected at major religious gatherings in Accra…",
       "categories": [
         "News",
-        "Top Story"
+        "Top Story",
+        "Alpha Hour",
+        "Church",
+        "Watch Night. 31 December"
       ],
       "site": "https://www.myjoyonline.com/"
     },
