@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-31T23:30:38.036Z",
+  "updated": "2026-12-31T23:35:37.416Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -67,6 +67,18 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+      "link": "https://www.myjoyonline.com/at-least-31-dead-and-dozens-missing-after-avalanche-buries-kashmir-village/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-31T21:27:10.000Z",
+      "summary": "At least 31 people have died and 25 more are missing after a massive avalanche struck a remote village in Indian-administered Kashmir, officials say. The avalanche buried a number of homes…",
+      "categories": [
+        "News",
+        "Kashmir"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Accra–Kumasi Expressway: Chinese firm wins main contract as Ghanaian company handles pavements",
       "link": "https://www.myjoyonline.com/accra-kumasi-expressway-chinese-firm-wins-main-contract-as-ghanaian-company-handles-pavements/",
       "source": "MyJoyOnline",
@@ -116,22 +128,6 @@ window.GDC_PAPERS = {
       "categories": [
         "International",
         "Grand Theft Auto"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Bono East Police deploy hundreds for New Year’s Eve security; warn criminals to stay away",
-      "link": "https://www.myjoyonline.com/bono-east-police-deploy-hundreds-for-new-years-eve-security-warn-criminals-to-stay-away/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-31T20:55:00.000Z",
-      "summary": "The Bono East Regional Police Command has rolled out a massive security operation across the region ahead of tonight's New Year's Eve festivities, deploying hundreds of personnel to protect…",
-      "categories": [
-        "News",
-        "Regional",
-        "Bono East Police",
-        "Criminals",
-        "New Year Eve",
-        "Security"
       ],
       "site": "https://www.myjoyonline.com/"
     },
