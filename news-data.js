@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-31T20:55:36.916Z",
+  "updated": "2026-12-31T21:05:36.740Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -16,11 +16,18 @@ window.GDC_NEWS = {
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (HTTP 415)",
     "The High Street Journal: 10/10 stories",
-    "Ghana Business News: 2/10 stories",
+    "Ghana Business News: 3/10 stories",
     "Ghana News Agency: failed (HTTP 415)",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "The gold that built confidence, and a cedi that found its footing: Ghana’s economic story",
+      "link": "https://www.ghanabusinessnews.com/2026/12/31/the-gold-that-built-confidence-and-a-cedi-that-found-its-footing-ghanas-economic-story/",
+      "source": "Ghana Business News",
+      "published": "2026-12-31T21:01:34.000Z",
+      "summary": "There are defining moments in the economic history of a nation when the difference between simply possessing natural wealth and managing it strategically becomes the difference between…"
+    },
     {
       "title": "Accra-Kumasi Expressway Construction Contract Signed",
       "link": "https://thehighstreetjournal.com/accra-kumasi-expressway-construction-contract-signed/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-26T05:02:00.000Z",
       "summary": "DVLA will introduce RFID-enabled number plates from February 2027, beginning with newly registered vehicles, as existing vehicle owners prepare for a nationwide replacement exercise ending…"
-    },
-    {
-      "title": "Why Peer-to-Peer Learning Could Be the Missing Link in Africa’s Digital Skills Revolution",
-      "link": "https://thehighstreetjournal.com/why-peer-to-peer-learning-could-be-the-missing-link-in-africas-digital-skills-revolution/",
-      "source": "The High Street Journal",
-      "published": "2026-12-26T05:01:00.000Z",
-      "summary": "Peer-to-peer learning is strengthening technology education at ALX, helping learners overcome academic challenges, develop practical competencies and build collaborative skills through…"
     }
   ]
 };
