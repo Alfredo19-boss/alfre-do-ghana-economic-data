@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-31T13:26:22.725Z",
+  "updated": "2026-12-31T13:36:23.378Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "‘I sometimes wish I was on my feet making those arguments’ – Atta Akyea on life after Parliament",
+      "link": "https://www.myjoyonline.com/i-sometimes-wish-i-was-on-my-feet-making-those-arguments-atta-akyea-on-life-after-parliament/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-31T13:28:35.000Z",
+      "summary": "Former Member of Parliament for Abuakwa South and private legal practitioner, Samuel Atta Akyea, has reflected on life after 16 years in Parliament, saying although he does not necessarily…",
+      "categories": [
+        "HP News 5",
+        "National",
+        "News",
+        "Atta Akyea",
+        "Parliament"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Balancing Cost and Care: Betty Ansah’s healthcare procurement research",
       "link": "https://www.myjoyonline.com/balancing-cost-and-care-betty-ansahs-healthcare-procurement-research/",
@@ -57,6 +72,7 @@ window.GDC_PAPERS = {
       "summary": "Ghana has called for the withdrawal of external actors it accuses of worsening the conflicts in Sudan and South Sudan, insisting that African-led efforts should be given the opportunity to…",
       "categories": [
         "Africa",
+        "HP News 9",
         "National",
         "South Sudan",
         "Sudan"
@@ -88,6 +104,17 @@ window.GDC_PAPERS = {
         "Kashmir"
       ],
       "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Kewukiba: The homecoming celebration of the people of Nawuri",
+      "link": "https://www.graphic.com.gh/news/general-news/kewukiba-the-homecoming-celebration-of-the-people-of-nawuri.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-31T12:39:12.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "Obuase Beverages apologises after stage collapse at Obuase Energy Drink Carnival 2026",
@@ -134,22 +161,6 @@ window.GDC_PAPERS = {
         "Bawku",
         "Chamber of local governance",
         "Kusaug"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Wa Central NDC branch executives meet at end-of-year gathering hosted by Dr Froko",
-      "link": "https://www.myjoyonline.com/wa-central-ndc-branch-executives-meet-at-end-of-year-gathering-hosted-by-dr-froko/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-31T11:36:10.000Z",
-      "summary": "Dr Nurideen Alanky Froko has hosted an end-of-year gathering for branch executives of the National Democratic Congress (NDC) in the Wa Central constituency of the Upper West Region. The…",
-      "categories": [
-        "News",
-        "Regional",
-        "Dr Froko",
-        "feeds the foot soldiers",
-        "preaches patience ahead of 2027",
-        "Wa"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -236,17 +247,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/see-all-the-public-holidays-in-ghana-in-2027.html",
       "source": "Daily Graphic",
       "published": "2026-12-30T14:14:05.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Galamsey can fall by 90% under cooperative mining model, says rCOMSDEP coordinator",
-      "link": "https://www.graphic.com.gh/news/general-news/galamsey-can-fall-by-90-under-cooperative-mining-model-says-rcomsdep-coordinator.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-30T13:49:33.000Z",
       "summary": "",
       "categories": [
         "General News"
