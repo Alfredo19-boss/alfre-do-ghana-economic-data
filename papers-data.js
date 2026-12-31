@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-30T23:50:35.968Z",
+  "updated": "2026-12-31T00:00:36.136Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Watch Night: Ashanti police step up patrols to protect homes, worshippers",
+      "link": "https://www.myjoyonline.com/watch-night-ashanti-police-step-up-patrols-to-protect-homes-worshippers/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T23:12:00.000Z",
+      "summary": "The Ashanti Regional Police Command has mounted a heightened security operation across the region ahead of the December 31 Watch Night services, deploying officers to churches, markets and…",
+      "categories": [
+        "News",
+        "Ashanti",
+        "Police",
+        "Security",
+        "Watch Night"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Statistics Bill must be passed in 2027 — Government Statistician",
       "link": "https://www.myjoyonline.com/statistics-bill-must-be-passed-in-2027-government-statistician/",
@@ -114,21 +129,6 @@ window.GDC_PAPERS = {
         "Cuba",
         "Dr Ishmael Hlovor",
         "Ghanaian students"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana must rethink decentralisation before creating more regions – Governance analyst",
-      "link": "https://www.myjoyonline.com/ghana-must-rethink-decentralisation-before-creating-more-regions-governance-analyst/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T21:56:56.000Z",
-      "summary": "Governance analyst, Professor Baffour Agyemang-Duah, has called for a review of Ghana's decentralisation system before the country considers creating additional regions, arguing that the…",
-      "categories": [
-        "National",
-        "News",
-        "Decentralisation",
-        "Ghana",
-        "Professor Baffour Agyemang-Duah"
       ],
       "site": "https://www.myjoyonline.com/"
     },
