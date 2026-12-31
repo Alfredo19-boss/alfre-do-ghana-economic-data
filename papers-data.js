@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-31T20:00:38.042Z",
+  "updated": "2026-12-31T20:40:41.905Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Kufuor describes Ablakwa as gifted, urges him to continue learning with humility",
+      "link": "https://www.myjoyonline.com/kufuor-describes-ablakwa-as-gifted-urges-him-to-continue-learning-with-humility/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-31T20:32:47.000Z",
+      "summary": "Former President John Agyekum Kufuor has described Foreign Affairs Minister Samuel Okudzeto Ablakwa as a gifted individual but cautioned him against becoming complacent, insisting that…",
+      "categories": [
+        "National",
+        "News",
+        "Humility",
+        "John Agyekum Kufuor",
+        "Samuel Okudzeto Ablakwa"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Energy economist Ebenezer Bonsra appointed Cambridge University Energy Network President",
       "link": "https://www.myjoyonline.com/energy-economist-ebenezer-bonsra-appointed-cambridge-university-energy-network-president/",
@@ -133,19 +148,6 @@ window.GDC_PAPERS = {
         "Insurance",
         "Loan",
         "YIPs Ghana"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "EPA to confiscate polystyrene imports arriving from January 1, 2027",
-      "link": "https://www.myjoyonline.com/epa-to-seize-polystyrene-products-arriving-at-ports-after-january-1-2027/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-31T18:04:23.000Z",
-      "summary": "The Environmental Protection Authority (EPA) says it will confiscate polystyrene products arriving at Ghana’s ports after January 1, 2027, as it begins enforcing the ban on the importation…",
-      "categories": [
-        "National",
-        "EPA",
-        "polystyrene"
       ],
       "site": "https://www.myjoyonline.com/"
     },
