@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-31T08:45:47.958Z",
+  "updated": "2026-12-31T11:56:23.743Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,123 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Reconsider 1,450MW thermal plant, invest in solar instead – Bawumia",
+      "link": "https://www.myjoyonline.com/reconsider-1450mw-thermal-plant-invest-in-solar-instead-bawumia/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-31T11:52:24.000Z",
+      "summary": "New Patriotic Party (NPP) flagbearer and leader Dr Mahamudu Bawumia has urged the government to reconsider plans to construct a 1,450MW natural gas thermal power plant in 2027, proposing…",
+      "categories": [
+        "Energy",
+        "National",
+        "Top Story",
+        "Bawumia",
+        "Mahama",
+        "Solar Power",
+        "thermal plant"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Chamber of Local Governance warns creation of Kusaug Region over Bawku conflict could set dangerous precedent",
+      "link": "https://www.myjoyonline.com/chamber-of-local-governance-warns-creation-of-kusaug-region-over-bawku-conflict-could-set-dangerous-precedent/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-31T11:40:33.000Z",
+      "summary": "The Chamber of Local Governance (ChaLoG) has opposed the proposed creation of the Kusaug Region, warning that using insecurity as a basis for establishing new administrative regions could…",
+      "categories": [
+        "HP News 2",
+        "National",
+        "Bawku",
+        "Chamber of local governance",
+        "Kusaug"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Wa Central NDC branch executives meet at end-of-year gathering hosted by Dr Froko",
+      "link": "https://www.myjoyonline.com/wa-central-ndc-branch-executives-meet-at-end-of-year-gathering-hosted-by-dr-froko/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-31T11:36:10.000Z",
+      "summary": "Dr Nurideen Alanky Froko has hosted an end-of-year gathering for branch executives of the National Democratic Congress (NDC) in the Wa Central constituency of the Upper West Region. The…",
+      "categories": [
+        "News",
+        "Regional",
+        "Dr Froko",
+        "feeds the foot soldiers",
+        "preaches patience ahead of 2027",
+        "Wa"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Telecel Cash expands digital lifestyle offering with eGotickets on Telecel Play App",
+      "link": "https://www.myjoyonline.com/telecel-cash-expands-digital-lifestyle-offering-with-egotickets-on-telecel-play-app/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-31T11:07:48.000Z",
+      "summary": "Telecel Cash is making event ticketing more accessible and convenient with the introduction of eGotickets on the Telecel Play App, a new feature that allows customers to discover events…",
+      "categories": [
+        "National",
+        "Telecom",
+        "eGotickets",
+        "Telecel Cash",
+        "Telecel Play App"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Academic City, Korle Bu Cardiothoracic Centre partner to advance healthcare innovation",
+      "link": "https://www.myjoyonline.com/academic-city-korle-bu-cardiothoracic-centre-partner-to-advance-healthcare-innovation/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-31T10:50:50.000Z",
+      "summary": "Academic City University and Cardiothoracic Centre of the Korle Bu Teaching Hospital have signed an MoU to strengthen collaboration in engineering education, clinical research and the…",
+      "categories": [
+        "Health",
+        "Academic City",
+        "Korle Bu Cardiothoracic Centre"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "GTA to introduce electronic licensing for selected tourism businesses in 2027",
+      "link": "https://www.myjoyonline.com/gta-to-introduce-electronic-licensing-for-selected-tourism-businesses-in-2027/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-31T10:34:31.000Z",
+      "summary": "The Ghana Tourism Authority (GTA) will introduce mandatory electronic licensing for selected categories of tourism establishments from 2027 as part of efforts to digitalise regulatory…",
+      "categories": [
+        "Arts and Culture",
+        "Travel and Tourism",
+        "Businesses",
+        "Ghana Tourism Authority",
+        "licensing"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Open Letter to Mahama: Our roads are being constructed, but who is protecting our lungs?",
+      "link": "https://www.myjoyonline.com/open-letter-to-mahama-our-roads-are-being-constructed-but-who-is-protecting-our-lungs/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-31T10:23:00.000Z",
+      "summary": "I write as a concerned citizen who has watched, for almost four years, the ongoing road construction between Nsawam and Amasaman and other parts of Accra.",
+      "categories": [
+        "Opinion",
+        "President John Mahama",
+        "Road Construction"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Tebon Zumah takes over as acting Director-General of GPHA",
+      "link": "https://www.myjoyonline.com/tebon-zumah-takes-over-as-acting-director-general-of-gpha/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-31T10:21:19.000Z",
+      "summary": "Tebon Zumah, Esq., has formally taken over as acting Director-General of the Ghana Ports and Harbours Authority (GPHA), succeeding Major General Paul Seidu Tanye-Kulono following a…",
+      "categories": [
+        "HP Business 6",
+        "Transport",
+        "Tebon Zumah"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Let Love Lead fetes children, widows at Christmas",
       "link": "https://www.graphic.com.gh/news/general-news/let-love-lead-fetes-children-widows-at-christmas.html",
@@ -52,120 +169,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Joy Sports partners Black Star Marathon for 2027 Heritage Edition",
-      "link": "https://www.myjoyonline.com/joy-sports-partners-black-star-marathon-for-2027-heritage-edition/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-31T06:30:08.000Z",
-      "summary": "Joy Sports has renewed its partnership with the Black Star Marathon for the 2027 Heritage Edition, scheduled for January 16. The partnership marks the second consecutive year that Joy…",
-      "categories": [
-        "Athletics",
-        "HP Sports 2",
-        "Sports",
-        "Black Star Marathon",
-        "Joy Sports"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "MTN Ghana honours mobile money agents and merchants in Northern Ghana as transactions hit one billion in a month",
-      "link": "https://www.myjoyonline.com/mtn-ghana-honours-mobile-money-agents-and-merchants-in-northern-ghana-as-transactions-hit-one-billion-in-a-month/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-31T01:27:04.000Z",
-      "summary": "Mobile money agents and merchants in northern Ghana have been recognised for their role in expanding financial inclusion, as the country recorded more than one billion mobile money…",
-      "categories": [
-        "Business",
-        "Economy",
-        "Telecom",
-        "Merchants",
-        "MTN Ghana",
-        "Northern region"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Watch Night: Ashanti police step up patrols to protect homes, worshippers",
-      "link": "https://www.myjoyonline.com/watch-night-ashanti-police-step-up-patrols-to-protect-homes-worshippers/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T23:12:00.000Z",
-      "summary": "The Ashanti Regional Police Command has mounted a heightened security operation across the region ahead of the December 31 Watch Night services, deploying officers to churches, markets and…",
-      "categories": [
-        "News",
-        "Ashanti",
-        "Police",
-        "Security",
-        "Watch Night"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Statistics Bill must be passed in 2027 — Government Statistician",
-      "link": "https://www.myjoyonline.com/statistics-bill-must-be-passed-in-2027-government-statistician/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T22:55:54.000Z",
-      "summary": "The Government Statistician, Dr Alhassan Iddrisu, has urged Parliament to give priority to a proposed Statistics Bill in 2027, warning that the future credibility and independence of…",
-      "categories": [
-        "News",
-        "statistics",
-        "Statistics Bill"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Arsenal move six points clear to heap pressure on Arbeloa",
-      "link": "https://www.myjoyonline.com/arsenal-move-six-points-clear-to-heap-pressure-on-arbeloa/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T22:38:03.000Z",
-      "summary": "Arsenal moved six points clear at the top of the table after coming from behind to beat Fulham and heap more pressure on their manager Alvaro Arbeloa. The Gunners took the chance to extend…",
-      "categories": [
-        "Football",
-        "Sports",
-        "Arbeloa",
-        "Arsenal",
-        "Fulham"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Liverpool fight back to hit five at Villa",
-      "link": "https://www.myjoyonline.com/liverpool-fight-back-to-hit-five-at-villa/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T22:17:44.000Z",
-      "summary": "Liverpool launched a stunning comeback to hit five goals at 10-man Aston Villa as Andoni Iraola’s side recovered from going 2-0 down to claim an astonishing victory. Pau Torres’ first goal…",
-      "categories": [
-        "News",
-        "Aston Villa",
-        "Liverpool"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Detty Rave 2026 delivers two nights of nonstop global dance culture in Accra",
-      "link": "https://www.myjoyonline.com/detty-rave-2026-delivers-two-nights-of-nonstop-global-dance-culture-in-accra/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T22:05:00.000Z",
-      "summary": "For seven editions, Detty Rave was a one-night affair. In 2026, Mr Eazi changed the formula, expanding the festival into two nights for the first time, with separate line-ups and musical…",
-      "categories": [
-        "Music",
-        "Detty Rave",
-        "Mr Eazi"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Early Rashford goal helps Man Utd to back-to-back wins",
-      "link": "https://www.myjoyonline.com/early-rashford-goal-helps-man-utd-to-back-to-back-wins/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T22:04:24.000Z",
-      "summary": "Marcus Rashford scored Manchester United’s fastest goal of the season to set Mauricio Pochettino’s men on their way to victory against Sunderland and secure back-to-back wins for the first…",
-      "categories": [
-        "Football",
-        "Sports",
-        "Man Utd",
-        "Rashford"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Accra beautification: Stones cleared from Liberation Road median for grass and trees",

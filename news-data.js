@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-31T08:45:17.481Z",
+  "updated": "2026-12-31T11:55:54.196Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -16,11 +16,53 @@ window.GDC_NEWS = {
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (not an RSS/Atom feed)",
     "The High Street Journal: 10/10 stories",
-    "Ghana Business News: 3/10 stories",
+    "Ghana Business News: 1/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Reconsider 1,450MW thermal plant, invest in solar instead – Bawumia",
+      "link": "https://www.myjoyonline.com/reconsider-1450mw-thermal-plant-invest-in-solar-instead-bawumia/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-31T11:52:24.000Z",
+      "summary": "New Patriotic Party (NPP) flagbearer and leader Dr Mahamudu Bawumia has urged the government to reconsider plans to construct a 1,450MW natural gas thermal power plant in 2027, proposing…"
+    },
+    {
+      "title": "Ghana ends 2026 with stronger economic fundamentals",
+      "link": "https://www.ghanabusinessnews.com/2026/12/31/ghana-ends-2026-with-stronger-economic-fundamentals/",
+      "source": "Ghana Business News",
+      "published": "2026-12-31T11:48:48.000Z",
+      "summary": "Ghana is ending 2026 with stronger economic fundamentals, supported by improved growth, declining inflation and better financial market performance, making the country more attractive to…"
+    },
+    {
+      "title": "Telecel Cash expands digital lifestyle offering with eGotickets on Telecel Play App",
+      "link": "https://www.myjoyonline.com/telecel-cash-expands-digital-lifestyle-offering-with-egotickets-on-telecel-play-app/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-31T11:07:48.000Z",
+      "summary": "Telecel Cash is making event ticketing more accessible and convenient with the introduction of eGotickets on the Telecel Play App, a new feature that allows customers to discover events…"
+    },
+    {
+      "title": "Trump Signs Chinese Car Ban Through 2042, Deepening US-China Trade Tensions",
+      "link": "https://thehighstreetjournal.com/trump-signs-chinese-car-ban-through-2042-deepening-us-china-trade-tensions/",
+      "source": "The High Street Journal",
+      "published": "2026-12-31T10:46:49.000Z",
+      "summary": "The legislation could shut Chinese automakers out of one of the world's most lucrative vehicle markets for a generation, intensifying competition in the global automotive industry and…"
+    },
+    {
+      "title": "Tebon Zumah takes over as acting Director-General of GPHA",
+      "link": "https://www.myjoyonline.com/tebon-zumah-takes-over-as-acting-director-general-of-gpha/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-31T10:21:19.000Z",
+      "summary": "Tebon Zumah, Esq., has formally taken over as acting Director-General of the Ghana Ports and Harbours Authority (GPHA), succeeding Major General Paul Seidu Tanye-Kulono following a…"
+    },
+    {
+      "title": "Kantanka Group targets Ghana’s telecommunications market with SafoTel",
+      "link": "https://www.myjoyonline.com/kantanka-group-targets-ghanas-telecommunications-market-with-safotel/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-31T10:19:44.000Z",
+      "summary": "The Kantanka Group is seeking to enter Ghana's telecommunications market by introducing SafoTel, an internet-powered calling platform which allows users to communicate with other SafoTel…"
+    },
     {
       "title": "German business leaders fed up with government",
       "link": "https://www.ghanabusinessnews.com/2026/12/31/german-business-leaders-fed-up-with-government/",
@@ -29,11 +71,11 @@ window.GDC_NEWS = {
       "summary": "The German government has recently alienated many business leaders despite improved economic prospects through its bickering over pensions and disputes over fixed-term contracts and…"
     },
     {
-      "title": "From the Classroom to the International Chessboard: GSTS Student Emerges as Best Under-14 Player in Lomé",
+      "title": "From the Classroom to the International Chessboard: GSTS Student Shines, Makes Ghana Proud",
       "link": "https://thehighstreetjournal.com/from-the-classroom-to-the-international-chessboard-gsts-student-emerges-as-best-under-14-player-in-lome/",
       "source": "The High Street Journal",
       "published": "2026-12-31T07:25:42.000Z",
-      "summary": "GSTS Form One student Harry Sarkodee-Addo emerged as the best Under-14 player at an international chess championship in Lomé, showcasing Ghana’s promising young chess talent."
+      "summary": "GSTS Form One student Harry Sarkodee-Adoo emerged as the best player at an international chess championship in Lomé, showcasing Ghana’s promising young chess talent."
     },
     {
       "title": "GRA Banks on Technology and Wider Tax Coverage to Raise GH¢266bn in 2027",
@@ -237,6 +279,13 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-30T09:55:15.000Z",
       "summary": "The Rubber Processors Association of Ghana (RUPAG) has disputed claims by rubber traders that domestic processors are failing to provide a ready market for locally produced rubber…"
+    },
+    {
+      "title": "DCE for Upper Denkyira West Nsiah leads successful electrification of Aboaboso",
+      "link": "https://www.myjoyonline.com/dce-for-upper-denkyira-west-nsiah-leads-successful-electrification-of-aboaboso/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T09:38:00.000Z",
+      "summary": "The District Chief Executive (DCE) for Upper Denkyira West, Isaac Nsiah, has overseen the successful connection of Aboaboso, a community in the Diaso Electoral Area, to the national…"
     },
     {
       "title": "Price of petrol projected to drop by 3.58 % and diesel by 4.78 % from January 1 – COMAC",
@@ -1021,55 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-25T13:33:00.000Z",
       "summary": "Nearly half of Ghanaians now rely primarily on cooking gas, but rising refill costs threaten efforts to attract more households still using charcoal and firewood."
-    },
-    {
-      "title": "Cannabis Growers Face US$9,000 Licence Fee for One Acre Plus 20% Annual Regulatory Charge",
-      "link": "https://thehighstreetjournal.com/cannabis-growers-face-us9000-licence-fee-for-one-acre-plus-20-annual-regulatory-charge/",
-      "source": "The High Street Journal",
-      "published": "2026-12-25T13:11:00.000Z",
-      "summary": "Ghana’s cannabis cultivation licences start at US$9,000, with growers facing additional annual regulatory charges, application fees and mandatory permits for every cultivation cycle under…"
-    },
-    {
-      "title": "UN warns land degradation is accelerating, threatening food security and livelihoods worldwide",
-      "link": "https://www.myjoyonline.com/un-warns-land-degradation-is-accelerating-threatening-food-security-and-livelihoods-worldwide/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-25T12:35:25.000Z",
-      "summary": "Land degradation is accelerating, with at least 100 million hectares lost to degradation every year, threatening food production, freshwater supplies and livelihoods worldwide, a new UN…"
-    },
-    {
-      "title": "Ghana Ranks 10th in Africa and Second in West Africa for Airline Seat Capacity This December",
-      "link": "https://thehighstreetjournal.com/ghana-ranks-10th-in-africa-and-second-in-west-africa-for-airline-seat-capacity-this-december/",
-      "source": "The High Street Journal",
-      "published": "2026-12-25T12:25:00.000Z",
-      "summary": "Ghana ranks tenth in Africa and second in West Africa for December airline capacity, recording the third-fastest growth among the continent’s ten largest aviation markets."
-    },
-    {
-      "title": "BoG Expands List of Authorised Interbank Forex Firms From 15 to 20 for 2027",
-      "link": "https://thehighstreetjournal.com/bog-expands-list-of-authorised-interbank-forex-firms-from-15-to-20-for-2027/",
-      "source": "The High Street Journal",
-      "published": "2026-12-25T12:00:00.000Z",
-      "summary": "Ghanaian banks will have more brokers to facilitate foreign currency transactions in 2027 as the Bank of Ghana expands its list of authorised forex firms."
-    },
-    {
-      "title": "Japanese Investment Prospects Raise Stakes For Ghana’s Manufacturing and Cocoa Value Addition Drive",
-      "link": "https://thehighstreetjournal.com/japanese-investment-prospects-raise-stakes-for-ghanas-manufacturing-and-cocoa-value-addition-drive/",
-      "source": "The High Street Journal",
-      "published": "2026-12-25T11:39:00.000Z",
-      "summary": "Toyota’s expansion plans, Meiji’s proposed cocoa factory and JBIC’s financing assessment could deepen Japanese investment in Ghana, supporting manufacturing, agricultural value addition…"
-    },
-    {
-      "title": "ECOWAS Bank Approves US$50m for Sentuo Oil Refinery Expansion",
-      "link": "https://thehighstreetjournal.com/ecowas-bank-approves-us50m-for-sentuo-oil-refinery-expansion/",
-      "source": "The High Street Journal",
-      "published": "2026-12-25T11:05:00.000Z",
-      "summary": "The ECOWAS development bank has approved US$50 million to support Sentuo Oil Refinery’s expansion, which will more than double its existing crude oil processing capacity."
-    },
-    {
-      "title": "Freight Forwarders Push Pre-Arrival Cargo Release To Cut Import Costs At Ghana’s Ports",
-      "link": "https://thehighstreetjournal.com/freight-forwarders-push-pre-arrival-cargo-release-to-cut-import-costs-at-ghanas-ports/",
-      "source": "The High Street Journal",
-      "published": "2026-12-25T10:45:00.000Z",
-      "summary": "Freight forwarders want shipping-line release procedures completed before vessel arrival to protect importers’ free storage days, reduce additional port charges and improve cargo clearance…"
     }
   ]
 };
