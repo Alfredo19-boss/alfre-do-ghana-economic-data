@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-31T20:50:37.565Z",
+  "updated": "2026-12-31T20:55:37.997Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "China Railway No. 5 wins major contracts for US$2.986bn Accra-Kumasi Expressway",
+      "link": "https://www.myjoyonline.com/china-railway-no-5-wins-major-contracts-for-us2-986bn-accra-kumasi-expressway/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-31T20:46:38.000Z",
+      "summary": "The Government of Ghana has signed major construction contracts for the US$2.986 billion Accra-Kumasi Expressway, paving the way for the commencement of construction in January 2027.",
+      "categories": [
+        "HP News 1",
+        "National",
+        "Accra-Kumasi expressway",
+        "Construction"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Ablakwa aknowledges Kufuor’s commendation, pledges to keep learning with humility",
       "link": "https://www.myjoyonline.com/ablakwa-aknowledges-kufuors-commendation-pledges-to-keep-learning-with-humility/",
@@ -135,20 +149,6 @@ window.GDC_PAPERS = {
         "Top Story",
         "Fifi Fiavi Kwetey",
         "NDC"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Free SHS funding to rise to GH¢5.3bn by 2027 despite budget concerns – Kofi Asare",
-      "link": "https://www.myjoyonline.com/free-shs-funding-to-rise-to-gh%c2%a25-3bn-by-2027-despite-budget-concerns-kofi-asare/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-31T18:33:29.000Z",
-      "summary": "The Executive Director of Africa Education Watch, Kofi Asare, has rejected suggestions that government is showing declining commitment to the Free Senior High School (Free SHS) policy…",
-      "categories": [
-        "HP News 9",
-        "News",
-        "Free SHS",
-        "Kofi Asare"
       ],
       "site": "https://www.myjoyonline.com/"
     },
