@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-31T15:36:24.105Z",
+  "updated": "2026-12-31T15:56:23.616Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "From Styrofoam ban to RFID plates and ECOWAS travel: The new rules taking effect in Ghana come 2027",
+      "link": "https://www.graphic.com.gh/news/general-news/from-styrofoam-ban-to-rfid-plates-and-ecowas-travel-the-new-rules-taking-effect-in-ghana-come-2027.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-31T15:49:02.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "CHASS demands release of outstanding funds ahead of January 5 SHS reopening",
       "link": "https://www.myjoyonline.com/chass-demands-release-of-outstanding-funds-ahead-of-january-5-shs-reopening/",
@@ -209,17 +220,6 @@ window.GDC_PAPERS = {
       "summary": "",
       "categories": [
         "Education"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Ghana needs cheaper power, govt should rather consider investing in 2000mw solar power - Bawumia",
-      "link": "https://www.graphic.com.gh/news/politics/ghana-needs-cheaper-power-govt-should-rather-consider-investing-in-2000mw-solar-power.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-31T12:53:24.000Z",
-      "summary": "",
-      "categories": [
-        "Politics"
       ],
       "site": "https://www.graphic.com.gh/"
     },
