@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-31T13:46:24.663Z",
+  "updated": "2026-12-31T13:56:23.159Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,12 +21,28 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Government signs construction contract for Accra-Kumasi Expressway",
+      "link": "https://www.myjoyonline.com/government-signs-construction-contract-for-accra-kumasi-expressway/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-31T13:46:28.000Z",
+      "summary": "The contract for the construction of the Accra-Kumasi Expressway has been signed, Roads and Highways Minister Kwame Agbodza has announced. In a post on X on Thursday, December 31, 2026, Mr…",
+      "categories": [
+        "HP News 3",
+        "National",
+        "Accra-Kumasi",
+        "Construction",
+        "Expressway"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Why I was not impressed with Baffoe-Bonnie’s performance as Chief Justice – Atta Akyea explains",
       "link": "https://www.myjoyonline.com/why-i-was-not-impressed-with-baffoe-bonnies-performance-as-chief-justice-atta-akyea-explains/",
       "source": "MyJoyOnline",
       "published": "2026-12-31T13:43:00.000Z",
       "summary": "Former Abuakwa South Member of Parliament and private legal practitioner, Samuel Atta Akyea, has expressed dissatisfaction with the performance of former Chief Justice Paul Baffoe-Bonnie…",
       "categories": [
+        "HP News 2",
         "National",
         "News",
         "Atta Akyea",
@@ -144,23 +160,6 @@ window.GDC_PAPERS = {
         "accepts responsibility",
         "Energy Drink Carnival",
         "Obuase Beverages"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Reconsider 1,450MW thermal plant, invest in solar instead – Bawumia",
-      "link": "https://www.myjoyonline.com/reconsider-1450mw-thermal-plant-invest-in-solar-instead-bawumia/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-31T11:52:24.000Z",
-      "summary": "New Patriotic Party (NPP) flagbearer and leader Dr Mahamudu Bawumia has urged the government to reconsider plans to construct a 1,450MW natural gas thermal power plant in 2027, proposing…",
-      "categories": [
-        "Energy",
-        "National",
-        "Top Story",
-        "Bawumia",
-        "Mahama",
-        "Solar Power",
-        "thermal plant"
       ],
       "site": "https://www.myjoyonline.com/"
     },
