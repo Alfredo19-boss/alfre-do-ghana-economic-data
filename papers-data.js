@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-31T17:36:23.696Z",
+  "updated": "2026-12-31T19:30:39.015Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,113 +21,134 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
-      "title": "Afrobeat DJ of the Year DJ Ikon names top songs of 2026",
-      "link": "https://www.myjoyonline.com/afrobeat-dj-of-the-year-dj-ikon-names-top-songs-of-2026/",
+      "title": "Victor Smith calls for political renewal as Ghana marks the 45th December 31 Revolution anniversary",
+      "link": "https://www.myjoyonline.com/victor-smith-calls-for-political-renewal-as-ghana-marks-the-45th-december-31-revolution-anniversary/",
       "source": "MyJoyOnline",
-      "published": "2026-12-31T17:27:21.000Z",
-      "summary": "Hitz FM disc jockey Kwabena Koduah, popularly known as DJ Ikon, has unveiled his selection of outstanding Ghanaian songs for 2026 following his recognition as Best Afrobeat DJ at the 2026…",
+      "published": "2026-12-31T19:01:20.000Z",
+      "summary": "Ghana’s Ambassador to the United States, Victor Smith, has called for political renewal, responsible leadership and attitudinal change as the country marks the 45th anniversary of the…",
       "categories": [
-        "Music",
         "National",
-        "DJ Ikon"
+        "News",
+        "December 31 Revolution",
+        "Ghana",
+        "Victor Smith"
       ],
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "No extension for styrofoam ban despite three-to-six-month stock clearance window – EPA",
-      "link": "https://www.myjoyonline.com/no-extension-for-styrofoam-ban-despite-three-to-six-month-stock-clearance-window-epa/",
+      "title": "Chinese company to construct $2.98b Accra–Kumasi Expressway; Gov't signs contract with China Railway No. 5 Engineering Group Co. Ltd",
+      "link": "https://www.graphic.com.gh/news/general-news/chinese-company-to-construct-2-98b-accra-kumasi-expressway.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-31T18:50:31.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Unprofessional conduct, administrative delays undermining investor confidence – Ambassador Smith",
+      "link": "https://www.myjoyonline.com/unprofessional-conduct-administrative-delays-undermining-investor-confidence-ambassador-smith/",
       "source": "MyJoyOnline",
-      "published": "2026-12-31T17:12:09.000Z",
-      "summary": "The Environmental Protection Authority (EPA) has clarified that Ghana’s ban on polystyrene products takes effect on January 1, 2027, insisting that the three-to-six-month window announced…",
+      "published": "2026-12-31T18:42:28.000Z",
+      "summary": "Ghana’s efforts to attract foreign investment risk being undermined by bureaucratic bottlenecks, unprofessional conduct and administrative delays within public institutions, Ghana’s…",
+      "categories": [
+        "HP News 2",
+        "National",
+        "News",
+        "administrative delays",
+        "Ghana’s Ambassador to US",
+        "unprofessional conduct",
+        "Victor Smith"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "NDC General Secretary threatens sanctions against aspirants over premature campaigning",
+      "link": "https://www.myjoyonline.com/ndc-general-secretary-threatens-sanctions-against-aspirants-over-premature-campaigning/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-31T18:38:12.000Z",
+      "summary": "The General Secretary of the National Democratic Congress (NDC), Fifi Fiavi Kwetey, has warned prospective aspirants seeking positions within the party against allowing their supporters to…",
+      "categories": [
+        "National",
+        "News",
+        "Politics",
+        "Top Story",
+        "Fifi Fiavi Kwetey",
+        "NDC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Free SHS funding to rise to GH¢5.3bn by 2027 despite budget concerns – Kofi Asare",
+      "link": "https://www.myjoyonline.com/free-shs-funding-to-rise-to-gh%c2%a25-3bn-by-2027-despite-budget-concerns-kofi-asare/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-31T18:33:29.000Z",
+      "summary": "The Executive Director of Africa Education Watch, Kofi Asare, has rejected suggestions that government is showing declining commitment to the Free Senior High School (Free SHS) policy…",
+      "categories": [
+        "HP News 9",
+        "News",
+        "Free SHS",
+        "Kofi Asare"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "How to get a cannabis licence in Ghana",
+      "link": "https://www.myjoyonline.com/how-to-get-a-cannabis-licence-in-ghana/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-31T18:26:10.000Z",
+      "summary": "Ghana’s cannabis regime opened in 2026, six years after the law was first passed and twice struck down by the Supreme Court. Here is what NACOC licenses, what it does not, and what it took…",
+      "categories": [
+        "Features",
+        "National",
+        "Cannabis",
+        "Ghana",
+        "license"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "When the loan ends, insurance premium must be accounted for: The case for refunding unearned insurance premiums",
+      "link": "https://www.myjoyonline.com/when-the-loan-ends-insurance-premium-must-be-accounted-for-the-case-for-refunding-unearned-insurance-premiums/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-31T18:05:02.000Z",
+      "summary": "This article argues that when an insured loan is settled early and the related cover ends, the unearned premium should be refunded, and that lending institutions, not only borrowers, should…",
+      "categories": [
+        "News",
+        "Insurance",
+        "Loan",
+        "YIPs Ghana"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "EPA to confiscate polystyrene imports arriving from January 1, 2027",
+      "link": "https://www.myjoyonline.com/epa-to-seize-polystyrene-products-arriving-at-ports-after-january-1-2027/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-31T18:04:23.000Z",
+      "summary": "The Environmental Protection Authority (EPA) says it will confiscate polystyrene products arriving at Ghana’s ports after January 1, 2027, as it begins enforcing the ban on the importation…",
       "categories": [
         "National",
         "EPA",
-        "January",
-        "Polystyrene ban"
+        "polystyrene"
       ],
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "NSA thanks Mahama for increasing national service allowance to GH¢1,200",
-      "link": "https://www.myjoyonline.com/nsa-thanks-mahama-for-increasing-national-service-allowance-to-gh%c2%a21200/",
+      "title": "Ghana’s Senior High Schools should not reopen on financial promises alone",
+      "link": "https://www.myjoyonline.com/ghanas-senior-high-schools-should-not-reopen-on-financial-promises-alone/",
       "source": "MyJoyOnline",
-      "published": "2026-12-31T16:58:34.000Z",
-      "summary": "The National Service Authority (NSA) has expressed appreciation to President John Dramani Mahama for approving an increase in the monthly allowance of National Service Personnel from…",
-      "categories": [
-        "National",
-        "Allowance",
-        "Mahama",
-        "NSA"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "SHS funding delays stem from cash flow mismatch, not lack of funds – Kofi Asare",
-      "link": "https://www.myjoyonline.com/shs-funding-delays-stem-from-cash-flow-mismatch-not-lack-of-funds-kofi-asare/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-31T16:53:30.000Z",
-      "summary": "The Executive Director of Africa Education Watch, Kofi Asare, has attributed persistent funding challenges facing senior high schools to a misalignment between schools' cash flow…",
+      "published": "2026-12-31T17:47:34.000Z",
+      "summary": "Ghana’s Free Senior High School (Free SHS) programme represents an important national commitment to expanding educational opportunity. Sustaining this commitment, however, requires more…",
       "categories": [
         "Education",
-        "HP News 2",
+        "HP Opinion 1",
         "National",
-        "Kofi Asare",
+        "Opinion",
+        "financial promises",
+        "Ghana",
         "SHS"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Schools risk power cuts over unpaid ECG bills – Africa Education Watch",
-      "link": "https://www.myjoyonline.com/schools-risk-power-cuts-over-unpaid-ecg-bills-africa-education-watch/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-31T16:42:55.000Z",
-      "summary": "The Executive Director of Africa Education Watch, Kofi Asare, has urged government to urgently clear outstanding electricity debts owed by educational institutions, warning that several…",
-      "categories": [
-        "Education",
-        "National",
-        "Electricity",
-        "Kofi Asare"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Schools, universities risk power cuts over unpaid ECG bills – Africa Education Watch",
-      "link": "https://www.myjoyonline.com/schools-universities-risk-power-cuts-over-unpaid-ecg-bills-africa-education-watch/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-31T16:42:55.000Z",
-      "summary": "The Executive Director of Africa Education Watch, Kofi Asare, has urged government to urgently clear outstanding electricity debts owed by educational institutions, warning that several…",
-      "categories": [
-        "Education",
-        "National",
-        "Electricity",
-        "Kofi Asare"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Sydney puts on record fireworks display as countries welcome 2027",
-      "link": "https://www.myjoyonline.com/sydney-puts-on-record-fireworks-display-as-countries-welcome-2027/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-31T16:40:45.000Z",
-      "summary": "It’s 2027 in a host of countries, including New Zealand, Australia and Japan, with fireworks lighting up the night sky around the world to celebrate the new year. The clock has ticked into…",
-      "categories": [
-        "International",
-        "Fireworks",
-        "Sydney"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "GNFS warns public against fake 2027 recruitment publication",
-      "link": "https://www.myjoyonline.com/gnfs-warns-public-against-fake-2027-recruitment-publication/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-31T16:07:16.000Z",
-      "summary": "The Ghana National Fire Service (GNFS) has warned the public against a fake and unauthorised publication circulating on social media platforms, which claims to advertise recruitment into…",
-      "categories": [
-        "National",
-        "Fake",
-        "GNFS",
-        "recruitment publication"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -143,7 +164,7 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Contract for actual construction of Accra-Kumasi Expressway signed - Roads Minister",
+      "title": "Contract for actual construction of Accra-Kumasi Expressway signed, Chinese company to execute construction",
       "link": "https://www.graphic.com.gh/news/general-news/contract-for-actual-construction-of-accra-kumasi-expressway-signed-roads-minister.html",
       "source": "Daily Graphic",
       "published": "2026-12-31T15:20:57.000Z",
@@ -205,17 +226,6 @@ window.GDC_PAPERS = {
       "summary": "",
       "categories": [
         "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Asantehene’s call inspired establishment of Garden City University – Founder",
-      "link": "https://www.graphic.com.gh/news/education/asantehenes-call-inspired-establishment-of-garden-city-university-founder.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-31T14:08:32.000Z",
-      "summary": "",
-      "categories": [
-        "Education"
       ],
       "site": "https://www.graphic.com.gh/"
     },

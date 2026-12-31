@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-31T17:35:52.766Z",
+  "updated": "2026-12-31T19:30:37.622Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -14,13 +14,27 @@ window.GDC_NEWS = {
   ],
   "log": [
     "MyJoyOnline: 50/50 stories",
-    "Citi Newsroom: failed (not an RSS/Atom feed)",
+    "Citi Newsroom: failed (HTTP 415)",
     "The High Street Journal: 10/10 stories",
     "Ghana Business News: 2/10 stories",
-    "Ghana News Agency: 1/1 stories",
+    "Ghana News Agency: failed (HTTP 415)",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Accra-Kumasi Expressway Construction Contract Signed",
+      "link": "https://thehighstreetjournal.com/accra-kumasi-expressway-construction-contract-signed/",
+      "source": "The High Street Journal",
+      "published": "2026-12-31T18:11:14.000Z",
+      "summary": "The 198.7-kilometre, six-lane expressway is expected to ease congestion, improve intercity trade and create more than 30,000 direct and indirect jobs."
+    },
+    {
+      "title": "Koffimaako Turns Ghanaian Cultural Heritage Into A Contemporary Fashion Statement",
+      "link": "https://thehighstreetjournal.com/koffimaako-turns-ghanaian-cultural-heritage-into-a-contemporary-fashion-statement/",
+      "source": "The High Street Journal",
+      "published": "2026-12-31T17:00:00.000Z",
+      "summary": "Koffi Maako is exploring the commercial potential of Ghanaian fashion through locally sewn garments, cultural heritage and experimental textiles, using international exposure to develop a…"
+    },
     {
       "title": "Ho Central Market traders lament poor Christmas sales",
       "link": "https://gna.org.gh/2026/12/ho-central-market-traders-lament-poor-christmas-sales/",
@@ -1056,20 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-26T05:01:00.000Z",
       "summary": "Peer-to-peer learning is strengthening technology education at ALX, helping learners overcome academic challenges, develop practical competencies and build collaborative skills through…"
-    },
-    {
-      "title": "Anidasuo Reaches 1,000 Vulnerable Residents with Aid and Health Screening in Sekyere Afram Plains",
-      "link": "https://thehighstreetjournal.com/anidasuo-reaches-1000-vulnerable-residents-with-aid-and-health-screening-in-sekyere-afram-plains/",
-      "source": "The High Street Journal",
-      "published": "2026-12-25T20:21:21.000Z",
-      "summary": "The Anidasuo (Hope) Charity Event, an annual outreach initiative by the MP for Sekyere Afram Plains, has reached 1,000 elderly and vulnerable residents with charitable assistance and free…"
-    },
-    {
-      "title": "COPEC urges gov’t to modernise TOR, backs refinery’s long-term recovery",
-      "link": "https://www.myjoyonline.com/copec-urges-govt-to-modernise-tor-backs-refinerys-long-term-recovery/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-25T20:17:17.000Z",
-      "summary": "The Chamber of Petroleum Consumers (COPEC) has called on the government to prioritise the modernisation of the Tema Oil Refinery (TOR) as the facility resumes refining operations."
     }
   ]
 };
