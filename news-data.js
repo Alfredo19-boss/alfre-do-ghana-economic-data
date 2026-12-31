@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-31T00:00:09.332Z",
+  "updated": "2026-12-31T01:30:05.427Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "MTN Ghana honours mobile money agents and merchants in Northern Ghana as transactions hit one billion in a month",
+      "link": "https://www.myjoyonline.com/mtn-ghana-honours-mobile-money-agents-and-merchants-in-northern-ghana-as-transactions-hit-one-billion-in-a-month/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-31T01:27:04.000Z",
+      "summary": "Mobile money agents and merchants in northern Ghana have been recognised for their role in expanding financial inclusion, as the country recorded more than one billion mobile money…"
+    },
     {
       "title": "MTN Ghana announces appointment of former Fidelity Bank MD Edward Oppong Effah as Independent Non-Executive Director",
       "link": "https://www.myjoyonline.com/mtn-ghana-announces-appointment-of-former-fidelity-bank-md-edward-oppong-effah-as-independent-non-executive-director/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-25T05:03:00.000Z",
       "summary": "Canada's advisory on emergency cash highlights the need for alternative payment options as Ghanaians prepare for the festive season."
-    },
-    {
-      "title": "Stronger Data Protection Could Help Curb Fraud as Digital Scams Persist",
-      "link": "https://thehighstreetjournal.com/stronger-data-protection-could-help-curb-fraud-as-digital-scams-persist/",
-      "source": "The High Street Journal",
-      "published": "2026-12-25T05:02:00.000Z",
-      "summary": "Growing unsolicited communications raise questions about consent, accountability and the handling of consumers' personal information."
     }
   ]
 };

@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-31T00:00:36.136Z",
+  "updated": "2026-12-31T01:30:35.532Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,22 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "MTN Ghana honours mobile money agents and merchants in Northern Ghana as transactions hit one billion in a month",
+      "link": "https://www.myjoyonline.com/mtn-ghana-honours-mobile-money-agents-and-merchants-in-northern-ghana-as-transactions-hit-one-billion-in-a-month/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-31T01:27:04.000Z",
+      "summary": "Mobile money agents and merchants in northern Ghana have been recognised for their role in expanding financial inclusion, as the country recorded more than one billion mobile money…",
+      "categories": [
+        "Business",
+        "Economy",
+        "Telecom",
+        "Merchants",
+        "MTN Ghana",
+        "Northern region"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Watch Night: Ashanti police step up patrols to protect homes, worshippers",
       "link": "https://www.myjoyonline.com/watch-night-ashanti-police-step-up-patrols-to-protect-homes-worshippers/",
@@ -114,21 +130,6 @@ window.GDC_PAPERS = {
         "Accra Floods",
         "Floodings",
         "Nana Akomea"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Leaving Ghanaian students in Cuba without stipends for a year is unfortunate – Dr Hlovor",
-      "link": "https://www.myjoyonline.com/leaving-ghanaian-students-in-cuba-without-stipends-for-a-year-is-unfortunate-dr-hlovor/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T21:58:55.000Z",
-      "summary": "International Relations Analyst, Dr Ishmael Hlovor, has described the failure of Ghanaian authorities to pay students studying in Cuba their outstanding allowances for more than a year as…",
-      "categories": [
-        "National",
-        "News",
-        "Cuba",
-        "Dr Ishmael Hlovor",
-        "Ghanaian students"
       ],
       "site": "https://www.myjoyonline.com/"
     },
