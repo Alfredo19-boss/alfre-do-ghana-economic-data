@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-31T16:15:53.515Z",
+  "updated": "2026-12-31T16:45:56.255Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Ho Central Market traders lament poor Christmas sales",
+      "link": "https://gna.org.gh/2026/12/ho-central-market-traders-lament-poor-christmas-sales/",
+      "source": "Ghana News Agency",
+      "published": "2026-12-31T16:40:50.000Z",
+      "summary": "Stay up-to-date on the latest news from Ghana and the world. Visit the Ghana News Agency (GNA) website now. GNA provides comprehensive coverage of Ghanaian politics, economy, business and…"
+    },
     {
       "title": "AWA Expansion Could Strengthen Ghana’s Position As West African Aviation Hub",
       "link": "https://thehighstreetjournal.com/awa-expansion-could-strengthen-ghanas-position-as-west-african-aviation-hub/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-25T20:17:17.000Z",
       "summary": "The Chamber of Petroleum Consumers (COPEC) has called on the government to prioritise the modernisation of the Tema Oil Refinery (TOR) as the facility resumes refining operations."
-    },
-    {
-      "title": "From Vehicle Assembly to Regional Hub: Toyota Looks to Expand Ghana Operations",
-      "link": "https://thehighstreetjournal.com/from-vehicle-assembly-to-regional-hub-toyota-looks-to-expand-ghana-operations/",
-      "source": "The High Street Journal",
-      "published": "2026-12-25T19:00:00.000Z",
-      "summary": "Toyota is looking to expand its Ghana operations to serve other African markets under AfCFTA, with additional employment opportunities expected for Ghanaians in the process."
     }
   ]
 };

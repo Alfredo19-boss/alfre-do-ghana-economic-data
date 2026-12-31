@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-31T16:16:23.119Z",
+  "updated": "2026-12-31T16:46:25.446Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,33 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Schools, universities risk power cuts over unpaid ECG bills – Africa Education Watch",
+      "link": "https://www.myjoyonline.com/schools-universities-risk-power-cuts-over-unpaid-ecg-bills-africa-education-watch/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-31T16:42:55.000Z",
+      "summary": "The Executive Director of Africa Education Watch, Kofi Asare, has urged government to urgently clear outstanding electricity debts owed by educational institutions, warning that several…",
+      "categories": [
+        "Education",
+        "National",
+        "Electricity",
+        "Kofi Asare"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Sydney puts on record fireworks display as countries welcome 2027",
+      "link": "https://www.myjoyonline.com/sydney-puts-on-record-fireworks-display-as-countries-welcome-2027/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-31T16:40:45.000Z",
+      "summary": "It’s 2027 in a host of countries, including New Zealand, Australia and Japan, with fireworks lighting up the night sky around the world to celebrate the new year. The clock has ticked into…",
+      "categories": [
+        "International",
+        "Fireworks",
+        "Sydney"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "GNFS warns public against fake 2027 recruitment publication",
       "link": "https://www.myjoyonline.com/gnfs-warns-public-against-fake-2027-recruitment-publication/",
@@ -150,35 +177,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Nigerian singer surrenders to police after concert no-show sparks deadly rampage",
-      "link": "https://www.myjoyonline.com/nigerian-singer-surrenders-to-police-after-concert-no-show-sparks-deadly-rampage/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-31T15:04:38.000Z",
-      "summary": "Nigerian singer Seyi Vibez has surrendered to the police after he failed to show up at his concert in Lagos, leading frustrated fans to go on the rampage, leaving three people dead.",
-      "categories": [
-        "Africa",
-        "News",
-        "Nigeria",
-        "Police",
-        "rampage"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-      "link": "https://www.myjoyonline.com/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-sudan/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-31T15:03:55.000Z",
-      "summary": "An Al Jazeera cameraman has been killed in a drone strike in Sudan, near the border with Ethiopia, the news outlet says.",
-      "categories": [
-        "Africa",
-        "International",
-        "Al Jazeera",
-        "cameraman"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Gov't is prioritising firm power alongside solar expansion and not a pure solar alternative - NDC's First Deputy Communications Officer",
