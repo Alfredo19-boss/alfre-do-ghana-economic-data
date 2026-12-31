@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-31T19:30:39.015Z",
+  "updated": "2026-12-31T20:00:38.042Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Energy economist Ebenezer Bonsra appointed Cambridge University Energy Network President",
+      "link": "https://www.myjoyonline.com/energy-economist-ebenezer-bonsra-appointed-cambridge-university-energy-network-president/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-31T19:52:48.000Z",
+      "summary": "Ghanaian energy economist Ebenezer Amoakohene Bonsra has been appointed President of the Cambridge University Energy Network (CUEN), becoming the first African to hold the position",
+      "categories": [
+        "National",
+        "News",
+        "Ebenezer Bonsra",
+        "University Energy Network (CUEN)"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Victor Smith calls for political renewal as Ghana marks the 45th December 31 Revolution anniversary",
       "link": "https://www.myjoyonline.com/victor-smith-calls-for-political-renewal-as-ghana-marks-the-45th-december-31-revolution-anniversary/",
@@ -132,23 +146,6 @@ window.GDC_PAPERS = {
         "National",
         "EPA",
         "polystyrene"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana’s Senior High Schools should not reopen on financial promises alone",
-      "link": "https://www.myjoyonline.com/ghanas-senior-high-schools-should-not-reopen-on-financial-promises-alone/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-31T17:47:34.000Z",
-      "summary": "Ghana’s Free Senior High School (Free SHS) programme represents an important national commitment to expanding educational opportunity. Sustaining this commitment, however, requires more…",
-      "categories": [
-        "Education",
-        "HP Opinion 1",
-        "National",
-        "Opinion",
-        "financial promises",
-        "Ghana",
-        "SHS"
       ],
       "site": "https://www.myjoyonline.com/"
     },
