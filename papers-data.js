@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-31T23:45:38.267Z",
+  "updated": "2026-12-31T23:55:38.278Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -73,7 +73,8 @@ window.GDC_PAPERS = {
       "published": "2026-12-31T21:44:00.000Z",
       "summary": "The future of two of US President Donald Trump’s projects to reshape Washington, DC, could be determined on the last day of 2026, when a powerful commission is set to vote on overhauling a…",
       "categories": [
-        "International"
+        "International",
+        "Trump"
       ],
       "site": "https://www.myjoyonline.com/"
     },
