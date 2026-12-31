@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-31T13:06:26.491Z",
+  "updated": "2026-12-31T13:26:22.725Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,7 +21,50 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
-      "title": "Ghana needs cheaper power, govt should rather consider investing in 2000mw solar power",
+      "title": "Balancing Cost and Care: Betty Ansah’s healthcare procurement research",
+      "link": "https://www.myjoyonline.com/balancing-cost-and-care-betty-ansahs-healthcare-procurement-research/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-31T13:22:41.000Z",
+      "summary": "As healthcare institutions face mounting financial pressures and persistent supply shortages, questions are emerging about how procurement practices can be improved without compromising…",
+      "categories": [
+        "Features",
+        "Health",
+        "Betty Ansah",
+        "healthcare procurement"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Support us, we’ll fight galamsey in six months – Progressive Small-Scale Miners to gov’t",
+      "link": "https://www.myjoyonline.com/support-us-well-fight-galamsey-in-six-months-progressive-small-scale-miners-to-govt/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-31T13:19:55.000Z",
+      "summary": "The ABA Progressive Small-Scale Miners has appealed to the government to support its proposed self-policing initiative to help tackle illegal mining, popularly known as galamsey, within six…",
+      "categories": [
+        "HP News 1",
+        "National",
+        "six months",
+        "Support us",
+        "we’ll fight galamsey"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ghana calls for withdrawal of external actors fuelling conflicts in Sudan, South Sudan",
+      "link": "https://www.myjoyonline.com/ghana-calls-for-withdrawal-of-external-actors-fuelling-conflicts-in-sudan-south-sudan/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-31T13:18:53.000Z",
+      "summary": "Ghana has called for the withdrawal of external actors it accuses of worsening the conflicts in Sudan and South Sudan, insisting that African-led efforts should be given the opportunity to…",
+      "categories": [
+        "Africa",
+        "National",
+        "South Sudan",
+        "Sudan"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ghana needs cheaper power, govt should rather consider investing in 2000mw solar power - Bawumia",
       "link": "https://www.graphic.com.gh/news/politics/ghana-needs-cheaper-power-govt-should-rather-consider-investing-in-2000mw-solar-power.html",
       "source": "Daily Graphic",
       "published": "2026-12-31T12:53:24.000Z",
@@ -107,49 +150,6 @@ window.GDC_PAPERS = {
         "feeds the foot soldiers",
         "preaches patience ahead of 2027",
         "Wa"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Telecel Cash expands digital lifestyle offering with eGotickets on Telecel Play App",
-      "link": "https://www.myjoyonline.com/telecel-cash-expands-digital-lifestyle-offering-with-egotickets-on-telecel-play-app/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-31T11:07:48.000Z",
-      "summary": "Telecel Cash is making event ticketing more accessible and convenient with the introduction of eGotickets on the Telecel Play App, a new feature that allows customers to discover events…",
-      "categories": [
-        "National",
-        "Telecom",
-        "eGotickets",
-        "Telecel Cash",
-        "Telecel Play App"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Academic City, Korle Bu Cardiothoracic Centre partner to advance healthcare innovation",
-      "link": "https://www.myjoyonline.com/academic-city-korle-bu-cardiothoracic-centre-partner-to-advance-healthcare-innovation/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-31T10:50:50.000Z",
-      "summary": "Academic City University and Cardiothoracic Centre of the Korle Bu Teaching Hospital have signed an MoU to strengthen collaboration in engineering education, clinical research and the…",
-      "categories": [
-        "Health",
-        "Academic City",
-        "Korle Bu Cardiothoracic Centre"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "GTA to introduce electronic licensing for selected tourism businesses in 2027",
-      "link": "https://www.myjoyonline.com/gta-to-introduce-electronic-licensing-for-selected-tourism-businesses-in-2027/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-31T10:34:31.000Z",
-      "summary": "The Ghana Tourism Authority (GTA) will introduce mandatory electronic licensing for selected categories of tourism establishments from 2027 as part of efforts to digitalise regulatory…",
-      "categories": [
-        "Arts and Culture",
-        "Travel and Tourism",
-        "Businesses",
-        "Ghana Tourism Authority",
-        "licensing"
       ],
       "site": "https://www.myjoyonline.com/"
     },
