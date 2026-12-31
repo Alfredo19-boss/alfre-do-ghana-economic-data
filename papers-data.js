@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-31T14:36:24.715Z",
+  "updated": "2026-12-31T14:46:24.997Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -61,7 +61,7 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Asantehene’s Call Inspired Establishment of Garden City University – Founder",
+      "title": "Asantehene’s call inspired establishment of Garden City University – Founder",
       "link": "https://www.graphic.com.gh/news/education/asantehenes-call-inspired-establishment-of-garden-city-university-founder.html",
       "source": "Daily Graphic",
       "published": "2026-12-31T14:08:32.000Z",
@@ -292,30 +292,6 @@ window.GDC_PAPERS = {
       "source": "Ghanaian Times",
       "published": "2026-12-28T14:49:39.000Z",
       "summary": "The 8th Obuasi Trade Show 2026 in Obuasi has opened with 158 exhibitors and 170 registered regional participants, with organisers targeting a 10 per cent increase in exhibitor sales before…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "70 military officers graduate from Command and Staff College",
-      "link": "https://ghanaiantimes.com.gh/70-military-officers-graduate-from-command-and-staff-college/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-28T14:39:40.000Z",
-      "summary": "Seventy military officers from Ghana and three other African countries have graduated from the Ghana Armed Forces Command and Staff College (GAFCSC), Junior Division, after completing the…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Church of Pentecost commissions drop-in centre for persons battling drug addiction",
-      "link": "https://ghanaiantimes.com.gh/church-of-pentecost-commissions-drop-in-centre-for-persons-battling-drug-addiction/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-28T14:36:35.000Z",
-      "summary": "The Church of Pentecost (COP) has commissioned a drop-in centre to provide counselling, rehabilitation support and referral services for persons struggling with substance use disorders, as…",
       "categories": [
         "Hot!",
         "News"
