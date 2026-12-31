@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-31T23:10:37.114Z",
+  "updated": "2026-12-31T23:15:37.308Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -108,31 +108,32 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "China Railway No. 5 wins major contracts for US$2.986bn Accra-Kumasi Expressway",
-      "link": "https://www.myjoyonline.com/china-railway-no-5-wins-major-contracts-for-us2-986bn-accra-kumasi-expressway/",
+      "title": "Bono East Police deploy hundreds for New Year’s Eve security; warn criminals to stay away",
+      "link": "https://www.myjoyonline.com/bono-east-police-deploy-hundreds-for-new-years-eve-security-warn-criminals-to-stay-away/",
       "source": "MyJoyOnline",
-      "published": "2026-12-31T20:46:38.000Z",
-      "summary": "The Government of Ghana has signed major construction contracts for the US$2.986 billion Accra-Kumasi Expressway, paving the way for the commencement of construction in January 2027.",
+      "published": "2026-12-31T20:55:00.000Z",
+      "summary": "The Bono East Regional Police Command has rolled out a massive security operation across the region ahead of tonight's New Year's Eve festivities, deploying hundreds of personnel to protect…",
       "categories": [
-        "HP News 3",
-        "National",
-        "Top Story",
-        "Accra-Kumasi expressway",
-        "Construction"
+        "News",
+        "Regional",
+        "Bono East Police",
+        "Criminals",
+        "New Year Eve",
+        "Security"
       ],
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Ablakwa aknowledges Kufuor’s commendation, pledges to keep learning with humility",
-      "link": "https://www.myjoyonline.com/ablakwa-aknowledges-kufuors-commendation-pledges-to-keep-learning-with-humility/",
+      "title": "Health Ministry clarifies 13th-month salary arrangement, says payment responsibility rests with health facilities",
+      "link": "https://www.myjoyonline.com/health-ministry-clarifies-13th-month-salary-arrangement-says-payment-responsibility-rests-with-health-facilities/",
       "source": "MyJoyOnline",
-      "published": "2026-12-31T20:38:18.000Z",
-      "summary": "Foreign Affairs Minister Samuel Okudzeto Ablakwa has expressed appreciation for former President John Agyekum Kufuor's assessment of his abilities, describing the remarks as humbling and…",
+      "published": "2026-12-31T20:48:00.000Z",
+      "summary": "The Ministry of Health has rejected a media report suggesting that the government cannot pay health workers a 13th-month salary, describing the publication as misleading and insisting that…",
       "categories": [
+        "Health",
         "National",
-        "Humility",
-        "John Agyekum Kufuor",
-        "Samuel Okudzeto Ablakwa"
+        "Health Ministry",
+        "salary arrangement"
       ],
       "site": "https://www.myjoyonline.com/"
     },
