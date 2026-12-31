@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-31T23:00:37.673Z",
+  "updated": "2026-12-31T23:05:38.238Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Report officials demanding bribes from investors – US envoy",
+      "link": "https://www.myjoyonline.com/report-officials-demanding-bribes-from-investors-us-envoy/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-31T22:59:18.000Z",
+      "summary": "Ghana risks losing investment opportunities as some public officials allegedly demand illegal payments and frustrate people seeking to establish businesses or relocate to the country, the…",
+      "categories": [
+        "News",
+        "bribe",
+        "US"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Alpha Hour, Philadelphia, ICGC lead major 31st Night gatherings",
       "link": "https://www.myjoyonline.com/alpha-hour-philadelphia-icgc-lead-major-31st-night-gatherings/",
@@ -119,20 +132,6 @@ window.GDC_PAPERS = {
         "Humility",
         "John Agyekum Kufuor",
         "Samuel Okudzeto Ablakwa"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Energy economist Ebenezer Bonsra appointed Cambridge University Energy Network President",
-      "link": "https://www.myjoyonline.com/energy-economist-ebenezer-bonsra-appointed-cambridge-university-energy-network-president/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-31T19:52:48.000Z",
-      "summary": "Ghanaian energy economist Ebenezer Amoakohene Bonsra has been appointed President of the Cambridge University Energy Network (CUEN), becoming the first African to hold the position",
-      "categories": [
-        "National",
-        "News",
-        "Ebenezer Bonsra",
-        "University Energy Network (CUEN)"
       ],
       "site": "https://www.myjoyonline.com/"
     },
