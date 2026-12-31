@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-31T14:06:24.215Z",
+  "updated": "2026-12-31T14:16:27.846Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,28 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Asanko Gold hands over CHPS compound to Krofrom community",
+      "link": "https://www.graphic.com.gh/news/general-news/asanko-gold-hands-over-chps-compound-to-krofrom-community.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-31T14:13:12.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Asantehene’s Call Inspired Establishment of Garden City University – Founder",
+      "link": "https://www.graphic.com.gh/news/education/asantehenes-call-inspired-establishment-of-garden-city-university-founder.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-31T14:08:32.000Z",
+      "summary": "",
+      "categories": [
+        "Education"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Government signs construction contract for Accra-Kumasi Expressway",
       "link": "https://www.myjoyonline.com/government-signs-construction-contract-for-accra-kumasi-expressway/",
@@ -129,9 +151,8 @@ window.GDC_PAPERS = {
       "summary": "At least 28 people have died and 60 more are missing after a massive avalanche struck a remote village in Indian-administered Kashmir, officials say.",
       "categories": [
         "International",
-        "News",
         "avalanche",
-        "Kashmir"
+        "Kashmir village"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -228,28 +249,6 @@ window.GDC_PAPERS = {
         "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Education Ministry directs CHASS to reopen schools on January 5, 2027",
-      "link": "https://www.graphic.com.gh/news/general-news/education-ministry-directs-chass-to-reopen-schools-on-january-5-2027.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-30T15:42:04.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "See all the public holidays in Ghana in 2027",
-      "link": "https://www.graphic.com.gh/news/general-news/see-all-the-public-holidays-in-ghana-in-2027.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-30T14:14:05.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "RUPAG rebuts exporters’ claims over raw rubber ban",
