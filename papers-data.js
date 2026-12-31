@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-31T16:06:24.858Z",
+  "updated": "2026-12-31T16:16:23.119Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "GNFS warns public against fake 2027 recruitment publication",
+      "link": "https://www.myjoyonline.com/gnfs-warns-public-against-fake-2027-recruitment-publication/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-31T16:07:16.000Z",
+      "summary": "The Ghana National Fire Service (GNFS) has warned the public against a fake and unauthorised publication circulating on social media platforms, which claims to advertise recruitment into…",
+      "categories": [
+        "National",
+        "Fake",
+        "GNFS",
+        "recruitment publication"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "‘I sometimes wish I were back in Parliament debating’ – Atta Akyea on life after Parliament",
       "link": "https://www.myjoyonline.com/i-sometimes-wish-i-were-back-in-parliament-debating-atta-akyea-on-life-after-parliament/",
@@ -163,19 +177,6 @@ window.GDC_PAPERS = {
         "International",
         "Al Jazeera",
         "cameraman"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "2026: A year that changed me in ways words cannot explain",
-      "link": "https://www.myjoyonline.com/2026-a-year-that-changed-me-in-ways-words-cannot-explain/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-31T15:03:50.000Z",
-      "summary": "If someone had told me at the beginning of 2026 how much this year would change my life, would I have believed them? Probably not. Some years come and go, but others leave footprints that…",
-      "categories": [
-        "Opinion",
-        "2026",
-        "year"
       ],
       "site": "https://www.myjoyonline.com/"
     },
