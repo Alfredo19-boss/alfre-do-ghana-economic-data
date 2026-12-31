@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-31T11:56:23.743Z",
+  "updated": "2026-12-31T12:06:31.207Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,22 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Obuase Beverages apologises after stage collapse at Obuase Energy Drink Carnival 2026",
+      "link": "https://www.myjoyonline.com/obuase-beverages-apologises-after-stage-collapse-at-obuase-energy-drink-carnival-2026/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-31T11:59:43.000Z",
+      "summary": "Obuase Beverages Company Limited has accepted responsibility for the stage collapse that disrupted the Obuase Energy Drink Carnival 2026, apologising to artistes, patrons and residents of…",
+      "categories": [
+        "Events",
+        "HP News 7",
+        "Regional",
+        "accepts responsibility",
+        "Energy Drink Carnival",
+        "Obuase Beverages"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Reconsider 1,450MW thermal plant, invest in solar instead – Bawumia",
       "link": "https://www.myjoyonline.com/reconsider-1450mw-thermal-plant-invest-in-solar-instead-bawumia/",
@@ -121,19 +137,6 @@ window.GDC_PAPERS = {
         "Opinion",
         "President John Mahama",
         "Road Construction"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Tebon Zumah takes over as acting Director-General of GPHA",
-      "link": "https://www.myjoyonline.com/tebon-zumah-takes-over-as-acting-director-general-of-gpha/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-31T10:21:19.000Z",
-      "summary": "Tebon Zumah, Esq., has formally taken over as acting Director-General of the Ghana Ports and Harbours Authority (GPHA), succeeding Major General Paul Seidu Tanye-Kulono following a…",
-      "categories": [
-        "HP Business 6",
-        "Transport",
-        "Tebon Zumah"
       ],
       "site": "https://www.myjoyonline.com/"
     },

@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-31T11:55:54.196Z",
+  "updated": "2026-12-31T12:05:58.522Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "BoG’s 2026 Policy Gains Shape Ghana’s Investment and New Economy Policy Outlook for 2027",
+      "link": "https://thehighstreetjournal.com/bogs-2026-policy-gains-shape-ghanas-investment-and-new-economy-policy-outlook-for-2027/",
+      "source": "The High Street Journal",
+      "published": "2026-12-31T12:02:00.000Z",
+      "summary": "Ghana’s economic environment has undergone a significant shift in 2026, with easing inflation, lower interest rates and improved macroeconomic conditions providing some relief to businesses…"
+    },
     {
       "title": "Reconsider 1,450MW thermal plant, invest in solar instead – Bawumia",
       "link": "https://www.myjoyonline.com/reconsider-1450mw-thermal-plant-invest-in-solar-instead-bawumia/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-25T14:08:00.000Z",
       "summary": "Event organisers can request additional mobile network capacity to reduce congestion, improve connectivity and support digital payments during concerts, church conventions and other large…"
-    },
-    {
-      "title": "Nearly Half of Ghanaians Now Cook With Gas, but Prices Could Slow Further Adoption -COMAC Chairman",
-      "link": "https://thehighstreetjournal.com/nearly-half-of-ghanaians-now-cook-with-gas-but-prices-could-slow-further-adoption-comac-chairman/",
-      "source": "The High Street Journal",
-      "published": "2026-12-25T13:33:00.000Z",
-      "summary": "Nearly half of Ghanaians now rely primarily on cooking gas, but rising refill costs threaten efforts to attract more households still using charcoal and firewood."
     }
   ]
 };
