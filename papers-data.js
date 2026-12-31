@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-31T22:50:37.310Z",
+  "updated": "2026-12-31T22:55:38.174Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -24,10 +24,11 @@ window.GDC_PAPERS = {
       "title": "Alpha Hour, Philadelphia, ICGC lead major 31st Night gatherings",
       "link": "https://www.myjoyonline.com/alpha-hour-philadelphia-icgc-lead-major-31st-night-gatherings/",
       "source": "MyJoyOnline",
-      "published": "2026-12-31T22:42:39.000Z",
+      "published": "2026-12-31T22:10:00.000Z",
       "summary": "Churches across the country are holding special watchnight services to usher worshippers into 2027, with some of the biggest congregations expected at major religious gatherings in Accra…",
       "categories": [
-        "News"
+        "News",
+        "Top Story"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -38,9 +39,9 @@ window.GDC_PAPERS = {
       "published": "2026-12-31T21:16:00.000Z",
       "summary": "A Chinese construction company has secured contracts to build both sections of the proposed Accra-Kumasi Expressway, while a Ghanaian-owned firm has been awarded a major pavement works…",
       "categories": [
+        "HP News 2",
         "National",
         "News",
-        "Top Story",
         "Accra–Kumasi Expressway"
       ],
       "site": "https://www.myjoyonline.com/"
