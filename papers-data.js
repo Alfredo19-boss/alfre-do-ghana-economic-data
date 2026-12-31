@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-31T12:56:23.722Z",
+  "updated": "2026-12-31T13:06:26.491Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ghana needs cheaper power, govt should rather consider investing in 2000mw solar power",
+      "link": "https://www.graphic.com.gh/news/politics/ghana-needs-cheaper-power-govt-should-rather-consider-investing-in-2000mw-solar-power.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-31T12:53:24.000Z",
+      "summary": "",
+      "categories": [
+        "Politics"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "At least 28 dead and dozens missing after avalanche buries Kashmir village",
       "link": "https://www.myjoyonline.com/at-least-28-dead-and-dozens-missing-after-avalanche-buries-kashmir-village/",
@@ -236,17 +247,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/galamsey-can-fall-by-90-under-cooperative-mining-model-says-rcomsdep-coordinator.html",
       "source": "Daily Graphic",
       "published": "2026-12-30T13:49:33.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Tebon Zumah takes over as Acting GPHA Director-General",
-      "link": "https://www.graphic.com.gh/news/general-news/tebon-zumah-takes-over-as-acting-gpha-director-general.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-30T13:00:47.000Z",
       "summary": "",
       "categories": [
         "General News"

@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-31T12:55:52.868Z",
+  "updated": "2026-12-31T13:05:54.564Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Material Price Spikes Counter Falling Wages to Hold Building Inflation Steady in November 2026",
+      "link": "https://thehighstreetjournal.com/material-price-spikes-counter-falling-wages-to-hold-building-inflation-steady-in-november-2026/",
+      "source": "The High Street Journal",
+      "published": "2026-12-31T13:01:00.000Z",
+      "summary": "Ghana’s headline building cost inflation held steady at 5.5 percent in November 2026, ending a seven month climb. Sharp price increases in specialized materials were offset by falling labor…"
+    },
     {
       "title": "AWA Targets Conakry As Aircraft Capacity Shapes West African Expansion",
       "link": "https://thehighstreetjournal.com/awa-targets-conakry-as-aircraft-capacity-shapes-west-african-expansion/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-25T16:11:23.000Z",
       "summary": "The potentially exposed information includes travellers' names, dates of birth, the first three characters of passport numbers and customs declaration details."
-    },
-    {
-      "title": "Operating at Just 20% of Capacity, Tema–Mpakadan Railway Looks to Christmas Tourism for More Business",
-      "link": "https://thehighstreetjournal.com/operating-at-just-20-of-capacity-tema-mpakadan-railway-looks-to-christmas-tourism-for-more-business/",
-      "source": "The High Street Journal",
-      "published": "2026-12-25T16:10:00.000Z",
-      "summary": "Ghana is targeting Christmas holidaymakers to generate additional business for the Tema–Mpakadan railway, which currently operates at only a fifth of its potential capacity."
     }
   ]
 };
