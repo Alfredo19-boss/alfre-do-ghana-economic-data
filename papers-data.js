@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-31T23:25:37.563Z",
+  "updated": "2026-12-31T23:30:38.036Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,31 +20,6 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
-    {
-      "title": "Actor sues over Grand Theft Auto 6 character’s resemblance to him",
-      "link": "https://www.myjoyonline.com/actor-sues-over-grand-theft-auto-6-characters-resemblance-to-him/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-31T23:20:49.000Z",
-      "summary": "An actor has sued the makers of Grand Theft Auto 6, claiming images of one of the game’s characters bear a substantial resemblance to him. George Anthony Richardson says he took part in…",
-      "categories": [
-        "International",
-        "Grand Theft Auto"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Report officials demanding bribes from investors – US envoy",
-      "link": "https://www.myjoyonline.com/report-officials-demanding-bribes-from-investors-us-envoy/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-31T22:59:18.000Z",
-      "summary": "Ghana risks losing investment opportunities as some public officials allegedly demand illegal payments and frustrate people seeking to establish businesses or relocate to the country, the…",
-      "categories": [
-        "News",
-        "bribe",
-        "US"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
     {
       "title": "Alpha Hour, Philadelphia, ICGC lead major 31st Night gatherings",
       "link": "https://www.myjoyonline.com/alpha-hour-philadelphia-icgc-lead-major-31st-night-gatherings/",
@@ -116,6 +91,31 @@ window.GDC_PAPERS = {
         "News",
         "Top Story",
         "Accra–Kumasi Expressway"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Report officials demanding bribes from investors – US envoy",
+      "link": "https://www.myjoyonline.com/report-officials-demanding-bribes-from-investors-us-envoy/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-31T21:11:18.000Z",
+      "summary": "Ghana risks losing investment opportunities as some public officials allegedly demand illegal payments and frustrate people seeking to establish businesses or relocate to the country, the…",
+      "categories": [
+        "News",
+        "bribe",
+        "US"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Actor sues over Grand Theft Auto 6 character’s resemblance to him",
+      "link": "https://www.myjoyonline.com/actor-sues-over-grand-theft-auto-6-characters-resemblance-to-him/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-31T21:09:49.000Z",
+      "summary": "An actor has sued the makers of Grand Theft Auto 6, claiming images of one of the game’s characters bear a substantial resemblance to him. George Anthony Richardson says he took part in…",
+      "categories": [
+        "International",
+        "Grand Theft Auto"
       ],
       "site": "https://www.myjoyonline.com/"
     },
