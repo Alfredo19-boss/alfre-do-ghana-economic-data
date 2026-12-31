@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-31T08:15:47.518Z",
+  "updated": "2026-12-31T08:35:48.074Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Let Love Lead fetes children, widows at Christmas",
+      "link": "https://www.graphic.com.gh/news/general-news/let-love-lead-fetes-children-widows-at-christmas.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-31T08:29:02.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "EPA rules out grace period as Styrofoam ban takes effect January 1",
       "link": "https://www.graphic.com.gh/news/general-news/epa-rules-out-grace-period-as-styrofoam-ban-takes-effect-january-1.html",
@@ -228,17 +239,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/tebon-zumah-takes-over-as-acting-gpha-director-general.html",
       "source": "Daily Graphic",
       "published": "2026-12-30T13:00:47.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Komfo Anokye Teaching Hospital dismisses claims of 15% 13th-month salary proposal as misleading",
-      "link": "https://www.graphic.com.gh/news/general-news/komfo-anokye-teaching-hospital-dismisses-claims-of-15-13th-month-salary-proposal-as-misleading.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-30T11:39:28.000Z",
       "summary": "",
       "categories": [
         "General News"
