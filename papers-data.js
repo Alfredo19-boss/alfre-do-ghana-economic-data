@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-31T05:05:47.492Z",
+  "updated": "2026-12-31T06:35:48.478Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Joy Sports partners Black Star Marathon for 2027 Heritage Edition",
+      "link": "https://www.myjoyonline.com/joy-sports-partners-black-star-marathon-for-2027-heritage-edition/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-31T06:30:08.000Z",
+      "summary": "Joy Sports has renewed its partnership with the Black Star Marathon for the 2027 Heritage Edition, scheduled for January 16. The partnership marks the second consecutive year that Joy…",
+      "categories": [
+        "Athletics",
+        "HP Sports 2",
+        "Sports",
+        "Black Star Marathon",
+        "Joy Sports"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "MTN Ghana honours mobile money agents and merchants in Northern Ghana as transactions hit one billion in a month",
       "link": "https://www.myjoyonline.com/mtn-ghana-honours-mobile-money-agents-and-merchants-in-northern-ghana-as-transactions-hit-one-billion-in-a-month/",
@@ -116,20 +131,6 @@ window.GDC_PAPERS = {
         "Sports",
         "Man Utd",
         "Rashford"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Accra floods: Nana Akomea calls for sanctions against MMDCEs over building in waterways",
-      "link": "https://www.myjoyonline.com/accra-floods-nana-akomea-calls-for-sanctions-against-mmdces-over-building-in-waterways/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-30T22:02:41.000Z",
-      "summary": "Third National Vice-Chairman of the New Patriotic Party (NPP), Nana Akomea, has called for Metropolitan, Municipal and District Chief Executives (MMDCEs) to be held accountable for allowing…",
-      "categories": [
-        "National",
-        "Accra Floods",
-        "Floodings",
-        "Nana Akomea"
       ],
       "site": "https://www.myjoyonline.com/"
     },
