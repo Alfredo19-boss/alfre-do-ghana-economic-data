@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-31T21:25:38.899Z",
+  "updated": "2026-12-31T21:55:37.567Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Accra–Kumasi Expressway: Chinese firm wins main contracts as Ghanaian company handles pavements",
+      "link": "https://www.myjoyonline.com/accra-kumasi-expressway-chinese-firm-wins-main-contracts-as-ghanaian-company-handles-pavements/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-31T21:16:00.000Z",
+      "summary": "A Chinese construction company has secured contracts to build both sections of the proposed Accra-Kumasi Expressway, while a Ghanaian-owned firm has been awarded a major pavement works…",
+      "categories": [
+        "News"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "China Railway No. 5 wins major contracts for US$2.986bn Accra-Kumasi Expressway",
       "link": "https://www.myjoyonline.com/china-railway-no-5-wins-major-contracts-for-us2-986bn-accra-kumasi-expressway/",
@@ -133,22 +144,6 @@ window.GDC_PAPERS = {
         "Ghana’s Ambassador to US",
         "unprofessional conduct",
         "Victor Smith"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "NDC General Secretary threatens sanctions against aspirants over premature campaigning",
-      "link": "https://www.myjoyonline.com/ndc-general-secretary-threatens-sanctions-against-aspirants-over-premature-campaigning/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-31T18:38:12.000Z",
-      "summary": "The General Secretary of the National Democratic Congress (NDC), Fifi Fiavi Kwetey, has warned prospective aspirants seeking positions within the party against allowing their supporters to…",
-      "categories": [
-        "HP News 1",
-        "National",
-        "News",
-        "Politics",
-        "Fifi Fiavi Kwetey",
-        "NDC"
       ],
       "site": "https://www.myjoyonline.com/"
     },
