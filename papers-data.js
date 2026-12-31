@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-31T20:40:41.905Z",
+  "updated": "2026-12-31T20:45:37.040Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ablakwa responds to Kufuor’s assessment, pledges to keep learning with humility",
+      "link": "https://www.myjoyonline.com/ablakwa-responds-to-kufuors-assessment-pledges-to-keep-learning-with-humility/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-31T20:38:18.000Z",
+      "summary": "Foreign Affairs Minister Samuel Okudzeto Ablakwa has expressed appreciation for former President John Agyekum Kufuor's assessment of his abilities, describing the remarks as humbling and…",
+      "categories": [
+        "National",
+        "Humility",
+        "John Agyekum Kufuor",
+        "Samuel Okudzeto Ablakwa"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Kufuor describes Ablakwa as gifted, urges him to continue learning with humility",
       "link": "https://www.myjoyonline.com/kufuor-describes-ablakwa-as-gifted-urges-him-to-continue-learning-with-humility/",
@@ -134,20 +148,6 @@ window.GDC_PAPERS = {
         "Cannabis",
         "Ghana",
         "license"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "When the loan ends, insurance premium must be accounted for: The case for refunding unearned insurance premiums",
-      "link": "https://www.myjoyonline.com/when-the-loan-ends-insurance-premium-must-be-accounted-for-the-case-for-refunding-unearned-insurance-premiums/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-31T18:05:02.000Z",
-      "summary": "This article argues that when an insured loan is settled early and the related cover ends, the unearned premium should be refunded, and that lending institutions, not only borrowers, should…",
-      "categories": [
-        "News",
-        "Insurance",
-        "Loan",
-        "YIPs Ghana"
       ],
       "site": "https://www.myjoyonline.com/"
     },
