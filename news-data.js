@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-31T12:15:53.508Z",
+  "updated": "2026-12-31T12:45:53.483Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "AWA Targets Conakry As Aircraft Capacity Shapes West African Expansion",
+      "link": "https://thehighstreetjournal.com/awa-targets-conakry-as-aircraft-capacity-shapes-west-african-expansion/",
+      "source": "The High Street Journal",
+      "published": "2026-12-31T12:40:00.000Z",
+      "summary": "Africa World Airlines plans Conakry flights in March 2027, while aircraft capacity constraints shape expansion ambitions across West Africa, particularly on commercially important routes…"
+    },
     {
       "title": "Power play at the Institute of Local Government Studies",
       "link": "https://www.ghanabusinessnews.com/2026/12/31/power-play-at-the-institute-of-local-government-studies/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-25T16:10:00.000Z",
       "summary": "Ghana is targeting Christmas holidaymakers to generate additional business for the Tema–Mpakadan railway, which currently operates at only a fifth of its potential capacity."
-    },
-    {
-      "title": "Government to build National AI Centre, upgrade rural networks to 4G – Ato Forson",
-      "link": "https://www.myjoyonline.com/government-to-build-national-ai-centre-upgrade-rural-networks-to-4g-ato-forson-2/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-25T14:47:33.000Z",
-      "summary": "The government has announced plans to establish a National Artificial Intelligence (AI) Centre and upgrade rural telecommunications networks from 2G to 4G as part of efforts to transform…"
     }
   ]
 };
