@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-31T06:35:18.128Z",
+  "updated": "2026-12-31T06:45:18.650Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "GRA Banks on Technology and Wider Tax Coverage to Raise GH¢266bn in 2027",
+      "link": "https://thehighstreetjournal.com/gra-banks-on-technology-and-wider-tax-coverage-to-raise-gh%c2%a2266bn-in-2027/",
+      "source": "The High Street Journal",
+      "published": "2026-12-31T06:43:04.000Z",
+      "summary": "GRA surpassed its full-year 2025 revenue within ten months of 2026 despite VAT reductions, targeting GH¢266 billion in 2027 through improved compliance and broader taxation."
+    },
     {
       "title": "Branding NSS Personnel: A Made-in-Ghana Boost for Local Apparel Industry or Another Import Bill?",
       "link": "https://thehighstreetjournal.com/branding-nss-personnel-a-made-in-ghana-boost-for-local-apparel-industry-or-another-import-bill/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-25T10:05:00.000Z",
       "summary": "Government is offering bondholders early repayment of GH¢15.98 billion as it seeks to reduce pressure from GH¢52.6 billion in scheduled domestic debt payments next year."
-    },
-    {
-      "title": "Nigeria Plans US$1.65bn Plant to Convert Natural Gas Into Industrial Chemicals",
-      "link": "https://thehighstreetjournal.com/nigeria-plans-us1-65bn-plant-to-convert-natural-gas-into-industrial-chemicals/",
-      "source": "The High Street Journal",
-      "published": "2026-12-25T09:30:50.000Z",
-      "summary": "Nigeria plans a US$1.65 billion methanol plant to convert natural gas into industrial chemicals, targeting increased manufacturing, additional export earnings and skilled employment…"
     }
   ]
 };
