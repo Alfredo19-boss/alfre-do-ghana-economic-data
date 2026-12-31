@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-31T14:26:24.169Z",
+  "updated": "2026-12-31T14:36:24.715Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Bawku Naba calls for consolidation of peace at 39th Samanpiid Festival",
+      "link": "https://www.graphic.com.gh/news/general-news/bawku-naba-calls-for-consolidation-of-peace-at-39th-samanpiid-festival.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-31T14:19:32.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Free SHS: Zero mentions in 2027 budget, and still no full-year bill for 2025 and 2026",
       "link": "https://www.myjoyonline.com/free-shs-zero-mentions-in-2027-budget-and-still-no-full-year-bill-for-2025-and-2026/",
@@ -212,17 +223,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/ghanaian-energy-economist-appointed-president-of-cambridge-university-energy-network.html",
       "source": "Daily Graphic",
       "published": "2026-12-31T07:42:21.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Accra beautification: Stones cleared from Liberation Road median for grass and trees",
-      "link": "https://www.graphic.com.gh/news/general-news/accra-beautification-stones-cleared-from-liberation-road-median-for-grass-and-trees.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-30T18:56:01.000Z",
       "summary": "",
       "categories": [
         "General News"
