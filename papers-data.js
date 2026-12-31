@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-31T23:05:38.238Z",
+  "updated": "2026-12-31T23:10:37.114Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -45,6 +45,37 @@ window.GDC_PAPERS = {
         "Alpha Hour",
         "Church",
         "Watch Night. 31 December"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Mifele Gbero 2026: Lambussie demands action on roads, tourism and galamsey as Black Hunters stun crowds",
+      "link": "https://www.myjoyonline.com/mifele-gbero-2026-lambussie-demands-action-on-roads-tourism-and-galamsey-as-black-hunters-stun-crowds/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-31T21:39:00.000Z",
+      "summary": "Traditional leaders, legislators and residents of the Lambussie Traditional Area have used the 26th anniversary of the Mifele Gbero Festival to call for increased investment in tourism…",
+      "categories": [
+        "News",
+        "Regional",
+        "Galamsey",
+        "Lambussie",
+        "Mifele Gbero 2026",
+        "Roads",
+        "Tourism"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "National Peace Council urges religious leaders to exercise restraint over 31st December prophecies",
+      "link": "https://www.myjoyonline.com/national-peace-council-urges-religious-leaders-to-exercise-restraint-over-31st-december-prophecies/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-31T21:31:00.000Z",
+      "summary": "The National Peace Council (NPC) has urged religious leaders in Ghana to exercise restraint, wisdom and responsibility in their public pronouncements ahead of the 31st December Watch Night…",
+      "categories": [
+        "National",
+        "News",
+        "31st December prophecies",
+        "NPC"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -99,36 +130,6 @@ window.GDC_PAPERS = {
       "summary": "Foreign Affairs Minister Samuel Okudzeto Ablakwa has expressed appreciation for former President John Agyekum Kufuor's assessment of his abilities, describing the remarks as humbling and…",
       "categories": [
         "National",
-        "Humility",
-        "John Agyekum Kufuor",
-        "Samuel Okudzeto Ablakwa"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ablakwa responds to Kufuor’s assessment, pledges to keep learning with humility",
-      "link": "https://www.myjoyonline.com/ablakwa-responds-to-kufuors-assessment-pledges-to-keep-learning-with-humility/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-31T20:38:18.000Z",
-      "summary": "Foreign Affairs Minister Samuel Okudzeto Ablakwa has expressed appreciation for former President John Agyekum Kufuor's assessment of his abilities, describing the remarks as humbling and…",
-      "categories": [
-        "National",
-        "Humility",
-        "John Agyekum Kufuor",
-        "Samuel Okudzeto Ablakwa"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Kufuor describes Ablakwa as gifted, urges him to continue learning with humility",
-      "link": "https://www.myjoyonline.com/kufuor-describes-ablakwa-as-gifted-urges-him-to-continue-learning-with-humility/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-31T20:32:47.000Z",
-      "summary": "Former President John Agyekum Kufuor has described Foreign Affairs Minister Samuel Okudzeto Ablakwa as a gifted individual but cautioned him against becoming complacent, insisting that…",
-      "categories": [
-        "HP News 4",
-        "National",
-        "News",
         "Humility",
         "John Agyekum Kufuor",
         "Samuel Okudzeto Ablakwa"
