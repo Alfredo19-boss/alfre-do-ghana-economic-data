@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2026-12-31T12:05:58.522Z",
+  "updated": "2026-12-31T12:15:53.508Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -16,11 +16,18 @@ window.GDC_NEWS = {
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (not an RSS/Atom feed)",
     "The High Street Journal: 10/10 stories",
-    "Ghana Business News: 1/10 stories",
+    "Ghana Business News: 2/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Power play at the Institute of Local Government Studies",
+      "link": "https://www.ghanabusinessnews.com/2026/12/31/power-play-at-the-institute-of-local-government-studies/",
+      "source": "Ghana Business News",
+      "published": "2026-12-31T12:09:08.000Z",
+      "summary": "An investigative examination of how two senior officers were interdicted without a demonstrable Governing Council resolution, why a ministerial intervention failed to resolve the…"
+    },
     {
       "title": "BoG’s 2026 Policy Gains Shape Ghana’s Investment and New Economy Policy Outlook for 2027",
       "link": "https://thehighstreetjournal.com/bogs-2026-policy-gains-shape-ghanas-investment-and-new-economy-policy-outlook-for-2027/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-25T14:47:33.000Z",
       "summary": "The government has announced plans to establish a National Artificial Intelligence (AI) Centre and upgrade rural telecommunications networks from 2G to 4G as part of efforts to transform…"
-    },
-    {
-      "title": "Poor Network at Concerts and Church Events? NCA Says Organisers Can Request Extra Capacity",
-      "link": "https://thehighstreetjournal.com/poor-network-at-concerts-and-church-events-nca-says-organisers-can-request-extra-capacity/",
-      "source": "The High Street Journal",
-      "published": "2026-12-25T14:08:00.000Z",
-      "summary": "Event organisers can request additional mobile network capacity to reduce congestion, improve connectivity and support digital payments during concerts, church conventions and other large…"
     }
   ]
 };
