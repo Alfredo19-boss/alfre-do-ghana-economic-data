@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-31T07:45:47.556Z",
+  "updated": "2026-12-31T07:55:49.108Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "EPA rules out grace period as Styrofoam ban takes effect January 1",
+      "link": "https://www.graphic.com.gh/news/general-news/epa-rules-out-grace-period-as-styrofoam-ban-takes-effect-january-1.html",
+      "source": "Daily Graphic",
+      "published": "2026-12-31T07:51:41.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Ghanaian energy economist appointed President of Cambridge University Energy Network",
       "link": "https://www.graphic.com.gh/news/general-news/ghanaian-energy-economist-appointed-president-of-cambridge-university-energy-network.html",
@@ -228,17 +239,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/asanko-gold-project-c-u-r-e-equip-10-ashanti-health-facilities-with-us-527-445-medical-supplies.html",
       "source": "Daily Graphic",
       "published": "2026-12-30T11:30:35.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Johannesburg arrest: Ghana High Commission says suspect is Nigerian, not Ghanaian",
-      "link": "https://www.graphic.com.gh/news/general-news/johannesburg-arrest-ghana-high-commission-says-suspect-is-nigerian-not-ghanaian.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-30T10:09:07.000Z",
       "summary": "",
       "categories": [
         "General News"
