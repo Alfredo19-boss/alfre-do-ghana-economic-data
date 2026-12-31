@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-31T13:36:23.378Z",
+  "updated": "2026-12-31T13:46:24.663Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Why I was not impressed with Baffoe-Bonnie’s performance as Chief Justice – Atta Akyea explains",
+      "link": "https://www.myjoyonline.com/why-i-was-not-impressed-with-baffoe-bonnies-performance-as-chief-justice-atta-akyea-explains/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-31T13:43:00.000Z",
+      "summary": "Former Abuakwa South Member of Parliament and private legal practitioner, Samuel Atta Akyea, has expressed dissatisfaction with the performance of former Chief Justice Paul Baffoe-Bonnie…",
+      "categories": [
+        "National",
+        "News",
+        "Atta Akyea",
+        "Baffoe-Bonnie",
+        "Chief Justice"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "‘I sometimes wish I was on my feet making those arguments’ – Atta Akyea on life after Parliament",
       "link": "https://www.myjoyonline.com/i-sometimes-wish-i-was-on-my-feet-making-those-arguments-atta-akyea-on-life-after-parliament/",
@@ -146,21 +161,6 @@ window.GDC_PAPERS = {
         "Mahama",
         "Solar Power",
         "thermal plant"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Chamber of Local Governance warns creation of Kusaug Region over Bawku conflict could set dangerous precedent",
-      "link": "https://www.myjoyonline.com/chamber-of-local-governance-warns-creation-of-kusaug-region-over-bawku-conflict-could-set-dangerous-precedent/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-31T11:40:33.000Z",
-      "summary": "The Chamber of Local Governance (ChaLoG) has opposed the proposed creation of the Kusaug Region, warning that using insecurity as a basis for establishing new administrative regions could…",
-      "categories": [
-        "HP News 2",
-        "National",
-        "Bawku",
-        "Chamber of local governance",
-        "Kusaug"
       ],
       "site": "https://www.myjoyonline.com/"
     },
