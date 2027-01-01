@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-01T09:19:06.850Z",
+  "updated": "2027-01-01T09:59:06.491Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -40,7 +40,11 @@ window.GDC_PAPERS = {
       "published": "2027-01-01T08:13:56.000Z",
       "summary": "As Ghana enters the New Year, the leader of Redemption Assemblies of God, Rev. Dr Patrick Agyemang Gyebi, has charged Christians to lead the fight against illegal mining (galamsey), warning…",
       "categories": [
-        "News"
+        "News",
+        "Christians",
+        "Galamsey",
+        "New Year",
+        "Rev. Dr Agyemang Gyebi"
       ],
       "site": "https://www.myjoyonline.com/"
     },

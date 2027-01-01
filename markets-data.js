@@ -1,5 +1,5 @@
 window.GDC_MARKETS = {
-  "updated": "2027-01-01T09:48:33.997Z",
+  "updated": "2027-01-01T09:58:33.745Z",
   "note": "Market prices as last traded, from Yahoo Finance, with the cedi pairs on a daily mid-market rate. Exchanges close overnight and at weekends, so a price carries the moment it was quoted.",
   "source": "Yahoo Finance, with daily mid-market rates for the cedi",
   "log": [
@@ -2662,11 +2662,11 @@ window.GDC_MARKETS = {
         "name": "Nifty 50 · India",
         "unit": "",
         "dec": 0,
-        "value": 25309.95,
+        "value": 25295.15,
         "prev": 25390.65,
-        "change": -80.7,
-        "pct": -0.32,
-        "at": "2027-01-01T09:48:27.000Z",
+        "change": -95.5,
+        "pct": -0.38,
+        "at": "2027-01-01T09:58:27.000Z",
         "history": [
           {
             "date": "2026-09-16",
@@ -3018,7 +3018,7 @@ window.GDC_MARKETS = {
           },
           {
             "date": "2027-01-01",
-            "value": 25309.95
+            "value": 25295.15
           }
         ]
       }
@@ -6573,11 +6573,11 @@ window.GDC_MARKETS = {
         "name": "Bitcoin",
         "unit": "US$",
         "dec": 0,
-        "value": 49505.52,
+        "value": 49426.35,
         "prev": 48965.03,
-        "change": 540.49,
-        "pct": 1.1,
-        "at": "2027-01-01T09:48:17.000Z",
+        "change": 461.32,
+        "pct": 0.94,
+        "at": "2027-01-01T09:58:30.000Z",
         "history": [
           {
             "date": "2026-09-16",
@@ -7009,7 +7009,7 @@ window.GDC_MARKETS = {
           },
           {
             "date": "2027-01-01",
-            "value": 49505.52
+            "value": 49426.35
           }
         ]
       },
@@ -7018,11 +7018,11 @@ window.GDC_MARKETS = {
         "name": "Ethereum",
         "unit": "US$",
         "dec": 0,
-        "value": 1609.73,
+        "value": 1609.47,
         "prev": 1572.8896,
-        "change": 36.8404,
-        "pct": 2.34,
-        "at": "2027-01-01T09:48:25.000Z",
+        "change": 36.5804,
+        "pct": 2.33,
+        "at": "2027-01-01T09:58:20.000Z",
         "history": [
           {
             "date": "2026-09-16",
@@ -7454,7 +7454,7 @@ window.GDC_MARKETS = {
           },
           {
             "date": "2027-01-01",
-            "value": 1609.73
+            "value": 1609.47
           }
         ]
       }
