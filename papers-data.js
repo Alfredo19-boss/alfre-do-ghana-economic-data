@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-01T14:19:08.880Z",
+  "updated": "2027-01-01T14:29:09.805Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Thousands receive New Year gifts from Dr Joseph Siaw Agyepong",
+      "link": "https://www.graphic.com.gh/news/general-news/thousands-receive-new-year-gifts-from-dr-joseph-siaw-agyepong.html",
+      "source": "Daily Graphic",
+      "published": "2027-01-01T14:27:20.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Blacksmith makes weapons for Hollywood horror film",
       "link": "https://www.myjoyonline.com/blacksmith-makes-weapons-for-hollywood-horror-film/",
@@ -104,8 +115,8 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers sayIsraeli strikes kill 13 Palestinians in Gaza, rescuers say",
-      "link": "https://www.myjoyonline.com/israeli-strikes-kill-13-palestinians-in-gaza-rescuers-sayisraeli-strikes-kill-13-palestinians-in-gaza-rescuers-say/",
+      "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+      "link": "https://www.myjoyonline.com/israeli-strikes-kill-13-palestinians-in-gaza-rescuers-say/",
       "source": "MyJoyOnline",
       "published": "2027-01-01T13:01:53.000Z",
       "summary": "Thirteen Palestinians have been killed by Israeli attacks in Gaza, rescuers in the territory say.",
@@ -119,15 +130,17 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Bishop Joel Duncan-Williams celebrates birthday with donation to Adenta Foster Home",
-      "link": "https://www.myjoyonline.com/bishop-joel-duncan-williams-celebrates-birthday-with-donation-to-adenta-foster-home/",
+      "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers sayIsraeli strikes kill 13 Palestinians in Gaza, rescuers say",
+      "link": "https://www.myjoyonline.com/israeli-strikes-kill-13-palestinians-in-gaza-rescuers-sayisraeli-strikes-kill-13-palestinians-in-gaza-rescuers-say/",
       "source": "MyJoyOnline",
-      "published": "2027-01-01T12:51:41.000Z",
-      "summary": "Bishop Joel Duncan-Williams has marked his birthday with a visit to the Adenta Foster Home, where he donated food and drinks to support the welfare of the children. The donation included…",
+      "published": "2027-01-01T13:01:53.000Z",
+      "summary": "Thirteen Palestinians have been killed by Israeli attacks in Gaza, rescuers in the territory say.",
       "categories": [
-        "Events",
-        "Adenta foster home",
-        "Bishop Joel Duncan-Williams"
+        "International",
+        "Gaza",
+        "Isreal",
+        "Kill",
+        "Palestinians"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -202,17 +215,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/national-ambulance-service-achieves-over-80-fleet-readiness-in-eastern-region.html",
       "source": "Daily Graphic",
       "published": "2027-01-01T08:38:37.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "'You are his hand, his masterpiece' — Pastor tells President Mahama at 31st night service",
-      "link": "https://www.graphic.com.gh/news/general-news/you-are-his-hand-his-masterpiece-pastor-tells-president-mahama-at-31st-night-service.html",
-      "source": "Daily Graphic",
-      "published": "2027-01-01T07:23:44.000Z",
       "summary": "",
       "categories": [
         "General News"
