@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-01T20:16:35.869Z",
+  "updated": "2027-01-01T20:26:35.599Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,49 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "President Mahama's New Year Address: Major projects begin in 2027 as Ghana marks 70 years",
+      "link": "https://www.graphic.com.gh/news/general-news/president-mahamas-new-year-address-major-projects-begin-in-2027-as-ghana-marks-70-years.html",
+      "source": "Daily Graphic",
+      "published": "2027-01-01T20:21:45.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Ghana beats Nigeria, Egypt, Kenya and South Africa to top African stock market rankings in 2026",
+      "link": "https://www.myjoyonline.com/ghana-beats-nigeria-egypt-kenya-and-south-africa-to-top-african-stock-market-rankings-in-2026/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-01T20:15:59.000Z",
+      "summary": "The Ghana Stock Exchange (GSE) has emerged as Africa's best-performing stock market in 2026, with its Composite Index rising 68.09 per cent between the opening of the year and the close on…",
+      "categories": [
+        "Business",
+        "HP Business 4",
+        "National",
+        "Egypt",
+        "Ghana",
+        "Kenya",
+        "South Africa",
+        "stock market rankings"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ghana’s 625 peacekeepers set for withdrawal as UNIFIL begins yearlong exit from Lebanon",
+      "link": "https://www.myjoyonline.com/ghanas-625-peacekeepers-set-for-withdrawal-as-unifil-begins-yearlong-exit-from-lebanon/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-01T20:15:12.000Z",
+      "summary": "The mandate of the United Nations Interim Force in Lebanon (UNIFIL) formally expired on Thursday after 48 years, paving the way for a phased withdrawal of peacekeepers from southern Lebanon…",
+      "categories": [
+        "National",
+        "Ghana",
+        "Lebanon",
+        "UNIFIL"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Don’t just be consumers of content in 2027 – AG Pastor challenges Christian youth",
       "link": "https://www.myjoyonline.com/dont-just-be-consumers-of-content-in-2027-ag-pastor-challenges-christian-youth/",
@@ -129,33 +172,6 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Luv FM Family Party in the Park renews family bonds in 2027 in style",
-      "link": "https://www.myjoyonline.com/luv-fm-family-party-in-the-park-renews-family-bonds-in-2027-in-style/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-01T18:32:48.000Z",
-      "summary": "Patrons at this year’s Luv FM Family Party in the Park in Kumasi are ushering in the New Year in style.",
-      "categories": [
-        "HP News 7",
-        "National",
-        "News",
-        "LUV FM Family Party in the Park"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Truck explosion in New York City injures at least three",
-      "link": "https://www.myjoyonline.com/truck-explosion-in-new-york-city-injures-at-least-three/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-01T18:31:22.000Z",
-      "summary": "A truck located in New York City's East Village neighbourhood has exploded, injuring at least three people who are now being treated by emergency-response crews.",
-      "categories": [
-        "International",
-        "Explosion",
-        "New York City"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Minister urges investment in affordable housing, water and youth employment",
       "link": "https://www.graphic.com.gh/news/general-news/minister-urges-investment-in-affordable-housing-water-and-youth-employment.html",
       "source": "Daily Graphic",
@@ -215,17 +231,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/thousands-receive-new-year-gifts-from-dr-joseph-siaw-agyepong.html",
       "source": "Daily Graphic",
       "published": "2027-01-01T14:27:20.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "ECG announces power outage at Adum Central Market over faulty transformer",
-      "link": "https://www.graphic.com.gh/news/general-news/ecg-announces-power-outage-at-adum-central-market-over-faulty-transformer.html",
-      "source": "Daily Graphic",
-      "published": "2027-01-01T13:52:10.000Z",
       "summary": "",
       "categories": [
         "General News"

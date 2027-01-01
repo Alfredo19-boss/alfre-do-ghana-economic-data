@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2027-01-01T20:16:05.810Z",
+  "updated": "2027-01-01T20:26:05.517Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Ghana beats Nigeria, Egypt, Kenya and South Africa to top African stock market rankings in 2026",
+      "link": "https://www.myjoyonline.com/ghana-beats-nigeria-egypt-kenya-and-south-africa-to-top-african-stock-market-rankings-in-2026/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-01T20:15:59.000Z",
+      "summary": "The Ghana Stock Exchange (GSE) has emerged as Africa's best-performing stock market in 2026, with its Composite Index rising 68.09 per cent between the opening of the year and the close on…"
+    },
     {
       "title": "MTN Ghana begins nationwide 5G network trials",
       "link": "https://gna.org.gh/2027/01/mtn-ghana-begins-nationwide-5g-network-trials-2/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-26T19:12:04.000Z",
       "summary": "The NCA has reduced the permissible call drop rate from 3% to 1%, increasing regulatory pressure on telecom operators to strengthen infrastructure, improve reliability and minimise…"
-    },
-    {
-      "title": "Agriculture, Manufacturing And Tourism Emerge As Key Investment Priorities Under 24-Hour Economy",
-      "link": "https://thehighstreetjournal.com/agriculture-manufacturing-and-tourism-emerge-as-key-investment-priorities-under-24-hour-economy/",
-      "source": "The High Street Journal",
-      "published": "2026-12-26T18:27:08.000Z",
-      "summary": "Ghana’s 24-Hour Economy is prioritising agriculture, manufacturing, machinery and technology, and tourism to boost domestic production, reduce imports, strengthen food security and create…"
     }
   ]
 };
