@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-01T05:12:48.551Z",
+  "updated": "2027-01-01T05:52:49.434Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -40,6 +40,7 @@ window.GDC_PAPERS = {
       "published": "2027-01-01T03:37:47.000Z",
       "summary": "Former National Chairman of the National Democratic Congress (NDC), Johnson Asiedu Nketiah, joined thousands of worshippers at the Alpha Hour Convocation at the Accra Sports Stadium as…",
       "categories": [
+        "HP News 1",
         "News",
         "Politics",
         "Asiedu Nketiah",
@@ -82,6 +83,7 @@ window.GDC_PAPERS = {
       "published": "2027-01-01T01:08:15.000Z",
       "summary": "The Presiding Bishop of the Methodist Church Ghana, Most Rev. Kwabena Asamoah-Gyadu, has cautioned religious leaders against using their pulpits to make sweeping political and religious…",
       "categories": [
+        "HP News 2",
         "News",
         "Kofi Oduro",
         "Methodist",
@@ -97,6 +99,7 @@ window.GDC_PAPERS = {
       "summary": "The Ghana Police Service has arrested 95 people in a series of security operations targeting suspected criminal activities in seven communities in the Greater Accra Region during the…",
       "categories": [
         "Crime",
+        "HP News 3",
         "News",
         "Arrest",
         "Police"
@@ -110,6 +113,7 @@ window.GDC_PAPERS = {
       "published": "2027-01-01T00:05:08.000Z",
       "summary": "The Minister for the Environment, Science, Technology and Innovation, Dr Zanetor Agyeman-Rawlings, has taken a strong swipe at members of the governing National Democratic Congress (NDC)…",
       "categories": [
+        "HP News 4",
         "News",
         "Galamsey",
         "Gold",
