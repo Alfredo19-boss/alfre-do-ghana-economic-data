@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-01T14:49:09.783Z",
+  "updated": "2027-01-01T14:59:09.355Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "‘Nothing imminent’ planned against Iran, Trump says after reports he was weighing strikes",
+      "link": "https://www.myjoyonline.com/nothing-imminent-planned-against-iran-trump-says-after-reports-he-was-weighing-strikes/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-01T14:58:50.000Z",
+      "summary": "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the country.",
+      "categories": [
+        "International",
+        "Donald Trump",
+        "Iran"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Train crashes into truck at GHACEM crossing as Railway Authority suspects sabotage",
       "link": "https://www.myjoyonline.com/train-crashes-into-truck-at-ghacem-crossing-as-railway-authority-suspects-sabotage/",
@@ -131,21 +144,6 @@ window.GDC_PAPERS = {
         "Africa",
         "Mozambique",
         "Terrorist attacks"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "African Union expresses concern over US military strikes against Cuba, calls for de-escalation",
-      "link": "https://www.myjoyonline.com/african-union-expresses-concern-over-us-military-strikes-against-cuba-calls-for-de-escalation/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-01T14:30:40.000Z",
-      "summary": "The African Union Commission (AUC) has expressed deep concern over military strikes carried out by the United States against Cuba, warning that further escalation could threaten peace and…",
-      "categories": [
-        "Africa",
-        "AU",
-        "Cuba",
-        "Strikes",
-        "US"
       ],
       "site": "https://www.myjoyonline.com/"
     },
