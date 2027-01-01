@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2027-01-01T05:02:22.289Z",
+  "updated": "2027-01-01T05:12:18.369Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,20 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "HAPPY HAPPY NEW YEAR!!! But… Not to Your Utility Bills & Styrofoam Business",
+      "link": "https://thehighstreetjournal.com/happy-happy-new-year-but-not-to-your-utility-bills-styrofoam-business/",
+      "source": "The High Street Journal",
+      "published": "2027-01-01T05:05:00.000Z",
+      "summary": "Ghana welcomes 2027 with higher wages, cheaper fuel, stronger financial protections and new business opportunities. But between rising utility bills, environmental restrictions and fresh…"
+    },
+    {
+      "title": "New Year, New Me, But Still the Old Me? Why Your 2027 Goals Need More Than Resolutions",
+      "link": "https://thehighstreetjournal.com/new-year-new-me-but-still-the-old-me-why-your-2027-goals-need-more-than-resolutions/",
+      "source": "The High Street Journal",
+      "published": "2027-01-01T05:03:00.000Z",
+      "summary": "As individuals and businesses enter 2027 with fresh ambitions, the difference between another year of unfulfilled promises and meaningful progress may lie less in setting bigger goals and…"
+    },
     {
       "title": "Hard Work, Lower Pay: How Ghana’s Building Site Workers Are Caught in a Daily Income Squeeze",
       "link": "https://thehighstreetjournal.com/hard-work-lower-pay-how-ghanas-building-site-workers-are-caught-in-a-daily-income-squeeze/",
@@ -1056,20 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-26T09:27:39.000Z",
       "summary": "The Trades Union Congress (TUC) has raised alarm over Ghana’s growing appetite for imported goods, warning that the appreciation of the cedi and the proliferation of China Malls are hurting…"
-    },
-    {
-      "title": "TOR’s Fuel Is Cheaper Than Imports but Refinery Needs Upgrades to Enhance Production – COPEC",
-      "link": "https://thehighstreetjournal.com/tors-fuel-is-cheaper-than-imports-but-refinery-needs-upgrades-to-enhance-production-copec/",
-      "source": "The High Street Journal",
-      "published": "2026-12-26T08:15:52.000Z",
-      "summary": "COPEC says fuel refined at TOR generally costs less than imports, but further investment is needed to improve fuel quality and strengthen Ghana’s petroleum security."
-    },
-    {
-      "title": "Economic recovery not improving lives of ordinary Ghanaians – TUC",
-      "link": "https://www.myjoyonline.com/economic-recovery-not-improving-lives-of-ordinary-ghanaians-tuc/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T07:37:00.000Z",
-      "summary": "The Trades Union Congress (TUC) has expressed deep concern over Ghana’s economic recovery, warning that the impressive macroeconomic indicators are yet to translate into improved living…"
     }
   ]
 };
