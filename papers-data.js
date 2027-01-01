@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-01T04:32:49.486Z",
+  "updated": "2027-01-01T04:42:48.496Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Former Walewale MP defies calls to suspend widows’ summit, supports over 500 women",
+      "link": "https://www.myjoyonline.com/former-walewale-mp-defies-calls-to-suspend-widows-summit-supports-over-500-women/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-01T04:03:28.000Z",
+      "summary": "The annual Widows' Summit organised by former Walewale Member of Parliament, Hajia Lariba Zuweira Abudu, went ahead despite an attempt by New Patriotic Party (NPP) Constituency Chairman…",
+      "categories": [
+        "News",
+        "Summit",
+        "Widow"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "VIDEO: Asiedu Nketiah ‘seeks God’s face’ at Alpha Hour Convocation",
       "link": "https://www.myjoyonline.com/video-asiedu-nketiah-seeks-gods-face-at-alpha-hour-convocation/",
@@ -122,20 +135,6 @@ window.GDC_PAPERS = {
         "Ghana",
         "Goldbod",
         "IMF"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Cedi closes 2026 at GH¢12.03 to the dollar",
-      "link": "https://www.myjoyonline.com/cedi-closes-2026-at-gh%c2%a212-03-to-the-dollar/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-31T23:35:00.000Z",
-      "summary": "The Ghana cedi ended the final trading day of 2026 at about GH¢12.03 to the US dollar on the interbank market, as increased demand for foreign currency towards the close of the year put…",
-      "categories": [
-        "News",
-        "Cedi",
-        "Currency",
-        "Dollar"
       ],
       "site": "https://www.myjoyonline.com/"
     },
