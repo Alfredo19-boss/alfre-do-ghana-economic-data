@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-01T20:36:35.247Z",
+  "updated": "2027-01-01T20:56:36.479Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,129 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Joy FM 90s Jam underway at Africana Centre as music lovers relive golden era",
+      "link": "https://www.myjoyonline.com/joy-fm-90s-jam-underway-at-africana-centre-as-music-lovers-relive-golden-era/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-01T20:54:15.000Z",
+      "summary": "The much-anticipated Joy 99.7 FM 90s Jam is underway at the Africana Centre in North Dzorwulu, Accra, as the station ushers patrons into 2027 with a nostalgic celebration of the music…",
+      "categories": [
+        "Events",
+        "Music",
+        "National",
+        "Top Story",
+        "Africana Centre",
+        "Joy FM 90s Jam"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Mahama pledges stronger borders, intelligence sharing to combat terrorism",
+      "link": "https://www.myjoyonline.com/mahama-pledges-stronger-borders-intelligence-sharing-to-combat-terrorism/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-01T20:52:32.000Z",
+      "summary": "President John Dramani Mahama has pledged to strengthen Ghana's border security and deepen intelligence sharing with neighbouring countries as part of efforts to combat terrorism and…",
+      "categories": [
+        "National",
+        "News",
+        "border intelligence",
+        "President John Mahama",
+        "Terrorism"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Mahama assures foreign nationals of protection, urges respect for Ghanaian laws",
+      "link": "https://www.myjoyonline.com/mahama-assures-foreign-nationals-of-protection-urges-respect-for-ghanaian-laws/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-01T20:51:33.000Z",
+      "summary": "President John Dramani Mahama has assured foreign nationals living in Ghana of their safety and protection, while urging them to respect the country's laws and contribute to maintaining…",
+      "categories": [
+        "In Focus",
+        "National",
+        "foreing nationals",
+        "Ghana",
+        "Laws"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Mahama urges Ghanaians to give their best in 2027",
+      "link": "https://www.myjoyonline.com/mahama-urges-ghanaians-to-give-their-best-in-2027/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-01T20:50:56.000Z",
+      "summary": "President John Dramani Mahama has called on Ghanaians to demonstrate commitment, honesty and excellence in their respective fields as the country begins 2027, urging citizens to contribute…",
+      "categories": [
+        "National",
+        "News",
+        "2027",
+        "Ghanaians",
+        "Mahama",
+        "new year address"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Mahama urges religious tolerance, warns against the use faith to divide Ghanaians",
+      "link": "https://www.myjoyonline.com/mahama-urges-religious-tolerance-warns-against-the-use-faith-to-divide-ghanaians/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-01T20:50:10.000Z",
+      "summary": "President John Dramani Mahama has urged Ghanaians to promote religious tolerance and mutual respect, warning against the use of religion to create divisions or inflict harm on others.",
+      "categories": [
+        "National",
+        "Church",
+        "faith",
+        "John Mahama",
+        "Mosque",
+        "religious"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Mahama urges Ghanaians to reject corruption, drug abuse and violence in 2027",
+      "link": "https://www.myjoyonline.com/mahama-urges-ghanaians-to-reject-corruption-drug-abuse-and-violence-in-2027/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-01T20:49:11.000Z",
+      "summary": "President John Dramani Mahama has urged Ghanaians to uphold moral and societal values by rejecting corruption, drug abuse and violence as the country enters 2027.",
+      "categories": [
+        "National",
+        "Corruption",
+        "Drug Abuse",
+        "John Mahama"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "24-hour economy is not a slogan but a practical jobs plan – Mahama",
+      "link": "https://www.myjoyonline.com/24-hour-economy-is-not-a-slogan-but-a-practical-jobs-plan-mahama/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-01T20:47:51.000Z",
+      "summary": "President John Dramani Mahama has described the government's 24-hour economy initiative as a practical strategy for creating jobs, maximising the use of existing assets and improving the…",
+      "categories": [
+        "HP News 4",
+        "National",
+        "News",
+        "24-hour economy",
+        "Jobs",
+        "President John Dramani Mahama"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "We’ll sustain economic gains throughout 2027 – Mahama assures",
+      "link": "https://www.myjoyonline.com/well-sustain-economic-gains-throughout-2027-mahama-assures/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-01T20:47:03.000Z",
+      "summary": "President John Dramani Mahama has pledged to sustain Ghana’s economic gains throughout 2027 and over the medium term, assuring businesses, investors and Ghanaians of his government's…",
+      "categories": [
+        "HP News 3",
+        "National",
+        "News",
+        "Economic gains",
+        "Mahama"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "President Mahama's New Year Address: Major projects begin in 2027 as Ghana marks 70 years",
       "link": "https://www.graphic.com.gh/news/general-news/president-mahamas-new-year-address-major-projects-begin-in-2027-as-ghana-marks-70-years.html",
       "source": "Daily Graphic",
@@ -32,67 +155,6 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Ghana beats Nigeria, Egypt, Kenya and South Africa to top African stock market rankings in 2026",
-      "link": "https://www.myjoyonline.com/ghana-beats-nigeria-egypt-kenya-and-south-africa-to-top-african-stock-market-rankings-in-2026/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-01T20:15:59.000Z",
-      "summary": "The Ghana Stock Exchange (GSE) has emerged as Africa's best-performing stock market in 2026, with its Composite Index rising 68.09 per cent between the opening of the year and the close on…",
-      "categories": [
-        "Business",
-        "HP Business 4",
-        "National",
-        "Egypt",
-        "Ghana",
-        "Kenya",
-        "South Africa",
-        "stock market rankings"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana’s 625 peacekeepers set for withdrawal as UNIFIL begins yearlong exit from Lebanon",
-      "link": "https://www.myjoyonline.com/ghanas-625-peacekeepers-set-for-withdrawal-as-unifil-begins-yearlong-exit-from-lebanon/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-01T20:15:12.000Z",
-      "summary": "The mandate of the United Nations Interim Force in Lebanon (UNIFIL) formally expired on Thursday after 48 years, paving the way for a phased withdrawal of peacekeepers from southern Lebanon…",
-      "categories": [
-        "National",
-        "Ghana",
-        "Lebanon",
-        "UNIFIL"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Don’t just be consumers of content in 2027 – AG Pastor challenges Christian youth",
-      "link": "https://www.myjoyonline.com/dont-just-be-consumers-of-content-in-2027-ag-pastor-challenges-christian-youth/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-01T20:14:31.000Z",
-      "summary": "The Head Pastor of King of Glory Worship Centre, Assemblies of God (KGWC-AG), Rev. Peter Adu Sarpong, has challenged Ghanaian youth to make purposeful and productive use of social media in…",
-      "categories": [
-        "National",
-        "News",
-        "Assemblies of God pastor",
-        "Christian youth"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Drug abuse and galamsey threaten Ghana’s future – AG pastor, Rev. Akolbugri",
-      "link": "https://www.myjoyonline.com/drug-abuse-and-galamsey-threaten-ghanas-future-ag-pastor-rev-akolbugri/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-01T20:11:27.000Z",
-      "summary": "The Head Pastor of Revival Assemblies of God Church in Wa, Rev. Robert Kwasi Akolbugri, has called on the Government of Ghana to give urgent attention to drug abuse among the youth and…",
-      "categories": [
-        "National",
-        "News",
-        "Drug Abuse",
-        "Galamsey",
-        "Rev. Robert Kwasi Akolbugri"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Ghana faces US$136m funding gap in malaria fight – NMEP",
       "link": "https://www.graphic.com.gh/news/general-news/ghana-faces-us-136m-funding-gap-in-malaria-fight-nmep.html",
       "source": "Daily Graphic",
@@ -102,63 +164,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Three injured as Toyota Corolla, Pragya tricycle collide at Boadua",
-      "link": "https://www.myjoyonline.com/three-injured-as-toyota-corolla-pragya-tricycle-collide-at-boadua/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-01T19:07:27.000Z",
-      "summary": "Three people have been injured following a road traffic accident involving a Toyota Corolla and a Pragya tricycle on the Boadua–Pentecost Road in the Eastern Region.",
-      "categories": [
-        "Regional",
-        "Boadua–Pentecost Road",
-        "Pragya tricycle",
-        "Toyota Corolla"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Three injured as Toyota Corolla, Pragya tricycle collide on Boadua–Pentecost road",
-      "link": "https://www.myjoyonline.com/three-injured-as-toyota-corolla-pragya-tricycle-collide-on-boadua-pentecost-road/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-01T19:07:27.000Z",
-      "summary": "Three people have been injured following a road traffic accident involving a Toyota Corolla and a Pragya tricycle on the Boadua–Pentecost Road in the Eastern Region.",
-      "categories": [
-        "Regional",
-        "Boadua–Pentecost Road",
-        "Pragya tricycle",
-        "Toyota Corolla"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "I am not more human than anyone because I am a king – Otumfuo",
-      "link": "https://www.myjoyonline.com/i-am-not-more-human-than-anyone-because-i-am-a-king-otumfuo/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-01T18:45:58.000Z",
-      "summary": "The Asantehene, Otumfuo Osei Tutu II, has called on Ghanaians to recognise the common humanity of all people, emphasising that occupying a royal position does not make anyone superior to…",
-      "categories": [
-        "HP News 2",
-        "National",
-        "News",
-        "King",
-        "Otumfuo"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Adabraka fire destroys five-room apartment, tailoring shop near Central Mosque",
-      "link": "https://www.myjoyonline.com/adabraka-fire-destroys-five-room-apartment-tailoring-shop-near-central-mosque/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-01T18:37:34.000Z",
-      "summary": "A fire outbreak at Adabraka, near the Central Mosque in Accra, has destroyed a five-single-room apartment and its contents, as well as a metallic container being used as a tailoring shop.",
-      "categories": [
-        "National",
-        "Adabraka",
-        "Central Mosque",
-        "Fire"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "LIVESTREAMED: President Mahama's 2027 New Year message",
