@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-01T03:22:48.364Z",
+  "updated": "2027-01-01T03:32:48.634Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "‘Anti-Christ’ NPP tag: Methodist Bishop condemns Kofi Oduro’s comments",
+      "link": "https://www.myjoyonline.com/anti-christ-npp-tag-methodist-bishop-condemns-kofi-oduros-comments/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-01T01:30:15.000Z",
+      "summary": "The Presiding Bishop of the Methodist Church Ghana, Most Rev. Kwabena Asamoah-Gyadu, has cautioned religious leaders against using their pulpits to make sweeping political and religious…",
+      "categories": [
+        "News",
+        "Kofi Oduro",
+        "Methodist",
+        "NPP"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Police arrest 95 in Christmas security swoops across Accra",
       "link": "https://www.myjoyonline.com/police-arrest-95-in-christmas-security-swoops-across-accra/",
@@ -123,21 +137,6 @@ window.GDC_PAPERS = {
         "International",
         "Trump",
         "US"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Alpha Hour, Philadelphia, ICGC lead major 31st Night gatherings",
-      "link": "https://www.myjoyonline.com/alpha-hour-philadelphia-icgc-lead-major-31st-night-gatherings/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-31T22:10:00.000Z",
-      "summary": "Churches across the country are holding special watchnight services to usher worshippers into 2027, with some of the biggest congregations expected at major religious gatherings in Accra…",
-      "categories": [
-        "News",
-        "Top Story",
-        "Alpha Hour",
-        "Church",
-        "Watch Night. 31 December"
       ],
       "site": "https://www.myjoyonline.com/"
     },
