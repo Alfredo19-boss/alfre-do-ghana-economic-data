@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-01T21:06:35.817Z",
+  "updated": "2027-01-01T21:16:36.304Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "24-Hour Economy not a slogan but practical jobs plan – President Mahama",
+      "link": "https://www.graphic.com.gh/news/general-news/24-hour-economy-not-a-slogan-but-practical-jobs-plan-president-mahama.html",
+      "source": "Daily Graphic",
+      "published": "2027-01-01T20:59:17.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "New Year charity: ENAH Foundation expands outreach from orphanages to streets",
       "link": "https://www.graphic.com.gh/news/general-news/new-year-charity-enah-foundation-expands-outreach-from-orphanages-to-streets.html",
@@ -214,17 +225,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/vice-president-optimistic-about-ghanas-future-under-reset-agenda.html",
       "source": "Daily Graphic",
       "published": "2027-01-01T16:12:15.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "2027 holds greater possibilities for Ghana – Vice President",
-      "link": "https://www.graphic.com.gh/news/general-news/2027-holds-greater-possibilities-for-ghana-vice-president.html",
-      "source": "Daily Graphic",
-      "published": "2027-01-01T15:40:40.000Z",
       "summary": "",
       "categories": [
         "General News"
