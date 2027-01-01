@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2027-01-01T11:58:37.317Z",
+  "updated": "2027-01-01T12:08:37.265Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Why Goldbod Must Refine Strategy and Embrace Lean Operations in 2027– Prof. Peprah’s Insight",
+      "link": "https://thehighstreetjournal.com/why-goldbod-must-refine-strategy-and-embrace-lean-operations-in-2027-prof-peprahs-insight/",
+      "source": "The High Street Journal",
+      "published": "2027-01-01T12:08:00.000Z",
+      "summary": "Prof. William Kwasi Peprah urges GoldBod to adopt lean operations in 2027 as falling gold prices threaten revenues, export earnings, foreign exchange inflows, reserves and corporate social…"
+    },
     {
       "title": "Bawumia calls for Ghana to harness artificial intelligence and emerging technologies in 2027",
       "link": "https://www.myjoyonline.com/bawumia-calls-for-ghana-to-harness-artificial-intelligence-and-emerging-technologies-in-2027/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-26T12:09:29.000Z",
       "summary": "Power challenges and fibre cuts accounted for 85% of Ghana’s 795 telecom network incidents, prompting the NCA to strengthen infrastructure regulations and improve service reliability…"
-    },
-    {
-      "title": "While Others Celebrate Christmas, Some Ghanaian Farmers Are Counting the Cost of Months of Labour Lost to Fire",
-      "link": "https://thehighstreetjournal.com/while-others-celebrate-christmas-some-ghanaian-farmers-are-counting-the-cost-of-months-of-labour-lost-to-fire/",
-      "source": "The High Street Journal",
-      "published": "2026-12-26T12:00:38.000Z",
-      "summary": "While others celebrate Christmas, some Ghanaian farmers are counting losses from devastating fires, struggling to repay debts, support families and finance their next farming season."
     }
   ]
 };
