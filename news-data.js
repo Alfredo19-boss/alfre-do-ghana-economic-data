@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2027-01-01T17:56:12.980Z",
+  "updated": "2027-01-01T18:06:06.760Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Businesses Must Make Cybersecurity a Priority in 2027 as Global Attacks Intensify",
+      "link": "https://thehighstreetjournal.com/businesses-must-make-cybersecurity-a-priority-in-2027-as-global-attacks-intensify/",
+      "source": "The High Street Journal",
+      "published": "2027-01-01T18:00:00.000Z",
+      "summary": "Major cyber incidents involving global companies and government institutions in 2026 have highlighted the financial and operational risks of inadequate digital protection, making stronger…"
+    },
     {
       "title": "MTN Ghana begins nationwide 5G network trials",
       "link": "https://gna.org.gh/2027/01/mtn-ghana-begins-nationwide-5g-network-trials/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-26T18:27:08.000Z",
       "summary": "Ghana’s 24-Hour Economy is prioritising agriculture, manufacturing, machinery and technology, and tourism to boost domestic production, reduce imports, strengthen food security and create…"
-    },
-    {
-      "title": "Accommodation Emerges as Biggest Expense for December Visitors to Ghana",
-      "link": "https://thehighstreetjournal.com/accommodation-emerges-as-biggest-expense-for-december-visitors-to-ghana/",
-      "source": "The High Street Journal",
-      "published": "2026-12-26T16:00:00.000Z",
-      "summary": "Visitors to Ghana spent an average of GH¢966.13 on accommodation last December, nearly three times their entertainment spending. Will rising prices change that this year?"
     }
   ]
 };

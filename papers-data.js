@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-01T17:56:36.806Z",
+  "updated": "2027-01-01T18:06:36.548Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -113,6 +113,7 @@ window.GDC_PAPERS = {
       "published": "2027-01-01T16:33:53.000Z",
       "summary": "Public confidence in the Mahama administration’s efforts to fight corruption has declined, with just over half of respondents believing the government is doing enough to tackle the problem…",
       "categories": [
+        "HP News 5",
         "National",
         "Politics",
         "Anti corruption",
