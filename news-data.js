@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2027-01-01T12:58:39.109Z",
+  "updated": "2027-01-01T13:08:39.224Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "AfCFTA Enters Seventh Year as African Traders Continue to Face Cross-Border Trade Barriers",
+      "link": "https://thehighstreetjournal.com/afcfta-enters-seventh-year-as-african-traders-continue-to-face-cross-border-trade-barriers/",
+      "source": "The High Street Journal",
+      "published": "2027-01-01T13:02:00.000Z",
+      "summary": "Six years after trading officially began, customs complications, transport costs, and border delays still challenge Africa's ambition to create a seamless continental market."
+    },
     {
       "title": "Why Goldbod Must Refine Strategy and Embrace Lean Operations in 2027– Prof. Peprah’s Insight",
       "link": "https://thehighstreetjournal.com/why-goldbod-must-refine-strategy-and-embrace-lean-operations-in-2027-prof-peprahs-insight/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-26T12:35:00.000Z",
       "summary": "Egypt, Morocco and South Africa account for six of Africa’s 10 busiest airports, collectively representing nearly 21% of the continent’s scheduled airline capacity this December."
-    },
-    {
-      "title": "Power Failures And Fibre Cuts Drive 85% Of Ghana’s Telecom Network Disruptions",
-      "link": "https://thehighstreetjournal.com/power-failures-and-fibre-cuts-drive-85-of-ghanas-telecom-network-disruptions/",
-      "source": "The High Street Journal",
-      "published": "2026-12-26T12:09:29.000Z",
-      "summary": "Power challenges and fibre cuts accounted for 85% of Ghana’s 795 telecom network incidents, prompting the NCA to strengthen infrastructure regulations and improve service reliability…"
     }
   ]
 };

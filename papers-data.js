@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-01T12:59:09.431Z",
+  "updated": "2027-01-01T13:09:09.883Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,36 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Joy 99.7 FM’s 90s Jam takes over Accra tonight with six celebrity hosts",
+      "link": "https://www.myjoyonline.com/joy-99-7-fms-90s-jam-takes-over-accra-tonight-with-six-celebrity-hosts/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-01T13:04:07.000Z",
+      "summary": "Joy 99.7 FM is set to usher patrons into the New Year with its much-anticipated 90s Jam tonight, January 1, at the Africana Centre, formerly Pleasant Gardens, in Dzorwulu, Accra. Scheduled…",
+      "categories": [
+        "Events",
+        "News",
+        "Accra",
+        "Joy FM 90s Jam",
+        "New Year celebration"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers sayIsraeli strikes kill 13 Palestinians in Gaza, rescuers say",
+      "link": "https://www.myjoyonline.com/israeli-strikes-kill-13-palestinians-in-gaza-rescuers-sayisraeli-strikes-kill-13-palestinians-in-gaza-rescuers-say/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-01T13:01:53.000Z",
+      "summary": "Thirteen Palestinians have been killed by Israeli attacks in Gaza, rescuers in the territory say.",
+      "categories": [
+        "International",
+        "Gaza",
+        "Isreal",
+        "Kill",
+        "Palestinians"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Bishop Joel Duncan-Williams celebrates birthday with donation to Adenta Foster Home",
       "link": "https://www.myjoyonline.com/bishop-joel-duncan-williams-celebrates-birthday-with-donation-to-adenta-foster-home/",
@@ -106,22 +136,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "‘PNDC did not abuse power as much as elected governments’ – Zanetor",
-      "link": "https://www.myjoyonline.com/pndc-did-not-abuse-power-as-much-as-elected-governments-zanetor/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-01T11:34:26.000Z",
-      "summary": "Environment Minister Dr Zanetor Agyeman-Rawlings has argued that Ghana's elected governments have abused power more extensively than the Provisional National Defence Council (PNDC), the…",
-      "categories": [
-        "HP News 1",
-        "National",
-        "Politics",
-        "elected government",
-        "PNDC",
-        "Zanetor"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Train collides with truck at GHACEM crossing; Railway Authority alleges sabotage",
       "link": "https://www.graphic.com.gh/news/general-news/train-collides-with-truck-at-ghacem-crossing-as-railway-authority-alleges-sabotage.html",
       "source": "Daily Graphic",
@@ -131,21 +145,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Amisty GH named Most Promising Highlife Artist at 2026 MUSIGA Greater Accra Awards",
-      "link": "https://www.myjoyonline.com/amisty-gh-named-most-promising-highlife-artist-at-2026-musiga-greater-accra-awards/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-01T11:22:05.000Z",
-      "summary": "Ghanaian musician Stephen Tetteh Opata, popularly known as Amisty GH, has been named Most Promising Highlife Artist of the Year at the 2026 Musicians Union of Ghana (MUSIGA) Greater Accra…",
-      "categories": [
-        "Events",
-        "Music",
-        "AMISTY GH",
-        "Highlife artist",
-        "MUSIGA"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Make 2027 a year of decisive action against galamsey — Bishop Liwangol",
