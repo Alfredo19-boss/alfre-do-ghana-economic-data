@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-01T19:16:35.974Z",
+  "updated": "2027-01-01T19:46:36.015Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ghana faces US$136m funding gap in malaria fight – NMEP",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-faces-us-136m-funding-gap-in-malaria-fight-nmep.html",
+      "source": "Daily Graphic",
+      "published": "2027-01-01T19:39:59.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Three injured as Toyota Corolla, Pragya tricycle collide on Boadua–Pentecost road",
       "link": "https://www.myjoyonline.com/three-injured-as-toyota-corolla-pragya-tricycle-collide-on-boadua-pentecost-road/",
@@ -220,17 +231,6 @@ window.GDC_PAPERS = {
       "summary": "",
       "categories": [
         "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Bawumia's New Year Message: Promises failed, cocaine and galamsey now national emergencies",
-      "link": "https://www.graphic.com.gh/news/politics/bawumias-new-year-message-promises-failed-cocaine-and-galamsey-now-national-emergencies.html",
-      "source": "Daily Graphic",
-      "published": "2027-01-01T13:45:24.000Z",
-      "summary": "",
-      "categories": [
-        "Politics"
       ],
       "site": "https://www.graphic.com.gh/"
     },

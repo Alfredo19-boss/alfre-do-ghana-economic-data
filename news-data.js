@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2027-01-01T19:16:05.716Z",
+  "updated": "2027-01-01T19:46:05.526Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -22,18 +22,18 @@ window.GDC_NEWS = {
   ],
   "items": [
     {
+      "title": "MTN Ghana begins nationwide 5G network trials",
+      "link": "https://gna.org.gh/2027/01/mtn-ghana-begins-nationwide-5g-network-trials-2/",
+      "source": "Ghana News Agency",
+      "published": "2027-01-01T19:36:52.000Z",
+      "summary": "Stay up-to-date on the latest news from Ghana and the world. Visit the Ghana News Agency (GNA) website now. GNA provides comprehensive coverage of Ghanaian politics, economy, business and…"
+    },
+    {
       "title": "Businesses Must Make Cybersecurity a Priority in 2027 as Global Attacks Intensify",
       "link": "https://thehighstreetjournal.com/businesses-must-make-cybersecurity-a-priority-in-2027-as-global-attacks-intensify/",
       "source": "The High Street Journal",
       "published": "2027-01-01T18:00:00.000Z",
       "summary": "Major cyber incidents involving global companies and government institutions in 2026 have highlighted the financial and operational risks of inadequate digital protection, making stronger…"
-    },
-    {
-      "title": "MTN Ghana begins nationwide 5G network trials",
-      "link": "https://gna.org.gh/2027/01/mtn-ghana-begins-nationwide-5g-network-trials/",
-      "source": "Ghana News Agency",
-      "published": "2027-01-01T17:32:02.000Z",
-      "summary": "Stay up-to-date on the latest news from Ghana and the world. Visit the Ghana News Agency (GNA) website now. GNA provides comprehensive coverage of Ghanaian politics, economy, business and…"
     },
     {
       "title": "Ghana’s domestic debt rose by GH¢94.1bn in the first 10 months of 2026, more than in any full year of the past decade",
