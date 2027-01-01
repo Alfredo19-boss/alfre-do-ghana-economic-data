@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2027-01-01T03:12:18.855Z",
+  "updated": "2027-01-01T03:22:18.176Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -27,6 +27,13 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-31T23:37:46.000Z",
       "summary": "Ghana could end 2026 with about $25 billion in gold export revenue, 19% more than the $21 billion it earned last year, according to projections by JoyNews Research based on Bank of Ghana…"
+    },
+    {
+      "title": "SEC, BoG clamp down on misleading crypto advertisements",
+      "link": "https://www.myjoyonline.com/sec-bog-clamp-down-on-misleading-crypto-advertisements/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-31T23:10:00.000Z",
+      "summary": "Cryptocurrency companies operating in or from Ghana will no longer be allowed to entice customers with promises of guaranteed returns or exaggerated claims about investment gains under a…"
     },
     {
       "title": "The gold that built confidence, and a cedi that found its footing: Ghana’s economic story",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-26T05:05:00.000Z",
       "summary": "Ghana’s LPG consumption grew nearly 11% in 2025, while the estimated annual increase in people relying primarily on cooking gas fell by more than half."
-    },
-    {
-      "title": "TUC Demands Patient Capital, Modern Machinery for Job-Creating Industries",
-      "link": "https://thehighstreetjournal.com/tuc-demands-patient-capital-modern-machinery-for-job-creating-industries/",
-      "source": "The High Street Journal",
-      "published": "2026-12-26T05:03:00.000Z",
-      "summary": "The TUC is urging government to provide long-term financing, modern machinery, technology and market access to local manufacturers and agricultural producers to expand production and create…"
     }
   ]
 };

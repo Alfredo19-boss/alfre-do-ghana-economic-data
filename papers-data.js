@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-01T03:12:48.792Z",
+  "updated": "2027-01-01T03:22:48.364Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,10 +21,24 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Police arrest 95 in Christmas security swoops across Accra",
+      "link": "https://www.myjoyonline.com/police-arrest-95-in-christmas-security-swoops-across-accra/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-01T00:15:58.000Z",
+      "summary": "The Ghana Police Service has arrested 95 people in a series of security operations targeting suspected criminal activities in seven communities in the Greater Accra Region during the…",
+      "categories": [
+        "Crime",
+        "News",
+        "Arrest",
+        "Police"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Galamsey: Don’t destroy Ghana for electoral victory – Zanetor warns NDC",
       "link": "https://www.myjoyonline.com/galamsey-dont-destroy-ghana-for-electoral-victory-zanetor-warns-ndc/",
       "source": "MyJoyOnline",
-      "published": "2027-01-01T03:05:08.000Z",
+      "published": "2027-01-01T00:05:08.000Z",
       "summary": "The Minister for the Environment, Science, Technology and Innovation, Dr Zanetor Agyeman-Rawlings, has taken a strong swipe at members of the governing National Democratic Congress (NDC)…",
       "categories": [
         "News",
@@ -70,6 +84,20 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "SEC, BoG clamp down on misleading crypto advertisements",
+      "link": "https://www.myjoyonline.com/sec-bog-clamp-down-on-misleading-crypto-advertisements/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-31T23:10:00.000Z",
+      "summary": "Cryptocurrency companies operating in or from Ghana will no longer be allowed to entice customers with promises of guaranteed returns or exaggerated claims about investment gains under a…",
+      "categories": [
+        "Business",
+        "BoG",
+        "cryptocurrency",
+        "SEC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Zongo youth warn clergy against anti-Muslim prophecies",
       "link": "https://www.myjoyonline.com/zongo-youth-warn-clergy-against-anti-muslim-prophecies/",
       "source": "MyJoyOnline",
@@ -110,35 +138,6 @@ window.GDC_PAPERS = {
         "Alpha Hour",
         "Church",
         "Watch Night. 31 December"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Trump’s latest plans to reshape Washington face dramatic New Year’s Eve vote",
-      "link": "https://www.myjoyonline.com/trumps-latest-plans-to-reshape-washington-face-dramatic-new-years-eve-vote/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-31T21:44:00.000Z",
-      "summary": "The future of two of US President Donald Trump’s projects to reshape Washington, DC, could be determined on the last day of 2026, when a powerful commission is set to vote on overhauling a…",
-      "categories": [
-        "International",
-        "Trump"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Mifele Gbero 2026: Lambussie demands action on roads, tourism and galamsey as Black Hunters stun crowds",
-      "link": "https://www.myjoyonline.com/mifele-gbero-2026-lambussie-demands-action-on-roads-tourism-and-galamsey-as-black-hunters-stun-crowds/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-31T21:39:00.000Z",
-      "summary": "Traditional leaders, legislators and residents of the Lambussie Traditional Area have used the 26th anniversary of the Mifele Gbero Festival to call for increased investment in tourism…",
-      "categories": [
-        "News",
-        "Regional",
-        "Galamsey",
-        "Lambussie",
-        "Mifele Gbero 2026",
-        "Roads",
-        "Tourism"
       ],
       "site": "https://www.myjoyonline.com/"
     },
