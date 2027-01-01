@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2027-01-01T13:58:39.667Z",
+  "updated": "2027-01-01T14:08:38.800Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Uganda Sets January 22 for First Crude Oil Production, Targets April Exports",
+      "link": "https://thehighstreetjournal.com/uganda-sets-january-22-for-first-crude-oil-production-targets-april-exports/",
+      "source": "The High Street Journal",
+      "published": "2027-01-01T14:06:00.000Z",
+      "summary": "The East African country expects its Kingfisher and Tilenga oilfields to deliver combined peak production of 230,000 barrels per day, opening a new chapter in its petroleum industry after…"
+    },
     {
       "title": "The Labour Department’s Power to Demand Company Staff Records: What are the Limits Under Ghanaian Law?",
       "link": "https://thehighstreetjournal.com/the-labour-departments-power-to-demand-company-staff-records-what-are-the-limits-under-ghanaian-law/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-26T14:02:00.000Z",
       "summary": "As Ghanaians celebrate Christmas, households and businesses face higher electricity and water bills in January, while power outages threaten sales and add to operating costs."
-    },
-    {
-      "title": "No Christmas Break for Bank Security Teams as Cyber Threats Prompt Calls for Cash Preparedness",
-      "link": "https://thehighstreetjournal.com/no-christmas-breakfor-bank-security-teams/",
-      "source": "The High Street Journal",
-      "published": "2026-12-26T13:30:00.000Z",
-      "summary": "The pressure reflects growing concerns about increasingly sophisticated cyberattacks, including threats potentially amplified by artificial intelligence"
     }
   ]
 };
