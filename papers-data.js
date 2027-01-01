@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-01T18:46:35.572Z",
+  "updated": "2027-01-01T18:56:37.596Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "I am not more human than anyone because I am a king – Otumfuo",
+      "link": "https://www.myjoyonline.com/i-am-not-more-human-than-anyone-because-i-am-a-king-otumfuo/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-01T18:45:58.000Z",
+      "summary": "The Asantehene, Otumfuo Osei Tutu II, has called on Ghanaians to recognise the common humanity of all people, emphasising that occupying a royal position does not make anyone superior to…",
+      "categories": [
+        "HP News 2",
+        "National",
+        "News",
+        "King",
+        "Otumfuo"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Adabraka fire destroys five-room apartment, tailoring shop near Central Mosque",
       "link": "https://www.myjoyonline.com/adabraka-fire-destroys-five-room-apartment-tailoring-shop-near-central-mosque/",
@@ -128,22 +143,6 @@ window.GDC_PAPERS = {
         "News",
         "Africa and UN Tourism",
         "CAF"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana submits 2030 Culture Indicators report to UNESCO – Gomashie",
-      "link": "https://www.myjoyonline.com/ghana-submits-2030-culture-indicators-report-to-unesco-gomashie/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-01T17:02:41.000Z",
-      "summary": "Ghana has completed and submitted its work on the 2030 Culture Indicators to the United Nations Educational, Scientific and Cultural Organisation (UNESCO), Tourism Minister Abla Dzifa…",
-      "categories": [
-        "National",
-        "News",
-        "2030 Culture Indicators report",
-        "Abla Dzifa Gomashie",
-        "Ghana",
-        "UNESCO"
       ],
       "site": "https://www.myjoyonline.com/"
     },
