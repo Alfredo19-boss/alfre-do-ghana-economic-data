@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-01T19:46:36.015Z",
+  "updated": "2027-01-01T20:16:35.869Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,35 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Don’t just be consumers of content in 2027 – AG Pastor challenges Christian youth",
+      "link": "https://www.myjoyonline.com/dont-just-be-consumers-of-content-in-2027-ag-pastor-challenges-christian-youth/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-01T20:14:31.000Z",
+      "summary": "The Head Pastor of King of Glory Worship Centre, Assemblies of God (KGWC-AG), Rev. Peter Adu Sarpong, has challenged Ghanaian youth to make purposeful and productive use of social media in…",
+      "categories": [
+        "National",
+        "News",
+        "Assemblies of God pastor",
+        "Christian youth"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Drug abuse and galamsey threaten Ghana’s future – AG pastor, Rev. Akolbugri",
+      "link": "https://www.myjoyonline.com/drug-abuse-and-galamsey-threaten-ghanas-future-ag-pastor-rev-akolbugri/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-01T20:11:27.000Z",
+      "summary": "The Head Pastor of Revival Assemblies of God Church in Wa, Rev. Robert Kwasi Akolbugri, has called on the Government of Ghana to give urgent attention to drug abuse among the youth and…",
+      "categories": [
+        "National",
+        "News",
+        "Drug Abuse",
+        "Galamsey",
+        "Rev. Robert Kwasi Akolbugri"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Ghana faces US$136m funding gap in malaria fight – NMEP",
       "link": "https://www.graphic.com.gh/news/general-news/ghana-faces-us-136m-funding-gap-in-malaria-fight-nmep.html",
       "source": "Daily Graphic",
@@ -30,6 +59,20 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Three injured as Toyota Corolla, Pragya tricycle collide at Boadua",
+      "link": "https://www.myjoyonline.com/three-injured-as-toyota-corolla-pragya-tricycle-collide-at-boadua/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-01T19:07:27.000Z",
+      "summary": "Three people have been injured following a road traffic accident involving a Toyota Corolla and a Pragya tricycle on the Boadua–Pentecost Road in the Eastern Region.",
+      "categories": [
+        "Regional",
+        "Boadua–Pentecost Road",
+        "Pragya tricycle",
+        "Toyota Corolla"
+      ],
+      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Three injured as Toyota Corolla, Pragya tricycle collide on Boadua–Pentecost road",
@@ -109,51 +152,6 @@ window.GDC_PAPERS = {
         "International",
         "Explosion",
         "New York City"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "NDC distributes motorbikes to youth organisers in Bono East",
-      "link": "https://www.myjoyonline.com/ndc-distributes-motorbikes-to-youth-organisers-in-bono-east/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-01T18:24:52.000Z",
-      "summary": "The National Democratic Congress (NDC) has distributed 33 motorbikes to youth organisers across the Bono East Region, fulfilling a campaign promise made by the party’s National Youth…",
-      "categories": [
-        "News",
-        "Regional",
-        "Bono Region",
-        "NDC"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "UN Tourism Executive Council chair role will raise Ghana’s global profile – Gomashie",
-      "link": "https://www.myjoyonline.com/un-tourism-executive-council-chair-role-will-raise-ghanas-global-profile-gomashie/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-01T17:19:16.000Z",
-      "summary": "Tourism Minister Abla Dzifa Gomashie says her election as Chair of the UN Tourism Executive Council will strengthen the country’s international profile and give it an opportunity to…",
-      "categories": [
-        "National",
-        "News",
-        "Travel and Tourism",
-        "Abla Dzifa Gomashie",
-        "Ghana",
-        "UN Tourism Executive Council"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Bureau of Ghana Languages developing writing systems for indigenous languages – Gomashie",
-      "link": "https://www.myjoyonline.com/bureau-of-ghana-languages-developing-writing-systems-for-indigenous-languages-gomashie/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-01T17:08:12.000Z",
-      "summary": "Tourism Minister Abla Dzifa Gomashie has said the Bureau of Ghana Languages is working to document and develop writing systems for indigenous languages not taught in schools to safeguard…",
-      "categories": [
-        "National",
-        "News",
-        "Abla Dzifa Gomashie",
-        "Bureau of Ghana Languages",
-        "orthographies"
       ],
       "site": "https://www.myjoyonline.com/"
     },
