@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2027-01-01T13:48:38.360Z",
+  "updated": "2027-01-01T13:58:39.667Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "The Labour Department’s Power to Demand Company Staff Records: What are the Limits Under Ghanaian Law?",
+      "link": "https://thehighstreetjournal.com/the-labour-departments-power-to-demand-company-staff-records-what-are-the-limits-under-ghanaian-law/",
+      "source": "The High Street Journal",
+      "published": "2027-01-01T13:50:14.000Z",
+      "summary": "When competing trade unions seek to represent the same class of workers, the Labour Department has a statutory responsibility to determine which union commands majority support. In carrying…"
+    },
     {
       "title": "Standard Chartered, GBDN hold career fair to connect jobseekers with disabilities to employers",
       "link": "https://www.myjoyonline.com/standard-chartered-gbdn-hold-career-fair-to-connect-jobseekers-with-disabilities-to-employers/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-26T13:30:00.000Z",
       "summary": "The pressure reflects growing concerns about increasingly sophisticated cyberattacks, including threats potentially amplified by artificial intelligence"
-    },
-    {
-      "title": "Nigeria’s Domestic Airline Capacity Alone Is More Than Three Times Ghana’s Entire Aviation Market This December",
-      "link": "https://thehighstreetjournal.com/nigerias-domestic-airline-capacity-alone-is-more-than-three-times-ghanas-entire-aviation-market-this-december/",
-      "source": "The High Street Journal",
-      "published": "2026-12-26T13:00:36.000Z",
-      "summary": "Airlines scheduled 1.1 million seats for domestic travel in Nigeria this December, more than three times Ghana’s combined domestic and international airline capacity of 312,462."
     }
   ]
 };
