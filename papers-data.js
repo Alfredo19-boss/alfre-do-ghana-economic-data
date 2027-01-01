@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-01T13:39:09.390Z",
+  "updated": "2027-01-01T13:49:08.561Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,32 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "South Africans turn to drones to help tackle sky-high crime rate",
+      "link": "https://www.myjoyonline.com/south-africans-turn-to-drones-to-help-tackle-sky-high-crime-rate/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-01T13:46:59.000Z",
+      "summary": "In a darkened room in Johannesburg, eight drone pilots sit behind their desks, their faces illuminated by the blue glow of their monitors.",
+      "categories": [
+        "Africa",
+        "Drones",
+        "South African"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Lifelong smoking ban for under-18s starts in UK",
+      "link": "https://www.myjoyonline.com/lifelong-smoking-ban-for-under-18s-starts-in-uk/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-01T13:40:00.000Z",
+      "summary": "A new law banning the sale of cigarettes and tobacco to anyone born on or after 1 January 2009 has come into force in the UK. The law means children who turn 18 from Friday onwards will…",
+      "categories": [
+        "International",
+        "ban",
+        "UK"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Raúl Castro says Cuba will ‘overcome obstacles’ as Trump says Castros could leave country",
       "link": "https://www.myjoyonline.com/raul-castro-says-cuba-will-overcome-obstacles-as-trump-says-castros-could-leave-country/",
@@ -104,36 +130,6 @@ window.GDC_PAPERS = {
         "amily values bill passes",
         "Rightify Ghana",
         "rights groups"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Food vendors grapple with higher packaging costs after styrofoam ban",
-      "link": "https://www.myjoyonline.com/food-vendors-grapple-with-higher-packaging-costs-after-styrofoam-ban/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-01T12:42:57.000Z",
-      "summary": "Food vendors are facing higher packaging costs following the implementation of Ghana’s ban on specified polystyrene foam products, with concerns over the affordability and availability of…",
-      "categories": [
-        "Features",
-        "In Focus",
-        "National",
-        "Food Vendors",
-        "packaging costs",
-        "Styrofoam ban"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ahmed Ibrahim identifies housing, water and youth employment as 2027 priorities",
-      "link": "https://www.myjoyonline.com/ahmed-ibrahim-identifies-housing-water-and-youth-employment-as-2027-priorities/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-01T12:18:29.000Z",
-      "summary": "Minister for Works, Housing and Water Resources, Ahmed Ibrahim, has identified housing, access to potable water and youth employment as key development priorities for Ghana in 2027. He says…",
-      "categories": [
-        "National",
-        "2027",
-        "Water",
-        "Youth"
       ],
       "site": "https://www.myjoyonline.com/"
     },
