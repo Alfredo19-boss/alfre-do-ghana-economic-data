@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-01T03:42:48.669Z",
+  "updated": "2027-01-01T04:12:49.789Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,10 +21,26 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Ghana welcomes 2027 with fireworks, prayers and merry-making",
+      "link": "https://www.myjoyonline.com/ghana-welcomes-2027-with-fireworks-prayers-and-merry-making/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-01T03:04:00.000Z",
+      "summary": "Ghanaians ushered in 2027 with fireworks, church services and street celebrations, bringing an eventful 2026 to a close with thanksgiving, reflection and expectations of a better year. The…",
+      "categories": [
+        "National",
+        "News",
+        "Top Story",
+        "2027",
+        "Church",
+        "Ghana"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "At least 60 dead after avalanche buries Kashmir village",
       "link": "https://www.myjoyonline.com/at-least-60-dead-after-avalanche-buries-kashmir-village/",
       "source": "MyJoyOnline",
-      "published": "2027-01-01T03:35:18.000Z",
+      "published": "2027-01-01T02:12:18.000Z",
       "summary": "At least 60 people have been killed by a massive avalanche that struck a remote village in Indian-administered Kashmir in recent days, reports say.",
       "categories": [
         "International",
@@ -36,7 +52,7 @@ window.GDC_PAPERS = {
       "title": "‘Anti-Christ’ NPP tag: Methodist Bishop condemns Kofi Oduro’s comments",
       "link": "https://www.myjoyonline.com/anti-christ-npp-tag-methodist-bishop-condemns-kofi-oduros-comments/",
       "source": "MyJoyOnline",
-      "published": "2027-01-01T01:30:15.000Z",
+      "published": "2027-01-01T01:08:15.000Z",
       "summary": "The Presiding Bishop of the Methodist Church Ghana, Most Rev. Kwabena Asamoah-Gyadu, has cautioned religious leaders against using their pulpits to make sweeping political and religious…",
       "categories": [
         "News",
@@ -120,22 +136,6 @@ window.GDC_PAPERS = {
         "BoG",
         "cryptocurrency",
         "SEC"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Zongo youth warn clergy against anti-Muslim prophecies",
-      "link": "https://www.myjoyonline.com/zongo-youth-warn-clergy-against-anti-muslim-prophecies/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-31T23:05:10.000Z",
-      "summary": "The Zongo Youth Movement (ZYM) has condemned what it describes as inflammatory religious pronouncements targeting former Vice-President Dr Mahamudu Bawumia, Muslims and the New Patriotic…",
-      "categories": [
-        "National",
-        "News",
-        "Bawumia",
-        "Muslim",
-        "Prophecies",
-        "Zongo"
       ],
       "site": "https://www.myjoyonline.com/"
     },
