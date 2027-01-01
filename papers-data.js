@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-01T21:36:36.307Z",
+  "updated": "2027-01-01T21:46:35.716Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "'A stronger African Union is better for Ghana' – President Mahama reaffirms commitment to strengthening African integration",
+      "link": "https://www.graphic.com.gh/news/general-news/a-stronger-african-union-is-better-for-ghana-president-mahama-reaffirms-commitment-to-strengthening-african-integration.html",
+      "source": "Daily Graphic",
+      "published": "2027-01-01T21:40:27.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "‘Let us worship and live in peace’ – Mahama urges religious tolerance in New Year message",
       "link": "https://www.graphic.com.gh/news/general-news/let-us-worship-and-live-in-peace-mahama-urges-religious-tolerance.html",
@@ -214,17 +225,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/watch-live-president-mahamas-2027-new-year-message.html",
       "source": "Daily Graphic",
       "published": "2027-01-01T18:33:34.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Minister urges investment in affordable housing, water and youth employment",
-      "link": "https://www.graphic.com.gh/news/general-news/minister-urges-investment-in-affordable-housing-water-and-youth-employment.html",
-      "source": "Daily Graphic",
-      "published": "2027-01-01T16:36:32.000Z",
       "summary": "",
       "categories": [
         "General News"
