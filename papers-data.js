@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-01T22:16:36.816Z",
+  "updated": "2027-01-01T23:26:08.977Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,22 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Iranian state media reports explosions in Tehran and other cities as US-Iran tensions ratchet up",
+      "link": "https://www.myjoyonline.com/iranian-state-media-reports-explosions-in-tehran-and-other-cities-as-us-iran-tensions-ratchet-up/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-01T23:17:35.000Z",
+      "summary": "Iranian state media reported explosions across the nation, including the capital, Tehran, early Saturday, as tensions between the U.S. and Iran have ratcheted up. The extent of the apparent…",
+      "categories": [
+        "HP News 10",
+        "International",
+        "News",
+        "Iran",
+        "Israel",
+        "US"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Mahama announces year-long celebration for Ghana@70 under theme ‘Ghana 70 and Rising’",
       "link": "https://www.graphic.com.gh/news/general-news/mahama-announces-year-long-celebration-for-ghana-70-under-theme-ghana-70-and-rising.html",
@@ -179,22 +195,6 @@ window.GDC_PAPERS = {
         "Corruption",
         "Drug Abuse",
         "John Mahama"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "24-hour economy is not a slogan but a practical jobs plan – Mahama",
-      "link": "https://www.myjoyonline.com/24-hour-economy-is-not-a-slogan-but-a-practical-jobs-plan-mahama/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-01T20:47:51.000Z",
-      "summary": "President John Dramani Mahama has described the government's 24-hour economy initiative as a practical strategy for creating jobs, maximising the use of existing assets and improving the…",
-      "categories": [
-        "HP News 4",
-        "National",
-        "News",
-        "24-hour economy",
-        "Jobs",
-        "President John Dramani Mahama"
       ],
       "site": "https://www.myjoyonline.com/"
     },
