@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-01T13:09:09.883Z",
+  "updated": "2027-01-01T13:19:09.770Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Standard Chartered, GBDN hold career fair to connect jobseekers with disabilities to employers",
+      "link": "https://www.myjoyonline.com/standard-chartered-gbdn-hold-career-fair-to-connect-jobseekers-with-disabilities-to-employers/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-01T13:14:39.000Z",
+      "summary": "Standard Chartered Bank Ghana PLC, in partnership with the Ghana Business and Disability Network (GBDN), has held the 2026 edition of the Career Connect Fair to improve access to employment…",
+      "categories": [
+        "Business",
+        "Career fair",
+        "Jobseekers",
+        "Standar chartered"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Joy 99.7 FM’s 90s Jam takes over Accra tonight with six celebrity hosts",
       "link": "https://www.myjoyonline.com/joy-99-7-fms-90s-jam-takes-over-accra-tonight-with-six-celebrity-hosts/",
@@ -117,21 +131,6 @@ window.GDC_PAPERS = {
         "Festive Season",
         "Food items",
         "RNAQ Foundation"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Bawumia challenges Mahama government to revive anti-galamsey campaign in 2027",
-      "link": "https://www.myjoyonline.com/bawumia-challenges-mahama-government-to-revive-anti-galamsey-campaign-in-2027/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-01T11:54:31.000Z",
-      "summary": "NPP flagbearer and party leader Dr Mahamudu Bawumia has challenged the Mahama administration to revive its campaign against illegal mining, accusing it of abandoning the strong position it…",
-      "categories": [
-        "National",
-        "Politics",
-        "Bawumia challenges Mahama government",
-        "in 2027",
-        "to revive anti-galamsey"
       ],
       "site": "https://www.myjoyonline.com/"
     },
