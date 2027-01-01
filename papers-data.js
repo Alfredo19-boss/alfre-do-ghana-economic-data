@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-01T14:29:09.805Z",
+  "updated": "2027-01-01T14:39:09.317Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,122 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Louie Pérez, co-founder of La Bamba hitmakers Los Lobos, dies at 73",
+      "link": "https://www.myjoyonline.com/louie-perez-co-founder-of-la-bamba-hitmakers-los-lobos-dies-at-73/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-01T14:38:09.000Z",
+      "summary": "Louie Pérez, co-founder of the group Los Lobos who enjoyed a huge hit in 1987 with their cover single La Bamba, has died at the age of 73. The American songwriter, percussionist and…",
+      "categories": [
+        "International",
+        "La Bamba",
+        "Los Lobos",
+        "Louie Pérez"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "NDC Deputy Youth Organiser Suwari donates food, supplies to Techiman orphanage",
+      "link": "https://www.myjoyonline.com/ndc-deputy-youth-organiser-suwari-donates-food-supplies-to-techiman-orphanage/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-01T14:37:58.000Z",
+      "summary": "The First Deputy National Youth Organiser of the National Democratic Congress (NDC), Suallah Anas Suwari, has brought smiles to the faces of children at the Frankmay Children's Orphanage in…",
+      "categories": [
+        "National",
+        "Election victory",
+        "Suallah Anas Suwari",
+        "Techiman orphanage"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "EPA will not shield businesses that flout Styrofoam ban – CEO",
+      "link": "https://www.myjoyonline.com/epa-will-not-shield-businesses-that-flout-styrofoam-ban-ceo/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-01T14:36:37.000Z",
+      "summary": "The Environmental Protection Authority (EPA) has warned that it will not shield individuals and businesses that defy the nationwide ban on polystyrene foam products, popularly known as…",
+      "categories": [
+        "National",
+        "News",
+        "EPA",
+        "Professor Nana Ama Browne Klutse",
+        "Styrofoam ban"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "EPA enforcement teams hit markets, ports nationwide as Styrofoam ban takes effect",
+      "link": "https://www.myjoyonline.com/epa-enforcement-teams-hit-markets-ports-nationwide-as-styrofoam-ban-takes-effect/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-01T14:35:53.000Z",
+      "summary": "The Environmental Protection Authority (EPA) has deployed enforcement teams to markets, ports of entry, distribution centres and commercial outlets across the country as the nationwide ban…",
+      "categories": [
+        "National",
+        "News",
+        "EPA",
+        "markets",
+        "ports",
+        "Styrofoam ban"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "EPA commences nationwide enforcement of Styrofoam ban",
+      "link": "https://www.myjoyonline.com/epa-commences-nationwide-enforcement-of-styrofoam-ban/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-01T14:34:18.000Z",
+      "summary": "The Environmental Protection Authority (EPA) has commenced nationwide enforcement of the ban on polystyrene foam products, popularly known as Styrofoam or takeaway packs, effective January…",
+      "categories": [
+        "National",
+        "News",
+        "EPA",
+        "Styrofoam ban"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "African Union condemns terrorist attacks in Mozambique, expresses solidarity with victims",
+      "link": "https://www.myjoyonline.com/african-union-condemns-terrorist-attacks-in-mozambique-expresses-solidarity-with-victims/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-01T14:32:20.000Z",
+      "summary": "The President of the African Union Commission, Mahmoud Ali Youssouf, has strongly condemned a series of terrorist attacks in Mozambique's Niassa and Cabo Delgado provinces, which targeted…",
+      "categories": [
+        "Africa",
+        "Mozambique",
+        "Terrorist attacks"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "African Union expresses concern over US military strikes against Cuba, calls for de-escalation",
+      "link": "https://www.myjoyonline.com/african-union-expresses-concern-over-us-military-strikes-against-cuba-calls-for-de-escalation/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-01T14:30:40.000Z",
+      "summary": "The African Union Commission (AUC) has expressed deep concern over military strikes carried out by the United States against Cuba, warning that further escalation could threaten peace and…",
+      "categories": [
+        "Africa",
+        "AU",
+        "Cuba",
+        "Strikes",
+        "US"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Bawumia urges Mahama to use Ghana’s 70th anniversary to unite country",
+      "link": "https://www.myjoyonline.com/bawumia-urges-mahama-to-use-ghanas-70th-anniversary-to-unite-country/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-01T14:30:13.000Z",
+      "summary": "NPP flagbearer and party leader Dr Mahamudu Bawumia has appealed to President John Dramani Mahama to use Ghana's 70th Independence anniversary in 2027 as an opportunity to unite the country…",
+      "categories": [
+        "National",
+        "Politics",
+        "Bawumia urges",
+        "Mahama to use Ghana's 70th anniversary",
+        "to unite country"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Thousands receive New Year gifts from Dr Joseph Siaw Agyepong",
       "link": "https://www.graphic.com.gh/news/general-news/thousands-receive-new-year-gifts-from-dr-joseph-siaw-agyepong.html",
       "source": "Daily Graphic",
@@ -30,119 +146,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Blacksmith makes weapons for Hollywood horror film",
-      "link": "https://www.myjoyonline.com/blacksmith-makes-weapons-for-hollywood-horror-film/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-01T14:11:49.000Z",
-      "summary": "A blacksmith says creating medieval inspired weapons for a Hollywood horror film has been his highest profile project yet.",
-      "categories": [
-        "International",
-        "Blacksmith",
-        "Hollywood"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "South Africans turn to drones to help tackle sky-high crime rate",
-      "link": "https://www.myjoyonline.com/south-africans-turn-to-drones-to-help-tackle-sky-high-crime-rate/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-01T13:46:59.000Z",
-      "summary": "In a darkened room in Johannesburg, eight drone pilots sit behind their desks, their faces illuminated by the blue glow of their monitors.",
-      "categories": [
-        "Africa",
-        "Drones",
-        "South African"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Lifelong smoking ban for under-18s starts in UK",
-      "link": "https://www.myjoyonline.com/lifelong-smoking-ban-for-under-18s-starts-in-uk/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-01T13:40:00.000Z",
-      "summary": "A new law banning the sale of cigarettes and tobacco to anyone born on or after 1 January 2009 has come into force in the UK. The law means children who turn 18 from Friday onwards will…",
-      "categories": [
-        "International",
-        "ban",
-        "UK"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Raúl Castro says Cuba will ‘overcome obstacles’ as Trump says Castros could leave country",
-      "link": "https://www.myjoyonline.com/raul-castro-says-cuba-will-overcome-obstacles-as-trump-says-castros-could-leave-country/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-01T13:34:01.000Z",
-      "summary": "Cuba's 95-year-old former president Raúl Castro has said his country will \"overcome all obstacles\" in his first comments since the US military strike earlier this week.",
-      "categories": [
-        "International",
-        "Cuba",
-        "Donald Trump",
-        "Raúl Castro"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Standard Chartered, GBDN hold career fair to connect jobseekers with disabilities to employers",
-      "link": "https://www.myjoyonline.com/standard-chartered-gbdn-hold-career-fair-to-connect-jobseekers-with-disabilities-to-employers/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-01T13:14:39.000Z",
-      "summary": "Standard Chartered Bank Ghana PLC, in partnership with the Ghana Business and Disability Network (GBDN), has held the 2026 edition of the Career Connect Fair to improve access to employment…",
-      "categories": [
-        "Business",
-        "Career fair",
-        "Jobseekers",
-        "Standar chartered"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Joy 99.7 FM’s 90s Jam takes over Accra tonight with six celebrity hosts",
-      "link": "https://www.myjoyonline.com/joy-99-7-fms-90s-jam-takes-over-accra-tonight-with-six-celebrity-hosts/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-01T13:04:07.000Z",
-      "summary": "Joy 99.7 FM is set to usher patrons into the New Year with its much-anticipated 90s Jam tonight, January 1, at the Africana Centre, formerly Pleasant Gardens, in Dzorwulu, Accra. Scheduled…",
-      "categories": [
-        "Events",
-        "News",
-        "Top Story",
-        "Accra",
-        "Joy FM 90s Jam",
-        "New Year celebration"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
-      "link": "https://www.myjoyonline.com/israeli-strikes-kill-13-palestinians-in-gaza-rescuers-say/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-01T13:01:53.000Z",
-      "summary": "Thirteen Palestinians have been killed by Israeli attacks in Gaza, rescuers in the territory say.",
-      "categories": [
-        "International",
-        "Gaza",
-        "Isreal",
-        "Kill",
-        "Palestinians"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers sayIsraeli strikes kill 13 Palestinians in Gaza, rescuers say",
-      "link": "https://www.myjoyonline.com/israeli-strikes-kill-13-palestinians-in-gaza-rescuers-sayisraeli-strikes-kill-13-palestinians-in-gaza-rescuers-say/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-01T13:01:53.000Z",
-      "summary": "Thirteen Palestinians have been killed by Israeli attacks in Gaza, rescuers in the territory say.",
-      "categories": [
-        "International",
-        "Gaza",
-        "Isreal",
-        "Kill",
-        "Palestinians"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Train collides with truck at GHACEM crossing; Railway Authority alleges sabotage",
