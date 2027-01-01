@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-01T14:39:09.317Z",
+  "updated": "2027-01-01T14:49:09.783Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,32 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Train crashes into truck at GHACEM crossing as Railway Authority suspects sabotage",
+      "link": "https://www.myjoyonline.com/train-crashes-into-truck-at-ghacem-crossing-as-railway-authority-suspects-sabotage/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-01T14:43:13.000Z",
+      "summary": "Two Ghana Railway Development Authority (GRDA) employees have sustained injuries following a collision between a freight train and an articulated truck at the GHACEM level crossing. The…",
+      "categories": [
+        "Regional",
+        "GHACEM",
+        "Railway Authority",
+        "Sabotage",
+        "Train"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Foremark Africa Awards launched in Accra",
+      "link": "https://ghanaiantimes.com.gh/foremark-africa-awards-launched-in-accra/",
+      "source": "Ghanaian Times",
+      "published": "2027-01-01T14:39:52.000Z",
+      "summary": "A new continental awards scheme, the Foremark Africa Awards, has been launched in Accra to recognise outstanding individuals, businesses and institutions contributing to Africa’s…",
+      "categories": [
+        "News"
+      ],
+      "site": "https://ghanaiantimes.com.gh/"
+    },
     {
       "title": "Louie Pérez, co-founder of La Bamba hitmakers Los Lobos, dies at 73",
       "link": "https://www.myjoyonline.com/louie-perez-co-founder-of-la-bamba-hitmakers-los-lobos-dies-at-73/",
@@ -55,6 +81,7 @@ window.GDC_PAPERS = {
       "published": "2027-01-01T14:36:37.000Z",
       "summary": "The Environmental Protection Authority (EPA) has warned that it will not shield individuals and businesses that defy the nationwide ban on polystyrene foam products, popularly known as…",
       "categories": [
+        "HP News 1",
         "National",
         "News",
         "EPA",
@@ -70,6 +97,7 @@ window.GDC_PAPERS = {
       "published": "2027-01-01T14:35:53.000Z",
       "summary": "The Environmental Protection Authority (EPA) has deployed enforcement teams to markets, ports of entry, distribution centres and commercial outlets across the country as the nationwide ban…",
       "categories": [
+        "HP News 2",
         "National",
         "News",
         "EPA",
@@ -118,21 +146,6 @@ window.GDC_PAPERS = {
         "Cuba",
         "Strikes",
         "US"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Bawumia urges Mahama to use Ghana’s 70th anniversary to unite country",
-      "link": "https://www.myjoyonline.com/bawumia-urges-mahama-to-use-ghanas-70th-anniversary-to-unite-country/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-01T14:30:13.000Z",
-      "summary": "NPP flagbearer and party leader Dr Mahamudu Bawumia has appealed to President John Dramani Mahama to use Ghana's 70th Independence anniversary in 2027 as an opportunity to unite the country…",
-      "categories": [
-        "National",
-        "Politics",
-        "Bawumia urges",
-        "Mahama to use Ghana's 70th anniversary",
-        "to unite country"
       ],
       "site": "https://www.myjoyonline.com/"
     },
