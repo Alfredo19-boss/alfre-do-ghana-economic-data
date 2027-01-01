@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-01T12:49:09.399Z",
+  "updated": "2027-01-01T12:59:09.431Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Bishop Joel Duncan-Williams celebrates birthday with donation to Adenta Foster Home",
+      "link": "https://www.myjoyonline.com/bishop-joel-duncan-williams-celebrates-birthday-with-donation-to-adenta-foster-home/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-01T12:51:41.000Z",
+      "summary": "Bishop Joel Duncan-Williams has marked his birthday with a visit to the Adenta Foster Home, where he donated food and drinks to support the welfare of the children. The donation included…",
+      "categories": [
+        "Events",
+        "Adenta foster home",
+        "Bishop Joel Duncan-Williams"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Rightify Ghana convenes 62 stakeholders to discuss safe democratic participation after anti-LGBTQ+ bill passage",
       "link": "https://www.myjoyonline.com/rightify-ghana-convenes-62-stakeholders-to-discuss-safe-democratic-participation-after-anti-lgbtq-bill-passage/",
@@ -131,22 +144,6 @@ window.GDC_PAPERS = {
         "AMISTY GH",
         "Highlife artist",
         "MUSIGA"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Bawumia calls for Ghana to harness artificial intelligence and emerging technologies in 2027",
-      "link": "https://www.myjoyonline.com/bawumia-calls-for-ghana-to-harness-artificial-intelligence-and-emerging-technologies-in-2027/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-01T11:15:27.000Z",
-      "summary": "NPP flagbearer and party leader Dr Mahamudu Bawumia has called for bold and decisive action to position Ghana to benefit from artificial intelligence (AI) and other emerging technologies…",
-      "categories": [
-        "Business",
-        "In Focus",
-        "Technology",
-        "AI",
-        "Bawumia",
-        "technologies"
       ],
       "site": "https://www.myjoyonline.com/"
     },
