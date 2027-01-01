@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-01T21:16:36.304Z",
+  "updated": "2027-01-01T21:36:36.307Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "‘Let us worship and live in peace’ – Mahama urges religious tolerance in New Year message",
+      "link": "https://www.graphic.com.gh/news/general-news/let-us-worship-and-live-in-peace-mahama-urges-religious-tolerance.html",
+      "source": "Daily Graphic",
+      "published": "2027-01-01T21:13:51.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "24-Hour Economy not a slogan but practical jobs plan – President Mahama",
       "link": "https://www.graphic.com.gh/news/general-news/24-hour-economy-not-a-slogan-but-practical-jobs-plan-president-mahama.html",
@@ -214,17 +225,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/minister-urges-investment-in-affordable-housing-water-and-youth-employment.html",
       "source": "Daily Graphic",
       "published": "2027-01-01T16:36:32.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Vice President optimistic about Ghana's future under Reset Agenda",
-      "link": "https://www.graphic.com.gh/news/general-news/vice-president-optimistic-about-ghanas-future-under-reset-agenda.html",
-      "source": "Daily Graphic",
-      "published": "2027-01-01T16:12:15.000Z",
       "summary": "",
       "categories": [
         "General News"
