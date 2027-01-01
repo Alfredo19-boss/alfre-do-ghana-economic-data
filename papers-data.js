@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-01T09:59:06.491Z",
+  "updated": "2027-01-01T10:19:07.366Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,33 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "UPNMG threatens action over unpaid 13th-month salaries after December 31 deadline",
+      "link": "https://www.myjoyonline.com/upnmg-threatens-action-over-unpaid-13th-month-salaries-after-december-31-deadline/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-01T10:16:20.000Z",
+      "summary": "The Union of Professional Nurses and Midwives, Ghana (UPNMG), has warned health facility managers who have failed to implement the payment of the 13th-month salary by the December 31, 2026…",
+      "categories": [
+        "National",
+        "13th month",
+        "Nurses and Midwives"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "‘You are his hand, his masterpiece’ — Pastor tells President Mahama at 31st night service",
+      "link": "https://www.myjoyonline.com/you-are-his-hand-his-masterpiece-pastor-tells-president-mahama-at-31st-night-service/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-01T10:08:16.000Z",
+      "summary": "Dressed in white alongside his wife, First Lady Lordina Mahama, President John Dramani Mahama joined worshippers at Ringway Gospel Centre in Accra for the 31st night service, where head…",
+      "categories": [
+        "National",
+        "his masterpiece",
+        "Pastor tells President Mahama",
+        "You are his hand"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Kpone-Katamanso Municipal Assembly threatens to axe underperforming contractors after project assessment",
       "link": "https://www.myjoyonline.com/kpone-katamanso-municipal-assembly-threatens-to-axe-underperforming-contractors-after-project-assessment/",
@@ -113,34 +140,6 @@ window.GDC_PAPERS = {
         "Top Story",
         "Ghana",
         "Mahama"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Former Walewale MP defies calls to suspend widows’ summit, supports over 500 women",
-      "link": "https://www.myjoyonline.com/former-walewale-mp-defies-calls-to-suspend-widows-summit-supports-over-500-women/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-01T04:03:28.000Z",
-      "summary": "The annual Widows' Summit organised by former Walewale Member of Parliament, Hajia Lariba Zuweira Abudu, went ahead despite an attempt by New Patriotic Party (NPP) Constituency Chairman…",
-      "categories": [
-        "News",
-        "Summit",
-        "Widow"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "VIDEO: Asiedu Nketiah ‘seeks God’s face’ at Alpha Hour Convocation",
-      "link": "https://www.myjoyonline.com/video-asiedu-nketiah-seeks-gods-face-at-alpha-hour-convocation/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-01T03:37:47.000Z",
-      "summary": "Former National Chairman of the National Democratic Congress (NDC), Johnson Asiedu Nketiah, joined thousands of worshippers at the Alpha Hour Convocation at the Accra Sports Stadium as…",
-      "categories": [
-        "HP News 1",
-        "News",
-        "Politics",
-        "Asiedu Nketiah",
-        "NDC"
       ],
       "site": "https://www.myjoyonline.com/"
     },
