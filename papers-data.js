@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-01T23:26:08.977Z",
+  "updated": "2027-01-01T23:36:08.728Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -33,6 +33,23 @@ window.GDC_PAPERS = {
         "Iran",
         "Israel",
         "US"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "More patrons troop in as Andy Dosty turns up excitement at Joy FM’s 90s Jam",
+      "link": "https://www.myjoyonline.com/more-patrons-troop-in-as-andy-dosty-turns-up-excitement-at-joy-fms-90s-jam/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-01T22:37:00.000Z",
+      "summary": "The Joy 99.7 FM 90s Jam is gathering momentum at the Africana Centre in North Dzorwulu, Accra, with more music lovers trooping to the venue as popular broadcaster and DJ Andy Dosty adds to…",
+      "categories": [
+        "HP Entertainment 1",
+        "HP News 1",
+        "Music",
+        "News",
+        "Andy Dosty",
+        "Joy FM’s 90s Jam",
+        "Patrons"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -114,6 +131,7 @@ window.GDC_PAPERS = {
       "summary": "The much-anticipated Joy 99.7 FM 90s Jam is underway at the Africana Centre in North Dzorwulu, Accra, as the station ushers patrons into 2027 with a nostalgic celebration of the music…",
       "categories": [
         "Events",
+        "HP Entertainment 2",
         "Music",
         "National",
         "Top Story",
@@ -181,20 +199,6 @@ window.GDC_PAPERS = {
         "John Mahama",
         "Mosque",
         "religious"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Mahama urges Ghanaians to reject corruption, drug abuse and violence in 2027",
-      "link": "https://www.myjoyonline.com/mahama-urges-ghanaians-to-reject-corruption-drug-abuse-and-violence-in-2027/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-01T20:49:11.000Z",
-      "summary": "President John Dramani Mahama has urged Ghanaians to uphold moral and societal values by rejecting corruption, drug abuse and violence as the country enters 2027.",
-      "categories": [
-        "National",
-        "Corruption",
-        "Drug Abuse",
-        "John Mahama"
       ],
       "site": "https://www.myjoyonline.com/"
     },
