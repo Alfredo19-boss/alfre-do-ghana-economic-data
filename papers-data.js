@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-01T18:36:36.042Z",
+  "updated": "2027-01-01T18:46:35.572Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Adabraka fire destroys five-room apartment, tailoring shop near Central Mosque",
+      "link": "https://www.myjoyonline.com/adabraka-fire-destroys-five-room-apartment-tailoring-shop-near-central-mosque/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-01T18:37:34.000Z",
+      "summary": "A fire outbreak at Adabraka, near the Central Mosque in Accra, has destroyed a five-single-room apartment and its contents, as well as a metallic container being used as a tailoring shop.",
+      "categories": [
+        "National",
+        "Adabraka",
+        "Central Mosque",
+        "Fire"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Watch Live: President Mahama's 2027 New Year message",
       "link": "https://www.graphic.com.gh/news/general-news/watch-live-president-mahamas-2027-new-year-message.html",
@@ -38,6 +52,7 @@ window.GDC_PAPERS = {
       "published": "2027-01-01T18:32:48.000Z",
       "summary": "Patrons at this year’s Luv FM Family Party in the Park in Kumasi are ushering in the New Year in style.",
       "categories": [
+        "HP News 7",
         "National",
         "News",
         "LUV FM Family Party in the Park"
@@ -129,20 +144,6 @@ window.GDC_PAPERS = {
         "Abla Dzifa Gomashie",
         "Ghana",
         "UNESCO"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Manchester-based Worship Rally releases debut gospel single ‘Thank You for Jesus’",
-      "link": "https://www.myjoyonline.com/manchester-based-worship-rally-releases-debut-gospel-single-thank-you-for-jesus/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-01T16:54:01.000Z",
-      "summary": "Manchester-based gospel group Worship Rally has released its debut single, titled Thank You for Jesus, featuring gospel minister Ugee Royalty. The song is a thanksgiving piece celebrating…",
-      "categories": [
-        "Music",
-        "Gospel single",
-        "Manchester",
-        "worship rally"
       ],
       "site": "https://www.myjoyonline.com/"
     },
