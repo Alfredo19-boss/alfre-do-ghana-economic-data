@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-01T18:06:36.548Z",
+  "updated": "2027-01-01T18:36:36.042Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,57 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Watch Live: President Mahama's 2027 New Year message",
+      "link": "https://www.graphic.com.gh/news/general-news/watch-live-president-mahamas-2027-new-year-message.html",
+      "source": "Daily Graphic",
+      "published": "2027-01-01T18:33:34.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Luv FM Family Party in the Park renews family bonds in 2027 in style",
+      "link": "https://www.myjoyonline.com/luv-fm-family-party-in-the-park-renews-family-bonds-in-2027-in-style/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-01T18:32:48.000Z",
+      "summary": "Patrons at this year’s Luv FM Family Party in the Park in Kumasi are ushering in the New Year in style.",
+      "categories": [
+        "National",
+        "News",
+        "LUV FM Family Party in the Park"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Truck explosion in New York City injures at least three",
+      "link": "https://www.myjoyonline.com/truck-explosion-in-new-york-city-injures-at-least-three/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-01T18:31:22.000Z",
+      "summary": "A truck located in New York City's East Village neighbourhood has exploded, injuring at least three people who are now being treated by emergency-response crews.",
+      "categories": [
+        "International",
+        "Explosion",
+        "New York City"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "NDC distributes motorbikes to youth organisers in Bono East",
+      "link": "https://www.myjoyonline.com/ndc-distributes-motorbikes-to-youth-organisers-in-bono-east/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-01T18:24:52.000Z",
+      "summary": "The National Democratic Congress (NDC) has distributed 33 motorbikes to youth organisers across the Bono East Region, fulfilling a campaign promise made by the party’s National Youth…",
+      "categories": [
+        "News",
+        "Regional",
+        "Bono Region",
+        "NDC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "UN Tourism Executive Council chair role will raise Ghana’s global profile – Gomashie",
       "link": "https://www.myjoyonline.com/un-tourism-executive-council-chair-role-will-raise-ghanas-global-profile-gomashie/",
@@ -107,23 +158,6 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Global InfoAnalytics poll shows declining confidence in Mahama government’s anti-corruption efforts",
-      "link": "https://www.myjoyonline.com/global-infoanalytics-poll-shows-declining-confidence-in-mahama-governments-anti-corruption-efforts/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-01T16:33:53.000Z",
-      "summary": "Public confidence in the Mahama administration’s efforts to fight corruption has declined, with just over half of respondents believing the government is doing enough to tackle the problem…",
-      "categories": [
-        "HP News 5",
-        "National",
-        "Politics",
-        "Anti corruption",
-        "Global InfoAnalytics",
-        "Mahama",
-        "Poll"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Vice President optimistic about Ghana's future under Reset Agenda",
       "link": "https://www.graphic.com.gh/news/general-news/vice-president-optimistic-about-ghanas-future-under-reset-agenda.html",
       "source": "Daily Graphic",
@@ -133,36 +167,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "African Union raises concerns over US measures affecting Somalia, Rwanda and South Africa",
-      "link": "https://www.myjoyonline.com/african-union-raises-concerns-over-us-measures-affecting-somalia-rwanda-and-south-africa/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-01T16:11:09.000Z",
-      "summary": "The African Union Commission (AUC) has expressed concern over recent measures by the United States that it says could undermine progress in peace, security, economic development and…",
-      "categories": [
-        "Africa",
-        "African Union",
-        "Rwanda",
-        "Somalia",
-        "South Africa",
-        "US"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Thousands of people receive New Year gifts at Zoomlion boss Dr Siaw Agyepong’s residence",
-      "link": "https://www.myjoyonline.com/thousands-of-people-receive-new-year-gifts-at-zoomlion-boss-dr-siaw-agyepongs-residence/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-01T15:54:21.000Z",
-      "summary": "More than 5,000 people from Accra and other parts of the country gathered at the residence of Jospong Group of Companies and Zoomlion Ghana Ltd. Executive Chairman, Dr Joseph Siaw Agyepong…",
-      "categories": [
-        "National",
-        "Dr Siaw Agyepong",
-        "New Year",
-        "Zoomlion"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "2027 holds greater possibilities for Ghana – Vice President",
@@ -227,17 +231,6 @@ window.GDC_PAPERS = {
       "summary": "",
       "categories": [
         "Politics"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Train collides with truck at GHACEM crossing; Railway Authority alleges sabotage",
-      "link": "https://www.graphic.com.gh/news/general-news/train-collides-with-truck-at-ghacem-crossing-as-railway-authority-alleges-sabotage.html",
-      "source": "Daily Graphic",
-      "published": "2027-01-01T11:33:48.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
       ],
       "site": "https://www.graphic.com.gh/"
     },
