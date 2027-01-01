@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-01T11:29:07.613Z",
+  "updated": "2027-01-01T11:39:06.995Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,32 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "‘PNDC did not abuse power as much as elected governments’ – Zanetor",
+      "link": "https://www.myjoyonline.com/pndc-did-not-abuse-power-as-much-as-elected-governments-zanetor/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-01T11:34:26.000Z",
+      "summary": "Environment Minister Dr Zanetor Agyeman-Rawlings has argued that Ghana's elected governments have abused power more extensively than the Provisional National Defence Council (PNDC), the…",
+      "categories": [
+        "National",
+        "Politics",
+        "elected government",
+        "PNDC",
+        "Zanetor"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Train collides with truck at GHACEM crossing as Railway Authority alleges sabotage",
+      "link": "https://www.graphic.com.gh/news/general-news/train-collides-with-truck-at-ghacem-crossing-as-railway-authority-alleges-sabotage.html",
+      "source": "Daily Graphic",
+      "published": "2027-01-01T11:33:48.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Amisty GH named Most Promising Highlife Artist at 2026 MUSIGA Greater Accra Awards",
       "link": "https://www.myjoyonline.com/amisty-gh-named-most-promising-highlife-artist-at-2026-musiga-greater-accra-awards/",
@@ -168,19 +194,6 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Kpone-Katamanso Municipal Assembly threatens to axe underperforming contractors after project assessment",
-      "link": "https://www.myjoyonline.com/kpone-katamanso-municipal-assembly-threatens-to-axe-underperforming-contractors-after-project-assessment/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-01T08:55:17.000Z",
-      "summary": "The Kpone-Katamanso Municipal Chief Executive (MCE), Samuel Tetteh Morton, has threatened to terminate and re-award contracts to contractors who fail to demonstrate satisfactory progress on…",
-      "categories": [
-        "Regional",
-        "Contractors",
-        "Kpone-Katamanso Municipal Assembly"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Ghana evacuated 6,936 nationals in 2026; signed 120 agreements with 30 countries — Foreign Ministry",
       "link": "https://www.graphic.com.gh/news/general-news/ghana-evacuated-6-936-nationals-in-2026-signed-120-agreements-with-30-countries---foreign-ministry.html",
       "source": "Daily Graphic",
@@ -207,17 +220,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/you-are-his-hand-his-masterpiece-pastor-tells-president-mahama-at-31st-night-service.html",
       "source": "Daily Graphic",
       "published": "2027-01-01T07:23:44.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Chinese company to construct $2.98b Accra–Kumasi Expressway; Gov't signs contract with China Railway No. 5 Engineering Group Co. Ltd",
-      "link": "https://www.graphic.com.gh/news/general-news/chinese-company-to-construct-2-98b-accra-kumasi-expressway.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-31T18:50:31.000Z",
       "summary": "",
       "categories": [
         "General News"
