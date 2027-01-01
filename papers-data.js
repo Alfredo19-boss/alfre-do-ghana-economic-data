@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-01T23:36:08.728Z",
+  "updated": "2027-01-01T23:46:08.663Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+      "link": "https://www.myjoyonline.com/staff-temporarily-pulled-out-of-uk-embassy-in-iran-says-foreign-office/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-01T23:43:09.000Z",
+      "summary": "Staff at the British embassy in Iran have been temporarily withdrawn on security grounds, the Foreign Office has said. An update on the Foreign Office website said the action had been taken…",
+      "categories": [
+        "International"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Iranian state media reports explosions in Tehran and other cities as US-Iran tensions ratchet up",
       "link": "https://www.myjoyonline.com/iranian-state-media-reports-explosions-in-tehran-and-other-cities-as-us-iran-tensions-ratchet-up/",
@@ -183,22 +194,6 @@ window.GDC_PAPERS = {
         "Ghanaians",
         "Mahama",
         "new year address"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Mahama urges religious tolerance, warns against the use faith to divide Ghanaians",
-      "link": "https://www.myjoyonline.com/mahama-urges-religious-tolerance-warns-against-the-use-faith-to-divide-ghanaians/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-01T20:50:10.000Z",
-      "summary": "President John Dramani Mahama has urged Ghanaians to promote religious tolerance and mutual respect, warning against the use of religion to create divisions or inflict harm on others.",
-      "categories": [
-        "National",
-        "Church",
-        "faith",
-        "John Mahama",
-        "Mosque",
-        "religious"
       ],
       "site": "https://www.myjoyonline.com/"
     },
