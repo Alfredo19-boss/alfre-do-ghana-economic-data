@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-01T20:56:36.479Z",
+  "updated": "2027-01-01T21:06:35.817Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,32 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "New Year charity: ENAH Foundation expands outreach from orphanages to streets",
+      "link": "https://www.graphic.com.gh/news/general-news/new-year-charity-enah-foundation-expands-outreach-from-orphanages-to-streets.html",
+      "source": "Daily Graphic",
+      "published": "2027-01-01T20:56:37.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "VIDEO: Mahama’s 2027 New Year message",
+      "link": "https://www.myjoyonline.com/video-mahamas-2027-new-year-message/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-01T20:55:51.000Z",
+      "summary": "President John Dramani Mahama has delivered his 2027 New Year address to Ghanaians on Friday, January 1, 2027.",
+      "categories": [
+        "HP News 2",
+        "National",
+        "2027",
+        "John Mahama",
+        "new year address"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Joy FM 90s Jam underway at Africana Centre as music lovers relive golden era",
       "link": "https://www.myjoyonline.com/joy-fm-90s-jam-underway-at-africana-centre-as-music-lovers-relive-golden-era/",
@@ -129,19 +155,15 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "We’ll sustain economic gains throughout 2027 – Mahama assures",
-      "link": "https://www.myjoyonline.com/well-sustain-economic-gains-throughout-2027-mahama-assures/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-01T20:47:03.000Z",
-      "summary": "President John Dramani Mahama has pledged to sustain Ghana’s economic gains throughout 2027 and over the medium term, assuring businesses, investors and Ghanaians of his government's…",
+      "title": "Accra-Kumasi Expressway, six hospitals to begin in 2027 – President Mahama",
+      "link": "https://www.graphic.com.gh/news/general-news/accra-kumasi-expressway-six-hospitals-to-begin-in-2027-president-mahama.html",
+      "source": "Daily Graphic",
+      "published": "2027-01-01T20:47:28.000Z",
+      "summary": "",
       "categories": [
-        "HP News 3",
-        "National",
-        "News",
-        "Economic gains",
-        "Mahama"
+        "General News"
       ],
-      "site": "https://www.myjoyonline.com/"
+      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "President Mahama's New Year Address: Major projects begin in 2027 as Ghana marks 70 years",
@@ -210,17 +232,6 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "'One university, one vision': UCC Vice-Chancellor charges new Pro VC to put students first",
-      "link": "https://www.graphic.com.gh/news/education/one-university-one-vision-ucc-vice-chancellor-charges-new-pro-vc-to-put-students-first.html",
-      "source": "Daily Graphic",
-      "published": "2027-01-01T15:02:50.000Z",
-      "summary": "",
-      "categories": [
-        "Education"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
       "title": "Foremark Africa Awards launched in Accra",
       "link": "https://ghanaiantimes.com.gh/foremark-africa-awards-launched-in-accra/",
       "source": "Ghanaian Times",
@@ -230,17 +241,6 @@ window.GDC_PAPERS = {
         "News"
       ],
       "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Thousands receive New Year gifts from Joseph Siaw Agyepong",
-      "link": "https://www.graphic.com.gh/news/general-news/thousands-receive-new-year-gifts-from-dr-joseph-siaw-agyepong.html",
-      "source": "Daily Graphic",
-      "published": "2027-01-01T14:27:20.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "Israel prioritises security, Gaza peace plan, regional cooperation",
