@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-01T14:09:08.709Z",
+  "updated": "2027-01-01T14:19:08.880Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Blacksmith makes weapons for Hollywood horror film",
+      "link": "https://www.myjoyonline.com/blacksmith-makes-weapons-for-hollywood-horror-film/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-01T14:11:49.000Z",
+      "summary": "A blacksmith says creating medieval inspired weapons for a Hollywood horror film has been his highest profile project yet.",
+      "categories": [
+        "International",
+        "Blacksmith",
+        "Hollywood"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "South Africans turn to drones to help tackle sky-high crime rate",
       "link": "https://www.myjoyonline.com/south-africans-turn-to-drones-to-help-tackle-sky-high-crime-rate/",
@@ -115,21 +128,6 @@ window.GDC_PAPERS = {
         "Events",
         "Adenta foster home",
         "Bishop Joel Duncan-Williams"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Rightify Ghana convenes 62 stakeholders to discuss safe democratic participation after anti-LGBTQ+ bill passage",
-      "link": "https://www.myjoyonline.com/rightify-ghana-convenes-62-stakeholders-to-discuss-safe-democratic-participation-after-anti-lgbtq-bill-passage/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-01T12:44:26.000Z",
-      "summary": "Rightify Ghana brought 62 people together in Accra to discuss how everyone can take part safely in Ghana's democracy. The meeting came days after Parliament passed the Human Sexual Rights…",
-      "categories": [
-        "HP News 2",
-        "National",
-        "amily values bill passes",
-        "Rightify Ghana",
-        "rights groups"
       ],
       "site": "https://www.myjoyonline.com/"
     },
