@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-01T11:19:07.410Z",
+  "updated": "2027-01-01T11:29:07.613Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,21 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Amisty GH named Most Promising Highlife Artist at 2026 MUSIGA Greater Accra Awards",
+      "link": "https://www.myjoyonline.com/amisty-gh-named-most-promising-highlife-artist-at-2026-musiga-greater-accra-awards/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-01T11:22:05.000Z",
+      "summary": "Ghanaian musician Stephen Tetteh Opata, popularly known as Amisty GH, has been named Most Promising Highlife Artist of the Year at the 2026 Musicians Union of Ghana (MUSIGA) Greater Accra…",
+      "categories": [
+        "Events",
+        "Music",
+        "AMISTY GH",
+        "Highlife artist",
+        "MUSIGA"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Bawumia calls for Ghana to harness artificial intelligence and emerging technologies in 2027",
       "link": "https://www.myjoyonline.com/bawumia-calls-for-ghana-to-harness-artificial-intelligence-and-emerging-technologies-in-2027/",
       "source": "MyJoyOnline",
@@ -28,6 +43,7 @@ window.GDC_PAPERS = {
       "summary": "NPP flagbearer and party leader Dr Mahamudu Bawumia has called for bold and decisive action to position Ghana to benefit from artificial intelligence (AI) and other emerging technologies…",
       "categories": [
         "Business",
+        "In Focus",
         "Technology",
         "AI",
         "Bawumia",
@@ -66,6 +82,7 @@ window.GDC_PAPERS = {
       "summary": "NPP flagbearer and party leader Dr Mahamudu Bawumia has accused the Mahama administration of prioritising public relations over improving the living conditions of Ghanaians, arguing that…",
       "categories": [
         "National",
+        "Top Story",
         "Bawumia",
         "Living standards",
         "PR"
@@ -184,22 +201,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "‘We are digging our own grave with galamsey’ – Rev. Dr Agyemang Gyebi charges Christians to lead fight in New Year",
-      "link": "https://www.myjoyonline.com/we-are-digging-our-own-grave-with-galamsey-rev-dr-agyemang-gyebi-charges-christians-to-lead-fight-in-new-year/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-01T08:13:56.000Z",
-      "summary": "As Ghana enters the New Year, the leader of Redemption Assemblies of God, Rev. Dr Patrick Agyemang Gyebi, has charged Christians to lead the fight against illegal mining (galamsey), warning…",
-      "categories": [
-        "HP News 10",
-        "News",
-        "Christians",
-        "Galamsey",
-        "New Year",
-        "Rev. Dr Agyemang Gyebi"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "'You are his hand, his masterpiece' — Pastor tells President Mahama at 31st night service",
