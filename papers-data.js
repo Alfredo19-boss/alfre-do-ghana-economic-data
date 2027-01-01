@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-01T04:12:49.789Z",
+  "updated": "2027-01-01T04:32:49.486Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,10 +21,24 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "VIDEO: Asiedu Nketiah ‘seeks God’s face’ at Alpha Hour Convocation",
+      "link": "https://www.myjoyonline.com/video-asiedu-nketiah-seeks-gods-face-at-alpha-hour-convocation/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-01T03:37:47.000Z",
+      "summary": "Former National Chairman of the National Democratic Congress (NDC), Johnson Asiedu Nketiah, joined thousands of worshippers at the Alpha Hour Convocation at the Accra Sports Stadium as…",
+      "categories": [
+        "News",
+        "Politics",
+        "Asiedu Nketiah",
+        "NDC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Ghana welcomes 2027 with fireworks, prayers and merry-making",
       "link": "https://www.myjoyonline.com/ghana-welcomes-2027-with-fireworks-prayers-and-merry-making/",
       "source": "MyJoyOnline",
-      "published": "2027-01-01T03:04:00.000Z",
+      "published": "2027-01-01T02:48:00.000Z",
       "summary": "Ghanaians ushered in 2027 with fireworks, church services and street celebrations, bringing an eventful 2026 to a close with thanksgiving, reflection and expectations of a better year. The…",
       "categories": [
         "National",
@@ -122,20 +136,6 @@ window.GDC_PAPERS = {
         "Cedi",
         "Currency",
         "Dollar"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "SEC, BoG clamp down on misleading crypto advertisements",
-      "link": "https://www.myjoyonline.com/sec-bog-clamp-down-on-misleading-crypto-advertisements/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-31T23:10:00.000Z",
-      "summary": "Cryptocurrency companies operating in or from Ghana will no longer be allowed to entice customers with promises of guaranteed returns or exaggerated claims about investment gains under a…",
-      "categories": [
-        "Business",
-        "BoG",
-        "cryptocurrency",
-        "SEC"
       ],
       "site": "https://www.myjoyonline.com/"
     },
