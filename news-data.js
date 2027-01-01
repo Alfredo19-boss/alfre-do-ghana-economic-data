@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2027-01-01T13:18:39.470Z",
+  "updated": "2027-01-01T13:28:38.402Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Standard Chartered, GBDN hold career fair to connect jobseekers with disabilities to employers",
+      "link": "https://www.myjoyonline.com/standard-chartered-gbdn-hold-career-fair-to-connect-jobseekers-with-disabilities-to-employers/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-01T13:14:39.000Z",
+      "summary": "Standard Chartered Bank Ghana PLC, in partnership with the Ghana Business and Disability Network (GBDN), has held the 2026 edition of the Career Connect Fair to improve access to employment…"
+    },
     {
       "title": "AfCFTA Enters Seventh Year as African Traders Continue to Face Cross-Border Trade Barriers",
       "link": "https://thehighstreetjournal.com/afcfta-enters-seventh-year-as-african-traders-continue-to-face-cross-border-trade-barriers/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-26T13:00:36.000Z",
       "summary": "Airlines scheduled 1.1 million seats for domestic travel in Nigeria this December, more than three times Ghana’s combined domestic and international airline capacity of 312,462."
-    },
-    {
-      "title": "Three Countries Account for Six of Africa’s 10 Busiest Airports This December",
-      "link": "https://thehighstreetjournal.com/three-countries-account-for-six-of-africas-10-busiest-airports-this-december/",
-      "source": "The High Street Journal",
-      "published": "2026-12-26T12:35:00.000Z",
-      "summary": "Egypt, Morocco and South Africa account for six of Africa’s 10 busiest airports, collectively representing nearly 21% of the continent’s scheduled airline capacity this December."
     }
   ]
 };

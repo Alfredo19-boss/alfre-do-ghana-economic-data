@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-01T13:19:09.770Z",
+  "updated": "2027-01-01T13:29:08.558Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -43,6 +43,7 @@ window.GDC_PAPERS = {
       "categories": [
         "Events",
         "News",
+        "Top Story",
         "Accra",
         "Joy FM 90s Jam",
         "New Year celebration"
@@ -84,6 +85,7 @@ window.GDC_PAPERS = {
       "published": "2027-01-01T12:44:26.000Z",
       "summary": "Rightify Ghana brought 62 people together in Accra to discuss how everyone can take part safely in Ghana's democracy. The meeting came days after Parliament passed the Human Sexual Rights…",
       "categories": [
+        "HP News 2",
         "National",
         "amily values bill passes",
         "Rightify Ghana",
@@ -99,6 +101,7 @@ window.GDC_PAPERS = {
       "summary": "Food vendors are facing higher packaging costs following the implementation of Ghana’s ban on specified polystyrene foam products, with concerns over the affordability and availability of…",
       "categories": [
         "Features",
+        "In Focus",
         "National",
         "Food Vendors",
         "packaging costs",
