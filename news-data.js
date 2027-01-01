@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2027-01-01T10:58:37.940Z",
+  "updated": "2027-01-01T11:08:37.051Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -16,11 +16,25 @@ window.GDC_NEWS = {
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (not an RSS/Atom feed)",
     "The High Street Journal: 10/10 stories",
-    "Ghana Business News: 3/10 stories",
+    "Ghana Business News: 4/10 stories",
     "Ghana News Agency: 1/1 stories",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "GTA to introduce electronic licensing for tourism establishments in 2027",
+      "link": "https://www.ghanabusinessnews.com/2027/01/01/gta-to-introduce-electronic-licensing-for-tourism-establishments-in-2027/",
+      "source": "Ghana Business News",
+      "published": "2027-01-01T11:02:09.000Z",
+      "summary": "The Ghana Tourism Authority (GTA) will introduce electronic licensing for selected tourism establishments in 2027 as part of measures to digitalise regulatory processes and improve service…"
+    },
+    {
+      "title": "Protecting Your Portfolio: New SEC Guidelines Mandate 7-Year Paper Trails & Independent Tech Audits",
+      "link": "https://thehighstreetjournal.com/protecting-your-portfolio-new-sec-guidelines-mandate-7-year-paper-trails-independent-tech-audits/",
+      "source": "The High Street Journal",
+      "published": "2027-01-01T11:00:00.000Z",
+      "summary": "Under Ghana’s SEC 2026 guidelines, financial data reporting service providers must maintain seven-year audit trails, undergo independent biennial technology audits, and enforce disaster…"
+    },
     {
       "title": "Ghana Risks Losing Foreign Investors Over Bureaucratic Delays, Ambassador Victor Smith Warns",
       "link": "https://thehighstreetjournal.com/ghana-risks-losing-foreign-investors/",
@@ -1056,20 +1070,6 @@ window.GDC_NEWS = {
       "source": "Ghana Business News",
       "published": "2026-12-26T10:46:51.000Z",
       "summary": "The Cyber Security Authority (CSA) and the Office of the Registrar of Companies (ORC) have resolved regulatory issues concerning licencing requirements for cybersecurity service providers…"
-    },
-    {
-      "title": "From Washington to Accra: Currency errors, accountability and Heritage cedi",
-      "link": "https://www.ghanabusinessnews.com/2026/12/26/from-washington-to-accra-currency-errors-accountability-and-heritage-cedi/",
-      "source": "Ghana Business News",
-      "published": "2026-12-26T10:38:13.000Z",
-      "summary": "Ghana must hold the Bank of Ghana accountable for mistakes on its new banknotes without allowing operational failures to overshadow the country's broader monetary progress."
-    },
-    {
-      "title": "Motorists to Pay GH¢400 for New Number Plates as DVLA Prepares for Nationwide Replacement",
-      "link": "https://thehighstreetjournal.com/motorists-to-pay-gh%c2%a2400-for-new-number-plates-as-dvla-prepares-for-nationwide-replacement/",
-      "source": "The High Street Journal",
-      "published": "2026-12-26T10:00:22.000Z",
-      "summary": "Motorists will pay GH¢400 for new electronic number plates, twice the current average cost, with existing vehicle owners also required to replace their current plates."
     }
   ]
 };

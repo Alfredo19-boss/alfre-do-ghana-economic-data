@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-01T10:59:08.046Z",
+  "updated": "2027-01-01T11:09:07.261Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Make 2027 a year of decisive action against galamsey — Bishop Liwangol",
+      "link": "https://www.graphic.com.gh/news/general-news/make-2027-a-year-of-decisive-action-against-galamsey-bishop-liwangol.html",
+      "source": "Daily Graphic",
+      "published": "2027-01-01T11:04:05.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Bisa Kdei’s Convention spotlights Highlife’s enduring appeal",
       "link": "https://www.myjoyonline.com/bisa-kdeis-convention-spotlights-highlifes-enduring-appeal/",
@@ -205,17 +216,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/chinese-company-to-construct-2-98b-accra-kumasi-expressway.html",
       "source": "Daily Graphic",
       "published": "2026-12-31T18:50:31.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "From Styrofoam ban to RFID plates and ECOWAS travel: The new rules taking effect in Ghana come 2027",
-      "link": "https://www.graphic.com.gh/news/general-news/from-styrofoam-ban-to-rfid-plates-and-ecowas-travel-the-new-rules-taking-effect-in-ghana-come-2027.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-31T15:49:02.000Z",
       "summary": "",
       "categories": [
         "General News"
