@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2027-01-01T04:42:18.135Z",
+  "updated": "2027-01-01T05:02:22.289Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,20 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Hard Work, Lower Pay: How Ghana’s Building Site Workers Are Caught in a Daily Income Squeeze",
+      "link": "https://thehighstreetjournal.com/hard-work-lower-pay-how-ghanas-building-site-workers-are-caught-in-a-daily-income-squeeze/",
+      "source": "The High Street Journal",
+      "published": "2027-01-01T05:02:00.000Z",
+      "summary": "Ghana’s building inflation held at 5.5 percent in November 2026, but construction workers faced falling wages as unskilled labor costs dropped 5.2 percent while small tool prices exploded…"
+    },
+    {
+      "title": "AKEL Oversees Ghana’s Premier Road Project as Investors Eye Commercial Opportunities Along Route",
+      "link": "https://thehighstreetjournal.com/akel-oversees-ghanas-premier-road-project-as-investors-eye-commercial-opportunities-along-route/",
+      "source": "The High Street Journal",
+      "published": "2027-01-01T05:01:00.000Z",
+      "summary": "AKEL oversees the US$2.986 billion project, as investors eye opportunities in real estate, hospitality, logistics and commercial development along the route."
+    },
     {
       "title": "Ghana’s gold export revenue could end 2026 at $25bn",
       "link": "https://www.myjoyonline.com/ghanas-gold-export-revenue-could-end-2026-at-25bn/",
@@ -1056,20 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-26T07:37:00.000Z",
       "summary": "The Trades Union Congress (TUC) has expressed deep concern over Ghana’s economic recovery, warning that the impressive macroeconomic indicators are yet to translate into improved living…"
-    },
-    {
-      "title": "BoG clears 20 firms to operate on Ghana’s interbank forex market in 2027",
-      "link": "https://www.myjoyonline.com/bog-clears-20-firms-to-operate-on-ghanas-interbank-forex-market-in-2027/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T05:56:00.000Z",
-      "summary": "The Bank of Ghana (BoG) has authorised 20 financial institutions to operate on Ghana’s interbank foreign exchange market in 2027, warning that firms that breach regulatory requirements risk…"
-    },
-    {
-      "title": "Ghanaians Are Buying More Gas, but Growth in the Number of People Cooking With It Has Halved",
-      "link": "https://thehighstreetjournal.com/ghanaians-are-buying-more-gas-but-growth-in-the-number-of-people-cooking-with-it-has-halved/",
-      "source": "The High Street Journal",
-      "published": "2026-12-26T05:05:00.000Z",
-      "summary": "Ghana’s LPG consumption grew nearly 11% in 2025, while the estimated annual increase in people relying primarily on cooking gas fell by more than half."
     }
   ]
 };
