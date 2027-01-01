@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-01T02:52:49.172Z",
+  "updated": "2027-01-01T03:12:48.792Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,21 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Galamsey: Don’t destroy Ghana for electoral victory – Zanetor warns NDC",
+      "link": "https://www.myjoyonline.com/galamsey-dont-destroy-ghana-for-electoral-victory-zanetor-warns-ndc/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-01T03:05:08.000Z",
+      "summary": "The Minister for the Environment, Science, Technology and Innovation, Dr Zanetor Agyeman-Rawlings, has taken a strong swipe at members of the governing National Democratic Congress (NDC)…",
+      "categories": [
+        "News",
+        "Galamsey",
+        "Gold",
+        "NDC",
+        "Zanetor"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Ghana’s gold export revenue could end 2026 at $25bn",
       "link": "https://www.myjoyonline.com/ghanas-gold-export-revenue-could-end-2026-at-25bn/",
       "source": "MyJoyOnline",
@@ -37,6 +52,36 @@ window.GDC_PAPERS = {
         "Ghana",
         "Goldbod",
         "IMF"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Cedi closes 2026 at GH¢12.03 to the dollar",
+      "link": "https://www.myjoyonline.com/cedi-closes-2026-at-gh%c2%a212-03-to-the-dollar/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-31T23:35:00.000Z",
+      "summary": "The Ghana cedi ended the final trading day of 2026 at about GH¢12.03 to the US dollar on the interbank market, as increased demand for foreign currency towards the close of the year put…",
+      "categories": [
+        "News",
+        "Cedi",
+        "Currency",
+        "Dollar"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Zongo youth warn clergy against anti-Muslim prophecies",
+      "link": "https://www.myjoyonline.com/zongo-youth-warn-clergy-against-anti-muslim-prophecies/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-31T23:05:10.000Z",
+      "summary": "The Zongo Youth Movement (ZYM) has condemned what it describes as inflammatory religious pronouncements targeting former Vice-President Dr Mahamudu Bawumia, Muslims and the New Patriotic…",
+      "categories": [
+        "National",
+        "News",
+        "Bawumia",
+        "Muslim",
+        "Prophecies",
+        "Zongo"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -94,46 +139,6 @@ window.GDC_PAPERS = {
         "Mifele Gbero 2026",
         "Roads",
         "Tourism"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "National Peace Council urges religious leaders to exercise restraint over 31st December prophecies",
-      "link": "https://www.myjoyonline.com/national-peace-council-urges-religious-leaders-to-exercise-restraint-over-31st-december-prophecies/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-31T21:31:00.000Z",
-      "summary": "The National Peace Council (NPC) has urged religious leaders in Ghana to exercise restraint, wisdom and responsibility in their public pronouncements ahead of the 31st December Watch Night…",
-      "categories": [
-        "National",
-        "News",
-        "31st December prophecies",
-        "NPC"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-      "link": "https://www.myjoyonline.com/at-least-31-dead-and-dozens-missing-after-avalanche-buries-kashmir-village/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-31T21:27:10.000Z",
-      "summary": "At least 31 people have died and 25 more are missing after a massive avalanche struck a remote village in Indian-administered Kashmir, officials say. The avalanche buried a number of homes…",
-      "categories": [
-        "News",
-        "Kashmir"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Accra–Kumasi Expressway: Chinese firm wins main contract as Ghanaian company handles pavements",
-      "link": "https://www.myjoyonline.com/accra-kumasi-expressway-chinese-firm-wins-main-contract-as-ghanaian-company-handles-pavements/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-31T21:16:00.000Z",
-      "summary": "A Chinese construction company has secured contracts to build both sections of the proposed Accra-Kumasi Expressway, while a Ghanaian-owned firm has been awarded a major pavement works…",
-      "categories": [
-        "HP News 2",
-        "National",
-        "News",
-        "Accra–Kumasi Expressway"
       ],
       "site": "https://www.myjoyonline.com/"
     },
