@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-01T11:39:06.995Z",
+  "updated": "2027-01-01T11:49:06.941Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -27,6 +27,7 @@ window.GDC_PAPERS = {
       "published": "2027-01-01T11:34:26.000Z",
       "summary": "Environment Minister Dr Zanetor Agyeman-Rawlings has argued that Ghana's elected governments have abused power more extensively than the Provisional National Defence Council (PNDC), the…",
       "categories": [
+        "HP News 1",
         "National",
         "Politics",
         "elected government",
