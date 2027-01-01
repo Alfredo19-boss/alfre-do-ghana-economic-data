@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-01T12:09:07.489Z",
+  "updated": "2027-01-01T12:29:08.610Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,34 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ahmed Ibrahim identifies housing, water and youth employment as 2027 priorities",
+      "link": "https://www.myjoyonline.com/ahmed-ibrahim-identifies-housing-water-and-youth-employment-as-2027-priorities/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-01T12:18:29.000Z",
+      "summary": "Minister for Works, Housing and Water Resources, Ahmed Ibrahim, has identified housing, access to potable water and youth employment as key development priorities for Ghana in 2027. He says…",
+      "categories": [
+        "National",
+        "2027",
+        "Water",
+        "Youth"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "RNAQ Foundation donates food items, cash to Nungua Traditional Area for festive season",
+      "link": "https://www.myjoyonline.com/rnaq-foundation-donates-food-items-cash-to-nungua-traditional-area-for-festive-season/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-01T12:00:00.000Z",
+      "summary": "The RNAQ Foundation, led by RNAQ Holdings President Richard Nii Armah Quaye, has donated food items and an undisclosed sum of money to the Nungua Traditional Area Divisional Council to…",
+      "categories": [
+        "Regional",
+        "Festive Season",
+        "Food items",
+        "RNAQ Foundation"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Bawumia challenges Mahama government to revive anti-galamsey campaign in 2027",
       "link": "https://www.myjoyonline.com/bawumia-challenges-mahama-government-to-revive-anti-galamsey-campaign-in-2027/",
@@ -128,36 +156,6 @@ window.GDC_PAPERS = {
         "Bawumia",
         "Living standards",
         "PR"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Using KNUST’s SEaP programme to improve green Ghana",
-      "link": "https://www.myjoyonline.com/using-knusts-seap-programme-to-improve-green-ghana/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-01T10:52:34.000Z",
-      "summary": "30.9% of Ghana’s land reserved for forestry is measured at approximately 7.02 million hectares. This forest size within the last 25years has reduced immensely due to human-induced…",
-      "categories": [
-        "Features",
-        "HP Opinion 2",
-        "National",
-        "Opinion",
-        "Green Ghana",
-        "KNUST",
-        "SEaP programme"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "UPNMG threatens action over unpaid 13th-month salaries after December 31 deadline",
-      "link": "https://www.myjoyonline.com/upnmg-threatens-action-over-unpaid-13th-month-salaries-after-december-31-deadline/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-01T10:16:20.000Z",
-      "summary": "The Union of Professional Nurses and Midwives, Ghana (UPNMG), has warned health facility managers who have failed to implement the payment of the 13th-month salary by the December 31, 2026…",
-      "categories": [
-        "National",
-        "13th month",
-        "Nurses and Midwives"
       ],
       "site": "https://www.myjoyonline.com/"
     },
