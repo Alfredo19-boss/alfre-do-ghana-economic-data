@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-01T10:19:07.366Z",
+  "updated": "2027-01-01T10:29:07.824Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -40,6 +40,7 @@ window.GDC_PAPERS = {
       "published": "2027-01-01T10:08:16.000Z",
       "summary": "Dressed in white alongside his wife, First Lady Lordina Mahama, President John Dramani Mahama joined worshippers at Ringway Gospel Centre in Accra for the 31st night service, where head…",
       "categories": [
+        "HP News 5",
         "National",
         "his masterpiece",
         "Pastor tells President Mahama",
@@ -67,6 +68,7 @@ window.GDC_PAPERS = {
       "published": "2027-01-01T08:13:56.000Z",
       "summary": "As Ghana enters the New Year, the leader of Redemption Assemblies of God, Rev. Dr Patrick Agyemang Gyebi, has charged Christians to lead the fight against illegal mining (galamsey), warning…",
       "categories": [
+        "HP News 10",
         "News",
         "Christians",
         "Galamsey",
