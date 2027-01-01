@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2027-01-01T10:28:36.506Z",
+  "updated": "2027-01-01T10:38:36.189Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Ghana Risks Losing Foreign Investors Over Bureaucratic Delays, Ambassador Victor Smith Warns",
+      "link": "https://thehighstreetjournal.com/ghana-risks-losing-foreign-investors/",
+      "source": "The High Street Journal",
+      "published": "2027-01-01T10:33:08.000Z",
+      "summary": "Inefficiencies, unreasonable demands and a lack of transparency among officials responsible for facilitating investments"
+    },
     {
       "title": "HAPPY HAPPY NEW YEAR!!! But… Not to Your Utility Bills & Styrofoam Business",
       "link": "https://thehighstreetjournal.com/happy-happy-new-year-but-not-to-your-utility-bills-styrofoam-business/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-26T10:00:22.000Z",
       "summary": "Motorists will pay GH¢400 for new electronic number plates, twice the current average cost, with existing vehicle owners also required to replace their current plates."
-    },
-    {
-      "title": "Ghana Scouts Take Child Protection Campaign to Accra Streets",
-      "link": "https://thehighstreetjournal.com/ghana-scouts-take-child-protection-campaign-to-accra-streets/",
-      "source": "The High Street Journal",
-      "published": "2026-12-26T09:37:11.000Z",
-      "summary": "The Ghana Scout Association has concluded its Safe from Harm project with an Accra awareness float, urging greater community involvement in protecting children and young people from abuse."
     }
   ]
 };

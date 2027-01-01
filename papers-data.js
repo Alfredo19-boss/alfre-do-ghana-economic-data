@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-01T10:29:07.824Z",
+  "updated": "2027-01-01T10:39:06.377Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -254,17 +254,6 @@ window.GDC_PAPERS = {
       "categories": [
         "Hot!",
         "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "Forwarded messages and shared phones: Staying safe when betting online",
-      "link": "https://ghanaiantimes.com.gh/forwarded-messages-and-shared-phones-staying-safe-when-betting-online/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-29T10:38:29.000Z",
-      "summary": "A message arrives in a WhatsApp group shortly before a Saturday match. It contains a file to install, a promise of sure winnings and an invitation to act before kick-off. For an adult who…",
-      "categories": [
-        "Technology"
       ],
       "site": "https://ghanaiantimes.com.gh/"
     }
