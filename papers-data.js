@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-01T18:56:37.596Z",
+  "updated": "2027-01-01T19:16:35.974Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Three injured as Toyota Corolla, Pragya tricycle collide on Boadua–Pentecost road",
+      "link": "https://www.myjoyonline.com/three-injured-as-toyota-corolla-pragya-tricycle-collide-on-boadua-pentecost-road/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-01T19:07:27.000Z",
+      "summary": "Three people have been injured following a road traffic accident involving a Toyota Corolla and a Pragya tricycle on the Boadua–Pentecost Road in the Eastern Region.",
+      "categories": [
+        "Regional",
+        "Boadua–Pentecost Road",
+        "Pragya tricycle",
+        "Toyota Corolla"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "I am not more human than anyone because I am a king – Otumfuo",
       "link": "https://www.myjoyonline.com/i-am-not-more-human-than-anyone-because-i-am-a-king-otumfuo/",
@@ -129,20 +143,6 @@ window.GDC_PAPERS = {
         "Abla Dzifa Gomashie",
         "Bureau of Ghana Languages",
         "orthographies"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana to host Africa and UN Tourism for CAF in May – Dzifa Gomashie",
-      "link": "https://www.myjoyonline.com/ghana-to-host-africa-and-un-tourism-for-caf-in-may-dzifa-gomashie/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-01T17:04:59.000Z",
-      "summary": "Ghana is expected to host African countries and the United Nations World Tourism Organisation (UN Tourism) in May 2027 for the Conference of African Tourism Ministers (CAF), Tourism…",
-      "categories": [
-        "National",
-        "News",
-        "Africa and UN Tourism",
-        "CAF"
       ],
       "site": "https://www.myjoyonline.com/"
     },
