@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2027-01-01T05:52:19.306Z",
+  "updated": "2027-01-01T09:18:36.531Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -244,6 +244,13 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-31T01:27:04.000Z",
       "summary": "Mobile money agents and merchants in northern Ghana have been recognised for their role in expanding financial inclusion, as the country recorded more than one billion mobile money…"
+    },
+    {
+      "title": "MTN Ghana begins nationwide 5G network trials",
+      "link": "https://www.myjoyonline.com/mtn-ghana-begins-nationwide-5g-network-trials/",
+      "source": "MyJoyOnline",
+      "published": "2026-12-30T21:46:00.000Z",
+      "summary": "MTN Ghana has launched nationwide trials of fifth-generation (5G) mobile network technology, marking a milestone in the country’s telecommunications sector as the operator prepares for an…"
     },
     {
       "title": "MTN Ghana announces appointment of former Fidelity Bank MD Edward Oppong Effah as Independent Non-Executive Director",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-26T09:37:11.000Z",
       "summary": "The Ghana Scout Association has concluded its Safe from Harm project with an Accra awareness float, urging greater community involvement in protecting children and young people from abuse."
-    },
-    {
-      "title": "‘People buy imported Banku Ta from China Mall’ – TUC raises concern over imports",
-      "link": "https://www.myjoyonline.com/people-buy-imported-banku-ta-from-china-mall-tuc-raises-concern-over-imports/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T09:27:39.000Z",
-      "summary": "The Trades Union Congress (TUC) has raised alarm over Ghana’s growing appetite for imported goods, warning that the appreciation of the cedi and the proliferation of China Malls are hurting…"
     }
   ]
 };

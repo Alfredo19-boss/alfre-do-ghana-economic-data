@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-01T05:52:49.434Z",
+  "updated": "2027-01-01T09:19:06.850Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,98 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Kpone-Katamanso Municipal Assembly threatens to axe underperforming contractors after project assessment",
+      "link": "https://www.myjoyonline.com/kpone-katamanso-municipal-assembly-threatens-to-axe-underperforming-contractors-after-project-assessment/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-01T08:55:17.000Z",
+      "summary": "The Kpone-Katamanso Municipal Chief Executive (MCE), Samuel Tetteh Morton, has threatened to terminate and re-award contracts to contractors who fail to demonstrate satisfactory progress on…",
+      "categories": [
+        "Regional",
+        "Contractors",
+        "Kpone-Katamanso Municipal Assembly"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "‘We are digging our own grave with galamsey’ – Rev. Dr Agyemang Gyebi charges Christians to lead fight in New Year",
+      "link": "https://www.myjoyonline.com/we-are-digging-our-own-grave-with-galamsey-rev-dr-agyemang-gyebi-charges-christians-to-lead-fight-in-new-year/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-01T08:13:56.000Z",
+      "summary": "As Ghana enters the New Year, the leader of Redemption Assemblies of God, Rev. Dr Patrick Agyemang Gyebi, has charged Christians to lead the fight against illegal mining (galamsey), warning…",
+      "categories": [
+        "News"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Church of Pentecost donates food items to Ho Prison inmates for New Year celebration",
+      "link": "https://www.myjoyonline.com/church-of-pentecost-donates-food-items-to-ho-prison-inmates-for-new-year-celebration/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-01T08:06:29.000Z",
+      "summary": "The Church of Pentecost, through the El-Bethel Prayer Centre in Ho, has donated assorted food items and toiletries to inmates of Ho Prisons in the Volta Region as part of activities marking…",
+      "categories": [
+        "News",
+        "New Yer",
+        "Pentecost",
+        "Prison"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Wa crosses over: Churches full, pubs full, one city, two celebrations",
+      "link": "https://www.myjoyonline.com/wa-crosses-over-churches-full-pubs-full-one-city-two-celebrations/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-01T07:57:48.000Z",
+      "summary": "As Ghana counted down to 2027, Wa stayed awake. Crossover night split the Upper West Regional capital in two—prayer rising in the pews, music rising from the streets—yet bound it in a…",
+      "categories": [
+        "News",
+        "Church",
+        "Pubs",
+        "Wa"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "'You are his hand, his masterpiece' — Pastor tells President Mahama at 31st night service",
+      "link": "https://www.graphic.com.gh/news/general-news/you-are-his-hand-his-masterpiece-pastor-tells-president-mahama-at-31st-night-service.html",
+      "source": "Daily Graphic",
+      "published": "2027-01-01T07:23:44.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Chris Hughton receives OBE in 2027 King’s New Year Honours list",
+      "link": "https://www.myjoyonline.com/chris-hughton-receives-obe-in-2027-kings-new-year-honours-list/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-01T07:07:42.000Z",
+      "summary": "Hughton relished a distinctive playing Path at Tottenham Hotspur where he made 398 appearances for the club midway through 1979 and 1990.",
+      "categories": [
+        "Football",
+        "Sports",
+        "Black Stars",
+        "Chris Hughton",
+        "Ebenezer Mensah"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Mahama calls for renewed hope as Ghana welcomes 2027",
+      "link": "https://www.myjoyonline.com/mahama-calls-for-renewed-hope-as-ghana-welcomes-2027/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-01T07:01:45.000Z",
+      "summary": "President John Dramani Mahama has acknowledged the sacrifices and determination of Ghanaians over the past year, as he extended New Year wishes to citizens and expressed hope for a…",
+      "categories": [
+        "News",
+        "Top Story",
+        "Ghana",
+        "Mahama"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Former Walewale MP defies calls to suspend widows’ summit, supports over 500 women",
       "link": "https://www.myjoyonline.com/former-walewale-mp-defies-calls-to-suspend-widows-summit-supports-over-500-women/",
@@ -45,100 +137,6 @@ window.GDC_PAPERS = {
         "Politics",
         "Asiedu Nketiah",
         "NDC"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana welcomes 2027 with fireworks, prayers and merry-making",
-      "link": "https://www.myjoyonline.com/ghana-welcomes-2027-with-fireworks-prayers-and-merry-making/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-01T02:48:00.000Z",
-      "summary": "Ghanaians ushered in 2027 with fireworks, church services and street celebrations, bringing an eventful 2026 to a close with thanksgiving, reflection and expectations of a better year. The…",
-      "categories": [
-        "National",
-        "News",
-        "Top Story",
-        "2027",
-        "Church",
-        "Ghana"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "At least 60 dead after avalanche buries Kashmir village",
-      "link": "https://www.myjoyonline.com/at-least-60-dead-after-avalanche-buries-kashmir-village/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-01T02:12:18.000Z",
-      "summary": "At least 60 people have been killed by a massive avalanche that struck a remote village in Indian-administered Kashmir in recent days, reports say.",
-      "categories": [
-        "International",
-        "Kashmir"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "‘Anti-Christ’ NPP tag: Methodist Bishop condemns Kofi Oduro’s comments",
-      "link": "https://www.myjoyonline.com/anti-christ-npp-tag-methodist-bishop-condemns-kofi-oduros-comments/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-01T01:08:15.000Z",
-      "summary": "The Presiding Bishop of the Methodist Church Ghana, Most Rev. Kwabena Asamoah-Gyadu, has cautioned religious leaders against using their pulpits to make sweeping political and religious…",
-      "categories": [
-        "HP News 2",
-        "News",
-        "Kofi Oduro",
-        "Methodist",
-        "NPP"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Police arrest 95 in Christmas security swoops across Accra",
-      "link": "https://www.myjoyonline.com/police-arrest-95-in-christmas-security-swoops-across-accra/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-01T00:15:58.000Z",
-      "summary": "The Ghana Police Service has arrested 95 people in a series of security operations targeting suspected criminal activities in seven communities in the Greater Accra Region during the…",
-      "categories": [
-        "Crime",
-        "HP News 3",
-        "News",
-        "Arrest",
-        "Police"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Galamsey: Don’t destroy Ghana for electoral victory – Zanetor warns NDC",
-      "link": "https://www.myjoyonline.com/galamsey-dont-destroy-ghana-for-electoral-victory-zanetor-warns-ndc/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-01T00:05:08.000Z",
-      "summary": "The Minister for the Environment, Science, Technology and Innovation, Dr Zanetor Agyeman-Rawlings, has taken a strong swipe at members of the governing National Democratic Congress (NDC)…",
-      "categories": [
-        "HP News 4",
-        "News",
-        "Galamsey",
-        "Gold",
-        "NDC",
-        "Zanetor"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana’s gold export revenue could end 2026 at $25bn",
-      "link": "https://www.myjoyonline.com/ghanas-gold-export-revenue-could-end-2026-at-25bn/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-31T23:37:46.000Z",
-      "summary": "Ghana could end 2026 with about $25 billion in gold export revenue, 19% more than the $21 billion it earned last year, according to projections by JoyNews Research based on Bank of Ghana…",
-      "categories": [
-        "Analysis",
-        "HP Business 2",
-        "HP Research 1",
-        "Mining",
-        "National",
-        "News",
-        "Galamsey",
-        "Ghana",
-        "Goldbod",
-        "IMF"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -213,17 +211,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/bawku-naba-calls-for-consolidation-of-peace-at-39th-samanpiid-festival.html",
       "source": "Daily Graphic",
       "published": "2026-12-31T14:19:32.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Asanko Gold hands over CHPS compound to Krofrom community",
-      "link": "https://www.graphic.com.gh/news/general-news/asanko-gold-hands-over-chps-compound-to-krofrom-community.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-31T14:13:12.000Z",
       "summary": "",
       "categories": [
         "General News"
