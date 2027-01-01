@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-01T10:39:06.377Z",
+  "updated": "2027-01-01T10:49:06.988Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -49,6 +49,17 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "Police arrest 95 suspects in Christmas swoops across Greater Accra",
+      "link": "https://www.graphic.com.gh/news/general-news/police-arrest-95-suspects-in-christmas-swoops-across-greater-accra.html",
+      "source": "Daily Graphic",
+      "published": "2027-01-01T09:08:04.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
       "title": "Kpone-Katamanso Municipal Assembly threatens to axe underperforming contractors after project assessment",
       "link": "https://www.myjoyonline.com/kpone-katamanso-municipal-assembly-threatens-to-axe-underperforming-contractors-after-project-assessment/",
       "source": "MyJoyOnline",
@@ -60,6 +71,17 @@ window.GDC_PAPERS = {
         "Kpone-Katamanso Municipal Assembly"
       ],
       "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "National Ambulance Service achieves over 80% fleet readiness in Eastern Region",
+      "link": "https://www.graphic.com.gh/news/general-news/national-ambulance-service-achieves-over-80-fleet-readiness-in-eastern-region.html",
+      "source": "Daily Graphic",
+      "published": "2027-01-01T08:38:37.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "‘We are digging our own grave with galamsey’ – Rev. Dr Agyemang Gyebi charges Christians to lead fight in New Year",
@@ -194,28 +216,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/west-gonja-to-begin-major-infrastructure-projects-in-busunu-in-january-2027.html",
       "source": "Daily Graphic",
       "published": "2026-12-31T15:06:02.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Gov't is prioritising firm power alongside solar expansion and not a pure solar alternative - NDC's First Deputy Communications Officer",
-      "link": "https://www.graphic.com.gh/news/politics/govt-is-prioritising-firm-power-alongside-solar-expansion-and-not-a-pure-solar-alternative-ndcs-first-deputy-communications-officer.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-31T14:42:45.000Z",
-      "summary": "",
-      "categories": [
-        "Politics"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Bawku Naba calls for consolidation of peace at 39th Samanpiid Festival",
-      "link": "https://www.graphic.com.gh/news/general-news/bawku-naba-calls-for-consolidation-of-peace-at-39th-samanpiid-festival.html",
-      "source": "Daily Graphic",
-      "published": "2026-12-31T14:19:32.000Z",
       "summary": "",
       "categories": [
         "General News"
