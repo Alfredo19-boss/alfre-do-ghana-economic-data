@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-01T13:29:08.558Z",
+  "updated": "2027-01-01T13:39:09.390Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Raúl Castro says Cuba will ‘overcome obstacles’ as Trump says Castros could leave country",
+      "link": "https://www.myjoyonline.com/raul-castro-says-cuba-will-overcome-obstacles-as-trump-says-castros-could-leave-country/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-01T13:34:01.000Z",
+      "summary": "Cuba's 95-year-old former president Raúl Castro has said his country will \"overcome all obstacles\" in his first comments since the US military strike earlier this week.",
+      "categories": [
+        "International",
+        "Cuba",
+        "Donald Trump",
+        "Raúl Castro"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Standard Chartered, GBDN hold career fair to connect jobseekers with disabilities to employers",
       "link": "https://www.myjoyonline.com/standard-chartered-gbdn-hold-career-fair-to-connect-jobseekers-with-disabilities-to-employers/",
@@ -120,20 +134,6 @@ window.GDC_PAPERS = {
         "2027",
         "Water",
         "Youth"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "RNAQ Foundation donates food items, cash to Nungua Traditional Area for festive season",
-      "link": "https://www.myjoyonline.com/rnaq-foundation-donates-food-items-cash-to-nungua-traditional-area-for-festive-season/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-01T12:00:00.000Z",
-      "summary": "The RNAQ Foundation, led by RNAQ Holdings President Richard Nii Armah Quaye, has donated food items and an undisclosed sum of money to the Nungua Traditional Area Divisional Council to…",
-      "categories": [
-        "Regional",
-        "Festive Season",
-        "Food items",
-        "RNAQ Foundation"
       ],
       "site": "https://www.myjoyonline.com/"
     },
