@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-01T11:49:06.941Z",
+  "updated": "2027-01-01T11:59:07.666Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,21 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Bawumia challenges Mahama government to revive anti-galamsey campaign in 2027",
+      "link": "https://www.myjoyonline.com/bawumia-challenges-mahama-government-to-revive-anti-galamsey-campaign-in-2027/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-01T11:54:31.000Z",
+      "summary": "NPP flagbearer and party leader Dr Mahamudu Bawumia has challenged the Mahama administration to revive its campaign against illegal mining, accusing it of abandoning the strong position it…",
+      "categories": [
+        "National",
+        "Politics",
+        "Bawumia challenges Mahama government",
+        "in 2027",
+        "to revive anti-galamsey"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "‘PNDC did not abuse power as much as elected governments’ – Zanetor",
       "link": "https://www.myjoyonline.com/pndc-did-not-abuse-power-as-much-as-elected-governments-zanetor/",
       "source": "MyJoyOnline",
@@ -37,7 +52,7 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Train collides with truck at GHACEM crossing as Railway Authority alleges sabotage",
+      "title": "Train collides with truck at GHACEM crossing; Railway Authority alleges sabotage",
       "link": "https://www.graphic.com.gh/news/general-news/train-collides-with-truck-at-ghacem-crossing-as-railway-authority-alleges-sabotage.html",
       "source": "Daily Graphic",
       "published": "2027-01-01T11:33:48.000Z",
@@ -143,21 +158,6 @@ window.GDC_PAPERS = {
         "National",
         "13th month",
         "Nurses and Midwives"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "‘You are his hand, his masterpiece’ — Pastor tells President Mahama at 31st night service",
-      "link": "https://www.myjoyonline.com/you-are-his-hand-his-masterpiece-pastor-tells-president-mahama-at-31st-night-service/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-01T10:08:16.000Z",
-      "summary": "Dressed in white alongside his wife, First Lady Lordina Mahama, President John Dramani Mahama joined worshippers at Ringway Gospel Centre in Accra for the 31st night service, where head…",
-      "categories": [
-        "HP News 5",
-        "National",
-        "his masterpiece",
-        "Pastor tells President Mahama",
-        "You are his hand"
       ],
       "site": "https://www.myjoyonline.com/"
     },
