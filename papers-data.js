@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2026-12-31T23:55:38.278Z",
+  "updated": "2027-01-01T02:52:49.172Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -47,7 +47,9 @@ window.GDC_PAPERS = {
       "published": "2026-12-31T22:34:00.000Z",
       "summary": "US President Donald Trump has said his administration is working to get stranded Americans out of Cuba after the US launched a military strike in the country earlier this week. “We’re…",
       "categories": [
-        "International"
+        "International",
+        "Trump",
+        "US"
       ],
       "site": "https://www.myjoyonline.com/"
     },
