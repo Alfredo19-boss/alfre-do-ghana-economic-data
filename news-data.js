@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2027-01-01T11:08:37.051Z",
+  "updated": "2027-01-01T11:18:36.900Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Bawumia calls for Ghana to harness artificial intelligence and emerging technologies in 2027",
+      "link": "https://www.myjoyonline.com/bawumia-calls-for-ghana-to-harness-artificial-intelligence-and-emerging-technologies-in-2027/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-01T11:15:27.000Z",
+      "summary": "NPP flagbearer and party leader Dr Mahamudu Bawumia has called for bold and decisive action to position Ghana to benefit from artificial intelligence (AI) and other emerging technologies…"
+    },
     {
       "title": "GTA to introduce electronic licensing for tourism establishments in 2027",
       "link": "https://www.ghanabusinessnews.com/2027/01/01/gta-to-introduce-electronic-licensing-for-tourism-establishments-in-2027/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-26T12:00:38.000Z",
       "summary": "While others celebrate Christmas, some Ghanaian farmers are counting losses from devastating fires, struggling to repay debts, support families and finance their next farming season."
-    },
-    {
-      "title": "CSA, Registrar of Companies resolve regulatory issues over cybersecurity licencing",
-      "link": "https://www.ghanabusinessnews.com/2026/12/26/csa-registrar-of-companies-resolve-regulatory-issues-over-cybersecurity-licencing/",
-      "source": "Ghana Business News",
-      "published": "2026-12-26T10:46:51.000Z",
-      "summary": "The Cyber Security Authority (CSA) and the Office of the Registrar of Companies (ORC) have resolved regulatory issues concerning licencing requirements for cybersecurity service providers…"
     }
   ]
 };

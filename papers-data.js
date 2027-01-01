@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-01T11:09:07.261Z",
+  "updated": "2027-01-01T11:19:07.410Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Bawumia calls for Ghana to harness artificial intelligence and emerging technologies in 2027",
+      "link": "https://www.myjoyonline.com/bawumia-calls-for-ghana-to-harness-artificial-intelligence-and-emerging-technologies-in-2027/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-01T11:15:27.000Z",
+      "summary": "NPP flagbearer and party leader Dr Mahamudu Bawumia has called for bold and decisive action to position Ghana to benefit from artificial intelligence (AI) and other emerging technologies…",
+      "categories": [
+        "Business",
+        "Technology",
+        "AI",
+        "Bawumia",
+        "technologies"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Make 2027 a year of decisive action against galamsey — Bishop Liwangol",
       "link": "https://www.graphic.com.gh/news/general-news/make-2027-a-year-of-decisive-action-against-galamsey-bishop-liwangol.html",
@@ -183,20 +198,6 @@ window.GDC_PAPERS = {
         "Galamsey",
         "New Year",
         "Rev. Dr Agyemang Gyebi"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Church of Pentecost donates food items to Ho Prison inmates for New Year celebration",
-      "link": "https://www.myjoyonline.com/church-of-pentecost-donates-food-items-to-ho-prison-inmates-for-new-year-celebration/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-01T08:06:29.000Z",
-      "summary": "The Church of Pentecost, through the El-Bethel Prayer Centre in Ho, has donated assorted food items and toiletries to inmates of Ho Prisons in the Volta Region as part of activities marking…",
-      "categories": [
-        "News",
-        "New Yer",
-        "Pentecost",
-        "Prison"
       ],
       "site": "https://www.myjoyonline.com/"
     },
