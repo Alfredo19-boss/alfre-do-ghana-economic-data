@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-01T12:29:08.610Z",
+  "updated": "2027-01-01T12:49:09.399Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,35 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Rightify Ghana convenes 62 stakeholders to discuss safe democratic participation after anti-LGBTQ+ bill passage",
+      "link": "https://www.myjoyonline.com/rightify-ghana-convenes-62-stakeholders-to-discuss-safe-democratic-participation-after-anti-lgbtq-bill-passage/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-01T12:44:26.000Z",
+      "summary": "Rightify Ghana brought 62 people together in Accra to discuss how everyone can take part safely in Ghana's democracy. The meeting came days after Parliament passed the Human Sexual Rights…",
+      "categories": [
+        "National",
+        "amily values bill passes",
+        "Rightify Ghana",
+        "rights groups"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Food vendors grapple with higher packaging costs after styrofoam ban",
+      "link": "https://www.myjoyonline.com/food-vendors-grapple-with-higher-packaging-costs-after-styrofoam-ban/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-01T12:42:57.000Z",
+      "summary": "Food vendors are facing higher packaging costs following the implementation of Ghana’s ban on specified polystyrene foam products, with concerns over the affordability and availability of…",
+      "categories": [
+        "Features",
+        "National",
+        "Food Vendors",
+        "packaging costs",
+        "Styrofoam ban"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Ahmed Ibrahim identifies housing, water and youth employment as 2027 priorities",
       "link": "https://www.myjoyonline.com/ahmed-ibrahim-identifies-housing-water-and-youth-employment-as-2027-priorities/",
@@ -131,33 +160,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Bisa Kdei’s Convention spotlights Highlife’s enduring appeal",
-      "link": "https://www.myjoyonline.com/bisa-kdeis-convention-spotlights-highlifes-enduring-appeal/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-01T10:56:39.000Z",
-      "summary": "Ghanaian Highlife star Bisa Kdei has reaffirmed the genre’s enduring appeal, bringing together some of the country’s finest musicians for a night of live band performances at the…",
-      "categories": [
-        "Events",
-        "HP Entertainment 1"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Bawumia accuses government of prioritising PR over living standards",
-      "link": "https://www.myjoyonline.com/bawumia-accuses-government-of-prioritising-pr-over-living-standards/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-01T10:53:51.000Z",
-      "summary": "NPP flagbearer and party leader Dr Mahamudu Bawumia has accused the Mahama administration of prioritising public relations over improving the living conditions of Ghanaians, arguing that…",
-      "categories": [
-        "National",
-        "Top Story",
-        "Bawumia",
-        "Living standards",
-        "PR"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "GNFS warns public against fake 2027 recruitment publication",
