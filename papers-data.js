@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-01T14:59:09.355Z",
+  "updated": "2027-01-01T17:56:36.806Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,32 +21,169 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
-      "title": "‘Nothing imminent’ planned against Iran, Trump says after reports he was weighing strikes",
-      "link": "https://www.myjoyonline.com/nothing-imminent-planned-against-iran-trump-says-after-reports-he-was-weighing-strikes/",
+      "title": "UN Tourism Executive Council chair role will raise Ghana’s global profile – Gomashie",
+      "link": "https://www.myjoyonline.com/un-tourism-executive-council-chair-role-will-raise-ghanas-global-profile-gomashie/",
       "source": "MyJoyOnline",
-      "published": "2027-01-01T14:58:50.000Z",
-      "summary": "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the country.",
+      "published": "2027-01-01T17:19:16.000Z",
+      "summary": "Tourism Minister Abla Dzifa Gomashie says her election as Chair of the UN Tourism Executive Council will strengthen the country’s international profile and give it an opportunity to…",
       "categories": [
-        "International",
-        "Donald Trump",
-        "Iran"
+        "National",
+        "News",
+        "Travel and Tourism",
+        "Abla Dzifa Gomashie",
+        "Ghana",
+        "UN Tourism Executive Council"
       ],
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Train crashes into truck at GHACEM crossing as Railway Authority suspects sabotage",
-      "link": "https://www.myjoyonline.com/train-crashes-into-truck-at-ghacem-crossing-as-railway-authority-suspects-sabotage/",
+      "title": "Bureau of Ghana Languages developing writing systems for indigenous languages – Gomashie",
+      "link": "https://www.myjoyonline.com/bureau-of-ghana-languages-developing-writing-systems-for-indigenous-languages-gomashie/",
       "source": "MyJoyOnline",
-      "published": "2027-01-01T14:43:13.000Z",
-      "summary": "Two Ghana Railway Development Authority (GRDA) employees have sustained injuries following a collision between a freight train and an articulated truck at the GHACEM level crossing. The…",
+      "published": "2027-01-01T17:08:12.000Z",
+      "summary": "Tourism Minister Abla Dzifa Gomashie has said the Bureau of Ghana Languages is working to document and develop writing systems for indigenous languages not taught in schools to safeguard…",
       "categories": [
-        "Regional",
-        "GHACEM",
-        "Railway Authority",
-        "Sabotage",
-        "Train"
+        "National",
+        "News",
+        "Abla Dzifa Gomashie",
+        "Bureau of Ghana Languages",
+        "orthographies"
       ],
       "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ghana to host Africa and UN Tourism for CAF in May – Dzifa Gomashie",
+      "link": "https://www.myjoyonline.com/ghana-to-host-africa-and-un-tourism-for-caf-in-may-dzifa-gomashie/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-01T17:04:59.000Z",
+      "summary": "Ghana is expected to host African countries and the United Nations World Tourism Organisation (UN Tourism) in May 2027 for the Conference of African Tourism Ministers (CAF), Tourism…",
+      "categories": [
+        "National",
+        "News",
+        "Africa and UN Tourism",
+        "CAF"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ghana submits 2030 Culture Indicators report to UNESCO – Gomashie",
+      "link": "https://www.myjoyonline.com/ghana-submits-2030-culture-indicators-report-to-unesco-gomashie/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-01T17:02:41.000Z",
+      "summary": "Ghana has completed and submitted its work on the 2030 Culture Indicators to the United Nations Educational, Scientific and Cultural Organisation (UNESCO), Tourism Minister Abla Dzifa…",
+      "categories": [
+        "National",
+        "News",
+        "2030 Culture Indicators report",
+        "Abla Dzifa Gomashie",
+        "Ghana",
+        "UNESCO"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Manchester-based Worship Rally releases debut gospel single ‘Thank You for Jesus’",
+      "link": "https://www.myjoyonline.com/manchester-based-worship-rally-releases-debut-gospel-single-thank-you-for-jesus/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-01T16:54:01.000Z",
+      "summary": "Manchester-based gospel group Worship Rally has released its debut single, titled Thank You for Jesus, featuring gospel minister Ugee Royalty. The song is a thanksgiving piece celebrating…",
+      "categories": [
+        "Music",
+        "Gospel single",
+        "Manchester",
+        "worship rally"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Minister urges investment in affordable housing, water and youth employment",
+      "link": "https://www.graphic.com.gh/news/general-news/minister-urges-investment-in-affordable-housing-water-and-youth-employment.html",
+      "source": "Daily Graphic",
+      "published": "2027-01-01T16:36:32.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Global InfoAnalytics poll shows declining confidence in Mahama government’s anti-corruption efforts",
+      "link": "https://www.myjoyonline.com/global-infoanalytics-poll-shows-declining-confidence-in-mahama-governments-anti-corruption-efforts/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-01T16:33:53.000Z",
+      "summary": "Public confidence in the Mahama administration’s efforts to fight corruption has declined, with just over half of respondents believing the government is doing enough to tackle the problem…",
+      "categories": [
+        "National",
+        "Politics",
+        "Anti corruption",
+        "Global InfoAnalytics",
+        "Mahama",
+        "Poll"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Vice President optimistic about Ghana's future under Reset Agenda",
+      "link": "https://www.graphic.com.gh/news/general-news/vice-president-optimistic-about-ghanas-future-under-reset-agenda.html",
+      "source": "Daily Graphic",
+      "published": "2027-01-01T16:12:15.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "African Union raises concerns over US measures affecting Somalia, Rwanda and South Africa",
+      "link": "https://www.myjoyonline.com/african-union-raises-concerns-over-us-measures-affecting-somalia-rwanda-and-south-africa/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-01T16:11:09.000Z",
+      "summary": "The African Union Commission (AUC) has expressed concern over recent measures by the United States that it says could undermine progress in peace, security, economic development and…",
+      "categories": [
+        "Africa",
+        "African Union",
+        "Rwanda",
+        "Somalia",
+        "South Africa",
+        "US"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Thousands of people receive New Year gifts at Zoomlion boss Dr Siaw Agyepong’s residence",
+      "link": "https://www.myjoyonline.com/thousands-of-people-receive-new-year-gifts-at-zoomlion-boss-dr-siaw-agyepongs-residence/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-01T15:54:21.000Z",
+      "summary": "More than 5,000 people from Accra and other parts of the country gathered at the residence of Jospong Group of Companies and Zoomlion Ghana Ltd. Executive Chairman, Dr Joseph Siaw Agyepong…",
+      "categories": [
+        "National",
+        "Dr Siaw Agyepong",
+        "New Year",
+        "Zoomlion"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "2027 holds greater possibilities for Ghana – Vice President",
+      "link": "https://www.graphic.com.gh/news/general-news/2027-holds-greater-possibilities-for-ghana-vice-president.html",
+      "source": "Daily Graphic",
+      "published": "2027-01-01T15:40:40.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "'One university, one vision': UCC Vice-Chancellor charges new Pro VC to put students first",
+      "link": "https://www.graphic.com.gh/news/education/one-university-one-vision-ucc-vice-chancellor-charges-new-pro-vc-to-put-students-first.html",
+      "source": "Daily Graphic",
+      "published": "2027-01-01T15:02:50.000Z",
+      "summary": "",
+      "categories": [
+        "Education"
+      ],
+      "site": "https://www.graphic.com.gh/"
     },
     {
       "title": "Foremark Africa Awards launched in Accra",
@@ -60,95 +197,7 @@ window.GDC_PAPERS = {
       "site": "https://ghanaiantimes.com.gh/"
     },
     {
-      "title": "Louie Pérez, co-founder of La Bamba hitmakers Los Lobos, dies at 73",
-      "link": "https://www.myjoyonline.com/louie-perez-co-founder-of-la-bamba-hitmakers-los-lobos-dies-at-73/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-01T14:38:09.000Z",
-      "summary": "Louie Pérez, co-founder of the group Los Lobos who enjoyed a huge hit in 1987 with their cover single La Bamba, has died at the age of 73. The American songwriter, percussionist and…",
-      "categories": [
-        "International",
-        "La Bamba",
-        "Los Lobos",
-        "Louie Pérez"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "NDC Deputy Youth Organiser Suwari donates food, supplies to Techiman orphanage",
-      "link": "https://www.myjoyonline.com/ndc-deputy-youth-organiser-suwari-donates-food-supplies-to-techiman-orphanage/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-01T14:37:58.000Z",
-      "summary": "The First Deputy National Youth Organiser of the National Democratic Congress (NDC), Suallah Anas Suwari, has brought smiles to the faces of children at the Frankmay Children's Orphanage in…",
-      "categories": [
-        "National",
-        "Election victory",
-        "Suallah Anas Suwari",
-        "Techiman orphanage"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "EPA will not shield businesses that flout Styrofoam ban – CEO",
-      "link": "https://www.myjoyonline.com/epa-will-not-shield-businesses-that-flout-styrofoam-ban-ceo/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-01T14:36:37.000Z",
-      "summary": "The Environmental Protection Authority (EPA) has warned that it will not shield individuals and businesses that defy the nationwide ban on polystyrene foam products, popularly known as…",
-      "categories": [
-        "HP News 1",
-        "National",
-        "News",
-        "EPA",
-        "Professor Nana Ama Browne Klutse",
-        "Styrofoam ban"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "EPA enforcement teams hit markets, ports nationwide as Styrofoam ban takes effect",
-      "link": "https://www.myjoyonline.com/epa-enforcement-teams-hit-markets-ports-nationwide-as-styrofoam-ban-takes-effect/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-01T14:35:53.000Z",
-      "summary": "The Environmental Protection Authority (EPA) has deployed enforcement teams to markets, ports of entry, distribution centres and commercial outlets across the country as the nationwide ban…",
-      "categories": [
-        "HP News 2",
-        "National",
-        "News",
-        "EPA",
-        "markets",
-        "ports",
-        "Styrofoam ban"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "EPA commences nationwide enforcement of Styrofoam ban",
-      "link": "https://www.myjoyonline.com/epa-commences-nationwide-enforcement-of-styrofoam-ban/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-01T14:34:18.000Z",
-      "summary": "The Environmental Protection Authority (EPA) has commenced nationwide enforcement of the ban on polystyrene foam products, popularly known as Styrofoam or takeaway packs, effective January…",
-      "categories": [
-        "National",
-        "News",
-        "EPA",
-        "Styrofoam ban"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "African Union condemns terrorist attacks in Mozambique, expresses solidarity with victims",
-      "link": "https://www.myjoyonline.com/african-union-condemns-terrorist-attacks-in-mozambique-expresses-solidarity-with-victims/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-01T14:32:20.000Z",
-      "summary": "The President of the African Union Commission, Mahmoud Ali Youssouf, has strongly condemned a series of terrorist attacks in Mozambique's Niassa and Cabo Delgado provinces, which targeted…",
-      "categories": [
-        "Africa",
-        "Mozambique",
-        "Terrorist attacks"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Thousands receive New Year gifts from Dr Joseph Siaw Agyepong",
+      "title": "Thousands receive New Year gifts from Joseph Siaw Agyepong",
       "link": "https://www.graphic.com.gh/news/general-news/thousands-receive-new-year-gifts-from-dr-joseph-siaw-agyepong.html",
       "source": "Daily Graphic",
       "published": "2027-01-01T14:27:20.000Z",
@@ -159,76 +208,32 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
+      "title": "ECG announces power outage at Adum Central Market over faulty transformer",
+      "link": "https://www.graphic.com.gh/news/general-news/ecg-announces-power-outage-at-adum-central-market-over-faulty-transformer.html",
+      "source": "Daily Graphic",
+      "published": "2027-01-01T13:52:10.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Bawumia's New Year Message: Promises failed, cocaine and galamsey now national emergencies",
+      "link": "https://www.graphic.com.gh/news/politics/bawumias-new-year-message-promises-failed-cocaine-and-galamsey-now-national-emergencies.html",
+      "source": "Daily Graphic",
+      "published": "2027-01-01T13:45:24.000Z",
+      "summary": "",
+      "categories": [
+        "Politics"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
+    {
       "title": "Train collides with truck at GHACEM crossing; Railway Authority alleges sabotage",
       "link": "https://www.graphic.com.gh/news/general-news/train-collides-with-truck-at-ghacem-crossing-as-railway-authority-alleges-sabotage.html",
       "source": "Daily Graphic",
       "published": "2027-01-01T11:33:48.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Make 2027 a year of decisive action against galamsey — Bishop Liwangol",
-      "link": "https://www.graphic.com.gh/news/general-news/make-2027-a-year-of-decisive-action-against-galamsey-bishop-liwangol.html",
-      "source": "Daily Graphic",
-      "published": "2027-01-01T11:04:05.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "GNFS warns public against fake 2027 recruitment publication",
-      "link": "https://www.graphic.com.gh/news/general-news/gnfs-warns-public-against-fake-2027-recruitment-publication.html",
-      "source": "Daily Graphic",
-      "published": "2027-01-01T09:11:37.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Police arrest 95 suspects in Christmas swoops across Greater Accra",
-      "link": "https://www.graphic.com.gh/news/general-news/police-arrest-95-suspects-in-christmas-swoops-across-greater-accra.html",
-      "source": "Daily Graphic",
-      "published": "2027-01-01T09:08:04.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Ghana ratifies Holy See agreement conferring diplomatic privileges on Catholic Church",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-ratifies-holy-see-agreement-conferring-diplomatic-privileges-on-catholic-church.html",
-      "source": "Daily Graphic",
-      "published": "2027-01-01T09:00:57.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Ghana evacuated 6,936 nationals in 2026; signed 120 agreements with 30 countries — Foreign Ministry",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-evacuated-6-936-nationals-in-2026-signed-120-agreements-with-30-countries---foreign-ministry.html",
-      "source": "Daily Graphic",
-      "published": "2027-01-01T08:43:31.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "National Ambulance Service achieves over 80% fleet readiness in Eastern Region",
-      "link": "https://www.graphic.com.gh/news/general-news/national-ambulance-service-achieves-over-80-fleet-readiness-in-eastern-region.html",
-      "source": "Daily Graphic",
-      "published": "2027-01-01T08:38:37.000Z",
       "summary": "",
       "categories": [
         "General News"

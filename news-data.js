@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2027-01-01T14:58:39.334Z",
+  "updated": "2027-01-01T17:56:12.980Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,27 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "MTN Ghana begins nationwide 5G network trials",
+      "link": "https://gna.org.gh/2027/01/mtn-ghana-begins-nationwide-5g-network-trials/",
+      "source": "Ghana News Agency",
+      "published": "2027-01-01T17:32:02.000Z",
+      "summary": "Stay up-to-date on the latest news from Ghana and the world. Visit the Ghana News Agency (GNA) website now. GNA provides comprehensive coverage of Ghanaian politics, economy, business and…"
+    },
+    {
+      "title": "Ghana’s domestic debt rose by GH¢94.1bn in the first 10 months of 2026, more than in any full year of the past decade",
+      "link": "https://www.myjoyonline.com/ghanas-domestic-debt-rose-by-gh%c2%a294-1bn-in-the-first-10-months-of-2026-more-than-in-any-full-year-of-the-past-decade/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-01T15:36:09.000Z",
+      "summary": "Ghana’s domestic debt rose by GH¢94.1 billion between January and October 2026, the largest increase in cedi terms when compared with every full year from 2016 to 2025. Data from the…"
+    },
+    {
+      "title": "Rebar vs Structural Steel: Huge Cost Disparity Puts Engineers, Developers in a Dilemma",
+      "link": "https://thehighstreetjournal.com/rebar-vs-structural-steel-huge-cost-disparity-puts-engineers-developers-in-a-dilemma/",
+      "source": "The High Street Journal",
+      "published": "2027-01-01T15:30:00.000Z",
+      "summary": "Ghana’s building costs rose 5.5% in November 2026, masking a sharp divergence between reinforcement prices, which surged 33.1%, and steel, which declined 5.5%, prompting developers to…"
+    },
     {
       "title": "Uganda Sets January 22 for First Crude Oil Production, Targets April Exports",
       "link": "https://thehighstreetjournal.com/uganda-sets-january-22-for-first-crude-oil-production-targets-april-exports/",
@@ -1049,27 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-26T16:00:00.000Z",
       "summary": "Visitors to Ghana spent an average of GH¢966.13 on accommodation last December, nearly three times their entertainment spending. Will rising prices change that this year?"
-    },
-    {
-      "title": "Africa Gets Just 18% of Climate Finance From Private Investors as Funding Gap Widens",
-      "link": "https://thehighstreetjournal.com/africa-gets-just-18-of-climate-finance/",
-      "source": "The High Street Journal",
-      "published": "2026-12-26T15:03:00.000Z",
-      "summary": "Africa’s climate-finance shortfall is exposing the continent’s dependence on foreign funding, with high borrowing costs and weak domestic investment markets limiting the flow of capital…"
-    },
-    {
-      "title": "The NPP Lost Ghana in a Landslide. Could the NDC Be Opening the Door to Its Return?",
-      "link": "https://thehighstreetjournal.com/the-npp-lost-ghana-in-a-landslide-could-the-ndc-be-opening-the-door-to-its-return/",
-      "source": "The High Street Journal",
-      "published": "2026-12-26T14:22:29.000Z",
-      "summary": "The political vacuum emerging in Ghana could help explain why an unexpected opposition comeback in 2028 is no longer inconceivable."
-    },
-    {
-      "title": "Households and Businesses Brace for a Costlier Start to 2027 as Utility Tariffs Are Set to Rise",
-      "link": "https://thehighstreetjournal.com/households-and-businesses-brace-for-a-costlier-start-to-2027-as-utility-tariffs-are-set-to-rise/",
-      "source": "The High Street Journal",
-      "published": "2026-12-26T14:02:00.000Z",
-      "summary": "As Ghanaians celebrate Christmas, households and businesses face higher electricity and water bills in January, while power outages threaten sales and add to operating costs."
     }
   ]
 };
