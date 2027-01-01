@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-01T03:32:48.634Z",
+  "updated": "2027-01-01T03:42:48.669Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,18 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "At least 60 dead after avalanche buries Kashmir village",
+      "link": "https://www.myjoyonline.com/at-least-60-dead-after-avalanche-buries-kashmir-village/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-01T03:35:18.000Z",
+      "summary": "At least 60 people have been killed by a massive avalanche that struck a remote village in Indian-administered Kashmir in recent days, reports say.",
+      "categories": [
+        "International",
+        "Kashmir"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "‘Anti-Christ’ NPP tag: Methodist Bishop condemns Kofi Oduro’s comments",
       "link": "https://www.myjoyonline.com/anti-christ-npp-tag-methodist-bishop-condemns-kofi-oduros-comments/",
@@ -124,19 +136,6 @@ window.GDC_PAPERS = {
         "Muslim",
         "Prophecies",
         "Zongo"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Trump says US working to get stranded Americans out of Cuba",
-      "link": "https://www.myjoyonline.com/trump-says-us-working-to-get-stranded-americans-out-of-cuba/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-31T22:34:00.000Z",
-      "summary": "US President Donald Trump has said his administration is working to get stranded Americans out of Cuba after the US launched a military strike in the country earlier this week. “We’re…",
-      "categories": [
-        "International",
-        "Trump",
-        "US"
       ],
       "site": "https://www.myjoyonline.com/"
     },
