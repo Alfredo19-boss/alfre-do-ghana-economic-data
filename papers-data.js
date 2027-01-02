@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-02T03:16:11.245Z",
+  "updated": "2027-01-02T03:36:10.919Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,22 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Mammoth crowd erupts with joy as Kofi Hayford and DJ Black lead electrifying Joy FM 90s Jam",
+      "link": "https://www.myjoyonline.com/mammoth-crowd-erupts-with-joy-as-kofi-hayford-and-dj-black-lead-electrifying-joy-fm-90s-jam/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-02T03:28:54.000Z",
+      "summary": "A mammoth crowd has brought the Joy FM 90’s Jam to life, with patrons flooding the venue and dancing enthusiastically as the highly anticipated musical event delivers an unforgettable night…",
+      "categories": [
+        "Events",
+        "Music",
+        "National",
+        "Top Story",
+        "Joy FM 90’s Jam",
+        "Mammoth"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Vivo Energy Ghana wins Brand of the Year and other industry awards",
       "link": "https://www.myjoyonline.com/vivo-energy-ghana-wins-brand-of-the-year-and-other-industry-awards/",
@@ -126,23 +142,6 @@ window.GDC_PAPERS = {
         "Iran",
         "Israel",
         "US"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Joy FM’s 90s Jam gets patrons dancing in nostalgic celebration",
-      "link": "https://www.myjoyonline.com/joy-fms-90s-jam-gets-patrons-dancing-in-nostalgic-celebration/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-02T00:28:20.000Z",
-      "summary": "Patrons at Joy FM’s 90’s Jam ushered in the New Year with energetic dance moves, excitement and nostalgic moments as they danced to some of the biggest hits of the 1990s. The event, held on…",
-      "categories": [
-        "Events",
-        "HP Entertainment 1",
-        "HP News 1",
-        "Music",
-        "National",
-        "Joy FM’s 90’s Jam",
-        "nostalgic"
       ],
       "site": "https://www.myjoyonline.com/"
     },
