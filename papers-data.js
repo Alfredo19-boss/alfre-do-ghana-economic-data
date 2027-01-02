@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-02T03:46:11.170Z",
+  "updated": "2027-01-02T03:56:10.764Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -83,6 +83,20 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "US-Israel attacks raise question over fate of Iran’s new supreme leader",
+      "link": "https://www.myjoyonline.com/us-israel-attacks-raise-question-over-fate-of-irans-new-supreme-leader/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-02T02:46:18.000Z",
+      "summary": "The fate and whereabouts of Iran‘s new supreme leader Mojtaba Khamenei were in ‌question on Saturday as three sources said renewed US and Israeli strikes had targeted senior leadership…",
+      "categories": [
+        "International",
+        "Iran",
+        "Israel",
+        "US"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Public money, public value: Ghana’s duty to spend wisely",
       "link": "https://www.myjoyonline.com/public-money-public-value-ghanas-duty-to-spend-wisely/",
       "source": "MyJoyOnline",
@@ -127,20 +141,6 @@ window.GDC_PAPERS = {
         "Gas power plants",
         "private sector",
         "Solar"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "US-Israel attacks raise question over fate of Iran’s new supreme leader",
-      "link": "https://www.myjoyonline.com/us-israel-attacks-raise-question-over-fate-of-irans-new-supreme-leader/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-02T01:36:18.000Z",
-      "summary": "The fate and whereabouts of Iran‘s new supreme leader Mojtaba Khamenei were in ‌question on Saturday as three sources said renewed US and Israeli strikes had targeted senior leadership…",
-      "categories": [
-        "International",
-        "Iran",
-        "Israel",
-        "US"
       ],
       "site": "https://www.myjoyonline.com/"
     },
