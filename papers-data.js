@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-02T02:16:11.942Z",
+  "updated": "2027-01-02T02:26:12.574Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,22 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Public money, public value: Ghana’s duty to spend wisely",
+      "link": "https://www.myjoyonline.com/public-money-public-value-ghanas-duty-to-spend-wisely/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-02T02:19:12.000Z",
+      "summary": "Consider a simple question. When a Ghanaian pays tax, what is the State obliged to give in return? Not just an account showing where the money went. The citizen is entitled to expect that…",
+      "categories": [
+        "Features",
+        "Opinion",
+        "Ghana",
+        "public money",
+        "Tax",
+        "Value for Money Office"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Bawumia raises alarm over economic hardship, cocaine trafficking and galamsey in New Year message",
       "link": "https://www.myjoyonline.com/bawumia-raises-alarm-over-economic-hardship-cocaine-trafficking-and-galamsey-in-new-year-message/",
@@ -123,22 +139,6 @@ window.GDC_PAPERS = {
         "Andy Dosty",
         "Joy FM’s 90s Jam",
         "Patrons"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Accra-Kumasi Expressway, Pwalugu Dam, eight hospitals to take off in 2027 – Mahama",
-      "link": "https://www.myjoyonline.com/accra-kumasi-expressway-pwalugu-dam-eight-hospitals-to-take-off-in-2027-mahama/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-01T22:23:00.000Z",
-      "summary": "President John Dramani Mahama has announced that work will commence in 2027 on a number of major infrastructure projects, including the Accra-Kumasi Expressway, the Pwalugu Multipurpose Dam…",
-      "categories": [
-        "National",
-        "News",
-        "Accra-Kumasi expressway",
-        "Mahama",
-        "Pwalugu Dam",
-        "six regional hospitals and two specialist hospitals"
       ],
       "site": "https://www.myjoyonline.com/"
     },
