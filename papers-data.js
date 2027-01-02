@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-02T09:12:07.256Z",
+  "updated": "2027-01-02T09:22:07.314Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Prevent MPs from serving as ministers to strengthen Parliament – Inusah Fuseini",
+      "link": "https://www.myjoyonline.com/prevent-mps-from-serving-as-ministers-to-strengthen-parliament-inusah-fuseini/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-02T09:20:31.000Z",
+      "summary": "Former Lands Minister and Tamale Central MP Inusah Fuseini has called for an amendment to Article 78(1) of the 1992 Constitution to prevent sitting Members of Parliament from being…",
+      "categories": [
+        "National",
+        "Inusah Fuseini",
+        "MP",
+        "Parliament"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Use Parliament as consultative assembly if Ghana opts for new Constitution – Inusah Fuseini",
       "link": "https://www.myjoyonline.com/use-parliament-as-consultative-assembly-if-ghana-opts-for-new-constitution-inusah-fuseini/",
@@ -114,21 +128,6 @@ window.GDC_PAPERS = {
         "Lower Volta",
         "NAIMOS",
         "Sand Dredging"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Kweku Smoke, Cojo Rae, Aka Ebenezer, others win big at Joy FM’s 2026 Showbiz A-Z Honours",
-      "link": "https://www.myjoyonline.com/kweku-smoke-cojo-rae-aka-ebenezer-others-win-big-at-joy-fms-2026-showbiz-a-z-honours/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-02T07:21:12.000Z",
-      "summary": "Kweku Smoke, Cojo Rae, Aka Ebenezer and twelve other creatives have emerged winners at the maiden edition of Joy FM’s Showbiz A-Z Honours. The honours, announced on 1st January 2027…",
-      "categories": [
-        "HP Entertainment 2",
-        "Radio & TV",
-        "Joy FM",
-        "Showbiz A-Z Honours",
-        "Winners"
       ],
       "site": "https://www.myjoyonline.com/"
     },
