@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-02T14:27:52.998Z",
+  "updated": "2027-01-02T14:47:53.290Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Duncan-Williams questions effectiveness of party manifesto system , calls for rethink of development path",
+      "link": "https://www.myjoyonline.com/duncan-williams-questions-effectiveness-of-party-manifesto-system-calls-for-rethink-of-development-path/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-02T14:38:26.000Z",
+      "summary": "The Founder and General Overseer of Action Chapel International, Archbishop Nicholas Duncan-Williams, has questioned the effectiveness of Ghana’s party manifesto system, arguing that the…",
+      "categories": [
+        "National",
+        "News",
+        "Archbishop Nicholas Duncan-Williams",
+        "Ghana",
+        "party manifesto system"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Government outlines six major projects planned for 2027, including 10 textile factories",
       "link": "https://www.myjoyonline.com/government-outlines-six-major-projects-planned-for-2027-including-10-textile-factories/",
@@ -128,21 +143,6 @@ window.GDC_PAPERS = {
         "Government",
         "ICU",
         "reconsider water and electricity tariff increases"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Mustapha Gbande calls for national unity to support Mahama’s transformation agenda",
-      "link": "https://www.myjoyonline.com/mustapha-gbande-calls-for-national-unity-to-support-mahamas-transformation-agenda/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-02T13:22:07.000Z",
-      "summary": "Deputy General Secretary of the National Democratic Congress, Mustapha Gbande, has expressed strong confidence in President John Dramani Mahama’s ability to transform Ghana, urging citizens…",
-      "categories": [
-        "National",
-        "News",
-        "Politics",
-        "Mahama",
-        "Mustapha Gbande"
       ],
       "site": "https://www.myjoyonline.com/"
     },
