@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-02T14:17:52.745Z",
+  "updated": "2027-01-02T14:27:52.998Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,53 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Government outlines six major projects planned for 2027, including 10 textile factories",
+      "link": "https://www.myjoyonline.com/government-outlines-six-major-projects-planned-for-2027-including-10-textile-factories/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-02T14:26:13.000Z",
+      "summary": "Ghana plans to establish 10 large-scale textile and garment factories as part of a series of development projects expected to begin in 2027, with the facilities aimed at creating thousands…",
+      "categories": [
+        "National",
+        "News",
+        "Felix Kwakye Ofosu",
+        "Ghana",
+        "textile and garment factories"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Joy FM’s 90s Jam delivers unforgettable night of music, nostalgia and excitement",
+      "link": "https://www.myjoyonline.com/joy-fms-90s-jam-delivers-unforgettable-night-of-music-nostalgia-and-excitement/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-02T14:24:30.000Z",
+      "summary": "Joy FM’s 90s Jam has wrapped up its latest edition with an impressive turnout, electrifying atmosphere and hours of non-stop entertainment, giving patrons an exciting start to 2027.",
+      "categories": [
+        "Events",
+        "Music",
+        "National",
+        "Excitement",
+        "Joy FM’s 90s Jam",
+        "nostalgia"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Photos: Joy FM 90s Jam at Africana Centre",
+      "link": "https://www.myjoyonline.com/photos-joy-fm-90s-jam-at-africana-centre/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-02T14:20:06.000Z",
+      "summary": "Music lovers from different generations converged at the Africana Centre in North Dzorwulu, Accra, on Thursday, January 1, as Joy FM’s 90s Jam provided a nostalgic escape into one of…",
+      "categories": [
+        "Events",
+        "In Focus",
+        "Music",
+        "National",
+        "Africana Centre",
+        "Joy FM 90s Jam"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Families, music lovers turn out in numbers for Luv FM’s Family Party in the Park",
       "link": "https://www.myjoyonline.com/families-music-lovers-turn-out-in-numbers-for-luv-fms-family-party-in-the-park/",
@@ -100,21 +147,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "NACOC raises alarm over youth mixing codeine syrup with gari and beans to get high",
-      "link": "https://www.myjoyonline.com/nacoc-raises-alarm-over-youth-mixing-codeine-syrup-with-gari-and-beans-to-get-high/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-02T13:18:01.000Z",
-      "summary": "The Narcotics Control Commission (NACOC) has raised concerns over reports that some young people in the Central Region are mixing codeine syrup with gari and beans in a bid to get…",
-      "categories": [
-        "National",
-        "News",
-        "codeine syrup",
-        "gari and beans",
-        "NACOC"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Ghana to build 10 large textile and garment factories in 2027 — Kwakye Ofosu",
       "link": "https://www.graphic.com.gh/news/general-news/ghana-to-build-10-large-textile-and-garment-factories-in-2027-kwakye-ofosu.html",
       "source": "Daily Graphic",
@@ -126,20 +158,6 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Russian attacks killed six in Ukraine during new year ceasefire, Kyiv says",
-      "link": "https://www.myjoyonline.com/russian-attacks-killed-six-in-ukraine-during-new-year-ceasefire-kyiv-says/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-02T13:00:00.000Z",
-      "summary": "Six civilians were killed and 15 wounded in Russian attacks during the new year ceasefire, which has now ended, Ukraine's military has said.",
-      "categories": [
-        "HP News 9",
-        "International",
-        "during new year ceasefire",
-        "Russian attacks killed six in Ukraine"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Ghana’s unwanted textiles find new life as acoustic panels and speakers",
       "link": "https://www.graphic.com.gh/news/general-news/ghanas-unwanted-textiles-find-new-life-as-acoustic-panels-and-speakers.html",
       "source": "Daily Graphic",
@@ -149,22 +167,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "CCC 31st Watch Night: Churches urged to help tackle youth unemployment through skills training and education support",
-      "link": "https://www.myjoyonline.com/ccc-31st-watch-night-churches-urged-to-help-tackle-youth-unemployment-through-skills-training-and-education-support/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-02T12:47:25.000Z",
-      "summary": "Churches across Ghana are being urged to take a more active role in tackling youth unemployment by equipping their members with practical skills, entrepreneurship training and educational…",
-      "categories": [
-        "National",
-        "News",
-        "CCC 31st Watch Night",
-        "Churches urged to help tackle",
-        "skills training and education support",
-        "Youth Unemployment"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Mahama announces year-long celebration for Ghana@70 under theme ‘Ghana 70 and Rising’",
