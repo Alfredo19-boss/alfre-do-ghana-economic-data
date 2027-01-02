@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-02T05:12:07.826Z",
+  "updated": "2027-01-02T06:32:06.446Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -58,6 +58,7 @@ window.GDC_PAPERS = {
       "summary": "A mammoth crowd has brought the Joy FM 90’s Jam to life, with patrons flooding the venue and dancing enthusiastically as the highly anticipated musical event delivers an unforgettable night…",
       "categories": [
         "Events",
+        "HP Entertainment 1",
         "Music",
         "National",
         "Top Story",
