@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-02T09:37:07.212Z",
+  "updated": "2027-01-02T09:42:07.184Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Longer presidential terms will not solve governance problems – Bright Simons",
+      "link": "https://www.myjoyonline.com/longer-presidential-terms-will-not-solve-governance-problems-bright-simons/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-02T09:41:39.000Z",
+      "summary": "IMANI Africa’s Honorary Vice President, Bright Simons, has defended presidential term limits, arguing that they serve as an important safeguard against the excessive concentration of…",
+      "categories": [
+        "National",
+        "Bright Simons",
+        "governance problems",
+        "IMANI",
+        "presidential terms"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Not every governance problem requires constitutional amendment – Bright Simons",
       "link": "https://www.myjoyonline.com/not-every-governance-problem-requires-constitutional-amendment-bright-simons/",
@@ -115,21 +130,6 @@ window.GDC_PAPERS = {
         "Arsenal",
         "cesc Fabregas",
         "Como"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Trump cites threat of chemical weapons and aerosolized fentanyl in justifying new Iran strikes",
-      "link": "https://www.myjoyonline.com/emirates-cancels-dubai-accra-flights-as-renewed-us-israel-strikes-on-iran-disrupt-air-travel/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-02T08:01:20.000Z",
-      "summary": "Emirates has cancelled its Dubai-Accra services scheduled for Saturday, January 2, 2027, after renewed military hostilities involving the United States, Israel and Iran disrupted airspace…",
-      "categories": [
-        "International",
-        "Iran",
-        "Israel",
-        "Trump",
-        "US"
       ],
       "site": "https://www.myjoyonline.com/"
     },
