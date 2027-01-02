@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-02T08:02:07.244Z",
+  "updated": "2027-01-02T08:07:06.293Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,21 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Trump cites threat of chemical weapons and aerosolized fentanyl in justifying new Iran strikes",
+      "link": "https://www.myjoyonline.com/emirates-cancels-dubai-accra-flights-as-renewed-us-israel-strikes-on-iran-disrupt-air-travel/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-02T08:01:20.000Z",
+      "summary": "Emirates has cancelled its Dubai-Accra services scheduled for Saturday, January 2, 2027, after renewed military hostilities involving the United States, Israel and Iran disrupted airspace…",
+      "categories": [
+        "International",
+        "Iran",
+        "Israel",
+        "Trump",
+        "US"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "ENA Foundation feeds needy to mark New Year",
       "link": "https://www.myjoyonline.com/ena-foundation-feeds-needy-to-mark-new-year/",
       "source": "MyJoyOnline",
@@ -28,17 +43,6 @@ window.GDC_PAPERS = {
       "summary": "The ENA Foundation, a philanthropic organisation, has marked the New Year with a food donation exercise for people in need as part of efforts to spread love, promote unity and support…",
       "categories": [
         "News"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Trump cites threat of chemical weapons and aerosolized fentanyl in justifying new Iran strikes",
-      "link": "https://www.myjoyonline.com/emirates-cancels-dubai-accra-flights-as-renewed-us-israel-strikes-on-iran-disrupt-air-travel/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-02T07:29:20.000Z",
-      "summary": "Emirates has cancelled its Dubai-Accra services scheduled for Saturday, January 2, 2027, after renewed military hostilities involving the United States, Israel and Iran disrupted airspace…",
-      "categories": [
-        "International"
       ],
       "site": "https://www.myjoyonline.com/"
     },
