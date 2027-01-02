@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-02T13:47:53.018Z",
+  "updated": "2027-01-02T14:07:52.157Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,22 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "‘Human beings are the weakest link’- Ghanaian researcher examines how far people trust AI in cybersecurity",
+      "link": "https://www.myjoyonline.com/human-beings-are-the-weakest-link-ghanaian-researcher-examines-how-far-people-trust-ai-in-cybersecurity/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-02T14:06:41.000Z",
+      "summary": "When artificial intelligence was taken away, some junior cybersecurity analysts found themselves struggling to do work they had previously relied on the technology to perform. Their…",
+      "categories": [
+        "Features",
+        "News",
+        "Technology",
+        "AI",
+        "Cybersecurity",
+        "Ghanaian researcher"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Miracles Aboagye alleges NDC executives are using galamsey links in constituency campaigns",
       "link": "https://www.myjoyonline.com/miracles-aboagye-alleges-ndc-executives-are-using-galamsey-links-in-constituency-campaigns/",
@@ -142,21 +158,6 @@ window.GDC_PAPERS = {
         "National",
         "economic",
         "Ghana"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "OMCs commence fuel price reduction with Star Oil selling petrol at GH¢12.24, diesel at GH¢16.57",
-      "link": "https://www.myjoyonline.com/omcs-commence-fuel-price-reduction-with-star-oil-selling-petrol-at-gh%c2%a212-24-diesel-at-gh%c2%a216-57/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-02T12:32:36.000Z",
-      "summary": "Oil Marketing Companies (OMCs) have begun reducing fuel prices at the pumps in line with industry projections for the January 1–15, 2027, pricing window.",
-      "categories": [
-        "Energy",
-        "HP News 1",
-        "National",
-        "fuel prices drop",
-        "Star Oil"
       ],
       "site": "https://www.myjoyonline.com/"
     },
