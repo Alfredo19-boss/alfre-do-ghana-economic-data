@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2027-01-02T04:25:41.360Z",
+  "updated": "2027-01-02T04:35:41.886Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -27,6 +27,13 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2027-01-02T03:08:10.000Z",
       "summary": "Vivo Energy Ghana PLC, the exclusive distributor and marketer of Shell-branded fuels and lubricants in Ghana, has been named Brand of the Year at the Ghana Oil & Gas Awards, adding to…"
+    },
+    {
+      "title": "Reopen idle state factories, create jobs — ICU urges government",
+      "link": "https://www.myjoyonline.com/reopen-idle-state-factories-create-jobs-icu-urges-government/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-02T02:21:00.000Z",
+      "summary": "The Industrial and Commercial Workers’ Union (ICU) Ghana has challenged the government to turn dormant and struggling state-owned enterprises into productive businesses, arguing that their…"
     },
     {
       "title": "Bawumia: Private sector, not government, should fund new power plants",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-27T05:00:00.000Z",
       "summary": "The company said it had contained the incident and established with a high degree of certainty that some transaction-related information had been taken"
-    },
-    {
-      "title": "Maize price crashes from GH¢600 to GH¢180 as Sissala farmers demand Grains Board",
-      "link": "https://www.myjoyonline.com/maize-price-crashes-from-gh%c2%a2600-to-gh%c2%a2180-as-sissala-farmers-demand-grains-board/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-27T03:17:00.000Z",
-      "summary": "Commercial farmers and youth leaders in the Sissala enclave of the Upper West Region are demanding the establishment of a Sissala Grains Board and a common grain market to protect farmers…"
     }
   ]
 };
