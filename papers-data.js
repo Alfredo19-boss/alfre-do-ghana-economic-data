@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-02T13:07:51.948Z",
+  "updated": "2027-01-02T13:17:51.446Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ghana to build 10 large textile and garment factories in 2027 — Kwakye Ofosu",
+      "link": "https://www.graphic.com.gh/news/general-news/ghana-to-build-10-large-textile-and-garment-factories-in-2027-kwakye-ofosu.html",
+      "source": "Daily Graphic",
+      "published": "2027-01-02T13:10:14.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "Russian attacks killed six in Ukraine during new year ceasefire, Kyiv says",
       "link": "https://www.myjoyonline.com/russian-attacks-killed-six-in-ukraine-during-new-year-ceasefire-kyiv-says/",
@@ -206,17 +217,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/accra-kumasi-expressway-six-hospitals-to-begin-in-2027-president-mahama.html",
       "source": "Daily Graphic",
       "published": "2027-01-01T20:47:28.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "President Mahama's New Year Address: Major projects begin in 2027 as Ghana marks 70 years",
-      "link": "https://www.graphic.com.gh/news/general-news/president-mahamas-new-year-address-major-projects-begin-in-2027-as-ghana-marks-70-years.html",
-      "source": "Daily Graphic",
-      "published": "2027-01-01T20:21:45.000Z",
       "summary": "",
       "categories": [
         "General News"
