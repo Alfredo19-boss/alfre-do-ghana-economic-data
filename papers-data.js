@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-02T00:46:10.032Z",
+  "updated": "2027-01-02T01:46:09.788Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,23 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Bawumia: Private sector, not government, should fund new power plants",
+      "link": "https://www.myjoyonline.com/bawumia-private-sector-not-government-should-fund-new-power-plants/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-02T01:41:39.000Z",
+      "summary": "Former Vice President and NPP Presidential Candidate Dr. Mahamudu Bawumia has said the government should not use state resources to build a new power plant and should instead encourage the…",
+      "categories": [
+        "Energy",
+        "National",
+        "Politics",
+        "Bawumia",
+        "Gas power plants",
+        "private sector",
+        "Solar"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Joy FM’s 90s Jam gets patrons dancing in nostalgic celebration",
       "link": "https://www.myjoyonline.com/joy-fms-90s-jam-gets-patrons-dancing-in-nostalgic-celebration/",
@@ -134,21 +151,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Ghana’s future is bright – Mahama expresses confidence, urges national unity",
-      "link": "https://www.myjoyonline.com/ghanas-future-is-bright-mahama-expresses-confidence-urges-national-unity/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-01T21:49:00.000Z",
-      "summary": "President John Dramani Mahama has expressed confidence in Ghana’s future, urging citizens to work together, embrace unity and draw on the country’s human and natural resources to build a…",
-      "categories": [
-        "National",
-        "News",
-        "Ghana",
-        "national unity",
-        "President John Mahama"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "'A stronger African Union is better for Ghana' – President Mahama reaffirms commitment to strengthening African integration",

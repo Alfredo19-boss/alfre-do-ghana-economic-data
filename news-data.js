@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2027-01-02T00:45:39.956Z",
+  "updated": "2027-01-02T01:45:39.545Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Bawumia: Private sector, not government, should fund new power plants",
+      "link": "https://www.myjoyonline.com/bawumia-private-sector-not-government-should-fund-new-power-plants/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-02T01:41:39.000Z",
+      "summary": "Former Vice President and NPP Presidential Candidate Dr. Mahamudu Bawumia has said the government should not use state resources to build a new power plant and should instead encourage the…"
+    },
     {
       "title": "Ghana beats Nigeria, Egypt, Kenya and South Africa to top African stock market rankings in 2026",
       "link": "https://www.myjoyonline.com/ghana-beats-nigeria-egypt-kenya-and-south-africa-to-top-african-stock-market-rankings-in-2026/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-26T21:44:00.000Z",
       "summary": "MobileMoney Fintech Limited (MMFL) has honoured 107 outstanding mobile money agents and merchants in the Greater Accra Region, as the company pushes to expand digital financial services…"
-    },
-    {
-      "title": "NCA Tightens Call Drop Rate Limit To 1%, Raises Pressure On Telecom Operators To Upgrade Networks",
-      "link": "https://thehighstreetjournal.com/nca-tightens-call-drop-rate-limit-to-1-raises-pressure-on-telecom-operators-to-upgrade-networks/",
-      "source": "The High Street Journal",
-      "published": "2026-12-26T19:12:04.000Z",
-      "summary": "The NCA has reduced the permissible call drop rate from 3% to 1%, increasing regulatory pressure on telecom operators to strengthen infrastructure, improve reliability and minimise…"
     }
   ]
 };
