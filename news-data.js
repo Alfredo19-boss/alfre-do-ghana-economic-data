@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2027-01-02T14:57:21.570Z",
+  "updated": "2027-01-02T15:07:25.239Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Rising Business Costs Could Derail Ghana’s 2027 Revenue Ambitions – Timore-Boi Warns",
+      "link": "https://thehighstreetjournal.com/rising-business-costs-could-derail-ghanas-2027-revenue-ambitions-timore-boi-warns/",
+      "source": "The High Street Journal",
+      "published": "2027-01-02T15:00:42.000Z",
+      "summary": "Tax Consultant Francis Timore-Boi warns that rising electricity and operating costs could weaken business profits and corporate income tax collections, urging government to sustain economic…"
+    },
     {
       "title": "Yum! Brands moves to acquire controlling interest in parent company of Chicken Republic",
       "link": "https://www.myjoyonline.com/yum-brands-moves-to-acquire-controlling-interest-in-parent-company-of-chicken-republic/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-28T05:05:00.000Z",
       "summary": "Global cyber threats keep Ghana’s banks on red alert after a Maybank Singapore breach hit 1,160 customers, with $227,000 transferred unauthorisedly."
-    },
-    {
-      "title": "Crowded Malls and Weak Market Sales Signalling a Possible Shift in Ghana’s Retail Economy",
-      "link": "https://thehighstreetjournal.com/crowded-malls-and-weak-market-sales-signalling-a-possible-shift-in-ghanas-retail-economy/",
-      "source": "The High Street Journal",
-      "published": "2026-12-28T05:04:00.000Z",
-      "summary": "Crowded malls and weak sales in traditional markets suggest Ghanaian consumers may be changing where they shop, driven by competitive pricing, convenience and evolving preferences."
     }
   ]
 };

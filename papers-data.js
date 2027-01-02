@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-02T14:57:52.284Z",
+  "updated": "2027-01-02T15:07:53.402Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,25 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "UEW to host 29th GUSA Games from January 3",
+      "link": "https://www.myjoyonline.com/uew-to-host-29th-gusa-games-from-january-3/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-02T15:06:03.000Z",
+      "summary": "The University of Education, Winneba (UEW), will host the 29th edition of the Ghana University Sports Association (GUSA) Games from January 3 to 18, 2026.",
+      "categories": [
+        "Athletics",
+        "Football",
+        "Other Sports",
+        "Sports",
+        "Tennis",
+        "Ghana University Sports Association",
+        "GUSA",
+        "UEW",
+        "University of Education"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Yum! Brands moves to acquire controlling interest in parent company of Chicken Republic",
       "link": "https://www.myjoyonline.com/yum-brands-moves-to-acquire-controlling-interest-in-parent-company-of-chicken-republic/",
@@ -130,21 +149,6 @@ window.GDC_PAPERS = {
         "AI",
         "Cybersecurity",
         "Ghanaian researcher"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Miracles Aboagye alleges NDC executives are using galamsey links in constituency campaigns",
-      "link": "https://www.myjoyonline.com/miracles-aboagye-alleges-ndc-executives-are-using-galamsey-links-in-constituency-campaigns/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-02T13:46:57.000Z",
-      "summary": "The New Patriotic Party (NPP) Director of Communications, Dennis Miracles Aboagye, has alleged that some National Democratic Congress (NDC) constituency executives are using illegal mining…",
-      "categories": [
-        "National",
-        "News",
-        "Aboagye alleges NDC executives",
-        "are using galamsey",
-        "for political campaigns"
       ],
       "site": "https://www.myjoyonline.com/"
     },
