@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-02T02:26:12.574Z",
+  "updated": "2027-01-02T02:56:09.908Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,22 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "The Inconvenient Truth: We cut the ribbon, then abandon what it opened",
+      "link": "https://www.myjoyonline.com/the-inconvenient-truth-we-cut-the-ribbon-then-abandon-what-it-opened/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-02T02:52:48.000Z",
+      "summary": "Every December we celebrate what was commissioned, yet few of us dare to ask what still works, what neglect is costing us and who will pay.",
+      "categories": [
+        "Features",
+        "Opinion",
+        "Africa",
+        "Douglas Boateng",
+        "Inconvenient Truth",
+        "Nyansakasa"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Public money, public value: Ghana’s duty to spend wisely",
       "link": "https://www.myjoyonline.com/public-money-public-value-ghanas-duty-to-spend-wisely/",
@@ -122,23 +138,6 @@ window.GDC_PAPERS = {
       "summary": "Staff at the British embassy in Iran have been temporarily withdrawn on security grounds, the Foreign Office has said. An update on the Foreign Office website said the action had been taken…",
       "categories": [
         "International"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "More patrons troop in as Andy Dosty turns up excitement at Joy FM’s 90s Jam",
-      "link": "https://www.myjoyonline.com/more-patrons-troop-in-as-andy-dosty-turns-up-excitement-at-joy-fms-90s-jam/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-01T22:37:00.000Z",
-      "summary": "The Joy 99.7 FM 90s Jam is gathering momentum at the Africana Centre in North Dzorwulu, Accra, with more music lovers trooping to the venue as popular broadcaster and DJ Andy Dosty adds to…",
-      "categories": [
-        "HP Entertainment 2",
-        "HP News 9",
-        "Music",
-        "News",
-        "Andy Dosty",
-        "Joy FM’s 90s Jam",
-        "Patrons"
       ],
       "site": "https://www.myjoyonline.com/"
     },
