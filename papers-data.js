@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-02T15:07:53.402Z",
+  "updated": "2027-01-02T15:37:52.465Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Woman in critical condition after road crash",
+      "link": "https://www.myjoyonline.com/woman-in-critical-condition-after-road-crash/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-02T15:33:59.000Z",
+      "summary": "A woman is in critical condition following a road traffic collision in County Monaghan.",
+      "categories": [
+        "International",
+        "Road crash",
+        "Woman"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "UEW to host 29th GUSA Games from January 3",
       "link": "https://www.myjoyonline.com/uew-to-host-29th-gusa-games-from-january-3/",
@@ -133,22 +146,6 @@ window.GDC_PAPERS = {
         "Luv FM",
         "LUV FM Family Party in the Park",
         "Rattray Park"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "‘Human beings are the weakest link’- Ghanaian researcher examines how far people trust AI in cybersecurity",
-      "link": "https://www.myjoyonline.com/human-beings-are-the-weakest-link-ghanaian-researcher-examines-how-far-people-trust-ai-in-cybersecurity/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-02T14:06:41.000Z",
-      "summary": "When artificial intelligence was taken away, some junior cybersecurity analysts found themselves struggling to do work they had previously relied on the technology to perform. Their…",
-      "categories": [
-        "Features",
-        "News",
-        "Technology",
-        "AI",
-        "Cybersecurity",
-        "Ghanaian researcher"
       ],
       "site": "https://www.myjoyonline.com/"
     },

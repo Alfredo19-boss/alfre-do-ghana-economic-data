@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2027-01-02T15:07:25.239Z",
+  "updated": "2027-01-02T15:37:25.494Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Greater Accra’s Water Crisis: A Failure That Demands Accountability",
+      "link": "https://thehighstreetjournal.com/greater-accras-water-crisis-a-failure-that-demands-accountability/",
+      "source": "The High Street Journal",
+      "published": "2027-01-02T15:30:20.000Z",
+      "summary": "We must refocus attention on the real economy and its micro-level consequences for people's lives, rather than remain fixated on neoliberal, over-financialised indicators that can conceal…"
+    },
     {
       "title": "Rising Business Costs Could Derail Ghana’s 2027 Revenue Ambitions – Timore-Boi Warns",
       "link": "https://thehighstreetjournal.com/rising-business-costs-could-derail-ghanas-2027-revenue-ambitions-timore-boi-warns/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-28T09:26:51.000Z",
       "summary": "Ghana’s mobile money registrations are outpacing active account growth, highlighting a widening gap between access to financial services and their actual use in everyday economic activities."
-    },
-    {
-      "title": "Global Cyber Threat Keeps Ghana’s Banks on Red Alert as Attackers Hit Maybank Singapore",
-      "link": "https://thehighstreetjournal.com/global-cyber-threat-keeps-ghanas-banks-on-red-alert-as-attackers-hit-maybank-singapore/",
-      "source": "The High Street Journal",
-      "published": "2026-12-28T05:05:00.000Z",
-      "summary": "Global cyber threats keep Ghana’s banks on red alert after a Maybank Singapore breach hit 1,160 customers, with $227,000 transferred unauthorisedly."
     }
   ]
 };
