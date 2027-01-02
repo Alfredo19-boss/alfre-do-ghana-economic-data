@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-01T23:46:08.663Z",
+  "updated": "2027-01-02T00:26:09.518Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -65,6 +65,33 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "Ghana @70: Let us show the world we are capable of managing our own affairs – Mahama",
+      "link": "https://www.myjoyonline.com/ghana-70-let-us-show-the-world-we-are-capable-of-managing-our-own-affairs-mahama/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-01T22:16:00.000Z",
+      "summary": "President John Dramani Mahama has urged Ghanaians to demonstrate the country’s ability to manage its own affairs as it prepares to mark 70 years of independence in 2027.",
+      "categories": [
+        "HP News 3",
+        "National",
+        "News",
+        "Ghana @70",
+        "Mahama"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+      "link": "https://www.myjoyonline.com/israeli-attacks-kill-20-palestinians-in-gaza-medics-and-witnesses-say/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-01T22:03:00.000Z",
+      "summary": "Twenty Palestinians have been killed by Israeli air strikes and artillery attacks in Gaza as the new year began, according to medical sources. In one of the deadliest attacks, seven members…",
+      "categories": [
+        "International",
+        "Isreal"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Mahama announces year-long celebration for Ghana@70 under theme ‘Ghana 70 and Rising’",
       "link": "https://www.graphic.com.gh/news/general-news/mahama-announces-year-long-celebration-for-ghana-70-under-theme-ghana-70-and-rising.html",
       "source": "Daily Graphic",
@@ -87,6 +114,20 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
+      "title": "Africa must shape its own future, not be a spectator – Mahama",
+      "link": "https://www.myjoyonline.com/africa-must-shape-its-own-future-not-be-a-spectator-mahama/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-01T21:15:00.000Z",
+      "summary": "President John Dramani Mahama has called on African countries to take greater responsibility for shaping the continent's future, insisting that Africa must not remain a spectator as the…",
+      "categories": [
+        "National",
+        "News",
+        "Africa",
+        "Mahama"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "‘Let us worship and live in peace’ – Mahama urges religious tolerance in New Year message",
       "link": "https://www.graphic.com.gh/news/general-news/let-us-worship-and-live-in-peace-mahama-urges-religious-tolerance.html",
       "source": "Daily Graphic",
@@ -96,6 +137,20 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
+    },
+    {
+      "title": "Mahama vows to leave lasting mark as he prepares to chair African Union",
+      "link": "https://www.myjoyonline.com/mahama-vows-to-leave-lasting-mark-as-he-prepares-to-chair-african-union/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-01T21:05:00.000Z",
+      "summary": "President John Dramani Mahama has pledged to leave a lasting mark on the African Union (AU) as he prepares to assume the chairmanship of the continental body later this month. He said he…",
+      "categories": [
+        "National",
+        "News",
+        "African Union",
+        "Mahama"
+      ],
+      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "24-Hour Economy not a slogan but practical jobs plan – President Mahama",
@@ -130,69 +185,6 @@ window.GDC_PAPERS = {
         "National",
         "2027",
         "John Mahama",
-        "new year address"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Joy FM 90s Jam underway at Africana Centre as music lovers relive golden era",
-      "link": "https://www.myjoyonline.com/joy-fm-90s-jam-underway-at-africana-centre-as-music-lovers-relive-golden-era/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-01T20:54:15.000Z",
-      "summary": "The much-anticipated Joy 99.7 FM 90s Jam is underway at the Africana Centre in North Dzorwulu, Accra, as the station ushers patrons into 2027 with a nostalgic celebration of the music…",
-      "categories": [
-        "Events",
-        "HP Entertainment 2",
-        "Music",
-        "National",
-        "Top Story",
-        "Africana Centre",
-        "Joy FM 90s Jam"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Mahama pledges stronger borders, intelligence sharing to combat terrorism",
-      "link": "https://www.myjoyonline.com/mahama-pledges-stronger-borders-intelligence-sharing-to-combat-terrorism/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-01T20:52:32.000Z",
-      "summary": "President John Dramani Mahama has pledged to strengthen Ghana's border security and deepen intelligence sharing with neighbouring countries as part of efforts to combat terrorism and…",
-      "categories": [
-        "National",
-        "News",
-        "border intelligence",
-        "President John Mahama",
-        "Terrorism"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Mahama assures foreign nationals of protection, urges respect for Ghanaian laws",
-      "link": "https://www.myjoyonline.com/mahama-assures-foreign-nationals-of-protection-urges-respect-for-ghanaian-laws/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-01T20:51:33.000Z",
-      "summary": "President John Dramani Mahama has assured foreign nationals living in Ghana of their safety and protection, while urging them to respect the country's laws and contribute to maintaining…",
-      "categories": [
-        "In Focus",
-        "National",
-        "foreing nationals",
-        "Ghana",
-        "Laws"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Mahama urges Ghanaians to give their best in 2027",
-      "link": "https://www.myjoyonline.com/mahama-urges-ghanaians-to-give-their-best-in-2027/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-01T20:50:56.000Z",
-      "summary": "President John Dramani Mahama has called on Ghanaians to demonstrate commitment, honesty and excellence in their respective fields as the country begins 2027, urging citizens to contribute…",
-      "categories": [
-        "National",
-        "News",
-        "2027",
-        "Ghanaians",
-        "Mahama",
         "new year address"
       ],
       "site": "https://www.myjoyonline.com/"
