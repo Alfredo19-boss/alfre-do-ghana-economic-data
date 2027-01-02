@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2027-01-02T08:17:05.400Z",
+  "updated": "2027-01-02T08:22:05.654Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -16,11 +16,18 @@ window.GDC_NEWS = {
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (HTTP 415)",
     "The High Street Journal: 10/10 stories",
-    "Ghana Business News: 4/10 stories",
+    "Ghana Business News: 5/10 stories",
     "Ghana News Agency: failed (HTTP 415)",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Five hundred CSOs plan coordinated monitoring of 2027 budget implementation",
+      "link": "https://www.ghanabusinessnews.com/2027/01/02/five-hundred-csos-plan-coordinated-monitoring-of-2027-budget-implementation/",
+      "source": "Ghana Business News",
+      "published": "2027-01-02T08:18:31.000Z",
+      "summary": "Close to 500 Civil Society Organisations (CSOs) belonging to the Ghana Civil Society Platforms on the Sustainable Development Goals (SDG) are planning a coordinated monitoring framework to…"
+    },
     {
       "title": "Emirates cancels Dubai-Accra flights as renewed US-Israel strikes on Iran disrupt air travel",
       "link": "https://www.myjoyonline.com/emirates-cancels-dubai-accra-flights-as-renewed-us-israel-strikes-on-iran-disrupt-air-travel/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "Ghana Business News",
       "published": "2026-12-27T08:38:24.000Z",
       "summary": "The Electricity Company of Ghana (ECG), Accra East Region, has commenced operations at a new substation at Katamanso to improve electricity supply and reduce frequent power interruptions in…"
-    },
-    {
-      "title": "24-Hour Economy: Ports create 1,400 jobs, DVLA 1,700; 268 filling stations operate shifts",
-      "link": "https://www.ghanabusinessnews.com/2026/12/27/24-hour-economy-ports-create-1400-jobs-dvla-1700-268-filling-stations-operate-shifts/",
-      "source": "Ghana Business News",
-      "published": "2026-12-27T08:32:33.000Z",
-      "summary": "The Ghana Ports and Harbours Authority (GPHA) has created about 1,400 jobs, while the Driver and Vehicle Licensing Authority (DVLA) has generated 1,700 jobs under the government’s 24-Hour…"
     }
   ]
 };
