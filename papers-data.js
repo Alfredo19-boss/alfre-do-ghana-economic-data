@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-02T07:47:07.004Z",
+  "updated": "2027-01-02T07:57:07.216Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,17 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "ENA Foundation feeds needy to mark New Year",
+      "link": "https://www.myjoyonline.com/ena-foundation-feeds-needy-to-mark-new-year/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-02T07:55:01.000Z",
+      "summary": "The ENA Foundation, a philanthropic organisation, has marked the New Year with a food donation exercise for people in need as part of efforts to spread love, promote unity and support…",
+      "categories": [
+        "News"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Emirates cancels Dubai-Accra flights as renewed US-Israel strikes on Iran disrupt air travel",
       "link": "https://www.myjoyonline.com/emirates-cancels-dubai-accra-flights-as-renewed-us-israel-strikes-on-iran-disrupt-air-travel/",
@@ -122,23 +133,6 @@ window.GDC_PAPERS = {
         "News",
         "GES",
         "Ghana"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Mammoth crowd erupts with joy as Kofi Hayford and DJ Black lead electrifying Joy FM 90s Jam",
-      "link": "https://www.myjoyonline.com/mammoth-crowd-erupts-with-joy-as-kofi-hayford-and-dj-black-lead-electrifying-joy-fm-90s-jam/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-02T03:28:54.000Z",
-      "summary": "A mammoth crowd has brought the Joy FM 90’s Jam to life, with patrons flooding the venue and dancing enthusiastically as the highly anticipated musical event delivers an unforgettable night…",
-      "categories": [
-        "Events",
-        "HP Entertainment 1",
-        "Music",
-        "National",
-        "Top Story",
-        "Joy FM 90’s Jam",
-        "Mammoth"
       ],
       "site": "https://www.myjoyonline.com/"
     },
