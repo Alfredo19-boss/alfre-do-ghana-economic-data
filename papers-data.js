@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-02T12:57:51.452Z",
+  "updated": "2027-01-02T13:07:51.948Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,31 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Russian attacks killed six in Ukraine during new year ceasefire, Kyiv says",
+      "link": "https://www.myjoyonline.com/russian-attacks-killed-six-in-ukraine-during-new-year-ceasefire-kyiv-says/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-02T13:00:00.000Z",
+      "summary": "Six civilians were killed and 15 wounded in Russian attacks during the new year ceasefire, which has now ended, Ukraine's military has said.",
+      "categories": [
+        "HP News 9",
+        "International",
+        "during new year ceasefire",
+        "Russian attacks killed six in Ukraine"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Ghana’s unwanted textiles find new life as acoustic panels and speakers",
+      "link": "https://www.graphic.com.gh/news/general-news/ghanas-unwanted-textiles-find-new-life-as-acoustic-panels-and-speakers.html",
+      "source": "Daily Graphic",
+      "published": "2027-01-02T12:59:11.000Z",
+      "summary": "",
+      "categories": [
+        "General News"
+      ],
+      "site": "https://www.graphic.com.gh/"
+    },
     {
       "title": "CCC 31st Watch Night: Churches urged to help tackle youth unemployment through skills training and education support",
       "link": "https://www.myjoyonline.com/ccc-31st-watch-night-churches-urged-to-help-tackle-youth-unemployment-through-skills-training-and-education-support/",
@@ -57,6 +82,7 @@ window.GDC_PAPERS = {
       "summary": "Oil Marketing Companies (OMCs) have begun reducing fuel prices at the pumps in line with industry projections for the January 1–15, 2027, pricing window.",
       "categories": [
         "Energy",
+        "HP News 1",
         "National",
         "fuel prices drop",
         "Star Oil"
@@ -121,19 +147,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Diaspora Trade Conference 2027 to connect investors with Ghanaian businesses",
-      "link": "https://www.myjoyonline.com/diaspora-trade-conference-2027-to-connect-investors-with-ghanaian-businesses/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-02T10:49:27.000Z",
-      "summary": "The Diaspora Affairs Office will host the inaugural Diaspora Trade Conference 2027 in Accra on Tuesday, 5th January 2027, to promote investment and economic collaboration. The conference…",
-      "categories": [
-        "Events",
-        "Diaspora Affairs Office",
-        "Diaspora Conference"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "Mahama announces year-long celebration for Ghana@70 under theme ‘Ghana 70 and Rising’",
       "link": "https://www.graphic.com.gh/news/general-news/mahama-announces-year-long-celebration-for-ghana-70-under-theme-ghana-70-and-rising.html",
       "source": "Daily Graphic",
@@ -178,7 +191,7 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "New Year charity: ENAH Foundation expands outreach from orphanages to streets",
+      "title": "New Year charity: ENA Foundation expands outreach from orphanages to streets",
       "link": "https://www.graphic.com.gh/news/general-news/new-year-charity-enah-foundation-expands-outreach-from-orphanages-to-streets.html",
       "source": "Daily Graphic",
       "published": "2027-01-01T20:56:37.000Z",
@@ -204,17 +217,6 @@ window.GDC_PAPERS = {
       "link": "https://www.graphic.com.gh/news/general-news/president-mahamas-new-year-address-major-projects-begin-in-2027-as-ghana-marks-70-years.html",
       "source": "Daily Graphic",
       "published": "2027-01-01T20:21:45.000Z",
-      "summary": "",
-      "categories": [
-        "General News"
-      ],
-      "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Ghana faces US$136m funding gap in malaria fight – NMEP",
-      "link": "https://www.graphic.com.gh/news/general-news/ghana-faces-us-136m-funding-gap-in-malaria-fight-nmep.html",
-      "source": "Daily Graphic",
-      "published": "2027-01-01T19:39:59.000Z",
       "summary": "",
       "categories": [
         "General News"
