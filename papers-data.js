@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-02T07:02:06.606Z",
+  "updated": "2027-01-02T07:22:12.735Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Kweku Smoke, Cojo Rae, Aka Ebenezer, others win big at Joy FM’s 2026 Showbiz A-Z Honours",
+      "link": "https://www.myjoyonline.com/kweku-smoke-cojo-rae-aka-ebenezer-others-win-big-at-joy-fms-2026-showbiz-a-z-honours/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-02T07:21:12.000Z",
+      "summary": "Kweku Smoke, Cojo Rae, Aka Ebenezer and twelve other creatives have emerged winners at the maiden edition of Joy FM’s Showbiz A-Z Honours. The honours, announced on 1st January 2027…",
+      "categories": [
+        "HP Entertainment 2",
+        "Radio & TV",
+        "Joy FM",
+        "Showbiz A-Z Honours",
+        "Winners"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "One dead, 12 injured in bloody queen mother feud at Miremano",
       "link": "https://www.myjoyonline.com/one-dead-12-injured-in-bloody-queen-mother-feud-at-miremano/",
@@ -124,22 +139,6 @@ window.GDC_PAPERS = {
         "Iran",
         "Israel",
         "US"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "The Inconvenient Truth: We cut the ribbon, then abandon what it opened",
-      "link": "https://www.myjoyonline.com/the-inconvenient-truth-we-cut-the-ribbon-then-abandon-what-it-opened/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-02T02:52:48.000Z",
-      "summary": "Every December we celebrate what was commissioned, yet few of us dare to ask what still works, what neglect is costing us and who will pay.",
-      "categories": [
-        "Features",
-        "Opinion",
-        "Africa",
-        "Douglas Boateng",
-        "Inconvenient Truth",
-        "Nyansakasa"
       ],
       "site": "https://www.myjoyonline.com/"
     },
