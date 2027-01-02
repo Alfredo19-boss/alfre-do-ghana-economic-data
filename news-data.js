@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2027-01-02T07:22:11.530Z",
+  "updated": "2027-01-02T07:32:05.353Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,20 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Emirates cancels Dubai-Accra flights as renewed US-Israel strikes on Iran disrupt air travel",
+      "link": "https://www.myjoyonline.com/emirates-cancels-dubai-accra-flights-as-renewed-us-israel-strikes-on-iran-disrupt-air-travel/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-02T07:29:20.000Z",
+      "summary": "Emirates has cancelled its Dubai-Accra services scheduled for Saturday, January 2, 2027, after renewed military hostilities involving the United States, Israel and Iran disrupted airspace…"
+    },
+    {
+      "title": "Emirates cancels Accra-Dubai flights as renewed US-Israel strikes on Iran disrupt air travel",
+      "link": "https://www.myjoyonline.com/emirates-cancels-accra-dubai-flights-as-renewed-us-israel-strikes-on-iran-disrupt-air-travel/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-02T07:13:00.000Z",
+      "summary": "Emirates has cancelled its Dubai-Accra flights scheduled for Saturday, January 2, 2027, following renewed military hostilities involving the United States, Israel and Iran."
+    },
     {
       "title": "Emirates’ Sustainability Drive Targets Emissions, Fuel Efficiency and Renewable Energy",
       "link": "https://thehighstreetjournal.com/emirates-sustainability-drive-targets-emissions-fuel-efficiency-and-renewable-energy/",
@@ -1056,20 +1070,6 @@ window.GDC_NEWS = {
       "source": "Ghana Business News",
       "published": "2026-12-27T08:32:33.000Z",
       "summary": "The Ghana Ports and Harbours Authority (GPHA) has created about 1,400 jobs, while the Driver and Vehicle Licensing Authority (DVLA) has generated 1,700 jobs under the government’s 24-Hour…"
-    },
-    {
-      "title": "Decoupling alone will not solve port congestion – Borderless Alliance",
-      "link": "https://www.ghanabusinessnews.com/2026/12/27/decoupling-alone-will-not-solve-port-congestion-borderless-alliance/",
-      "source": "Ghana Business News",
-      "published": "2026-12-27T08:28:00.000Z",
-      "summary": "Mr Ziad Hamoui, the Chairman of Borderless Alliance, has cautioned that separating shipping-line cargo release from customs clearance alone will not resolve congestion and delays at Ghana’s…"
-    },
-    {
-      "title": "While Ghana Celebrates, Harmattan Fires Are Quietly Burning Next Year’s Food",
-      "link": "https://thehighstreetjournal.com/while-ghana-celebrates-harmattan-fires-are-quietly-burning-next-years-food/",
-      "source": "The High Street Journal",
-      "published": "2026-12-27T08:00:49.000Z",
-      "summary": "Harmattan bushfires are quietly destroying farms in Jeffisi, the North, Ashanti, and Volta, threatening maize prices and food security unless urgent action is taken."
     }
   ]
 };

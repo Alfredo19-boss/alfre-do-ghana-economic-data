@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-02T07:22:12.735Z",
+  "updated": "2027-01-02T07:32:06.340Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,21 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Emirates cancels Dubai-Accra flights as renewed US-Israel strikes on Iran disrupt air travel",
+      "link": "https://www.myjoyonline.com/emirates-cancels-dubai-accra-flights-as-renewed-us-israel-strikes-on-iran-disrupt-air-travel/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-02T07:29:20.000Z",
+      "summary": "Emirates has cancelled its Dubai-Accra services scheduled for Saturday, January 2, 2027, after renewed military hostilities involving the United States, Israel and Iran disrupted airspace…",
+      "categories": [
+        "Business",
+        "International",
+        "Accra",
+        "Dubai",
+        "Emirates"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Kweku Smoke, Cojo Rae, Aka Ebenezer, others win big at Joy FM’s 2026 Showbiz A-Z Honours",
       "link": "https://www.myjoyonline.com/kweku-smoke-cojo-rae-aka-ebenezer-others-win-big-at-joy-fms-2026-showbiz-a-z-honours/",
       "source": "MyJoyOnline",
@@ -32,6 +47,22 @@ window.GDC_PAPERS = {
         "Joy FM",
         "Showbiz A-Z Honours",
         "Winners"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Emirates cancels Accra-Dubai flights as renewed US-Israel strikes on Iran disrupt air travel",
+      "link": "https://www.myjoyonline.com/emirates-cancels-accra-dubai-flights-as-renewed-us-israel-strikes-on-iran-disrupt-air-travel/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-02T07:13:00.000Z",
+      "summary": "Emirates has cancelled its Dubai-Accra flights scheduled for Saturday, January 2, 2027, following renewed military hostilities involving the United States, Israel and Iran.",
+      "categories": [
+        "HP Business 1",
+        "HP News 5",
+        "National",
+        "Transport",
+        "Emirates",
+        "US-Iran strike"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -105,37 +136,6 @@ window.GDC_PAPERS = {
       "summary": "President Donald Trump said Friday that the US and Israel have launched new joint strikes against Iran, marking an apparent return to major operations after a months-long lull in the…",
       "categories": [
         "News",
-        "Iran",
-        "Israel",
-        "US"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Vivo Energy Ghana wins Brand of the Year and other industry awards",
-      "link": "https://www.myjoyonline.com/vivo-energy-ghana-wins-brand-of-the-year-and-other-industry-awards/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-02T03:08:10.000Z",
-      "summary": "Vivo Energy Ghana PLC, the exclusive distributor and marketer of Shell-branded fuels and lubricants in Ghana, has been named Brand of the Year at the Ghana Oil & Gas Awards, adding to…",
-      "categories": [
-        "Energy",
-        "Events",
-        "HP Business 2",
-        "National",
-        "Brand of the Year",
-        "Ghana Oil & Gas Awards",
-        "Vivo Energy"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "US-Israel attacks raise question over fate of Iran’s new supreme leader",
-      "link": "https://www.myjoyonline.com/us-israel-attacks-raise-question-over-fate-of-irans-new-supreme-leader/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-02T03:06:18.000Z",
-      "summary": "The fate and whereabouts of Iran‘s new supreme leader Mojtaba Khamenei were in ‌question on Saturday as three sources said renewed US and Israeli strikes had targeted senior leadership…",
-      "categories": [
-        "International",
         "Iran",
         "Israel",
         "US"
