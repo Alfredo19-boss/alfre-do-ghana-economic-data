@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-02T03:56:10.764Z",
+  "updated": "2027-01-02T04:16:11.145Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Why 2027 is Ghana’s last best chance to rein in political money",
+      "link": "https://www.myjoyonline.com/why-2027-is-ghanas-last-best-chance-to-rein-in-political-money/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-02T04:12:00.000Z",
+      "summary": "Money is indispensable to democratic politics, yet the relationship between money and politics in Ghana has become distorted by a lack of functional accountability. Unregulated money…",
+      "categories": [
+        "Features",
+        "Opinion",
+        "Election financing",
+        "Ghana election",
+        "Political money"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Mammoth crowd erupts with joy as Kofi Hayford and DJ Black lead electrifying Joy FM 90s Jam",
       "link": "https://www.myjoyonline.com/mammoth-crowd-erupts-with-joy-as-kofi-hayford-and-dj-black-lead-electrifying-joy-fm-90s-jam/",
@@ -124,23 +139,6 @@ window.GDC_PAPERS = {
         "Bawumia",
         "Cocaine",
         "New Year"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Bawumia: Private sector, not government, should fund new power plants",
-      "link": "https://www.myjoyonline.com/bawumia-private-sector-not-government-should-fund-new-power-plants/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-02T01:41:39.000Z",
-      "summary": "Former Vice President and NPP Presidential Candidate Dr. Mahamudu Bawumia has said the government should not use state resources to build a new power plant and should instead encourage the…",
-      "categories": [
-        "Energy",
-        "National",
-        "Politics",
-        "Bawumia",
-        "Gas power plants",
-        "private sector",
-        "Solar"
       ],
       "site": "https://www.myjoyonline.com/"
     },
