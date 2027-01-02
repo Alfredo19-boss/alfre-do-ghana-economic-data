@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2027-01-02T14:07:21.893Z",
+  "updated": "2027-01-02T14:17:21.834Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "‘Human beings are the weakest link’- Ghanaian researcher examines how far people trust AI in cybersecurity",
+      "link": "https://www.myjoyonline.com/human-beings-are-the-weakest-link-ghanaian-researcher-examines-how-far-people-trust-ai-in-cybersecurity/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-02T14:06:41.000Z",
+      "summary": "When artificial intelligence was taken away, some junior cybersecurity analysts found themselves struggling to do work they had previously relied on the technology to perform. Their…"
+    },
     {
       "title": "Helicopter Parenting and Career Expectations Could Undermine Children’s Well-being, Studies Find",
       "link": "https://thehighstreetjournal.com/helicopter-parenting-and-career-expectations-could-undermine-childrens-well-being-studies-find/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-28T05:03:00.000Z",
       "summary": "Six Supreme Court cases. A new Acting Chief Justice. A constitutional review that says two terms mean two terms. And a governing party still searching for its successor. What if the most…"
-    },
-    {
-      "title": "Price Control Chamber Demands Crackdown on Festive-Season Fare Overcharging",
-      "link": "https://thehighstreetjournal.com/price-control-chamber-demands-crackdown-on-festive-season-fare-overcharging/",
-      "source": "The High Street Journal",
-      "published": "2026-12-28T05:02:00.000Z",
-      "summary": "CPCG is demanding stricter enforcement of approved transport fares during the festive season, warning that overcharging is increasing household expenses and undermining consumer protection."
     }
   ]
 };

@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-02T14:07:52.157Z",
+  "updated": "2027-01-02T14:17:52.745Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,24 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Families, music lovers turn out in numbers for Luv FM’s Family Party in the Park",
+      "link": "https://www.myjoyonline.com/families-music-lovers-turn-out-in-numbers-for-luv-fms-family-party-in-the-park/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-02T14:15:55.000Z",
+      "summary": "The 2027 edition of the Luv FM Family Party in the Park has attracted a large crowd of families, children and entertainment lovers to Rattray Park in Kumasi for a day of music, games and…",
+      "categories": [
+        "Arts and Culture",
+        "Events",
+        "Music",
+        "Families",
+        "Kumasi",
+        "Luv FM",
+        "LUV FM Family Party in the Park",
+        "Rattray Park"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "‘Human beings are the weakest link’- Ghanaian researcher examines how far people trust AI in cybersecurity",
       "link": "https://www.myjoyonline.com/human-beings-are-the-weakest-link-ghanaian-researcher-examines-how-far-people-trust-ai-in-cybersecurity/",
@@ -145,19 +163,6 @@ window.GDC_PAPERS = {
         "Churches urged to help tackle",
         "skills training and education support",
         "Youth Unemployment"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana must prove economic recovery can withstand another crisis – Miracles Aboagye",
-      "link": "https://www.myjoyonline.com/ghana-must-prove-economic-recovery-can-withstand-another-crisis-miracles-aboagye/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-02T12:45:18.000Z",
-      "summary": "The Director of Communications of the New Patriotic Party (NPP), Miracles Aboagye, has challenged the government to demonstrate that Ghana's improving economic indicators can withstand…",
-      "categories": [
-        "National",
-        "economic",
-        "Ghana"
       ],
       "site": "https://www.myjoyonline.com/"
     },
