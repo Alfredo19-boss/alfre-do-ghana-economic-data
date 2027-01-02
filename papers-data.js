@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-02T09:07:07.269Z",
+  "updated": "2027-01-02T09:12:07.256Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Use Parliament as consultative assembly if Ghana opts for new Constitution – Inusah Fuseini",
+      "link": "https://www.myjoyonline.com/use-parliament-as-consultative-assembly-if-ghana-opts-for-new-constitution-inusah-fuseini/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-02T09:11:33.000Z",
+      "summary": "Former Lands Minister Inusah Fuseini has backed the proposal to constitute Parliament as a consultative assembly to draft a new Constitution if the current constitutional review process is…",
+      "categories": [
+        "National",
+        "Constitution",
+        "Inusah Fuseini",
+        "Parliament"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Inusah Fuseini explains why Mills-era constitutional review recommendations were not implemented",
       "link": "https://www.myjoyonline.com/inusah-fuseini-explains-why-mills-era-constitutional-review-recommendations-were-not-implemented/",
@@ -115,22 +129,6 @@ window.GDC_PAPERS = {
         "Joy FM",
         "Showbiz A-Z Honours",
         "Winners"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Emirates cancels Accra-Dubai flights as renewed US-Israel strikes on Iran disrupt air travel",
-      "link": "https://www.myjoyonline.com/emirates-cancels-accra-dubai-flights-as-renewed-us-israel-strikes-on-iran-disrupt-air-travel/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-02T07:13:00.000Z",
-      "summary": "Emirates has cancelled its Dubai-Accra flights scheduled for Saturday, January 2, 2027, following renewed military hostilities involving the United States, Israel and Iran.",
-      "categories": [
-        "HP Business 1",
-        "HP News 5",
-        "National",
-        "Transport",
-        "Emirates",
-        "US-Iran strike"
       ],
       "site": "https://www.myjoyonline.com/"
     },
