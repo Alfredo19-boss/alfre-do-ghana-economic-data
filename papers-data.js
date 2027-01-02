@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-02T06:37:06.653Z",
+  "updated": "2027-01-02T06:52:06.854Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "One dead, 12 injured in bloody queen mother feud at Miremano",
+      "link": "https://www.myjoyonline.com/one-dead-12-injured-in-bloody-queen-mother-feud-at-miremano/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-02T06:49:05.000Z",
+      "summary": "One person has been killed and 12 others wounded in a violent confrontation between two rival queen mother factions at Miremano, near Drobo in the Jaman South Municipality of the Bono…",
+      "categories": [
+        "HP News 3",
+        "News",
+        "attack",
+        "fued",
+        "Miremano"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Why 2027 is Ghana’s last best chance to rein in political money",
       "link": "https://www.myjoyonline.com/why-2027-is-ghanas-last-best-chance-to-rein-in-political-money/",
@@ -125,23 +140,6 @@ window.GDC_PAPERS = {
         "Douglas Boateng",
         "Inconvenient Truth",
         "Nyansakasa"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Reopen idle state factories, create jobs — ICU urges government",
-      "link": "https://www.myjoyonline.com/reopen-idle-state-factories-create-jobs-icu-urges-government/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-02T02:21:00.000Z",
-      "summary": "The Industrial and Commercial Workers’ Union (ICU) Ghana has challenged the government to turn dormant and struggling state-owned enterprises into productive businesses, arguing that their…",
-      "categories": [
-        "Business",
-        "HP Business 1",
-        "HP News 3",
-        "News",
-        "Factories",
-        "ICU",
-        "Jobs"
       ],
       "site": "https://www.myjoyonline.com/"
     },
