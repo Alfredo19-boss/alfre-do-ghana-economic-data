@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-02T12:47:51.471Z",
+  "updated": "2027-01-02T12:57:51.452Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,22 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "CCC 31st Watch Night: Churches urged to help tackle youth unemployment through skills training and education support",
+      "link": "https://www.myjoyonline.com/ccc-31st-watch-night-churches-urged-to-help-tackle-youth-unemployment-through-skills-training-and-education-support/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-02T12:47:25.000Z",
+      "summary": "Churches across Ghana are being urged to take a more active role in tackling youth unemployment by equipping their members with practical skills, entrepreneurship training and educational…",
+      "categories": [
+        "National",
+        "News",
+        "CCC 31st Watch Night",
+        "Churches urged to help tackle",
+        "skills training and education support",
+        "Youth Unemployment"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Ghana must prove economic recovery can withstand another crisis – Miracles Aboagye",
       "link": "https://www.myjoyonline.com/ghana-must-prove-economic-recovery-can-withstand-another-crisis-miracles-aboagye/",
@@ -114,21 +130,6 @@ window.GDC_PAPERS = {
         "Events",
         "Diaspora Affairs Office",
         "Diaspora Conference"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Economic stabilisation has not addressed Ghana’s structural challenges – Bright Simons",
-      "link": "https://www.myjoyonline.com/economic-stabilisation-has-not-addressed-ghanas-structural-challenges-bright-simons/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-02T10:49:14.000Z",
-      "summary": "IMANI Africa’s Honorary Vice President, Bright Simons, says Ghana’s economic stabilisation has not necessarily translated into the structural transformation needed to address the country’s…",
-      "categories": [
-        "Economy",
-        "National",
-        "Top Story",
-        "Bright Simons",
-        "new economy"
       ],
       "site": "https://www.myjoyonline.com/"
     },
