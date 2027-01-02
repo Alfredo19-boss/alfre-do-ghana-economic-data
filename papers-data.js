@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-02T00:36:10.219Z",
+  "updated": "2027-01-02T00:46:10.032Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -49,22 +49,6 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Iranian state media reports explosions in Tehran and other cities as US-Iran tensions ratchet up",
-      "link": "https://www.myjoyonline.com/iranian-state-media-reports-explosions-in-tehran-and-other-cities-as-us-iran-tensions-ratchet-up/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-01T23:17:35.000Z",
-      "summary": "Iranian state media reported explosions across the nation, including the capital, Tehran, early Saturday, as tensions between the U.S. and Iran have ratcheted up. The extent of the apparent…",
-      "categories": [
-        "HP News 10",
-        "International",
-        "News",
-        "Iran",
-        "Israel",
-        "US"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "More patrons troop in as Andy Dosty turns up excitement at Joy FM’s 90s Jam",
       "link": "https://www.myjoyonline.com/more-patrons-troop-in-as-andy-dosty-turns-up-excitement-at-joy-fms-90s-jam/",
       "source": "MyJoyOnline",
@@ -94,6 +78,22 @@ window.GDC_PAPERS = {
         "Mahama",
         "Pwalugu Dam",
         "six regional hospitals and two specialist hospitals"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Iranian state media reports explosions in Tehran and other cities as US-Iran tensions ratchet up",
+      "link": "https://www.myjoyonline.com/iranian-state-media-reports-explosions-in-tehran-and-other-cities-as-us-iran-tensions-ratchet-up/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-01T22:17:35.000Z",
+      "summary": "Iranian state media reported explosions across the nation, including the capital, Tehran, early Saturday, as tensions between the U.S. and Iran have ratcheted up. The extent of the apparent…",
+      "categories": [
+        "HP News 10",
+        "International",
+        "News",
+        "Iran",
+        "Israel",
+        "US"
       ],
       "site": "https://www.myjoyonline.com/"
     },
