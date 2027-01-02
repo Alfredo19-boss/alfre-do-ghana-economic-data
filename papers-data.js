@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-02T08:57:06.315Z",
+  "updated": "2027-01-02T09:07:07.269Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Inusah Fuseini explains why Mills-era constitutional review recommendations were not implemented",
+      "link": "https://www.myjoyonline.com/inusah-fuseini-explains-why-mills-era-constitutional-review-recommendations-were-not-implemented/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-02T09:05:37.000Z",
+      "summary": "Former Lands Minister Inusah Fuseini has attributed the failure to implement recommendations from Ghana's previous constitutional review to political disagreements over the scope of the…",
+      "categories": [
+        "National",
+        "Constitutional Review",
+        "Inusah Fuseini",
+        "Mills Era"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Ato Forson prioritises New Economy programme implementation in 2027",
       "link": "https://www.myjoyonline.com/ato-forson-prioritises-new-economy-programme-implementation-in-2027/",
@@ -117,21 +131,6 @@ window.GDC_PAPERS = {
         "Transport",
         "Emirates",
         "US-Iran strike"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "One dead, 12 injured in bloody queen mother feud at Miremano",
-      "link": "https://www.myjoyonline.com/one-dead-12-injured-in-bloody-queen-mother-feud-at-miremano/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-02T06:49:05.000Z",
-      "summary": "One person has been killed and 12 others wounded in a violent confrontation between two rival queen mother factions at Miremano, near Drobo in the Jaman South Municipality of the Bono…",
-      "categories": [
-        "HP News 3",
-        "News",
-        "attack",
-        "fued",
-        "Miremano"
       ],
       "site": "https://www.myjoyonline.com/"
     },

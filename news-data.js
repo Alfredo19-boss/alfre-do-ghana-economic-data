@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2027-01-02T08:57:05.156Z",
+  "updated": "2027-01-02T09:07:06.199Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "CSOs urge government to index social protection allocations against inflation",
+      "link": "https://www.ghanabusinessnews.com/2027/01/02/csos-urge-government-to-index-social-protection-allocations-against-inflation/",
+      "source": "Ghana Business News",
+      "published": "2027-01-02T09:06:06.000Z",
+      "summary": "Civil Society Organisations (CSOs) have called on the government to increase budgetary allocations for Ghana’s social protection interventions."
+    },
     {
       "title": "Mahama vows to sustain economic gains through 2027",
       "link": "https://www.ghanabusinessnews.com/2027/01/02/mahama-vows-to-sustain-economic-gains-through-2027/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-27T13:00:13.000Z",
       "summary": "Ghana’s 24-Hour Economy has generated 3,100 jobs at GPHA and DVLA, while 268 filling stations and 33 private companies have adopted multi-shift operations."
-    },
-    {
-      "title": "Nearly GH¢5 Trillion Passed Through Ghana’s Mobile Money Platforms in Ten Months",
-      "link": "https://thehighstreetjournal.com/nearly-gh%c2%a25-trillion-passed-through-ghanas-mobile-money-platforms-in-ten-months/",
-      "source": "The High Street Journal",
-      "published": "2026-12-27T12:00:21.000Z",
-      "summary": "Nearly GH¢5 trillion in mobile money transactions highlights its growing role in everyday banking, making network reliability, cybersecurity and uninterrupted financial access increasingly…"
     }
   ]
 };
