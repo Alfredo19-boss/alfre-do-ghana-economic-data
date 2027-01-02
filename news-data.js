@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2027-01-02T09:42:05.935Z",
+  "updated": "2027-01-02T10:02:05.620Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Renewed Attacks on Iran Threaten Ghana’s New Year Fuel Price Relief",
+      "link": "https://thehighstreetjournal.com/renewed-attacks-on-iran-threaten-ghanas-new-year-fuel-price-relief/",
+      "source": "The High Street Journal",
+      "published": "2027-01-02T10:00:55.000Z",
+      "summary": "Renewed US-Israeli strikes on Iran threaten to reverse Ghana’s January 1 fuel price reductions by pushing global crude oil prices higher."
+    },
     {
       "title": "CSOs urge government to index social protection allocations against inflation",
       "link": "https://www.ghanabusinessnews.com/2027/01/02/csos-urge-government-to-index-social-protection-allocations-against-inflation/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-27T15:00:36.000Z",
       "summary": "Ghana’s traditional markets face growing competition as modern retailers challenge their long-standing advantages in affordability, product variety and accessibility, while offering…"
-    },
-    {
-      "title": "24-Hour Economy Creates 3,100 Jobs As Ports, DVLA Expand Shift Operations",
-      "link": "https://thehighstreetjournal.com/24-hour-economy-creates-3100-jobs-as-ports-dvla-expand-shift-operations/",
-      "source": "The High Street Journal",
-      "published": "2026-12-27T13:00:13.000Z",
-      "summary": "Ghana’s 24-Hour Economy has generated 3,100 jobs at GPHA and DVLA, while 268 filling stations and 33 private companies have adopted multi-shift operations."
     }
   ]
 };

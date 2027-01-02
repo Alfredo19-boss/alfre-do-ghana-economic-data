@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-02T09:42:07.184Z",
+  "updated": "2027-01-02T10:02:06.777Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,32 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Miracles Aboagye questions government’s rejection of majority of constitutional review proposals",
+      "link": "https://www.myjoyonline.com/miracles-aboagye-questions-governments-rejection-of-majority-of-constitutional-review-proposals/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-02T09:59:07.000Z",
+      "summary": "The New Patriotic Party's (NPP) Director of Communications, Dennis Miracles Aboagye, has criticised the government's response to the Constitution Review Committee's recommendations, arguing…",
+      "categories": [
+        "National",
+        "Miracles Aboagye",
+        "NPP"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Beyond the Takeaway Pack: Why Ghana’s styrofoam ban matters",
+      "link": "https://www.myjoyonline.com/beyond-the-takeaway-pack-why-ghanas-styrofoam-ban-matters/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-02T09:58:43.000Z",
+      "summary": "On a typical day in Ghana, buying waakye, jollof or fried rice from our favourite food vendor is a simple affair. Within minutes, our food is neatly packed in the familiar white Styrofoam…",
+      "categories": [
+        "Opinion",
+        "EPA",
+        "styrofoam"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Longer presidential terms will not solve governance problems – Bright Simons",
       "link": "https://www.myjoyonline.com/longer-presidential-terms-will-not-solve-governance-problems-bright-simons/",
@@ -101,35 +127,6 @@ window.GDC_PAPERS = {
         "Constitutional Review",
         "Inusah Fuseini",
         "Mills Era"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ato Forson prioritises New Economy programme implementation in 2027",
-      "link": "https://www.myjoyonline.com/ato-forson-prioritises-new-economy-programme-implementation-in-2027/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-02T08:26:45.000Z",
-      "summary": "Finance Minister Dr Cassiel Ato Forson has identified the implementation of the government's New Economy programme as his foremost priority for 2027, with a focus on economic…",
-      "categories": [
-        "Business",
-        "Economy",
-        "2027",
-        "Ato Forson",
-        "new economy"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "‘I’m a dreamer’ – Fabregas’ rise from Arsenal teenager to exciting coach",
-      "link": "https://www.myjoyonline.com/im-a-dreamer-fabregas-rise-from-arsenal-teenager-to-exciting-coach/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-02T08:12:06.000Z",
-      "summary": "A World Cup winner now forging his way as one of the game's most exciting young managers, Cesc Fabregas has never been afraid to step outside his comfort zone.",
-      "categories": [
-        "Football",
-        "Arsenal",
-        "cesc Fabregas",
-        "Como"
       ],
       "site": "https://www.myjoyonline.com/"
     },
