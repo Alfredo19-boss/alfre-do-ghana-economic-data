@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2027-01-02T08:22:05.654Z",
+  "updated": "2027-01-02T08:32:05.196Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Ato Forson prioritises New Economy programme implementation in 2027",
+      "link": "https://www.myjoyonline.com/ato-forson-prioritises-new-economy-programme-implementation-in-2027/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-02T08:26:45.000Z",
+      "summary": "Finance Minister Dr Cassiel Ato Forson has identified the implementation of the government's New Economy programme as his foremost priority for 2027, with a focus on economic…"
+    },
     {
       "title": "Five hundred CSOs plan coordinated monitoring of 2027 budget implementation",
       "link": "https://www.ghanabusinessnews.com/2027/01/02/five-hundred-csos-plan-coordinated-monitoring-of-2027-budget-implementation/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-27T10:00:12.000Z",
       "summary": "Repeated festive beverage shortages and wholesalers’ conditional-selling tactics frustrate retailers and push loyal consumers toward rivals, potentially eroding long-term demand for scarce…"
-    },
-    {
-      "title": "ECG activates Katamanso substation to improve electricity supply",
-      "link": "https://www.ghanabusinessnews.com/2026/12/27/ecg-activates-katamanso-substation-to-improve-electricity-supply/",
-      "source": "Ghana Business News",
-      "published": "2026-12-27T08:38:24.000Z",
-      "summary": "The Electricity Company of Ghana (ECG), Accra East Region, has commenced operations at a new substation at Katamanso to improve electricity supply and reduce frequent power interruptions in…"
     }
   ]
 };

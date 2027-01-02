@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-02T08:22:06.843Z",
+  "updated": "2027-01-02T08:32:06.352Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,21 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ato Forson prioritises New Economy programme implementation in 2027",
+      "link": "https://www.myjoyonline.com/ato-forson-prioritises-new-economy-programme-implementation-in-2027/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-02T08:26:45.000Z",
+      "summary": "Finance Minister Dr Cassiel Ato Forson has identified the implementation of the government's New Economy programme as his foremost priority for 2027, with a focus on economic…",
+      "categories": [
+        "Business",
+        "Economy",
+        "2027",
+        "Ato Forson",
+        "new economy"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "‘I’m a dreamer’ – Fabregas’ rise from Arsenal teenager to exciting coach",
       "link": "https://www.myjoyonline.com/im-a-dreamer-fabregas-rise-from-arsenal-teenager-to-exciting-coach/",
@@ -117,21 +132,6 @@ window.GDC_PAPERS = {
         "attack",
         "fued",
         "Miremano"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Why 2027 is Ghana’s last best chance to rein in political money",
-      "link": "https://www.myjoyonline.com/why-2027-is-ghanas-last-best-chance-to-rein-in-political-money/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-02T04:12:00.000Z",
-      "summary": "Money is indispensable to democratic politics, yet the relationship between money and politics in Ghana has become distorted by a lack of functional accountability. Unregulated money…",
-      "categories": [
-        "Features",
-        "Opinion",
-        "Election financing",
-        "Ghana election",
-        "Political money"
       ],
       "site": "https://www.myjoyonline.com/"
     },
