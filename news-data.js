@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2027-01-02T10:27:05.832Z",
+  "updated": "2027-01-02T11:57:22.220Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -14,13 +14,34 @@ window.GDC_NEWS = {
   ],
   "log": [
     "MyJoyOnline: 50/50 stories",
-    "Citi Newsroom: failed (HTTP 415)",
+    "Citi Newsroom: failed (not an RSS/Atom feed)",
     "The High Street Journal: 10/10 stories",
     "Ghana Business News: 4/10 stories",
-    "Ghana News Agency: failed (HTTP 415)",
+    "Ghana News Agency: 1/1 stories",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Closed Fishing Season: The Story from the Eyes of the Fisher-Citizen as Juvenile Fish Catch Raises Concern",
+      "link": "https://thehighstreetjournal.com/closed-fishing-season-the-story-from-the-eyes-of-the-fisher-citizen-as-juvenile-fish-catch-raises-concern/",
+      "source": "The High Street Journal",
+      "published": "2027-01-02T11:00:19.000Z",
+      "summary": "Ghana’s \"Citizen Scientists of the Sea\" program trains artisanal fishers to monitor fish maturity, turning skeptics into advocates for sustainable closed fishing seasons."
+    },
+    {
+      "title": "Economic stabilisation has not addressed Ghana’s structural challenges – Bright Simons",
+      "link": "https://www.myjoyonline.com/economic-stabilisation-has-not-addressed-ghanas-structural-challenges-bright-simons/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-02T10:49:14.000Z",
+      "summary": "IMANI Africa’s Honorary Vice President, Bright Simons, says Ghana’s economic stabilisation has not necessarily translated into the structural transformation needed to address the country’s…"
+    },
+    {
+      "title": "Government risks inflating debt by delaying workers’ loan deductions – Bright Simons",
+      "link": "https://www.myjoyonline.com/government-risks-inflating-debt-by-delaying-workers-loan-deductions-bright-simons/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-02T10:44:10.000Z",
+      "summary": "IMANI Africa’s Honorary Vice President, Bright Simons, has warned that delays in government payments, including deductions from public sector workers’ salaries meant for banks, could point…"
+    },
     {
       "title": "Renewed Attacks on Iran Threaten Ghana’s New Year Fuel Price Relief",
       "link": "https://thehighstreetjournal.com/renewed-attacks-on-iran-threaten-ghanas-new-year-fuel-price-relief/",
@@ -1049,27 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-28T03:04:00.000Z",
       "summary": "Singapore has brought criminal charges against Megaspeed, the technology firm at the centre of Nvidia's unfolding scandal."
-    },
-    {
-      "title": "Rural Enterprise Development Offers New Income Opportunities For Women In Savannah Region",
-      "link": "https://thehighstreetjournal.com/rural-enterprise-development-offers-new-income-opportunities-for-women-in-savannah-region/",
-      "source": "The High Street Journal",
-      "published": "2026-12-27T18:00:00.000Z",
-      "summary": "Women in Savannah Region are building rural enterprises through soap production, livestock rearing and improved cooking technologies, with cooperative registration and savings plans…"
-    },
-    {
-      "title": "Ghana’s Decentralisation Reforms Target Local Business Growth, Jobs And Improved Service Delivery",
-      "link": "https://thehighstreetjournal.com/ghanas-decentralisation-reforms-target-local-business-growth-jobs-and-improved-service-delivery/",
-      "source": "The High Street Journal",
-      "published": "2026-12-27T16:00:15.000Z",
-      "summary": "Ghana’s 2026–2030 decentralisation policy seeks to empower district assemblies through governance, financing and accountability reforms, with local business development, employment and…"
-    },
-    {
-      "title": "Ghana’s Traditional Markets Face Growing Competition on Price, Variety and Convenience",
-      "link": "https://thehighstreetjournal.com/ghanas-traditional-markets-face-growing-competition-on-price-variety-and-convenience/",
-      "source": "The High Street Journal",
-      "published": "2026-12-27T15:00:36.000Z",
-      "summary": "Ghana’s traditional markets face growing competition as modern retailers challenge their long-standing advantages in affordability, product variety and accessibility, while offering…"
     }
   ]
 };

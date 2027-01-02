@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-02T10:27:06.992Z",
+  "updated": "2027-01-02T11:57:52.843Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,111 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Mahama has 12 months to deliver before election-year politics take over – Miracles Aboagye",
+      "link": "https://www.myjoyonline.com/mahama-has-12-months-to-deliver-before-election-year-politics-take-over-miracles-aboagye/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-02T11:53:32.000Z",
+      "summary": "The Director of Communications of the New Patriotic Party (NPP), Miracles Aboagye, says the Mahama administration has limited time to demonstrate tangible results from its campaign promises…",
+      "categories": [
+        "National",
+        "Economy",
+        "John Mahama",
+        "Miracles Aboagye",
+        "NDC",
+        "NPP"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Macroeconomic gains must improve living conditions to matter to Ghanaians – Miracles Aboagye",
+      "link": "https://www.myjoyonline.com/macroeconomic-gains-must-improve-living-conditions-to-matter-to-ghanaians-miracles-aboagye/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-02T11:46:50.000Z",
+      "summary": "The Director of Communications of the New Patriotic Party (NPP), Miracles Aboagye, says improvements in Ghana's macroeconomic indicators will mean little to ordinary citizens if they do not…",
+      "categories": [
+        "National",
+        "economic",
+        "Economy",
+        "Jobs"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Gold price slump could cut Ghana’s export earnings and production – Bright Simons",
+      "link": "https://www.myjoyonline.com/gold-price-slump-could-cut-ghanas-export-earnings-and-production-bright-simons/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-02T10:52:16.000Z",
+      "summary": "Vice President of IMANI Africa, Bright Simons, has warned that a fall in international gold prices could significantly affect Ghana's export earnings and reduce gold production, given the…",
+      "categories": [
+        "HP News 6",
+        "News",
+        "Ghana faces double blow",
+        "if gold prices fall"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Diaspora Trade Conference 2027 to connect investors with Ghanaian businesses",
+      "link": "https://www.myjoyonline.com/diaspora-trade-conference-2027-to-connect-investors-with-ghanaian-businesses/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-02T10:49:27.000Z",
+      "summary": "The Diaspora Affairs Office will host the inaugural Diaspora Trade Conference 2027 in Accra on Tuesday, 5th January 2027, to promote investment and economic collaboration. The conference…",
+      "categories": [
+        "Events",
+        "Diaspora Affairs Office",
+        "Diaspora Conference"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Economic stabilisation has not addressed Ghana’s structural challenges – Bright Simons",
+      "link": "https://www.myjoyonline.com/economic-stabilisation-has-not-addressed-ghanas-structural-challenges-bright-simons/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-02T10:49:14.000Z",
+      "summary": "IMANI Africa’s Honorary Vice President, Bright Simons, says Ghana’s economic stabilisation has not necessarily translated into the structural transformation needed to address the country’s…",
+      "categories": [
+        "Economy",
+        "National",
+        "Bright Simons",
+        "new economy"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Prince Adu-Owusu: Make room for the good things",
+      "link": "https://www.myjoyonline.com/prince-adu-owusu-make-room-for-the-good-things/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-02T10:48:30.000Z",
+      "summary": "There is something refreshing about beginning a new year with a positive outlook. The excitement of new possibilities, the anticipation of beautiful experiences, and the hope that the…",
+      "categories": [
+        "HP Lifestyle 1",
+        "HP Opinion 3",
+        "Lifestyle",
+        "National",
+        "Opinion",
+        "good things",
+        "Make room",
+        "Prince Adu-Owusu"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Government risks inflating debt by delaying workers’ loan deductions – Bright Simons",
+      "link": "https://www.myjoyonline.com/government-risks-inflating-debt-by-delaying-workers-loan-deductions-bright-simons/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-02T10:44:10.000Z",
+      "summary": "IMANI Africa’s Honorary Vice President, Bright Simons, has warned that delays in government payments, including deductions from public sector workers’ salaries meant for banks, could point…",
+      "categories": [
+        "Business",
+        "Economy",
+        "National",
+        "Bright Simons",
+        "IMANI Africa",
+        "Workers loan"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Livestream: Newsfile reviews 2026, examines corruption, economy and political power plays",
       "link": "https://www.myjoyonline.com/livestream-newsfile-reviews-2026-examines-corruption-economy-and-political-power-plays/",
       "source": "MyJoyOnline",
@@ -33,106 +138,6 @@ window.GDC_PAPERS = {
         "Economy",
         "Newsfile",
         "Politics"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Political Leaders abandon decentralisation demands after rising to higher office – Miracle Aboagye",
-      "link": "https://www.myjoyonline.com/political-leaders-abandon-decentralisation-demands-after-rising-to-higher-office-miracle-aboagye/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-02T10:17:21.000Z",
-      "summary": "The New Patriotic Party (NPP) Director of Communications, Dennis Miracles Aboagye, says political leaders often resist decentralisation when they move into positions of authority, making…",
-      "categories": [
-        "News",
-        "Political leaders",
-        "resist decentralisation",
-        "when given power"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "NDC fuelled third-term debate before publicly distancing itself – Aboagye alleges",
-      "link": "https://www.myjoyonline.com/ndc-fuelled-third-term-debate-before-publicly-distancing-itself-aboagye-alleges/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-02T10:15:31.000Z",
-      "summary": "The Director of Communications of the New Patriotic Party (NPP), Dennis Miracles Aboagye, has accused the governing National Democratic Congress (NDC) of fuelling public discussions about a…",
-      "categories": [
-        "HP News 2",
-        "National",
-        "Debate",
-        "Miracles Aboagye",
-        "NDC"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "A Girl’s Hair Care is Part of Character Moulding: An open call to the GES",
-      "link": "https://www.myjoyonline.com/a-girls-hair-care-is-part-of-character-moulding-an-open-call-to-the-ges/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-02T10:04:35.000Z",
-      "summary": "Scrubbing brushes, brooms, cleaning detergent, sharpened machetes, electric irons, rakes and mirrors are just a few of the many things SHS students are expected to bring to their schools…",
-      "categories": [
-        "Opinion",
-        "Emmanuel Appiah Gyas",
-        "GES",
-        "Girl child",
-        "Hair"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Miracles Aboagye questions government’s rejection of majority of constitutional review proposals",
-      "link": "https://www.myjoyonline.com/miracles-aboagye-questions-governments-rejection-of-majority-of-constitutional-review-proposals/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-02T09:59:07.000Z",
-      "summary": "The New Patriotic Party's (NPP) Director of Communications, Dennis Miracles Aboagye, has criticised the government's response to the Constitution Review Committee's recommendations, arguing…",
-      "categories": [
-        "National",
-        "Politics",
-        "Miracles Aboagye",
-        "NPP"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Beyond the Takeaway Pack: Why Ghana’s styrofoam ban matters",
-      "link": "https://www.myjoyonline.com/beyond-the-takeaway-pack-why-ghanas-styrofoam-ban-matters/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-02T09:58:43.000Z",
-      "summary": "On a typical day in Ghana, buying waakye, jollof or fried rice from our favourite food vendor is a simple affair. Within minutes, our food is neatly packed in the familiar white Styrofoam…",
-      "categories": [
-        "Opinion",
-        "EPA",
-        "styrofoam"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Longer presidential terms will not solve governance problems – Bright Simons",
-      "link": "https://www.myjoyonline.com/longer-presidential-terms-will-not-solve-governance-problems-bright-simons/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-02T09:41:39.000Z",
-      "summary": "IMANI Africa’s Honorary Vice President, Bright Simons, has defended presidential term limits, arguing that they serve as an important safeguard against the excessive concentration of…",
-      "categories": [
-        "HP News 3",
-        "National",
-        "Bright Simons",
-        "governance problems",
-        "IMANI",
-        "presidential terms"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Not every governance problem requires constitutional amendment – Bright Simons",
-      "link": "https://www.myjoyonline.com/not-every-governance-problem-requires-constitutional-amendment-bright-simons/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-02T09:34:31.000Z",
-      "summary": "IMANI Africa’s Honorary Vice President, Bright Simons, has cautioned against relying on constitutional amendments to resolve every governance challenge in Ghana, arguing that some problems…",
-      "categories": [
-        "National",
-        "Bright Simons",
-        "Constitutional amendment"
       ],
       "site": "https://www.myjoyonline.com/"
     },
