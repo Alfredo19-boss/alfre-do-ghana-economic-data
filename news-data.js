@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2027-01-02T06:52:05.793Z",
+  "updated": "2027-01-02T07:02:05.540Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Emirates’ Sustainability Drive Targets Emissions, Fuel Efficiency and Renewable Energy",
+      "link": "https://thehighstreetjournal.com/emirates-sustainability-drive-targets-emissions-fuel-efficiency-and-renewable-energy/",
+      "source": "The High Street Journal",
+      "published": "2027-01-02T06:59:46.000Z",
+      "summary": "Emirates is expanding its sustainability efforts through operational improvements, renewable energy investments and sustainable aviation fuel partnerships, reporting 324,000 tonnes of CO₂…"
+    },
     {
       "title": "Beyond Economic Stabilisation: Mahama Calls on Ghanaians to Drive National Productivity in 2027",
       "link": "https://thehighstreetjournal.com/beyond-economic-stabilisation-mahama-calls-on-ghanaians-to-drive-national-productivity-in-2027/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-27T08:00:49.000Z",
       "summary": "Harmattan bushfires are quietly destroying farms in Jeffisi, the North, Ashanti, and Volta, threatening maize prices and food security unless urgent action is taken."
-    },
-    {
-      "title": "24-Hour Economy Secures $5.5bn Investment Agreements For 33 Projects To Boost Business Competitiveness",
-      "link": "https://thehighstreetjournal.com/24-hour-economy-secures-5-5bn-investment-agreements-for-33-projects-to-boost-business-competitiveness/",
-      "source": "The High Street Journal",
-      "published": "2026-12-27T05:05:00.000Z",
-      "summary": "Ghana’s 24-Hour Economy has secured US$5.5 billion in agreements for 33 projects targeting lower energy costs, industrial expansion, local machinery production and business competitiveness."
     }
   ]
 };
