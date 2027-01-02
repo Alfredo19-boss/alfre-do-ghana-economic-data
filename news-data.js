@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2027-01-02T11:57:22.220Z",
+  "updated": "2027-01-02T12:07:22.648Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Effective VAT Crucial to Achieving Ghana’s Revenue Target in 2027 – Tax Consultant",
+      "link": "https://thehighstreetjournal.com/effective-vat-crucial-to-achieving-ghanas-revenue-target-in-2027-tax-consultant/",
+      "source": "The High Street Journal",
+      "published": "2027-01-02T12:00:00.000Z",
+      "summary": "VAT could play a critical role in Ghana's 2027 revenue mobilisation as economic growth boosts consumption. Tax Consultant Francis Timore-Boi urges GRA to improve compliance and collection…"
+    },
     {
       "title": "Closed Fishing Season: The Story from the Eyes of the Fisher-Citizen as Juvenile Fish Catch Raises Concern",
       "link": "https://thehighstreetjournal.com/closed-fishing-season-the-story-from-the-eyes-of-the-fisher-citizen-as-juvenile-fish-catch-raises-concern/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-28T04:50:00.000Z",
       "summary": "Kwabena Boamah, the Managing Director of Stanbic Investment Management Services (SIMS), has called for greater regulatory clarity and collaboration to support the integration of virtual…"
-    },
-    {
-      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-      "link": "https://www.myjoyonline.com/singapore-becomes-first-country-to-charge-megaspeed-in-nvidia-chip-scandal/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-28T03:04:00.000Z",
-      "summary": "Singapore has brought criminal charges against Megaspeed, the technology firm at the centre of Nvidia's unfolding scandal."
     }
   ]
 };

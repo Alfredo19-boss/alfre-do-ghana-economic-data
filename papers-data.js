@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-02T11:57:52.843Z",
+  "updated": "2027-01-02T12:07:53.582Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "GH¢5 spelling error exposes rushed banknote production process – Bright Simons",
+      "link": "https://www.myjoyonline.com/gh%c2%a25-spelling-error-exposes-rushed-banknote-production-process-bright-simons/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-02T12:01:37.000Z",
+      "summary": "Honorary Vice President of IMANI-Africa, Bright Simons, has questioned the circumstances surrounding the production of Ghana's new Heritage Series banknotes, suggesting that the printing…",
+      "categories": [
+        "National",
+        "Bright Simons",
+        "Heritage notes"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Mahama has 12 months to deliver before election-year politics take over – Miracles Aboagye",
       "link": "https://www.myjoyonline.com/mahama-has-12-months-to-deliver-before-election-year-politics-take-over-miracles-aboagye/",
@@ -122,22 +135,6 @@ window.GDC_PAPERS = {
         "Bright Simons",
         "IMANI Africa",
         "Workers loan"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Livestream: Newsfile reviews 2026, examines corruption, economy and political power plays",
-      "link": "https://www.myjoyonline.com/livestream-newsfile-reviews-2026-examines-corruption-economy-and-political-power-plays/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-02T10:23:41.000Z",
-      "summary": "The first edition of Newsfile in 2027 has examined key developments in 2026, with host Samson Lardy Anyenini and his regular panellists reflecting on the country's economic performance, the…",
-      "categories": [
-        "HP News 1",
-        "National",
-        "Corruption",
-        "Economy",
-        "Newsfile",
-        "Politics"
       ],
       "site": "https://www.myjoyonline.com/"
     },
