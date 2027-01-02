@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-02T09:22:07.314Z",
+  "updated": "2027-01-02T09:32:07.157Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Bright Simons questions referendum prospects for proposed changes to presidential term limits",
+      "link": "https://www.myjoyonline.com/bright-simons-questions-referendum-prospects-for-proposed-changes-to-presidential-term-limits/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-02T09:30:35.000Z",
+      "summary": "IMANI Africa’s Honorary Vice President, Bright Simons, has questioned the prospects of securing the required support at a national referendum for proposed constitutional changes, arguing…",
+      "categories": [
+        "National",
+        "Bright Simons",
+        "presidential term limits",
+        "Referendum"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Prevent MPs from serving as ministers to strengthen Parliament – Inusah Fuseini",
       "link": "https://www.myjoyonline.com/prevent-mps-from-serving-as-ministers-to-strengthen-parliament-inusah-fuseini/",
@@ -114,20 +128,6 @@ window.GDC_PAPERS = {
       "summary": "The ENA Foundation, a philanthropic organisation, has marked the New Year with a food donation exercise for people in need as part of efforts to spread love, promote unity and support…",
       "categories": [
         "News"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Lower Volta communities cry out over lost livelihoods, push for return of sand dredging",
-      "link": "https://www.myjoyonline.com/lower-volta-communities-cry-out-over-lost-livelihoods-push-for-return-of-sand-dredging/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-02T07:23:00.000Z",
-      "summary": "Communities along the Lower Volta are appealing to the government to lift the suspension of sand dredging operations, citing growing economic hardship, job losses and the collapse of…",
-      "categories": [
-        "Regional",
-        "Lower Volta",
-        "NAIMOS",
-        "Sand Dredging"
       ],
       "site": "https://www.myjoyonline.com/"
     },
