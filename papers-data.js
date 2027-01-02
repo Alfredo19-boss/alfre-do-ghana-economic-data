@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-02T09:32:07.157Z",
+  "updated": "2027-01-02T09:37:07.212Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Not every governance problem requires constitutional amendment – Bright Simons",
+      "link": "https://www.myjoyonline.com/not-every-governance-problem-requires-constitutional-amendment-bright-simons/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-02T09:34:31.000Z",
+      "summary": "IMANI Africa’s Honorary Vice President, Bright Simons, has cautioned against relying on constitutional amendments to resolve every governance challenge in Ghana, arguing that some problems…",
+      "categories": [
+        "National",
+        "Bright Simons",
+        "Constitutional amendment"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Bright Simons questions referendum prospects for proposed changes to presidential term limits",
       "link": "https://www.myjoyonline.com/bright-simons-questions-referendum-prospects-for-proposed-changes-to-presidential-term-limits/",
@@ -117,17 +130,6 @@ window.GDC_PAPERS = {
         "Israel",
         "Trump",
         "US"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "ENA Foundation feeds needy to mark New Year",
-      "link": "https://www.myjoyonline.com/ena-foundation-feeds-needy-to-mark-new-year/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-02T07:55:01.000Z",
-      "summary": "The ENA Foundation, a philanthropic organisation, has marked the New Year with a food donation exercise for people in need as part of efforts to spread love, promote unity and support…",
-      "categories": [
-        "News"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -247,18 +249,6 @@ window.GDC_PAPERS = {
       "source": "Ghanaian Times",
       "published": "2026-12-30T17:06:41.000Z",
       "summary": "The Ghana High Commission in South Africa has demanded an immediate retraction and apology from the Mayor of Johannesburg, Mr Herman Mashaba, and DW Africa for wrongly identifying a…",
-      "categories": [
-        "Hot!",
-        "News"
-      ],
-      "site": "https://ghanaiantimes.com.gh/"
-    },
-    {
-      "title": "RUPAG rebuts exporters’ claims over raw rubber ban",
-      "link": "https://ghanaiantimes.com.gh/rupag-rebuts-exporters-claims-over-raw-rubber-ban/",
-      "source": "Ghanaian Times",
-      "published": "2026-12-30T09:32:28.000Z",
-      "summary": "The Rubber Processors Association of Ghana (RUPAG) has dismissed claims by some rubber traders that domestic processors are refusing to buy their produce, insisting that available industry…",
       "categories": [
         "Hot!",
         "News"
