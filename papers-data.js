@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-02T13:17:51.446Z",
+  "updated": "2027-01-02T13:27:52.532Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,36 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Mustapha Gbande calls for national unity to support Mahama’s transformation agenda",
+      "link": "https://www.myjoyonline.com/mustapha-gbande-calls-for-national-unity-to-support-mahamas-transformation-agenda/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-02T13:22:07.000Z",
+      "summary": "Deputy General Secretary of the National Democratic Congress, Mustapha Gbande, has expressed strong confidence in President John Dramani Mahama’s ability to transform Ghana, urging citizens…",
+      "categories": [
+        "National",
+        "News",
+        "Politics",
+        "Mahama",
+        "Mustapha Gbande"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "NACOC raises alarm over youth mixing codeine syrup with gari and beans to get high",
+      "link": "https://www.myjoyonline.com/nacoc-raises-alarm-over-youth-mixing-codeine-syrup-with-gari-and-beans-to-get-high/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-02T13:18:01.000Z",
+      "summary": "The Narcotics Control Commission (NACOC) has raised concerns over reports that some young people in the Central Region are mixing codeine syrup with gari and beans in a bid to get…",
+      "categories": [
+        "National",
+        "News",
+        "codeine syrup",
+        "gari and beans",
+        "NACOC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Ghana to build 10 large textile and garment factories in 2027 — Kwakye Ofosu",
       "link": "https://www.graphic.com.gh/news/general-news/ghana-to-build-10-large-textile-and-garment-factories-in-2027-kwakye-ofosu.html",
@@ -126,34 +156,6 @@ window.GDC_PAPERS = {
         "Miracles Aboagye",
         "NDC",
         "NPP"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Macroeconomic gains must improve living conditions to matter to Ghanaians – Miracles Aboagye",
-      "link": "https://www.myjoyonline.com/macroeconomic-gains-must-improve-living-conditions-to-matter-to-ghanaians-miracles-aboagye/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-02T11:46:50.000Z",
-      "summary": "The Director of Communications of the New Patriotic Party (NPP), Miracles Aboagye, says improvements in Ghana's macroeconomic indicators will mean little to ordinary citizens if they do not…",
-      "categories": [
-        "National",
-        "economic",
-        "Economy",
-        "Jobs"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Gold price slump could cut Ghana’s export earnings and production – Bright Simons",
-      "link": "https://www.myjoyonline.com/gold-price-slump-could-cut-ghanas-export-earnings-and-production-bright-simons/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-02T10:52:16.000Z",
-      "summary": "Vice President of IMANI Africa, Bright Simons, has warned that a fall in international gold prices could significantly affect Ghana's export earnings and reduce gold production, given the…",
-      "categories": [
-        "HP News 6",
-        "News",
-        "Ghana faces double blow",
-        "if gold prices fall"
       ],
       "site": "https://www.myjoyonline.com/"
     },
