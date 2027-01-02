@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2027-01-02T04:57:06.153Z",
+  "updated": "2027-01-02T05:02:09.298Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,20 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Amid the Significant Fall in Gold Price, Finance Professor Urges GoldBod to Prioritize Hedging in 2027",
+      "link": "https://thehighstreetjournal.com/amid-the-significant-fall-in-gold-price-finance-professor-urges-goldbod-to-prioritize-hedging-in-2027/",
+      "source": "The High Street Journal",
+      "published": "2027-01-02T05:02:00.000Z",
+      "summary": "Prof. William Kwasi Peprah urges GoldBod to strengthen hedging and inventory management to minimise losses from falling gold prices, protect trading revenues and safeguard Ghana's foreign…"
+    },
+    {
+      "title": "TUC Raises Alarm over Proposed Labor Law Changes Affecting Businesses and Unions",
+      "link": "https://thehighstreetjournal.com/tuc-raises-alarm-over-proposed-labor-law-changes-affecting-businesses-and-unions/",
+      "source": "The High Street Journal",
+      "published": "2027-01-02T05:01:00.000Z",
+      "summary": "The TUC opposes proposed labor law changes introducing worker-for-hire arrangements and five-year union registration renewals, warning they could weaken workers' protections and undermine…"
+    },
     {
       "title": "Vivo Energy Ghana wins Brand of the Year and other industry awards",
       "link": "https://www.myjoyonline.com/vivo-energy-ghana-wins-brand-of-the-year-and-other-industry-awards/",
@@ -1056,20 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-27T05:02:00.000Z",
       "summary": "The TUC has declared 2027 a watershed year in the fight against galamsey, pledging to mobilise workers, national institutions and the public to end illegal mining across Ghana."
-    },
-    {
-      "title": "Foreign Aid to Sub-Saharan Africa Falls 26.3% as Financing Pressures Mount",
-      "link": "https://thehighstreetjournal.com/sub-saharan-foreign-aid-africa-falls26-3/",
-      "source": "The High Street Journal",
-      "published": "2026-12-27T05:01:00.000Z",
-      "summary": "The decline in funding to sub-Saharan Africa, partly attributed to cuts by major donor countries, comes as the continent faces an estimated annual financing gap of between $670 billion and…"
-    },
-    {
-      "title": "Nexi Says Hackers Stole Payment Transaction Data, Including Card Details",
-      "link": "https://thehighstreetjournal.com/nexi-says-hackers-stole-transaction-data/",
-      "source": "The High Street Journal",
-      "published": "2026-12-27T05:00:00.000Z",
-      "summary": "The company said it had contained the incident and established with a high degree of certainty that some transaction-related information had been taken"
     }
   ]
 };
