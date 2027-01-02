@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-02T02:56:09.908Z",
+  "updated": "2027-01-02T03:16:11.245Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,22 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Vivo Energy Ghana wins Brand of the Year and other industry awards",
+      "link": "https://www.myjoyonline.com/vivo-energy-ghana-wins-brand-of-the-year-and-other-industry-awards/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-02T03:08:10.000Z",
+      "summary": "Vivo Energy Ghana PLC, the exclusive distributor and marketer of Shell-branded fuels and lubricants in Ghana, has been named Brand of the Year at the Ghana Oil & Gas Awards, adding to…",
+      "categories": [
+        "Energy",
+        "Events",
+        "National",
+        "Brand of the Year",
+        "Ghana Oil & Gas Awards",
+        "Vivo Energy"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "The Inconvenient Truth: We cut the ribbon, then abandon what it opened",
       "link": "https://www.myjoyonline.com/the-inconvenient-truth-we-cut-the-ribbon-then-abandon-what-it-opened/",
@@ -127,17 +143,6 @@ window.GDC_PAPERS = {
         "National",
         "Joy FM’s 90’s Jam",
         "nostalgic"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
-      "link": "https://www.myjoyonline.com/staff-temporarily-pulled-out-of-uk-embassy-in-iran-says-foreign-office/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-01T23:43:09.000Z",
-      "summary": "Staff at the British embassy in Iran have been temporarily withdrawn on security grounds, the Foreign Office has said. An update on the Foreign Office website said the action had been taken…",
-      "categories": [
-        "International"
       ],
       "site": "https://www.myjoyonline.com/"
     },

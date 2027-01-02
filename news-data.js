@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2027-01-02T02:55:40.001Z",
+  "updated": "2027-01-02T03:15:40.447Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Vivo Energy Ghana wins Brand of the Year and other industry awards",
+      "link": "https://www.myjoyonline.com/vivo-energy-ghana-wins-brand-of-the-year-and-other-industry-awards/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-02T03:08:10.000Z",
+      "summary": "Vivo Energy Ghana PLC, the exclusive distributor and marketer of Shell-branded fuels and lubricants in Ghana, has been named Brand of the Year at the Ghana Oil & Gas Awards, adding to…"
+    },
     {
       "title": "Bawumia: Private sector, not government, should fund new power plants",
       "link": "https://www.myjoyonline.com/bawumia-private-sector-not-government-should-fund-new-power-plants/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "MyJoyOnline",
       "published": "2026-12-27T03:17:00.000Z",
       "summary": "Commercial farmers and youth leaders in the Sissala enclave of the Upper West Region are demanding the establishment of a Sissala Grains Board and a common grain market to protect farmers…"
-    },
-    {
-      "title": "Mobile money transactions hit nearly GH¢5 trillion as MMFL rewards 107 agents and merchants",
-      "link": "https://www.myjoyonline.com/mobile-money-transactions-hit-nearly-gh%c2%a25-trillion-as-mmfl-rewards-107-agents-and-merchants/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-26T21:44:00.000Z",
-      "summary": "MobileMoney Fintech Limited (MMFL) has honoured 107 outstanding mobile money agents and merchants in the Greater Accra Region, as the company pushes to expand digital financial services…"
     }
   ]
 };
