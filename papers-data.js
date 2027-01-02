@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-02T04:16:11.145Z",
+  "updated": "2027-01-02T04:26:11.727Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -55,7 +55,7 @@ window.GDC_PAPERS = {
       "title": "Iran responds with missiles as US and Israel launch fresh strikes",
       "link": "https://www.myjoyonline.com/iran-responds-with-missiles-as-us-and-israel-launch-fresh-strikes/",
       "source": "MyJoyOnline",
-      "published": "2027-01-02T03:10:15.000Z",
+      "published": "2027-01-02T03:26:15.000Z",
       "summary": "President Donald Trump said Friday that the US and Israel have launched new joint strikes against Iran, marking an apparent return to major operations after a months-long lull in the…",
       "categories": [
         "News",
@@ -82,6 +82,20 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
+      "title": "US-Israel attacks raise question over fate of Iran’s new supreme leader",
+      "link": "https://www.myjoyonline.com/us-israel-attacks-raise-question-over-fate-of-irans-new-supreme-leader/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-02T03:06:18.000Z",
+      "summary": "The fate and whereabouts of Iran‘s new supreme leader Mojtaba Khamenei were in ‌question on Saturday as three sources said renewed US and Israeli strikes had targeted senior leadership…",
+      "categories": [
+        "International",
+        "Iran",
+        "Israel",
+        "US"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "The Inconvenient Truth: We cut the ribbon, then abandon what it opened",
       "link": "https://www.myjoyonline.com/the-inconvenient-truth-we-cut-the-ribbon-then-abandon-what-it-opened/",
       "source": "MyJoyOnline",
@@ -98,16 +112,17 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "US-Israel attacks raise question over fate of Iran’s new supreme leader",
-      "link": "https://www.myjoyonline.com/us-israel-attacks-raise-question-over-fate-of-irans-new-supreme-leader/",
+      "title": "Reopen idle state factories, create jobs — ICU urges government",
+      "link": "https://www.myjoyonline.com/reopen-idle-state-factories-create-jobs-icu-urges-government/",
       "source": "MyJoyOnline",
-      "published": "2027-01-02T02:46:18.000Z",
-      "summary": "The fate and whereabouts of Iran‘s new supreme leader Mojtaba Khamenei were in ‌question on Saturday as three sources said renewed US and Israeli strikes had targeted senior leadership…",
+      "published": "2027-01-02T02:21:00.000Z",
+      "summary": "The Industrial and Commercial Workers’ Union (ICU) Ghana has challenged the government to turn dormant and struggling state-owned enterprises into productive businesses, arguing that their…",
       "categories": [
-        "International",
-        "Iran",
-        "Israel",
-        "US"
+        "Business",
+        "News",
+        "Factories",
+        "ICU",
+        "Jobs"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -124,21 +139,6 @@ window.GDC_PAPERS = {
         "public money",
         "Tax",
         "Value for Money Office"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Bawumia raises alarm over economic hardship, cocaine trafficking and galamsey in New Year message",
-      "link": "https://www.myjoyonline.com/bawumia-raises-alarm-over-economic-hardship-cocaine-trafficking-and-galamsey-in-new-year-message/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-02T01:56:48.000Z",
-      "summary": "Former Vice President and New Patriotic Party (NPP) Presidential Candidate, Dr. Mahamudu Bawumia, has raised concerns over the rising cost of living, youth unemployment, cocaine trafficking…",
-      "categories": [
-        "National",
-        "Politics",
-        "Bawumia",
-        "Cocaine",
-        "New Year"
       ],
       "site": "https://www.myjoyonline.com/"
     },
