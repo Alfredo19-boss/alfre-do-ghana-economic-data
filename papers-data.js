@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-02T00:26:09.518Z",
+  "updated": "2027-01-02T00:36:10.219Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,23 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Joy FM’s 90s Jam gets patrons dancing in nostalgic celebration",
+      "link": "https://www.myjoyonline.com/joy-fms-90s-jam-gets-patrons-dancing-in-nostalgic-celebration/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-02T00:28:20.000Z",
+      "summary": "Patrons at Joy FM’s 90’s Jam ushered in the New Year with energetic dance moves, excitement and nostalgic moments as they danced to some of the biggest hits of the 1990s. The event, held on…",
+      "categories": [
+        "Events",
+        "HP Entertainment 1",
+        "HP News 1",
+        "Music",
+        "National",
+        "Joy FM’s 90’s Jam",
+        "nostalgic"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
       "link": "https://www.myjoyonline.com/staff-temporarily-pulled-out-of-uk-embassy-in-iran-says-foreign-office/",
@@ -54,13 +71,29 @@ window.GDC_PAPERS = {
       "published": "2027-01-01T22:37:00.000Z",
       "summary": "The Joy 99.7 FM 90s Jam is gathering momentum at the Africana Centre in North Dzorwulu, Accra, with more music lovers trooping to the venue as popular broadcaster and DJ Andy Dosty adds to…",
       "categories": [
-        "HP Entertainment 1",
-        "HP News 1",
+        "HP Entertainment 2",
+        "HP News 9",
         "Music",
         "News",
         "Andy Dosty",
         "Joy FM’s 90s Jam",
         "Patrons"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Accra-Kumasi Expressway, Pwalugu Dam, eight hospitals to take off in 2027 – Mahama",
+      "link": "https://www.myjoyonline.com/accra-kumasi-expressway-pwalugu-dam-eight-hospitals-to-take-off-in-2027-mahama/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-01T22:23:00.000Z",
+      "summary": "President John Dramani Mahama has announced that work will commence in 2027 on a number of major infrastructure projects, including the Accra-Kumasi Expressway, the Pwalugu Multipurpose Dam…",
+      "categories": [
+        "National",
+        "News",
+        "Accra-Kumasi expressway",
+        "Mahama",
+        "Pwalugu Dam",
+        "six regional hospitals and two specialist hospitals"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -103,6 +136,21 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
+      "title": "Ghana’s future is bright – Mahama expresses confidence, urges national unity",
+      "link": "https://www.myjoyonline.com/ghanas-future-is-bright-mahama-expresses-confidence-urges-national-unity/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-01T21:49:00.000Z",
+      "summary": "President John Dramani Mahama has expressed confidence in Ghana’s future, urging citizens to work together, embrace unity and draw on the country’s human and natural resources to build a…",
+      "categories": [
+        "National",
+        "News",
+        "Ghana",
+        "national unity",
+        "President John Mahama"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "'A stronger African Union is better for Ghana' – President Mahama reaffirms commitment to strengthening African integration",
       "link": "https://www.graphic.com.gh/news/general-news/a-stronger-african-union-is-better-for-ghana-president-mahama-reaffirms-commitment-to-strengthening-african-integration.html",
       "source": "Daily Graphic",
@@ -114,20 +162,6 @@ window.GDC_PAPERS = {
       "site": "https://www.graphic.com.gh/"
     },
     {
-      "title": "Africa must shape its own future, not be a spectator – Mahama",
-      "link": "https://www.myjoyonline.com/africa-must-shape-its-own-future-not-be-a-spectator-mahama/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-01T21:15:00.000Z",
-      "summary": "President John Dramani Mahama has called on African countries to take greater responsibility for shaping the continent's future, insisting that Africa must not remain a spectator as the…",
-      "categories": [
-        "National",
-        "News",
-        "Africa",
-        "Mahama"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
       "title": "‘Let us worship and live in peace’ – Mahama urges religious tolerance in New Year message",
       "link": "https://www.graphic.com.gh/news/general-news/let-us-worship-and-live-in-peace-mahama-urges-religious-tolerance.html",
       "source": "Daily Graphic",
@@ -137,20 +171,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "Mahama vows to leave lasting mark as he prepares to chair African Union",
-      "link": "https://www.myjoyonline.com/mahama-vows-to-leave-lasting-mark-as-he-prepares-to-chair-african-union/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-01T21:05:00.000Z",
-      "summary": "President John Dramani Mahama has pledged to leave a lasting mark on the African Union (AU) as he prepares to assume the chairmanship of the continental body later this month. He said he…",
-      "categories": [
-        "National",
-        "News",
-        "African Union",
-        "Mahama"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "24-Hour Economy not a slogan but practical jobs plan – President Mahama",
@@ -173,21 +193,6 @@ window.GDC_PAPERS = {
         "General News"
       ],
       "site": "https://www.graphic.com.gh/"
-    },
-    {
-      "title": "VIDEO: Mahama’s 2027 New Year message",
-      "link": "https://www.myjoyonline.com/video-mahamas-2027-new-year-message/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-01T20:55:51.000Z",
-      "summary": "President John Dramani Mahama has delivered his 2027 New Year address to Ghanaians on Friday, January 1, 2027.",
-      "categories": [
-        "HP News 2",
-        "National",
-        "2027",
-        "John Mahama",
-        "new year address"
-      ],
-      "site": "https://www.myjoyonline.com/"
     },
     {
       "title": "Accra-Kumasi Expressway, six hospitals to begin in 2027 – President Mahama",
