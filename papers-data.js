@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-02T05:07:07.505Z",
+  "updated": "2027-01-02T05:12:07.826Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -43,6 +43,7 @@ window.GDC_PAPERS = {
       "summary": "The Ghana Education Service (GES) has directed all teachers in public basic schools across the country to report to their respective schools on Tuesday, January 5, 2027, warning that staff…",
       "categories": [
         "Education",
+        "HP News 2",
         "News",
         "GES",
         "Ghana"
@@ -133,6 +134,7 @@ window.GDC_PAPERS = {
       "summary": "The Industrial and Commercial Workers’ Union (ICU) Ghana has challenged the government to turn dormant and struggling state-owned enterprises into productive businesses, arguing that their…",
       "categories": [
         "Business",
+        "HP News 3",
         "News",
         "Factories",
         "ICU",
