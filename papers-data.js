@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-02T12:17:52.022Z",
+  "updated": "2027-01-02T12:37:52.190Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "OMCs commence fuel price reduction with Star Oil selling petrol at GH¢12.24, diesel at GH¢16.57",
+      "link": "https://www.myjoyonline.com/omcs-commence-fuel-price-reduction-with-star-oil-selling-petrol-at-gh%c2%a212-24-diesel-at-gh%c2%a216-57/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-02T12:32:36.000Z",
+      "summary": "Oil Marketing Companies (OMCs) have begun reducing fuel prices at the pumps in line with industry projections for the January 1–15, 2027, pricing window.",
+      "categories": [
+        "Energy",
+        "National",
+        "fuel prices drop",
+        "Star Oil"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "GH¢5 spelling error exposes rushed banknote production process – Bright Simons",
       "link": "https://www.myjoyonline.com/gh%c2%a25-spelling-error-exposes-rushed-banknote-production-process-bright-simons/",
@@ -113,6 +127,7 @@ window.GDC_PAPERS = {
       "summary": "There is something refreshing about beginning a new year with a positive outlook. The excitement of new possibilities, the anticipation of beautiful experiences, and the hope that the…",
       "categories": [
         "HP Lifestyle 1",
+        "HP News 8",
         "HP Opinion 3",
         "Lifestyle",
         "National",
@@ -120,22 +135,6 @@ window.GDC_PAPERS = {
         "good things",
         "Make room",
         "Prince Adu-Owusu"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Government risks inflating debt by delaying workers’ loan deductions – Bright Simons",
-      "link": "https://www.myjoyonline.com/government-risks-inflating-debt-by-delaying-workers-loan-deductions-bright-simons/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-02T10:44:10.000Z",
-      "summary": "IMANI Africa’s Honorary Vice President, Bright Simons, has warned that delays in government payments, including deductions from public sector workers’ salaries meant for banks, could point…",
-      "categories": [
-        "Business",
-        "Economy",
-        "National",
-        "Bright Simons",
-        "IMANI Africa",
-        "Workers loan"
       ],
       "site": "https://www.myjoyonline.com/"
     },

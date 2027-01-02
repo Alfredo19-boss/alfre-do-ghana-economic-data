@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2027-01-02T12:17:21.609Z",
+  "updated": "2027-01-02T12:37:21.979Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "OMCs commence fuel price reduction with Star Oil selling petrol at GH¢12.24, diesel at GH¢16.57",
+      "link": "https://www.myjoyonline.com/omcs-commence-fuel-price-reduction-with-star-oil-selling-petrol-at-gh%c2%a212-24-diesel-at-gh%c2%a216-57/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-02T12:32:36.000Z",
+      "summary": "Oil Marketing Companies (OMCs) have begun reducing fuel prices at the pumps in line with industry projections for the January 1–15, 2027, pricing window."
+    },
     {
       "title": "Effective VAT Crucial to Achieving Ghana’s Revenue Target in 2027 – Tax Consultant",
       "link": "https://thehighstreetjournal.com/effective-vat-crucial-to-achieving-ghanas-revenue-target-in-2027-tax-consultant/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-28T05:01:00.000Z",
       "summary": "Ghana’s money supply grows and some food prices fall, yet cautious consumers are dampening Christmas sales, exposing the gap between economic liquidity and household purchasing power."
-    },
-    {
-      "title": "Regulatory clarity key to tokenisation growth in African capital markets – SIMS MD",
-      "link": "https://www.myjoyonline.com/regulatory-clarity-key-to-tokenisation-growth-in-african-capital-markets-sims-md/",
-      "source": "MyJoyOnline",
-      "published": "2026-12-28T04:50:00.000Z",
-      "summary": "Kwabena Boamah, the Managing Director of Stanbic Investment Management Services (SIMS), has called for greater regulatory clarity and collaboration to support the integration of virtual…"
     }
   ]
 };
