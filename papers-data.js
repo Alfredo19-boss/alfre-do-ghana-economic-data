@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-02T10:17:07.324Z",
+  "updated": "2027-01-02T10:22:07.604Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,12 +21,27 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Political Leaders abandon decentralisation demands after rising to higher office – Miracle Aboagye",
+      "link": "https://www.myjoyonline.com/political-leaders-abandon-decentralisation-demands-after-rising-to-higher-office-miracle-aboagye/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-02T10:17:21.000Z",
+      "summary": "The New Patriotic Party (NPP) Director of Communications, Dennis Miracles Aboagye, says political leaders often resist decentralisation when they move into positions of authority, making…",
+      "categories": [
+        "News",
+        "Political leaders",
+        "resist decentralisation",
+        "when given power"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "NDC fuelled third-term debate before publicly distancing itself – Aboagye alleges",
       "link": "https://www.myjoyonline.com/ndc-fuelled-third-term-debate-before-publicly-distancing-itself-aboagye-alleges/",
       "source": "MyJoyOnline",
       "published": "2027-01-02T10:15:31.000Z",
       "summary": "The Director of Communications of the New Patriotic Party (NPP), Dennis Miracles Aboagye, has accused the governing National Democratic Congress (NDC) of fuelling public discussions about a…",
       "categories": [
+        "HP News 2",
         "National",
         "Debate",
         "Miracles Aboagye",
@@ -83,6 +98,7 @@ window.GDC_PAPERS = {
       "published": "2027-01-02T09:41:39.000Z",
       "summary": "IMANI Africa’s Honorary Vice President, Bright Simons, has defended presidential term limits, arguing that they serve as an important safeguard against the excessive concentration of…",
       "categories": [
+        "HP News 3",
         "National",
         "Bright Simons",
         "governance problems",
@@ -115,20 +131,6 @@ window.GDC_PAPERS = {
         "Bright Simons",
         "presidential term limits",
         "Referendum"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Prevent MPs from serving as ministers to strengthen Parliament – Inusah Fuseini",
-      "link": "https://www.myjoyonline.com/prevent-mps-from-serving-as-ministers-to-strengthen-parliament-inusah-fuseini/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-02T09:20:31.000Z",
-      "summary": "Former Lands Minister and Tamale Central MP Inusah Fuseini has called for an amendment to Article 78(1) of the 1992 Constitution to prevent sitting Members of Parliament from being…",
-      "categories": [
-        "National",
-        "Inusah Fuseini",
-        "MP",
-        "Parliament"
       ],
       "site": "https://www.myjoyonline.com/"
     },
