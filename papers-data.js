@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-02T06:32:06.446Z",
+  "updated": "2027-01-02T06:37:06.653Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -90,6 +90,7 @@ window.GDC_PAPERS = {
       "categories": [
         "Energy",
         "Events",
+        "HP Business 2",
         "National",
         "Brand of the Year",
         "Ghana Oil & Gas Awards",
@@ -135,6 +136,7 @@ window.GDC_PAPERS = {
       "summary": "The Industrial and Commercial Workers’ Union (ICU) Ghana has challenged the government to turn dormant and struggling state-owned enterprises into productive businesses, arguing that their…",
       "categories": [
         "Business",
+        "HP Business 1",
         "HP News 3",
         "News",
         "Factories",
