@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-02T04:36:12.803Z",
+  "updated": "2027-01-02T04:57:07.310Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -32,6 +32,20 @@ window.GDC_PAPERS = {
         "Election financing",
         "Ghana election",
         "Political money"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Report to school on January 5 or face sanctions — GES warns teachers",
+      "link": "https://www.myjoyonline.com/report-to-school-on-january-5-or-face-sanctions-ges-warns-teachers/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-02T04:11:21.000Z",
+      "summary": "The Ghana Education Service (GES) has directed all teachers in public basic schools across the country to report to their respective schools on Tuesday, January 5, 2027, warning that staff…",
+      "categories": [
+        "Education",
+        "News",
+        "GES",
+        "Ghana"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -123,22 +137,6 @@ window.GDC_PAPERS = {
         "Factories",
         "ICU",
         "Jobs"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Public money, public value: Ghana’s duty to spend wisely",
-      "link": "https://www.myjoyonline.com/public-money-public-value-ghanas-duty-to-spend-wisely/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-02T02:19:12.000Z",
-      "summary": "Consider a simple question. When a Ghanaian pays tax, what is the State obliged to give in return? Not just an account showing where the money went. The citizen is entitled to expect that…",
-      "categories": [
-        "Features",
-        "Opinion",
-        "Ghana",
-        "public money",
-        "Tax",
-        "Value for Money Office"
       ],
       "site": "https://www.myjoyonline.com/"
     },
