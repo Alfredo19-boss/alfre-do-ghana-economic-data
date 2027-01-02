@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-02T02:06:10.703Z",
+  "updated": "2027-01-02T02:16:11.942Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -53,7 +53,21 @@ window.GDC_PAPERS = {
       "site": "https://www.myjoyonline.com/"
     },
     {
-      "title": "Israeli warplanes target Iran’s Supreme Leader Mojtaba Khamenei’s Mashhad, other top regime officials",
+      "title": "US-Israel attacks raise question over fate of Iran’s new supreme leader",
+      "link": "https://www.myjoyonline.com/us-israel-attacks-raise-question-over-fate-of-irans-new-supreme-leader/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-02T01:36:18.000Z",
+      "summary": "The fate and whereabouts of Iran‘s new supreme leader Mojtaba Khamenei were in ‌question on Saturday as three sources said renewed US and Israeli strikes had targeted senior leadership…",
+      "categories": [
+        "International",
+        "Iran",
+        "Israel",
+        "US"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Israeli warplanes target Iran’s Supreme Leader Mojtaba Khamenei’s Mashhad bunker, other top regime officials",
       "link": "https://www.myjoyonline.com/israeli-warplanes-target-irans-supreme-leader-mojtaba-khameneis-mashhad-other-top-regime-officials/",
       "source": "MyJoyOnline",
       "published": "2027-01-02T01:13:00.000Z",
@@ -125,22 +139,6 @@ window.GDC_PAPERS = {
         "Mahama",
         "Pwalugu Dam",
         "six regional hospitals and two specialist hospitals"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Iranian state media reports explosions in Tehran and other cities as US-Iran tensions ratchet up",
-      "link": "https://www.myjoyonline.com/iranian-state-media-reports-explosions-in-tehran-and-other-cities-as-us-iran-tensions-ratchet-up/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-01T22:17:35.000Z",
-      "summary": "Iranian state media reported explosions across the nation, including the capital, Tehran, early Saturday, as tensions between the U.S. and Iran have ratcheted up. The extent of the apparent…",
-      "categories": [
-        "HP News 10",
-        "International",
-        "News",
-        "Iran",
-        "Israel",
-        "US"
       ],
       "site": "https://www.myjoyonline.com/"
     },
