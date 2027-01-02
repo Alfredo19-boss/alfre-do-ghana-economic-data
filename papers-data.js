@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-02T10:22:07.604Z",
+  "updated": "2027-01-02T10:27:06.992Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,22 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Livestream: Newsfile reviews 2026, examines corruption, economy and political power plays",
+      "link": "https://www.myjoyonline.com/livestream-newsfile-reviews-2026-examines-corruption-economy-and-political-power-plays/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-02T10:23:41.000Z",
+      "summary": "The first edition of Newsfile in 2027 has examined key developments in 2026, with host Samson Lardy Anyenini and his regular panellists reflecting on the country's economic performance, the…",
+      "categories": [
+        "HP News 1",
+        "National",
+        "Corruption",
+        "Economy",
+        "Newsfile",
+        "Politics"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Political Leaders abandon decentralisation demands after rising to higher office – Miracle Aboagye",
       "link": "https://www.myjoyonline.com/political-leaders-abandon-decentralisation-demands-after-rising-to-higher-office-miracle-aboagye/",
@@ -117,20 +133,6 @@ window.GDC_PAPERS = {
         "National",
         "Bright Simons",
         "Constitutional amendment"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Bright Simons questions referendum prospects for proposed changes to presidential term limits",
-      "link": "https://www.myjoyonline.com/bright-simons-questions-referendum-prospects-for-proposed-changes-to-presidential-term-limits/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-02T09:30:35.000Z",
-      "summary": "IMANI Africa’s Honorary Vice President, Bright Simons, has questioned the prospects of securing the required support at a national referendum for proposed constitutional changes, arguing…",
-      "categories": [
-        "National",
-        "Bright Simons",
-        "presidential term limits",
-        "Referendum"
       ],
       "site": "https://www.myjoyonline.com/"
     },
