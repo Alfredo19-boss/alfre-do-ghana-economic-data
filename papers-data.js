@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-02T12:37:52.190Z",
+  "updated": "2027-01-02T12:47:51.471Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Ghana must prove economic recovery can withstand another crisis – Miracles Aboagye",
+      "link": "https://www.myjoyonline.com/ghana-must-prove-economic-recovery-can-withstand-another-crisis-miracles-aboagye/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-02T12:45:18.000Z",
+      "summary": "The Director of Communications of the New Patriotic Party (NPP), Miracles Aboagye, has challenged the government to demonstrate that Ghana's improving economic indicators can withstand…",
+      "categories": [
+        "National",
+        "economic",
+        "Ghana"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "OMCs commence fuel price reduction with Star Oil selling petrol at GH¢12.24, diesel at GH¢16.57",
       "link": "https://www.myjoyonline.com/omcs-commence-fuel-price-reduction-with-star-oil-selling-petrol-at-gh%c2%a212-24-diesel-at-gh%c2%a216-57/",
@@ -116,25 +129,6 @@ window.GDC_PAPERS = {
         "Top Story",
         "Bright Simons",
         "new economy"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Prince Adu-Owusu: Make room for the good things",
-      "link": "https://www.myjoyonline.com/prince-adu-owusu-make-room-for-the-good-things/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-02T10:48:30.000Z",
-      "summary": "There is something refreshing about beginning a new year with a positive outlook. The excitement of new possibilities, the anticipation of beautiful experiences, and the hope that the…",
-      "categories": [
-        "HP Lifestyle 1",
-        "HP News 8",
-        "HP Opinion 3",
-        "Lifestyle",
-        "National",
-        "Opinion",
-        "good things",
-        "Make room",
-        "Prince Adu-Owusu"
       ],
       "site": "https://www.myjoyonline.com/"
     },
