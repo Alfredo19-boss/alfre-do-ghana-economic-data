@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-02T01:46:09.788Z",
+  "updated": "2027-01-02T02:06:10.703Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,21 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "Bawumia raises alarm over economic hardship, cocaine trafficking and galamsey in New Year message",
+      "link": "https://www.myjoyonline.com/bawumia-raises-alarm-over-economic-hardship-cocaine-trafficking-and-galamsey-in-new-year-message/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-02T01:56:48.000Z",
+      "summary": "Former Vice President and New Patriotic Party (NPP) Presidential Candidate, Dr. Mahamudu Bawumia, has raised concerns over the rising cost of living, youth unemployment, cocaine trafficking…",
+      "categories": [
+        "National",
+        "Politics",
+        "Bawumia",
+        "Cocaine",
+        "New Year"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Bawumia: Private sector, not government, should fund new power plants",
       "link": "https://www.myjoyonline.com/bawumia-private-sector-not-government-should-fund-new-power-plants/",
       "source": "MyJoyOnline",
@@ -34,6 +49,21 @@ window.GDC_PAPERS = {
         "Gas power plants",
         "private sector",
         "Solar"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Israeli warplanes target Iran’s Supreme Leader Mojtaba Khamenei’s Mashhad, other top regime officials",
+      "link": "https://www.myjoyonline.com/israeli-warplanes-target-irans-supreme-leader-mojtaba-khameneis-mashhad-other-top-regime-officials/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-02T01:13:00.000Z",
+      "summary": "The United States and Israel launched a sweeping new joint military offensive against Iran on Friday, opening “Operation True Alliance” with an Israeli strike specifically targeting Supreme…",
+      "categories": [
+        "HP News 10",
+        "International",
+        "Iran",
+        "Israel",
+        "US"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -111,33 +141,6 @@ window.GDC_PAPERS = {
         "Iran",
         "Israel",
         "US"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Ghana @70: Let us show the world we are capable of managing our own affairs – Mahama",
-      "link": "https://www.myjoyonline.com/ghana-70-let-us-show-the-world-we-are-capable-of-managing-our-own-affairs-mahama/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-01T22:16:00.000Z",
-      "summary": "President John Dramani Mahama has urged Ghanaians to demonstrate the country’s ability to manage its own affairs as it prepares to mark 70 years of independence in 2027.",
-      "categories": [
-        "HP News 3",
-        "National",
-        "News",
-        "Ghana @70",
-        "Mahama"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
-      "link": "https://www.myjoyonline.com/israeli-attacks-kill-20-palestinians-in-gaza-medics-and-witnesses-say/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-01T22:03:00.000Z",
-      "summary": "Twenty Palestinians have been killed by Israeli air strikes and artillery attacks in Gaza as the new year began, according to medical sources. In one of the deadliest attacks, seven members…",
-      "categories": [
-        "International",
-        "Isreal"
       ],
       "site": "https://www.myjoyonline.com/"
     },
