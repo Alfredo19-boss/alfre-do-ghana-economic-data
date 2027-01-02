@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2027-01-02T13:27:21.796Z",
+  "updated": "2027-01-02T13:47:22.566Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Helicopter Parenting and Career Expectations Could Undermine Children’s Well-being, Studies Find",
+      "link": "https://thehighstreetjournal.com/helicopter-parenting-and-career-expectations-could-undermine-childrens-well-being-studies-find/",
+      "source": "The High Street Journal",
+      "published": "2027-01-02T13:45:16.000Z",
+      "summary": "Research links excessive parental control over career decisions to employment anxiety, career uncertainty and declining psychological well-being among young adults."
+    },
     {
       "title": "OMCs commence fuel price reduction with Star Oil selling petrol at GH¢12.24, diesel at GH¢16.57",
       "link": "https://www.myjoyonline.com/omcs-commence-fuel-price-reduction-with-star-oil-selling-petrol-at-gh%c2%a212-24-diesel-at-gh%c2%a216-57/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-28T05:02:00.000Z",
       "summary": "CPCG is demanding stricter enforcement of approved transport fares during the festive season, warning that overcharging is increasing household expenses and undermining consumer protection."
-    },
-    {
-      "title": "More Money in the Economy, Less Money in People’s Pockets: Ghana’s Christmas Liquidity Paradox",
-      "link": "https://thehighstreetjournal.com/more-money-in-the-economy-less-money-in-peoples-pockets-ghanas-christmas-liquidity-paradox/",
-      "source": "The High Street Journal",
-      "published": "2026-12-28T05:01:00.000Z",
-      "summary": "Ghana’s money supply grows and some food prices fall, yet cautious consumers are dampening Christmas sales, exposing the gap between economic liquidity and household purchasing power."
     }
   ]
 };

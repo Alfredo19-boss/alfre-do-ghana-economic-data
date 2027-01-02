@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-02T13:27:52.532Z",
+  "updated": "2027-01-02T13:47:53.018Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,36 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Miracles Aboagye alleges NDC executives are using galamsey links in constituency campaigns",
+      "link": "https://www.myjoyonline.com/miracles-aboagye-alleges-ndc-executives-are-using-galamsey-links-in-constituency-campaigns/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-02T13:46:57.000Z",
+      "summary": "The New Patriotic Party (NPP) Director of Communications, Dennis Miracles Aboagye, has alleged that some National Democratic Congress (NDC) constituency executives are using illegal mining…",
+      "categories": [
+        "National",
+        "News",
+        "Aboagye alleges NDC executives",
+        "are using galamsey",
+        "for political campaigns"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "ICU calls for affordable electricity and water tariffs in 2027",
+      "link": "https://www.myjoyonline.com/icu-calls-for-affordable-electricity-and-water-tariffs-in-2027/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-02T13:38:40.000Z",
+      "summary": "The Industrial and Commercial Workers' Union (ICU) has urged the government to reconsider increases in electricity and water tariffs, warning that the additional costs will worsen the…",
+      "categories": [
+        "National",
+        "News",
+        "Government",
+        "ICU",
+        "reconsider water and electricity tariff increases"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Mustapha Gbande calls for national unity to support Mahama’s transformation agenda",
       "link": "https://www.myjoyonline.com/mustapha-gbande-calls-for-national-unity-to-support-mahamas-transformation-agenda/",
@@ -127,35 +157,6 @@ window.GDC_PAPERS = {
         "National",
         "fuel prices drop",
         "Star Oil"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "GH¢5 spelling error exposes rushed banknote production process – Bright Simons",
-      "link": "https://www.myjoyonline.com/gh%c2%a25-spelling-error-exposes-rushed-banknote-production-process-bright-simons/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-02T12:01:37.000Z",
-      "summary": "Honorary Vice President of IMANI-Africa, Bright Simons, has questioned the circumstances surrounding the production of Ghana's new Heritage Series banknotes, suggesting that the printing…",
-      "categories": [
-        "National",
-        "Bright Simons",
-        "Heritage notes"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Mahama has 12 months to deliver before election-year politics take over – Miracles Aboagye",
-      "link": "https://www.myjoyonline.com/mahama-has-12-months-to-deliver-before-election-year-politics-take-over-miracles-aboagye/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-02T11:53:32.000Z",
-      "summary": "The Director of Communications of the New Patriotic Party (NPP), Miracles Aboagye, says the Mahama administration has limited time to demonstrate tangible results from its campaign promises…",
-      "categories": [
-        "National",
-        "Economy",
-        "John Mahama",
-        "Miracles Aboagye",
-        "NDC",
-        "NPP"
       ],
       "site": "https://www.myjoyonline.com/"
     },
