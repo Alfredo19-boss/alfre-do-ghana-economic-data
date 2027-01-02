@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-02T08:07:06.293Z",
+  "updated": "2027-01-02T08:17:06.680Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "‘I’m a dreamer’ – Fabregas’ rise from Arsenal teenager to exciting coach",
+      "link": "https://www.myjoyonline.com/im-a-dreamer-fabregas-rise-from-arsenal-teenager-to-exciting-coach/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-02T08:12:06.000Z",
+      "summary": "A World Cup winner now forging his way as one of the game's most exciting young managers, Cesc Fabregas has never been afraid to step outside his comfort zone.",
+      "categories": [
+        "Football",
+        "Arsenal",
+        "cesc Fabregas",
+        "Como"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Trump cites threat of chemical weapons and aerosolized fentanyl in justifying new Iran strikes",
       "link": "https://www.myjoyonline.com/emirates-cancels-dubai-accra-flights-as-renewed-us-israel-strikes-on-iran-disrupt-air-travel/",
@@ -118,21 +132,6 @@ window.GDC_PAPERS = {
         "Election financing",
         "Ghana election",
         "Political money"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Report to school on January 5 or face sanctions — GES warns teachers",
-      "link": "https://www.myjoyonline.com/report-to-school-on-january-5-or-face-sanctions-ges-warns-teachers/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-02T04:11:21.000Z",
-      "summary": "The Ghana Education Service (GES) has directed all teachers in public basic schools across the country to report to their respective schools on Tuesday, January 5, 2027, warning that staff…",
-      "categories": [
-        "Education",
-        "HP News 2",
-        "News",
-        "GES",
-        "Ghana"
       ],
       "site": "https://www.myjoyonline.com/"
     },
