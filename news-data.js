@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2027-01-02T08:32:05.196Z",
+  "updated": "2027-01-02T08:57:05.156Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -16,11 +16,18 @@ window.GDC_NEWS = {
     "MyJoyOnline: 50/50 stories",
     "Citi Newsroom: failed (HTTP 415)",
     "The High Street Journal: 10/10 stories",
-    "Ghana Business News: 5/10 stories",
+    "Ghana Business News: 4/10 stories",
     "Ghana News Agency: failed (HTTP 415)",
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Mahama vows to sustain economic gains through 2027",
+      "link": "https://www.ghanabusinessnews.com/2027/01/02/mahama-vows-to-sustain-economic-gains-through-2027/",
+      "source": "Ghana Business News",
+      "published": "2027-01-02T08:56:23.000Z",
+      "summary": "President John Dramani Mahama has assured the business community, investors, and all Ghanaians that his government will sustain the economic gains achieved in 2025 and 2026 throughout 2027…"
+    },
     {
       "title": "Ato Forson prioritises New Economy programme implementation in 2027",
       "link": "https://www.myjoyonline.com/ato-forson-prioritises-new-economy-programme-implementation-in-2027/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-27T12:00:21.000Z",
       "summary": "Nearly GH¢5 trillion in mobile money transactions highlights its growing role in everyday banking, making network reliability, cybersecurity and uninterrupted financial access increasingly…"
-    },
-    {
-      "title": "When Scarcity Backfires: How Festive Beverage Shortages Are Quietly Pushing Consumers to Rival Brands",
-      "link": "https://thehighstreetjournal.com/when-scarcity-backfires-how-festive-beverage-shortages-are-quietly-pushing-consumers-to-rival-brands/",
-      "source": "The High Street Journal",
-      "published": "2026-12-27T10:00:12.000Z",
-      "summary": "Repeated festive beverage shortages and wholesalers’ conditional-selling tactics frustrate retailers and push loyal consumers toward rivals, potentially eroding long-term demand for scarce…"
     }
   ]
 };
