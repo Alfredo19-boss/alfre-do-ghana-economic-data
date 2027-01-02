@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-02T07:32:06.340Z",
+  "updated": "2027-01-02T07:47:07.004Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -32,6 +32,20 @@ window.GDC_PAPERS = {
         "Accra",
         "Dubai",
         "Emirates"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Lower Volta communities cry out over lost livelihoods, push for return of sand dredging",
+      "link": "https://www.myjoyonline.com/lower-volta-communities-cry-out-over-lost-livelihoods-push-for-return-of-sand-dredging/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-02T07:23:00.000Z",
+      "summary": "Communities along the Lower Volta are appealing to the government to lift the suspension of sand dredging operations, citing growing economic hardship, job losses and the collapse of…",
+      "categories": [
+        "Regional",
+        "Lower Volta",
+        "NAIMOS",
+        "Sand Dredging"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -125,20 +139,6 @@ window.GDC_PAPERS = {
         "Top Story",
         "Joy FM 90’s Jam",
         "Mammoth"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Iran responds with missiles as US and Israel launch fresh strikes",
-      "link": "https://www.myjoyonline.com/iran-responds-with-missiles-as-us-and-israel-launch-fresh-strikes/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-02T03:26:15.000Z",
-      "summary": "President Donald Trump said Friday that the US and Israel have launched new joint strikes against Iran, marking an apparent return to major operations after a months-long lull in the…",
-      "categories": [
-        "News",
-        "Iran",
-        "Israel",
-        "US"
       ],
       "site": "https://www.myjoyonline.com/"
     },
