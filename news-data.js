@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2027-01-02T05:02:09.298Z",
+  "updated": "2027-01-02T05:07:06.344Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,20 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Beyond Economic Stabilisation: Mahama Calls on Ghanaians to Drive National Productivity in 2027",
+      "link": "https://thehighstreetjournal.com/beyond-economic-stabilisation-mahama-calls-on-ghanaians-to-drive-national-productivity-in-2027/",
+      "source": "The High Street Journal",
+      "published": "2027-01-02T05:05:00.000Z",
+      "summary": "Mahama urges Ghanaians to drive economic transformation in 2027 through greater productivity, hard work and private investment, as government shifts focus towards industrialisation, exports…"
+    },
+    {
+      "title": "GRA Must Revive Modified Taxation to Unlock Ghana’s Informal Sector Revenue – Tax Consultant",
+      "link": "https://thehighstreetjournal.com/gra-must-revive-modified-taxation-to-unlock-ghanas-informal-sector-revenue-tax-consultant/",
+      "source": "The High Street Journal",
+      "published": "2027-01-02T05:03:00.000Z",
+      "summary": "Tax Consultant Francis Timore-Boi wants GRA to strengthen modified taxation to capture more revenue from Ghana's informal economy, arguing that improved compliance could expand the tax base…"
+    },
     {
       "title": "Amid the Significant Fall in Gold Price, Finance Professor Urges GoldBod to Prioritize Hedging in 2027",
       "link": "https://thehighstreetjournal.com/amid-the-significant-fall-in-gold-price-finance-professor-urges-goldbod-to-prioritize-hedging-in-2027/",
@@ -1056,20 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-27T05:05:00.000Z",
       "summary": "Ghana’s 24-Hour Economy has secured US$5.5 billion in agreements for 33 projects targeting lower energy costs, industrial expansion, local machinery production and business competitiveness."
-    },
-    {
-      "title": "From Fufu to Fante Fante: Inside Ghana’s Billion-Dollar Tourism Food Market",
-      "link": "https://thehighstreetjournal.com/from-fufu-to-fante-fante-inside-ghanas-billion-dollar-tourism-food-market/",
-      "source": "The High Street Journal",
-      "published": "2026-12-27T05:03:00.000Z",
-      "summary": "International visitors spent an estimated US$1.09 billion on food and drinks in Ghana in 2025, with traditional local dishes drawing some tourists to Cape Coast."
-    },
-    {
-      "title": "TUC Vows Nationwide Campaign Against Galamsey in 2027",
-      "link": "https://thehighstreetjournal.com/tuc-vows-nationwide-campaign-against-galamsey-in-2027/",
-      "source": "The High Street Journal",
-      "published": "2026-12-27T05:02:00.000Z",
-      "summary": "The TUC has declared 2027 a watershed year in the fight against galamsey, pledging to mobilise workers, national institutions and the public to end illegal mining across Ghana."
     }
   ]
 };
