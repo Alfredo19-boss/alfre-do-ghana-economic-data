@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-02T10:02:06.777Z",
+  "updated": "2027-01-02T10:07:06.280Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -21,6 +21,21 @@ window.GDC_PAPERS = {
   ],
   "items": [
     {
+      "title": "A Girl’s Hair Care is Part of Character Moulding: An open call to the GES",
+      "link": "https://www.myjoyonline.com/a-girls-hair-care-is-part-of-character-moulding-an-open-call-to-the-ges/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-02T10:04:35.000Z",
+      "summary": "Scrubbing brushes, brooms, cleaning detergent, sharpened machetes, electric irons, rakes and mirrors are just a few of the many things SHS students are expected to bring to their schools…",
+      "categories": [
+        "Opinion",
+        "Emmanuel Appiah Gyas",
+        "GES",
+        "Girl child",
+        "Hair"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
       "title": "Miracles Aboagye questions government’s rejection of majority of constitutional review proposals",
       "link": "https://www.myjoyonline.com/miracles-aboagye-questions-governments-rejection-of-majority-of-constitutional-review-proposals/",
       "source": "MyJoyOnline",
@@ -28,6 +43,7 @@ window.GDC_PAPERS = {
       "summary": "The New Patriotic Party's (NPP) Director of Communications, Dennis Miracles Aboagye, has criticised the government's response to the Constitution Review Committee's recommendations, arguing…",
       "categories": [
         "National",
+        "Politics",
         "Miracles Aboagye",
         "NPP"
       ],
@@ -113,20 +129,6 @@ window.GDC_PAPERS = {
         "Constitution",
         "Inusah Fuseini",
         "Parliament"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Inusah Fuseini explains why Mills-era constitutional review recommendations were not implemented",
-      "link": "https://www.myjoyonline.com/inusah-fuseini-explains-why-mills-era-constitutional-review-recommendations-were-not-implemented/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-02T09:05:37.000Z",
-      "summary": "Former Lands Minister Inusah Fuseini has attributed the failure to implement recommendations from Ghana's previous constitutional review to political disagreements over the scope of the…",
-      "categories": [
-        "National",
-        "Constitutional Review",
-        "Inusah Fuseini",
-        "Mills Era"
       ],
       "site": "https://www.myjoyonline.com/"
     },
