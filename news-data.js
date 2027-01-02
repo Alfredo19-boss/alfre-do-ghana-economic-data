@@ -3,7 +3,7 @@
  * Do not edit by hand; the next run overwrites this file.
  */
 window.GDC_NEWS = {
-  "updated": "2027-01-02T14:47:22.747Z",
+  "updated": "2027-01-02T14:57:21.570Z",
   "sources": [
     "MyJoyOnline",
     "Citi Newsroom",
@@ -21,6 +21,13 @@ window.GDC_NEWS = {
     "News Ghana: 0/0 stories"
   ],
   "items": [
+    {
+      "title": "Yum! Brands moves to acquire controlling interest in parent company of Chicken Republic",
+      "link": "https://www.myjoyonline.com/yum-brands-moves-to-acquire-controlling-interest-in-parent-company-of-chicken-republic/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-02T14:49:43.000Z",
+      "summary": "Yum! Brands, the global restaurant group behind KFC and Taco Bell, has agreed to acquire an indirect controlling interest in Food Concepts Plc, the Nigerian food services company that owns…"
+    },
     {
       "title": "‘Human beings are the weakest link’- Ghanaian researcher examines how far people trust AI in cybersecurity",
       "link": "https://www.myjoyonline.com/human-beings-are-the-weakest-link-ghanaian-researcher-examines-how-far-people-trust-ai-in-cybersecurity/",
@@ -1063,13 +1070,6 @@ window.GDC_NEWS = {
       "source": "The High Street Journal",
       "published": "2026-12-28T05:04:00.000Z",
       "summary": "Crowded malls and weak sales in traditional markets suggest Ghanaian consumers may be changing where they shop, driven by competitive pricing, convenience and evolving preferences."
-    },
-    {
-      "title": "THE SIX LAWS OF POWER: Could Ghana Be Preparing for Mahama’s Third Term While Everyone Says No?",
-      "link": "https://thehighstreetjournal.com/the-six-laws-of-power-could-ghana-be-preparing-for-mahamas-third-term-while-everyone-says-no/",
-      "source": "The High Street Journal",
-      "published": "2026-12-28T05:03:00.000Z",
-      "summary": "Six Supreme Court cases. A new Acting Chief Justice. A constitutional review that says two terms mean two terms. And a governing party still searching for its successor. What if the most…"
     }
   ]
 };

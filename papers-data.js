@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-02T14:47:53.290Z",
+  "updated": "2027-01-02T14:57:52.284Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,23 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Yum! Brands moves to acquire controlling interest in parent company of Chicken Republic",
+      "link": "https://www.myjoyonline.com/yum-brands-moves-to-acquire-controlling-interest-in-parent-company-of-chicken-republic/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-02T14:49:43.000Z",
+      "summary": "Yum! Brands, the global restaurant group behind KFC and Taco Bell, has agreed to acquire an indirect controlling interest in Food Concepts Plc, the Nigerian food services company that owns…",
+      "categories": [
+        "Agribusiness",
+        "HP Business 3",
+        "HP News 3",
+        "Chicken Republic",
+        "Food Concepts",
+        "KFC",
+        "Yum Brands"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Duncan-Williams questions effectiveness of party manifesto system , calls for rethink of development path",
       "link": "https://www.myjoyonline.com/duncan-williams-questions-effectiveness-of-party-manifesto-system-calls-for-rethink-of-development-path/",
@@ -128,21 +145,6 @@ window.GDC_PAPERS = {
         "Aboagye alleges NDC executives",
         "are using galamsey",
         "for political campaigns"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "ICU calls for affordable electricity and water tariffs in 2027",
-      "link": "https://www.myjoyonline.com/icu-calls-for-affordable-electricity-and-water-tariffs-in-2027/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-02T13:38:40.000Z",
-      "summary": "The Industrial and Commercial Workers' Union (ICU) has urged the government to reconsider increases in electricity and water tariffs, warning that the additional costs will worsen the…",
-      "categories": [
-        "National",
-        "News",
-        "Government",
-        "ICU",
-        "reconsider water and electricity tariff increases"
       ],
       "site": "https://www.myjoyonline.com/"
     },
