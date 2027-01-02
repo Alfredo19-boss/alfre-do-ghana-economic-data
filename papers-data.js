@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-02T03:36:10.919Z",
+  "updated": "2027-01-02T03:46:11.170Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -33,6 +33,20 @@ window.GDC_PAPERS = {
         "Top Story",
         "Joy FM 90’s Jam",
         "Mammoth"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
+    {
+      "title": "Iran responds with missiles as US and Israel launch fresh strikes",
+      "link": "https://www.myjoyonline.com/iran-responds-with-missiles-as-us-and-israel-launch-fresh-strikes/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-02T03:10:15.000Z",
+      "summary": "President Donald Trump said Friday that the US and Israel have launched new joint strikes against Iran, marking an apparent return to major operations after a months-long lull in the…",
+      "categories": [
+        "News",
+        "Iran",
+        "Israel",
+        "US"
       ],
       "site": "https://www.myjoyonline.com/"
     },
@@ -123,21 +137,6 @@ window.GDC_PAPERS = {
       "published": "2027-01-02T01:36:18.000Z",
       "summary": "The fate and whereabouts of Iran‘s new supreme leader Mojtaba Khamenei were in ‌question on Saturday as three sources said renewed US and Israeli strikes had targeted senior leadership…",
       "categories": [
-        "International",
-        "Iran",
-        "Israel",
-        "US"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Israeli warplanes target Iran’s Supreme Leader Mojtaba Khamenei’s Mashhad bunker, other top regime officials",
-      "link": "https://www.myjoyonline.com/israeli-warplanes-target-irans-supreme-leader-mojtaba-khameneis-mashhad-other-top-regime-officials/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-02T01:13:00.000Z",
-      "summary": "The United States and Israel launched a sweeping new joint military offensive against Iran on Friday, opening “Operation True Alliance” with an Israeli strike specifically targeting Supreme…",
-      "categories": [
-        "HP News 10",
         "International",
         "Iran",
         "Israel",
