@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-02T15:37:52.465Z",
+  "updated": "2027-01-02T16:17:52.148Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,19 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "Fire destroys truck cab and two front tyres on Buipe–Tamale Highway",
+      "link": "https://www.myjoyonline.com/fire-destroys-truck-cab-and-two-front-tyres-on-buipe-tamale-highway/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-02T16:08:09.000Z",
+      "summary": "A fire outbreak involving a MAN diesel truck at Mile 40, along the Buipe–Tamale Highway, has destroyed the vehicle's cab and two front tyres.",
+      "categories": [
+        "Regional",
+        "Buipe–Tamale Highway",
+        "Fire"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "Woman in critical condition after road crash",
       "link": "https://www.myjoyonline.com/woman-in-critical-condition-after-road-crash/",
@@ -107,6 +120,7 @@ window.GDC_PAPERS = {
       "summary": "Joy FM’s 90s Jam has wrapped up its latest edition with an impressive turnout, electrifying atmosphere and hours of non-stop entertainment, giving patrons an exciting start to 2027.",
       "categories": [
         "Events",
+        "HP News 1",
         "Music",
         "National",
         "Excitement",
@@ -128,24 +142,6 @@ window.GDC_PAPERS = {
         "National",
         "Africana Centre",
         "Joy FM 90s Jam"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Families, music lovers turn out in numbers for Luv FM’s Family Party in the Park",
-      "link": "https://www.myjoyonline.com/families-music-lovers-turn-out-in-numbers-for-luv-fms-family-party-in-the-park/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-02T14:15:55.000Z",
-      "summary": "The 2027 edition of the Luv FM Family Party in the Park has attracted a large crowd of families, children and entertainment lovers to Rattray Park in Kumasi for a day of music, games and…",
-      "categories": [
-        "Arts and Culture",
-        "Events",
-        "Music",
-        "Families",
-        "Kumasi",
-        "Luv FM",
-        "LUV FM Family Party in the Park",
-        "Rattray Park"
       ],
       "site": "https://www.myjoyonline.com/"
     },
