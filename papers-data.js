@@ -3,7 +3,7 @@
  * Headlines and links only. Do not edit by hand.
  */
 window.GDC_PAPERS = {
-  "updated": "2027-01-02T10:07:06.280Z",
+  "updated": "2027-01-02T10:17:07.324Z",
   "note": "Front-page stories as the newsrooms are running them. Headlines and links only; every story opens on the publisher's own website.",
   "papers": [
     {
@@ -20,6 +20,20 @@ window.GDC_PAPERS = {
     }
   ],
   "items": [
+    {
+      "title": "NDC fuelled third-term debate before publicly distancing itself – Aboagye alleges",
+      "link": "https://www.myjoyonline.com/ndc-fuelled-third-term-debate-before-publicly-distancing-itself-aboagye-alleges/",
+      "source": "MyJoyOnline",
+      "published": "2027-01-02T10:15:31.000Z",
+      "summary": "The Director of Communications of the New Patriotic Party (NPP), Dennis Miracles Aboagye, has accused the governing National Democratic Congress (NDC) of fuelling public discussions about a…",
+      "categories": [
+        "National",
+        "Debate",
+        "Miracles Aboagye",
+        "NDC"
+      ],
+      "site": "https://www.myjoyonline.com/"
+    },
     {
       "title": "A Girl’s Hair Care is Part of Character Moulding: An open call to the GES",
       "link": "https://www.myjoyonline.com/a-girls-hair-care-is-part-of-character-moulding-an-open-call-to-the-ges/",
@@ -114,20 +128,6 @@ window.GDC_PAPERS = {
         "National",
         "Inusah Fuseini",
         "MP",
-        "Parliament"
-      ],
-      "site": "https://www.myjoyonline.com/"
-    },
-    {
-      "title": "Use Parliament as consultative assembly if Ghana opts for new Constitution – Inusah Fuseini",
-      "link": "https://www.myjoyonline.com/use-parliament-as-consultative-assembly-if-ghana-opts-for-new-constitution-inusah-fuseini/",
-      "source": "MyJoyOnline",
-      "published": "2027-01-02T09:11:33.000Z",
-      "summary": "Former Lands Minister Inusah Fuseini has backed the proposal to constitute Parliament as a consultative assembly to draft a new Constitution if the current constitutional review process is…",
-      "categories": [
-        "National",
-        "Constitution",
-        "Inusah Fuseini",
         "Parliament"
       ],
       "site": "https://www.myjoyonline.com/"
